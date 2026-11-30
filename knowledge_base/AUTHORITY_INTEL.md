@@ -10,6 +10,13 @@
 
 | ID | Data / Hora | Grupo / Canal | Autoridade | Assunto Principal | Anexo Visual |
 |---|---|---|---|---|:---:|
+| `INTEL-20261130-372` | 2026-11-30 21:43 | `TIMI-68` | Theodore | Sorteio | [Ver Anexo](#intel-20261130-372) |
+| `INTEL-20261130-373` | 2026-11-30 21:32 | `TIMI-68` | Theodore | Campanha | [Ver Anexo](#intel-20261130-373) |
+| `INTEL-20261130-371` | 2026-11-30 21:32 | `TIMI-68` | Theodore | Campanha / Sorteio | [Ver Anexo](#intel-20261130-371) |
+| `INTEL-20261130-374` | 2026-11-30 21:25 | `TIMI-68` | Theodore | Campanha / Recompensa | [Ver Anexo](#intel-20261130-374) |
+| `INTEL-20261130-375` | 2026-11-30 21:24 | `TIMI-68` | Theodore | Campanha / Recompensa | [Ver Anexo](#intel-20261130-375) |
+| `INTEL-20261130-377` | 2026-11-30 21:12 | `TIMI-68` | Theodore / TIMI oficial | Aviso / Diretiva | [Ver Anexo](#intel-20261130-377) |
+| `INTEL-20261130-376` | 2026-11-30 21:12 | `TIMI-68` | Theodore / TIMI oficial | Campanha | [Ver Anexo](#intel-20261130-376) |
 | `INTEL-20261124-339` | 2026-11-29 N/A | `TIMI-68` | TIMI | Reunião / Evento | [Ver Anexo](#intel-20261124-339) |
 | `INTEL-20261124-341` | 2026-11-29 22:14 | `TIMI-68` | TIMI | Reunião / Evento | [Ver Anexo](#intel-20261124-341) |
 | `INTEL-20261123-327` | 2026-11-29 20:13 | `TIMI Mall` | TIMI | Reunião / Evento | [Ver Anexo](#intel-20261123-327) |
@@ -384,6 +391,128 @@
 ---
 
 ## 📌 Registos Integrais (100% Inalterados)
+
+---
+
+### <a id="intel-20261130-372"></a>[INTEL-20261130-372] — Sorteio
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 21:43
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Sorteio
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Código da sorte: 657635.
+```
+
+#### 💡 Pontos-Chave:
+- O código da sorte partilhado por Theodore é 657635.
+
+---
+
+### <a id="intel-20261130-373"></a>[INTEL-20261130-373] — Campanha
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 21:32
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Campanha
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Comecemos pela campanha de experiência de 100 USDT, comecemos por cada comunicação sincera, e acumulemos juntos influência no mercado, avançando passo a passo em direção ao objetivo de 2%!
+```
+
+#### 💡 Pontos-Chave:
+- Theodore anunciou uma nova campanha de experiência de 100 USDT.
+
+---
+
+### <a id="intel-20261130-371"></a>[INTEL-20261130-371] — Campanha / Sorteio
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 21:32
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Campanha / Sorteio
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A reunião desta noite termina aqui. Daqui a dez minutos vou abrir o grupo e enviar um código de sorte como recompensa. Vamos também jogar um pequeno jogo: quem receber uma recompensa cujo número termine em 33 pode vir ter comigo para receber um bónus extra de 20 dólares.
+```
+
+#### 💡 Pontos-Chave:
+- Theodore anunciou que será enviado um código da sorte em 10 minutos.
+- Quem receber uma recompensa cujo número termine em 33 receberá um bónus extra de 20 USDT.
+
+---
+
+### <a id="intel-20261130-374"></a>[INTEL-20261130-374] — Campanha / Recompensa
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 21:25
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Campanha / Recompensa
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Todos os parceiros que atingirem o nível de agente de nível 1 ou superior poderão receber um presente de Natal!
+```
+
+#### 💡 Pontos-Chave:
+- Parceiros com nível de agente 1 ou superior são elegíveis para um presente de Natal.
+
+---
+
+### <a id="intel-20261130-375"></a>[INTEL-20261130-375] — Campanha / Recompensa
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 21:24
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Campanha / Recompensa
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Este ano, pelo Natal, a empresa também preparou especialmente um presente festivo para todos.
+```
+
+#### 💡 Pontos-Chave:
+- A TIMI preparou um presente festivo de Natal para todos os parceiros.
+
+---
+
+### <a id="intel-20261130-377"></a>[INTEL-20261130-377] — Aviso / Diretiva
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 21:12
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore / TIMI oficial`
+- **🏷️ Categoria:** Aviso / Diretiva
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção: Todos os parceiros da TIMI podem usar apenas 1 conta para participar. Se for identificado 1 pessoa usando múltiplas contas para obter indevidamente os benefícios da empresa, todas as contas serão imediatamente congeladas e a pessoa será removida da plataforma.
+```
+
+#### 💡 Pontos-Chave:
+- É estritamente proibido usar múltiplas contas para participar na campanha de experiência.
+- Contas identificadas com uso indevido de múltiplas contas serão imediatamente congeladas e removidas da plataforma.
+
+---
+
+### <a id="intel-20261130-376"></a>[INTEL-20261130-376] — Campanha
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 21:12
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore / TIMI oficial`
+- **🏷️ Categoria:** Campanha
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Em primeiro lugar começamos pela campanha de experiência de três dias com o dispositivo T4 por 100 USDT que está atualmente em curso. Este é o nosso ponto de entrada nesta fase para apresentar o produto ao mercado e dar a conhecer a TIMI a mais pessoas. Novo parceiro precisa apenas recarregar 100 USDT. Equipamento de experiência: T4. Período de experiência: 3 dias. Lucro diário de aluguel: 30 USDT. Receita total 3 dias: 90 USDT. Após 3 dias de experiência, o novo parceiro pode escolher: 1. Solicite a retirada da conta: 190 USDT. 2. Tornar-se um parceiro oficial, usando o saldo para comprar equipamentos T3 ou superior, pagando a diferença. (Por exemplo para entrar no T3, é necessário pagar a diferença de 370 USDT. Para entrar no T4, é necessário pagar a diferença de 1110 USDT).
+```
+
+#### 💡 Pontos-Chave:
+- A Campanha de Experiência de 3 dias com dispositivo T4 por 100 USDT está ativa, gerando 90 USDT de receita total.
+- Após 3 dias, é possível levantar 190 USDT ou usar o saldo para adquirir equipamentos T3/superior, pagando a diferença (ex: +370 USDT para T3, +1110 USDT para T4).
 
 ---
 

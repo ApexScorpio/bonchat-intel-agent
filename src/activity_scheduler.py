@@ -407,8 +407,8 @@ def schedule_activity_task(
     now = datetime.datetime.now()
     launch_dt = meeting_dt - datetime.timedelta(minutes=15)
 
-    # Se a reunião já começou há mais de 30 min, ignorar
-    if meeting_dt < (now - datetime.timedelta(minutes=30)):
+    # Se a reunião já começou ou ficou no passado, ignorar
+    if meeting_dt <= now:
         logger.info(f"Reunião ({meeting_dt.strftime('%Y-%m-%d %H:%M')}) já no passado. Ignorando.")
         return None
 
