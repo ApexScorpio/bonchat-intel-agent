@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-03_002322",
+  "shift": "FECHO DIARIO (00:00)",
+  "complete": false,
+  "channels": {
+    "TIMI-68": {
+      "complete": false,
+      "reason": "grupo/conta não confirmado por cabeçalho"
+    },
+    "TIMI--NO.08": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "Theodore.Grupo de Agentes20": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "Equipa de Agentes de Elite da TIMI": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "Parceiro sénior.": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "TIMI Mall": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "TIMI-NeWs": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "TIMI PORTUGAL DREAM TEAM": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "Grupo de Recompensas por Objetivos 1": {
+      "complete": true,
+      "reason": "limite temporal da recolha atingido",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    },
+    "Grupo de reuniões": {
+      "complete": false,
+      "reason": "análise IA pendente; evidência guardada",
+      "since": "2026-11-03",
+      "group_header_verified": true
+    }
+  }
+}

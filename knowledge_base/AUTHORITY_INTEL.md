@@ -10,6 +10,248 @@
 
 | ID | Data / Hora | Grupo / Canal | Autoridade | Assunto Principal | Anexo Visual |
 |---|---|---|---|---|:---:|
+| `INTEL-20261202-594` | 2026-12-01 N/A | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-594) |
+| `INTEL-20261202-593` | 2026-12-01 N/A | `Equipa de Agentes de Elite da TIMI` | Grupo | Regra | [Ver Anexo](#intel-20261202-593) |
+| `INTEL-20261202-592` | 2026-12-01 N/A | `Equipa de Agentes de Elite da TIMI` | Aline | Aviso | [Ver Anexo](#intel-20261202-592) |
+| `INTEL-20261202-463` | 2026-12-01 N/A | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-463) |
+| `INTEL-20261202-461` | 2026-12-01 N/A | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-461) |
+| `INTEL-20261202-440` | 2026-12-01 N/A | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-440) |
+| `INTEL-20261202-429` | 2026-12-01 N/A | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-429) |
+| `INTEL-20261202-418` | 2026-12-01 N/A | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-418) |
+| `INTEL-20261202-401` | 2026-12-01 N/A | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-401) |
+| `INTEL-20261202-394` | 2026-12-01 N/A | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-394) |
+| `INTEL-20261202-452` | 2026-12-01 23:59 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-452) |
+| `INTEL-20261202-445` | 2026-12-01 23:59 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-445) |
+| `INTEL-20261202-578` | 2026-12-01 23:22 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-578) |
+| `INTEL-20261202-577` | 2026-12-01 23:21 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-577) |
+| `INTEL-20261202-576` | 2026-12-01 23:21 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-576) |
+| `INTEL-20261202-451` | 2026-12-01 23:08 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-451) |
+| `INTEL-20261202-444` | 2026-12-01 23:08 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-444) |
+| `INTEL-20261202-414` | 2026-12-01 23:05 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-414) |
+| `INTEL-20261202-450` | 2026-12-01 22:55 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-450) |
+| `INTEL-20261202-443` | 2026-12-01 22:55 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-443) |
+| `INTEL-20261202-575` | 2026-12-01 22:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-575) |
+| `INTEL-20261202-435` | 2026-12-01 22:08 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-435) |
+| `INTEL-20261202-617` | 2026-12-01 22:07 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-617) |
+| `INTEL-20261202-434` | 2026-12-01 21:59 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-434) |
+| `INTEL-20261202-574` | 2026-12-01 21:58 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-574) |
+| `INTEL-20261202-616` | 2026-12-01 21:42 | `Equipa de Agentes de Elite da TIMI` | Desconhecido | Aviso | [Ver Anexo](#intel-20261202-616) |
+| `INTEL-20261202-615` | 2026-12-01 21:42 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-615) |
+| `INTEL-20261202-573` | 2026-12-01 21:42 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-573) |
+| `INTEL-20261202-433` | 2026-12-01 21:42 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-433) |
+| `INTEL-20261202-432` | 2026-12-01 21:41 | `TIMI-68` | TIMI | Anúncio / Testemunho | [Ver Anexo](#intel-20261202-432) |
+| `INTEL-20261202-431` | 2026-12-01 21:41 | `TIMI-68` | TIMI | Anúncio / Testemunho | [Ver Anexo](#intel-20261202-431) |
+| `INTEL-20261202-430` | 2026-12-01 21:39 | `TIMI-68` | Rhayssa | Proposta / Campanha | [Ver Anexo](#intel-20261202-430) |
+| `INTEL-20261202-428` | 2026-12-01 21:34 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-428) |
+| `INTEL-20261202-427` | 2026-12-01 21:32 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-427) |
+| `INTEL-20261202-614` | 2026-12-01 21:31 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-614) |
+| `INTEL-20261202-426` | 2026-12-01 21:28 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-426) |
+| `INTEL-20261202-613` | 2026-12-01 21:19 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-613) |
+| `INTEL-20261202-425` | 2026-12-01 21:18 | `TIMI-68` | Elis | Aviso | [Ver Anexo](#intel-20261202-425) |
+| `INTEL-20261202-612` | 2026-12-01 21:14 | `Equipa de Agentes de Elite da TIMI` | MJSilva | Aviso | [Ver Anexo](#intel-20261202-612) |
+| `INTEL-20261202-424` | 2026-12-01 21:09 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-424) |
+| `INTEL-20261202-423` | 2026-12-01 21:05 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-423) |
+| `INTEL-20261202-611` | 2026-12-01 21:04 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-611) |
+| `INTEL-20261202-422` | 2026-12-01 21:04 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-422) |
+| `INTEL-20261202-421` | 2026-12-01 21:04 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-421) |
+| `INTEL-20261202-420` | 2026-12-01 21:03 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-420) |
+| `INTEL-20261202-419` | 2026-12-01 21:01 | `TIMI-68` | Tiago | Aviso | [Ver Anexo](#intel-20261202-419) |
+| `INTEL-20261202-572` | 2026-12-01 20:59 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-572) |
+| `INTEL-20261202-610` | 2026-12-01 20:53 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-610) |
+| `INTEL-20261202-628` | 2026-12-01 20:51 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-628) |
+| `INTEL-20261202-627` | 2026-12-01 20:51 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-627) |
+| `INTEL-20261202-626` | 2026-12-01 20:51 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-626) |
+| `INTEL-20261202-625` | 2026-12-01 20:51 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-625) |
+| `INTEL-20261202-624` | 2026-12-01 20:51 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-624) |
+| `INTEL-20261202-609` | 2026-12-01 20:45 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-609) |
+| `INTEL-20261202-608` | 2026-12-01 20:43 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-608) |
+| `INTEL-20261202-607` | 2026-12-01 20:43 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-607) |
+| `INTEL-20261202-606` | 2026-12-01 20:41 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-606) |
+| `INTEL-20261202-571` | 2026-12-01 20:41 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-571) |
+| `INTEL-20261202-605` | 2026-12-01 20:40 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-605) |
+| `INTEL-20261202-604` | 2026-12-01 20:30 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-604) |
+| `INTEL-20261202-603` | 2026-12-01 20:27 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-603) |
+| `INTEL-20261202-602` | 2026-12-01 20:25 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-602) |
+| `INTEL-20261202-569` | 2026-12-01 20:22 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-569) |
+| `INTEL-20261202-417` | 2026-12-01 20:22 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-417) |
+| `INTEL-20261202-601` | 2026-12-01 20:20 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-601) |
+| `INTEL-20261202-600` | 2026-12-01 20:20 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-600) |
+| `INTEL-20261202-599` | 2026-12-01 20:15 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Aviso | [Ver Anexo](#intel-20261202-599) |
+| `INTEL-20261202-568` | 2026-12-01 20:13 | `TIMI--NO.08` | luciana | Aviso | [Ver Anexo](#intel-20261202-568) |
+| `INTEL-20261202-598` | 2026-12-01 20:12 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Anúncio | [Ver Anexo](#intel-20261202-598) |
+| `INTEL-20261202-623` | 2026-12-01 20:11 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-623) |
+| `INTEL-20261202-597` | 2026-12-01 20:08 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Anúncio | [Ver Anexo](#intel-20261202-597) |
+| `INTEL-20261202-416` | 2026-12-01 20:07 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-416) |
+| `INTEL-20261202-596` | 2026-12-01 20:06 | `Equipa de Agentes de Elite da TIMI` | TIMI-Jonathan | Anúncio | [Ver Anexo](#intel-20261202-596) |
+| `INTEL-20261202-567` | 2026-12-01 20:03 | `TIMI--NO.08` | TIMI | Oportunidade / Anúncio | [Ver Anexo](#intel-20261202-567) |
+| `INTEL-20261202-415` | 2026-12-01 20:03 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-415) |
+| `INTEL-20261202-595` | 2026-12-01 20:02 | `Equipa de Agentes de Elite da TIMI` | Aviso Importante do Grupo | Aviso | [Ver Anexo](#intel-20261202-595) |
+| `INTEL-20261202-622` | 2026-12-01 19:58 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-622) |
+| `INTEL-20261202-413` | 2026-12-01 19:52 | `TIMI-68` | Sílvia Diogo | Aviso | [Ver Anexo](#intel-20261202-413) |
+| `INTEL-20261202-412` | 2026-12-01 19:52 | `TIMI-68` | Sílvia Diogo | Aviso | [Ver Anexo](#intel-20261202-412) |
+| `INTEL-20261202-566` | 2026-12-01 19:42 | `TIMI--NO.08` | Gilberto Cunha | Anúncio de Reunião | [Ver Anexo](#intel-20261202-566) |
+| `INTEL-20261202-565` | 2026-12-01 19:38 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-565) |
+| `INTEL-20261202-411` | 2026-12-01 19:28 | `TIMI-68` | Sílvia Diogo | Aviso | [Ver Anexo](#intel-20261202-411) |
+| `INTEL-20261202-410` | 2026-12-01 19:11 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-410) |
+| `INTEL-20261202-453` | 2026-12-01 19:04 | `TIMI-68` | Nuno Ferreira TIMI | Mensagem | [Ver Anexo](#intel-20261202-453) |
+| `INTEL-20261202-449` | 2026-12-01 19:04 | `TIMI-68` | Nuno Ferreira TIMI | Mensagem | [Ver Anexo](#intel-20261202-449) |
+| `INTEL-20261202-409` | 2026-12-01 19:04 | `TIMI-68` | Nuno Ferreira TIMI | Mensagem | [Ver Anexo](#intel-20261202-409) |
+| `INTEL-20261202-564` | 2026-12-01 19:00 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-564) |
+| `INTEL-20261202-563` | 2026-12-01 18:27 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-563) |
+| `INTEL-20261202-408` | 2026-12-01 18:27 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-408) |
+| `INTEL-20261202-562` | 2026-12-01 18:23 | `TIMI--NO.08` | Raul Carvalho | Resposta | [Ver Anexo](#intel-20261202-562) |
+| `INTEL-20261202-561` | 2026-12-01 18:21 | `TIMI--NO.08` | Silvestre Bettencourt Huerta | Aviso | [Ver Anexo](#intel-20261202-561) |
+| `INTEL-20261202-560` | 2026-12-01 18:02 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-560) |
+| `INTEL-20261202-559` | 2026-12-01 17:58 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-559) |
+| `INTEL-20261202-407` | 2026-12-01 17:58 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-407) |
+| `INTEL-20261202-558` | 2026-12-01 17:53 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-558) |
+| `INTEL-20261202-406` | 2026-12-01 17:53 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-406) |
+| `INTEL-20261202-557` | 2026-12-01 17:52 | `TIMI--NO.08` | Yolanda | Aviso | [Ver Anexo](#intel-20261202-557) |
+| `INTEL-20261201-388` | 2026-12-01 17:47 | `Parceiro sénior.` | Tania Martins (resposta de membro; não é anúncio oficial) | Revisão histórica visual | [Ver Anexo](#intel-20261201-388) |
+| `INTEL-20261202-556` | 2026-12-01 17:46 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-556) |
+| `INTEL-20261202-555` | 2026-12-01 17:46 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-555) |
+| `INTEL-20261202-591` | 2026-12-01 17:42 | `Equipa de Agentes de Elite da TIMI` | Aliona | Dúvida | [Ver Anexo](#intel-20261202-591) |
+| `INTEL-20261202-590` | 2026-12-01 17:38 | `Equipa de Agentes de Elite da TIMI` | sayuri | Aviso | [Ver Anexo](#intel-20261202-590) |
+| `INTEL-20261202-589` | 2026-12-01 17:33 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-589) |
+| `INTEL-20261202-554` | 2026-12-01 17:22 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-554) |
+| `INTEL-20261202-405` | 2026-12-01 17:22 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-405) |
+| `INTEL-20261202-553` | 2026-12-01 17:09 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-553) |
+| `INTEL-20261202-404` | 2026-12-01 17:09 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-404) |
+| `INTEL-20261202-581` | 2026-12-01 17:08 | `TIMI-NeWs` | TIMI--NO.08 | Parabéns | [Ver Anexo](#intel-20261202-581) |
+| `INTEL-20261202-552` | 2026-12-01 16:43 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-552) |
+| `INTEL-20261202-403` | 2026-12-01 16:43 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-403) |
+| `INTEL-20261202-551` | 2026-12-01 16:36 | `TIMI--NO.08` | Vailavai | Aviso | [Ver Anexo](#intel-20261202-551) |
+| `INTEL-20261202-550` | 2026-12-01 16:27 | `TIMI--NO.08` | Charlotte | Aviso | [Ver Anexo](#intel-20261202-550) |
+| `INTEL-20261202-549` | 2026-12-01 16:18 | `TIMI--NO.08` | Charlotte | Aviso | [Ver Anexo](#intel-20261202-549) |
+| `INTEL-20261202-548` | 2026-12-01 16:16 | `TIMI--NO.08` | Paula Nunes | Aviso | [Ver Anexo](#intel-20261202-548) |
+| `INTEL-20261202-547` | 2026-12-01 16:14 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-547) |
+| `INTEL-20261202-546` | 2026-12-01 16:13 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-546) |
+| `INTEL-20261202-545` | 2026-12-01 16:12 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-545) |
+| `INTEL-20261202-544` | 2026-12-01 16:12 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-544) |
+| `INTEL-20261202-543` | 2026-12-01 16:11 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-543) |
+| `INTEL-20261202-542` | 2026-12-01 16:11 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-542) |
+| `INTEL-20261202-541` | 2026-12-01 16:10 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-541) |
+| `INTEL-20261202-540` | 2026-12-01 16:10 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-540) |
+| `INTEL-20261202-539` | 2026-12-01 16:09 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-539) |
+| `INTEL-20261202-538` | 2026-12-01 16:09 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-538) |
+| `INTEL-20261202-537` | 2026-12-01 16:09 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-537) |
+| `INTEL-20261202-536` | 2026-12-01 16:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-536) |
+| `INTEL-20261202-535` | 2026-12-01 16:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-535) |
+| `INTEL-20261202-534` | 2026-12-01 16:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-534) |
+| `INTEL-20261202-533` | 2026-12-01 16:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-533) |
+| `INTEL-20261202-532` | 2026-12-01 16:07 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-532) |
+| `INTEL-20261202-531` | 2026-12-01 16:06 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-531) |
+| `INTEL-20261202-530` | 2026-12-01 16:05 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-530) |
+| `INTEL-20261202-529` | 2026-12-01 16:04 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-529) |
+| `INTEL-20261202-528` | 2026-12-01 16:03 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-528) |
+| `INTEL-20261202-527` | 2026-12-01 16:02 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-527) |
+| `INTEL-20261202-526` | 2026-12-01 16:01 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-526) |
+| `INTEL-20261202-588` | 2026-12-01 15:47 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-588) |
+| `INTEL-20261202-525` | 2026-12-01 15:47 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-525) |
+| `INTEL-20261202-524` | 2026-12-01 15:43 | `TIMI--NO.08` | Edgar Afonso | Aviso | [Ver Anexo](#intel-20261202-524) |
+| `INTEL-20261202-587` | 2026-12-01 15:30 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-587) |
+| `INTEL-20261202-580` | 2026-12-01 15:30 | `TIMI-NeWs` | TIMI | Aviso de Reunião | [Ver Anexo](#intel-20261202-580) |
+| `INTEL-20261202-523` | 2026-12-01 15:30 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-523) |
+| `INTEL-20261202-402` | 2026-12-01 15:30 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-402) |
+| `INTEL-20261202-621` | 2026-12-01 15:26 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-621) |
+| `INTEL-20261202-522` | 2026-12-01 15:20 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-522) |
+| `INTEL-20261202-521` | 2026-12-01 15:03 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-521) |
+| `INTEL-20261202-586` | 2026-12-01 15:00 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-586) |
+| `INTEL-20261202-579` | 2026-12-01 15:00 | `TIMI-NeWs` | TIMI | Aviso | [Ver Anexo](#intel-20261202-579) |
+| `INTEL-20261202-520` | 2026-12-01 15:00 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-520) |
+| `INTEL-20261202-400` | 2026-12-01 15:00 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-400) |
+| `INTEL-20261202-519` | 2026-12-01 14:46 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-519) |
+| `INTEL-20261202-585` | 2026-12-01 14:20 | `Equipa de Agentes de Elite da TIMI` | TIMI Administrator | Aviso | [Ver Anexo](#intel-20261202-585) |
+| `INTEL-20261202-518` | 2026-12-01 14:16 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-518) |
+| `INTEL-20261202-517` | 2026-12-01 14:16 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-517) |
+| `INTEL-20261202-399` | 2026-12-01 14:16 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-399) |
+| `INTEL-20261202-398` | 2026-12-01 14:15 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-398) |
+| `INTEL-20261202-516` | 2026-12-01 13:53 | `TIMI--NO.08` | Silva | Aviso | [Ver Anexo](#intel-20261202-516) |
+| `INTEL-20261202-584` | 2026-12-01 13:39 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-584) |
+| `INTEL-20261202-515` | 2026-12-01 13:28 | `TIMI--NO.08` | Junior Almeida | Aviso | [Ver Anexo](#intel-20261202-515) |
+| `INTEL-20261202-514` | 2026-12-01 13:26 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-514) |
+| `INTEL-20261202-513` | 2026-12-01 13:17 | `TIMI--NO.08` | OLIM | Aviso | [Ver Anexo](#intel-20261202-513) |
+| `INTEL-20261202-512` | 2026-12-01 13:16 | `TIMI--NO.08` | Manuel | Mensagem | [Ver Anexo](#intel-20261202-512) |
+| `INTEL-20261202-511` | 2026-12-01 13:15 | `TIMI--NO.08` | Fabiana Oliveira | Mensagem | [Ver Anexo](#intel-20261202-511) |
+| `INTEL-20261202-510` | 2026-12-01 13:14 | `TIMI--NO.08` | Rocha | Aviso | [Ver Anexo](#intel-20261202-510) |
+| `INTEL-20261202-509` | 2026-12-01 13:14 | `TIMI--NO.08` | Santos | Aviso | [Ver Anexo](#intel-20261202-509) |
+| `INTEL-20261202-508` | 2026-12-01 13:14 | `TIMI--NO.08` | Ester Nunes | Aviso | [Ver Anexo](#intel-20261202-508) |
+| `INTEL-20261202-507` | 2026-12-01 13:14 | `TIMI--NO.08` | 965802074 | Aviso | [Ver Anexo](#intel-20261202-507) |
+| `INTEL-20261202-506` | 2026-12-01 13:14 | `TIMI--NO.08` | Cido | Aviso | [Ver Anexo](#intel-20261202-506) |
+| `INTEL-20261202-505` | 2026-12-01 13:14 | `TIMI--NO.08` | Ruan Andrade | Aviso | [Ver Anexo](#intel-20261202-505) |
+| `INTEL-20261202-504` | 2026-12-01 13:14 | `TIMI--NO.08` | David | Aviso | [Ver Anexo](#intel-20261202-504) |
+| `INTEL-20261202-503` | 2026-12-01 13:14 | `TIMI--NO.08` | João Montes | Aviso | [Ver Anexo](#intel-20261202-503) |
+| `INTEL-20261202-502` | 2026-12-01 13:14 | `TIMI--NO.08` | Cintia | Aviso | [Ver Anexo](#intel-20261202-502) |
+| `INTEL-20261202-501` | 2026-12-01 13:14 | `TIMI--NO.08` | Fernandes | Aviso | [Ver Anexo](#intel-20261202-501) |
+| `INTEL-20261202-500` | 2026-12-01 13:14 | `TIMI--NO.08` | Jessica | Aviso | [Ver Anexo](#intel-20261202-500) |
+| `INTEL-20261202-499` | 2026-12-01 13:14 | `TIMI--NO.08` | Elena | Aviso | [Ver Anexo](#intel-20261202-499) |
+| `INTEL-20261202-498` | 2026-12-01 13:14 | `TIMI--NO.08` | MORETTO | Aviso | [Ver Anexo](#intel-20261202-498) |
+| `INTEL-20261202-497` | 2026-12-01 13:14 | `TIMI--NO.08` | ingred | Aviso | [Ver Anexo](#intel-20261202-497) |
+| `INTEL-20261202-496` | 2026-12-01 13:14 | `TIMI--NO.08` | Alicia | Aviso | [Ver Anexo](#intel-20261202-496) |
+| `INTEL-20261202-495` | 2026-12-01 13:14 | `TIMI--NO.08` | Erick Ferreira - Brasil | Aviso | [Ver Anexo](#intel-20261202-495) |
+| `INTEL-20261202-494` | 2026-12-01 13:14 | `TIMI--NO.08` | Ana Cunha | Aviso | [Ver Anexo](#intel-20261202-494) |
+| `INTEL-20261202-493` | 2026-12-01 13:14 | `TIMI--NO.08` | OLIM | Aviso | [Ver Anexo](#intel-20261202-493) |
+| `INTEL-20261202-492` | 2026-12-01 13:14 | `TIMI--NO.08` | Maria Rego | Aviso | [Ver Anexo](#intel-20261202-492) |
+| `INTEL-20261202-491` | 2026-12-01 13:14 | `TIMI--NO.08` | Carlos Oliveira | Aviso | [Ver Anexo](#intel-20261202-491) |
+| `INTEL-20261202-490` | 2026-12-01 13:14 | `TIMI--NO.08` | Agnalda | Aviso | [Ver Anexo](#intel-20261202-490) |
+| `INTEL-20261202-489` | 2026-12-01 13:14 | `TIMI--NO.08` | nunes | Aviso | [Ver Anexo](#intel-20261202-489) |
+| `INTEL-20261202-488` | 2026-12-01 13:14 | `TIMI--NO.08` | Graciano | Aviso | [Ver Anexo](#intel-20261202-488) |
+| `INTEL-20261202-487` | 2026-12-01 13:14 | `TIMI--NO.08` | Alessandra | Aviso | [Ver Anexo](#intel-20261202-487) |
+| `INTEL-20261202-486` | 2026-12-01 13:14 | `TIMI--NO.08` | Yolanda | Aviso | [Ver Anexo](#intel-20261202-486) |
+| `INTEL-20261202-485` | 2026-12-01 13:14 | `TIMI--NO.08` | Galyna | Aviso | [Ver Anexo](#intel-20261202-485) |
+| `INTEL-20261202-484` | 2026-12-01 13:14 | `TIMI--NO.08` | Ramos | Aviso | [Ver Anexo](#intel-20261202-484) |
+| `INTEL-20261202-483` | 2026-12-01 13:14 | `TIMI--NO.08` | Nani | Aviso | [Ver Anexo](#intel-20261202-483) |
+| `INTEL-20261202-482` | 2026-12-01 13:14 | `TIMI--NO.08` | Ana Leticia | Aviso | [Ver Anexo](#intel-20261202-482) |
+| `INTEL-20261202-481` | 2026-12-01 13:14 | `TIMI--NO.08` | Tavares | Aviso | [Ver Anexo](#intel-20261202-481) |
+| `INTEL-20261202-480` | 2026-12-01 13:14 | `TIMI--NO.08` | Fábio | Aviso | [Ver Anexo](#intel-20261202-480) |
+| `INTEL-20261202-479` | 2026-12-01 13:13 | `TIMI--NO.08` | Iolanda V. | Aviso | [Ver Anexo](#intel-20261202-479) |
+| `INTEL-20261202-478` | 2026-12-01 13:13 | `TIMI--NO.08` | figueira | Aviso | [Ver Anexo](#intel-20261202-478) |
+| `INTEL-20261202-477` | 2026-12-01 13:13 | `TIMI--NO.08` | Joana Figueira | Aviso | [Ver Anexo](#intel-20261202-477) |
+| `INTEL-20261202-476` | 2026-12-01 13:13 | `TIMI--NO.08` | Poppie | Aviso | [Ver Anexo](#intel-20261202-476) |
+| `INTEL-20261202-475` | 2026-12-01 13:13 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-475) |
+| `INTEL-20261202-474` | 2026-12-01 13:12 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-474) |
+| `INTEL-20261202-473` | 2026-12-01 13:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-473) |
+| `INTEL-20261202-472` | 2026-12-01 13:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-472) |
+| `INTEL-20261202-471` | 2026-12-01 13:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-471) |
+| `INTEL-20261202-470` | 2026-12-01 13:08 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-470) |
+| `INTEL-20261202-469` | 2026-12-01 13:05 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-469) |
+| `INTEL-20261202-468` | 2026-12-01 13:05 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-468) |
+| `INTEL-20261202-467` | 2026-12-01 13:04 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-467) |
+| `INTEL-20261202-466` | 2026-12-01 13:00 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-466) |
+| `INTEL-20261202-397` | 2026-12-01 12:57 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-397) |
+| `INTEL-20261202-465` | 2026-12-01 12:52 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-465) |
+| `INTEL-20261202-396` | 2026-12-01 12:52 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-396) |
+| `INTEL-20261202-464` | 2026-12-01 12:44 | `TIMI--NO.08` | Dionisia | Mensagem | [Ver Anexo](#intel-20261202-464) |
+| `INTEL-20261202-448` | 2026-12-01 12:35 | `Theodore` | Theodore | Referencia historica citada pela conta local | [Ver Anexo](#intel-20261202-448) |
+| `INTEL-20261202-583` | 2026-12-01 12:31 | `Equipa de Agentes de Elite da TIMI` | TIMI | Aviso | [Ver Anexo](#intel-20261202-583) |
+| `INTEL-20261202-395` | 2026-12-01 12:30 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-395) |
+| `INTEL-20261202-462` | 2026-12-01 12:27 | `TIMI--NO.08` | carlos | Mensagem | [Ver Anexo](#intel-20261202-462) |
+| `INTEL-20261202-393` | 2026-12-01 11:59 | `TIMI-68` | Bob | Aviso | [Ver Anexo](#intel-20261202-393) |
+| `INTEL-20261202-582` | 2026-12-01 11:56 | `Equipa de Agentes de Elite da TIMI` | Nataliya Voroshylova | Aviso | [Ver Anexo](#intel-20261202-582) |
+| `INTEL-20261202-460` | 2026-12-01 11:47 | `TIMI--NO.08` | Telma | Aviso | [Ver Anexo](#intel-20261202-460) |
+| `INTEL-20261202-447` | 2026-12-01 11:42 | `Theodore` | Theodore | Referencia historica citada pela conta local | [Ver Anexo](#intel-20261202-447) |
+| `INTEL-20261202-392` | 2026-12-01 11:39 | `TIMI-68` | Gestor/Aviso Gráfico | Aviso | [Ver Anexo](#intel-20261202-392) |
+| `INTEL-20261202-459` | 2026-12-01 11:37 | `TIMI--NO.08` | TIMI--NO.08 | Aviso | [Ver Anexo](#intel-20261202-459) |
+| `INTEL-20261202-391` | 2026-12-01 11:33 | `TIMI-68` | Samara 🦋 | Aviso | [Ver Anexo](#intel-20261202-391) |
+| `INTEL-20261202-458` | 2026-12-01 11:28 | `TIMI--NO.08` | Pedrosuker | Aviso | [Ver Anexo](#intel-20261202-458) |
+| `INTEL-20261202-390` | 2026-12-01 11:26 | `TIMI-68` | silva | Aviso | [Ver Anexo](#intel-20261202-390) |
+| `INTEL-20261202-457` | 2026-12-01 11:14 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-457) |
+| `INTEL-20261202-456` | 2026-12-01 11:04 | `TIMI--NO.08` | Adry | Aviso | [Ver Anexo](#intel-20261202-456) |
+| `INTEL-20261202-629` | 2026-12-01 10:56 | `Theodore` | Theodore | Aviso | [Ver Anexo](#intel-20261202-629) |
+| `INTEL-20261202-446` | 2026-12-01 10:56 | `Theodore` | Desconhecido | Aviso | [Ver Anexo](#intel-20261202-446) |
+| `INTEL-20261202-620` | 2026-12-01 10:54 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-620) |
+| `INTEL-20261202-455` | 2026-12-01 10:44 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-455) |
+| `INTEL-20261202-442` | 2026-12-01 10:44 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-442) |
+| `INTEL-20261202-454` | 2026-12-01 10:03 | `TIMI--NO.08` | TIMI | Aviso | [Ver Anexo](#intel-20261202-454) |
+| `INTEL-20261202-441` | 2026-12-01 10:03 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-441) |
+| `INTEL-20261202-619` | 2026-12-01 00:51 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-619) |
+| `INTEL-20261202-618` | 2026-12-01 00:50 | `Theodore.Grupo de Agentes20` | Theodore | Aviso | [Ver Anexo](#intel-20261202-618) |
+| `INTEL-20261201-378` | 2026-12-01 00:49 | `Parceiro sénior.` | Theodore | Diretiva / Reunião | [Ver Anexo](#intel-20261201-378) |
+| `INTEL-20261202-439` | 2026-12-01 00:40 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-439) |
+| `INTEL-20261202-438` | 2026-12-01 00:38 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-438) |
+| `INTEL-20261202-437` | 2026-12-01 00:37 | `TIMI-68` | TIMI | Aviso | [Ver Anexo](#intel-20261202-437) |
+| `INTEL-20261202-436` | 2026-12-01 00:37 | `TIMI-68` | Theodore | Aviso | [Ver Anexo](#intel-20261202-436) |
+| `INTEL-20261202-570` | 2026-12-01 | `TIMI--NO.08` | TIMI | Aviso de Reunião | [Ver Anexo](#intel-20261202-570) |
 | `INTEL-20261130-372` | 2026-11-30 21:43 | `TIMI-68` | Theodore | Sorteio | [Ver Anexo](#intel-20261130-372) |
 | `INTEL-20261130-373` | 2026-11-30 21:32 | `TIMI-68` | Theodore | Campanha | [Ver Anexo](#intel-20261130-373) |
 | `INTEL-20261130-371` | 2026-11-30 21:32 | `TIMI-68` | Theodore | Campanha / Sorteio | [Ver Anexo](#intel-20261130-371) |
@@ -17,10 +259,20 @@
 | `INTEL-20261130-375` | 2026-11-30 21:24 | `TIMI-68` | Theodore | Campanha / Recompensa | [Ver Anexo](#intel-20261130-375) |
 | `INTEL-20261130-377` | 2026-11-30 21:12 | `TIMI-68` | Theodore / TIMI oficial | Aviso / Diretiva | [Ver Anexo](#intel-20261130-377) |
 | `INTEL-20261130-376` | 2026-11-30 21:12 | `TIMI-68` | Theodore / TIMI oficial | Campanha | [Ver Anexo](#intel-20261130-376) |
+| `INTEL-20261201-387` | 2026-11-30 16:06 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-387) |
+| `INTEL-20261201-386` | 2026-11-30 16:05 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-386) |
 | `INTEL-20261124-339` | 2026-11-29 N/A | `TIMI-68` | TIMI | Reunião / Evento | [Ver Anexo](#intel-20261124-339) |
+| `INTEL-20261201-385` | 2026-11-29 22:51 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-385) |
+| `INTEL-20261201-384` | 2026-11-29 22:34 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-384) |
 | `INTEL-20261124-341` | 2026-11-29 22:14 | `TIMI-68` | TIMI | Reunião / Evento | [Ver Anexo](#intel-20261124-341) |
 | `INTEL-20261123-327` | 2026-11-29 20:13 | `TIMI Mall` | TIMI | Reunião / Evento | [Ver Anexo](#intel-20261123-327) |
+| `INTEL-20261201-383` | 2026-11-29 15:28 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-383) |
 | `INTEL-20261124-335` | 2026-11-29 10:05 | `TIMI-68` | TIMI | Aviso / Evento | [Ver Anexo](#intel-20261124-335) |
+| `INTEL-20261201-389` | 2026-11-28 N/A | `Parceiro sénior.` | Equipa Theodore (cartaz) | Cartaz — revisão histórica visual | [Ver Anexo](#intel-20261201-389) |
+| `INTEL-20261201-382` | 2026-11-28 20:22 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-382) |
+| `INTEL-20261201-381` | 2026-11-28 14:35 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-381) |
+| `INTEL-20261201-380` | 2026-11-28 12:35 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-380) |
+| `INTEL-20261201-379` | 2026-11-28 00:10 | `Parceiro sénior.` | Theodore | Revisão histórica visual | [Ver Anexo](#intel-20261201-379) |
 | `INTEL-20261127-367` | 2026-11-27 20:11 | `TIMI-68` | Andrea | Reunião / Live | [Ver Anexo](#intel-20261127-367) |
 | `INTEL-20261127-370` | 2026-11-27 18:05 | `TIMI--NO.08` | TIMI Mall — Administrador | Diretiva | [Ver Anexo](#intel-20261127-370) |
 | `INTEL-20261127-369` | 2026-11-27 10:17 | `TIMI--NO.08` | TIMI Mall – Administrador | Campanha / Aviso / Diretiva | [Ver Anexo](#intel-20261127-369) |
@@ -231,6 +483,7 @@
 | `INTEL-20261105-182` | 2026-10-20 13:35 | `TIMI--NO.08` | TIMI | Aviso / Reunião | [Ver Anexo](#intel-20261105-182) |
 | `INTEL-20261022-171` | 2026-10-20 13:35 | `TIMI-NeWs` | N/A | Aviso | [Ver Anexo](#intel-20261022-171) |
 | `INTEL-20261105-181` | 2026-10-20 11:40 | `TIMI--NO.08` | TIMI | Geral / Diretiva | [Ver Anexo](#intel-20261105-181) |
+| `INTEL-20261203-630` | 2026-10-20 11:20 | `Grupo de Recompensas por Objetivos 1` | Vanessa Samartinho | anuncio | [Ver Anexo](#intel-20261203-630) |
 | `INTEL-20261120-235` | 2026-10-20 11:20 | `Theodore` | Vanessa Samartinho (Comunicado Oficial Jonathan) | Reunião / Aviso / Diretiva / Campanha | [Ver Anexo](#intel-20261120-235) |
 | `INTEL-20261020-144` | 2026-10-20 11:14 | `TIMI-68` | Gameiro | Reunião | [Ver Anexo](#intel-20261020-144) |
 | `INTEL-20261020-143` | 2026-10-20 11:14 | `TIMI-68` | Gameiro | Reunião | [Ver Anexo](#intel-20261020-143) |
@@ -394,6 +647,4797 @@
 
 ---
 
+### <a id="intel-20261202-594"></a>[INTEL-20261202-594] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso Importante do Grupo Por favor, colaborem! Caros Parceiros: Para facilitar que todos os membros possam ver rapidamente as informações importantes do grupo, os eventos e as novidades da empresa, por favor, não enviem no grupo mensagens simples como "Bom dia", "Boa tarde" ou "Boa noite". O grupo é um espaço para aprendermos juntos, trocarmos experiências, partilharmos informações e crescermos em conjunto. Contamos com todos para valorizar este espaço e permitir que as mensagens importantes sejam vistas por todos os membros. Um bom ambiente no grupo depende da colaboração de todos! Agradecemos a vossa compreensão e cooperação! Vamos juntos construir um grupo mais organizado, eficiente e positivo!
+```
+
+#### 💡 Pontos-Chave:
+- Proibição do envio de mensagens simples de cumprimento (Bom dia, Boa tarde, Boa noite) para evitar a ocultação de informações importantes.
+
+---
+
+### <a id="intel-20261202-593"></a>[INTEL-20261202-593] — Regra
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `Grupo`
+- **🏷️ Categoria:** Regra
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso Importante do Grupo Por favor, colaborem! Caros Parceiros: Para facilitar que todos os membros possam ver rapidamente as informações importantes do grupo, os eventos e as novidades da empresa, por favor, não enviem no grupo mensagens simples como "Bom dia", "Boa tarde" ou "Boa noite". O grupo é um espaço para aprendermos juntos, trocarmos experiências, partilharmos informações e crescermos em conjunto. Contamos com todos para valorizar este espaço e permitir que as mensagens importantes sejam vistas por todos os membros. Um bom ambiente no grupo depende da colaboração de todos! Agradecemos a vossa compreensão e cooperação! Vamos juntos construir um grupo mais organizado, eficiente e positivo!
+```
+
+#### 💡 Pontos-Chave:
+- Regra do grupo a proibir o envio de mensagens simples de cumprimento.
+
+---
+
+### <a id="intel-20261202-592"></a>[INTEL-20261202-592] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `Aline`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A Conversa com LIVE TEMA DA LIVE DE HOJE Pagamento dos Dispositivos TIMI em Prestação
+Vou explicar todas as opções disponíveis para adquireures o teu dispositivo TIMI em prestação Cartão de Crédito Klarna LIVE HOJE Quem ouviu eu vou
+```
+
+#### 💡 Pontos-Chave:
+- Aviso de live sobre o pagamento de dispositivos TIMI em prestação.
+
+---
+
+### <a id="intel-20261202-463"></a>[INTEL-20261202-463] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+17 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🖥️ iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão em direto de um sorteio da sorte nos dias 1, 11 e 21 de cada mês.
+
+---
+
+### <a id="intel-20261202-461"></a>[INTEL-20261202-461] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por favor, colaborem!
+Caros Parceiros:
+Para facilitar que todos os membros possam ver rapidamente as informações importantes do grupo, os eventos e as novidades da empresa,
+por favor, não enviem no grupo mensagens simples como "Bom dia", "Boa tarde" ou "Boa noite".
+
+O grupo é um espaço para aprendermos juntos, trocarmos experiências, partilharmos informações e crescermos em conjunto. Contamos com todos para valorizar este espaço e permitir que as mensagens importantes sejam vistas por todos os membros.
+
+Um bom ambiente no grupo depende da colaboração de todos!
+Agradecemos a vossa compreensão e cooperação!
+Vamos juntos construir um grupo mais organizado, eficiente e positivo!
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de envio de mensagens simples como Bom dia, Boa tarde ou Boa noite para não ocultar informações importantes.
+
+---
+
+### <a id="intel-20261202-440"></a>[INTEL-20261202-440] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso Importante do Grupo
+Por favor, colaborem!
+
+Caros Parceiros:
+Para facilitar que todos os membros possam ver rapidamente as informações importantes do grupo, os eventos e as novidades da empresa, por favor, não enviem no grupo mensagens simples como "Bom dia", "Boa tarde" ou "Boa noite".
+
+O grupo é um espaço para aprendermos juntos, trocarmos experiências, partilharmos informações e crescermos em conjunto. Contamos com todos para valorizar este espaço e permitir que as mensagens importantes sejam vistas por todos os membros.
+
+Um bom ambiente no grupo depende da colaboração de todos!
+Agradecemos a vossa compreensão e cooperação! Vamos juntos construir um grupo mais organizado, eficiente e positivo!
+```
+
+#### 💡 Pontos-Chave:
+- Proibido enviar mensagens simples de saudação ('Bom dia', 'Boa tarde', 'Boa noite') no grupo.
+
+---
+
+### <a id="intel-20261202-429"></a>[INTEL-20261202-429] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1 conta para participar. Se for identificado 1 pessoa usando múltiplas contas para obter indevidamente os benefícios da empresa, todas as contas serão imediatamente congeladas e a pessoa será removida da plataforma.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de múltiplas contas por pessoa para obter benefícios.
+
+---
+
+### <a id="intel-20261202-418"></a>[INTEL-20261202-418] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+ATENÇÃO - AVISO IMPORTANTE CAROS PARCEIROS,
+SEM BOM DIA
+SEM BOA TARDE
+SEM BOA NOITE
+Muitos parceiros relataram que o grupo está cheio de mensagens de saudação, o que faz com que não consigam ver as INFORMAÇÕES IMPORTANTES.
+POR ISSO, PARTILHEM ESSA INFORMAÇÃO!
+É ESTRITAMENTE PROIBIDO ENVIAR NO GRUPO:
+X BOM DIA
+X BOA TARDE
+X BOA NOITE
+Agradecemos a colaboração de todos!
+```
+
+#### 💡 Pontos-Chave:
+- Proibição estricta do envio de saudações (Bom dia, Boa tarde, Boa noite) no grupo para evitar obstrução de informações importantes.
+
+---
+
+### <a id="intel-20261202-401"></a>[INTEL-20261202-401] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online com o diretor-geral Jonathan marcada para 2 de dezembro às 20:00.
+- Obrigação de organizar o tempo e informar a equipa.
+
+---
+
+### <a id="intel-20261202-394"></a>[INTEL-20261202-394] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+AVISO SOBRE AS ATIVIDADES DA EQUIPA PARA ESTA SEMANA
+A partir desta semana, a equipa passa a executar oficialmente as seguintes atividades fixas:
+SEGUNDA / QUARTA / SEXTA
+REUNIÃO OFICIAL DA EQUIPA
+Conteúdo principal: divisão de metas, partilha de experiências, avanço dos negócios
+TERÇA / QUINTA / SÁBADO
+INTERAÇÃO E COMUNICAÇÃO NO GRUPO
+Conteúdo principal: esclarecimento de dúvidas, discussão de casos, troca de ideias entre membros
+DOMINGO
+REUNIÃO DE BALANÇO DA EQUIPA + SORTEIO DE SORTE
+Conteúdo principal: resumo da semana + atividade de sorteio ao vivo
+Esperamos que todos participem ativamente em cada atividade, pois não se trata apenas de uma simples reunião, mas sim de uma plataforma importante para elevar o conhecimento, expandir a rede de contactos e obter oportunidades.
+```
+
+#### 💡 Pontos-Chave:
+- Estabelecidas as atividades fixas semanais da equipa: Reuniões oficiais à segunda, quarta e sexta; Interação no grupo à terça, quinta e sábado; Reunião de balanço e sorteio ao domingo.
+
+---
+
+### <a id="intel-20261202-452"></a>[INTEL-20261202-452] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:59
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Juntos à mesa, a partilhar bons momentos!
+
+Caros parceiros, podem aproveitar o tempo livre para organizar um jantar descontraído e agradável, convidando familiares, amigos e colegas de equipa a participar.
+
+Enquanto desfrutam da comida, podem conversar sobre a vida, partilhar experiências e trocar ideias, e aproveitar a ocasião para apresentar o projeto das bicicletas partilhadas TIMI, para que mais pessoas conheçam os planos de desenvolvimento e o rumo futuro da empresa.
+
+O jantar não é só uma boa oportunidade para fortalecer laços, mas também uma ponte para reforçar a ligação da equipa e promover o conhecimento mútuo. Através da conversa cara a cara, a equipa fica mais unida e mais amigos têm a oportunidade de conhecer a TIMI.
+
+Vamos, num ambiente descontraído e agradável, fortalecer amizades, partilhar experiências e crescer juntos, e esperar juntos por um futuro melhor da TIMI!
+```
+
+#### 💡 Pontos-Chave:
+- Convite para organizar um jantar para convidar familiares, amigos e colegas e apresentar o projeto.
+
+---
+
+### <a id="intel-20261202-445"></a>[INTEL-20261202-445] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:59
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉 Juntos à mesa, a partilhar bons momentos!
+
+Caros parceiros, podem aproveitar o tempo livre para organizar um jantar descontraído e agradável, convidando familiares, amigos e colegas de equipa a participar.
+
+Enquanto desfrutam da comida, podem conversar sobre a vida, partilhar experiências e trocar ideias, e aproveitar a ocasião para apresentar o projeto das bicicletas partilhadas TIMI, para que mais pessoas conheçam os planos de desenvolvimento e o rumo futuro da empresa.
+
+O jantar não é só uma boa oportunidade para fortalecer laços, mas também uma ponte para reforçar a ligação da equipa e promover o conhecimento mútuo. Através da conversa cara a cara, a equipa fica mais unida e mais amigos têm a oportunidade de conhecer a TIMI.
+
+Vamos, num ambiente descontraído e agradável, fortalecer amizades, partilhar experiências e crescer juntos, e esperar juntos por um futuro melhor da TIMI! 🤝🍷
+```
+
+#### 💡 Pontos-Chave:
+- Sugestão para organizar jantares e conviver, aproveitando para apresentar o projeto das bicicletas partilhadas TIMI.
+
+---
+
+### <a id="intel-20261202-578"></a>[INTEL-20261202-578] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:22
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa. Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+```
+
+#### 💡 Pontos-Chave:
+- Instruções sobre penalizações e justificação de faltas à reunião.
+
+---
+
+### <a id="intel-20261202-577"></a>[INTEL-20261202-577] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:21
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🚨Aviso importante de reunião da TIMI
+Na quarta-feira, dia 2 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa. Se realmente não puderem comparecer por motivos de trabalho,
+```
+
+#### 💡 Pontos-Chave:
+- Anúncio de reunião online obrigatória com o diretor-geral Jonathan a 2 de dezembro.
+
+---
+
+### <a id="intel-20261202-576"></a>[INTEL-20261202-576] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:21
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+❌❌Atenção, parceiros:
+
+🔥Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Contagem decrescente: resta 1 dia.
+```
+
+#### 💡 Pontos-Chave:
+- Condições e opções de investimento para a experiência com o dispositivo T4.
+
+---
+
+### <a id="intel-20261202-451"></a>[INTEL-20261202-451] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:08
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: resta apenas 1 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Última hora do pacote de boas-vindas para principiantes.
+- Condições do pacote: 100 USDT por 5 dias, retorno total de 138,38 USDT.
+
+---
+
+### <a id="intel-20261202-444"></a>[INTEL-20261202-444] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:08
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉🎉Atenção, parceiros: resta apenas 1 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso de que restam 1 hora para o pacote de boas-vindas.
+
+---
+
+### <a id="intel-20261202-414"></a>[INTEL-20261202-414] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 23:05
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A equipa de implementação de mercado da TIMI está a fazer a manutenção das bicicletas elétricas colocadas, para proporcionar um melhor serviço aos utilizadores que viajam amanhã.
+```
+
+#### 💡 Pontos-Chave:
+- Manutenção das bicicletas elétricas em curso pela equipa de implementação de mercado.
+
+---
+
+### <a id="intel-20261202-450"></a>[INTEL-20261202-450] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 22:55
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Améria Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPiZBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação de local físico (Centro de Experiência em Lisboa) para obter ajuda com fundos.
+
+---
+
+### <a id="intel-20261202-443"></a>[INTEL-20261202-443] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 22:55
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Améria Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPiZBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação para recorrer ao 6.º Centro de Experiência em Lisboa caso faltem fundos para entrar na TIMI.
+
+---
+
+### <a id="intel-20261202-575"></a>[INTEL-20261202-575] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 22:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.° Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlmnNS5ZnpPiZBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação de apoio para novos parceiros sem fundos no 6º Centro de Experiência.
+
+---
+
+### <a id="intel-20261202-435"></a>[INTEL-20261202-435] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 22:08
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+✨✨Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppIzBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação para membros sem fundos se dirigirem ao 6.º Centro de Experiência da TIMI em Carnaxide e contactarem o responsável Fernando.
+
+---
+
+### <a id="intel-20261202-617"></a>[INTEL-20261202-617] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 22:07
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Dimas Palencia
+@TIMI-Jonathan Good evening, greetings. I didn't intend to start an argument over a translator error by the manager. I apologize for any inconvenience caused. Good night.
+Não se preocupe — é apenas uma questão de tradução! Procure o seu gestor para receber 100 USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Instrução para procurar o gestor e receber um bónus devido a erro de tradução.
+
+---
+
+### <a id="intel-20261202-434"></a>[INTEL-20261202-434] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:59
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+⚡⚡⚡Atenção, parceiros: resta apenas 2 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso de término do pacote de boas-vindas em 2 horas.
+- Condições: investimento de 100 USDT, ciclo de 5 dias, rendimento de 38 USDT.
+
+---
+
+### <a id="intel-20261202-574"></a>[INTEL-20261202-574] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:58
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+❌❌Atenção, parceiros: resta apenas 2 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso sobre o término próximo do pacote de boas-vindas para principiantes.
+
+---
+
+### <a id="intel-20261202-616"></a>[INTEL-20261202-616] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:42
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `Desconhecido`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Sanção por falta injustificada à reunião e procedimento de justificação prévia.
+
+---
+
+### <a id="intel-20261202-615"></a>[INTEL-20261202-615] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:42
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de reunião importante da TIMI
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião importante agendada para 2 de dezembro às 20:00 com penalizações por falta injustificada.
+
+---
+
+### <a id="intel-20261202-573"></a>[INTEL-20261202-573] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:42
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online no TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online agendada para 2 de dezembro às 20:00 (Hora de Portugal), liderada pelo diretor-geral Jonathan.
+- Obrigação de comparência ou justificação prévia ao gestor para evitar penalização.
+
+---
+
+### <a id="intel-20261202-433"></a>[INTEL-20261202-433] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:42
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião importante online agendada para 2 de dezembro às 20:00 (Hora de Portugal) na TIMI-NO.08 com o diretor-geral Jonathan.
+- Obrigação de organizar o tempo e informar a equipa antecipadamente.
+- Falta sem justificação resulta em penalização de 10 a 20 pontos de crédito.
+- Justificações por motivos de trabalho, família ou outros devem ser comunicadas previamente ao gestor.
+
+---
+
+### <a id="intel-20261202-432"></a>[INTEL-20261202-432] — Anúncio / Testemunho
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:41
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Anúncio / Testemunho
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A agente Branca partilha que, após se juntar à TIMI, o seu rendimento mensal ultrapassa os 3480 USDT. Podem verificar através do vídeo de partilha dela se isso vos pode ajudar.
+```
+
+#### 💡 Pontos-Chave:
+- Partilha de testemunho de rendimento da agente Branca.
+
+---
+
+### <a id="intel-20261202-431"></a>[INTEL-20261202-431] — Anúncio / Testemunho
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:41
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Anúncio / Testemunho
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+O agente André partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 euros. Vamos aprender o método dele em conjunto, para nos ajudar a aumentar os nossos rendimentos.
+```
+
+#### 💡 Pontos-Chave:
+- Partilha do método do agente André para obter rendimento mensal de 2500 euros.
+
+---
+
+### <a id="intel-20261202-430"></a>[INTEL-20261202-430] — Proposta / Campanha
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:39
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Rhayssa`
+- **🏷️ Categoria:** Proposta / Campanha
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A campanha dos empréstimos eram boas, poderíamos fazer uma campanha de empréstimo de 40% ou 50% do montante do equipamento o qual seria pago a medida que retirassem o dinheiro da plataforma em sistema de 50-50. Por exemplo: Aquisição de uma T3: 560$ 
+A empresa empresta 210$ 
+A pessoa investe 350$
+
+Ao fim de 2 semanas a pessoa vai retirar o dinheiro : 13x10 =130$. 130= apenas 75 estaria disponível para levantamento outros 75 para pagamento do empréstimo
+
+* seria importante ficar programado no sistema de retirada da plataforma
+```
+
+#### 💡 Pontos-Chave:
+- Proposta de campanha de empréstimo baseada no sistema 50-50 para pagamento gradual.
+
+---
+
+### <a id="intel-20261202-428"></a>[INTEL-20261202-428] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:34
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Novo parceiro precisa apenas recarregar: 100 USDT
+
+Equipamento de experiência: T4
+Período de experiência: 3 dias
+Lucro diário de aluguel: 30 USDT
+Receita total em 3 dias: 90 USDT
+
+Após 3 dias de experiência, o novo parceiro pode escolher:
+1 Solicite a retirada da conta: 190 USDT;
+2 Tornar-se um parceiro oficial, usando o saldo para comprar equipamentos T3 ou superior, pagando a diferença.
+(Por exemplo: para entrar no T3, é necessário pagar a diferença de 370 USDT. Para entrar no T4, é necessário pagar a diferença de 1110 USDT)
+
+Atenção:
+Todos os parceiros da TIMI podem usar apenas 1 conta para participar. Se for identificado 1 pessoa usando múltiplas contas para obter indevidamente os benefícios da empresa, todas as contas serão imediatamente congeladas e a pessoa será removida da plataforma.
+```
+
+#### 💡 Pontos-Chave:
+- Condições de recarga e termos para novos parceiros.
+- Regra de utilização de apenas uma conta por pessoa.
+
+---
+
+### <a id="intel-20261202-427"></a>[INTEL-20261202-427] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:32
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+https://academia-timi.netlify.app/
+Guardem todos este link do tutorial.
+```
+
+#### 💡 Pontos-Chave:
+- Guardar o link do tutorial fornecido.
+
+---
+
+### <a id="intel-20261202-614"></a>[INTEL-20261202-614] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:31
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+GRANDE SORTEIO PARA AGENTES TIMI
+Estatística: de 1 de dezembro até às 23h59 do dia 10 de dezembro; sorteio em direto online no dia 11 de dezembro às 20h00.
+Como obter números para o sorteio?
+1. Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número para o sorteio.
+2. A equipa (L1 a L3) adiciona 5 novas pessoas: podes obter 1 número para o sorteio.
+3. Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+4. Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+Onde Assistir ao Sorteio
+Canal YouTube: http://www.youtube.com/@TIMI-y9y
+Przeios
+4x iPhone 18 Pro Max | 3x TV 64" |
+5x Cartão T7 (3 Dias)
+• 10x200USDT | 20x100USDT | 30x50USDT
+```
+
+#### 💡 Pontos-Chave:
+- Campanha de sorteio para agentes com regras e prémios especificados.
+
+---
+
+### <a id="intel-20261202-426"></a>[INTEL-20261202-426] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:28
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Basta recarregar 100 dólares para experimentar o dispositivo T4 durante três dias e podes receber uma lembrança.
+```
+
+#### 💡 Pontos-Chave:
+- Recarga de 100 dólares para experimentar o dispositivo T4 durante três dias.
+
+---
+
+### <a id="intel-20261202-613"></a>[INTEL-20261202-613] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:19
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+@TIMI--NO.08
+Mais dois prémios foram adicionados para a próxima ronda:
+1 Apple iPhone 18
+2 televisores
+```
+
+#### 💡 Pontos-Chave:
+- Adicionados prémios para a próxima ronda.
+
+---
+
+### <a id="intel-20261202-425"></a>[INTEL-20261202-425] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:18
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Elis`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Pessoal, precisamos ter uma boa comunicação, saber apresentar nosso trabalho e mostrar os resultados que já estamos conquistando! Vamos mostrar nossos ganhos, rendimentos, bonificações e todos os incentivos que a TIMI oferece. Já temos tantos benefícios e oportunidades; agora é hora de correr atrás, divulgar e buscar novas pessoas para nossa equipe. Sei que não é fácil convencer alguém, exige paciência, dedicação e persistência, mas precisamos acreditar naquilo que estamos construindo. Vamos mostrar nossos resultados com transparência, confiança e entusiasmo! O segredo é não desistir e fazer acontecer! 📈💚
+```
+
+#### 💡 Pontos-Chave:
+- Apelo para melhorar a comunicação, apresentar resultados e recrutar novas pessoas para a equipe com transparência e entusiasmo.
+
+---
+
+### <a id="intel-20261202-612"></a>[INTEL-20261202-612] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:14
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `MJSilva`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Regras de Ganhos e Levantamento para Parceiros TIMI
+
+- Regras de Ganhos -
+
+Os parceiros são obrigados a realizar apenas uma ativação por dia útil, de segunda a sexta-feira.
+Não é necessária qualquer ativação durante fins de semana ou feriados legais. Os ganhos provenientes de alugueres gerados nesses períodos pertencem à empresa, não sendo, portanto, contabilizados como dias úteis.
+
+Cada nível de parceria corresponde a um ciclo de ativação de 365 dias úteis. Durante esse ciclo, o parceiro pode usufruir continuamente dos rendimentos das locações de partilhadas.
+
+Por exemplo, se o seu nível atual for T3 e você progredir para T4, o sistema recalculará com base no nível T4, e você receberá um novo ciclo de ganhos de 365 dias úteis correspondente ao T4.
+
+- Regras de Levantamento -
+
+O tempo normal de análise dos pedidos de levantamento pelo departamento financeiro
+é superior a 72 horas.
+
+Aos sábados, domingos e feriados legais, o departamento financeiro está de folga, pelo que não é possível realizar levantamentos. Pode fazer levantamentos à vontade de segunda a sexta-feira. O período de processamento do levantamento é normalmente de 3 dias úteis ou mais.
+Comprometemo-nos sempre a garantir que cada ganho é autêntico, transparente e seguro até ao momento da receção.
+
+- Comissão de Levantamento -
+
+Cada levantamento está sujeito a uma comissão de 25%, destinada à manutenção dos equipamentos e aos custos com o pessoal de apoio correspondente. O saldo na conta não está sujeito a qualquer comissão; a comissão é deduzida apenas no momento em que o levantamento é efetivamente solicitado na TIMI.
+```
+
+#### 💡 Pontos-Chave:
+- Regras de ativação diária, ciclos de parceria e regras/comissões de levantamento.
+
+---
+
+### <a id="intel-20261202-424"></a>[INTEL-20261202-424] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:09
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Agora todas as lojas de experiência podem conceder empréstimos. Todos sabem?
+```
+
+#### 💡 Pontos-Chave:
+- Anúncio de que todas as lojas de experiência podem conceder empréstimos.
+
+---
+
+### <a id="intel-20261202-423"></a>[INTEL-20261202-423] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:05
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Ou se alguém tiver alguma boa ideia, pode apresentá-la.
+```
+
+#### 💡 Pontos-Chave:
+- Pedido de apresentação de ideias por parte de Theodore.
+
+---
+
+### <a id="intel-20261202-611"></a>[INTEL-20261202-611] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:04
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+O conteúdo da reunião desta noite deve ser transmitido por todos os gestores a cada agente, com supervisão da respetiva implementação.
+
+Se, em verificações posteriores, se constatar que subsistem agentes que não sabem responder a nada sobre as políticas básicas, os mecanismos de benefícios e as responsabilidades de gestão da empresa, serão todos encaminhados para nova aprendizagem e avaliação. A penalização que implica a suspensão do equipamento por um mês deverá ser aplicada em conformidade com o sistema de gestão já divulgado e acordado.
+```
+
+#### 💡 Pontos-Chave:
+- Os gestores devem transmitir o conteúdo da reunião da noite a cada agente, supervisionando a implementação.
+- Agentes que demonstrem desconhecimento sobre políticas básicas, benefícios e responsabilidades serão encaminhados para nova aprendizagem e avaliação.
+- Aplica-se a suspensão do equipamento por um mês aos infractores, conforme o sistema de gestão acordado.
+
+---
+
+### <a id="intel-20261202-422"></a>[INTEL-20261202-422] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:04
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉🎉Atenção, parceiros: resta apenas 3 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Prazo de 3 horas para o pacote de boas-vindas.
+- Condições de investimento de 100 USDT com retorno em 5 dias.
+
+---
+
+### <a id="intel-20261202-421"></a>[INTEL-20261202-421] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:04
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Depois de terminar a interação, enviarei uma recompensa de sorte para todos receberem.
+```
+
+#### 💡 Pontos-Chave:
+- Envio de recompensa após o término da interação.
+
+---
+
+### <a id="intel-20261202-420"></a>[INTEL-20261202-420] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:03
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Na reunião interativa desta noite, vamos descontrair um pouco. Todos podem falar sobre os problemas que encontraram recentemente no desenvolvimento da equipa, e vamos resolvê-los juntos.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião interativa noturna para discussão de problemas e descontração.
+
+---
+
+### <a id="intel-20261202-419"></a>[INTEL-20261202-419] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 21:01
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Tiago`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de envio de mensagens de saudação no grupo.
+
+---
+
+### <a id="intel-20261202-572"></a>[INTEL-20261202-572] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:59
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso Importante do Grupo
+Por favor, colaborem!
+
+Caros Parceiros:
+Para facilitar que todos os membros possam ver rapidamente as informações importantes do grupo, os eventos e as novidades da empresa, por favor, não enviem no grupo mensagens simples como "Bom dia", "Boa tarde" ou "Boa noite".
+O grupo é um espaço para aprendermos juntos, trocarmos experiências, partilharmos informações e crescermos em conjunto. Contamos com todos para valorizar este espaço e permitir que as mensagens importantes sejam vistas por todos os membros.
+Um bom ambiente no grupo depende da colaboração de todos!
+Agradecemos a vossa compreensão e cooperação!
+Vamos juntos construir um grupo mais organizado, eficiente e positivo!
+```
+
+#### 💡 Pontos-Chave:
+- Proibição do envio de mensagens simples de cumprimento ('Bom dia', 'Boa tarde', 'Boa noite').
+
+---
+
+### <a id="intel-20261202-610"></a>[INTEL-20261202-610] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:53
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Para celebrar o sucesso completo do evento de lançamento, acrescento mais um iPhone 18 a título pessoal.
+
+Preparem-se para o sorteio!
+```
+
+#### 💡 Pontos-Chave:
+- Adição de um iPhone 18 ao sorteio e preparação para o mesmo.
+
+---
+
+### <a id="intel-20261202-628"></a>[INTEL-20261202-628] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:51
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Peço a todos que reservem 5 minutos para ler e compreender com atenção o conteúdo da reunião de hoje, e para refletir sobre como o pôr em prática nas vossas ações concretas.
+
+ Daqui a 5 minutos, daremos início ao sorteio de excelência para agentes, que se realiza a cada 10 dias. Boa sorte a todos!
+```
+
+#### 💡 Pontos-Chave:
+- Ler e compreender o conteúdo da reunião e preparar ações concretas.
+- Início do sorteio de excelência para agentes em 5 minutos.
+
+---
+
+### <a id="intel-20261202-627"></a>[INTEL-20261202-627] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:51
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Cada agente deve procurar ativamente o seu gestor e definir para si próprio uma meta-desafio para dezembro.
+```
+
+#### 💡 Pontos-Chave:
+- Definição de uma meta-desafio para dezembro com o gestor.
+
+---
+
+### <a id="intel-20261202-626"></a>[INTEL-20261202-626] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:51
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por isso, a partir de hoje, vou pedir a cada gestor que, com base na situação da equipa de cada agente, atribua tarefas de trabalho claras e verifique periodicamente os resultados da execução.
+```
+
+#### 💡 Pontos-Chave:
+- Atribuição de tarefas claras por cada gestor com base na situação da equipa e verificação dos resultados.
+
+---
+
+### <a id="intel-20261202-625"></a>[INTEL-20261202-625] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:51
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Espero que, a partir de hoje, cada agente faça uma revisão e análise da sua equipa sempre que receber o salário a cada 10 dias.
+```
+
+#### 💡 Pontos-Chave:
+- Revisão e análise da equipa a cada 10 dias no recebimento do salário.
+
+---
+
+### <a id="intel-20261202-624"></a>[INTEL-20261202-624] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:51
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Hahahahaha, hoje cheguei 5 minutos atrasado. Vou enviar um prêmio de sorte em USDT para todos, para compensar o atraso.
+Código de resgate da sorte: 101387
+```
+
+#### 💡 Pontos-Chave:
+- Envio de código de resgate da sorte devido a atraso.
+
+---
+
+### <a id="intel-20261202-609"></a>[INTEL-20261202-609] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:45
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Espero que se torne um Agente de Nível 1 antes da próxima reunião.
+```
+
+#### 💡 Pontos-Chave:
+- Expectativa de progressão para Agente de Nível 1 antes da próxima reunião.
+
+---
+
+### <a id="intel-20261202-608"></a>[INTEL-20261202-608] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:43
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Cada cidade realizará um evento de lançamento do produto.
+```
+
+#### 💡 Pontos-Chave:
+- Informação sobre eventos de lançamento do produto em cada cidade.
+
+---
+
+### <a id="intel-20261202-607"></a>[INTEL-20261202-607] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:43
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Haverá outra conferência de imprensa no final do mês em Leiria.
+```
+
+#### 💡 Pontos-Chave:
+- Anúncio de nova conferência de imprensa em Leiria no final do mês.
+
+---
+
+### <a id="intel-20261202-606"></a>[INTEL-20261202-606] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:41
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Só poderá recebê-lo retirando-o no local.
+```
+
+#### 💡 Pontos-Chave:
+- Condição de levantamento do prémio/troféu.
+
+---
+
+### <a id="intel-20261202-571"></a>[INTEL-20261202-571] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:41
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: cliquem agora no link para assistir à transmissão em direto online do sorteio do grupo de elite desta noite. Vamos sentir juntos a surpresa de ganhar o grande prêmio.
+
+Link da transmissão em direto: https://youtube.com/live/R5cSC-ATmnM?feature=share
+```
+
+#### 💡 Pontos-Chave:
+- Convite para assistir à transmissão em direto do sorteio do grupo de elite.
+
+---
+
+### <a id="intel-20261202-605"></a>[INTEL-20261202-605] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:40
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Link da transmissão em direto para o sorteio:
+https://youtube.com/live/R5CSc-ATmnM?feature=share
+```
+
+#### 💡 Pontos-Chave:
+- Disponibilização do link para transmissão em direto do sorteio.
+
+---
+
+### <a id="intel-20261202-604"></a>[INTEL-20261202-604] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:30
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Peço a todos que reservem 5 minutos para ler e compreender com atenção o conteúdo da reunião de hoje, e para refletir sobre como o pôr em prática nas vossas ações concretas.
+
+🎉 Daqui a 5 minutos, daremos início ao sorteio de excelência para agentes, que se realiza a cada 10 dias. Boa sorte a todos!
+```
+
+#### 💡 Pontos-Chave:
+- Leitura do conteúdo da reunião e reflexão.
+- Início do sorteio de excelência para agentes.
+
+---
+
+### <a id="intel-20261202-603"></a>[INTEL-20261202-603] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:27
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Cada agente deve procurar ativamente o seu gestor e definir para si próprio uma meta-desafio para dezembro.
+```
+
+#### 💡 Pontos-Chave:
+- Definição de uma meta-desafio para dezembro com o gestor.
+
+---
+
+### <a id="intel-20261202-602"></a>[INTEL-20261202-602] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:25
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A partir de hoje, aquando do recebimento do salário a cada 10 dias, revejam e analisem cuidadosamente as seguintes questões:
+Quantos dos meus membros L1 ainda não se tornaram agentes?
+Nos últimos 10 dias, a que membros ajudei efetivamente?
+Em que aspetos progrediram os membros da minha equipa?
+Nestes 10 dias, quantos membros L1 deram o primeiro passo?
+Nos próximos 10 dias, em quem devo focar-me para formar e a quem devo ajudar?
+A tarefa que o gestor atribuiu da última vez, cumpri-a realmente?
+```
+
+#### 💡 Pontos-Chave:
+- Análise de questões específicas por parte de cada agente aquando do recebimento do salário a cada 10 dias.
+
+---
+
+### <a id="intel-20261202-569"></a>[INTEL-20261202-569] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:22
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: cliquem agora no link para assistir à transmissão em direto online do sorteio do grupo de elite desta noite. Vamos sentir juntos a surpresa de ganhar o grande prémio.
+
+Link da transmissão em direto: https://youtube.com/live/R5cSc-AtnmM?feature=share
+```
+
+#### 💡 Pontos-Chave:
+- Convite para assistir à transmissão em direto do sorteio do grupo de elite.
+
+---
+
+### <a id="intel-20261202-417"></a>[INTEL-20261202-417] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:22
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: cliquem agora no link para assistir à transmissão em direto online do sorteio do grupo de elite desta noite. Vamos sentir juntos a surpresa de ganhar o grande prémio.
+Link da transmissão em direto: https://youtube.com/live/R5cSC-ATnmM?feature=share
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão em direto do sorteio do grupo de elite agendada para esta noite.
+
+---
+
+### <a id="intel-20261202-601"></a>[INTEL-20261202-601] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:20
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Para os agentes que, a longo prazo, desempenham o trabalho de forma negligente, não executam tarefas e não cumprem as responsabilidades de gestão, os gestores ajustarão, conforme a situação, o seu estatuto de agente e os benefícios correspondentes.
+```
+
+#### 💡 Pontos-Chave:
+- Ajuste de estatuto de agente e benefícios em caso de incumprimento a longo prazo.
+
+---
+
+### <a id="intel-20261202-600"></a>[INTEL-20261202-600] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:20
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por isso, a partir de hoje, vou pedir a cada gestor que, com base na situação da equipa de cada agente, atribua tarefas de trabalho claras e verifique periodicamente os resultados da execução.
+```
+
+#### 💡 Pontos-Chave:
+- Atribuição de tarefas claras e verificação periódica pelos gestores.
+
+---
+
+### <a id="intel-20261202-599"></a>[INTEL-20261202-599] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:15
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Espero que, a partir de hoje, cada agente faça uma revisão e análise da sua equipa sempre que receber o salário a cada 10 dias.
+```
+
+#### 💡 Pontos-Chave:
+- Revisão e análise da equipa a cada 10 dias por parte de cada agente.
+
+---
+
+### <a id="intel-20261202-568"></a>[INTEL-20261202-568] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:13
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `luciana`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+Por isso, pedimos que transmitam esta informação uns aos outros:
+
+É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição estrita do envio de mensagens de saudação simples no grupo.
+
+---
+
+### <a id="intel-20261202-598"></a>[INTEL-20261202-598] — Anúncio
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:12
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Anúncio
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Antes de mais, vamos todos os líderes celebrar em conjunto o sucesso completo do 3.° Evento de Lançamento de Produtos da TIMI no Porto! 👏
+```
+
+#### 💡 Pontos-Chave:
+- Celebração do sucesso do 3.° Evento de Lançamento de Produtos da TIMI no Porto.
+
+---
+
+### <a id="intel-20261202-623"></a>[INTEL-20261202-623] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:11
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Avisa os agentes da equipa de que o departamento administrativo está online durante toda a reunião. Os membros que não participarem na reunião terão o equipamento suspenso durante um dia. Se não puderem participar na reunião, precisam de me avisar.
+```
+
+#### 💡 Pontos-Chave:
+- Avisar os agentes sobre o departamento administrativo online na reunião.
+- Avisar atempadamente caso não possam participar na reunião.
+
+---
+
+### <a id="intel-20261202-597"></a>[INTEL-20261202-597] — Anúncio
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:08
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Anúncio
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Código de resgate da sorte: 101387
+```
+
+#### 💡 Pontos-Chave:
+- Disponibilização de código de resgate.
+
+---
+
+### <a id="intel-20261202-416"></a>[INTEL-20261202-416] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:07
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+Região: Lisboa
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPiZS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação do 6.º Centro de Experiência em Lisboa para apoio a novos membros sem fundos disponíveis.
+
+---
+
+### <a id="intel-20261202-596"></a>[INTEL-20261202-596] — Anúncio
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:06
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI-Jonathan`
+- **🏷️ Categoria:** Anúncio
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Hahahahaha, hoje cheguei 5 minutos atrasado. Vou enviar um prémio de sorte em USDT para todos, para compensar o atraso.
+```
+
+#### 💡 Pontos-Chave:
+- Envio de um prémio de sorte em USDT para compensar atraso.
+
+---
+
+### <a id="intel-20261202-567"></a>[INTEL-20261202-567] — Oportunidade / Anúncio
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:03
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Oportunidade / Anúncio
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: resta apenas 4 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Promoção do pacote de boas-vindas com duração limitada a 4 horas.
+
+---
+
+### <a id="intel-20261202-415"></a>[INTEL-20261202-415] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:03
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+TIMI MALL
+Pacote de Boas-Vindas
+Período da promoção: 27 de novembro a 1 de dezembro
+Produto: Pacote de Boas-Vindas
+Valor do investimento: 100
+Taxa de juros: 1,67%
+Compra com brinde: 30
+Número de compras: 1
+Ciclo do produto: 5 dias
+Horário do evento: 5 dias
+Valor no vencimento: 138,35
+Comissão do superior: 10
+Descrição do Pacote de Boas-Vindas TIMI MALL
+1 Regra de compra limitada: cada parceiro pode comprar apenas uma vez.
+2 Liquidação de ganhos: após a compra, não é necessário realizar nenhuma ação adicional; ao final do projeto, você pode retirar o capital e os rendimentos reais conforme as regras.
+3 Limite diário: Apenas 500 vagas disponíveis por dia. Quando atingir o limite, será automaticamente retirado do ar e reaberto no dia seguinte.
+Contagem Regressiva 4 HORAS
+O pacote exclusivo para novos usuários do TIMI MALL está aberto novamente!
+Limitado a apenas uma participação por pessoal: Parceiros que já resgataram não podem participar novamente.
+Invista 100 USDT, ciclo de 5 dias, lucro de 38,35 USDT, totalizando 138,35 USDT (capital + lucro) no vencimento. Os rendimentos são calculados normalmente aos fins de semana.
+Sem necessidade de operação, sem necessidade de inserir código, e a taxa de saque é de apenas 5%.
+Atenção, parceiros: resta apenas 4 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Promoção do Pacote de Boas-Vindas TIMI MALL válida de 27 de novembro a 1 de dezembro.
+- Investimento de 100 USDT com retorno de 138,35 USDT em 5 dias.
+
+---
+
+### <a id="intel-20261202-595"></a>[INTEL-20261202-595] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 20:02
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `Aviso Importante do Grupo`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso Importante do Grupo Por favor, colaborem! Caros Parceiros: Para facilitar que todos os membros possam ver rapidamente as informações importantes do grupo, os eventos e as novidades da empresa, por favor, não enviem no grupo mensagens simples como "Bom dia", "Boa tarde" ou "Boa noite". O grupo é um espaço para aprendermos juntos, trocarmos experiências, partilharmos informações e crescermos em conjunto. Contamos com todos para valorizar este espaço e permitir que as mensagens importantes sejam vistas por todos os membros. Um bom ambiente no grupo depende da colaboração de todos! Agradecemos a vossa compreensão e cooperação! Vamos juntos construir um grupo mais organizado, eficiente e positivo!
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de envio de mensagens simples como Bom dia, Boa tarde ou Boa noite para não ocultar informações importantes.
+
+---
+
+### <a id="intel-20261202-622"></a>[INTEL-20261202-622] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:58
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Ainda há muitos agentes que não participaram na reunião. Vão avisar uns aos outros.
+```
+
+#### 💡 Pontos-Chave:
+- Avisar os agentes para participarem na reunião.
+
+---
+
+### <a id="intel-20261202-413"></a>[INTEL-20261202-413] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:52
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Sílvia Diogo`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma reunião online importante na TIMI-NO.08.
+
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online importante com o diretor-geral Jonathan agendada para 2 de dezembro às 20:00 em TIMI-NO.08.
+- Obrigação de comparência, aviso prévio ao gestor em caso de impedimento, e penalização por falta sem justificação.
+
+---
+
+### <a id="intel-20261202-412"></a>[INTEL-20261202-412] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:52
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Sílvia Diogo`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌ É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição estrita do envio de mensagens simples de saudação (Bom dia, Boa tarde, Boa noite) no grupo.
+
+---
+
+### <a id="intel-20261202-566"></a>[INTEL-20261202-566] — Anúncio de Reunião
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:42
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Gilberto Cunha`
+- **🏷️ Categoria:** Anúncio de Reunião
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bem-vindos todas as noites às 19h30 para explorarem connosco mais conteúdos fantásticos sobre a TIMI na minha transmissão ao vivo podem não só aprender técnicas para aumentar rendimentos mas também ficar a par de todas as novidades da TIMI
+
+ Horário da transmissão ao vivo 1 de dezembro de 2026 terça-feira das 19h30 às 20h30
+
+Link da transmissão ao vivo https://www.youtube.com/live/0DH7aklWD5E?is=OxmjIhYx8oeqhyB
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão ao vivo agendada para 1 de dezembro de 2026 das 19h30 às 20h30.
+
+---
+
+### <a id="intel-20261202-565"></a>[INTEL-20261202-565] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:38
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+Por isso, pedimos que transmitam esta informação uns aos outros:
+
+É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de envio de saudações simples (Bom dia, Boa tarde, Boa noite) no grupo.
+
+---
+
+### <a id="intel-20261202-411"></a>[INTEL-20261202-411] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:28
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Sílvia Diogo`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aos sábados, domingos e feriados não há código.
+```
+
+#### 💡 Pontos-Chave:
+- Regra de suspensão de códigos aos sábados, domingos e feriados.
+
+---
+
+### <a id="intel-20261202-410"></a>[INTEL-20261202-410] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:11
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.° Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+📍 Região: Lisboa
+
+📍 Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPiZBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Possibilidade de apoio para quem não tem fundos disponíveis para se juntar à TIMI, dirigindo-se ao 6.° Centro de Experiência.
+
+---
+
+### <a id="intel-20261202-453"></a>[INTEL-20261202-453] — Mensagem
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:04
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Nuno Ferreira TIMI`
+- **🏷️ Categoria:** Mensagem
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Participipem
+```
+
+#### 💡 Pontos-Chave:
+- Apelo à participação na live.
+
+---
+
+### <a id="intel-20261202-449"></a>[INTEL-20261202-449] — Mensagem
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:04
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Nuno Ferreira TIMI`
+- **🏷️ Categoria:** Mensagem
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Participipem
+```
+
+#### 💡 Pontos-Chave:
+- Apelo à participação na live.
+
+---
+
+### <a id="intel-20261202-409"></a>[INTEL-20261202-409] — Mensagem
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:04
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Nuno Ferreira TIMI`
+- **🏷️ Categoria:** Mensagem
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Participipem
+```
+
+#### 💡 Pontos-Chave:
+- Apelo à participação na live.
+
+---
+
+### <a id="intel-20261202-564"></a>[INTEL-20261202-564] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 19:00
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A Conversa com 
+LIVE 
+TEMA DA LIVE DE HOJE
+Pagamento dos
+Dispositivos TIMI
+em Prestação
+Vou explicar todas as opções disponíveis para
+adquirires o teu dispositivo TIMI em prestação
+Cartão
+de Crédito
+Klarna
+LIVE HOJE
+Quem c
+eu vou
+```
+
+#### 💡 Pontos-Chave:
+- Divulgação da live diária sobre o pagamento de dispositivos TIMI em prestação.
+
+---
+
+### <a id="intel-20261202-563"></a>[INTEL-20261202-563] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 18:27
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: resta apenas 6 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Alerta de fim de prazo (6 horas) para o pacote de boas-vindas e pedido para ajudar equipa.
+
+---
+
+### <a id="intel-20261202-408"></a>[INTEL-20261202-408] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 18:27
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎁🎉🎉Atenção, parceiros: resta apenas 6 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso restam 6 horas para o pacote de boas-vindas.
+
+---
+
+### <a id="intel-20261202-562"></a>[INTEL-20261202-562] — Resposta
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 18:23
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Raul Carvalho`
+- **🏷️ Categoria:** Resposta
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+@lança Hoje não há código porque amanhã é feriado
+```
+
+#### 💡 Pontos-Chave:
+- Informação de que não há código hoje por ser feriado amanhã.
+
+---
+
+### <a id="intel-20261202-561"></a>[INTEL-20261202-561] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 18:21
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Silvestre Bettencourt Huerta`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Os colegas que ainda não ajudaram os membros da equipa a comprar o pacote de boas-vindas para iniciantes despachem-se o evento já está na contagem decrescente
+```
+
+#### 💡 Pontos-Chave:
+- Apelo para ajudar os membros da equipa a comprar o pacote de boas-vindas.
+
+---
+
+### <a id="intel-20261202-560"></a>[INTEL-20261202-560] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 18:02
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bem-vindos todas as noites às 19h30 para explorarem connosco mais conteúdos fantásticos sobre a TIMI na minha transmissão ao vivo podem não só aprender técnicas para aumentar rendimentos mas também ficar a par de todas as novidades da TIMI
+Horário da transmissão ao vivo 1 de dezembro de 2026 terça-feira das 19h30 às 20h30
+Link da transmissão ao vivo https://www.youtube.com/live/ODH7aklWD5E?is=OxmjIhYx8oeqhyB
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão ao vivo agendada para 1 de dezembro de 2026, das 19h30 às 20h30.
+
+---
+
+### <a id="intel-20261202-559"></a>[INTEL-20261202-559] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:58
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+iPhone 18
+Televisão
+Experiência T7
+Recompensas em dinheiro
+Caros parceiros, por favor acompanhem o sorteio do grupo de elite esta noite e vejam quem vai ganhar o grande prêmio esta noite.
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão do sorteio do grupo de elite nos dias 1, 11 e 21.
+
+---
+
+### <a id="intel-20261202-407"></a>[INTEL-20261202-407] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:58
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+17 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🎁 iPhone 18
+🎁 Televisão
+🎁 Experiência T7
+🎁 Recompensas em dinheiro
+
+Caros parceiros, por favor acompanhem o sorteio do grupo de elite esta noite e vejam quem vai ganhar o grande prêmio esta noite.
+```
+
+#### 💡 Pontos-Chave:
+- Anúncio da transmissão do sorteio da sorte.
+
+---
+
+### <a id="intel-20261202-558"></a>[INTEL-20261202-558] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:53
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bem-vindos, parceiros, sempre que tiverem tempo, a trazer os amigos que vos rodeiam aos diversos centros de experiência da TIMI para experimentarem as bicicletas partilhadas, para que todos possam comunicar e desenvolver-se em conjunto.
+```
+
+#### 💡 Pontos-Chave:
+- Convite para trazer amigos aos centros de experiência para experimentar as bicicletas.
+
+---
+
+### <a id="intel-20261202-406"></a>[INTEL-20261202-406] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:53
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bem-vindos, parceiros, sempre que tiverem tempo, a trazer os amigos que vos rodeiam aos diversos centros de experiência da TIMI para experimentarem as bicicletas partilhadas, para que todos possam comunicar e desenvolver-se em conjunto.
+```
+
+#### 💡 Pontos-Chave:
+- Convite para trazer amigos aos centros de experiência.
+
+---
+
+### <a id="intel-20261202-557"></a>[INTEL-20261202-557] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:52
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Yolanda`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros parceiros, atenção:
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+Por isso, pedimos que transmitam esta informação uns aos outros:
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Alerta sobre excesso de saudações e reiteração da proibição.
+
+---
+
+### <a id="intel-20261201-388"></a>[INTEL-20261201-388] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:47
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Tania Martins (resposta de membro; não é anúncio oficial)`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+hoje para agentes, amanhã no grupo8 para todos
+```
+
+---
+
+### <a id="intel-20261202-556"></a>[INTEL-20261202-556] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:46
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de envio de saudações simples no grupo.
+
+---
+
+### <a id="intel-20261202-555"></a>[INTEL-20261202-555] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:46
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+📣🎉Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+🗣Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Regra de conduta no grupo: proibição de mensagens simples de saudação.
+
+---
+
+### <a id="intel-20261202-591"></a>[INTEL-20261202-591] — Dúvida
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:42
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `Aliona`
+- **🏷️ Categoria:** Dúvida
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Boa tarde oji é reunião dê agente é aqui?
+```
+
+#### 💡 Pontos-Chave:
+- Dúvida colocada por membro sobre a ocorrência de reunião de agente.
+
+---
+
+### <a id="intel-20261202-590"></a>[INTEL-20261202-590] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:38
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `sayuri`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+TIMI MALL
+Pacote de Boas-Vindas
+Período da promoção: 27 de novembro a 1 de dezembro
+Produto: Pacote de Boas-Vindas | Valor do investimento: 100 | Taxa de juros: 1,67% | Compra com brinde: 30 | Número de compras: 1 | Ciclo do produto: 5 dias | Horário do evento: 5 dias | Valor no vencimento: 138,35 | Comissão do superior: 10
+Descrição do Pacote de Boas-Vindas TIMI MALL
+1 Regra de compra limitada: cada parceiro pode comprar apenas uma vez.
+2 Liquidação de ganhos: após a compra, não é necessário realizar nenhuma ação adicional; ao final do projeto, você pode retirar o capital e os rendimentos reais conforme as regras.
+3 Limite diário: Apenas 500 vagas disponíveis por dia. Quando atingir o limite, será automaticamente retirado do ar e reaberto no dia seguinte.
+
+Contagem Regressiva
+7 HORAS
+
+O pacote exclusivo para novos usuários do TIMI MALL está aberto novamente!
+Limitado a apenas uma participação por pessoa: Parceiros que já resgataram não podem participar novamente.
+Invista 100 USDT, ciclo de 5 dias, lucro de 38,35 USDT, totalizando 138,35 USDT (capital + lucro) no vencimento. Os rendimentos são calculados normalmente aos fins de semana.
+Sem necessidade de operação, sem necessidade de inserir código, e a taxa de saque é de apenas 5%.
+
+Atenção, parceiros: resta apenas 7 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso sobre o Pacote de Boas-Vindas do TIMI MALL com termo em 7 horas e regras específicas de investimento.
+
+---
+
+### <a id="intel-20261202-589"></a>[INTEL-20261202-589] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:33
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A agente Branca partilha que, após se juntar à TIMI, o seu rendimento mensal ultrapassa os 3480 USDT.
+
+Podem verificar através do vídeo de partilha dela se isso vos pode ajudar.
+```
+
+#### 💡 Pontos-Chave:
+- Partilha de testemunho de rendimento da agente Branca.
+
+---
+
+### <a id="intel-20261202-554"></a>[INTEL-20261202-554] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:22
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.° Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppIzBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação de apoio presencial no Centro de Experiência em Lisboa.
+
+---
+
+### <a id="intel-20261202-405"></a>[INTEL-20261202-405] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:22
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Améria Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPiBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Instruções para quem não tem fundos para se juntar à TIMI.
+
+---
+
+### <a id="intel-20261202-553"></a>[INTEL-20261202-553] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:09
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉🎉Atenção, parceiros: resta apenas 7 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso sobre o término do pacote de boas-vindas da loja.
+
+---
+
+### <a id="intel-20261202-404"></a>[INTEL-20261202-404] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:09
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎁🎉🎉Atenção, parceiros: resta apenas 7 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso sobre o fim do pacote de boas-vindas em 7 horas.
+
+---
+
+### <a id="intel-20261202-581"></a>[INTEL-20261202-581] — Parabéns
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 17:08
+- **👥 Grupo / Canal:** `TIMI-NeWs`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Parabéns
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+✔️✔️✔️🥳🎉
+
+Parabéns à Cléria, da nossa equipa, por ter recrutado com sucesso 5 membros de nível T4 e ter alcançado a promoção a Elite SS.
+
+Recompensa pela promoção a Elite SS: 1000 dólares. 💰💰💰
+```
+
+#### 💡 Pontos-Chave:
+- Parabéns à Cléria pela promoção a Elite SS e respetiva recompensa.
+
+---
+
+### <a id="intel-20261202-552"></a>[INTEL-20261202-552] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:43
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+📣 Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião importante agendada para 2 de dezembro às 20:00.
+
+---
+
+### <a id="intel-20261202-403"></a>[INTEL-20261202-403] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:43
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online importante agendada para 2 de dezembro às 20:00.
+- Sorteio de recompensas em USDT durante a reunião.
+
+---
+
+### <a id="intel-20261202-551"></a>[INTEL-20261202-551] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:36
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Vailavai`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 649807
+
+Número da sorte especial de hoje: xx.17 =10 USDT
+
+Todos os dias ao meio-dia (13:00) e às 16:00, haverá números da sorte que podem ser trocados por recompensas em USDT.
+Em cada sessão, haverá também um número da sorte especial que permite obter uma recompensa extra.
+Por favor, informa os teus amigos ou os membros da tua equipa e convida todos a participar na interação nestes horários todos os dias, para ajudar todos a ganhar mais recompensas em USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Indicação dos números da sorte e regras de participação diária.
+
+---
+
+### <a id="intel-20261202-550"></a>[INTEL-20261202-550] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:27
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Charlotte`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 649807
+Número da sorte especial de hoje: xx.17 =10 USDT
+```
+
+#### 💡 Pontos-Chave:
+- Divulgação do código de resgate e número da sorte especial.
+
+---
+
+### <a id="intel-20261202-549"></a>[INTEL-20261202-549] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:18
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Charlotte`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Alexandra Salvador
+0 17 obrigada
+Número da sorte especial de hoje: xx.17 =10 USDT
+```
+
+#### 💡 Pontos-Chave:
+- Número da sorte especial com prémio de 10 USDT para números terminados em 17.
+
+---
+
+### <a id="intel-20261202-548"></a>[INTEL-20261202-548] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:16
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Paula Nunes`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 649807
+
+Número da sorte especial de hoje: xx.17 =10 USDT
+
+Todos os dias ao meio-dia (13:00) e às 16:00, haverá números da sorte que podem ser trocados por recompensas em USDT. Em cada sessão, haverá também um número da sorte especial que permite obter uma recompensa extra.
+Por favor, informa os teus amigos ou os membros da tua equipa e convida todos a participar na interação nestes horários todos os dias, para ajudar todos a ganhar mais recompensas em USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Divulgação dos números da sorte e indicação dos horários diários de interação para resgate de recompensas em USDT.
+
+---
+
+### <a id="intel-20261202-547"></a>[INTEL-20261202-547] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 649807
+
+Número da sorte especial de hoje: xx.17 =10 USDT
+
+Todos os dias ao meio-dia (13:00) e às 16:00, haverá números da sorte que podem ser trocados por recompensas em USDT.
+Em cada sessão, haverá também um número da sorte especial que permite obter uma recompensa extra.
+Por favor, informa os teus amigos ou os membros da tua equipa e convida todos a participar na interação nestes horários todos os dias, para ajudar todos a ganhar mais recompensas em USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Divulgação dos números da sorte e regras das sessões diárias de recompensas em USDT.
+
+---
+
+### <a id="intel-20261202-546"></a>[INTEL-20261202-546] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:13
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por favor, guardem agora esta imagem e partilhem-na com os amigos à vossa volta ou com os outros membros da vossa equipa. Amanhã à noite haverá uma reunião importante do diretor-geral; espero que todos possam participar a horas.
+```
+
+#### 💡 Pontos-Chave:
+- Guardar e partilhar a imagem com amigos ou membros da equipa.
+- Reunião importante do diretor-geral amanhã à noite.
+
+---
+
+### <a id="intel-20261202-545"></a>[INTEL-20261202-545] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:12
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Hora de Portugal
+2 de Dezembro (Quarta-feira)
+20:00
+O Diretor-Geral Jonathan realizará uma reunião online importante no TIMI-NO.08.
+Haverá prémios da sorte em USDT na reunião.
+Lembrete Importante
+Pedamos a todos os parceiros que organizem o seu tempo com antecedência e avisem os membros da equipa, garantindo que a informação chega a todos.
+Disciplina da Reunião
+Os parceiros que faltarem sem justificação sofrerão uma dedução de 10-20 pontos de reputação, conforme o regulamento.
+Caso não possa participar por motivos de trabalho, familiares ou outros motivos importantes, informe o seu gerente com antecedência.
+Participe pontualmente na reunião
+Início pontual às 20:00
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online importante com o Diretor-Geral Jonathan a 2 de Dezembro às 20:00.
+- Falta sem justificação resulta em dedução de 10-20 pontos de reputação.
+- Necessidade de informar o gerente antecipadamente em caso de impossibilidade de participação.
+
+---
+
+### <a id="intel-20261202-544"></a>[INTEL-20261202-544] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:12
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por fim, lembro a todos os parceiros que esta noite, às 20:00, haverá um sorteio em direto online no grupo de elite. Vamos aguardar juntos para ver quem vai ganhar o grande prémio.
+```
+
+#### 💡 Pontos-Chave:
+- Sorteio em direto online esta noite às 20:00 no grupo de elite.
+
+---
+
+### <a id="intel-20261202-543"></a>[INTEL-20261202-543] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:11
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Ao mesmo tempo, quero também dizer a todos que amanhã é o último dia para convidar amigos para experimentarem o dispositivo T4 e depois termina. Espero que todos aproveitem a oportunidade para ajudar os amigos e, ao mesmo tempo, também ajudarem-se a si próprios a ganhar recompensas.
+```
+
+#### 💡 Pontos-Chave:
+- Prazo limite amanhã para convidar amigos para o dispositivo T4.
+
+---
+
+### <a id="intel-20261202-542"></a>[INTEL-20261202-542] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:11
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Na verdade, não temos medo, todos sabemos que na empresa TIMI ninguém tem perdas. Mas os novos amigos que convidas ainda não conhecem esta informação. Por isso, quando ajudas um amigo a pagar os 100 USDT para ele participar no período de experiência, também não precisas de te preocupar em ter perdas.
+```
+
+#### 💡 Pontos-Chave:
+- Ajuda ao amigo a pagar os 100 USDT para participar no período de experiência.
+
+---
+
+### <a id="intel-20261202-541"></a>[INTEL-20261202-541] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:10
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Agora, ao convidares um amigo, podes receber 10 USDT de recompensa. Se hoje conseguires convidar 5 amigos para participarem no período de experiência, podes receber 50 USDT. Fala com o teu gestor, pois também podes receber algumas recompensas extra.
+```
+
+#### 💡 Pontos-Chave:
+- Recompensa de 10 USDT por convidar um amigo.
+- Recompensa de 50 USDT por convidar 5 amigos hoje para o período de experiência.
+
+---
+
+### <a id="intel-20261202-540"></a>[INTEL-20261202-540] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:10
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+(Por exemplo: para entrar no T3, é necessário pagar a diferença de 370 USDT. Para entrar no T4, é necessário pagar a diferença de 1110 USDT.)
+Atenção:
+Todos os parceiros da TIMI podem usar apenas 1 conta para participar. Se for identificado 1 pessoa usando múltiplas contas para obter indevidamente os benefícios da empresa, todas as contas serão imediatamente congeladas e a pessoa será removida da plataforma.
+```
+
+#### 💡 Pontos-Chave:
+- Limitação de uma conta por parceiro e proibição de múltiplas contas.
+- Consequência de congelamento de contas e remoção da plataforma em caso de infração.
+
+---
+
+### <a id="intel-20261202-539"></a>[INTEL-20261202-539] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:09
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Benefícios de Experiência Patrocinada para Novos Parceiros
+Período da Atividade: 26 de novembro - 2 de dezembro
+Contagem decrescente: restam 1 dia.
+Cada novo parceiro pode receber um patrocínio de experiência de: 1200 USDT
+Novo parceiro precisa apenas recarregar: 100 USDT
+Equipamento de experiência: T4
+Período de experiência: 3 dias
+Lucro diário de aluguer: 30 USDT
+Receita total em 3 dias: 90 USDT
+Após 3 dias de experiência, o novo parceiro pode escolher:
+1 Solicite a retirada da conta: 190 USDT;
+2 Escolha se tornar um parceiro oficial e use o saldo para comprar equipamentos T3 ou superior, pagando a diferença.
+(Por exemplo: para entrar no T3, é necessário pagar a diferença de 370 USDT. Para entrar no T4, é necessário pagar a diferença de 1110 USDT.)
+Atenção:
+Todos os parceiros da TIMI podem usar apenas 1 conta para participar. Se for identificado 1 pessoa usando múltiplas contas para obter indevidamente os benefícios da empresa, todas as contas serão imediatamente congeladas e a pessoa será removida da plataforma.
+```
+
+---
+
+### <a id="intel-20261202-538"></a>[INTEL-20261202-538] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:09
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por isso, ajudamos os nossos amigos e ao mesmo tempo ainda podemos ganhar recompensas de convite para nós próprios. Todos devem lembrar-se de que antes, ao convidar um amigo, podíamos receber 2 USDT de recompensa, certo?
+```
+
+---
+
+### <a id="intel-20261202-537"></a>[INTEL-20261202-537] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:09
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Nessa altura, B não sentirá gratidão por ti? Ao mesmo tempo, B não pensará: "Já que A é tão boa pessoa e me empresta 100 USDT, tenho de conhecer bem a empresa TIMI e o ver o que tem de diferente"?
+```
+
+---
+
+### <a id="intel-20261202-536"></a>[INTEL-20261202-536] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Ao fim de 3 dias, se quiseres continuar a ganhar rendimentos na TIMI, eu continuarei a ajudar-te; se quiseres sair, também te ajudarei a levantar os fundos para que possas sair, assim não tens nenhuma perda.
+```
+
+---
+
+### <a id="intel-20261202-535"></a>[INTEL-20261202-535] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Vou dar-vos um exemplo:
+
+A convida B a participar no período de experiência da TIMI. B pode pensar que é impossível ganhar dinheiro com a TIMI. Nessa altura, A diz a B: "Agora ouve-me, participa no período de experiência, eu ajudo-te a pagar os 100 USDT. Ao completar o período de experiência de 3 dias, B pode ganhar 90 USDT."
+```
+
+---
+
+### <a id="intel-20261202-534"></a>[INTEL-20261202-534] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atualmente, muitos agentes usam os seus próprios rendimentos para ajudar os amigos à volta a participar no período de experiência. Será que alguém vai perguntar: quais são as vantagens de fazer isto?
+```
+
+---
+
+### <a id="intel-20261202-533"></a>[INTEL-20261202-533] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Todos são muito inteligentes. Quando o vosso amigo participa no período de experiência, precisa de pagar 100 USDT para receber um dispositivo T4. Ao completar o período de experiência de 3 dias, pode ganhar 90 USDT.
+```
+
+---
+
+### <a id="intel-20261202-532"></a>[INTEL-20261202-532] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:07
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Sabem o que podem receber agora ao convidar amigos para participarem no período de experiência?
+```
+
+---
+
+### <a id="intel-20261202-531"></a>[INTEL-20261202-531] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:06
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Quais parceiros já compraram o pacote de boas-vindas para principiantes, ou já receberam os 138 USDT da última vez que compraram o pacote?
+```
+
+---
+
+### <a id="intel-20261202-530"></a>[INTEL-20261202-530] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:05
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por isso, os parceiros que ainda não compraram o pacote de boas-vindas para principiantes da loja TIMI devem agora aproveitar o tempo para contactar o vosso gestor. Gastam 100 USDT e, ao fim de 5 dias, podem levantar 138 USDT. Restam apenas 8 horas para o fim do pacote de boas-vindas para principiantes da loja TIMI.
+```
+
+#### 💡 Pontos-Chave:
+- Prazo limite de 8 horas para aderir ao pacote de boas-vindas para principiantes.
+- Necessidade de contactar o gestor para efetuar a compra.
+
+---
+
+### <a id="intel-20261202-529"></a>[INTEL-20261202-529] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:04
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Quando gastas 100 USDT na loja TIMI, ao fim de 5 dias recebes o capital de 100 USDT + 38 USDT de rendimento. O objetivo desta promoção da empresa é também ajudar todos a ganhar algum rendimento. Afinal, a vantagem da loja TIMI é que não precisas de te preocupar com o fim de semana, não precisas de ligar os equipamentos todos os dias e muito menos de introduzir códigos de verificação.
+```
+
+#### 💡 Pontos-Chave:
+- Detalhes da promoção de investimento: 100 USDT por 5 dias geram 38 USDT de rendimento.
+
+---
+
+### <a id="intel-20261202-528"></a>[INTEL-20261202-528] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:03
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por isso quero dizer-vos: se esquecerem da palavra-passe de transação, não se preocupem. Basta contactarem o assistente da loja do vosso gestor; eles ajudar-vos-ão a tratar do vosso problema junto do serviço de apoio ao cliente da nossa empresa.
+```
+
+#### 💡 Pontos-Chave:
+- Em caso de esquecimento da palavra-passe de transação, deve contactar-se o assistente da loja do gestor.
+
+---
+
+### <a id="intel-20261202-527"></a>[INTEL-20261202-527] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:02
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A palavra-passe de transação inicial de cada pessoa é: 123456. Se quiseres alterá-la, tens de te lembrar bem qual é a nova palavra-passe de transação depois da alteração.
+```
+
+#### 💡 Pontos-Chave:
+- Palavra-passe de transação inicial é 123456.
+
+---
+
+### <a id="intel-20261202-526"></a>[INTEL-20261202-526] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 16:01
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se és um novo parceiro, podes agora contactar a pessoa que te convidou para obter o link de convite e o código de convite dela, e registar uma conta na loja TIMI.
+```
+
+#### 💡 Pontos-Chave:
+- Instrução para novos parceiros obterem link e código de convite junto do seu convidador para registo.
+
+---
+
+### <a id="intel-20261202-588"></a>[INTEL-20261202-588] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:47
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPiZBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Instrução para quem não tem fundos para se juntar à TIMI se dirigir ao 6.º Centro de Experiência em Lisboa, contactando o responsável Fernando.
+
+---
+
+### <a id="intel-20261202-525"></a>[INTEL-20261202-525] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:47
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se queres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppPizBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação para deslocação ao 6.º Centro de Experiência em Carnaxide para apoio com fundos.
+
+---
+
+### <a id="intel-20261202-524"></a>[INTEL-20261202-524] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:43
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Edgar Afonso`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online importante com o diretor-geral Jonathan agendada para 2 de dezembro às 20:00 (Hora de Portugal).
+- Obrigação de comparência ou justificação prévia perante o gestor em caso de impedimento.
+- Penalização de 10 a 20 pontos de crédito para faltas injustificadas.
+
+---
+
+### <a id="intel-20261202-587"></a>[INTEL-20261202-587] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:30
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+💬 Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião importante online com o Diretor-Geral Jonathan em 2 de dezembro às 20:00.
+- Penalização de 10 a 20 pontos de crédito por falta injustificada.
+
+---
+
+### <a id="intel-20261202-580"></a>[INTEL-20261202-580] — Aviso de Reunião
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:30
+- **👥 Grupo / Canal:** `TIMI-NeWs`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso de Reunião
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+📢Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião importante marcada para 2 de dezembro às 20:00 com o diretor-geral Jonathan.
+- Obrigação de comparência ou justificação prévia ao gestor, sob pena de perda de pontos de crédito.
+
+---
+
+### <a id="intel-20261202-523"></a>[INTEL-20261202-523] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:30
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de reunião importante da TIMI
+
+Hora de Portugal, 2 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas em USDT de sorteio durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online obrigatória com o Diretor-Geral Jonathan agendada para 2 de dezembro às 20:00.
+- Obrigação de notificar a equipa e justificar faltas prévia e obrigatoriamente.
+
+---
+
+### <a id="intel-20261202-402"></a>[INTEL-20261202-402] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:30
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, garantindo que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com uma dedução de 10-20 pontos de crédito, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Obrigação de organizar o tempo e informar os membros da equipa.
+- Penalização de 10 a 20 pontos de crédito por falta injustificada à reunião.
+- Obrigação de informar previamente o gestor em caso de impossibilidade de comparência.
+
+---
+
+### <a id="intel-20261202-621"></a>[INTEL-20261202-621] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:26
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Quem receber o salário de agente deve enviá-lo ativamente no grupo 68.
+```
+
+#### 💡 Pontos-Chave:
+- Enviar o salário de agente no grupo 68.
+
+---
+
+### <a id="intel-20261202-522"></a>[INTEL-20261202-522] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:20
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+iPhone 18
+Televisão
+Experiência T7
+Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+```
+
+#### 💡 Pontos-Chave:
+- Anúncio sobre as transmissões em direto do sorteio da sorte nos dias 1, 11 e 21 de cada mês.
+
+---
+
+### <a id="intel-20261202-521"></a>[INTEL-20261202-521] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:03
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: resta apenas 9 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso sobre o limite de tempo do pacote de boas-vindas e incentivo para ajudar equipa/amigos.
+
+---
+
+### <a id="intel-20261202-586"></a>[INTEL-20261202-586] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:00
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Améria Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppIzBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação para o Centro de Experiência em Lisboa para quem não tem fundos disponíveis.
+
+---
+
+### <a id="intel-20261202-579"></a>[INTEL-20261202-579] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:00
+- **👥 Grupo / Canal:** `TIMI-NeWs`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação sobre apoio financeiro para novos membros e localização do Centro de Experiência em Lisboa.
+
+---
+
+### <a id="intel-20261202-520"></a>[INTEL-20261202-520] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:00
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Améria Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppIzBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação para se deslocar ao Centro de Experiência em Carnaxide e contactar o responsável Fernando em caso de falta de fundos.
+
+---
+
+### <a id="intel-20261202-400"></a>[INTEL-20261202-400] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 15:00
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.° Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google.com/mlnmNS5ZnpPiZBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Possibilidade de apoio presencial para adesão sem fundos no Centro de Experiência de Lisboa.
+
+---
+
+### <a id="intel-20261202-519"></a>[INTEL-20261202-519] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 14:46
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bem-vindos, parceiros, a trazer os amigos que vos rodeiam ao Centro de Experiência da TIMI para experimentarem as bicicletas partilhadas. Enquanto aprendem uns com os outros, trocam impressões e ganham recompensas, também podem crescer em conjunto.
+```
+
+#### 💡 Pontos-Chave:
+- Convidar amigos para visitar o Centro de Experiência e experimentar as bicicletas partilhadas.
+
+---
+
+### <a id="intel-20261202-585"></a>[INTEL-20261202-585] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 14:20
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI Administrator`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+💬 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 1 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+#### 💡 Pontos-Chave:
+- Reunião do grupo de elite da TIMI marcada para 1 de dezembro às 20h00.
+- Faltas sem justificação resultam na suspensão do equipamento durante 1 dia.
+
+---
+
+### <a id="intel-20261202-518"></a>[INTEL-20261202-518] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 14:16
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+17 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🎽 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💷 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prêmio sejas tu!
+```
+
+#### 💡 Pontos-Chave:
+- Anúncio recorrente de sorteio do grupo de elite nos dias 1, 11 e 21.
+
+---
+
+### <a id="intel-20261202-517"></a>[INTEL-20261202-517] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 14:16
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+⚠️⚠️Atenção, parceiros: resta apenas 10 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT, e ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso sobre o término do pacote de boas-vindas com contagem decrescente e condições de investimento.
+
+---
+
+### <a id="intel-20261202-399"></a>[INTEL-20261202-399] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 14:16
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+ iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💷 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão em direto de sorteio da sorte nos dias 1, 11 e 21.
+
+---
+
+### <a id="intel-20261202-398"></a>[INTEL-20261202-398] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 14:15
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção, parceiros: resta apenas 10 horas para o pacote de boas-vindas para principiantes da loja. Gastam 100 USDT e, ao fim de 5 dias, podem receber o capital de 100 USDT + 38 USDT de rendimento, com levantamento livre dos fundos. Se já compraram, por favor ajudem os membros da vossa equipa ou os amigos à vossa volta a ganhar recompensas também.
+```
+
+#### 💡 Pontos-Chave:
+- Pacote de boas-vindas termina em 10 horas.
+- Investimento de 100 USDT com retorno total de 138,35 USDT em 5 dias.
+
+---
+
+### <a id="intel-20261202-516"></a>[INTEL-20261202-516] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:53
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Silva`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 965291
+
+Número da sorte especial de hoje: 1
+
+Todos os dias ao meio-dia (13:00) e às 16:00, haverá números da sorte que podem ser trocados por recompensas em USDT.
+Em cada sessão, haverá também um número da sorte especial que permite obter uma recompensa extra.
+Por favor, informa os teus amigos ou os membros da tua equipa e convida todos a participar na interação nestes horários todos os dias, para ajudar todos a ganhar mais recompensas em USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Divulgação dos números da sorte diários e indicação de sessões de troca de códigos/números às 13:00 e 16:00.
+
+---
+
+### <a id="intel-20261202-584"></a>[INTEL-20261202-584] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:39
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+🎁🎉Atenção, agentes: terminou a contagem dos números da sorte do sorteio desta edição. Por favor, verifiquem e confirmem o vosso número da sorte e acompanhem o sorteio em direto online esta noite. Vamos aguardar juntos para ver quem vai ganhar o grande prémio.
+```
+
+#### 💡 Pontos-Chave:
+- Terminou a contagem dos números da sorte.
+- Agentes devem verificar/confirmar o número e acompanhar o sorteio em direto online esta noite.
+
+---
+
+### <a id="intel-20261202-515"></a>[INTEL-20261202-515] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:28
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Junior Almeida`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 965291
+
+Número da sorte especial de hoje: 1
+
+Todos os dias ao meio-dia (13:00) e às 16:00, haverá números da sorte que podem ser trocados por recompensas em USDT.
+Em cada sessão, haverá também um número da sorte especial que permite obter uma recompensa extra.
+Por favor, informa os teus amigos ou os membros da tua equipa e convida todos a participar na interação nestes horários todos os dias, para ajudar todos a ganhar mais recompensas em USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Divulgação dos números da sorte e instrução para partilhar com equipa/amigos.
+
+---
+
+### <a id="intel-20261202-514"></a>[INTEL-20261202-514] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:26
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🖥️ iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prêmio sejas tu!
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão em direto de um sorteio da sorte nos dias 1, 11 e 21 de cada mês.
+
+---
+
+### <a id="intel-20261202-513"></a>[INTEL-20261202-513] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:17
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `OLIM`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 965291
+
+Número da sorte especial de hoje: 1
+
+Todos os dias ao meio-dia (13:00) e às 16:00, haverá números da sorte que podem ser trocados por recompensas em USDT.
+Em cada sessão, haverá também um número da sorte especial que permite obter uma recompensa extra.
+Por favor, informa os teus amigos ou os membros da tua equipa e convida todos a participar na interação nestes horários todos os dias, para ajudar todos a ganhar mais recompensas em USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Indicação dos números da sorte diários e horários de interação para recompensas em USDT.
+
+---
+
+### <a id="intel-20261202-512"></a>[INTEL-20261202-512] — Mensagem
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:16
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Manuel`
+- **🏷️ Categoria:** Mensagem
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Quando o último dígito do teu USDT for 1, podes receber 3 USDT adicionais do teu gestor.
+```
+
+#### 💡 Pontos-Chave:
+- Condição para receber 3 USDT adicionais do gestor baseada no último dígito.
+
+---
+
+### <a id="intel-20261202-511"></a>[INTEL-20261202-511] — Mensagem
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:15
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Fabiana Oliveira`
+- **🏷️ Categoria:** Mensagem
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Parabéns! Recebeste 50 USDT por ajudares o teu amigo a desenvolver a sua equipa pela primeira vez.
+```
+
+#### 💡 Pontos-Chave:
+- Atribuição de 50 USDT por ajudar um amigo a desenvolver a equipa pela primeira vez.
+
+---
+
+### <a id="intel-20261202-510"></a>[INTEL-20261202-510] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Rocha`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+saiu me 1.25
+```
+
+---
+
+### <a id="intel-20261202-509"></a>[INTEL-20261202-509] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Santos`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0.45
+```
+
+---
+
+### <a id="intel-20261202-508"></a>[INTEL-20261202-508] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Ester Nunes`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0.49
+obrigada
+```
+
+---
+
+### <a id="intel-20261202-507"></a>[INTEL-20261202-507] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `965802074`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Obrigada TIMI
+```
+
+---
+
+### <a id="intel-20261202-506"></a>[INTEL-20261202-506] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Cido`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0.64. obg
+```
+
+---
+
+### <a id="intel-20261202-505"></a>[INTEL-20261202-505] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Ruan Andrade`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Ok obrigado
+```
+
+---
+
+### <a id="intel-20261202-504"></a>[INTEL-20261202-504] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `David`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+F.lopes
+Enviou uma imagem
+pode ter recompensa extra
+```
+
+---
+
+### <a id="intel-20261202-503"></a>[INTEL-20261202-503] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `João Montes`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Quando é que vai sair sorteio
+```
+
+---
+
+### <a id="intel-20261202-502"></a>[INTEL-20261202-502] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Cintia`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0.89
+```
+
+---
+
+### <a id="intel-20261202-501"></a>[INTEL-20261202-501] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Fernandes`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Ramos
+o número tem de ter 1 ou tem de ser 1....
+Tem de terminar em 1
+```
+
+---
+
+### <a id="intel-20261202-500"></a>[INTEL-20261202-500] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Jessica`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+91 obrigada
+```
+
+---
+
+### <a id="intel-20261202-499"></a>[INTEL-20261202-499] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Elena`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+obrigada
+```
+
+---
+
+### <a id="intel-20261202-498"></a>[INTEL-20261202-498] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `MORETTO`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Valeu TIMI
+```
+
+---
+
+### <a id="intel-20261202-497"></a>[INTEL-20261202-497] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `ingred`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+965291
+```
+
+---
+
+### <a id="intel-20261202-496"></a>[INTEL-20261202-496] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Alicia`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Obrigada
+```
+
+---
+
+### <a id="intel-20261202-495"></a>[INTEL-20261202-495] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Erick Ferreira - Brasil`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Carlos Oliveira
+se for 0,01?
+ganha tbm
+```
+
+---
+
+### <a id="intel-20261202-494"></a>[INTEL-20261202-494] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Ana Cunha`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1,34 Obrigada James
+```
+
+---
+
+### <a id="intel-20261202-493"></a>[INTEL-20261202-493] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `OLIM`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0.62 obrigada
+```
+
+---
+
+### <a id="intel-20261202-492"></a>[INTEL-20261202-492] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Maria Rego`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1,4
+```
+
+---
+
+### <a id="intel-20261202-491"></a>[INTEL-20261202-491] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Carlos Oliveira`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+se for 0,01?
+```
+
+---
+
+### <a id="intel-20261202-490"></a>[INTEL-20261202-490] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Agnalda`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1.07 obrigada
+```
+
+---
+
+### <a id="intel-20261202-489"></a>[INTEL-20261202-489] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `nunes`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1.23
+```
+
+---
+
+### <a id="intel-20261202-488"></a>[INTEL-20261202-488] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Graciano`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1.13 Obrigado 🙏🏻
+```
+
+---
+
+### <a id="intel-20261202-487"></a>[INTEL-20261202-487] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Alessandra`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1,22
+```
+
+---
+
+### <a id="intel-20261202-486"></a>[INTEL-20261202-486] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Yolanda`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+obrigada
+```
+
+---
+
+### <a id="intel-20261202-485"></a>[INTEL-20261202-485] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Galyna`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1.05 obrigada🙏
+```
+
+---
+
+### <a id="intel-20261202-484"></a>[INTEL-20261202-484] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Ramos`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+o número tem de ter 1 ou tem de ser 1.00
+```
+
+---
+
+### <a id="intel-20261202-483"></a>[INTEL-20261202-483] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Nani`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0.97
+```
+
+---
+
+### <a id="intel-20261202-482"></a>[INTEL-20261202-482] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Ana Leticia`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1.04 obg
+```
+
+---
+
+### <a id="intel-20261202-481"></a>[INTEL-20261202-481] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Tavares`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+calhou me o 1
+```
+
+---
+
+### <a id="intel-20261202-480"></a>[INTEL-20261202-480] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Fábio`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0.73 🙏🏻
+```
+
+---
+
+### <a id="intel-20261202-479"></a>[INTEL-20261202-479] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:13
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Iolanda V.`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+obrigada
+```
+
+---
+
+### <a id="intel-20261202-478"></a>[INTEL-20261202-478] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:13
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `figueira`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+0,41 tenho premio?
+```
+
+---
+
+### <a id="intel-20261202-477"></a>[INTEL-20261202-477] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:13
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Joana Figueira`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1.05 obrigada
+```
+
+---
+
+### <a id="intel-20261202-476"></a>[INTEL-20261202-476] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:13
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Poppie`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+1.04
+obrigada
+```
+
+---
+
+### <a id="intel-20261202-475"></a>[INTEL-20261202-475] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:13
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Número da sorte de hoje: 965291
+
+Número da sorte especial de hoje: 1
+
+Todos os dias ao meio-dia (13:00) e às 16:00, haverá números da sorte que podem ser trocados por recompensas em USDT.
+Em cada sessão, haverá também um número da sorte especial que permite obter uma recompensa extra.
+Por favor, informa os teus amigos ou os membros da tua equipa e convida todos a participar na interação nestes horários todos os dias, para ajudar todos a ganhar mais recompensas em USDT.
+```
+
+#### 💡 Pontos-Chave:
+- Indicação de números da sorte diários para troca por USDT às 13:00 e 16:00.
+
+---
+
+### <a id="intel-20261202-474"></a>[INTEL-20261202-474] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:12
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por favor, os parceiros que já publicaram nas redes sociais partilhem a captura de ecrã. Agradeço a compreensão de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Partilhar captura de ecrã para quem já publicou.
+
+---
+
+### <a id="intel-20261202-473"></a>[INTEL-20261202-473] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Daqui a 3 minutos vou partilhar o número da sorte, e também um número da sorte especial, para que todos possam receber recompensas.
+```
+
+#### 💡 Pontos-Chave:
+- Partilha de número da sorte daqui a 3 minutos.
+
+---
+
+### <a id="intel-20261202-472"></a>[INTEL-20261202-472] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Espero que cada parceiro que participa nesta interação vá agora publicar algo nas redes sociais e depois partilhe uma captura de ecrã.
+```
+
+#### 💡 Pontos-Chave:
+- Publicar algo nas redes sociais e partilhar captura de ecrã.
+
+---
+
+### <a id="intel-20261202-471"></a>[INTEL-20261202-471] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Partilhar é uma obrigação básica de cada parceiro, e também uma forma importante de ampliar a influência da TIMI e impulsionar o desenvolvimento conjunto da equipa.
+```
+
+#### 💡 Pontos-Chave:
+- Partilhar é obrigação básica.
+
+---
+
+### <a id="intel-20261202-470"></a>[INTEL-20261202-470] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:08
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Agora, pedimos a todos os parceiros que publiquem a imagem e o texto acima em qualquer rede social (Facebook, Instagram, YouTube, TikTok, X (Twitter)). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+```
+
+#### 💡 Pontos-Chave:
+- Publicar imagem e texto em redes sociais e partilhar captura de ecrã no grupo.
+
+---
+
+### <a id="intel-20261202-469"></a>[INTEL-20261202-469] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:05
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por favor, informem-se uns aos outros: esta noite há um sorteio ao vivo online do grupo de elite. Alguns parceiros podem ainda não ser da elite, mas todos podem assistir online aos resultados do sorteio em direto.
+```
+
+#### 💡 Pontos-Chave:
+- Sorteio ao vivo online esta noite.
+
+---
+
+### <a id="intel-20261202-468"></a>[INTEL-20261202-468] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:05
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Além disso, o pacote de boas-vindas para principiantes da loja TIMI desta edição termina hoje dentro de 11 horas. Espero que os parceiros que ainda não compraram aproveitem o tempo.
+```
+
+#### 💡 Pontos-Chave:
+- Pacote de boas-vindas termina hoje dentro de 11 horas.
+
+---
+
+### <a id="intel-20261202-467"></a>[INTEL-20261202-467] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:04
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Por isso, os parceiros que ainda não compraram os produtos da loja devem contactar o vosso gestor o quanto antes, ou o assistente da loja do gestor, para que todos possam receber ajuda. Entendem?
+```
+
+#### 💡 Pontos-Chave:
+- Contactar gestor ou assistente para efetuar compra de produtos na loja.
+
+---
+
+### <a id="intel-20261202-466"></a>[INTEL-20261202-466] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 13:00
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros Parceiros:
+Para facilitar que todos os membros possam ver rapidamente as informações importantes do grupo, os eventos e as novidades da empresa, por favor, não enviem no grupo mensagens simples como "Bom dia", "Boa tarde" ou "Boa noite".
+O grupo é um espaço para aprendermos juntos, trocarmos experiências, partilharmos informações e crescermos em conjunto. Contamos com todos para valorizar este espaço e permitir que as mensagens importantes sejam vistas por todos os membros.
+Um bom ambiente no grupo depende da colaboração de todos!
+Agradecemos a vossa compreensão e cooperação!
+Vamos juntos construir um grupo mais organizado, eficiente e positivo!
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de envio de mensagens simples como Bom dia, Boa tarde ou Boa noite para não ocultar informações importantes.
+
+---
+
+### <a id="intel-20261202-397"></a>[INTEL-20261202-397] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:57
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A equipa de implementação de mercado da TIMI está a fazer a manutenção das bicicletas eléctricas colocadas, para proporcionar um melhor serviço aos utilizadores que viajam amanhã.
+```
+
+#### 💡 Pontos-Chave:
+- Aviso sobre manutenção de bicicletas elétricas pela equipa de implementação.
+
+---
+
+### <a id="intel-20261202-465"></a>[INTEL-20261202-465] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:52
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppIzS7R
+```
+
+#### 💡 Pontos-Chave:
+- Possibilidade de obter ajuda para fundos no 6.º Centro de Experiência com o responsável Fernando.
+
+---
+
+### <a id="intel-20261202-396"></a>[INTEL-20261202-396] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:52
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se queres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppIzBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação para o Centro de Experiência em Lisboa (Carnaxide) para apoio a quem não tem fundos disponíveis.
+
+---
+
+### <a id="intel-20261202-464"></a>[INTEL-20261202-464] — Mensagem
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:44
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Dionisia`
+- **🏷️ Categoria:** Mensagem
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Interação todos os dias às 13 e 16horas número da sorte
+```
+
+#### 💡 Pontos-Chave:
+- Interação diária às 13h e 16h sobre número da sorte.
+
+---
+
+### <a id="intel-20261202-448"></a>[INTEL-20261202-448] — Referencia historica citada pela conta local
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:35
+- **👥 Grupo / Canal:** `Theodore`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Referencia historica citada pela conta local
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Cada agente deste grupo deve cumprir as seguintes tarefas nos próximos dois dias:
+1, Conhecer melhor a situação actual dos membros da sua equipa e acompanhar o seu progresso.
+2、Acompanhar activamente os novos membros que tenham interesse em participar na campanha.
+3、Ajudar pelo menos cinco novos membros a efectuar um carregamento de 100 USDT e a inscrever-se na experiência de três dias com o dispositivo T4.
+Peço a todos os agentes que levem estas tarefas a sério, acompanhem o progresso atempadamente e me mantenham informado sobre a execução.
+Cada agente que concluir a tarefa receberá um prémio adicional de 100 dólares. Aos agentes que não cumprirem a tarefa, os rendimentos dos seus equipamentos serão suspensos durante um dia.
+Agentes que ainda não tiverem concluído a tarefa até às 20:00 Na segunda-feira, irei suspender diretamente os equipamentos do equipamento durante um dia
+```
+
+#### 💡 Pontos-Chave:
+- Cumprir as três tarefas listadas no prazo de dois dias.
+- Prémio adicional de 100 dólares por conclusão e suspensão de rendimentos por incumprimento.
+
+---
+
+### <a id="intel-20261202-583"></a>[INTEL-20261202-583] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:31
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🧸 iPhone 18
+⭐ Televisão
+⭐ Experiência T7
+💰 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão em direto de sorteio nos dias 1, 11 e 21 de cada mês.
+- Atividade regular automatizada gerida pelo Guardian.
+
+---
+
+### <a id="intel-20261202-395"></a>[INTEL-20261202-395] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:30
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+ iPhone 18
+Televisão
+Experiência T7
+Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+```
+
+#### 💡 Pontos-Chave:
+- Transmissão em direto de sorteio da sorte nos dias 1, 11 e 21 de cada mês.
+
+---
+
+### <a id="intel-20261202-462"></a>[INTEL-20261202-462] — Mensagem
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 12:27
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `carlos`
+- **🏷️ Categoria:** Mensagem
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+aos fins de semana e feriados o equipamento está offline
+```
+
+#### 💡 Pontos-Chave:
+- O equipamento fica offline aos fins de semana e feriados.
+
+---
+
+### <a id="intel-20261202-393"></a>[INTEL-20261202-393] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:59
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Bob`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+O pacote de boas-vindas para novos utilizadores do TIMI MALL está novamente disponível!
+
+Os parceiros que não conseguiram receber o pacote de boas-vindas para novos utilizadores da última vez podem participar agora! Os parceiros que já o receberam não podem recebê-lo novamente.
+
+🎁 Benefícios do pacote de boas-vindas para novos utilizadores:
+
+O valor de participação é de apenas 100 USDT.
+
+O ciclo do produto é de apenas 5 dias, com um total de capital + rendimentos de 138,35 USDT.
+
+Durante este período, não é necessária qualquer operação, não é preciso introduzir códigos, e os rendimentos são calculados normalmente aos fins de semana.
+A taxa de levantamento do TIMI MALL é de apenas 5%.
+
+⏰ Amanhã é o último dia.
+
+❌ Limite de uma compra por pessoa, com apenas 500 vagas disponíveis por dia.
+```
+
+#### 💡 Pontos-Chave:
+- Pacote de boas-vindas do TIMI MALL disponível para quem não o recebeu antes.
+- Valor de participação de 100 USDT, ciclo de 5 dias com retorno total de 138,35 USDT.
+- Limite de uma compra por pessoa e 500 vagas diárias; amanhã é o último dia.
+
+---
+
+### <a id="intel-20261202-582"></a>[INTEL-20261202-582] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:56
+- **👥 Grupo / Canal:** `Equipa de Agentes de Elite da TIMI`
+- **👑 Autoridade / Emissor:** `Nataliya Voroshylova`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bom dia
+
+Hora da reunião: 1 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que dêem a devida importância e compareçam pontualmente!
+```
+
+#### 💡 Pontos-Chave:
+- Reunião agendada para 1 de dezembro às 20h00 (hora de Portugal).
+- Presença obrigatória e pontual para todos os agentes.
+- Justificação prévia necessária com o gestor em caso de impedimento.
+- Falta injustificada resulta na suspensão do equipamento por 1 dia.
+
+---
+
+### <a id="intel-20261202-460"></a>[INTEL-20261202-460] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:47
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Telma`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Olá a todos os parceiros TIMI! O dia 1 de dezembro é, em Portugal, uma data memorável e de celebração — o Dia da Restauração da Independência. Devido ao calendário de feriados, o departamento financeiro estará também encerrado, e durante o período de férias os dispositivos irão parar de funcionar, não sendo possível efetuar operações de levantamento. A compra de dispositivos permanece normalmente disponível! A situação regressa ao normal no dia 2 de dezembro. Pedimos que façam os vossos planos com antecedência e compreendam eventuais inconvenientes. Agradecemos a compreensão e a colaboração de todos os parceiros! Desejamos sinceramente a todos um feliz feriado e que desfrutem de umas férias calorosas e agradáveis com a família! --- TIMI
+```
+
+#### 💡 Pontos-Chave:
+- Devido ao feriado em Portugal (Dia da Restauração da Independência) a 1 de dezembro, o departamento financeiro encerra, os dispositivos param de funcionar e não são possíveis levantamentos.
+- A compra de dispositivos continua disponível e a normalidade regressa a 2 de dezembro.
+
+---
+
+### <a id="intel-20261202-447"></a>[INTEL-20261202-447] — Referencia historica citada pela conta local
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:42
+- **👥 Grupo / Canal:** `Theodore`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Referencia historica citada pela conta local
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros agentes, por favor, informem hoje todos os membros sobre estas duas promoções: os novos utilizadores que recarregarem 100 USDT podem experienciar o dispositivo T4 durante três dias; além disso, a TIMI MALL oferece um pacote de boas-vindas no valor de 100 dólares aos novos utilizadores. Expliquem claramente as condições de participação e lembrem especialmente os colegas que acabaram de aderir ou que não participaram na reunião.
+
+Amanhã irei realizar uma verificação aleatória. Caso haja membros que ainda não estejam a par das promoções, comunicarei a situação ao departamento administrativo. Após verificação, os agentes que não tenham cumprido a sua obrigação de notificação terão o equipamento S retirado e os rendimentos do equipamento suspensos durante um dia.
+```
+
+#### 💡 Pontos-Chave:
+- Informar todos os membros sobre as promoções (recarregar 100 USDT para testar T4 por 3 dias e pacote de boas-vindas de 100 dólares).
+- Verificação aleatória agendada para amanhã com penalizações em caso de incumprimento.
+
+---
+
+### <a id="intel-20261202-392"></a>[INTEL-20261202-392] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:39
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Gestor/Aviso Gráfico`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+ATENÇÃO - AVISO IMPORTANTE
+CAROS PARCEIROS,
+
+SEM BOM DIA
+SEM BOA TARDE
+SEM BOA NOITE
+
+Muitos parceiros relataram que o grupo está cheio de mensagens de saudação, o que faz com que não consigam ver as informações importantes.
+
+POR ISSO, PARTILHEM ESSA INFORMAÇÃO!
+
+É ESTRITAMENTE PROIBIDO ENVIAR NO GRUPO:
+
+X BOM DIA
+X BOA TARDE
+X BOA NOITE
+Agradecemos a colaboração de todos!
+```
+
+#### 💡 Pontos-Chave:
+- Proibição estrita de enviar mensagens de saudação (Bom dia, Boa tarde, Boa noite) no grupo para evitar ocultar informações importantes.
+
+---
+
+### <a id="intel-20261202-459"></a>[INTEL-20261202-459] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:37
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI--NO.08`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+ATENÇÃO - AVISO IMPORTANTE CAROS PARCEIROS, SEM BOM DIA SEM BOA TARDE SEM BOA NOITE Muitos parceiros relataram que o grupo está cheio de mensagens de saudação, o que faz com que não consigam ver as INFORMAÇÕES IMPORTANTES. POR ISSO, PARTILHEM ESSA INFORMAÇÃO! É ESTRITAMENTE PROIBIDO ENVIAR NO GRUPO: X BOM DIA X BOA TARDE X BOA NOITE Agradecemos a colaboração de todos!
+```
+
+#### 💡 Pontos-Chave:
+- Proibido enviar mensagens de bom dia, boa tarde e boa noite no grupo para evitar obstruir informações importantes.
+
+---
+
+### <a id="intel-20261202-391"></a>[INTEL-20261202-391] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:33
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Samara 🦋`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+código
+🤖Olá a todos os parceiros TIMI!
+
+O dia 1 de dezembro é, em Portugal, uma data memorável e de celebração — o Dia da Restauração da Independência. Devido ao calendário de feriados, o departamento financeiro estará também encerrado, e durante o período de férias os dispositivos irão parar de funcionar, não sendo possível efetuar operações de levantamento.
+
+A compra de dispositivos permanece normalmente disponível!
+
+A situação regressa ao normal no dia 2 de dezembro. Pedimos que façam os vossos planos com antecedência e compreendam eventuais inconvenientes.
+
+Agradecemos a compreensão e a colaboração de todos os parceiros! Desejamos sinceramente a todos um feliz feriado e que desfrutem de umas férias calorosas e agradáveis com a família!
+
+—— TIMI
+```
+
+#### 💡 Pontos-Chave:
+- Departamento financeiro encerrado e operações de levantamento suspensas no feriado de 1 de dezembro.
+- Compra de dispositivos continua disponível.
+- Retoma da normalidade a 2 de dezembro.
+
+---
+
+### <a id="intel-20261202-458"></a>[INTEL-20261202-458] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:28
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Pedrosuker`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Olá a todos os parceiros TIMI!
+
+O dia 1 de dezembro é, em Portugal, uma data memorável e de celebração — o Dia da Restauração da Independência. Devido ao calendário de feriados, o departamento financeiro estará também encerrado, e durante o período de férias os dispositivos irão parar de funcionar, não sendo possível efetuar operações de levantamento.
+
+A compra de dispositivos permanece normalmente disponível!
+
+A situação regressa ao normal no dia 2 de dezembro. Pedimos que façam os vossos planos com antecedência e compreendam eventuais inconvenientes.
+
+Agradecemos a compreensão e a colaboração de todos os parceiros! Desejamos sinceramente a todos um feliz feriado e que desfrutem de umas férias calorosas e agradáveis com a família!
+```
+
+#### 💡 Pontos-Chave:
+- Encerramento do departamento financeiro e suspensão de levantamentos devido ao feriado de 1 de dezembro.
+- Compra de dispositivos continua disponível.
+- Retomada normal das operações a 2 de dezembro.
+
+---
+
+### <a id="intel-20261202-390"></a>[INTEL-20261202-390] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:26
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `silva`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de Feriado
+
+O dia 1 de dezembro é o Dia da Restauração da Independência de Portugal. Devido ao feriado, o departamento financeiro da empresa estará encerrado. Durante o feriado, todos os equipamentos vão parar temporariamente e as operações de levantamento também vão estar suspensas.
+
+Além disso, os parceiros que estão atualmente a participar na experiência de três dias do T4 podem contactar-me diretamente, que eu ofereço um subsídio pessoal de 30 USDT a cada um.
+
+Pede-se a todos que se organizem com antecedência e passem a palavra!
+```
+
+#### 💡 Pontos-Chave:
+- Encerramento do departamento financeiro e suspensão temporária de equipamentos e levantamentos devido ao feriado de 1 de dezembro.
+- Oferecimento de subsídio de 30 USDT aos parceiros na experiência de três dias do T4 mediante contacto direto.
+
+---
+
+### <a id="intel-20261202-457"></a>[INTEL-20261202-457] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:14
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+A equipa de implementação de mercado da TIMI está a fazer a manutenção das bicicletas elétricas colocadas, para proporcionar um melhor serviço aos utilizadores que viajam amanhã.
+```
+
+#### 💡 Pontos-Chave:
+- Manutenção das bicicletas elétricas pela equipa da TIMI.
+
+---
+
+### <a id="intel-20261202-456"></a>[INTEL-20261202-456] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 11:04
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `Adry`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bom dia.
+
+Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+Por isso, pedimos que transmitam esta informação uns aos outros:
+
+É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de envio de saudações simples no grupo para evitar poluição visual.
+
+---
+
+### <a id="intel-20261202-629"></a>[INTEL-20261202-629] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 10:56
+- **👥 Grupo / Canal:** `Theodore`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Não concluíste a tarefa que atribuí no grupo, por isso o equipamento fica suspenso por um dia.
+```
+
+#### 💡 Pontos-Chave:
+- Suspensão do equipamento por um dia devido a incumprimento de tarefa.
+
+---
+
+### <a id="intel-20261202-446"></a>[INTEL-20261202-446] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 10:56
+- **👥 Grupo / Canal:** `Theodore`
+- **👑 Autoridade / Emissor:** `Desconhecido`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Não concluíste a tarefa que atribuí no grupo, por isso o equipamento fica suspenso por um dia.
+```
+
+#### 💡 Pontos-Chave:
+- O equipamento foi suspenso por um dia devido à não conclusão da tarefa atribuída.
+
+---
+
+### <a id="intel-20261202-620"></a>[INTEL-20261202-620] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 10:54
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Bom dia a todos. Precisam de fazer um levantamento dos membros da equipa que já foram convidados para a experiência. Hoje é feriado e não é possível ativar o equipamento, mas aos membros em período de experiência darei um subsídio de 30 dólares. Podem reunir os números de conta e vir ter comigo para receber.
+```
+
+#### 💡 Pontos-Chave:
+- Fazer levantamento dos membros convidados para a experiência.
+- Reunir números de conta para receber o subsídio de 30 dólares.
+
+---
+
+### <a id="intel-20261202-455"></a>[INTEL-20261202-455] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 10:44
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnppIzBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação de local e responsável para apoio a novos membros sem fundos disponíveis.
+
+---
+
+### <a id="intel-20261202-442"></a>[INTEL-20261202-442] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 10:44
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlmnNS5ZnpPiZBS7R
+```
+
+#### 💡 Pontos-Chave:
+- Indicação do 6.º Centro de Experiência em Carnaxide para apoio a quem não tem fundos disponíveis.
+
+---
+
+### <a id="intel-20261202-454"></a>[INTEL-20261202-454] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 10:03
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+Por isso, pedimos que transmitam esta informação uns aos outros:
+
+É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Proibição de mensagens de saudação simples no grupo.
+
+---
+
+### <a id="intel-20261202-441"></a>[INTEL-20261202-441] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 10:03
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+Por isso, pedimos que transmitam esta informação uns aos outros:
+
+É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+#### 💡 Pontos-Chave:
+- Reforço da proibição de enviar mensagens de saudação ('Bom dia', 'Boa tarde', 'Boa noite') no grupo.
+
+---
+
+### <a id="intel-20261202-619"></a>[INTEL-20261202-619] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 00:51
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Este é um vídeo tutorial detalhado sobre a TIMI. Todos também precisam de o reencaminhar aos membros das vossas equipas.
+```
+
+#### 💡 Pontos-Chave:
+- Reencaminhar vídeo tutorial da TIMI para as equipas.
+
+---
+
+### <a id="intel-20261202-618"></a>[INTEL-20261202-618] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 00:50
+- **👥 Grupo / Canal:** `Theodore.Grupo de Agentes20`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Este é um PDF sobre as recompensas. Todos podem enviá-lo aos membros das vossas equipas para consulta.
+```
+
+#### 💡 Pontos-Chave:
+- Partilha de PDF sobre recompensas com os membros da equipa.
+
+---
+
+### <a id="intel-20261201-378"></a>[INTEL-20261201-378] — Diretiva / Reunião
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 00:49
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Diretiva / Reunião
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Amanhã à noite há reunião de agentes. Todos devem comparecer pontualmente e transmitir a informação uns aos outros. Quem não puder participar deve avisar-me com antecedência. Se não avisarem com antecedência e faltarem à reunião, suspenderei diretamente o rendimento do equipamento durante um dia.
+```
+
+---
+
+### <a id="intel-20261202-439"></a>[INTEL-20261202-439] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 00:40
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Aviso de Feriado
+
+O dia 1 de dezembro é o Dia da Restauração da Independência de Portugal. Devido ao feriado, o departamento financeiro da empresa estará encerrado. Durante o feriado, todos os equipamentos vão parar temporariamente e as operações de levantamento também vão estar suspensas.
+
+Além disso, os parceiros que estão atualmente a participar na experiência de três dias do T4 podem contactar-me diretamente, que eu ofereço um subsídio pessoal de 30 USDT a cada um.
+
+Pede-se a todos que se organizem com antecedência e passem a palavra!
+```
+
+#### 💡 Pontos-Chave:
+- Devido ao feriado de 1 de dezembro, o departamento financeiro encerra, equipamentos param temporariamente e levantamentos estão suspensos.
+- Subsídio pessoal de 30 USDT oferecido por Theodore a participantes da experiência de três dias do T4.
+
+---
+
+### <a id="intel-20261202-438"></a>[INTEL-20261202-438] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 00:38
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros parceiros, atenção às seguintes alterações à atividade:
+
+Para quem está atualmente a participar na experiência de 3 dias:
+Adesão ao T3: pagar a diferença de 370 USDT
+Adesão ao T4: pagar a diferença de 1110 USDT
+
+Para quem compra o equipamento diretamente:
+Pode receber um subsídio de 90 USDT:
+Compra do T3: pagar a diferença de 470 USDT
+Compra do T4: pagar a diferença de 1210 USDT
+
+Convidem novos membros para a experiência
+Podem convidar familiares, amigos e colegas que ainda estão indecisos a carregar primeiro 100 USDT para participar na experiência de 3 dias do T4, ganhando 30 USDT por dia. Ao fim dos três dias são 90 USDT no total, para que conheçam pessoalmente o modelo de funcionamento e os rendimentos do equipamento, e depois decidam se querem juntar-se oficialmente à TIMI.
+
+Anteriormente, o levantamento da experiência de 3 dias do T4 exigia esperar 72 horas pela revisão. Agora a regra foi ajustada e já não é necessário esperar essas 72 horas, sendo o tempo de processamento conforme as regras da plataforma.
+
+Peço que transmitam estas informações à equipa atempadamente, aproveitem bem a oportunidade da experiência e ajudem mais novos membros a conhecer a TIMI!
+```
+
+#### 💡 Pontos-Chave:
+- Alterações aos valores de adesão e compra direta para T3 e T4.
+- Regra de levantamento da experiência de 3 dias do T4 ajustada (já não exige 72 horas de espera).
+
+---
+
+### <a id="intel-20261202-437"></a>[INTEL-20261202-437] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 00:37
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Atenção:
+Todos os parceiros da TIMI podem usar apenas 1 conta para participar. Se for identificado 1 pessoa usando múltiplas contas para obter indevidamente os benefícios da empresa, todas as contas serão imediatamente congeladas e a pessoa será removida da plataforma.
+```
+
+#### 💡 Pontos-Chave:
+- Cada parceiro só pode utilizar 1 conta. Contas múltiplas resultam em congelamento e remoção.
+
+---
+
+### <a id="intel-20261202-436"></a>[INTEL-20261202-436] — Aviso
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 00:37
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Aviso
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 💡🎯
+```
+
+#### 💡 Pontos-Chave:
+- Organizar encontros informais com família, amigos e colegas para promover o negócio e partilhar a filosofia da TIMI.
+
+---
+
+### <a id="intel-20261202-570"></a>[INTEL-20261202-570] — Aviso de Reunião
+
+- **📅 Data de Publicação:** 2026-12-01
+- **⏰ Hora:** 
+- **👥 Grupo / Canal:** `TIMI--NO.08`
+- **👑 Autoridade / Emissor:** `TIMI`
+- **🏷️ Categoria:** Aviso de Reunião
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+AVISO DE REUNIÃO IMPORTANTE TIMI
+Hora de Portugal
+2 de Dezembro (Quarta-feira)
+20:00
+O Diretor-Geral Jonathan realizará uma reunião online importante no TIMI-NO.08.
+Haverá prémios da sorte em USDT na reunião.
+Lembrete Importante
+Pedamos a todos os parceiros que organizem o seu tempo com antecedência e avisem os membros da equipa, garantindo que a informação chega a todos.
+Disciplina da Reunião
+Os parceiros que faltarem sem justificação sofrerão uma dedução de 10-20 pontos de reputação, conforme o regulamento.
+Caso não possa participar por motivos de trabalho, familiares ou outros motivos importantes, informe o seu gerente com antecedência.
+Participe pontualmente na reunião
+Início pontual às 20:00
+```
+
+#### 💡 Pontos-Chave:
+- Reunião importante online com o Diretor-Geral Jonathan agendada para 2 de Dezembro às 20:00.
+- Penalização por falta injustificada e prémios em USDT.
+
+---
+
 ### <a id="intel-20261130-372"></a>[INTEL-20261130-372] — Sorteio
 
 - **📅 Data de Publicação:** 2026-11-30
@@ -516,6 +5560,35 @@ Em primeiro lugar começamos pela campanha de experiência de três dias com o d
 
 ---
 
+### <a id="intel-20261201-387"></a>[INTEL-20261201-387] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 16:06
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Gosto de reuniões grandes, quanto maiores, melhor. Não se preocupem com o financiamento; precisamos de alguns eventos de grande dimensão para motivar a equipa.
+```
+
+---
+
+### <a id="intel-20261201-386"></a>[INTEL-20261201-386] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-30
+- **⏰ Hora:** 16:05
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros agentes, começa uma nova semana! Esta semana, cada agente deve organizar uma sessão de formação presencial. Definam a data, a hora e o local com antecedência e avisem a vossa equipa. Podem começar pelas dúvidas mais frequentes e reservar algum tempo no final para perguntas.
+Cada agente que realizar a sessão de formação conforme indicado receberá um prémio de 100 dólares. Todas as despesas da sessão serão reembolsadas na íntegra. Quem recusar expressamente esta tarefa ficará sem poder utilizar o equipamento durante um dia.
+```
+
+---
+
 ### <a id="intel-20261124-339"></a>[INTEL-20261124-339] — Reunião / Evento
 
 - **📅 Data de Publicação:** 2026-11-29
@@ -531,6 +5604,35 @@ Rafaela convida cordialmente você a participar na terceira apresentação de pr
 #### 💡 Pontos-Chave:
 - Convite para 3ª apresentação de produtos em Porto, Portugal
 - Presença de Quim Barreiros
+
+---
+
+### <a id="intel-20261201-385"></a>[INTEL-20261201-385] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-29
+- **⏰ Hora:** 22:51
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Para os agentes que não concluíram as suas tarefas, irei desligar temporariamente o equipamento amanhã por um dia.
+```
+
+---
+
+### <a id="intel-20261201-384"></a>[INTEL-20261201-384] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-29
+- **⏰ Hora:** 22:34
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Boa noite a todos! Nos últimos dias, registaram-se muitos novos membros, mas nenhum deles iniciou o período de teste.
+Falem com os novos membros das vossas equipas para perceberem o que se passa. Será que já sabem que podem experimentar o equipamento T4 durante três dias ao carregarem a conta com 100 dólares?
+```
 
 ---
 
@@ -572,6 +5674,20 @@ Cátia convida cordialmente você a participar na terceira apresentação de pro
 
 ---
 
+### <a id="intel-20261201-383"></a>[INTEL-20261201-383] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-29
+- **⏰ Hora:** 15:28
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Podes incentivar toda a gente a publicar fotos ou vídeos do evento nas redes sociais, acrescentando a hashtag #TIMI nos títulos. Vamos partilhar juntos nas redes sociais para que mais pessoas conheçam a TIMI.
+```
+
+---
+
 ### <a id="intel-20261124-335"></a>[INTEL-20261124-335] — Aviso / Evento
 
 - **📅 Data de Publicação:** 2026-11-29
@@ -588,6 +5704,93 @@ Ramiro convida cordialmente você a participar na terceira apresentação de pro
 - Terceira apresentação de produtos em 29/11/2026.
 - Local: Porto, Portugal.
 - Convidado surpresa: Quim Barreiros.
+
+---
+
+### <a id="intel-20261201-389"></a>[INTEL-20261201-389] — Cartaz — revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-28
+- **⏰ Hora:** N/A
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Equipa Theodore (cartaz)`
+- **🏷️ Categoria:** Cartaz — revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Primeiro Recrutamento e Apoio à Equipa — Recompensas Especiais
+1. Recompensa pelo Primeiro Recrutamento Pessoal
+Recrutar pela primeira vez 1 membro T3 no prazo de 15 dias: Prémio 50 USDT
+Recrutar pela primeira vez 1 membro T4 ou superior no prazo de 15 dias: Prémio 100 USDT
+2. Recompensa de Apoio à Equipa
+Ajudar um membro da equipa a recrutar 1 membro T3 no prazo de 15 dias: Prémio 50 USDT
+Ajudar um membro da equipa a recrutar 1 membro T4 ou superior no prazo de 15 dias: Prémio 100 USDT
+Após cumprir os requisitos correspondentes, pode contactar-me diretamente para receber a respetiva recompensa.
+Data de início da atividade: 25 de novembro
+```
+
+---
+
+### <a id="intel-20261201-382"></a>[INTEL-20261201-382] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-28
+- **⏰ Hora:** 20:22
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+O prazo de dois dias terminou. Esta noite vou fazer um levantamento dos agentes que não concluíram as tarefas. Na segunda-feira, o acesso aos equipamentos ficará suspenso durante um dia.
+```
+
+---
+
+### <a id="intel-20261201-381"></a>[INTEL-20261201-381] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-28
+- **⏰ Hora:** 14:35
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Caros agentes, por favor, informem hoje todos os membros sobre estas duas promoções: os novos utilizadores que recarregarem 100 USDT podem experimentar o dispositivo T4 durante três dias; além disso, a TIMI MALL oferece um pacote de boas-vindas no valor de 100 dólares aos novos utilizadores. Expliquem claramente as condições de participação e lembrem especialmente os colegas que acabaram de entrar ou que não participaram na reunião.
+Amanhã irei realizar uma verificação aleatória. Caso haja membros que ainda não estejam a par das promoções, comunicarei a situação ao departamento administrativo. Após verificação, os agentes que não tenham cumprido a sua obrigação de notificação terão o equipamento S retirado e os rendimentos do equipamento suspensos durante um dia.
+```
+
+---
+
+### <a id="intel-20261201-380"></a>[INTEL-20261201-380] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-28
+- **⏰ Hora:** 12:35
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Cada agente deste grupo deve cumprir as seguintes tarefas nos próximos dois dias:
+1. Conhecer melhor a situação actual dos membros da sua equipa e acompanhar o seu progresso.
+2. Acompanhar activamente os novos membros que tenham interesse em participar na campanha.
+3. Ajudar pelo menos cinco novos membros a efectuar um carregamento de 100 USDT e a inscrever-se na experiência de três dias com o dispositivo T4.
+Peço a todos os agentes que levem estas tarefas a sério, acompanhem o progresso atempadamente e me mantenham informado sobre a execução.
+Cada agente que concluir a tarefa receberá um prémio adicional de 100 dólares. Aos agentes que não cumprirem a tarefa, os rendimentos dos seus equipamentos serão suspensos durante um dia.
+Agentes que ainda não tiverem concluído a tarefa até às 20:00
+Na segunda-feira, irei suspender diretamente os rendimentos do equipamento durante um dia
+```
+
+---
+
+### <a id="intel-20261201-379"></a>[INTEL-20261201-379] — Revisão histórica visual
+
+- **📅 Data de Publicação:** 2026-11-28
+- **⏰ Hora:** 00:10
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** Revisão histórica visual
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Se a vossa equipa ainda tiver alguma recompensa por receber, lembrem-me amanhã. Digam-me de que equipa e de que atividade se trata. Assim que confirmar, envio-vos a recompensa.
+A partir de agora, vamos reunir os agentes todos os fins de semana, às 20h em ponto. Vou recompensar as equipas de agentes que se destacarem.
+```
 
 ---
 
@@ -4549,6 +9752,35 @@ com sucesso a agente de nível 1, com um rendimento acumulado de 3000 dólares. 
 - Confirmação de recebimento de levantamentos e reembolso de 400 USDT por despesas médicas
 - Incentivo para conhecer e aproveitar os benefícios da empresa
 - Chamada à ação para proatividade, comunicação e busca de objetivos
+
+---
+
+### <a id="intel-20261203-630"></a>[INTEL-20261203-630] — anuncio
+
+- **📅 Data de Publicação:** 2026-10-20
+- **⏰ Hora:** 11:20
+- **👥 Grupo / Canal:** `Grupo de Recompensas por Objetivos 1`
+- **👑 Autoridade / Emissor:** `Vanessa Samartinho`
+- **🏷️ Categoria:** anuncio
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+📢 Aviso importante de reunião TIMI
+
+Atenção, parceiros:
+
+Hora de Portugal, 20 de outubro (terça-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online no grupo TIMI-NQ08. Durante a reunião haverá recompensas de sorte em USDT! 🎁
+
+⚠️ Compareçam pontualmente! Quem faltar será penalizado com a dedução de 10 a 50 pontos de credibilidade, conforme o regulamento. Se não puderem participar por motivos de trabalho, família ou outras razões importantes, avitem com antecedência.
+
+Organizem o vosso tempo com antecedência e informem os membros da vossa equipa. Lembrem-se uns aos outros de comparecer pontualmente, para não perderem informações importantes e as recompensas de sorte! 🤝
+```
+
+#### 💡 Pontos-Chave:
+- Reunião online TIMI-NQ08 agendada para 20 de outubro às 20h00 (hora de Portugal).
+- O diretor-geral Jonathan participará na reunião.
+- Haverá recompensas de sorte em USDT durante a reunião.
+- A ausência injustificada resulta em penalização de 10 a 50 pontos de credibilidade.
+- É obrigatório informar com antecedência se não for possível participar por motivos válidos.
 
 ---
 
