@@ -10,6 +10,8 @@
 
 | ID | Data / Hora | Grupo / Canal | Autoridade | Assunto Principal | Anexo Visual |
 |---|---|---|---|---|:---:|
+| `INTEL-20261203-834` | 2026-12-03 21:32 | `TIMI-68` | Theodore | text | [Ver Anexo](#intel-20261203-834) |
+| `INTEL-20261203-833` | 2026-12-03 21:01 | `TIMI-68` | Theodore | text | [Ver Anexo](#intel-20261203-833) |
 | `INTEL-20261203-831` | 2026-12-03 15:51 | `Parceiro sénior.` | Theodore | text | [Ver Anexo](#intel-20261203-831) |
 | `INTEL-20261203-830` | 2026-12-03 15:36 | `Parceiro sénior.` | Theodore | text | [Ver Anexo](#intel-20261203-830) |
 | `INTEL-20261203-832` | 2026-12-03 13:02 | `Parceiro sénior.` | Theodore | text | [Ver Anexo](#intel-20261203-832) |
@@ -846,6 +848,34 @@
 ---
 
 ## 📌 Registos Integrais (100% Inalterados)
+
+---
+
+### <a id="intel-20261203-834"></a>[INTEL-20261203-834] — text
+
+- **📅 Data de Publicação:** 2026-12-03
+- **⏰ Hora:** 21:32
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** text
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Todos também podem definir as metas assim. Digam-me: o que é que querem? Desde que alcancem a meta, eu pago o artigo que gostarem.
+```
+
+---
+
+### <a id="intel-20261203-833"></a>[INTEL-20261203-833] — text
+
+- **📅 Data de Publicação:** 2026-12-03
+- **⏰ Hora:** 21:01
+- **👥 Grupo / Canal:** `TIMI-68`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** text
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Há muito pouca gente a participar na interação. Preparei recompensas da sorte para todos, mas parece que não vão ser precisas. 😁
+```
 
 ---
 

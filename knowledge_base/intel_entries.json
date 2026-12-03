@@ -1,5 +1,71 @@
 [
   {
+    "id": "INTEL-20261203-834",
+    "timestamp_published": "2026-12-03 21:58:58",
+    "date_str": "2026-12-03",
+    "time_str": "21:32",
+    "channel": "TIMI-68",
+    "authority": "Theodore",
+    "content_type": "text",
+    "image_asset": "",
+    "image_sha256": "",
+    "verbatim_text": "Todos também podem definir as metas assim. Digam-me: o que é que querem? Desde que alcancem a meta, eu pago o artigo que gostarem.",
+    "key_takeaways": [],
+    "source_evidence": {
+      "method": "Native Windows Computer Use visual reading; same live conversation",
+      "observed_at": "2026-12-03T21:58:58.252871",
+      "window_id": 4393014,
+      "window_title": "BonChat (50)",
+      "channel_header": "TIMI-68",
+      "native_day_context": "Daisy12/03 21:55 and Bruna12/03 21:41 native screenshot notices in the same inspected flow",
+      "source_location": "screenshots shown in this Codex conversation",
+      "not_verified": "No universal prize amount or common deadline; no successful redemption claimed"
+    },
+    "operational_actions": [
+      {
+        "kind": "opportunity",
+        "action_quote": "Todos também podem definir as metas assim. Digam-me: o que é que querem?",
+        "deadline_quote": "",
+        "applies_to_quote": "Todos",
+        "consequence_quote": "",
+        "benefit_quote": "Desde que alcancem a meta, eu pago o artigo que gostarem."
+      }
+    ]
+  },
+  {
+    "id": "INTEL-20261203-833",
+    "timestamp_published": "2026-12-03 21:58:58",
+    "date_str": "2026-12-03",
+    "time_str": "21:01",
+    "channel": "TIMI-68",
+    "authority": "Theodore",
+    "content_type": "text",
+    "image_asset": "",
+    "image_sha256": "",
+    "verbatim_text": "Há muito pouca gente a participar na interação. Preparei recompensas da sorte para todos, mas parece que não vão ser precisas. 😁",
+    "key_takeaways": [],
+    "source_evidence": {
+      "method": "Native Windows Computer Use visual reading; same live conversation",
+      "observed_at": "2026-12-03T21:58:58.182738",
+      "window_id": 4393014,
+      "window_title": "BonChat (50)",
+      "channel_header": "TIMI-68",
+      "native_day_context": "Daisy12/03 21:55 and Bruna12/03 21:41 native screenshot notices in the same inspected flow",
+      "source_location": "screenshots shown in this Codex conversation",
+      "not_verified": "No universal prize amount or common deadline; no successful redemption claimed"
+    },
+    "operational_actions": [
+      {
+        "kind": "opportunity",
+        "action_quote": "Há muito pouca gente a participar na interação.",
+        "deadline_quote": "",
+        "applies_to_quote": "todos",
+        "consequence_quote": "",
+        "benefit_quote": "Preparei recompensas da sorte para todos"
+      }
+    ]
+  },
+  {
     "id": "INTEL-20261203-832",
     "timestamp_published": "2026-12-03 20:47:42",
     "date_str": "2026-12-03",
