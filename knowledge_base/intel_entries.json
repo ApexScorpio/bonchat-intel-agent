@@ -1,5 +1,98 @@
 [
   {
+    "id": "INTEL-20261203-832",
+    "timestamp_published": "2026-12-03 20:47:42",
+    "date_str": "2026-12-03",
+    "time_str": "13:02",
+    "channel": "Parceiro sénior.",
+    "authority": "Theodore",
+    "content_type": "text",
+    "image_asset": "",
+    "image_sha256": "",
+    "verbatim_text": "Já têm todos o vosso mapa mental?",
+    "key_takeaways": [],
+    "source_evidence": {
+      "method": "Native BonChat full-day read and Codex visual transcription",
+      "observed_at": "2026-12-03T20:47:42.785307",
+      "native_date_pill": "12/3",
+      "native_day_image": "assets/senior_20261203_native_day.png",
+      "original_images": [
+        "assets/senior_20261203_1302_map.png"
+      ],
+      "source_sha256": "0b456b7579df1066c5c4ea06156e78f0edbd1b330656d9eb93058e4e83bd2436",
+      "scan_manifest": "S:\\Users\\lopes\\Documents\\Scrips\\bonchat-intel-agent\\data\\proofs\\senior_today_20261203\\today_scan.json"
+    },
+    "operational_actions": []
+  },
+  {
+    "id": "INTEL-20261203-831",
+    "timestamp_published": "2026-12-03 20:47:42",
+    "date_str": "2026-12-03",
+    "time_str": "15:51",
+    "channel": "Parceiro sénior.",
+    "authority": "Theodore",
+    "content_type": "text",
+    "image_asset": "",
+    "image_sha256": "",
+    "verbatim_text": "O vídeo precisa de ser gravado hoje. Os agentes que tiverem tempo precisam de resolver isto o mais rapidamente possível.",
+    "key_takeaways": [],
+    "source_evidence": {
+      "method": "Native BonChat full-day read and Codex visual transcription",
+      "observed_at": "2026-12-03T20:47:42.725113",
+      "native_date_pill": "12/3",
+      "native_day_image": "assets/senior_20261203_native_day.png",
+      "original_images": [
+        "assets/senior_20261203_1536_video.png"
+      ],
+      "source_sha256": "e9a0ac1151fe3bf3439af528d39b8cd6e75acae2ae0fe4a873709e3ab65a05aa",
+      "scan_manifest": "S:\\Users\\lopes\\Documents\\Scrips\\bonchat-intel-agent\\data\\proofs\\senior_today_20261203\\today_scan.json"
+    },
+    "operational_actions": [
+      {
+        "kind": "obligation",
+        "action_quote": "O vídeo precisa de ser gravado hoje.",
+        "deadline_quote": "hoje",
+        "applies_to_quote": "Os agentes que tiverem tempo",
+        "consequence_quote": "",
+        "benefit_quote": ""
+      }
+    ]
+  },
+  {
+    "id": "INTEL-20261203-830",
+    "timestamp_published": "2026-12-03 20:47:42",
+    "date_str": "2026-12-03",
+    "time_str": "15:36",
+    "channel": "Parceiro sénior.",
+    "authority": "Theodore",
+    "content_type": "text",
+    "image_asset": "",
+    "image_sha256": "",
+    "verbatim_text": "Preciso que todos gravem um vídeo para mim. No vídeo, expliquem as regras da promoção atual — na qual, ao depositar 100 dólares, é possível utilizar equipamento T4 durante três dias e ganhar 90 dólares — e mencionem também o prolongamento do evento até ao dia 12. Destaquem os benefícios e informem que os levantamentos são processados e creditados até 30 minutos.\nOferecerei uma recompensa por cada vídeo enviado. Por favor, certifique-se de que isto está concluído até ao final do dia de hoje.",
+    "key_takeaways": [],
+    "source_evidence": {
+      "method": "Native BonChat full-day read and Codex visual transcription",
+      "observed_at": "2026-12-03T20:47:42.662316",
+      "native_date_pill": "12/3",
+      "native_day_image": "assets/senior_20261203_native_day.png",
+      "original_images": [
+        "assets/senior_20261203_1536_video.png"
+      ],
+      "source_sha256": "e9a0ac1151fe3bf3439af528d39b8cd6e75acae2ae0fe4a873709e3ab65a05aa",
+      "scan_manifest": "S:\\Users\\lopes\\Documents\\Scrips\\bonchat-intel-agent\\data\\proofs\\senior_today_20261203\\today_scan.json"
+    },
+    "operational_actions": [
+      {
+        "kind": "obligation",
+        "action_quote": "Preciso que todos gravem um vídeo para mim.",
+        "deadline_quote": "até ao final do dia de hoje",
+        "applies_to_quote": "todos",
+        "consequence_quote": "",
+        "benefit_quote": "Oferecerei uma recompensa por cada vídeo enviado."
+      }
+    ]
+  },
+  {
     "id": "INTEL-20261203-829",
     "timestamp_published": "2026-12-03 16:16:22",
     "date_str": "2026-09-16",

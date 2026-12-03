@@ -10,6 +10,9 @@
 
 | ID | Data / Hora | Grupo / Canal | Autoridade | Assunto Principal | Anexo Visual |
 |---|---|---|---|---|:---:|
+| `INTEL-20261203-831` | 2026-12-03 15:51 | `Parceiro sénior.` | Theodore | text | [Ver Anexo](#intel-20261203-831) |
+| `INTEL-20261203-830` | 2026-12-03 15:36 | `Parceiro sénior.` | Theodore | text | [Ver Anexo](#intel-20261203-830) |
+| `INTEL-20261203-832` | 2026-12-03 13:02 | `Parceiro sénior.` | Theodore | text | [Ver Anexo](#intel-20261203-832) |
 | `INTEL-20261203-715` | 2026-12-03 00:02 | `Parceiro sénior.` | Rhayssa | text | [Ver Anexo](#intel-20261203-715) |
 | `INTEL-20261203-680` | 2026-12-03 | `Equipa de Agentes de Elite da TIMI` | TIMI Theodore / Administração | aviso / regra | [Ver Anexo](#intel-20261203-680) |
 | `INTEL-20261203-733` | 2026-12-02 23:42 | `TIMI Mall` | TIMI Mall — Administrador | text | [Ver Anexo](#intel-20261203-733) |
@@ -843,6 +846,52 @@
 ---
 
 ## 📌 Registos Integrais (100% Inalterados)
+
+---
+
+### <a id="intel-20261203-831"></a>[INTEL-20261203-831] — text
+
+- **📅 Data de Publicação:** 2026-12-03
+- **⏰ Hora:** 15:51
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** text
+- **Fontes visuais originais:** [Imagem 1](assets/senior_20261203_1536_video.png)
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+O vídeo precisa de ser gravado hoje. Os agentes que tiverem tempo precisam de resolver isto o mais rapidamente possível.
+```
+
+---
+
+### <a id="intel-20261203-830"></a>[INTEL-20261203-830] — text
+
+- **📅 Data de Publicação:** 2026-12-03
+- **⏰ Hora:** 15:36
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** text
+- **Fontes visuais originais:** [Imagem 1](assets/senior_20261203_1536_video.png)
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Preciso que todos gravem um vídeo para mim. No vídeo, expliquem as regras da promoção atual — na qual, ao depositar 100 dólares, é possível utilizar equipamento T4 durante três dias e ganhar 90 dólares — e mencionem também o prolongamento do evento até ao dia 12. Destaquem os benefícios e informem que os levantamentos são processados e creditados até 30 minutos.
+Oferecerei uma recompensa por cada vídeo enviado. Por favor, certifique-se de que isto está concluído até ao final do dia de hoje.
+```
+
+---
+
+### <a id="intel-20261203-832"></a>[INTEL-20261203-832] — text
+
+- **📅 Data de Publicação:** 2026-12-03
+- **⏰ Hora:** 13:02
+- **👥 Grupo / Canal:** `Parceiro sénior.`
+- **👑 Autoridade / Emissor:** `Theodore`
+- **🏷️ Categoria:** text
+- **Fontes visuais originais:** [Imagem 1](assets/senior_20261203_1302_map.png)
+#### 📝 Conteúdo Literal 100% Inalterado:
+```text
+Já têm todos o vosso mapa mental?
+```
 
 ---
 
