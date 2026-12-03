@@ -1,7 +1,8 @@
 {
-  "at": "2026-12-03_002322",
-  "shift": "FECHO DIARIO (00:00)",
+  "at": "2026-12-03_174156",
+  "shift": "RECUPERACAO DA RECOLHA NOTURNA 02/12",
   "complete": false,
+  "capture_not_after": "2026-12-03T00:23:32.358",
   "channels": {
     "TIMI-68": {
       "complete": false,
@@ -9,45 +10,52 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "reason": "captura original parcial; imagens disponíveis agora analisadas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "reason": "captura original parcial; imagens disponíveis agora analisadas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "reason": "captura original parcial; imagens disponíveis agora analisadas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     },
     "Parceiro sénior.": {
-      "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "complete": true,
+      "reason": "captura e análise concluídas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "reason": "captura original parcial; imagens disponíveis agora analisadas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "reason": "captura original parcial; imagens disponíveis agora analisadas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "reason": "captura original parcial; imagens disponíveis agora analisadas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -56,10 +64,13 @@
       "group_header_verified": true
     },
     "Grupo de reuniões": {
-      "complete": false,
-      "reason": "análise IA pendente; evidência guardada",
+      "complete": true,
+      "reason": "captura e análise concluídas",
       "since": "2026-11-03",
-      "group_header_verified": true
+      "group_header_verified": true,
+      "analysis_complete": true
     }
-  }
+  },
+  "recovered_entries": 199,
+  "review_method": "Codex review of source records; not an external API response"
 }
