@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:37:29.398186",
+  "at": "2026-12-05T12:38:40.525962",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -43,7 +43,12 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "inicio do dia capturado; fronteira visual por confirmar",
+      "group_header_verified": true,
+      "scan_key": "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
+      "frames": 23,
+      "draft_exported": true,
+      "boundary_review_required": true
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -89,7 +94,8 @@
     "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
     "38f57dc060ba6321d2f0e5c51dcc9add80ae1ae3e7e45151501f72d53eff9dc6",
     "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
-    "467c9513e3dd38fa0c0b537c691ef061cecb211c452000bc7e7993b82a8580f8"
+    "467c9513e3dd38fa0c0b537c691ef061cecb211c452000bc7e7993b82a8580f8",
+    "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e"
   ],
   "pending_original_scans": [
     {
