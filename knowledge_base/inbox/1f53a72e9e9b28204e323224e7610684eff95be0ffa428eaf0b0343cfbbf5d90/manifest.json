@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "scan_key": "1f53a72e9e9b28204e323224e7610684eff95be0ffa428eaf0b0343cfbbf5d90",
+  "channel": "Grupo de Recompensas por Objetivos 1",
+  "captured_on": "2026-12-04",
+  "captured_at": "2026-12-04T17:58:16.919216",
+  "order": "newest_to_oldest",
+  "coverage": {
+    "complete": true,
+    "reason": "fronteira previamente analisada",
+    "hashes": [
+      "c7c818a12ad4f416016668acd2a0b971514e7376698b6eb59d1307a8d063a222"
+    ]
+  },
+  "status": "awaiting_visual_review",
+  "frames": [
+    {
+      "frame_hash": "305dbb111333aeada57db711ae11182ca86e3d07f471f1f550f5821b6acd82d5",
+      "file": "305dbb111333aeada57db711ae11182ca86e3d07f471f1f550f5821b6acd82d5.json",
+      "ordinal": 0
+    }
+  ]
+}

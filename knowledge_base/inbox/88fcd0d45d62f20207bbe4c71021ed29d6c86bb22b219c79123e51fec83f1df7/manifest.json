@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "scan_key": "88fcd0d45d62f20207bbe4c71021ed29d6c86bb22b219c79123e51fec83f1df7",
+  "channel": "Grupo de reuniões",
+  "captured_on": "2026-12-04",
+  "captured_at": "2026-12-04T17:58:27.627211",
+  "order": "newest_to_oldest",
+  "coverage": {
+    "complete": true,
+    "reason": "fronteira previamente analisada",
+    "hashes": [
+      "62674be36f0a00069ca8c22ea5d46aa1a51963f02c1da2df0e93251d292ffd64"
+    ]
+  },
+  "status": "awaiting_visual_review",
+  "frames": [
+    {
+      "frame_hash": "4611f579bb92fb2e55b8050536ff8c2ba6f29d2a4bd6f3ea61255856c4f07616",
+      "file": "4611f579bb92fb2e55b8050536ff8c2ba6f29d2a4bd6f3ea61255856c4f07616.json",
+      "ordinal": 0
+    }
+  ]
+}

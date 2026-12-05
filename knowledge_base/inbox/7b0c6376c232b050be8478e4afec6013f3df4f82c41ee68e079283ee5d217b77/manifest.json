@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "scan_key": "7b0c6376c232b050be8478e4afec6013f3df4f82c41ee68e079283ee5d217b77",
+  "channel": "TIMI PORTUGAL DREAM TEAM",
+  "captured_on": "2026-12-04",
+  "captured_at": "2026-12-04T17:58:07.373459",
+  "order": "newest_to_oldest",
+  "coverage": {
+    "complete": true,
+    "reason": "limite temporal da recolha atingido",
+    "hashes": [
+      "2d9b136a277d83d4f3f5410cdcd150652f6729aeaa8f497b05b9149895b88209",
+      "f2f55cd72b99445f64ba9525a1f8026f4c7be48e1db1339c721a99c07ebc790b",
+      "0830e929332e12dd330e3e56f6918b568286280097e6acd009c4a154d11f6e9b"
+    ]
+  },
+  "status": "awaiting_visual_review",
+  "frames": [
+    {
+      "frame_hash": "874853ad4324fbf221de9d2b90d952bbf83d1627d1a8b571a70a44cb05fcc60f",
+      "file": "874853ad4324fbf221de9d2b90d952bbf83d1627d1a8b571a70a44cb05fcc60f.json",
+      "ordinal": 0
+    },
+    {
+      "frame_hash": "5b901f0701420e74a548a82646d0a588031b01ca0447cc58dd5522705238e2ae",
+      "file": "5b901f0701420e74a548a82646d0a588031b01ca0447cc58dd5522705238e2ae.json",
+      "ordinal": 1
+    },
+    {
+      "frame_hash": "f91c2b23a9f97e1cfea3452351bf212e00405d935f4af47b8c7860e903fec0f1",
+      "file": "f91c2b23a9f97e1cfea3452351bf212e00405d935f4af47b8c7860e903fec0f1.json",
+      "ordinal": 2
+    }
+  ]
+}
