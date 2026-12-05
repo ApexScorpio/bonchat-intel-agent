@@ -1,54 +1,127 @@
 {
-  "at": "2026-12-05T09:55:05.166418",
+  "at": "2026-12-05T12:02:14.296485",
   "mode": "text_only",
-  "complete": false,
+  "shift": "FECHO RECUPERACAO DIA 4",
+  "target_date": "2026-12-04",
+  "collector_version": 2,
   "channels": {
     "TIMI-68": {
-      "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "complete": true,
+      "reason": "limite temporal da recolha atingido",
+      "group_header_verified": true,
+      "account_exe": "S:\\Users\\lopes\\AppData\\Roaming\\BonChat_Acc3_928250447\\BonChat.exe",
+      "scan_key": "a0e2e69da2c3c4e2c619e3826190934f8be6ee629abfdc633d2c9750cfff6fed",
+      "frames": 26,
+      "draft_exported": true
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "prioridade TIMI/Guardian; retoma pendente",
+      "group_header_verified": true,
+      "account_exe": "S:\\Users\\lopes\\AppData\\Roaming\\BonChat_Acc3_928250447\\BonChat.exe",
+      "scan_key": "315ae9d44c35b1c72d28db4a7f2b1df664cf4bcd89361529a7a21d5ae9f789f8",
+      "frames": 115,
+      "draft_exported": true
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "recolha textual integral agendada para00:00; ha evidencia anterior pendente"
+      "reason": "por ler"
     }
   },
+  "complete": false,
   "review_status": "awaiting_visual_review",
   "scans": [
-    "1f53a72e9e9b28204e323224e7610684eff95be0ffa428eaf0b0343cfbbf5d90",
-    "88fcd0d45d62f20207bbe4c71021ed29d6c86bb22b219c79123e51fec83f1df7",
-    "7b0c6376c232b050be8478e4afec6013f3df4f82c41ee68e079283ee5d217b77"
+    "a0e2e69da2c3c4e2c619e3826190934f8be6ee629abfdc633d2c9750cfff6fed",
+    "315ae9d44c35b1c72d28db4a7f2b1df664cf4bcd89361529a7a21d5ae9f789f8"
   ],
-  "initial_handoff": true
+  "pending_original_scans": [
+    {
+      "scan_key": "ca0f6556e3faefc425d06366ce8a722e58987a5249a3eef570b927e9251bc283",
+      "channel": "TIMI-NeWs",
+      "frames": 54,
+      "captured_at": "2026-12-04T17:57:49.636891"
+    },
+    {
+      "scan_key": "7b0c6376c232b050be8478e4afec6013f3df4f82c41ee68e079283ee5d217b77",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 3,
+      "captured_at": "2026-12-04T17:58:07.373459"
+    },
+    {
+      "scan_key": "1f53a72e9e9b28204e323224e7610684eff95be0ffa428eaf0b0343cfbbf5d90",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-04T17:58:16.919216"
+    },
+    {
+      "scan_key": "07731e42352dd5161c5404390997a753a26df3bee10afdc7d1a0891545478e06",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 461,
+      "captured_at": "2026-12-04T18:13:17.115933"
+    },
+    {
+      "scan_key": "ecda646d7c44e1ef8281f83f56a5bfd8ed2849fc00b13d1d8d8a4cd9debb419f",
+      "channel": "TIMI--NO.08",
+      "frames": 2425,
+      "captured_at": "2026-12-05T05:29:13.651548"
+    },
+    {
+      "scan_key": "b345f89bffbbd6a0f3d6ad2b17a5742c09467b9fa15da6ad8af3629c1d9eb51c",
+      "channel": "TIMI-68",
+      "frames": 752,
+      "captured_at": "2026-12-05T09:00:28.698916"
+    },
+    {
+      "scan_key": "9b688823713b8c5037867aa73b1dfdc12202231281d105740f9fbd3668e3af34",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 109,
+      "captured_at": "2026-12-05T09:18:03.479300"
+    },
+    {
+      "scan_key": "c0c5f91ba9a4e21314fc6873eafe5da1c6ce4f43332981ffcb67c82839fdb3ec",
+      "channel": "Parceiro sénior.",
+      "frames": 22,
+      "captured_at": "2026-12-05T09:18:59.181500"
+    },
+    {
+      "scan_key": "e4c8991fba2ef6966e1600cc0a067c2eba694241e0059c139e95900e22bc9d7a",
+      "channel": "TIMI Mall",
+      "frames": 332,
+      "captured_at": "2026-12-05T09:27:25.495752"
+    },
+    {
+      "scan_key": "1503336480d15ea53bec0f28702fc983d8562633bb33fe967df40a017c0501d1",
+      "channel": "TIMI--NO.08",
+      "frames": 10,
+      "captured_at": "2026-12-05T11:56:03.223515"
+    }
+  ]
 }
