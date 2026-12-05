@@ -5775,5 +5775,15 @@
       518
     ],
     "proof": "data/proofs/recovery_text_20261204/no08_legacy_morning_pixel_proof.json"
+  },
+  "manual_review_checkpoint": "visual_review.json",
+  "manual_review_progress": {
+    "scan_key": "12dfd55d0559ee75c514f7c9d5f33d803c743e2f260202043cc56e4d7c97d367",
+    "channel": "TIMI--NO.08",
+    "frames": 1141,
+    "verified": 4,
+    "manual_text_frames": 8,
+    "complete": false,
+    "checkpoint": "knowledge_base/inbox/12dfd55d0559ee75c514f7c9d5f33d803c743e2f260202043cc56e4d7c97d367/visual_review.json"
   }
 }

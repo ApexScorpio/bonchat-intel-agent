@@ -14581,5 +14581,15 @@
     "pending_originals_retained": true,
     "original_journal_entries": 13443,
     "unique_original_hashes": 2425
+  },
+  "manual_review_checkpoint": "visual_review.json",
+  "manual_review_progress": {
+    "scan_key": "ecda646d7c44e1ef8281f83f56a5bfd8ed2849fc00b13d1d8d8a4cd9debb419f",
+    "channel": "TIMI--NO.08",
+    "frames": 2425,
+    "verified": 0,
+    "manual_text_frames": 2,
+    "complete": false,
+    "checkpoint": "knowledge_base/inbox/ecda646d7c44e1ef8281f83f56a5bfd8ed2849fc00b13d1d8d8a4cd9debb419f/visual_review.json"
   }
 }

@@ -124,5 +124,15 @@
       "file": "27e7d3b3d234fd0aad7e8f90f62748995c2f1b2b8e135e63ca0a53d528403e6c.json",
       "ordinal": 17
     }
-  ]
+  ],
+  "manual_review_checkpoint": "visual_review.json",
+  "manual_review_progress": {
+    "scan_key": "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
+    "channel": "Grupo de reuniões",
+    "frames": 18,
+    "verified": 8,
+    "manual_text_frames": 18,
+    "complete": false,
+    "checkpoint": "knowledge_base/inbox/ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d/visual_review.json"
+  }
 }

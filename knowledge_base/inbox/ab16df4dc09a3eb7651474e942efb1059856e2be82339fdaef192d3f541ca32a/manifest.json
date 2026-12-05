@@ -45,5 +45,15 @@
       "file": "5e888ed48e54c090a92f9563512ca7dab09709bb40491d791ea9a12fe705b5de.json",
       "ordinal": 0
     }
-  ]
+  ],
+  "manual_review_checkpoint": "visual_review.json",
+  "manual_review_progress": {
+    "scan_key": "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
+    "channel": "TIMI PORTUGAL DREAM TEAM",
+    "frames": 1,
+    "verified": 0,
+    "manual_text_frames": 1,
+    "complete": false,
+    "checkpoint": "knowledge_base/inbox/ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a/visual_review.json"
+  }
 }
