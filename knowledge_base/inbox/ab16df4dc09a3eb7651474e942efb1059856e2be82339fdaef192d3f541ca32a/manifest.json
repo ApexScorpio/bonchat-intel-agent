@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "scan_key": "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
+  "channel": "TIMI PORTUGAL DREAM TEAM",
+  "captured_on": "2026-12-05",
+  "captured_at": "2026-12-05T12:36:42.751596",
+  "order": "newest_to_oldest",
+  "coverage": {
+    "complete": false,
+    "reason": "inicio do dia capturado; fronteira visual por confirmar",
+    "hashes": [
+      "ec7df88f9b079d03fdd74c1ba90b3bb0dbd928786f2ea0eda2e504955e749949"
+    ],
+    "native_dates": [
+      "2026-12-04"
+    ],
+    "boundary_review_required": true,
+    "candidate_boundary": {
+      "y": 221,
+      "date_str": "2026-12-04",
+      "raw_text": "12/4",
+      "box": [
+        530,
+        221,
+        50,
+        18
+      ]
+    }
+  },
+  "status": "awaiting_visual_review",
+  "frames": [
+    {
+      "frame_hash": "5e888ed48e54c090a92f9563512ca7dab09709bb40491d791ea9a12fe705b5de",
+      "file": "5e888ed48e54c090a92f9563512ca7dab09709bb40491d791ea9a12fe705b5de.json",
+      "ordinal": 0
+    }
+  ]
+}
