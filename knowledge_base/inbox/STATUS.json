@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:02:14.296485",
+  "at": "2026-12-05T12:02:37.027485",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -16,7 +16,7 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "prioridade TIMI/Guardian; retoma pendente",
+      "reason": "erro ValueError",
       "group_header_verified": true,
       "account_exe": "S:\\Users\\lopes\\AppData\\Roaming\\BonChat_Acc3_928250447\\BonChat.exe",
       "scan_key": "315ae9d44c35b1c72d28db4a7f2b1df664cf4bcd89361529a7a21d5ae9f789f8",
