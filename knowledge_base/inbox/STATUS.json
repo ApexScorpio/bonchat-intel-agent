@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:03:10.977642",
+  "at": "2026-12-05T12:03:16.373089",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -49,7 +49,7 @@
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro ValueError"
     },
     "Grupo de reuniões": {
       "complete": false,
