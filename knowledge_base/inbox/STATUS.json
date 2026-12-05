@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:03:05.597921",
+  "at": "2026-12-05T12:03:10.977642",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -45,7 +45,7 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro ValueError"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
