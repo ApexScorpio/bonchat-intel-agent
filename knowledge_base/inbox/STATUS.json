@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:02:59.977856",
+  "at": "2026-12-05T12:03:05.597921",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -41,7 +41,7 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro ValueError"
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
