@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T13:00:34.621167",
+  "at": "2026-12-05T13:27:08.235607",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -123,8 +123,8 @@
       "reason": "por ler"
     },
     "TIMI-68": {
-      "complete": true,
-      "reason": "inicio de04/12 confirmado visualmente por separador nativo com mensagem anterior",
+      "complete": false,
+      "reason": "salto de datas / continuidade entre capturas nao confirmada; reler dia completo",
       "group_header_verified": true,
       "scan_key": "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
       "frames": 431,
@@ -140,7 +140,8 @@
         "target_first_visible": "Primeiro Recrutamento e Apoio à Equipa Recompensas Especiais",
         "confirmed": true,
         "reviewed_at": "2026-12-05T12:26:31.032909"
-      }
+      },
+      "boundary_review_required": false
     },
     "TIMI--NO.08": {
       "complete": false,

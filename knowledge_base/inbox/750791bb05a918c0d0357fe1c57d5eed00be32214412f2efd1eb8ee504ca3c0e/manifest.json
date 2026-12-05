@@ -6,8 +6,8 @@
   "captured_at": "2026-12-05T12:11:13.820758",
   "order": "newest_to_oldest",
   "coverage": {
-    "complete": true,
-    "reason": "inicio de04/12 confirmado visualmente por separador nativo com mensagem anterior",
+    "complete": false,
+    "reason": "salto de datas / continuidade entre capturas nao confirmada; reler dia completo",
     "native_dates": [
       "2026-12-04",
       "2026-12-05"
@@ -24,7 +24,9 @@
       "confirmed": true,
       "reviewed_at": "2026-12-05T12:26:31.032909"
     },
-    "hashes": []
+    "hashes": [],
+    "boundary_review_required": false,
+    "continuity_review_required": true
   },
   "status": "awaiting_visual_review",
   "frames": [
