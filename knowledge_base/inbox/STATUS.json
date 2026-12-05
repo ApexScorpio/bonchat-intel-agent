@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T15:15:29.819768",
+  "at": "2026-12-05T15:19:37.138746",
   "mode": "text_only",
   "shift": "FECHO RETOMA SEGURA DIA 4",
   "target_date": "2026-12-04",
@@ -133,7 +133,7 @@
       "group_header_verified": true,
       "scan_key": "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c",
       "frames": 641,
-      "draft_exported": false,
+      "draft_exported": true,
       "boundary_review_required": true
     },
     "TIMI--NO.08": {
@@ -151,7 +151,8 @@
     "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
     "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af",
     "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf",
-    "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6"
+    "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6",
+    "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c"
   ],
   "pending_original_scans": [
     {
@@ -231,12 +232,6 @@
       "channel": "TIMI-68",
       "frames": 431,
       "captured_at": "2026-12-05T12:11:13.820758"
-    },
-    {
-      "scan_key": "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c",
-      "channel": "TIMI-68",
-      "frames": 641,
-      "captured_at": "2026-12-05T13:42:28.602798"
     },
     {
       "scan_key": "12dfd55d0559ee75c514f7c9d5f33d803c743e2f260202043cc56e4d7c97d367",
