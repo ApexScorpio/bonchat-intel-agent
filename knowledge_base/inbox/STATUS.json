@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:02:54.516329",
+  "at": "2026-12-05T12:02:59.977856",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -37,7 +37,7 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro ValueError"
     },
     "TIMI-NeWs": {
       "complete": false,
