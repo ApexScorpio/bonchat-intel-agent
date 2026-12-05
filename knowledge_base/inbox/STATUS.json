@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T15:20:17.827518",
+  "at": "2026-12-05T15:26:58.909574",
   "mode": "text_only",
   "shift": "FECHO RETOMA SEGURA DIA 4",
   "target_date": "2026-12-04",
@@ -138,7 +138,7 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "erro PermissionError"
     }
   },
   "complete": false,
