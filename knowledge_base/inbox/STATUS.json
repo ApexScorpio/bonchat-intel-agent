@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T13:41:58.464298",
+  "at": "2026-12-05T13:51:05.252841",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -129,7 +129,12 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "group_header_verified": true,
+      "scan_key": "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c",
+      "frames": 239,
+      "draft_exported": true,
+      "boundary_review_required": false
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -146,7 +151,8 @@
     "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
     "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af",
     "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf",
-    "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6"
+    "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6",
+    "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c"
   ],
   "pending_original_scans": [
     {
