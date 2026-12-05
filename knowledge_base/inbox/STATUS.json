@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-05T13:51:05.252841",
+  "at": "2026-12-05T15:15:29.819768",
   "mode": "text_only",
-  "shift": "FECHO RECUPERACAO DIA 4",
+  "shift": "FECHO RETOMA SEGURA DIA 4",
   "target_date": "2026-12-04",
   "collector_version": 2,
   "channels": {
@@ -120,39 +120,38 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "reason": "fronteira capturada; continuidade entre imagens por confirmar visualmente",
       "group_header_verified": true,
       "scan_key": "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6",
-      "frames": 80,
+      "frames": 166,
       "draft_exported": true,
-      "boundary_review_required": false
+      "boundary_review_required": true
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "reason": "fronteira capturada; continuidade entre imagens por confirmar visualmente",
       "group_header_verified": true,
       "scan_key": "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c",
-      "frames": 239,
-      "draft_exported": true,
-      "boundary_review_required": false
+      "frames": 641,
+      "draft_exported": false,
+      "boundary_review_required": true
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     }
   },
   "complete": false,
   "review_status": "awaiting_visual_review",
   "scans": [
-    "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
     "38f57dc060ba6321d2f0e5c51dcc9add80ae1ae3e7e45151501f72d53eff9dc6",
     "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
+    "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
     "467c9513e3dd38fa0c0b537c691ef061cecb211c452000bc7e7993b82a8580f8",
     "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
     "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af",
     "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf",
-    "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6",
-    "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c"
+    "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6"
   ],
   "pending_original_scans": [
     {
@@ -232,6 +231,18 @@
       "channel": "TIMI-68",
       "frames": 431,
       "captured_at": "2026-12-05T12:11:13.820758"
+    },
+    {
+      "scan_key": "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c",
+      "channel": "TIMI-68",
+      "frames": 641,
+      "captured_at": "2026-12-05T13:42:28.602798"
+    },
+    {
+      "scan_key": "12dfd55d0559ee75c514f7c9d5f33d803c743e2f260202043cc56e4d7c97d367",
+      "channel": "TIMI--NO.08",
+      "frames": 1141,
+      "captured_at": "2026-12-05T14:29:28.942327"
     }
   ]
 }
