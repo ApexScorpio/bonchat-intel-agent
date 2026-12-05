@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:03:16.373089",
+  "at": "2026-12-05T12:31:53.427634",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -7,49 +7,56 @@
   "channels": {
     "TIMI-68": {
       "complete": true,
-      "reason": "limite temporal da recolha atingido",
+      "reason": "inicio de04/12 confirmado visualmente por separador nativo com mensagem anterior",
       "group_header_verified": true,
       "account_exe": "S:\\Users\\lopes\\AppData\\Roaming\\BonChat_Acc3_928250447\\BonChat.exe",
-      "scan_key": "a0e2e69da2c3c4e2c619e3826190934f8be6ee629abfdc633d2c9750cfff6fed",
-      "frames": 26,
-      "draft_exported": true
+      "scan_key": "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
+      "frames": 431,
+      "draft_exported": true,
+      "boundary_review": {
+        "kind": "native_calendar_transition_with_prior_messages",
+        "reviewed_by": "codex_visual_boundary_review",
+        "target_date": "2026-12-04",
+        "frame_hash": "3548091d605ca81014a473bf24299d6fbdde28a00856a95da2e441c02f12d949",
+        "original_sha256": "6806b3140c110090c3c24ba2557323071f6003a039f5cbfc87bc3c6235a6496e",
+        "prior_message": "Coelho\nMais uma rwtirada bem sucedida .\n23:39",
+        "native_separator": "12/4",
+        "target_first_visible": "Primeiro Recrutamento e Apoio à Equipa Recompensas Especiais",
+        "confirmed": true,
+        "reviewed_at": "2026-12-05T12:26:31.032909"
+      }
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro ValueError",
-      "group_header_verified": true,
-      "account_exe": "S:\\Users\\lopes\\AppData\\Roaming\\BonChat_Acc3_928250447\\BonChat.exe",
-      "scan_key": "315ae9d44c35b1c72d28db4a7f2b1df664cf4bcd89361529a7a21d5ae9f789f8",
-      "frames": 115,
-      "draft_exported": true
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro ValueError"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro ValueError"
+      "reason": "por ler"
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "erro ValueError"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro ValueError"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro ValueError"
+      "reason": "por ler"
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "erro ValueError"
+      "reason": "por ler"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "erro ValueError"
+      "reason": "por ler"
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -59,8 +66,7 @@
   "complete": false,
   "review_status": "awaiting_visual_review",
   "scans": [
-    "a0e2e69da2c3c4e2c619e3826190934f8be6ee629abfdc633d2c9750cfff6fed",
-    "315ae9d44c35b1c72d28db4a7f2b1df664cf4bcd89361529a7a21d5ae9f789f8"
+    "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e"
   ],
   "pending_original_scans": [
     {
@@ -118,10 +124,22 @@
       "captured_at": "2026-12-05T09:27:25.495752"
     },
     {
+      "scan_key": "a0e2e69da2c3c4e2c619e3826190934f8be6ee629abfdc633d2c9750cfff6fed",
+      "channel": "TIMI-68",
+      "frames": 26,
+      "captured_at": "2026-12-05T11:54:35.737802"
+    },
+    {
       "scan_key": "1503336480d15ea53bec0f28702fc983d8562633bb33fe967df40a017c0501d1",
       "channel": "TIMI--NO.08",
       "frames": 10,
       "captured_at": "2026-12-05T11:56:03.223515"
+    },
+    {
+      "scan_key": "315ae9d44c35b1c72d28db4a7f2b1df664cf4bcd89361529a7a21d5ae9f789f8",
+      "channel": "TIMI--NO.08",
+      "frames": 115,
+      "captured_at": "2026-12-05T11:56:34.262371"
     }
   ]
 }

@@ -6,8 +6,8 @@
   "captured_at": "2026-12-05T11:54:35.737802",
   "order": "newest_to_oldest",
   "coverage": {
-    "complete": true,
-    "reason": "limite temporal da recolha atingido",
+    "complete": false,
+    "reason": "salto de datas sem o dia pedido confirmado; revisao necessaria",
     "hashes": [
       "20d2785d56d38029f323c67b6b547324cbe329ad7a8730d9cfc9ede8eca1a426",
       "8c548ccbd0fe5cfe361df9e37386221c18f5906439974dceb1235fec21128b68",
@@ -35,6 +35,10 @@
       "53e4d7bcddec17fa7eed6a718ab3b8b1a567fc31876805e6e0e393ac801463a9",
       "1eea95e4ee3d61724f328f1c9687ca71a999ea62b4d803e26ea71a9c1f4a07ae",
       "b24a32a834856311b367d4fd1ee17b608b6d9bc26aba7ac0fd32dbfa71d6ee9a"
+    ],
+    "native_dates": [
+      "2026-12-03",
+      "2026-12-05"
     ]
   },
   "status": "awaiting_visual_review",
