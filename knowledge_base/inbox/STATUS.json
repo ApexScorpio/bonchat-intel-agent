@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:36:02.502196",
+  "at": "2026-12-05T12:36:22.811498",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -15,8 +15,13 @@
       "boundary_review_required": false
     },
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "reason": "por ler"
+      "complete": true,
+      "reason": "limite temporal da recolha atingido",
+      "group_header_verified": true,
+      "scan_key": "38f57dc060ba6321d2f0e5c51dcc9add80ae1ae3e7e45151501f72d53eff9dc6",
+      "frames": 1,
+      "draft_exported": true,
+      "boundary_review_required": false
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -71,7 +76,8 @@
   "review_status": "awaiting_visual_review",
   "scans": [
     "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
-    "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d"
+    "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
+    "38f57dc060ba6321d2f0e5c51dcc9add80ae1ae3e7e45151501f72d53eff9dc6"
   ],
   "pending_original_scans": [
     {
