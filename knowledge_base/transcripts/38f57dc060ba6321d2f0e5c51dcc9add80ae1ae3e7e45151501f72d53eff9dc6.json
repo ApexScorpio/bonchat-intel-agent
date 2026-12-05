@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "scan_key": "38f57dc060ba6321d2f0e5c51dcc9add80ae1ae3e7e45151501f72d53eff9dc6",
+  "channel": "Grupo de Recompensas por Objetivos 1",
+  "captured_on": "2026-12-05",
+  "captured_at": "2026-12-05T12:36:19.737865",
+  "order": "newest_to_oldest",
+  "coverage": {
+    "complete": true,
+    "reason": "limite temporal da recolha atingido",
+    "hashes": [
+      "c7c818a12ad4f416016668acd2a0b971514e7376698b6eb59d1307a8d063a222"
+    ],
+    "native_dates": [
+      "2026-10-20"
+    ]
+  },
+  "reviewed_by": "codex_visual_review",
+  "reviewed_at": "2026-12-05T16:33:47.648997",
+  "frames": [
+    {
+      "frame_hash": "305dbb111333aeada57db711ae11182ca86e3d07f471f1f550f5821b6acd82d5",
+      "ordinal": 0,
+      "literal_text": "TIMI-NO.08.\nHaverá recompensas em USDT da sorte durante a reunião.\n\nTodos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa, garantindo que a informação importante chegue a cada parceiro em tempo útil.\n\nOs parceiros que não participarem na reunião sem justificação terão 10 a 20 pontos de crédito de reputação deduzidos, de acordo com as regras de gestão da empresa.\nSe realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, devem informar previamente o vosso gerente.\n11:24\n\n10/20\n\nVanessa Samartinho\n📣 Aviso importante de reunião TIMI\n\nAtenção, parceiros:\n\nHora de Portugal, 20 de outubro (terça-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online no grupo TIMI-NO.08. Durante a reunião haverá recompensas de sorte em USDT! 🎁\n\n⚠️ Compareçam pontualmente! Quem faltar sem justificação será penalizado com a dedução de 10 a 50 pontos de credibilidade, conforme o regulamento. Se não puderem participar por motivos de trabalho, família ou outras razões importantes, avisem com antecedência.\n\nOrganizem o vosso tempo com antecedência e informem os membros da vossa equipa. Lembrem-se uns aos outros de comparecer pontualmente, para não perderem informações importantes e as recompensas de sorte! 🤝\n11:20",
+      "original_sha256": "14f607da9bc1e7f2d05c4fac2f6126f649bd68009bb0328750960f4f3c6bd39c"
+    }
+  ]
+}
