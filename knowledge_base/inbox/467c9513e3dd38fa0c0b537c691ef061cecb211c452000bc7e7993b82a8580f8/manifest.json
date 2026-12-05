@@ -6,8 +6,8 @@
   "captured_at": "2026-12-05T12:37:00.631807",
   "order": "newest_to_oldest",
   "coverage": {
-    "complete": false,
-    "reason": "inicio do dia capturado; fronteira visual por confirmar",
+    "complete": true,
+    "reason": "inicio de04/12 confirmado visualmente por separador nativo com contexto anterior",
     "hashes": [
       "a059d54ae64d640bb559def7ec62a59d01c5423157922c79281edc3703cc474c",
       "924433bea93c70540f108368d4697e277d5eb235137c7e6303744a0093d749ea",
@@ -27,7 +27,7 @@
       "2026-12-04",
       "2026-12-05"
     ],
-    "boundary_review_required": true,
+    "boundary_review_required": false,
     "candidate_boundary": {
       "y": 489,
       "date_str": "2026-12-04",
@@ -38,6 +38,17 @@
         50,
         18
       ]
+    },
+    "boundary_review": {
+      "confirmed": true,
+      "kind": "native_calendar_transition_with_prior_message_or_media",
+      "reviewed_by": "codex_visual_boundary_review",
+      "target_date": "2026-12-04",
+      "frame_hash": "a2f5109078ccad62fc15981fa2c79de9412cf66347748c254e0c1ab8ada2295d",
+      "original_sha256": "b9594b351c554c09beafbe66903f267742dd27d1bc0506e5cb6a20e288ec9d29",
+      "separator": "12/4",
+      "prior_native_message_or_media_visible": true,
+      "reviewed_at": "2026-12-05T13:00:34.437343"
     }
   },
   "status": "awaiting_visual_review",

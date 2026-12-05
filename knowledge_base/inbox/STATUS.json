@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:40:16.111935",
+  "at": "2026-12-05T13:00:34.621167",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -24,44 +24,99 @@
       "boundary_review_required": false
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "reason": "inicio do dia capturado; fronteira visual por confirmar",
+      "complete": true,
+      "reason": "inicio de04/12 confirmado visualmente por separador nativo com contexto anterior",
       "group_header_verified": true,
       "scan_key": "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
       "frames": 1,
       "draft_exported": true,
-      "boundary_review_required": true
+      "boundary_review": {
+        "confirmed": true,
+        "kind": "native_calendar_transition_with_prior_message_or_media",
+        "reviewed_by": "codex_visual_boundary_review",
+        "target_date": "2026-12-04",
+        "frame_hash": "5e888ed48e54c090a92f9563512ca7dab09709bb40491d791ea9a12fe705b5de",
+        "original_sha256": "af0b324df0151086f7c13790503928b31e39a679c9778aa47a12253761703f7f",
+        "separator": "12/4",
+        "prior_native_message_or_media_visible": true,
+        "reviewed_at": "2026-12-05T13:00:34.386984"
+      }
     },
     "Parceiro sénior.": {
-      "complete": false,
-      "reason": "inicio do dia capturado; fronteira visual por confirmar",
+      "complete": true,
+      "reason": "inicio de04/12 confirmado visualmente por separador nativo com contexto anterior",
       "group_header_verified": true,
       "scan_key": "467c9513e3dd38fa0c0b537c691ef061cecb211c452000bc7e7993b82a8580f8",
       "frames": 13,
       "draft_exported": true,
-      "boundary_review_required": true
+      "boundary_review": {
+        "confirmed": true,
+        "kind": "native_calendar_transition_with_prior_message_or_media",
+        "reviewed_by": "codex_visual_boundary_review",
+        "target_date": "2026-12-04",
+        "frame_hash": "a2f5109078ccad62fc15981fa2c79de9412cf66347748c254e0c1ab8ada2295d",
+        "original_sha256": "b9594b351c554c09beafbe66903f267742dd27d1bc0506e5cb6a20e288ec9d29",
+        "separator": "12/4",
+        "prior_native_message_or_media_visible": true,
+        "reviewed_at": "2026-12-05T13:00:34.437343"
+      }
     },
     "TIMI-NeWs": {
-      "complete": false,
-      "reason": "inicio do dia capturado; fronteira visual por confirmar",
+      "complete": true,
+      "reason": "inicio de04/12 confirmado visualmente por separador nativo com contexto anterior",
       "group_header_verified": true,
       "scan_key": "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
       "frames": 23,
       "draft_exported": true,
-      "boundary_review_required": true
+      "boundary_review": {
+        "confirmed": true,
+        "kind": "native_calendar_transition_with_prior_message_or_media",
+        "reviewed_by": "codex_visual_boundary_review",
+        "target_date": "2026-12-04",
+        "frame_hash": "3f3c81a6438eb6bc01e356eb49fbe35be16935e490fd8dea7db07254e96ad8c3",
+        "original_sha256": "772703872c921aedeec197815cee95cbbd87f3f5f2253113ed9f9dbbd4530b4e",
+        "separator": "12/4",
+        "prior_native_message_or_media_visible": true,
+        "reviewed_at": "2026-12-05T13:00:34.480488"
+      }
     },
     "Theodore.Grupo de Agentes20": {
-      "complete": false,
-      "reason": "inicio do dia capturado; fronteira visual por confirmar",
+      "complete": true,
+      "reason": "inicio de04/12 confirmado visualmente por separador nativo com contexto anterior",
       "group_header_verified": true,
       "scan_key": "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af",
       "frames": 35,
       "draft_exported": true,
-      "boundary_review_required": true
+      "boundary_review": {
+        "confirmed": true,
+        "kind": "native_calendar_transition_with_prior_message_or_media",
+        "reviewed_by": "codex_visual_boundary_review",
+        "target_date": "2026-12-04",
+        "frame_hash": "6c87f578972975d04058e0c93cf7e8bd469b884f7ceb56c23cbfc3d89148500c",
+        "original_sha256": "51edb1e360e02faa8b343675d29cdafcd6fc1562e87f1562a1959afa002fb38c",
+        "separator": "12/4",
+        "prior_native_message_or_media_visible": true,
+        "reviewed_at": "2026-12-05T13:00:34.519161"
+      }
     },
     "TIMI Mall": {
-      "complete": false,
-      "reason": "por ler"
+      "complete": true,
+      "reason": "inicio de04/12 confirmado visualmente por separador nativo com contexto anterior",
+      "group_header_verified": true,
+      "scan_key": "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf",
+      "frames": 158,
+      "draft_exported": true,
+      "boundary_review": {
+        "confirmed": true,
+        "kind": "native_calendar_transition_with_prior_message_or_media",
+        "reviewed_by": "codex_visual_boundary_review",
+        "target_date": "2026-12-04",
+        "frame_hash": "e86568dd287d56f77077a99513b464c9212340dd533cac6e7add798406f10266",
+        "original_sha256": "81b4633e32842ccbae56f51f80cde084b84027b7cdb87cdef3662b4c6018257f",
+        "separator": "12/4",
+        "prior_native_message_or_media_visible": true,
+        "reviewed_at": "2026-12-05T13:00:34.578724"
+      }
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -101,7 +156,8 @@
     "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
     "467c9513e3dd38fa0c0b537c691ef061cecb211c452000bc7e7993b82a8580f8",
     "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
-    "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af"
+    "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af",
+    "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf"
   ],
   "pending_original_scans": [
     {
@@ -176,5 +232,6 @@
       "frames": 115,
       "captured_at": "2026-12-05T11:56:34.262371"
     }
-  ]
+  ],
+  "literal_review_complete": false
 }
