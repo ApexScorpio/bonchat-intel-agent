@@ -1,19 +1,10 @@
 {
-  "at": "2026-12-05T13:27:08.235607",
+  "at": "2026-12-05T13:41:58.464298",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
   "collector_version": 2,
   "channels": {
-    "Grupo de reuniões": {
-      "complete": true,
-      "reason": "limite temporal da recolha atingido",
-      "group_header_verified": true,
-      "scan_key": "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
-      "frames": 18,
-      "draft_exported": true,
-      "boundary_review_required": false
-    },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
       "reason": "limite temporal da recolha atingido",
@@ -41,6 +32,15 @@
         "prior_native_message_or_media_visible": true,
         "reviewed_at": "2026-12-05T13:00:34.386984"
       }
+    },
+    "Grupo de reuniões": {
+      "complete": true,
+      "reason": "limite temporal da recolha atingido",
+      "group_header_verified": true,
+      "scan_key": "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
+      "frames": 18,
+      "draft_exported": true,
+      "boundary_review_required": false
     },
     "Parceiro sénior.": {
       "complete": true,
@@ -120,28 +120,16 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "group_header_verified": true,
+      "scan_key": "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6",
+      "frames": 80,
+      "draft_exported": true,
+      "boundary_review_required": false
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "salto de datas / continuidade entre capturas nao confirmada; reler dia completo",
-      "group_header_verified": true,
-      "scan_key": "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
-      "frames": 431,
-      "draft_exported": true,
-      "boundary_review": {
-        "kind": "native_calendar_transition_with_prior_messages",
-        "reviewed_by": "codex_visual_boundary_review",
-        "target_date": "2026-12-04",
-        "frame_hash": "3548091d605ca81014a473bf24299d6fbdde28a00856a95da2e441c02f12d949",
-        "original_sha256": "6806b3140c110090c3c24ba2557323071f6003a039f5cbfc87bc3c6235a6496e",
-        "prior_message": "Coelho\nMais uma rwtirada bem sucedida .\n23:39",
-        "native_separator": "12/4",
-        "target_first_visible": "Primeiro Recrutamento e Apoio à Equipa Recompensas Especiais",
-        "confirmed": true,
-        "reviewed_at": "2026-12-05T12:26:31.032909"
-      },
-      "boundary_review_required": false
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -151,14 +139,14 @@
   "complete": false,
   "review_status": "awaiting_visual_review",
   "scans": [
-    "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
     "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
     "38f57dc060ba6321d2f0e5c51dcc9add80ae1ae3e7e45151501f72d53eff9dc6",
     "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
     "467c9513e3dd38fa0c0b537c691ef061cecb211c452000bc7e7993b82a8580f8",
     "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
     "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af",
-    "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf"
+    "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf",
+    "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6"
   ],
   "pending_original_scans": [
     {
@@ -232,7 +220,12 @@
       "channel": "TIMI--NO.08",
       "frames": 115,
       "captured_at": "2026-12-05T11:56:34.262371"
+    },
+    {
+      "scan_key": "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
+      "channel": "TIMI-68",
+      "frames": 431,
+      "captured_at": "2026-12-05T12:11:13.820758"
     }
-  ],
-  "literal_review_complete": false
+  ]
 }
