@@ -1,15 +1,51 @@
 {
-  "at": "2026-12-05T12:31:53.427634",
+  "at": "2026-12-05T12:36:02.502196",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
   "collector_version": 2,
   "channels": {
+    "Grupo de reuniões": {
+      "complete": true,
+      "reason": "limite temporal da recolha atingido",
+      "group_header_verified": true,
+      "scan_key": "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
+      "frames": 18,
+      "draft_exported": true,
+      "boundary_review_required": false
+    },
+    "Grupo de Recompensas por Objetivos 1": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "TIMI PORTUGAL DREAM TEAM": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "Parceiro sénior.": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "TIMI-NeWs": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "Theodore.Grupo de Agentes20": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "TIMI Mall": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "Equipa de Agentes de Elite da TIMI": {
+      "complete": false,
+      "reason": "por ler"
+    },
     "TIMI-68": {
       "complete": true,
       "reason": "inicio de04/12 confirmado visualmente por separador nativo com mensagem anterior",
       "group_header_verified": true,
-      "account_exe": "S:\\Users\\lopes\\AppData\\Roaming\\BonChat_Acc3_928250447\\BonChat.exe",
       "scan_key": "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
       "frames": 431,
       "draft_exported": true,
@@ -29,44 +65,13 @@
     "TIMI--NO.08": {
       "complete": false,
       "reason": "por ler"
-    },
-    "Theodore.Grupo de Agentes20": {
-      "complete": false,
-      "reason": "por ler"
-    },
-    "Equipa de Agentes de Elite da TIMI": {
-      "complete": false,
-      "reason": "por ler"
-    },
-    "Parceiro sénior.": {
-      "complete": false,
-      "reason": "por ler"
-    },
-    "TIMI Mall": {
-      "complete": false,
-      "reason": "por ler"
-    },
-    "TIMI-NeWs": {
-      "complete": false,
-      "reason": "por ler"
-    },
-    "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "reason": "por ler"
-    },
-    "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "reason": "por ler"
-    },
-    "Grupo de reuniões": {
-      "complete": false,
-      "reason": "por ler"
     }
   },
   "complete": false,
   "review_status": "awaiting_visual_review",
   "scans": [
-    "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e"
+    "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
+    "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d"
   ],
   "pending_original_scans": [
     {
