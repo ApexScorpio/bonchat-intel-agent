@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T12:02:37.027485",
+  "at": "2026-12-05T12:02:42.845495",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 4",
   "target_date": "2026-12-04",
@@ -25,7 +25,7 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro ValueError"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
