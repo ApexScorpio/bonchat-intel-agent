@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "scan_key": "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
+  "channel": "TIMI PORTUGAL DREAM TEAM",
+  "captured_at": "2026-12-05T12:36:42.751596",
+  "captured_on": "2026-12-05",
+  "target_date": "2026-12-04",
+  "coverage": {
+    "complete": true,
+    "reason": "inicio de04/12 confirmado visualmente por separador nativo com contexto anterior",
+    "hashes": [
+      "ec7df88f9b079d03fdd74c1ba90b3bb0dbd928786f2ea0eda2e504955e749949"
+    ],
+    "native_dates": [
+      "2026-12-04"
+    ],
+    "boundary_review_required": false,
+    "candidate_boundary": {
+      "y": 221,
+      "date_str": "2026-12-04",
+      "raw_text": "12/4",
+      "box": [
+        530,
+        221,
+        50,
+        18
+      ]
+    },
+    "boundary_review": {
+      "confirmed": true,
+      "kind": "native_calendar_transition_with_prior_message_or_media",
+      "reviewed_by": "codex_visual_boundary_review",
+      "target_date": "2026-12-04",
+      "frame_hash": "5e888ed48e54c090a92f9563512ca7dab09709bb40491d791ea9a12fe705b5de",
+      "original_sha256": "af0b324df0151086f7c13790503928b31e39a679c9778aa47a12253761703f7f",
+      "separator": "12/4",
+      "prior_native_message_or_media_visible": true,
+      "reviewed_at": "2026-12-05T13:00:34.386984"
+    }
+  },
+  "order": "newest_to_oldest",
+  "status": "source_images_and_available_text_archived",
+  "native_message_copy_complete": false,
+  "frames_without_text": 0,
+  "frames": [
+    {
+      "frame_hash": "5e888ed48e54c090a92f9563512ca7dab09709bb40491d791ea9a12fe705b5de",
+      "ordinal": 0,
+      "original_sha256": "af0b324df0151086f7c13790503928b31e39a679c9778aa47a12253761703f7f",
+      "image": "knowledge_base/assets/originals/af0b324df0151086f7c13790503928b31e39a679c9778aa47a12253761703f7f.png",
+      "text_source": "ocr",
+      "ocr_text": "uma T1 de 1,80 dolares, MAS PROCURARAM ME pedem\ninformações, evoluem. Aproveitam campanhas, e ainda têm os\nrendimentos dos seus próprios trabalhos\n‘Boutros parece que ficam contentinhos com 27€ por més de\numa T1 ou 74€ de uma 12... QEOQSOSOEOTRAAAM\nRA\nÁE não passam disso, esses parceiros serd uma questo de\ntempo a irem abaixo, tém as oportunidades nas mãos e deixam\nfugir 13:04\n12/4\nMensagens nao lidas *\nfA\nSaad\n4 ”\n; de h\nf à\ne\noT My\nwAA S\nMAW RM\nS AGENTE 5\n|- — GESTOR: — -\n: THEODORE\n",
+      "visual_reviewed": false,
+      "native_message_copy": false
+    }
+  ]
+}
