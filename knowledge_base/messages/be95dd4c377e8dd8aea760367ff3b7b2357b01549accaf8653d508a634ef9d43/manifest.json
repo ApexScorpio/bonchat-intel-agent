@@ -5,18 +5,21 @@
   "purpose": null,
   "captured_at": "2026-12-06T00:00:56.933717",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+    "hashes": [
+      "ec7df88f9b079d03fdd74c1ba90b3bb0dbd928786f2ea0eda2e504955e749949"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-11-26",
       "2026-12-04"
-    ]
+    ],
+    "text_source": "bonchat_native_copy"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
+  "complete": true,
   "blocks": [
     {
       "block_id": "6794fac0bcdbbc53174fd571877a804e8880a08e87f6d9d2e3d11473989b20a7",
