@@ -1,87 +1,69 @@
 {
-  "at": "2026-12-06T21:36:21.634788",
+  "at": "2026-12-06T23:45:18.109658",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
-  "collector_version": 3,
+  "collector_version": 4,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
+      "read_complete": true,
       "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
-      "scan_key": "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a",
+      "scan_key": "73c8b321ae95a9c27d2037132b98af1e03c5929dc53d8b48730c32280bcd3a7f",
       "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a/index.md",
-      "remote_commit": "bf9f1a63c3890d250edb01291513ee37c1e23954"
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": true,
       "read_complete": true,
       "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
-      "scan_key": "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43",
+      "scan_key": "59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171",
       "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43/index.md",
-      "remote_commit": "b411878ba7651ed40ac351f33bce70ed6ce1cda7"
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "Grupo de reuniões": {
       "complete": true,
+      "read_complete": true,
       "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
-      "scan_key": "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
+      "scan_key": "3d0cff79a9cd16ce3da8638af21834ba48318834c0b115295120a26522a17752",
       "frames": 1,
       "draft_exported": false,
       "boundary_review_required": false
     },
     "Parceiro sénior.": {
-      "complete": false,
-      "read_complete": false,
-      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "complete": true,
+      "read_complete": true,
+      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
-      "scan_key": "69f15b8fa3fd9947cef4975e840b7967d35abb9ad10e8e81fbd98f1d3fd2760a",
-      "frames": 58,
+      "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+      "frames": 100,
       "draft_exported": false,
       "boundary_review_required": false
     },
     "TIMI-NeWs": {
       "complete": false,
-      "read_complete": false,
-      "reason": "erro RuntimeError",
-      "group_header_verified": true,
-      "scan_key": "8539f6f9fe7a999ef6461b1519db393d0c7327fbd78391474ec27da27cf5e20d",
-      "frames": 61,
-      "draft_exported": false,
-      "boundary_review_required": false
+      "reason": "erro RuntimeError"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "read_complete": false,
-      "reason": "erro RuntimeError",
-      "group_header_verified": true,
-      "scan_key": "84c5b3a76e9c383f4a30e68698cd4557f52f68b3d72ee291351e0c60676a987d",
-      "frames": 0,
-      "draft_exported": false,
-      "boundary_review_required": false
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -91,10 +73,7 @@
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [
-    "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a",
-    "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43"
-  ],
+  "scans": [],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
     {
@@ -318,7 +297,43 @@
       "channel": "TIMI-68",
       "frames": 0,
       "captured_at": "2026-12-06T21:34:52.310429"
+    },
+    {
+      "scan_key": "3d191808eb96f921fd7b52c30b2acf59cf42a7b38f23bba6582bdfe3d7d5efcc",
+      "channel": "TIMI-NeWs",
+      "frames": 2,
+      "captured_at": "2026-12-06T21:55:11.801602"
+    },
+    {
+      "scan_key": "73c8b321ae95a9c27d2037132b98af1e03c5929dc53d8b48730c32280bcd3a7f",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-06T22:49:28.473903"
+    },
+    {
+      "scan_key": "59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-06T22:50:13.638843"
+    },
+    {
+      "scan_key": "3d0cff79a9cd16ce3da8638af21834ba48318834c0b115295120a26522a17752",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-06T22:50:51.817035"
+    },
+    {
+      "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+      "channel": "Parceiro sénior.",
+      "frames": 100,
+      "captured_at": "2026-12-06T22:51:28.168733"
+    },
+    {
+      "scan_key": "813738f17977610b6b654175aed47ba048ec079384d5ea9f07e203cb7b0a6819",
+      "channel": "TIMI-NeWs",
+      "frames": 58,
+      "captured_at": "2026-12-06T23:28:03.520133"
     }
   ],
-  "latest_native_commit": "6a7ca40f6157061b9fec0b3dc5532e0be1df1ed7"
+  "latest_native_commit": "b2d5ad2c70891d2762602bbc86104ef17f2d23f7"
 }
