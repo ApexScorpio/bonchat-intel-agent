@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-06T18:20:40.465167",
+  "at": "2026-12-06T18:27:31.640575",
   "mode": "text_only",
-  "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
+  "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
   "collector_version": 3,
   "channels": {
@@ -38,33 +38,27 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "read_complete": false,
-      "reason": "erro RuntimeError",
-      "group_header_verified": true,
-      "scan_key": "9ca8a4c24cf58322ad7e98ae436a730bd1f6f070a6fe67bbc3c2b0e5120cece9",
-      "frames": 7,
-      "draft_exported": false,
-      "boundary_review_required": false
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -272,6 +266,5 @@
       "frames": 20,
       "captured_at": "2026-12-06T18:10:05.952698"
     }
-  ],
-  "latest_native_commit": "da546290d273850236dc7c9ab73f45ed730d328d"
+  ]
 }
