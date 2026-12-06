@@ -693,3 +693,69 @@ Lilia, [2026.12.04 19:22]
 [ Foto ]
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/24020619657da6eac70a598a16aa2075092ab780b29046f463af3db933f4bc85.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/89b8a24645f3928c127a34560b1b3f1edb7b83b9bfafcae89dad54ca10347184.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/24020619657da6eac70a598a16aa2075092ab780b29046f463af3db933f4bc85.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/89b8a24645f3928c127a34560b1b3f1edb7b83b9bfafcae89dad54ca10347184.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/4d5847d9b69251c6efa60e0399f63f1a328c2517ad8f900c210162c65d35d157.png)
+
+```text
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+
+Preciosa Correia, [2026.12.05 21:47]
+👍
+```
+
