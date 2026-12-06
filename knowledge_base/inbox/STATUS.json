@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:39:47.765474",
+  "at": "2026-12-06T18:44:16.918196",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -34,7 +34,6 @@
     },
     "Grupo de reuniões": {
       "complete": true,
-      "read_complete": true,
       "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
       "scan_key": "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
@@ -257,7 +256,7 @@
     {
       "scan_key": "9ca8a4c24cf58322ad7e98ae436a730bd1f6f070a6fe67bbc3c2b0e5120cece9",
       "channel": "Parceiro sénior.",
-      "frames": 7,
+      "frames": 16,
       "captured_at": "2026-12-06T17:57:14.005374"
     },
     {
@@ -279,5 +278,5 @@
       "captured_at": "2026-12-06T18:28:47.542504"
     }
   ],
-  "latest_native_commit": "ecee5cbfe2d4384f2aaf23e583cf21cd22b91d22"
+  "latest_native_commit": "12441c7bea05c1910017f1210c744a133cd723b0"
 }
