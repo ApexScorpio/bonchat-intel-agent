@@ -1246,3 +1246,70 @@ Preciosa Correia, [2026.12.04 17:33]
 [ Foto ]
 ```
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/067d8f9d6d8465f097cb1996e5a76ed42a949439dc8ebb49fb9324f6f531bd30.png)
+
+```text
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Theodore, [2026.12.04 12:22]
+Bom dia a todos.
+
+Theodore, [2026.12.04 12:22]
+Como estão a correr as coisas relativamente à formação?
+
+Rhayssa, [2026.12.04 13:02]
+Bom dia, por aqui tudo certo, apesar de alguns membros não poder devido ao seus compromissos profissionais!
+
+Jhonatan, [2026.12.04 13:05]
+estou esperando a confirmação, devido ser fim de ano muitos , estão com uma carga maior de trabalho ,. assim que tiver a confirmação irei realizar a formação.
+
+Micaela, [2026.12.04 13:23]
+estou esperando ficar melhor pois tenho estado doente para fazer a formação com o meu grupo
+
+Neuza Alexandra, [2026.12.04 15:33]
+as melhoras Mica
+
+Esteves, [2026.12.04 16:02]
+eu tenho estado a ajudar os membros a investir na timi mall, para aumentarem os rendimentos
+
+Micaela, [2026.12.04 16:15]
+obrigada agente Neuza ♥️
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/fb2bd4c1472fcf3f07433c9412d62b2dd82e9320e8619b817bc4c9e28c2b4ad5.png)
+
+```text
+Grazielle Chaves, [2026.12.04 08:15]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.04 08:16]
+Mais um levantamento concluído com sucesso.
+Obrigado Theodore e obrigado TIMI
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Theodore, [2026.12.04 12:22]
+Bom dia a todos.
+
+Theodore, [2026.12.04 12:22]
+Como estão a correr as coisas relativamente à formação?
+
+Rhayssa, [2026.12.04 13:02]
+Bom dia, por aqui tudo certo, apesar de alguns membros não poder devido ao seus compromissos profissionais!
+
+Jhonatan, [2026.12.04 13:05]
+estou esperando a confirmação, devido ser fim de ano muitos , estão com uma carga maior de trabalho ,. assim que tiver a confirmação irei realizar a formação.
+
+Micaela, [2026.12.04 13:23]
+estou esperando ficar melhor pois tenho estado doente para fazer a formação com o meu grupo
+
+Neuza Alexandra, [2026.12.04 15:33]
+as melhoras Mica
+```
+
