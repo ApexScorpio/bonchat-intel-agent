@@ -385,3 +385,66 @@ TIMI, [2026.12.06 17:56]
 Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/7cbd9dc3aadd7b643d9c5e5ad303a6cc1060108dbed1b761918e94a999d1e948.png)
+
+```text
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+Adjaksom, [2026.12.06 17:53]
+Boa noite
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f3e0f9de92f9407d498b109873ca2a93fe0a94ae86f5280fe0349ebedf5c344d.png)
+
+```text
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+Adjaksom, [2026.12.06 17:53]
+Boa noite
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/7cbd9dc3aadd7b643d9c5e5ad303a6cc1060108dbed1b761918e94a999d1e948.png)
+
+```text
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+Adjaksom, [2026.12.06 17:53]
+Boa noite
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+```
+
