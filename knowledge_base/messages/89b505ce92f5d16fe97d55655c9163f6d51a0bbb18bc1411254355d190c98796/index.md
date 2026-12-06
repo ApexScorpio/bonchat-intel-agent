@@ -2201,3 +2201,96 @@ Coelho, [2026.12.02 19:27]
 sim , a minha equipa  está informada
 ```
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/09b3077d844695b631ed6fb706e2a4bdf7363bd0b414375cb76dea985b85edd0.png)
+
+```text
+Frank, [2026.12.02 15:21]
+é verdade
+
+Theodore, [2026.12.02 18:16]
+Todos já avisaram os membros da equipa para participarem na reunião do Jonathan desta noite?
+
+Morais.H, [2026.12.02 18:25]
+sim
+
+Rhayssa, [2026.12.02 18:43]
+Sim
+
+Santiago, [2026.12.02 18:52]
+Sim
+
+Ludovino, [2026.12.02 19:00]
+Sim
+
+Esteves, [2026.12.02 19:17]
+eu vou estar presente com 2 membros da equipa, vamos assistir no PC por isso peço um pouco de compreensão para não deduzir pontos
+
+RBP, [2026.12.02 19:19]
+Sim avisei
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/6be9d0f990615624587fa8159fb362d48682d47117584f98c1abf46ec7cf47b5.png)
+
+```text
+Jhonatan, [2026.12.02 11:05]
+acabei de ajudar um parceiro a depositar os 100 dólares com sucesso para o período de experiência com a T4 , a receber 90 dólares no período,. ao fim da experiência irá se tornar parceiro oficial .
+
+Alexandre Souza - Brasil, [2026.12.02 11:37]
+hoje vou conseguir vender mais 3 bicicletas, essa promoção alavancou muito muito as vendas, obrigado theodore
+
+Frank, [2026.12.02 15:21]
+é verdade
+
+Theodore, [2026.12.02 18:16]
+Todos já avisaram os membros da equipa para participarem na reunião do Jonathan desta noite?
+
+Morais.H, [2026.12.02 18:25]
+sim
+
+Rhayssa, [2026.12.02 18:43]
+Sim
+
+Santiago, [2026.12.02 18:52]
+Sim
+
+Ludovino, [2026.12.02 19:00]
+Sim
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/6dd545569020a5bf8a4049e4b5cd7088208148862b3278127125f0c34b880ba8.png)
+
+```text
+Rhayssa, [2026.12.02 10:54]
+Transmitido 🫡
+
+Preciosa Correia, [2026.12.02 10:55]
+todos bem informados
+
+Jhonatan, [2026.12.02 11:05]
+acabei de ajudar um parceiro a depositar os 100 dólares com sucesso para o período de experiência com a T4 , a receber 90 dólares no período,. ao fim da experiência irá se tornar parceiro oficial .
+
+Alexandre Souza - Brasil, [2026.12.02 11:37]
+hoje vou conseguir vender mais 3 bicicletas, essa promoção alavancou muito muito as vendas, obrigado theodore
+
+Frank, [2026.12.02 15:21]
+é verdade
+
+Theodore, [2026.12.02 18:16]
+Todos já avisaram os membros da equipa para participarem na reunião do Jonathan desta noite?
+
+Morais.H, [2026.12.02 18:25]
+sim
+
+Rhayssa, [2026.12.02 18:43]
+Sim
+
+Santiago, [2026.12.02 18:52]
+Sim
+```
+
