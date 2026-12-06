@@ -1791,3 +1791,87 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada a Andreia a ser pro
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/d7abba299257463a7cf8ea26ec944188240d150701e3d48d0171690a7d122fec.png)
+
+```text
+Rhayssa, [2026.12.03 13:45]
+Sim e acabei de atualizar
+
+Moura, [2026.12.03 14:12]
+Eu tenho estado a resolver essa situação!
+
+Tania Martins, [2026.12.03 14:47]
+sim estou a atualizar porque houve entradas e ainda não tive com os parceiros.
+
+Solange, [2026.12.03 15:18]
+Exato , esse mapa precisa estar sempre a ser atualizado .
+
+Theodore, [2026.12.03 15:36]
+Preciso que todos gravem um vídeo para mim. No vídeo, expliquem as regras da promoção atual — na qual, ao depositar 100 dólares, é possível utilizar equipamento T4 durante três dias e ganhar 90 dólares — e mencionem também o prolongamento do evento até ao dia 12. Destaquem os benefícios e informem que os levantamentos são processados ​​e creditados até 30 minutos. Oferecerei uma recompensa por cada vídeo enviado. Por favor, certifiquem-se de que isto está concluído até ao final do dia de hoje.
+
+Theodore, [2026.12.03 15:51]
+O vídeo precisa de ser gravado hoje. Os agentes que tiverem tempo precisam de resolver isto o mais rapidamente possível.
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/1efba0b8f91c6b0dfa1526864c8a53340134776f4593a5dce01d8c39548ebfef.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.03 13:35]
+sim tenho
+
+Morais.H, [2026.12.03 13:36]
+sim mano
+
+Rhayssa, [2026.12.03 13:45]
+Sim e acabei de atualizar
+
+Moura, [2026.12.03 14:12]
+Eu tenho estado a resolver essa situação!
+
+Tania Martins, [2026.12.03 14:47]
+sim estou a atualizar porque houve entradas e ainda não tive com os parceiros.
+
+Solange, [2026.12.03 15:18]
+Exato , esse mapa precisa estar sempre a ser atualizado .
+
+Theodore, [2026.12.03 15:36]
+Preciso que todos gravem um vídeo para mim. No vídeo, expliquem as regras da promoção atual — na qual, ao depositar 100 dólares, é possível utilizar equipamento T4 durante três dias e ganhar 90 dólares — e mencionem também o prolongamento do evento até ao dia 12. Destaquem os benefícios e informem que os levantamentos são processados ​​e creditados até 30 minutos. Oferecerei uma recompensa por cada vídeo enviado. Por favor, certifiquem-se de que isto está concluído até ao final do dia de hoje.
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/6809e90f9416f787da175d27cd7719b54be32eb4ed8800f1bd62e1536f076c87.png)
+
+```text
+Theodore, [2026.12.03 13:02]
+Já têm todos o vosso mapa mental?
+
+Esteves, [2026.12.03 13:04]
+sim eu tenho
+
+Claudilene, [2026.12.03 13:10]
+também tenho
+
+Alexandre Souza - Brasil, [2026.12.03 13:35]
+sim tenho
+
+Morais.H, [2026.12.03 13:36]
+sim mano
+
+Rhayssa, [2026.12.03 13:45]
+Sim e acabei de atualizar
+
+Moura, [2026.12.03 14:12]
+Eu tenho estado a resolver essa situação!
+
+Tania Martins, [2026.12.03 14:47]
+sim estou a atualizar porque houve entradas e ainda não tive com os parceiros.
+
+Solange, [2026.12.03 15:18]
+Exato , esse mapa precisa estar sempre a ser atualizado .
+```
+
