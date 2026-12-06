@@ -196,3 +196,75 @@ Denis Cabral, [2026.12.06 17:58]
 [ Foto ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/1ab0eb8d6bba0514958a03aaaeaaa942b071e9dffc11f6659fef1a6f4a74e9bf.png)
+
+```text
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Denis Cabral, [2026.12.06 17:58]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/4b4b4f76e66f0b5cc77912f3885294bdeb54555a95205458a5d0620893f91ece.png)
+
+```text
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+Adjaksom, [2026.12.06 17:53]
+Boa noite
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/72b547e7db18cdffcb52ba9cfab3a1abdd5b585eedaf27fdd58b4421f3b7fc6c.png)
+
+```text
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+Adjaksom, [2026.12.06 17:53]
+Boa noite
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
