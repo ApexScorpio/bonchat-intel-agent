@@ -1193,3 +1193,75 @@ Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, domina
 Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
 ```
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/ed98e18585f3f4ed3c03c538a70fa7ebce6233fb224bedd9911222e7769c7bfc.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/799a4f9cdc6a742cac90bd59c84e352d56527123566287b68331b05c71a0e3f3.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/ed98e18585f3f4ed3c03c538a70fa7ebce6233fb224bedd9911222e7769c7bfc.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/799a4f9cdc6a742cac90bd59c84e352d56527123566287b68331b05c71a0e3f3.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/ed98e18585f3f4ed3c03c538a70fa7ebce6233fb224bedd9911222e7769c7bfc.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/799a4f9cdc6a742cac90bd59c84e352d56527123566287b68331b05c71a0e3f3.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+```
+
