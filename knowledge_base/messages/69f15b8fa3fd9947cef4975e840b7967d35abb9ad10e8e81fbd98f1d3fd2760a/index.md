@@ -391,3 +391,39 @@ Juliana, [2026.12.05 10:09]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/fd65c97acd6df41243719336e227f4140ea8c32469b592b02d8b8634ebcdcee7.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/996a610e445a7f24aaa25666a4ee0c85afd0043b89a4369f7ecc8537e42d5d90.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/9f105a96e3152f848dae79af4e193cdefd5129942296368c1f0b344273ccc18e.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
