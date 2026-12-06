@@ -170,3 +170,134 @@ Agradeço de coração tudo o que fazes por nós e pela nossa equipa. Continuare
 Com união e apoio mútuo, acredito que vamos alcançar grandes resultados! ❤️💪🌹
 ```
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/c0940515ecaba30fe14c99f596062e9774d7c6abc8417a95a25205ea59299165.png)
+
+```text
+Theodore, [2026.12.06 00:16]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+
+Rhayssa, [2026.12.06 00:18]
+👏👏👏❤️💪
+
+Esteves, [2026.12.06 00:29]
+👍🙏
+
+Santiago, [2026.12.06 00:50]
+Acreditar e persistir com foco é meu lema , agradeço toda a tua disponibilidade. Da minha parte já sabes estou sempre disponível a dar o meu melhor.
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/d883fb3ea0ce6bef01e8063ce6b3eed9089f8a5d7792f7186208b7b596494a57.png)
+
+```text
+Preciosa Correia, [2026.12.05 21:47]
+👍
+
+Rhayssa, [2026.12.05 22:52]
+[ Vídeo ]
+
+Theodore, [2026.12.06 00:16]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/bf5c285195608060b7fd4ce9945beed0b2ddd177c0a439404f1ba56bf8af7b03.png)
+
+```text
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+
+Preciosa Correia, [2026.12.05 21:47]
+👍
+
+Rhayssa, [2026.12.05 22:52]
+[ Vídeo ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/28d01778e326ff063b911ed3b80116cb8b9235e700ef609055073687584dac72.png)
+
+```text
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/ffe52c41f7ba1ff09a1c7b37ee01a0b8e7e50781771f5b58e0f5a11db4e36dfc.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/8736e20457dbdf03e6ba53707fddfc93dd826e61c9755fb13c6a20761b04610b.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+```
+
