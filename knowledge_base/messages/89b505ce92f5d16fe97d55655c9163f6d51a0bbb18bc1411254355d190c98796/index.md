@@ -1611,3 +1611,75 @@ Santiago, [2026.12.03 23:50]
 [ Foto ]
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/117bb11b06db0fcde3069d394e5c3aaef6c4b5eea34ce38747c93707d79507f8.png)
+
+```text
+Bica, [2026.12.03 17:53]
+[ Vídeo ]
+
+Esteves, [2026.12.03 18:45]
+eu só consigo amanhã, estou no trabalho e só saio às 4h da manhã
+
+RBP, [2026.12.03 21:50]
+[ Vídeo ]
+
+Neuza Alexandra, [2026.12.03 22:04]
+**Crescer juntos é o caminho para alcançar resultados mais sólidos e duradouros!**
+
+Bica, [2026.12.03 23:02]
+👍
+
+Lilia, [2026.12.03 23:43]
+Eu também vou fazer amanhã
+
+Santiago, [2026.12.03 23:50]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/fb59bf4f3e469b2953fc211f0c55ed029c43807632edab96f0e78646f8f4e4bf.png)
+
+```text
+Jhonatan, [2026.12.03 17:20]
+já fiz o envio chefe .
+
+Bica, [2026.12.03 17:53]
+[ Vídeo ]
+
+Esteves, [2026.12.03 18:45]
+eu só consigo amanhã, estou no trabalho e só saio às 4h da manhã
+
+RBP, [2026.12.03 21:50]
+[ Vídeo ]
+
+Neuza Alexandra, [2026.12.03 22:04]
+**Crescer juntos é o caminho para alcançar resultados mais sólidos e duradouros!**
+
+Bica, [2026.12.03 23:02]
+👍
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/c8895de2f1ea075ca9e8f818ace1ba10b0c0642587e2533162e2b8dd1a7e71ab.png)
+
+```text
+Moura, [2026.12.03 17:18]
+[ Foto ]
+
+Jhonatan, [2026.12.03 17:20]
+já fiz o envio chefe .
+
+Bica, [2026.12.03 17:53]
+[ Vídeo ]
+
+Esteves, [2026.12.03 18:45]
+eu só consigo amanhã, estou no trabalho e só saio às 4h da manhã
+
+RBP, [2026.12.03 21:50]
+[ Vídeo ]
+```
+

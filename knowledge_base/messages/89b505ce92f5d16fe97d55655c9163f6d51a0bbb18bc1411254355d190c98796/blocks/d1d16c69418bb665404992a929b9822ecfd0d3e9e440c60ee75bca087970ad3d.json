@@ -1,0 +1,49 @@
+{
+  "raw_text": "Moura, [2026.12.03 17:18]\r\n[ Foto ]\r\n\r\nJhonatan, [2026.12.03 17:20]\r\njá fiz o envio chefe .\r\n\r\nBica, [2026.12.03 17:53]\r\n[ Vídeo ]\r\n\r\nEsteves, [2026.12.03 18:45]\r\neu só consigo amanhã, estou no trabalho e só saio às 4h da manhã\r\n\r\nRBP, [2026.12.03 21:50]\r\n[ Vídeo ]",
+  "raw_sha256": "fdd32d41a5f2db26dcb4db88cab50185bbf1e168ef80b59fa472023f9767cad0",
+  "native_headers": [
+    {
+      "author": "Moura",
+      "date": "2026-12-03",
+      "time": "17:18",
+      "offset": 0
+    },
+    {
+      "author": "Jhonatan",
+      "date": "2026-12-03",
+      "time": "17:20",
+      "offset": 39
+    },
+    {
+      "author": "Bica",
+      "date": "2026-12-03",
+      "time": "17:53",
+      "offset": 95
+    },
+    {
+      "author": "Esteves",
+      "date": "2026-12-03",
+      "time": "18:45",
+      "offset": 134
+    },
+    {
+      "author": "RBP",
+      "date": "2026-12-03",
+      "time": "21:50",
+      "offset": 231
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T23:15:07.124570",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.486283599981107,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+  "frame_hash": "5d8164c9ee70dd9be70fbfb9f16da440ba6454f7e79afd411af5c3b28717be70",
+  "block_id": "d1d16c69418bb665404992a929b9822ecfd0d3e9e440c60ee75bca087970ad3d",
+  "original_sha256": "c8895de2f1ea075ca9e8f818ace1ba10b0c0642587e2533162e2b8dd1a7e71ab",
+  "context_image": "knowledge_base/assets/originals/c8895de2f1ea075ca9e8f818ace1ba10b0c0642587e2533162e2b8dd1a7e71ab.png",
+  "context_image_kind": "conversation_screenshot"
+}
