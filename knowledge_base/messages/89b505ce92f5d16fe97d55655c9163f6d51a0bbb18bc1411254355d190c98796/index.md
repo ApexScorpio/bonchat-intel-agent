@@ -121,3 +121,81 @@ Theodore, [2026.12.06 21:02]
 E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/530495689621140181c1031997973723f587efab1a394da4810bb0aeac12c1d5.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:57]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Theodore, [2026.12.06 20:01]
+Todos não sabiam que hoje à noite era a reunião de agentes?
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/84a215cdd38b02e94e3f5dd7c4d7e26184bce9b75edd4b9d5805e26733aba0c7.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:57]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/d041f3ed6936bd51bbd95d9b053467ab644c81d9c577c7c3e4434380d9c6b765.png)
+
+```text
+Esteves, [2026.12.06 12:31]
+bom dia parceiro, hoje é dia de aproveitar o tempo com a família que nem tudo é trabalho na vida
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:57]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/a1f2d68cf06cff8982b32026216caf13145bb1963a96d5706c10d04f55eda77b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 10:07]
+Muito motivador mesmo , são estas palavras humanas que nos fazem em cada reunião em cada busca , sermos melhores e querermos dar mais de nós , muito obrigado Theodore , com certeza que quando duas vontades se juntam a melhor versão de cada um é anulada para melhor , juntos vamos vencer
+
+heliodoro, [2026.12.06 11:06]
+Todos os dias precisamos de Fazer o nosso melhor e não deixar de acreditar.
+
+Esteves, [2026.12.06 12:31]
+bom dia parceiro, hoje é dia de aproveitar o tempo com a família que nem tudo é trabalho na vida
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+```
+
