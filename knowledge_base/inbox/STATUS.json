@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:05:10.711383",
+  "at": "2026-12-06T18:07:06.497574",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
   "target_date": "2026-12-05",
@@ -52,7 +52,7 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "TIMI Mall": {
       "complete": false,
