@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-06T09:54:25.409437",
+  "at": "2026-12-06T17:41:08.422197",
   "mode": "text_only",
-  "shift": "FECHO DIARIO (00:00)",
+  "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
   "target_date": "2026-12-05",
   "collector_version": 3,
   "channels": {
@@ -19,53 +19,53 @@
       "remote_commit": "bf9f1a63c3890d250edb01291513ee37c1e23954"
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "complete": true,
+      "read_complete": true,
+      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "group_header_verified": true,
+      "scan_key": "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43",
+      "frames": 1,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "erro RuntimeError"
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "draft_exported": false,
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310/index.md",
-      "remote_commit": "38de977b20686a8c212a1607bc4cf2b432ff7d31"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a",
-    "b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310"
+    "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -208,6 +208,12 @@
       "captured_at": "2026-12-06T00:01:17.084522"
     },
     {
+      "scan_key": "b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310",
+      "channel": "TIMI-NeWs",
+      "frames": 4,
+      "captured_at": "2026-12-06T00:01:59.385539"
+    },
+    {
       "scan_key": "238a84db94981e119f85537f353f3bbb909fe6a92edb2c9410d8b6434ce701fd",
       "channel": "TIMI Mall",
       "frames": 1,
@@ -238,5 +244,5 @@
       "captured_at": "2026-12-06T08:56:06.989095"
     }
   ],
-  "latest_native_commit": "38de977b20686a8c212a1607bc4cf2b432ff7d31"
+  "latest_native_commit": "acbd42fc6a507d5ff487c6c230efec82efcd0960"
 }
