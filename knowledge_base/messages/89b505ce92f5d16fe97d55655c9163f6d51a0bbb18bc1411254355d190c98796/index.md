@@ -824,3 +824,63 @@ Santiago, [2026.12.05 15:04]
 [ Foto ]
 ```
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/071bdac596bb53c337e69100e67fabb9c92f67d9a6ee73f9bec1abdbad80c156.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/1f3236014dd26b741b8592a3183e0407ac461f196f3c50871d91f6d7e7e118e6.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/a8d2a74449d1963695c5f78c2934a9babe7b84ab17b5ed467bf95c4fb978286b.png)
+
+```text
+Rhayssa, [2026.12.04 23:40]
+Obrigada Theodore, obrigada TIMI! Mais um levantamento concluído 💪🏽
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/67ae8e7c84ccc2768fe01a108bc9362b186cad25d271633c58de09f162f4bead.png)
+
+```text
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+
+Rhayssa, [2026.12.04 23:40]
+Obrigada Theodore, obrigada TIMI! Mais um levantamento concluído 💪🏽
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+```
+
