@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-06T00:02:53.137711",
+  "at": "2026-12-06T01:04:34.370970",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
   "collector_version": 3,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": true,
-      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "complete": false,
+      "reason": "exportacao pendente: RuntimeError",
       "group_header_verified": true,
       "scan_key": "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a",
       "frames": 1,
@@ -16,11 +16,21 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "erro RuntimeError",
+      "draft_exported": true,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43/index.md",
+      "remote_commit": "c0d4f71e255b4e5d779e3ae1f5b5988714ec31c8"
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "erro RuntimeError",
+      "draft_exported": true,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717/index.md",
+      "remote_commit": "a379c8dd1eaf61167b46d46ca799d8827bcfabe9"
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -28,33 +38,48 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "erro RuntimeError",
+      "draft_exported": false,
+      "native_published": true,
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310/index.md",
+      "remote_commit": "fdd2f32f5c89dd49295653e37c525645dc71ff4d"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "draft_exported": true,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/c1fa29998c0cd95182f5f110a83002a06d4ff73f94f03c3e149e1294b07035a8/index.md",
+      "remote_commit": "d487bc3a056b00ac82cc6826532ba3b551661e6e"
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
-  "scans": [],
+  "scans": [
+    "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43",
+    "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
+    "b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310",
+    "c1fa29998c0cd95182f5f110a83002a06d4ff73f94f03c3e149e1294b07035a8"
+  ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
     {
@@ -190,23 +215,17 @@
       "captured_at": "2026-12-06T00:00:13.196340"
     },
     {
-      "scan_key": "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43",
-      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "scan_key": "238a84db94981e119f85537f353f3bbb909fe6a92edb2c9410d8b6434ce701fd",
+      "channel": "TIMI Mall",
       "frames": 1,
-      "captured_at": "2026-12-06T00:00:56.933717"
+      "captured_at": "2026-12-06T00:03:43.901796"
     },
     {
-      "scan_key": "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
-      "channel": "Grupo de reuniões",
+      "scan_key": "ff976201f969c4a69db3bf49bdaeaa309569590d00fdcdd344dd0ce99404b06d",
+      "channel": "TIMI-68",
       "frames": 1,
-      "captured_at": "2026-12-06T00:01:17.084522"
-    },
-    {
-      "scan_key": "b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310",
-      "channel": "TIMI-NeWs",
-      "frames": 2,
-      "captured_at": "2026-12-06T00:01:59.385539"
+      "captured_at": "2026-12-06T00:04:31.105225"
     }
   ],
-  "latest_native_commit": "74ba83d19e1c073fc7e4988283af7f0e45f5f5bb"
+  "latest_native_commit": "d487bc3a056b00ac82cc6826532ba3b551661e6e"
 }
