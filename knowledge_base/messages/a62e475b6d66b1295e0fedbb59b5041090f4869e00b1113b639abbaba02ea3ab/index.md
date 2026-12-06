@@ -136,3 +136,91 @@ Preciosa Correia, [2026.12.06 21:04]
 já informei os que ainda não compraram 3 parceiros , mas não me atendem as ligações e outros dizem que não estão interessados, mas mesmo assim tenho continuado a insistir
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/e9332cdc7782e570c922bbd021b050a03ffbfef1a8033a0deb16a03798784a22.png)
+
+```text
+luff, [2026.12.06 21:01]
+boa noite
+
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+luff, [2026.12.06 21:02]
+ótima reunião,
+
+Neuza Alexandra, [2026.12.06 21:02]
+ok
+
+Rui Santos, [2026.12.06 21:02]
+sempre bom o Theodore a puxar pelo pessoal,
+
+Santiago, [2026.12.06 21:02]
+Ou será que é necessário um anfitrião para vos ajudar. Vamos colocar os assistentes de grupos para puxar assuntos e dúvidas.
+
+Jacyra Sebastião, [2026.12.06 21:02]
+Sim, ao falar nisso 
+Vou verificar na minha equipa
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/b601c5fa99f4115a68665e2406af2d3c0df8991b09345d4535ef9c26e14c3b1f.png)
+
+```text
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+
+Preciosa Correia, [2026.12.06 21:01]
+muto obrigada pela reunião , vem esclarecedora e incentivante
+
+luff, [2026.12.06 21:01]
+boa noite
+
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+luff, [2026.12.06 21:02]
+ótima reunião,
+
+Neuza Alexandra, [2026.12.06 21:02]
+ok
+
+Rui Santos, [2026.12.06 21:02]
+sempre bom o Theodore a puxar pelo pessoal,
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/b440e519e087954951ded225106096d41e1288faa02832f556e949e17effa87b.png)
+
+```text
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+
+Preciosa Correia, [2026.12.06 21:01]
+muto obrigada pela reunião , vem esclarecedora e incentivante
+
+luff, [2026.12.06 21:01]
+boa noite
+
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+luff, [2026.12.06 21:02]
+ótima reunião,
+```
+
