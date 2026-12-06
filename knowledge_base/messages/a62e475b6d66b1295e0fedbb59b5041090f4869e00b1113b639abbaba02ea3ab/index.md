@@ -407,3 +407,138 @@ Muller, [2026.12.06 21:00]
 Eu só tenho a agradecer e a dizer bem
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/3af77ea4debb30f125de85e6ca0abbf0803bd1850adc55c42ffbcc895304b930.png)
+
+```text
+FabioPires, [2026.12.06 21:00]
+Obrigado
+
+Santiago, [2026.12.06 21:00]
+Cada ideia, é uma solução para outro.
+
+NENA, [2026.12.06 21:00]
+😎
+
+Silvia Marjineanu, [2026.12.06 21:00]
+Obrigada pelo reunião
+
+Aliona, [2026.12.06 21:00]
+Obrigada Theodore pêlo reunião
+
+Naryman, [2026.12.06 21:00]
+Obrigado
+
+maria quintinhas, [2026.12.06 21:00]
+ok
+
+Theodore, [2026.12.06 21:00]
+Anima um pouco o ambiente.❤️
+
+Rick, [2026.12.06 21:00]
+obrigado pela reunião
+
+RBP, [2026.12.06 21:00]
+Theodore sempre TOP
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/d396a5ef092843971d5229ad3a7f20a4ffdf5f068b75341db3b70ed1a86bc527.png)
+
+```text
+Neuza Alexandra, [2026.12.06 21:00]
+quero ajuda
+
+Theodore, [2026.12.06 21:00]
+Hoje à noite é a reunião de sorteio do grupo 68. Podem entrar e animar um pouco.
+
+FabioPires, [2026.12.06 21:00]
+Obrigado
+
+Santiago, [2026.12.06 21:00]
+Cada ideia, é uma solução para outro.
+
+NENA, [2026.12.06 21:00]
+😎
+
+Silvia Marjineanu, [2026.12.06 21:00]
+Obrigada pelo reunião
+
+Aliona, [2026.12.06 21:00]
+Obrigada Theodore pêlo reunião
+
+Naryman, [2026.12.06 21:00]
+Obrigado
+
+maria quintinhas, [2026.12.06 21:00]
+ok
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/c54b39e7b4cc07e74bad32c86a8e2f8e47c099132993728193bd5b6be2516bf3.png)
+
+```text
+Merlo, [2026.12.06 21:00]
+obrigado 🙏🏽
+
+Luise, [2026.12.06 21:00]
+obrigada e boa noite a todos
+
+Rhayssa, [2026.12.06 21:00]
+Muito bom, obrigada mais uma vez Theodore! 🤩
+
+Neuza Alexandra, [2026.12.06 21:00]
+quero ajuda
+
+Theodore, [2026.12.06 21:00]
+Hoje à noite é a reunião de sorteio do grupo 68. Podem entrar e animar um pouco.
+
+FabioPires, [2026.12.06 21:00]
+Obrigado
+
+Santiago, [2026.12.06 21:00]
+Cada ideia, é uma solução para outro.
+
+NENA, [2026.12.06 21:00]
+😎
+
+Silvia Marjineanu, [2026.12.06 21:00]
+Obrigada pelo reunião
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/5c53fc6c33ebb67da6a830cd34473a7a71f68e4f7d1000d418e125694131ee55.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+
+Yuliia, [2026.12.06 21:00]
+Muito obrigada 🙏💞
+
+monteiro dos reis, [2026.12.06 21:00]
+💪💪💪💪 obrigado theodore
+
+Merlo, [2026.12.06 21:00]
+obrigado 🙏🏽
+
+Luise, [2026.12.06 21:00]
+obrigada e boa noite a todos
+
+Rhayssa, [2026.12.06 21:00]
+Muito bom, obrigada mais uma vez Theodore! 🤩
+
+Neuza Alexandra, [2026.12.06 21:00]
+quero ajuda
+
+Theodore, [2026.12.06 21:00]
+Hoje à noite é a reunião de sorteio do grupo 68. Podem entrar e animar um pouco.
+
+FabioPires, [2026.12.06 21:00]
+Obrigado
+```
+
