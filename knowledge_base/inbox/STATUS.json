@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T08:49:16.677604",
+  "at": "2026-12-06T08:49:51.579297",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -36,7 +36,7 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "TIMI Mall": {
       "complete": false,
@@ -224,6 +224,12 @@
       "channel": "TIMI--NO.08",
       "frames": 1,
       "captured_at": "2026-12-06T00:05:00.245030"
+    },
+    {
+      "scan_key": "6da2f8236e40caae6663fb122ec9ce0d57f465f68d5d6d7ea77e02df713e8b4e",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 1,
+      "captured_at": "2026-12-06T08:49:41.470860"
     }
   ],
   "latest_native_commit": "959d9f8acc18d1b4f986dc15db307f7d048138a1"
