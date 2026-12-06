@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "scan_key": "45315a9953d75a0f5d9f712f8c7081268f2624a530c39da62de2a9a0a6bb4aea",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "captured_at": "2026-12-06T08:56:06.989095",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-05"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "7b8cfbaf2a9784010a0cc4ff172a705dfeb174d7f2efc2bd6297d77de717e193",
+      "file": "blocks/7b8cfbaf2a9784010a0cc4ff172a705dfeb174d7f2efc2bd6297d77de717e193.json",
+      "raw_sha256": "8c1a4b9e9b7a1c6ac1dbad9fbcf4a31b38bee5914fcf222bed8ced88d4b0c276",
+      "frame_hash": "5901fefb76c410f62ee28bba547d6682af017f55d7f91694c93e8535589fe035"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "5901fefb76c410f62ee28bba547d6682af017f55d7f91694c93e8535589fe035",
+      "original_sha256": "c5d7fd21a566aeca7b43c36b696679d685a6f3e1766154d1e1bebb7b6c273ceb",
+      "image": "knowledge_base/assets/originals/c5d7fd21a566aeca7b43c36b696679d685a6f3e1766154d1e1bebb7b6c273ceb.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "native_errors": []
+}
