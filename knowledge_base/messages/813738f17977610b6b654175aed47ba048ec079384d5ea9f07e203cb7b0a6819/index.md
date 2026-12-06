@@ -599,3 +599,111 @@ TIMI, [2026.12.05 21:34]
 [ Vídeo ]
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/929ac0d0117056ee90466f81b1997b3c3099b6d15b7f8f727fc6b19ddabe5e63.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/145c5408cae35cc5704f289a6157fa65aecac5ddb88c2f5c14ea017e90dd021e.png)
+
+```text
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/b41130adf29cb5ccb29b17de6faa9952cbebfd2239ffb809137de721f3acc541.png)
+
+```text
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/661222630529bfe7c41d5e6e6f9fccd39c54765e5a7d0f94e5ed80693ac7ade9.png)
+
+```text
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+```
+
