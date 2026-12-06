@@ -1354,3 +1354,171 @@ TIMI, [2026.12.05 21:34]
 [ Vídeo ]
 ```
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/64ce62e8bbc7ef6147436e9c91e0b39f48962e3bf6a4fa11dacd212d297c14ee.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/9137bec7283d37a71e0a9efbf68b836df8abf7ac0a2a674d436adf8a3f67916f.png)
+
+```text
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/e00b3738d6e30a1f26c7682293696dec4279acc95dd87b7463fc71d99ff78057.png)
+
+```text
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/ae79cc841c200a02dae7cbae0a4fd563a235c3956b7f82f01afbc7be036f2037.png)
+
+```text
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/2d9c81d04f7b2961d04d7a2906f49db59eb6d85d4f35c32e8444cd16fb179393.png)
+
+```text
+TIMI, [2026.12.05 20:29]
+Studio Maria Guimarães
+
+Nome: Studio Maria Guimarães/ TIMI NO.1087
+
+Endereço no Google: https://maps.app.goo.gl/TNB2upGWgoHd664y6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/95ecf7cee1429f4799579006c4a7ff19c05aa811c52813d94aa47216300e6beb.png)
+
+```text
+TIMI, [2026.12.05 20:29]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:29]
+Studio Maria Guimarães
+
+Nome: Studio Maria Guimarães/ TIMI NO.1087
+
+Endereço no Google: https://maps.app.goo.gl/TNB2upGWgoHd664y6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+```
+
