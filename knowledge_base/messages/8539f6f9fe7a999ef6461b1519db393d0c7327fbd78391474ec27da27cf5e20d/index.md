@@ -802,3 +802,80 @@ TIMI, [2026.12.06 12:13]
 [ Foto ]
 ```
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/e49e7c6f6ec3d0334479232f1178420afdffe6be1dd7f4347d844e5c9e701bd2.png)
+
+```text
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/312d9c9a2e5ed386f9cdd72c4ed8120dd96d28f08dddcee2008174ae62ef4e3f.png)
+
+```text
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/d2f1b58bf2fa9ceca52efcdf891605f448bf525f1f441505762e497d20601715.png)
+
+```text
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/d7941d4129285ac52f3e1a33c3ec3fdbce2ed73057287a356d1f77ec2dd1f488.png)
+
+```text
+TIMI, [2026.12.06 18:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+```
+
