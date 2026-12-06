@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:44:16.918196",
+  "at": "2026-12-06T18:48:09.276958",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -274,9 +274,14 @@
     {
       "scan_key": "8539f6f9fe7a999ef6461b1519db393d0c7327fbd78391474ec27da27cf5e20d",
       "channel": "TIMI-NeWs",
-      "frames": 5,
+      "frames": 8,
       "captured_at": "2026-12-06T18:28:47.542504"
+    },
+    {
+      "scan_key": "c2c15a944b0f29606344d1d75b147a960a83c170c391781173f781a1dff98adc",
+      "channel": "Parceiro sénior.",
+      "frames": 4,
+      "captured_at": "2026-12-06T18:47:18.024977"
     }
-  ],
-  "latest_native_commit": "12441c7bea05c1910017f1210c744a133cd723b0"
+  ]
 }
