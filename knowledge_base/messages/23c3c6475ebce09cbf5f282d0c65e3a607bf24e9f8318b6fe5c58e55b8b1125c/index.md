@@ -88,3 +88,19 @@ TIMI, [2026.12.06 12:13]
 [ Foto ]
 ```
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/36686e97199f07b0c17f8e18e5b0a1062055da670026bb8dc67d04801f9e0128.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+```
+
