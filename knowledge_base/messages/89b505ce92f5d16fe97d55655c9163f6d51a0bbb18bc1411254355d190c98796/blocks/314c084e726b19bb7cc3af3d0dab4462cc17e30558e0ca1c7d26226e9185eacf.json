@@ -1,0 +1,43 @@
+{
+  "raw_text": "RBP, [2026.12.04 00:10]\r\n[ Foto ]\r\n\r\nRBP, [2026.12.04 00:11]\r\nObrigada empresa, Gratidão Theodore, \r\nMais um levantamento bem sucedido 🚴\r\n\r\nGrazielle Chaves, [2026.12.04 08:15]\r\n[ Foto ]\r\n\r\nGrazielle Chaves, [2026.12.04 08:16]\r\nMais um levantamento concluído com sucesso.\r\nObrigado Theodore e obrigado TIMI",
+  "raw_sha256": "1e1a14d69490f4b63e86f9522efde2cb145e9b7d4d4272a65b660d61e822d681",
+  "native_headers": [
+    {
+      "author": "RBP",
+      "date": "2026-12-04",
+      "time": "00:10",
+      "offset": 0
+    },
+    {
+      "author": "RBP",
+      "date": "2026-12-04",
+      "time": "00:11",
+      "offset": 37
+    },
+    {
+      "author": "Grazielle Chaves",
+      "date": "2026-12-04",
+      "time": "08:15",
+      "offset": 140
+    },
+    {
+      "author": "Grazielle Chaves",
+      "date": "2026-12-04",
+      "time": "08:16",
+      "offset": 190
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T23:10:29.354129",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.048336099949665,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+  "frame_hash": "33e6c9ca457d69959888141f1eace80aed8fb7aa9773b10aa72ea3c472793392",
+  "block_id": "314c084e726b19bb7cc3af3d0dab4462cc17e30558e0ca1c7d26226e9185eacf",
+  "original_sha256": "4997cb0635c6c717309e7b5da645f9400b34c6e2b5563f2198d7602eea588cba",
+  "context_image": "knowledge_base/assets/originals/4997cb0635c6c717309e7b5da645f9400b34c6e2b5563f2198d7602eea588cba.png",
+  "context_image_kind": "conversation_screenshot"
+}

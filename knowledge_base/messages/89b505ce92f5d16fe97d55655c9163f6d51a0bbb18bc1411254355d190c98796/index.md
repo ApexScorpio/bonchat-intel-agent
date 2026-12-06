@@ -1313,3 +1313,90 @@ Neuza Alexandra, [2026.12.04 15:33]
 as melhoras Mica
 ```
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/215699477505bca3f3b61ac454a04845ce20ed6da7d535809d28c38bb0228c5a.png)
+
+```text
+Grazielle Chaves, [2026.12.04 08:15]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.04 08:16]
+Mais um levantamento concluído com sucesso.
+Obrigado Theodore e obrigado TIMI
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Theodore, [2026.12.04 12:22]
+Bom dia a todos.
+
+Theodore, [2026.12.04 12:22]
+Como estão a correr as coisas relativamente à formação?
+
+Rhayssa, [2026.12.04 13:02]
+Bom dia, por aqui tudo certo, apesar de alguns membros não poder devido ao seus compromissos profissionais!
+
+Jhonatan, [2026.12.04 13:05]
+estou esperando a confirmação, devido ser fim de ano muitos , estão com uma carga maior de trabalho ,. assim que tiver a confirmação irei realizar a formação.
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/e93ea0bb7d8a5a7ac9be6800c46dc30a1a4adc325c6d32701b790813a30c9e74.png)
+
+```text
+RBP, [2026.12.04 00:11]
+Obrigada empresa, Gratidão Theodore, 
+Mais um levantamento bem sucedido 🚴
+
+Grazielle Chaves, [2026.12.04 08:15]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.04 08:16]
+Mais um levantamento concluído com sucesso.
+Obrigado Theodore e obrigado TIMI
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Theodore, [2026.12.04 12:22]
+Bom dia a todos.
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/4997cb0635c6c717309e7b5da645f9400b34c6e2b5563f2198d7602eea588cba.png)
+
+```text
+RBP, [2026.12.04 00:10]
+[ Foto ]
+
+RBP, [2026.12.04 00:11]
+Obrigada empresa, Gratidão Theodore, 
+Mais um levantamento bem sucedido 🚴
+
+Grazielle Chaves, [2026.12.04 08:15]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.04 08:16]
+Mais um levantamento concluído com sucesso.
+Obrigado Theodore e obrigado TIMI
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/7d042c60b114f7de6f29905a9a5e3f061ecc2b4f71003c17a273a0e820055364.png)
+
+```text
+RBP, [2026.12.04 00:10]
+[ Foto ]
+
+RBP, [2026.12.04 00:11]
+Obrigada empresa, Gratidão Theodore, 
+Mais um levantamento bem sucedido 🚴
+
+Grazielle Chaves, [2026.12.04 08:15]
+[ Foto ]
+```
+

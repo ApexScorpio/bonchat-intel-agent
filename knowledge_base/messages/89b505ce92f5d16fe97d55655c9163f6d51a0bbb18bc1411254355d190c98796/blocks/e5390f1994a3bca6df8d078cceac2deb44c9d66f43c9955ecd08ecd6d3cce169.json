@@ -1,0 +1,49 @@
+{
+  "raw_text": "RBP, [2026.12.04 00:11]\r\nObrigada empresa, Gratidão Theodore, \r\nMais um levantamento bem sucedido 🚴\r\n\r\nGrazielle Chaves, [2026.12.04 08:15]\r\n[ Foto ]\r\n\r\nGrazielle Chaves, [2026.12.04 08:16]\r\nMais um levantamento concluído com sucesso.\r\nObrigado Theodore e obrigado TIMI\r\n\r\nTheodore, [2026.12.04 10:22]\r\nTodos podem partilhar a captura de ecrã do levantamento no grupo 68.\r\n\r\nTheodore, [2026.12.04 12:22]\r\nBom dia a todos.",
+  "raw_sha256": "8ddfad9341dee26b0165e2678c7de0d15cc67ab27decf4402bb37f35a8e839bb",
+  "native_headers": [
+    {
+      "author": "RBP",
+      "date": "2026-12-04",
+      "time": "00:11",
+      "offset": 0
+    },
+    {
+      "author": "Grazielle Chaves",
+      "date": "2026-12-04",
+      "time": "08:15",
+      "offset": 103
+    },
+    {
+      "author": "Grazielle Chaves",
+      "date": "2026-12-04",
+      "time": "08:16",
+      "offset": 153
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-04",
+      "time": "10:22",
+      "offset": 273
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-04",
+      "time": "12:22",
+      "offset": 375
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T23:10:13.804104",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.582673500000965,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+  "frame_hash": "128679eee356193f2b20803c53edd2a478d6764d2076a73860601d4cd6d67419",
+  "block_id": "e5390f1994a3bca6df8d078cceac2deb44c9d66f43c9955ecd08ecd6d3cce169",
+  "original_sha256": "e93ea0bb7d8a5a7ac9be6800c46dc30a1a4adc325c6d32701b790813a30c9e74",
+  "context_image": "knowledge_base/assets/originals/e93ea0bb7d8a5a7ac9be6800c46dc30a1a4adc325c6d32701b790813a30c9e74.png",
+  "context_image_kind": "conversation_screenshot"
+}
