@@ -453,3 +453,30 @@ TIMI, [2026.12.06 12:13]
 [ Vídeo ]
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/efb05422a65b852fa64393f78c5232f56e882a771a93ca8d5bbcf4440cae0d42.png)
+
+```text
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+
+TIMI, [2026.12.06 18:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+```
+
