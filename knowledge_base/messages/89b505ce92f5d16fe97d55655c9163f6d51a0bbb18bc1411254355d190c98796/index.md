@@ -749,3 +749,78 @@ Theodore, [2026.12.05 18:24]
 [ Foto ]
 ```
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/6905166168c307e50d01dd01c784b15658fcb4f003ccebd51f3162b760308e4a.png)
+
+```text
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/6fa65120c8feea2d8daf0253f1a00e699266b9165499445c83a957860fbbe831.png)
+
+```text
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/70db7b9f17ee2f40309193dc0c963ceef3ba97bedb3e2266e3a8fda29c21a5b0.png)
+
+```text
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+```
+
