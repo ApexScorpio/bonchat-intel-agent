@@ -759,3 +759,126 @@ Preciosa Correia, [2026.12.05 21:47]
 👍
 ```
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/53a112b3b46f4543ddb168375124a601b99fec32df3564a990fb18f02d2eaf9a.png)
+
+```text
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/e936de0893e82e3c3b28db322cc0be5ed65a1b031e41a6b8ae1786ed0ef268c4.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/f4c65ab6be5cee49d67d165839e9463f3119837fc58ec0f636152e4a7eaecea1.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/5b775da914d89a148fc3ef83df570df05499c50eecf9f92474c9a5603892794a.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/a4a99b99c9949fc5c17f9534abcaaa45f438bc1d5f9656433aafe60f0b6d6ca5.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/b538a85b16f709d38178036deecabf234a90c93e99086c79464f436a24393795.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
