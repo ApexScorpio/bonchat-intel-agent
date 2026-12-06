@@ -882,3 +882,102 @@ Theodore, [2026.12.05 18:24]
 [ Foto ]
 ```
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/9a0609c51cdfc863f0478d3cf738f02c081da6fd7443214a30e464cdf92bde50.png)
+
+```text
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/a188981cfd13d272d20d83fbd80a3a92159c8032f3d48bf425970a918be931b3.png)
+
+```text
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/d47f596a95e379ca2d09b8da02cdc0997b17c3a7f7835ffba55ee15363af0afb.png)
+
+```text
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/15c4afee90585bc6b698cf5957a83a5687c0bac2262f00f6c3314e1300748b35.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/751caac198234b2ee7873de616748ffd06cb327678d8385e9fa176cb235b8e93.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
