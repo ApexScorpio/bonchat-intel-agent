@@ -1378,3 +1378,94 @@ TIMI, [2026.12.05 20:23]
 [ Foto ]
 ```
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/6b98b523988a13e14f545c274b5c793bd01e2ab728ae72171b09e904a13bb46e.png)
+
+```text
+TIMI, [2026.12.05 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:17]
+🎉🎉A responsável do Centro de Experiência, Maria, organizou uma atividade presencial, para dar a mais amigos a oportunidade de comunicarem cara a cara, aprenderem uns com os outros, experimentarem pessoalmente as bicicletas partilhadas e conhecerem melhor o modelo de funcionamento e os produtos relacionados da TIMI.
+
+O ambiente no local da atividade foi entusiástico, com todos a participarem ativamente e a comunicarem com empenho. Após conhecerem e experimentarem no local, alguns participantes optaram por comprar dispositivos e juntar-se à TIMI, e adquiriram no local o pacote de boas-vindas para principiantes da loja TIMI.
+
+Esperamos que todos ajam proativamente e tenham a coragem de organizar, para que mais pessoas conheçam a TIMI!
+
+TIMI, [2026.12.05 20:23]
+[ Foto ]
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/84832bbfb4ab9df43d9d6ec4bc1b5587bda436837389f3f0fe10eba08430b50b.png)
+
+```text
+TIMI, [2026.12.05 19:34]
+🌟🌟🌟A agente Madalena, da equipa do Alexey, e os membros da equipa organizaram cuidadosamente uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Com o Natal a aproximar-se, também aproveitaram esta oportunidade, através de uma demonstração presencial, para dar a conhecer a TIMI a mais residentes da vila, permitindo-lhes sentir pessoalmente a conveniência trazida pelas bicicletas partilhadas e as mudanças que a mobilidade verde traz à vida quotidiana.
+
+TIMI, [2026.12.05 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:17]
+🎉🎉A responsável do Centro de Experiência, Maria, organizou uma atividade presencial, para dar a mais amigos a oportunidade de comunicarem cara a cara, aprenderem uns com os outros, experimentarem pessoalmente as bicicletas partilhadas e conhecerem melhor o modelo de funcionamento e os produtos relacionados da TIMI.
+
+O ambiente no local da atividade foi entusiástico, com todos a participarem ativamente e a comunicarem com empenho. Após conhecerem e experimentarem no local, alguns participantes optaram por comprar dispositivos e juntar-se à TIMI, e adquiriram no local o pacote de boas-vindas para principiantes da loja TIMI.
+
+Esperamos que todos ajam proativamente e tenham a coragem de organizar, para que mais pessoas conheçam a TIMI!
+
+TIMI, [2026.12.05 20:23]
+[ Foto ]
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/6903871f430ee8cb9b256227a415cd8f07aa25e1b16ec7bcbc94ec56bb267975.png)
+
+```text
+TIMI, [2026.12.05 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:34]
+🌟🌟🌟A agente Madalena, da equipa do Alexey, e os membros da equipa organizaram cuidadosamente uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Com o Natal a aproximar-se, também aproveitaram esta oportunidade, através de uma demonstração presencial, para dar a conhecer a TIMI a mais residentes da vila, permitindo-lhes sentir pessoalmente a conveniência trazida pelas bicicletas partilhadas e as mudanças que a mobilidade verde traz à vida quotidiana.
+
+TIMI, [2026.12.05 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:17]
+🎉🎉A responsável do Centro de Experiência, Maria, organizou uma atividade presencial, para dar a mais amigos a oportunidade de comunicarem cara a cara, aprenderem uns com os outros, experimentarem pessoalmente as bicicletas partilhadas e conhecerem melhor o modelo de funcionamento e os produtos relacionados da TIMI.
+
+O ambiente no local da atividade foi entusiástico, com todos a participarem ativamente e a comunicarem com empenho. Após conhecerem e experimentarem no local, alguns participantes optaram por comprar dispositivos e juntar-se à TIMI, e adquiriram no local o pacote de boas-vindas para principiantes da loja TIMI.
+
+Esperamos que todos ajam proativamente e tenham a coragem de organizar, para que mais pessoas conheçam a TIMI!
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/78ef28882fb35d7aefacaaa52b352f378220737caafab5fe8d77b730553e47cd.png)
+
+```text
+TIMI, [2026.12.05 19:32]
+🎉🎉🎉O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+
+TIMI, [2026.12.05 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:34]
+🌟🌟🌟A agente Madalena, da equipa do Alexey, e os membros da equipa organizaram cuidadosamente uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Com o Natal a aproximar-se, também aproveitaram esta oportunidade, através de uma demonstração presencial, para dar a conhecer a TIMI a mais residentes da vila, permitindo-lhes sentir pessoalmente a conveniência trazida pelas bicicletas partilhadas e as mudanças que a mobilidade verde traz à vida quotidiana.
+
+TIMI, [2026.12.05 20:14]
+[ Vídeo ]
+```
+
