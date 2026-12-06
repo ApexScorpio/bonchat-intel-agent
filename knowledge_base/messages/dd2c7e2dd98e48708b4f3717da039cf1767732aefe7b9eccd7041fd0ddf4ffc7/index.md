@@ -43,3 +43,54 @@ TIMI, [2026.12.06 18:05]
 [ Vídeo ]
 ```
 
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/6e07fe5799aa50a4febd1ef18c5904d3e8b9e50c5e59348a36ea0e0d77780532.png)
+
+```text
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+👏👏👏Aprender no Centro de Experiência TIMI, conhecer as informações sobre as bicicletas partilhadas, comprar o dispositivo no local para se juntar à equipa e ainda receber um presente especial.
+
+borges, [2026.12.06 18:10]
+Olá a todos, eu sou Borges
+
+Hoje ajudei com sucesso o membro da minha equipa João Pedro a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a meu recomendador Alexandre, Claudilene ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/1f0b91ae73b1d87da7f8fbb0d3c299f4e173673befefc162dc752d2c3a23ef10.png)
+
+```text
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+👏👏👏Aprender no Centro de Experiência TIMI, conhecer as informações sobre as bicicletas partilhadas, comprar o dispositivo no local para se juntar à equipa e ainda receber um presente especial.
+
+borges, [2026.12.06 18:10]
+Olá a todos, eu sou Borges
+
+Hoje ajudei com sucesso o membro da minha equipa João Pedro a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a meu recomendador Alexandre, Claudilene ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
