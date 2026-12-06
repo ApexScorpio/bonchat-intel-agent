@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T19:43:51.487828",
+  "at": "2026-12-06T21:36:21.634788",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -75,7 +75,13 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "read_complete": false,
+      "reason": "erro RuntimeError",
+      "group_header_verified": true,
+      "scan_key": "84c5b3a76e9c383f4a30e68698cd4557f52f68b3d72ee291351e0c60676a987d",
+      "frames": 0,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -300,7 +306,19 @@
       "channel": "Parceiro sénior.",
       "frames": 58,
       "captured_at": "2026-12-06T18:50:53.450698"
+    },
+    {
+      "scan_key": "3e8db03dd0172a5e4b8125ec64b4c7acb92110d40c992b73e2bd983a4a8d02b3",
+      "channel": "TIMI-68",
+      "frames": 8,
+      "captured_at": "2026-12-06T19:44:12.376306"
+    },
+    {
+      "scan_key": "84c5b3a76e9c383f4a30e68698cd4557f52f68b3d72ee291351e0c60676a987d",
+      "channel": "TIMI-68",
+      "frames": 0,
+      "captured_at": "2026-12-06T21:34:52.310429"
     }
   ],
-  "latest_native_commit": "5b341d8d6e844045bc31c087117bbe5bbe03f090"
+  "latest_native_commit": "6a7ca40f6157061b9fec0b3dc5532e0be1df1ed7"
 }
