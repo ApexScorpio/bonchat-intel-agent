@@ -1,0 +1,31 @@
+{
+  "raw_text": "Santiago, [2026.12.03 23:50]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.03 23:50]\r\n[ Foto ]",
+  "raw_sha256": "030eac3ca488829fb369bd69466edc31fd03f6f6e16870cf171736ff0467becd",
+  "native_headers": [
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 0
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 42
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T23:12:53.361532",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.583484100003261,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+  "frame_hash": "6ce020bf00ba8ab3d81001e5ca3b33bda05155770ab1046bbbc416ccaae369c9",
+  "block_id": "15db350fe540a6f83ac1f660b469ef79933b53a662327a28f21c1ba07119f84d",
+  "original_sha256": "7131dd318df775478fe26f023f5b5691ad322a74130bf772129f89ecfcf368a6",
+  "context_image": "knowledge_base/assets/originals/7131dd318df775478fe26f023f5b5691ad322a74130bf772129f89ecfcf368a6.png",
+  "context_image_kind": "conversation_screenshot"
+}

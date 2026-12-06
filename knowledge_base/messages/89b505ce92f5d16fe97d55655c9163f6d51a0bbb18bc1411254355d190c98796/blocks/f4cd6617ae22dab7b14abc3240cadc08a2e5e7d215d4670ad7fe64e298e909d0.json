@@ -1,0 +1,43 @@
+{
+  "raw_text": "Santiago, [2026.12.03 23:50]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.03 23:50]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.03 23:50]\r\nBoa noite, mais um levantamento bem sucedido como sempre desde 2025. TIMI é uma empresa de confiança.\r\n\r\nLopes, [2026.12.03 23:53]\r\n[ Foto ]",
+  "raw_sha256": "dcef46e4723f3f67f9be071aaaf42db1f51f054d3288089cc0fdd95a52bb10e7",
+  "native_headers": [
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 0
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 42
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 84
+    },
+    {
+      "author": "Lopes",
+      "date": "2026-12-03",
+      "time": "23:53",
+      "offset": 219
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T23:12:41.651394",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.405827099981252,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+  "frame_hash": "4d5aa56236836d0e0b09e74d4f2638dde8c18a63f9905faf8bdccc3d493c6712",
+  "block_id": "f4cd6617ae22dab7b14abc3240cadc08a2e5e7d215d4670ad7fe64e298e909d0",
+  "original_sha256": "d8db7fe4d7bcc642dcce25687e4aed03670bf84444d1f4ab1009df6af40745e6",
+  "context_image": "knowledge_base/assets/originals/d8db7fe4d7bcc642dcce25687e4aed03670bf84444d1f4ab1009df6af40745e6.png",
+  "context_image_kind": "conversation_screenshot"
+}
