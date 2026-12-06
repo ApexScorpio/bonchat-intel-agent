@@ -129,3 +129,75 @@ TIMI--NO.08, [2026.12.06 16:42]
 [ Vídeo ]
 ```
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/d3728e051d29d166672020d9bf4eab791b26de0d2e3d713fd6d34fbd9863ffa3.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/6bc9faa1eec4842a1e3081d37dbe322db05d24c0699e1ce764e3b950de75fccd.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/d3728e051d29d166672020d9bf4eab791b26de0d2e3d713fd6d34fbd9863ffa3.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/6bc9faa1eec4842a1e3081d37dbe322db05d24c0699e1ce764e3b950de75fccd.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+```
+
