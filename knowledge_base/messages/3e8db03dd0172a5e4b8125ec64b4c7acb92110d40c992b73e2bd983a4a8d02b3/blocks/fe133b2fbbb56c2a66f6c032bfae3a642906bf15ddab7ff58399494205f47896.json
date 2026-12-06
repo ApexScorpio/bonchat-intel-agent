@@ -1,0 +1,43 @@
+{
+  "raw_text": "So, [2026.12.06 19:36]\r\n[ Foto ]\r\n\r\nSo, [2026.12.06 19:36]\r\nCompra do pacote de boas-vindas do novo parceiro concluída. 😊👍\r\n\r\nCarlos, [2026.12.06 19:39]\r\n[ Vídeo ]\r\n\r\nDenis Cabral, [2026.12.06 19:40]\r\n[ Foto ]",
+  "raw_sha256": "0e18a1cc40f442995caa9bc205e07b54fbf6f242865a022ada81b85a7eac99d5",
+  "native_headers": [
+    {
+      "author": "So",
+      "date": "2026-12-06",
+      "time": "19:36",
+      "offset": 0
+    },
+    {
+      "author": "So",
+      "date": "2026-12-06",
+      "time": "19:36",
+      "offset": 36
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-06",
+      "time": "19:39",
+      "offset": 126
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-06",
+      "time": "19:40",
+      "offset": 167
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-06T19:44:55.669344",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.165532999963034,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "3e8db03dd0172a5e4b8125ec64b4c7acb92110d40c992b73e2bd983a4a8d02b3",
+  "frame_hash": "16bc17a9cb202ff305b5091ce151460dda00e586b35c25e8d1923349ac4e8059",
+  "block_id": "fe133b2fbbb56c2a66f6c032bfae3a642906bf15ddab7ff58399494205f47896",
+  "original_sha256": "400a6df3616a2341ac36959e9092cb02d711e80d062eb4b60f465d1da8cef45c",
+  "context_image": "knowledge_base/assets/originals/400a6df3616a2341ac36959e9092cb02d711e80d062eb4b60f465d1da8cef45c.png",
+  "context_image_kind": "conversation_screenshot"
+}
