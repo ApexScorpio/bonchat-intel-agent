@@ -879,3 +879,162 @@ Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
 Juntos somos mais fortes! 💪
 ```
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/05da1f855d040d02f68fd48fe80c28b8bfa369609d2a40dfc60f0fda411c8ae4.png)
+
+```text
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+
+TIMI, [2026.12.06 18:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/63bd7139f0c7261d77d9429d21d8aa2aa6e0aec8938ca16fe2e1fdeb47d93547.png)
+
+```text
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+
+TIMI, [2026.12.06 18:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/05dcac2dfd2ae253f0ea74864fb68279ef9f849c3e962e3bc7c45423dc212849.png)
+
+```text
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+
+TIMI, [2026.12.06 18:47]
+[ Vídeo ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/97bf9746dffb0f1d7ba657e59a456d27cc8bbbf66f272dc228bd53ddbf38c821.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/5bb08ea667cf3268653be152df28a3878b44caa56da4546635f15b3b5e62ce8e.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/9aeeb7a7e6d57d9f997c46be20842ce39c683baf7c49ac43404297de9abd22d0.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+```
+
