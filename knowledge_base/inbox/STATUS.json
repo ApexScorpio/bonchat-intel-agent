@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:08:29.687792",
+  "at": "2026-12-06T18:09:32.217942",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
   "target_date": "2026-12-05",
@@ -60,7 +60,7 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "TIMI-68": {
       "complete": false,
