@@ -884,3 +884,78 @@ Moura, [2026.12.05 00:26]
 [ Foto ]
 ```
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/1c42666c5c304bd56e5d37549c33c929962aa77acc51e9b6692dc0926fbccaec.png)
+
+```text
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+
+Rhayssa, [2026.12.04 23:40]
+Obrigada Theodore, obrigada TIMI! Mais um levantamento concluído 💪🏽
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/7157835dbed7031732978a510073056ba859c9d2970c85f4f4d44628f3336181.png)
+
+```text
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+
+Rhayssa, [2026.12.04 23:40]
+Obrigada Theodore, obrigada TIMI! Mais um levantamento concluído 💪🏽
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/aa1b2f8eecd3c4072a06e2d8a30c79988bcde86a6f6b6908039129dc9b27465d.png)
+
+```text
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/41ffae50a67b0c2eb9cc26b2d53e6f01ada4cad376b3cc156c3bbf50a5433510.png)
+
+```text
+Jhonatan, [2026.12.04 19:57]
+entendido
+
+Inês Duarte, [2026.12.04 20:37]
+Está bem
+
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+```
+
