@@ -104,3 +104,22 @@ TIMI, [2026.12.06 12:13]
 [ Foto ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/d312d544f12a7c108f6f04bad146f315862b9064eff7b9e538e965397b8575c0.png)
+
+```text
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+```
+
