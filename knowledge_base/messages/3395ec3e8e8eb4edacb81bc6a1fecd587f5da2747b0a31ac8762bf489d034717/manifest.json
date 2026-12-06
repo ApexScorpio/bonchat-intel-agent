@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "scan_key": "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
+  "channel": "Grupo de reuniões",
+  "captured_at": "2026-12-06T00:01:17.084522",
+  "coverage": {
+    "complete": false,
+    "reason": "erro RuntimeError",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-09-16"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "9283407f1d14089ba5040f656fc8103a77f055a582bbe49435dc00a13b75e025",
+      "file": "blocks/9283407f1d14089ba5040f656fc8103a77f055a582bbe49435dc00a13b75e025.json",
+      "raw_sha256": "31a1365d7be7f9ae445c62e72d2978cd11ec1001116b2462575a452b54ac3aa4",
+      "frame_hash": "4611f579bb92fb2e55b8050536ff8c2ba6f29d2a4bd6f3ea61255856c4f07616"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "4611f579bb92fb2e55b8050536ff8c2ba6f29d2a4bd6f3ea61255856c4f07616",
+      "original_sha256": "c8fd1a61a698c10f11e55f6d87c5acb3999b1d0c5c1185b91c29edae3e09d336",
+      "image": "knowledge_base/assets/originals/c8fd1a61a698c10f11e55f6d87c5acb3999b1d0c5c1185b91c29edae3e09d336.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "native_errors": []
+}
