@@ -560,3 +560,54 @@ Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam
 Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/555d07b774e0846688389937d7fae2b64b61a96963d91223757a3ae01767a498.png)
+
+```text
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+
+Preciosa Correia, [2026.12.05 21:47]
+👍
+
+Rhayssa, [2026.12.05 22:52]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/23db558cb33723c9046ccef4762a4c5ed3a822b89d8dfba567b77edf2ee1413d.png)
+
+```text
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+
+Preciosa Correia, [2026.12.05 21:47]
+👍
+
+Rhayssa, [2026.12.05 22:52]
+[ Vídeo ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/6abe4ce22fbb0681ab9d44562be93384dd320f9cffac524d86c05db62136926a.png)
+
+```text
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+```
+
