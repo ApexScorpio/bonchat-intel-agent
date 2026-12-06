@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T08:49:51.579297",
+  "at": "2026-12-06T09:54:09.316338",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -32,7 +32,12 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "erro RuntimeError",
+      "draft_exported": false,
+      "native_published": true,
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310/index.md",
+      "remote_commit": "38de977b20686a8c212a1607bc4cf2b432ff7d31"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -40,26 +45,27 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     }
   },
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a"
+    "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a",
+    "b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -202,12 +208,6 @@
       "captured_at": "2026-12-06T00:01:17.084522"
     },
     {
-      "scan_key": "b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310",
-      "channel": "TIMI-NeWs",
-      "frames": 4,
-      "captured_at": "2026-12-06T00:01:59.385539"
-    },
-    {
       "scan_key": "238a84db94981e119f85537f353f3bbb909fe6a92edb2c9410d8b6434ce701fd",
       "channel": "TIMI Mall",
       "frames": 1,
@@ -216,7 +216,7 @@
     {
       "scan_key": "ff976201f969c4a69db3bf49bdaeaa309569590d00fdcdd344dd0ce99404b06d",
       "channel": "TIMI-68",
-      "frames": 5,
+      "frames": 6,
       "captured_at": "2026-12-06T00:04:31.105225"
     },
     {
@@ -230,7 +230,13 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 1,
       "captured_at": "2026-12-06T08:49:41.470860"
+    },
+    {
+      "scan_key": "45315a9953d75a0f5d9f712f8c7081268f2624a530c39da62de2a9a0a6bb4aea",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 1,
+      "captured_at": "2026-12-06T08:56:06.989095"
     }
   ],
-  "latest_native_commit": "959d9f8acc18d1b4f986dc15db307f7d048138a1"
+  "latest_native_commit": "38de977b20686a8c212a1607bc4cf2b432ff7d31"
 }
