@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "scan_key": "3d191808eb96f921fd7b52c30b2acf59cf42a7b38f23bba6582bdfe3d7d5efcc",
+  "channel": "TIMI-NeWs",
+  "collector_version": 4,
+  "purpose": null,
+  "captured_at": "2026-12-06T21:55:11.801602",
+  "coverage": {
+    "complete": false,
+    "reason": "duas vistas copiadas integralmente e ligadas por prova nativa; continuar ate 2026-12-02",
+    "hashes": [],
+    "group_header_verified": true,
+    "text_source": "bonchat_native_copy",
+    "resume_frame_hash": "3fd8b0d7ab0b308385eefc5b295908483b4eb50bc51759d22614ea98f34c8a9e",
+    "native_dates": [
+      "2026-12-06"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "94af66fe3afea2cb1a9a89942fdcaa830b6e0285328a8d15c41a2ea6adb6114d",
+      "file": "blocks/94af66fe3afea2cb1a9a89942fdcaa830b6e0285328a8d15c41a2ea6adb6114d.json",
+      "raw_sha256": "5ddd3de8d48cd4cbbdae9be65fd0e5772cc7ea0b94d248cc2f54b4684cb91df5",
+      "frame_hash": "74dc7891b5f9dcc7ecbdd4b47b625adb906243c6352098b1e0a8e8cecb70b30e"
+    },
+    {
+      "block_id": "8fe393e0b99e0d0292bb1b9a750199ae5becbcef0d198d67dab429097dc7611d",
+      "file": "blocks/8fe393e0b99e0d0292bb1b9a750199ae5becbcef0d198d67dab429097dc7611d.json",
+      "raw_sha256": "49dfa9976bce980edd84696716695887c6889322399257bd60cde91049e0d1b6",
+      "frame_hash": "3fd8b0d7ab0b308385eefc5b295908483b4eb50bc51759d22614ea98f34c8a9e"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "74dc7891b5f9dcc7ecbdd4b47b625adb906243c6352098b1e0a8e8cecb70b30e",
+      "original_sha256": "0d0c7d633c8585b6e3c6005b2cbc0038e50efdb9f188cd6fde59565172d87904",
+      "image": "knowledge_base/assets/originals/0d0c7d633c8585b6e3c6005b2cbc0038e50efdb9f188cd6fde59565172d87904.png"
+    },
+    {
+      "frame_hash": "3fd8b0d7ab0b308385eefc5b295908483b4eb50bc51759d22614ea98f34c8a9e",
+      "original_sha256": "6dcf621dbab3036404f4cf79fba94122f4550fe619b8ab724c01747f4dca38e3",
+      "image": "knowledge_base/assets/originals/6dcf621dbab3036404f4cf79fba94122f4550fe619b8ab724c01747f4dca38e3.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "native_errors": []
+}
