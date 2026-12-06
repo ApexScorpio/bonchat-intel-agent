@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T17:54:45.555726",
+  "at": "2026-12-06T17:56:41.981387",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
   "target_date": "2026-12-05",
@@ -38,45 +38,39 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "draft_exported": false,
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/8b75dafb66c2dea8dbb846ce3d925e2b06ada51e87fe638095a8c2f4a252c69e/index.md",
-      "remote_commit": "df96e6caefdaf6e82f15007b967d4620b84ad42b"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a",
-    "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43",
-    "8b75dafb66c2dea8dbb846ce3d925e2b06ada51e87fe638095a8c2f4a252c69e"
+    "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -247,7 +241,12 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 1,
       "captured_at": "2026-12-06T08:56:06.989095"
+    },
+    {
+      "scan_key": "8b75dafb66c2dea8dbb846ce3d925e2b06ada51e87fe638095a8c2f4a252c69e",
+      "channel": "TIMI-NeWs",
+      "frames": 8,
+      "captured_at": "2026-12-06T17:42:03.995277"
     }
-  ],
-  "latest_native_commit": "df96e6caefdaf6e82f15007b967d4620b84ad42b"
+  ]
 }
