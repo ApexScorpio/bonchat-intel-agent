@@ -401,3 +401,55 @@ Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado 
 No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/5d07058f9266b30179d3c74bc3a592f5a8d63c5b8eba8396fd88e9c1b6c6ec50.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/836f3e8a5c84d1eba4ecbb3e8654732a1b0c9b65022dba627eb6651ae110b645.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/cbca54fdf5885428487677fe5beadb57ffae32b55cf3e35faf572d95219d5831.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
