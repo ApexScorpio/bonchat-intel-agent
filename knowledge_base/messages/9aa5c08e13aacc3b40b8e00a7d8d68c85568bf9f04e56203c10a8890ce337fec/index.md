@@ -18,3 +18,124 @@ TIMI, [2026.12.06 19:21]
 Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/2e91a791fcc53dfb8bd5ee444b415caef0994ab4ada033346c93ad30666f1910.png)
+
+```text
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/8c328cb5bb255b050953de70988eb293ff29d6423e2d60e112d57249d577b952.png)
+
+```text
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/3a7574fcf32e6f8949de32724cbe67a903db7a7a52c35597c03b4aecb80f6cbd.png)
+
+```text
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/8bc29a51becb25dddab26fa54e29c2195a43029f918076f30a20d4e3257a8ad3.png)
+
+```text
+TIMI, [2026.12.06 18:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/93c26130b20767ddf38228e49d5a380e408bc4a092fb37eeff11616ee972ef53.png)
+
+```text
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+
+TIMI, [2026.12.06 18:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+```
+
