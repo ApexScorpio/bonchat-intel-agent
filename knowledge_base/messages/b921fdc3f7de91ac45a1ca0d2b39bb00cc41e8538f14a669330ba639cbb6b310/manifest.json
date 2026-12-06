@@ -5,7 +5,7 @@
   "captured_at": "2026-12-06T00:01:59.385539",
   "coverage": {
     "complete": false,
-    "reason": "erro RuntimeError",
+    "reason": "leitura interrompida",
     "hashes": [],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
@@ -16,6 +16,12 @@
   "native_text_complete": false,
   "complete": false,
   "blocks": [
+    {
+      "block_id": "a244e62c0d17288f327c43423a360116d21776cc0dafcf85328586ba8d26e5b2",
+      "file": "blocks/a244e62c0d17288f327c43423a360116d21776cc0dafcf85328586ba8d26e5b2.json",
+      "raw_sha256": "536382d9249b9e9ffb8676c91c3c21ab2a93fbeaeab5a954deb6b60609365270",
+      "frame_hash": "2a565acf702d71ced32393b87e0371b142f252161c8a1d41a8206f5f23069f3f"
+    },
     {
       "block_id": "a244e62c0d17288f327c43423a360116d21776cc0dafcf85328586ba8d26e5b2",
       "file": "blocks/a244e62c0d17288f327c43423a360116d21776cc0dafcf85328586ba8d26e5b2.json",
