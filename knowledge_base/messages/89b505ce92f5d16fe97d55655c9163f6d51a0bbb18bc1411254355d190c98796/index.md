@@ -1683,3 +1683,111 @@ RBP, [2026.12.03 21:50]
 [ Vídeo ]
 ```
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/4b77bcc0bb2db94766b94227ae3d04fff47e8a8bb2b754da5b675ce8c6c5c90e.png)
+
+```text
+Moura, [2026.12.03 17:18]
+Olá a todos, eu sou o José Manuel Moura 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada a Andreia a ser promovido a Elite SS
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.03 17:18]
+[ Foto ]
+
+Jhonatan, [2026.12.03 17:20]
+já fiz o envio chefe .
+
+Bica, [2026.12.03 17:53]
+[ Vídeo ]
+
+Esteves, [2026.12.03 18:45]
+eu só consigo amanhã, estou no trabalho e só saio às 4h da manhã
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/a9f3c778ff6dcc930e55b5853ebacf9e3fe29e7e75697ea68af7d57aed182c02.png)
+
+```text
+Theodore, [2026.12.03 15:36]
+Preciso que todos gravem um vídeo para mim. No vídeo, expliquem as regras da promoção atual — na qual, ao depositar 100 dólares, é possível utilizar equipamento T4 durante três dias e ganhar 90 dólares — e mencionem também o prolongamento do evento até ao dia 12. Destaquem os benefícios e informem que os levantamentos são processados ​​e creditados até 30 minutos. Oferecerei uma recompensa por cada vídeo enviado. Por favor, certifiquem-se de que isto está concluído até ao final do dia de hoje.
+
+Theodore, [2026.12.03 15:51]
+O vídeo precisa de ser gravado hoje. Os agentes que tiverem tempo precisam de resolver isto o mais rapidamente possível.
+
+Moura, [2026.12.03 17:18]
+Olá a todos, eu sou o José Manuel Moura 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada a Andreia a ser promovido a Elite SS
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.03 17:18]
+[ Foto ]
+
+Jhonatan, [2026.12.03 17:20]
+já fiz o envio chefe .
+
+Bica, [2026.12.03 17:53]
+[ Vídeo ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/bc8e2577324bc1959599fb3d1f32477047ae5d0dcfd49290f17032e73830e4e4.png)
+
+```text
+Theodore, [2026.12.03 15:36]
+Preciso que todos gravem um vídeo para mim. No vídeo, expliquem as regras da promoção atual — na qual, ao depositar 100 dólares, é possível utilizar equipamento T4 durante três dias e ganhar 90 dólares — e mencionem também o prolongamento do evento até ao dia 12. Destaquem os benefícios e informem que os levantamentos são processados ​​e creditados até 30 minutos. Oferecerei uma recompensa por cada vídeo enviado. Por favor, certifiquem-se de que isto está concluído até ao final do dia de hoje.
+
+Theodore, [2026.12.03 15:51]
+O vídeo precisa de ser gravado hoje. Os agentes que tiverem tempo precisam de resolver isto o mais rapidamente possível.
+
+Moura, [2026.12.03 17:18]
+Olá a todos, eu sou o José Manuel Moura 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada a Andreia a ser promovido a Elite SS
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.03 17:18]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/89e42aeeb35eee74b86c3cf5b3c6b27e87269b18296fb773e563f8bb51c86e16.png)
+
+```text
+Tania Martins, [2026.12.03 14:47]
+sim estou a atualizar porque houve entradas e ainda não tive com os parceiros.
+
+Solange, [2026.12.03 15:18]
+Exato , esse mapa precisa estar sempre a ser atualizado .
+
+Theodore, [2026.12.03 15:36]
+Preciso que todos gravem um vídeo para mim. No vídeo, expliquem as regras da promoção atual — na qual, ao depositar 100 dólares, é possível utilizar equipamento T4 durante três dias e ganhar 90 dólares — e mencionem também o prolongamento do evento até ao dia 12. Destaquem os benefícios e informem que os levantamentos são processados ​​e creditados até 30 minutos. Oferecerei uma recompensa por cada vídeo enviado. Por favor, certifiquem-se de que isto está concluído até ao final do dia de hoje.
+
+Theodore, [2026.12.03 15:51]
+O vídeo precisa de ser gravado hoje. Os agentes que tiverem tempo precisam de resolver isto o mais rapidamente possível.
+
+Moura, [2026.12.03 17:18]
+Olá a todos, eu sou o José Manuel Moura 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada a Andreia a ser promovido a Elite SS
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
