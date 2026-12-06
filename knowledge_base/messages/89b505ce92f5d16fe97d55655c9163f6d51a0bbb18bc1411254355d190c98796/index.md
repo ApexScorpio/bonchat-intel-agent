@@ -611,3 +611,99 @@ Rhayssa, [2026.12.05 21:46]
 [ Foto ]
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/6f66aa1ab7daf66ff535cbd377a31f06f46969e7853ce7b9811116fb654afd31.png)
+
+```text
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/417905f4fba792aa7d9a8a3072ce83781295e9a86afb69d569e0b28f34139a17.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+
+Tania Martins, [2026.12.05 20:58]
+obrigada Theodore, já enviei
+
+Rhayssa, [2026.12.05 21:46]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/ad351d92a9ffc1454f3c2e53a69186eb47852ac29ea4d6a621c2c51213d524ea.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Paula Silva, [2026.12.05 20:00]
+ja mandei
+
+Rhayssa, [2026.12.05 20:53]
+Já foi enviado! 🤗
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/71e827c674419e03f3386a64d3506508245f1acdc0771eec99ca4aaab8993c71.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+```
+
