@@ -1,0 +1,43 @@
+{
+  "raw_text": "Solange, [2026.12.04 20:40]\r\n[ Vídeo ]\r\n\r\nSolange, [2026.12.04 20:44]\r\nSorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .\r\n\r\nRui Santos, [2026.12.04 20:45]\r\nboa noite\r\n\r\nRhayssa, [2026.12.04 23:40]\r\n[ Foto ]",
+  "raw_sha256": "493219a062499144b92c596bfb4d3d8685dac656ca44482de491119806fcb7d3",
+  "native_headers": [
+    {
+      "author": "Solange",
+      "date": "2026-12-04",
+      "time": "20:40",
+      "offset": 0
+    },
+    {
+      "author": "Solange",
+      "date": "2026-12-04",
+      "time": "20:44",
+      "offset": 42
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-04",
+      "time": "20:45",
+      "offset": 151
+    },
+    {
+      "author": "Rhayssa",
+      "date": "2026-12-04",
+      "time": "23:40",
+      "offset": 196
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T19:01:31.799650",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.1392068000277504,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "69f15b8fa3fd9947cef4975e840b7967d35abb9ad10e8e81fbd98f1d3fd2760a",
+  "frame_hash": "9e235f9def2848bc3f0c56a43b7aa1b333d7e2bc1410122d4a3eb1f5908c76c8",
+  "block_id": "750e6fc23443cc545594f3f3e3180ff014cff998f203f427f9402cc7eb56b755",
+  "original_sha256": "6c12b5927258f0e960c80bf35157399f36940e46a72e25f86336ea23e560e95b",
+  "context_image": "knowledge_base/assets/originals/6c12b5927258f0e960c80bf35157399f36940e46a72e25f86336ea23e560e95b.png",
+  "context_image_kind": "conversation_screenshot"
+}

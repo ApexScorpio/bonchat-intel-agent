@@ -499,3 +499,123 @@ Moura, [2026.12.05 00:26]
 [ Foto ]
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/dd808b670b9988e9a417cf7622fb670e519a59d217958ae4cf97b096b2b906dc.png)
+
+```text
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+
+Rhayssa, [2026.12.04 23:40]
+Obrigada Theodore, obrigada TIMI! Mais um levantamento concluído 💪🏽
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/6c12b5927258f0e960c80bf35157399f36940e46a72e25f86336ea23e560e95b.png)
+
+```text
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/42a804e93df42bff068f82c516f4fc552af3aea33014849a81ad73319778d738.png)
+
+```text
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+
+Jhonatan, [2026.12.04 19:57]
+entendido
+
+Inês Duarte, [2026.12.04 20:37]
+Está bem
+
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/3ff50e4706bd2fec108b4d9681710a647779e404a3ddd0c919b76b46b57fc95d.png)
+
+```text
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+
+Jhonatan, [2026.12.04 19:57]
+entendido
+
+Inês Duarte, [2026.12.04 20:37]
+Está bem
+
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/234fff5a3733d074f9ea8d1a23abc2680f7ee90eae5f9fcfead4247ef23f01c6.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+
+Jhonatan, [2026.12.04 19:57]
+entendido
+
+Inês Duarte, [2026.12.04 20:37]
+Está bem
+
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+```
+
