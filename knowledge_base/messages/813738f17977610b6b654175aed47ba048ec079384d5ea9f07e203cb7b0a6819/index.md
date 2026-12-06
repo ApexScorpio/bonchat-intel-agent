@@ -364,3 +364,87 @@ TIMI, [2026.12.06 11:20]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/85439303038d9335dedee5264cceb494c005c927f8ef4b025d96704f1f4566ff.png)
+
+```text
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/7b18c13a44fe28f0deb1d297102877bd60cb6eecb561348cca13b850395ffb3f.png)
+
+```text
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/e22edb6df83ff8be7c488de5a18dc8813904be1acb49b73fe97dc71a5c18cbdf.png)
+
+```text
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/4945e3ebdc5f3def2da94a8e549915c1d11167f3ac7e4f46c0abdc15b0e9c00b.png)
+
+```text
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+```
+
