@@ -947,3 +947,96 @@ Endereço no Google: https://maps.app.goo.gl/MQ59SBtT8ntysCMy8
 Região: Brasil
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/4033225da3497f265ab11eb85f726a75587ffdb7f017acd4af978404086236b3.png)
+
+```text
+TIMI, [2026.12.05 20:26]
+Estação Sabor
+
+Nome: Estação Sabor/ TIMI1008
+
+Endereço no Google: https://maps.app.goo.gl/VwPL9fV331giWv5n8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Indrid Couto Studio
+
+Nome: Indrid Couto Studio TIMI 939
+
+Endereço no Google: https://maps.app.goo.gl/A6tbcNtmWrtdKYLn8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/09d5434db220bd6b5a5636f581d41d59302795275bf807eb186e4eca6f2db93e.png)
+
+```text
+TIMI, [2026.12.05 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:26]
+Estação Sabor
+
+Nome: Estação Sabor/ TIMI1008
+
+Endereço no Google: https://maps.app.goo.gl/VwPL9fV331giWv5n8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Indrid Couto Studio
+
+Nome: Indrid Couto Studio TIMI 939
+
+Endereço no Google: https://maps.app.goo.gl/A6tbcNtmWrtdKYLn8
+
+Região: Brasil
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/e5e4a0077a5e0bcb105e82ee5bb1fcdec329ddd8ad47761850e6d3cfcd9e71ce.png)
+
+```text
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Lilisorveteacai
+
+Nome: Lilisorveteacai TIMI-1040
+
+Endereço no Google: https://maps.app.goo.gl/XEzzVSHTotJ5H3nz5
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:26]
+Estação Sabor
+
+Nome: Estação Sabor/ TIMI1008
+
+Endereço no Google: https://maps.app.goo.gl/VwPL9fV331giWv5n8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+```
+
