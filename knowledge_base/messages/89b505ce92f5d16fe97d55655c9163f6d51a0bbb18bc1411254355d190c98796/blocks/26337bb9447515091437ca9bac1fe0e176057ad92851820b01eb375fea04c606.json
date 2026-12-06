@@ -1,0 +1,43 @@
+{
+  "raw_text": "Bica, [2026.12.03 23:02]\r\n👍\r\n\r\nLilia, [2026.12.03 23:43]\r\nEu também vou fazer amanhã\r\n\r\nSantiago, [2026.12.03 23:50]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.03 23:50]\r\n[ Foto ]",
+  "raw_sha256": "8f271fff2ca9ed7011965894d0d05c3c44f8774b4cf27c82dd9c1ba939a9c68b",
+  "native_headers": [
+    {
+      "author": "Bica",
+      "date": "2026-12-03",
+      "time": "23:02",
+      "offset": 0
+    },
+    {
+      "author": "Lilia",
+      "date": "2026-12-03",
+      "time": "23:43",
+      "offset": 31
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 88
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 130
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T23:13:32.542543",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4175466999877244,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+  "frame_hash": "1461ac7b189ae3e966cf86b6c1875b3b209f06b94a1ddf248146be4791699d56",
+  "block_id": "26337bb9447515091437ca9bac1fe0e176057ad92851820b01eb375fea04c606",
+  "original_sha256": "e096e04890bd3af600a5bf8f20fbdec057973421f7fae27b570c040f0a2e7d6d",
+  "context_image": "knowledge_base/assets/originals/e096e04890bd3af600a5bf8f20fbdec057973421f7fae27b570c040f0a2e7d6d.png",
+  "context_image_kind": "conversation_screenshot"
+}
