@@ -707,3 +707,45 @@ Theodore, [2026.12.05 19:57]
 Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/384ed4b48066ede15ce6df57160e0f5a63d2ba47f339e455e5d9c4d3e0ffa17c.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/686728ffe4f5e08030e53bbad0bf1c63f6606392f5c39eca4c10720bb7faaf07.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
