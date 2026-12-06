@@ -108,3 +108,24 @@ TIMI, [2026.12.06 12:13]
 [ Vídeo ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/c02472eefcdbe77ffdc1b86d529bf6f3ac0a4468ba62d7b66efe87625779d259.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+```
+
