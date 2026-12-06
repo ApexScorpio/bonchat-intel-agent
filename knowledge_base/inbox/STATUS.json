@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:34:39.189434",
+  "at": "2026-12-06T18:35:41.379169",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -56,7 +56,7 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
