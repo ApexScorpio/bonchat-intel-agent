@@ -2294,3 +2294,84 @@ Santiago, [2026.12.02 18:52]
 Sim
 ```
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/18eb8a91af6da1484f43c571d2a272fc864ae80e6748c9cec3c27ab88f4b78d8.png)
+
+```text
+Theodore, [2026.12.02 10:37]
+Caros responsáveis, por favor transmitam atempadamente a informação da campanha às equipas. Hoje é o último dia da campanha de 100 dólares. Contactem proativamente os membros que foram convidados a registar-se anteriormente e que têm interesse em saber mais, apresentem com paciência as regras da campanha e as condições de participação, e ajudem os parceiros interessados a compreender o processo de carregamento de 100 dólares e a organização da experiência de três dias com o dispositivo T4.
+
+Santiago, [2026.12.02 10:49]
+👍
+
+Rhayssa, [2026.12.02 10:54]
+Transmitido 🫡
+
+Preciosa Correia, [2026.12.02 10:55]
+todos bem informados
+
+Jhonatan, [2026.12.02 11:05]
+acabei de ajudar um parceiro a depositar os 100 dólares com sucesso para o período de experiência com a T4 , a receber 90 dólares no período,. ao fim da experiência irá se tornar parceiro oficial .
+
+Alexandre Souza - Brasil, [2026.12.02 11:37]
+hoje vou conseguir vender mais 3 bicicletas, essa promoção alavancou muito muito as vendas, obrigado theodore
+
+Frank, [2026.12.02 15:21]
+é verdade
+
+Theodore, [2026.12.02 18:16]
+Todos já avisaram os membros da equipa para participarem na reunião do Jonathan desta noite?
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/536e9dc7d46772d22f1a28a3d5b6c7a0f288412671781a2bfb3540dfd43e1f99.png)
+
+```text
+Theodore, [2026.12.02 10:37]
+Caros responsáveis, por favor transmitam atempadamente a informação da campanha às equipas. Hoje é o último dia da campanha de 100 dólares. Contactem proativamente os membros que foram convidados a registar-se anteriormente e que têm interesse em saber mais, apresentem com paciência as regras da campanha e as condições de participação, e ajudem os parceiros interessados a compreender o processo de carregamento de 100 dólares e a organização da experiência de três dias com o dispositivo T4.
+
+Santiago, [2026.12.02 10:49]
+👍
+
+Rhayssa, [2026.12.02 10:54]
+Transmitido 🫡
+
+Preciosa Correia, [2026.12.02 10:55]
+todos bem informados
+
+Jhonatan, [2026.12.02 11:05]
+acabei de ajudar um parceiro a depositar os 100 dólares com sucesso para o período de experiência com a T4 , a receber 90 dólares no período,. ao fim da experiência irá se tornar parceiro oficial .
+
+Alexandre Souza - Brasil, [2026.12.02 11:37]
+hoje vou conseguir vender mais 3 bicicletas, essa promoção alavancou muito muito as vendas, obrigado theodore
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/f7a1b28a185b62126ed9aad88a536aae9b89b4c115fd79c8edd3d8fa08240a88.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.01 23:42]
+Olá a todos, eu sou Nuno Ferreira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Paula Ferreira a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos meus parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏 carrega Turma TIMI
+
+Theodore, [2026.12.02 10:37]
+Caros responsáveis, por favor transmitam atempadamente a informação da campanha às equipas. Hoje é o último dia da campanha de 100 dólares. Contactem proativamente os membros que foram convidados a registar-se anteriormente e que têm interesse em saber mais, apresentem com paciência as regras da campanha e as condições de participação, e ajudem os parceiros interessados a compreender o processo de carregamento de 100 dólares e a organização da experiência de três dias com o dispositivo T4.
+
+Santiago, [2026.12.02 10:49]
+👍
+
+Rhayssa, [2026.12.02 10:54]
+Transmitido 🫡
+
+Preciosa Correia, [2026.12.02 10:55]
+todos bem informados
+```
+
