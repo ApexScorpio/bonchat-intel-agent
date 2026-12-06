@@ -301,3 +301,86 @@ TIMI, [2026.12.06 12:13]
 [ Vídeo ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/b2ef241a51903cc2363ab315fba28946372bcf38e3e88d5cfe8599d64926ac27.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/fe07e07c6d641ac26c12267c6b74d8a730586c93eac665b637435469cb228394.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/16dc380bf51a6df0688d3d5c4cef14654e907416dd2c1c1489a3702bf47ae264.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/ed20eda89594248d8c3915d2a81189c8b9e2dbe427424e782dfe9a0c450c7926.png)
+
+```text
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/85439303038d9335dedee5264cceb494c005c927f8ef4b025d96704f1f4566ff.png)
+
+```text
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
