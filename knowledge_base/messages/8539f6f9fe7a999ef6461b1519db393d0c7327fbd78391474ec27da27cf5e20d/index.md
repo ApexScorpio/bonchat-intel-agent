@@ -656,3 +656,54 @@ TIMI, [2026.12.06 12:13]
 [ Vídeo ]
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/87cc29290ab74b96f0397a96d1cdd25eb60f50fdff10666d49a3b85ecda32130.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/8e4711d70cc3e89a4c4a590381e20e43039a1ec6cbbf43be0ee72c49c1e6b84d.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/87cc29290ab74b96f0397a96d1cdd25eb60f50fdff10666d49a3b85ecda32130.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+```
+
