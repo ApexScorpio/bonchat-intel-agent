@@ -1040,3 +1040,114 @@ TIMI, [2026.12.05 20:27]
 [ Vídeo ]
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/93c707c853daa4bc9279e4988983e76155e4d4ce953178e78e06901fae6db511.png)
+
+```text
+TIMI, [2026.12.05 20:25]
+Rafaela Miguel fotógrafa
+
+Nome: Rafaela Miguel fotógrafa/ TIMI N0.1063
+
+Endereço no Google: https://maps.app.goo.gl/5tDRUnugPrAV2yLD6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Lilisorveteacai
+
+Nome: Lilisorveteacai TIMI-1040
+
+Endereço no Google: https://maps.app.goo.gl/XEzzVSHTotJ5H3nz5
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:26]
+Estação Sabor
+
+Nome: Estação Sabor/ TIMI1008
+
+Endereço no Google: https://maps.app.goo.gl/VwPL9fV331giWv5n8
+
+Região: Brasil
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/2e5a06d0721fb684564a08671fbe349d179cece5705fea922048e0aad7980def.png)
+
+```text
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Rafaela Miguel fotógrafa
+
+Nome: Rafaela Miguel fotógrafa/ TIMI N0.1063
+
+Endereço no Google: https://maps.app.goo.gl/5tDRUnugPrAV2yLD6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Lilisorveteacai
+
+Nome: Lilisorveteacai TIMI-1040
+
+Endereço no Google: https://maps.app.goo.gl/XEzzVSHTotJ5H3nz5
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:26]
+[ Vídeo ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/cc318bb5b3152da427fedf46d9ee90846b36cedda901727a662fabb958836186.png)
+
+```text
+TIMI, [2026.12.05 20:24]
+R&C distribuidora de bebidas
+
+Nome: R&C distribuidora de bebidas TIMI-1042
+
+Endereço no Google: https://maps.app.goo.gl/faL6h14VR1vqdbEf7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Rafaela Miguel fotógrafa
+
+Nome: Rafaela Miguel fotógrafa/ TIMI N0.1063
+
+Endereço no Google: https://maps.app.goo.gl/5tDRUnugPrAV2yLD6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Lilisorveteacai
+
+Nome: Lilisorveteacai TIMI-1040
+
+Endereço no Google: https://maps.app.goo.gl/XEzzVSHTotJ5H3nz5
+
+Região: Brasil
+```
+
