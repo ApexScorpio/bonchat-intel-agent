@@ -492,3 +492,110 @@ TIMI, [2026.12.05 23:01]
 [ Vídeo ]
 ```
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/3a517ec2b456e50d1a1dfaf5b48fd7c6069616d8954fe971929e187c5aa37771.png)
+
+```text
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/cb174ae961f9ab48e1a64f95ed67c377363ffd51456b91363f64aa3cc9cb0ce9.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/d055f7f96eff76b39fa18242da43caf0878491ac758f910f9eb17740d6bf97fb.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/f5d6f681453b32e736a96de5cf62edbbe1ca3bf1dd3591f474a28e21aa1c5054.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+```
+
