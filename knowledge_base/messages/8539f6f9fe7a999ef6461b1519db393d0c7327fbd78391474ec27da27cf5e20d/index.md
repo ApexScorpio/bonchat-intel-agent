@@ -480,3 +480,97 @@ TIMI, [2026.12.06 18:47]
 💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/cc74e521948314a4fa7b2397b4939512eb7f63dad012f029590605d25e836178.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 16:45]
+Na TIMI, cada passo que damos com dedicação pode ser um novo começo para o nosso crescimento!
+
+A Cíntia, como agente de nível 4 da equipa, não só conseguiu alcançar rendimentos muito bons através do seu esforço, como também recebeu um computador portátil como recompensa pela sua promoção.
+
+De Portugal ao Brasil, tem vindo a expandir o mercado e a ajudar a sua equipa a crescer. Agora, está a trabalhar em conjunto com todos para alcançar o próximo objetivo: tornar-se agente de nível 5!
+
+A sua experiência demonstra a importância da persistência, da aprendizagem e do trabalho em equipa.
+
+Um agradecimento especial a todos os parceiros que têm caminhado ao nosso lado e ao James pelo apoio e orientação.
+
+No futuro, vamos continuar a avançar juntos e a criar mais conquistas e momentos de orgulho na TIMI!
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/582759fc937ffa1b75d07935e64fafeb032b4ad11d7c44aaf82d804322893df0.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+
+TIMI--NO.08, [2026.12.06 16:42]
+[ Vídeo ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7dd1291e48a5f0c7814910635c2747983eadd17a9382544f2a595ace5227c7dd.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/ee77a21abf51d3446c9291cd39c8bda136183b6591b86787152a0da521cb528e.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+💪💪✅✅Vamos caminhar lado a lado e testemunhar juntos o desenvolvimento e a transformação dos Açores, participando na construção do mercado local, criando novas oportunidades e construindo um futuro ainda melhor.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/d803b37e05c45cc35b9412f65c25b985e75ad0d0a0b522a0b6ea395b89143c7f.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
