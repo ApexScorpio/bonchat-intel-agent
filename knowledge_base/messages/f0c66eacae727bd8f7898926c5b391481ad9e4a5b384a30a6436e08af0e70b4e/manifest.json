@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "scan_key": "f0c66eacae727bd8f7898926c5b391481ad9e4a5b384a30a6436e08af0e70b4e",
+  "channel": "TIMI-NeWs",
+  "purpose": "single_view_native_copy_resume_test",
+  "captured_at": "2026-12-06T14:06:18.544513",
+  "coverage": {
+    "complete": false,
+    "reason": "single viewport integration test; not whole-day coverage"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "e21c65ca899953ae567a72d4d40b699df624ee3841feb960e29fa645c4b13fac",
+      "file": "blocks/e21c65ca899953ae567a72d4d40b699df624ee3841feb960e29fa645c4b13fac.json",
+      "raw_sha256": "f70dc2a16a001ef7cafbb6238da06388f1567e3df6ddea58db12516c6bbd2f72",
+      "frame_hash": "0d33127bc4a726251995b8ea8390ff4c59bba06b74af00307bd2440c5ef36de5"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "0d33127bc4a726251995b8ea8390ff4c59bba06b74af00307bd2440c5ef36de5",
+      "original_sha256": "bb6ffa394a6de8090c600eec6aa60cc0d27a4b27825acd4325203cdd1cb5f9d3",
+      "image": "knowledge_base/assets/originals/bb6ffa394a6de8090c600eec6aa60cc0d27a4b27825acd4325203cdd1cb5f9d3.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "native_errors": []
+}
