@@ -1215,3 +1215,142 @@ TIMI, [2026.12.05 23:02]
 Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
 ```
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/3382e955e0dc4e9d1a3aa0517ea4d8aa9e8d7a8f2d64205b16dae054aba33c12.png)
+
+```text
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/e8302eb89cc818d6382464be6e3b6df92e2c7cb879e571ae7acb3d1630797ced.png)
+
+```text
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/2f51595ca8ca51c637146966ddc790bca85878ebcda294dd3c204d14ceac05bd.png)
+
+```text
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/9f27a0b9f8ec1ba57f582452f0a7958ef1df30f2f3984f7f8bb12eedd4e74f08.png)
+
+```text
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/8d511ac6260799cf3fd3d3a6d60ff979577529611d58aad5bc15153d9a94f1d0.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/e25e4b828962bdc2fe864fb27c27befed86a03b5f1550356d8abb81e3dc30efc.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+```
+
