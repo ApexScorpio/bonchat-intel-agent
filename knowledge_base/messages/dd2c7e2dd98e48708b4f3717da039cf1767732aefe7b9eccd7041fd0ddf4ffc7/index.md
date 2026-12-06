@@ -94,3 +94,63 @@ Hoje ajudei com sucesso o membro da minha equipa João Pedro a ser promovido a E
 Agradeço a meu recomendador Alexandre, Claudilene ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/8f8abe4440eb81169cfb27910ffacc28f065c649ecdc29daae172d613e01f7ba.png)
+
+```text
+Denis Cabral, [2026.12.06 18:00]
+Este é o canal do TIMI no YouTube; pode segui-lo e assistir à repetição da apresentação.
+
+Denis Cabral, [2026.12.06 18:00]
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/ab46a19b6191bd14177b8feb0aae7aa662eca33307c4974f7aa1ae3d87ce6a9a.png)
+
+```text
+Denis Cabral, [2026.12.06 17:58]
+[ Foto ]
+
+Denis Cabral, [2026.12.06 18:00]
+Este é o canal do TIMI no YouTube; pode segui-lo e assistir à repetição da apresentação.
+
+Denis Cabral, [2026.12.06 18:00]
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/105de42d129894b57611732ac0213d948fa63254843971e410ec1e86050c6f35.png)
+
+```text
+Denis Cabral, [2026.12.06 17:58]
+[ Foto ]
+
+Denis Cabral, [2026.12.06 18:00]
+Este é o canal do TIMI no YouTube; pode segui-lo e assistir à repetição da apresentação.
+
+Denis Cabral, [2026.12.06 18:00]
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+```
+
