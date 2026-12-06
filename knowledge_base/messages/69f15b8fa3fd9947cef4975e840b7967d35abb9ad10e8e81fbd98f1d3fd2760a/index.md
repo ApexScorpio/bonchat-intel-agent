@@ -1059,3 +1059,137 @@ Rhayssa, [2026.12.04 23:40]
 Obrigada Theodore, obrigada TIMI! Mais um levantamento concluído 💪🏽
 ```
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/f1b1c0fcfe2e357e69de551b924884c9d685d27f966a5a595af68a1317f4ff83.png)
+
+```text
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/46c93439ac532b08126ef433f79a8a9acf936805e2f8a70834a0a3367a96d61e.png)
+
+```text
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+
+Jhonatan, [2026.12.04 19:57]
+entendido
+
+Inês Duarte, [2026.12.04 20:37]
+Está bem
+
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Rhayssa, [2026.12.04 23:40]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/95e225305dc47b0c648206e5dc42b00c63caa6c250945f5e5d834933e8c6905a.png)
+
+```text
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+
+Jhonatan, [2026.12.04 19:57]
+entendido
+
+Inês Duarte, [2026.12.04 20:37]
+Está bem
+
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+
+Solange, [2026.12.04 20:44]
+Sorry!!! Mas não consegui gravar antes . O dia de ontem foi bem atribulado .
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/f7f819e318ad8b8ecd8319bba3f8c80deddfc2a1938d101bb9b010f5c9d5d9a2.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+
+Jhonatan, [2026.12.04 19:57]
+entendido
+
+Inês Duarte, [2026.12.04 20:37]
+Está bem
+
+Solange, [2026.12.04 20:40]
+[ Vídeo ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/ad7bf8f0b9d63eb092af5c705169b3a61657b4ffcf13d7e2aa99ffae424921b8.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/3a6b78c3c9461f76e84c23de1585236392a608e2f10cb0af9d6cc242eb2c2b0b.png)
+
+```text
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Lilia, [2026.12.04 19:22]
+[ Foto ]
+
+Theodore, [2026.12.04 19:51]
+Estimados parceiros, por favor, informem-se mutuamente e lembrem os vossos membros de equipa de participar na reunião desta noite à hora marcada!
+
+Hoje, o meu foco será partilhar como aproveitar as oportunidades atuais, dominar os métodos práticos e expandir as oportunidades de desenvolvimento, para que todos tenham uma direção clara e possam agir de forma proativa.
+
+Por favor, levem a reunião de hoje à noite a sério, organizem os vossos horários com antecedência e estejam online a horas! Espero também que cada chefe de equipa garanta que os seus membros estão devidamente informados e que as informações importantes são comunicadas de forma eficaz.
+```
+
