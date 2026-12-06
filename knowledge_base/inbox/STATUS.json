@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:35:41.379169",
+  "at": "2026-12-06T18:39:47.765474",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -33,8 +33,14 @@
       "remote_commit": "b411878ba7651ed40ac351f33bce70ed6ce1cda7"
     },
     "Grupo de reuniões": {
-      "complete": false,
-      "reason": "erro RuntimeError"
+      "complete": true,
+      "read_complete": true,
+      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "group_header_verified": true,
+      "scan_key": "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
+      "frames": 1,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -42,21 +48,15 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "read_complete": false,
-      "reason": "scroll em ciclo por mensagens ja capturadas; leitura parcial",
-      "group_header_verified": true,
-      "scan_key": "8539f6f9fe7a999ef6461b1519db393d0c7327fbd78391474ec27da27cf5e20d",
-      "frames": 5,
-      "draft_exported": false,
-      "boundary_review_required": false
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -279,5 +279,5 @@
       "captured_at": "2026-12-06T18:28:47.542504"
     }
   ],
-  "latest_native_commit": "7d9f4108edaec3282e19ed0c2c9de3df1909d32e"
+  "latest_native_commit": "ecee5cbfe2d4384f2aaf23e583cf21cd22b91d22"
 }
