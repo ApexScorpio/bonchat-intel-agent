@@ -331,3 +331,57 @@ TIMI, [2026.12.06 17:56]
 [ Vídeo ]
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/73c46db7ea29b5bcd0970f3a8f554619dbaffe4ffd03e30ef061e4908900f4ca.png)
+
+```text
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+Adjaksom, [2026.12.06 17:53]
+Boa noite
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Denis Cabral, [2026.12.06 17:58]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/f3e0f9de92f9407d498b109873ca2a93fe0a94ae86f5280fe0349ebedf5c344d.png)
+
+```text
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+Adjaksom, [2026.12.06 17:53]
+Boa noite
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
