@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:48:09.276958",
+  "at": "2026-12-06T19:31:33.945580",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -43,11 +43,23 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "read_complete": false,
+      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "group_header_verified": true,
+      "scan_key": "69f15b8fa3fd9947cef4975e840b7967d35abb9ad10e8e81fbd98f1d3fd2760a",
+      "frames": 58,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "read_complete": false,
+      "reason": "erro RuntimeError",
+      "group_header_verified": true,
+      "scan_key": "8539f6f9fe7a999ef6461b1519db393d0c7327fbd78391474ec27da27cf5e20d",
+      "frames": 61,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -274,7 +286,7 @@
     {
       "scan_key": "8539f6f9fe7a999ef6461b1519db393d0c7327fbd78391474ec27da27cf5e20d",
       "channel": "TIMI-NeWs",
-      "frames": 8,
+      "frames": 68,
       "captured_at": "2026-12-06T18:28:47.542504"
     },
     {
@@ -282,6 +294,13 @@
       "channel": "Parceiro sénior.",
       "frames": 4,
       "captured_at": "2026-12-06T18:47:18.024977"
+    },
+    {
+      "scan_key": "69f15b8fa3fd9947cef4975e840b7967d35abb9ad10e8e81fbd98f1d3fd2760a",
+      "channel": "Parceiro sénior.",
+      "frames": 58,
+      "captured_at": "2026-12-06T18:50:53.450698"
     }
-  ]
+  ],
+  "latest_native_commit": "c0985eed64d36d6ae0738c33a5c8a1c89bfc2a05"
 }
