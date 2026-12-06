@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T18:00:24.565292",
+  "at": "2026-12-06T18:05:10.711383",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
   "target_date": "2026-12-05",
@@ -48,7 +48,7 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -259,7 +259,13 @@
       "channel": "Parceiro sénior.",
       "frames": 7,
       "captured_at": "2026-12-06T17:57:14.005374"
+    },
+    {
+      "scan_key": "23c3c6475ebce09cbf5f282d0c65e3a607bf24e9f8318b6fe5c58e55b8b1125c",
+      "channel": "TIMI-NeWs",
+      "frames": 7,
+      "captured_at": "2026-12-06T18:00:59.733550"
     }
   ],
-  "latest_native_commit": "6c9b475a6e9b133742be98b45ace1d93d174f0f0"
+  "latest_native_commit": "62b10d35fb681069e6a60337025f5573b944f395"
 }
