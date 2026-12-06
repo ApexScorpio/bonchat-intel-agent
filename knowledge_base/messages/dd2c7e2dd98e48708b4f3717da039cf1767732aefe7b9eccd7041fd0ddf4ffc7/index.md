@@ -154,3 +154,45 @@ TIMI, [2026.12.06 18:05]
 [ Vídeo ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/0c1e4b8fe57ae2c28c4ccbac893add406c3912e37e405e50bf5b58fcd45931fa.png)
+
+```text
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Denis Cabral, [2026.12.06 17:58]
+[ Foto ]
+
+Denis Cabral, [2026.12.06 18:00]
+Este é o canal do TIMI no YouTube; pode segui-lo e assistir à repetição da apresentação.
+
+Denis Cabral, [2026.12.06 18:00]
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/1ceb406b22b43c71f4150d8d1e8b8e878f14d4dcfa536cdf3f66e0b4cd055597.png)
+
+```text
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Denis Cabral, [2026.12.06 17:58]
+[ Foto ]
+```
+
