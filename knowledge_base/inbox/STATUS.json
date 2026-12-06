@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T17:51:09.837743",
+  "at": "2026-12-06T17:53:38.334806",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
   "target_date": "2026-12-05",
@@ -25,8 +25,12 @@
       "group_header_verified": true,
       "scan_key": "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43",
       "frames": 1,
-      "draft_exported": false,
-      "boundary_review_required": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43/index.md",
+      "remote_commit": "b411878ba7651ed40ac351f33bce70ed6ce1cda7"
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -50,22 +54,23 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     }
   },
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a"
+    "892bcbcf36f91495a88605696aed81865e963c75b41d9fcce90175320d8e1a7a",
+    "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -196,12 +201,6 @@
       "captured_at": "2026-12-05T14:29:28.942327"
     },
     {
-      "scan_key": "be95dd4c377e8dd8aea760367ff3b7b2357b01549accaf8653d508a634ef9d43",
-      "channel": "TIMI PORTUGAL DREAM TEAM",
-      "frames": 1,
-      "captured_at": "2026-12-06T00:00:56.933717"
-    },
-    {
       "scan_key": "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
       "channel": "Grupo de reuniões",
       "frames": 1,
@@ -250,5 +249,5 @@
       "captured_at": "2026-12-06T17:42:03.995277"
     }
   ],
-  "latest_native_commit": "ec76871744dba67f4789ff0bfc64bae79f570e2b"
+  "latest_native_commit": "b411878ba7651ed40ac351f33bce70ed6ce1cda7"
 }
