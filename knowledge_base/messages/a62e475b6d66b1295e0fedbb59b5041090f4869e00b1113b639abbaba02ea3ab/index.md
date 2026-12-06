@@ -542,3 +542,99 @@ FabioPires, [2026.12.06 21:00]
 Obrigado
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/4b8036651f611543d95572f81bedbcbbfe26a2f795788791e4b706c34b262d7c.png)
+
+```text
+Muller, [2026.12.06 21:00]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+
+Yuliia, [2026.12.06 21:00]
+Muito obrigada 🙏💞
+
+monteiro dos reis, [2026.12.06 21:00]
+💪💪💪💪 obrigado theodore
+
+Merlo, [2026.12.06 21:00]
+obrigado 🙏🏽
+
+Luise, [2026.12.06 21:00]
+obrigada e boa noite a todos
+
+Rhayssa, [2026.12.06 21:00]
+Muito bom, obrigada mais uma vez Theodore! 🤩
+
+Neuza Alexandra, [2026.12.06 21:00]
+quero ajuda
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/a971e96aa86f826539c276cb866306ccdbc02c6099248f5faefc57e1d6ab0c49.png)
+
+```text
+maria quintinhas, [2026.12.06 21:00]
+obrigada theodore boa noite
+
+Anaisa Clementina, [2026.12.06 21:00]
+Obrigado Theodore por mais uma reunião descontraída e esclarecedora
+
+Muller, [2026.12.06 21:00]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+
+Yuliia, [2026.12.06 21:00]
+Muito obrigada 🙏💞
+
+monteiro dos reis, [2026.12.06 21:00]
+💪💪💪💪 obrigado theodore
+
+Merlo, [2026.12.06 21:00]
+obrigado 🙏🏽
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/f4a8e74320e8fc65ff3a62a3fbddc846f05277a2ef1e6617948d633c0bb84b2f.png)
+
+```text
+Santiago, [2026.12.06 21:00]
+Obrigado a todos pela vossa partilha, é fundamental para todos os presentes.
+
+Paula Duarte, [2026.12.06 21:00]
+Obrigada 🙏🏻
+
+Miguel, [2026.12.06 21:00]
+ok
+
+maria quintinhas, [2026.12.06 21:00]
+obrigada theodore boa noite
+
+Anaisa Clementina, [2026.12.06 21:00]
+Obrigado Theodore por mais uma reunião descontraída e esclarecedora
+
+Muller, [2026.12.06 21:00]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+```
+
