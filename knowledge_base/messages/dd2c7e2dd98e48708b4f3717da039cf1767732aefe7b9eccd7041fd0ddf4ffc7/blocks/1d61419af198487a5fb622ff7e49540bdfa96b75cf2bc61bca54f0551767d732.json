@@ -1,0 +1,43 @@
+{
+  "raw_text": "Ricardo Santos, [2026.12.06 17:47]\r\n[ Foto ]\r\n\r\nGabriel R., [2026.12.06 17:49]\r\nboa tarde timi\r\n\r\nAdjaksom, [2026.12.06 17:53]\r\nBoa noite\r\n\r\nTIMI, [2026.12.06 17:56]\r\n[ Vídeo ]",
+  "raw_sha256": "c8eb1bc49c909561aff31eef84ee7026a23abebca37d499b3ea7730845ad69d6",
+  "native_headers": [
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-06",
+      "time": "17:47",
+      "offset": 0
+    },
+    {
+      "author": "Gabriel R.",
+      "date": "2026-12-06",
+      "time": "17:49",
+      "offset": 48
+    },
+    {
+      "author": "Adjaksom",
+      "date": "2026-12-06",
+      "time": "17:53",
+      "offset": 98
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-06",
+      "time": "17:56",
+      "offset": 141
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-06T18:16:10.186341",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.992126900004223,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "dd2c7e2dd98e48708b4f3717da039cf1767732aefe7b9eccd7041fd0ddf4ffc7",
+  "frame_hash": "8de3b15fae1a9fcae6829a7ea4f7ee8ba4e246cbe0b67efc66a98f4aba18c093",
+  "block_id": "1d61419af198487a5fb622ff7e49540bdfa96b75cf2bc61bca54f0551767d732",
+  "original_sha256": "878403ac7f6375a1456cd9ca03096b29b0f41652b6d6a8c4e695026daa45d64f",
+  "context_image": "knowledge_base/assets/originals/878403ac7f6375a1456cd9ca03096b29b0f41652b6d6a8c4e695026daa45d64f.png",
+  "context_image_kind": "conversation_screenshot"
+}
