@@ -174,3 +174,21 @@ Santiago, [2026.12.06 00:50]
 Acreditar e persistir com foco é meu lema , agradeço toda a tua disponibilidade. Da minha parte já sabes estou sempre disponível a dar o meu melhor.
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/c41c1fc6ab8109000ca4407d08315f5031feac4fb170acabe24fcc59a28491e9.png)
+
+```text
+heliodoro, [2026.12.06 11:06]
+Todos os dias precisamos de Fazer o nosso melhor e não deixar de acreditar.
+
+Esteves, [2026.12.06 12:31]
+bom dia parceiro, hoje é dia de aproveitar o tempo com a família que nem tudo é trabalho na vida
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+```
+
