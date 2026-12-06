@@ -2099,3 +2099,105 @@ Continuem com esta motivação e organizem actividades, como convívios, encontr
 Os resultados merecem ser partilhados, e o crescimento exige acção. Continuemos unidos, motivados e determinados a alcançar novas conquistas!
 ```
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/f525742a276da3a266cd9f57e903bf2c89633fb2a70f6c0b152fa8fc7a108c7d.png)
+
+```text
+Esteves, [2026.12.02 19:17]
+eu vou estar presente com 2 membros da equipa, vamos assistir no PC por isso peço um pouco de compreensão para não deduzir pontos
+
+RBP, [2026.12.02 19:19]
+Sim avisei
+
+Paulo Ramalho, [2026.12.02 19:26]
+sim
+
+Coelho, [2026.12.02 19:27]
+sim , a minha equipa  está informada
+
+Miguel, [2026.12.02 20:52]
+Avisei todos
+
+Paula Silva, [2026.12.02 21:30]
+td avisado
+
+Rhayssa, [2026.12.03 00:02]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa Bruno a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/c2a15053d9e96045511a5b2d2fb7a50ed80ea636a5910a7d1d426711485f08b3.png)
+
+```text
+Santiago, [2026.12.02 18:52]
+Sim
+
+Ludovino, [2026.12.02 19:00]
+Sim
+
+Esteves, [2026.12.02 19:17]
+eu vou estar presente com 2 membros da equipa, vamos assistir no PC por isso peço um pouco de compreensão para não deduzir pontos
+
+RBP, [2026.12.02 19:19]
+Sim avisei
+
+Paulo Ramalho, [2026.12.02 19:26]
+sim
+
+Coelho, [2026.12.02 19:27]
+sim , a minha equipa  está informada
+
+Miguel, [2026.12.02 20:52]
+Avisei todos
+
+Paula Silva, [2026.12.02 21:30]
+td avisado
+
+Rhayssa, [2026.12.03 00:02]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa Bruno a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/46932b47776600535edd0ad4b86d4f771fad137f404b1afd65340ab4879de85e.png)
+
+```text
+Morais.H, [2026.12.02 18:25]
+sim
+
+Rhayssa, [2026.12.02 18:43]
+Sim
+
+Santiago, [2026.12.02 18:52]
+Sim
+
+Ludovino, [2026.12.02 19:00]
+Sim
+
+Esteves, [2026.12.02 19:17]
+eu vou estar presente com 2 membros da equipa, vamos assistir no PC por isso peço um pouco de compreensão para não deduzir pontos
+
+RBP, [2026.12.02 19:19]
+Sim avisei
+
+Paulo Ramalho, [2026.12.02 19:26]
+sim
+
+Coelho, [2026.12.02 19:27]
+sim , a minha equipa  está informada
+```
+
