@@ -84,3 +84,93 @@ heliodoro, [2026.12.06 11:06]
 Todos os dias precisamos de Fazer o nosso melhor e não deixar de acreditar.
 ```
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/4fa0edede7fdaedeee50aa706aa9e53b9fd07eb471f3d31816cb7af72dc461c4.png)
+
+```text
+Selma Flor., [2026.12.06 01:36]
+😍👏👍👌
+
+Moura, [2026.12.06 01:40]
+👏👏👏🙏
+
+Lilia, [2026.12.06 09:20]
+Teodore, muito obrigada pelas tuas palavras tão bonitas e motivadoras! ❤️🙏
+
+É muito importante para nós sentir o teu apoio, a tua confiança e saber que não estamos sozinhos neste caminho.
+
+Agradeço de coração tudo o que fazes por nós e pela nossa equipa. Continuaremos a trabalhar, a aprender e a crescer juntos, com dedicação e confiança.
+
+Com união e apoio mútuo, acredito que vamos alcançar grandes resultados! ❤️💪🌹
+
+RBP, [2026.12.06 09:43]
+Que texto motivador e exemplar, 
+Considero que uma parceria é isto mesmo, aperta de um lado, estica do outro,  e lá se vai caminhando passo a passo como referes.
+O fundamental é não perder o foco e ACREDITAR ‼️
+Da minha parte agradeço a oportunidade no caminho e a todos os que fizeram e fazem parte dela.
+Sou imensamente GRATA!
+Theodore ❤️
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/02e1904a97b6e8886056be50d7bda5de2659d3eda7115ae7e0df8ad156145482.png)
+
+```text
+Rhayssa, [2026.12.06 00:18]
+👏👏👏❤️💪
+
+Esteves, [2026.12.06 00:29]
+👍🙏
+
+Santiago, [2026.12.06 00:50]
+Acreditar e persistir com foco é meu lema , agradeço toda a tua disponibilidade. Da minha parte já sabes estou sempre disponível a dar o meu melhor.
+
+Neuza Alexandra, [2026.12.06 01:34]
+👏👏👏
+
+Selma Flor., [2026.12.06 01:36]
+😍👏👍👌
+
+Moura, [2026.12.06 01:40]
+👏👏👏🙏
+
+Lilia, [2026.12.06 09:20]
+Teodore, muito obrigada pelas tuas palavras tão bonitas e motivadoras! ❤️🙏
+
+É muito importante para nós sentir o teu apoio, a tua confiança e saber que não estamos sozinhos neste caminho.
+
+Agradeço de coração tudo o que fazes por nós e pela nossa equipa. Continuaremos a trabalhar, a aprender e a crescer juntos, com dedicação e confiança.
+
+Com união e apoio mútuo, acredito que vamos alcançar grandes resultados! ❤️💪🌹
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/4df5f332ec8d069f14b9f4a2c55a62c137328bef058d26bea53d76d9d34dc35a.png)
+
+```text
+Theodore, [2026.12.06 00:16]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+
+Rhayssa, [2026.12.06 00:18]
+👏👏👏❤️💪
+
+Esteves, [2026.12.06 00:29]
+👍🙏
+
+Santiago, [2026.12.06 00:50]
+Acreditar e persistir com foco é meu lema , agradeço toda a tua disponibilidade. Da minha parte já sabes estou sempre disponível a dar o meu melhor.
+```
+
