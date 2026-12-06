@@ -1875,3 +1875,125 @@ Solange, [2026.12.03 15:18]
 Exato , esse mapa precisa estar sempre a ser atualizado .
 ```
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/b010e339d1bcbd0fbe7903beffd992635189cb5317c8e243c171a83c29cad47a.png)
+
+```text
+Moura, [2026.12.03 01:02]
+[ Foto ]
+
+Theodore, [2026.12.03 13:02]
+Já têm todos o vosso mapa mental?
+
+Esteves, [2026.12.03 13:04]
+sim eu tenho
+
+Claudilene, [2026.12.03 13:10]
+também tenho
+
+Alexandre Souza - Brasil, [2026.12.03 13:35]
+sim tenho
+
+Morais.H, [2026.12.03 13:36]
+sim mano
+
+Rhayssa, [2026.12.03 13:45]
+Sim e acabei de atualizar
+
+Moura, [2026.12.03 14:12]
+Eu tenho estado a resolver essa situação!
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/aa653a9274c36f643669d083bcbf956ffcce04de96ff400a83fc828f6aee40e5.png)
+
+```text
+Moura, [2026.12.03 01:02]
+Olá a todos, eu sou o José Manuel Moura
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada o Adelino a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.03 01:02]
+[ Foto ]
+
+Theodore, [2026.12.03 13:02]
+Já têm todos o vosso mapa mental?
+
+Esteves, [2026.12.03 13:04]
+sim eu tenho
+
+Claudilene, [2026.12.03 13:10]
+também tenho
+
+Alexandre Souza - Brasil, [2026.12.03 13:35]
+sim tenho
+
+Morais.H, [2026.12.03 13:36]
+sim mano
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/7d646b4176ed2ee1d2c33fa9223759cc35489bc87afb31a1b413c391734ca806.png)
+
+```text
+Theodore, [2026.12.03 00:51]
+Parabéns a todos pelo excelente trabalho de hoje! Muitos participantes alcançaram resultados superiores a 1.000 dólares. Amanhã, não se esqueçam de partilhar as boas notícias no grupo, para que todos possam acompanhar as conquistas e a evolução da equipa.
+
+Continuem com esta motivação e organizem actividades, como convívios, encontros presenciais ou reuniões de equipa. Fortaleçam os laços, promovam a colaboração e contribuam para o crescimento colectivo!
+
+Os resultados merecem ser partilhados, e o crescimento exige acção. Continuemos unidos, motivados e determinados a alcançar novas conquistas!
+
+Moura, [2026.12.03 01:02]
+Olá a todos, eu sou o José Manuel Moura
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada o Adelino a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.03 01:02]
+[ Foto ]
+
+Theodore, [2026.12.03 13:02]
+Já têm todos o vosso mapa mental?
+
+Esteves, [2026.12.03 13:04]
+sim eu tenho
+
+Claudilene, [2026.12.03 13:10]
+também tenho
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/cfa5cd601dc9fc407004436f7cb7512daf100a548e92e7ba0e59c888c92c9f9d.png)
+
+```text
+Theodore, [2026.12.03 00:51]
+Parabéns a todos pelo excelente trabalho de hoje! Muitos participantes alcançaram resultados superiores a 1.000 dólares. Amanhã, não se esqueçam de partilhar as boas notícias no grupo, para que todos possam acompanhar as conquistas e a evolução da equipa.
+
+Continuem com esta motivação e organizem actividades, como convívios, encontros presenciais ou reuniões de equipa. Fortaleçam os laços, promovam a colaboração e contribuam para o crescimento colectivo!
+
+Os resultados merecem ser partilhados, e o crescimento exige acção. Continuemos unidos, motivados e determinados a alcançar novas conquistas!
+
+Moura, [2026.12.03 01:02]
+Olá a todos, eu sou o José Manuel Moura
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada o Adelino a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.03 01:02]
+[ Foto ]
+```
+
