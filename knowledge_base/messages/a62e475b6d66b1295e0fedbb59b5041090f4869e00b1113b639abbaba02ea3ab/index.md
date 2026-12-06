@@ -224,3 +224,93 @@ luff, [2026.12.06 21:02]
 ótima reunião,
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/3ed5fad7bb21fe03ef066e5cdef6aac26850a3934b6ce9ad74511f7750104b81.png)
+
+```text
+Fernando, [2026.12.06 21:01]
+Boa semana para todos.
+
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+
+Preciosa Correia, [2026.12.06 21:01]
+muto obrigada pela reunião , vem esclarecedora e incentivante
+
+luff, [2026.12.06 21:01]
+boa noite
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/36ccc34faf277bdbeec3ae7d3a30ffe28fdf0299571a1482b72d1b9e0220a20f.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 21:01]
+😊
+
+Nataliya Voroshylova, [2026.12.06 21:01]
+Ótimo reunião
+
+Svetlana Percic, [2026.12.06 21:01]
+👏👏👏
+
+Fernando, [2026.12.06 21:01]
+Boa semana para todos.
+
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/5be121b374aaf32df322a67b7d7308903085445b8a7cea2a7c66a5e5d0d90afc.png)
+
+```text
+Muller, [2026.12.06 21:00]
+Eu só tenho a agradecer e a dizer bem
+
+Elis, [2026.12.06 21:00]
+😘
+
+Sirlei Aparecida Silva, [2026.12.06 21:01]
+😊
+
+Nataliya Voroshylova, [2026.12.06 21:01]
+Ótimo reunião
+
+Svetlana Percic, [2026.12.06 21:01]
+👏👏👏
+
+Fernando, [2026.12.06 21:01]
+Boa semana para todos.
+
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+```
+
