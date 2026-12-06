@@ -301,3 +301,93 @@ Theodore, [2026.12.05 19:57]
 [ Arquivo : TIMI 9.pdf ]
 ```
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/10981259718881bbda06dafcc6d22cc40cf86d859f6dc95fd229557c86a1059e.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/ae804d60626b36b096a9dd0d99a50abb60ab3286d7706a839155b35c4754eed4.png)
+
+```text
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/fe524a2d9010b2b3d703d7016a8c4f7e51f2ca410490b2a554295676a7042c8c.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+mais um levantamento com sucesso! 😍
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/031267af65aa6bf1d77bf9051e1654c19c413528eef75c85b417196a675b55bc.png)
+
+```text
+Rhayssa, [2026.12.04 23:40]
+Obrigada Theodore, obrigada TIMI! Mais um levantamento concluído 💪🏽
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/320f33136a6ef38f666afde39f67c79cde5ee3607ae558e60066bf6edc6d4c81.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Juliana, [2026.12.05 10:09]
+[ Foto ]
+```
+
