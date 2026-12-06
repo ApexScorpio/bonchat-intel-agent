@@ -1,0 +1,37 @@
+{
+  "raw_text": "Preciosa Correia, [2026.12.04 17:34]\r\num novo levantamento realizado com sucesso , muito obrigada\r\n\r\nLilia, [2026.12.04 19:22]\r\n[ Foto ]\r\n\r\nLilia, [2026.12.04 19:22]\r\n[ Foto ]",
+  "raw_sha256": "613581c1ba4ec5a8d57a874483a7bbc0aff9aefc18d73dfb2d6626bda58e5a61",
+  "native_headers": [
+    {
+      "author": "Preciosa Correia",
+      "date": "2026-12-04",
+      "time": "17:34",
+      "offset": 0
+    },
+    {
+      "author": "Lilia",
+      "date": "2026-12-04",
+      "time": "19:22",
+      "offset": 101
+    },
+    {
+      "author": "Lilia",
+      "date": "2026-12-04",
+      "time": "19:22",
+      "offset": 140
+    }
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-06T23:06:40.164312",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.5001264000311494,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+  "frame_hash": "4a655e790bad4edce3d78bb5eb1178a54256f21c94b9a25d6e0db350ee9f23aa",
+  "block_id": "7f256db1df357fa70009969947e361d50d438c5785fd478690c1beb3b4446e1e",
+  "original_sha256": "7ff711e68762406f27a2a102f36381df540a5181df55cc4fa066b70ef87b1f91",
+  "context_image": "knowledge_base/assets/originals/7ff711e68762406f27a2a102f36381df540a5181df55cc4fa066b70ef87b1f91.png",
+  "context_image_kind": "conversation_screenshot"
+}
