@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T17:41:08.422197",
+  "at": "2026-12-06T17:47:05.529038",
   "mode": "text_only",
   "shift": "FECHO RECUPERACAO DIA 05 (2026-12-06)",
   "target_date": "2026-12-05",
@@ -34,11 +34,11 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -242,7 +242,13 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 1,
       "captured_at": "2026-12-06T08:56:06.989095"
+    },
+    {
+      "scan_key": "8b75dafb66c2dea8dbb846ce3d925e2b06ada51e87fe638095a8c2f4a252c69e",
+      "channel": "TIMI-NeWs",
+      "frames": 8,
+      "captured_at": "2026-12-06T17:42:03.995277"
     }
   ],
-  "latest_native_commit": "acbd42fc6a507d5ff487c6c230efec82efcd0960"
+  "latest_native_commit": "ec76871744dba67f4789ff0bfc64bae79f570e2b"
 }
