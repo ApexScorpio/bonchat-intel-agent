@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "scan_key": "69f15b8fa3fd9947cef4975e840b7967d35abb9ad10e8e81fbd98f1d3fd2760a",
+  "channel": "Parceiro sénior.",
+  "purpose": null,
+  "captured_at": "2026-12-06T18:50:53.450698",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-06"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "f1ca5df7a81d2e10836b32a1b57b52eb2e144c04f812370e4e20674300614d27",
+      "file": "blocks/f1ca5df7a81d2e10836b32a1b57b52eb2e144c04f812370e4e20674300614d27.json",
+      "raw_sha256": "fce47e8f677b94460e2fada19dbb8f52c79b15f1735b88f3eff7959ff801d66e",
+      "frame_hash": "6369d57e248efe7243dbc538d13bce982117cbb6ed6eb69ff57ddba3e02f8998"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "6369d57e248efe7243dbc538d13bce982117cbb6ed6eb69ff57ddba3e02f8998",
+      "original_sha256": "966c654078a5dbfc694926c2a6b86192f82a05c61a84dfac0d1c6a4c3194f37e",
+      "image": "knowledge_base/assets/originals/966c654078a5dbfc694926c2a6b86192f82a05c61a84dfac0d1c6a4c3194f37e.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "native_errors": []
+}
