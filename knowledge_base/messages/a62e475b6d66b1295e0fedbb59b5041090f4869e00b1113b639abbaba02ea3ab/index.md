@@ -1361,3 +1361,103 @@ Santiago, [2026.12.06 20:58]
 Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
 ```
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/c0005f998870caf396261f66ef335db6a2ca629f4038785368706811b618ceec.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+
+Sónia Santos, [2026.12.06 20:58]
+dar o nosso melhor
+
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/b212a92adb1459b98903bd4d538aeeda81dd1d7385fef2d13ba4451df89835b6.png)
+
+```text
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+
+Sónia Santos, [2026.12.06 20:58]
+dar o nosso melhor
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/281c0bf506aa5862cf0bc363b6d7475a0e61d860e2a3d65025a73e51a06801c0.png)
+
+```text
+D. Reis, [2026.12.06 20:57]
+😎👍
+
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+```
+
