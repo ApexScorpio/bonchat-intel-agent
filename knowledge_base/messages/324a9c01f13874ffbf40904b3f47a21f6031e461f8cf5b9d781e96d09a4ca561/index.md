@@ -921,3 +921,107 @@ Amandinha, [2026.12.06 21:15]
 parabéns 👏🏼👏🏼👏🏼
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/a42205389d4cc8f25f1445b133a27ca2d1a30c1d313467989c22962c0b44d1e4.png)
+
+```text
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+
+Andre Oliveira, [2026.12.06 21:04]
+[ Vídeo ]
+
+Tay, [2026.12.06 21:14]
+Olá a todos! Sou a Taylza.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/895acd89a5b3451f90fb9aab0e8de4630c88b2fa7a2c4e407421dc28679e8fb4.png)
+
+```text
+Costinha, [2026.12.06 21:01]
+Boa noite parceiros
+
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+
+Andre Oliveira, [2026.12.06 21:04]
+[ Vídeo ]
+
+Tay, [2026.12.06 21:14]
+Olá a todos! Sou a Taylza.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/1d03d5a701e993f615835c4f6490938df89d86975b81baf2a770c1fea99105b4.png)
+
+```text
+Patricia, [2026.12.06 20:46]
+boa noite
+
+FabioPires, [2026.12.06 20:55]
+Boa noite
+
+lidia, [2026.12.06 20:55]
+Boa noite
+
+Costinha, [2026.12.06 21:01]
+Boa noite parceiros
+
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+
+Andre Oliveira, [2026.12.06 21:04]
+[ Vídeo ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/55262ba493d1606f20a4e40187b49a7ddc6b8a863a4c0668b79af0cae92b25c3.png)
+
+```text
+Ana Paula, [2026.12.06 20:16]
+[ Foto ]
+
+jhordan, [2026.12.06 20:45]
+Boa noite
+
+Patricia, [2026.12.06 20:46]
+boa noite
+
+FabioPires, [2026.12.06 20:55]
+Boa noite
+
+lidia, [2026.12.06 20:55]
+Boa noite
+
+Costinha, [2026.12.06 21:01]
+Boa noite parceiros
+
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+```
+
