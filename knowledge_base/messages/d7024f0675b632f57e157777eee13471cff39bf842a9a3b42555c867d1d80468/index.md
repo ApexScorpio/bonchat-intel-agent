@@ -187,3 +187,168 @@ TIMI, [2026.12.06 22:54]
 [ Vídeo ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/ce2f3d149212da2fe8ca76733e866bbe0e206d2300a16363c07c76cf9bad21f0.png)
+
+```text
+TIMI, [2026.12.06 22:48]
+🎉🎉🎉Podem ver este vídeo: porque é que a esposa dele também se quis juntar à TIMI? Depois de se juntar, que tipo de conquistas obteve a esposa dele?
+
+TIMI, [2026.12.06 22:49]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:49]
+🌟🌟🌟Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à empresa TIMI?
+
+Vejam como este parceiro o conseguiu fazer.
+
+TIMI, [2026.12.06 22:51]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:52]
+🔥🔥🔥 O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 22:53]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/2825f78d56e88a56023ca3032bab366fdd59fac059969741c9694304f9a0a707.png)
+
+```text
+TIMI, [2026.12.06 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:48]
+🎉🎉🎉Podem ver este vídeo: porque é que a esposa dele também se quis juntar à TIMI? Depois de se juntar, que tipo de conquistas obteve a esposa dele?
+
+TIMI, [2026.12.06 22:49]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:49]
+🌟🌟🌟Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à empresa TIMI?
+
+Vejam como este parceiro o conseguiu fazer.
+
+TIMI, [2026.12.06 22:51]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:52]
+🔥🔥🔥 O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/7fb3886f06bf23bdce81a859ba3490d465dcc6c0b4f2db942d9728cdbfa4a71f.png)
+
+```text
+TIMI, [2026.12.06 22:47]
+🎉🎉🎉A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:48]
+🎉🎉🎉Podem ver este vídeo: porque é que a esposa dele também se quis juntar à TIMI? Depois de se juntar, que tipo de conquistas obteve a esposa dele?
+
+TIMI, [2026.12.06 22:49]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:49]
+🌟🌟🌟Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à empresa TIMI?
+
+Vejam como este parceiro o conseguiu fazer.
+
+TIMI, [2026.12.06 22:51]
+[ Vídeo ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d2458ecac68609c8b4e895e04fa162f000868b70b659ab9838141e184c977a9d.png)
+
+```text
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+🎉🎉🎉A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:48]
+🎉🎉🎉Podem ver este vídeo: porque é que a esposa dele também se quis juntar à TIMI? Depois de se juntar, que tipo de conquistas obteve a esposa dele?
+
+TIMI, [2026.12.06 22:49]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/f4b7dd3c3d0d1d6b5b906335294f6f680b5d7fd76d704a0f32fa5fb46a250aea.png)
+
+```text
+TIMI, [2026.12.06 22:47]
+📌📌📌Um excelente parceiro partilha contigo quais são as garantias de direitos e benefícios que podes obter ao juntar-te à empresa TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+🎉🎉🎉A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:48]
+🎉🎉🎉Podem ver este vídeo: porque é que a esposa dele também se quis juntar à TIMI? Depois de se juntar, que tipo de conquistas obteve a esposa dele?
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c0230a3417272a074f9f8433443d2fd3f4a621b56b2929ae2b002fdd26422676.png)
+
+```text
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+📌📌📌Um excelente parceiro partilha contigo quais são as garantias de direitos e benefícios que podes obter ao juntar-te à empresa TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+🎉🎉🎉A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 22:48]
+[ Vídeo ]
+```
+
