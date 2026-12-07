@@ -11251,3 +11251,92 @@ Ion Ursu, [2026.12.04 02:27]
 [ Foto ]
 ```
 
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/1273c51576435a2e40bc458dd004d9020b55617427caa92b6e21bdc97453f248.png)
+
+```text
+Nuno Fernandes, [2026.12.04 00:57]
+[ Foto ]
+
+Goncalves, [2026.12.04 00:58]
+[ Foto ]
+
+Nuno Fernandes, [2026.12.04 01:50]
+parabéns bem merecido
+```
+
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/d71545f8643e758069531429ebac0849703d4106034097a0d729484ff06203a9.png)
+
+```text
+Nuno Fernandes, [2026.12.04 00:57]
+[ Foto ]
+
+Goncalves, [2026.12.04 00:58]
+[ Foto ]
+```
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/9da65ea32b92afb0f2d903e598f12e7cb1f6301c482479c1dcf8c18d30458bd0.png)
+
+```text
+Infante, [2026.12.04 00:42]
+[ Foto ]
+
+Nuno Fernandes, [2026.12.04 00:57]
+[ Foto ]
+
+Goncalves, [2026.12.04 00:58]
+[ Foto ]
+```
+
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/6e39a7a7905e2164efdb777c9b8bfa12996bd3a7e5b7ec09bdc6efcd0c721321.png)
+
+```text
+Infante, [2026.12.04 00:42]
+[ Foto ]
+
+Nuno Fernandes, [2026.12.04 00:57]
+[ Foto ]
+```
+
+## Bloco 486
+
+[Imagem de contexto](../../assets/originals/6e5471f690ca74556280b97a8ea08df0dfcc0b27c56b05a7b50f7a7b04f217a8.png)
+
+```text
+Infante, [2026.12.04 00:42]
+Olá boa noite a todos!
+Meu nome é Luis Miguel sou agente Junior e quero agradecer ao meu Gestor Alexey e à Timi por pertencer a esta grande empresa e á Equipa Alexey por me permitir ter um rendimento diário, e aqui fica o mais um levantamento concluído e na minha carteira
+
+Infante, [2026.12.04 00:42]
+[ Foto ]
+
+Nuno Fernandes, [2026.12.04 00:57]
+[ Foto ]
+```
+
+## Bloco 487
+
+[Imagem de contexto](../../assets/originals/ee47f60abea1cb937855bfd7bbb109d6578f90348bfd8dec222c5632544a02b0.png)
+
+```text
+Infante, [2026.12.04 00:41]
+[ Foto ]
+
+Infante, [2026.12.04 00:42]
+Olá boa noite a todos!
+Meu nome é Luis Miguel sou agente Junior e quero agradecer ao meu Gestor Alexey e à Timi por pertencer a esta grande empresa e á Equipa Alexey por me permitir ter um rendimento diário, e aqui fica o mais um levantamento concluído e na minha carteira
+
+Infante, [2026.12.04 00:42]
+[ Foto ]
+
+Nuno Fernandes, [2026.12.04 00:57]
+[ Foto ]
+```
+

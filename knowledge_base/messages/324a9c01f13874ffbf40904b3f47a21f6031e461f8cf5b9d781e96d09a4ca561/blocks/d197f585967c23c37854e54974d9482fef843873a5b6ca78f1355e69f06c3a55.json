@@ -1,0 +1,42 @@
+{
+  "raw_text": "Infante, [2026.12.04 00:42]\r\n[ Foto ]\r\n\r\nNuno Fernandes, [2026.12.04 00:57]\r\n[ Foto ]\r\n\r\nGoncalves, [2026.12.04 00:58]\r\n[ Foto ]",
+  "raw_sha256": "ae361a8f7ef19bef0694c3b6b639bd81583d114fbbe9347ab3d4aa0da8ac55ca",
+  "native_headers": [
+    {
+      "author": "Infante",
+      "date": "2026-12-04",
+      "time": "00:42",
+      "offset": 0
+    },
+    {
+      "author": "Nuno Fernandes",
+      "date": "2026-12-04",
+      "time": "00:57",
+      "offset": 41
+    },
+    {
+      "author": "Goncalves",
+      "date": "2026-12-04",
+      "time": "00:58",
+      "offset": 89
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    672,
+    216
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-07T06:33:50.468322",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.657431099913083,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+  "frame_hash": "be103613f7265bfa8f6a17015e307b4d7006040d2acd2a460bab232a27f08ff8",
+  "block_id": "d197f585967c23c37854e54974d9482fef843873a5b6ca78f1355e69f06c3a55",
+  "original_sha256": "9da65ea32b92afb0f2d903e598f12e7cb1f6301c482479c1dcf8c18d30458bd0",
+  "context_image": "knowledge_base/assets/originals/9da65ea32b92afb0f2d903e598f12e7cb1f6301c482479c1dcf8c18d30458bd0.png",
+  "context_image_kind": "conversation_screenshot"
+}
