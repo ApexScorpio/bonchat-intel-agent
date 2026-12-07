@@ -3762,3 +3762,141 @@ TIMI Mall — Administrador, [2026.12.06 17:50]
 [ Foto ]
 ```
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/5b338f8a5fadca99a390af0179ee35b0d79c50595c2f9213281e33c13f47d821.png)
+
+```text
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+iris, [2026.12.06 17:49]
+pra edta normal
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+TIMI Mall — Administrador, [2026.12.06 17:49]
+Podes levantar os fundos, ou utilizar esses fundos para comprar uma luva, assim não terás qualquer perda; pelo contrário, também te pode trazer rendimento. Ou podes esperar pelo próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 17:50]
+[ Foto ]
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/2fa68fd4f8e166cd56a0d5732bb041664550eeb1979915c2ecf23bfde054c28d.png)
+
+```text
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+iris, [2026.12.06 17:49]
+pra edta normal
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+TIMI Mall — Administrador, [2026.12.06 17:49]
+Podes levantar os fundos, ou utilizar esses fundos para comprar uma luva, assim não terás qualquer perda; pelo contrário, também te pode trazer rendimento. Ou podes esperar pelo próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 17:50]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/c11b107e7b612cd670c215dca5c11e6f85702918a464110dd85924c866bb60ca.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 17:41]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+
+iris, [2026.12.06 17:49]
+pra edta normal
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/5098d15cc2e9687fff5b9ce067e2109242a6c2f69bf462534bffcb3ff19f846c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 17:41]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/c1600bc662de3ae6b963d2351eccfbb630a391ff816544a1d1fe58aa6af9e14f.png)
+
+```text
+iris, [2026.12.06 17:17]
+[ Foto ]
+
+Mily, [2026.12.06 17:38]
+Alguém tem problema para abrir a TIMI MALL ?
+
+Mily, [2026.12.06 17:38]
+Minha aplicação não está a funcionar
+
+TIMI Mall — Administrador, [2026.12.06 17:41]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/5f5b0c3164c4bf7606312c0af15e67a5286c3c4f1616ed50e91ddeea0ad0ff55.png)
+
+```text
+iris, [2026.12.06 17:17]
+[ Foto ]
+
+Mily, [2026.12.06 17:38]
+Alguém tem problema para abrir a TIMI MALL ?
+
+Mily, [2026.12.06 17:38]
+Minha aplicação não está a funcionar
+
+TIMI Mall — Administrador, [2026.12.06 17:41]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Ricardo Santos, [2026.12.06 17:47]
+[ Foto ]
+```
+
