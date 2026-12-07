@@ -811,3 +811,40 @@ Nataliya Voroshylova, [2026.12.06 21:00]
 Sim ok
 ```
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/6877e7d6b3c198446959ea4d222aa76738bbbf816556b3357cbe36a2e7f87cf7.png)
+
+```text
+igor igor, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Theodore, [2026.12.06 20:59]
+Transmitam a informação entre os agentes da equipa que ainda não sabem fazer mapas mentais. Aprendam uns com os outros.
+
+Andrei Marjineanu, [2026.12.06 20:59]
+Obrigado e boa noite
+
+cruz, [2026.12.06 20:59]
+obrigado
+
+Marco, [2026.12.06 20:59]
+Obrigado
+
+Dinis, [2026.12.06 20:59]
+boa noite theodore obrigado pela reunião muito positiva
+
+Mónica Pinheiro, [2026.12.06 20:59]
+obrigado Theodore foi muito boa a reunião
+
+F.lopes, [2026.12.06 20:59]
+obrigado 🫂
+
+Mendes, [2026.12.06 20:59]
+muito obrigado 
+boa reunião theodore
+
+carlos bastos, [2026.12.06 20:59]
+boa noite, obrigado 👍🏼
+```
+
