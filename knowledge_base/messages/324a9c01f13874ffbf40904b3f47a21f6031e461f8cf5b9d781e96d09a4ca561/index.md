@@ -7478,3 +7478,106 @@ Martins, [2026.12.04 20:25]
 [ Foto ]
 ```
 
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/6dc3cc7a67b408bafeaa841647838f68e901295557671cccbe4ef4a8e9c6e54e.png)
+
+```text
+Tamires Lorrany, [2026.12.04 19:47]
+[ Foto ]
+
+TIMI, [2026.12.04 19:48]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:48]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Neto, [2026.12.04 20:21]
+boa noite
+
+Sandoval.meo@gmail.com, [2026.12.04 20:23]
+holá boa noite, reunião na timi 19
+
+Martins, [2026.12.04 20:25]
+[ Foto ]
+```
+
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/b992eb9b30e4f78099382f908bb5fe47cc94ae7e959a09024aa9d2c63e0dc1db.png)
+
+```text
+Tamires Lorrany, [2026.12.04 19:47]
+[ Foto ]
+
+TIMI, [2026.12.04 19:48]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:48]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/2c70f48b5df835db7c25c5c16b6358063390a9d14cb0cc618388aeb747cc4bcb.png)
+
+```text
+jackson junio silva, [2026.12.04 19:41]
+Boa noite!!
+
+Tamires Lorrany, [2026.12.04 19:47]
+[ Foto ]
+
+TIMI, [2026.12.04 19:48]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:48]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/8dec907995ea22fde726ca1e6e4e257e3a3c529524f7bd74fa3fa2f4885a1e1d.png)
+
+```text
+Dezirre, [2026.12.04 19:39]
+Olá a todos, sou o Alana
+
+A minha equipa tinha antes duas pessoas. Hoje consegui recrutar três e fui promovido a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 668 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+jackson junio silva, [2026.12.04 19:41]
+Boa noite!!
+
+Tamires Lorrany, [2026.12.04 19:47]
+[ Foto ]
+
+TIMI, [2026.12.04 19:48]
+[ Vídeo ]
+```
+
