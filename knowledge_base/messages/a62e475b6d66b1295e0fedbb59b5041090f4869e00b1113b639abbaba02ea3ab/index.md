@@ -4347,3 +4347,114 @@ Nataliya Voroshylova, [2026.12.06 20:34]
 Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
 ```
 
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/60d9387f4e71ff0499ec2c2cf1bd5deb4f2ea8c972da20927bb694773e63f43f.png)
+
+```text
+Silvia Marjineanu, [2026.12.06 20:30]
+sim
+
+monteiro dos reis, [2026.12.06 20:31]
+e o fator natal não esta ajudando
+
+Rhayssa, [2026.12.06 20:31]
+Sim
+
+Inês Duarte, [2026.12.06 20:31]
+Sim
+
+Lopes, [2026.12.06 20:31]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:31]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:31]
+Não
+
+Theodore, [2026.12.06 20:31]
+Sei que muitos agentes são muito responsáveis e se esforçam todos os dias para desenvolver a equipa, mas simplesmente não há resultados. Então, a rede de contactos também é um grande problema.
+
+Theodore, [2026.12.06 20:32]
+Então, se ainda quisermos ganhar dinheiro mas não soubermos como o fazer, precisamos de utilizar a força da equipa para ganhar dinheiro.
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/dea636b0ea19162a1b47c862427f2177ce80b18ca9ae4319333e66b65cca3b4a.png)
+
+```text
+Andrei Marjineanu, [2026.12.06 20:30]
+sim
+
+Tania Martins, [2026.12.06 20:30]
+sim , o circuito próximo está muito curto
+
+Anaisa Clementina, [2026.12.06 20:30]
+existe sempre novas pessoas para apresentar
+
+carlos bastos, [2026.12.06 20:30]
+acho que sim
+
+Aliona, [2026.12.06 20:30]
+sim também
+
+eunice, [2026.12.06 20:30]
+Sim
+
+Silvia Marjineanu, [2026.12.06 20:30]
+sim
+
+monteiro dos reis, [2026.12.06 20:31]
+e o fator natal não esta ajudando
+
+Rhayssa, [2026.12.06 20:31]
+Sim
+
+Inês Duarte, [2026.12.06 20:31]
+Sim
+
+Lopes, [2026.12.06 20:31]
+Sim
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/293e70e20c3bfd7733e53bfaf21c09e398489a39d3046e2c598d10a03154981a.png)
+
+```text
+Bruno, [2026.12.06 20:30]
+as opcoes estão escasas
+
+Paula Silva, [2026.12.06 20:30]
+sim
+
+CordeiroElizeu, [2026.12.06 20:30]
+sim
+
+Irailde, [2026.12.06 20:30]
+sim
+
+Lilia, [2026.12.06 20:30]
+Sim
+
+Svitlana, [2026.12.06 20:30]
+sim também isso
+
+Andrei Marjineanu, [2026.12.06 20:30]
+sim
+
+Tania Martins, [2026.12.06 20:30]
+sim , o circuito próximo está muito curto
+
+Anaisa Clementina, [2026.12.06 20:30]
+existe sempre novas pessoas para apresentar
+
+carlos bastos, [2026.12.06 20:30]
+acho que sim
+
+Aliona, [2026.12.06 20:30]
+sim também
+```
+
