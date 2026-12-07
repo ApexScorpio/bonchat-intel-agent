@@ -1,0 +1,36 @@
+{
+  "raw_text": "calais, [2026.12.04 08:45]\r\n[ Foto ]\r\n\r\nMerlo, [2026.12.04 08:56]\r\n[ Foto ]",
+  "raw_sha256": "7ef7d69c6318175cdf4fda808a324da30713291a1d5aa20c3adcc56739a7d8d7",
+  "native_headers": [
+    {
+      "author": "calais",
+      "date": "2026-12-04",
+      "time": "08:45",
+      "offset": 0
+    },
+    {
+      "author": "Merlo",
+      "date": "2026-12-04",
+      "time": "08:56",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    612,
+    663
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:50:00.546283",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5629924000240862,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "34bf34ef53b9c4e60bc00229b1c4480389201639543f776573995900cb5d93f8",
+  "block_id": "edcf721134d2bbf01436d78854de011425386b25b51c7ad809af349888340ede",
+  "original_sha256": "26f439c2c3d1afd0f44669bb6ac499e83b475be16468d8325d74f2d5ae402a67",
+  "context_image": "knowledge_base/assets/originals/26f439c2c3d1afd0f44669bb6ac499e83b475be16468d8325d74f2d5ae402a67.png",
+  "context_image_kind": "conversation_screenshot"
+}
