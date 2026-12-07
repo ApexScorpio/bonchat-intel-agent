@@ -7577,3 +7577,136 @@ Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam
 Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
 ```
 
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/971a28520957d3a0e1a0858bdea262b3710f436e25a0add14a93bc1d57966367.png)
+
+```text
+D. Reis, [2026.12.05 23:25]
+Claro, vamos a isso
+
+Liliana, [2026.12.05 23:49]
+Eu não estive lá foram parceiras da minha equipa que estiveram.
+
+Ferr.:, [2026.12.06 00:01]
+Ok
+
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/45bbfb3952664ccdb13d54961a9a069b8aad31676fe582b4e6f2ab9186c2416d.png)
+
+```text
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+
+Lilia, [2026.12.05 22:46]
+Ok
+
+Rhayssa, [2026.12.05 22:53]
+[ Vídeo ]
+
+Theodore, [2026.12.05 22:55]
+[ Foto ]
+
+D. Reis, [2026.12.05 23:25]
+Claro, vamos a isso
+
+Liliana, [2026.12.05 23:49]
+Eu não estive lá foram parceiras da minha equipa que estiveram.
+```
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/c5755716711389b6fe4df6201dd9f9bea1ab5b88046b92c58814ab34c316fc8d.png)
+
+```text
+Theodore, [2026.12.05 21:58]
+Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
+
+Inês Duarte, [2026.12.05 22:02]
+Ok
+
+Carlos Brandão, [2026.12.05 22:11]
+👍
+
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+
+Lilia, [2026.12.05 22:46]
+Ok
+
+Rhayssa, [2026.12.05 22:53]
+[ Vídeo ]
+
+Theodore, [2026.12.05 22:55]
+[ Foto ]
+
+D. Reis, [2026.12.05 23:25]
+Claro, vamos a isso
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/cf219c062912f7873e8a7d91a96bbce3ee304d1452f147a60d6d14925a7c03ab.png)
+
+```text
+Rhayssa, [2026.12.05 21:45]
+[ Foto ]
+
+Theodore, [2026.12.05 21:58]
+Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
+
+Inês Duarte, [2026.12.05 22:02]
+Ok
+
+Carlos Brandão, [2026.12.05 22:11]
+👍
+
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+
+Lilia, [2026.12.05 22:46]
+Ok
+
+Rhayssa, [2026.12.05 22:53]
+[ Vídeo ]
+```
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/c98de1e408beab9c4cd2cb01557d908dcd05738571792cb1d373988b05cbe377.png)
+
+```text
+Rhayssa, [2026.12.05 21:45]
+[ Foto ]
+
+Theodore, [2026.12.05 21:58]
+Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
+
+Inês Duarte, [2026.12.05 22:02]
+Ok
+
+Carlos Brandão, [2026.12.05 22:11]
+👍
+
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+
+Lilia, [2026.12.05 22:46]
+Ok
+```
+
