@@ -7461,3 +7461,102 @@ iris, [2026.12.05 18:25]
 [ Foto ]
 ```
 
+## Bloco 435
+
+[Imagem de contexto](../../assets/originals/823b27f9aacfdb1d7ce882be6305dc19fa01c6d57a10fe616b6b037bddd1e0ca.png)
+
+```text
+ingred, [2026.12.05 18:21]
+[ Foto ]
+
+iris, [2026.12.05 18:24]
+clica em sacar.coloque o numero da carteira .
+
+iris, [2026.12.05 18:24]
+e confirma
+
+iris, [2026.12.05 18:25]
+[ Foto ]
+```
+
+## Bloco 436
+
+[Imagem de contexto](../../assets/originals/7c611595a07fe4eeed11d13e83b6fd379d25b1f3a1b22612889fb67dd8b4e20c.png)
+
+```text
+Luís Oliveira, [2026.12.05 18:20]
+[ Foto ]
+
+ingred, [2026.12.05 18:21]
+Como faço meu levantamento
+
+ingred, [2026.12.05 18:21]
+[ Foto ]
+
+iris, [2026.12.05 18:24]
+clica em sacar.coloque o numero da carteira .
+```
+
+## Bloco 437
+
+[Imagem de contexto](../../assets/originals/6da58eb959bfd60df70161a251723d8b875b62d4c1e3f5822a0485212a35877e.png)
+
+```text
+Luís Oliveira, [2026.12.05 18:20]
+[ Foto ]
+
+ingred, [2026.12.05 18:21]
+Como faço meu levantamento
+
+ingred, [2026.12.05 18:21]
+[ Foto ]
+```
+
+## Bloco 438
+
+[Imagem de contexto](../../assets/originals/cc32b7b24ad5810bbb7b5c33a9efbe533d0e1c4c27aaed52160f538d6d425064.png)
+
+```text
+Luís Oliveira, [2026.12.05 18:20]
+[ Foto ]
+
+ingred, [2026.12.05 18:21]
+Como faço meu levantamento
+
+ingred, [2026.12.05 18:21]
+[ Foto ]
+```
+
+## Bloco 439
+
+[Imagem de contexto](../../assets/originals/1404399b336e061acaccdb7069a1ba5d3a46a8e34ef38ca7582ff6a662c171d5.png)
+
+```text
+Davi, [2026.12.05 18:07]
+[ Foto ]
+
+Luís Oliveira, [2026.12.05 18:19]
+Meu primeiro investimento no Timi Mall..
+
+Luís Oliveira, [2026.12.05 18:20]
+[ Foto ]
+
+ingred, [2026.12.05 18:21]
+Como faço meu levantamento
+```
+
+## Bloco 440
+
+[Imagem de contexto](../../assets/originals/9be38145fb5ee51bed826bd1e43ae70b97ff89dcce7d7216c0779f45e1774fed.png)
+
+```text
+Davi, [2026.12.05 18:07]
+[ Foto ]
+
+Luís Oliveira, [2026.12.05 18:19]
+Meu primeiro investimento no Timi Mall..
+
+Luís Oliveira, [2026.12.05 18:20]
+[ Foto ]
+```
+
