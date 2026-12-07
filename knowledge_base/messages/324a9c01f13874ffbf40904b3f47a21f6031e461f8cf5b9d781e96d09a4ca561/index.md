@@ -6679,3 +6679,179 @@ João Dias, [2026.12.04 23:10]
 [ Foto ]
 ```
 
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/34227e7a1826d4a69bb51ae91fba2227bbc56cb00c190e55372541272386a206.png)
+
+```text
+Fred, [2026.12.04 22:34]
+[ Foto ]
+
+Joana Victória💎, [2026.12.04 22:37]
+🌟🌟🌟🌟🌟
+Parabéns  Rui Santos .
+
+Bethy Rika, [2026.12.04 22:38]
+Olá a todos! Sou a Beth.
+
+Hoje, consegui ajudar o meu colega de equipa Alex a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+heliodoro, [2026.12.04 22:51]
+Olá a todos, eu sou Rosário 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Maria Amaro a ser promovido a Elite S
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/4ba74571b322afd55d12e46b2cb427d2e01ba8004268186e796dcb8b9b0df5f3.png)
+
+```text
+Markinho, [2026.12.04 22:16]
+Parabéns 👏🏾👏🏾👏🏾
+
+Oliveira, [2026.12.04 22:19]
+Boa noite
+
+Fred, [2026.12.04 22:34]
+[ Foto ]
+
+Joana Victória💎, [2026.12.04 22:37]
+🌟🌟🌟🌟🌟
+Parabéns  Rui Santos .
+
+Bethy Rika, [2026.12.04 22:38]
+Olá a todos! Sou a Beth.
+
+Hoje, consegui ajudar o meu colega de equipa Alex a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/fbd911cea5c434d21d1146f96d6379c379c198734dc4f6a02a463a8e5f51ab74.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.04 22:16]
+Rui quando eu for grande quero ser como tu hahaha
+
+Markinho, [2026.12.04 22:16]
+Parabéns 👏🏾👏🏾👏🏾
+
+Oliveira, [2026.12.04 22:19]
+Boa noite
+
+Fred, [2026.12.04 22:34]
+[ Foto ]
+
+Joana Victória💎, [2026.12.04 22:37]
+🌟🌟🌟🌟🌟
+Parabéns  Rui Santos .
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/964c54939acf41cc0b3ac036f828feb575bc81d1a1b0da29fba169829d16341d.png)
+
+```text
+Alex Novais, [2026.12.04 22:12]
+Olá a todos! Sou a Alex.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 382 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+svitlana, [2026.12.04 22:13]
+💥💥💥 Muitos parabéns 🔥🔥🔥
+
+Liliana_Leal 🥰❤️, [2026.12.04 22:16]
+Rui quando eu for grande quero ser como tu hahaha
+
+Markinho, [2026.12.04 22:16]
+Parabéns 👏🏾👏🏾👏🏾
+
+Oliveira, [2026.12.04 22:19]
+Boa noite
+
+Fred, [2026.12.04 22:34]
+[ Foto ]
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/048145b1201ce29080a9e0617d2f892c27aa6050d5bcc073b44ef17d45bb7941.png)
+
+```text
+Alex Novais, [2026.12.04 22:12]
+Olá a todos! Sou a Alex.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 382 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+svitlana, [2026.12.04 22:13]
+💥💥💥 Muitos parabéns 🔥🔥🔥
+
+Liliana_Leal 🥰❤️, [2026.12.04 22:16]
+Rui quando eu for grande quero ser como tu hahaha
+
+Markinho, [2026.12.04 22:16]
+Parabéns 👏🏾👏🏾👏🏾
+
+Oliveira, [2026.12.04 22:19]
+Boa noite
+
+Fred, [2026.12.04 22:34]
+[ Foto ]
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/d00da91e5a14d28e739859cfa34d341c241c34e1db4d87dd30c0beac82013bb6.png)
+
+```text
+Alis, [2026.12.04 22:08]
+👌👌👌👏👏👏👏👏👏
+
+Alex Novais, [2026.12.04 22:12]
+Olá a todos! Sou a Alex.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 382 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+svitlana, [2026.12.04 22:13]
+💥💥💥 Muitos parabéns 🔥🔥🔥
+
+Liliana_Leal 🥰❤️, [2026.12.04 22:16]
+Rui quando eu for grande quero ser como tu hahaha
+
+Markinho, [2026.12.04 22:16]
+Parabéns 👏🏾👏🏾👏🏾
+```
+
