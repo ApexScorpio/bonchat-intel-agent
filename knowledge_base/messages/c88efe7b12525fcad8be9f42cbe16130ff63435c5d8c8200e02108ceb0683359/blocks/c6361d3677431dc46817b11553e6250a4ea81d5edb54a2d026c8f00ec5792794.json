@@ -1,0 +1,42 @@
+{
+  "raw_text": "André, [2026.12.06 20:50]\r\nPosso comprar mais um pacote? O primeiro já venceu.\r\n\r\nTIMI Mall — Administrador, [2026.12.06 20:52]\r\nOs produtos com benefícios da loja TIMI só podem ser comprados uma vez por pessoa. Se quiseres continuar a ganhar rendimento, podes consultar outros produtos, ou acompanhar as informações do grupo e aguardar o próximo produto com benefícios.\r\n\r\nTIMI Mall — Administrador, [2026.12.06 20:52]\r\n[ Foto ]",
+  "raw_sha256": "91972c7e3f7177f1128a628a580a280d859247acd8c43bdebdf9f45b9c649983",
+  "native_headers": [
+    {
+      "author": "André",
+      "date": "2026-12-06",
+      "time": "20:50",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-06",
+      "time": "20:52",
+      "offset": 82
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-06",
+      "time": "20:52",
+      "offset": 374
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    539,
+    230
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T01:36:15.120638",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.552148999995552,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "fbec7018131d1b0256af483a0bdeb1d9e74574bddb7b3d7eebaadf1738f70f37",
+  "block_id": "c6361d3677431dc46817b11553e6250a4ea81d5edb54a2d026c8f00ec5792794",
+  "original_sha256": "ee31923f10f609a57b0433f9c48e713ffeb398d891d656da03ee9897ebb4cc2b",
+  "context_image": "knowledge_base/assets/originals/ee31923f10f609a57b0433f9c48e713ffeb398d891d656da03ee9897ebb4cc2b.png",
+  "context_image_kind": "conversation_screenshot"
+}

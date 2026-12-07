@@ -1745,3 +1745,108 @@ Benvinda, [2026.12.06 20:56]
 Espero que, ao fim de 5 dias, receba mesmo os 138 USDT.
 ```
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/8261b0f3ccfc33816085ebea6a5d15e693f209f66e8a02bc6a7670fece1e6d6d.png)
+
+```text
+André, [2026.12.06 20:54]
+Mas só vejo 138 na carteira. Cadê os 10$ de bónus?
+
+TIMI Mall — Administrador, [2026.12.06 20:54]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:55]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/0038f0a3f105aa3c94101433f525c225266714789d39e17e64d02b5ab2817414.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:52]
+[ Foto ]
+
+André, [2026.12.06 20:53]
+Obrigado!
+
+André, [2026.12.06 20:54]
+Mas só vejo 138 na carteira. Cadê os 10$ de bónus?
+
+TIMI Mall — Administrador, [2026.12.06 20:54]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/84c4442c0f86a84ac6c4bc1ef960f69b36d074306f159379690e03ebaef518c2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:52]
+[ Foto ]
+
+André, [2026.12.06 20:53]
+Obrigado!
+
+André, [2026.12.06 20:54]
+Mas só vejo 138 na carteira. Cadê os 10$ de bónus?
+
+TIMI Mall — Administrador, [2026.12.06 20:54]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/2dd45fa3f9dd28ff70c3212edf962e24624add09178acc164dd72bb951a5d797.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:52]
+Os produtos com benefícios da loja TIMI só podem ser comprados uma vez por pessoa. Se quiseres continuar a ganhar rendimento, podes consultar outros produtos, ou acompanhar as informações do grupo e aguardar o próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+[ Foto ]
+
+André, [2026.12.06 20:53]
+Obrigado!
+
+André, [2026.12.06 20:54]
+Mas só vejo 138 na carteira. Cadê os 10$ de bónus?
+
+TIMI Mall — Administrador, [2026.12.06 20:54]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/ee31923f10f609a57b0433f9c48e713ffeb398d891d656da03ee9897ebb4cc2b.png)
+
+```text
+André, [2026.12.06 20:50]
+Posso comprar mais um pacote? O primeiro já venceu.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+Os produtos com benefícios da loja TIMI só podem ser comprados uma vez por pessoa. Se quiseres continuar a ganhar rendimento, podes consultar outros produtos, ou acompanhar as informações do grupo e aguardar o próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/70ad6d47118fb6e971a0a1b44d28c6bee607a6a02dbaef1b10d014ff2fd6b395.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:49]
+Por favor, não te preocupes. Se hoje comprares o pacote de boas-vindas para principiantes, ao fim de 5 dias poderás, tal como os outros parceiros, levantar os 138 USDT. Se quiseres comprar, agora posso ajudar-te.
+
+André, [2026.12.06 20:50]
+Posso comprar mais um pacote? O primeiro já venceu.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+Os produtos com benefícios da loja TIMI só podem ser comprados uma vez por pessoa. Se quiseres continuar a ganhar rendimento, podes consultar outros produtos, ou acompanhar as informações do grupo e aguardar o próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+[ Foto ]
+```
+
