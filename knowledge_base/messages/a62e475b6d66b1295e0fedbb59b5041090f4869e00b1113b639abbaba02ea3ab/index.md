@@ -1125,3 +1125,159 @@ Alexandre Souza - Brasil, [2026.12.06 20:59]
 obrigado Theodore
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/321cebb0f7fd8d1e3b3d4c914a22f500f0743eaca414d1be2ed2acc787caa1bf.png)
+
+```text
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+
+D. Reis, [2026.12.06 20:59]
+Obrigado Theodore 👍😎
+
+Jacyra Sebastião, [2026.12.06 20:59]
+Obrigada Theodore 
+Boa noite
+
+Elis, [2026.12.06 20:59]
+😍
+
+heliodoro, [2026.12.06 20:59]
+Obrigado
+
+Nuno Rebelo, [2026.12.06 20:59]
+boa noite parceiros timi e theodore
+
+Inês Duarte, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Patricia, [2026.12.06 20:59]
+obrigada
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/a989e70afddcf37c82914299a68397749c3fff825d8833927de1177f439c144f.png)
+
+```text
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+
+D. Reis, [2026.12.06 20:59]
+Obrigado Theodore 👍😎
+
+Jacyra Sebastião, [2026.12.06 20:59]
+Obrigada Theodore 
+Boa noite
+
+Elis, [2026.12.06 20:59]
+😍
+
+heliodoro, [2026.12.06 20:59]
+Obrigado
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d2ec73a488122f76c6da89d184b67edb6842119dc7c18170ed90b2c12ee109a9.png)
+
+```text
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+
+D. Reis, [2026.12.06 20:59]
+Obrigado Theodore 👍😎
+
+Jacyra Sebastião, [2026.12.06 20:59]
+Obrigada Theodore 
+Boa noite
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/feb530a58361aa39d36c6b76fb05374661821ef11f13fad10d064efa9caacfe5.png)
+
+```text
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/1e61a867c4f739369f9fca6c5e344bd715ecdee729f4381c902f6f414d800c2f.png)
+
+```text
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+```
+
