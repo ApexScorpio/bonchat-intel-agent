@@ -79,3 +79,60 @@ deyvison, [2026.12.06 23:35]
 [ Foto ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/5830965aa07deb14901d4d021e5903038793e7b9e790d8d3a54a80fe25e1ec59.png)
+
+```text
+Marilda, [2026.12.06 23:04]
+[ Foto ]
+
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+
+Marilda, [2026.12.06 23:35]
+Obrigada  James pelo dia maravilhoso  e pela minha gerente Leila.
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/d21b6ed2300c497e26e13910756fc8424a27fa6ff0fb1f9df37ac296f774cd21.png)
+
+```text
+Marilda, [2026.12.06 23:04]
+[ Foto ]
+
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/fb5239bb59281a81de89f5c570b1185148aa68fd2e099b29d5b51a453fe09ee2.png)
+
+```text
+Marilda, [2026.12.06 23:04]
+[ Foto ]
+
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9590c8e5b908853cf86e5bad5b3f6df3ba2c67ed0207ee1dcf710746f31648d5.png)
+
+```text
+Tamires Lorrany, [2026.12.06 22:01]
+[ Foto ]
+
+Marilda, [2026.12.06 23:04]
+[ Foto ]
+
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+```
+
