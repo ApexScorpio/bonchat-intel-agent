@@ -3061,3 +3061,154 @@ Bruna Rufino, [2026.12.06 12:25]
 [ Foto ]
 ```
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/0d999236bbbb37c9613999e86b54d673e55ce5ecb6144230e5c245ffd6606acf.png)
+
+```text
+Joel, [2026.12.06 10:59]
+Muito bom
+
+Carvalho etc, [2026.12.06 11:08]
+Olá a todos! Sou o Roger. Hoje consegui recrutar o meu terceiro novo membro, que também foi promovido a agente júnior!
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência de convite: 10 USDT
+Comissão de convite recebida: 56 USDT
+Recompensa pela promoção: 80 USDT
+Recompensa de elite de nível S pela formação de equipa: 150 USDT
+
+Total recebido hoje: 296 USDT!
+
+Quero agradecer ao meu recomendador, Luís, ao meu gestor, Theodore, e à empresa TIMI pelo apoio e pela oportunidade!
+
+Vamos continuar a trabalhar e a crescer juntos! 💪🎉
+
+Nuno Rebelo, [2026.12.06 11:09]
+Bom dia TIMI'S ✨️😊🪬💫
+
+TIMI, [2026.12.06 11:27]
+[ Vídeo ]
+
+TIMI, [2026.12.06 11:27]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/21e8a19b5cf0d277a554a81974b29439bb666e264c4eed1b21b7fd09f6980626.png)
+
+```text
+TIMI, [2026.12.06 10:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Joel, [2026.12.06 10:59]
+Muito bom
+
+Carvalho etc, [2026.12.06 11:08]
+Olá a todos! Sou o Roger. Hoje consegui recrutar o meu terceiro novo membro, que também foi promovido a agente júnior!
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência de convite: 10 USDT
+Comissão de convite recebida: 56 USDT
+Recompensa pela promoção: 80 USDT
+Recompensa de elite de nível S pela formação de equipa: 150 USDT
+
+Total recebido hoje: 296 USDT!
+
+Quero agradecer ao meu recomendador, Luís, ao meu gestor, Theodore, e à empresa TIMI pelo apoio e pela oportunidade!
+
+Vamos continuar a trabalhar e a crescer juntos! 💪🎉
+
+Nuno Rebelo, [2026.12.06 11:09]
+Bom dia TIMI'S ✨️😊🪬💫
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/e84f91633abcbea3d8b33ce63f2835760e1e7d40d5c546dd325a96ff961e28e4.png)
+
+```text
+Carolina, [2026.12.06 10:43]
+Olá a todos, sou a Maria.
+
+Consegui recrutar a 3.ª pessoa e fui promovida a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa do plano de crescimento elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.06 10:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Joel, [2026.12.06 10:59]
+Muito bom
+
+Carvalho etc, [2026.12.06 11:08]
+Olá a todos! Sou o Roger. Hoje consegui recrutar o meu terceiro novo membro, que também foi promovido a agente júnior!
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência de convite: 10 USDT
+Comissão de convite recebida: 56 USDT
+Recompensa pela promoção: 80 USDT
+Recompensa de elite de nível S pela formação de equipa: 150 USDT
+
+Total recebido hoje: 296 USDT!
+
+Quero agradecer ao meu recomendador, Luís, ao meu gestor, Theodore, e à empresa TIMI pelo apoio e pela oportunidade!
+
+Vamos continuar a trabalhar e a crescer juntos! 💪🎉
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/b4cd9cec54c0330430755d08158b74c8296576aac163bfc92856752a13287deb.png)
+
+```text
+Carolina, [2026.12.06 10:43]
+Olá a todos, sou a Maria.
+
+Consegui recrutar a 3.ª pessoa e fui promovida a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa do plano de crescimento elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.06 10:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Joel, [2026.12.06 10:59]
+Muito bom
+
+Carvalho etc, [2026.12.06 11:08]
+Olá a todos! Sou o Roger. Hoje consegui recrutar o meu terceiro novo membro, que também foi promovido a agente júnior!
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência de convite: 10 USDT
+Comissão de convite recebida: 56 USDT
+Recompensa pela promoção: 80 USDT
+Recompensa de elite de nível S pela formação de equipa: 150 USDT
+
+Total recebido hoje: 296 USDT!
+
+Quero agradecer ao meu recomendador, Luís, ao meu gestor, Theodore, e à empresa TIMI pelo apoio e pela oportunidade!
+
+Vamos continuar a trabalhar e a crescer juntos! 💪🎉
+```
+
