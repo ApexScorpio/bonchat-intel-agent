@@ -1,0 +1,66 @@
+{
+  "raw_text": "Ramos, [2026.12.05 19:05]\r\nok ok\r\n\r\nInês Duarte, [2026.12.05 19:10]\r\nOk\r\n\r\nPaula Duarte, [2026.12.05 19:10]\r\nOk\r\n\r\nPaula Silva, [2026.12.05 19:12]\r\nok\r\n\r\nAline, [2026.12.05 19:43]\r\n[ Vídeo ]\r\n\r\nAline, [2026.12.05 19:43]\r\n[ Vídeo ]\r\n\r\nAline, [2026.12.05 19:43]\r\n[ Vídeo ]",
+  "raw_sha256": "96f2b090b1b7b27bc418a1cb90168053be5300364db5e0b85e2cae4003622203",
+  "native_headers": [
+    {
+      "author": "Ramos",
+      "date": "2026-12-05",
+      "time": "19:05",
+      "offset": 0
+    },
+    {
+      "author": "Inês Duarte",
+      "date": "2026-12-05",
+      "time": "19:10",
+      "offset": 36
+    },
+    {
+      "author": "Paula Duarte",
+      "date": "2026-12-05",
+      "time": "19:10",
+      "offset": 75
+    },
+    {
+      "author": "Paula Silva",
+      "date": "2026-12-05",
+      "time": "19:12",
+      "offset": 115
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-05",
+      "time": "19:43",
+      "offset": 154
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-05",
+      "time": "19:43",
+      "offset": 194
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-05",
+      "time": "19:43",
+      "offset": 234
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    537,
+    192
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:29:54.191766",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 15.6002800000133,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "74907477e99d086f72e1fdd3094e409212a94b4826366c08e47a545c45a21a34",
+  "block_id": "9acee532d7b251d89b174fe771d7bb70ded0e7c74171fe0df4a72d8986d2c484",
+  "original_sha256": "d153e7b6d9b8561d32185b7a1b7f7d2eb905575955f6fa28ebf2173b66dfccbc",
+  "context_image": "knowledge_base/assets/originals/d153e7b6d9b8561d32185b7a1b7f7d2eb905575955f6fa28ebf2173b66dfccbc.png",
+  "context_image_kind": "conversation_screenshot"
+}
