@@ -1763,3 +1763,98 @@ TIMI, [2026.12.05 13:34]
 [ Vídeo ]
 ```
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/72629da56ee413e0a91ca762e8c9ed648712df87761e6bd5bb151ceb568d8088.png)
+
+```text
+TIMI, [2026.12.05 11:06]
+[ Foto ]
+
+TIMI, [2026.12.05 11:08]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/564e9f8f7a53f6ff07798872ac28cdf2612a16ad27eeaac1e2bfb8b38de3bae6.png)
+
+```text
+TIMI, [2026.12.04 21:45]
+🌟🌟🌟Partilha de experiência real do parceiro Wanduo, da região de Alvica! Mesmo quando há feriados e o tempo de trabalho é reduzido, isso não significa que tenhamos de parar o nosso crescimento.
+
+Não relaxem os objetivos por causa das férias, nem parem de avançar por causa de dificuldades temporárias. Mantenham-se positivos, continuem a agir, melhorem constantemente as vossas capacidades e cresçam em conjunto com a equipa, para poderem alcançar os vossos objetivos passo a passo!
+
+TIMI, [2026.12.05 11:06]
+[ Foto ]
+
+TIMI, [2026.12.05 11:08]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/e85056ee63373a06c3839fc090433cb06cc4e575d5a4ff5ce408f0cd627c4826.png)
+
+```text
+TIMI, [2026.12.04 21:43]
+[ Vídeo ]
+
+TIMI, [2026.12.04 21:45]
+🌟🌟🌟Partilha de experiência real do parceiro Wanduo, da região de Alvica! Mesmo quando há feriados e o tempo de trabalho é reduzido, isso não significa que tenhamos de parar o nosso crescimento.
+
+Não relaxem os objetivos por causa das férias, nem parem de avançar por causa de dificuldades temporárias. Mantenham-se positivos, continuem a agir, melhorem constantemente as vossas capacidades e cresçam em conjunto com a equipa, para poderem alcançar os vossos objetivos passo a passo!
+
+TIMI, [2026.12.05 11:06]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/37bec9f7a466a7ef96a2a88c8eee451c7c5be57524094022dd761c5e500b6d1b.png)
+
+```text
+TIMI, [2026.12.04 21:39]
+👏👏👏A excelente agente Odette, da ilha da Madeira, organizou com sucesso um encontro presencial com mais de 50 participantes!
+
+Esperamos que todos tomem a Odette como exemplo, saiam ativamente das limitações da comunicação online e organizem proativamente mais atividades presenciais significativas. Não devem apenas esperar que os membros da equipa participem por iniciativa própria; devem criar ativamente oportunidades de intercâmbio; não devem apenas focar-se nos resultados pessoais imediatos, mas dar ainda mais importância ao crescimento a longo prazo da equipa.
+
+TIMI, [2026.12.04 21:43]
+[ Vídeo ]
+
+TIMI, [2026.12.04 21:45]
+🌟🌟🌟Partilha de experiência real do parceiro Wanduo, da região de Alvica! Mesmo quando há feriados e o tempo de trabalho é reduzido, isso não significa que tenhamos de parar o nosso crescimento.
+
+Não relaxem os objetivos por causa das férias, nem parem de avançar por causa de dificuldades temporárias. Mantenham-se positivos, continuem a agir, melhorem constantemente as vossas capacidades e cresçam em conjunto com a equipa, para poderem alcançar os vossos objetivos passo a passo!
+
+TIMI, [2026.12.05 11:06]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/5476284730c7d3fc5b99a27bc98966f6ba31f978aa46463f599ee3099f6e547f.png)
+
+```text
+TIMI, [2026.12.04 21:39]
+👏👏👏A excelente agente Odette, da ilha da Madeira, organizou com sucesso um encontro presencial com mais de 50 participantes!
+
+Esperamos que todos tomem a Odette como exemplo, saiam ativamente das limitações da comunicação online e organizem proativamente mais atividades presenciais significativas. Não devem apenas esperar que os membros da equipa participem por iniciativa própria; devem criar ativamente oportunidades de intercâmbio; não devem apenas focar-se nos resultados pessoais imediatos, mas dar ainda mais importância ao crescimento a longo prazo da equipa.
+
+TIMI, [2026.12.04 21:43]
+[ Vídeo ]
+
+TIMI, [2026.12.04 21:45]
+🌟🌟🌟Partilha de experiência real do parceiro Wanduo, da região de Alvica! Mesmo quando há feriados e o tempo de trabalho é reduzido, isso não significa que tenhamos de parar o nosso crescimento.
+
+Não relaxem os objetivos por causa das férias, nem parem de avançar por causa de dificuldades temporárias. Mantenham-se positivos, continuem a agir, melhorem constantemente as vossas capacidades e cresçam em conjunto com a equipa, para poderem alcançar os vossos objetivos passo a passo!
+```
+
