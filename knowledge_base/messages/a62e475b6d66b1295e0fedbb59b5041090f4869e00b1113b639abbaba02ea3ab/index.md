@@ -4992,3 +4992,105 @@ Theodore, [2026.12.06 20:21]
 Eu sei a situação de muitas pessoas. Sinceramente, consigo lembrar-me claramente de cada agente e também sei qual era a situação de cada um antes de se juntar à empresa. Não somos pessoas particularmente ricas. Por isso, nunca tomo a iniciativa de punir ninguém; mesmo que se trate de retirar pontos, também não o faço de bom grado.
 ```
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/a3f7ed73503d923917a9f8b66b8c174f10316c613f837a1eb18d58ddd0f7a4d4.png)
+
+```text
+maria quintinhas, [2026.12.06 20:20]
+não  acho bem
+
+Merlo, [2026.12.06 20:20]
+nem pensar
+
+Lilia, [2026.12.06 20:20]
+Não
+
+Ricardo, [2026.12.06 20:20]
+Não
+
+Marcia, [2026.12.06 20:20]
+nao
+
+Anaisa Clementina, [2026.12.06 20:20]
+não
+
+Neuza Alexandra, [2026.12.06 20:20]
+tem razão theodore
+
+Marisa, [2026.12.06 20:20]
+Inaceitável
+
+Yuliia, [2026.12.06 20:20]
+Nao
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/4db768489736cb0bb9e52465816e04c735f4663f6a06cc1eb2ae610b354ba2e6.png)
+
+```text
+Paula Ferreira, [2026.12.06 20:20]
+Não
+
+Guerreiro, [2026.12.06 20:20]
+não
+
+Ana Silva, [2026.12.06 20:20]
+nao
+
+Gil, [2026.12.06 20:20]
+não
+
+CordeiroElizeu, [2026.12.06 20:20]
+não
+
+heliodoro, [2026.12.06 20:20]
+não
+
+maria quintinhas, [2026.12.06 20:20]
+não  acho bem
+
+Merlo, [2026.12.06 20:20]
+nem pensar
+
+Lilia, [2026.12.06 20:20]
+Não
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/3a9924f8c1e818f8192c4ae4ed460171995049bab49c953422d21e53e6fe4c7c.png)
+
+```text
+Paula Duarte, [2026.12.06 20:20]
+Nao
+
+eunice, [2026.12.06 20:20]
+Nao
+
+D. Reis, [2026.12.06 20:20]
+Claro que não. Por isso é que os bons agentes estão nesta reunião!!😎
+
+Paula Silva, [2026.12.06 20:20]
+não
+
+Mimi, [2026.12.06 20:20]
+não
+
+Da Silva, [2026.12.06 20:20]
+nao
+
+Paula Ferreira, [2026.12.06 20:20]
+Não
+
+Guerreiro, [2026.12.06 20:20]
+não
+
+Ana Silva, [2026.12.06 20:20]
+nao
+
+Gil, [2026.12.06 20:20]
+não
+```
+
