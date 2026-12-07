@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T02:41:46.026245",
+  "at": "2026-12-07T03:54:16.127180",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -7,7 +7,9 @@
   "channels": {
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+      "frames": 388
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -340,7 +342,7 @@
     {
       "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 98,
+      "frames": 388,
       "captured_at": "2026-12-06T23:45:36.222430"
     },
     {
@@ -354,24 +356,6 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 62,
       "captured_at": "2026-12-07T00:32:06.513759"
-    },
-    {
-      "scan_key": "7f66a722455d3513f0b3172bbd332eb3972dc37a5b3545c1c4a693f35aef4b38",
-      "channel": "Grupo de Recompensas por Objetivos 1",
-      "frames": 1,
-      "captured_at": "2026-12-07T00:37:04.071181"
-    },
-    {
-      "scan_key": "b98b6edd2354bca159848039d13a1f69dfc21e4a369d2ac60b3df72fb85e14b0",
-      "channel": "TIMI PORTUGAL DREAM TEAM",
-      "frames": 1,
-      "captured_at": "2026-12-07T00:37:41.076596"
-    },
-    {
-      "scan_key": "062bc0c5cc35c57bc6e91e62dd65c753bcf26e33cdd24a49331316223540c459",
-      "channel": "Grupo de reuniões",
-      "frames": 1,
-      "captured_at": "2026-12-07T00:38:14.656828"
     },
     {
       "scan_key": "92329bc9bf47fd227a254a5ebcda96baa5913165d81e2413b201024b1b0ff850",
@@ -398,5 +382,5 @@
       "captured_at": "2026-12-07T02:09:32.934558"
     }
   ],
-  "latest_native_commit": "a68909420425ee0abad0d688d17b89fbf2175f1e"
+  "latest_native_commit": "2b2e455c4c55f8042b1c0a119f84f4b73b25499d"
 }
