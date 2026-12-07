@@ -1,0 +1,66 @@
+{
+  "raw_text": "Theodore, [2026.12.06 19:51]\r\nBoa noite a todos. Avisem uns aos outros: daqui a pouco teremos a reunião de interação de agentes.\r\n\r\nNuno Rebelo, [2026.12.06 19:51]\r\nOlá agentes TIMI'S eTheodore\r\n\r\nInês Duarte, [2026.12.06 19:52]\r\nOk\r\n\r\nPaula Duarte, [2026.12.06 19:52]\r\nEstá bem\r\n\r\nigor igor, [2026.12.06 19:53]\r\nOk\r\n\r\nNuno Rebelo, [2026.12.06 19:53]\r\npresente theodore\r\n\r\nAliona, [2026.12.06 19:54]\r\nPresente Theodore",
+  "raw_sha256": "e35f870eb0f39b86a030cb1f339a500090855e1e233c006e660d980297e6c52c",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-06",
+      "time": "19:51",
+      "offset": 0
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-06",
+      "time": "19:51",
+      "offset": 132
+    },
+    {
+      "author": "Inês Duarte",
+      "date": "2026-12-06",
+      "time": "19:52",
+      "offset": 197
+    },
+    {
+      "author": "Paula Duarte",
+      "date": "2026-12-06",
+      "time": "19:52",
+      "offset": 236
+    },
+    {
+      "author": "igor igor",
+      "date": "2026-12-06",
+      "time": "19:53",
+      "offset": 282
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-06",
+      "time": "19:53",
+      "offset": 319
+    },
+    {
+      "author": "Aliona",
+      "date": "2026-12-06",
+      "time": "19:54",
+      "offset": 373
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    723,
+    196
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:17:26.413871",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 15.675887599936686,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "29a86da57d1c6bd4694176e4c531d980276591e0ea01b9ac98623a34031b748a",
+  "block_id": "69e43c08c0ce250bb0b2b4b3ea32173dcedcd8cc1d41db907736e8ed9583f108",
+  "original_sha256": "8551f8722b866ef9a5b2bccf575d52d867381a536a10590033c370e28d2d6662",
+  "context_image": "knowledge_base/assets/originals/8551f8722b866ef9a5b2bccf575d52d867381a536a10590033c370e28d2d6662.png",
+  "context_image_kind": "conversation_screenshot"
+}

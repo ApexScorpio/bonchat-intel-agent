@@ -1,0 +1,48 @@
+{
+  "raw_text": "Marcia, [2026.12.06 19:49]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.06 19:51]\r\nBoa noite a todos. Avisem uns aos outros: daqui a pouco teremos a reunião de interação de agentes.\r\n\r\nNuno Rebelo, [2026.12.06 19:51]\r\nOlá agentes TIMI'S eTheodore\r\n\r\nInês Duarte, [2026.12.06 19:52]\r\nOk",
+  "raw_sha256": "44afed3b1d853ac2d90c5136c6130ba088c0c9dfb3537d7efe0f8b189314bbf0",
+  "native_headers": [
+    {
+      "author": "Marcia",
+      "date": "2026-12-06",
+      "time": "19:49",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-06",
+      "time": "19:51",
+      "offset": 40
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-06",
+      "time": "19:51",
+      "offset": 172
+    },
+    {
+      "author": "Inês Duarte",
+      "date": "2026-12-06",
+      "time": "19:52",
+      "offset": 237
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    723,
+    556
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:17:34.957394",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.577583400066942,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "8f0a17497f0c61f6a32218ca12a470f1c8595879e05e4d4dcc08dea5c16fd4e2",
+  "block_id": "6715430342977e115e140e476b1215bca07215dc5a55ce2c088dbe4d06cdf39f",
+  "original_sha256": "8cf780aeb45ec76d1c514eca66436fc5ec45cd5f12e65b4ad5d172a2e576b3e4",
+  "context_image": "knowledge_base/assets/originals/8cf780aeb45ec76d1c514eca66436fc5ec45cd5f12e65b4ad5d172a2e576b3e4.png",
+  "context_image_kind": "conversation_screenshot"
+}
