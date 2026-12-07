@@ -1670,3 +1670,96 @@ TIMI, [2026.12.05 18:14]
 [ Vídeo ]
 ```
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/2c2e9664ca9ed338e3adf19c3f47ed47b1ef8c0af4dc894a4ddf20bbf68b977b.png)
+
+```text
+TIMI, [2026.12.05 13:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 13:35]
+💰💰💰Quanto tempo é necessário para ganhar 13000 USDT?
+🔥 🔥 🔥 O Martim partilha: ganhou 13000 USDT em 4 meses desde que se juntou à TIMI.
+
+TIMI, [2026.12.05 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:20]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:20]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/c1e7dc0a144afaf11d9552fb0e892cf6647a928b737555ed2802d17a28dac0a4.png)
+
+```text
+TIMI, [2026.12.05 11:08]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.05 13:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 13:35]
+💰💰💰Quanto tempo é necessário para ganhar 13000 USDT?
+🔥 🔥 🔥 O Martim partilha: ganhou 13000 USDT em 4 meses desde que se juntou à TIMI.
+
+TIMI, [2026.12.05 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:20]
+[ Vídeo ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/dec31117b6f375aaa6a644bb7b99c212d4207742f3ceba143a2b45735a86cb10.png)
+
+```text
+TIMI, [2026.12.05 11:06]
+[ Foto ]
+
+TIMI, [2026.12.05 11:08]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.05 13:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 13:35]
+💰💰💰Quanto tempo é necessário para ganhar 13000 USDT?
+🔥 🔥 🔥 O Martim partilha: ganhou 13000 USDT em 4 meses desde que se juntou à TIMI.
+
+TIMI, [2026.12.05 13:35]
+[ Vídeo ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/21d7d27728a1678c5f60f9e0fb235129f63c1c998cab500d99eb1a618ab46d3f.png)
+
+```text
+TIMI, [2026.12.05 11:06]
+[ Foto ]
+
+TIMI, [2026.12.05 11:08]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.05 13:34]
+[ Vídeo ]
+```
+
