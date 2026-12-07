@@ -6040,3 +6040,86 @@ TIMI, [2026.12.02 10:39]
 [ Foto ]
 ```
 
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/7f2e480411e735c0cf5e454e2e8c62a2f42b7e236eaeec517b06d570965755f6.png)
+
+```text
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:41]
+🎉 João, proprietário parceiro da TIMI, convida todos a reunirem-se!
+
+Para fortalecer os laços da equipa e reforçar a comunicação entre todos, o João vai organizar um convívio agradável e acolhedor. Esperamos que todos participem ativamente, partilhando alegrias num ambiente descontraído e agradável, aprofundando amizades, unindo a força da equipa e criando juntos mais recordações maravilhosas! 🥂
+```
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/1f30b2abdf9826ef1782242e3f6148fbdca0635fc3d3deb94a4548f8dc629775.png)
+
+```text
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/586af431e6f03c5c0b781a1e5adbf54bfcf13e17016d44ee2a6359d92790df62.png)
+
+```text
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/28d8e5c46c23bf743c59a3eae2cbb13b516630a01353ef934ba120f385736780.png)
+
+```text
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/ea4155d9363af7ef0e26d2b5444186c70515afb003767a057d42d3010673188b.png)
+
+```text
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/391d68e60a0e9d24fae2c61f4abcbc451920e05fe5b6ad674147a40f227df947.png)
+
+```text
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+
+TIMI, [2026.12.02 10:39]
+[ Foto ]
+```
+
