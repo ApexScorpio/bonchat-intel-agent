@@ -1,0 +1,48 @@
+{
+  "raw_text": "Carlos, [2026.12.06 19:19]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.06 19:19]\r\nComprei o pacote de boas-vindas para os novos parceiros da equipa.\r\n\r\nMary B., [2026.12.06 19:24]\r\nBoa noite Millie. le escribi ao privado. Por favor quando poder ver a minha mensagem. Obrigada\r\n\r\nClaret, [2026.12.06 19:24]\r\n[ Foto ]",
+  "raw_sha256": "9ca382d59de9871133001975b8d3e9594b2719f3a3af94678f41db06edcbc079",
+  "native_headers": [
+    {
+      "author": "Carlos",
+      "date": "2026-12-06",
+      "time": "19:19",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-06",
+      "time": "19:19",
+      "offset": 40
+    },
+    {
+      "author": "Mary B.",
+      "date": "2026-12-06",
+      "time": "19:24",
+      "offset": 138
+    },
+    {
+      "author": "Claret",
+      "date": "2026-12-06",
+      "time": "19:24",
+      "offset": 265
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    186
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T01:43:06.949134",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.970973300049081,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "8eca659d8305e4aa5bc79104d14eb3dcd035c62760c8569abe913df4419c7e87",
+  "block_id": "7d42fb611e8b9f9a3bda05641449a780b445f9bb24a77b575b214d8abb2c46dc",
+  "original_sha256": "d11bab0324f0733b610fb2c31cca1ef0453e9d98aede5951965d536e0308a481",
+  "context_image": "knowledge_base/assets/originals/d11bab0324f0733b610fb2c31cca1ef0453e9d98aede5951965d536e0308a481.png",
+  "context_image_kind": "conversation_screenshot"
+}

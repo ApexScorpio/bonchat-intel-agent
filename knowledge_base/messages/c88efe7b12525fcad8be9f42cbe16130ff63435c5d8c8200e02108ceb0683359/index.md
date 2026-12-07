@@ -2473,3 +2473,112 @@ Claret, [2026.12.06 19:24]
 [ Foto ]
 ```
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/d11bab0324f0733b610fb2c31cca1ef0453e9d98aede5951965d536e0308a481.png)
+
+```text
+Carlos, [2026.12.06 19:19]
+[ Foto ]
+
+Carlos, [2026.12.06 19:19]
+Comprei o pacote de boas-vindas para os novos parceiros da equipa.
+
+Mary B., [2026.12.06 19:24]
+Boa noite Millie. le escribi ao privado. Por favor quando poder ver a minha mensagem. Obrigada
+
+Claret, [2026.12.06 19:24]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/62e01f22617eaac27b4c61a18ab06a07ae28bd774dcf7dc01c8705d41af6582d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:12]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Carolina, [2026.12.06 19:18]
+👍
+
+Carlos, [2026.12.06 19:19]
+[ Foto ]
+
+Carlos, [2026.12.06 19:19]
+Comprei o pacote de boas-vindas para os novos parceiros da equipa.
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/bf067bb56a4bdd971c1eb3207aaf0e565b183dd88eaecd80c93fd002819ea588.png)
+
+```text
+CelinaG, [2026.12.06 19:12]
+Investimentos reembolsados,tudo ok 😊 E investi no capacete 💪🏻 💚 Gratidão Timi
+
+TIMI Mall — Administrador, [2026.12.06 19:12]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Carolina, [2026.12.06 19:18]
+👍
+
+Carlos, [2026.12.06 19:19]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/a11c808bc6cd0f2bec099a478f2160f2795ec7ee698fe05dfad02dd4029e2b00.png)
+
+```text
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+Investimentos reembolsados,tudo ok 😊 E investi no capacete 💪🏻 💚 Gratidão Timi
+
+TIMI Mall — Administrador, [2026.12.06 19:12]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Carolina, [2026.12.06 19:18]
+👍
+
+Carlos, [2026.12.06 19:19]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/35ae3a58f6ceeadc9b1a2e035e6de704a7e73f6d9a2098181edcfb7061f816f8.png)
+
+```text
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+Investimentos reembolsados,tudo ok 😊 E investi no capacete 💪🏻 💚 Gratidão Timi
+
+TIMI Mall — Administrador, [2026.12.06 19:12]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Carolina, [2026.12.06 19:18]
+👍
+```
+
