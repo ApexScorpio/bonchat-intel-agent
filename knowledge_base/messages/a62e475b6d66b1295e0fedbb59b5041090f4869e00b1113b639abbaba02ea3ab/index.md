@@ -3314,3 +3314,144 @@ Andréia Sousa, [2026.12.06 20:47]
 Realmente é
 ```
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/1d1d8b677cd22a0585ecce98a960d06c70e704a4fe71a82d4fef20aefe88ea29.png)
+
+```text
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+
+Miguel, [2026.12.06 20:47]
+sim
+
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+
+jhordan, [2026.12.06 20:47]
+Sim
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/47a65df0cdcbe9f3cf492a3d34812f950137800d98ffd138f4e63caf6347c4ea.png)
+
+```text
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+
+Miguel, [2026.12.06 20:47]
+sim
+
+Alessandro, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/8391832ee7150c2ae16d395f1e0993e079930781d8af99b6c189ed9a7aea927f.png)
+
+```text
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/7ab8af67ca5d73cad5f148352cbb261fc9dbd3f266b451d96653a43d1e984d67.png)
+
+```text
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+```
+
