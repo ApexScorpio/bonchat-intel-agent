@@ -10172,3 +10172,96 @@ Sara, [2026.12.05 11:36]
 [ Foto ]
 ```
 
+## Bloco 607
+
+[Imagem de contexto](../../assets/originals/ae33ca085059c4c748faac889b33aa8b72331f1b670d416195725d8039620dce.png)
+
+```text
+Sara, [2026.12.05 11:36]
+[ Foto ]
+
+Sara, [2026.12.05 11:36]
+[ Foto ]
+```
+
+## Bloco 608
+
+[Imagem de contexto](../../assets/originals/787c362716450bbf895a0f362f51367ec0d9e32b74ac9518a3d368252c018fb3.png)
+
+```text
+Diana, [2026.12.05 11:18]
+[ Foto ]
+
+Elves, [2026.12.05 11:29]
+Alguém aqui pode me enviar o cartaz dos investimentos da mall?
+
+Sara, [2026.12.05 11:36]
+[ Foto ]
+
+Sara, [2026.12.05 11:36]
+[ Foto ]
+```
+
+## Bloco 609
+
+[Imagem de contexto](../../assets/originals/ee10a19954dd6605095bd8380d68b8bd47a927bd88a5575c3e85f69846e97b8f.png)
+
+```text
+Diana, [2026.12.05 11:18]
+[ Foto ]
+
+Elves, [2026.12.05 11:29]
+Alguém aqui pode me enviar o cartaz dos investimentos da mall?
+
+Sara, [2026.12.05 11:36]
+[ Foto ]
+```
+
+## Bloco 610
+
+[Imagem de contexto](../../assets/originals/acee7bc82f7e8e3ebf72ee8d9da900cfb0a9248f7af5c5d685acdb32f2506241.png)
+
+```text
+Diana, [2026.12.05 11:18]
+[ Foto ]
+
+Elves, [2026.12.05 11:29]
+Alguém aqui pode me enviar o cartaz dos investimentos da mall?
+
+Sara, [2026.12.05 11:36]
+[ Foto ]
+```
+
+## Bloco 611
+
+[Imagem de contexto](../../assets/originals/193881aeacab0a6163f8d39b62daec61747d4671f8870c919ecdd3050331c53d.png)
+
+```text
+bruno, [2026.12.05 11:12]
+[ Foto ]
+
+bruno, [2026.12.05 11:13]
+investido
+
+Diana, [2026.12.05 11:18]
+[ Foto ]
+
+Elves, [2026.12.05 11:29]
+Alguém aqui pode me enviar o cartaz dos investimentos da mall?
+```
+
+## Bloco 612
+
+[Imagem de contexto](../../assets/originals/8ec33ed2649f13ca04071c03eeb03de060e750500c32ba04b242a75ce7703cb6.png)
+
+```text
+bruno, [2026.12.05 11:12]
+[ Foto ]
+
+bruno, [2026.12.05 11:13]
+investido
+
+Diana, [2026.12.05 11:18]
+[ Foto ]
+```
+
