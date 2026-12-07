@@ -8814,3 +8814,90 @@ Lillian, [2026.12.05 14:50]
 [ Foto ]
 ```
 
+## Bloco 523
+
+[Imagem de contexto](../../assets/originals/81d97f994e4d71d6ddb6a8e80424884c667680cf5de6002a7be30b53a6136943.png)
+
+```text
+Davi, [2026.12.05 14:26]
+Este é o terceiro novo parceiro da equipa que ajudei a concluir a compra do pacote de boas-vindas.
+
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+```
+
+## Bloco 524
+
+[Imagem de contexto](../../assets/originals/a9d35bab5e9a8e5cc1e517c96ffa47a1b8c8944711d58057bc8c456f4e70bd20.png)
+
+```text
+Davi, [2026.12.05 14:26]
+[ Foto ]
+
+Davi, [2026.12.05 14:26]
+Este é o terceiro novo parceiro da equipa que ajudei a concluir a compra do pacote de boas-vindas.
+
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+```
+
+## Bloco 525
+
+[Imagem de contexto](../../assets/originals/fa0e89b073ca9e588f572a7295f72605289f48b566f878c7357bd49831a47e0e.png)
+
+```text
+Davi, [2026.12.05 14:26]
+[ Foto ]
+
+Davi, [2026.12.05 14:26]
+Este é o terceiro novo parceiro da equipa que ajudei a concluir a compra do pacote de boas-vindas.
+
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+```
+
+## Bloco 526
+
+[Imagem de contexto](../../assets/originals/affde23ef14d22698621f6663e94e52baf7cd89819e167fa59e6c5c520376d60.png)
+
+```text
+Davi, [2026.12.05 14:25]
+[ Foto ]
+
+Davi, [2026.12.05 14:26]
+[ Foto ]
+
+Davi, [2026.12.05 14:26]
+Este é o terceiro novo parceiro da equipa que ajudei a concluir a compra do pacote de boas-vindas.
+```
+
+## Bloco 527
+
+[Imagem de contexto](../../assets/originals/1e44500a70ab7b3e85a2c0126694ca6063a0e7531438f19c627620bbc5d23d54.png)
+
+```text
+Davi, [2026.12.05 14:25]
+[ Foto ]
+
+Davi, [2026.12.05 14:26]
+[ Foto ]
+```
+
+## Bloco 528
+
+[Imagem de contexto](../../assets/originals/dbd535918142982b09baff9e731ed834f6be0e97eecbefb719922cb9836c6173.png)
+
+```text
+PHMLEITAO, [2026.12.05 14:17]
+[ Foto ]
+
+Davi, [2026.12.05 14:25]
+[ Foto ]
+
+Davi, [2026.12.05 14:26]
+[ Foto ]
+```
+
