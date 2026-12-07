@@ -6855,3 +6855,165 @@ Markinho, [2026.12.04 22:16]
 Parabéns 👏🏾👏🏾👏🏾
 ```
 
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/0d478f9ec0baa59850524a74e85542e8db292350309274d3adc9a688b8ebab10.png)
+
+```text
+Lanoria, [2026.12.04 22:01]
+👏👏👏
+
+Lanoria, [2026.12.04 22:01]
+👏👏👏
+
+luis dias, [2026.12.04 22:05]
+Parabéns
+
+Fernando, [2026.12.04 22:06]
+😎💪👏👏👏👏👏👏👏👏
+
+Alis, [2026.12.04 22:08]
+👌👌👌👏👏👏👏👏👏
+
+Alex Novais, [2026.12.04 22:12]
+Olá a todos! Sou a Alex.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 382 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/3ba66ba2f499d25e83bedb0418fcb7db5b41c071b8d7ed5379efb37da9818fd3.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.04 21:38]
+👏👏👏👏👏
+
+Aline, [2026.12.04 21:56]
+És gigante!!! Obrigada pelo o exemplo que nos dás a nós. Um dia eu chego lá. 💪💪💪🙏🙏🙏🙏🙏🙌🙌🙌👏👏👏👏👏👏👏
+
+Marco, [2026.12.04 21:57]
+👏👏👏👏👏
+
+Lanoria, [2026.12.04 22:01]
+👏👏👏
+
+Lanoria, [2026.12.04 22:01]
+👏👏👏
+
+luis dias, [2026.12.04 22:05]
+Parabéns
+
+Fernando, [2026.12.04 22:06]
+😎💪👏👏👏👏👏👏👏👏
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/26fdc483b82da947e692d8633db00acfccbbdec804486f9f056722c0c4e47651.png)
+
+```text
+Andre Oliveira, [2026.12.04 20:58]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar o membro da minha equipa Eduardo a alcançar o nível de Elite S Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pelo desenvolvimento da equipa Elite! 💰
+
+Rui Santos, [2026.12.04 21:03]
+Obrigado
+
+Nhaka, [2026.12.04 21:07]
+🎉
+
+Liliana_Leal 🥰❤️, [2026.12.04 21:38]
+👏👏👏👏👏
+
+Aline, [2026.12.04 21:56]
+És gigante!!! Obrigada pelo o exemplo que nos dás a nós. Um dia eu chego lá. 💪💪💪🙏🙏🙏🙏🙏🙌🙌🙌👏👏👏👏👏👏👏
+
+Marco, [2026.12.04 21:57]
+👏👏👏👏👏
+
+Lanoria, [2026.12.04 22:01]
+👏👏👏
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/1450f4aaa7ede219e9fd555289b28d3f1741dff63039ec5c36e4eb1a4026a3e1.png)
+
+```text
+Carlos Brandão, [2026.12.04 20:57]
+💪💪💪💪
+
+Bruna Rufino, [2026.12.04 20:58]
+Olá a todos, eu sou a Bruna!
+
+Consegui recrutar o meu 5º membro e fui promovida a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões por recrutamento, o bónus de promoção e o incentivo para a equipa S-Elite.
+
+💰 Valor total da recompensa: 382 USDT!
+Obrigada, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+
+Andre Oliveira, [2026.12.04 20:58]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar o membro da minha equipa Eduardo a alcançar o nível de Elite S Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pelo desenvolvimento da equipa Elite! 💰
+
+Rui Santos, [2026.12.04 21:03]
+Obrigado
+
+Nhaka, [2026.12.04 21:07]
+🎉
+
+Liliana_Leal 🥰❤️, [2026.12.04 21:38]
+👏👏👏👏👏
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/f34f5138a3eb2d547d5e72b5e5e70d4e9592af34ca73412a15de1cfed18165cd.png)
+
+```text
+Branca Correia, [2026.12.04 20:53]
+👏👏👏
+💪💪💪
+Parabéns Rui!
+
+Rafael Reis, [2026.12.04 20:54]
+Parabéns! 👏🏼
+
+Raquel Raimundo, [2026.12.04 20:55]
+Parabéns Rui 👏🏽👏🏽👏🏽👏🏽
+Grande agente 🤝
+
+Carlos Brandão, [2026.12.04 20:57]
+💪💪💪💪
+
+Bruna Rufino, [2026.12.04 20:58]
+Olá a todos, eu sou a Bruna!
+
+Consegui recrutar o meu 5º membro e fui promovida a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões por recrutamento, o bónus de promoção e o incentivo para a equipa S-Elite.
+
+💰 Valor total da recompensa: 382 USDT!
+Obrigada, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+```
+
