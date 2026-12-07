@@ -1548,3 +1548,84 @@ Santiago, [2026.12.06 20:57]
 Isso é trabalho de equipa. Todos ganham.😷👏👏
 ```
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/0d4f861aecd5ebb1d6d0e44fcccd5cd4b4fdb59fa1ee138ee75c2d561c66accf.png)
+
+```text
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/68b451a08436b9d16274be60789eb20d8edfd854e53ce650b16cba799c36f958.png)
+
+```text
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+
+Neuza Alexandra, [2026.12.06 20:56]
+muito bom
+
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/67b3fac9729449a62fddecc589dc53ed8803c7c31f58875f777618063b33a06d.png)
+
+```text
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+
+Neuza Alexandra, [2026.12.06 20:56]
+muito bom
+
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+```
+
