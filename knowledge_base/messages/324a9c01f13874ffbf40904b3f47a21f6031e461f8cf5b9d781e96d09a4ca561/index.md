@@ -2427,3 +2427,151 @@ Rosi Soares, [2026.12.06 15:40]
 [ Foto ]
 ```
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/ea9ae5e16b4cc41bd4599dbfa396ffad1f063fe7f8a54d75e2018319c6e78b7e.png)
+
+```text
+Raquel Raimundo, [2026.12.06 14:56]
+Olá, boa tarde !
+Em que posso ajudar ?
+
+raylla, [2026.12.06 14:57]
+@theodore mensagem no telegran
+
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+
+Rosi Soares, [2026.12.06 15:23]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/847c3d6310ac1a4521fbe5e741495dec50dcf2bacdb437c157a1b3e5758535b6.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:53]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.06 14:56]
+Olá, boa tarde !
+Em que posso ajudar ?
+
+raylla, [2026.12.06 14:57]
+@theodore mensagem no telegran
+
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/e15f0931214ecf5b4eec097db288f10d3af9532bf2723186f7c43b8688dc702b.png)
+
+```text
+TIMI, [2026.12.06 14:52]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Nuno Ferreira TIMI, [2026.12.06 14:53]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.06 14:56]
+Olá, boa tarde !
+Em que posso ajudar ?
+
+raylla, [2026.12.06 14:57]
+@theodore mensagem no telegran
+
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/b520f6a7aa9e9f8d5e3637199eabd8d4dadbae91ee7f3454a213c3f6522dd509.png)
+
+```text
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:52]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Nuno Ferreira TIMI, [2026.12.06 14:53]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.06 14:56]
+Olá, boa tarde !
+Em que posso ajudar ?
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/d925e181ed9fbb7ff497f501d802a0a7fc414043aa5f65361aa3e676a11ad337.png)
+
+```text
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:52]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Nuno Ferreira TIMI, [2026.12.06 14:53]
+[ Vídeo ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/3eecbbfe72b68b81b5bebbc65cb10a14c1900bf88b7ef20789e61a7dc3c84eb2.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:52]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
