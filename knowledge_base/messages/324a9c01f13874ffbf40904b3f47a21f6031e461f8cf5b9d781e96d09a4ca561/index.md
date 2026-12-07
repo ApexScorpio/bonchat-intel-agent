@@ -8468,3 +8468,132 @@ Santiago, [2026.12.04 17:33]
 Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
 ```
 
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/48682b314ea04b249cccd8d0915b4677ddbe03adc8cb055781581a3daac9c865.png)
+
+```text
+Santiago, [2026.12.04 17:28]
+Hoje ajudei financeiramente um L2 a financiar um convidado para a experiência da T4 , pelo período de 3 dias.
+
+Dezirre, [2026.12.04 17:30]
+Olá a todos, sou a Alana.
+
+Consegui recrutar o 3.º membro e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Metade da recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Santiago, [2026.12.04 17:33]
+[ Foto ]
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/e2eda90ef40495a365f073975e73ff3b5fbfac246418d82559cdb48506bc8d5e.png)
+
+```text
+svitlana, [2026.12.04 17:27]
+[ Foto ]
+
+Santiago, [2026.12.04 17:28]
+Hoje ajudei financeiramente um L2 a financiar um convidado para a experiência da T4 , pelo período de 3 dias.
+
+Dezirre, [2026.12.04 17:30]
+Olá a todos, sou a Alana.
+
+Consegui recrutar o 3.º membro e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Metade da recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Santiago, [2026.12.04 17:33]
+[ Foto ]
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/8b1ba4465f5a00651c1f115c41a051b377cbe267a19900a41f471e9306b6c374.png)
+
+```text
+svitlana, [2026.12.04 17:27]
+[ Foto ]
+
+Santiago, [2026.12.04 17:28]
+Hoje ajudei financeiramente um L2 a financiar um convidado para a experiência da T4 , pelo período de 3 dias.
+
+Dezirre, [2026.12.04 17:30]
+Olá a todos, sou a Alana.
+
+Consegui recrutar o 3.º membro e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Metade da recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/27421ea3b3d43eee559ce4bda3e76f1bbb3e56991c56d90ef88f35b01d650e0b.png)
+
+```text
+Rosi Soares, [2026.12.04 17:25]
+[ Foto ]
+
+svitlana, [2026.12.04 17:27]
+[ Foto ]
+
+Santiago, [2026.12.04 17:28]
+Hoje ajudei financeiramente um L2 a financiar um convidado para a experiência da T4 , pelo período de 3 dias.
+
+Dezirre, [2026.12.04 17:30]
+Olá a todos, sou a Alana.
+
+Consegui recrutar o 3.º membro e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Metade da recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/f69bdf76fca91519c9545768c43503b2aaa930aa1bc69cf60fd689a0c0f2b9ec.png)
+
+```text
+Rosi Soares, [2026.12.04 17:25]
+[ Foto ]
+
+svitlana, [2026.12.04 17:27]
+[ Foto ]
+```
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/f1dd5119bc957f83fcf0eafca509f061ea6907d175460d577945d660d4085610.png)
+
+```text
+sampaio, [2026.12.04 16:48]
+[ Foto ]
+
+Rosi Soares, [2026.12.04 17:25]
+[ Foto ]
+
+svitlana, [2026.12.04 17:27]
+[ Foto ]
+```
+
