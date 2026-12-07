@@ -2338,3 +2338,84 @@ Felipe TIMI 🇧🇷, [2026.12.06 21:30]
 um pouquinho de nossa loja no Brasil
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/cbcab8dc755362b1e7c49792a16636a0b93f4feb10a40db770b949cff49d545c.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Silva, [2026.12.06 21:30]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/e068963c0a769721dc11248050c2fb802438138a6cc8ea509e4fb5de2f18a4c5.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Silva, [2026.12.06 21:30]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/1c4a2cb16df31a008755161fdd4d2c1f2b47d19648f1af7b61d42f3672b1611f.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/5d3c8b52583ce7094f59f70964faff950bd8cb66df778ec5bc216c4efaaba943.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/a2190dd5f54912bb64103f2d0c2519c53448acc5dfb39b8b98afecb6a12fe676.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/e8c7fa6704e90abf8355f1aba27f2b5e01e21c78fa573debe52c58432a5782f0.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+```
+
