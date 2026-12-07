@@ -1430,3 +1430,129 @@ Benvinda, [2026.12.06 21:18]
 [ Foto ]
 ```
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/c19cc8741fef1f9ec9586fe1e64ec22e7bb01fc48d7d6e8bec9de320a9d8cdcd.png)
+
+```text
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+
+Sérgio, [2026.12.06 21:10]
+Também comprei o pacote de boas-vindas para a família.
+
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:10]
+Hoje é fim de semana; podes optar por levantar os fundos amanhã.
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/f7cdb761e6050f49fd2faaa8f19fd17fcd2b2811de1d5992287200c061b383a0.png)
+
+```text
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+
+Sérgio, [2026.12.06 21:10]
+Também comprei o pacote de boas-vindas para a família.
+
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/fba7e8f7e771904159f60c4351444cf460da2de2da728a5a94222309787668cc.png)
+
+```text
+André, [2026.12.06 21:08]
+Posso fazer o saque, hoje, na TIMI MALL?
+
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+
+Sérgio, [2026.12.06 21:10]
+Também comprei o pacote de boas-vindas para a família.
+
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/c6452c7a153f1eb2b254d794a237098af5942f7f3dc7d1c032b4b7039bc712f0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:06]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+vera rodregues, [2026.12.06 21:07]
+boa semana
+
+Emanuel Q, [2026.12.06 21:08]
+boa noite equipa TIMI
+
+André, [2026.12.06 21:08]
+Posso fazer o saque, hoje, na TIMI MALL?
+
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/4906740aa52340624d220f2bfb746d40596892bb28e37efcd15226492e87d215.png)
+
+```text
+Miquelina, [2026.12.06 21:06]
+Esqueci-me da palavra-passe de início de sessão. O que devo fazer agora?
+
+TIMI Mall — Administrador, [2026.12.06 21:06]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+vera rodregues, [2026.12.06 21:07]
+boa semana
+
+Emanuel Q, [2026.12.06 21:08]
+boa noite equipa TIMI
+
+André, [2026.12.06 21:08]
+Posso fazer o saque, hoje, na TIMI MALL?
+
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/1d0409c09b4fa8677c97dbbfcd0af1cee6a3121b9f4a22c23793efd52d2d09fc.png)
+
+```text
+Benvinda, [2026.12.06 20:58]
+Agradeço a tua ajuda; agora vou contactar o meu gestor.
+
+TIMI Mall — Administrador, [2026.12.06 21:01]
+De nada. Se tiveres alguma dúvida, podes vir aqui colocá-la; eu ajudarei todos a esclarecer.
+
+Miquelina, [2026.12.06 21:06]
+Esqueci-me da palavra-passe de início de sessão. O que devo fazer agora?
+
+TIMI Mall — Administrador, [2026.12.06 21:06]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+vera rodregues, [2026.12.06 21:07]
+boa semana
+
+Emanuel Q, [2026.12.06 21:08]
+boa noite equipa TIMI
+
+André, [2026.12.06 21:08]
+Posso fazer o saque, hoje, na TIMI MALL?
+
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+```
+
