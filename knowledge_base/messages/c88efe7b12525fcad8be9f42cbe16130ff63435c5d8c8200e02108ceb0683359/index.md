@@ -5267,3 +5267,90 @@ Duarte, [2026.12.06 11:06]
 [ Foto ]
 ```
 
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/6022ff64ac9940c39e245f1b81ac497a5ee60c227022566ed1aff3a4e7d9ca33.png)
+
+```text
+Adélia, [2026.12.06 10:59]
+[ Foto ]
+
+Duarte, [2026.12.06 11:06]
+[ Foto ]
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/de6ad3ee67a3b49e19f7ab377196d681352fdf6f155f4e34b57061b1913a4140.png)
+
+```text
+Ângelo, [2026.12.06 10:54]
+[ Foto ]
+
+Ângelo, [2026.12.06 10:55]
+Os colegas que ainda não participaram na compra do pacote de boasvindas para iniciantes despachemse
+
+Adélia, [2026.12.06 10:59]
+[ Foto ]
+
+Duarte, [2026.12.06 11:06]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/4372eb47d94df5e45b457f714398f6f7270453a64255225170fcc879d27d5bbc.png)
+
+```text
+Ângelo, [2026.12.06 10:54]
+[ Foto ]
+
+Ângelo, [2026.12.06 10:55]
+Os colegas que ainda não participaram na compra do pacote de boasvindas para iniciantes despachemse
+
+Adélia, [2026.12.06 10:59]
+[ Foto ]
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/6405d2621aa42d2f10494d0b152c69d74f00a963d8e0a57b6760096df4eb445e.png)
+
+```text
+Sandra, [2026.12.06 10:36]
+[ Foto ]
+
+Ângelo, [2026.12.06 10:54]
+[ Foto ]
+
+Ângelo, [2026.12.06 10:55]
+Os colegas que ainda não participaram na compra do pacote de boasvindas para iniciantes despachemse
+
+Adélia, [2026.12.06 10:59]
+[ Foto ]
+```
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/4710f1340173a283198b96034475ecb8b36956cdf076b2ac2489cdc280b4126a.png)
+
+```text
+Sandra, [2026.12.06 10:36]
+[ Foto ]
+
+Ângelo, [2026.12.06 10:54]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/2892dc0254d9e0dc27be310012182e53a1b4a8fa9319c1c9b9e2e9209daa5d75.png)
+
+```text
+Sandra, [2026.12.06 10:36]
+[ Foto ]
+
+Ângelo, [2026.12.06 10:54]
+[ Foto ]
+```
+
