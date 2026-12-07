@@ -7350,3 +7350,131 @@ Abreu, [2026.12.04 20:30]
 [ Foto ]
 ```
 
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/ba4d1305bbaa756974596082b9b6aa13ca2cd8847c9de1dc0c28a51990174e82.png)
+
+```text
+Rosi Soares, [2026.12.04 20:25]
+[ Foto ]
+
+Nelson Sousa, [2026.12.04 20:27]
+Olá a todos, sou o *Nelson.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi 300 USDT da recompensa do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Obrigado ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/ef12349f7fc5df77a5b8922e30a04f772cc4c5ea7c775968901784d5f047a389.png)
+
+```text
+Martins, [2026.12.04 20:25]
+[ Foto ]
+
+Rosi Soares, [2026.12.04 20:25]
+[ Foto ]
+
+Nelson Sousa, [2026.12.04 20:27]
+Olá a todos, sou o *Nelson.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi 300 USDT da recompensa do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Obrigado ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/fefd0624dfe0a61231bc11c57f4fc7822b27db442bdd04011b3ef0a1afcda479.png)
+
+```text
+Martins, [2026.12.04 20:25]
+[ Foto ]
+
+Rosi Soares, [2026.12.04 20:25]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/c2f4877173c2c7151dd99d130d591c8f45f12a87f6c927240e1e349aa7949d03.png)
+
+```text
+Neto, [2026.12.04 20:21]
+boa noite
+
+Sandoval.meo@gmail.com, [2026.12.04 20:23]
+holá boa noite, reunião na timi 19
+
+Martins, [2026.12.04 20:25]
+[ Foto ]
+
+Rosi Soares, [2026.12.04 20:25]
+[ Foto ]
+```
+
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/9e22acd8c03339c7090a263380e9371537d8a008f1f0be6645dc78e5cd532f81.png)
+
+```text
+TIMI, [2026.12.04 19:48]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Neto, [2026.12.04 20:21]
+boa noite
+
+Sandoval.meo@gmail.com, [2026.12.04 20:23]
+holá boa noite, reunião na timi 19
+
+Martins, [2026.12.04 20:25]
+[ Foto ]
+```
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/e7892bc2bd93da03c92686fa044bc5312fd6b3602263aa22d80d18d46db307b3.png)
+
+```text
+TIMI, [2026.12.04 19:48]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:48]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Neto, [2026.12.04 20:21]
+boa noite
+
+Sandoval.meo@gmail.com, [2026.12.04 20:23]
+holá boa noite, reunião na timi 19
+
+Martins, [2026.12.04 20:25]
+[ Foto ]
+```
+

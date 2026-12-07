@@ -1,0 +1,48 @@
+{
+  "raw_text": "Neto, [2026.12.04 20:21]\r\nboa noite\r\n\r\nSandoval.meo@gmail.com, [2026.12.04 20:23]\r\nholá boa noite, reunião na timi 19\r\n\r\nMartins, [2026.12.04 20:25]\r\n[ Foto ]\r\n\r\nRosi Soares, [2026.12.04 20:25]\r\n[ Foto ]",
+  "raw_sha256": "5c7f6b9215556c3b769fb059b7047c7705d7bcf7aa1e10bd0b39542223b87ba4",
+  "native_headers": [
+    {
+      "author": "Neto",
+      "date": "2026-12-04",
+      "time": "20:21",
+      "offset": 0
+    },
+    {
+      "author": "Sandoval.meo@gmail.com",
+      "date": "2026-12-04",
+      "time": "20:23",
+      "offset": 39
+    },
+    {
+      "author": "Martins",
+      "date": "2026-12-04",
+      "time": "20:25",
+      "offset": 121
+    },
+    {
+      "author": "Rosi Soares",
+      "date": "2026-12-04",
+      "time": "20:25",
+      "offset": 162
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    627,
+    140
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-07T06:01:08.617552",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6284428000217304,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+  "frame_hash": "6d533c050de6651b8f9b253297e9558182529d3b61159878ed20f8b9baa4f6b9",
+  "block_id": "f81534ee96518a198dcd0efe23276a6a17649ca2d48a8aa96c6c456aff856aeb",
+  "original_sha256": "c2f4877173c2c7151dd99d130d591c8f45f12a87f6c927240e1e349aa7949d03",
+  "context_image": "knowledge_base/assets/originals/c2f4877173c2c7151dd99d130d591c8f45f12a87f6c927240e1e349aa7949d03.png",
+  "context_image_kind": "conversation_screenshot"
+}
