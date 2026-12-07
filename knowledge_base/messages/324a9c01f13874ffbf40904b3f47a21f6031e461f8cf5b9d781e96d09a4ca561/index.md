@@ -2913,3 +2913,151 @@ Marilda, [2026.12.06 12:42]
 [ Foto ]
 ```
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/6f86646ccb9d24fe5d96a09cbd031a34d3763133ec3320cd3fe7d4a1d8f91997.png)
+
+```text
+Bruna Rufino, [2026.12.06 12:25]
+[ Foto ]
+
+Bruna Rufino, [2026.12.06 12:25]
+Benefícios de ter me tornado agente JR e agente 1 na mesma semana! Orgulho de ser timi
+
+Fernando, [2026.12.06 12:38]
+[ Vídeo ]
+
+Fernando, [2026.12.06 12:38]
+Zenildo entrou com um sonho e saiu realizado! Loja de Carnaxide sempre com vocês até ao sucesso.
+
+Marilda, [2026.12.06 12:42]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/14914b92e3ed5db88ff1c35cc56c8825532d228b0d439b7d7d37f4395646baa6.png)
+
+```text
+Bruna Rufino, [2026.12.06 12:25]
+[ Foto ]
+
+Bruna Rufino, [2026.12.06 12:25]
+Benefícios de ter me tornado agente JR e agente 1 na mesma semana! Orgulho de ser timi
+
+Fernando, [2026.12.06 12:38]
+[ Vídeo ]
+
+Fernando, [2026.12.06 12:38]
+Zenildo entrou com um sonho e saiu realizado! Loja de Carnaxide sempre com vocês até ao sucesso.
+
+Marilda, [2026.12.06 12:42]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/e52496f16694bc9f80b011381f4184101f375a86dd92e4dc607003d684255a9b.png)
+
+```text
+TIMI, [2026.12.06 11:27]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Bruna Rufino, [2026.12.06 12:25]
+[ Foto ]
+
+Bruna Rufino, [2026.12.06 12:25]
+Benefícios de ter me tornado agente JR e agente 1 na mesma semana! Orgulho de ser timi
+
+Fernando, [2026.12.06 12:38]
+[ Vídeo ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/7f7933f20c022ad70ffc2a4d276760506b8bef2aebf900355806edb9d37a04b8.png)
+
+```text
+TIMI, [2026.12.06 11:27]
+[ Vídeo ]
+
+TIMI, [2026.12.06 11:27]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Bruna Rufino, [2026.12.06 12:25]
+[ Foto ]
+
+Bruna Rufino, [2026.12.06 12:25]
+Benefícios de ter me tornado agente JR e agente 1 na mesma semana! Orgulho de ser timi
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/4db284351157d6e1f0cfadaa0ae71af5619697c5ec4057d276f700bf015b26f5.png)
+
+```text
+Carvalho etc, [2026.12.06 11:08]
+Olá a todos! Sou o Roger. Hoje consegui recrutar o meu terceiro novo membro, que também foi promovido a agente júnior!
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência de convite: 10 USDT
+Comissão de convite recebida: 56 USDT
+Recompensa pela promoção: 80 USDT
+Recompensa de elite de nível S pela formação de equipa: 150 USDT
+
+Total recebido hoje: 296 USDT!
+
+Quero agradecer ao meu recomendador, Luís, ao meu gestor, Theodore, e à empresa TIMI pelo apoio e pela oportunidade!
+
+Vamos continuar a trabalhar e a crescer juntos! 💪🎉
+
+Nuno Rebelo, [2026.12.06 11:09]
+Bom dia TIMI'S ✨️😊🪬💫
+
+TIMI, [2026.12.06 11:27]
+[ Vídeo ]
+
+TIMI, [2026.12.06 11:27]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Bruna Rufino, [2026.12.06 12:25]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/bccca94b0f412ee0274406418ab0b722c531468d00368e1274a59ce8382b6166.png)
+
+```text
+Carvalho etc, [2026.12.06 11:08]
+Olá a todos! Sou o Roger. Hoje consegui recrutar o meu terceiro novo membro, que também foi promovido a agente júnior!
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa pela experiência de convite: 10 USDT
+Comissão de convite recebida: 56 USDT
+Recompensa pela promoção: 80 USDT
+Recompensa de elite de nível S pela formação de equipa: 150 USDT
+
+Total recebido hoje: 296 USDT!
+
+Quero agradecer ao meu recomendador, Luís, ao meu gestor, Theodore, e à empresa TIMI pelo apoio e pela oportunidade!
+
+Vamos continuar a trabalhar e a crescer juntos! 💪🎉
+
+Nuno Rebelo, [2026.12.06 11:09]
+Bom dia TIMI'S ✨️😊🪬💫
+
+TIMI, [2026.12.06 11:27]
+[ Vídeo ]
+
+TIMI, [2026.12.06 11:27]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Bruna Rufino, [2026.12.06 12:25]
+[ Foto ]
+```
+
