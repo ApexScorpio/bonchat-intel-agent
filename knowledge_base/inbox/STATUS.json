@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T00:27:20.662661",
+  "at": "2026-12-07T00:30:56.862533",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -37,12 +37,17 @@
       "reason": "erro RuntimeError"
     },
     "Parceiro sénior.": {
-      "complete": false,
-      "reason": "por ler"
+      "complete": true,
+      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "group_header_verified": true,
+      "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
+      "frames": 100,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "TIMI Mall": {
       "complete": false,
@@ -328,7 +333,7 @@
     {
       "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 21,
+      "frames": 25,
       "captured_at": "2026-12-06T23:45:36.222430"
     },
     {
@@ -338,5 +343,5 @@
       "captured_at": "2026-12-06T23:54:04.103705"
     }
   ],
-  "latest_native_commit": "4deae100d7f190462ccc14010bd5df56ef324922"
+  "latest_native_commit": "1d0b9fad14d06b91a27e1f6db5806066507fe909"
 }
