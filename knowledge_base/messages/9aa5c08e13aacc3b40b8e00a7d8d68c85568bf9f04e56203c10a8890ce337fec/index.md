@@ -2626,3 +2626,114 @@ TIMI, [2026.12.04 12:03]
 [ Foto ]
 ```
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/bba7b78851210447194afe28408c71d83a0b0f7576da6be0599db52ab4556894.png)
+
+```text
+TIMI--NO.08, [2026.12.04 11:56]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.04 11:56]
+A agente de nível 1 Nicoly, do Brasil, está a dar mais um passo no seu crescimento, organizando a sua própria formação presencial! 👏
+
+A liderança começa com a iniciativa. Parabéns, Nicoly! Que continues a crescer e a desenvolver a tua equipa! 💪
+
+TIMI, [2026.12.04 11:56]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:57]
+📌📌📌 Tutorial para depositar EUR de uma conta bancária na conta OKX.
+
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/d6205e478b01d7b1e111d4d460fa389de87953cdc45d50f2664b2572bc327908.png)
+
+```text
+TIMI, [2026.12.04 11:50]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:50]
+📌📌📌Tutorial para depositar fundos da OKX na TIMI.
+
+TIMI--NO.08, [2026.12.04 11:56]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.04 11:56]
+A agente de nível 1 Nicoly, do Brasil, está a dar mais um passo no seu crescimento, organizando a sua própria formação presencial! 👏
+
+A liderança começa com a iniciativa. Parabéns, Nicoly! Que continues a crescer e a desenvolver a tua equipa! 💪
+
+TIMI, [2026.12.04 11:56]
+[ Vídeo ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/724120efa079f733e1288c019997c2fc94fd7651ab66f38c692f971e63313b65.png)
+
+```text
+TIMI, [2026.12.04 11:49]
+📌📌📌Tutorial para associar um cartão bancário à conta OKX.
+
+TIMI, [2026.12.04 11:50]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:50]
+📌📌📌Tutorial para depositar fundos da OKX na TIMI.
+
+TIMI--NO.08, [2026.12.04 11:56]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.04 11:56]
+A agente de nível 1 Nicoly, do Brasil, está a dar mais um passo no seu crescimento, organizando a sua própria formação presencial! 👏
+
+A liderança começa com a iniciativa. Parabéns, Nicoly! Que continues a crescer e a desenvolver a tua equipa! 💪
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/a79e15da5164fba1482ff36c93eda1cc3b1fbc1ebe8329a268dd26d2781053ef.png)
+
+```text
+TIMI, [2026.12.04 11:48]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:49]
+📌📌📌Tutorial para associar um cartão bancário à conta OKX.
+
+TIMI, [2026.12.04 11:50]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:50]
+📌📌📌Tutorial para depositar fundos da OKX na TIMI.
+
+TIMI--NO.08, [2026.12.04 11:56]
+[ Vídeo ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/b68df17ad4b6faf767a7f9b4d003457b5d7d5045c4a35d68f8e2d72515700bab.png)
+
+```text
+TIMI, [2026.12.04 11:23]
+[ Arquivo : Manual OKX - TIMI.pdf ]
+
+TIMI, [2026.12.04 11:24]
+🌟🌟Tutorial para converter moeda brasileira em USDC e depositar na aplicação TIMI.🌟🌟
+
+TIMI, [2026.12.04 11:48]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:49]
+📌📌📌Tutorial para associar um cartão bancário à conta OKX.
+
+TIMI, [2026.12.04 11:50]
+[ Vídeo ]
+```
+
