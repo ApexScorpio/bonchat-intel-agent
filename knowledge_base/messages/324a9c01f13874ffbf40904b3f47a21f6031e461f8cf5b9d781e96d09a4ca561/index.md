@@ -7017,3 +7017,161 @@ Já recebi um total de 300 USDT em recompensas através do Programa de Crescimen
 Obrigada, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
 ```
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/4d712ad4c7fb84175f875e1fdd34f02cced5ac375dc08f2ad8a809504125c21b.png)
+
+```text
+Rui Santos, [2026.12.04 20:52]
+[ Foto ]
+
+Branca Correia, [2026.12.04 20:53]
+👏👏👏
+💪💪💪
+Parabéns Rui!
+
+Rafael Reis, [2026.12.04 20:54]
+Parabéns! 👏🏼
+
+Raquel Raimundo, [2026.12.04 20:55]
+Parabéns Rui 👏🏽👏🏽👏🏽👏🏽
+Grande agente 🤝
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/9b6bc2603bf6515cd7400398d5f33624a881db3a961b5de4e433b5fc75e7ec61.png)
+
+```text
+Ana Paula, [2026.12.04 20:49]
+Parabéns 👏🏻👏🏻🥳🥳
+
+Rui Santos, [2026.12.04 20:52]
+[ Foto ]
+
+Branca Correia, [2026.12.04 20:53]
+👏👏👏
+💪💪💪
+Parabéns Rui!
+
+Rafael Reis, [2026.12.04 20:54]
+Parabéns! 👏🏼
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/a5568c0050eadce121ae3df72ed2dca94e14c0d7dc3dffd0db4b0d2cab8fd5b5.png)
+
+```text
+negreiros, [2026.12.04 20:42]
+desculpa ao James gestor e a equipe mil perdões mesmo.. foi um equívoco e já entendi o erro pela data de comunicação minha. desculpas
+
+Rui Santos, [2026.12.04 20:44]
+boa noite
+
+Ana Paula, [2026.12.04 20:49]
+Parabéns 👏🏻👏🏻🥳🥳
+
+Rui Santos, [2026.12.04 20:52]
+[ Foto ]
+```
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/7f3dae5a1a6969bde1f59b439540ea792cd32d4ecbe33692e0f0b746f2f874b0.png)
+
+```text
+Ildo Antonio, [2026.12.04 20:38]
+Olá a todos! Sou o Ildo.
+
+Consegui recrutar o meu quinto membro e fui promovido a Agente de Nível 1 e S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento para Agentes de Nível 1 e S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor, a liderar a equipa e a crescer juntamente com todos! 👏
+
+negreiros, [2026.12.04 20:40]
+gente desculpa, mandei algo aqui sem saber. mil perdões a todos.. avante timi brasil
+
+negreiros, [2026.12.04 20:42]
+desculpa ao James gestor e a equipe mil perdões mesmo.. foi um equívoco e já entendi o erro pela data de comunicação minha. desculpas
+
+Rui Santos, [2026.12.04 20:44]
+boa noite
+
+Ana Paula, [2026.12.04 20:49]
+Parabéns 👏🏻👏🏻🥳🥳
+
+Rui Santos, [2026.12.04 20:52]
+[ Foto ]
+```
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/6a0fa2d6076bea68af57c0c9005c5b8d4249ccb170663fab9ae1dae052706cd5.png)
+
+```text
+Ildo Antonio, [2026.12.04 20:38]
+Olá a todos! Sou o Ildo.
+
+Consegui recrutar o meu quinto membro e fui promovido a Agente de Nível 1 e S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento para Agentes de Nível 1 e S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor, a liderar a equipa e a crescer juntamente com todos! 👏
+
+negreiros, [2026.12.04 20:40]
+gente desculpa, mandei algo aqui sem saber. mil perdões a todos.. avante timi brasil
+
+negreiros, [2026.12.04 20:42]
+desculpa ao James gestor e a equipe mil perdões mesmo.. foi um equívoco e já entendi o erro pela data de comunicação minha. desculpas
+
+Rui Santos, [2026.12.04 20:44]
+boa noite
+
+Ana Paula, [2026.12.04 20:49]
+Parabéns 👏🏻👏🏻🥳🥳
+
+Rui Santos, [2026.12.04 20:52]
+[ Foto ]
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/226cb56e974a768792e0339084c2a0b577cc30e3e49ba4a12a83146737bd31c9.png)
+
+```text
+Afonso, [2026.12.04 20:35]
+bao noite
+
+Ildo Antonio, [2026.12.04 20:38]
+Olá a todos! Sou o Ildo.
+
+Consegui recrutar o meu quinto membro e fui promovido a Agente de Nível 1 e S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento para Agentes de Nível 1 e S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor, a liderar a equipa e a crescer juntamente com todos! 👏
+
+negreiros, [2026.12.04 20:40]
+gente desculpa, mandei algo aqui sem saber. mil perdões a todos.. avante timi brasil
+
+negreiros, [2026.12.04 20:42]
+desculpa ao James gestor e a equipe mil perdões mesmo.. foi um equívoco e já entendi o erro pela data de comunicação minha. desculpas
+
+Rui Santos, [2026.12.04 20:44]
+boa noite
+```
+
