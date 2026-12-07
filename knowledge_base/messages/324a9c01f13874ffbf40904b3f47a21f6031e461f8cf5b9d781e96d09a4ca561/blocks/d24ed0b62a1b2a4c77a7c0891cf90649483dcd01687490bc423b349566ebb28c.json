@@ -1,0 +1,42 @@
+{
+  "raw_text": "Karen, [2026.12.04 23:25]\r\n[ Foto ]\r\n\r\nKaren, [2026.12.04 23:25]\r\nObrigada James por mais um saque.\r\n\r\nRhayssa, [2026.12.04 23:41]\r\n[ Foto ]",
+  "raw_sha256": "f4ed391fd0affa31f107ecfc6d48dd6e53a0d25fbec55490a542434a588f6d41",
+  "native_headers": [
+    {
+      "author": "Karen",
+      "date": "2026-12-04",
+      "time": "23:25",
+      "offset": 0
+    },
+    {
+      "author": "Karen",
+      "date": "2026-12-04",
+      "time": "23:25",
+      "offset": 39
+    },
+    {
+      "author": "Rhayssa",
+      "date": "2026-12-04",
+      "time": "23:41",
+      "offset": 103
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    630,
+    414
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-07T05:53:00.739407",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6151790999574587,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+  "frame_hash": "276ddf537fe4899d6bffe04cf1ed90ddbf95b6708f9f90d3aafdf528adad9a26",
+  "block_id": "d24ed0b62a1b2a4c77a7c0891cf90649483dcd01687490bc423b349566ebb28c",
+  "original_sha256": "2cbb62c4bde0992b385bdfef9b69d60ce0f047d40d195637ee759f65609656aa",
+  "context_image": "knowledge_base/assets/originals/2cbb62c4bde0992b385bdfef9b69d60ce0f047d40d195637ee759f65609656aa.png",
+  "context_image_kind": "conversation_screenshot"
+}
