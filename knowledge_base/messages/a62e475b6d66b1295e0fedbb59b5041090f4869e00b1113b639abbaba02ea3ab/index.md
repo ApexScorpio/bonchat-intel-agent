@@ -5787,3 +5787,147 @@ Jacyra Sebastião, [2026.12.06 20:09]
 Desenvolvimento da sua capacidade
 ```
 
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/29dfa7bff40729c274c56a490b7f86640ea4fc64b3d5e3c90b3e4692ade86b71.png)
+
+```text
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+
+Theodore, [2026.12.06 20:08]
+Na vossa opinião, o que é mais importante para um agente?
+
+RBP, [2026.12.06 20:09]
+A equipa
+
+Tania Martins, [2026.12.06 20:09]
+a sua equipa
+
+Micaela, [2026.12.06 20:09]
+a equipa
+
+heliodoro, [2026.12.06 20:09]
+a equipa
+
+Muller, [2026.12.06 20:09]
+Ajudar a equipa a desenvolver
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/9f93a9f86e2ddd2ee19d0a5e1fc43825c9cd4368d6e3e5b8809a15d57da2fc8c.png)
+
+```text
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+
+Theodore, [2026.12.06 20:08]
+Na vossa opinião, o que é mais importante para um agente?
+
+RBP, [2026.12.06 20:09]
+A equipa
+
+Tania Martins, [2026.12.06 20:09]
+a sua equipa
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/b3ad48faa18f09f29090c828f2776b68e73c17cd003012b25b5085cbc90abed4.png)
+
+```text
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/44f7dd37d0bd5a5923ef76675bc1f3ebce41141ec6a1526cc4b6d5e875b7c65b.png)
+
+```text
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/e3b1a993801c6dd641ead10615ad5aecf7f06560bfdc225cb29443b29c31cc88.png)
+
+```text
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/88480ac9bb476984646ee2a07908bf57bd2d7e10ab64fdb428dbf7f9896b1846.png)
+
+```text
+Fernando, [2026.12.06 20:06]
+Sim, Rui.
+
+igor igor, [2026.12.06 20:06]
+Rui
+
+Micaela, [2026.12.06 20:06]
+Rui
+
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+```
+
