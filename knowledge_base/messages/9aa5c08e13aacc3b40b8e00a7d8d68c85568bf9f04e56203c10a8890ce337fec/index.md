@@ -6315,3 +6315,129 @@ TIMI, [2026.12.02 10:36]
 Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
 ```
 
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/5c75b58e0c3325d13a6d2c532356b64fa1b4970d2ab0943f4d77bc1b3dbe2f50.png)
+
+```text
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/225215e0f191444f582dea9d3128bd211f23caa38cbc89d312ce9699512d8aa5.png)
+
+```text
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/d4afd9b9f229fc5404c2de0f954b64e78cda6ba4ddef4e00767c5a3a83982093.png)
+
+```text
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/73c7594efea8baaf5f568d2c6c152913621dc2f0cc7739d4e406c2fd83354151.png)
+
+```text
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/5c569f6b7ec431145f673fa1116be342b9e92bf5be4ada5ac5605405ca26cb6f.png)
+
+```text
+TIMI, [2026.12.02 10:36]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/35bbe580caf3374f1f84ff76e68ad7627a8cd55604ea4687a2e32c66ff05e0b8.png)
+
+```text
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:36]
+[ Vídeo ]
+```
+
