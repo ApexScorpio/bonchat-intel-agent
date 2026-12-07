@@ -2582,3 +2582,91 @@ Carolina, [2026.12.06 19:18]
 👍
 ```
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/02cc3f216695165cdca812e77593d6050c90524b0c5a0dfdf4f3e00a2d72026b.png)
+
+```text
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+Investimentos reembolsados,tudo ok 😊 E investi no capacete 💪🏻 💚 Gratidão Timi
+
+TIMI Mall — Administrador, [2026.12.06 19:12]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/bb3cd9c96791cc05ec869b203f2ffa5cdc3dee7db6800e76af812b98cb78a1e8.png)
+
+```text
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/59e444e0b6dddd53823bac1efd15bb220e108d939070e53806ad77719df4612b.png)
+
+```text
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/174f4a473a9d25f5b950b30a23644d29bf250abe95952c899d50f14dd4d66ca7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/ee37565b53a429b03bc76d76587d09db114fc4838801ee96729843c4aaa10d9a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/0be7b0fcb125bc0aabaccc263dfc848c7e33414bb46c1d48e1f8a4613bccb02d.png)
+
+```text
+Costa, [2026.12.06 19:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:12]
+[ Foto ]
+
+CelinaG, [2026.12.06 19:12]
+[ Foto ]
+```
+
