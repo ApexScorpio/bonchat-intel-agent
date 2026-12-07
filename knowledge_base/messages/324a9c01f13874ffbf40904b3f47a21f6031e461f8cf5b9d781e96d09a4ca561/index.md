@@ -12159,3 +12159,87 @@ Espero que os membros da equipa sintam inveja no Junior num bom sentido e que te
 Parabéns Junior
 ```
 
+## Bloco 523
+
+[Imagem de contexto](../../assets/originals/d5db7c9ba42e4f1545e16f129246ac60c9e1af08630156934854da41a2cb945b.png)
+
+```text
+Martins, [2026.12.03 21:51]
+[ Foto ]
+
+Teresa, [2026.12.03 21:59]
+👏👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.03 21:59]
+👏👏👏👏👏🙏
+
+Oliveira, [2026.12.03 22:11]
+Boa noite a todos
+
+Mónica, [2026.12.03 22:25]
+👏🏻👏🏻👏🏻
+```
+
+## Bloco 524
+
+[Imagem de contexto](../../assets/originals/b71869e11f7b623c1271cae635a515bd93bb2ff440391bafdf1e4afb17ae2c23.png)
+
+```text
+Ana Paula, [2026.12.03 21:33]
+[ Foto ]
+
+Martins, [2026.12.03 21:51]
+[ Foto ]
+
+Teresa, [2026.12.03 21:59]
+👏👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.03 21:59]
+👏👏👏👏👏🙏
+```
+
+## Bloco 525
+
+[Imagem de contexto](../../assets/originals/e3eed1bf42ad2e5bde0e4bba5e5cd4b5d6b563d5478f10143d6d1dd961446430.png)
+
+```text
+Ana Paula, [2026.12.03 21:33]
+[ Foto ]
+
+Martins, [2026.12.03 21:51]
+[ Foto ]
+```
+
+## Bloco 526
+
+[Imagem de contexto](../../assets/originals/92146b418a9e0858dd1dc4e2afeb4577ebfa1648b2ced92d64b4c545103790b3.png)
+
+```text
+Lanoria, [2026.12.03 21:30]
+👏👏👏👏👏
+
+Ana Paula, [2026.12.03 21:33]
+[ Foto ]
+
+Martins, [2026.12.03 21:51]
+[ Foto ]
+```
+
+## Bloco 527
+
+[Imagem de contexto](../../assets/originals/6c8c59a8c4f9e32679aa7cc8842d6a348c0b68eaa489c8f89cdeab2659a6b6b4.png)
+
+```text
+Aline, [2026.12.03 21:22]
+👏👏👏👏👏👏👏👏👏👏👏👏🙏🙏🙏🥳🥳🥳🥳
+
+Lanoria, [2026.12.03 21:30]
+👏👏👏👏👏
+
+Ana Paula, [2026.12.03 21:33]
+[ Foto ]
+
+Martins, [2026.12.03 21:51]
+[ Foto ]
+```
+
