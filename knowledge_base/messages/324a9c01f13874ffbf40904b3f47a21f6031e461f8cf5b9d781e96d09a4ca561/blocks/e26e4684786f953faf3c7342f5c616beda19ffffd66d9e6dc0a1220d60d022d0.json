@@ -1,0 +1,42 @@
+{
+  "raw_text": "Andre Oliveira, [2026.12.04 04:15]\r\n[ Foto ]\r\n\r\nAndre Oliveira, [2026.12.04 04:15]\r\nmais um saque realizado com sucesso. \r\nobrigado James\r\n\r\nFrancisco, [2026.12.04 07:50]\r\n[ Foto ]",
+  "raw_sha256": "4349bced1af09114f5eeb2e6ddf9c5e28bbed2dd01f528fa492b5ea66100a849",
+  "native_headers": [
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-04",
+      "time": "04:15",
+      "offset": 0
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-04",
+      "time": "04:15",
+      "offset": 48
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-04",
+      "time": "07:50",
+      "offset": 141
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    639,
+    360
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-07T06:31:01.273263",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.600030399975367,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+  "frame_hash": "63fbc5f678f54b41f00f9bf73385a1bed335ede810b6220585812f33a3feb1c1",
+  "block_id": "e26e4684786f953faf3c7342f5c616beda19ffffd66d9e6dc0a1220d60d022d0",
+  "original_sha256": "10c98f92aa5cc5bb275af682deffdb556ba73c55069644d24c95d2a200ae8e9b",
+  "context_image": "knowledge_base/assets/originals/10c98f92aa5cc5bb275af682deffdb556ba73c55069644d24c95d2a200ae8e9b.png",
+  "context_image_kind": "conversation_screenshot"
+}
