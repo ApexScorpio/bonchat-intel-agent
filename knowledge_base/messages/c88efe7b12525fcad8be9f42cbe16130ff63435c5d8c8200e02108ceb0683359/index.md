@@ -2218,3 +2218,72 @@ Mauro Silva, [2026.12.06 20:20]
 [ Foto ]
 ```
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/e187711485f9f39381c02018f9a7c1db5856ee7da9410a62a61510b808fcacf5.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:53]
+[ Foto ]
+
+iris, [2026.12.06 20:00]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/76dbb10c7928c0fc3cc1dbcc5bc76d17dcae552e9b016e29b564ad07a2a18254.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:53]
+[ Foto ]
+
+iris, [2026.12.06 20:00]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/ea54fc049979939f9ca4b4a3d9eb704d8bcffc9b3f2d334e73c624247a653155.png)
+
+```text
+Inês, [2026.12.06 19:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:53]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/a8ae0e348d96d7de80f5c127d2b638e635f11338de374fafc0b037517b22bc6e.png)
+
+```text
+Inês, [2026.12.06 19:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:53]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/8fdb61ea2a47e40a8b22fd7af3356e1219218f936fe0c56fd32f7f793bb74a74.png)
+
+```text
+So, [2026.12.06 19:35]
+Compra do pacote de boas-vindas do novo parceiro concluída. 😊👍
+
+Santos, [2026.12.06 19:36]
+Onde pega a senha do pacote de boas vindas?
+
+isabelle, [2026.12.06 19:50]
+bonsoir nsoir
+
+Inês, [2026.12.06 19:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:53]
+[ Foto ]
+```
+
