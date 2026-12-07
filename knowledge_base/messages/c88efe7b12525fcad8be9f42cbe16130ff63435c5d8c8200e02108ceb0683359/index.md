@@ -3348,3 +3348,144 @@ Moji, [2026.12.06 18:52]
 [ Foto ]
 ```
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/3072a5ba1cf3762aa349890b46ae648f94c5cbb731273ad750f6b2b9dc4b6d6f.png)
+
+```text
+Telmo, [2026.12.06 18:52]
+ao fim de semana nao da para levantar
+
+Telmo, [2026.12.06 18:52]
+nem timi, nem timi mall
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/bda7a7b5e3fd7eccb30bd4d27c1edcb4b1c35777ca6a9897b540e264c09e80a4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 18:41]
+123456
+
+Paulo Ramalho, [2026.12.06 18:44]
+e escolhida por mim ? ou e 123456
+
+Paulo Ramalho, [2026.12.06 18:44]
+123456 ..nao deu
+
+Telmo, [2026.12.06 18:52]
+ao fim de semana nao da para levantar
+
+Telmo, [2026.12.06 18:52]
+nem timi, nem timi mall
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/942c97866fc9447be52005c050ab30f01d08e0c44752b5696d5c4e841aeb6bc1.png)
+
+```text
+Paulo Ramalho, [2026.12.06 18:39]
+Boa tardes. Alguém me sabe dizer qual a senha de transacção
+
+Vailavai, [2026.12.06 18:40]
+essa senha é escolhida por si
+
+TIMI Mall — Administrador, [2026.12.06 18:41]
+123456
+
+Paulo Ramalho, [2026.12.06 18:44]
+e escolhida por mim ? ou e 123456
+
+Paulo Ramalho, [2026.12.06 18:44]
+123456 ..nao deu
+
+Telmo, [2026.12.06 18:52]
+ao fim de semana nao da para levantar
+
+Telmo, [2026.12.06 18:52]
+nem timi, nem timi mall
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/2b790a86689b8d5c2dbe917ea5362710346661503acc0c046576efab32a817fa.png)
+
+```text
+Marilda, [2026.12.06 18:33]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 18:39]
+Boa tardes. Alguém me sabe dizer qual a senha de transacção
+
+Vailavai, [2026.12.06 18:40]
+essa senha é escolhida por si
+
+TIMI Mall — Administrador, [2026.12.06 18:41]
+123456
+
+Paulo Ramalho, [2026.12.06 18:44]
+e escolhida por mim ? ou e 123456
+
+Paulo Ramalho, [2026.12.06 18:44]
+123456 ..nao deu
+
+Telmo, [2026.12.06 18:52]
+ao fim de semana nao da para levantar
+
+Telmo, [2026.12.06 18:52]
+nem timi, nem timi mall
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/8f420cb2abaf7c3396e958fb32f3de112cb4b6d830c866d264eb23a490258536.png)
+
+```text
+Marilda, [2026.12.06 18:33]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 18:39]
+Boa tardes. Alguém me sabe dizer qual a senha de transacção
+
+Vailavai, [2026.12.06 18:40]
+essa senha é escolhida por si
+
+TIMI Mall — Administrador, [2026.12.06 18:41]
+123456
+
+Paulo Ramalho, [2026.12.06 18:44]
+e escolhida por mim ? ou e 123456
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/e8a64f9e6448f4a1ee0ce08305cbf8f3e22b1018d2e831c738a68b96b1efd946.png)
+
+```text
+Sérgio, [2026.12.06 18:12]
+Compra do pacote de boas-vindas concluída.
+
+Marilda, [2026.12.06 18:33]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 18:39]
+Boa tardes. Alguém me sabe dizer qual a senha de transacção
+
+Vailavai, [2026.12.06 18:40]
+essa senha é escolhida por si
+```
+
