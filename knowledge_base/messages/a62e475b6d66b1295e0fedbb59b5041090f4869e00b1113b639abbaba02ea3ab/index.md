@@ -8417,3 +8417,84 @@ Xinha, [2026.12.05 11:43]
 [ Foto ]
 ```
 
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/6ad8a3640396a5732a3fe0c22b4c5d8c185ae97e70ee2deb5e67763286c278ac.png)
+
+```text
+Moura, [2026.12.05 11:02]
+[ Foto ]
+
+Moura, [2026.12.05 11:02]
+Levantamento bem sucedido
+
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/30e2b74b68b5d09386f27d01d8819b92e1ea9820e9072192e9fcc8f615184414.png)
+
+```text
+Aline, [2026.12.05 11:01]
+[ Foto ]
+
+Moura, [2026.12.05 11:02]
+[ Foto ]
+
+Moura, [2026.12.05 11:02]
+Levantamento bem sucedido
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/f7cb8104eeb154e865551b3b4f30a0bbf4ebdfdf1b4f74013b72fa4054c28027.png)
+
+```text
+Aline, [2026.12.05 11:01]
+[ Foto ]
+
+Moura, [2026.12.05 11:02]
+[ Foto ]
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/90b6710e433ebb4ceb5664297e4d4f466724f992354091ac9851f8ca7e6ce11e.png)
+
+```text
+Aline, [2026.12.05 11:00]
+[ Foto ]
+
+Aline, [2026.12.05 11:01]
+[ Foto ]
+
+Moura, [2026.12.05 11:02]
+[ Foto ]
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/a1d7282c8fa74ad1b3cfdc339afe9c57155db72012a3c9030896e3e83c741b20.png)
+
+```text
+Aline, [2026.12.05 11:00]
+[ Foto ]
+
+Aline, [2026.12.05 11:01]
+[ Foto ]
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/d90f79c67815c5c50952eaa40b988ab8294977b2255afcf92de72a18ba822fbe.png)
+
+```text
+Aline, [2026.12.05 11:00]
+[ Foto ]
+
+Aline, [2026.12.05 11:01]
+[ Foto ]
+```
+

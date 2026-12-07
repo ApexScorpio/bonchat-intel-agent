@@ -1,0 +1,42 @@
+{
+  "raw_text": "Moura, [2026.12.05 11:02]\r\n[ Foto ]\r\n\r\nMoura, [2026.12.05 11:02]\r\nLevantamento bem sucedido\r\n\r\nXinha, [2026.12.05 11:43]\r\n[ Foto ]",
+  "raw_sha256": "bf86de815449ce558fb2cdc5218edfc6fc42128e9c4c8f332c596d98cd7d8629",
+  "native_headers": [
+    {
+      "author": "Moura",
+      "date": "2026-12-05",
+      "time": "11:02",
+      "offset": 0
+    },
+    {
+      "author": "Moura",
+      "date": "2026-12-05",
+      "time": "11:02",
+      "offset": 39
+    },
+    {
+      "author": "Xinha",
+      "date": "2026-12-05",
+      "time": "11:43",
+      "offset": 95
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    609,
+    554
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:33:52.883181",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.532289099995978,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "885b6f66f9a08cdacff79195c731f590bf8154d9f3c6a94c21c021fbb2fc618f",
+  "block_id": "3d59bbdc0de384ad71ab5e98e9a3ba2c8debfed1f118aad85571914429517c30",
+  "original_sha256": "6ad8a3640396a5732a3fe0c22b4c5d8c185ae97e70ee2deb5e67763286c278ac",
+  "context_image": "knowledge_base/assets/originals/6ad8a3640396a5732a3fe0c22b4c5d8c185ae97e70ee2deb5e67763286c278ac.png",
+  "context_image_kind": "conversation_screenshot"
+}
