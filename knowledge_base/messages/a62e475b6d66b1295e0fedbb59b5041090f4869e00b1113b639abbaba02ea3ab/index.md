@@ -4869,3 +4869,126 @@ Paulo Ramalho, [2026.12.06 20:25]
 alguns
 ```
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/5a62ebcd3ad4adb3b216ac06a50c619cfb786d32db0ae732c9f6b1f7baecbfc5.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:24]
+Eu
+
+Lilia, [2026.12.06 20:24]
+Alguns
+
+Nuno Ferreira TIMI, [2026.12.06 20:25]
+Eu
+
+Svitlana, [2026.12.06 20:25]
+eu
+
+Da Silva, [2026.12.06 20:25]
+alguns
+
+Rui Santos, [2026.12.06 20:25]
+vários
+
+Santiago, [2026.12.06 20:25]
+Alguns também
+
+Paula Ferreira, [2026.12.06 20:25]
+Na minha já  alguns o fizeram
+
+Marisa, [2026.12.06 20:25]
+Vários
+
+Micaela, [2026.12.06 20:25]
+alguns
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/e45088ba96968a6b3bf1f2ec6f59fb46687e47ddcba9f993104270fa980fb8a5.png)
+
+```text
+Theodore, [2026.12.06 20:21]
+Espero que todos consigam ganhar dinheiro e obter na minha equipa os rendimentos que vos satisfaçam.
+
+Theodore, [2026.12.06 20:23]
+Vamos parar com este assunto por agora. Espero que todos se compreendam mutuamente. Mesmo que não consigam participar na reunião, basta avisar-me com antecedência. Não vou punir ninguém. E se o departamento administrativo vos aplicar alguma punição, digam-me e eu ajudo-vos a resolver.
+
+Theodore, [2026.12.06 20:24]
+A seguir, vamos falar dos nossos pontos principais: a campanha de experiência de 100 dólares e o plano de crescimento de elite. Podem falar sobre o vosso desempenho na semana passada. Quantos membros é que a vossa equipa desenvolveu que carregaram 100 dólares para participar na experiência?
+
+Tania Martins, [2026.12.06 20:24]
+alguns já
+
+Nataliya Voroshylova, [2026.12.06 20:24]
+Eu
+
+Lilia, [2026.12.06 20:24]
+Alguns
+
+Nuno Ferreira TIMI, [2026.12.06 20:25]
+Eu
+
+Svitlana, [2026.12.06 20:25]
+eu
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/39fab5a1db953ae43a3c0e60f29b94c1efb6480f81cd8a9465bd0d6f4d56ac4a.png)
+
+```text
+Grazielle Chaves, [2026.12.06 20:20]
+Não
+
+Rui Santos, [2026.12.06 20:21]
+ru Já avisei deveres e responsabilidades
+
+Theodore, [2026.12.06 20:21]
+Eu sei a situação de muitas pessoas. Sinceramente, consigo lembrar-me claramente de cada agente e também sei qual era a situação de cada um antes de se juntar à empresa. Não somos pessoas particularmente ricas. Por isso, nunca tomo a iniciativa de punir ninguém; mesmo que se trate de retirar pontos, também não o faço de bom grado.
+
+Theodore, [2026.12.06 20:21]
+Espero que todos consigam ganhar dinheiro e obter na minha equipa os rendimentos que vos satisfaçam.
+
+Theodore, [2026.12.06 20:23]
+Vamos parar com este assunto por agora. Espero que todos se compreendam mutuamente. Mesmo que não consigam participar na reunião, basta avisar-me com antecedência. Não vou punir ninguém. E se o departamento administrativo vos aplicar alguma punição, digam-me e eu ajudo-vos a resolver.
+
+Theodore, [2026.12.06 20:24]
+A seguir, vamos falar dos nossos pontos principais: a campanha de experiência de 100 dólares e o plano de crescimento de elite. Podem falar sobre o vosso desempenho na semana passada. Quantos membros é que a vossa equipa desenvolveu que carregaram 100 dólares para participar na experiência?
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/d1527de445db0889f7db5a37f93d232338b56910702ef6855379133f1c4c285a.png)
+
+```text
+Anaisa Clementina, [2026.12.06 20:20]
+não
+
+Neuza Alexandra, [2026.12.06 20:20]
+tem razão theodore
+
+Marisa, [2026.12.06 20:20]
+Inaceitável
+
+Yuliia, [2026.12.06 20:20]
+Nao
+
+Aliona, [2026.12.06 20:20]
+Eu também são dê nivel 1 estão aqui Theodore
+
+Naryman, [2026.12.06 20:20]
+Não
+
+Grazielle Chaves, [2026.12.06 20:20]
+Não
+
+Rui Santos, [2026.12.06 20:21]
+ru Já avisei deveres e responsabilidades
+
+Theodore, [2026.12.06 20:21]
+Eu sei a situação de muitas pessoas. Sinceramente, consigo lembrar-me claramente de cada agente e também sei qual era a situação de cada um antes de se juntar à empresa. Não somos pessoas particularmente ricas. Por isso, nunca tomo a iniciativa de punir ninguém; mesmo que se trate de retirar pontos, também não o faço de bom grado.
+```
+
