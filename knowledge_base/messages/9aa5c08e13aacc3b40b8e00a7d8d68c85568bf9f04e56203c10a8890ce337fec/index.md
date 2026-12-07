@@ -2299,3 +2299,108 @@ TIMI, [2026.12.04 15:52]
 [ Foto ]
 ```
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/4ac78e11574f133c9e23d2f72bbe1a4ba4a6f01929470b1cdfc0f2ce8cbaf4b0.png)
+
+```text
+TIMI, [2026.12.04 14:18]
+Boa tarde Parceiros💎.  
+Na TIMI estamos sempre a evoluir / Com Elaine 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.04 14:57]
+[ Foto ]
+
+TIMI, [2026.12.04 14:58]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarmos juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só podes aprender técnicas para aumentar o rendimento, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 4 de dezembro de 2026 (sexta-feira), das 19h30 às 20h30
+
+Link da transmissão: https://www.youtube.com/live/IhLkvuN16sc?is=TYDajvo3sQLVlj5K
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/44c90cd6f56f5f3d12676f0f46e2caef9d1771cd3222da17c3ed096e7d135616.png)
+
+```text
+TIMI, [2026.12.04 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.04 14:18]
+Boa tarde Parceiros💎.  
+Na TIMI estamos sempre a evoluir / Com Elaine 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.04 14:57]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/02e94dbdb6411626a456e19a0cc9730a416aac28cd356c55dd1d00555ea94b00.png)
+
+```text
+TIMI, [2026.12.04 13:47]
+[ Vídeo ]
+
+TIMI, [2026.12.04 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.04 14:18]
+Boa tarde Parceiros💎.  
+Na TIMI estamos sempre a evoluir / Com Elaine 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.04 14:57]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/6371b3a498699ffaee6463bd09f0f65ccd65b17d3c0052be9b8b2437fd53517c.png)
+
+```text
+TIMI, [2026.12.04 12:29]
+💐💐💐Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.04 13:47]
+[ Vídeo ]
+
+TIMI, [2026.12.04 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.04 14:18]
+Boa tarde Parceiros💎.  
+Na TIMI estamos sempre a evoluir / Com Elaine 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.04 14:57]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/71315877b6744d205f526c7fc4af79c548ff9677de2dac7f585772933faea5bf.png)
+
+```text
+TIMI, [2026.12.04 12:28]
+[ Foto ]
+
+TIMI, [2026.12.04 12:29]
+💐💐💐Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.04 13:47]
+[ Vídeo ]
+
+TIMI, [2026.12.04 14:18]
+[ Vídeo ]
+```
+
