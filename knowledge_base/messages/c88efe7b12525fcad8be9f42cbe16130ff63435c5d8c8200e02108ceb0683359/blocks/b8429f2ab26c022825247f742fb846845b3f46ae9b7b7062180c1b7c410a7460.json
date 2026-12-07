@@ -1,0 +1,42 @@
+{
+  "raw_text": "Gaspar, [2026.12.05 15:04]\r\n[ Foto ]\r\n\r\nGaspar, [2026.12.05 15:04]\r\nCompra do pacote de boas-vindas da TIMI MALL feita com sucesso.\r\n\r\nJoão, [2026.12.05 15:19]\r\n[ Foto ]",
+  "raw_sha256": "f1ee0907e23026d402e2c47cea19fe33ef0a19eb2d1a58c271fa0dc330b33121",
+  "native_headers": [
+    {
+      "author": "Gaspar",
+      "date": "2026-12-05",
+      "time": "15:04",
+      "offset": 0
+    },
+    {
+      "author": "Gaspar",
+      "date": "2026-12-05",
+      "time": "15:04",
+      "offset": 40
+    },
+    {
+      "author": "João",
+      "date": "2026-12-05",
+      "time": "15:19",
+      "offset": 135
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    694,
+    332
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T04:47:33.561685",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5210896000498906,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "795a64dde0e504c0c17752b1668c721d33e9b8f0dfb9f1d78759b823618955f2",
+  "block_id": "b8429f2ab26c022825247f742fb846845b3f46ae9b7b7062180c1b7c410a7460",
+  "original_sha256": "b689688ed1464f1072a308924270b968d0c9d0aeccc5a7dbd29ed472f5c50e49",
+  "context_image": "knowledge_base/assets/originals/b689688ed1464f1072a308924270b968d0c9d0aeccc5a7dbd29ed472f5c50e49.png",
+  "context_image_kind": "conversation_screenshot"
+}
