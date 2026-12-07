@@ -5118,3 +5118,91 @@ TIMI, [2026.12.02 10:51]
 [ Foto ]
 ```
 
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/8f7b23b62d8c5bf746e53a07a1434922f0137f4210eb1e39401ea9e3b2bf8148.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/78767de02d561519f10f12272d50e2a38ce46dc29159e073575585ca776816e7.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/da17bd986d90169600b3e508183c8169cf7638781bddd55a86110d5aaf3c0b71.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/0c877495c1227a6956f961d18c3d72400121b2a21695160959ce5c732ee85b49.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/d7b8bf733f47dba4f26a78098ab25433adafe5cd1e68d39954e7a290fda6c2f7.png)
+
+```text
+TIMI, [2026.12.02 10:50]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:50]
+🎊🎊🎊A excelente agente Gisele partilha a sua experiência de receber o troféu exclusivo da TIMI. Todos podem aprender com ela.
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/81f192a3999a8891f350a12d6c34cfa22aa67b8817b5cbf82e53e5229e5a0599.png)
+
+```text
+TIMI, [2026.12.02 10:48]
+🎉🎉Entre no centro de experiência e inicie a sua jornada de aprendizagem! Através da aprendizagem e do intercâmbio no local, poderá conhecer a fundo os produtos e o conhecimento do negócio, para que todos possam desenvolver-se em conjunto.
+
+Morada detalhada: R. Eugénio Ribeiro, 3850-048 Albergaria-a-Velha
+
+https://maps.app.goo.gl/q6noXjUtRuDthuE8A?g_st=atm
+
+TIMI, [2026.12.02 10:50]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:50]
+🎊🎊🎊A excelente agente Gisele partilha a sua experiência de receber o troféu exclusivo da TIMI. Todos podem aprender com ela.
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
