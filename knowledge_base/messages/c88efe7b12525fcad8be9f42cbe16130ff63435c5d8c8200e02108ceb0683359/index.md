@@ -8137,3 +8137,142 @@ Lillian, [2026.12.05 17:32]
 [ Foto ]
 ```
 
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/b0a3eac5ed3526841e488f5dcd0ade8e2bd21a8fef5b1383ae1446ef238cc90f.png)
+
+```text
+Gabriel, [2026.12.05 16:57]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Martim, [2026.12.05 17:17]
+[ Foto ]
+```
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/abb134ef7849c0084b4d1ce3b8f33ccebc34adffd11317b0818243df902600fa.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+Gabriel, [2026.12.05 16:55]
+Estou na mesma situação!!!!
+
+Gabriel, [2026.12.05 16:57]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Martim, [2026.12.05 17:17]
+[ Foto ]
+```
+
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/fc1d54b965614bdf2d0132b8192a8c2e70dbdcfc1536d7208110a8ae055b10fd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+Gabriel, [2026.12.05 16:55]
+Estou na mesma situação!!!!
+
+Gabriel, [2026.12.05 16:57]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Martim, [2026.12.05 17:17]
+[ Foto ]
+```
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/b5fcba37030bae905de3209d91df0860d15308df2e18bb4db04eb8c8968c6b3f.png)
+
+```text
+Gonçalo, [2026.12.05 16:52]
+Ajudei o novo parceiro a concluir a compra do pacote de boas-vindas da TIMI MALL. 😊
+
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+Gabriel, [2026.12.05 16:55]
+Estou na mesma situação!!!!
+
+Gabriel, [2026.12.05 16:57]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+```
+
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/d64d0b5c0baf2050503bcf1bf13424d3e90e888ececa8a23362754448c8548b0.png)
+
+```text
+Gonçalo, [2026.12.05 16:52]
+[ Foto ]
+
+Gonçalo, [2026.12.05 16:52]
+Ajudei o novo parceiro a concluir a compra do pacote de boas-vindas da TIMI MALL. 😊
+
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+Gabriel, [2026.12.05 16:55]
+Estou na mesma situação!!!!
+```
+
+## Bloco 486
+
+[Imagem de contexto](../../assets/originals/43c5fdf64dea102bec1b60dfc964b217986308b7b0114d40badc4907ef08bc7b.png)
+
+```text
+Gonçalo, [2026.12.05 16:52]
+[ Foto ]
+
+Gonçalo, [2026.12.05 16:52]
+Ajudei o novo parceiro a concluir a compra do pacote de boas-vindas da TIMI MALL. 😊
+
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 16:52]
+[ Vídeo ]
+```
+
