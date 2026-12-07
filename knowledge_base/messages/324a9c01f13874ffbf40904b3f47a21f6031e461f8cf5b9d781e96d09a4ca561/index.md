@@ -3834,3 +3834,189 @@ Hoje consegui ajudar o Carlos, membro da minha equipa de nível inferior, a alca
 💰 Consegui receber um total acumulado de 500 USDT em recompensas pela formação da equipa Elite! 💰
 ```
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/ead5fa2229d318aad5d61de9ff3ccca157b6b303c923949db0f9db5a2e5eb63b.png)
+
+```text
+Iris, [2026.12.05 20:11]
+Olá a todos! Sou a Iraildes.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.05 20:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:18]
+🎉🎉A responsável do Centro de Experiência, Maria, organizou uma atividade presencial, para dar a mais amigos a oportunidade de comunicarem cara a cara, aprenderem uns com os outros, experimentarem pessoalmente as bicicletas partilhadas e conhecerem melhor o modelo de funcionamento e os produtos relacionados da TIMI.
+
+O ambiente no local da atividade foi entusiástico, com todos a participarem ativamente e a comunicarem com empenho. Após conhecerem e experimentarem no local, alguns participantes optaram por comprar dispositivos e juntar-se à TIMI, e adquiriram no local o pacote de boas-vindas para principiantes da loja TIMI.
+
+Esperamos que todos ajam proativamente e tenham a coragem de organizar, para que mais pessoas conheçam a TIMI!
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/37cf6c97a703c7de2f0b1bc1247de5488e84b351556b53b7f7ba8777db45f914.png)
+
+```text
+Tania Martins, [2026.12.05 19:54]
+obrigada Aline por estares sempre disposta a ajudar a nossa equipa ❤️🌷🍀
+
+Iris, [2026.12.05 20:11]
+Olá a todos! Sou a Iraildes.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.05 20:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:18]
+🎉🎉A responsável do Centro de Experiência, Maria, organizou uma atividade presencial, para dar a mais amigos a oportunidade de comunicarem cara a cara, aprenderem uns com os outros, experimentarem pessoalmente as bicicletas partilhadas e conhecerem melhor o modelo de funcionamento e os produtos relacionados da TIMI.
+
+O ambiente no local da atividade foi entusiástico, com todos a participarem ativamente e a comunicarem com empenho. Após conhecerem e experimentarem no local, alguns participantes optaram por comprar dispositivos e juntar-se à TIMI, e adquiriram no local o pacote de boas-vindas para principiantes da loja TIMI.
+
+Esperamos que todos ajam proativamente e tenham a coragem de organizar, para que mais pessoas conheçam a TIMI!
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/69e85dd1131dac45b96479472a42bcbaaccd26c4edd88f60c264785943f16023.png)
+
+```text
+Castro, [2026.12.05 19:52]
+Olá a todos, sou a Joseane.
+
+Hoje consegui recrutar o 3.º membro da equipa e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Tania Martins, [2026.12.05 19:54]
+obrigada Aline por estares sempre disposta a ajudar a nossa equipa ❤️🌷🍀
+
+Iris, [2026.12.05 20:11]
+Olá a todos! Sou a Iraildes.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.05 20:18]
+[ Vídeo ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/7bc9df14b551bbb9ab360e9414041de58d26b2c4d5ffedc0abbbfe2a5f69e672.png)
+
+```text
+Aline, [2026.12.05 19:47]
+Essa é a nossa máquina onde aceitamos os pagamentos às prestações 🤝
+
+Castro, [2026.12.05 19:52]
+Olá a todos, sou a Joseane.
+
+Hoje consegui recrutar o 3.º membro da equipa e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Tania Martins, [2026.12.05 19:54]
+obrigada Aline por estares sempre disposta a ajudar a nossa equipa ❤️🌷🍀
+
+Iris, [2026.12.05 20:11]
+Olá a todos! Sou a Iraildes.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/0238fd3c9e4f742e552f256a2a244c2bcea5e3f3ac9bbc257d45ab144e98e6be.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:47]
+Essa é a nossa máquina onde aceitamos os pagamentos às prestações 🤝
+
+Castro, [2026.12.05 19:52]
+Olá a todos, sou a Joseane.
+
+Hoje consegui recrutar o 3.º membro da equipa e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Tania Martins, [2026.12.05 19:54]
+obrigada Aline por estares sempre disposta a ajudar a nossa equipa ❤️🌷🍀
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/63c8a4fcefb9cbc47d19c6acd99429c9df40a220c578eb3e7c4f2ffcb4b08e10.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:47]
+Essa é a nossa máquina onde aceitamos os pagamentos às prestações 🤝
+
+Castro, [2026.12.05 19:52]
+Olá a todos, sou a Joseane.
+
+Hoje consegui recrutar o 3.º membro da equipa e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
