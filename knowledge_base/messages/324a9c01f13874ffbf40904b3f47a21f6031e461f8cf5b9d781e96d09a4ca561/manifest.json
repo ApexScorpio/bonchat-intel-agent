@@ -2,19 +2,20 @@
   "schema": 1,
   "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
   "channel": "Equipa de Agentes de Elite da TIMI",
+  "target_date": "2026-12-05",
+  "scan_since": "2026-12-02",
   "collector_version": 4,
   "purpose": null,
   "captured_at": "2026-12-07T00:32:06.513759",
   "coverage": {
     "complete": false,
-    "reason": "erro RuntimeError",
+    "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 41,
+    "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-06",
       "2026-12-07"
-    ],
-    "text_source": "bonchat_native_copy"
+    ]
   },
   "source": "bonchat_native_copy",
   "native_text_complete": false,
@@ -391,6 +392,12 @@
       "file": "blocks/0387cdd9ad3a3018db3eae21479318ed2611b311d51da57b1d37d84579c60fdc.json",
       "raw_sha256": "5051d24919d03829eb8a6d1f265feb112f807d1136a05a6752c5501244e7e98d",
       "frame_hash": "c4f6704b4087de66291817638cba2db6d33da966cd2e114e960205820d609880"
+    },
+    {
+      "block_id": "b014a90120ea7a41a63e411ae724e503dc4434f1af703c0e7bf801cfe56b7304",
+      "file": "blocks/b014a90120ea7a41a63e411ae724e503dc4434f1af703c0e7bf801cfe56b7304.json",
+      "raw_sha256": "0002248b2c139423e4312794ae9b3fd7510bf4431cd4096693f446215bdae856",
+      "frame_hash": "e90c36dd886d46a7f9e16504ac1a5f74e9c9ec19dbdd30bcd075c9f132501f80"
     }
   ],
   "images": [
@@ -703,6 +710,11 @@
       "frame_hash": "60860a6fbc85e231bc1f30e0fba399c0ca0360efdaae900e37184fa522ab866c",
       "original_sha256": "d06efdf9a35d028d1e1edc54b9d2904d07d17aea7780cdbcace2e5617d08cf29",
       "image": "knowledge_base/assets/originals/d06efdf9a35d028d1e1edc54b9d2904d07d17aea7780cdbcace2e5617d08cf29.png"
+    },
+    {
+      "frame_hash": "e90c36dd886d46a7f9e16504ac1a5f74e9c9ec19dbdd30bcd075c9f132501f80",
+      "original_sha256": "c11708ae2c23a21b63ef1ff692d0abed729e63b2f53d6f36e858cbc74c378d9d",
+      "image": "knowledge_base/assets/originals/c11708ae2c23a21b63ef1ff692d0abed729e63b2f53d6f36e858cbc74c378d9d.png"
     }
   ],
   "missing_native_frames": [
