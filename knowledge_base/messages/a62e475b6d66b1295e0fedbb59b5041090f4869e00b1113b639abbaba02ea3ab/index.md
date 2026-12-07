@@ -8318,3 +8318,102 @@ Santiago, [2026.12.05 15:04]
 [ Foto ]
 ```
 
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/2db84c3b4b74a582f77d5a83dad1b49037b332553e578a5e31d947d6837bfdc0.png)
+
+```text
+Marco, [2026.12.05 12:04]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+
+Theodore, [2026.12.05 13:02]
+Todos os comprovativos de levantamento têm de ser enviados para o grupo 68, caros patrões.
+
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+
+Agnalda, [2026.12.05 14:02]
+Feito, chefe
+
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/3a4f8c5a5180b7834129ebed4924cfb012df842c9a7254ea2ecfaad16b31ac9d.png)
+
+```text
+Marco, [2026.12.05 12:04]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+
+Theodore, [2026.12.05 13:02]
+Todos os comprovativos de levantamento têm de ser enviados para o grupo 68, caros patrões.
+
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/8cf203323816a919b815ba1adb42cd4fe4d4c22170bd2ea58a840386ae38cd41.png)
+
+```text
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+```
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/6b45cab419bc6ade0f1337cd03a8e688416f11bf9bb6b99812414b0d66489a01.png)
+
+```text
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+[ Foto ]
+```
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/127b1ccdfb7a52083b2ba513394c1d68c811fe30afb1f1ddfe049de7a85e0a88.png)
+
+```text
+Moura, [2026.12.05 11:02]
+Levantamento bem sucedido
+
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+[ Foto ]
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/324bcbecdaecfa1059c5410d1c47a74203a66057fdb23c6669146cbf385fb245.png)
+
+```text
+Moura, [2026.12.05 11:02]
+[ Foto ]
+
+Moura, [2026.12.05 11:02]
+Levantamento bem sucedido
+
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+```
+
