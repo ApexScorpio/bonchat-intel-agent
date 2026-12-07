@@ -2317,3 +2317,113 @@ Hoje consegui ajudar a Gustavo, membro da equipa, a alcançar o nível "Elite S"
 Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
 ```
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/7edbf25240e6b0580741e66750a2cefae72074053ef20838a24a0e65d1893a32.png)
+
+```text
+Rosi Soares, [2026.12.06 15:40]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:40]
+mais um investimento na TIMI MALL
+
+Gustavo Santos, [2026.12.06 15:42]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 150 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/0a8db532199faf1edb42d27d029b355cd3b46626f866874698f0390bf4f90975.png)
+
+```text
+Rosi Soares, [2026.12.06 15:23]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:24]
+Obrigado James pela recompensa por mais um membro na minha equipa 🙏
+
+Rosi Soares, [2026.12.06 15:40]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:40]
+mais um investimento na TIMI MALL
+
+Gustavo Santos, [2026.12.06 15:42]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 150 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/71d646c260e2ce0c5316173e05796b09ef04b4d48df99d1384b086867b6fe8bf.png)
+
+```text
+Rosi Soares, [2026.12.06 15:23]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:24]
+Obrigado James pela recompensa por mais um membro na minha equipa 🙏
+
+Rosi Soares, [2026.12.06 15:40]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/d23a1946fe992951110a21f8d257e45b113fca54667dd71a51d3f0d27126414f.png)
+
+```text
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+
+Rosi Soares, [2026.12.06 15:23]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:24]
+Obrigado James pela recompensa por mais um membro na minha equipa 🙏
+
+Rosi Soares, [2026.12.06 15:40]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/6ba631fc5380e4ad11760267248c4d3e469cbeec6ed667968cc5c57e2aad8e05.png)
+
+```text
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.06 15:03]
+[ Vídeo ]
+
+Rosi Soares, [2026.12.06 15:23]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:24]
+Obrigado James pela recompensa por mais um membro na minha equipa 🙏
+
+Rosi Soares, [2026.12.06 15:40]
+[ Foto ]
+```
+
