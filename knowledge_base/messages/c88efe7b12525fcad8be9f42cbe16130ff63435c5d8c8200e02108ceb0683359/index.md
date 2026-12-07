@@ -3189,3 +3189,84 @@ Moji, [2026.12.06 18:52]
 [ Foto ]
 ```
 
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/fd79bf7d87380c7fec418d725ebd65c03e216db26b20ad66581543bbac6b8b2f.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/0a30f93e7651569564eb00f62474f0886e1c1be077d81220e01414ba769b8b9a.png)
+
+```text
+Telmo, [2026.12.06 18:52]
+nem timi, nem timi mall
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/8c9ba630b2188723765eabea5763a273af53e6a8ffae456b32582a9eb5d4aee9.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/95fff9ae657694ea51f3e18cffef8a14ea8ecb89af57046cf99fd4f366531e75.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/c7e01885cd8df934df926b60135ceedadc189910e63f72728e171f409a7ca7e9.png)
+
+```text
+Telmo, [2026.12.06 18:52]
+ao fim de semana nao da para levantar
+
+Telmo, [2026.12.06 18:52]
+nem timi, nem timi mall
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/f0f3ef5f1689ed635313c0a67d0f6a55531c560b70dc4ea1e8763c494cc6c768.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
