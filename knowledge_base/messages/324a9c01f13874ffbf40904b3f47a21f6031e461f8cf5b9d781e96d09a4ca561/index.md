@@ -4411,3 +4411,159 @@ Martins, [2026.12.05 18:29]
 [ Foto ]
 ```
 
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/90a6b6cd0a3625958309ada7d0356aa3bf02d35c445bca93af872bdbdbecba76.png)
+
+```text
+Quintino, [2026.12.05 17:37]
+[ Foto ]
+
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/ea99223c71d1358884068df3064a5bd0766bab4b76d5a6ac2214513545669b43.png)
+
+```text
+Quintino, [2026.12.05 17:37]
+Boa tarde,
+Obrigado James e TIMI pelos creditos por:
+1) Recompensa do Gestor pela minha ajuda a dois membros da equipa na aquisição de pacotes de boas-vindas da TIMI MALL 
+2) Premio por  resgate de 150 pontos.
+
+Quintino, [2026.12.05 17:37]
+[ Foto ]
+
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/b35c44c1e3b7fa02aa0baf93ad4104af3d3c75b73eba41e025517f8ed829b7f4.png)
+
+```text
+Anaisa Clementina, [2026.12.05 17:27]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Quintino, [2026.12.05 17:37]
+Boa tarde,
+Obrigado James e TIMI pelos creditos por:
+1) Recompensa do Gestor pela minha ajuda a dois membros da equipa na aquisição de pacotes de boas-vindas da TIMI MALL 
+2) Premio por  resgate de 150 pontos.
+
+Quintino, [2026.12.05 17:37]
+[ Foto ]
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/6d21e7886b914edf0ad71943164e851260f1ac2fe1d521a627e65144672487eb.png)
+
+```text
+domingos, [2026.12.05 17:18]
+@James Vick mandei lhe mensagem, quando puder
+
+Anaisa Clementina, [2026.12.05 17:27]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Quintino, [2026.12.05 17:37]
+Boa tarde,
+Obrigado James e TIMI pelos creditos por:
+1) Recompensa do Gestor pela minha ajuda a dois membros da equipa na aquisição de pacotes de boas-vindas da TIMI MALL 
+2) Premio por  resgate de 150 pontos.
+
+Quintino, [2026.12.05 17:37]
+[ Foto ]
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/ecc8cde8e8a6d99e223a8923cc1d36b7cc66ec03d7e058ed760b1b7861203e40.png)
+
+```text
+Artur, [2026.12.05 17:09]
+[ Foto ]
+
+domingos, [2026.12.05 17:18]
+@James Vick mandei lhe mensagem, quando puder
+
+Anaisa Clementina, [2026.12.05 17:27]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Quintino, [2026.12.05 17:37]
+Boa tarde,
+Obrigado James e TIMI pelos creditos por:
+1) Recompensa do Gestor pela minha ajuda a dois membros da equipa na aquisição de pacotes de boas-vindas da TIMI MALL 
+2) Premio por  resgate de 150 pontos.
+
+Quintino, [2026.12.05 17:37]
+[ Foto ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/b2d973c08f1b17a96cf15c34bbb816924d4c6b6b7638f6d88e88780a70d83844.png)
+
+```text
+Artur, [2026.12.05 17:09]
+[ Foto ]
+
+domingos, [2026.12.05 17:18]
+@James Vick mandei lhe mensagem, quando puder
+
+Anaisa Clementina, [2026.12.05 17:27]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Quintino, [2026.12.05 17:37]
+Boa tarde,
+Obrigado James e TIMI pelos creditos por:
+1) Recompensa do Gestor pela minha ajuda a dois membros da equipa na aquisição de pacotes de boas-vindas da TIMI MALL 
+2) Premio por  resgate de 150 pontos.
+```
+
