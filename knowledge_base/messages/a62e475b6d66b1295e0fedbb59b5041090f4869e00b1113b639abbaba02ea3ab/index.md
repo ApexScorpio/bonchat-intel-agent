@@ -5274,3 +5274,114 @@ cruz, [2026.12.06 20:20]
 não
 ```
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/56f3e577a6e5a747c029518145756129c6c4268901b5d4467570218e105c297e.png)
+
+```text
+Paulo, [2026.12.06 20:19]
+Não
+
+Alis, [2026.12.06 20:19]
+não
+
+Nataliya Voroshylova, [2026.12.06 20:19]
+Não
+
+Nuno Rebelo, [2026.12.06 20:19]
+não
+
+Morais.H, [2026.12.06 20:20]
+não
+
+carlos bastos, [2026.12.06 20:20]
+não
+
+Paulo Ramalho, [2026.12.06 20:20]
+nao
+
+Paulo, [2026.12.06 20:20]
+não
+
+RBP, [2026.12.06 20:20]
+Não é
+
+Jhonatan, [2026.12.06 20:20]
+não
+
+Santiago, [2026.12.06 20:20]
+Não
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/6f1f2f5f82dc70d5f2342d3c40ae1567f1355d21349306e1176052f1bb224acf.png)
+
+```text
+Tania Martins, [2026.12.06 20:19]
+não não é!
+
+Liliana, [2026.12.06 20:19]
+nao
+
+igor igor, [2026.12.06 20:19]
+Não
+
+Cristiana Calixto, [2026.12.06 20:19]
+não
+
+Marco, [2026.12.06 20:19]
+não
+
+Andréia Sousa, [2026.12.06 20:19]
+Não
+
+Paulo, [2026.12.06 20:19]
+Não
+
+Alis, [2026.12.06 20:19]
+não
+
+Nataliya Voroshylova, [2026.12.06 20:19]
+Não
+
+Nuno Rebelo, [2026.12.06 20:19]
+não
+
+Morais.H, [2026.12.06 20:20]
+não
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/ff9ebe66d26acb7b4b70c37ea7c63afcc402640c00b7d0739dd1b74c8628df88.png)
+
+```text
+Theodore, [2026.12.06 20:17]
+Vou devolver integralmente a diferença do investimento.
+
+Theodore, [2026.12.06 20:18]
+Avisiei com antecedência na noite passada sobre a reunião de hoje à noite, mas mesmo assim alguns agentes não vieram participar e também não me avisaram com antecedência. Isto demonstra uma enorme falta de respeito mútuo.
+
+Theodore, [2026.12.06 20:19]
+Muitos agentes da minha equipa são membros com equipamento T6 e podem ganhar facilmente mais de 3000 euros por mês, mas não conseguem participar numa reunião. Acham que isso é aceitável?
+
+Aline, [2026.12.06 20:19]
+Não
+
+Tania Martins, [2026.12.06 20:19]
+não não é!
+
+Liliana, [2026.12.06 20:19]
+nao
+
+igor igor, [2026.12.06 20:19]
+Não
+
+Cristiana Calixto, [2026.12.06 20:19]
+não
+
+Marco, [2026.12.06 20:19]
+não
+```
+
