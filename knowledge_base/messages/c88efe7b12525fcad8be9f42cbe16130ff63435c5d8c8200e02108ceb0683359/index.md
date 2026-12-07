@@ -2991,3 +2991,120 @@ Doriel, [2026.12.06 19:02]
 [ Foto ]
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/937a6210e3fbf0d42cbdb48134e840a2f7c6a1e7f17c1ec88528883c1caca19e.png)
+
+```text
+Fatima Carvalho, [2026.12.06 18:59]
+Ontem ajudei a minha L1 a comprar o pacote de boas vindas 🙃
+
+Paulo Ramalho, [2026.12.06 18:59]
+sim. e para comprar
+
+TIMI Mall — Administrador, [2026.12.06 18:59]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Paulo Ramalho, [2026.12.06 19:00]
+[ Foto ]
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/7baba189ee1c274bfbb78be2a3d881191da066b4b67ebcc47638ae77b029631c.png)
+
+```text
+Fatima Carvalho, [2026.12.06 18:58]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 18:59]
+123456 não resulta, e para configurar novo código pede para digitar o atual…
+
+Fatima Carvalho, [2026.12.06 18:59]
+Ontem ajudei a minha L1 a comprar o pacote de boas vindas 🙃
+
+Paulo Ramalho, [2026.12.06 18:59]
+sim. e para comprar
+
+TIMI Mall — Administrador, [2026.12.06 18:59]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Paulo Ramalho, [2026.12.06 19:00]
+[ Foto ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/28932f6044677682730d38836664765e7a59d3c8dfc5cc3dd247626619011ce7.png)
+
+```text
+Fatima Carvalho, [2026.12.06 18:58]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 18:59]
+123456 não resulta, e para configurar novo código pede para digitar o atual…
+
+Fatima Carvalho, [2026.12.06 18:59]
+Ontem ajudei a minha L1 a comprar o pacote de boas vindas 🙃
+
+Paulo Ramalho, [2026.12.06 18:59]
+sim. e para comprar
+
+TIMI Mall — Administrador, [2026.12.06 18:59]
+Podes enviar-me uma captura de ecrã para eu ver?
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/f2add93d42259cb9bbebed4331a976dc8e9ac63becf353b933fb90d3cda9afc9.png)
+
+```text
+Palma, [2026.12.06 18:58]
+O que se pretende é comprar, e não levantar.
+
+Fatima Carvalho, [2026.12.06 18:58]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 18:59]
+123456 não resulta, e para configurar novo código pede para digitar o atual…
+
+Fatima Carvalho, [2026.12.06 18:59]
+Ontem ajudei a minha L1 a comprar o pacote de boas vindas 🙃
+
+Paulo Ramalho, [2026.12.06 18:59]
+sim. e para comprar
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/22957fda3da0e6ce092662927defb04cd8c1c401f83759e2838790e3d8c8a0b5.png)
+
+```text
+Moji, [2026.12.06 18:53]
+Ajudei o novo membro da equipa a comprar o pacote de boas-vindas.
+
+Palma, [2026.12.06 18:58]
+O que se pretende é comprar, e não levantar.
+
+Fatima Carvalho, [2026.12.06 18:58]
+[ Foto ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/9e8b43de083f7bc98ca4ad54c4ac73abb4227d4eff3a4040a1b0e107e4fe1394.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:53]
+Ajudei o novo membro da equipa a comprar o pacote de boas-vindas.
+
+Palma, [2026.12.06 18:58]
+O que se pretende é comprar, e não levantar.
+
+Fatima Carvalho, [2026.12.06 18:58]
+[ Foto ]
+```
+
