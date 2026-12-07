@@ -2056,3 +2056,108 @@ Patricia, [2026.12.06 20:54]
 ok
 ```
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/f8ef987f93c5d5e002426ca4dd3d54371e5086045eea367cee4eec91f4da85c0.png)
+
+```text
+heliodoro, [2026.12.06 20:53]
+é optimo
+
+D. Reis, [2026.12.06 20:53]
+Claro que é excelente, Theodore. Nós ajudamos as pessoas, a Timi ajuda nos a nos 👍👍😎😎😎
+
+Elis, [2026.12.06 20:53]
+Sim
+
+Da Silva, [2026.12.06 20:53]
+sim
+
+FabioPires, [2026.12.06 20:53]
+Claro que sim
+
+Santiago, [2026.12.06 20:53]
+E isso utilizem todas as ferramentas que a empresa dispõe para desenvolver a equipa
+
+Alis, [2026.12.06 20:53]
+Eu já ajudei a 3
+
+Theodore, [2026.12.06 20:53]
+Mas têm de me avisar com antecedência. Caso contrário, todos os dias vou ter de pagar as vossas dívidas.
+
+Fernando, [2026.12.06 20:53]
+Estou com 6 na agulha para entrarem.
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/9b91ee1768dd8bdc293592b4ab9f0d7371fd91c92eccf8d7b9c604d10eed69a0.png)
+
+```text
+F.lopes, [2026.12.06 20:53]
+certo
+
+Sirlei Aparecida Silva, [2026.12.06 20:53]
+sim
+
+Micaela, [2026.12.06 20:53]
+com certeza
+
+heliodoro, [2026.12.06 20:53]
+é optimo
+
+D. Reis, [2026.12.06 20:53]
+Claro que é excelente, Theodore. Nós ajudamos as pessoas, a Timi ajuda nos a nos 👍👍😎😎😎
+
+Elis, [2026.12.06 20:53]
+Sim
+
+Da Silva, [2026.12.06 20:53]
+sim
+
+FabioPires, [2026.12.06 20:53]
+Claro que sim
+
+Santiago, [2026.12.06 20:53]
+E isso utilizem todas as ferramentas que a empresa dispõe para desenvolver a equipa
+
+Alis, [2026.12.06 20:53]
+Eu já ajudei a 3
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/2c1e8d18251d05c499f11bc48b0174c08f4f1a8d07e663dc49d7299f72b0336f.png)
+
+```text
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+
+eunice, [2026.12.06 20:53]
+Sim
+
+carlos bastos, [2026.12.06 20:53]
+s
+
+F.lopes, [2026.12.06 20:53]
+certo
+
+Sirlei Aparecida Silva, [2026.12.06 20:53]
+sim
+
+Micaela, [2026.12.06 20:53]
+com certeza
+
+heliodoro, [2026.12.06 20:53]
+é optimo
+
+D. Reis, [2026.12.06 20:53]
+Claro que é excelente, Theodore. Nós ajudamos as pessoas, a Timi ajuda nos a nos 👍👍😎😎😎
+
+Elis, [2026.12.06 20:53]
+Sim
+
+Da Silva, [2026.12.06 20:53]
+sim
+```
+
