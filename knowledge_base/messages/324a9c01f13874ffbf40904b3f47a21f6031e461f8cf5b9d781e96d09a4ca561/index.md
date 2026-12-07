@@ -2819,3 +2819,97 @@ Paula Ferreira, [2026.12.06 14:31]
 [ Foto ]
 ```
 
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/1b9ed2a629778d4c7d921b32fc9294b282c39472642baeca5d25ebbcf87adb66.png)
+
+```text
+Márcio, [2026.12.06 13:21]
+ótimo domingo pra todos 🇧🇷🇧🇷🇧🇷💰💰💰
+
+pacunha, [2026.12.06 14:03]
+Oie  Raquel Raimundo boa tarde, 
+Será que poderias me ajudar com algo?
+
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/f9da6f3a492f390055beeb43c150e1f756ec9a98ab4217e99ab5cb6383e8a5a2.png)
+
+```text
+Marilda, [2026.12.06 12:42]
+[ Foto ]
+
+Márcio, [2026.12.06 13:21]
+ótimo domingo pra todos 🇧🇷🇧🇷🇧🇷💰💰💰
+
+pacunha, [2026.12.06 14:03]
+Oie  Raquel Raimundo boa tarde, 
+Será que poderias me ajudar com algo?
+
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/9282bd3750ece29bf6294f20e6ff49674eeaf5a2fca8dc14d7c9188931904fe2.png)
+
+```text
+Marilda, [2026.12.06 12:42]
+[ Foto ]
+
+Márcio, [2026.12.06 13:21]
+ótimo domingo pra todos 🇧🇷🇧🇷🇧🇷💰💰💰
+
+pacunha, [2026.12.06 14:03]
+Oie  Raquel Raimundo boa tarde, 
+Será que poderias me ajudar com algo?
+
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/ef3272f0bfd363dcbca1842e22c9b0a75a3bbd3afbe669a4f8ff51001e4c5d47.png)
+
+```text
+Fernando, [2026.12.06 12:38]
+Zenildo entrou com um sonho e saiu realizado! Loja de Carnaxide sempre com vocês até ao sucesso.
+
+Marilda, [2026.12.06 12:42]
+[ Foto ]
+
+Márcio, [2026.12.06 13:21]
+ótimo domingo pra todos 🇧🇷🇧🇷🇧🇷💰💰💰
+
+pacunha, [2026.12.06 14:03]
+Oie  Raquel Raimundo boa tarde, 
+Será que poderias me ajudar com algo?
+
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/a4e598a5fdf08a940b6b0291d23317bc0cf92e51efe455f04a26a02d262c68cd.png)
+
+```text
+Fernando, [2026.12.06 12:38]
+[ Vídeo ]
+
+Fernando, [2026.12.06 12:38]
+Zenildo entrou com um sonho e saiu realizado! Loja de Carnaxide sempre com vocês até ao sucesso.
+
+Marilda, [2026.12.06 12:42]
+[ Foto ]
+```
+
