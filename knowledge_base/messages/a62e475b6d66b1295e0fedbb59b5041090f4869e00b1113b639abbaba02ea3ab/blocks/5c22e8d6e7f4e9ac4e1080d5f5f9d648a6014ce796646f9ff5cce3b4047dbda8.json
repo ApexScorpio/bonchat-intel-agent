@@ -1,0 +1,60 @@
+{
+  "raw_text": "Paulo, [2026.12.06 20:00]\r\nboa noite\r\n\r\nPedro Santos, [2026.12.06 20:00]\r\nOlá\r\n\r\nF.lopes, [2026.12.06 20:00]\r\nboa noite\r\n\r\nMarcia, [2026.12.06 20:00]\r\nBoa noite\r\n\r\nTheodore, [2026.12.06 20:00]\r\nCaros agentes, boa noite a todos!\r\n\r\nRui Santos, [2026.12.06 20:00]\r\n[ Foto ]",
+  "raw_sha256": "8811987e8618b589877c69b8dfced87442916a203541023db397e67864e814ed",
+  "native_headers": [
+    {
+      "author": "Paulo",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "Pedro Santos",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 40
+    },
+    {
+      "author": "F.lopes",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 81
+    },
+    {
+      "author": "Marcia",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 123
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 164
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 231
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    539,
+    236
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:15:18.432272",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5390417999587953,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "60c2a439db0eb1e58ca1a0dd899019ce5cb195d4d7412ba56b50dad964c6e630",
+  "block_id": "5c22e8d6e7f4e9ac4e1080d5f5f9d648a6014ce796646f9ff5cce3b4047dbda8",
+  "original_sha256": "756ea347279e06ccc72657c43525152f326fc7ab14ba2083d5b42c14f087886f",
+  "context_image": "knowledge_base/assets/originals/756ea347279e06ccc72657c43525152f326fc7ab14ba2083d5b42c14f087886f.png",
+  "context_image_kind": "conversation_screenshot"
+}
