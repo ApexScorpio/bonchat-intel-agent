@@ -1342,3 +1342,121 @@ Costa, [2026.12.06 22:01]
 obrigado pela explicação
 ```
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/dde94fa64e37fba3b06bade1ebd5d1d0ac8176b6962893013dfbe8338a8e575e.png)
+
+```text
+carlos, [2026.12.06 21:56]
+Ainda tem L1?
+
+Maria, [2026.12.06 22:00]
+[ Foto ]
+
+Maria, [2026.12.06 22:00]
+Ajudei o meu amigo a comprar o pacote de boas-vindas da TIMI MALL. 😊
+
+Marisa Sousa, [2026.12.06 22:00]
+L1 é o parceiro recrutado direto. L2 é o parceiro recrutado pelo teu L1 .
+Penso que esteja a confundir com T1 ou T2 que já não estão disponíveis
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/9577caf3024526ae979e1e95c4a8d55ff071fa4d7c3671bdb3e06bbe3f623fc4.png)
+
+```text
+Garcia, [2026.12.06 21:55]
+[ Foto ]
+
+Garcia, [2026.12.06 21:55]
+boa noite recrutei a minha primeira L1 e ganhei 56 usd venham as proximas conquistas!! obrigado alexey e equipa
+
+carlos, [2026.12.06 21:56]
+Ainda tem L1?
+
+Maria, [2026.12.06 22:00]
+[ Foto ]
+
+Maria, [2026.12.06 22:00]
+Ajudei o meu amigo a comprar o pacote de boas-vindas da TIMI MALL. 😊
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/646aac22528fefd61f6ece74abbf921567421e38f7257989431dc1d73be10c8e.png)
+
+```text
+Garcia, [2026.12.06 21:55]
+[ Foto ]
+
+Garcia, [2026.12.06 21:55]
+boa noite recrutei a minha primeira L1 e ganhei 56 usd venham as proximas conquistas!! obrigado alexey e equipa
+
+carlos, [2026.12.06 21:56]
+Ainda tem L1?
+
+Maria, [2026.12.06 22:00]
+[ Foto ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/d58efca063697c683e9bbb2676e2d2b747f7a4dfc7482d997fdbc006fbda3446.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+A parceira Elisa e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Leiria! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+Garcia, [2026.12.06 21:55]
+[ Foto ]
+
+Garcia, [2026.12.06 21:55]
+boa noite recrutei a minha primeira L1 e ganhei 56 usd venham as proximas conquistas!! obrigado alexey e equipa
+
+carlos, [2026.12.06 21:56]
+Ainda tem L1?
+
+Maria, [2026.12.06 22:00]
+[ Foto ]
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/ebd746cc3aca4aa4e25eafc0cd629fcac73c377f120e4f5bb9e7c8e40d78adfe.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+A parceira Elisa e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Leiria! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+Garcia, [2026.12.06 21:55]
+[ Foto ]
+
+Garcia, [2026.12.06 21:55]
+boa noite recrutei a minha primeira L1 e ganhei 56 usd venham as proximas conquistas!! obrigado alexey e equipa
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/ead190ff20b2a8af45accd116fae4cafe6ecd6918bc6e588345fe6ce48111228.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+A parceira Elisa e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Leiria! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+Garcia, [2026.12.06 21:55]
+[ Foto ]
+```
+
