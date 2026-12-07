@@ -6159,3 +6159,111 @@ Aliona, [2026.12.06 20:06]
 o Rui
 ```
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/4af79f80639e6a1c890289993339a2666b5b2f8302e88457d0fd8ec9e4bda80d.png)
+
+```text
+Micaela, [2026.12.06 20:04]
+boa noite Theodore
+
+Jacyra Sebastião, [2026.12.06 20:04]
+Boa noite
+
+maria quintinhas, [2026.12.06 20:04]
+boa noite
+
+Paula Afonso, [2026.12.06 20:04]
+Boa noite
+
+Theodore, [2026.12.06 20:05]
+Caros agentes e parceiros, boa noite a todos!
+
+Theodore, [2026.12.06 20:05]
+Neste grupo há agentes júniores, agentes de nível 1 e também agentes de nível 5. Sabem quem é o agente de nível 5 agora?
+
+Selma Flor., [2026.12.06 20:05]
+Boa noite.
+
+Paula Duarte, [2026.12.06 20:05]
+Sim
+
+Alis, [2026.12.06 20:05]
+Rui
+
+Nuno Rebelo, [2026.12.06 20:05]
+o rui
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/2cb65561a4bb9dfbc80b62d5038119f85306d4b33896258a964da0b16aee1108.png)
+
+```text
+Marisa, [2026.12.06 20:03]
+vai sim Rui...
+
+JE Castanheira, [2026.12.06 20:03]
+Olá Theodore,  estou cá 👍
+
+Cristiana Calixto, [2026.12.06 20:03]
+boas
+
+Xanda Moura, [2026.12.06 20:04]
+boa noite!!
+
+D. Reis, [2026.12.06 20:04]
+Boa noite a todos, espero que se encontrem bem 👍👍
+
+Andreia, [2026.12.06 20:04]
+Olá Theodore.
+
+Micaela, [2026.12.06 20:04]
+boa noite Theodore
+
+Jacyra Sebastião, [2026.12.06 20:04]
+Boa noite
+
+maria quintinhas, [2026.12.06 20:04]
+boa noite
+
+Paula Afonso, [2026.12.06 20:04]
+Boa noite
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/ccb871c7bea92035e004b65ce7f7c3195c98ad17562183ea21a8044a3a579669.png)
+
+```text
+Ana B. Coelho, [2026.12.06 20:03]
+Boa noite
+
+Rhayssa, [2026.12.06 20:03]
+Boa noite
+
+Mendes, [2026.12.06 20:03]
+Boa noite
+
+D. Reis, [2026.12.06 20:03]
+Cá estou 👍👍👍👍👍
+
+cruz, [2026.12.06 20:03]
+boa noite
+
+Marisa, [2026.12.06 20:03]
+vai sim Rui...
+
+JE Castanheira, [2026.12.06 20:03]
+Olá Theodore,  estou cá 👍
+
+Cristiana Calixto, [2026.12.06 20:03]
+boas
+
+Xanda Moura, [2026.12.06 20:04]
+boa noite!!
+
+D. Reis, [2026.12.06 20:04]
+Boa noite a todos, espero que se encontrem bem 👍👍
+```
+
