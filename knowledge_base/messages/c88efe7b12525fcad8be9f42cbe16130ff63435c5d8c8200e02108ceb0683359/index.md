@@ -8369,3 +8369,97 @@ Gonçalo, [2026.12.05 16:52]
 [ Foto ]
 ```
 
+## Bloco 493
+
+[Imagem de contexto](../../assets/originals/7e49c717d58f3e56882cef7900194e8a85b8d2b81e760fd9d726791af585ae63.png)
+
+```text
+Gonçalo, [2026.12.05 16:31]
+[ Foto ]
+
+Gonçalo, [2026.12.05 16:31]
+[ Foto ]
+```
+
+## Bloco 494
+
+[Imagem de contexto](../../assets/originals/6a7cc6047cca9d4ce7f9d281f6fef3fa2c6edbea1f6692cd0b1aec6a112e7ff5.png)
+
+```text
+Luís Oliveira, [2026.12.05 16:30]
+Boa tarde
+Será que me podem dar o link para actualizar o Mall. O que tenho está a dar erro
+
+Gonçalo, [2026.12.05 16:31]
+[ Foto ]
+
+Gonçalo, [2026.12.05 16:31]
+[ Foto ]
+```
+
+## Bloco 495
+
+[Imagem de contexto](../../assets/originals/52e5764f2386353e3cdeffdff4482d8cf8f167a53577ca55af688ef32671fbcc.png)
+
+```text
+A.D, [2026.12.05 16:19]
+[ Foto ]
+
+Luís Oliveira, [2026.12.05 16:30]
+Boa tarde
+Será que me podem dar o link para actualizar o Mall. O que tenho está a dar erro
+
+Gonçalo, [2026.12.05 16:31]
+[ Foto ]
+```
+
+## Bloco 496
+
+[Imagem de contexto](../../assets/originals/a1eeb5d398b76ea9d4b64df0be18a5e333638866ab0d3318f9aa74faa79a863d.png)
+
+```text
+A.D, [2026.12.05 16:19]
+[ Foto ]
+
+Luís Oliveira, [2026.12.05 16:30]
+Boa tarde
+Será que me podem dar o link para actualizar o Mall. O que tenho está a dar erro
+
+Gonçalo, [2026.12.05 16:31]
+[ Foto ]
+```
+
+## Bloco 497
+
+[Imagem de contexto](../../assets/originals/0f5374656f8d2b9dfd157defeaaf5e2a9a23ed74a7af3303296a66cc882ff101.png)
+
+```text
+Gabriel, [2026.12.05 16:18]
+Não consigo entrar na conta TIMI Mall!
+
+A.D, [2026.12.05 16:19]
+[ Foto ]
+
+Luís Oliveira, [2026.12.05 16:30]
+Boa tarde
+Será que me podem dar o link para actualizar o Mall. O que tenho está a dar erro
+
+Gonçalo, [2026.12.05 16:31]
+[ Foto ]
+```
+
+## Bloco 498
+
+[Imagem de contexto](../../assets/originals/c476f4b811a3b5b19f2daeba2be84cf40c09dae23dbab5876267b4ef4d4b6d93.png)
+
+```text
+Matilde, [2026.12.05 16:01]
+[ Foto ]
+
+Gabriel, [2026.12.05 16:18]
+Não consigo entrar na conta TIMI Mall!
+
+A.D, [2026.12.05 16:19]
+[ Foto ]
+```
+
