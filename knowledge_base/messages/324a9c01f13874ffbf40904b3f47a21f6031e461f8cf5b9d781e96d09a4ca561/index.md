@@ -7175,3 +7175,178 @@ Rui Santos, [2026.12.04 20:44]
 boa noite
 ```
 
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/800ec505c93c9a4c8de3d44821c994a06121c3cab14a9d48b559e063c347a23d.png)
+
+```text
+Abreu, [2026.12.04 20:30]
+[ Foto ]
+
+Abreu, [2026.12.04 20:30]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+
+Afonso, [2026.12.04 20:35]
+bao noite
+
+Ildo Antonio, [2026.12.04 20:38]
+Olá a todos! Sou o Ildo.
+
+Consegui recrutar o meu quinto membro e fui promovido a Agente de Nível 1 e S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento para Agentes de Nível 1 e S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor, a liderar a equipa e a crescer juntamente com todos! 👏
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/206bf8f9dcccb601f89f0536137056a5e2a0bf85037eba99e404dbed9af7d750.png)
+
+```text
+Abreu, [2026.12.04 20:30]
+[ Foto ]
+
+Abreu, [2026.12.04 20:30]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+
+Afonso, [2026.12.04 20:35]
+bao noite
+
+Ildo Antonio, [2026.12.04 20:38]
+Olá a todos! Sou o Ildo.
+
+Consegui recrutar o meu quinto membro e fui promovido a Agente de Nível 1 e S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento para Agentes de Nível 1 e S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor, a liderar a equipa e a crescer juntamente com todos! 👏
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/50fa19fc230b26c768d22ea5b61b64ce100e56c2a8ddd65d5de48339c8eccde3.png)
+
+```text
+Abreu, [2026.12.04 20:30]
+[ Foto ]
+
+Abreu, [2026.12.04 20:30]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/1edac6c5adfbd823cb81f8650cb1e5fa3f4333968ce9c49c3634fdcb25991af7.png)
+
+```text
+Nelson Sousa, [2026.12.04 20:27]
+Olá a todos, sou o *Nelson.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi 300 USDT da recompensa do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Obrigado ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Abreu, [2026.12.04 20:30]
+[ Foto ]
+
+Abreu, [2026.12.04 20:30]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/f19bd190aac09715790c054334cd75bcafd8b4133ed2a105b3a4a795a906c3ad.png)
+
+```text
+Rosi Soares, [2026.12.04 20:25]
+[ Foto ]
+
+Nelson Sousa, [2026.12.04 20:27]
+Olá a todos, sou o *Nelson.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi 300 USDT da recompensa do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Obrigado ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Abreu, [2026.12.04 20:30]
+[ Foto ]
+```
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/8426d9cdc69e3060995d8b7d9fcd2798546395706690bd12c9cb593ce813c9b5.png)
+
+```text
+Rosi Soares, [2026.12.04 20:25]
+[ Foto ]
+
+Nelson Sousa, [2026.12.04 20:27]
+Olá a todos, sou o *Nelson.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi 300 USDT da recompensa do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Obrigado ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Abreu, [2026.12.04 20:30]
+[ Foto ]
+```
+
