@@ -6161,3 +6161,90 @@ Francisco, [2026.12.05 22:32]
 [ Foto ]
 ```
 
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/6b8debda192a1c8d90311498915cdf0840021f9ed319b88ddca5cd0cfbec5d6a.png)
+
+```text
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+Compra do pacote de boas-vindas concluída. 😊
+
+TIMI Mall — Administrador, [2026.12.05 22:18]
+Por favor, não te preocupes. Já submeti as tuas informações ao teu gestor. Agora podes ir ver as mensagens do assistente da loja do teu gestor; ele vai ajudar-te.
+
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+```
+
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/d1cc5ecc25b197910a047881a3bfb7c225701004fd373cd512340d756b7f0428.png)
+
+```text
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+Compra do pacote de boas-vindas concluída. 😊
+
+TIMI Mall — Administrador, [2026.12.05 22:18]
+Por favor, não te preocupes. Já submeti as tuas informações ao teu gestor. Agora podes ir ver as mensagens do assistente da loja do teu gestor; ele vai ajudar-te.
+```
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/37198ddb764a0857a10835f04153ae57dd413ccb26a380ad4f85a7253593a055.png)
+
+```text
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+```
+
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/1bf7828d2a252cbf9885da21d758b8c32081de0faa6f01492c658e64d646ab45.png)
+
+```text
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+```
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/ad3718a155eef6de9fde6c09086dd16e174098102b77ee029d25649411c87a33.png)
+
+```text
+Salvador, [2026.12.05 22:03]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/5e6c7a57469c313135f5ccf7b01dedc2fa2469e1589c30e445546c342ce9648e.png)
+
+```text
+Salvador, [2026.12.05 22:03]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+```
+
