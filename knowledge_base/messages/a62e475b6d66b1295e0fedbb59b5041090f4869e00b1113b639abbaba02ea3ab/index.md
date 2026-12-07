@@ -1800,3 +1800,163 @@ Alexandre Souza - Brasil, [2026.12.06 20:55]
 não tenho dúvidas
 ```
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/873df6b842fc7c437cc7b68ecdefa7e4f7bbbfa50c082365438c8be8d5631718.png)
+
+```text
+Agnalda, [2026.12.06 20:55]
+😂
+
+Theodore, [2026.12.06 20:55]
+Se tiverem alguma dúvida, podem colocá-la diretamente no grupo de agentes.
+
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+
+Svitlana, [2026.12.06 20:55]
+Emprestei também
+
+Marco, [2026.12.06 20:55]
+está bem
+
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/e7a5735d929594fe43a36e49a434e683281e09a933e0e6c52296288ec694ff42.png)
+
+```text
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+
+Solange, [2026.12.06 20:54]
+Já tenho ajudado .
+
+Agnalda, [2026.12.06 20:55]
+😂
+
+Theodore, [2026.12.06 20:55]
+Se tiverem alguma dúvida, podem colocá-la diretamente no grupo de agentes.
+
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+
+Svitlana, [2026.12.06 20:55]
+Emprestei também
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/45ee43bd67081ff4b30da84a52a6779db5a7af650d141ebf7e83a30b8af59bf8.png)
+
+```text
+Anaisa Clementina, [2026.12.06 20:54]
+😅
+
+Sirlei Aparecida Silva, [2026.12.06 20:54]
+eu emprestei 100 a um membro e já fizeste o recebimento
+
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+
+Solange, [2026.12.06 20:54]
+Já tenho ajudado .
+
+Agnalda, [2026.12.06 20:55]
+😂
+
+Theodore, [2026.12.06 20:55]
+Se tiverem alguma dúvida, podem colocá-la diretamente no grupo de agentes.
+
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/c16d3414021add1d6403df8d60fa617715e9a4cbc39f38b4a190673c7320a3ba.png)
+
+```text
+Jacyra Sebastião, [2026.12.06 20:54]
+😂😂
+
+Aline, [2026.12.06 20:54]
+Sim
+
+Anaisa Clementina, [2026.12.06 20:54]
+😅
+
+Sirlei Aparecida Silva, [2026.12.06 20:54]
+eu emprestei 100 a um membro e já fizeste o recebimento
+
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+
+Solange, [2026.12.06 20:54]
+Já tenho ajudado .
+
+Agnalda, [2026.12.06 20:55]
+😂
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/13720f93cb52a38970885f822e85b73275cf19696f8acfe2d65ce0983c079e4f.png)
+
+```text
+Lopes, [2026.12.06 20:54]
+Sim
+
+Santiago, [2026.12.06 20:54]
+😃😃
+
+Jacyra Sebastião, [2026.12.06 20:54]
+😂😂
+
+Aline, [2026.12.06 20:54]
+Sim
+
+Anaisa Clementina, [2026.12.06 20:54]
+😅
+
+Sirlei Aparecida Silva, [2026.12.06 20:54]
+eu emprestei 100 a um membro e já fizeste o recebimento
+
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/b15007992ad4414bae49333ed06655d945371651719d6af48143f9e136d5465d.png)
+
+```text
+Elis, [2026.12.06 20:54]
+Ok
+
+Patricia, [2026.12.06 20:54]
+ok
+
+Paulo, [2026.12.06 20:54]
+Pois
+
+Lopes, [2026.12.06 20:54]
+Sim
+
+Santiago, [2026.12.06 20:54]
+😃😃
+
+Jacyra Sebastião, [2026.12.06 20:54]
+😂😂
+
+Aline, [2026.12.06 20:54]
+Sim
+
+Anaisa Clementina, [2026.12.06 20:54]
+😅
+```
+
