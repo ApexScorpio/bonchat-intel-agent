@@ -5526,3 +5526,123 @@ Silvia Marjineanu, [2026.12.06 20:15]
 não
 ```
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/7dfdd38ec0a24b4c102f79bca5c7e0ef3f60f830ebf4c62a94a4acef87e6ebee.png)
+
+```text
+Theodore, [2026.12.06 20:14]
+Mas reparei que muitos agentes, eles próprios, nem sequer estão a par das últimas campanhas da empresa. Acham que um agente assim será responsável? Será responsável pela equipa?
+
+Nuno Rebelo, [2026.12.06 20:14]
+não
+
+Muller, [2026.12.06 20:15]
+Não
+
+Mónica Pinheiro, [2026.12.06 20:15]
+não
+
+monteiro dos reis, [2026.12.06 20:15]
+não
+
+Ricardo, [2026.12.06 20:15]
+Não
+
+Andrei Marjineanu, [2026.12.06 20:15]
+não
+
+Jacyra Sebastião, [2026.12.06 20:15]
+Não será
+
+Aliona, [2026.12.06 20:15]
+não
+
+Rhayssa, [2026.12.06 20:15]
+Não
+
+Micaela, [2026.12.06 20:15]
+não
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/6b3b43101e2185e8ffc05b0f31dc4c86e4deb83910161d6708f6048a59dcdd3a.png)
+
+```text
+Theodore, [2026.12.06 20:12]
+Em terceiro lugar, fazer um bom acompanhamento da equipa. Tomar a iniciativa de compreender o progresso e as dificuldades dos membros, prestar ajuda atempadamente e, se necessário, comunicar aos superiores.
+
+Theodore, [2026.12.06 20:13]
+Um excelente agente não só tem de fazer bem o seu próprio trabalho, como também tem de ter a capacidade de motivar a equipa a crescer em conjunto.
+
+Theodore, [2026.12.06 20:13]
+O meu objetivo é ajudar-vos a ganhar dinheiro, fazer com que os agentes ganhem dinheiro. Então, o vosso objetivo é liderar os membros da equipa a ganhar dinheiro, selecionar membros excelentes dentro da equipa para os formar. Só assim a equipa se tornará cada vez melhor.
+
+Theodore, [2026.12.06 20:14]
+Mas reparei que muitos agentes, eles próprios, nem sequer estão a par das últimas campanhas da empresa. Acham que um agente assim será responsável? Será responsável pela equipa?
+
+Nuno Rebelo, [2026.12.06 20:14]
+não
+
+Muller, [2026.12.06 20:15]
+Não
+
+Mónica Pinheiro, [2026.12.06 20:15]
+não
+
+monteiro dos reis, [2026.12.06 20:15]
+não
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/373546ca13f8120dd40bc1fee20af4daefa78db48f38264a2bedcb0b6534e51f.png)
+
+```text
+Theodore, [2026.12.06 20:11]
+É muito simples. Três passos.
+
+Theodore, [2026.12.06 20:11]
+Primeiro, garantir uma boa transmissão de informação. Estar a par das atividades e políticas da empresa em tempo útil, transmitir a informação com exatidão, não exagerar os rendimentos e não fazer promessas irrefletidas.
+
+Theodore, [2026.12.06 20:12]
+Em segundo lugar, fazer um bom trabalho de formação dos novos membros. Ajudar os novos parceiros a familiarizarem-se com as operações da plataforma, compreender o processo de rendimentos do equipamento e ajudá-los a dominar rapidamente os métodos básicos.
+
+Theodore, [2026.12.06 20:12]
+Em terceiro lugar, fazer um bom acompanhamento da equipa. Tomar a iniciativa de compreender o progresso e as dificuldades dos membros, prestar ajuda atempadamente e, se necessário, comunicar aos superiores.
+
+Theodore, [2026.12.06 20:13]
+Um excelente agente não só tem de fazer bem o seu próprio trabalho, como também tem de ter a capacidade de motivar a equipa a crescer em conjunto.
+
+Theodore, [2026.12.06 20:13]
+O meu objetivo é ajudar-vos a ganhar dinheiro, fazer com que os agentes ganhem dinheiro. Então, o vosso objetivo é liderar os membros da equipa a ganhar dinheiro, selecionar membros excelentes dentro da equipa para os formar. Só assim a equipa se tornará cada vez melhor.
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/e1319987a94bde8cf8c0d08f4a86aeba72bc0591f48ede4116333ffeabce2d8a.png)
+
+```text
+eunice, [2026.12.06 20:09]
+Ajudar a  sua équipa
+
+Theodore, [2026.12.06 20:10]
+Como agente, formar novos membros é apenas o começo; o que é realmente importante é fazer um bom trabalho de gestão e acompanhamento contínuo.
+
+Theodore, [2026.12.06 20:10]
+O objetivo principal de um agente júnior é ser promovido a agente de nível 1. O principal objetivo de um agente de nível 1 é ser promovido a agente de nível 2. O principal objetivo de um agente de nível 3 é ser promovido a agente de nível 4. Estas são verdades muito simples; acredito que todos sabem.
+
+Theodore, [2026.12.06 20:11]
+Então, o que é que um agente qualificado deve fazer?
+
+Theodore, [2026.12.06 20:11]
+É muito simples. Três passos.
+
+Theodore, [2026.12.06 20:11]
+Primeiro, garantir uma boa transmissão de informação. Estar a par das atividades e políticas da empresa em tempo útil, transmitir a informação com exatidão, não exagerar os rendimentos e não fazer promessas irrefletidas.
+
+Theodore, [2026.12.06 20:12]
+Em segundo lugar, fazer um bom trabalho de formação dos novos membros. Ajudar os novos parceiros a familiarizarem-se com as operações da plataforma, compreender o processo de rendimentos do equipamento e ajudá-los a dominar rapidamente os métodos básicos.
+```
+
