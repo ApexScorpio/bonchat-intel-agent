@@ -10520,3 +10520,86 @@ Rhayssa, [2026.12.05 10:49]
 [ Foto ]
 ```
 
+## Bloco 630
+
+[Imagem de contexto](../../assets/originals/159f6e0ed3c30b2383511c61f321daa085248fd7704d0e6468acce717315c87a.png)
+
+```text
+Luís, [2026.12.05 10:44]
+[ Foto ]
+
+Sona, [2026.12.05 10:48]
+Bom dia a todos.
+Com a ajuda do meu gestor consegui comprar o pacote de boas vindas, um muito obrigado pelo apoio do meu gestor.
+
+Rhayssa, [2026.12.05 10:49]
+[ Foto ]
+```
+
+## Bloco 631
+
+[Imagem de contexto](../../assets/originals/b4a93ace2ecd949328ef464441e570553c64f7bff18d43219d297b91c21efce5.png)
+
+```text
+Luís, [2026.12.05 10:44]
+[ Foto ]
+
+Sona, [2026.12.05 10:48]
+Bom dia a todos.
+Com a ajuda do meu gestor consegui comprar o pacote de boas vindas, um muito obrigado pelo apoio do meu gestor.
+
+Rhayssa, [2026.12.05 10:49]
+[ Foto ]
+```
+
+## Bloco 632
+
+[Imagem de contexto](../../assets/originals/6c5342ed632948b8be75f3ece0abb45d567fe85bdf3281e63bb8855c673996be.png)
+
+```text
+Bruno, [2026.12.05 10:27]
+[ Foto ]
+
+Luís, [2026.12.05 10:44]
+[ Foto ]
+```
+
+## Bloco 633
+
+[Imagem de contexto](../../assets/originals/6e8fc5740b741482a7c49fcdf5bb2580ab76e11cf9aab58e05fb636d27e1916b.png)
+
+```text
+Bruno, [2026.12.05 10:27]
+[ Foto ]
+
+Luís, [2026.12.05 10:44]
+[ Foto ]
+```
+
+## Bloco 634
+
+[Imagem de contexto](../../assets/originals/e7cb221c1b327f29c77b5ffc0d79da82876382a222d9ff7e79987228478d0d7a.png)
+
+```text
+Bruno, [2026.12.05 10:27]
+[ Foto ]
+
+Bruno, [2026.12.05 10:27]
+[ Foto ]
+
+Luís, [2026.12.05 10:44]
+[ Foto ]
+```
+
+## Bloco 635
+
+[Imagem de contexto](../../assets/originals/5045d3ad44613f3894b9b66f70c4c6fb0b4e86dd763ea737e92d09d9d7048c5f.png)
+
+```text
+Bruno, [2026.12.05 10:27]
+[ Foto ]
+
+Bruno, [2026.12.05 10:27]
+[ Foto ]
+```
+

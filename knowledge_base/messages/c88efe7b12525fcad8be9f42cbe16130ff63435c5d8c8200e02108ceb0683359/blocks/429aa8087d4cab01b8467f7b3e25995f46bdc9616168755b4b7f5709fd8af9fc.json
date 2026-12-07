@@ -1,0 +1,42 @@
+{
+  "raw_text": "Luís, [2026.12.05 10:44]\r\n[ Foto ]\r\n\r\nSona, [2026.12.05 10:48]\r\nBom dia a todos.\r\nCom a ajuda do meu gestor consegui comprar o pacote de boas vindas, um muito obrigado pelo apoio do meu gestor.\r\n\r\nRhayssa, [2026.12.05 10:49]\r\n[ Foto ]",
+  "raw_sha256": "30f6c81dcc749aac43586e51c281dbdfa0d0f3fd6dd51d4f022458d75c7c6497",
+  "native_headers": [
+    {
+      "author": "Luís",
+      "date": "2026-12-05",
+      "time": "10:44",
+      "offset": 0
+    },
+    {
+      "author": "Sona",
+      "date": "2026-12-05",
+      "time": "10:48",
+      "offset": 38
+    },
+    {
+      "author": "Rhayssa",
+      "date": "2026-12-05",
+      "time": "10:49",
+      "offset": 197
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    568,
+    472
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T05:08:54.003600",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5444772000191733,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "ac737e742b2e2f70d9af7d8599947aa3559656780a738c4f349733f53cae9fd3",
+  "block_id": "429aa8087d4cab01b8467f7b3e25995f46bdc9616168755b4b7f5709fd8af9fc",
+  "original_sha256": "159f6e0ed3c30b2383511c61f321daa085248fd7704d0e6468acce717315c87a",
+  "context_image": "knowledge_base/assets/originals/159f6e0ed3c30b2383511c61f321daa085248fd7704d0e6468acce717315c87a.png",
+  "context_image_kind": "conversation_screenshot"
+}
