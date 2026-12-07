@@ -5780,3 +5780,123 @@ A taxa de levantamento da TIMI MALL é de apenas 5%.
 📌 Limite de uma compra por pessoa; apenas 500 vagas disponíveis por dia.
 ```
 
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/bd0a771289acdae2f09a19d786f2913614f00ab2a7cc3781319d19f5829de127.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:20]
+[ Foto ]
+```
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/56a4914295cc7385c98ed0c6dab717eef07fd1fcafd61c11186c90364574f658.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 23:15]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:20]
+[ Foto ]
+```
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/08f23154c420bb3d778c3f6c1cd9f5b249b8d15a3741b84de5a3dd20691e7bcb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 23:05]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+TIMI Mall — Administrador, [2026.12.05 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:15]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:16]
+[ Vídeo ]
+```
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/36014b8f4efacd3abcbed77e50c69b36c673ca66acf927f647baffe9bd343ee3.png)
+
+```text
+Ricardo Mric, [2026.12.05 23:04]
+Olá Amigos, Preciso adquirir o pacote de Bem-vindo, mas não consigo carregar os valores no timi Mall. Algun para ajudar Pff?
+
+TIMI Mall — Administrador, [2026.12.05 23:05]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+TIMI Mall — Administrador, [2026.12.05 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:15]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:16]
+[ Vídeo ]
+```
+
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/37f3797c94fc8162d239b63e8143bdf1b70e8947483d5033b931b71e78b0d4af.png)
+
+```text
+Aan . k, [2026.12.05 22:53]
+[ Foto ]
+
+Aan . k, [2026.12.05 22:53]
+Bem vindo ao meu membro L1 por comprar o pacote de boas-vindas para iniciantes
+
+Ricardo Mric, [2026.12.05 23:04]
+Olá Amigos, Preciso adquirir o pacote de Bem-vindo, mas não consigo carregar os valores no timi Mall. Algun para ajudar Pff?
+
+TIMI Mall — Administrador, [2026.12.05 23:05]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+TIMI Mall — Administrador, [2026.12.05 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.05 23:15]
+[ Vídeo ]
+```
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/044da276764a3ad9021623af7eee535117acd27a36bafa481cbaf5f2e074df3a.png)
+
+```text
+Aan . k, [2026.12.05 22:53]
+[ Foto ]
+
+Aan . k, [2026.12.05 22:53]
+Bem vindo ao meu membro L1 por comprar o pacote de boas-vindas para iniciantes
+
+Ricardo Mric, [2026.12.05 23:04]
+Olá Amigos, Preciso adquirir o pacote de Bem-vindo, mas não consigo carregar os valores no timi Mall. Algun para ajudar Pff?
+
+TIMI Mall — Administrador, [2026.12.05 23:05]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+TIMI Mall — Administrador, [2026.12.05 23:09]
+[ Vídeo ]
+```
+
