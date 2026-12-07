@@ -3621,3 +3621,180 @@ TIMI, [2026.12.03 14:00]
 [ Vídeo ]
 ```
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/d9e33490e6eeca058e53819d3153d239441b712dc5e95bd6b3b8d7a4e64ab175.png)
+
+```text
+TIMI, [2026.12.03 13:57]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:57]
+Shammah
+
+Nome: Shammah TIMI-NO.1029
+
+Endereço no Google: https://maps.app.goo.gl/qkKxkiLFfBbHSmEo7
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:58]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:58]
+TOM HAIR
+
+Nome: TOM HAIR /TIMI NO.1035
+
+Endereço no Google: https://maps.app.goo.gl/i1AbpCjthsi5E5nh7
+
+Região: Brasil
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/9c8844f96a389db5b0673e24c383170842407e5d919c9743540f5fd950556f85.png)
+
+```text
+TIMI, [2026.12.03 13:56]
+CT Treinador Marinelso Terra
+
+Nome: CT Treinador Marinelso Terra /TIMI-NO.1001
+
+Endereço no Google: https://maps.app.goo.gl/n19QEnzKbqYAA1Ez6
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:57]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:57]
+Shammah
+
+Nome: Shammah TIMI-NO.1029
+
+Endereço no Google: https://maps.app.goo.gl/qkKxkiLFfBbHSmEo7
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:58]
+[ Vídeo ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/e7f21fc05255eb50adf674c32852c8abd8a6ea8afe6ce1982585a1d54e26ebb8.png)
+
+```text
+TIMI, [2026.12.03 13:55]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:56]
+CT Treinador Marinelso Terra
+
+Nome: CT Treinador Marinelso Terra /TIMI-NO.1001
+
+Endereço no Google: https://maps.app.goo.gl/n19QEnzKbqYAA1Ez6
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:57]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:57]
+Shammah
+
+Nome: Shammah TIMI-NO.1029
+
+Endereço no Google: https://maps.app.goo.gl/qkKxkiLFfBbHSmEo7
+
+Região: Brasil
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/ff217b7d8c230a43db4854743efb0ef6aecf657efe9a3b557b9ad66ed067958b.png)
+
+```text
+TIMI, [2026.12.03 13:54]
+Grupo Corrêa Serviços Contábeis e Jurídicos
+
+Nome: Grupo Corrêa Serviços Contábeis e Jurídicos _TIMI/NO.899
+
+Endereço no Google: https://maps.app.goo.gl/3UzzBPYG1a1BYuWa8
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:55]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:56]
+CT Treinador Marinelso Terra
+
+Nome: CT Treinador Marinelso Terra /TIMI-NO.1001
+
+Endereço no Google: https://maps.app.goo.gl/n19QEnzKbqYAA1Ez6
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:57]
+[ Vídeo ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/408452ba9394fa0261ac999d2f43c56bc4e925e33c9f55fde59dce6d1977df45.png)
+
+```text
+TIMI, [2026.12.03 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:54]
+Grupo Corrêa Serviços Contábeis e Jurídicos
+
+Nome: Grupo Corrêa Serviços Contábeis e Jurídicos _TIMI/NO.899
+
+Endereço no Google: https://maps.app.goo.gl/3UzzBPYG1a1BYuWa8
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:55]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:56]
+CT Treinador Marinelso Terra
+
+Nome: CT Treinador Marinelso Terra /TIMI-NO.1001
+
+Endereço no Google: https://maps.app.goo.gl/n19QEnzKbqYAA1Ez6
+
+Região: Brasil
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/8f0970ed2dff00c32144b5e45acf56cded88f7708e5a8417dad7c39bd6c79452.png)
+
+```text
+TIMI, [2026.12.03 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.03 12:13]
+🎉🎉O responsável do Centro de Experiência apresenta-vos em detalhe: que benefícios podem ser obtidos ao convidar amigos para experimentarem o dispositivo T4.
+
+TIMI, [2026.12.03 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:54]
+Grupo Corrêa Serviços Contábeis e Jurídicos
+
+Nome: Grupo Corrêa Serviços Contábeis e Jurídicos _TIMI/NO.899
+
+Endereço no Google: https://maps.app.goo.gl/3UzzBPYG1a1BYuWa8
+
+Região: Brasil
+
+TIMI, [2026.12.03 13:55]
+[ Vídeo ]
+```
+
