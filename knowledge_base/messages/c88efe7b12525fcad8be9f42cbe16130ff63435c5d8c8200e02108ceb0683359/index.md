@@ -4416,3 +4416,93 @@ Gonçalves Pinto, [2026.12.06 15:29]
 [ Foto ]
 ```
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/16e4970533016e1401b618610f8234b0d2678c3f433db20b7566cf9b020ee1fa.png)
+
+```text
+Preciosa Correia, [2026.12.06 15:12]
+o pacote de boas vindas da Mall , acabou o prazo no dia 1 mas foi  prolongado novamente até dia 7 de dezembro ou seja até amanhã
+
+LLkk, [2026.12.06 15:19]
+[ Foto ]
+
+Gonçalves Pinto, [2026.12.06 15:29]
+[ Foto ]
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/fa87132883031c762499cc05e2cfb8187f0274969d6720243a98fefbd7468d03.png)
+
+```text
+Preciosa Correia, [2026.12.06 15:12]
+o pacote de boas vindas da Mall , acabou o prazo no dia 1 mas foi  prolongado novamente até dia 7 de dezembro ou seja até amanhã
+
+LLkk, [2026.12.06 15:19]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/6f7054c7008429313fd043f6e985555e71f0518e4b8ef0d5ff55e71310501360.png)
+
+```text
+miss, [2026.12.06 14:55]
+[ Foto ]
+
+Preciosa Correia, [2026.12.06 15:12]
+o pacote de boas vindas da Mall , acabou o prazo no dia 1 mas foi  prolongado novamente até dia 7 de dezembro ou seja até amanhã
+
+LLkk, [2026.12.06 15:19]
+[ Foto ]
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/e7c460079c9e5edb013c3ad7675813b596b104ca06ebddbeb899fe2d4dc1c6ec.png)
+
+```text
+JosFer, [2026.12.06 14:41]
+[ Foto ]
+
+Mary B., [2026.12.06 14:41]
+Boa tarde. hoje ajudei ao meu L1 a fazer a compra do pacote de Boas vindas
+
+miss, [2026.12.06 14:55]
+[ Foto ]
+
+Preciosa Correia, [2026.12.06 15:12]
+o pacote de boas vindas da Mall , acabou o prazo no dia 1 mas foi  prolongado novamente até dia 7 de dezembro ou seja até amanhã
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/d7a240d6d1a4af1e989adc43e35fecabca2e5c19853a4293f82f91bbca54ca34.png)
+
+```text
+JosFer, [2026.12.06 14:41]
+[ Foto ]
+
+Mary B., [2026.12.06 14:41]
+Boa tarde. hoje ajudei ao meu L1 a fazer a compra do pacote de Boas vindas
+
+miss, [2026.12.06 14:55]
+[ Foto ]
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/45877975921a2c1699673f450fcf9a6a0397ed0e32b72fd631ff4919cab1f76a.png)
+
+```text
+JosFer, [2026.12.06 14:41]
+[ Foto ]
+
+Mary B., [2026.12.06 14:41]
+Boa tarde. hoje ajudei ao meu L1 a fazer a compra do pacote de Boas vindas
+
+miss, [2026.12.06 14:55]
+[ Foto ]
+```
+
