@@ -4992,3 +4992,98 @@ Bruna Rufino, [2026.12.06 12:23]
 [ Foto ]
 ```
 
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/9d62b17315a4d59f15b1f5de3931031875e7a8598c1aeb9260bbab34990ff5f6.png)
+
+```text
+SCR, [2026.12.06 12:03]
+[ Foto ]
+
+Bermudo, [2026.12.06 12:16]
+[ Foto ]
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/04961561cfa319975a6b9e8fc7deb9ad2c36f6caf42c1269c8dbbfa89ecaf003.png)
+
+```text
+SCR, [2026.12.06 12:03]
+[ Foto ]
+
+Bermudo, [2026.12.06 12:16]
+[ Foto ]
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/e0c328315ef30d1ad78500caad8f6606fd9294e5c5e8294b149a6266b11ce3f2.png)
+
+```text
+Ângelo, [2026.12.06 12:00]
+[ Foto ]
+
+SCR, [2026.12.06 12:03]
+[ Foto ]
+
+Bermudo, [2026.12.06 12:16]
+[ Foto ]
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/0eeb78974756a1225699aab1b25011b06b0065374ccafa8031fec0b3d6f09bd3.png)
+
+```text
+Ângelo, [2026.12.06 12:00]
+[ Foto ]
+
+SCR, [2026.12.06 12:03]
+[ Foto ]
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/403c561f8c4f4dfc293af883e90ed44929ac67f49243e51e7e100e102d228836.png)
+
+```text
+Ferr.:, [2026.12.06 11:51]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Ângelo, [2026.12.06 12:00]
+[ Foto ]
+
+SCR, [2026.12.06 12:03]
+[ Foto ]
+```
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/277c48ba0bb21cc4de985368ff2024d18b9fd9765d54710944d92659bebaf9b2.png)
+
+```text
+Bolama, [2026.12.06 11:25]
+[ Foto ]
+
+Ferr.:, [2026.12.06 11:51]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Ângelo, [2026.12.06 12:00]
+[ Foto ]
+```
+
