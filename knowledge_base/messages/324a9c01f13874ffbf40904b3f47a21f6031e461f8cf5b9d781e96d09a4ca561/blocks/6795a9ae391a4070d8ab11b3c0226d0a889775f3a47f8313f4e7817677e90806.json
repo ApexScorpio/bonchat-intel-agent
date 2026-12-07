@@ -1,0 +1,42 @@
+{
+  "raw_text": "Pedro Valente, [2026.12.04 00:00]\r\n[ Foto ]\r\n\r\nPedro Valente, [2026.12.04 00:00]\r\nAqui tambem. Obrigado Theodore\r\n\r\nQuintino, [2026.12.04 00:23]\r\n[ Foto ]",
+  "raw_sha256": "f45af877f5ebd3a6c76cef8b040350861c15ec1756638f334d4cff3c0b498deb",
+  "native_headers": [
+    {
+      "author": "Pedro Valente",
+      "date": "2026-12-04",
+      "time": "00:00",
+      "offset": 0
+    },
+    {
+      "author": "Pedro Valente",
+      "date": "2026-12-04",
+      "time": "00:00",
+      "offset": 47
+    },
+    {
+      "author": "Quintino",
+      "date": "2026-12-04",
+      "time": "00:23",
+      "offset": 116
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    638,
+    316
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-07T06:35:53.893892",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.556717999977991,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+  "frame_hash": "69935b1426fa1e55c438d2261bea4de167474460f02f7190f56a468524641e80",
+  "block_id": "6795a9ae391a4070d8ab11b3c0226d0a889775f3a47f8313f4e7817677e90806",
+  "original_sha256": "47d76d752a0cfffe222daf3c6b263642b25d697224e6453f36e47dbda1765fa9",
+  "context_image": "knowledge_base/assets/originals/47d76d752a0cfffe222daf3c6b263642b25d697224e6453f36e47dbda1765fa9.png",
+  "context_image_kind": "conversation_screenshot"
+}
