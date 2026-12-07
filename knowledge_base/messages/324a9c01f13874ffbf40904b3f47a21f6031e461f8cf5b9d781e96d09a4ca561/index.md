@@ -11954,3 +11954,208 @@ Hoje, consegui ajudar a minha colega de equipa Valdimira a alcançar a promoçã
 💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
 ```
 
+## Bloco 518
+
+[Imagem de contexto](../../assets/originals/f2e769157a894b5a4d6b7328f647d214a3d2753d856bc68b0f9f214115cf3b7c.png)
+
+```text
+Alessandro, [2026.12.03 22:57]
+Olá a todos, eu sou Alessandro
+
+Hoje ajudei com sucesso o membro da minha equipa Bonifácio a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a minha superior Claudilene, ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+joaquim, [2026.12.03 22:59]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Darcylene, [2026.12.03 22:59]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar a minha colega de equipa Abicinia a alcançar a promoção a Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+joao, [2026.12.03 23:10]
+Olá a todos! Sou o João.
+
+Consegui recrutar o meu terceiro parceiro e fui promovido a Elite S.
+
+Já recebi 150 USDT como recompensa do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa Elite S.
+
+💰 Total de recompensas recebidas: 286 USDT!
+
+Obrigado ao meu gerente Alexey! Vou continuar a esforçar-me e a trabalhar para ajudar a minha equipa a crescer em conjunto! 👏
+```
+
+## Bloco 519
+
+[Imagem de contexto](../../assets/originals/30e60cf33610bb6822f5b4fe3bd9c9ce2d751b8b988b2cb48d6316f2a6110b1b.png)
+
+```text
+carina, [2026.12.03 22:56]
+Olá a todos, sou a Carin.
+
+Hoje consegui recrutar o 5.º membro da equipa e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 476 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alessandro, [2026.12.03 22:57]
+Olá a todos, eu sou Alessandro
+
+Hoje ajudei com sucesso o membro da minha equipa Bonifácio a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a minha superior Claudilene, ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+joaquim, [2026.12.03 22:59]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 520
+
+[Imagem de contexto](../../assets/originals/fecdd92f863f60507e2e992b548841c2e4c54b363ca77681c4842fb4d4050174.png)
+
+```text
+Brito, [2026.12.03 22:34]
+Serás bem recompensado
+
+Marisa Sousa, [2026.12.03 22:41]
+🙏❤️ Parabéns aos dois 👏👏
+
+carina, [2026.12.03 22:56]
+Olá a todos, sou a Carin.
+
+Hoje consegui recrutar o 5.º membro da equipa e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 476 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alessandro, [2026.12.03 22:57]
+Olá a todos, eu sou Alessandro
+
+Hoje ajudei com sucesso o membro da minha equipa Bonifácio a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a minha superior Claudilene, ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+joaquim, [2026.12.03 22:59]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 521
+
+[Imagem de contexto](../../assets/originals/1dc55644fbc3a4e0b272f7713dacd3203ef283065625d2dc3a3a8fd678fe48bd.png)
+
+```text
+Mónica, [2026.12.03 22:25]
+👏🏻👏🏻👏🏻
+
+Brito, [2026.12.03 22:34]
+Boa noite parceiros,
+
+Companheiros,
+Estou bem feliz hoje, pois ajudei o meu L2 ( Junior ) a tornar-se agente nível 1. Ele está apenas há 27 dias na TIMI família.
+
+
+Nada contra os outros membros da minha equipa, mas se tivesse 5 Juniores assim, agora era só contar as notas 😄.
+
+Espero que os membros da equipa sintam inveja no Junior num bom sentido e que tentem no mínimo aproximar do resultado dele.
+
+Parabéns Junior
+
+Brito, [2026.12.03 22:34]
+Serás bem recompensado
+
+Marisa Sousa, [2026.12.03 22:41]
+🙏❤️ Parabéns aos dois 👏👏
+
+carina, [2026.12.03 22:56]
+Olá a todos, sou a Carin.
+
+Hoje consegui recrutar o 5.º membro da equipa e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 476 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 522
+
+[Imagem de contexto](../../assets/originals/d20a888281303c6e633f6aa9ea7835d6067beeb20b79baecff4a730d5042dd36.png)
+
+```text
+Teresa, [2026.12.03 21:59]
+👏👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.03 21:59]
+👏👏👏👏👏🙏
+
+Oliveira, [2026.12.03 22:11]
+Boa noite a todos
+
+Mónica, [2026.12.03 22:25]
+👏🏻👏🏻👏🏻
+
+Brito, [2026.12.03 22:34]
+Boa noite parceiros,
+
+Companheiros,
+Estou bem feliz hoje, pois ajudei o meu L2 ( Junior ) a tornar-se agente nível 1. Ele está apenas há 27 dias na TIMI família.
+
+
+Nada contra os outros membros da minha equipa, mas se tivesse 5 Juniores assim, agora era só contar as notas 😄.
+
+Espero que os membros da equipa sintam inveja no Junior num bom sentido e que tentem no mínimo aproximar do resultado dele.
+
+Parabéns Junior
+```
+
