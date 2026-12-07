@@ -4155,3 +4155,195 @@ Santiago, [2026.12.06 20:34]
 Apresentando todas as promoções em vigor na empresa. Ajudando financeiramente alguns deles.
 ```
 
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/57835b3dc6208d72a430916eeba489ccb5f541bc7e60b54825a4211e3944b9bf.png)
+
+```text
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+
+Ion Ursu, [2026.12.06 20:34]
+ok
+
+Paulo, [2026.12.06 20:34]
+ok
+
+Andrei Marjineanu, [2026.12.06 20:34]
+ok
+
+Micaela, [2026.12.06 20:34]
+ok
+
+carlos bastos, [2026.12.06 20:34]
+ok
+
+Tania Martins, [2026.12.06 20:34]
+formações, cafés individuais para poder ver individualmente a dificuldade de cada um, passar as informações diárias...
+
+Silvia Marjineanu, [2026.12.06 20:34]
+ok
+
+Svitlana, [2026.12.06 20:34]
+ok
+
+F.lopes, [2026.12.06 20:34]
+ok
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/63f79a4dd8dda156e10e62c1040d9d04d29bb2920170375cbd25db1dc8e76f1a.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:34]
+entreajuda em equipa crescendo a todos em paralelo
+
+Da Silva, [2026.12.06 20:34]
+sim, chefe
+
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+
+Ion Ursu, [2026.12.06 20:34]
+ok
+
+Paulo, [2026.12.06 20:34]
+ok
+
+Andrei Marjineanu, [2026.12.06 20:34]
+ok
+
+Micaela, [2026.12.06 20:34]
+ok
+
+carlos bastos, [2026.12.06 20:34]
+ok
+
+Tania Martins, [2026.12.06 20:34]
+formações, cafés individuais para poder ver individualmente a dificuldade de cada um, passar as informações diárias...
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/83c13b34cc222688148bdc5e07ac7a6705148611c5430c0e88b2f72a707ac86f.png)
+
+```text
+Miguel, [2026.12.06 20:34]
+Ok
+
+Bruno, [2026.12.06 20:34]
+Eu motiva a minha equipa dando casos reais e mostrando, com exemplos, que aqueles de quem estamos menos à espera são aqueles que costumam entrar. Devemos procurar aqueles que precisam de dinheiro, porque esses também estão à espera para entrar e, às vezes, falta o ponto de contacto.
+
+Nuno Rebelo, [2026.12.06 20:34]
+entreajuda em equipa crescendo a todos em paralelo
+
+Da Silva, [2026.12.06 20:34]
+sim, chefe
+
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+
+Ion Ursu, [2026.12.06 20:34]
+ok
+
+Paulo, [2026.12.06 20:34]
+ok
+
+Andrei Marjineanu, [2026.12.06 20:34]
+ok
+
+Micaela, [2026.12.06 20:34]
+ok
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/95f68bb204ccbcd4942adba7e60a129593359e91c6bc9b3ae7fc656496d038aa.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:34]
+Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Aliona, [2026.12.06 20:34]
+OK
+
+maria quintinhas, [2026.12.06 20:34]
+ok
+
+Miguel, [2026.12.06 20:34]
+Ok
+
+Bruno, [2026.12.06 20:34]
+Eu motiva a minha equipa dando casos reais e mostrando, com exemplos, que aqueles de quem estamos menos à espera são aqueles que costumam entrar. Devemos procurar aqueles que precisam de dinheiro, porque esses também estão à espera para entrar e, às vezes, falta o ponto de contacto.
+
+Nuno Rebelo, [2026.12.06 20:34]
+entreajuda em equipa crescendo a todos em paralelo
+
+Da Silva, [2026.12.06 20:34]
+sim, chefe
+
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+
+Ion Ursu, [2026.12.06 20:34]
+ok
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/9e98637b88f1690082f78508ef67616f061bcf5d5d43a978603e03d1f5b5b243.png)
+
+```text
+Liliana, [2026.12.06 20:33]
+está bem
+
+heliodoro, [2026.12.06 20:34]
+ok
+
+Nataliya Voroshylova, [2026.12.06 20:34]
+Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Aliona, [2026.12.06 20:34]
+OK
+
+maria quintinhas, [2026.12.06 20:34]
+ok
+
+Miguel, [2026.12.06 20:34]
+Ok
+
+Bruno, [2026.12.06 20:34]
+Eu motiva a minha equipa dando casos reais e mostrando, com exemplos, que aqueles de quem estamos menos à espera são aqueles que costumam entrar. Devemos procurar aqueles que precisam de dinheiro, porque esses também estão à espera para entrar e, às vezes, falta o ponto de contacto.
+
+Nuno Rebelo, [2026.12.06 20:34]
+entreajuda em equipa crescendo a todos em paralelo
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/f82146063e057a8d30fc789e8352ff68da25f06d411da4e8218f0c9db020a780.png)
+
+```text
+Jacyra Sebastião, [2026.12.06 20:31]
+Não
+
+Theodore, [2026.12.06 20:31]
+Sei que muitos agentes são muito responsáveis e se esforçam todos os dias para desenvolver a equipa, mas simplesmente não há resultados. Então, a rede de contactos também é um grande problema.
+
+Theodore, [2026.12.06 20:32]
+Então, se ainda quisermos ganhar dinheiro mas não soubermos como o fazer, precisamos de utilizar a força da equipa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:33]
+Atualmente, há muitos agentes a fazer um excelente trabalho. Podem partilhar os vossos métodos uns com os outros. Como é que motivam o desenvolvimento da equipa e que métodos utilizam para garantir um desenvolvimento estável da equipa?
+
+Liliana, [2026.12.06 20:33]
+está bem
+
+heliodoro, [2026.12.06 20:34]
+ok
+
+Nataliya Voroshylova, [2026.12.06 20:34]
+Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
+```
+
