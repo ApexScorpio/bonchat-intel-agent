@@ -5022,3 +5022,152 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promov
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/b6f548b3a976eb437c0f865d2a3f61310a35302a7dab966252a0afe95c5b3527.png)
+
+```text
+soares, [2026.12.05 14:27]
+[ Foto ]
+
+soares, [2026.12.05 14:27]
+Levantamento deste mês obrigado Alexey
+
+isac dantas, [2026.12.05 14:46]
+Olá a todos! Sou a isac.
+
+Hoje, consegui ajudar o meu colega de equipa Iraildes a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Santiago, [2026.12.05 15:03]
+[ Foto ]
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/acb0f1eb3f60ddcec7f3627318c4815099817cfb4b4d474c52d59e7dbb8db019.png)
+
+```text
+TIMI, [2026.12.05 13:54]
+🌟🌟Juntar-se à TIMI para ganhar rendimento e melhorar a vida;
+O que é que o Rafael pode fazer com os 400 euros que levantou?
+
+soares, [2026.12.05 14:27]
+[ Foto ]
+
+soares, [2026.12.05 14:27]
+Levantamento deste mês obrigado Alexey
+
+isac dantas, [2026.12.05 14:46]
+Olá a todos! Sou a isac.
+
+Hoje, consegui ajudar o meu colega de equipa Iraildes a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/0ae29d04384266997748bba22fa0a14d28c66c8173e5274a5bbf24e336fd7862.png)
+
+```text
+TIMI, [2026.12.05 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.05 13:54]
+🌟🌟Juntar-se à TIMI para ganhar rendimento e melhorar a vida;
+O que é que o Rafael pode fazer com os 400 euros que levantou?
+
+soares, [2026.12.05 14:27]
+[ Foto ]
+
+soares, [2026.12.05 14:27]
+Levantamento deste mês obrigado Alexey
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/9ce38812503a2301a36da899fd5041051192e68f1bacebec9ba8abaf48b1da73.png)
+
+```text
+Marisa Sousa, [2026.12.05 13:50]
+[ Foto ]
+
+Marisa Sousa, [2026.12.05 13:50]
+Mais 1 levantamento Mall + comissão de direitos, muito grata Alexey e Timi
+
+TIMI, [2026.12.05 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.05 13:54]
+🌟🌟Juntar-se à TIMI para ganhar rendimento e melhorar a vida;
+O que é que o Rafael pode fazer com os 400 euros que levantou?
+
+soares, [2026.12.05 14:27]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/b112b23d9efa56bf4c8b44490ecb8ed1dc2d08947ec516fe64924579ce467a65.png)
+
+```text
+Marisa Sousa, [2026.12.05 13:50]
+[ Foto ]
+
+Marisa Sousa, [2026.12.05 13:50]
+Mais 1 levantamento Mall + comissão de direitos, muito grata Alexey e Timi
+
+TIMI, [2026.12.05 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.05 13:54]
+🌟🌟Juntar-se à TIMI para ganhar rendimento e melhorar a vida;
+O que é que o Rafael pode fazer com os 400 euros que levantou?
+
+soares, [2026.12.05 14:27]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/c60034038699d59f9e40376b3ef1bb1519e32301e0c37548d85cd306301693a9.png)
+
+```text
+TIMI, [2026.12.05 13:40]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Marisa Sousa, [2026.12.05 13:50]
+[ Foto ]
+
+Marisa Sousa, [2026.12.05 13:50]
+Mais 1 levantamento Mall + comissão de direitos, muito grata Alexey e Timi
+
+TIMI, [2026.12.05 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.05 13:54]
+🌟🌟Juntar-se à TIMI para ganhar rendimento e melhorar a vida;
+O que é que o Rafael pode fazer com os 400 euros que levantou?
+```
+
