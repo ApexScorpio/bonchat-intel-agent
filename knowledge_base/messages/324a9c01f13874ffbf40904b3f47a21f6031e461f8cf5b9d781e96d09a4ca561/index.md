@@ -8597,3 +8597,104 @@ svitlana, [2026.12.04 17:27]
 [ Foto ]
 ```
 
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/2c6a3f82ded8e0eaca0be35dc74817878cb5cb83db147116717c7b3e517c488d.png)
+
+```text
+sampaio, [2026.12.04 16:48]
+[ Foto ]
+
+Rosi Soares, [2026.12.04 17:25]
+[ Foto ]
+
+svitlana, [2026.12.04 17:27]
+[ Foto ]
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/758dc76c64adc33dbf9006c234e23c24728cd5d14acf1f7999192825d1f6205a.png)
+
+```text
+sampaio, [2026.12.04 16:48]
+[ Foto ]
+
+Rosi Soares, [2026.12.04 17:25]
+[ Foto ]
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/dcd268f52435ba120b76ab78bb6626707e96ab6f8f84e9c6653b25c6676af0d3.png)
+
+```text
+TIMI, [2026.12.04 16:35]
+[ Vídeo ]
+
+TIMI, [2026.12.04 16:35]
+🌟🌟A agente Pedro partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+sampaio, [2026.12.04 16:48]
+[ Foto ]
+
+Rosi Soares, [2026.12.04 17:25]
+[ Foto ]
+```
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/53bcb6581e36c7b39218b89a832f8d2cf4afc649b01be7f8fd2104d97438779a.png)
+
+```text
+Heverton, [2026.12.04 16:30]
+Olá a todos, sou o Heverton
+
+Hoje consegui ajudar a Nayara, uma membro da minha equipa subordinada, a ser promovida a Elite S!
+
+💰 Recebi com sucesso o prémio de 200 USDT por formar uma equipa de Elite! 💰
+
+TIMI, [2026.12.04 16:35]
+[ Vídeo ]
+
+TIMI, [2026.12.04 16:35]
+🌟🌟A agente Pedro partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+sampaio, [2026.12.04 16:48]
+[ Foto ]
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/010afe8f26815fdebb1da2686022b307808a840ea96036c1f21057b8c6545f11.png)
+
+```text
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+
+Heverton, [2026.12.04 16:30]
+Olá a todos, sou o Heverton
+
+Hoje consegui ajudar a Nayara, uma membro da minha equipa subordinada, a ser promovida a Elite S!
+
+💰 Recebi com sucesso o prémio de 200 USDT por formar uma equipa de Elite! 💰
+
+TIMI, [2026.12.04 16:35]
+[ Vídeo ]
+
+TIMI, [2026.12.04 16:35]
+🌟🌟A agente Pedro partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+sampaio, [2026.12.04 16:48]
+[ Foto ]
+```
+
