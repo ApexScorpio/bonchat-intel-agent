@@ -1629,3 +1629,90 @@ Paula Silva, [2026.12.06 20:56]
 ok
 ```
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/470d42061bffd8a0f7bdbbd678e93d2390c7cf2bb4c66165d97abfad9b060a69.png)
+
+```text
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+
+Neuza Alexandra, [2026.12.06 20:56]
+muito bom
+
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/399aee13a0e74958ccfdcd972706217f16293435858b1ed4cf74d156093ac670.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/b0356481618f917a1cce0e507ce2c290fe319352b65605065fecf538fdcf5174.png)
+
+```text
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+```
+
