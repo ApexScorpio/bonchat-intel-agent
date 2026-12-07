@@ -1,0 +1,42 @@
+{
+  "raw_text": "Flor, [2026.12.06 12:57]\r\n[ Foto ]\r\n\r\nFlor, [2026.12.06 12:58]\r\nAjudei mais um membro a concluir a compra\r\n\r\nDiana Cunha, [2026.12.06 13:24]\r\n[ Foto ]",
+  "raw_sha256": "be534730d13848a1efdb6b25165abcf18964a4ff83e607b754015d2e71ed358b",
+  "native_headers": [
+    {
+      "author": "Flor",
+      "date": "2026-12-06",
+      "time": "12:57",
+      "offset": 0
+    },
+    {
+      "author": "Flor",
+      "date": "2026-12-06",
+      "time": "12:58",
+      "offset": 38
+    },
+    {
+      "author": "Diana Cunha",
+      "date": "2026-12-06",
+      "time": "13:24",
+      "offset": 109
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    671,
+    343
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T04:02:56.591636",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.527400800026953,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "b7ba31fd89705cb3ecfa5e4827b3cf6a1f931a452c7e866dc15e26fbd952b840",
+  "block_id": "5c0427d5df5e54088477e68a7b9c13968090cb47ce20adaf918fc34a2c33bdc2",
+  "original_sha256": "91191f638d733365d3e553fe585a32ac4911e06a2f56ac388a9e961ac41cd7d8",
+  "context_image": "knowledge_base/assets/originals/91191f638d733365d3e553fe585a32ac4911e06a2f56ac388a9e961ac41cd7d8.png",
+  "context_image_kind": "conversation_screenshot"
+}
