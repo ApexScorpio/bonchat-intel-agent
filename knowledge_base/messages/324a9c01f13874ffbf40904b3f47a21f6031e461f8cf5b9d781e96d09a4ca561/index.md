@@ -7766,3 +7766,161 @@ TIMI, [2026.12.04 19:22]
 Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
 ```
 
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/34a02f59bbb032502b9850851f73a56d72ef441195547452459c4cd8e13cbbb9.png)
+
+```text
+Monteiro, [2026.12.04 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.04 19:11]
+Mais um levantamento 🤗🤗 obrigada ao querido gestor Alexey
+
+Tiago, [2026.12.04 19:16]
+Olá a todos! Sou o Tiago.
+
+Hoje consegui ajudar o membro da minha equipa José a alcançar o nível de Elite SS Júnior! Fiquei super feliz, pois ele foi a primeira pessoa que entrou para a Timi com a minha recomendação lá atrás em Setembro.
+💰 Recebi com sucesso uma recompensa de 250 USDT pelo desenvolvimento da equipa Elite! 💰
+
+negreiros, [2026.12.04 19:17]
+me colocaram nesse grupo
+
+negreiros, [2026.12.04 19:17]
+nem estava sabendo que eu era a gente de elite
+
+negreiros, [2026.12.04 19:17]
+estou sendo enganado e ninguém me dar suporte
+
+negreiros, [2026.12.04 19:18]
+esperando a posição do James e nada
+
+TIMI, [2026.12.04 19:22]
+[ Vídeo ]
+```
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/5a07c32616e2a10f045fd37dec8c7e32d1762011647514a2b8ab81760688d1b6.png)
+
+```text
+Monteiro, [2026.12.04 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.04 19:11]
+Mais um levantamento 🤗🤗 obrigada ao querido gestor Alexey
+
+Tiago, [2026.12.04 19:16]
+Olá a todos! Sou o Tiago.
+
+Hoje consegui ajudar o membro da minha equipa José a alcançar o nível de Elite SS Júnior! Fiquei super feliz, pois ele foi a primeira pessoa que entrou para a Timi com a minha recomendação lá atrás em Setembro.
+💰 Recebi com sucesso uma recompensa de 250 USDT pelo desenvolvimento da equipa Elite! 💰
+
+negreiros, [2026.12.04 19:17]
+me colocaram nesse grupo
+
+negreiros, [2026.12.04 19:17]
+nem estava sabendo que eu era a gente de elite
+
+negreiros, [2026.12.04 19:17]
+estou sendo enganado e ninguém me dar suporte
+```
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/3c03c72c5b48def003d95f9e18b7423ed228520105fc19620f56f1e7a9c94cbb.png)
+
+```text
+Di@n@ Ferreir@💖, [2026.12.04 18:43]
+Boa noite a todos
+
+Monteiro, [2026.12.04 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.04 19:11]
+Mais um levantamento 🤗🤗 obrigada ao querido gestor Alexey
+
+Tiago, [2026.12.04 19:16]
+Olá a todos! Sou o Tiago.
+
+Hoje consegui ajudar o membro da minha equipa José a alcançar o nível de Elite SS Júnior! Fiquei super feliz, pois ele foi a primeira pessoa que entrou para a Timi com a minha recomendação lá atrás em Setembro.
+💰 Recebi com sucesso uma recompensa de 250 USDT pelo desenvolvimento da equipa Elite! 💰
+```
+
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/396b27a3427071aa082d4f2a4d14d314c1a89663acdb2d076898f11ec55966c1.png)
+
+```text
+TIMI, [2026.12.04 18:37]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+Xinha, [2026.12.04 18:40]
+boa tarde
+
+Di@n@ Ferreir@💖, [2026.12.04 18:43]
+Boa noite a todos
+
+Monteiro, [2026.12.04 19:10]
+[ Foto ]
+
+Monteiro, [2026.12.04 19:11]
+Mais um levantamento 🤗🤗 obrigada ao querido gestor Alexey
+```
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/b75f2a23e5959769673d4fbd90bd04062a6d10d142abe5751ba41e25cfe69f47.png)
+
+```text
+TIMI, [2026.12.04 18:37]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:37]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+Xinha, [2026.12.04 18:40]
+boa tarde
+
+Di@n@ Ferreir@💖, [2026.12.04 18:43]
+Boa noite a todos
+
+Monteiro, [2026.12.04 19:10]
+[ Foto ]
+```
+
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/7b14ac82a1c0b0917059b93423793c5a26069ec80a62f0af8e81833d66e22fdb.png)
+
+```text
+TIMI, [2026.12.04 18:22]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+
+Jessé, [2026.12.04 18:36]
+Obrigado Alexey 👍👍👍
+
+TIMI, [2026.12.04 18:37]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:37]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+Xinha, [2026.12.04 18:40]
+boa tarde
+
+Di@n@ Ferreir@💖, [2026.12.04 18:43]
+Boa noite a todos
+
+Monteiro, [2026.12.04 19:10]
+[ Foto ]
+```
+
