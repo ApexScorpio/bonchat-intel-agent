@@ -2985,3 +2985,111 @@ Mónica Pinheiro, [2026.12.06 20:48]
 não era pra enviar Theodore 😅
 ```
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/282a9ea11abe9c120c90d65cee6c9507ed81d9596ca28207c5381fbf69777d2e.png)
+
+```text
+TIMI-405-Estetica, [2026.12.06 20:48]
+Concerteza
+
+Theodore, [2026.12.06 20:48]
+😄😄
+
+Aliona, [2026.12.06 20:48]
+Sim com certeza uma perda grande
+
+Xanda Moura, [2026.12.06 20:48]
+pois
+
+Mónica Pinheiro, [2026.12.06 20:48]
+com tuda a certeza
+
+Bruno, [2026.12.06 20:48]
+quais são as possibilidades?
+
+Da Silva, [2026.12.06 20:48]
+sim
+
+Theodore, [2026.12.06 20:48]
+Desculpa, mas posso usar o mapa mental da tua equipa para dar uma vista de olhos😄
+
+Bica, [2026.12.06 20:48]
+Eu tenho o meu mapa mental feito, deu um pouco de trabalho mas é mais uma excelente ferramenta.
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/dec0a067137ea84f16730d993099b433a2e3cdb2835c5d94892ac11b93d2295d.png)
+
+```text
+F.lopes, [2026.12.06 20:48]
+sim
+
+Miguel, [2026.12.06 20:48]
+Sim, é uma grande perda
+
+Preciosa Correia, [2026.12.06 20:48]
+pois é
+
+Liliana, [2026.12.06 20:48]
+sim
+
+Nataliya Voroshylova, [2026.12.06 20:48]
+Serteza
+
+igor igor, [2026.12.06 20:48]
+Sim
+
+TIMI-405-Estetica, [2026.12.06 20:48]
+Concerteza
+
+Theodore, [2026.12.06 20:48]
+😄😄
+
+Aliona, [2026.12.06 20:48]
+Sim com certeza uma perda grande
+
+Xanda Moura, [2026.12.06 20:48]
+pois
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/c2927d5e1046589814d74b0e79c1b6a5c8188bd98ef0c4540ee91dcc6e776c63.png)
+
+```text
+heliodoro, [2026.12.06 20:47]
+claro que sim
+
+borges, [2026.12.06 20:47]
+S
+
+eunice, [2026.12.06 20:47]
+SIM
+
+maria quintinhas, [2026.12.06 20:47]
+e mesmo
+
+Mimi, [2026.12.06 20:47]
+é
+
+C Abreu, [2026.12.06 20:47]
+é  pois...
+
+F.lopes, [2026.12.06 20:48]
+sim
+
+Miguel, [2026.12.06 20:48]
+Sim, é uma grande perda
+
+Preciosa Correia, [2026.12.06 20:48]
+pois é
+
+Liliana, [2026.12.06 20:48]
+sim
+
+Nataliya Voroshylova, [2026.12.06 20:48]
+Serteza
+```
+
