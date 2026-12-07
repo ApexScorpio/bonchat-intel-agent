@@ -1460,3 +1460,91 @@ Garcia, [2026.12.06 21:55]
 [ Foto ]
 ```
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/c1cb8326fd8a5515cccd89d84a9917ea937be8077a6362a7642ce9d52213950c.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+A parceira Elisa e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Leiria! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+Garcia, [2026.12.06 21:55]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/27ef0477dd7b64073e8f5afbbda0831ae1cb8d5d689f70335eeaf46f724bdc39.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+A parceira Elisa e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Leiria! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/88c6edd9009257e441956b19be5fe3e65a64d9b7ea3c722e5b436d63db24cebb.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/bbc2dd092dae547c646fd69af3b93efefa5d2c9d550fa03591bac8fa677d41e6.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/dcba443c9196150cdbc2ef65f311383867a8fc32e59f68a17f8b0c7ebcc0a117.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/2f6efac1f85edfd9e6cb14e5901e0b81d3ec8657f100d36be3ca0b15fa982fdf.png)
+
+```text
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+
+TIMI, [2026.12.06 21:55]
+[ Foto ]
+```
+
