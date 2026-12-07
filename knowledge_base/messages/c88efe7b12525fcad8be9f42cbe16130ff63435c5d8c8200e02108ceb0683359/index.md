@@ -6071,3 +6071,93 @@ mazoni, [2026.12.05 22:46]
 [ Foto ]
 ```
 
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/780493e86c6338ad244732712ab44e1ce026e30818ea0fd28c080a71ded5a150.png)
+
+```text
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+
+Francisco, [2026.12.05 22:33]
+Ajudar novamente o novo membro a comprar o pacote de boas-vindas para iniciantes 🥳🥳
+
+Mihaela ghet, [2026.12.05 22:45]
+[ Foto ]
+```
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/fdd309671bdcf27ad832fd877dc071e2e0b18bd4a1cca98d2c61392849860212.png)
+
+```text
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+
+Francisco, [2026.12.05 22:33]
+Ajudar novamente o novo membro a comprar o pacote de boas-vindas para iniciantes 🥳🥳
+
+Mihaela ghet, [2026.12.05 22:45]
+[ Foto ]
+```
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/e2f8044522ff049f1a0d92634dc9d6c3a16b2a5bfbff046a842897c4af5d80a3.png)
+
+```text
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+
+Francisco, [2026.12.05 22:33]
+Ajudar novamente o novo membro a comprar o pacote de boas-vindas para iniciantes 🥳🥳
+```
+
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/50258bf4ff649c9b8b23e9e940422efdcaff26e839ed7698d62ebdb436619f66.png)
+
+```text
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/5c7f4d768a94b8bee74647f2f19be69271de317a6da8b3b80e5b481bfa65a14e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 22:18]
+Por favor, não te preocupes. Já submeti as tuas informações ao teu gestor. Agora podes ir ver as mensagens do assistente da loja do teu gestor; ele vai ajudar-te.
+
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/7830d9b3403020767a1ceb244f7647aa6c7b92d9b88d96d328c54f459b7360d0.png)
+
+```text
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+Compra do pacote de boas-vindas concluída. 😊
+
+TIMI Mall — Administrador, [2026.12.05 22:18]
+Por favor, não te preocupes. Já submeti as tuas informações ao teu gestor. Agora podes ir ver as mensagens do assistente da loja do teu gestor; ele vai ajudar-te.
+
+Francisco, [2026.12.05 22:32]
+[ Foto ]
+```
+
