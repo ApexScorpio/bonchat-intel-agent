@@ -2575,3 +2575,129 @@ Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
 Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
 ```
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/ac587fe6b4cb7107e2eb23f08eb7e5c5415b7d31bb21519b53e83f0da9f8adcd.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/6a905efb85625b98a84956bbce6b66c47f069eb61293a7dccfbe010c9761f3a6.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+TIMI, [2026.12.06 14:52]
+[ Vídeo ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/8ae8408932f02d53200070d54d85a05aff6088b0d15dfc9945fe2153be5066c8.png)
+
+```text
+TIMI, [2026.12.06 14:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:45]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/224abbf6272fd01a24751c378c303d7f9bbc201420d25ce792614fe37a41d2b0.png)
+
+```text
+TIMI, [2026.12.06 14:44]
+🎊 Parabéns à Mónica pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT!
+
+TIMI, [2026.12.06 14:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:45]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/893cd1a70ee7ca91577d3eef075659549063787180e1c9ce954941b51e42846d.png)
+
+```text
+TIMI, [2026.12.06 14:44]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:44]
+🎊 Parabéns à Mónica pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT!
+
+TIMI, [2026.12.06 14:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:45]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/37819bd326d6e05e22a509f30df64e3e1119d3f9ca005fc5f003ff89e7473c70.png)
+
+```text
+TIMI, [2026.12.06 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:39]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+TIMI, [2026.12.06 14:44]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:44]
+🎊 Parabéns à Mónica pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT!
+
+TIMI, [2026.12.06 14:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:45]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
