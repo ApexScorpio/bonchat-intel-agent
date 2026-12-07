@@ -2,6 +2,8 @@
   "schema": 1,
   "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
   "channel": "Theodore.Grupo de Agentes20",
+  "target_date": "2026-12-05",
+  "scan_since": "2026-12-02",
   "collector_version": 4,
   "purpose": null,
   "captured_at": "2026-12-06T23:45:36.222430",
@@ -9,11 +11,10 @@
     "complete": false,
     "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 36,
+    "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-06"
-    ],
-    "text_source": "bonchat_native_copy"
+    ]
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
@@ -936,6 +937,12 @@
       "file": "blocks/b059df83f80ddc48bc23b69531ede5a62311a755948a1ed8ca3e88a7fc7d5598.json",
       "raw_sha256": "4e128ee7ec5ac616f613d6c4b97660a661b62bdfb92916ccfd22a6c5bf7c2880",
       "frame_hash": "8e55f048a998e803b6af05d157b35583b72b8418560896bd7738e49d07cb9272"
+    },
+    {
+      "block_id": "d4527e31c78fb8166f60244b2a9b66d7b99a7f6fee30b459cdfea182faca404f",
+      "file": "blocks/d4527e31c78fb8166f60244b2a9b66d7b99a7f6fee30b459cdfea182faca404f.json",
+      "raw_sha256": "430071a96280242fe6573c6eb4d97e6376987bc6f63d838ddeddf3e448a11f9d",
+      "frame_hash": "3dd88da36fa52e7c3364bc570a433a4684e86d7d1780435df6da5ccb2e44c713"
     },
     {
       "block_id": "d4527e31c78fb8166f60244b2a9b66d7b99a7f6fee30b459cdfea182faca404f",
