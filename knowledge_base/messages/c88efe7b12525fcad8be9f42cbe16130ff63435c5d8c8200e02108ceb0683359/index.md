@@ -6248,3 +6248,99 @@ Diogo, [2026.12.05 22:13]
 [ Foto ]
 ```
 
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/b0275b597d8a6259c57167c32cd18c8d95f0ed75b6e38606a4410e1d95033189.png)
+
+```text
+Salvador, [2026.12.05 22:03]
+[ Foto ]
+
+Diogo, [2026.12.05 22:13]
+[ Foto ]
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/d6bf1489ec6d6ef08c4fe81cbbf480b3717f9729a7d2025e59cf0a68cd3919c5.png)
+
+```text
+Salvador, [2026.12.05 22:02]
+[ Foto ]
+
+Salvador, [2026.12.05 22:03]
+[ Foto ]
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/9bb1bc92170c812c1c113b5f40be6250b214eb8df78c21d3d10763559360732b.png)
+
+```text
+Salvador, [2026.12.05 22:02]
+[ Foto ]
+
+Salvador, [2026.12.05 22:03]
+[ Foto ]
+```
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/c680548ebaa102f93ac50b2f96456ab2f6476d4c38c88b204048cfb5f6b35418.png)
+
+```text
+Nuno, [2026.12.05 21:45]
+na plataforma nao da para trocar usdts por usdcs. dá na mesma para pedir o saque em usdcs?
+
+José, [2026.12.05 21:46]
+Como não sei qual a diferença, não posso dizer em consciência se sim ou não !!!!
+
+Salvador, [2026.12.05 22:02]
+[ Foto ]
+
+Salvador, [2026.12.05 22:03]
+[ Foto ]
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/34137bf4c0bcc90142457a46fe52dde9435446b87c25a7013a8b46e1c12504ee.png)
+
+```text
+Marthania, [2026.12.05 21:39]
+ahh ok,obrigado
+
+Nuno, [2026.12.05 21:45]
+na plataforma nao da para trocar usdts por usdcs. dá na mesma para pedir o saque em usdcs?
+
+José, [2026.12.05 21:46]
+Como não sei qual a diferença, não posso dizer em consciência se sim ou não !!!!
+
+Salvador, [2026.12.05 22:02]
+[ Foto ]
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/2bfb536534e9e067cf5eab6c40d1ddd51b71497f015a4d27069dd386df763234.png)
+
+```text
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+
+José, [2026.12.05 21:38]
+E sempre em USDC
+
+Marthania, [2026.12.05 21:39]
+ahh ok,obrigado
+
+Nuno, [2026.12.05 21:45]
+na plataforma nao da para trocar usdts por usdcs. dá na mesma para pedir o saque em usdcs?
+
+José, [2026.12.05 21:46]
+Como não sei qual a diferença, não posso dizer em consciência se sim ou não !!!!
+
+Salvador, [2026.12.05 22:02]
+[ Foto ]
+```
+
