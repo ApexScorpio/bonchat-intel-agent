@@ -3455,3 +3455,150 @@ Mónica Pinheiro, [2026.12.06 20:47]
 [ Foto ]
 ```
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/d8fee2bec62b3bb7310c565ee956efb4f025568b1dcc869cb28b5eab46263972.png)
+
+```text
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/eef58ffc0347d4697a555974717a31e818ee39eb1f3f237cc834c6b713aac89b.png)
+
+```text
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/daffee4c1e87deb2e8798e0bc491f1197e2f6c1b8733991c067c9bb41e733b4d.png)
+
+```text
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/75b1152dbb2837ada4b1cbd82716e85b44d6f46b33c3b16569daeb0958fa6ad0.png)
+
+```text
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/54f35287398c0151619b49660feebaf54c4f1a1cd4a28d5f03fdbe2d76b31491.png)
+
+```text
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/d802b329538ca648651415733b7670ce3623ebde40cd7e2d6ff7392f52e70753.png)
+
+```text
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+```
+
