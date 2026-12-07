@@ -6048,3 +6048,114 @@ Grazielle Chaves, [2026.12.06 20:06]
 Boa noite
 ```
 
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/39aaca34f268aa3627f9f3203c80bb8fcf4ddfb462d721c47d3772824e9def23.png)
+
+```text
+Jacyra Sebastião, [2026.12.06 20:06]
+Não
+
+Mendes, [2026.12.06 20:06]
+Sim
+
+Mariana Santos, [2026.12.06 20:06]
+Sim
+
+cruz, [2026.12.06 20:06]
+sum
+
+Selma Flor., [2026.12.06 20:06]
+Rui Santos
+
+Marcia, [2026.12.06 20:06]
+sim Rui Santos
+
+Rhayssa, [2026.12.06 20:06]
+Sim
+
+Miguel, [2026.12.06 20:06]
+Sim
+
+Andreia, [2026.12.06 20:06]
+Rui
+
+JE Castanheira, [2026.12.06 20:06]
+É o excelente Rui Santos
+
+Paula Afonso, [2026.12.06 20:06]
+sim
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/d42743b1aec91bb113acec7f8543ae6c41ed17e14f2d3f6336fe0993ee2adf0d.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:06]
+sim
+
+Paulo, [2026.12.06 20:06]
+rui
+
+monteiro dos reis, [2026.12.06 20:06]
+não
+
+Aliona, [2026.12.06 20:06]
+o Rui
+
+Santiago, [2026.12.06 20:06]
+Rui Santos
+
+Preciosa Correia, [2026.12.06 20:06]
+sim , o Rui Santos
+
+Jacyra Sebastião, [2026.12.06 20:06]
+Não
+
+Mendes, [2026.12.06 20:06]
+Sim
+
+Mariana Santos, [2026.12.06 20:06]
+Sim
+
+cruz, [2026.12.06 20:06]
+sum
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/eee7ca880eb6f33f5e5ac42149c7008ef8ca8273a71ef52daba31b0cf6cecfa3.png)
+
+```text
+Selma Flor., [2026.12.06 20:05]
+Boa noite.
+
+Paula Duarte, [2026.12.06 20:05]
+Sim
+
+Alis, [2026.12.06 20:05]
+Rui
+
+Nuno Rebelo, [2026.12.06 20:05]
+o rui
+
+Aliona, [2026.12.06 20:05]
+sim
+
+Paula Silva, [2026.12.06 20:06]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:06]
+sim
+
+Paulo, [2026.12.06 20:06]
+rui
+
+monteiro dos reis, [2026.12.06 20:06]
+não
+
+Aliona, [2026.12.06 20:06]
+o Rui
+```
+
