@@ -2,22 +2,27 @@
   "schema": 1,
   "scan_key": "b98b6edd2354bca159848039d13a1f69dfc21e4a369d2ac60b3df72fb85e14b0",
   "channel": "TIMI PORTUGAL DREAM TEAM",
+  "target_date": "2026-12-06",
+  "scan_since": "2026-12-02",
   "collector_version": 4,
-  "purpose": null,
+  "purpose": "interrupted_daily_before_recovery_handoff",
   "captured_at": "2026-12-07T00:37:41.076596",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+    "hashes": [
+      "5f7b34d9405cbed597ba3379d55ad1b3d27217559476fc197ef433cdd423e4d6"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-11-26",
       "2026-12-04"
-    ]
+    ],
+    "text_source": "bonchat_native_copy"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
+  "complete": true,
   "blocks": [
     {
       "block_id": "5effb5d16d02141971b0da4ae9adf3d8b5c3955a66d1d3b997ba79c3854bc8cd",
