@@ -1,0 +1,42 @@
+{
+  "raw_text": "vitoria, [2026.12.06 14:17]\r\n[ Foto ]\r\n\r\nvitoria, [2026.12.06 14:17]\r\nInvestimento concluído com sucesso, obrigada Timi\r\n\r\ndomingos, [2026.12.06 14:19]\r\n[ Foto ]",
+  "raw_sha256": "063f4787ac1378dae684383a0db0aa86f4cdd4e61096f4bd03fa690ee3234a77",
+  "native_headers": [
+    {
+      "author": "vitoria",
+      "date": "2026-12-06",
+      "time": "14:17",
+      "offset": 0
+    },
+    {
+      "author": "vitoria",
+      "date": "2026-12-06",
+      "time": "14:17",
+      "offset": 41
+    },
+    {
+      "author": "domingos",
+      "date": "2026-12-06",
+      "time": "14:19",
+      "offset": 123
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    685,
+    544
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T04:01:37.163914",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.582719099940732,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "84da9dd7f708c77846aaf84281d595a3fdacd405d05b3721de8757179e9a4f8d",
+  "block_id": "4b94256f92e0ac8d40f07533876d2fd9ae37e5243da600024695350dcc2de2c0",
+  "original_sha256": "478e3b98bd9c570af8e22778d757e334259f3048772c2742dc726dee677a705c",
+  "context_image": "knowledge_base/assets/originals/478e3b98bd9c570af8e22778d757e334259f3048772c2742dc726dee677a705c.png",
+  "context_image_kind": "conversation_screenshot"
+}
