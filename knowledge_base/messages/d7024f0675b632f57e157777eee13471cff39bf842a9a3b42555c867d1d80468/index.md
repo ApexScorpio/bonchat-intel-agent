@@ -638,3 +638,135 @@ Generosa, [2026.12.06 22:29]
 [ Foto ]
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/9f766c5de9c09d02f8598770b779f2d23f8f99e79c9871bda64a45ff4eb32c71.png)
+
+```text
+paka, [2026.12.06 22:22]
+[ Foto ]
+
+paka, [2026.12.06 22:22]
+Novamente partilhei no meu Facebook estão a expandir a marca viva TIMI mobilidade verde mbora trabalhar 🥳🥳🥳
+
+Sérgio, [2026.12.06 22:24]
+@paka Fizeste muito bem precisamos mesmo de partilhar constantemente a TIMI nas redes sociais só assim mais pessoas conhecerão a TIMI 👏🏻👏🏻
+
+paka, [2026.12.06 22:28]
+Este é o objetivo expandir a marca estamos a fazer para o bem de todos nós 🥳🥳
+
+Gabriel, [2026.12.06 22:29]
+Lembrome de que há recompensa por enviar vídeos da TIMI para as redes sociais certo
+
+Generosa, [2026.12.06 22:29]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/ae4205ba4dd9e5ca814d68eb115639088fd83f83c73a870af96bb5586fdccfff.png)
+
+```text
+paka, [2026.12.06 22:22]
+[ Foto ]
+
+paka, [2026.12.06 22:22]
+Novamente partilhei no meu Facebook estão a expandir a marca viva TIMI mobilidade verde mbora trabalhar 🥳🥳🥳
+
+Sérgio, [2026.12.06 22:24]
+@paka Fizeste muito bem precisamos mesmo de partilhar constantemente a TIMI nas redes sociais só assim mais pessoas conhecerão a TIMI 👏🏻👏🏻
+
+paka, [2026.12.06 22:28]
+Este é o objetivo expandir a marca estamos a fazer para o bem de todos nós 🥳🥳
+
+Gabriel, [2026.12.06 22:29]
+Lembrome de que há recompensa por enviar vídeos da TIMI para as redes sociais certo
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/af060ba2d62cfb4e224f74b95a76e04aa186c0a98e5e08aba76361a9c98bf037.png)
+
+```text
+Djanane, [2026.12.06 22:19]
+Olá a todos, sou a Djanane 
+
+Hoje consegui recrutar o 3.º novato e subi a agente júnior.
+
+Nível de adesão do novato: 560 USDT (T3)
+Recompensa de experiência por convite:
+Ganho desta vez: $56 de comissão por convite
+Bónus de promoção: 80 dólares
+Bónus do plano de crescimento: 150 dólares
+
+Agradeço o meu convidante  Tchitchiu, ao meu gestor Alexey e à empresa TIMI.
+
+Sandra, [2026.12.06 22:21]
+Parabéns pela tua promoção a agente júnior 👏🏻👏🏻
+
+paka, [2026.12.06 22:22]
+[ Foto ]
+
+paka, [2026.12.06 22:22]
+Novamente partilhei no meu Facebook estão a expandir a marca viva TIMI mobilidade verde mbora trabalhar 🥳🥳🥳
+
+Sérgio, [2026.12.06 22:24]
+@paka Fizeste muito bem precisamos mesmo de partilhar constantemente a TIMI nas redes sociais só assim mais pessoas conhecerão a TIMI 👏🏻👏🏻
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/5cee335edfdb6603aedbb3f47e35e30c095c5acb1a2762fa0ba3cfaee3b89630.png)
+
+```text
+Djanane, [2026.12.06 22:19]
+Olá a todos, sou a Djanane 
+
+Hoje consegui recrutar o 3.º novato e subi a agente júnior.
+
+Nível de adesão do novato: 560 USDT (T3)
+Recompensa de experiência por convite:
+Ganho desta vez: $56 de comissão por convite
+Bónus de promoção: 80 dólares
+Bónus do plano de crescimento: 150 dólares
+
+Agradeço o meu convidante  Tchitchiu, ao meu gestor Alexey e à empresa TIMI.
+
+Sandra, [2026.12.06 22:21]
+Parabéns pela tua promoção a agente júnior 👏🏻👏🏻
+
+paka, [2026.12.06 22:22]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/6f487bf46312c58854719edadd4ea41845b11e6d90c603c7db5d93db5b3859c9.png)
+
+```text
+nunes, [2026.12.06 22:18]
+obrigado pela reunião Alexey
+
+Ângelo, [2026.12.06 22:19]
+👏🏻👏🏻
+
+Djanane, [2026.12.06 22:19]
+Olá a todos, sou a Djanane 
+
+Hoje consegui recrutar o 3.º novato e subi a agente júnior.
+
+Nível de adesão do novato: 560 USDT (T3)
+Recompensa de experiência por convite:
+Ganho desta vez: $56 de comissão por convite
+Bónus de promoção: 80 dólares
+Bónus do plano de crescimento: 150 dólares
+
+Agradeço o meu convidante  Tchitchiu, ao meu gestor Alexey e à empresa TIMI.
+
+Sandra, [2026.12.06 22:21]
+Parabéns pela tua promoção a agente júnior 👏🏻👏🏻
+
+paka, [2026.12.06 22:22]
+[ Foto ]
+```
+
