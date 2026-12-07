@@ -1949,3 +1949,127 @@ Alex Novais, [2026.12.06 17:47]
 Parabéns
 ```
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/9294b2029c19c6e5d7828f20231646c22182de01e2a1ba50bcc9c27a474497e2.png)
+
+```text
+Danny, [2026.12.06 17:13]
+[ Foto ]
+
+Danny, [2026.12.06 17:14]
+evento de hoje TiMI Brasil! Equipe da agente Tamires e Leila 
+vocês arrasam meninas, parabéns
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Franci Mendes, [2026.12.06 17:32]
+boa tarde!
+
+Franci Mendes, [2026.12.06 17:32]
+bom restante de domingo 💚
+
+sayuri, [2026.12.06 17:43]
+Olá a todos, sou a Sayuri.
+
+Hoje consegui recrutar o 5.º membro e subi a elite SS!
+
+Já recebi 1000 USDT da recompensa do plano de crescimento de elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite SS.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigada ao meu convidante Dwartty, à gestora de equipa Lázara e ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/60ef42794c55ccf779634912e19d557805a793756405987037b66c789859bc74.png)
+
+```text
+Danny, [2026.12.06 17:13]
+[ Foto ]
+
+Danny, [2026.12.06 17:14]
+evento de hoje TiMI Brasil! Equipe da agente Tamires e Leila 
+vocês arrasam meninas, parabéns
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Franci Mendes, [2026.12.06 17:32]
+boa tarde!
+
+Franci Mendes, [2026.12.06 17:32]
+bom restante de domingo 💚
+
+sayuri, [2026.12.06 17:43]
+Olá a todos, sou a Sayuri.
+
+Hoje consegui recrutar o 5.º membro e subi a elite SS!
+
+Já recebi 1000 USDT da recompensa do plano de crescimento de elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite SS.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigada ao meu convidante Dwartty, à gestora de equipa Lázara e ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/8ca2a6d3e829e3971a1e919a3ff4df33bfee836f7871a5da3b085726ef23ff6e.png)
+
+```text
+Danny, [2026.12.06 17:13]
+[ Foto ]
+
+Danny, [2026.12.06 17:14]
+evento de hoje TiMI Brasil! Equipe da agente Tamires e Leila 
+vocês arrasam meninas, parabéns
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/1fec514fe7a30af9b0ef921ce3739868f87ddfa8bafbb4055e908ef829740c5f.png)
+
+```text
+TIMI, [2026.12.06 16:42]
+🎉🎉🎉Parabéns à Cléria por ter ajudado a sua subordinada a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+Danny, [2026.12.06 17:13]
+[ Foto ]
+
+Danny, [2026.12.06 17:14]
+evento de hoje TiMI Brasil! Equipe da agente Tamires e Leila 
+vocês arrasam meninas, parabéns
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/6d4e925ffa44fd0b4bd9095f21e0a3e8e00ab352d90669fce6d58c8a4ad0436b.png)
+
+```text
+TIMI, [2026.12.06 16:42]
+[ Vídeo ]
+
+TIMI, [2026.12.06 16:42]
+🎉🎉🎉Parabéns à Cléria por ter ajudado a sua subordinada a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+Danny, [2026.12.06 17:13]
+[ Foto ]
+```
+
