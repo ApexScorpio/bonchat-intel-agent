@@ -8727,3 +8727,90 @@ Gaspar, [2026.12.05 15:04]
 [ Foto ]
 ```
 
+## Bloco 517
+
+[Imagem de contexto](../../assets/originals/21c8beda7b8c2535a020c37ecf121b538151446401c20bc97522563339439b89.png)
+
+```text
+Gaspar, [2026.12.05 15:04]
+[ Foto ]
+
+Gaspar, [2026.12.05 15:04]
+[ Foto ]
+```
+
+## Bloco 518
+
+[Imagem de contexto](../../assets/originals/f4fb214a9fea0a22735a4598273a4cfaa47fb9419bddb6b7fe79433ad9761c9b.png)
+
+```text
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+
+Lillian, [2026.12.05 14:50]
+A compra do pacote de boas-vindas está concluída e o novo parceiro também ficou muito contente.
+
+Gaspar, [2026.12.05 15:04]
+[ Foto ]
+
+Gaspar, [2026.12.05 15:04]
+[ Foto ]
+```
+
+## Bloco 519
+
+[Imagem de contexto](../../assets/originals/a24887ceb5d14babbea283687e4715a58809f1eaed36cc4e53e33f5a1b170226.png)
+
+```text
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+
+Lillian, [2026.12.05 14:50]
+A compra do pacote de boas-vindas está concluída e o novo parceiro também ficou muito contente.
+
+Gaspar, [2026.12.05 15:04]
+[ Foto ]
+```
+
+## Bloco 520
+
+[Imagem de contexto](../../assets/originals/cc616bd3f28df11368754da7c0d371cd4f2c9fca8ea31e26e2eeba8cd0bee5c5.png)
+
+```text
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+
+Lillian, [2026.12.05 14:50]
+A compra do pacote de boas-vindas está concluída e o novo parceiro também ficou muito contente.
+
+Gaspar, [2026.12.05 15:04]
+[ Foto ]
+```
+
+## Bloco 521
+
+[Imagem de contexto](../../assets/originals/739a0037ff91bd585408dfabb20fd4b3a124255b9a4f5da965c6cc5dc84fef0e.png)
+
+```text
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+```
+
+## Bloco 522
+
+[Imagem de contexto](../../assets/originals/bda0957ae826162f85acfac1a72c7ba4e157c048a784e1fb10f62d6fd5324266.png)
+
+```text
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+
+Lillian, [2026.12.05 14:50]
+[ Foto ]
+```
+
