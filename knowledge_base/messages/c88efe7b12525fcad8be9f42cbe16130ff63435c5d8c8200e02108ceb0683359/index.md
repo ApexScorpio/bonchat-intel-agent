@@ -2763,3 +2763,162 @@ TIMI Mall — Administrador, [2026.12.06 19:06]
 Agora contacta o assistente da loja do teu gestor; ele vai ajudar-te a resolver o problema. Por favor, não te preocupes.
 ```
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/f0441e82d82b81cd4ab1623419831e6c1031314501a0a4cb11eb4442631c303f.png)
+
+```text
+Bia, [2026.12.06 19:05]
+[ Foto ]
+
+Bia, [2026.12.06 19:06]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/3c0df790806f2eaa5e86bb4fb312b3e33401301941f85b0990dfb6c5e463a9c4.png)
+
+```text
+Paulo Ramalho, [2026.12.06 19:05]
+ok. Obrigado
+
+Bia, [2026.12.06 19:05]
+[ Foto ]
+
+Bia, [2026.12.06 19:06]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/ab3aa2ac937838b3e9182bfbeceead7cbafb6414ed7ea53e9163b269c08b86ae.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:04]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.06 19:04]
+tentam por a senha qual qual fazem o log in
+
+Paulo Ramalho, [2026.12.06 19:05]
+ok. Obrigado
+
+Bia, [2026.12.06 19:05]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/e129e3ac3117acfa167774d678ce47970fa899c04771236f7feb5dadb85f9bbe.png)
+
+```text
+Paulo Ramalho, [2026.12.06 19:03]
+?
+
+Paulo Ramalho, [2026.12.06 19:03]
+123456...nao dá
+
+TIMI Mall — Administrador, [2026.12.06 19:04]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.06 19:04]
+tentam por a senha qual qual fazem o log in
+
+Paulo Ramalho, [2026.12.06 19:05]
+ok. Obrigado
+
+Bia, [2026.12.06 19:05]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/afbbd1939c094db57859db02844e62d03de9be23f59fb90aca9149fd21433f06.png)
+
+```text
+Paulo Ramalho, [2026.12.06 19:03]
+a senha de transacção
+
+Paulo Ramalho, [2026.12.06 19:03]
+e qual
+
+Paulo Ramalho, [2026.12.06 19:03]
+nao da para comorar agora ? ao f d semana
+
+Paulo Ramalho, [2026.12.06 19:03]
+?
+
+Paulo Ramalho, [2026.12.06 19:03]
+123456...nao dá
+
+TIMI Mall — Administrador, [2026.12.06 19:04]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.06 19:04]
+tentam por a senha qual qual fazem o log in
+
+Paulo Ramalho, [2026.12.06 19:05]
+ok. Obrigado
+
+Bia, [2026.12.06 19:05]
+[ Foto ]
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/4a919df52304d771c543160c38f2bdd9272c05b148725f8917a9e9642c5daaf8.png)
+
+```text
+Doriel, [2026.12.06 19:02]
+[ Foto ]
+
+Doriel, [2026.12.06 19:02]
+mais um pacote TIMI MALL comprado
+
+Paulo Ramalho, [2026.12.06 19:03]
+a senha de transacção
+
+Paulo Ramalho, [2026.12.06 19:03]
+e qual
+
+Paulo Ramalho, [2026.12.06 19:03]
+nao da para comorar agora ? ao f d semana
+
+Paulo Ramalho, [2026.12.06 19:03]
+?
+
+Paulo Ramalho, [2026.12.06 19:03]
+123456...nao dá
+
+TIMI Mall — Administrador, [2026.12.06 19:04]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/18848c51584fcaf88f33067d843b8d61879f19ccd14736a7f3a33b1e7c38d12f.png)
+
+```text
+Doriel, [2026.12.06 19:02]
+[ Foto ]
+
+Doriel, [2026.12.06 19:02]
+mais um pacote TIMI MALL comprado
+
+Paulo Ramalho, [2026.12.06 19:03]
+a senha de transacção
+
+Paulo Ramalho, [2026.12.06 19:03]
+e qual
+
+Paulo Ramalho, [2026.12.06 19:03]
+nao da para comorar agora ? ao f d semana
+
+Paulo Ramalho, [2026.12.06 19:03]
+?
+
+Paulo Ramalho, [2026.12.06 19:03]
+123456...nao dá
+```
+
