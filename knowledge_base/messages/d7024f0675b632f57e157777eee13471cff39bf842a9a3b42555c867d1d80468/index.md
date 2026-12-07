@@ -770,3 +770,188 @@ paka, [2026.12.06 22:22]
 [ Foto ]
 ```
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/c2400f8195c0bf0cd2fab94ea006b1dce37c45f29d0b06d069998c1022898dd1.png)
+
+```text
+Binhanquerem, [2026.12.06 22:17]
+[ Foto ]
+
+Binhanquerem, [2026.12.06 22:18]
+Comprei o pacote de boas vindas
+
+nunes, [2026.12.06 22:18]
+obrigado pela reunião Alexey
+
+Ângelo, [2026.12.06 22:19]
+👏🏻👏🏻
+
+Djanane, [2026.12.06 22:19]
+Olá a todos, sou a Djanane 
+
+Hoje consegui recrutar o 3.º novato e subi a agente júnior.
+
+Nível de adesão do novato: 560 USDT (T3)
+Recompensa de experiência por convite:
+Ganho desta vez: $56 de comissão por convite
+Bónus de promoção: 80 dólares
+Bónus do plano de crescimento: 150 dólares
+
+Agradeço o meu convidante  Tchitchiu, ao meu gestor Alexey e à empresa TIMI.
+
+Sandra, [2026.12.06 22:21]
+Parabéns pela tua promoção a agente júnior 👏🏻👏🏻
+
+paka, [2026.12.06 22:22]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/0fd22cbad4c7cc424e0d81055c8e254267d901711e738344a8772730b4320f90.png)
+
+```text
+Binhanquerem, [2026.12.06 22:17]
+[ Foto ]
+
+Binhanquerem, [2026.12.06 22:18]
+Comprei o pacote de boas vindas
+
+nunes, [2026.12.06 22:18]
+obrigado pela reunião Alexey
+
+Ângelo, [2026.12.06 22:19]
+👏🏻👏🏻
+
+Djanane, [2026.12.06 22:19]
+Olá a todos, sou a Djanane 
+
+Hoje consegui recrutar o 3.º novato e subi a agente júnior.
+
+Nível de adesão do novato: 560 USDT (T3)
+Recompensa de experiência por convite:
+Ganho desta vez: $56 de comissão por convite
+Bónus de promoção: 80 dólares
+Bónus do plano de crescimento: 150 dólares
+
+Agradeço o meu convidante  Tchitchiu, ao meu gestor Alexey e à empresa TIMI.
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/fc98f0deca7d6f92f96500d599c6dc930219a70de98c789fa4001e38af08281a.png)
+
+```text
+TIMI--NO.08, [2026.12.06 22:17]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+Binhanquerem, [2026.12.06 22:17]
+[ Foto ]
+
+Binhanquerem, [2026.12.06 22:18]
+Comprei o pacote de boas vindas
+
+nunes, [2026.12.06 22:18]
+obrigado pela reunião Alexey
+
+Ângelo, [2026.12.06 22:19]
+👏🏻👏🏻
+
+Djanane, [2026.12.06 22:19]
+Olá a todos, sou a Djanane 
+
+Hoje consegui recrutar o 3.º novato e subi a agente júnior.
+
+Nível de adesão do novato: 560 USDT (T3)
+Recompensa de experiência por convite:
+Ganho desta vez: $56 de comissão por convite
+Bónus de promoção: 80 dólares
+Bónus do plano de crescimento: 150 dólares
+
+Agradeço o meu convidante  Tchitchiu, ao meu gestor Alexey e à empresa TIMI.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/2734079223a5ff140c5ca9fefc610228c86bb49fc781dae77d231c7bd0ebe7f5.png)
+
+```text
+TIMI--NO.08, [2026.12.06 22:17]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+Binhanquerem, [2026.12.06 22:17]
+[ Foto ]
+
+Binhanquerem, [2026.12.06 22:18]
+Comprei o pacote de boas vindas
+
+nunes, [2026.12.06 22:18]
+obrigado pela reunião Alexey
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/b779cc971e978127c3a0e59e6330cd5e654e9ebcf0db0899a38051b30411d227.png)
+
+```text
+TIMI--NO.08, [2026.12.06 22:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 22:17]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+Binhanquerem, [2026.12.06 22:17]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/81f3ff5721be088330b37731dcc1a9ca364a07ab03e819fb8c89e75352fe750e.png)
+
+```text
+Francisca, [2026.12.06 22:13]
+Olá a todos sou a Francisca e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+Mylla, [2026.12.06 22:15]
+e pah! 😄😀🤩
+
+TIMI--NO.08, [2026.12.06 22:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 22:17]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+Binhanquerem, [2026.12.06 22:17]
+[ Foto ]
+```
+
