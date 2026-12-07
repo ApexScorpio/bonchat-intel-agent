@@ -1,0 +1,42 @@
+{
+  "raw_text": "Theodore, [2026.12.04 10:22]\r\nTodos podem partilhar a captura de ecrã do levantamento no grupo 68.\r\n\r\nAline, [2026.12.04 10:30]\r\n[ Foto ]\r\n\r\nAline, [2026.12.04 10:30]\r\n[ Foto ]",
+  "raw_sha256": "13ee8ba9d8c81365bb2501508440e7d20d08829be7d17bef540930a344915455",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-04",
+      "time": "10:22",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-04",
+      "time": "10:30",
+      "offset": 102
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-04",
+      "time": "10:30",
+      "offset": 141
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    704,
+    209
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:48:01.038805",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4927426000358537,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "626806d40c1e5abb7376c343ca8cdcc1d7b94f09b8e04ebfb8677103b603c8e7",
+  "block_id": "f4d9a1b49e16a4dc6f187a49406fe1e12a0fefcdacd0f7ca81add7a6b3a0cb32",
+  "original_sha256": "ba2163b3ea3b682eae46b76bc0f23c59d559469584af718dc8f774be45728e2c",
+  "context_image": "knowledge_base/assets/originals/ba2163b3ea3b682eae46b76bc0f23c59d559469584af718dc8f774be45728e2c.png",
+  "context_image_kind": "conversation_screenshot"
+}
