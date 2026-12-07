@@ -4729,3 +4729,142 @@ TIMI, [2026.12.05 16:18]
 [ Vídeo ]
 ```
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/00415f3de5b808115f63408c014693b5fe9c2ea23e88f50adab3129eb0ec2ef9.png)
+
+```text
+Ana Paula, [2026.12.05 15:52]
+[ Foto ]
+
+TIMI, [2026.12.05 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:55]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/e139bed65a341b2fe5b35e6a82b0f333ae216709e8f399b6146673c13eca32ce.png)
+
+```text
+Ana Paula, [2026.12.05 15:52]
+[ Foto ]
+
+TIMI, [2026.12.05 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:55]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/420e7c1f9ea07d9ce2defc484c3607fb020be4df3fdf9ac98f1c9b0ca1b61d97.png)
+
+```text
+Maria Santos, [2026.12.05 15:25]
+Olá a todos! Sou a Maria. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2 !
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+Di@n@ Ferreir@💖, [2026.12.05 15:51]
+👏👏
+
+Ana Paula, [2026.12.05 15:52]
+[ Foto ]
+
+TIMI, [2026.12.05 15:55]
+[ Vídeo ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/2e74da4b1c080dfc91e44c43f8479785bcc9c83e616273bc6e86ed4c2ac6d588.png)
+
+```text
+Maria Santos, [2026.12.05 15:25]
+Olá a todos! Sou a Maria. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2 !
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+Di@n@ Ferreir@💖, [2026.12.05 15:51]
+👏👏
+
+Ana Paula, [2026.12.05 15:52]
+[ Foto ]
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/b0f20031f9fdf048ec54cfbfe2da2bdf288ca31bc06e0a74969c5ebee29279c8.png)
+
+```text
+Rosi Soares, [2026.12.05 15:25]
+👏👏 A TIMI nunca falha! Parabéns 🎉👏
+
+Maria Santos, [2026.12.05 15:25]
+Olá a todos! Sou a Maria. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2 !
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+Di@n@ Ferreir@💖, [2026.12.05 15:51]
+👏👏
+
+Ana Paula, [2026.12.05 15:52]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/fdac12403f688112a212e05037aacf8410c8fabd79b6ed9c85e2cfa3931cf8b5.png)
+
+```text
+alcilene, [2026.12.05 15:22]
+ta certo
+
+Wagner, [2026.12.05 15:22]
+Vamos Crescer juntos 💪💪
+
+Rosi Soares, [2026.12.05 15:25]
+👏👏 A TIMI nunca falha! Parabéns 🎉👏
+
+Maria Santos, [2026.12.05 15:25]
+Olá a todos! Sou a Maria. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2 !
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+Di@n@ Ferreir@💖, [2026.12.05 15:51]
+👏👏
+```
+
