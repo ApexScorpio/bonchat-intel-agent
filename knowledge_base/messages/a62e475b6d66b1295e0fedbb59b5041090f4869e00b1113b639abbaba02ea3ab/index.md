@@ -8185,3 +8185,136 @@ Theodore, [2026.12.05 18:24]
 [ Foto ]
 ```
 
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/dc3e161b5a96bd7629c04dc5af145adae866fd015a439c2cf4d16720337c9324.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nuno Rebelo, [2026.12.05 17:06]
+Hoje ajudei um membro L1 a colocar 2 novos membros em experiência com T4 💫🍀✨️🤗
+
+Anaisa Clementina, [2026.12.05 17:25]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+maria, [2026.12.05 17:36]
+Olá a todos, eu sou a Maria João 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Rosário e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/f4579f5054e08a075f5a9ce35dba71babf38e9cc7d2db8cccf0b2e7129e0cefb.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nuno Rebelo, [2026.12.05 17:06]
+Hoje ajudei um membro L1 a colocar 2 novos membros em experiência com T4 💫🍀✨️🤗
+
+Anaisa Clementina, [2026.12.05 17:25]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/aea64c718e89b26726193e8cbbe541175b60ae9c19ccd9c0fcd3d2f2a1052964.png)
+
+```text
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/c9b58b683b187a0bf365a54e5b10bfd4e6ee2b1ae0c5cfa4434a1a69e4b64c23.png)
+
+```text
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+
+Agnalda, [2026.12.05 14:02]
+Feito, chefe
+
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/829e8722946b132a4a6e4c6f30274a3b945eb545d9fe2305cfd5405e4615a557.png)
+
+```text
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+
+Theodore, [2026.12.05 13:02]
+Todos os comprovativos de levantamento têm de ser enviados para o grupo 68, caros patrões.
+
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+
+Agnalda, [2026.12.05 14:02]
+Feito, chefe
+
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+```
+
