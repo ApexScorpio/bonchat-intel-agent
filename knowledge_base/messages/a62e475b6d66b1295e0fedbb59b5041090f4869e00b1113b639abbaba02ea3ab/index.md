@@ -3132,3 +3132,185 @@ Nataliya Voroshylova, [2026.12.06 20:48]
 Serteza
 ```
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/8f701b6308007702bab5c4808df35115550aa149771dd031023d2f0aea771d20.png)
+
+```text
+Silvia Marjineanu, [2026.12.06 20:47]
+sim
+
+Ana B. Coelho, [2026.12.06 20:47]
+Sim
+
+Svitlana, [2026.12.06 20:47]
+sim serteza
+
+RBP, [2026.12.06 20:47]
+Eu falta me mais que um membro...
+Esse caso é obvio
+
+carlos bastos, [2026.12.06 20:47]
+sim
+
+Irailde, [2026.12.06 20:47]
+sim
+
+heliodoro, [2026.12.06 20:47]
+claro que sim
+
+borges, [2026.12.06 20:47]
+S
+
+eunice, [2026.12.06 20:47]
+SIM
+
+maria quintinhas, [2026.12.06 20:47]
+e mesmo
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/5ee119250f2c678bb6bd93665dab18fcc265127b80f6be8298914abf5ef7580b.png)
+
+```text
+Inês Duarte, [2026.12.06 20:47]
+Sim
+
+Paulo Ramalho, [2026.12.06 20:47]
+sem duvida
+
+Fernando, [2026.12.06 20:47]
+É verdade!
+
+Gil, [2026.12.06 20:47]
+bastante
+
+Gustavo, [2026.12.06 20:47]
+Sim
+
+Merlo, [2026.12.06 20:47]
+sim!!
+
+Silvia Marjineanu, [2026.12.06 20:47]
+sim
+
+Ana B. Coelho, [2026.12.06 20:47]
+Sim
+
+Svitlana, [2026.12.06 20:47]
+sim serteza
+
+RBP, [2026.12.06 20:47]
+Eu falta me mais que um membro...
+Esse caso é obvio
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/27da6cdec9449745ca9fbe30625c743cbacd66cfaeb5a536e2cdb2956de7fc15.png)
+
+```text
+Lopes, [2026.12.06 20:47]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:47]
+É mais que uma grande perda
+
+Andrei Marjineanu, [2026.12.06 20:47]
+claro que sim
+
+Gil, [2026.12.06 20:47]
+bastsnte
+
+Muller, [2026.12.06 20:47]
+Sim
+
+Freitas, [2026.12.06 20:47]
+sim
+
+Inês Duarte, [2026.12.06 20:47]
+Sim
+
+Paulo Ramalho, [2026.12.06 20:47]
+sem duvida
+
+Fernando, [2026.12.06 20:47]
+É verdade!
+
+Gil, [2026.12.06 20:47]
+bastante
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/1a961df163ecc187161d18277291ac23669202e8e8350ae9bc763e1a73960f62.png)
+
+```text
+Nillander, [2026.12.06 20:47]
+Sim
+
+Mónica Pinheiro, [2026.12.06 20:47]
+sim
+
+Claudilene, [2026.12.06 20:47]
+com certeza
+
+Andréia Sousa, [2026.12.06 20:47]
+Realmente é
+
+Agnalda, [2026.12.06 20:47]
+sim
+
+Nuno, [2026.12.06 20:47]
+sem dúvida
+
+Lopes, [2026.12.06 20:47]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:47]
+É mais que uma grande perda
+
+Andrei Marjineanu, [2026.12.06 20:47]
+claro que sim
+
+Gil, [2026.12.06 20:47]
+bastsnte
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/6118a98d66cf091615ba7543b22e560c2a3e3b230cd25c91185cad6f5a55459f.png)
+
+```text
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+
+jhordan, [2026.12.06 20:47]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:47]
+sim
+
+Rick, [2026.12.06 20:47]
+com certeza
+
+Nillander, [2026.12.06 20:47]
+Sim
+
+Mónica Pinheiro, [2026.12.06 20:47]
+sim
+
+Claudilene, [2026.12.06 20:47]
+com certeza
+
+Andréia Sousa, [2026.12.06 20:47]
+Realmente é
+```
+
