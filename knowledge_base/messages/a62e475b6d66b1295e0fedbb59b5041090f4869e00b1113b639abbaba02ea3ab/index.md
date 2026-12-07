@@ -2263,3 +2263,165 @@ Paulo Ramalho, [2026.12.06 20:53]
 sim
 ```
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/c9377d728e68d85da4aeb6c1b9e3e7905681dab1cada526134641661649e5ee5.png)
+
+```text
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+
+Rick, [2026.12.06 20:53]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:53]
+sim mt bom
+
+Aliona, [2026.12.06 20:53]
+Claro que sim
+
+Irailde, [2026.12.06 20:53]
+com certeza
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/758e0e9eaba6a21cf7bfe4c542e84939dcf76014ffc937f7f821afcb56aa37e6.png)
+
+```text
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+
+Rick, [2026.12.06 20:53]
+sim
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/61338616020a1e226de0e13ab056c8d92cace843f00d94ecf67432d6ab146b5d.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/d5bb9e7ceae75293e46ac46e01a7c3b94360df14c9ab8193ba27cec5f33118cc.png)
+
+```text
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/108f74dd0bbffb68a03d82e6bc6309fb32e252d302b430a1d5b6feb7ec4df772.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+```
+
