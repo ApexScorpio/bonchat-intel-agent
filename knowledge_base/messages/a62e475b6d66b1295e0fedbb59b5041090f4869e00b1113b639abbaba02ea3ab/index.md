@@ -7255,3 +7255,160 @@ Paula Ferreira, [2026.12.06 14:33]
 [ Foto ]
 ```
 
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/d424a23593327e6378261c63020af0ae5685b6601661a781b882ef00dd31dff6.png)
+
+```text
+JE Castanheira, [2026.12.06 12:53]
+Na noite de ontem, organizei uma formação presencial seguida de um jantar de equipa.
+
+Quero reforçar a importância destes momentos presenciais, porque surgem dúvidas e situações que julgávamos estar bem esclarecidas, mas que, para os parceiros mais novos, nem sempre são assim tão claras!
+
+Ao partilharmos experiências, conseguimos ajudar-nos mutuamente. Um dos nossos parceiros, por exemplo, já decidiu atualizar o seu equipamento para T4, também ajudamos a compreender melhor o funcionamento do TIMI MALL. 
+
+Durante o jantar, a mãe de uma parceira, que inicialmente apenas acompanhava a filha neste percurso, ficou também a conhecer melhor a TIMI. Vai agora ponderar seriamente aderir, não só para desenvolver o seu próprio percurso, mas também para apoiar a filha e, juntas, terem a oportunidade de gerar rendimentos.
+
+É por isto que a presença é tão importante!
+
+As mensagens ajudam, mas não resolvem tudo. Há dúvidas que só conseguimos esclarecer pessoalmente, através da partilha de experiências, do diálogo e do convívio.
+
+Por isso, desafiem o vosso gestor a ajudar-vos a organizar uma formação presencial seguida de um jantar de equipa, ou tomem a iniciativa junto do vosso superior e façam acontecer!
+
+O gestor poderá apoiar-vos nas despesas do jantar. É uma excelente oportunidade para fortalecer o espírito de equipa, criar proximidade e esclarecer situações que, por vezes, nem sabíamos que ainda existiam.
+
+Uma equipa mais esclarecida é uma equipa mais forte, mais confiante e com maior capacidade de crescer! 
+
+Obrigado, Theodore, pelo reembolso do jantar de ontem! 👍👍👍
+
+Vamos continuar a investir na nossa equipa! 🤝
+
+Paula Ferreira, [2026.12.06 14:33]
+[ Foto ]
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/b514d8e1d85943221babb774f655fb68c7e7982dc90b5653dec2d4e538a71f5b.png)
+
+```text
+JE Castanheira, [2026.12.06 12:53]
+Na noite de ontem, organizei uma formação presencial seguida de um jantar de equipa.
+
+Quero reforçar a importância destes momentos presenciais, porque surgem dúvidas e situações que julgávamos estar bem esclarecidas, mas que, para os parceiros mais novos, nem sempre são assim tão claras!
+
+Ao partilharmos experiências, conseguimos ajudar-nos mutuamente. Um dos nossos parceiros, por exemplo, já decidiu atualizar o seu equipamento para T4, também ajudamos a compreender melhor o funcionamento do TIMI MALL. 
+
+Durante o jantar, a mãe de uma parceira, que inicialmente apenas acompanhava a filha neste percurso, ficou também a conhecer melhor a TIMI. Vai agora ponderar seriamente aderir, não só para desenvolver o seu próprio percurso, mas também para apoiar a filha e, juntas, terem a oportunidade de gerar rendimentos.
+
+É por isto que a presença é tão importante!
+
+As mensagens ajudam, mas não resolvem tudo. Há dúvidas que só conseguimos esclarecer pessoalmente, através da partilha de experiências, do diálogo e do convívio.
+
+Por isso, desafiem o vosso gestor a ajudar-vos a organizar uma formação presencial seguida de um jantar de equipa, ou tomem a iniciativa junto do vosso superior e façam acontecer!
+
+O gestor poderá apoiar-vos nas despesas do jantar. É uma excelente oportunidade para fortalecer o espírito de equipa, criar proximidade e esclarecer situações que, por vezes, nem sabíamos que ainda existiam.
+
+Uma equipa mais esclarecida é uma equipa mais forte, mais confiante e com maior capacidade de crescer! 
+
+Obrigado, Theodore, pelo reembolso do jantar de ontem! 👍👍👍
+
+Vamos continuar a investir na nossa equipa! 🤝
+
+Paula Ferreira, [2026.12.06 14:33]
+[ Foto ]
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/b1c107db6382fdc0825d16ec572ad9dcc2b3f7c18397b03b4757d84ea56ee0a2.png)
+
+```text
+JE Castanheira, [2026.12.06 12:53]
+Na noite de ontem, organizei uma formação presencial seguida de um jantar de equipa.
+
+Quero reforçar a importância destes momentos presenciais, porque surgem dúvidas e situações que julgávamos estar bem esclarecidas, mas que, para os parceiros mais novos, nem sempre são assim tão claras!
+
+Ao partilharmos experiências, conseguimos ajudar-nos mutuamente. Um dos nossos parceiros, por exemplo, já decidiu atualizar o seu equipamento para T4, também ajudamos a compreender melhor o funcionamento do TIMI MALL. 
+
+Durante o jantar, a mãe de uma parceira, que inicialmente apenas acompanhava a filha neste percurso, ficou também a conhecer melhor a TIMI. Vai agora ponderar seriamente aderir, não só para desenvolver o seu próprio percurso, mas também para apoiar a filha e, juntas, terem a oportunidade de gerar rendimentos.
+
+É por isto que a presença é tão importante!
+
+As mensagens ajudam, mas não resolvem tudo. Há dúvidas que só conseguimos esclarecer pessoalmente, através da partilha de experiências, do diálogo e do convívio.
+
+Por isso, desafiem o vosso gestor a ajudar-vos a organizar uma formação presencial seguida de um jantar de equipa, ou tomem a iniciativa junto do vosso superior e façam acontecer!
+
+O gestor poderá apoiar-vos nas despesas do jantar. É uma excelente oportunidade para fortalecer o espírito de equipa, criar proximidade e esclarecer situações que, por vezes, nem sabíamos que ainda existiam.
+
+Uma equipa mais esclarecida é uma equipa mais forte, mais confiante e com maior capacidade de crescer! 
+
+Obrigado, Theodore, pelo reembolso do jantar de ontem! 👍👍👍
+
+Vamos continuar a investir na nossa equipa! 🤝
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/b0921de2b0bd9c5c018c840c765b755d00880454cf1a3232d219e11f4f9adaf1.png)
+
+```text
+JE Castanheira, [2026.12.06 12:53]
+[ Foto ]
+
+JE Castanheira, [2026.12.06 12:53]
+Na noite de ontem, organizei uma formação presencial seguida de um jantar de equipa.
+
+Quero reforçar a importância destes momentos presenciais, porque surgem dúvidas e situações que julgávamos estar bem esclarecidas, mas que, para os parceiros mais novos, nem sempre são assim tão claras!
+
+Ao partilharmos experiências, conseguimos ajudar-nos mutuamente. Um dos nossos parceiros, por exemplo, já decidiu atualizar o seu equipamento para T4, também ajudamos a compreender melhor o funcionamento do TIMI MALL. 
+
+Durante o jantar, a mãe de uma parceira, que inicialmente apenas acompanhava a filha neste percurso, ficou também a conhecer melhor a TIMI. Vai agora ponderar seriamente aderir, não só para desenvolver o seu próprio percurso, mas também para apoiar a filha e, juntas, terem a oportunidade de gerar rendimentos.
+
+É por isto que a presença é tão importante!
+
+As mensagens ajudam, mas não resolvem tudo. Há dúvidas que só conseguimos esclarecer pessoalmente, através da partilha de experiências, do diálogo e do convívio.
+
+Por isso, desafiem o vosso gestor a ajudar-vos a organizar uma formação presencial seguida de um jantar de equipa, ou tomem a iniciativa junto do vosso superior e façam acontecer!
+
+O gestor poderá apoiar-vos nas despesas do jantar. É uma excelente oportunidade para fortalecer o espírito de equipa, criar proximidade e esclarecer situações que, por vezes, nem sabíamos que ainda existiam.
+
+Uma equipa mais esclarecida é uma equipa mais forte, mais confiante e com maior capacidade de crescer! 
+
+Obrigado, Theodore, pelo reembolso do jantar de ontem! 👍👍👍
+
+Vamos continuar a investir na nossa equipa! 🤝
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/d8022673cfe107aac1dd31d27ba403b6fe7dd743b82e502dae837d4959ec1649.png)
+
+```text
+JE Castanheira, [2026.12.06 12:53]
+[ Foto ]
+
+JE Castanheira, [2026.12.06 12:53]
+Na noite de ontem, organizei uma formação presencial seguida de um jantar de equipa.
+
+Quero reforçar a importância destes momentos presenciais, porque surgem dúvidas e situações que julgávamos estar bem esclarecidas, mas que, para os parceiros mais novos, nem sempre são assim tão claras!
+
+Ao partilharmos experiências, conseguimos ajudar-nos mutuamente. Um dos nossos parceiros, por exemplo, já decidiu atualizar o seu equipamento para T4, também ajudamos a compreender melhor o funcionamento do TIMI MALL. 
+
+Durante o jantar, a mãe de uma parceira, que inicialmente apenas acompanhava a filha neste percurso, ficou também a conhecer melhor a TIMI. Vai agora ponderar seriamente aderir, não só para desenvolver o seu próprio percurso, mas também para apoiar a filha e, juntas, terem a oportunidade de gerar rendimentos.
+
+É por isto que a presença é tão importante!
+
+As mensagens ajudam, mas não resolvem tudo. Há dúvidas que só conseguimos esclarecer pessoalmente, através da partilha de experiências, do diálogo e do convívio.
+
+Por isso, desafiem o vosso gestor a ajudar-vos a organizar uma formação presencial seguida de um jantar de equipa, ou tomem a iniciativa junto do vosso superior e façam acontecer!
+
+O gestor poderá apoiar-vos nas despesas do jantar. É uma excelente oportunidade para fortalecer o espírito de equipa, criar proximidade e esclarecer situações que, por vezes, nem sabíamos que ainda existiam.
+
+Uma equipa mais esclarecida é uma equipa mais forte, mais confiante e com maior capacidade de crescer! 
+
+Obrigado, Theodore, pelo reembolso do jantar de ontem! 👍👍👍
+
+Vamos continuar a investir na nossa equipa! 🤝
+```
+
