@@ -1,0 +1,48 @@
+{
+  "raw_text": "agomedes, [2026.12.06 22:02]\r\ngostaria de entrar no mall, mais so estou com saldo na timi\r\n\r\nFrancisca, [2026.12.06 22:08]\r\n[ Vídeo ]\r\n\r\nTúlio Vaz, [2026.12.06 22:08]\r\n[ Foto ]\r\n\r\nTúlio Vaz, [2026.12.06 22:08]\r\n[ Foto ]",
+  "raw_sha256": "73c074d577ead4eba2514deba297cd473b44833c92d31d07182162f8861f6ebf",
+  "native_headers": [
+    {
+      "author": "agomedes",
+      "date": "2026-12-06",
+      "time": "22:02",
+      "offset": 0
+    },
+    {
+      "author": "Francisca",
+      "date": "2026-12-06",
+      "time": "22:08",
+      "offset": 93
+    },
+    {
+      "author": "Túlio Vaz",
+      "date": "2026-12-06",
+      "time": "22:08",
+      "offset": 137
+    },
+    {
+      "author": "Túlio Vaz",
+      "date": "2026-12-06",
+      "time": "22:08",
+      "offset": 180
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    705,
+    120
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-07T06:50:28.910770",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 12.561774800065905,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "d7024f0675b632f57e157777eee13471cff39bf842a9a3b42555c867d1d80468",
+  "frame_hash": "228c948655b5bea9fa5a1a278daafcec1230301741eec1fcc9799d3a1ddf90ad",
+  "block_id": "238da0b45e4998d48dfd58746e0708c46b4c5d4a79c9045d7b12c41e3cf43265",
+  "original_sha256": "9b9b41a39b18e7f7f264fb054881b26f586b687cad4d19c4ef979f3f0d56dd59",
+  "context_image": "knowledge_base/assets/originals/9b9b41a39b18e7f7f264fb054881b26f586b687cad4d19c4ef979f3f0d56dd59.png",
+  "context_image_kind": "conversation_screenshot"
+}

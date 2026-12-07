@@ -1221,3 +1221,124 @@ Túlio Vaz, [2026.12.06 22:08]
 [ Foto ]
 ```
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/9b9b41a39b18e7f7f264fb054881b26f586b687cad4d19c4ef979f3f0d56dd59.png)
+
+```text
+agomedes, [2026.12.06 22:02]
+gostaria de entrar no mall, mais so estou com saldo na timi
+
+Francisca, [2026.12.06 22:08]
+[ Vídeo ]
+
+Túlio Vaz, [2026.12.06 22:08]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:08]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/a04700329943cd1453b57945a8504f55c0a38af63e765704cc439e633e65e8c0.png)
+
+```text
+Marisa Sousa, [2026.12.06 22:00]
+L1 é o parceiro recrutado direto. L2 é o parceiro recrutado pelo teu L1 .
+Penso que esteja a confundir com T1 ou T2 que já não estão disponíveis
+
+carlos, [2026.12.06 22:00]
+Verdade, Obd
+
+Costa, [2026.12.06 22:01]
+obrigado pela explicação
+
+agomedes, [2026.12.06 22:02]
+gostaria de entrar no mall, mais so estou com saldo na timi
+
+Francisca, [2026.12.06 22:08]
+[ Vídeo ]
+
+Túlio Vaz, [2026.12.06 22:08]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/2f20bee2b74e2cbd3240c57b8e54d97127677a00d506f87d2ddcc1684705bb10.png)
+
+```text
+Maria, [2026.12.06 22:00]
+Ajudei o meu amigo a comprar o pacote de boas-vindas da TIMI MALL. 😊
+
+Marisa Sousa, [2026.12.06 22:00]
+L1 é o parceiro recrutado direto. L2 é o parceiro recrutado pelo teu L1 .
+Penso que esteja a confundir com T1 ou T2 que já não estão disponíveis
+
+carlos, [2026.12.06 22:00]
+Verdade, Obd
+
+Costa, [2026.12.06 22:01]
+obrigado pela explicação
+
+agomedes, [2026.12.06 22:02]
+gostaria de entrar no mall, mais so estou com saldo na timi
+
+Francisca, [2026.12.06 22:08]
+[ Vídeo ]
+
+Túlio Vaz, [2026.12.06 22:08]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/cfa9675c394082c08912edda079004e488fc432361512b315024396d22accf87.png)
+
+```text
+Maria, [2026.12.06 22:00]
+[ Foto ]
+
+Maria, [2026.12.06 22:00]
+Ajudei o meu amigo a comprar o pacote de boas-vindas da TIMI MALL. 😊
+
+Marisa Sousa, [2026.12.06 22:00]
+L1 é o parceiro recrutado direto. L2 é o parceiro recrutado pelo teu L1 .
+Penso que esteja a confundir com T1 ou T2 que já não estão disponíveis
+
+carlos, [2026.12.06 22:00]
+Verdade, Obd
+
+Costa, [2026.12.06 22:01]
+obrigado pela explicação
+
+agomedes, [2026.12.06 22:02]
+gostaria de entrar no mall, mais so estou com saldo na timi
+
+Francisca, [2026.12.06 22:08]
+[ Vídeo ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/a7e7714b90c1075e8f9d60b1a8e123107c6740a44d8f42a074acb66db7178a72.png)
+
+```text
+Maria, [2026.12.06 22:00]
+[ Foto ]
+
+Maria, [2026.12.06 22:00]
+Ajudei o meu amigo a comprar o pacote de boas-vindas da TIMI MALL. 😊
+
+Marisa Sousa, [2026.12.06 22:00]
+L1 é o parceiro recrutado direto. L2 é o parceiro recrutado pelo teu L1 .
+Penso que esteja a confundir com T1 ou T2 que já não estão disponíveis
+
+carlos, [2026.12.06 22:00]
+Verdade, Obd
+
+Costa, [2026.12.06 22:01]
+obrigado pela explicação
+```
+
