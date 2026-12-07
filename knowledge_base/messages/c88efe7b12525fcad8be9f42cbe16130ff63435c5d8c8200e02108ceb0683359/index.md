@@ -1988,3 +1988,145 @@ Sempre estive a pensar: será que, ao investir 100 USDT, ao fim de 5 dias recebo
 [ Vídeo ]
 ```
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/b6024bb4a82e5fadaec426c04eaf49c4469c3ce04fc938cd19bf452f5749fcc8.png)
+
+```text
+Benvinda, [2026.12.06 20:37]
+Vi a tua mensagem: investiste 100 USDT no dia 1 de dezembro, por isso agora recebeste 140 USDT?
+
+Matilde, [2026.12.06 20:38]
+Podes ficar tranquilo: depois de comprares os produtos com benefícios da loja TIMI, quando chegar o prazo, receberás o capital e o rendimento, e podes levantar os fundos com tranquilidade.
+
+Ângelo, [2026.12.06 20:38]
+Claro muitos colegas já receberam
+
+Ângelo, [2026.12.06 20:39]
+[ Vídeo ]
+
+Benvinda, [2026.12.06 20:40]
+Sempre estive a pensar: será que, ao investir 100 USDT, ao fim de 5 dias recebo mesmo 138 USDT?
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/b20ecc2a7f9f7555defaa0e60a16f1d4098ec1ec74f6d7708029b16a51005d76.png)
+
+```text
+Lopez, [2026.12.06 20:31]
+[ Arquivo : IMG_7146.PNG ]
+
+Lopez, [2026.12.06 20:32]
+[ Arquivo : IMG_7147.PNG ]
+
+Benvinda, [2026.12.06 20:37]
+Vi a tua mensagem: investiste 100 USDT no dia 1 de dezembro, por isso agora recebeste 140 USDT?
+
+Matilde, [2026.12.06 20:38]
+Podes ficar tranquilo: depois de comprares os produtos com benefícios da loja TIMI, quando chegar o prazo, receberás o capital e o rendimento, e podes levantar os fundos com tranquilidade.
+
+Ângelo, [2026.12.06 20:38]
+Claro muitos colegas já receberam
+
+Ângelo, [2026.12.06 20:39]
+[ Vídeo ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/2f55bea83a209c488ef6cf36241ffd0230d89a542ece369cfea8d20d4186e73d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:28]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Lopez, [2026.12.06 20:31]
+[ Arquivo : IMG_7146.PNG ]
+
+Lopez, [2026.12.06 20:32]
+[ Arquivo : IMG_7147.PNG ]
+
+Benvinda, [2026.12.06 20:37]
+Vi a tua mensagem: investiste 100 USDT no dia 1 de dezembro, por isso agora recebeste 140 USDT?
+
+Matilde, [2026.12.06 20:38]
+Podes ficar tranquilo: depois de comprares os produtos com benefícios da loja TIMI, quando chegar o prazo, receberás o capital e o rendimento, e podes levantar os fundos com tranquilidade.
+
+Ângelo, [2026.12.06 20:38]
+Claro muitos colegas já receberam
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/f33b1490ab37d1189b3139f336d82dedf0645d77d013bb84d5db359aec7f9a35.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:28]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Lopez, [2026.12.06 20:31]
+[ Arquivo : IMG_7146.PNG ]
+
+Lopez, [2026.12.06 20:32]
+[ Arquivo : IMG_7147.PNG ]
+
+Benvinda, [2026.12.06 20:37]
+Vi a tua mensagem: investiste 100 USDT no dia 1 de dezembro, por isso agora recebeste 140 USDT?
+
+Matilde, [2026.12.06 20:38]
+Podes ficar tranquilo: depois de comprares os produtos com benefícios da loja TIMI, quando chegar o prazo, receberás o capital e o rendimento, e podes levantar os fundos com tranquilidade.
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/c90fc9f97dc2d31968512a963f66c19d34df451c74324e1cdcf36c7dafe1cb96.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:28]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Lopez, [2026.12.06 20:31]
+[ Arquivo : IMG_7146.PNG ]
+
+Lopez, [2026.12.06 20:32]
+[ Arquivo : IMG_7147.PNG ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/e1fae986eb4d1475a6498e9baac0f2d563aa9958b94ff0fd22ce5b7b0d9b16a2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:28]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
