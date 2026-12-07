@@ -6567,3 +6567,93 @@ Leonor, [2026.12.05 21:25]
 [ Foto ]
 ```
 
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/1dc027e6615dee96098e9157624be99ba73043473a809ab5569860f9a0b94291.png)
+
+```text
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+
+AmáliA, [2026.12.05 20:52]
+Também comprei o pacote de boas-vindas para a família e está feito. ☺️😊☺️☺️👍
+
+Leonor, [2026.12.05 21:03]
+[ Foto ]
+
+Marthania, [2026.12.05 21:05]
+Boa noite,aos fins de semana não se pode levantar os fundos do investimento?
+```
+
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/7cded8314b32c0d28c1790151c392f112bdb653feda008c144bcf5f93722f2da.png)
+
+```text
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+
+AmáliA, [2026.12.05 20:52]
+Também comprei o pacote de boas-vindas para a família e está feito. ☺️😊☺️☺️👍
+
+Leonor, [2026.12.05 21:03]
+[ Foto ]
+```
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/7ad1f9855b85c9c05877c8bf2202aeb7dacd564149bfe2c11d9fc5159a06cde7.png)
+
+```text
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+
+AmáliA, [2026.12.05 20:52]
+Também comprei o pacote de boas-vindas para a família e está feito. ☺️😊☺️☺️👍
+
+Leonor, [2026.12.05 21:03]
+[ Foto ]
+```
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/ceaf2abe785c7c984b25d57414401694c619a1442f11588f17a2df8a770da057.png)
+
+```text
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+
+AmáliA, [2026.12.05 20:52]
+Também comprei o pacote de boas-vindas para a família e está feito. ☺️😊☺️☺️👍
+```
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/5a8f6b641c33471b5298f2a0bb3f3aae64e7cc980c3037c0fbf3fd448a15347f.png)
+
+```text
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+```
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/a9cbe399f860ba45e8526a36ae62b874cee547ccc6e34c02a41419b1c1a5d851.png)
+
+```text
+Carlos, [2026.12.05 20:40]
+Voltei a ajudar um amigo a comprar o pacote da TIMI MALL.
+
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+
+AmáliA, [2026.12.05 20:52]
+[ Foto ]
+```
+
