@@ -7581,3 +7581,188 @@ TIMI, [2026.12.04 19:48]
 [ Vídeo ]
 ```
 
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/ace7f0ea63393ae511c2a8135162a1fd9cc18b194b37e56212c50f31dd4a5760.png)
+
+```text
+marcia almeida, [2026.12.04 19:23]
+[ Vídeo ]
+
+Dezirre, [2026.12.04 19:39]
+Olá a todos, sou o Alana
+
+A minha equipa tinha antes duas pessoas. Hoje consegui recrutar três e fui promovido a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 668 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+jackson junio silva, [2026.12.04 19:41]
+Boa noite!!
+
+Tamires Lorrany, [2026.12.04 19:47]
+[ Foto ]
+```
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/acaced83dc6e40933e3d09da885139f16bc4641f0d6a3b227e77695625ac44a9.png)
+
+```text
+TIMI, [2026.12.04 19:22]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+marcia almeida, [2026.12.04 19:23]
+[ Vídeo ]
+
+Dezirre, [2026.12.04 19:39]
+Olá a todos, sou o Alana
+
+A minha equipa tinha antes duas pessoas. Hoje consegui recrutar três e fui promovido a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 668 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+jackson junio silva, [2026.12.04 19:41]
+Boa noite!!
+
+Tamires Lorrany, [2026.12.04 19:47]
+[ Foto ]
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/591e134763cbe8a0c75adb90e061fea53b4f0c6c7315b5ef8ac993e460f01caa.png)
+
+```text
+TIMI, [2026.12.04 19:22]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:22]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+marcia almeida, [2026.12.04 19:23]
+[ Vídeo ]
+
+Dezirre, [2026.12.04 19:39]
+Olá a todos, sou o Alana
+
+A minha equipa tinha antes duas pessoas. Hoje consegui recrutar três e fui promovido a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 668 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/75fb32ac63b8b9ada1b88b6a3ee9885dedc2c7c784e8fe6267915e8ab171a84b.png)
+
+```text
+negreiros, [2026.12.04 19:18]
+esperando a posição do James e nada
+
+TIMI, [2026.12.04 19:22]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:22]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+marcia almeida, [2026.12.04 19:23]
+[ Vídeo ]
+
+Dezirre, [2026.12.04 19:39]
+Olá a todos, sou o Alana
+
+A minha equipa tinha antes duas pessoas. Hoje consegui recrutar três e fui promovido a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 668 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/db82dcee84e1d7b691434c489be777cd47b7918dc42312d6560b9022c4e428eb.png)
+
+```text
+negreiros, [2026.12.04 19:17]
+me colocaram nesse grupo
+
+negreiros, [2026.12.04 19:17]
+nem estava sabendo que eu era a gente de elite
+
+negreiros, [2026.12.04 19:17]
+estou sendo enganado e ninguém me dar suporte
+
+negreiros, [2026.12.04 19:18]
+esperando a posição do James e nada
+
+TIMI, [2026.12.04 19:22]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:22]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+marcia almeida, [2026.12.04 19:23]
+[ Vídeo ]
+```
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/1ca342c50912ea6d698a95509489b1c3342674c1f586ecb9bc30df48e74924d5.png)
+
+```text
+Tiago, [2026.12.04 19:16]
+Olá a todos! Sou o Tiago.
+
+Hoje consegui ajudar o membro da minha equipa José a alcançar o nível de Elite SS Júnior! Fiquei super feliz, pois ele foi a primeira pessoa que entrou para a Timi com a minha recomendação lá atrás em Setembro.
+💰 Recebi com sucesso uma recompensa de 250 USDT pelo desenvolvimento da equipa Elite! 💰
+
+negreiros, [2026.12.04 19:17]
+me colocaram nesse grupo
+
+negreiros, [2026.12.04 19:17]
+nem estava sabendo que eu era a gente de elite
+
+negreiros, [2026.12.04 19:17]
+estou sendo enganado e ninguém me dar suporte
+
+negreiros, [2026.12.04 19:18]
+esperando a posição do James e nada
+
+TIMI, [2026.12.04 19:22]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:22]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+```
+
