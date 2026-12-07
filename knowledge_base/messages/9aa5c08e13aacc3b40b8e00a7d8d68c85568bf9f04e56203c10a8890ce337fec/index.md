@@ -1951,3 +1951,121 @@ TIMI, [2026.12.04 21:33]
 [ Foto ]
 ```
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/e31315c63bbff6c9f4cf53ea12f0425e58e7a8d84844d9de95ef0de420e3f474.png)
+
+```text
+TIMI, [2026.12.04 19:01]
+🎉 🎉🎉A parceira Jadhy, do Brasil, partilha cada registo de levantamento recebido desde que se juntou à TIMI!
+
+Cada registo testemunha a sua experiência ao longo deste percurso. Todos os parceiros devem lembrar-se de verificar atempadamente a vossa conta e o histórico de levantamentos, e acompanhar cada movimento dos fundos! Partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.04 19:03]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:04]
+Barbearia TIMI-NO.1095
+
+Nome: Marcelo Barbearia - TIMI-NO.1095
+
+Endereço no Google: https://maps.app.goo.gl/CnYMPZtCvp4jVW9s8
+
+Região: Brasil
+
+TIMI, [2026.12.04 20:19]
+[ Vídeo ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/8fddde403410c51e36ffc067e92b36efb0d20920e9ad035f624c12992afedb25.png)
+
+```text
+TIMI, [2026.12.04 18:59]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:01]
+🎉 🎉🎉A parceira Jadhy, do Brasil, partilha cada registo de levantamento recebido desde que se juntou à TIMI!
+
+Cada registo testemunha a sua experiência ao longo deste percurso. Todos os parceiros devem lembrar-se de verificar atempadamente a vossa conta e o histórico de levantamentos, e acompanhar cada movimento dos fundos! Partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.04 19:03]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:04]
+Barbearia TIMI-NO.1095
+
+Nome: Marcelo Barbearia - TIMI-NO.1095
+
+Endereço no Google: https://maps.app.goo.gl/CnYMPZtCvp4jVW9s8
+
+Região: Brasil
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/eb8109683392dc79f52aa169c55f754ba3e9d2aa5aa30a7dab5fa5f602d1b2c5.png)
+
+```text
+TIMI, [2026.12.04 18:28]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+TIMI, [2026.12.04 18:59]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:01]
+🎉 🎉🎉A parceira Jadhy, do Brasil, partilha cada registo de levantamento recebido desde que se juntou à TIMI!
+
+Cada registo testemunha a sua experiência ao longo deste percurso. Todos os parceiros devem lembrar-se de verificar atempadamente a vossa conta e o histórico de levantamentos, e acompanhar cada movimento dos fundos! Partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.04 19:03]
+[ Vídeo ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/a7dcc1911541c58087acbb44a7b5c15e41c90701b488a76d8f220bf819b23777.png)
+
+```text
+TIMI, [2026.12.04 18:28]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:28]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+TIMI, [2026.12.04 18:59]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:01]
+🎉 🎉🎉A parceira Jadhy, do Brasil, partilha cada registo de levantamento recebido desde que se juntou à TIMI!
+
+Cada registo testemunha a sua experiência ao longo deste percurso. Todos os parceiros devem lembrar-se de verificar atempadamente a vossa conta e o histórico de levantamentos, e acompanhar cada movimento dos fundos! Partilhem uma captura de ecrã no grupo.
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/37924733f04e87a7cbae432c67e23c23eaf14c3939dbde5f5256a347e6fcc2da.png)
+
+```text
+TIMI, [2026.12.04 18:22]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+
+TIMI, [2026.12.04 18:28]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:28]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+TIMI, [2026.12.04 18:59]
+[ Vídeo ]
+```
+
