@@ -10288,3 +10288,78 @@ Aline, [2026.12.04 10:30]
 [ Foto ]
 ```
 
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/9b73d297689931b635f1961d91db535a0a15e4b9f8f827833595840e68c768a9.png)
+
+```text
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/d062f2b42916d6e287e6f38f64186e9d8d6cb0fcc6e715947286a19abcba28d9.png)
+
+```text
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/c9e3e7a85675484eefacf965e057902bd1a014979d913f28c5d45b9104d1460e.png)
+
+```text
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/0419a43c63e5e4271731b713c049488191b4ceafa686dd739b5cdc95f9286e58.png)
+
+```text
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/b947a19982ba1c6449259716902ea5cfc8b42de0929a36af97739622a828e497.png)
+
+```text
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/5c55e28349b26bb4a3ffd9b9b6b22e9f9437a63cd457a97a0f392666463e6100.png)
+
+```text
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
