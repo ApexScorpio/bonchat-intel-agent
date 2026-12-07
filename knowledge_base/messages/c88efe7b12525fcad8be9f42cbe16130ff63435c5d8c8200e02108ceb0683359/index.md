@@ -7014,3 +7014,78 @@ Carla, [2026.12.05 19:36]
 Concluído
 ```
 
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/252f45dc29b216aea46b0327e8bf50ce0216eca814c516b1cf71e2a19cee64f3.png)
+
+```text
+Carla, [2026.12.05 19:36]
+[ Foto ]
+
+Carla, [2026.12.05 19:36]
+[ Foto ]
+```
+
+## Bloco 407
+
+[Imagem de contexto](../../assets/originals/f89d688f8176f60a3b59397dddfcea6f8391f926c492b649649267219fc78926.png)
+
+```text
+Leonor, [2026.12.05 19:25]
+[ Foto ]
+
+Carla, [2026.12.05 19:36]
+[ Foto ]
+
+Carla, [2026.12.05 19:36]
+[ Foto ]
+```
+
+## Bloco 408
+
+[Imagem de contexto](../../assets/originals/1310acae76bebe436c65bedd4cb0be2a6e5ef6c4fd1c15b3e301aa496b54fbaf.png)
+
+```text
+Leonor, [2026.12.05 19:25]
+[ Foto ]
+
+Carla, [2026.12.05 19:36]
+[ Foto ]
+```
+
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/f51407e803fdece5ea693d04a16546c40cc1095c208fe8e274e55eb099a9441e.png)
+
+```text
+Leonor, [2026.12.05 19:25]
+[ Foto ]
+
+Carla, [2026.12.05 19:36]
+[ Foto ]
+```
+
+## Bloco 410
+
+[Imagem de contexto](../../assets/originals/9a0b1614f61fd7952598a4150a5fda2c454632e807e92ff95a0d8b86163d139a.png)
+
+```text
+Angela Sousa, [2026.12.05 19:18]
+[ Foto ]
+
+Leonor, [2026.12.05 19:25]
+[ Foto ]
+```
+
+## Bloco 411
+
+[Imagem de contexto](../../assets/originals/0040d1fda48fbe88bdc2fbb8eed4ceb12f343aec73224a82de34788efa681a98.png)
+
+```text
+Angela Sousa, [2026.12.05 19:18]
+[ Foto ]
+
+Leonor, [2026.12.05 19:25]
+[ Foto ]
+```
+
