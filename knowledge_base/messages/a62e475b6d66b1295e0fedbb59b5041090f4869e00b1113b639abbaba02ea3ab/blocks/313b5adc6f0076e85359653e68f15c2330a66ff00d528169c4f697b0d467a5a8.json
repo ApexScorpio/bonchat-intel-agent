@@ -1,0 +1,42 @@
+{
+  "raw_text": "Ion Ursu, [2026.12.04 02:45]\r\n[ Foto ]\r\n\r\nRicardo, [2026.12.04 06:55]\r\n[ Foto ]\r\n\r\nPaula Afonso, [2026.12.04 08:11]\r\n[ Foto ]",
+  "raw_sha256": "66c0b885043248cdcb6b307b744d695e6763bd77cd9c897991d2c576d1736c2c",
+  "native_headers": [
+    {
+      "author": "Ion Ursu",
+      "date": "2026-12-04",
+      "time": "02:45",
+      "offset": 0
+    },
+    {
+      "author": "Ricardo",
+      "date": "2026-12-04",
+      "time": "06:55",
+      "offset": 42
+    },
+    {
+      "author": "Paula Afonso",
+      "date": "2026-12-04",
+      "time": "08:11",
+      "offset": 83
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    270
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:51:47.007711",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5068596999626607,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "eaf85be6c8a21158ccfc0229dfc32dc83622319ac3eed821f1b83df8ff979913",
+  "block_id": "313b5adc6f0076e85359653e68f15c2330a66ff00d528169c4f697b0d467a5a8",
+  "original_sha256": "34a2230f8f3614346811bbc2f3484cf9485c4e14217ee8f29dcb77a8095a9058",
+  "context_image": "knowledge_base/assets/originals/34a2230f8f3614346811bbc2f3484cf9485c4e14217ee8f29dcb77a8095a9058.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,36 @@
+{
+  "raw_text": "Ricardo, [2026.12.04 06:55]\r\n[ Foto ]\r\n\r\nPaula Afonso, [2026.12.04 08:11]\r\n[ Foto ]",
+  "raw_sha256": "f7c3295a8790009199b74e2c2b937e2a83f720f5988739d4dea999e756ba1977",
+  "native_headers": [
+    {
+      "author": "Ricardo",
+      "date": "2026-12-04",
+      "time": "06:55",
+      "offset": 0
+    },
+    {
+      "author": "Paula Afonso",
+      "date": "2026-12-04",
+      "time": "08:11",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    627,
+    518
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:51:38.680424",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.537087299977429,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "62479cc68992a8004a0e20d634ce76e4b33c128c962c980c65b1d0d24d1e12f1",
+  "block_id": "7414ff8e526f959be5f895fcb39848fd414b2123ca1be3a82e2379ac9a511468",
+  "original_sha256": "ebbe45735deaffbe709869e6fe9f929553ab7cb32478eb2c05fede34493e8e68",
+  "context_image": "knowledge_base/assets/originals/ebbe45735deaffbe709869e6fe9f929553ab7cb32478eb2c05fede34493e8e68.png",
+  "context_image_kind": "conversation_screenshot"
+}
