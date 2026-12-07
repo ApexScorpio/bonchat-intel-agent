@@ -5646,3 +5646,144 @@ Theodore, [2026.12.06 20:12]
 Em segundo lugar, fazer um bom trabalho de formação dos novos membros. Ajudar os novos parceiros a familiarizarem-se com as operações da plataforma, compreender o processo de rendimentos do equipamento e ajudá-los a dominar rapidamente os métodos básicos.
 ```
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/c7368b92a7de531f3c447ddb0c53b1cb9c0378712572744db96d6a926a905f68.png)
+
+```text
+heliodoro, [2026.12.06 20:09]
+ajudar a subir
+
+cruz, [2026.12.06 20:09]
+equipa
+
+Preciosa Correia, [2026.12.06 20:09]
+ajudar no desenvolvimento da equipa e apoiar
+
+D. Reis, [2026.12.06 20:09]
+Apoiar a equipa, estar sempre presente para ajudar e esclarecer dúvidas e ajudar a evoluir
+
+Cristiana Calixto, [2026.12.06 20:09]
+equipa
+
+Gil, [2026.12.06 20:09]
+fazer crescer a equipa
+
+eunice, [2026.12.06 20:09]
+Ajudar a  sua équipa
+
+Theodore, [2026.12.06 20:10]
+Como agente, formar novos membros é apenas o começo; o que é realmente importante é fazer um bom trabalho de gestão e acompanhamento contínuo.
+
+Theodore, [2026.12.06 20:10]
+O objetivo principal de um agente júnior é ser promovido a agente de nível 1. O principal objetivo de um agente de nível 1 é ser promovido a agente de nível 2. O principal objetivo de um agente de nível 3 é ser promovido a agente de nível 4. Estas são verdades muito simples; acredito que todos sabem.
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/c8c626f082ba8bff895c33a68b49b225596c2163f30bc966d44a4060d88feda7.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:09]
+sua equipa e ajudar
+
+Aliona, [2026.12.06 20:09]
+Á equipa ajudar á subir
+
+Paulo Ramalho, [2026.12.06 20:09]
+a equipa e fazer crescer
+
+Bruno, [2026.12.06 20:09]
+desenvolvimento da minha equipa
+
+Osvaldo Neto, [2026.12.06 20:09]
+equipe
+
+Rhayssa, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+heliodoro, [2026.12.06 20:09]
+ajudar a subir
+
+cruz, [2026.12.06 20:09]
+equipa
+
+Preciosa Correia, [2026.12.06 20:09]
+ajudar no desenvolvimento da equipa e apoiar
+
+D. Reis, [2026.12.06 20:09]
+Apoiar a equipa, estar sempre presente para ajudar e esclarecer dúvidas e ajudar a evoluir
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/09c09885d823714892b9a038a31862f96f87776355c63e236c966524293eea89.png)
+
+```text
+Marcia, [2026.12.06 20:09]
+A equipa desenvolver
+
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+
+Jacyra Sebastião, [2026.12.06 20:09]
+Desenvolvimento da sua capacidade
+
+Mariana Santos, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+monteiro dos reis, [2026.12.06 20:09]
+fazer a sua equipa crescer
+
+Mónica Pinheiro, [2026.12.06 20:09]
+sua equipa e ajudar
+
+Aliona, [2026.12.06 20:09]
+Á equipa ajudar á subir
+
+Paulo Ramalho, [2026.12.06 20:09]
+a equipa e fazer crescer
+
+Bruno, [2026.12.06 20:09]
+desenvolvimento da minha equipa
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/84dc1f046c080a348a95b152836311d4bff305ebcf65ee55fd86a24464850bf3.png)
+
+```text
+Tania Martins, [2026.12.06 20:09]
+a sua equipa
+
+Micaela, [2026.12.06 20:09]
+a equipa
+
+heliodoro, [2026.12.06 20:09]
+a equipa
+
+Muller, [2026.12.06 20:09]
+Ajudar a equipa a desenvolver
+
+Paula Silva, [2026.12.06 20:09]
+equipa
+
+Andrei Marjineanu, [2026.12.06 20:09]
+Equipa
+
+Marcia, [2026.12.06 20:09]
+A equipa desenvolver
+
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+
+Jacyra Sebastião, [2026.12.06 20:09]
+Desenvolvimento da sua capacidade
+```
+
