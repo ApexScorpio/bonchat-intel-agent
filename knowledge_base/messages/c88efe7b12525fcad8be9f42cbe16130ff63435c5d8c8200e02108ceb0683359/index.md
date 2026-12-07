@@ -6828,3 +6828,96 @@ Mário, [2026.12.05 20:00]
 [ Foto ]
 ```
 
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/f14c49dbafccbd2296725847d36c30ab4673b09be1fce663adee65cea491340b.png)
+
+```text
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+
+Carlos, [2026.12.05 19:58]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas. 😊
+```
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/a254c196d67c92168998d7f82ecdf57c1676d33b61391ec695b8b84844bc9da1.png)
+
+```text
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/d5cb3e71987d8c146cba1381229672fa40548ecac73881abaece40e5a2fdab09.png)
+
+```text
+Camlhes, [2026.12.05 19:47]
+[ Foto ]
+
+Camlhes, [2026.12.05 19:47]
+A compra do pacote de boas-vindas está concluída. 😊😊
+
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/211fe6dc312fdb6a1e03f24e8bdcda7f270341744d7668ba34ffe5cc5f3de051.png)
+
+```text
+Camlhes, [2026.12.05 19:47]
+[ Foto ]
+
+Camlhes, [2026.12.05 19:47]
+A compra do pacote de boas-vindas está concluída. 😊😊
+
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/684ce4277c88e70838a302553f89575bc833a475035820cbda334922145a06f0.png)
+
+```text
+Camlhes, [2026.12.05 19:47]
+[ Foto ]
+
+Camlhes, [2026.12.05 19:47]
+A compra do pacote de boas-vindas está concluída. 😊😊
+
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+```
+
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/21226ba5f6c4daadeff615a946246d41cadb7722414088a4311141dfc8666250.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.05 19:39]
+mais um investimento
+
+Camlhes, [2026.12.05 19:47]
+[ Foto ]
+
+Camlhes, [2026.12.05 19:47]
+A compra do pacote de boas-vindas está concluída. 😊😊
+
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+```
+
