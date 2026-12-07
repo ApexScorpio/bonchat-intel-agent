@@ -5385,3 +5385,144 @@ Marco, [2026.12.06 20:19]
 não
 ```
 
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/edb0259c92ee2a301f8146e15e6127997a767e7d700e942041b5cf9832d522d5.png)
+
+```text
+Anaisa Clementina, [2026.12.06 20:15]
+com certeza não
+
+Neuza Alexandra, [2026.12.06 20:15]
+nao
+
+Marisa, [2026.12.06 20:15]
+NÃO
+
+Theodore, [2026.12.06 20:16]
+Sim. Quando a equipa não avança, a primeira coisa a considerar é: haverá algum problema? Precisarão de ajuda? Em vez de simplesmente ignorarmos. Se tiveres receio ou medo que a empresa vá à falência, então vem dizer-me. Nesse caso, toda a tua equipa pode optar por sair primeiro e ficar a observar.
+
+Theodore, [2026.12.06 20:17]
+Vou devolver integralmente a diferença do investimento.
+
+Theodore, [2026.12.06 20:18]
+Avisiei com antecedência na noite passada sobre a reunião de hoje à noite, mas mesmo assim alguns agentes não vieram participar e também não me avisaram com antecedência. Isto demonstra uma enorme falta de respeito mútuo.
+
+Theodore, [2026.12.06 20:19]
+Muitos agentes da minha equipa são membros com equipamento T6 e podem ganhar facilmente mais de 3000 euros por mês, mas não conseguem participar numa reunião. Acham que isso é aceitável?
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/530db5396a6bc4f00705a761100c0f8ba6a1a8f68ca14031c1031a529b9b010b.png)
+
+```text
+Ion Ursu, [2026.12.06 20:15]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:15]
+Não será mesmo
+
+Svitlana, [2026.12.06 20:15]
+não
+
+Xanda Moura, [2026.12.06 20:15]
+nunca
+
+TIMI-405-Estetica, [2026.12.06 20:15]
+Não
+
+Paulo, [2026.12.06 20:15]
+não
+
+Anaisa Clementina, [2026.12.06 20:15]
+com certeza não
+
+Neuza Alexandra, [2026.12.06 20:15]
+nao
+
+Marisa, [2026.12.06 20:15]
+NÃO
+
+Theodore, [2026.12.06 20:16]
+Sim. Quando a equipa não avança, a primeira coisa a considerar é: haverá algum problema? Precisarão de ajuda? Em vez de simplesmente ignorarmos. Se tiveres receio ou medo que a empresa vá à falência, então vem dizer-me. Nesse caso, toda a tua equipa pode optar por sair primeiro e ficar a observar.
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/422002e562e88738172f4aaff4ee2a72ffefad0fe5e9ef9d3932c45aebac6c58.png)
+
+```text
+carlos bastos, [2026.12.06 20:15]
+não
+
+D. Reis, [2026.12.06 20:15]
+Claro que não
+
+Andréia Sousa, [2026.12.06 20:15]
+Não
+
+eunice, [2026.12.06 20:15]
+Nao
+
+Silvia Marjineanu, [2026.12.06 20:15]
+não
+
+Preciosa Correia, [2026.12.06 20:15]
+claro que não
+
+F.lopes, [2026.12.06 20:15]
+não
+
+Ion Ursu, [2026.12.06 20:15]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:15]
+Não será mesmo
+
+Svitlana, [2026.12.06 20:15]
+não
+
+Xanda Moura, [2026.12.06 20:15]
+nunca
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/2104629f5739be93d5bddafa245eb07d1962414ad6d7a6e9cdf61443504ba7a6.png)
+
+```text
+Andrei Marjineanu, [2026.12.06 20:15]
+não
+
+Jacyra Sebastião, [2026.12.06 20:15]
+Não será
+
+Aliona, [2026.12.06 20:15]
+não
+
+Rhayssa, [2026.12.06 20:15]
+Não
+
+Micaela, [2026.12.06 20:15]
+não
+
+Paula Duarte, [2026.12.06 20:15]
+Não
+
+carlos bastos, [2026.12.06 20:15]
+não
+
+D. Reis, [2026.12.06 20:15]
+Claro que não
+
+Andréia Sousa, [2026.12.06 20:15]
+Não
+
+eunice, [2026.12.06 20:15]
+Nao
+
+Silvia Marjineanu, [2026.12.06 20:15]
+não
+```
+
