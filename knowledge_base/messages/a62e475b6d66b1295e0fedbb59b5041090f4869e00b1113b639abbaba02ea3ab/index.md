@@ -6267,3 +6267,105 @@ D. Reis, [2026.12.06 20:04]
 Boa noite a todos, espero que se encontrem bem 👍👍
 ```
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/d478bd4fd72b960a509fb9627eb1eaa12042ad71796e8dbb82ff5c609fd15611.png)
+
+```text
+Gil, [2026.12.06 20:02]
+boa noite
+
+Merlo, [2026.12.06 20:02]
+Boa noite
+
+Rui Santos, [2026.12.06 20:02]
+3 minutos,  façam um xixizinho rápido e venham a correr para a reunião 😅😅😅😅
+
+Theodore, [2026.12.06 20:03]
+Agora, muitos dos nossos agentes de nível 2, 3 e 4 têm menos proatividade do que um agente júnior e um agente de nível 1.
+
+FabioPires, [2026.12.06 20:03]
+Boa noite a todos
+
+Ana B. Coelho, [2026.12.06 20:03]
+Boa noite
+
+Rhayssa, [2026.12.06 20:03]
+Boa noite
+
+Mendes, [2026.12.06 20:03]
+Boa noite
+
+D. Reis, [2026.12.06 20:03]
+Cá estou 👍👍👍👍👍
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/2b4514fccdaa13d58bf0784906f0ebc40c686c462fe5c79206ea0fcdd7cabe7b.png)
+
+```text
+Bruno, [2026.12.06 20:01]
+alo
+
+heliodoro, [2026.12.06 20:02]
+boa noite
+
+Paulo Ramalho, [2026.12.06 20:02]
+presente
+
+Preciosa Correia, [2026.12.06 20:02]
+boa noite presente
+
+Muller, [2026.12.06 20:02]
+Boa noite
+
+Anaisa Clementina, [2026.12.06 20:02]
+boa noite a todos
+
+Gil, [2026.12.06 20:02]
+boa noite
+
+Merlo, [2026.12.06 20:02]
+Boa noite
+
+Rui Santos, [2026.12.06 20:02]
+3 minutos,  façam um xixizinho rápido e venham a correr para a reunião 😅😅😅😅
+
+Theodore, [2026.12.06 20:03]
+Agora, muitos dos nossos agentes de nível 2, 3 e 4 têm menos proatividade do que um agente júnior e um agente de nível 1.
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/3b8217a43e085eeda9f5b48f98d2ea0f5786bcd281647254f18f71b81df681f9.png)
+
+```text
+Ana Silva, [2026.12.06 20:01]
+boa noite Theodore
+
+Mónica Pinheiro, [2026.12.06 20:01]
+ok Theodore
+
+Aliona, [2026.12.06 20:01]
+Estou presente
+
+Filipa pires, [2026.12.06 20:01]
+boa noite
+
+Nuno Rebelo, [2026.12.06 20:01]
+boa noite theodore
+
+Bruno, [2026.12.06 20:01]
+alo
+
+heliodoro, [2026.12.06 20:02]
+boa noite
+
+Paulo Ramalho, [2026.12.06 20:02]
+presente
+
+Preciosa Correia, [2026.12.06 20:02]
+boa noite presente
+```
+
