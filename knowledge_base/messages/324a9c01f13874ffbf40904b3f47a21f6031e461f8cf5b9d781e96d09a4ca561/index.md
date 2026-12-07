@@ -4020,3 +4020,100 @@ Recompensa de elite S: 150 USDT
 Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/c129cde8d56f1ce174a1554ef879f600d96cf5e3846c792083aa0e732f8c5549.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:47]
+Essa é a nossa máquina onde aceitamos os pagamentos às prestações 🤝
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/bd81063995a313969037c93b713ba837c24aa9b54ec6c5dc9747c3a02d3a629c.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/6652eaea0846291a9f8e951a44df3a8b9c18918d41706252b797de47e86c4cb9.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/35cd85ef56bad7a1673b9618a75409e9ade94c548ca73bde871c707ac2eb5d75.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/8e7e3b1ca1602389eed70b926ffbf9081b18f7443b2a4dd66f403a45be9dc8a6.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/c9b28b21e3f906cbf888ea6854ada0455c3435eaa3e5e5dac00ad787ab3472b6.png)
+
+```text
+TIMI, [2026.12.05 19:36]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:36]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+```
+
