@@ -1,0 +1,42 @@
+{
+  "raw_text": "iris, [2026.12.06 17:15]\r\n[ Foto ]\r\n\r\niris, [2026.12.06 17:17]\r\n[ Foto ]\r\n\r\nMily, [2026.12.06 17:38]\r\nAlguém tem problema para abrir a TIMI MALL ?",
+  "raw_sha256": "6ac3cadcee661b51892f7c55c164cbda9ffda84a9e577432e9e1f2f67f595f92",
+  "native_headers": [
+    {
+      "author": "iris",
+      "date": "2026-12-06",
+      "time": "17:15",
+      "offset": 0
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-06",
+      "time": "17:17",
+      "offset": 38
+    },
+    {
+      "author": "Mily",
+      "date": "2026-12-06",
+      "time": "17:38",
+      "offset": 76
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    607,
+    354
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T01:57:51.842324",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5220553000690416,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "261c6c771e10130cb01e6dedcd15e01da0bf1eef54afe900464b7745b21a130c",
+  "block_id": "4e296be2ffa3ab2624b324e5e4695631ca2ab9208ebdd57dbc686b1b470e83d9",
+  "original_sha256": "2d88b7c1c6e6ad4b72ea61a738da6dc221fbb91ff254426624e0bd9fd31a121c",
+  "context_image": "knowledge_base/assets/originals/2d88b7c1c6e6ad4b72ea61a738da6dc221fbb91ff254426624e0bd9fd31a121c.png",
+  "context_image_kind": "conversation_screenshot"
+}
