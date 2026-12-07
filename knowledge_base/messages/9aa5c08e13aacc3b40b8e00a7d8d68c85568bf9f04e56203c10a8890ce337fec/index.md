@@ -4665,3 +4665,135 @@ Endereço no Google: https://share.google/oDXIDoVRojsgjpJdJ
 Região: Brasil
 ```
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/4fab899b8cdb5b5df5ffb90d29d4addee91b5f370ce18026acc1e31990c68f9a.png)
+
+```text
+TIMI, [2026.12.02 14:13]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:13]
+Barbearia
+
+Nome: Barbearia 382 - Timi-NO 994
+
+Endereço no Google: https://share.google/RVapyIhzPd0Ly4Gfk
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:30]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/1cdb0acf63a0174160d61d6e6ca56afa9226d640beac0efddaf13f0f0d169ed6.png)
+
+```text
+TIMI, [2026.12.02 14:13]
+🎉 A excelente parceira Raquel organizou com sucesso um jantar com mais de 20 pessoas!
+
+Através do intercâmbio e da partilha presenciais, reforçou-se a confiança e o conhecimento mútuos, e mais pessoas escolheram ativamente participar no período de experiência. Isto não só demonstra a capacidade de organização da Raquel, como também reflete o valor da comunicação presencial.
+
+Esperamos que todos ajam ativamente, aproveitem cada oportunidade de comunicação presencial, expandam a equipa e criem mais resultados!
+
+TIMI, [2026.12.02 14:13]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:13]
+Barbearia
+
+Nome: Barbearia 382 - Timi-NO 994
+
+Endereço no Google: https://share.google/RVapyIhzPd0Ly4Gfk
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:30]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/96d9f7bf6f8bcd7c64bf0215e0bcf1b919750c6d8d6bdca8410aa67192d8a42a.png)
+
+```text
+TIMI, [2026.12.02 14:12]
+[ Foto ]
+
+TIMI, [2026.12.02 14:13]
+🎉 A excelente parceira Raquel organizou com sucesso um jantar com mais de 20 pessoas!
+
+Através do intercâmbio e da partilha presenciais, reforçou-se a confiança e o conhecimento mútuos, e mais pessoas escolheram ativamente participar no período de experiência. Isto não só demonstra a capacidade de organização da Raquel, como também reflete o valor da comunicação presencial.
+
+Esperamos que todos ajam ativamente, aproveitem cada oportunidade de comunicação presencial, expandam a equipa e criem mais resultados!
+
+TIMI, [2026.12.02 14:13]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:13]
+Barbearia
+
+Nome: Barbearia 382 - Timi-NO 994
+
+Endereço no Google: https://share.google/RVapyIhzPd0Ly4Gfk
+
+Região: Brasil
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/4e9c4c4f05b8f13ce95b740e3b28c444823eb4d3869fea0e9bc7414488643489.png)
+
+```text
+TIMI, [2026.12.02 14:12]
+[ Foto ]
+
+TIMI, [2026.12.02 14:13]
+🎉 A excelente parceira Raquel organizou com sucesso um jantar com mais de 20 pessoas!
+
+Através do intercâmbio e da partilha presenciais, reforçou-se a confiança e o conhecimento mútuos, e mais pessoas escolheram ativamente participar no período de experiência. Isto não só demonstra a capacidade de organização da Raquel, como também reflete o valor da comunicação presencial.
+
+Esperamos que todos ajam ativamente, aproveitem cada oportunidade de comunicação presencial, expandam a equipa e criem mais resultados!
+
+TIMI, [2026.12.02 14:13]
+[ Vídeo ]
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/e6c20c3fd63fe786977c1ed511f2b9f9c8c8a5860faf126a560c59e336d79004.png)
+
+```text
+TIMI Administrator, [2026.12.02 12:16]
+Bom dia Parceiros TIM 💎
+O evento no Porto foi um sucesso 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.02 14:12]
+[ Foto ]
+
+TIMI, [2026.12.02 14:13]
+🎉 A excelente parceira Raquel organizou com sucesso um jantar com mais de 20 pessoas!
+
+Através do intercâmbio e da partilha presenciais, reforçou-se a confiança e o conhecimento mútuos, e mais pessoas escolheram ativamente participar no período de experiência. Isto não só demonstra a capacidade de organização da Raquel, como também reflete o valor da comunicação presencial.
+
+Esperamos que todos ajam ativamente, aproveitem cada oportunidade de comunicação presencial, expandam a equipa e criem mais resultados!
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/621de89f6aa3690bd62e6df1a0c2b8293d4091bfe1d51e72554b2e1b2c7135d4.png)
+
+```text
+TIMI Administrator, [2026.12.02 12:15]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.02 12:16]
+Bom dia Parceiros TIM 💎
+O evento no Porto foi um sucesso 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.02 14:12]
+[ Foto ]
+```
+
