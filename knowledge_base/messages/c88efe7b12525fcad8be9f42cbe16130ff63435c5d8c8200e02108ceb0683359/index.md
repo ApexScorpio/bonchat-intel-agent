@@ -3108,3 +3108,84 @@ Fatima Carvalho, [2026.12.06 18:58]
 [ Foto ]
 ```
 
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/8e331c912ed95ce97ad3347701199e54f5f0754b2d14b951724e96cc9acbf129.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:53]
+Ajudei o novo membro da equipa a comprar o pacote de boas-vindas.
+
+Palma, [2026.12.06 18:58]
+O que se pretende é comprar, e não levantar.
+
+Fatima Carvalho, [2026.12.06 18:58]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/d08c78d531e00c39f5fa849c3a84fe1b298e354f8cf8e8593f073b6c87a23754.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:53]
+Ajudei o novo membro da equipa a comprar o pacote de boas-vindas.
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/97a9dcd22c5df4cd3a58c4a378133d4b2958d72fd86fa00c95803b7eb6591527.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/ec0dd171be65886422e8ef9d4371e7632be0ed756d50bada62a41050ecd964fc.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/f0f3ef5f1689ed635313c0a67d0f6a55531c560b70dc4ea1e8763c494cc6c768.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/97a9dcd22c5df4cd3a58c4a378133d4b2958d72fd86fa00c95803b7eb6591527.png)
+
+```text
+Moji, [2026.12.06 18:52]
+[ Foto ]
+
+Moji, [2026.12.06 18:52]
+[ Foto ]
+```
+
