@@ -11,7 +11,7 @@
     "complete": false,
     "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 40,
+    "continuity_confirmed_pairs": 46,
     "native_dates": [
       "2026-12-06"
     ],
@@ -518,6 +518,42 @@
       "file": "blocks/65e76fe1aa30165940553099831fee8296066178113fce2113f35814a83ca05d.json",
       "raw_sha256": "284a61f8e09a718caef8e82d2540a5c3db3d13cbe1d71a87d7a476d8f6ea40a0",
       "frame_hash": "575fa77f7b1c780b091d9a01f83baaa1011bf6d8b16f5d5f1624781d1c213961"
+    },
+    {
+      "block_id": "acc3644cbaa7fd083ce68de6d1af0071d29d608c57fb76cb1d876f3677c3b85e",
+      "file": "blocks/acc3644cbaa7fd083ce68de6d1af0071d29d608c57fb76cb1d876f3677c3b85e.json",
+      "raw_sha256": "07aa70e431057895e2363b19dce8a3c96c8b756b0c7dbfd0a52a493dc003bab5",
+      "frame_hash": "872c1f40956515aa5f3371be2b1807344c792efe481ee9d3b72e169780bec601"
+    },
+    {
+      "block_id": "240c97dbb4f10bd8ee8ca039fcb7bcf6ae1bc28d5771fbd59ef01aa7cab33060",
+      "file": "blocks/240c97dbb4f10bd8ee8ca039fcb7bcf6ae1bc28d5771fbd59ef01aa7cab33060.json",
+      "raw_sha256": "63d1dc2ac929dafc95ca55c0c2575eb84c0248a1155985896528200126872a1a",
+      "frame_hash": "49078d6095a70ad41a80b449e9bfb768daf20f4247a414d162026835ed0ca8b0"
+    },
+    {
+      "block_id": "3fa0c8fb2e181a4ea31d8ef94ac526cc9d25789e729ede97bc6ec703f51b5497",
+      "file": "blocks/3fa0c8fb2e181a4ea31d8ef94ac526cc9d25789e729ede97bc6ec703f51b5497.json",
+      "raw_sha256": "6034e1d8f96ce4d7ecb7282fc09c8e0e2008b1f915afe1553ef6b2fc4ec359bb",
+      "frame_hash": "ffc04626edbe878b8481bdd9e780f4374f922fbba5cbe42658f5bd18cfdda805"
+    },
+    {
+      "block_id": "18eec8afc07822483c8c5ffd090c6c69a2d2aa381dcefded1a7dd4997fdda95e",
+      "file": "blocks/18eec8afc07822483c8c5ffd090c6c69a2d2aa381dcefded1a7dd4997fdda95e.json",
+      "raw_sha256": "5a9f593d9ad1f871838aa0a66c2756307114b9763e7d0238fa77ed71105fc237",
+      "frame_hash": "8a8f899a8673f636eb0cfc3dbb2bc387c6dd159c5b56bfc54ea82885d3c9c3e6"
+    },
+    {
+      "block_id": "02f1b0956aad20ed9885c49eff120f2ad5c58d4074604dbd7f01693ab52e881d",
+      "file": "blocks/02f1b0956aad20ed9885c49eff120f2ad5c58d4074604dbd7f01693ab52e881d.json",
+      "raw_sha256": "bd4965c64699e7713e89a7d0b6581da2004fe79c08fc3a8adeefa94e94ff7382",
+      "frame_hash": "0f23cdc132a32c365193ff113c5d1fe4f145f30fa95cfd2588bf715688bd3855"
+    },
+    {
+      "block_id": "ec3f77d61a11e9dc8bd2f5d5d7da71691a5b7a2daa6acae04660af9d80f48e98",
+      "file": "blocks/ec3f77d61a11e9dc8bd2f5d5d7da71691a5b7a2daa6acae04660af9d80f48e98.json",
+      "raw_sha256": "273b015b6af769eda0654a674ed19946df415198a897ea852fca5ec4609b5687",
+      "frame_hash": "d3a9589d1791cb7b8abcd5bb5150bcabcaa2916bc38ccadde8868e6f78834268"
     }
   ],
   "images": [
@@ -935,6 +971,36 @@
       "frame_hash": "575fa77f7b1c780b091d9a01f83baaa1011bf6d8b16f5d5f1624781d1c213961",
       "original_sha256": "1ddb7d62e616d166a386789f4724a56d3472f8a758ac84b30953b2f8b14db244",
       "image": "knowledge_base/assets/originals/1ddb7d62e616d166a386789f4724a56d3472f8a758ac84b30953b2f8b14db244.png"
+    },
+    {
+      "frame_hash": "872c1f40956515aa5f3371be2b1807344c792efe481ee9d3b72e169780bec601",
+      "original_sha256": "b57a44bf284c8a560cf4b6c809d9cd72eb05cb61332bd8a1750d3a6143a268fa",
+      "image": "knowledge_base/assets/originals/b57a44bf284c8a560cf4b6c809d9cd72eb05cb61332bd8a1750d3a6143a268fa.png"
+    },
+    {
+      "frame_hash": "49078d6095a70ad41a80b449e9bfb768daf20f4247a414d162026835ed0ca8b0",
+      "original_sha256": "7850bd9d3aabd4676c531a4e130deff95394f01dccc033c9c8c662fd504cb85f",
+      "image": "knowledge_base/assets/originals/7850bd9d3aabd4676c531a4e130deff95394f01dccc033c9c8c662fd504cb85f.png"
+    },
+    {
+      "frame_hash": "ffc04626edbe878b8481bdd9e780f4374f922fbba5cbe42658f5bd18cfdda805",
+      "original_sha256": "32da11a7e9b18620268b7057a9a0f249a378a59c2264d4601e7087e0617ce04e",
+      "image": "knowledge_base/assets/originals/32da11a7e9b18620268b7057a9a0f249a378a59c2264d4601e7087e0617ce04e.png"
+    },
+    {
+      "frame_hash": "8a8f899a8673f636eb0cfc3dbb2bc387c6dd159c5b56bfc54ea82885d3c9c3e6",
+      "original_sha256": "b6c35febac7d01048beb1729b9b2efc7e74360e7fcc8eb899026f13914b328b7",
+      "image": "knowledge_base/assets/originals/b6c35febac7d01048beb1729b9b2efc7e74360e7fcc8eb899026f13914b328b7.png"
+    },
+    {
+      "frame_hash": "0f23cdc132a32c365193ff113c5d1fe4f145f30fa95cfd2588bf715688bd3855",
+      "original_sha256": "de84be2c9a7a2f02776d7d384d541954b30c0d27d7e1c9129506275b47bc91e8",
+      "image": "knowledge_base/assets/originals/de84be2c9a7a2f02776d7d384d541954b30c0d27d7e1c9129506275b47bc91e8.png"
+    },
+    {
+      "frame_hash": "d3a9589d1791cb7b8abcd5bb5150bcabcaa2916bc38ccadde8868e6f78834268",
+      "original_sha256": "cbb4c66e8ce301b3df92d81effe14cabc1e5419735c02bc51c7bfb038441fc45",
+      "image": "knowledge_base/assets/originals/cbb4c66e8ce301b3df92d81effe14cabc1e5419735c02bc51c7bfb038441fc45.png"
     }
   ],
   "missing_native_frames": [],
