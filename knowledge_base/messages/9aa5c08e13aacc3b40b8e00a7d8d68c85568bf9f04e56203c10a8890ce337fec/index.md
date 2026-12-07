@@ -1858,3 +1858,96 @@ TIMI, [2026.12.04 21:45]
 Não relaxem os objetivos por causa das férias, nem parem de avançar por causa de dificuldades temporárias. Mantenham-se positivos, continuem a agir, melhorem constantemente as vossas capacidades e cresçam em conjunto com a equipa, para poderem alcançar os vossos objetivos passo a passo!
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/67fb0e37eb8304a2634c0217bf42ac80db46fc917b6df95f9c68d953e731a64f.png)
+
+```text
+TIMI, [2026.12.04 21:33]
+[ Foto ]
+
+TIMI, [2026.12.04 21:39]
+👏👏👏A excelente agente Odette, da ilha da Madeira, organizou com sucesso um encontro presencial com mais de 50 participantes!
+
+Esperamos que todos tomem a Odette como exemplo, saiam ativamente das limitações da comunicação online e organizem proativamente mais atividades presenciais significativas. Não devem apenas esperar que os membros da equipa participem por iniciativa própria; devem criar ativamente oportunidades de intercâmbio; não devem apenas focar-se nos resultados pessoais imediatos, mas dar ainda mais importância ao crescimento a longo prazo da equipa.
+
+TIMI, [2026.12.04 21:43]
+[ Vídeo ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/f7e5685a1a9dd12c5319efae66362f4fbb25e5e4fc1bc5275fb0cb3bc032152a.png)
+
+```text
+TIMI, [2026.12.04 21:33]
+[ Foto ]
+
+TIMI, [2026.12.04 21:39]
+👏👏👏A excelente agente Odette, da ilha da Madeira, organizou com sucesso um encontro presencial com mais de 50 participantes!
+
+Esperamos que todos tomem a Odette como exemplo, saiam ativamente das limitações da comunicação online e organizem proativamente mais atividades presenciais significativas. Não devem apenas esperar que os membros da equipa participem por iniciativa própria; devem criar ativamente oportunidades de intercâmbio; não devem apenas focar-se nos resultados pessoais imediatos, mas dar ainda mais importância ao crescimento a longo prazo da equipa.
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/754dd988bbc78c46b751f23b42dfef84a086add3239619574fc18fe283cededf.png)
+
+```text
+TIMI, [2026.12.04 20:19]
+[ Vídeo ]
+
+TIMI, [2026.12.04 21:33]
+[ Foto ]
+
+TIMI, [2026.12.04 21:39]
+👏👏👏A excelente agente Odette, da ilha da Madeira, organizou com sucesso um encontro presencial com mais de 50 participantes!
+
+Esperamos que todos tomem a Odette como exemplo, saiam ativamente das limitações da comunicação online e organizem proativamente mais atividades presenciais significativas. Não devem apenas esperar que os membros da equipa participem por iniciativa própria; devem criar ativamente oportunidades de intercâmbio; não devem apenas focar-se nos resultados pessoais imediatos, mas dar ainda mais importância ao crescimento a longo prazo da equipa.
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/ce7a4f8842676659d5194623b77157870a5aa617a5607a9ead64f0c002444b29.png)
+
+```text
+TIMI, [2026.12.04 19:04]
+Barbearia TIMI-NO.1095
+
+Nome: Marcelo Barbearia - TIMI-NO.1095
+
+Endereço no Google: https://maps.app.goo.gl/CnYMPZtCvp4jVW9s8
+
+Região: Brasil
+
+TIMI, [2026.12.04 20:19]
+[ Vídeo ]
+
+TIMI, [2026.12.04 21:33]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/5aa4fb9f56d390459479d340c0cbbcbb95e49207b104eeb25c10d7436f2672b2.png)
+
+```text
+TIMI, [2026.12.04 19:03]
+[ Vídeo ]
+
+TIMI, [2026.12.04 19:04]
+Barbearia TIMI-NO.1095
+
+Nome: Marcelo Barbearia - TIMI-NO.1095
+
+Endereço no Google: https://maps.app.goo.gl/CnYMPZtCvp4jVW9s8
+
+Região: Brasil
+
+TIMI, [2026.12.04 20:19]
+[ Vídeo ]
+
+TIMI, [2026.12.04 21:33]
+[ Foto ]
+```
+
