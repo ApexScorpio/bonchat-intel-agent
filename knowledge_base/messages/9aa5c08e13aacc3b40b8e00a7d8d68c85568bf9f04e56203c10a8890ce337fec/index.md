@@ -4797,3 +4797,150 @@ TIMI, [2026.12.02 14:12]
 [ Foto ]
 ```
 
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/4d9340db0cb785169fa0fdb74e432c5ac413ca2eea689d756ab004df7b425e7a.png)
+
+```text
+TIMI, [2026.12.02 11:06]
+O parceiro da TIMI, Miguel, foi ao Centro de Experiência para partilhar convosco um registo real;
+
+Todos podem aprender que tipo de ajuda o Centro de Experiência nos pode oferecer.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI Administrator, [2026.12.02 12:15]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.02 12:16]
+Bom dia Parceiros TIM 💎
+O evento no Porto foi um sucesso 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.02 14:12]
+[ Foto ]
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/7b25a4110fdb040a3da8f904a6e3e85cd4f37ca473439202a58f8bc08c56aa10.png)
+
+```text
+TIMI, [2026.12.02 11:02]
+[ Vídeo ]
+
+TIMI, [2026.12.02 11:06]
+O parceiro da TIMI, Miguel, foi ao Centro de Experiência para partilhar convosco um registo real;
+
+Todos podem aprender que tipo de ajuda o Centro de Experiência nos pode oferecer.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI Administrator, [2026.12.02 12:15]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.02 12:16]
+Bom dia Parceiros TIM 💎
+O evento no Porto foi um sucesso 🌟🌟🌟🌟🌟
+
+TIMI, [2026.12.02 14:12]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/841c0abf4b4f42e45be11835d064f091ab70099976c18dfc36d25aabdecae05d.png)
+
+```text
+TIMI, [2026.12.02 11:01]
+🎊🎊🎊A agente de nível 3, Raquel, partilha a conquista do troféu e do certificado exclusivos da TIMI. Vamos ver juntos o que a Raquel planeia fazer no próximo evento de lançamento.
+
+TIMI, [2026.12.02 11:02]
+[ Vídeo ]
+
+TIMI, [2026.12.02 11:06]
+O parceiro da TIMI, Miguel, foi ao Centro de Experiência para partilhar convosco um registo real;
+
+Todos podem aprender que tipo de ajuda o Centro de Experiência nos pode oferecer.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI Administrator, [2026.12.02 12:15]
+[ Vídeo ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/6767f91764c56b2cc351feae02d6838601e7d79a386c95ac0d7722e58465c157.png)
+
+```text
+TIMI, [2026.12.02 11:01]
+[ Vídeo ]
+
+TIMI, [2026.12.02 11:01]
+🎊🎊🎊A agente de nível 3, Raquel, partilha a conquista do troféu e do certificado exclusivos da TIMI. Vamos ver juntos o que a Raquel planeia fazer no próximo evento de lançamento.
+
+TIMI, [2026.12.02 11:02]
+[ Vídeo ]
+
+TIMI, [2026.12.02 11:06]
+O parceiro da TIMI, Miguel, foi ao Centro de Experiência para partilhar convosco um registo real;
+
+Todos podem aprender que tipo de ajuda o Centro de Experiência nos pode oferecer.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/affdbf5f8e8dec17387e89c08b4ad171d93e8c42e6eb98ceae222cd7738b8b09.png)
+
+```text
+TIMI, [2026.12.02 10:54]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:54]
+👏👏👏A excelente agente Vanda partilha a sua experiência de receber o troféu e o certificado exclusivos da TIMI. Vamos aprender juntos como ela conquistou esta honra central.
+
+TIMI, [2026.12.02 11:01]
+[ Vídeo ]
+
+TIMI, [2026.12.02 11:01]
+🎊🎊🎊A agente de nível 3, Raquel, partilha a conquista do troféu e do certificado exclusivos da TIMI. Vamos ver juntos o que a Raquel planeia fazer no próximo evento de lançamento.
+
+TIMI, [2026.12.02 11:02]
+[ Vídeo ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/4f1d25ece4606581c98cd2f781a499a04623dbf5b298d0680655d990aa0bc453.png)
+
+```text
+TIMI, [2026.12.02 10:52]
+🎉🎉🎉Bem-vindos, parceiros, ao Centro de Experiência da TIMI para experimentarem as bicicletas partilhadas e conhecerem os produtos da TIMI; ao mesmo tempo, poderão receber um presente especial.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.02 10:54]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:54]
+👏👏👏A excelente agente Vanda partilha a sua experiência de receber o troféu e o certificado exclusivos da TIMI. Vamos aprender juntos como ela conquistou esta honra central.
+
+TIMI, [2026.12.02 11:01]
+[ Vídeo ]
+
+TIMI, [2026.12.02 11:01]
+🎊🎊🎊A agente de nível 3, Raquel, partilha a conquista do troféu e do certificado exclusivos da TIMI. Vamos ver juntos o que a Raquel planeia fazer no próximo evento de lançamento.
+```
+
