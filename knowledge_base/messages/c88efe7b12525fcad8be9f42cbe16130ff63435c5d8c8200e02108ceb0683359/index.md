@@ -9998,3 +9998,84 @@ doces, [2026.12.05 12:04]
 [ Foto ]
 ```
 
+## Bloco 595
+
+[Imagem de contexto](../../assets/originals/0f69f4839ec220d27a1baf164bf32195393c211634efc58b20cd63f3c4918164.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+```
+
+## Bloco 596
+
+[Imagem de contexto](../../assets/originals/77d87cc1229fe9ca5bd90c69f13bc74defcbb825cd77e282665da9efae4d5a7c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+```
+
+## Bloco 597
+
+[Imagem de contexto](../../assets/originals/82b496fcfa5b03fd0705f2e9fe451e84455b5db76e7ace486269f5f148058e36.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+```
+
+## Bloco 598
+
+[Imagem de contexto](../../assets/originals/c1797a2e13a4d9983d71ada18f103726f998d0156accfce824606f8b058cbbc8.png)
+
+```text
+Lillian, [2026.12.05 11:47]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+```
+
+## Bloco 599
+
+[Imagem de contexto](../../assets/originals/dd216485562a10d07450ba3125770f1dc30d9b2d35aa2382514f8bdea4307455.png)
+
+```text
+Lillian, [2026.12.05 11:47]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+```
+
+## Bloco 600
+
+[Imagem de contexto](../../assets/originals/544fda9e4a53e57b289740db0aaccab8c0db623a99e22c15367e9276c1a2c12b.png)
+
+```text
+RPM, [2026.12.05 11:36]
+[ Foto ]
+
+Nadisonc7, [2026.12.05 11:44]
+bom dia
+
+Lillian, [2026.12.05 11:47]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+```
+
