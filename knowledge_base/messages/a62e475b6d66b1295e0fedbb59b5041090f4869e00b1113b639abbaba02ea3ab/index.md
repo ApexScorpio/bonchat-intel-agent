@@ -8498,3 +8498,96 @@ Aline, [2026.12.05 11:01]
 [ Foto ]
 ```
 
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/ef150459ebbd6c6baf1b8c63d8e1fc54dc7e3376727a2855220393c558defe5c.png)
+
+```text
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Daisy, [2026.12.05 10:56]
+Bom dia
+
+Daisy, [2026.12.05 10:57]
+Já partilhei. Obrigada
+
+Aline, [2026.12.05 11:00]
+[ Foto ]
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/b8b37fd957eb970a684d4b5f1aa9b55977be56f92d0ef5f22e283df8c834d5d1.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Daisy, [2026.12.05 10:56]
+Bom dia
+
+Daisy, [2026.12.05 10:57]
+Já partilhei. Obrigada
+
+Aline, [2026.12.05 11:00]
+[ Foto ]
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/10d1e6f0367374aa574180329b47e867daf0a57a4dd056dce9896ed313a5440f.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Daisy, [2026.12.05 10:56]
+Bom dia
+
+Daisy, [2026.12.05 10:57]
+Já partilhei. Obrigada
+
+Aline, [2026.12.05 11:00]
+[ Foto ]
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/cb92cbb0a5711c4f7d26bf118895cc8e9c42c19e11e9b26124924a9acfaa1f89.png)
+
+```text
+Dora, [2026.12.04 20:51]
+[ Arquivo : VID_20261204_204516.mp4 ]
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/85266c485cd29bbd2bc33b7194a7b6aa8849a4ae8419ada7bfd9544fbbbf5ae6.png)
+
+```text
+Ferr.:, [2026.12.04 20:45]
+Boa noite
+
+Marisa, [2026.12.04 20:47]
+Boa Noite!
+
+Dora, [2026.12.04 20:51]
+[ Arquivo : VID_20261204_204516.mp4 ]
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+```
+

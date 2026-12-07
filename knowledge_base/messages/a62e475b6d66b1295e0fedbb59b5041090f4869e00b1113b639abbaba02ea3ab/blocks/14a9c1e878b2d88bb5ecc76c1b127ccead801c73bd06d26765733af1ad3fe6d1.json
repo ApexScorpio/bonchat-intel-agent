@@ -1,0 +1,48 @@
+{
+  "raw_text": "Ferr.:, [2026.12.04 20:45]\r\nBoa noite\r\n\r\nMarisa, [2026.12.04 20:47]\r\nBoa Noite!\r\n\r\nDora, [2026.12.04 20:51]\r\n[ Arquivo : VID_20261204_204516.mp4 ]\r\n\r\nMoura, [2026.12.05 00:26]\r\n[ Foto ]",
+  "raw_sha256": "efe4b0d3591043acbc075e0d5c46e31a44008e73e2ed6a28b98c10b93be9e69f",
+  "native_headers": [
+    {
+      "author": "Ferr.:",
+      "date": "2026-12-04",
+      "time": "20:45",
+      "offset": 0
+    },
+    {
+      "author": "Marisa",
+      "date": "2026-12-04",
+      "time": "20:47",
+      "offset": 41
+    },
+    {
+      "author": "Dora",
+      "date": "2026-12-04",
+      "time": "20:51",
+      "offset": 83
+    },
+    {
+      "author": "Moura",
+      "date": "2026-12-05",
+      "time": "00:26",
+      "offset": 150
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    565,
+    224
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:35:41.744962",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.655794300022535,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "4a25d8bba541a939a1b344bb7970f60061d888821ff0663d6c507aacf3e80079",
+  "block_id": "14a9c1e878b2d88bb5ecc76c1b127ccead801c73bd06d26765733af1ad3fe6d1",
+  "original_sha256": "85266c485cd29bbd2bc33b7194a7b6aa8849a4ae8419ada7bfd9544fbbbf5ae6",
+  "context_image": "knowledge_base/assets/originals/85266c485cd29bbd2bc33b7194a7b6aa8849a4ae8419ada7bfd9544fbbbf5ae6.png",
+  "context_image_kind": "conversation_screenshot"
+}
