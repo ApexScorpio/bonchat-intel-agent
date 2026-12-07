@@ -9617,3 +9617,102 @@ Juju, [2026.12.05 12:59]
 [ Foto ]
 ```
 
+## Bloco 571
+
+[Imagem de contexto](../../assets/originals/06757107d2b96a272f5c52c721f41b28bc23595cc9718bba62567a1b1df2df9a.png)
+
+```text
+Alice, [2026.12.05 12:42]
+[ Foto ]
+
+Jessica, [2026.12.05 12:44]
+Bom dia
+
+João, [2026.12.05 12:54]
+[ Foto ]
+
+Juju, [2026.12.05 12:59]
+já comprei o pacote
+```
+
+## Bloco 572
+
+[Imagem de contexto](../../assets/originals/2f6c25970f08901ca92a54d0bf7b39790717eee3589bf680ab3a389ccd0bbb9f.png)
+
+```text
+Alice, [2026.12.05 12:42]
+[ Foto ]
+
+Jessica, [2026.12.05 12:44]
+Bom dia
+
+João, [2026.12.05 12:54]
+[ Foto ]
+```
+
+## Bloco 573
+
+[Imagem de contexto](../../assets/originals/86c79168860cc3ba87aea721fe58de7a8cb0df2013606e77becf35a6ba2aad24.png)
+
+```text
+doces, [2026.12.05 12:29]
+Voltei a ajudar os novos parceiros da equipa a comprar o pacote de boas-vindas e está feito
+
+Alice, [2026.12.05 12:42]
+[ Foto ]
+
+Jessica, [2026.12.05 12:44]
+Bom dia
+
+João, [2026.12.05 12:54]
+[ Foto ]
+```
+
+## Bloco 574
+
+[Imagem de contexto](../../assets/originals/1fefff8d178bb839d5f2bbfa378a8a08f3d3c25b9921656284adb0ecd9324057.png)
+
+```text
+doces, [2026.12.05 12:29]
+[ Foto ]
+
+doces, [2026.12.05 12:29]
+Voltei a ajudar os novos parceiros da equipa a comprar o pacote de boas-vindas e está feito
+
+Alice, [2026.12.05 12:42]
+[ Foto ]
+```
+
+## Bloco 575
+
+[Imagem de contexto](../../assets/originals/97e4c8589ae242dcf3d5cc65819cb34403ee699dc550ff61a0952e87a2b13d8f.png)
+
+```text
+doces, [2026.12.05 12:29]
+[ Foto ]
+
+doces, [2026.12.05 12:29]
+Voltei a ajudar os novos parceiros da equipa a comprar o pacote de boas-vindas e está feito
+
+Alice, [2026.12.05 12:42]
+[ Foto ]
+```
+
+## Bloco 576
+
+[Imagem de contexto](../../assets/originals/2e00576e0105faa017cc7927c8cc9e0ae5949b31b52ff6e4c91e3c20dc845a46.png)
+
+```text
+doces, [2026.12.05 12:29]
+[ Foto ]
+
+doces, [2026.12.05 12:29]
+[ Foto ]
+
+doces, [2026.12.05 12:29]
+Voltei a ajudar os novos parceiros da equipa a comprar o pacote de boas-vindas e está feito
+
+Alice, [2026.12.05 12:42]
+[ Foto ]
+```
+
