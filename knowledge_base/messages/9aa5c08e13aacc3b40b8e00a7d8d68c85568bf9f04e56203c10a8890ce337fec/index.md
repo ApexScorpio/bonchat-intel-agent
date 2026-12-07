@@ -5851,3 +5851,85 @@ TIMI, [2026.12.02 10:44]
 [ Foto ]
 ```
 
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/ab4e2dc99890732bc35076c3106c9b4239ca87b88e0f6ce08b33071dc12ada8a.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/a6340fd494c78b2ae777dfcfc95fd4daf849a2ca7e8d297e87d71749529d0ca0.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/df9b2cf1507e3f8492f04aded660d454ea516610c1ecde9bd382a9a8ad89b2fe.png)
+
+```text
+TIMI, [2026.12.02 10:43]
+👏👏👏A agente Nicoly, vinda do Brasil, organizou um jantar acolhedor e agradável!
+
+Convidou vários parceiros para partilhar a TIMI durante o jantar, e vários parceiros optaram por se juntar à TIMI.
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/ab4e2dc99890732bc35076c3106c9b4239ca87b88e0f6ce08b33071dc12ada8a.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/f05fe5c2102dacaf902dd450777029e8ba08f951911637bba4c23b9a8ca3bc65.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/530c8c867eaf9056fcef41ab21f0710e9f6e5f10b2bb7fc0b6774434e4e135a3.png)
+
+```text
+TIMI, [2026.12.02 10:43]
+👏👏👏A agente Nicoly, vinda do Brasil, organizou um jantar acolhedor e agradável!
+
+Convidou vários parceiros para partilhar a TIMI durante o jantar, e vários parceiros optaram por se juntar à TIMI.
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
