@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T23:45:18.109658",
+  "at": "2026-12-07T00:27:20.662661",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -7,7 +7,6 @@
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
-      "read_complete": true,
       "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
       "scan_key": "73c8b321ae95a9c27d2037132b98af1e03c5929dc53d8b48730c32280bcd3a7f",
@@ -17,7 +16,6 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": true,
-      "read_complete": true,
       "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
       "scan_key": "59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171",
@@ -27,7 +25,6 @@
     },
     "Grupo de reuniões": {
       "complete": true,
-      "read_complete": true,
       "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
       "group_header_verified": true,
       "scan_key": "3d0cff79a9cd16ce3da8638af21834ba48318834c0b115295120a26522a17752",
@@ -35,19 +32,13 @@
       "draft_exported": false,
       "boundary_review_required": false
     },
-    "Parceiro sénior.": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
-      "group_header_verified": true,
-      "scan_key": "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
-      "frames": 100,
-      "draft_exported": false,
-      "boundary_review_required": false
-    },
     "TIMI-NeWs": {
       "complete": false,
       "reason": "erro RuntimeError"
+    },
+    "Parceiro sénior.": {
+      "complete": false,
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -333,7 +324,19 @@
       "channel": "TIMI-NeWs",
       "frames": 58,
       "captured_at": "2026-12-06T23:28:03.520133"
+    },
+    {
+      "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 21,
+      "captured_at": "2026-12-06T23:45:36.222430"
+    },
+    {
+      "scan_key": "9aa5c08e13aacc3b40b8e00a7d8d68c85568bf9f04e56203c10a8890ce337fec",
+      "channel": "TIMI-NeWs",
+      "frames": 135,
+      "captured_at": "2026-12-06T23:54:04.103705"
     }
   ],
-  "latest_native_commit": "b2d5ad2c70891d2762602bbc86104ef17f2d23f7"
+  "latest_native_commit": "4deae100d7f190462ccc14010bd5df56ef324922"
 }
