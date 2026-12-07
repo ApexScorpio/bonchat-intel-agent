@@ -848,3 +848,111 @@ carlos bastos, [2026.12.06 20:59]
 boa noite, obrigado 👍🏼
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/95757e951d9bd98f2a1a1ffe051352d2663a6fc5712027818a6249174b9a83ec.png)
+
+```text
+Claudilene, [2026.12.06 20:59]
+obrigado, boa noite
+
+eunice, [2026.12.06 20:59]
+Boa noite a todos
+
+Alis, [2026.12.06 20:59]
+Obrigada pela reunião, boa noite
+
+igor igor, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Theodore, [2026.12.06 20:59]
+Transmitam a informação entre os agentes da equipa que ainda não sabem fazer mapas mentais. Aprendam uns com os outros.
+
+Andrei Marjineanu, [2026.12.06 20:59]
+Obrigado e boa noite
+
+cruz, [2026.12.06 20:59]
+obrigado
+
+Marco, [2026.12.06 20:59]
+Obrigado
+
+Dinis, [2026.12.06 20:59]
+boa noite theodore obrigado pela reunião muito positiva
+
+Mónica Pinheiro, [2026.12.06 20:59]
+obrigado Theodore foi muito boa a reunião
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/940fd05fafa1a9e0049d71f64e5244bcdb3776d20c6974b6513e292c8fe01460.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:59]
+obrigada theodore
+
+D. Reis, [2026.12.06 20:59]
+Excelente reunião
+
+Ana Silva, [2026.12.06 20:59]
+Obrigada Theodore
+
+Claudilene, [2026.12.06 20:59]
+obrigado, boa noite
+
+eunice, [2026.12.06 20:59]
+Boa noite a todos
+
+Alis, [2026.12.06 20:59]
+Obrigada pela reunião, boa noite
+
+igor igor, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Theodore, [2026.12.06 20:59]
+Transmitam a informação entre os agentes da equipa que ainda não sabem fazer mapas mentais. Aprendam uns com os outros.
+
+Andrei Marjineanu, [2026.12.06 20:59]
+Obrigado e boa noite
+
+cruz, [2026.12.06 20:59]
+obrigado
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/47116887ea6ba001cceac3e748d50727a3cb02de07888ad55f382e5ed77eefa4.png)
+
+```text
+Paula Silva, [2026.12.06 20:59]
+obrigado
+
+Andreia, [2026.12.06 20:59]
+Obrigada
+
+Paulo Ramalho, [2026.12.06 20:59]
+Obrigado
+
+Neuza Alexandra, [2026.12.06 20:59]
+obrigada theodore
+
+D. Reis, [2026.12.06 20:59]
+Excelente reunião
+
+Ana Silva, [2026.12.06 20:59]
+Obrigada Theodore
+
+Claudilene, [2026.12.06 20:59]
+obrigado, boa noite
+
+eunice, [2026.12.06 20:59]
+Boa noite a todos
+
+Alis, [2026.12.06 20:59]
+Obrigada pela reunião, boa noite
+
+igor igor, [2026.12.06 20:59]
+Obrigada 🙏🏻
+```
+
