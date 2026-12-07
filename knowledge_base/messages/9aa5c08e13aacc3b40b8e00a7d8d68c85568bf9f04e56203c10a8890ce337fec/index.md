@@ -552,3 +552,98 @@ TIMI, [2026.12.05 21:52]
 [ Vídeo ]
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/d055f7f96eff76b39fa18242da43caf0878491ac758f910f9eb17740d6bf97fb.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/f5d6f681453b32e736a96de5cf62edbbe1ca3bf1dd3591f474a28e21aa1c5054.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/929ac0d0117056ee90466f81b1997b3c3099b6d15b7f8f727fc6b19ddabe5e63.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/145c5408cae35cc5704f289a6157fa65aecac5ddb88c2f5c14ea017e90dd021e.png)
+
+```text
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+```
+
