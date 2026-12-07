@@ -638,3 +638,34 @@ Sirlei Aparecida Silva, [2026.12.06 21:00]
 obrigada pela reunião Theodore  muito produtiva
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/f4a8e74320e8fc65ff3a62a3fbddc846f05277a2ef1e6617948d633c0bb84b2f.png)
+
+```text
+Santiago, [2026.12.06 21:00]
+Obrigado a todos pela vossa partilha, é fundamental para todos os presentes.
+
+Paula Duarte, [2026.12.06 21:00]
+Obrigada 🙏🏻
+
+Miguel, [2026.12.06 21:00]
+ok
+
+maria quintinhas, [2026.12.06 21:00]
+obrigada theodore boa noite
+
+Anaisa Clementina, [2026.12.06 21:00]
+Obrigado Theodore por mais uma reunião descontraída e esclarecedora
+
+Muller, [2026.12.06 21:00]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+```
+

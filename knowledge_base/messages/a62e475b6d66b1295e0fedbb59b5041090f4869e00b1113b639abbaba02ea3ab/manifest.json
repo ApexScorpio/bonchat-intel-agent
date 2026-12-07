@@ -9,11 +9,10 @@
     "complete": false,
     "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 19,
+    "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-06"
-    ],
-    "text_source": "bonchat_native_copy"
+    ]
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
@@ -138,6 +137,12 @@
       "file": "blocks/0f837b13c38ccf924550437e8829dec6f4c101abd059bdebc9603492d8216b9c.json",
       "raw_sha256": "d8cdacce2edd65eca12721725914ad41a820d5539556260b8df9245ab715aad7",
       "frame_hash": "2e2f03dfce37875a39745ca422855a764d731163f652287f76aa643c5a90ef22"
+    },
+    {
+      "block_id": "d2284c8373774211544f5883b6530a01d9b80aa456b58ac33c0d97afb43ff1c4",
+      "file": "blocks/d2284c8373774211544f5883b6530a01d9b80aa456b58ac33c0d97afb43ff1c4.json",
+      "raw_sha256": "b8990e4da69af3b03f50a06fd61078c3d1aa00c5d2044cf187fb81b7f1859cb3",
+      "frame_hash": "5fffafb2b9a618a190add1d33173600539b823ef12042c4d29ae12ab867a8b52"
     },
     {
       "block_id": "d2284c8373774211544f5883b6530a01d9b80aa456b58ac33c0d97afb43ff1c4",
