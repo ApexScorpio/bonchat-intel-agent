@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T07:36:42.221166",
+  "at": "2026-12-07T07:38:15.983712",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -88,7 +88,17 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "read_complete": false,
+      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "group_header_verified": true,
+      "scan_key": "d7024f0675b632f57e157777eee13471cff39bf842a9a3b42555c867d1d80468",
+      "frames": 162,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/d7024f0675b632f57e157777eee13471cff39bf842a9a3b42555c867d1d80468/index.md",
+      "remote_commit": "7d8c0b063bb4f91fc9f1d89b065a8dc4dceb71e8"
     }
   },
   "complete": false,
@@ -99,7 +109,8 @@
     "59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171",
     "3d0cff79a9cd16ce3da8638af21834ba48318834c0b115295120a26522a17752",
     "89b505ce92f5d16fe97d55655c9163f6d51a0bbb18bc1411254355d190c98796",
-    "9aa5c08e13aacc3b40b8e00a7d8d68c85568bf9f04e56203c10a8890ce337fec"
+    "9aa5c08e13aacc3b40b8e00a7d8d68c85568bf9f04e56203c10a8890ce337fec",
+    "d7024f0675b632f57e157777eee13471cff39bf842a9a3b42555c867d1d80468"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -374,16 +385,11 @@
       "captured_at": "2026-12-07T02:09:09.374559"
     },
     {
-      "scan_key": "d7024f0675b632f57e157777eee13471cff39bf842a9a3b42555c867d1d80468",
-      "channel": "TIMI--NO.08",
-      "frames": 157,
-      "captured_at": "2026-12-07T02:09:32.934558"
-    },
-    {
       "scan_key": "3a412eb9eae6a447f816737dd10b6f70707a2f4196832352f453f9a7e21e259c",
       "channel": "TIMI-68",
       "frames": 16,
       "captured_at": "2026-12-07T06:45:04.949577"
     }
-  ]
+  ],
+  "latest_native_commit": "7d8c0b063bb4f91fc9f1d89b065a8dc4dceb71e8"
 }
