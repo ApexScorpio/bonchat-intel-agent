@@ -1,0 +1,42 @@
+{
+  "raw_text": "Anaisa Clementina, [2026.12.04 00:33]\r\n@Aline  oi Aline como posso falar com voce\r\n\r\nMoura, [2026.12.04 00:42]\r\n[ Foto ]\r\n\r\nMoura, [2026.12.04 00:42]\r\nPagamento tecebido com sucesso",
+  "raw_sha256": "3cd33caad660392187ad76b4b436a300a63d4718a35c00c3fcb8aed21f30091b",
+  "native_headers": [
+    {
+      "author": "Anaisa Clementina",
+      "date": "2026-12-04",
+      "time": "00:33",
+      "offset": 0
+    },
+    {
+      "author": "Moura",
+      "date": "2026-12-04",
+      "time": "00:42",
+      "offset": 85
+    },
+    {
+      "author": "Moura",
+      "date": "2026-12-04",
+      "time": "00:42",
+      "offset": 124
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    662,
+    245
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:52:59.533203",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.322268899995834,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "d00c3efdd05c597f336a3f0b9f30564e0bf59da1d0269a51ee1679352fa1c7f6",
+  "block_id": "4ab2089c3e0d06959a875c2e65d65343e19a90e6980a445ec53309b2dc35d3ba",
+  "original_sha256": "57587e253f537899d576c99c4ff79c89134f2e7759e10acfe56a3c6bc389f0ff",
+  "context_image": "knowledge_base/assets/originals/57587e253f537899d576c99c4ff79c89134f2e7759e10acfe56a3c6bc389f0ff.png",
+  "context_image_kind": "conversation_screenshot"
+}

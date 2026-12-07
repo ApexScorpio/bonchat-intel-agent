@@ -1,0 +1,48 @@
+{
+  "raw_text": "Moura, [2026.12.04 00:42]\r\nPagamento tecebido com sucesso\r\n\r\nFerr.:, [2026.12.04 01:36]\r\nBao noite\r\n\r\nIon Ursu, [2026.12.04 02:29]\r\nMas  um  levantamento bem sucedido  Obrigada  TIMI\r\n\r\nIon Ursu, [2026.12.04 02:45]\r\n[ Foto ]",
+  "raw_sha256": "c001d3c9ee66b69f61958efdfd39ab29dcb630eb4b7c5f66ca3c681485a56f31",
+  "native_headers": [
+    {
+      "author": "Moura",
+      "date": "2026-12-04",
+      "time": "00:42",
+      "offset": 0
+    },
+    {
+      "author": "Ferr.:",
+      "date": "2026-12-04",
+      "time": "01:36",
+      "offset": 61
+    },
+    {
+      "author": "Ion Ursu",
+      "date": "2026-12-04",
+      "time": "02:29",
+      "offset": 102
+    },
+    {
+      "author": "Ion Ursu",
+      "date": "2026-12-04",
+      "time": "02:45",
+      "offset": 186
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    625,
+    192
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-07T03:52:23.571611",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.53273940004874,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+  "frame_hash": "ef93ce48f7c74956699f67149b05143f48d6325b43ca1dc107b28f91367ff6a6",
+  "block_id": "a47718f0e893d58980db13785427a7553c75e35722d317f3c27e43726e89a82c",
+  "original_sha256": "30d4fdc1c60a018fcebb64644e46c02ddeb245fdd6c885f0e97d23e1e3e0b260",
+  "context_image": "knowledge_base/assets/originals/30d4fdc1c60a018fcebb64644e46c02ddeb245fdd6c885f0e97d23e1e3e0b260.png",
+  "context_image_kind": "conversation_screenshot"
+}
