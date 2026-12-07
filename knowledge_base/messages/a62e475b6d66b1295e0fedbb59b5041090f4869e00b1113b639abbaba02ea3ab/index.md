@@ -6843,3 +6843,84 @@ Nuno Ferreira TIMI, [2026.12.06 17:30]
 [ Foto ]
 ```
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/43ec330dd570a779cd2181a8b08e49c41f2d294afa43c1f8cff5ac7b3e03e18e.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:55]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/6ebcc05d9a78aa5cdf4ae9c6c2c470310495bda3aa1bbd179f0a89342ea871a9.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:55]
+[ Vídeo ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/089c3c544499e7a57cf03ce6138e05d9dbf3791c3f49ba3ab53119b360573edb.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:33]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:33]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/4bb9b44b01927f318dadb8375a1e464f3f965023c26cb81d93539ad57170e385.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:33]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:33]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/6340982256683c0fcda5a1f71dcb0dd3dee6ad300dda3177ab708786d11e2c63.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:33]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:33]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+```
+
