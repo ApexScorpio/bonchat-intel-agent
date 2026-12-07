@@ -8550,3 +8550,93 @@ Vicente, [2026.12.05 15:30]
 [ Foto ]
 ```
 
+## Bloco 505
+
+[Imagem de contexto](../../assets/originals/6b0dfb9909649e09340838a42a72ba5a6f3930957006a74358d66cd9e3929444.png)
+
+```text
+maria quintinhas, [2026.12.05 15:20]
+[ Foto ]
+
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+```
+
+## Bloco 506
+
+[Imagem de contexto](../../assets/originals/a24272888eae14dd9d3d893afc40e8d2637c075229452ec554904c6df9bc3dbd.png)
+
+```text
+maria quintinhas, [2026.12.05 15:20]
+[ Foto ]
+
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+```
+
+## Bloco 507
+
+[Imagem de contexto](../../assets/originals/c8710db394befec05a7ae15f7184956e4a2cdff0e6dba55c25f1665f98b5899b.png)
+
+```text
+João, [2026.12.05 15:19]
+A compra do pacote de boas-vindas está concluída. 👍😊
+
+maria quintinhas, [2026.12.05 15:20]
+[ Foto ]
+
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+```
+
+## Bloco 508
+
+[Imagem de contexto](../../assets/originals/70d7d58411c39dfb3903c4a65c7669502327498485f44a849c047983e4d0fe3d.png)
+
+```text
+João, [2026.12.05 15:19]
+[ Foto ]
+
+João, [2026.12.05 15:19]
+A compra do pacote de boas-vindas está concluída. 👍😊
+
+maria quintinhas, [2026.12.05 15:20]
+[ Foto ]
+```
+
+## Bloco 509
+
+[Imagem de contexto](../../assets/originals/deaabce8f8b6c18bbca2a6bc4c726cf7c181c9dab4d07ca59ff4ab69c442e72b.png)
+
+```text
+João, [2026.12.05 15:19]
+[ Foto ]
+
+João, [2026.12.05 15:19]
+A compra do pacote de boas-vindas está concluída. 👍😊
+
+maria quintinhas, [2026.12.05 15:20]
+[ Foto ]
+```
+
+## Bloco 510
+
+[Imagem de contexto](../../assets/originals/4433ea8f5308eec665fb78dd0e9f1275626ea7974cc126355511382b0f41c487.png)
+
+```text
+João, [2026.12.05 15:19]
+[ Foto ]
+
+João, [2026.12.05 15:19]
+[ Foto ]
+
+João, [2026.12.05 15:19]
+A compra do pacote de boas-vindas está concluída. 👍😊
+
+maria quintinhas, [2026.12.05 15:20]
+[ Foto ]
+```
+
