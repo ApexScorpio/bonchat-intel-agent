@@ -2130,3 +2130,91 @@ Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã
 Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
 ```
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/9af5867e037494f70f82d8c76d99305dac80121b4de97a350e096cee562fab56.png)
+
+```text
+Mauro Silva, [2026.12.06 20:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:28]
+📌📌Atenção, parceiros:
+
+Tempo restante do pacote de boas-vindas para principiantes da loja TIMI: amanhã é o último dia.
+
+Os parceiros que já concluíram a compra podem partilhar e ajudar os membros da sua equipa a comprar o pacote de boas-vindas para principiantes; ao ajudar os membros da equipa a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/b750077a4dd448cb9ed81ef84a8ee70f08d8b99cff1d2b94f6d5ff3553da3692.png)
+
+```text
+Mauro Silva, [2026.12.06 20:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:28]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/297ede3c26a75d9adfc2e2bbfb4d84e6b87b4c13cf599ddcb6ea8a62bf8ab539.png)
+
+```text
+iris, [2026.12.06 20:00]
+[ Foto ]
+
+Mauro Silva, [2026.12.06 20:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:28]
+[ Foto ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/dd0804ba43ae1094b7bc4321387b4425cc2439d743ce3c821aa6b8067cb77cfd.png)
+
+```text
+iris, [2026.12.06 20:00]
+[ Foto ]
+
+Mauro Silva, [2026.12.06 20:20]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/aea510bd77142dbd3707c97810d4fc15a0a032bfb7f550d43fb099139de84070.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:53]
+[ Foto ]
+
+iris, [2026.12.06 20:00]
+[ Foto ]
+
+Mauro Silva, [2026.12.06 20:20]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/56c7f3bc159e43580f6f3dee78f5cca3b636f4b6157aabcb620d186c83ea73ff.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:53]
+[ Foto ]
+
+iris, [2026.12.06 20:00]
+[ Foto ]
+
+Mauro Silva, [2026.12.06 20:20]
+[ Foto ]
+```
+
