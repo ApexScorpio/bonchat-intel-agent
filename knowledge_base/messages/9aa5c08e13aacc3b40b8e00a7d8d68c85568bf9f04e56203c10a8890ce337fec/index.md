@@ -1151,3 +1151,168 @@ Endereço no Google: https://maps.app.goo.gl/XEzzVSHTotJ5H3nz5
 Região: Brasil
 ```
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/ced5dcfd167524ea4a3d43346136ee1a45bdb0c0fc2e775b3f6de29243e1dc3d.png)
+
+```text
+TIMI, [2026.12.05 20:24]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:24]
+R&C distribuidora de bebidas
+
+Nome: R&C distribuidora de bebidas TIMI-1042
+
+Endereço no Google: https://maps.app.goo.gl/faL6h14VR1vqdbEf7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Rafaela Miguel fotógrafa
+
+Nome: Rafaela Miguel fotógrafa/ TIMI N0.1063
+
+Endereço no Google: https://maps.app.goo.gl/5tDRUnugPrAV2yLD6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/f2e2d495dfbac9d3e0810a0f74d6d01030bd72c1e36d71cc489f45db3fd96866.png)
+
+```text
+TIMI, [2026.12.05 20:24]
+Barbearia NO.989
+
+Nome: Barbearia Du Ley - TIMI NO. 989
+
+Endereço no Google: https://share.google/9UzE0uX3gARLtGCps
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:24]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:24]
+R&C distribuidora de bebidas
+
+Nome: R&C distribuidora de bebidas TIMI-1042
+
+Endereço no Google: https://maps.app.goo.gl/faL6h14VR1vqdbEf7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:25]
+Rafaela Miguel fotógrafa
+
+Nome: Rafaela Miguel fotógrafa/ TIMI N0.1063
+
+Endereço no Google: https://maps.app.goo.gl/5tDRUnugPrAV2yLD6
+
+Região: Brasil
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/0b4c5f72d52c2b221486ce91111bdf69b8060909dda5b9376a15e87c7985030f.png)
+
+```text
+TIMI, [2026.12.05 20:24]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:24]
+Barbearia NO.989
+
+Nome: Barbearia Du Ley - TIMI NO. 989
+
+Endereço no Google: https://share.google/9UzE0uX3gARLtGCps
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:24]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:24]
+R&C distribuidora de bebidas
+
+Nome: R&C distribuidora de bebidas TIMI-1042
+
+Endereço no Google: https://maps.app.goo.gl/faL6h14VR1vqdbEf7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:25]
+[ Vídeo ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/e463612130b2be87cf1e064f91b5c7b6e7977911134add34ca9765088311609c.png)
+
+```text
+TIMI, [2026.12.05 20:23]
+Restaurante de fast food NO.1101
+
+Nome: cantinho dos sabores TIMI NO.1101
+
+Endereço no Google: https://maps.app.goo.gl/xM5KaSJzND3W1kMN7?g_st=aw
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:24]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:24]
+Barbearia NO.989
+
+Nome: Barbearia Du Ley - TIMI NO. 989
+
+Endereço no Google: https://share.google/9UzE0uX3gARLtGCps
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:24]
+[ Vídeo ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/c4bf281914722a52125d4eaa4d9f5b97b2bb0b8b4894aa21d42d8f0923e1e88e.png)
+
+```text
+TIMI, [2026.12.05 20:23]
+[ Foto ]
+
+TIMI, [2026.12.05 20:23]
+Restaurante de fast food NO.1101
+
+Nome: cantinho dos sabores TIMI NO.1101
+
+Endereço no Google: https://maps.app.goo.gl/xM5KaSJzND3W1kMN7?g_st=aw
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:24]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:24]
+Barbearia NO.989
+
+Nome: Barbearia Du Ley - TIMI NO. 989
+
+Endereço no Google: https://share.google/9UzE0uX3gARLtGCps
+
+Região: Brasil
+```
+
