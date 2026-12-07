@@ -1850,3 +1850,141 @@ TIMI Mall — Administrador, [2026.12.06 20:52]
 [ Foto ]
 ```
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/28f138ecc47560cb0e60865296e4e499df71d4593610aebfbd84ee6aae2d7078.png)
+
+```text
+Lopez, [2026.12.06 20:48]
+[ Arquivo : IMG_7148.jpg ]
+
+Lopez, [2026.12.06 20:48]
+Tenho este valor em análise. Como faço agora??
+
+TIMI Mall — Administrador, [2026.12.06 20:49]
+Por favor, não te preocupes. Se hoje comprares o pacote de boas-vindas para principiantes, ao fim de 5 dias poderás, tal como os outros parceiros, levantar os 138 USDT. Se quiseres comprar, agora posso ajudar-te.
+
+André, [2026.12.06 20:50]
+Posso comprar mais um pacote? O primeiro já venceu.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+Os produtos com benefícios da loja TIMI só podem ser comprados uma vez por pessoa. Se quiseres continuar a ganhar rendimento, podes consultar outros produtos, ou acompanhar as informações do grupo e aguardar o próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/15f9b84527d2eee3ea9a053e0b5032f2530917d7bc46bbc698c7e6dc2c5e9ee9.png)
+
+```text
+Matilde, [2026.12.06 20:46]
+Não precisas de te preocupar de forma alguma. Se ainda não compraste o pacote de boas-vindas para principiantes da loja, podes comprá-lo agora; ao fim de 5 dias, poderás levantar 138 USDT.
+
+Lopez, [2026.12.06 20:48]
+[ Arquivo : IMG_7148.jpg ]
+
+Lopez, [2026.12.06 20:48]
+Tenho este valor em análise. Como faço agora??
+
+TIMI Mall — Administrador, [2026.12.06 20:49]
+Por favor, não te preocupes. Se hoje comprares o pacote de boas-vindas para principiantes, ao fim de 5 dias poderás, tal como os outros parceiros, levantar os 138 USDT. Se quiseres comprar, agora posso ajudar-te.
+
+André, [2026.12.06 20:50]
+Posso comprar mais um pacote? O primeiro já venceu.
+
+TIMI Mall — Administrador, [2026.12.06 20:52]
+Os produtos com benefícios da loja TIMI só podem ser comprados uma vez por pessoa. Se quiseres continuar a ganhar rendimento, podes consultar outros produtos, ou acompanhar as informações do grupo e aguardar o próximo produto com benefícios.
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/73dd7e5037daa55ce8816ff580369773698c88df345d7cfc9610fe1b80180dfc.png)
+
+```text
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+
+Matilde, [2026.12.06 20:46]
+Não precisas de te preocupar de forma alguma. Se ainda não compraste o pacote de boas-vindas para principiantes da loja, podes comprá-lo agora; ao fim de 5 dias, poderás levantar 138 USDT.
+
+Lopez, [2026.12.06 20:48]
+[ Arquivo : IMG_7148.jpg ]
+
+Lopez, [2026.12.06 20:48]
+Tenho este valor em análise. Como faço agora??
+
+TIMI Mall — Administrador, [2026.12.06 20:49]
+Por favor, não te preocupes. Se hoje comprares o pacote de boas-vindas para principiantes, ao fim de 5 dias poderás, tal como os outros parceiros, levantar os 138 USDT. Se quiseres comprar, agora posso ajudar-te.
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/008674ac7c2f98ba3fc59346bf415b6091525dc7539f7f95c21e15ea68eb3964.png)
+
+```text
+Benvinda, [2026.12.06 20:40]
+Sempre estive a pensar: será que, ao investir 100 USDT, ao fim de 5 dias recebo mesmo 138 USDT?
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+
+Matilde, [2026.12.06 20:46]
+Não precisas de te preocupar de forma alguma. Se ainda não compraste o pacote de boas-vindas para principiantes da loja, podes comprá-lo agora; ao fim de 5 dias, poderás levantar 138 USDT.
+
+Lopez, [2026.12.06 20:48]
+[ Arquivo : IMG_7148.jpg ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/82d46c74b723c851df3cf14ace1931f86af9f7e4dba7e8ce4bddaa31fd3468bb.png)
+
+```text
+Ângelo, [2026.12.06 20:39]
+[ Vídeo ]
+
+Benvinda, [2026.12.06 20:40]
+Sempre estive a pensar: será que, ao investir 100 USDT, ao fim de 5 dias recebo mesmo 138 USDT?
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+
+Matilde, [2026.12.06 20:46]
+Não precisas de te preocupar de forma alguma. Se ainda não compraste o pacote de boas-vindas para principiantes da loja, podes comprá-lo agora; ao fim de 5 dias, poderás levantar 138 USDT.
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/ad25821d6b7d9fc63b40048c6043871438823bc4f5d16d61414f6950cb014e5c.png)
+
+```text
+Matilde, [2026.12.06 20:38]
+Podes ficar tranquilo: depois de comprares os produtos com benefícios da loja TIMI, quando chegar o prazo, receberás o capital e o rendimento, e podes levantar os fundos com tranquilidade.
+
+Ângelo, [2026.12.06 20:38]
+Claro muitos colegas já receberam
+
+Ângelo, [2026.12.06 20:39]
+[ Vídeo ]
+
+Benvinda, [2026.12.06 20:40]
+Sempre estive a pensar: será que, ao investir 100 USDT, ao fim de 5 dias recebo mesmo 138 USDT?
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+
+Ângelo, [2026.12.06 20:40]
+[ Vídeo ]
+```
+
