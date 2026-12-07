@@ -9911,3 +9911,90 @@ José Gonçalves, [2026.12.05 12:07]
 [ Foto ]
 ```
 
+## Bloco 589
+
+[Imagem de contexto](../../assets/originals/d193474190c97c410faae6fa66d315ff71e62f875aa4e4ef2fa32495370b2907.png)
+
+```text
+doces, [2026.12.05 12:04]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+Comprei o pacote de boas-vindas da TIMI MALL para os novos parceiros da equipa 😊
+
+José Gonçalves, [2026.12.05 12:07]
+[ Foto ]
+```
+
+## Bloco 590
+
+[Imagem de contexto](../../assets/originals/097951b9b3fc781fa213cdcbf355da0283aa772db93ae99df173ac3cb7402fff.png)
+
+```text
+doces, [2026.12.05 12:04]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+Comprei o pacote de boas-vindas da TIMI MALL para os novos parceiros da equipa 😊
+
+José Gonçalves, [2026.12.05 12:07]
+[ Foto ]
+```
+
+## Bloco 591
+
+[Imagem de contexto](../../assets/originals/b6eb9e60fae544cfad617ec171c9a8f539a3142a6a2d15562cd683df5e60c686.png)
+
+```text
+doces, [2026.12.05 12:04]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+```
+
+## Bloco 592
+
+[Imagem de contexto](../../assets/originals/71c0dce09a152cc65e0f8b08814fca02424019af439d7e57914d20d685e0e09f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+```
+
+## Bloco 593
+
+[Imagem de contexto](../../assets/originals/8d8e4562dd3ef1cefe35aef4021f2fff9074522bb4616fc0adfbc0daddf5e8a7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+```
+
+## Bloco 594
+
+[Imagem de contexto](../../assets/originals/12b779d75e25c264694661d368728e5c8ae0ad39f50bda93df7a0a37f7f1e9a7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 11:48]
+[ Foto ]
+
+doces, [2026.12.05 12:04]
+[ Foto ]
+```
+
