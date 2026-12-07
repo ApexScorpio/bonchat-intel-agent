@@ -4308,3 +4308,210 @@ Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em pres
 Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
 ```
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/eb0caa1b0b3569beb4a4857bba5e706b3d0d017f864843c73f72a15849ed8a9b.png)
+
+```text
+TIMI, [2026.12.02 14:42]
+[ Foto ]
+
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/9bd3e99ae90f42376b2ee7ec187d7847ee633330a6440a1495a411880a175dbe.png)
+
+```text
+TIMI, [2026.12.02 14:42]
+[ Foto ]
+
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/a113448f56bd347f8dfa300ec24256045a280ec2c8893fd13935060f1ad3bb5e.png)
+
+```text
+TIMI, [2026.12.02 14:35]
+Bem-vindos, parceiros, a trazer os vossos amigos ao Centro de Experiência para experimentarem pessoalmente as bicicletas partilhadas.
+
+Se levares 3 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 50 USDT.
+
+Se levares 5 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a receber recompensas.
+
+TIMI, [2026.12.02 14:42]
+[ Foto ]
+
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/29e8cd32e34976320220f33d573a359ce01ffedcfb5d82441cc6c73042dcb5eb.png)
+
+```text
+TIMI, [2026.12.02 14:35]
+Bem-vindos, parceiros, a trazer os vossos amigos ao Centro de Experiência para experimentarem pessoalmente as bicicletas partilhadas.
+
+Se levares 3 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 50 USDT.
+
+Se levares 5 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a receber recompensas.
+
+TIMI, [2026.12.02 14:42]
+[ Foto ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/5a7499b3d6e4a51aaa6ed1d659cf19dc2569b308a20c049539882b98410c69f6.png)
+
+```text
+TIMI, [2026.12.02 14:33]
+Caio barbearia
+
+Nome: Caio barbearia TIMI.NO 917
+
+Endereço no Google: https://maps.app.goo.gl/6E2DsRPNfKh3bfMQ9
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:35]
+Bem-vindos, parceiros, a trazer os vossos amigos ao Centro de Experiência para experimentarem pessoalmente as bicicletas partilhadas.
+
+Se levares 3 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 50 USDT.
+
+Se levares 5 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a receber recompensas.
+
+TIMI, [2026.12.02 14:42]
+[ Foto ]
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/614df67a3f6188fd6e48824f9eb1fdfc5966962a68e2254ab1ef0a5bea6b6338.png)
+
+```text
+TIMI, [2026.12.02 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:33]
+Caio barbearia
+
+Nome: Caio barbearia TIMI.NO 917
+
+Endereço no Google: https://maps.app.goo.gl/6E2DsRPNfKh3bfMQ9
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:35]
+Bem-vindos, parceiros, a trazer os vossos amigos ao Centro de Experiência para experimentarem pessoalmente as bicicletas partilhadas.
+
+Se levares 3 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 50 USDT.
+
+Se levares 5 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a receber recompensas.
+```
+
