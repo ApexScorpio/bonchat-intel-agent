@@ -6492,3 +6492,144 @@ Rui Santos, [2026.12.06 20:00]
 [ Foto ]
 ```
 
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/1d20d440d18ef0915b99ac1abee1571cbcc9f72fe7327d7ac8367309b3fd6775.png)
+
+```text
+Ana Silva, [2026.12.06 19:59]
+boa noite
+
+Coelho, [2026.12.06 20:00]
+Boa Noite
+
+Nataliya Voroshylova, [2026.12.06 20:00]
+Estamos à espera a reunião
+
+Mónica Pinheiro, [2026.12.06 20:00]
+boa noite presente da reunião
+
+Tiago Ferreira, [2026.12.06 20:00]
+boa noite
+
+Paulo, [2026.12.06 20:00]
+boa noite
+
+Pedro Santos, [2026.12.06 20:00]
+Olá
+
+F.lopes, [2026.12.06 20:00]
+boa noite
+
+Marcia, [2026.12.06 20:00]
+Boa noite
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/047237caa1ae2e1e14405a61f557e7f9a94a01c0766739e779e9eca1cde28b25.png)
+
+```text
+eunice, [2026.12.06 19:59]
+Boa noite
+
+guerreirofrancisco77@gmail.com, [2026.12.06 19:59]
+Boa noite
+
+Mariana Santos, [2026.12.06 19:59]
+Boa noite
+
+Sandro, [2026.12.06 19:59]
+Boa noite
+
+Sónia Santos, [2026.12.06 19:59]
+boa noite
+
+Dinis, [2026.12.06 19:59]
+boa noite presente
+
+Ana Silva, [2026.12.06 19:59]
+boa noite
+
+Coelho, [2026.12.06 20:00]
+Boa Noite
+
+Nataliya Voroshylova, [2026.12.06 20:00]
+Estamos à espera a reunião
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/9410dee6942c23bedb567ebe0b3b2345bb277b0a4b2dd9793a4d0a85506ab319.png)
+
+```text
+Diamantino, [2026.12.06 19:57]
+Boa noite
+
+Micaela, [2026.12.06 19:57]
+presente
+
+Paulo, [2026.12.06 19:58]
+presente
+
+Santiago, [2026.12.06 19:58]
+Boa noite
+
+Alis, [2026.12.06 19:58]
+Boa noite a todos
+
+Marisa, [2026.12.06 19:58]
+Boa Noite!
+
+eunice, [2026.12.06 19:59]
+Boa noite
+
+guerreirofrancisco77@gmail.com, [2026.12.06 19:59]
+Boa noite
+
+Mariana Santos, [2026.12.06 19:59]
+Boa noite
+
+Sandro, [2026.12.06 19:59]
+Boa noite
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/cdada21f28d2a3b1bfce4d52f853d3e59f86611331b67c5a78d12b7144b6ff01.png)
+
+```text
+heliodoro, [2026.12.06 19:54]
+boa noite
+
+C Abreu, [2026.12.06 19:55]
+boa noite
+
+Mimi, [2026.12.06 19:55]
+olá a todps
+
+CordeiroElizeu, [2026.12.06 19:55]
+Boa noite
+
+Aliona, [2026.12.06 19:55]
+Boa noite á todos
+
+maria quintinhas, [2026.12.06 19:56]
+presente pra reunião
+
+RBP, [2026.12.06 19:56]
+Boa noite
+
+Diamantino, [2026.12.06 19:57]
+Boa noite
+
+Micaela, [2026.12.06 19:57]
+presente
+
+Paulo, [2026.12.06 19:58]
+presente
+
+Santiago, [2026.12.06 19:58]
+Boa noite
+```
+
