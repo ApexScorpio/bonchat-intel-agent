@@ -6443,3 +6443,127 @@ Francisco, [2026.12.05 21:37]
 [ Foto ]
 ```
 
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/7cc3f8318b7678746ec5ac8408f1ce8c6b0222d1f9263be6d6cc9cbb0d406576.png)
+
+```text
+Leonor, [2026.12.05 21:25]
+Hoje comprei o pacote de boas-vindas para os novos parceiros da equipa.
+
+Nuno, [2026.12.05 21:32]
+boas
+da para fazer saques em usdc?
+
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+Nuno, [2026.12.05 21:36]
+mas pode ser em usdc?
+
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/1fd6845e4476e1a674d73bd43e23f7aa643d69d25270939d69564f0a84760018.png)
+
+```text
+Leonor, [2026.12.05 21:25]
+[ Foto ]
+
+Leonor, [2026.12.05 21:25]
+Hoje comprei o pacote de boas-vindas para os novos parceiros da equipa.
+
+Nuno, [2026.12.05 21:32]
+boas
+da para fazer saques em usdc?
+
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+Nuno, [2026.12.05 21:36]
+mas pode ser em usdc?
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/20ac471684cdeca1101a26d5cef51f57c1e73d5a033c44c458a1208084a7958a.png)
+
+```text
+Leonor, [2026.12.05 21:25]
+[ Foto ]
+
+Leonor, [2026.12.05 21:25]
+Hoje comprei o pacote de boas-vindas para os novos parceiros da equipa.
+
+Nuno, [2026.12.05 21:32]
+boas
+da para fazer saques em usdc?
+
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/149c1c2995645f8a11815cd3453dee84e7ece216d3d21be8c581ff82719aa81e.png)
+
+```text
+Leonor, [2026.12.05 21:03]
+[ Foto ]
+
+Marthania, [2026.12.05 21:05]
+Boa noite,aos fins de semana não se pode levantar os fundos do investimento?
+
+Leonor, [2026.12.05 21:25]
+[ Foto ]
+
+Leonor, [2026.12.05 21:25]
+Hoje comprei o pacote de boas-vindas para os novos parceiros da equipa.
+
+Nuno, [2026.12.05 21:32]
+boas
+da para fazer saques em usdc?
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/1593fd7229b32f212ee4f8ea92f9ec7f2fa318231f60700230cdd025142ba78e.png)
+
+```text
+Leonor, [2026.12.05 21:03]
+[ Foto ]
+
+Marthania, [2026.12.05 21:05]
+Boa noite,aos fins de semana não se pode levantar os fundos do investimento?
+
+Leonor, [2026.12.05 21:25]
+[ Foto ]
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/dd9e9a057a634e28c6469734caeaaa5c84e1511a71ce6886d6d3c65bc6496e8b.png)
+
+```text
+Leonor, [2026.12.05 21:03]
+[ Foto ]
+
+Marthania, [2026.12.05 21:05]
+Boa noite,aos fins de semana não se pode levantar os fundos do investimento?
+
+Leonor, [2026.12.05 21:25]
+[ Foto ]
+```
+
