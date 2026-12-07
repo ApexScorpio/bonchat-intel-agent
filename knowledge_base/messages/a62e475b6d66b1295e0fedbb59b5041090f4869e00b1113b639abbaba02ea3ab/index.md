@@ -7412,3 +7412,168 @@ Obrigado, Theodore, pelo reembolso do jantar de ontem! 👍👍👍
 Vamos continuar a investir na nossa equipa! 🤝
 ```
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/fe61ab7784d66604d0ccc62f6a658b17576b1df148a51dbfd68d78f36f6d4bf9.png)
+
+```text
+JE Castanheira, [2026.12.06 12:53]
+[ Foto ]
+
+JE Castanheira, [2026.12.06 12:53]
+Na noite de ontem, organizei uma formação presencial seguida de um jantar de equipa.
+
+Quero reforçar a importância destes momentos presenciais, porque surgem dúvidas e situações que julgávamos estar bem esclarecidas, mas que, para os parceiros mais novos, nem sempre são assim tão claras!
+
+Ao partilharmos experiências, conseguimos ajudar-nos mutuamente. Um dos nossos parceiros, por exemplo, já decidiu atualizar o seu equipamento para T4, também ajudamos a compreender melhor o funcionamento do TIMI MALL. 
+
+Durante o jantar, a mãe de uma parceira, que inicialmente apenas acompanhava a filha neste percurso, ficou também a conhecer melhor a TIMI. Vai agora ponderar seriamente aderir, não só para desenvolver o seu próprio percurso, mas também para apoiar a filha e, juntas, terem a oportunidade de gerar rendimentos.
+
+É por isto que a presença é tão importante!
+
+As mensagens ajudam, mas não resolvem tudo. Há dúvidas que só conseguimos esclarecer pessoalmente, através da partilha de experiências, do diálogo e do convívio.
+
+Por isso, desafiem o vosso gestor a ajudar-vos a organizar uma formação presencial seguida de um jantar de equipa, ou tomem a iniciativa junto do vosso superior e façam acontecer!
+
+O gestor poderá apoiar-vos nas despesas do jantar. É uma excelente oportunidade para fortalecer o espírito de equipa, criar proximidade e esclarecer situações que, por vezes, nem sabíamos que ainda existiam.
+
+Uma equipa mais esclarecida é uma equipa mais forte, mais confiante e com maior capacidade de crescer! 
+
+Obrigado, Theodore, pelo reembolso do jantar de ontem! 👍👍👍
+
+Vamos continuar a investir na nossa equipa! 🤝
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/821f78f00992df921657508c99c25b5217d0ff679f571473a1170a51e63fcb7f.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 12:13]
+Concordo
+
+Nataliya Voroshylova, [2026.12.06 12:14]
+Bom dia
+E boa fim de semana 
+Vamos trabalhar juntos
+
+JE Castanheira, [2026.12.06 12:53]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/68b0659786b6304ded5730af06cc048cf8fa70c8d514ace29e054ee5b88b25b0.png)
+
+```text
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+Nataliya Voroshylova, [2026.12.06 12:13]
+Concordo
+
+Nataliya Voroshylova, [2026.12.06 12:14]
+Bom dia
+E boa fim de semana 
+Vamos trabalhar juntos
+
+JE Castanheira, [2026.12.06 12:53]
+[ Foto ]
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/5ce336728a2794e072f4fade13192a18f44d6702af24f7aa48599c5e347aefb7.png)
+
+```text
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+Nataliya Voroshylova, [2026.12.06 12:13]
+Concordo
+
+Nataliya Voroshylova, [2026.12.06 12:14]
+Bom dia
+E boa fim de semana 
+Vamos trabalhar juntos
+
+JE Castanheira, [2026.12.06 12:53]
+[ Foto ]
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/b329c2b462cd2536187a2e079847a749b680fba047f93cbbe481998dc8145b3e.png)
+
+```text
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+Nataliya Voroshylova, [2026.12.06 12:13]
+Concordo
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/99868a0d4419a73316af8a135094c613e39375e9c2eaefe6848ec1cc0d382beb.png)
+
+```text
+Liliana, [2026.12.05 23:49]
+Eu não estive lá foram parceiras da minha equipa que estiveram.
+
+Ferr.:, [2026.12.06 00:01]
+Ok
+
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+```
+
