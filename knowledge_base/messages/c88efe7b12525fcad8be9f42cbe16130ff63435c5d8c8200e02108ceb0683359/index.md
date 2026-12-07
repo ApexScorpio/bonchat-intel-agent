@@ -2287,3 +2287,102 @@ TIMI Mall — Administrador, [2026.12.06 19:53]
 [ Foto ]
 ```
 
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/eb0d397ffee2118338d114a336e7804823ac231df5ca03bce32cef7a2d1df354.png)
+
+```text
+So, [2026.12.06 19:35]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+Compra do pacote de boas-vindas do novo parceiro concluída. 😊👍
+
+Santos, [2026.12.06 19:36]
+Onde pega a senha do pacote de boas vindas?
+
+isabelle, [2026.12.06 19:50]
+bonsoir nsoir
+
+Inês, [2026.12.06 19:51]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/20599b74f37cdade00101d2c8950419ddb45a41bef9ae19dd3de085d309009fa.png)
+
+```text
+So, [2026.12.06 19:35]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+Compra do pacote de boas-vindas do novo parceiro concluída. 😊👍
+
+Santos, [2026.12.06 19:36]
+Onde pega a senha do pacote de boas vindas?
+
+isabelle, [2026.12.06 19:50]
+bonsoir nsoir
+
+Inês, [2026.12.06 19:51]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/84df46335ac2c2eca18f44b47e9cd682f15beda6be0db3fd4779c0a9208b0e69.png)
+
+```text
+So, [2026.12.06 19:35]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+Compra do pacote de boas-vindas do novo parceiro concluída. 😊👍
+
+Santos, [2026.12.06 19:36]
+Onde pega a senha do pacote de boas vindas?
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/711aa89181ad2c62cd3db703f3b8fc0dd849ae98851b202dad94a54d1fa7a62f.png)
+
+```text
+So, [2026.12.06 19:35]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/efc5b4ae596089e1fe3b002a85cadebb6fc64c883b531de62435c5d78256b35e.png)
+
+```text
+Mary B., [2026.12.06 19:25]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/32ecf266cff70525046f5aba2179efc78e58b765fb7778fc9986b12dc2151166.png)
+
+```text
+Mary B., [2026.12.06 19:25]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+[ Foto ]
+```
+
