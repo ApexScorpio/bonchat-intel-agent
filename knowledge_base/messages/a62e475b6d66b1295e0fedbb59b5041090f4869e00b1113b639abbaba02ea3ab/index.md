@@ -4024,3 +4024,134 @@ Santiago, [2026.12.06 20:35]
 Acompanhamento diário de toda a informação atual e vigor na empresa.
 ```
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/7f3066e59cc57f6c30603ead4f0521b62a2765632ac371b2b62b1eb70c7381af.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 20:35]
+E ajudo
+
+Tania Martins, [2026.12.06 20:35]
+já fizemos concurso só da nossa equipa... atividades para todos ganharem
+
+Neuza Alexandra, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+TIMI-405-Estetica, [2026.12.06 20:35]
+Ok
+
+Marisa, [2026.12.06 20:35]
+Os empréstimos vão ser sem dúvida uma mais valia em vários pontos.
+
+Osvaldo Neto, [2026.12.06 20:35]
+A motivação vem com uma formação de uma boa equipe e sempre dando informações que mostre o resultado a frente.
+
+Anaisa Clementina, [2026.12.06 20:35]
+para que a minha equipa nunca esteja totalmente parada
+
+Merlo, [2026.12.06 20:35]
+Mostrar que deu certo, e se for alguém próximo até emprestar esse 100 de experiência. Para eles terem confiança no produto e em nós
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/b0164e2707e7c5d928d8659dc6c9ec783011575c2792bca9ead491ab376fbb34.png)
+
+```text
+Theodore, [2026.12.06 20:34]
+Não respondas "OK".
+
+Preciosa Correia, [2026.12.06 20:34]
+procurando novos membros , oferecendo ajuda e muita informação sobre a empresa , mostrando os melhores resultados
+
+Anaisa Clementina, [2026.12.06 20:34]
+no meu caso mesmo no meu meio nao ter mais ninguém assim direto para apresentar eu incentivo os meus membros diretos a apresentar a mais alguem
+
+RBP, [2026.12.06 20:34]
+Motivar e demonstrar os meus próprios ganhos
+
+Svetlana Percic, [2026.12.06 20:35]
+É muito importante ter 2-3 membro na equipa ativos e ajudar esses membros
+
+Nuno Ferreira TIMI, [2026.12.06 20:35]
+E ajudo
+
+Tania Martins, [2026.12.06 20:35]
+já fizemos concurso só da nossa equipa... atividades para todos ganharem
+
+Neuza Alexandra, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+TIMI-405-Estetica, [2026.12.06 20:35]
+Ok
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/a170b02ebcc69b03a614d728f3418662889ed4797e85fea901115d2b40e9390f.png)
+
+```text
+D. Reis, [2026.12.06 20:34]
+Não. Simplesmente as pessoas não tem montante disponível e tem receio de perder o investimento
+Apesar dos ganhos que mostramos
+
+Andréia Sousa, [2026.12.06 20:34]
+Ok
+
+Sónia Santos, [2026.12.06 20:34]
+ten de haver motivação
+
+Santiago, [2026.12.06 20:34]
+Apresentando todas as promoções em vigor na empresa. Ajudando financeiramente alguns deles.
+
+Nuno Ferreira TIMI, [2026.12.06 20:34]
+Eu também dou formação
+
+Theodore, [2026.12.06 20:34]
+Não respondas "OK".
+
+Preciosa Correia, [2026.12.06 20:34]
+procurando novos membros , oferecendo ajuda e muita informação sobre a empresa , mostrando os melhores resultados
+
+Anaisa Clementina, [2026.12.06 20:34]
+no meu caso mesmo no meu meio nao ter mais ninguém assim direto para apresentar eu incentivo os meus membros diretos a apresentar a mais alguem
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/be5dded81b08a776ee4179f3f587b3689ff5790800d9d731e41b686ab8efd81b.png)
+
+```text
+Tania Martins, [2026.12.06 20:34]
+formações, cafés individuais para poder ver individualmente a dificuldade de cada um, passar as informações diárias...
+
+Silvia Marjineanu, [2026.12.06 20:34]
+ok
+
+Svitlana, [2026.12.06 20:34]
+ok
+
+F.lopes, [2026.12.06 20:34]
+ok
+
+Neuza Alexandra, [2026.12.06 20:34]
+ok
+
+Rhayssa, [2026.12.06 20:34]
+Ok
+
+D. Reis, [2026.12.06 20:34]
+Não. Simplesmente as pessoas não tem montante disponível e tem receio de perder o investimento
+Apesar dos ganhos que mostramos
+
+Andréia Sousa, [2026.12.06 20:34]
+Ok
+
+Sónia Santos, [2026.12.06 20:34]
+ten de haver motivação
+
+Santiago, [2026.12.06 20:34]
+Apresentando todas as promoções em vigor na empresa. Ajudando financeiramente alguns deles.
+```
+
