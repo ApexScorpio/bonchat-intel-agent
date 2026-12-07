@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "channel": "TIMI Mall",
+  "collector_version": 4,
+  "purpose": null,
+  "captured_at": "2026-12-07T01:18:19.535751",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-06"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "d709a20b28a5aceb64fb0566ea8d68071e25052a82c4be06cba8fb942a8d7fa8",
+      "file": "blocks/d709a20b28a5aceb64fb0566ea8d68071e25052a82c4be06cba8fb942a8d7fa8.json",
+      "raw_sha256": "9b7e4e2228c370a6a07a8df67f9bc83536ed79cc63a9a50a1602357d6f11283a",
+      "frame_hash": "6cc2d4491e06d407c1750bd14d7927dc9eb631aae7d2a5aca7c72a880481b201"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "6cc2d4491e06d407c1750bd14d7927dc9eb631aae7d2a5aca7c72a880481b201",
+      "original_sha256": "2262f7b7b9747ce5b7f6234f80a9259d13b5b4ea1ba4b52ce1d497e9f4ea9766",
+      "image": "knowledge_base/assets/originals/2262f7b7b9747ce5b7f6234f80a9259d13b5b4ea1ba4b52ce1d497e9f4ea9766.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "native_errors": []
+}
