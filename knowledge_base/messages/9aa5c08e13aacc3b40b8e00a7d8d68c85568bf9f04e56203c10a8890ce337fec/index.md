@@ -2737,3 +2737,99 @@ TIMI, [2026.12.04 11:50]
 [ Vídeo ]
 ```
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/73c499c3942e1565b4a43d639df8b11484f5c6fe0e7b0418e8d39b5085ce0bf7.png)
+
+```text
+TIMI, [2026.12.04 11:20]
+[ Arquivo : Reunião 211_20261202_214102_008--008.pdf ]
+
+TIMI, [2026.12.04 11:22]
+👏👏👏Este é o conteúdo da reunião do diretor-geral Jonathan de 2 de dezembro. Esperamos que todos os parceiros o descarreguem e guardem, e partilhem o conteúdo com os outros membros da equipa.
+
+TIMI, [2026.12.04 11:23]
+[ Arquivo : Manual OKX - TIMI.pdf ]
+
+TIMI, [2026.12.04 11:24]
+🌟🌟Tutorial para converter moeda brasileira em USDC e depositar na aplicação TIMI.🌟🌟
+
+TIMI, [2026.12.04 11:48]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:49]
+📌📌📌Tutorial para associar um cartão bancário à conta OKX.
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/4b51dc87bd4476a58da7d5e0ea740f76ef1f62dfed993e59a1409503c1d6b8b7.png)
+
+```text
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+
+TIMI, [2026.12.04 11:20]
+[ Arquivo : Reunião 211_20261202_214102_008--008.pdf ]
+
+TIMI, [2026.12.04 11:22]
+👏👏👏Este é o conteúdo da reunião do diretor-geral Jonathan de 2 de dezembro. Esperamos que todos os parceiros o descarreguem e guardem, e partilhem o conteúdo com os outros membros da equipa.
+
+TIMI, [2026.12.04 11:23]
+[ Arquivo : Manual OKX - TIMI.pdf ]
+
+TIMI, [2026.12.04 11:24]
+🌟🌟Tutorial para converter moeda brasileira em USDC e depositar na aplicação TIMI.🌟🌟
+
+TIMI, [2026.12.04 11:48]
+[ Vídeo ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/043950c05b95bee008b5bdff788d9fe507b9ae6fcabee0daebbfdb8a8844ecd3.png)
+
+```text
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+
+TIMI, [2026.12.04 11:20]
+[ Arquivo : Reunião 211_20261202_214102_008--008.pdf ]
+
+TIMI, [2026.12.04 11:22]
+👏👏👏Este é o conteúdo da reunião do diretor-geral Jonathan de 2 de dezembro. Esperamos que todos os parceiros o descarreguem e guardem, e partilhem o conteúdo com os outros membros da equipa.
+
+TIMI, [2026.12.04 11:23]
+[ Arquivo : Manual OKX - TIMI.pdf ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/06cfe90fc3123e5b8184c78498d082b3c7b659b1fd3c7ad9c99d6c0ab4caa677.png)
+
+```text
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+
+TIMI, [2026.12.04 11:20]
+[ Arquivo : Reunião 211_20261202_214102_008--008.pdf ]
+
+TIMI, [2026.12.04 11:22]
+👏👏👏Este é o conteúdo da reunião do diretor-geral Jonathan de 2 de dezembro. Esperamos que todos os parceiros o descarreguem e guardem, e partilhem o conteúdo com os outros membros da equipa.
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/de595486ada778c94164ec90215764b7de5b31d8032b4cb90210ec2e6aaf6987.png)
+
+```text
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+```
+
