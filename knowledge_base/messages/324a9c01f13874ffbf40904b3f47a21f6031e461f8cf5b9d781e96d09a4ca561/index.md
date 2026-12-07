@@ -9221,3 +9221,90 @@ Lucena, [2026.12.04 13:55]
 [ Foto ]
 ```
 
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/adbb3a7dc8778536608e06b23f56ee0c5ebde361ce53cf2a0d36c7b47808a33d.png)
+
+```text
+Mazim, [2026.12.04 13:49]
+[ Foto ]
+
+Maria Santos, [2026.12.04 13:53]
+Olá a todos! Sou a Maria.
+
+Hoje, consegui ajudar a minha colega de equipa Ildo a alcançar a promoção a Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Lucena, [2026.12.04 13:55]
+[ Foto ]
+```
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/9b5b81a5254550f2faedcd2abc7aa397025459d0e848be37e0854d8d4271b807.png)
+
+```text
+Mazim, [2026.12.04 13:49]
+[ Foto ]
+
+Maria Santos, [2026.12.04 13:53]
+Olá a todos! Sou a Maria.
+
+Hoje, consegui ajudar a minha colega de equipa Ildo a alcançar a promoção a Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Lucena, [2026.12.04 13:55]
+[ Foto ]
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/b255e4b59a00010f413d47e682f1201482d94882ceebd9e27b12329988ebe6bc.png)
+
+```text
+Eduardo Pita, [2026.12.04 13:40]
+[ Foto ]
+
+Mazim, [2026.12.04 13:49]
+[ Foto ]
+
+Maria Santos, [2026.12.04 13:53]
+Olá a todos! Sou a Maria.
+
+Hoje, consegui ajudar a minha colega de equipa Ildo a alcançar a promoção a Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/6e7c36d9d8ed4755ad12d838b740f85c9d84128335d1dfd0cfd49347675a5ef1.png)
+
+```text
+Eduardo Pita, [2026.12.04 13:40]
+[ Foto ]
+
+Mazim, [2026.12.04 13:49]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/158e04f25dd91c7f28641bf78ad23e9655ccd3bca75036876252252849e5be1b.png)
+
+```text
+Eduardo Pita, [2026.12.04 13:38]
+[ Foto ]
+
+Eduardo Pita, [2026.12.04 13:40]
+Mais um levantamento bem sucedido. Obrigado Theodore e obrigado à TIMI.
+
+Eduardo Pita, [2026.12.04 13:40]
+[ Foto ]
+
+Mazim, [2026.12.04 13:49]
+[ Foto ]
+```
+
