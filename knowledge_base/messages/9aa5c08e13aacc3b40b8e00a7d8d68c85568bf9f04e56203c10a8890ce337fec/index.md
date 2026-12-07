@@ -2404,3 +2404,86 @@ TIMI, [2026.12.04 14:18]
 [ Vídeo ]
 ```
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/a14d5a7b0214d77dc7808de616142e55fd3c82e8d6acfd4a7eb9223eb48ddfa5.png)
+
+```text
+TIMI, [2026.12.04 12:28]
+[ Foto ]
+
+TIMI, [2026.12.04 12:29]
+💐💐💐Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+TIMI, [2026.12.04 13:47]
+[ Vídeo ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/f65a9d7b93a1572b904dcafe4f4187b9afc6656171703e046805905aadeed068.png)
+
+```text
+TIMI, [2026.12.04 12:20]
+🎉🎉Cada registo de crédito é um testemunho do esforço. Por favor, entrem atempadamente na conta TIMI, verifiquem o saldo da vossa conta e o histórico de levantamentos, e confirmem a chegada dos fundos. Partilhem uma captura de ecrã.
+
+TIMI, [2026.12.04 12:28]
+[ Foto ]
+
+TIMI, [2026.12.04 12:29]
+💐💐💐Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/8057901df7bcf223df7d83b88aea4efc1a1d82a3f2e0ad61a7c7f2520af081e0.png)
+
+```text
+TIMI, [2026.12.04 12:20]
+[ Foto ]
+
+TIMI, [2026.12.04 12:20]
+🎉🎉Cada registo de crédito é um testemunho do esforço. Por favor, entrem atempadamente na conta TIMI, verifiquem o saldo da vossa conta e o histórico de levantamentos, e confirmem a chegada dos fundos. Partilhem uma captura de ecrã.
+
+TIMI, [2026.12.04 12:28]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/519dc877ca8a6807dc948db48425b0a97bff20db9ccf4a57e633b8476bc5c8f4.png)
+
+```text
+TIMI, [2026.12.04 12:20]
+[ Foto ]
+
+TIMI, [2026.12.04 12:20]
+🎉🎉Cada registo de crédito é um testemunho do esforço. Por favor, entrem atempadamente na conta TIMI, verifiquem o saldo da vossa conta e o histórico de levantamentos, e confirmem a chegada dos fundos. Partilhem uma captura de ecrã.
+
+TIMI, [2026.12.04 12:28]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/001edecfaca82b15bb0c89b76397919b54ee9fd267a186fa77ee20dadf198e94.png)
+
+```text
+TIMI, [2026.12.04 12:20]
+[ Foto ]
+
+TIMI, [2026.12.04 12:20]
+🎉🎉Cada registo de crédito é um testemunho do esforço. Por favor, entrem atempadamente na conta TIMI, verifiquem o saldo da vossa conta e o histórico de levantamentos, e confirmem a chegada dos fundos. Partilhem uma captura de ecrã.
+
+TIMI, [2026.12.04 12:28]
+[ Foto ]
+```
+
