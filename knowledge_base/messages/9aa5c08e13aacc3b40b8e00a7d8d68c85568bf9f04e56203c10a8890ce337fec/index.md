@@ -4081,3 +4081,230 @@ TIMI--NO.08, [2026.12.02 19:27]
 [ Vídeo ]
 ```
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/3ffd53eddb1ba4aae55aa92fcebbb5b5bd4b55ac64164587c4a47379f4e5cc94.png)
+
+```text
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+TIMI, [2026.12.02 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:56]
+🚀🚀A atividade "Abrir o Envelope para Ganhar Recompensas em Dinheiro" do Centro de Experiência TIMI está a decorrer com grande entusiasmo!
+
+Por favor, participem ativamente e transmitam atempadamente a informação da atividade aos membros da equipa, convidando mais parceiros a experimentar e a ganhar juntos! 💰
+
+TIMI, [2026.12.02 16:53]
+[ Vídeo ]
+
+TIMI, [2026.12.02 16:53]
+Hamburgueria
+
+Nome: Space Burguer Hamburgueria - TIMI-NO.971
+
+Endereço no Google: https://maps.app.goo.gl/4ULGAksj8Zdaav8r9
+
+Região: Brasil
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/8c0a80ce305eb34905b9e5affe3773529c2c42f2dd27e7578fba324868071c9a.png)
+
+```text
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+TIMI, [2026.12.02 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:56]
+🚀🚀A atividade "Abrir o Envelope para Ganhar Recompensas em Dinheiro" do Centro de Experiência TIMI está a decorrer com grande entusiasmo!
+
+Por favor, participem ativamente e transmitam atempadamente a informação da atividade aos membros da equipa, convidando mais parceiros a experimentar e a ganhar juntos! 💰
+
+TIMI, [2026.12.02 16:53]
+[ Vídeo ]
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/f89b483c713d66a2a5fa3344c9b567b9d05a8900079256a68f00e06a4314cb35.png)
+
+```text
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+TIMI, [2026.12.02 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:56]
+🚀🚀A atividade "Abrir o Envelope para Ganhar Recompensas em Dinheiro" do Centro de Experiência TIMI está a decorrer com grande entusiasmo!
+
+Por favor, participem ativamente e transmitam atempadamente a informação da atividade aos membros da equipa, convidando mais parceiros a experimentar e a ganhar juntos! 💰
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/3b8735b73a6ff984bbae1915fcc63eec8a0c5a7af98bba654da7e06ea312fb5b.png)
+
+```text
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+TIMI, [2026.12.02 14:55]
+[ Vídeo ]
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/420d11b2ac3715f3ab7c15270da4809f532292b05e69ccda747e2ae690e3aff7.png)
+
+```text
+TIMI, [2026.12.02 14:42]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
