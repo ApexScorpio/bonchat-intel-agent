@@ -3928,3 +3928,156 @@ Através da comunicação presencial da equipa, da partilha de experiências e d
 Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
 ```
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/857b84724ba29ba8cad95c2f529bf5dfd0e07f9605d4f04cf8f683989092dc0d.png)
+
+```text
+TIMI, [2026.12.02 21:59]
+Loja de roupa
+
+Nome: Outlet Fashion - TIMI-NO.1071
+
+Endereço no Google: https://maps.app.goo.gl/NaYZuvpfKydBZ8Hq9
+
+Região: Brasil
+
+TIMI, [2026.12.02 22:36]
+[ Foto ]
+
+TIMI, [2026.12.02 22:36]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/c3c46420b1481d874aa9d584ab4e4b9177f9dbda409150eb32358b31ff05c231.png)
+
+```text
+TIMI, [2026.12.02 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.02 21:59]
+Loja de roupa
+
+Nome: Outlet Fashion - TIMI-NO.1071
+
+Endereço no Google: https://maps.app.goo.gl/NaYZuvpfKydBZ8Hq9
+
+Região: Brasil
+
+TIMI, [2026.12.02 22:36]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/97a70e6826081f2431025f8a5393ab74254249fd0b982766cb2bf9d98abe95fb.png)
+
+```text
+TIMI--NO.08, [2026.12.02 19:27]
+[ Vídeo ]
+
+TIMI, [2026.12.02 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.02 21:59]
+Loja de roupa
+
+Nome: Outlet Fashion - TIMI-NO.1071
+
+Endereço no Google: https://maps.app.goo.gl/NaYZuvpfKydBZ8Hq9
+
+Região: Brasil
+
+TIMI, [2026.12.02 22:36]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/33570fcadd4a4ea94c6d52f02b432ea9dd70ba3029a725090f5b11b43eddc187.png)
+
+```text
+TIMI, [2026.12.02 16:53]
+Hamburgueria
+
+Nome: Space Burguer Hamburgueria - TIMI-NO.971
+
+Endereço no Google: https://maps.app.goo.gl/4ULGAksj8Zdaav8r9
+
+Região: Brasil
+
+TIMI--NO.08, [2026.12.02 19:27]
+[ Vídeo ]
+
+TIMI, [2026.12.02 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.02 21:59]
+Loja de roupa
+
+Nome: Outlet Fashion - TIMI-NO.1071
+
+Endereço no Google: https://maps.app.goo.gl/NaYZuvpfKydBZ8Hq9
+
+Região: Brasil
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/f46e74ebc1090c8bc907e3ccffc8b533047452b42d50a7da85f5aa741cb493a5.png)
+
+```text
+TIMI, [2026.12.02 16:53]
+[ Vídeo ]
+
+TIMI, [2026.12.02 16:53]
+Hamburgueria
+
+Nome: Space Burguer Hamburgueria - TIMI-NO.971
+
+Endereço no Google: https://maps.app.goo.gl/4ULGAksj8Zdaav8r9
+
+Região: Brasil
+
+TIMI--NO.08, [2026.12.02 19:27]
+[ Vídeo ]
+
+TIMI, [2026.12.02 21:59]
+[ Vídeo ]
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/59ee903a9f3f735bdbaee7d79b2bea2fc973e2892669e17e8662f8fb02407435.png)
+
+```text
+TIMI, [2026.12.02 14:55]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:56]
+🚀🚀A atividade "Abrir o Envelope para Ganhar Recompensas em Dinheiro" do Centro de Experiência TIMI está a decorrer com grande entusiasmo!
+
+Por favor, participem ativamente e transmitam atempadamente a informação da atividade aos membros da equipa, convidando mais parceiros a experimentar e a ganhar juntos! 💰
+
+TIMI, [2026.12.02 16:53]
+[ Vídeo ]
+
+TIMI, [2026.12.02 16:53]
+Hamburgueria
+
+Nome: Space Burguer Hamburgueria - TIMI-NO.971
+
+Endereço no Google: https://maps.app.goo.gl/4ULGAksj8Zdaav8r9
+
+Região: Brasil
+
+TIMI--NO.08, [2026.12.02 19:27]
+[ Vídeo ]
+```
+
