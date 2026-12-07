@@ -4567,3 +4567,165 @@ Obrigado James e TIMI pelos creditos por:
 2) Premio por  resgate de 150 pontos.
 ```
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/a01b6a05750f1219e9e70924dc5e633fb08030ef43c8f703f3db91034ef302a8.png)
+
+```text
+TIMI, [2026.12.05 16:18]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Artur, [2026.12.05 17:09]
+[ Foto ]
+
+domingos, [2026.12.05 17:18]
+@James Vick mandei lhe mensagem, quando puder
+
+Anaisa Clementina, [2026.12.05 17:27]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/f141bd0a0145dd032c45be64f89b2d65810b55481c469f8dd817e59d920c5a19.png)
+
+```text
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 16:18]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Artur, [2026.12.05 17:09]
+[ Foto ]
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/8770c4c248f0b798d183b7311a58fef7ffb0e3f09955b71fff442f144205c93b.png)
+
+```text
+TIMI, [2026.12.05 16:18]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 16:18]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Artur, [2026.12.05 17:09]
+[ Foto ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/2d6a41bfa86e6b2e6a745baeafd2dd9f862d396a0f9c6d699bd9b4e2891ff8ec.png)
+
+```text
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 16:18]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 16:18]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Artur, [2026.12.05 17:09]
+[ Foto ]
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/c3ba9110a825f75219e3d8f5cb9a611cb4cc1424cb0d0beb62e05ed4475acf9e.png)
+
+```text
+TIMI, [2026.12.05 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:55]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 16:18]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 16:18]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/fa212f9383c1af074eea709dccb1a61942134035a2f14bc47e04610c8fdf70f3.png)
+
+```text
+Ana Paula, [2026.12.05 15:52]
+[ Foto ]
+
+TIMI, [2026.12.05 15:55]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:55]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+
+TIMI, [2026.12.05 16:18]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.05 16:18]
+[ Vídeo ]
+```
+
