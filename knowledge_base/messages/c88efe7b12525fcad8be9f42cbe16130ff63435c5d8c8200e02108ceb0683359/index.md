@@ -5444,3 +5444,75 @@ Sérgio, [2026.12.06 10:25]
 [ Foto ]
 ```
 
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/a134517a41fec86ae79bd3898283aac3b55e37812687a53618263238c021cb3f.png)
+
+```text
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+
+Bolama, [2026.12.06 10:23]
+[ Foto ]
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/3329863cde5362a11f08167bd0bdba1a9de03d5af7325f882e831a1608e30e2a.png)
+
+```text
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+
+Bolama, [2026.12.06 10:23]
+[ Foto ]
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/178f66b938199c8fc0c789d5ce4d4cd37a50fa465536c931247ac25ac1470df5.png)
+
+```text
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+```
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/bd6018a40687b7d686d1241aae5005db2ab9c08fb1189ce2083ea32f27f05cb3.png)
+
+```text
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+```
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/71f1fabde5634109e9247a9e470290cf470f5609a1e85504ceb4541cb5771068.png)
+
+```text
+Rodrigo, [2026.12.06 10:17]
+Ok
+
+Nuno, [2026.12.06 10:17]
+Compra concluída 🥳🥳
+
+Rodrigo, [2026.12.06 10:17]
+Parabéns
+
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+```
+
