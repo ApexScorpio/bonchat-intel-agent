@@ -6741,3 +6741,90 @@ Carlos, [2026.12.05 20:40]
 [ Foto ]
 ```
 
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/d2e5adb822ca8f804bcb7568d4ea3ea5eea9693e16e1314fbec3b773a988adae.png)
+
+```text
+gomes, [2026.12.05 20:00]
+[ Foto ]
+
+Carlos, [2026.12.05 20:40]
+[ Foto ]
+```
+
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/4e04ab1899369f2ceb3ef53639fb01f7d9b5378eb8afb7d933d0b8e9e83f75a7.png)
+
+```text
+Mário, [2026.12.05 20:00]
+[ Foto ]
+
+gomes, [2026.12.05 20:00]
+[ Foto ]
+
+Carlos, [2026.12.05 20:40]
+[ Foto ]
+```
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/48f3db58249c9c5df7973efe213a2cd62763933543d06c1f75347378fc009881.png)
+
+```text
+Mário, [2026.12.05 20:00]
+[ Foto ]
+
+gomes, [2026.12.05 20:00]
+[ Foto ]
+```
+
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/81bfe6f90b705f53630ce1173392c9059dc6dd0322f31a92a36f23fc827c9e22.png)
+
+```text
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+
+Carlos, [2026.12.05 19:58]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas. 😊
+
+Mário, [2026.12.05 20:00]
+[ Foto ]
+
+gomes, [2026.12.05 20:00]
+[ Foto ]
+```
+
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/d30a11706cbeb933bd1f4a888a6202a21ddc405b15112eb02c0faddcbd5fae5c.png)
+
+```text
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+
+Carlos, [2026.12.05 19:58]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas. 😊
+
+Mário, [2026.12.05 20:00]
+[ Foto ]
+```
+
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/b2d9c3010aecde577d560699257d0185de8fc1876175740a36fbf245fabcf925.png)
+
+```text
+Carlos, [2026.12.05 19:58]
+[ Foto ]
+
+Carlos, [2026.12.05 19:58]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas. 😊
+
+Mário, [2026.12.05 20:00]
+[ Foto ]
+```
+
