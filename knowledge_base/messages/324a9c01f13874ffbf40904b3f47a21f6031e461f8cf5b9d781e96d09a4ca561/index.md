@@ -4273,3 +4273,141 @@ Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
 Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
 ```
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/fe8ee318962a602b5ebe3c5d3d6101df4dbfd272c115ee25ba74d9d9eeb3f19b.png)
+
+```text
+Martins, [2026.12.05 18:29]
+[ Foto ]
+
+TIMI, [2026.12.05 19:33]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:33]
+🎉🎉🎉O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+
+TIMI, [2026.12.05 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:34]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/868d5660ae9ab371daed33c53852c99f5d181df0deb4902a65bb39f34fa12ab2.png)
+
+```text
+Martins, [2026.12.05 18:29]
+[ Foto ]
+
+TIMI, [2026.12.05 19:33]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:33]
+🎉🎉🎉O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+
+TIMI, [2026.12.05 19:34]
+[ Vídeo ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/132246a11aca33481eae9e6a56a9709953c47f6cf13322d7535fc0336b0e3f71.png)
+
+```text
+Martins, [2026.12.05 18:29]
+[ Foto ]
+
+TIMI, [2026.12.05 19:33]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:33]
+🎉🎉🎉O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/276b0e2a8a4382f92f5267edd738e90e032a3717909c49c507a2d50f7c159e57.png)
+
+```text
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Martins, [2026.12.05 18:29]
+[ Foto ]
+
+TIMI, [2026.12.05 19:33]
+[ Vídeo ]
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/b16958f942ec58566b4e9f8a4f0cb2889b3a6fbf44892ff86231ebd5e9b070f4.png)
+
+```text
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Martins, [2026.12.05 18:29]
+[ Foto ]
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/ca8631819c78b90fa23d099fa434cf26545903be81da9f9c24c6118de258f9ff.png)
+
+```text
+Quintino, [2026.12.05 17:37]
+[ Foto ]
+
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Martins, [2026.12.05 18:29]
+[ Foto ]
+```
+
