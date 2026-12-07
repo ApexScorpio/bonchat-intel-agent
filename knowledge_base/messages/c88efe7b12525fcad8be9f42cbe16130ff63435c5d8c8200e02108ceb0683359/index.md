@@ -10079,3 +10079,96 @@ TIMI Mall — Administrador, [2026.12.05 11:48]
 [ Foto ]
 ```
 
+## Bloco 601
+
+[Imagem de contexto](../../assets/originals/0c49d10bbd92f05e84b9edbbc1a14a9b9665b10af547c8279a14daed0947d677.png)
+
+```text
+RPM, [2026.12.05 11:36]
+[ Foto ]
+
+Nadisonc7, [2026.12.05 11:44]
+bom dia
+
+Lillian, [2026.12.05 11:47]
+[ Foto ]
+```
+
+## Bloco 602
+
+[Imagem de contexto](../../assets/originals/83f1914aaaa99a52044e444cfecc6614347422bd0af6d47baab053f139cfd5c4.png)
+
+```text
+RPM, [2026.12.05 11:36]
+[ Foto ]
+
+Nadisonc7, [2026.12.05 11:44]
+bom dia
+
+Lillian, [2026.12.05 11:47]
+[ Foto ]
+```
+
+## Bloco 603
+
+[Imagem de contexto](../../assets/originals/9a77086fa01272004793e327790a6ea363ad64eefbc20f0519731b7424d34fc9.png)
+
+```text
+Sara, [2026.12.05 11:36]
+[ Foto ]
+
+Sara, [2026.12.05 11:36]
+Compra do pacote de boas-vindas concluída
+
+RPM, [2026.12.05 11:36]
+[ Foto ]
+
+Nadisonc7, [2026.12.05 11:44]
+bom dia
+```
+
+## Bloco 604
+
+[Imagem de contexto](../../assets/originals/be92078acb4464e7971ded15ef39cd8d9c7e204b5e0619825724b1ade7c2f421.png)
+
+```text
+Sara, [2026.12.05 11:36]
+[ Foto ]
+
+Sara, [2026.12.05 11:36]
+Compra do pacote de boas-vindas concluída
+
+RPM, [2026.12.05 11:36]
+[ Foto ]
+```
+
+## Bloco 605
+
+[Imagem de contexto](../../assets/originals/8bf8d03fe6757662fc7fa074837c5bcaa9450fcf21c55a7428522e47ee60e71a.png)
+
+```text
+Sara, [2026.12.05 11:36]
+[ Foto ]
+
+Sara, [2026.12.05 11:36]
+[ Foto ]
+
+Sara, [2026.12.05 11:36]
+Compra do pacote de boas-vindas concluída
+
+RPM, [2026.12.05 11:36]
+[ Foto ]
+```
+
+## Bloco 606
+
+[Imagem de contexto](../../assets/originals/9d0cd43aeb3ef74a2bf46e398373ac70749ff55100ae87eea5e6972907b04792.png)
+
+```text
+Sara, [2026.12.05 11:36]
+[ Foto ]
+
+Sara, [2026.12.05 11:36]
+[ Foto ]
+```
+
