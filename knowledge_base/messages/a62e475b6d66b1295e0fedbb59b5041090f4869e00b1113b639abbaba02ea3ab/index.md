@@ -5166,3 +5166,111 @@ Silvia Marjineanu, [2026.12.06 20:20]
 não
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/496b8b37c8a7226bf6211644a52da793a9c5d2a1b15d30fe2ad3c6b76189c607.png)
+
+```text
+TIMI-405-Estetica, [2026.12.06 20:20]
+Não
+
+Ludovino, [2026.12.06 20:20]
+Não é aceitável
+
+Muller, [2026.12.06 20:20]
+Nop
+
+Andrei Marjineanu, [2026.12.06 20:20]
+não
+
+monteiro dos reis, [2026.12.06 20:20]
+não
+
+maria quintinhas, [2026.12.06 20:20]
+não
+
+Inês Duarte, [2026.12.06 20:20]
+Não
+
+Lopes, [2026.12.06 20:20]
+não
+
+Aline, [2026.12.06 20:20]
+Saí agora da loja um dia inteiro de trabalho e estou aqui.
+
+Diamantino, [2026.12.06 20:20]
+nao
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/4e36c55859fcf306af2e6db898eccf27a4bf13fdbbafb0a32d2019965c246d99.png)
+
+```text
+Rhayssa, [2026.12.06 20:20]
+N
+
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+
+cruz, [2026.12.06 20:20]
+não
+
+Jhonatan, [2026.12.06 20:20]
+não mesmo
+
+Neuza Alexandra, [2026.12.06 20:20]
+não
+
+TIMI-405-Estetica, [2026.12.06 20:20]
+Não
+
+Ludovino, [2026.12.06 20:20]
+Não é aceitável
+
+Muller, [2026.12.06 20:20]
+Nop
+
+Andrei Marjineanu, [2026.12.06 20:20]
+não
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/d37c06e34b7dd9e91f7e24d4610f25e5764919fb9f26d697c8db72d71c594fc8.png)
+
+```text
+Paulo, [2026.12.06 20:20]
+não
+
+RBP, [2026.12.06 20:20]
+Não é
+
+Jhonatan, [2026.12.06 20:20]
+não
+
+Santiago, [2026.12.06 20:20]
+Não
+
+Seyar, [2026.12.06 20:20]
+Não
+
+Nuno, [2026.12.06 20:20]
+não
+
+Rhayssa, [2026.12.06 20:20]
+N
+
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+
+cruz, [2026.12.06 20:20]
+não
+```
+
