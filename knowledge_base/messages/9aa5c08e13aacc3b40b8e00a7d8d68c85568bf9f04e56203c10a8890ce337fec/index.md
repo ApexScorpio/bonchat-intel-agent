@@ -2896,3 +2896,68 @@ TIMI, [2026.12.04 10:24]
 [ Foto ]
 ```
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/b0c3984115bb8eb888af85acab248e213a76dc0ade8b259cbbb8c1cf6cbcccc9.png)
+
+```text
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/6ae5f7b515a2372e4fdf2778e4ba639c86e5584aeec8fb0d5723ea32960f5857.png)
+
+```text
+TIMI, [2026.12.04 10:23]
+[ Foto ]
+
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/38cd4104df3ebcb651ce7e586c999e97122aff51c87f620b7650eeb1ccfe07dd.png)
+
+```text
+TIMI, [2026.12.04 10:23]
+[ Foto ]
+
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/fdec4928b2e11740647afe8e5560f320f9ad383b6dccdd8658d13d5f0ad8706e.png)
+
+```text
+TIMI, [2026.12.04 10:23]
+[ Foto ]
+
+TIMI, [2026.12.04 10:24]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/c45f7fca68da90b256bde97af557bcdc065e2d7fa193c0e03e0996b5fdd2270a.png)
+
+```text
+TIMI--NO.08, [2026.12.03 22:48]
+🎉 Muitos parabéns ao Samuel por ter alcançado o objetivo de 200 pontos e ter conseguido trocar os seus pontos por um presente que desejava! 🎁
+
+O esforço compensa e os pontos podem transformar-se em prémios reais! Obrigado ao Samuel por partilhar esta conquista. Esperamos ver muitos mais membros a partilhar as suas recompensas! 👏💪
+
+TIMI, [2026.12.04 10:23]
+[ Foto ]
+```
+
