@@ -1,0 +1,48 @@
+{
+  "raw_text": "Manuel, [2026.12.04 11:38]\r\n[ Foto ]\r\n\r\nManuel, [2026.12.04 11:39]\r\nBom a todos os Agentes\r\n\r\nManuel, [2026.12.04 11:39]\r\nBom dia\r\n\r\nNarcilio Sales, [2026.12.04 11:40]\r\n[ Foto ]",
+  "raw_sha256": "ccd5c26dc4a03a8a5aa1b728c8c1ac84930139ddddab57716260784bf6487796",
+  "native_headers": [
+    {
+      "author": "Manuel",
+      "date": "2026-12-04",
+      "time": "11:38",
+      "offset": 0
+    },
+    {
+      "author": "Manuel",
+      "date": "2026-12-04",
+      "time": "11:39",
+      "offset": 40
+    },
+    {
+      "author": "Manuel",
+      "date": "2026-12-04",
+      "time": "11:39",
+      "offset": 94
+    },
+    {
+      "author": "Narcilio Sales",
+      "date": "2026-12-04",
+      "time": "11:40",
+      "offset": 133
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    602,
+    280
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-07T06:23:32.352076",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6044575000414625,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+  "frame_hash": "1102d7911c1c2137f032d1789e4a914ffd827fb7f99088925a9492f3c25549c9",
+  "block_id": "49fc71b433ca45343819f2e13a4f713370880555770cddcc13830c9692f9505f",
+  "original_sha256": "fc87a63e58da56be18193904691d54e891161f03d0e012728b2b793d7e827ea9",
+  "context_image": "knowledge_base/assets/originals/fc87a63e58da56be18193904691d54e891161f03d0e012728b2b793d7e827ea9.png",
+  "context_image_kind": "conversation_screenshot"
+}
