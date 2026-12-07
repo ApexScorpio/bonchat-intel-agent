@@ -1,0 +1,54 @@
+{
+  "raw_text": "Nuno, [2026.12.06 10:16]\r\n[ Foto ]\r\n\r\nRodrigo, [2026.12.06 10:17]\r\nOk\r\n\r\nNuno, [2026.12.06 10:17]\r\nCompra concluída 🥳🥳\r\n\r\nRodrigo, [2026.12.06 10:17]\r\nParabéns\r\n\r\nNorberto, [2026.12.06 10:19]\r\n[ Foto ]",
+  "raw_sha256": "b7e9e73b2b754018b1c273df65bb5925b0af853a92c2c26ea207e54971cea5e0",
+  "native_headers": [
+    {
+      "author": "Nuno",
+      "date": "2026-12-06",
+      "time": "10:16",
+      "offset": 0
+    },
+    {
+      "author": "Rodrigo",
+      "date": "2026-12-06",
+      "time": "10:17",
+      "offset": 38
+    },
+    {
+      "author": "Nuno",
+      "date": "2026-12-06",
+      "time": "10:17",
+      "offset": 73
+    },
+    {
+      "author": "Rodrigo",
+      "date": "2026-12-06",
+      "time": "10:17",
+      "offset": 122
+    },
+    {
+      "author": "Norberto",
+      "date": "2026-12-06",
+      "time": "10:19",
+      "offset": 163
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    529,
+    374
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T04:11:43.118072",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.438881800044328,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "9aae2b443ae37da150b429702334437e337472f01ae5313ddba5fccd1a91756f",
+  "block_id": "312e46e5b755502d3a78d92c04d02c72a9b4cb44166ee222ef9e203be8ecd244",
+  "original_sha256": "4d391b0bd11f5934111040bb3639c79cb6a847b479e02427db69433baefbf494",
+  "context_image": "knowledge_base/assets/originals/4d391b0bd11f5934111040bb3639c79cb6a847b479e02427db69433baefbf494.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -5516,3 +5516,116 @@ Norberto, [2026.12.06 10:19]
 [ Foto ]
 ```
 
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/4d391b0bd11f5934111040bb3639c79cb6a847b479e02427db69433baefbf494.png)
+
+```text
+Nuno, [2026.12.06 10:16]
+[ Foto ]
+
+Rodrigo, [2026.12.06 10:17]
+Ok
+
+Nuno, [2026.12.06 10:17]
+Compra concluída 🥳🥳
+
+Rodrigo, [2026.12.06 10:17]
+Parabéns
+
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+```
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/0a828b9d3fc0916307f4bcf52ab244ef9bf19881064b8a11d15a84323bfaf54e.png)
+
+```text
+Nuno, [2026.12.06 10:16]
+[ Foto ]
+
+Rodrigo, [2026.12.06 10:17]
+Ok
+
+Nuno, [2026.12.06 10:17]
+Compra concluída 🥳🥳
+
+Rodrigo, [2026.12.06 10:17]
+Parabéns
+
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/2e159878aeb0009e872da55fe646bc8267d48fab8aa2901be7cf0329fd8d1c65.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 10:01]
+[ Foto ]
+
+Nuno, [2026.12.06 10:16]
+[ Foto ]
+
+Rodrigo, [2026.12.06 10:17]
+Ok
+
+Nuno, [2026.12.06 10:17]
+Compra concluída 🥳🥳
+```
+
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/fb9a7378348a28f77f013babe14e25b33ec0d6eacd646956b57ad0470c59b23f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 10:01]
+[ Foto ]
+
+Nuno, [2026.12.06 10:16]
+[ Foto ]
+```
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/d154b61c59a4b36eb5bc17569b694aa40e7504b54e59e21a3dd43b23a6e1dd9b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 10:01]
+[ Foto ]
+
+Nuno, [2026.12.06 10:16]
+[ Foto ]
+```
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/86d3bf4099735507e6ca4ccf4a769da1149beeba12b7ede0ec5a1aa346b2962a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 23:21]
+🎉 Boa notícia! Boa notícia! Boa notícia!
+
+O pacote de boas-vindas para novos membros da TIMI MALL está novamente disponível!
+
+Os parceiros que não conseguiram receber o pacote de boas-vindas para novos membros da última vez podem participar agora! Os parceiros que já o receberam não podem recebê-lo novamente.
+
+🎁 Benefícios do pacote de boas-vindas para novos membros:
+
+Valor de participação: apenas 100 USDT.
+
+Ciclo do produto: apenas 5 dias; capital + rendimento total de 138,35 USDT.
+
+Durante este período, não é necessária qualquer operação nem introduzir códigos; o rendimento é calculado normalmente aos fins de semana.
+A taxa de levantamento da TIMI MALL é de apenas 5%.
+
+📅 Período de compra: restam 2 dias;
+
+📌 Limite de uma compra por pessoa; apenas 500 vagas disponíveis por dia.
+
+TIMI Mall — Administrador, [2026.12.06 10:01]
+[ Foto ]
+```
+
