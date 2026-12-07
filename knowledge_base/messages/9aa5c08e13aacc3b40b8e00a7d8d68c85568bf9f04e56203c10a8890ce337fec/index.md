@@ -1544,3 +1544,129 @@ TIMI, [2026.12.05 19:34]
 [ Vídeo ]
 ```
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/a493d3fa2641730ce99759ce21661de842afb1b88258886e82d3acc31b85c6d6.png)
+
+```text
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.05 19:05]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:32]
+O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+
+TIMI, [2026.12.05 19:32]
+🎉🎉🎉O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/d7a9e339696b6ee5151c056db741d6578653c194cdf9c723cd6875b8a285e356.png)
+
+```text
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.05 19:05]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:32]
+O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/5bef691f57f4d271fc68691114c6f209edb286af523dfe7a4c95ae308fb1b0dd.png)
+
+```text
+TIMI, [2026.12.05 15:20]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.05 19:05]
+[ Vídeo ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/fb6f828e93befbe605a0990029bf2d1d0b6fca37f8891d024524504b51762fe2.png)
+
+```text
+TIMI, [2026.12.05 15:20]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:20]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.05 18:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/d7ef296d0ef526cb3a8e01e4038016cd2c1b1db5a349a2fedb39af5aa7e4807b.png)
+
+```text
+TIMI, [2026.12.05 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:20]
+[ Vídeo ]
+
+TIMI, [2026.12.05 15:20]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+TIMI, [2026.12.05 18:14]
+[ Vídeo ]
+```
+
