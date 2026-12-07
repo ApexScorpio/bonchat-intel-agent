@@ -1281,3 +1281,83 @@ Nuno Rebelo, [2026.12.06 20:59]
 ❤️
 ```
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/9b67a4eead4313a53faedad0cd7ffb18a6a3aa9877fdffd8edefb2a3c4d4119a.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/e6d8e0291e89257de27c2e7107194849e3909b365628adc1eca0cf07b72b210a.png)
+
+```text
+Sónia Santos, [2026.12.06 20:58]
+dar o nosso melhor
+
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/ccf1f73e4a5b0eab76784b24d7529b7a799a1c335b4341bd9a5c0450b51cf34f.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+
+Sónia Santos, [2026.12.06 20:58]
+dar o nosso melhor
+
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+```
+
