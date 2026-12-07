@@ -286,3 +286,105 @@ Leandro, [2026.12.06 22:54]
 [ Foto ]
 ```
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/61d18e02ca853b99605d28166c9df9fbe79b6d781480d234d848c3d760645d2f.png)
+
+```text
+Generosa, [2026.12.06 22:28]
+[ Foto ]
+
+Generosa, [2026.12.06 22:28]
+Investimento concluído
+
+Leandro, [2026.12.06 22:54]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/8584dab361ff0aaf36ad744a936be1978aadac4a86ebae4b6bf084e239f5b376.png)
+
+```text
+Gustavo henrique, [2026.12.06 22:21]
+[ Foto ]
+
+Generosa, [2026.12.06 22:28]
+[ Foto ]
+
+Generosa, [2026.12.06 22:28]
+Investimento concluído
+
+Leandro, [2026.12.06 22:54]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/59541ccac97708c326b7c6d0cf7f0d67e81baaf0798b2d048326ddc050fc08d9.png)
+
+```text
+Gustavo henrique, [2026.12.06 22:21]
+[ Foto ]
+
+Generosa, [2026.12.06 22:28]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/9d954e01b772bc0dcf3ff0e6e8acd2d97f8c9945b59d9ac696606092241021af.png)
+
+```text
+Binhanquerem, [2026.12.06 22:15]
+[ Foto ]
+
+Gustavo henrique, [2026.12.06 22:21]
+[ Foto ]
+
+Generosa, [2026.12.06 22:28]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/973f8547951d2b388de2899966e8c157f996ee71f06d32b15f6492fac75fca27.png)
+
+```text
+Binhanquerem, [2026.12.06 22:15]
+[ Foto ]
+
+Gustavo henrique, [2026.12.06 22:21]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/6c762d0c1955655edd7f549347ac0412d131218997f8586c6ea061ad689131cc.png)
+
+```text
+Binhanquerem, [2026.12.06 22:15]
+[ Foto ]
+
+Gustavo henrique, [2026.12.06 22:21]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/762b4d2ec96e10e2ba489d01835d6b838cfddd48ca189fac5f2ff26e861cc97f.png)
+
+```text
+Wellington, [2026.12.06 22:10]
+ok meu irmão! tmj
+
+Tania Martins, [2026.12.06 22:11]
+sim
+
+Binhanquerem, [2026.12.06 22:15]
+[ Foto ]
+
+Gustavo henrique, [2026.12.06 22:21]
+[ Foto ]
+```
+
