@@ -4117,3 +4117,159 @@ Aline, [2026.12.05 19:43]
 [ Vídeo ]
 ```
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/572a681588780481979eb458a87a857e76d5f157652589f71ff5c9b7e5a15f68.png)
+
+```text
+TIMI, [2026.12.05 19:36]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/35a277312001902a2de6d6c3550be86ba2bd208eca76971a6c9fabe1b588d4a6.png)
+
+```text
+TIMI, [2026.12.05 19:36]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:36]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/6c10f65be510e252c43298e5d59c499955b392d3f5f19cd6216b89a8eacc3db9.png)
+
+```text
+TIMI, [2026.12.05 19:34]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.05 19:36]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:36]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/ba826e18a09d19c3e806825c5dab2b423d3ae7d6098ea61d9803b3e71b99504f.png)
+
+```text
+TIMI, [2026.12.05 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:34]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.05 19:36]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:36]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/604134488f5806026438e48692cc8f84f65f130bc3e103369aeaf7da7f97e8ca.png)
+
+```text
+TIMI, [2026.12.05 19:33]
+🎉🎉🎉O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+
+TIMI, [2026.12.05 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:34]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.05 19:36]
+[ Vídeo ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/f008591915f3e5467cdab6ab41e79427a563c3db5ed13b4c9125997b2f30655a.png)
+
+```text
+TIMI, [2026.12.05 19:33]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:33]
+🎉🎉🎉O excelente agente José organizou com sucesso uma reunião de formação presencial com 25 pessoas!
+
+O José demonstrou, com ações concretas, a capacidade de organização e a influência de equipa de um excelente agente!
+
+Acredito que cada agente o pode fazer! Basta estarem dispostos a dar o primeiro passo proativamente, organizar ativamente e preparar com seriedade, e também poderão realizar a vossa própria reunião presencial, liderar mais membros da equipa a progredirem juntos e criar melhores resultados! 💪
+
+TIMI, [2026.12.05 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 19:34]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
