@@ -691,3 +691,233 @@ Tamires Lorrany, [2026.12.06 22:01]
 [ Foto ]
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/67acdfb3c7981dd34a612f473db1351c8d553e33c12af013cf93338299f74255.png)
+
+```text
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Lucas Reis, [2026.12.06 21:34]
+Muito bom Gustavo, excelente ver minha equipa se tornando cada vez mais forte
+
+Gustavo Santos, [2026.12.06 21:35]
+Só tenho a agradecer você por ter me ajudado e me apoiado sempre
+
+Fabiano, [2026.12.06 21:40]
+Olá a todos, aqui fala o Fabiano.
+
+Recrutei com sucesso o meu 5º membro e promovi-o a S-Elite.
+
+Recebi uma recompensa de 300 USDT do Plano de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, recompensas de promoção de agentes e recompensas da equipa S-Elite.
+
+💰 Recompensa total: 326 USDT!
+
+Obrigado, gerente James Vic! Continuarei a trabalhar arduamente e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/39a33b670602e99ec6b6c4466d85f5b8bfcfce9a958ecee722837181b458328c.png)
+
+```text
+Daisy, [2026.12.06 21:26]
+Boa noite
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Lucas Reis, [2026.12.06 21:34]
+Muito bom Gustavo, excelente ver minha equipa se tornando cada vez mais forte
+
+Gustavo Santos, [2026.12.06 21:35]
+Só tenho a agradecer você por ter me ajudado e me apoiado sempre
+
+Fabiano, [2026.12.06 21:40]
+Olá a todos, aqui fala o Fabiano.
+
+Recrutei com sucesso o meu 5º membro e promovi-o a S-Elite.
+
+Recebi uma recompensa de 300 USDT do Plano de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, recompensas de promoção de agentes e recompensas da equipa S-Elite.
+
+💰 Recompensa total: 326 USDT!
+
+Obrigado, gerente James Vic! Continuarei a trabalhar arduamente e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/5f76a515dcf1b2c7c4ed22bafb66ddd98dbbfd6d6609ce24df2640e6625fca83.png)
+
+```text
+Tay, [2026.12.06 21:14]
+Olá a todos! Sou a Taylza.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Amandinha, [2026.12.06 21:15]
+parabéns 👏🏼👏🏼👏🏼
+
+Daisy, [2026.12.06 21:26]
+Boa noite
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Lucas Reis, [2026.12.06 21:34]
+Muito bom Gustavo, excelente ver minha equipa se tornando cada vez mais forte
+
+Gustavo Santos, [2026.12.06 21:35]
+Só tenho a agradecer você por ter me ajudado e me apoiado sempre
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/c4b3ce39924015f271ae349c233a728bfe925aa7a3004684686944859a73cb46.png)
+
+```text
+Tay, [2026.12.06 21:14]
+Olá a todos! Sou a Taylza.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Amandinha, [2026.12.06 21:15]
+parabéns 👏🏼👏🏼👏🏼
+
+Daisy, [2026.12.06 21:26]
+Boa noite
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/71a9f41cc28359727c05a4c1ec85273ed533133edccaf86c2789b80dfe00929c.png)
+
+```text
+Andre Oliveira, [2026.12.06 21:04]
+[ Vídeo ]
+
+Tay, [2026.12.06 21:14]
+Olá a todos! Sou a Taylza.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Amandinha, [2026.12.06 21:15]
+parabéns 👏🏼👏🏼👏🏼
+
+Daisy, [2026.12.06 21:26]
+Boa noite
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/d62663da58e8e0b91436050260c7daf829326580ce0286ee9254ef132dde7686.png)
+
+```text
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+
+Andre Oliveira, [2026.12.06 21:04]
+[ Vídeo ]
+
+Tay, [2026.12.06 21:14]
+Olá a todos! Sou a Taylza.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Amandinha, [2026.12.06 21:15]
+parabéns 👏🏼👏🏼👏🏼
+```
+
