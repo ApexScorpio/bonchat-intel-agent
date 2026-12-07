@@ -4809,3 +4809,87 @@ Diana Cunha, [2026.12.06 13:24]
 [ Foto ]
 ```
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/8ed43fa520a6246f56e752c3752231df6bddd153f7b860d067280f0d032f7790.png)
+
+```text
+Flor, [2026.12.06 12:57]
+[ Foto ]
+
+Flor, [2026.12.06 12:58]
+Ajudei mais um membro a concluir a compra
+
+Diana Cunha, [2026.12.06 13:24]
+[ Foto ]
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/adcd37a119b02b8af70929618dfedc5664d25e23bfd0c0cbb4add31f4aa05d71.png)
+
+```text
+Clara, [2026.12.06 12:37]
+[ Foto ]
+
+Flor, [2026.12.06 12:57]
+[ Foto ]
+
+Flor, [2026.12.06 12:58]
+Ajudei mais um membro a concluir a compra
+
+Diana Cunha, [2026.12.06 13:24]
+[ Foto ]
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/19612bc21a81478b3f7a63f74a72d9e7c1995c2ea58372aa9036a32680cf988b.png)
+
+```text
+Clara, [2026.12.06 12:37]
+[ Foto ]
+
+Flor, [2026.12.06 12:57]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/40bc4023cdd1fb073de8fc661710ba9b6bc9ff3bfa7251b7edb76320ec78148c.png)
+
+```text
+Esteves, [2026.12.06 12:29]
+[ Foto ]
+
+Clara, [2026.12.06 12:37]
+[ Foto ]
+
+Flor, [2026.12.06 12:57]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/7ae607cc1e6b9735b5e191bb0b2ca9d242c58566a4a4139826c7b9cbe76b0d33.png)
+
+```text
+Esteves, [2026.12.06 12:29]
+[ Foto ]
+
+Clara, [2026.12.06 12:37]
+[ Foto ]
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/fd486baddfedb6354a1004cc9e0ac04e8e67f419d991e5749d00a46e862ae6ce.png)
+
+```text
+Esteves, [2026.12.06 12:29]
+[ Foto ]
+
+Clara, [2026.12.06 12:37]
+[ Foto ]
+```
+

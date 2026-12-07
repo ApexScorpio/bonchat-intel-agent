@@ -1,0 +1,36 @@
+{
+  "raw_text": "Esteves, [2026.12.06 12:29]\r\n[ Foto ]\r\n\r\nClara, [2026.12.06 12:37]\r\n[ Foto ]",
+  "raw_sha256": "e80eda7bf5f37f5bfd48e46b13a01d834da60efc4afb0b569e08ba6a3b303692",
+  "native_headers": [
+    {
+      "author": "Esteves",
+      "date": "2026-12-06",
+      "time": "12:29",
+      "offset": 0
+    },
+    {
+      "author": "Clara",
+      "date": "2026-12-06",
+      "time": "12:37",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    566
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T04:03:58.320348",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.638985500088893,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "53952fa4703205242da8af398711bf96ad8914e52bccfb1e206a2d377e181095",
+  "block_id": "e02f909d92a0de0961ef7b298cdfea348c809f75a126b0012e232a11cefc91a6",
+  "original_sha256": "fd486baddfedb6354a1004cc9e0ac04e8e67f419d991e5749d00a46e862ae6ce",
+  "context_image": "knowledge_base/assets/originals/fd486baddfedb6354a1004cc9e0ac04e8e67f419d991e5749d00a46e862ae6ce.png",
+  "context_image_kind": "conversation_screenshot"
+}
