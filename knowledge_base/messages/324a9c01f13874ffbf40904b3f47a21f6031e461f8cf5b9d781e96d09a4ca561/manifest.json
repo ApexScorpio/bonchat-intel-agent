@@ -9,9 +9,9 @@
   "captured_at": "2026-12-07T00:32:06.513759",
   "coverage": {
     "complete": false,
-    "reason": "leitura interrompida",
+    "reason": "erro RuntimeError",
     "hashes": [],
-    "continuity_confirmed_pairs": 472,
+    "continuity_confirmed_pairs": 473,
     "native_dates": [
       "2026-12-03",
       "2026-12-04",
@@ -5944,9 +5944,15 @@
       "frame_hash": "46c8e3ed485124210064561c23e0009db6573c84f98de5acfbb8ce16ae7b66e0",
       "original_sha256": "a288508e1e9d85d2b4e9025e1eb2970305c34c8bbd2d0299bd091acd3a8b50c7",
       "image": "knowledge_base/assets/originals/a288508e1e9d85d2b4e9025e1eb2970305c34c8bbd2d0299bd091acd3a8b50c7.png"
+    },
+    {
+      "frame_hash": "2ce0e0cb10a092a38f96686c666169df77f6ad070a278dd135560f8dfe230ac8",
+      "original_sha256": "65f41244640315c1c4dddc6863b30ae045a793407cdd155ec603756a50238e8f",
+      "image": "knowledge_base/assets/originals/65f41244640315c1c4dddc6863b30ae045a793407cdd155ec603756a50238e8f.png"
     }
   ],
   "missing_native_frames": [
+    "2ce0e0cb10a092a38f96686c666169df77f6ad070a278dd135560f8dfe230ac8",
     "60860a6fbc85e231bc1f30e0fba399c0ca0360efdaae900e37184fa522ab866c"
   ],
   "native_errors": [
@@ -5954,6 +5960,11 @@
       "frame_hash": "60860a6fbc85e231bc1f30e0fba399c0ca0360efdaae900e37184fa522ab866c",
       "error_type": "RuntimeError",
       "reason": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
+    },
+    {
+      "frame_hash": "2ce0e0cb10a092a38f96686c666169df77f6ad070a278dd135560f8dfe230ac8",
+      "error_type": "RuntimeError",
+      "reason": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR"
     }
   ]
 }
