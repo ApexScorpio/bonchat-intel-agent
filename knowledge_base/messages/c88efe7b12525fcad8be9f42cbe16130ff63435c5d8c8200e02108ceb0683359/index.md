@@ -5087,3 +5087,105 @@ Por favor, copiem o link para o navegador e colem-no.
 [ Foto ]
 ```
 
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/35b4d9e3e24494c17b771bc9bc83816f383c5c6814c507193a1006e010d50ca5.png)
+
+```text
+Bolama, [2026.12.06 11:25]
+[ Foto ]
+
+Ferr.:, [2026.12.06 11:51]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Ângelo, [2026.12.06 12:00]
+[ Foto ]
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/70405c3b257dd6a3fc3cbc711fa435f6f81aead2940ec0c2aa34f5437bc036fc.png)
+
+```text
+Bolama, [2026.12.06 11:25]
+[ Foto ]
+
+Ferr.:, [2026.12.06 11:51]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Ângelo, [2026.12.06 12:00]
+[ Foto ]
+```
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/9cd84ecf11bac4e89dfc89e6e8552accc76054a0cd0ac28ae77d333d19ee061a.png)
+
+```text
+Carlinda, [2026.12.06 11:22]
+[ Foto ]
+
+Carlinda, [2026.12.06 11:22]
+🥳🥳
+
+Bolama, [2026.12.06 11:25]
+[ Foto ]
+
+Ferr.:, [2026.12.06 11:51]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/6e8020379a818878f00c5b95ea39e2bb76e93bd6661e557853560e01abcfc8c3.png)
+
+```text
+Carlinda, [2026.12.06 11:22]
+[ Foto ]
+
+Carlinda, [2026.12.06 11:22]
+🥳🥳
+
+Bolama, [2026.12.06 11:25]
+[ Foto ]
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/b79cb0d966715076c1260b6763b7eed2e3c8046ba504b645e538842732dc71d6.png)
+
+```text
+Carlinda, [2026.12.06 11:22]
+[ Foto ]
+
+Carlinda, [2026.12.06 11:22]
+[ Foto ]
+
+Carlinda, [2026.12.06 11:22]
+🥳🥳
+
+Bolama, [2026.12.06 11:25]
+[ Foto ]
+```
+
