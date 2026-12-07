@@ -2161,3 +2161,105 @@ Da Silva, [2026.12.06 20:53]
 sim
 ```
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/5d02062e311f443755b6e14c05549d7d54753ce57ab0625bb557e523dbcb5693.png)
+
+```text
+Aliona, [2026.12.06 20:53]
+Claro que sim
+
+Irailde, [2026.12.06 20:53]
+com certeza
+
+maria quintinhas, [2026.12.06 20:53]
+a manha vou a judar algem
+
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+
+eunice, [2026.12.06 20:53]
+Sim
+
+carlos bastos, [2026.12.06 20:53]
+s
+
+F.lopes, [2026.12.06 20:53]
+certo
+
+Sirlei Aparecida Silva, [2026.12.06 20:53]
+sim
+
+Micaela, [2026.12.06 20:53]
+com certeza
+
+heliodoro, [2026.12.06 20:53]
+é optimo
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/be77d90ea516433f8f0a2c1e7928c50c0063d1f00e1cb710f01201cefff13fa3.png)
+
+```text
+Rick, [2026.12.06 20:53]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:53]
+sim mt bom
+
+Aliona, [2026.12.06 20:53]
+Claro que sim
+
+Irailde, [2026.12.06 20:53]
+com certeza
+
+maria quintinhas, [2026.12.06 20:53]
+a manha vou a judar algem
+
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+
+eunice, [2026.12.06 20:53]
+Sim
+
+carlos bastos, [2026.12.06 20:53]
+s
+
+F.lopes, [2026.12.06 20:53]
+certo
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/470a4337111a3e29460314542d209a489f021e2c3e093726655794af2391bede.png)
+
+```text
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+
+Rick, [2026.12.06 20:53]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:53]
+sim mt bom
+
+Aliona, [2026.12.06 20:53]
+Claro que sim
+
+Irailde, [2026.12.06 20:53]
+com certeza
+
+maria quintinhas, [2026.12.06 20:53]
+a manha vou a judar algem
+
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+```
+
