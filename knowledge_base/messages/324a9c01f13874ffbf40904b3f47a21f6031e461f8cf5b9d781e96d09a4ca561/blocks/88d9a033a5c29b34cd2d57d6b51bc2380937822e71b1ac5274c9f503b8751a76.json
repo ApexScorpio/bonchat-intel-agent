@@ -1,0 +1,36 @@
+{
+  "raw_text": "Santiago, [2026.12.03 23:50]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.03 23:50]\r\n[ Foto ]",
+  "raw_sha256": "030eac3ca488829fb369bd69466edc31fd03f6f6e16870cf171736ff0467becd",
+  "native_headers": [
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 0
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-03",
+      "time": "23:50",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    357
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-07T06:38:25.140213",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5695973000256345,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+  "frame_hash": "affffc228b4771f1ce960b0b02b949537ee9a56a439c8638f4554616aad26053",
+  "block_id": "88d9a033a5c29b34cd2d57d6b51bc2380937822e71b1ac5274c9f503b8751a76",
+  "original_sha256": "78a8d3b4d49cb0cb96cdbbe948326a20b92e11592b47879cc4a2963da6844bac",
+  "context_image": "knowledge_base/assets/originals/78a8d3b4d49cb0cb96cdbbe948326a20b92e11592b47879cc4a2963da6844bac.png",
+  "context_image_kind": "conversation_screenshot"
+}
