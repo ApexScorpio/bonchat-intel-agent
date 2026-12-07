@@ -2552,3 +2552,77 @@ TIMI, [2026.12.04 12:03]
 [ Foto ]
 ```
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/26c85cf58ab257f07d860c259521d8aec229127970500da68d1146228ae2a700.png)
+
+```text
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+
+TIMI, [2026.12.04 12:03]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/a3096f33071070b03ed536fdc6f1a73860fc22f2782b5ffe707bf954ea5cf4c7.png)
+
+```text
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+
+TIMI, [2026.12.04 12:03]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/766cf1ef211555ebcb03b6baa59cd5deaab78c12fe95421f80477d7337ba064d.png)
+
+```text
+TIMI, [2026.12.04 11:56]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:57]
+📌📌📌 Tutorial para depositar EUR de uma conta bancária na conta OKX.
+
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+
+TIMI, [2026.12.04 12:03]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/3173673a8f12a1ed50a54d7e44c2df4788f4902f6c9d4e1fbe92ee1b3660c114.png)
+
+```text
+TIMI--NO.08, [2026.12.04 11:56]
+A agente de nível 1 Nicoly, do Brasil, está a dar mais um passo no seu crescimento, organizando a sua própria formação presencial! 👏
+
+A liderança começa com a iniciativa. Parabéns, Nicoly! Que continues a crescer e a desenvolver a tua equipa! 💪
+
+TIMI, [2026.12.04 11:56]
+[ Vídeo ]
+
+TIMI, [2026.12.04 11:57]
+📌📌📌 Tutorial para depositar EUR de uma conta bancária na conta OKX.
+
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+```
+
