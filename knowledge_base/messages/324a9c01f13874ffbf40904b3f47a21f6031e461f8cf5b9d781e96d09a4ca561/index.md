@@ -8698,3 +8698,173 @@ sampaio, [2026.12.04 16:48]
 [ Foto ]
 ```
 
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/130422b615cd874204c0bc12a3b1227d5d26c2d3ddd6bb1176d7d78bb5e6c11c.png)
+
+```text
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+
+Heverton, [2026.12.04 16:30]
+Olá a todos, sou o Heverton
+
+Hoje consegui ajudar a Nayara, uma membro da minha equipa subordinada, a ser promovida a Elite S!
+
+💰 Recebi com sucesso o prémio de 200 USDT por formar uma equipa de Elite! 💰
+
+TIMI, [2026.12.04 16:35]
+[ Vídeo ]
+
+TIMI, [2026.12.04 16:35]
+🌟🌟A agente Pedro partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/6429be48268ef7ae4f8b54cb33cf1d70cf006ac330b6437f301f7f869941a40c.png)
+
+```text
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+
+Heverton, [2026.12.04 16:30]
+Olá a todos, sou o Heverton
+
+Hoje consegui ajudar a Nayara, uma membro da minha equipa subordinada, a ser promovida a Elite S!
+
+💰 Recebi com sucesso o prémio de 200 USDT por formar uma equipa de Elite! 💰
+
+TIMI, [2026.12.04 16:35]
+[ Vídeo ]
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/aa1f5b2a32fc03b961e60e696afc8fdc630ba4d7185cc596807a06ad2ef98d60.png)
+
+```text
+Wellington, [2026.12.04 15:57]
+Já deu sinal aqui! valeu!
+
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+
+Heverton, [2026.12.04 16:30]
+Olá a todos, sou o Heverton
+
+Hoje consegui ajudar a Nayara, uma membro da minha equipa subordinada, a ser promovida a Elite S!
+
+💰 Recebi com sucesso o prémio de 200 USDT por formar uma equipa de Elite! 💰
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/53bfb0d61f9dca249e38effb40129042d835043c4be070b62540a8aeeeb7b5ca.png)
+
+```text
+Simão Soares, [2026.12.04 15:48]
+[ Foto ]
+
+Wellington, [2026.12.04 15:54]
+Boa tarde! Alguém conseguiu falar com o gestor Alexey, hoje?
+
+Wellington, [2026.12.04 15:57]
+Já deu sinal aqui! valeu!
+
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+```
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/200b3f79e135c5aa3b6a33d219aedeee9aa57457b4e9d751eb5bc53273787ee7.png)
+
+```text
+TIMI, [2026.12.04 15:33]
+🎊 Parabéns à Susana por ter ajudado a sua subordinada SóniaLeal a ser promovida a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+Simão Soares, [2026.12.04 15:48]
+[ Foto ]
+
+Wellington, [2026.12.04 15:54]
+Boa tarde! Alguém conseguiu falar com o gestor Alexey, hoje?
+
+Wellington, [2026.12.04 15:57]
+Já deu sinal aqui! valeu!
+
+Moisés, [2026.12.04 16:10]
+Olá a todos, eu sou o Moisés.
+
+Consegui recrutar o meu 5º membro e fui promovido a "S-Elite".
+
+Já recebi um total de 300 USDT em recompensas através do Programa de Crescimento S-Elite.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, o bónus de promoção a agente e a recompensa de equipa S-Elite.
+
+💰 Valor total da recompensa: 465 USDT!
+Obrigado, gerente James Wick! Continuarei a dedicar-me ao máximo e a liderar a minha equipa rumo a um crescimento ainda maior! 👏
+```
+
