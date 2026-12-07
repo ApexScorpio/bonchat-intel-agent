@@ -3212,3 +3212,156 @@ Quero agradecer ao meu recomendador, Luís, ao meu gestor, Theodore, e à empres
 Vamos continuar a trabalhar e a crescer juntos! 💪🎉
 ```
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/5bed1316f4de403a3c8c938fc8981a2f1a313c8cffa7a88de5cd763d38b6d77d.png)
+
+```text
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+REMO, [2026.12.06 10:27]
+bom dia
+
+QUIMBERTO, [2026.12.06 10:28]
+Top , tenho algumas pessoas interessadas
+
+Carolina, [2026.12.06 10:43]
+Olá a todos, sou a Maria.
+
+Consegui recrutar a 3.ª pessoa e fui promovida a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa do plano de crescimento elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.06 10:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/d2fa6c08baab60b2aec1fa6e877974ee649acbe2f9a9e646deab7794f299fee4.png)
+
+```text
+CZ, [2026.12.06 09:59]
+[ Vídeo ]
+
+Leituga, [2026.12.06 10:17]
+Top
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+REMO, [2026.12.06 10:27]
+bom dia
+
+QUIMBERTO, [2026.12.06 10:28]
+Top , tenho algumas pessoas interessadas
+
+Carolina, [2026.12.06 10:43]
+Olá a todos, sou a Maria.
+
+Consegui recrutar a 3.ª pessoa e fui promovida a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa do plano de crescimento elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.06 10:56]
+[ Vídeo ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/a6c3903ff1b14883e4440c6384aab4f881d7d74a722f54e9ca91511244d3a39f.png)
+
+```text
+Rhayssa, [2026.12.05 22:57]
+[ Vídeo ]
+
+CZ, [2026.12.06 09:59]
+[ Vídeo ]
+
+Leituga, [2026.12.06 10:17]
+Top
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+REMO, [2026.12.06 10:27]
+bom dia
+
+QUIMBERTO, [2026.12.06 10:28]
+Top , tenho algumas pessoas interessadas
+
+Carolina, [2026.12.06 10:43]
+Olá a todos, sou a Maria.
+
+Consegui recrutar a 3.ª pessoa e fui promovida a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa do plano de crescimento elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/22af83523c51a3b5988ac84afac11767812646fbd7bec77ec44958ffbf9d8db1.png)
+
+```text
+Rui Santos, [2026.12.05 21:27]
+👏👏👏👏
+
+Rhayssa, [2026.12.05 22:57]
+[ Vídeo ]
+
+CZ, [2026.12.06 09:59]
+[ Vídeo ]
+
+Leituga, [2026.12.06 10:17]
+Top
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+REMO, [2026.12.06 10:27]
+bom dia
+
+QUIMBERTO, [2026.12.06 10:28]
+Top , tenho algumas pessoas interessadas
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/52fe95f9a9f852d6ed07fd599d4bb6e889b3dc0f18a6e08baad297ce4c34dcd7.png)
+
+```text
+Elaine, [2026.12.05 21:23]
+[ Vídeo ]
+
+Rui Santos, [2026.12.05 21:27]
+👏👏👏👏
+
+Rhayssa, [2026.12.05 22:57]
+[ Vídeo ]
+
+CZ, [2026.12.06 09:59]
+[ Vídeo ]
+
+Leituga, [2026.12.06 10:17]
+Top
+```
+
