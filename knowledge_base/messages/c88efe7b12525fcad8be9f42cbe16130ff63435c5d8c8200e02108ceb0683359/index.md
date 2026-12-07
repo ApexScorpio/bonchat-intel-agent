@@ -618,3 +618,92 @@ Maria, [2026.12.06 22:00]
 Ajudei o meu amigo a comprar o pacote de boas-vindas da TIMI MALL. 😊
 ```
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/ca6b5bf7056eff0d7b76a90f0247fccfdec9bdefd005d192e68df2454c1a0c7a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:46]
+🎉🎉Todos, sempre que tiverem tempo, podem ir ao Centro de Experiência TIMI conhecer e experimentar pessoalmente os diversos produtos de ciclismo da TIMI, e conhecer de perto as funções dos produtos, o modo de utilização e os cuidados a ter na condução diária.
+
+🛡🛡Ao mesmo tempo, também devemos dar especial importância à importância do capacete de segurança. O capacete não é apenas um equipamento de segurança importante durante a condução, mas também uma medida de proteção importante para proteger a cabeça e reduzir o risco de lesões acidentais. Antes de cada condução, deve-se usar corretamente um capacete adequado ao tamanho e que cumpra as normas de segurança.
+
+Maria, [2026.12.06 21:59]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/416fe7bd204d65001179a8cc04d119b25f842ba7e83598e378f86c5a1bfa3c24.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:46]
+🎉🎉Todos, sempre que tiverem tempo, podem ir ao Centro de Experiência TIMI conhecer e experimentar pessoalmente os diversos produtos de ciclismo da TIMI, e conhecer de perto as funções dos produtos, o modo de utilização e os cuidados a ter na condução diária.
+
+🛡🛡Ao mesmo tempo, também devemos dar especial importância à importância do capacete de segurança. O capacete não é apenas um equipamento de segurança importante durante a condução, mas também uma medida de proteção importante para proteger a cabeça e reduzir o risco de lesões acidentais. Antes de cada condução, deve-se usar corretamente um capacete adequado ao tamanho e que cumpra as normas de segurança.
+
+Maria, [2026.12.06 21:59]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/f1f92b1f2540217cbbd644c6f1691059a77d5fa5ac24cf32e29e8d86968a1842.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:46]
+🎉🎉Todos, sempre que tiverem tempo, podem ir ao Centro de Experiência TIMI conhecer e experimentar pessoalmente os diversos produtos de ciclismo da TIMI, e conhecer de perto as funções dos produtos, o modo de utilização e os cuidados a ter na condução diária.
+
+🛡🛡Ao mesmo tempo, também devemos dar especial importância à importância do capacete de segurança. O capacete não é apenas um equipamento de segurança importante durante a condução, mas também uma medida de proteção importante para proteger a cabeça e reduzir o risco de lesões acidentais. Antes de cada condução, deve-se usar corretamente um capacete adequado ao tamanho e que cumpra as normas de segurança.
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/5d4bfa4c56e2e67a0a6f6aa941cfa843bfb6ce0c074a90ecd47727ade924ac9b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:46]
+🎉🎉Todos, sempre que tiverem tempo, podem ir ao Centro de Experiência TIMI conhecer e experimentar pessoalmente os diversos produtos de ciclismo da TIMI, e conhecer de perto as funções dos produtos, o modo de utilização e os cuidados a ter na condução diária.
+
+🛡🛡Ao mesmo tempo, também devemos dar especial importância à importância do capacete de segurança. O capacete não é apenas um equipamento de segurança importante durante a condução, mas também uma medida de proteção importante para proteger a cabeça e reduzir o risco de lesões acidentais. Antes de cada condução, deve-se usar corretamente um capacete adequado ao tamanho e que cumpra as normas de segurança.
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/f1d568ecde768bf0626016fb4b30196668beeb1f6997a89be4c70c7d0c52e322.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d67d82a692087cce295df34f94e84943215c4b59331aa215593ce18587e97087.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:44]
+[ Foto ]
+```
+
