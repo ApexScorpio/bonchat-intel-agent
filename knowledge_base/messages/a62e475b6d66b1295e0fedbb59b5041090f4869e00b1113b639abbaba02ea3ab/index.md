@@ -4725,3 +4725,111 @@ Rhayssa, [2026.12.06 20:25]
 Alguns pelo menos 5
 ```
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/7a051d249bfc012b88d83265053d20094e37e44651eeb043e15aea3e252490ad.png)
+
+```text
+Ana Silva, [2026.12.06 20:25]
+neste momento um novo membro da minha equipa está a adquirir um T3
+
+Ion Ursu, [2026.12.06 20:25]
+2 membros
+
+heliodoro, [2026.12.06 20:25]
+alguns
+
+Nuno Rebelo, [2026.12.06 20:25]
+varios 3
+
+F.lopes, [2026.12.06 20:25]
+alguns
+
+Inês Duarte, [2026.12.06 20:25]
+Alguns
+
+Seyar, [2026.12.06 20:25]
+1
+
+Cristiana Calixto, [2026.12.06 20:25]
+vários
+
+Mónica Pinheiro, [2026.12.06 20:25]
+alguns
+
+monteiro dos reis, [2026.12.06 20:25]
+foram 2
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/69111ef76aa674813212fb0ae7be42eaf474c391e7afbcc56978f046161477b9.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:25]
+Minha equipa
+
+Bruno, [2026.12.06 20:25]
+já pus 3
+
+Merlo, [2026.12.06 20:25]
+4
+
+Paulo Ramalho, [2026.12.06 20:25]
+alguns
+
+Andrei Marjineanu, [2026.12.06 20:25]
+varios
+
+Andreia, [2026.12.06 20:25]
+1
+
+Ana Silva, [2026.12.06 20:25]
+neste momento um novo membro da minha equipa está a adquirir um T3
+
+Ion Ursu, [2026.12.06 20:25]
+2 membros
+
+heliodoro, [2026.12.06 20:25]
+alguns
+
+Nuno Rebelo, [2026.12.06 20:25]
+varios 3
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/9ff7bca7baf6cf619aac6d3652cd71eb80664925375a430ec25d96658a3b0405.png)
+
+```text
+Santiago, [2026.12.06 20:25]
+Alguns também
+
+Paula Ferreira, [2026.12.06 20:25]
+Na minha já  alguns o fizeram
+
+Marisa, [2026.12.06 20:25]
+Vários
+
+Micaela, [2026.12.06 20:25]
+alguns
+
+Neuza Alexandra, [2026.12.06 20:25]
+alguns
+
+Paula Duarte, [2026.12.06 20:25]
+Alguns
+
+Nataliya Voroshylova, [2026.12.06 20:25]
+Minha equipa
+
+Bruno, [2026.12.06 20:25]
+já pus 3
+
+Merlo, [2026.12.06 20:25]
+4
+
+Paulo Ramalho, [2026.12.06 20:25]
+alguns
+```
+
