@@ -8463,3 +8463,90 @@ A.D, [2026.12.05 16:19]
 [ Foto ]
 ```
 
+## Bloco 499
+
+[Imagem de contexto](../../assets/originals/606f3a5d37ea486a8643d42fbc4004c2e1260edb1c41de89e0089d1147ea41e3.png)
+
+```text
+Matilde, [2026.12.05 16:01]
+[ Foto ]
+
+Gabriel, [2026.12.05 16:18]
+Não consigo entrar na conta TIMI Mall!
+
+A.D, [2026.12.05 16:19]
+[ Foto ]
+```
+
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/658f4b6a62f55c17efceb88a6c7fc87bb7b0a6cd0d57b7fddc4e4513e8653aa7.png)
+
+```text
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Matilde, [2026.12.05 16:01]
+[ Foto ]
+
+Gabriel, [2026.12.05 16:18]
+Não consigo entrar na conta TIMI Mall!
+
+A.D, [2026.12.05 16:19]
+[ Foto ]
+```
+
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/fd43f43fc2d9284d52c5554b223a328ef19a1b9f289b2d62b04dea0ee33f9dc3.png)
+
+```text
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Matilde, [2026.12.05 16:01]
+[ Foto ]
+```
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/6241b759687d9e7e44906da4c94a77cb7dfb512c6b952b273f8190d0093f62ef.png)
+
+```text
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Matilde, [2026.12.05 16:01]
+[ Foto ]
+```
+
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/35e2216da074b670ca96d6b03222cacac72fa50bf5daafca280a238760b75c80.png)
+
+```text
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Matilde, [2026.12.05 16:01]
+[ Foto ]
+```
+
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/718c8cf80ecca04984ef95a6a36b7d62147119d3ea0b07de37318007eee6cedb.png)
+
+```text
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+
+Vicente, [2026.12.05 15:30]
+[ Foto ]
+```
+
