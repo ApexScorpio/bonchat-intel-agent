@@ -25,3 +25,120 @@ Tania Martins, [2026.12.06 22:13]
 sei que na minha equipa a Liliana também colocou algumas
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/90e5df4aff7dacad30bda359402dc9bfc96ea20882fc1ff0bef1bc3bf9664dea.png)
+
+```text
+Theodore, [2026.12.06 20:03]
+Para quem não participou e não avisou com antecedência, o equipamento será suspenso por um dia na segunda-feira.
+
+Theodore, [2026.12.06 21:02]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+Inês Duarte, [2026.12.06 21:03]
+Ok
+
+Rhayssa, [2026.12.06 21:10]
+Ok, amanhã irei entrar em contacto com cada um
+
+Preciosa Correia, [2026.12.06 21:34]
+da minha parte apenas 4 não compraram o pacote de boas vindas , já falei pessoalmente com ele disse que não sabia ainda se iria comprar entretanto voltou a ficar disponível voltei a entrar em contato com ele antes da reunião começar , não me respondeu  , ainda lhe disse se ele não tivesse disponibilidade , que eu lhe emprestaria o valor , tenho outra pessoa que até se registou e combinamos nos encontrar para fazer a compra na terça feira passada ou seja dia 1 de Dezembro , liguei varias vezes até às 23 .40 h mas não me atendeu , enviei mensagem não respondeu, já  voltei a ligar ontem e hoje também  não atende , vou tentar mais vezes pode ser que consiga falar com ela ,   vou entrar em contato com outro  membro  que também liguei mas não atendeu , vou voltar a insistir, e há uma parceira que disse que não era obrigatório então não comprava .
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/dc362177660229caa622497047b119a6d85e901410548d93e234766aff8976aa.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Theodore, [2026.12.06 20:01]
+Todos não sabiam que hoje à noite era a reunião de agentes?
+
+Theodore, [2026.12.06 20:03]
+Para quem não participou e não avisou com antecedência, o equipamento será suspenso por um dia na segunda-feira.
+
+Theodore, [2026.12.06 21:02]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+Inês Duarte, [2026.12.06 21:03]
+Ok
+
+Rhayssa, [2026.12.06 21:10]
+Ok, amanhã irei entrar em contacto com cada um
+
+Preciosa Correia, [2026.12.06 21:34]
+da minha parte apenas 4 não compraram o pacote de boas vindas , já falei pessoalmente com ele disse que não sabia ainda se iria comprar entretanto voltou a ficar disponível voltei a entrar em contato com ele antes da reunião começar , não me respondeu  , ainda lhe disse se ele não tivesse disponibilidade , que eu lhe emprestaria o valor , tenho outra pessoa que até se registou e combinamos nos encontrar para fazer a compra na terça feira passada ou seja dia 1 de Dezembro , liguei varias vezes até às 23 .40 h mas não me atendeu , enviei mensagem não respondeu, já  voltei a ligar ontem e hoje também  não atende , vou tentar mais vezes pode ser que consiga falar com ela ,   vou entrar em contato com outro  membro  que também liguei mas não atendeu , vou voltar a insistir, e há uma parceira que disse que não era obrigatório então não comprava .
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/a0aeb23f587ee29e58e879d87fc65e22424b82036c29ccd7050777fafa03256c.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Theodore, [2026.12.06 20:01]
+Todos não sabiam que hoje à noite era a reunião de agentes?
+
+Theodore, [2026.12.06 20:03]
+Para quem não participou e não avisou com antecedência, o equipamento será suspenso por um dia na segunda-feira.
+
+Theodore, [2026.12.06 21:02]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+Inês Duarte, [2026.12.06 21:03]
+Ok
+
+Rhayssa, [2026.12.06 21:10]
+Ok, amanhã irei entrar em contacto com cada um
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/6a60157980206ecb0a6d3167cccaa0454541a854233c346de99d7805e0b654ae.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:57]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Theodore, [2026.12.06 20:01]
+Todos não sabiam que hoje à noite era a reunião de agentes?
+
+Theodore, [2026.12.06 20:03]
+Para quem não participou e não avisou com antecedência, o equipamento será suspenso por um dia na segunda-feira.
+
+Theodore, [2026.12.06 21:02]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/530495689621140181c1031997973723f587efab1a394da4810bb0aeac12c1d5.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:57]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Theodore, [2026.12.06 20:01]
+Todos não sabiam que hoje à noite era a reunião de agentes?
+```
+
