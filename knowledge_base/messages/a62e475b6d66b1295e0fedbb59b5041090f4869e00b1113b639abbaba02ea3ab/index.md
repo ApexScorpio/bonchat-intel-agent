@@ -3093,3 +3093,42 @@ Nataliya Voroshylova, [2026.12.06 20:48]
 Serteza
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/c2927d5e1046589814d74b0e79c1b6a5c8188bd98ef0c4540ee91dcc6e776c63.png)
+
+```text
+heliodoro, [2026.12.06 20:47]
+claro que sim
+
+borges, [2026.12.06 20:47]
+S
+
+eunice, [2026.12.06 20:47]
+SIM
+
+maria quintinhas, [2026.12.06 20:47]
+e mesmo
+
+Mimi, [2026.12.06 20:47]
+é
+
+C Abreu, [2026.12.06 20:47]
+é  pois...
+
+F.lopes, [2026.12.06 20:48]
+sim
+
+Miguel, [2026.12.06 20:48]
+Sim, é uma grande perda
+
+Preciosa Correia, [2026.12.06 20:48]
+pois é
+
+Liliana, [2026.12.06 20:48]
+sim
+
+Nataliya Voroshylova, [2026.12.06 20:48]
+Serteza
+```
+
