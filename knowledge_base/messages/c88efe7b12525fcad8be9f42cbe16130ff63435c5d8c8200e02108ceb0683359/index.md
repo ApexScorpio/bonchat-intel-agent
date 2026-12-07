@@ -2386,3 +2386,90 @@ So, [2026.12.06 19:35]
 [ Foto ]
 ```
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/8ff7bbaab13d560944c3cc7849e3ea2fb50654a716f52888447357a026dc187e.png)
+
+```text
+Mary B., [2026.12.06 19:25]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/6fa90b50c110e7e48a8687252831c669e064161dce9c7956b6cd54d95e87330a.png)
+
+```text
+Claret, [2026.12.06 19:24]
+[ Foto ]
+
+Mary B., [2026.12.06 19:25]
+[ Foto ]
+
+So, [2026.12.06 19:35]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/0662cd4ee3cbe8d234dc5f7761d87d091235471ca103d5aaf4b2719b057f64c5.png)
+
+```text
+Claret, [2026.12.06 19:24]
+[ Foto ]
+
+Mary B., [2026.12.06 19:25]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/c05cab90956292a039b501f21c496524b4d8c003cc71e4c06f25b566ff92f3ee.png)
+
+```text
+Mary B., [2026.12.06 19:24]
+Boa noite Millie. le escribi ao privado. Por favor quando poder ver a minha mensagem. Obrigada
+
+Claret, [2026.12.06 19:24]
+[ Foto ]
+
+Mary B., [2026.12.06 19:25]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/aa2d67f226df993bd446d292b7da4e7d2bdb7c26c09b18911552255fdb077c9d.png)
+
+```text
+Carlos, [2026.12.06 19:19]
+Comprei o pacote de boas-vindas para os novos parceiros da equipa.
+
+Mary B., [2026.12.06 19:24]
+Boa noite Millie. le escribi ao privado. Por favor quando poder ver a minha mensagem. Obrigada
+
+Claret, [2026.12.06 19:24]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/51c66dca5e903eec037ecd6a24a8273ed386fd2cc21a21c21109a0611cb0abc8.png)
+
+```text
+Carlos, [2026.12.06 19:19]
+[ Foto ]
+
+Carlos, [2026.12.06 19:19]
+Comprei o pacote de boas-vindas para os novos parceiros da equipa.
+
+Mary B., [2026.12.06 19:24]
+Boa noite Millie. le escribi ao privado. Por favor quando poder ver a minha mensagem. Obrigada
+
+Claret, [2026.12.06 19:24]
+[ Foto ]
+```
+
