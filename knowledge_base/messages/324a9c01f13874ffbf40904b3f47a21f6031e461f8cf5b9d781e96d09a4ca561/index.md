@@ -1663,3 +1663,147 @@ Hoje consegui ajudar a Sayuri, membro da minha equipa abaixo de mim, a subir a e
 Agradeço ao Senhor Theodore pela ajuda e orientação. Agradeço a TIMI.🚀
 ```
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/d82c2b63c9442b7ed938e8f6e9cf1c6dc1b714513878c1381fff0c955c15e896.png)
+
+```text
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+👏👏👏Aprender no Centro de Experiência TIMI, conhecer as informações sobre as bicicletas partilhadas, comprar o dispositivo no local para se juntar à equipa e ainda receber um presente especial.
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/2ada91c2f61868a450a70b4ce365fb69c2c53bd7265e2413d4a174c6302ed4d7.png)
+
+```text
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/eba6395aeac8d280e866bbc36569aacb4a6cb397d599221bb881828b30771caa.png)
+
+```text
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/d4d0489051533a281b727d502467a9733c5f47f3138aa4cb603d933d017c863d.png)
+
+```text
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+Evento excelente no Brasil, time James Vick
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.06 18:05]
+[ Vídeo ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/a9067b76fe3a1b5d37572a49edc36dc3125dbe7cb5e5fa6ae0bda93323a4aeef.png)
+
+```text
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+Evento excelente no Brasil, time James Vick
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+
+TIMI, [2026.12.06 17:56]
+🔥🔥🔥Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.🔥🔥🔥
+
+📍Região: Lisboa
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/4d38aa0e93b8215dda63d95f623bc80e71f84936bbc47adb2cee9d066293aab1.png)
+
+```text
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+Evento excelente no Brasil, time James Vick
+
+TIMI, [2026.12.06 17:56]
+[ Vídeo ]
+```
+
