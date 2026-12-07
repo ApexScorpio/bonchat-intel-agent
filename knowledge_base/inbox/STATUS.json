@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T02:40:45.634679",
+  "at": "2026-12-07T02:41:00.653219",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -23,8 +23,17 @@
       "remote_commit": "2616d35b7b55c32773b83546b2091c433bb50bf7"
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "reason": "por ler"
+      "complete": true,
+      "read_complete": true,
+      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "group_header_verified": true,
+      "scan_key": "59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171",
+      "frames": 1,
+      "draft_exported": true,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171/index.md",
+      "remote_commit": "50c1d8ad706816ffdce84bf30c73603387f9d62a"
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -59,7 +68,8 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "73c8b321ae95a9c27d2037132b98af1e03c5929dc53d8b48730c32280bcd3a7f"
+    "73c8b321ae95a9c27d2037132b98af1e03c5929dc53d8b48730c32280bcd3a7f",
+    "59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -292,12 +302,6 @@
       "captured_at": "2026-12-06T21:55:11.801602"
     },
     {
-      "scan_key": "59739bd71be34d3cc1a8bdcc1d9f908e23764c5301b9c9da7ebc1934b7b47171",
-      "channel": "TIMI PORTUGAL DREAM TEAM",
-      "frames": 1,
-      "captured_at": "2026-12-06T22:50:13.638843"
-    },
-    {
       "scan_key": "3d0cff79a9cd16ce3da8638af21834ba48318834c0b115295120a26522a17752",
       "channel": "Grupo de reuniões",
       "frames": 1,
@@ -382,5 +386,5 @@
       "captured_at": "2026-12-07T02:09:32.934558"
     }
   ],
-  "latest_native_commit": "2616d35b7b55c32773b83546b2091c433bb50bf7"
+  "latest_native_commit": "50c1d8ad706816ffdce84bf30c73603387f9d62a"
 }
