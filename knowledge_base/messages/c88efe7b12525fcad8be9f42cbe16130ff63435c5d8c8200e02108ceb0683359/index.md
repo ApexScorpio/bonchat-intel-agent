@@ -5354,3 +5354,93 @@ Sandra, [2026.12.06 10:36]
 [ Foto ]
 ```
 
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/88e6b0a66064b0327a3c0e0a54ce6305e8b030d74440aee96e86c51a53b5b335.png)
+
+```text
+Sérgio, [2026.12.06 10:25]
+[ Foto ]
+
+Sérgio, [2026.12.06 10:26]
+Ajudar o novo membro a concluir a compra
+
+Sandra, [2026.12.06 10:36]
+[ Foto ]
+
+Ângelo, [2026.12.06 10:54]
+[ Foto ]
+```
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/2331c5f1469e600f3f1b19a36b80cf55e45f32e483c69390e7095a7eb22e5e21.png)
+
+```text
+Sérgio, [2026.12.06 10:25]
+[ Foto ]
+
+Sérgio, [2026.12.06 10:26]
+Ajudar o novo membro a concluir a compra
+
+Sandra, [2026.12.06 10:36]
+[ Foto ]
+```
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/00f4c9151618e31e802a9f3a2b3cf71e0b290dfa62521f88012fe3c1702488d4.png)
+
+```text
+Bolama, [2026.12.06 10:23]
+[ Foto ]
+
+Sérgio, [2026.12.06 10:25]
+[ Foto ]
+
+Sérgio, [2026.12.06 10:26]
+Ajudar o novo membro a concluir a compra
+
+Sandra, [2026.12.06 10:36]
+[ Foto ]
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/b3e2737da3b9dbfa47664954a4b974d894f2343f504005490aa8177d75ba7560.png)
+
+```text
+Bolama, [2026.12.06 10:23]
+[ Foto ]
+
+Sérgio, [2026.12.06 10:25]
+[ Foto ]
+```
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/0265d29cae07a46bd946626f3d188a86fdfc359704eef51089583eefe54514f5.png)
+
+```text
+Bolama, [2026.12.06 10:23]
+[ Foto ]
+
+Sérgio, [2026.12.06 10:25]
+[ Foto ]
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/2728ad6415187d5a98ad2c0ef87f5baf194c860507710ac2d4925879d88c177a.png)
+
+```text
+Norberto, [2026.12.06 10:19]
+[ Foto ]
+
+Bolama, [2026.12.06 10:23]
+[ Foto ]
+
+Sérgio, [2026.12.06 10:25]
+[ Foto ]
+```
+
