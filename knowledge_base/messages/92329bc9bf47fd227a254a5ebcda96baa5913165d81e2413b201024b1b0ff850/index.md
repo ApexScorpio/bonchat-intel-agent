@@ -142,3 +142,112 @@ Theodore, [2026.12.06 20:01]
 Todos não sabiam que hoje à noite era a reunião de agentes?
 ```
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/84a215cdd38b02e94e3f5dd7c4d7e26184bce9b75edd4b9d5805e26733aba0c7.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:57]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/d041f3ed6936bd51bbd95d9b053467ab644c81d9c577c7c3e4434380d9c6b765.png)
+
+```text
+Esteves, [2026.12.06 12:31]
+bom dia parceiro, hoje é dia de aproveitar o tempo com a família que nem tudo é trabalho na vida
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+
+Nuno Ferreira TIMI, [2026.12.06 14:57]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/a1f2d68cf06cff8982b32026216caf13145bb1963a96d5706c10d04f55eda77b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 10:07]
+Muito motivador mesmo , são estas palavras humanas que nos fazem em cada reunião em cada busca , sermos melhores e querermos dar mais de nós , muito obrigado Theodore , com certeza que quando duas vontades se juntam a melhor versão de cada um é anulada para melhor , juntos vamos vencer
+
+heliodoro, [2026.12.06 11:06]
+Todos os dias precisamos de Fazer o nosso melhor e não deixar de acreditar.
+
+Esteves, [2026.12.06 12:31]
+bom dia parceiro, hoje é dia de aproveitar o tempo com a família que nem tudo é trabalho na vida
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.06 14:51]
+Aqui esta a importancia das formaçoes , sempre com o generoso apoio do nosso gestor Theodore e com a participação dos nossos parceiros que colmatou com a entrada de mais uma parceira , a todos muito obrigado
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/8a058f9d8db024be001e35afce78714b491e95da1c2f70a705b72fc22ed5d963.png)
+
+```text
+RBP, [2026.12.06 09:43]
+Que texto motivador e exemplar, 
+Considero que uma parceria é isto mesmo, aperta de um lado, estica do outro,  e lá se vai caminhando passo a passo como referes.
+O fundamental é não perder o foco e ACREDITAR ‼️
+Da minha parte agradeço a oportunidade no caminho e a todos os que fizeram e fazem parte dela.
+Sou imensamente GRATA!
+Theodore ❤️
+
+Nuno Ferreira TIMI, [2026.12.06 10:07]
+Muito motivador mesmo , são estas palavras humanas que nos fazem em cada reunião em cada busca , sermos melhores e querermos dar mais de nós , muito obrigado Theodore , com certeza que quando duas vontades se juntam a melhor versão de cada um é anulada para melhor , juntos vamos vencer
+
+heliodoro, [2026.12.06 11:06]
+Todos os dias precisamos de Fazer o nosso melhor e não deixar de acreditar.
+
+Esteves, [2026.12.06 12:31]
+bom dia parceiro, hoje é dia de aproveitar o tempo com a família que nem tudo é trabalho na vida
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/42fc590369cccbcb6c4cc9b37eb7b3b5d3d1ad1f06698979552b5c769914fdd9.png)
+
+```text
+RBP, [2026.12.06 09:43]
+Que texto motivador e exemplar, 
+Considero que uma parceria é isto mesmo, aperta de um lado, estica do outro,  e lá se vai caminhando passo a passo como referes.
+O fundamental é não perder o foco e ACREDITAR ‼️
+Da minha parte agradeço a oportunidade no caminho e a todos os que fizeram e fazem parte dela.
+Sou imensamente GRATA!
+Theodore ❤️
+
+Nuno Ferreira TIMI, [2026.12.06 10:07]
+Muito motivador mesmo , são estas palavras humanas que nos fazem em cada reunião em cada busca , sermos melhores e querermos dar mais de nós , muito obrigado Theodore , com certeza que quando duas vontades se juntam a melhor versão de cada um é anulada para melhor , juntos vamos vencer
+
+heliodoro, [2026.12.06 11:06]
+Todos os dias precisamos de Fazer o nosso melhor e não deixar de acreditar.
+
+Esteves, [2026.12.06 12:31]
+bom dia parceiro, hoje é dia de aproveitar o tempo com a família que nem tudo é trabalho na vida
+
+Nuno Ferreira TIMI, [2026.12.06 14:50]
+[ Foto ]
+```
+
