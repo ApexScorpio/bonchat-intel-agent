@@ -6344,3 +6344,102 @@ Salvador, [2026.12.05 22:02]
 [ Foto ]
 ```
 
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/6ee50eab9cb3ff237f00b3bec96f78142d4dae148c5230c406095f15a5fb58ca.png)
+
+```text
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+
+José, [2026.12.05 21:38]
+E sempre em USDC
+
+Marthania, [2026.12.05 21:39]
+ahh ok,obrigado
+
+Nuno, [2026.12.05 21:45]
+na plataforma nao da para trocar usdts por usdcs. dá na mesma para pedir o saque em usdcs?
+
+José, [2026.12.05 21:46]
+Como não sei qual a diferença, não posso dizer em consciência se sim ou não !!!!
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/3c7906ddaf2da013e55004232da73a3bf7874c9605d0e05680f63fc668f6c94d.png)
+
+```text
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+
+José, [2026.12.05 21:38]
+E sempre em USDC
+
+Marthania, [2026.12.05 21:39]
+ahh ok,obrigado
+```
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/858fc105785680569e97889884b207e003255dffab7a75372dd36a6fae2b5302.png)
+
+```text
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/5a280d9b60c839e9e9ea9a37fadb151b5f8bb40680ead842254ae30d4e91dfa2.png)
+
+```text
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/fe6081fd1da4a1faddc3eaca2dbbfe81cc5a58eb4dee4c6b887f2f91159eeb47.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+Nuno, [2026.12.05 21:36]
+mas pode ser em usdc?
+
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/2d8e38ddbc1802a7fb367e2732c0b3e763955981c2576266ce41bb529b2531ff.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+TIMI Mall — Administrador, [2026.12.05 21:36]
+Podes esperar até segunda-feira para solicitar o levantamento dos fundos.
+
+Nuno, [2026.12.05 21:36]
+mas pode ser em usdc?
+
+Francisco, [2026.12.05 21:37]
+[ Foto ]
+```
+
