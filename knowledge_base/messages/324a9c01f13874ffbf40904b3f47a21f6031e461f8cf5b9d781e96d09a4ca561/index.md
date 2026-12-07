@@ -2701,3 +2701,121 @@ TIMI, [2026.12.06 14:45]
 Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
 ```
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/d40214b3dd11914887f987079d18fa92583eadf598d805de13c5b869c6937715.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:31]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+
+TIMI, [2026.12.06 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:39]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+TIMI, [2026.12.06 14:44]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:44]
+🎊 Parabéns à Mónica pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT!
+
+TIMI, [2026.12.06 14:45]
+[ Vídeo ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/31893a04df5c5ff91333731f553d937de2c2ba9bae17845ec5c3e3eb75c4503c.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:31]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+
+TIMI, [2026.12.06 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:39]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+
+TIMI, [2026.12.06 14:44]
+[ Vídeo ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/94858350c8980dd32ef2e8c83a6f820a61d818747821e24bd003ec8d72462f5b.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:31]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+
+TIMI, [2026.12.06 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.06 14:39]
+🎊 Parabéns à Liliana por ter ajudado o seu subordinado Jorge a ser promovido a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 500 USDT! 💰
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/b4703121f6ec7417c42162db15e561e5363db481837ed3e49dddcad60e9bfba0.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:31]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+
+TIMI, [2026.12.06 14:39]
+[ Vídeo ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/729e559e695ee22182e314aaf5b55b254aab850c2e786017344b9679fe7e9429.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:31]
+Estive presente numa formação dada pelo Agente  Nuno Ferreira. Para ajudar a equipa da Fátima Carvalho. 
+Foi muito produtiva, pois tivemos os meus L1, os L1 da Fátima presentes. Tirámos dúvidas e partilhamos experiências vividas enquanto parceiros TIMI.  Um dos meus L1 comprou o pacote de boas vindas do TIMI MALL
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/d456e78393abcf8302fbfe378fee529b6307df3adeb9a8190baf57a2c211d27a.png)
+
+```text
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+
+Paula Ferreira, [2026.12.06 14:31]
+[ Foto ]
+```
+
