@@ -3365,3 +3365,114 @@ Leituga, [2026.12.06 10:17]
 Top
 ```
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/3016088298e85932b4df84650bf18ff9049e2e43ccfb7be519525e74748d0441.png)
+
+```text
+gomes, [2026.12.05 21:12]
+💪🏻
+
+Elaine, [2026.12.05 21:23]
+Hoje,  estive no Centro de Formação de Carnaxide, para participar da formação sobre Empréstimos para futuros parceiros, poderem  adquirir equipamentos da TIMI. Momento de muita interação da equipa e também de aprendizagem. Obrigada Fernando e Emanuele!
+
+Elaine, [2026.12.05 21:23]
+[ Vídeo ]
+
+Rui Santos, [2026.12.05 21:27]
+👏👏👏👏
+
+Rhayssa, [2026.12.05 22:57]
+[ Vídeo ]
+
+CZ, [2026.12.06 09:59]
+[ Vídeo ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/afa61ee43d6c694547965ecc2512bba44374bfad0e97d2006628016de12ae5ba.png)
+
+```text
+gomes, [2026.12.05 21:12]
+[ Foto ]
+
+gomes, [2026.12.05 21:12]
+Mais um levantamento bem sucedido
+
+gomes, [2026.12.05 21:12]
+💪🏻
+
+Elaine, [2026.12.05 21:23]
+Hoje,  estive no Centro de Formação de Carnaxide, para participar da formação sobre Empréstimos para futuros parceiros, poderem  adquirir equipamentos da TIMI. Momento de muita interação da equipa e também de aprendizagem. Obrigada Fernando e Emanuele!
+
+Elaine, [2026.12.05 21:23]
+[ Vídeo ]
+
+Rui Santos, [2026.12.05 21:27]
+👏👏👏👏
+
+Rhayssa, [2026.12.05 22:57]
+[ Vídeo ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/37a0bcd2b99647308f9867757f168fb1250e58ae406dd7513db9965258e5a41f.png)
+
+```text
+gomes, [2026.12.05 21:12]
+[ Foto ]
+
+gomes, [2026.12.05 21:12]
+Mais um levantamento bem sucedido
+
+gomes, [2026.12.05 21:12]
+💪🏻
+
+Elaine, [2026.12.05 21:23]
+Hoje,  estive no Centro de Formação de Carnaxide, para participar da formação sobre Empréstimos para futuros parceiros, poderem  adquirir equipamentos da TIMI. Momento de muita interação da equipa e também de aprendizagem. Obrigada Fernando e Emanuele!
+
+Elaine, [2026.12.05 21:23]
+[ Vídeo ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/bf968c42aca9e8b2904cd0324904b9c5f25650524b0fad5f6899ed34ea616161.png)
+
+```text
+Aline, [2026.12.05 21:05]
+👏👏👏👏👏 Muitos parabéns! És um exemplo para nós! 💪
+
+gomes, [2026.12.05 21:12]
+[ Foto ]
+
+gomes, [2026.12.05 21:12]
+Mais um levantamento bem sucedido
+
+gomes, [2026.12.05 21:12]
+💪🏻
+
+Elaine, [2026.12.05 21:23]
+Hoje,  estive no Centro de Formação de Carnaxide, para participar da formação sobre Empréstimos para futuros parceiros, poderem  adquirir equipamentos da TIMI. Momento de muita interação da equipa e também de aprendizagem. Obrigada Fernando e Emanuele!
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/2d074acbbd41404d303148574259d928f4b83ee6b6b3914118c3ab3fbe21531c.png)
+
+```text
+Jéssica Ramos, [2026.12.05 21:03]
+Formação de hoje, os membros da minha equipe aprenderam bastante sobre a timi e como apresentar a empresa para novos parceiros 👏👏🚀
+
+Aline, [2026.12.05 21:05]
+👏👏👏👏👏 Muitos parabéns! És um exemplo para nós! 💪
+
+gomes, [2026.12.05 21:12]
+[ Foto ]
+
+gomes, [2026.12.05 21:12]
+Mais um levantamento bem sucedido
+```
+
