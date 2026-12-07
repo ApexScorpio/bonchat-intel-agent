@@ -4080,3 +4080,141 @@ Beatriz, [2026.12.06 16:55]
 [ Foto ]
 ```
 
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/c7cc26e353617db5a353cb62cc61e9cb446e668013682ee9b245a592281304ca.png)
+
+```text
+Josi, [2026.12.06 16:18]
+[ Foto ]
+
+Josi, [2026.12.06 16:19]
+Boa tarde acabei de comprar meu pacote de boas vindas .
+
+Emília, [2026.12.06 16:30]
+[ Foto ]
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/efe55f5f37a12cdd071dd750713f80bf16d9e4ecd2d07cce2c09a5eb5f57c75f.png)
+
+```text
+rosi, [2026.12.06 16:18]
+ok obrigado
+
+Josi, [2026.12.06 16:18]
+[ Foto ]
+
+Josi, [2026.12.06 16:19]
+Boa tarde acabei de comprar meu pacote de boas vindas .
+
+Emília, [2026.12.06 16:30]
+[ Foto ]
+```
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/a0ad1fa628c2b77bd6363f15c17951f0adec2826e8d01bcefa4144a2e10a34b9.png)
+
+```text
+rosi, [2026.12.06 16:16]
+boa tarde o levantamento só e feito em dia útil?
+
+Sérgio, [2026.12.06 16:17]
+Sim o horário de levantamento é apenas de segunda a sextafeira
+
+rosi, [2026.12.06 16:18]
+ok obrigado
+
+Josi, [2026.12.06 16:18]
+[ Foto ]
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/3aa5a02128c64d79527666734b3fe9c9e986589a476af9f4940da0ad739cfaa2.png)
+
+```text
+SiriusBar, [2026.12.06 16:07]
+👍.. sem dúvida.
+
+vania reis, [2026.12.06 16:07]
+Boa tarde
+
+rosi, [2026.12.06 16:16]
+boa tarde o levantamento só e feito em dia útil?
+
+Sérgio, [2026.12.06 16:17]
+Sim o horário de levantamento é apenas de segunda a sextafeira
+
+rosi, [2026.12.06 16:18]
+ok obrigado
+
+Josi, [2026.12.06 16:18]
+[ Foto ]
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/3dfc73a06a2161ae2b9a346a2e0a712cdd17833385108cf3b9f64c8f3601f499.png)
+
+```text
+Sirius, [2026.12.06 16:03]
+[ Arquivo : Screenshot_20261206_160203_Brave.png ]
+
+Sirius, [2026.12.06 16:03]
+Boa tarde acabei de comprar meu pacote de boas vindas
+
+Jessica, [2026.12.06 16:04]
+Boa tarde a todos
+
+SiriusBar, [2026.12.06 16:07]
+👍.. sem dúvida.
+
+vania reis, [2026.12.06 16:07]
+Boa tarde
+
+rosi, [2026.12.06 16:16]
+boa tarde o levantamento só e feito em dia útil?
+
+Sérgio, [2026.12.06 16:17]
+Sim o horário de levantamento é apenas de segunda a sextafeira
+
+rosi, [2026.12.06 16:18]
+ok obrigado
+
+Josi, [2026.12.06 16:18]
+[ Foto ]
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/7965b856be1b1a27f41a913a70cb0aaf8fff59bad5db994502532133da1b2c20.png)
+
+```text
+Wellington, [2026.12.06 15:47]
+você pagará 5% em cima dos 150 usdt
+
+Sirius, [2026.12.06 16:03]
+[ Arquivo : Screenshot_20261206_160203_Brave.png ]
+
+Sirius, [2026.12.06 16:03]
+Boa tarde acabei de comprar meu pacote de boas vindas
+
+Jessica, [2026.12.06 16:04]
+Boa tarde a todos
+
+SiriusBar, [2026.12.06 16:07]
+👍.. sem dúvida.
+
+vania reis, [2026.12.06 16:07]
+Boa tarde
+
+rosi, [2026.12.06 16:16]
+boa tarde o levantamento só e feito em dia útil?
+
+Sérgio, [2026.12.06 16:17]
+Sim o horário de levantamento é apenas de segunda a sextafeira
+```
+

@@ -1,0 +1,48 @@
+{
+  "raw_text": "rosi, [2026.12.06 16:16]\r\nboa tarde o levantamento só e feito em dia útil?\r\n\r\nSérgio, [2026.12.06 16:17]\r\nSim o horário de levantamento é apenas de segunda a sextafeira\r\n\r\nrosi, [2026.12.06 16:18]\r\nok obrigado\r\n\r\nJosi, [2026.12.06 16:18]\r\n[ Foto ]",
+  "raw_sha256": "8b4f0785ef90c469eb0576694c8eabca5621fddf14490820a3483c793c553404",
+  "native_headers": [
+    {
+      "author": "rosi",
+      "date": "2026-12-06",
+      "time": "16:16",
+      "offset": 0
+    },
+    {
+      "author": "Sérgio",
+      "date": "2026-12-06",
+      "time": "16:17",
+      "offset": 78
+    },
+    {
+      "author": "rosi",
+      "date": "2026-12-06",
+      "time": "16:18",
+      "offset": 172
+    },
+    {
+      "author": "Josi",
+      "date": "2026-12-06",
+      "time": "16:18",
+      "offset": 213
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    669,
+    182
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T03:55:41.785902",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.596599500044249,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "7d096ddd013e95b16b95182d62932d1bf23ba426227893def46576afe2f41dbe",
+  "block_id": "89ff5e5555d829fbe256d707a8c6e5f2a6772861cf044e270850fe39c2bdbaa7",
+  "original_sha256": "a0ad1fa628c2b77bd6363f15c17951f0adec2826e8d01bcefa4144a2e10a34b9",
+  "context_image": "knowledge_base/assets/originals/a0ad1fa628c2b77bd6363f15c17951f0adec2826e8d01bcefa4144a2e10a34b9.png",
+  "context_image_kind": "conversation_screenshot"
+}
