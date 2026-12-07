@@ -950,3 +950,144 @@ TIMI Mall — Administrador, [2026.12.06 21:44]
 [ Vídeo ]
 ```
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/8d8d295a51a6aadc94e9ac7da361b75362247eed0caeba24e48d50cd78401e92.png)
+
+```text
+santos, [2026.12.06 21:35]
+obrigado
+
+Castro, [2026.12.06 21:35]
+Então pessoal
+
+igor Ferreira, [2026.12.06 21:38]
+Obrigado
+
+Carlos, [2026.12.06 21:41]
+[ Foto ]
+
+Carlos, [2026.12.06 21:41]
+Compra feita com sucesso para o novo parceiro da equipa.
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/bb67bfa2c5741219588b9dcd4b561c1aca6d9cc8e4c29c92f43c88d715b0cd86.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:33]
+Hoje é fim de semana, não consegues concluir o levantamento de fundos; amanhã podes levantar os fundos livremente.
+
+santos, [2026.12.06 21:35]
+obrigado
+
+Castro, [2026.12.06 21:35]
+Então pessoal
+
+igor Ferreira, [2026.12.06 21:38]
+Obrigado
+
+Carlos, [2026.12.06 21:41]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/b4d5ffbb31d3cbd6d3f5a530dd3fcef4dff400c8a9d7101f78f173ef85cdf1ad.png)
+
+```text
+santos, [2026.12.06 21:31]
+obrigado. qual a rede de saque do timo mall?
+
+santos, [2026.12.06 21:32]
+timi
+
+Liliana_Leal 🥰❤️, [2026.12.06 21:32]
+polygon
+
+TIMI Mall — Administrador, [2026.12.06 21:33]
+Hoje é fim de semana, não consegues concluir o levantamento de fundos; amanhã podes levantar os fundos livremente.
+
+santos, [2026.12.06 21:35]
+obrigado
+
+Castro, [2026.12.06 21:35]
+Então pessoal
+
+igor Ferreira, [2026.12.06 21:38]
+Obrigado
+
+Carlos, [2026.12.06 21:41]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/a82c8f139a6c5507073fec00299f2421a2e01f0731ec071fe38ace31e199f15b.png)
+
+```text
+MarianA, [2026.12.06 21:26]
+[ Foto ]
+
+santos, [2026.12.06 21:31]
+obrigado. qual a rede de saque do timo mall?
+
+santos, [2026.12.06 21:32]
+timi
+
+Liliana_Leal 🥰❤️, [2026.12.06 21:32]
+polygon
+
+TIMI Mall — Administrador, [2026.12.06 21:33]
+Hoje é fim de semana, não consegues concluir o levantamento de fundos; amanhã podes levantar os fundos livremente.
+
+santos, [2026.12.06 21:35]
+obrigado
+
+Castro, [2026.12.06 21:35]
+Então pessoal
+
+igor Ferreira, [2026.12.06 21:38]
+Obrigado
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/f4b991f5ed01d2a73fdf9341e9cb7cf3fd352c2dfc421150c92a08e9e5953e83.png)
+
+```text
+MarianA, [2026.12.06 21:26]
+[ Foto ]
+
+santos, [2026.12.06 21:31]
+obrigado. qual a rede de saque do timo mall?
+
+santos, [2026.12.06 21:32]
+timi
+
+Liliana_Leal 🥰❤️, [2026.12.06 21:32]
+polygon
+
+TIMI Mall — Administrador, [2026.12.06 21:33]
+Hoje é fim de semana, não consegues concluir o levantamento de fundos; amanhã podes levantar os fundos livremente.
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/2f80876cdacc94b00e3b1110cc2c5cae38d0d6abf6345414890634a835938525.png)
+
+```text
+MarianA, [2026.12.06 21:26]
+[ Foto ]
+
+MarianA, [2026.12.06 21:26]
+[ Foto ]
+
+santos, [2026.12.06 21:31]
+obrigado. qual a rede de saque do timo mall?
+
+santos, [2026.12.06 21:32]
+timi
+```
+
