@@ -2961,3 +2961,64 @@ TIMI, [2026.12.04 10:23]
 [ Foto ]
 ```
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/7ec2c9e2630b3f52cb7171c81d56ebbf21f243b29dcac49ec3f4113ad553bcc9.png)
+
+```text
+TIMI--NO.08, [2026.12.03 22:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.03 22:48]
+🎉 Muitos parabéns ao Samuel por ter alcançado o objetivo de 200 pontos e ter conseguido trocar os seus pontos por um presente que desejava! 🎁
+
+O esforço compensa e os pontos podem transformar-se em prémios reais! Obrigado ao Samuel por partilhar esta conquista. Esperamos ver muitos mais membros a partilhar as suas recompensas! 👏💪
+
+TIMI, [2026.12.04 10:23]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/61a4ef6a4cc71dbd7a1c8575028e787e096b560799f4a62af5bc8c610d958aec.png)
+
+```text
+TIMI, [2026.12.03 22:24]
+🌟🌟A adesão à TIMI não representa apenas o apoio entre os membros da família, mas também uma demonstração de aprendizagem, crescimento e esforço em conjunto.
+
+Quando uma pessoa toma a iniciativa de agir, pode inspirar e motivar as pessoas à sua volta. E quando toda a família partilha um objetivo comum, ganha ainda mais apoio, motivação e força para avançar!
+
+TIMI--NO.08, [2026.12.03 22:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.03 22:48]
+🎉 Muitos parabéns ao Samuel por ter alcançado o objetivo de 200 pontos e ter conseguido trocar os seus pontos por um presente que desejava! 🎁
+
+O esforço compensa e os pontos podem transformar-se em prémios reais! Obrigado ao Samuel por partilhar esta conquista. Esperamos ver muitos mais membros a partilhar as suas recompensas! 👏💪
+
+TIMI, [2026.12.04 10:23]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/095162edac9a04d2a5fa2894b407197140ca9b3fafba73a41d2cc667aacdb1c1.png)
+
+```text
+TIMI, [2026.12.03 22:12]
+[ Vídeo ]
+
+TIMI, [2026.12.03 22:24]
+🌟🌟A adesão à TIMI não representa apenas o apoio entre os membros da família, mas também uma demonstração de aprendizagem, crescimento e esforço em conjunto.
+
+Quando uma pessoa toma a iniciativa de agir, pode inspirar e motivar as pessoas à sua volta. E quando toda a família partilha um objetivo comum, ganha ainda mais apoio, motivação e força para avançar!
+
+TIMI--NO.08, [2026.12.03 22:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.03 22:48]
+🎉 Muitos parabéns ao Samuel por ter alcançado o objetivo de 200 pontos e ter conseguido trocar os seus pontos por um presente que desejava! 🎁
+
+O esforço compensa e os pontos podem transformar-se em prémios reais! Obrigado ao Samuel por partilhar esta conquista. Esperamos ver muitos mais membros a partilhar as suas recompensas! 👏💪
+```
+
