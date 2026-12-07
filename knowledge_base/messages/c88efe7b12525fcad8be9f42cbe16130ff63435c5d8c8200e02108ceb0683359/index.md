@@ -9494,3 +9494,126 @@ Davi, [2026.12.05 13:07]
 [ Foto ]
 ```
 
+## Bloco 565
+
+[Imagem de contexto](../../assets/originals/f146bbaec0760b2344f3802cd3f06ad03633a3acc9760c515659a389f5293a8f.png)
+
+```text
+Hugo T., [2026.12.05 13:00]
+parabéns
+
+vieira, [2026.12.05 13:05]
+Olá a todos! Sou a João.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 425 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Davi, [2026.12.05 13:07]
+[ Foto ]
+```
+
+## Bloco 566
+
+[Imagem de contexto](../../assets/originals/fafc49104d654176919cdbf09006c41516260b2ffdf8acdebfd803fc2c5f0b52.png)
+
+```text
+Juju, [2026.12.05 12:59]
+[ Foto ]
+
+Hugo T., [2026.12.05 13:00]
+parabéns
+
+vieira, [2026.12.05 13:05]
+Olá a todos! Sou a João.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 425 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Davi, [2026.12.05 13:07]
+[ Foto ]
+```
+
+## Bloco 567
+
+[Imagem de contexto](../../assets/originals/7f44c6b9cfa8b4419bdf7acda840c5cbec81823b2dd358156849d1ae28208c24.png)
+
+```text
+Juju, [2026.12.05 12:59]
+[ Foto ]
+
+Hugo T., [2026.12.05 13:00]
+parabéns
+
+vieira, [2026.12.05 13:05]
+Olá a todos! Sou a João.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 425 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 568
+
+[Imagem de contexto](../../assets/originals/161ff8ad498a8b205c944377ddfd8a573d055c63548ae7a2f9e6516a96c3fd3a.png)
+
+```text
+Juju, [2026.12.05 12:59]
+já comprei o pacote
+
+Juju, [2026.12.05 12:59]
+[ Foto ]
+
+Hugo T., [2026.12.05 13:00]
+parabéns
+```
+
+## Bloco 569
+
+[Imagem de contexto](../../assets/originals/7bfa24e52772c141b6a641515bbc2b20824e485203463c4846212fa5460c031f.png)
+
+```text
+João, [2026.12.05 12:54]
+[ Foto ]
+
+Juju, [2026.12.05 12:59]
+já comprei o pacote
+
+Juju, [2026.12.05 12:59]
+[ Foto ]
+```
+
+## Bloco 570
+
+[Imagem de contexto](../../assets/originals/b3a2c98e2618cc4f5de9efadb9570eeb05642f70e4ffd5117c712d2cca8afa49.png)
+
+```text
+João, [2026.12.05 12:54]
+[ Foto ]
+
+Juju, [2026.12.05 12:59]
+já comprei o pacote
+
+Juju, [2026.12.05 12:59]
+[ Foto ]
+```
+
