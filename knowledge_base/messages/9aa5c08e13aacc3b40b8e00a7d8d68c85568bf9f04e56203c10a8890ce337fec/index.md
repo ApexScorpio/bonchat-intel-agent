@@ -797,3 +797,123 @@ TIMI, [2026.12.05 20:31]
 [ Vídeo ]
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/5aa386cd94f37c407b147c3a28250c8034f68ddec5ee7bb340b464e1f81dedf9.png)
+
+```text
+TIMI, [2026.12.05 20:28]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:28]
+Fernanda hair
+
+Nome: Fernanda hair-TiMi NO.1084
+
+Endereço no Google: https://maps.app.goo.gl/vxhztfsjqKoDvG4o7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:29]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:29]
+Studio Maria Guimarães
+
+Nome: Studio Maria Guimarães/ TIMI NO.1087
+
+Endereço no Google: https://maps.app.goo.gl/TNB2upGWgoHd664y6
+
+Região: Brasil
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/663ab699c4c9d22bd6d580272f822b7bfc7bd11c31c763847faddaa5f246d3cc.png)
+
+```text
+TIMI, [2026.12.05 20:27]
+Belmonte Distribuidora de Bebidas
+
+Nome: Belmonte Distribuidora de Bebidas / TIMI NO 1061
+
+Endereço no Google: https://maps.app.goo.gl/MQ59SBtT8ntysCMy8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:28]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:28]
+Fernanda hair
+
+Nome: Fernanda hair-TiMi NO.1084
+
+Endereço no Google: https://maps.app.goo.gl/vxhztfsjqKoDvG4o7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:29]
+[ Vídeo ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/cf8496635c42b84b731999c1f25c67133f429ce4f3d9f55018a49c128d4e0daf.png)
+
+```text
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Belmonte Distribuidora de Bebidas
+
+Nome: Belmonte Distribuidora de Bebidas / TIMI NO 1061
+
+Endereço no Google: https://maps.app.goo.gl/MQ59SBtT8ntysCMy8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:28]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:28]
+Fernanda hair
+
+Nome: Fernanda hair-TiMi NO.1084
+
+Endereço no Google: https://maps.app.goo.gl/vxhztfsjqKoDvG4o7
+
+Região: Brasil
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/2927c0436e25351edeba177c2d549faf075e07f9091835de7f30d143fbe662da.png)
+
+```text
+TIMI, [2026.12.05 20:27]
+Indrid Couto Studio
+
+Nome: Indrid Couto Studio TIMI 939
+
+Endereço no Google: https://maps.app.goo.gl/A6tbcNtmWrtdKYLn8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Belmonte Distribuidora de Bebidas
+
+Nome: Belmonte Distribuidora de Bebidas / TIMI NO 1061
+
+Endereço no Google: https://maps.app.goo.gl/MQ59SBtT8ntysCMy8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:28]
+[ Vídeo ]
+```
+
