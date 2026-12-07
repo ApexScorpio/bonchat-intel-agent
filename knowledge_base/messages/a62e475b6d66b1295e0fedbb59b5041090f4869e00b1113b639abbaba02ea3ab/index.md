@@ -7842,3 +7842,78 @@ Aline, [2026.12.05 21:03]
 Obrigada Anaisa, foi um gosto ajudar o teu pessoal. Todos 5✨
 ```
 
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/5468699833a301d566b22c98f3339423836e038fec0e3caba8f8e0094135b3e2.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Daisy, [2026.12.05 19:58]
+Ok, patrão 🫡
+
+Alis, [2026.12.05 20:20]
+Obrigada
+```
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/080e5a1b23ff6aa720fafc2eca20ff8aa1d1fe9b7b1e4c52e4ef8ab80b00107b.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+```
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/81f631e63f3e60ebf05c1d026f07edd588bdd49d59d08626165dcde8d3e925a0.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/28bc34452d9ed9d8fac703cc0fb48e41f0d37e548164545ce00cc0baaf5149ad.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/cb9cdafd7165415f6c18810dc4dfa1563b2673eb38642c1f79981493d67aea50.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Aline, [2026.12.05 19:43]
+[ Foto ]
+```
+
