@@ -8040,3 +8040,100 @@ Carlota, [2026.12.05 17:43]
 [ Foto ]
 ```
 
+## Bloco 475
+
+[Imagem de contexto](../../assets/originals/d24bcfcdcb51b7897937eeff3d6951ac3c5fe19412f85bd58f81d637d1c5e179.png)
+
+```text
+Lillian, [2026.12.05 17:32]
+[ Foto ]
+
+Lillian, [2026.12.05 17:33]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+Carlota, [2026.12.05 17:43]
+[ Foto ]
+
+Carlota, [2026.12.05 17:43]
+[ Foto ]
+```
+
+## Bloco 476
+
+[Imagem de contexto](../../assets/originals/763f4d60dd2a407b8b3b5214ef0cb10085205a96733fbe5e5f3bcb74f9394af1.png)
+
+```text
+Lillian, [2026.12.05 17:32]
+[ Foto ]
+
+Lillian, [2026.12.05 17:33]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+Carlota, [2026.12.05 17:43]
+[ Foto ]
+```
+
+## Bloco 477
+
+[Imagem de contexto](../../assets/originals/fbfff8d83377cd7da4157719e6e4b3d40b49287a5d437709141f658c4404ee73.png)
+
+```text
+Lillian, [2026.12.05 17:32]
+[ Foto ]
+
+Lillian, [2026.12.05 17:33]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+Carlota, [2026.12.05 17:43]
+[ Foto ]
+```
+
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/a4e5db1ead7f027d1e321a884f5a3f149548240eb827f347487f9cb8bb7e30cf.png)
+
+```text
+Martim, [2026.12.05 17:17]
+[ Foto ]
+
+Lillian, [2026.12.05 17:32]
+[ Foto ]
+
+Lillian, [2026.12.05 17:33]
+Ajudei o novo parceiro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+```
+
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/c19ce3c151a5b1a7192103b5d66adc9d1959cd55ed94db8e214b5d554937f731.png)
+
+```text
+Martim, [2026.12.05 17:17]
+[ Foto ]
+
+Lillian, [2026.12.05 17:32]
+[ Foto ]
+```
+
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/bbebad64bccfd5fa4d4564332d3c27af67bf7add02dc6eb0d1ca189fbc13bfc1.png)
+
+```text
+Gabriel, [2026.12.05 16:57]
+timiyf.com 
+timijb.com 
+timiqg.com 
+timixk.com 
+
+Caros parceiros, por favor copiem este link para o navegador do vosso telemóvel; não cliquem diretamente nele.
+
+Por favor, copiem o link para o navegador e colem-no.
+
+Martim, [2026.12.05 17:17]
+[ Foto ]
+
+Lillian, [2026.12.05 17:32]
+[ Foto ]
+```
+
