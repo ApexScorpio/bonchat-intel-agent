@@ -11553,3 +11553,117 @@ Pedro Valente, [2026.12.04 00:00]
 [ Foto ]
 ```
 
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/62b5d7a19db1c835c38959b7c94d6a6f7dc500e9ac601c29ac33b3d7dfb5e00b.png)
+
+```text
+Santinho, [2026.12.03 23:55]
+[ Foto ]
+
+Santinho, [2026.12.03 23:55]
+Outro uma levantamento bem sucedido, Obrigado Theodore 🙏🏼
+
+Santiago, [2026.12.03 23:56]
+👍
+
+ritha, [2026.12.03 23:56]
+[ Foto ]
+
+ritha, [2026.12.03 23:56]
+mais um levantamento, obrigada James
+```
+
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/40eb5fa7e14a78cc750ca4975d9895b0adbed50a6a78925178cfc004f4985db2.png)
+
+```text
+Santinho, [2026.12.03 23:55]
+[ Foto ]
+
+Santinho, [2026.12.03 23:55]
+Outro uma levantamento bem sucedido, Obrigado Theodore 🙏🏼
+
+Santiago, [2026.12.03 23:56]
+👍
+
+ritha, [2026.12.03 23:56]
+[ Foto ]
+```
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/978ba08654854af44e5bea04f51685d528456f75e7781185791683d58f82febc.png)
+
+```text
+Santiago, [2026.12.03 23:53]
+👍
+
+Santinho, [2026.12.03 23:55]
+[ Foto ]
+
+Santinho, [2026.12.03 23:55]
+Outro uma levantamento bem sucedido, Obrigado Theodore 🙏🏼
+
+Santiago, [2026.12.03 23:56]
+👍
+```
+
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/5a06453449b4913fafee585278a795ef9e599bdee04cf95ef645f9f35eb5b5db.png)
+
+```text
+Lopes, [2026.12.03 23:53]
+[ Foto ]
+
+Lopes, [2026.12.03 23:53]
+mais uma levantamento bem sucedido, obrigado timi e Teodoro
+
+Santiago, [2026.12.03 23:53]
+👍
+
+Santinho, [2026.12.03 23:55]
+[ Foto ]
+```
+
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/aeb0964b0845adf982d5f7d297bef33006d3e4816e0d8f02e7254024965f4086.png)
+
+```text
+Lopes, [2026.12.03 23:53]
+[ Foto ]
+
+Lopes, [2026.12.03 23:53]
+mais uma levantamento bem sucedido, obrigado timi e Teodoro
+
+Santiago, [2026.12.03 23:53]
+👍
+
+Santinho, [2026.12.03 23:55]
+[ Foto ]
+```
+
+## Bloco 505
+
+[Imagem de contexto](../../assets/originals/8cdf4bee04852b3bca584d1ca7613505a5497316a65428b5ebef3313563de6c4.png)
+
+```text
+Santiago, [2026.12.03 23:50]
+Boa noite, mais um levantamento bem sucedido como sempre desde 2025. TIMI é uma empresa de confiança.
+
+Lopes, [2026.12.03 23:53]
+[ Foto ]
+
+Lopes, [2026.12.03 23:53]
+mais uma levantamento bem sucedido, obrigado timi e Teodoro
+
+Santiago, [2026.12.03 23:53]
+👍
+
+Santinho, [2026.12.03 23:55]
+[ Foto ]
+```
+
