@@ -2034,3 +2034,128 @@ TIMI--NO.08, [2026.12.06 21:38]
 [ Vídeo ]
 ```
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/7fa7a4dad82c01bdf2532fa2719114d48f073d5c6df26f28359ae7ed08b28017.png)
+
+```text
+Sérgio, [2026.12.06 21:34]
+[ Foto ]
+
+Sérgio, [2026.12.06 21:35]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Oliveira, [2026.12.06 21:38]
+💪🏼💪🏼
+
+Lucas Reis, [2026.12.06 21:38]
+Obrigado Alexey ! 
+
+Parabéns Gustavo pelo excelente desempenho
+
+Moisés, [2026.12.06 21:38]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/bf7055b1ddf5c25651a65ca02e3ed8584074f80cafab19e7e615a9ea2c54f8df.png)
+
+```text
+Sérgio, [2026.12.06 21:34]
+[ Foto ]
+
+Sérgio, [2026.12.06 21:35]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Oliveira, [2026.12.06 21:38]
+💪🏼💪🏼
+
+Lucas Reis, [2026.12.06 21:38]
+Obrigado Alexey ! 
+
+Parabéns Gustavo pelo excelente desempenho
+
+Moisés, [2026.12.06 21:38]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/9f5f6e7d73f65f1a9425d48111332619ca48d0a08f6842b215061feb09650dba.png)
+
+```text
+Sérgio, [2026.12.06 21:34]
+[ Foto ]
+
+Sérgio, [2026.12.06 21:35]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Oliveira, [2026.12.06 21:38]
+💪🏼💪🏼
+
+Lucas Reis, [2026.12.06 21:38]
+Obrigado Alexey ! 
+
+Parabéns Gustavo pelo excelente desempenho
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/568adc72342917e6453745dbd1ecaa1151536afe3213934bfda266ee9a026416.png)
+
+```text
+cleu, [2026.12.06 21:33]
+😍
+
+Castro, [2026.12.06 21:34]
+Então pessoal
+
+Sérgio, [2026.12.06 21:34]
+[ Foto ]
+
+Sérgio, [2026.12.06 21:35]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Oliveira, [2026.12.06 21:38]
+💪🏼💪🏼
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/7d62341e92c75c3abded4b4953b093717a1001688b23152ec9a84eced364ff3b.png)
+
+```text
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Sérgio, [2026.12.06 21:33]
+👏🏻👏🏻
+
+Sandro, [2026.12.06 21:33]
+👏🏽👏🏽👏🏽👏🏽
+
+cleu, [2026.12.06 21:33]
+😍
+
+Castro, [2026.12.06 21:34]
+Então pessoal
+
+Sérgio, [2026.12.06 21:34]
+[ Foto ]
+```
+
