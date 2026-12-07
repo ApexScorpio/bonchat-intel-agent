@@ -2487,3 +2487,68 @@ TIMI, [2026.12.04 12:28]
 [ Foto ]
 ```
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/3c7ca18c5265b84fa8a43278a569a02411896f229b91b8b7d0ee7706c067a0d2.png)
+
+```text
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+
+TIMI, [2026.12.04 12:03]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+TIMI, [2026.12.04 12:20]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/7838758a0dc0e0f48cfdf5f109f77086b2c7c03faa8be1cf05f446db9762eae9.png)
+
+```text
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+
+TIMI, [2026.12.04 12:03]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+TIMI, [2026.12.04 12:20]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/39ed4c58402f1afff1c0ffba2b2e0a518e0e01bcdc0d4c58b945787ef4440943.png)
+
+```text
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+
+TIMI, [2026.12.04 12:03]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+TIMI, [2026.12.04 12:20]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/587d0aae502ea2e17c9446da92e7f2ba5ce3f272c6e27dff4cc8559f3c653fd4.png)
+
+```text
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+
+TIMI, [2026.12.04 12:03]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.04 12:03]
+[ Foto ]
+```
+
