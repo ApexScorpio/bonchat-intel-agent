@@ -1807,3 +1807,145 @@ TIMI, [2026.12.06 17:56]
 [ Vídeo ]
 ```
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/b64825c985d8e85bd4c48b4073560cdc175f1b20b39dff4db7e3706a0c1274d6.png)
+
+```text
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+Evento excelente no Brasil, time James Vick
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/ac393fccb691be528338d3b9772e14b26d5bab0fe777c00a96a3aec221559ec8.png)
+
+```text
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+[ Foto ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/b57b2762c15f616381f16fd9a509d2949847a98423a4bbf8bb8664e714808979.png)
+
+```text
+sayuri, [2026.12.06 17:43]
+Olá a todos, sou a Sayuri.
+
+Hoje consegui recrutar o 5.º membro e subi a elite SS!
+
+Já recebi 1000 USDT da recompensa do plano de crescimento de elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite SS.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigada ao meu convidante Dwartty, à gestora de equipa Lázara e ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alex Novais, [2026.12.06 17:47]
+Parabéns
+
+Igor, [2026.12.06 17:50]
+[ Foto ]
+
+Igor, [2026.12.06 17:50]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/81f2de2659082e6983bef2ad7f7687ce14eb53d3c04d2381dd75bcc6d0aab074.png)
+
+```text
+sayuri, [2026.12.06 17:43]
+Olá a todos, sou a Sayuri.
+
+Hoje consegui recrutar o 5.º membro e subi a elite SS!
+
+Já recebi 1000 USDT da recompensa do plano de crescimento de elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite SS.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigada ao meu convidante Dwartty, à gestora de equipa Lázara e ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alex Novais, [2026.12.06 17:47]
+Parabéns
+
+Igor, [2026.12.06 17:50]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/157d4470a40b460644f91bd3b8d75149e4e9920f98d61d61ecb3ebaee03186ab.png)
+
+```text
+Franci Mendes, [2026.12.06 17:32]
+boa tarde!
+
+Franci Mendes, [2026.12.06 17:32]
+bom restante de domingo 💚
+
+sayuri, [2026.12.06 17:43]
+Olá a todos, sou a Sayuri.
+
+Hoje consegui recrutar o 5.º membro e subi a elite SS!
+
+Já recebi 1000 USDT da recompensa do plano de crescimento de elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite SS.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigada ao meu convidante Dwartty, à gestora de equipa Lázara e ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alex Novais, [2026.12.06 17:47]
+Parabéns
+
+Igor, [2026.12.06 17:50]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/3e3047d28b2c029a95cdf95501d9b57904134202797789054cf1a22f946fec08.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Franci Mendes, [2026.12.06 17:32]
+boa tarde!
+
+Franci Mendes, [2026.12.06 17:32]
+bom restante de domingo 💚
+
+sayuri, [2026.12.06 17:43]
+Olá a todos, sou a Sayuri.
+
+Hoje consegui recrutar o 5.º membro e subi a elite SS!
+
+Já recebi 1000 USDT da recompensa do plano de crescimento de elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa da equipa de elite SS.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigada ao meu convidante Dwartty, à gestora de equipa Lázara e ao manager Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alex Novais, [2026.12.06 17:47]
+Parabéns
+```
+
