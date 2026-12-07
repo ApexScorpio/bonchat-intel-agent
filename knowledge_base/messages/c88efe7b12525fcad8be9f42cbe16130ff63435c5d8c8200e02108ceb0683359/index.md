@@ -388,3 +388,141 @@ Gustavo henrique, [2026.12.06 22:21]
 [ Foto ]
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/b002f3c753a7594948af024cc4f802a557fd6ba8ef433da0ccf574d40c84d8c8.png)
+
+```text
+Wellington, [2026.12.06 22:09]
+sim! tem que ser parceiro timi!
+
+thiago, [2026.12.06 22:09]
+Ok obrigado
+
+Wellington, [2026.12.06 22:10]
+ok meu irmão! tmj
+
+Tania Martins, [2026.12.06 22:11]
+sim
+
+Binhanquerem, [2026.12.06 22:15]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/ffbf031ddc6193a3317dc0b57c451427fc1cac7fbdc62034355092ae54e2efc9.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:08]
+Já ajudei três membros a comprar o pacote de boasvindas para iniciantes
+
+thiago, [2026.12.06 22:09]
+Para parcipar da Timi mall , a pessoa tem que estar com um plano ativo na Timi ?
+
+Wellington, [2026.12.06 22:09]
+sim! tem que ser parceiro timi!
+
+thiago, [2026.12.06 22:09]
+Ok obrigado
+
+Wellington, [2026.12.06 22:10]
+ok meu irmão! tmj
+
+Tania Martins, [2026.12.06 22:11]
+sim
+
+Binhanquerem, [2026.12.06 22:15]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/dccf9175f18cfccc5d2829db8b8d0b82d6f8a5b3fad4a989ddda354014dc2223.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:08]
+Já ajudei três membros a comprar o pacote de boasvindas para iniciantes
+
+thiago, [2026.12.06 22:09]
+Para parcipar da Timi mall , a pessoa tem que estar com um plano ativo na Timi ?
+
+Wellington, [2026.12.06 22:09]
+sim! tem que ser parceiro timi!
+
+thiago, [2026.12.06 22:09]
+Ok obrigado
+
+Wellington, [2026.12.06 22:10]
+ok meu irmão! tmj
+
+Tania Martins, [2026.12.06 22:11]
+sim
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/fd03ae33a9498bd2bbbf0fd7c6536321c3de658398f6c74c9e6014f117edbacd.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:08]
+Já ajudei três membros a comprar o pacote de boasvindas para iniciantes
+
+thiago, [2026.12.06 22:09]
+Para parcipar da Timi mall , a pessoa tem que estar com um plano ativo na Timi ?
+
+Wellington, [2026.12.06 22:09]
+sim! tem que ser parceiro timi!
+
+thiago, [2026.12.06 22:09]
+Ok obrigado
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/2f7da502ef59cd8644bcd109facb16c3bf60bc92bfddd33115ecda3571a94b36.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:08]
+Já ajudei três membros a comprar o pacote de boasvindas para iniciantes
+
+thiago, [2026.12.06 22:09]
+Para parcipar da Timi mall , a pessoa tem que estar com um plano ativo na Timi ?
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/e205030a152a9c4ddcf2e04aa30e0bc07488b0b7bde9c67365bcae75b75c2bed.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/2516a29b277dbc6c92a84dba8e981f36fff05a78cdd16201cb54d3466584569d.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:07]
+[ Foto ]
+```
+
