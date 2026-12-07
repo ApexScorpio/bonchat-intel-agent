@@ -917,3 +917,93 @@ TIMI, [2026.12.05 20:28]
 [ Vídeo ]
 ```
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/d56130a8e569aa59452c41e7d54958c9925d76ae0df0517845928700a480240b.png)
+
+```text
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Indrid Couto Studio
+
+Nome: Indrid Couto Studio TIMI 939
+
+Endereço no Google: https://maps.app.goo.gl/A6tbcNtmWrtdKYLn8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Belmonte Distribuidora de Bebidas
+
+Nome: Belmonte Distribuidora de Bebidas / TIMI NO 1061
+
+Endereço no Google: https://maps.app.goo.gl/MQ59SBtT8ntysCMy8
+
+Região: Brasil
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/4033225da3497f265ab11eb85f726a75587ffdb7f017acd4af978404086236b3.png)
+
+```text
+TIMI, [2026.12.05 20:26]
+Estação Sabor
+
+Nome: Estação Sabor/ TIMI1008
+
+Endereço no Google: https://maps.app.goo.gl/VwPL9fV331giWv5n8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Indrid Couto Studio
+
+Nome: Indrid Couto Studio TIMI 939
+
+Endereço no Google: https://maps.app.goo.gl/A6tbcNtmWrtdKYLn8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/09d5434db220bd6b5a5636f581d41d59302795275bf807eb186e4eca6f2db93e.png)
+
+```text
+TIMI, [2026.12.05 20:26]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:26]
+Estação Sabor
+
+Nome: Estação Sabor/ TIMI1008
+
+Endereço no Google: https://maps.app.goo.gl/VwPL9fV331giWv5n8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:27]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:27]
+Indrid Couto Studio
+
+Nome: Indrid Couto Studio TIMI 939
+
+Endereço no Google: https://maps.app.goo.gl/A6tbcNtmWrtdKYLn8
+
+Região: Brasil
+```
+
