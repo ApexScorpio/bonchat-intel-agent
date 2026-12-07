@@ -9090,3 +9090,93 @@ Davi, [2026.12.05 13:55]
 [ Foto ]
 ```
 
+## Bloco 541
+
+[Imagem de contexto](../../assets/originals/0afb8b2eafae0ed4e72765c297ac6178123405adb1ea4e167bc919867bf5dc83.png)
+
+```text
+MORETTO, [2026.12.05 13:52]
+Bom dia pessoal.....nós podemos fazer o levantamento da TiMI MALL mesmo em dias de sábado; domingos e feriados?
+
+Marisa Sousa, [2026.12.05 13:54]
+[ Foto ]
+
+Marisa Sousa, [2026.12.05 13:54]
+Mais um levantamento Mall + diretos, obrigada Alexey, obrigada Timi 🙏
+
+Davi, [2026.12.05 13:55]
+[ Foto ]
+```
+
+## Bloco 542
+
+[Imagem de contexto](../../assets/originals/c59e12a45259c6bc9812f2fc6f06d8d23407c437df250a41a8e8665d8677d179.png)
+
+```text
+Flávio, [2026.12.05 13:48]
+[ Foto ]
+
+MORETTO, [2026.12.05 13:52]
+Bom dia pessoal.....nós podemos fazer o levantamento da TiMI MALL mesmo em dias de sábado; domingos e feriados?
+
+Marisa Sousa, [2026.12.05 13:54]
+[ Foto ]
+```
+
+## Bloco 543
+
+[Imagem de contexto](../../assets/originals/7b7d7841821d49cfa18cdf939ba9a480760d9e60191cc367593bcfbeaa606047.png)
+
+```text
+Flávio, [2026.12.05 13:48]
+[ Foto ]
+
+MORETTO, [2026.12.05 13:52]
+Bom dia pessoal.....nós podemos fazer o levantamento da TiMI MALL mesmo em dias de sábado; domingos e feriados?
+
+Marisa Sousa, [2026.12.05 13:54]
+[ Foto ]
+```
+
+## Bloco 544
+
+[Imagem de contexto](../../assets/originals/d8a5854d597fe4292f0afb171f315504e29b0dcee83a2e67767b5e8b183b51ca.png)
+
+```text
+Tatiana, [2026.12.05 13:37]
+[ Foto ]
+
+Flávio, [2026.12.05 13:48]
+[ Foto ]
+
+MORETTO, [2026.12.05 13:52]
+Bom dia pessoal.....nós podemos fazer o levantamento da TiMI MALL mesmo em dias de sábado; domingos e feriados?
+
+Marisa Sousa, [2026.12.05 13:54]
+[ Foto ]
+```
+
+## Bloco 545
+
+[Imagem de contexto](../../assets/originals/f7dd0ad26f570a2ec02e9e2afcb64920fcb28542fdb25c070d97e0c094c0d376.png)
+
+```text
+Tatiana, [2026.12.05 13:37]
+[ Foto ]
+
+Flávio, [2026.12.05 13:48]
+[ Foto ]
+```
+
+## Bloco 546
+
+[Imagem de contexto](../../assets/originals/bcdeb914d77863e69d904eb349b64874bd2d57a35a975202e2d16cf91cf62ed5.png)
+
+```text
+Tatiana, [2026.12.05 13:37]
+[ Foto ]
+
+Flávio, [2026.12.05 13:48]
+[ Foto ]
+```
+
