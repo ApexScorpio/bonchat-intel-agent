@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T00:44:48.659727",
+  "at": "2026-12-07T01:59:40.379263",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-05",
@@ -46,12 +46,18 @@
       "reason": "erro RuntimeError"
     },
     "TIMI-NeWs": {
-      "complete": false,
-      "reason": "por ler"
+      "complete": true,
+      "read_complete": true,
+      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "group_header_verified": true,
+      "scan_key": "9aa5c08e13aacc3b40b8e00a7d8d68c85568bf9f04e56203c10a8890ce337fec",
+      "frames": 309,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -339,7 +345,7 @@
     {
       "scan_key": "9aa5c08e13aacc3b40b8e00a7d8d68c85568bf9f04e56203c10a8890ce337fec",
       "channel": "TIMI-NeWs",
-      "frames": 135,
+      "frames": 309,
       "captured_at": "2026-12-06T23:54:04.103705"
     },
     {
@@ -377,7 +383,13 @@
       "channel": "Parceiro sénior.",
       "frames": 15,
       "captured_at": "2026-12-07T00:38:46.126429"
+    },
+    {
+      "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+      "channel": "TIMI Mall",
+      "frames": 224,
+      "captured_at": "2026-12-07T01:18:19.535751"
     }
   ],
-  "latest_native_commit": "1283f75fad1a4ded5db1a382312584ef32f5c544"
+  "latest_native_commit": "f177a557fedf3020622fbe0250b8d9c9eab3f9c4"
 }
