@@ -2069,3 +2069,125 @@ TIMI, [2026.12.04 18:59]
 [ Vídeo ]
 ```
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/752580100c3f53c9002e79a7f3544fdee9274dbdbc7a64aa4a11b1545c06df67.png)
+
+```text
+TIMI, [2026.12.04 18:22]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:22]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+
+TIMI, [2026.12.04 18:28]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:28]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/bb3dfd0babc7d00c2e311710d98903cac7b676958f07c8bb71768f253cfa7511.png)
+
+```text
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.04 18:22]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:22]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+
+TIMI, [2026.12.04 18:28]
+[ Vídeo ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/afd78fa3839023f08cc23bce1a2cba63f168a3a3710c7458689b4b84f29d1df9.png)
+
+```text
+TIMI, [2026.12.04 16:00]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.04 18:22]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:22]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/3d351c31e09722bf3b838fe1ff7e8796412f1908e87600e1d2dcda9046d0b1f1.png)
+
+```text
+TIMI, [2026.12.04 15:52]
+Churrascaria NO.1046
+
+Nome: Espetos F&L - TIMI NO 1046
+
+Endereço no Google: https://share.google/7oRxkKLK81Ym4mPhN
+
+Região: Brasil
+
+TIMI, [2026.12.04 16:00]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.04 18:22]
+[ Vídeo ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/1ddc7ce01de6c33b71f0703d1209e851a72e4b04add623cf1bf14274327047eb.png)
+
+```text
+TIMI, [2026.12.04 15:52]
+[ Foto ]
+
+TIMI, [2026.12.04 15:52]
+Churrascaria NO.1046
+
+Nome: Espetos F&L - TIMI NO 1046
+
+Endereço no Google: https://share.google/7oRxkKLK81Ym4mPhN
+
+Região: Brasil
+
+TIMI, [2026.12.04 16:00]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+```
+
