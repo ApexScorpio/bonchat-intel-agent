@@ -2527,3 +2527,177 @@ Preciosa Correia, [2026.12.06 20:53]
 também tenho casos iguais ,
 ```
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/875487595e5fb8197bc4d764c62d975cf8143af774641f899ee5fb1ba76d6728.png)
+
+```text
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+
+Nuno Rebelo, [2026.12.06 20:52]
+já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
+
+Lilia, [2026.12.06 20:52]
+Mas outros todos voltaram
+
+Rui Santos, [2026.12.06 20:52]
+vai passar por ai, as formações
+
+RBP, [2026.12.06 20:52]
+Formação Mapa Mental com Rui Santos 🤩
+
+Theodore, [2026.12.06 20:53]
+Depois de estas três pessoas aderirem à empresa, ainda podes ganhar o bónus de apoio. Não é ótimo?
+
+Ana Silva, [2026.12.06 20:53]
+sim
+
+Alessandro, [2026.12.06 20:53]
+concertza
+
+Marco, [2026.12.06 20:53]
+sim é verdade
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/52c6e3c90908647a1fd18108f840c7ad1113f1deb68cbe0ab7f89491f86cb976.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.06 20:52]
+emprestei e deu super certo
+
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+
+Nuno Rebelo, [2026.12.06 20:52]
+já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
+
+Lilia, [2026.12.06 20:52]
+Mas outros todos voltaram
+
+Rui Santos, [2026.12.06 20:52]
+vai passar por ai, as formações
+
+RBP, [2026.12.06 20:52]
+Formação Mapa Mental com Rui Santos 🤩
+
+Theodore, [2026.12.06 20:53]
+Depois de estas três pessoas aderirem à empresa, ainda podes ganhar o bónus de apoio. Não é ótimo?
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/7828e97535fe4144b4093cee9602d1dd34c7f95879aebcdf30fed385b18a875d.png)
+
+```text
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+
+Lilia, [2026.12.06 20:52]
+Eu também emprestei a uma, agora não atende o telefone 🤦🏻‍♀️
+
+Alexandre Souza - Brasil, [2026.12.06 20:52]
+emprestei e deu super certo
+
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+
+Nuno Rebelo, [2026.12.06 20:52]
+já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
+
+Lilia, [2026.12.06 20:52]
+Mas outros todos voltaram
+
+Rui Santos, [2026.12.06 20:52]
+vai passar por ai, as formações
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/4bc1b28ba2bea8403e2b7d9c4a2b6b0f99de235be17d344422c314093558f6af.png)
+
+```text
+Claudilene, [2026.12.06 20:52]
+meu mapa está feito também
+
+Sirlei Aparecida Silva, [2026.12.06 20:52]
+fiz e já recebi
+
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+
+Lilia, [2026.12.06 20:52]
+Eu também emprestei a uma, agora não atende o telefone 🤦🏻‍♀️
+
+Alexandre Souza - Brasil, [2026.12.06 20:52]
+emprestei e deu super certo
+
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/ad0ff234c6cdc82d820ee0b953d8b6d06a0734c4b464b4655f46116764b78c2d.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:52]
+muito bom ,grande ajuda para o crescimento e incentivo da equipa
+
+Santiago, [2026.12.06 20:52]
+mesmo
+
+Claudilene, [2026.12.06 20:52]
+meu mapa está feito também
+
+Sirlei Aparecida Silva, [2026.12.06 20:52]
+fiz e já recebi
+
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+
+Lilia, [2026.12.06 20:52]
+Eu também emprestei a uma, agora não atende o telefone 🤦🏻‍♀️
+
+Alexandre Souza - Brasil, [2026.12.06 20:52]
+emprestei e deu super certo
+
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/cc6ba123e5c6264f0f0c4ec574ab1c40ccc991273e19f757299b5a6ed771ef26.png)
+
+```text
+Miguel, [2026.12.06 20:51]
+??
+
+Preciosa Correia, [2026.12.06 20:52]
+muito bom ,grande ajuda para o crescimento e incentivo da equipa
+
+Santiago, [2026.12.06 20:52]
+mesmo
+
+Claudilene, [2026.12.06 20:52]
+meu mapa está feito também
+
+Sirlei Aparecida Silva, [2026.12.06 20:52]
+fiz e já recebi
+
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+```
+
