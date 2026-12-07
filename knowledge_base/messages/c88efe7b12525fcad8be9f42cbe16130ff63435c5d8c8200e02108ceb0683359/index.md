@@ -1643,3 +1643,105 @@ TIMI Mall — Administrador, [2026.12.06 20:57]
 Por favor, não te preocupes. Agora só precisas de contactar o assistente da loja do teu gestor, ou o teu recomendante; todos te vão ajudar. E posso garantir-te que, ao fim de 5 dias, receberás certamente os 138 USDT.
 ```
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/2ba73eece4289687813d420bab5937b9e69bac105a61d0aaffeab92aea8426a7.png)
+
+```text
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+
+Mozi, [2026.12.06 20:56]
+Compra feita com sucesso.
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/38d949548816f32efaa8e636919402d08a3720b52191fcaf32f6be60a453b6b7.png)
+
+```text
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/13b40117fccdf40feb90995fddcdc815ad7cdb09715d00f0407c298e7f8a25fb.png)
+
+```text
+Benvinda, [2026.12.06 20:56]
+Está bem, vou comprar já um pacote. Então o que devo fazer agora?
+
+Benvinda, [2026.12.06 20:56]
+Espero que, ao fim de 5 dias, receba mesmo os 138 USDT.
+
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/0ce801a9d083b3d81ee4195f5b66828397314a58f0ab6fcb3ce04d5f28a0617c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:55]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+Benvinda, [2026.12.06 20:56]
+Está bem, vou comprar já um pacote. Então o que devo fazer agora?
+
+Benvinda, [2026.12.06 20:56]
+Espero que, ao fim de 5 dias, receba mesmo os 138 USDT.
+
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/58f66e125e3debd950630dec7a58f3cec37b84d75e5aef8947e4128f12221cb7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:54]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:55]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+Benvinda, [2026.12.06 20:56]
+Está bem, vou comprar já um pacote. Então o que devo fazer agora?
+
+Benvinda, [2026.12.06 20:56]
+Espero que, ao fim de 5 dias, receba mesmo os 138 USDT.
+
+Mozi, [2026.12.06 20:56]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/f2db70211a073126008fbb507a6f12b1670064e02bf7c45bd3c3674adfe26df0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 20:54]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 20:55]
+Por favor, não te preocupes. Agora vou submeter as tuas informações ao serviço de apoio ao cliente da nossa empresa. Podes contactar o assistente da loja do teu gestor; juntos vamos ajudar-te a resolver bem este problema.
+
+Benvinda, [2026.12.06 20:56]
+Está bem, vou comprar já um pacote. Então o que devo fazer agora?
+
+Benvinda, [2026.12.06 20:56]
+Espero que, ao fim de 5 dias, receba mesmo os 138 USDT.
+```
+
