@@ -251,3 +251,120 @@ Nuno Ferreira TIMI, [2026.12.06 14:50]
 [ Foto ]
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/70f79dc4412a2a0865906a961c50c5ba91072697446c17fe5ede951a83c0d6eb.png)
+
+```text
+Lilia, [2026.12.06 09:20]
+Teodore, muito obrigada pelas tuas palavras tão bonitas e motivadoras! ❤️🙏
+
+É muito importante para nós sentir o teu apoio, a tua confiança e saber que não estamos sozinhos neste caminho.
+
+Agradeço de coração tudo o que fazes por nós e pela nossa equipa. Continuaremos a trabalhar, a aprender e a crescer juntos, com dedicação e confiança.
+
+Com união e apoio mútuo, acredito que vamos alcançar grandes resultados! ❤️💪🌹
+
+RBP, [2026.12.06 09:43]
+Que texto motivador e exemplar, 
+Considero que uma parceria é isto mesmo, aperta de um lado, estica do outro,  e lá se vai caminhando passo a passo como referes.
+O fundamental é não perder o foco e ACREDITAR ‼️
+Da minha parte agradeço a oportunidade no caminho e a todos os que fizeram e fazem parte dela.
+Sou imensamente GRATA!
+Theodore ❤️
+
+Nuno Ferreira TIMI, [2026.12.06 10:07]
+Muito motivador mesmo , são estas palavras humanas que nos fazem em cada reunião em cada busca , sermos melhores e querermos dar mais de nós , muito obrigado Theodore , com certeza que quando duas vontades se juntam a melhor versão de cada um é anulada para melhor , juntos vamos vencer
+
+heliodoro, [2026.12.06 11:06]
+Todos os dias precisamos de Fazer o nosso melhor e não deixar de acreditar.
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/8f5d8bb77050bcd782b86e23c81acd6fb28f8e537366030c7ffcdc59ae1d5e13.png)
+
+```text
+Moura, [2026.12.06 01:40]
+👏👏👏🙏
+
+Lilia, [2026.12.06 09:20]
+Teodore, muito obrigada pelas tuas palavras tão bonitas e motivadoras! ❤️🙏
+
+É muito importante para nós sentir o teu apoio, a tua confiança e saber que não estamos sozinhos neste caminho.
+
+Agradeço de coração tudo o que fazes por nós e pela nossa equipa. Continuaremos a trabalhar, a aprender e a crescer juntos, com dedicação e confiança.
+
+Com união e apoio mútuo, acredito que vamos alcançar grandes resultados! ❤️💪🌹
+
+RBP, [2026.12.06 09:43]
+Que texto motivador e exemplar, 
+Considero que uma parceria é isto mesmo, aperta de um lado, estica do outro,  e lá se vai caminhando passo a passo como referes.
+O fundamental é não perder o foco e ACREDITAR ‼️
+Da minha parte agradeço a oportunidade no caminho e a todos os que fizeram e fazem parte dela.
+Sou imensamente GRATA!
+Theodore ❤️
+
+Nuno Ferreira TIMI, [2026.12.06 10:07]
+Muito motivador mesmo , são estas palavras humanas que nos fazem em cada reunião em cada busca , sermos melhores e querermos dar mais de nós , muito obrigado Theodore , com certeza que quando duas vontades se juntam a melhor versão de cada um é anulada para melhor , juntos vamos vencer
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/15788c2649fc21e42c62e1117518855a9300ff2bf49e4998aa73d80c7908aca9.png)
+
+```text
+Neuza Alexandra, [2026.12.06 01:34]
+👏👏👏
+
+Selma Flor., [2026.12.06 01:36]
+😍👏👍👌
+
+Moura, [2026.12.06 01:40]
+👏👏👏🙏
+
+Lilia, [2026.12.06 09:20]
+Teodore, muito obrigada pelas tuas palavras tão bonitas e motivadoras! ❤️🙏
+
+É muito importante para nós sentir o teu apoio, a tua confiança e saber que não estamos sozinhos neste caminho.
+
+Agradeço de coração tudo o que fazes por nós e pela nossa equipa. Continuaremos a trabalhar, a aprender e a crescer juntos, com dedicação e confiança.
+
+Com união e apoio mútuo, acredito que vamos alcançar grandes resultados! ❤️💪🌹
+
+RBP, [2026.12.06 09:43]
+Que texto motivador e exemplar, 
+Considero que uma parceria é isto mesmo, aperta de um lado, estica do outro,  e lá se vai caminhando passo a passo como referes.
+O fundamental é não perder o foco e ACREDITAR ‼️
+Da minha parte agradeço a oportunidade no caminho e a todos os que fizeram e fazem parte dela.
+Sou imensamente GRATA!
+Theodore ❤️
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/5e43e7ffb3cdde4450e942020994637fcdc7529c078a6a3c7b4dcd8c2475e3df.png)
+
+```text
+Santiago, [2026.12.06 00:50]
+Acreditar e persistir com foco é meu lema , agradeço toda a tua disponibilidade. Da minha parte já sabes estou sempre disponível a dar o meu melhor.
+
+Neuza Alexandra, [2026.12.06 01:34]
+👏👏👏
+
+Selma Flor., [2026.12.06 01:36]
+😍👏👍👌
+
+Moura, [2026.12.06 01:40]
+👏👏👏🙏
+
+Lilia, [2026.12.06 09:20]
+Teodore, muito obrigada pelas tuas palavras tão bonitas e motivadoras! ❤️🙏
+
+É muito importante para nós sentir o teu apoio, a tua confiança e saber que não estamos sozinhos neste caminho.
+
+Agradeço de coração tudo o que fazes por nós e pela nossa equipa. Continuaremos a trabalhar, a aprender e a crescer juntos, com dedicação e confiança.
+
+Com união e apoio mútuo, acredito que vamos alcançar grandes resultados! ❤️💪🌹
+```
+
