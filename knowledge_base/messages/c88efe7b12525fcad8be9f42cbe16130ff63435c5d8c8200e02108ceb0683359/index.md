@@ -7638,3 +7638,84 @@ sousa, [2026.12.05 18:05]
 [ Foto ]
 ```
 
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/c70c8205c32b3121a364ab8e3779fd82c84bbee84e6c0f18effc076eb2449f2e.png)
+
+```text
+tavares6300, [2026.12.05 17:57]
+[ Foto ]
+
+tavares6300, [2026.12.05 17:57]
+Boa tarde alguém me sabe dizer porque me aparece isso
+
+António Gomes, [2026.12.05 17:59]
+Só consegues fazer levantamento de segunda a sexta.
+
+sousa, [2026.12.05 18:05]
+[ Foto ]
+```
+
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/3b7ff6ffbb5812c6e2d40bf48aa6025f04d5d8a7aaa506a00f81b0b93009b809.png)
+
+```text
+ramonsampaio, [2026.12.05 17:51]
+segue acima uma imagem da ecrã de minha carteira digital com os ganhos que já saquei do meu equipamento da timi, vamos pra cima timi 🦾🦾🦾
+
+tavares6300, [2026.12.05 17:57]
+[ Foto ]
+
+tavares6300, [2026.12.05 17:57]
+Boa tarde alguém me sabe dizer porque me aparece isso
+
+António Gomes, [2026.12.05 17:59]
+Só consegues fazer levantamento de segunda a sexta.
+```
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/2728c0136725b7ec082f15a58a24061a19b624c715dbe6a04611a19fdf925040.png)
+
+```text
+ramonsampaio, [2026.12.05 17:51]
+segue acima uma imagem da ecrã de minha carteira digital com os ganhos que já saquei do meu equipamento da timi, vamos pra cima timi 🦾🦾🦾
+
+tavares6300, [2026.12.05 17:57]
+[ Foto ]
+```
+
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/49d9d6926051b060bb52b22949114f280aab4e6a02a162023e52bbd0b1f83a6d.png)
+
+```text
+ramonsampaio, [2026.12.05 17:51]
+[ Foto ]
+
+ramonsampaio, [2026.12.05 17:51]
+segue acima uma imagem da ecrã de minha carteira digital com os ganhos que já saquei do meu equipamento da timi, vamos pra cima timi 🦾🦾🦾
+
+tavares6300, [2026.12.05 17:57]
+[ Foto ]
+```
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/ecf87a5a65ac57772b916ab8b42702d7dcc35e9ca71d76c9e2890bed727d7d42.png)
+
+```text
+Vicente, [2026.12.05 17:51]
+[ Foto ]
+
+Vicente, [2026.12.05 17:51]
+O novo parceiro concluiu a compra do pacote de boas-vindas da TIMI MALL.
+
+ramonsampaio, [2026.12.05 17:51]
+[ Foto ]
+
+ramonsampaio, [2026.12.05 17:51]
+segue acima uma imagem da ecrã de minha carteira digital com os ganhos que já saquei do meu equipamento da timi, vamos pra cima timi 🦾🦾🦾
+```
+
