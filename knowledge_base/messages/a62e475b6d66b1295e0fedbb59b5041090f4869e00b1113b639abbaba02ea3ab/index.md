@@ -5931,3 +5931,120 @@ Marcia, [2026.12.06 20:07]
 [ Foto ]
 ```
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/a1b351d41cf8c0c55e4da61c4dfd0b3aeaa74d2b0876667bb675c8a254093662.png)
+
+```text
+Muller, [2026.12.06 20:06]
+Sim
+
+Abreu, [2026.12.06 20:06]
+Rui Santos
+
+Paula Silva, [2026.12.06 20:06]
+rui santos  algarve
+
+Paulo Ramalho, [2026.12.06 20:06]
+Rui
+
+Fernando, [2026.12.06 20:06]
+Sim, Rui.
+
+igor igor, [2026.12.06 20:06]
+Rui
+
+Micaela, [2026.12.06 20:06]
+Rui
+
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/ef10ec596527535c1a9efcfd0d53c706197e60bbfe04ebaa80d17dca833e8e38.png)
+
+```text
+Guerreiro, [2026.12.06 20:06]
+não
+
+D. Reis, [2026.12.06 20:06]
+Rui!!😎
+
+Inês Duarte, [2026.12.06 20:06]
+Sim
+
+RBP, [2026.12.06 20:06]
+Sim
+
+Grazielle Chaves, [2026.12.06 20:06]
+Boa noite
+
+Inês Duarte, [2026.12.06 20:06]
+Rui
+
+Muller, [2026.12.06 20:06]
+Sim
+
+Abreu, [2026.12.06 20:06]
+Rui Santos
+
+Paula Silva, [2026.12.06 20:06]
+rui santos  algarve
+
+Paulo Ramalho, [2026.12.06 20:06]
+Rui
+
+Fernando, [2026.12.06 20:06]
+Sim, Rui.
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/9110fd7c1cd4854ddd2a5cdbeebe5a3e45d06dd67835ad8c4d4c318d8bb59c65.png)
+
+```text
+Rhayssa, [2026.12.06 20:06]
+Sim
+
+Miguel, [2026.12.06 20:06]
+Sim
+
+Andreia, [2026.12.06 20:06]
+Rui
+
+JE Castanheira, [2026.12.06 20:06]
+É o excelente Rui Santos
+
+Paula Afonso, [2026.12.06 20:06]
+sim
+
+eunice, [2026.12.06 20:06]
+Nao
+
+Guerreiro, [2026.12.06 20:06]
+não
+
+D. Reis, [2026.12.06 20:06]
+Rui!!😎
+
+Inês Duarte, [2026.12.06 20:06]
+Sim
+
+RBP, [2026.12.06 20:06]
+Sim
+
+Grazielle Chaves, [2026.12.06 20:06]
+Boa noite
+```
+
