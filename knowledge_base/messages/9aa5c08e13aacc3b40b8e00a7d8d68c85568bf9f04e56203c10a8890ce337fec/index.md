@@ -3162,3 +3162,115 @@ TIMI, [2026.12.03 20:22]
 [ Vídeo ]
 ```
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/0f1016cc6b854595bfe9566d04fb7dda2c266606c591d206019a317120308413.png)
+
+```text
+TIMI Administrator, [2026.12.03 18:10]
+Hoje tive a alegria de trocar meus 200 pontos da TIMI por uma bicicleta para presentear meu filho! É gratificante transformar participação em conquistas. Essa experiência nos motiva a continuar, aprender, trabalhar em equipe e crescer juntos. Vamos participar, fortalecer nossa equipa, convidar novos parceiros e construir novas conquistas. Juntos somos mais fortes!
+
+TIMI, [2026.12.03 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:15]
+🌟🌟O parceiro Narcilio, do Brasil, organizou ativamente uma reunião de equipa presencial!
+
+Através do intercâmbio presencial, da partilha de experiências, do aprofundamento do conhecimento mútuo e da criação de consenso, cada parceiro pode clarificar os seus objetivos e reforçar a confiança.
+
+Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e, de mãos dadas, impulsionem o crescimento contínuo da equipa e criem melhores resultados em conjunto! 💪
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/18eb947155166537c508c17972bfa707450a11a584353321a5cc5eff7ddda8a3.png)
+
+```text
+TIMI Administrator, [2026.12.03 18:09]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.03 18:10]
+Hoje tive a alegria de trocar meus 200 pontos da TIMI por uma bicicleta para presentear meu filho! É gratificante transformar participação em conquistas. Essa experiência nos motiva a continuar, aprender, trabalhar em equipe e crescer juntos. Vamos participar, fortalecer nossa equipa, convidar novos parceiros e construir novas conquistas. Juntos somos mais fortes!
+
+TIMI, [2026.12.03 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:15]
+[ Vídeo ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/b1624e664c4701b62fc164997491641d2573e3a27caec45a46d7cf681f308bd1.png)
+
+```text
+TIMI, [2026.12.03 17:30]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.03 18:09]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.03 18:10]
+Hoje tive a alegria de trocar meus 200 pontos da TIMI por uma bicicleta para presentear meu filho! É gratificante transformar participação em conquistas. Essa experiência nos motiva a continuar, aprender, trabalhar em equipe e crescer juntos. Vamos participar, fortalecer nossa equipa, convidar novos parceiros e construir novas conquistas. Juntos somos mais fortes!
+
+TIMI, [2026.12.03 18:50]
+[ Vídeo ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/37053f3283df268d5beddfc18529c6f959e29dd21590783dc6ea7216ca91f20d.png)
+
+```text
+TIMI, [2026.12.03 17:12]
+[ Vídeo ]
+
+TIMI, [2026.12.03 17:30]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.03 18:09]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.03 18:10]
+Hoje tive a alegria de trocar meus 200 pontos da TIMI por uma bicicleta para presentear meu filho! É gratificante transformar participação em conquistas. Essa experiência nos motiva a continuar, aprender, trabalhar em equipe e crescer juntos. Vamos participar, fortalecer nossa equipa, convidar novos parceiros e construir novas conquistas. Juntos somos mais fortes!
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/15449f49cebee7a66e52e86fc7bf4c911dcb927490f8f98e935eee071e4c6b4b.png)
+
+```text
+TIMI, [2026.12.03 17:08]
+[ Vídeo ]
+
+TIMI, [2026.12.03 17:12]
+[ Vídeo ]
+
+TIMI, [2026.12.03 17:30]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.03 18:09]
+[ Vídeo ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/39202124ee8a974036ad960d864c1225029be6d06d49111f65f8f23b5ef3144f.png)
+
+```text
+TIMI, [2026.12.03 17:07]
+[ Vídeo ]
+
+TIMI, [2026.12.03 17:08]
+[ Vídeo ]
+
+TIMI, [2026.12.03 17:12]
+[ Vídeo ]
+
+TIMI, [2026.12.03 17:30]
+[ Vídeo ]
+```
+
