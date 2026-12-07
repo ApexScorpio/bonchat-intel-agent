@@ -8742,3 +8742,99 @@ Abreu, [2026.12.04 20:31]
 [ Foto ]
 ```
 
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/58935b32a6d9e474289100b4d7dfd1ff3f4fb1b7b83ee9430fe34239ebebec71.png)
+
+```text
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+💪💪
+
+Abreu, [2026.12.04 20:31]
+[ Foto ]
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/0b68ac0440868a07e0b656b228501bbc65a71fa952e3e88ccbc3009f80da888f.png)
+
+```text
+Theodore, [2026.12.04 20:27]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+💪💪
+```
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/fb88fffba9c9d26c57adf2cfaacbe3b5bf7002323ba5c9c75dfdc9d129f23abe.png)
+
+```text
+Theodore, [2026.12.04 20:27]
+recompensa de $20
+
+Carlos Brandão, [2026.12.04 20:27]
+Obrigado  chefe 🙏
+
+Theodore, [2026.12.04 20:27]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/c86c5699ace2e2e52dc99db84e5fd6dda7bed2ff55a1f0a63e214b20a78a2fb7.png)
+
+```text
+Agnalda, [2026.12.04 20:20]
+Está bem
+
+Theodore, [2026.12.04 20:24]
+👍👍
+
+Theodore, [2026.12.04 20:27]
+recompensa de $20
+
+Carlos Brandão, [2026.12.04 20:27]
+Obrigado  chefe 🙏
+
+Theodore, [2026.12.04 20:27]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/ca85abe643ddd960be535dc2099d5fba4a6ff52267440474d75818034993e26e.png)
+
+```text
+Carlos Brandão, [2026.12.04 20:14]
+[ Foto ]
+
+Agnalda, [2026.12.04 20:20]
+Está bem
+
+Theodore, [2026.12.04 20:24]
+👍👍
+
+Theodore, [2026.12.04 20:27]
+recompensa de $20
+
+Carlos Brandão, [2026.12.04 20:27]
+Obrigado  chefe 🙏
+
+Theodore, [2026.12.04 20:27]
+[ Foto ]
+```
+
