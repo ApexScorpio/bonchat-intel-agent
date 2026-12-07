@@ -2842,3 +2842,146 @@ Silvia Marjineanu, [2026.12.06 20:50]
 eu sigo a mapa
 ```
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/a9cf1feb973399ff42f13cdb037eac2a40372bb81d833585e31e09fe9f9c6653.png)
+
+```text
+Paulo, [2026.12.06 20:50]
+Sim
+
+Patricia, [2026.12.06 20:50]
+A mim também me falta 🥲
+
+Theodore, [2026.12.06 20:50]
+Podem emprestar dinheiro à vontade para as pessoas participarem na experiência da campanha de 100 dólares. Vocês têm de saber que, em três dias, ganham 90 dólares e já podem fazer o levantamento. Se, depois do levantamento, não vos devolverem o dinheiro, eu assumo a responsabilidade.
+
+heliodoro, [2026.12.06 20:50]
+eu sigo o mapa
+
+Aliona, [2026.12.06 20:50]
+Agora percebi
+
+Santiago, [2026.12.06 20:50]
+Ok.
+
+Nuno Rebelo, [2026.12.06 20:50]
+😍
+
+Nuno Ferreira TIMI, [2026.12.06 20:50]
+Fiz isso ontem
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/8f7c3758643c2f611b90390a0ed58dfea8619fe52571cf916bf0beaef481774c.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:49]
+si. ja disse a ela
+
+Paula Duarte, [2026.12.06 20:49]
+Sim
+
+Lilia, [2026.12.06 20:49]
+Falta só um com T4
+
+Cleitin, [2026.12.06 20:49]
+sim
+
+Nuno Rebelo, [2026.12.06 20:50]
+eu sigo esse exemplo do mapa mental
+
+Paulo, [2026.12.06 20:50]
+Sim
+
+Patricia, [2026.12.06 20:50]
+A mim também me falta 🥲
+
+Theodore, [2026.12.06 20:50]
+Podem emprestar dinheiro à vontade para as pessoas participarem na experiência da campanha de 100 dólares. Vocês têm de saber que, em três dias, ganham 90 dólares e já podem fazer o levantamento. Se, depois do levantamento, não vos devolverem o dinheiro, eu assumo a responsabilidade.
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/5c59ea5d63a21f64554868ae4d4a43a6202e071256a98727e5034e61ec9eeca5.png)
+
+```text
+Theodore, [2026.12.06 20:49]
+Sim👍
+
+Mónica Pinheiro, [2026.12.06 20:49]
+sim
+
+Micaela, [2026.12.06 20:49]
+🤣🤣🤣
+
+Neuza Alexandra, [2026.12.06 20:49]
+si. ja disse a ela
+
+Paula Duarte, [2026.12.06 20:49]
+Sim
+
+Lilia, [2026.12.06 20:49]
+Falta só um com T4
+
+Cleitin, [2026.12.06 20:49]
+sim
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/80ecbb1638ba55693ed3577d8ff681cc496a1ab97f785f1f6eb6684bdb98b16e.png)
+
+```text
+D. Reis, [2026.12.06 20:48]
+Claro que sim Theodore, claro que sim
+Temos que fazer um mapa para evoluir tudo, porque se evoluirmos tudo também nos evoluímos a nós próprios
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim
+
+Mónica Pinheiro, [2026.12.06 20:48]
+não era pra enviar Theodore 😅
+
+Liliana, [2026.12.06 20:48]
+🤣🤣🤣🤣
+
+Theodore, [2026.12.06 20:49]
+Sim👍
+
+Mónica Pinheiro, [2026.12.06 20:49]
+sim
+
+Micaela, [2026.12.06 20:49]
+🤣🤣🤣
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/627b05e7b20d090d74b808bc321e53a538044ce3c95868f8b965d874a4d071f7.png)
+
+```text
+Da Silva, [2026.12.06 20:48]
+sim
+
+Theodore, [2026.12.06 20:48]
+Desculpa, mas posso usar o mapa mental da tua equipa para dar uma vista de olhos😄
+
+Bica, [2026.12.06 20:48]
+Eu tenho o meu mapa mental feito, deu um pouco de trabalho mas é mais uma excelente ferramenta.
+
+Micaela, [2026.12.06 20:48]
+Mónica se colocares 2 T4 tornas agente elite Ss
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim Theodore, claro que sim
+Temos que fazer um mapa para evoluir tudo, porque se evoluirmos tudo também nos evoluímos a nós próprios
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim
+
+Mónica Pinheiro, [2026.12.06 20:48]
+não era pra enviar Theodore 😅
+```
+
