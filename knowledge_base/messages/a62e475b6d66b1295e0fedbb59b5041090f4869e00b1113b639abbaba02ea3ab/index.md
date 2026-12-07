@@ -3804,3 +3804,223 @@ Andrei Marjineanu, [2026.12.06 20:38]
 tambem emprestei
 ```
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/0ad82ab2482ca136b3b2f407f273f98a135dc4ff9b91d638f421482cdb541394.png)
+
+```text
+Theodore, [2026.12.06 20:36]
+Emprestar fundos também é uma boa solução para impulsionar o desenvolvimento da equipa. Mas têm de me avisar; eu garanto a segurança dos vossos fundos.
+
+Silvia Marjineanu, [2026.12.06 20:36]
+falar mais uma vez com as pessoas que não acriditaram
+
+Andréia Sousa, [2026.12.06 20:36]
+Reunir para discutir o desenvolvimento.
+
+Santiago, [2026.12.06 20:37]
+O básico também é essencial. Que empresa é a Timi.
+
+maria quintinhas, [2026.12.06 20:37]
+eu quando ganhei o dinheiro do meu equipamento ajudei outra psoa que nao tinha e empretei
+
+Liliana, [2026.12.06 20:37]
+Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista algum possível parceiro, se sim eu marco com esse parceiro e com a pessoa que está interessada.
+Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
+
+Fernanda, [2026.12.06 20:37]
+A interação entre os L1 e L2 é extremamente importante, acompanhar o caminho de cada um.
+
+maria quintinhas, [2026.12.06 20:37]
+e comprou a t4
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/710cc8d1ea7b8ece4a1e03217b5eabbee2563592acff359f7186f3d61f1e0d8a.png)
+
+```text
+Micaela, [2026.12.06 20:36]
+fazer formação procurar saber as dificuldades e ajudar  e tar a par da situação de cada um
+
+Nuno Rebelo, [2026.12.06 20:36]
+ajudar a entenderem a timi apoiar na formação
+
+Fernando, [2026.12.06 20:36]
+Negativo.
+
+Muller, [2026.12.06 20:36]
+Os primeiros levantamentos motivam por si só
+
+Lilia, [2026.12.06 20:36]
+Mostrar os nossos resultados
+
+Theodore, [2026.12.06 20:36]
+Emprestar fundos também é uma boa solução para impulsionar o desenvolvimento da equipa. Mas têm de me avisar; eu garanto a segurança dos vossos fundos.
+
+Silvia Marjineanu, [2026.12.06 20:36]
+falar mais uma vez com as pessoas que não acriditaram
+
+Andréia Sousa, [2026.12.06 20:36]
+Reunir para discutir o desenvolvimento.
+
+Santiago, [2026.12.06 20:37]
+O básico também é essencial. Que empresa é a Timi.
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/ed502e81d50c62f915fd873b86106592db61c5f9a13379fc193cc1b6f93134bc.png)
+
+```text
+Marcia, [2026.12.06 20:36]
+sempre estou falando dos meus ganhos  que ja me ajudam a ajudar alguem sem o capital
+
+Alis, [2026.12.06 20:36]
+Formação constante e acompanhamento aos parceiros
+
+Santiago, [2026.12.06 20:36]
+Entender quais dificuldades enfrentam os membros.
+
+Nataliya Voroshylova, [2026.12.06 20:36]
+Concordo plenamente. É importante manter uma comunicação ativa, partilhar informações relevantes e aprender com a experiência dos outros. Assim, todos contribuímos para o crescimento da equipa.
+
+Micaela, [2026.12.06 20:36]
+fazer formação procurar saber as dificuldades e ajudar  e tar a par da situação de cada um
+
+Nuno Rebelo, [2026.12.06 20:36]
+ajudar a entenderem a timi apoiar na formação
+
+Fernando, [2026.12.06 20:36]
+Negativo.
+
+Muller, [2026.12.06 20:36]
+Os primeiros levantamentos motivam por si só
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/ca7198d42acd1542831d1bb43d37fb46357c10d033eca7712578db2605b954d9.png)
+
+```text
+CordeiroElizeu, [2026.12.06 20:35]
+acompanhando todos os dias para obter resultados satisfatório
+
+Theodore, [2026.12.06 20:35]
+Sim, as sessões de formação são uma excelente solução.
+
+heliodoro, [2026.12.06 20:36]
+emprestar o valor para começar
+
+D. Reis, [2026.12.06 20:36]
+Motivamos a equipa com casos reais de bons ganhos, e exemplos de evolução de outros membros da equipa
+
+Rodrigo Carvalho, [2026.12.06 20:36]
+Faço sempre acompanhamentos entro em contato com alguns colaboradores, mas sempre deixo claro que estamos juntos e podem vir a ter comigo qualquer dúvida, ajuda ou apoio 🤝🏻
+
+Marcia, [2026.12.06 20:36]
+sempre estou falando dos meus ganhos  que ja me ajudam a ajudar alguem sem o capital
+
+Alis, [2026.12.06 20:36]
+Formação constante e acompanhamento aos parceiros
+
+Santiago, [2026.12.06 20:36]
+Entender quais dificuldades enfrentam os membros.
+
+Nataliya Voroshylova, [2026.12.06 20:36]
+Concordo plenamente. É importante manter uma comunicação ativa, partilhar informações relevantes e aprender com a experiência dos outros. Assim, todos contribuímos para o crescimento da equipa.
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/5a28de4378bb73b402c7bff94a75d415d6b1ac093bfe7dac91075f1f3034858c.png)
+
+```text
+Theodore, [2026.12.06 20:35]
+O foco principal é a discussão. Se não souberem, prestem atenção ao que os outros enviam. Se for tudo "OK" ou "boa noite", as informações úteis vão acabar por ser encobertas.
+
+Lilia, [2026.12.06 20:35]
+Fazer apresentação
+
+Nuno Rebelo, [2026.12.06 20:35]
+😳
+
+Bica, [2026.12.06 20:35]
+Eu faço imensos contactos e aproveito cada opurtunidade quando encontro alguém para falar da timi.
+
+CordeiroElizeu, [2026.12.06 20:35]
+acompanhando todos os dias para obter resultados satisfatório
+
+Theodore, [2026.12.06 20:35]
+Sim, as sessões de formação são uma excelente solução.
+
+heliodoro, [2026.12.06 20:36]
+emprestar o valor para começar
+
+D. Reis, [2026.12.06 20:36]
+Motivamos a equipa com casos reais de bons ganhos, e exemplos de evolução de outros membros da equipa
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/d5237999266b25face7f5591eec94fdbd86ad45d302de68fb25bb431b4d4599d.png)
+
+```text
+Andrei Marjineanu, [2026.12.06 20:35]
+procurar novos membros
+
+Mónica Pinheiro, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Nuno Rebelo, [2026.12.06 20:35]
+estar constantemente a apoiar os membros que colocamos
+
+Santiago, [2026.12.06 20:35]
+Acompanhamento diário de toda a informação atual e vigor na empresa.
+
+Paulo Ramalho, [2026.12.06 20:35]
+tento perceber,  o tempo que tem ,as suas dúvidas e e ajuda los
+
+Theodore, [2026.12.06 20:35]
+O foco principal é a discussão. Se não souberem, prestem atenção ao que os outros enviam. Se for tudo "OK" ou "boa noite", as informações úteis vão acabar por ser encobertas.
+
+Lilia, [2026.12.06 20:35]
+Fazer apresentação
+
+Nuno Rebelo, [2026.12.06 20:35]
+😳
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/48f8d07b4d1d2ba79dafc5c4232b55f2dbdbd65d7585173c125483fcff3cf592.png)
+
+```text
+Osvaldo Neto, [2026.12.06 20:35]
+A motivação vem com uma formação de uma boa equipe e sempre dando informações que mostre o resultado a frente.
+
+Anaisa Clementina, [2026.12.06 20:35]
+para que a minha equipa nunca esteja totalmente parada
+
+Merlo, [2026.12.06 20:35]
+Mostrar que deu certo, e se for alguém próximo até emprestar esse 100 de experiência. Para eles terem confiança no produto e em nós
+
+Naryman, [2026.12.06 20:35]
+Ajudar a equipa é fazer apresentação do TIMI
+
+Miguel, [2026.12.06 20:35]
+Por vezes acabo por fazer empréstimos para ajudar os l1 ou l2 a desenvolverem-se
+
+Andrei Marjineanu, [2026.12.06 20:35]
+procurar novos membros
+
+Mónica Pinheiro, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Nuno Rebelo, [2026.12.06 20:35]
+estar constantemente a apoiar os membros que colocamos
+
+Santiago, [2026.12.06 20:35]
+Acompanhamento diário de toda a informação atual e vigor na empresa.
+```
+
