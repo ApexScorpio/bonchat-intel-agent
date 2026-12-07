@@ -2670,3 +2670,96 @@ CelinaG, [2026.12.06 19:12]
 [ Foto ]
 ```
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/d93d8e340f9429c214dd6bda78543d1ef07a363b6d2a0d3ddf3d2e093737854e.png)
+
+```text
+Costa, [2026.12.06 19:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:12]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/a96762ea4b7213a59f878488f24fc28f06e97ad137e5b0675b09229c29df2d9b.png)
+
+```text
+Bia, [2026.12.06 19:06]
+Comprei o pacote de boas-vindas da TIMI MALL para o novo parceiro que acabou de entrar na TIMI. 😊
+
+Costa, [2026.12.06 19:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:12]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/2abe043f4c38c2e9dfbf55c2d6018c8265ac94e85984f160dd0f1b05442bef7f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 19:06]
+Agora contacta o assistente da loja do teu gestor; ele vai ajudar-te a resolver o problema. Por favor, não te preocupes.
+
+Bia, [2026.12.06 19:06]
+Comprei o pacote de boas-vindas da TIMI MALL para o novo parceiro que acabou de entrar na TIMI. 😊
+
+Costa, [2026.12.06 19:11]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/6ec8d59ac8ea234f3c9198f52071769be6559d3d9b49d1c9150b94c8b7c3ddb3.png)
+
+```text
+Bia, [2026.12.06 19:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:06]
+Agora contacta o assistente da loja do teu gestor; ele vai ajudar-te a resolver o problema. Por favor, não te preocupes.
+
+Bia, [2026.12.06 19:06]
+Comprei o pacote de boas-vindas da TIMI MALL para o novo parceiro que acabou de entrar na TIMI. 😊
+
+Costa, [2026.12.06 19:11]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/9a8c4959a49835d8b206e92899222db362f3900ff3be2efb762c12b7eb5d90a8.png)
+
+```text
+Bia, [2026.12.06 19:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:06]
+Agora contacta o assistente da loja do teu gestor; ele vai ajudar-te a resolver o problema. Por favor, não te preocupes.
+
+Bia, [2026.12.06 19:06]
+Comprei o pacote de boas-vindas da TIMI MALL para o novo parceiro que acabou de entrar na TIMI. 😊
+
+Costa, [2026.12.06 19:11]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/132a596b5d5ee17c6de07cff0bed6bcbbb9dbe1b7aaee76d230e96197a1a6950.png)
+
+```text
+Bia, [2026.12.06 19:05]
+[ Foto ]
+
+Bia, [2026.12.06 19:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 19:06]
+Agora contacta o assistente da loja do teu gestor; ele vai ajudar-te a resolver o problema. Por favor, não te preocupes.
+```
+
