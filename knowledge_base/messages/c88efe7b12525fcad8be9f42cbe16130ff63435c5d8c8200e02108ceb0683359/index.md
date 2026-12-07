@@ -4218,3 +4218,120 @@ Sérgio, [2026.12.06 16:17]
 Sim o horário de levantamento é apenas de segunda a sextafeira
 ```
 
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/4d51d117bde2af5a0fa01f840abca3d6ed20bc4a0820ad4d944e09300fa96c4e.png)
+
+```text
+Wellington, [2026.12.06 15:46]
+quando você saca! a taxa é de 5%
+
+Wellington, [2026.12.06 15:46]
+independentemente do valor a taxa sempre será 5%
+
+Wellington, [2026.12.06 15:47]
+você pagará 5% em cima dos 150 usdt
+
+Sirius, [2026.12.06 16:03]
+[ Arquivo : Screenshot_20261206_160203_Brave.png ]
+
+Sirius, [2026.12.06 16:03]
+Boa tarde acabei de comprar meu pacote de boas vindas
+
+Jessica, [2026.12.06 16:04]
+Boa tarde a todos
+
+SiriusBar, [2026.12.06 16:07]
+👍.. sem dúvida.
+```
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/1259c65b65bf6678ba05abe89107668eed6fbf53f6064ec873ac994e8af9a7a0.png)
+
+```text
+Rosi Soares, [2026.12.06 15:44]
+Sim verdade, é só aguardar os dias e voltar a investir. Assim é rendimento encima de rendimento ❤️
+
+Gonçalves Pinto, [2026.12.06 15:45]
+alguém pode me tirar uma dúvida, pf? eu tinha depositado 250 porque queria comprar aquele outro que estava antes desse, e estava bloqueada. agora consegui comprar e tenho lá o restante do dinheiro. se eu sacar de volta os 150, perco os 5 % na mesma? porque já comprei um pacote de 100
+
+Wellington, [2026.12.06 15:46]
+quando você saca! a taxa é de 5%
+
+Wellington, [2026.12.06 15:46]
+independentemente do valor a taxa sempre será 5%
+
+Wellington, [2026.12.06 15:47]
+você pagará 5% em cima dos 150 usdt
+
+Sirius, [2026.12.06 16:03]
+[ Arquivo : Screenshot_20261206_160203_Brave.png ]
+
+Sirius, [2026.12.06 16:03]
+Boa tarde acabei de comprar meu pacote de boas vindas
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/08620c742313f4b1fb4418910bc8696a516d5c05b8f668ddc6c3c535c8d047c1.png)
+
+```text
+Sérgio, [2026.12.06 15:42]
+A TIMI MALL é realmente fantástica basta investir e não é preciso preocuparmo-nos com nada na altura certa é só levantar 😁
+
+Rosi Soares, [2026.12.06 15:44]
+Sim verdade, é só aguardar os dias e voltar a investir. Assim é rendimento encima de rendimento ❤️
+
+Gonçalves Pinto, [2026.12.06 15:45]
+alguém pode me tirar uma dúvida, pf? eu tinha depositado 250 porque queria comprar aquele outro que estava antes desse, e estava bloqueada. agora consegui comprar e tenho lá o restante do dinheiro. se eu sacar de volta os 150, perco os 5 % na mesma? porque já comprei um pacote de 100
+
+Wellington, [2026.12.06 15:46]
+quando você saca! a taxa é de 5%
+
+Wellington, [2026.12.06 15:46]
+independentemente do valor a taxa sempre será 5%
+
+Wellington, [2026.12.06 15:47]
+você pagará 5% em cima dos 150 usdt
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/50a1d74bb9a60691d4008b4890c57e96cd7dfac80d212b174a09968858a92da8.png)
+
+```text
+Rosi Soares, [2026.12.06 15:39]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:39]
+mais um investimento na TIMI MALL
+
+Sérgio, [2026.12.06 15:42]
+A TIMI MALL é realmente fantástica basta investir e não é preciso preocuparmo-nos com nada na altura certa é só levantar 😁
+
+Rosi Soares, [2026.12.06 15:44]
+Sim verdade, é só aguardar os dias e voltar a investir. Assim é rendimento encima de rendimento ❤️
+
+Gonçalves Pinto, [2026.12.06 15:45]
+alguém pode me tirar uma dúvida, pf? eu tinha depositado 250 porque queria comprar aquele outro que estava antes desse, e estava bloqueada. agora consegui comprar e tenho lá o restante do dinheiro. se eu sacar de volta os 150, perco os 5 % na mesma? porque já comprei um pacote de 100
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/3e06ee0a0312e2418a184e80fc0d67c49b0ab531c77c3d3b71377c254910e4b7.png)
+
+```text
+Gleicy mello, [2026.12.06 15:33]
+Boa tarde
+
+Rosi Soares, [2026.12.06 15:39]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:39]
+mais um investimento na TIMI MALL
+
+Sérgio, [2026.12.06 15:42]
+A TIMI MALL é realmente fantástica basta investir e não é preciso preocuparmo-nos com nada na altura certa é só levantar 😁
+```
+
