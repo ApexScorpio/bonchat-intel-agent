@@ -1,0 +1,42 @@
+{
+  "raw_text": "Paulo Ramalho, [2026.12.06 19:00]\r\n[ Foto ]\r\n\r\nPaulo Ramalho, [2026.12.06 19:01]\r\nque achas que é?\r\n\r\nDoriel, [2026.12.06 19:02]\r\n[ Foto ]",
+  "raw_sha256": "b28134259f231e0a95b32d77fab32d6b0770a5bbac9726758e67b32da26ff02d",
+  "native_headers": [
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "offset": 0
+    },
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-06",
+      "time": "19:01",
+      "offset": 47
+    },
+    {
+      "author": "Doriel",
+      "date": "2026-12-06",
+      "time": "19:02",
+      "offset": 102
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    572,
+    560
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T01:47:45.686602",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5251637999899685,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "383c98e284cd9dabf01f7702a6be277f95ec308f61a2706d80c168021b253c06",
+  "block_id": "5f8628fc19d2bb61e7772dfd772f28a41ae44de28df6b535c65ea7b13a784b87",
+  "original_sha256": "04f075aef2e9cfe7cb4753f62ab9ca073c6020df1ed4413dae8b7d3267d59cc5",
+  "context_image": "knowledge_base/assets/originals/04f075aef2e9cfe7cb4753f62ab9ca073c6020df1ed4413dae8b7d3267d59cc5.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -2922,3 +2922,72 @@ Paulo Ramalho, [2026.12.06 19:03]
 123456...nao dá
 ```
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/40fba79875c32b1e2796d6820efaeb585eb167d63c7084fed5a3d1a37e3e4038.png)
+
+```text
+Paulo Ramalho, [2026.12.06 19:01]
+que achas que é?
+
+Doriel, [2026.12.06 19:02]
+[ Foto ]
+
+Doriel, [2026.12.06 19:02]
+mais um pacote TIMI MALL comprado
+
+Paulo Ramalho, [2026.12.06 19:03]
+a senha de transacção
+
+Paulo Ramalho, [2026.12.06 19:03]
+e qual
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/3146882a41322890ae64fc210b663d2d2508e245b462dd4797d153dcc8287683.png)
+
+```text
+Paulo Ramalho, [2026.12.06 19:00]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 19:01]
+que achas que é?
+
+Doriel, [2026.12.06 19:02]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/04f075aef2e9cfe7cb4753f62ab9ca073c6020df1ed4413dae8b7d3267d59cc5.png)
+
+```text
+Paulo Ramalho, [2026.12.06 19:00]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 19:01]
+que achas que é?
+
+Doriel, [2026.12.06 19:02]
+[ Foto ]
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/51f175a28b8717d6776047791544a67165477e32fb821ab499af85f33bc38584.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 18:59]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Paulo Ramalho, [2026.12.06 19:00]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.06 19:01]
+que achas que é?
+
+Doriel, [2026.12.06 19:02]
+[ Foto ]
+```
+
