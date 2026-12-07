@@ -2179,3 +2179,141 @@ Tamires Lorrany, [2026.12.06 16:41]
 [ Foto ]
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/2c97c7eceab7261935fe664bef05688e9d84e480284f898de0726a76d8f9ed95.png)
+
+```text
+Lucas Reis, [2026.12.06 15:44]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar a Gustavo, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Tamires Lorrany, [2026.12.06 16:41]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.06 16:41]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/75a4caa2b0252fdb9116c23128c882534ce8cb09620201ce4781c8f66fee0d79.png)
+
+```text
+Lucas Reis, [2026.12.06 15:44]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar a Gustavo, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Tamires Lorrany, [2026.12.06 16:41]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/fa064aea60307d2c9f476d89752ad3d83460e02e99962893a2655808bf348e83.png)
+
+```text
+Gustavo Santos, [2026.12.06 15:42]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 150 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Lucas Reis, [2026.12.06 15:44]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar a Gustavo, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Tamires Lorrany, [2026.12.06 16:41]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/011890957e7f56d4f63ac9077eba601bcd5ea39234d4333366a778bbb07b58b6.png)
+
+```text
+Rosi Soares, [2026.12.06 15:40]
+mais um investimento na TIMI MALL
+
+Gustavo Santos, [2026.12.06 15:42]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 150 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Lucas Reis, [2026.12.06 15:44]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar a Gustavo, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Tamires Lorrany, [2026.12.06 16:41]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/c7acd80c17082d3267934161fe53cf4aa4e557d2164c70bddbe4c2b088f5b99f.png)
+
+```text
+Rosi Soares, [2026.12.06 15:40]
+[ Foto ]
+
+Rosi Soares, [2026.12.06 15:40]
+mais um investimento na TIMI MALL
+
+Gustavo Santos, [2026.12.06 15:42]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 150 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Lucas Reis, [2026.12.06 15:44]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar a Gustavo, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+```
+
