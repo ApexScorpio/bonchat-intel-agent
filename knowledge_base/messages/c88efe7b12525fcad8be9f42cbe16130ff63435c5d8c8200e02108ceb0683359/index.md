@@ -3672,3 +3672,93 @@ Liliana_Leal 🥰❤️, [2026.12.06 18:03]
 [ Foto ]
 ```
 
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/77b5fb97fb047100d96a26eab9c1c3a89ad02f07925bfd6fe4321fc15c868087.png)
+
+```text
+Célia, [2026.12.06 17:57]
+[ Foto ]
+
+António, [2026.12.06 18:00]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/06c5161d38da7b9669a0fa7697170a9f7fa22cc692943e4b81e731b8a64622c0.png)
+
+```text
+iris, [2026.12.06 17:52]
+eu sempre envisto.ganho os juros ,depois sem levantar envisto em outro que esteja disponível
+
+Célia, [2026.12.06 17:57]
+[ Foto ]
+
+António, [2026.12.06 18:00]
+[ Foto ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/b03790c6759dfb9c5a1da0a4520ce21a9695a9cb08710b83a8bbf4cd2854e7da.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 17:50]
+[ Foto ]
+
+iris, [2026.12.06 17:52]
+eu sempre envisto.ganho os juros ,depois sem levantar envisto em outro que esteja disponível
+
+Célia, [2026.12.06 17:57]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/beb13697e8024d7a827fad7547d3ec3f099bd439e73e65a28b611dae26510a93.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 17:50]
+[ Foto ]
+
+iris, [2026.12.06 17:52]
+eu sempre envisto.ganho os juros ,depois sem levantar envisto em outro que esteja disponível
+
+Célia, [2026.12.06 17:57]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/ac12dee07fd85b88cb5a338b93de53d0279471c7ecdd814ab98bc75acfaa23a3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 17:49]
+Podes levantar os fundos, ou utilizar esses fundos para comprar uma luva, assim não terás qualquer perda; pelo contrário, também te pode trazer rendimento. Ou podes esperar pelo próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 17:50]
+[ Foto ]
+
+iris, [2026.12.06 17:52]
+eu sempre envisto.ganho os juros ,depois sem levantar envisto em outro que esteja disponível
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/b26d5dd78d2232f615071d177adb6c2ed70044952b246b298627e871054ef25b.png)
+
+```text
+iris, [2026.12.06 17:49]
+pra edta normal
+
+Gabriel R., [2026.12.06 17:49]
+boa tarde timi
+
+TIMI Mall — Administrador, [2026.12.06 17:49]
+Podes levantar os fundos, ou utilizar esses fundos para comprar uma luva, assim não terás qualquer perda; pelo contrário, também te pode trazer rendimento. Ou podes esperar pelo próximo produto com benefícios.
+
+TIMI Mall — Administrador, [2026.12.06 17:50]
+[ Foto ]
+```
+
