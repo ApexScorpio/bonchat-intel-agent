@@ -2191,3 +2191,111 @@ TIMI, [2026.12.04 18:14]
 [ Vídeo ]
 ```
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/325e6f7cb4a032754a99a7466c2b9f97d25a6ed3200d4624fdd41227a48b5926.png)
+
+```text
+TIMI, [2026.12.04 15:52]
+[ Foto ]
+
+TIMI, [2026.12.04 15:52]
+Churrascaria NO.1046
+
+Nome: Espetos F&L - TIMI NO 1046
+
+Endereço no Google: https://share.google/7oRxkKLK81Ym4mPhN
+
+Região: Brasil
+
+TIMI, [2026.12.04 16:00]
+[ Vídeo ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/87e34238e97e92ce2f0d61b33de9a921ec6550b9bb149eadde960f2abec1efbc.png)
+
+```text
+TIMI, [2026.12.04 14:58]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarmos juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só podes aprender técnicas para aumentar o rendimento, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 4 de dezembro de 2026 (sexta-feira), das 19h30 às 20h30
+
+Link da transmissão: https://www.youtube.com/live/IhLkvuN16sc?is=TYDajvo3sQLVlj5K
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.04 15:52]
+[ Foto ]
+
+TIMI, [2026.12.04 15:52]
+Churrascaria NO.1046
+
+Nome: Espetos F&L - TIMI NO 1046
+
+Endereço no Google: https://share.google/7oRxkKLK81Ym4mPhN
+
+Região: Brasil
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/eb14fab5a1ac0f69d82e9b12fe6d50cbe0054b6b0c17aeacd8ecf9dc0582cff7.png)
+
+```text
+TIMI, [2026.12.04 14:58]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarmos juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só podes aprender técnicas para aumentar o rendimento, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 4 de dezembro de 2026 (sexta-feira), das 19h30 às 20h30
+
+Link da transmissão: https://www.youtube.com/live/IhLkvuN16sc?is=TYDajvo3sQLVlj5K
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.04 15:52]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/7208252c0a89fed92ddef6ee9b73d9cd4fbcd879c3d92e495503346b91e05f29.png)
+
+```text
+TIMI, [2026.12.04 14:57]
+[ Foto ]
+
+TIMI, [2026.12.04 14:58]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarmos juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só podes aprender técnicas para aumentar o rendimento, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 4 de dezembro de 2026 (sexta-feira), das 19h30 às 20h30
+
+Link da transmissão: https://www.youtube.com/live/IhLkvuN16sc?is=TYDajvo3sQLVlj5K
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.04 15:52]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/990b35ac3ee9557e4daf74a5c2d4c88848b477ff99dacbf4de4af0c031b5c70a.png)
+
+```text
+TIMI, [2026.12.04 14:57]
+[ Foto ]
+
+TIMI, [2026.12.04 14:58]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarmos juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só podes aprender técnicas para aumentar o rendimento, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 4 de dezembro de 2026 (sexta-feira), das 19h30 às 20h30
+
+Link da transmissão: https://www.youtube.com/live/IhLkvuN16sc?is=TYDajvo3sQLVlj5K
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.04 15:52]
+[ Foto ]
+```
+
