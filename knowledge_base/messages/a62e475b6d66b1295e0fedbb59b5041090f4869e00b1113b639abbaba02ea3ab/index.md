@@ -3602,3 +3602,27 @@ Theodore, [2026.12.06 20:43]
 Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
 ```
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/dc7690f2265d39dff4e96739c37559dee9e075100cc5d34a5849a89d76676a26.png)
+
+```text
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+```
+
