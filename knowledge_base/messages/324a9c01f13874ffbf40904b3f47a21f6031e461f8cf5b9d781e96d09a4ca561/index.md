@@ -478,3 +478,99 @@ deyvison, [2026.12.06 23:35]
 [ Foto ]
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/c96335e5a47071a6b9e82fe99a99643b9c23dc82da5186dd0970f7198dd297d2.png)
+
+```text
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+
+Marilda, [2026.12.06 23:35]
+Obrigada  James pelo dia maravilhoso  e pela minha gerente Leila.
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/fca792ec6ceb718ab329ff8c77ea9a52266f1b037f0979e8376cac3aaa945588.png)
+
+```text
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+
+Marilda, [2026.12.06 23:35]
+Obrigada  James pelo dia maravilhoso  e pela minha gerente Leila.
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/e547806459bad37d0034b7900a2ab6dd94fa5c8da5e94dc5373d8ad153c20433.png)
+
+```text
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+
+Marilda, [2026.12.06 23:35]
+Obrigada  James pelo dia maravilhoso  e pela minha gerente Leila.
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/01245002a555d62cb07e3d0059d6ffb2999c0eeac58e309144d8eccbdc4a760e.png)
+
+```text
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+
+Marilda, [2026.12.06 23:35]
+Obrigada  James pelo dia maravilhoso  e pela minha gerente Leila.
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/db4fac1d7ba0c40ea5cf7416b1488593293e167e1d20d5b21a05b9bcc87b75e7.png)
+
+```text
+Marilda, [2026.12.06 23:04]
+[ Foto ]
+
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+
+Marilda, [2026.12.06 23:35]
+Obrigada  James pelo dia maravilhoso  e pela minha gerente Leila.
+
+deyvison, [2026.12.06 23:35]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/692ea1fbbaf1a342aa613f58016c499dd42f341a899523623b12020e516d5367.png)
+
+```text
+Marilda, [2026.12.06 23:04]
+[ Foto ]
+
+Marilda, [2026.12.06 23:34]
+[ Foto ]
+```
+
