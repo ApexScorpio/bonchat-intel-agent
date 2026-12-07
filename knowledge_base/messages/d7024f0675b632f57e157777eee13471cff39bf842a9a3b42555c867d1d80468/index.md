@@ -509,3 +509,132 @@ TIMI, [2026.12.06 22:45]
 🎊🎊Os pontos não são apenas um número; são também um valor importante para acumular recompensas e trocar por artigos que desejamos. Ao participarmos ativamente nas atividades e acumularmos pontos, temos a oportunidade de trocar por prendas de que gostamos!
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/8704a3a510e895795ce06c3197c1f55ce9afe2df5bfcb9ef5eb00f5048847f4b.png)
+
+```text
+Generosa, [2026.12.06 22:29]
+Investimento concluído
+
+TIMI, [2026.12.06 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:43]
+📌📌📌 A melhor forma de conhecer realmente um produto é experimentá-lo pessoalmente.
+
+Bem-vindos ao Centro de Experiência TIMI para experimentarem pessoalmente a condução, conhecerem os produtos, sentirem a utilidade e a conveniência das bicicletas elétricas da TIMI e descobrirem juntos mais novas possibilidades de mobilidade! 💚
+
+TIMI, [2026.12.06 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:44]
+🎉🎉🎉Um agente de nível 3 partilha contigo quais são as vantagens de se tornar agente.
+
+TIMI, [2026.12.06 22:45]
+[ Vídeo ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/44c35deb88e180eb5e9cf94b50d06dd9c98c27ae6da221b758826fc199d7023c.png)
+
+```text
+Generosa, [2026.12.06 22:29]
+[ Foto ]
+
+Generosa, [2026.12.06 22:29]
+Investimento concluído
+
+TIMI, [2026.12.06 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:43]
+📌📌📌 A melhor forma de conhecer realmente um produto é experimentá-lo pessoalmente.
+
+Bem-vindos ao Centro de Experiência TIMI para experimentarem pessoalmente a condução, conhecerem os produtos, sentirem a utilidade e a conveniência das bicicletas elétricas da TIMI e descobrirem juntos mais novas possibilidades de mobilidade! 💚
+
+TIMI, [2026.12.06 22:44]
+[ Vídeo ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/4d5718ab59fe59525687aa918572ab8688a409d63fb23ecf4c4c537248e564c9.png)
+
+```text
+Generosa, [2026.12.06 22:29]
+[ Foto ]
+
+Generosa, [2026.12.06 22:29]
+Investimento concluído
+
+TIMI, [2026.12.06 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:43]
+📌📌📌 A melhor forma de conhecer realmente um produto é experimentá-lo pessoalmente.
+
+Bem-vindos ao Centro de Experiência TIMI para experimentarem pessoalmente a condução, conhecerem os produtos, sentirem a utilidade e a conveniência das bicicletas elétricas da TIMI e descobrirem juntos mais novas possibilidades de mobilidade! 💚
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/9a6191f16168b5c04429de7decf003d7892a82c1e8acdc612e6e683fa3c08975.png)
+
+```text
+Gabriel, [2026.12.06 22:29]
+Lembrome de que há recompensa por enviar vídeos da TIMI para as redes sociais certo
+
+Generosa, [2026.12.06 22:29]
+[ Foto ]
+
+Generosa, [2026.12.06 22:29]
+Investimento concluído
+
+TIMI, [2026.12.06 22:43]
+[ Vídeo ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/e55a57a8555cbc0f4dadbd2ad05343ede766a550dcd21f7abaa93656c90bdcee.png)
+
+```text
+Sérgio, [2026.12.06 22:24]
+@paka Fizeste muito bem precisamos mesmo de partilhar constantemente a TIMI nas redes sociais só assim mais pessoas conhecerão a TIMI 👏🏻👏🏻
+
+paka, [2026.12.06 22:28]
+Este é o objetivo expandir a marca estamos a fazer para o bem de todos nós 🥳🥳
+
+Gabriel, [2026.12.06 22:29]
+Lembrome de que há recompensa por enviar vídeos da TIMI para as redes sociais certo
+
+Generosa, [2026.12.06 22:29]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/6a1f243d4a929124fa74ccc7b229854d5fe11dfdc8974df098e4cef00af54de6.png)
+
+```text
+paka, [2026.12.06 22:22]
+[ Foto ]
+
+paka, [2026.12.06 22:22]
+Novamente partilhei no meu Facebook estão a expandir a marca viva TIMI mobilidade verde mbora trabalhar 🥳🥳🥳
+
+Sérgio, [2026.12.06 22:24]
+@paka Fizeste muito bem precisamos mesmo de partilhar constantemente a TIMI nas redes sociais só assim mais pessoas conhecerão a TIMI 👏🏻👏🏻
+
+paka, [2026.12.06 22:28]
+Este é o objetivo expandir a marca estamos a fazer para o bem de todos nós 🥳🥳
+
+Gabriel, [2026.12.06 22:29]
+Lembrome de que há recompensa por enviar vídeos da TIMI para as redes sociais certo
+
+Generosa, [2026.12.06 22:29]
+[ Foto ]
+```
+
