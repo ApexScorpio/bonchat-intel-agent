@@ -33,3 +33,157 @@ A taxa de levantamento da TIMI MALL é de apenas 5%.
 📌 Limite de uma compra por pessoa; apenas 500 vagas disponíveis por dia.
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/5651d1db18253d606e2201115dafd267c0f2543a0b314553b115874f9eb24206.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:21]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 23:23]
+🎉 Boa notícia! Boa notícia! Boa notícia!
+
+O pacote de boas-vindas para novos membros da TIMI MALL está novamente disponível!
+
+Os parceiros que não conseguiram receber o pacote de boas-vindas para novos membros da última vez podem participar agora! Os parceiros que já o receberam não podem recebê-lo novamente.
+
+🎁 Benefícios do pacote de boas-vindas para novos membros:
+
+Valor de participação: apenas 100 USDT.
+
+Ciclo do produto: apenas 5 dias; capital + rendimento total de 138,35 USDT.
+
+Durante este período, não é necessária qualquer operação nem introduzir códigos; o rendimento é calculado normalmente aos fins de semana.
+A taxa de levantamento da TIMI MALL é de apenas 5%.
+
+📅 Período de compra: restam 1 dias;
+
+📌 Limite de uma compra por pessoa; apenas 500 vagas disponíveis por dia.
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/55d8666dcf378dc66b1e89d090e32bcc8077fbe96591d611ae12685527e7513e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:21]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 23:23]
+🎉 Boa notícia! Boa notícia! Boa notícia!
+
+O pacote de boas-vindas para novos membros da TIMI MALL está novamente disponível!
+
+Os parceiros que não conseguiram receber o pacote de boas-vindas para novos membros da última vez podem participar agora! Os parceiros que já o receberam não podem recebê-lo novamente.
+
+🎁 Benefícios do pacote de boas-vindas para novos membros:
+
+Valor de participação: apenas 100 USDT.
+
+Ciclo do produto: apenas 5 dias; capital + rendimento total de 138,35 USDT.
+
+Durante este período, não é necessária qualquer operação nem introduzir códigos; o rendimento é calculado normalmente aos fins de semana.
+A taxa de levantamento da TIMI MALL é de apenas 5%.
+
+📅 Período de compra: restam 1 dias;
+
+📌 Limite de uma compra por pessoa; apenas 500 vagas disponíveis por dia.
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/f0d392a31e0c927a1040569e38d1bf353c02b96fd9b0b62d12c4770b459a863e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:21]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/124120c85446241327b6dd3803fa691fa3a53fe61c10ba506d5a27d1968e4db5.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:02]
+📅17 de outubro de 2026 | Cascais, Portugal
+
+🔥Vamos testemunhar juntos o local da competição.
+
+🔥O verdadeiro reconhecimento do produto vem da experiência real fora da pista e será ainda posto à prova dentro da pista.
+
+TIMI × Lucas Souza | Apoiar o desafio com profissionalismo, testemunhar o crescimento com confiança.
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:21]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/77b4f82e3e3adeefc0138f5fe90fa42b6fba01ae283d14cae8f8b17125d625f0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:02]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+📅17 de outubro de 2026 | Cascais, Portugal
+
+🔥Vamos testemunhar juntos o local da competição.
+
+🔥O verdadeiro reconhecimento do produto vem da experiência real fora da pista e será ainda posto à prova dentro da pista.
+
+TIMI × Lucas Souza | Apoiar o desafio com profissionalismo, testemunhar o crescimento com confiança.
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:21]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/92ade910d21043fc0ec4e583b2a1901cdcfbbc9ff6976343a110b1880a653f34.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:02]
+Hoje, a Catarina experimentou pessoalmente o capacete de segurança da TIMI. Depois de os funcionários o ajustarem com paciência, encontrou finalmente uma forma de o usar confortável e adequada. Ela ficou encantada com o capacete e já mal pode esperar para imaginar o efeito bonito que ele terá com a bicicleta cor-de-rosa! Todos também foram unânimes em dizer que ela será uma das ciclistas mais destacadas no Ironman.
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+📅17 de outubro de 2026 | Cascais, Portugal
+
+🔥Vamos testemunhar juntos o local da competição.
+
+🔥O verdadeiro reconhecimento do produto vem da experiência real fora da pista e será ainda posto à prova dentro da pista.
+
+TIMI × Lucas Souza | Apoiar o desafio com profissionalismo, testemunhar o crescimento com confiança.
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+```
+
