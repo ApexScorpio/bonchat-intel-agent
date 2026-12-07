@@ -1,0 +1,48 @@
+{
+  "raw_text": "Sérgio, [2026.12.06 21:10]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.06 21:10]\r\nHoje é fim de semana; podes optar por levantar os fundos amanhã.\r\n\r\nAndré, [2026.12.06 21:10]\r\nEstá bem.\r\n\r\nBenvinda, [2026.12.06 21:18]\r\n[ Foto ]",
+  "raw_sha256": "6a5ab4d7817a328da7acfe7cdde213cf030dc6b4bbcbc48d1a30d1a373858c0c",
+  "native_headers": [
+    {
+      "author": "Sérgio",
+      "date": "2026-12-06",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-06",
+      "time": "21:10",
+      "offset": 40
+    },
+    {
+      "author": "André",
+      "date": "2026-12-06",
+      "time": "21:10",
+      "offset": 155
+    },
+    {
+      "author": "Benvinda",
+      "date": "2026-12-06",
+      "time": "21:18",
+      "offset": 195
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    206
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-07T01:32:14.585660",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.945342299994081,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+  "frame_hash": "ab1f2642a5c5e1f9286eb3cb2bf4bf70ce9eabbe0de9253398ef1a9966007ab4",
+  "block_id": "722e4cb7475ca1b3eaae84685188e887aec7a2061341fc909b89470f789d7476",
+  "original_sha256": "f0a70c974a6be4a0679f63ad2f1fc6144f891a55a1c097335d7f284991e1b7a7",
+  "context_image": "knowledge_base/assets/originals/f0a70c974a6be4a0679f63ad2f1fc6144f891a55a1c097335d7f284991e1b7a7.png",
+  "context_image_kind": "conversation_screenshot"
+}

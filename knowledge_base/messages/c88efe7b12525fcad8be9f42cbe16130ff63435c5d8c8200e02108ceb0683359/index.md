@@ -1331,3 +1331,102 @@ TIMI Mall — Administrador, [2026.12.06 21:24]
 [ Foto ]
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/dca26af581fe6693234021c8278a0b3fc8e2ece06d662a2d71dc6b1707354504.png)
+
+```text
+Benvinda, [2026.12.06 21:18]
+[ Foto ]
+
+Benvinda, [2026.12.06 21:18]
+Agradeço a ajuda do administrador; já comprei com sucesso o pacote de boas-vindas para principiantes.
+
+TIMI Mall — Administrador, [2026.12.06 21:20]
+Agradeço a tua confiança. Por favor, não te preocupes: ao fim de 5 dias, receberás certamente os 138 USDT. Não preciso que me agradeças; só espero que, quando receberes os fundos, partilhes a informação do teu levantamento.
+
+santos, [2026.12.06 21:22]
+tenho o site a dar erro, há algum alternativo?
+
+Liliana_Leal 🥰❤️, [2026.12.06 21:23]
+copiam link e vão no navegador 
+Link do site TIMI MALL: 
+timiykq.com
+timicsn.com
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/d35b2adbeceee22415ccc72049c4c51c5e484b94c89bddfef93eea174b15f47c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 21:10]
+Hoje é fim de semana; podes optar por levantar os fundos amanhã.
+
+André, [2026.12.06 21:10]
+Está bem.
+
+Benvinda, [2026.12.06 21:18]
+[ Foto ]
+
+Benvinda, [2026.12.06 21:18]
+Agradeço a ajuda do administrador; já comprei com sucesso o pacote de boas-vindas para principiantes.
+
+TIMI Mall — Administrador, [2026.12.06 21:20]
+Agradeço a tua confiança. Por favor, não te preocupes: ao fim de 5 dias, receberás certamente os 138 USDT. Não preciso que me agradeças; só espero que, quando receberes os fundos, partilhes a informação do teu levantamento.
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/e77f6db4e9b392d9fe2d7346c6dd92064283a08336ec536731ebc3dc4de5f072.png)
+
+```text
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:10]
+Hoje é fim de semana; podes optar por levantar os fundos amanhã.
+
+André, [2026.12.06 21:10]
+Está bem.
+
+Benvinda, [2026.12.06 21:18]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/2e1c33922847c8a44fd91ea600f5adf46923d5a039eb5ca8b71598cb78721994.png)
+
+```text
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:10]
+Hoje é fim de semana; podes optar por levantar os fundos amanhã.
+
+André, [2026.12.06 21:10]
+Está bem.
+
+Benvinda, [2026.12.06 21:18]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/f0a70c974a6be4a0679f63ad2f1fc6144f891a55a1c097335d7f284991e1b7a7.png)
+
+```text
+Sérgio, [2026.12.06 21:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 21:10]
+Hoje é fim de semana; podes optar por levantar os fundos amanhã.
+
+André, [2026.12.06 21:10]
+Está bem.
+
+Benvinda, [2026.12.06 21:18]
+[ Foto ]
+```
+
