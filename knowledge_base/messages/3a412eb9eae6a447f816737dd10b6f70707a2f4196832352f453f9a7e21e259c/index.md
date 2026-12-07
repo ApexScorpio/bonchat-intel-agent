@@ -404,3 +404,45 @@ Esperamos que cada equipa organize ativamente reuniões presenciais, para que os
 Primeiro aprendemos nós, para depois conseguirmos liderar a equipa e crescer juntos! 🤝🚀
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/df9d5e9f45e0a0ab0cf78b05ab148287fa1b60f41907b2eed269fbd5d658fa73.png)
+
+```text
+Theodore, [2026.12.07 00:03]
+[ Foto ]
+
+Theodore, [2026.12.07 00:03]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.07 00:04]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/b8ed185be52799ec3f81a2b8e6ce97d97571031b2ecd539f786a70b9b71770f5.png)
+
+```text
+Theodore, [2026.12.07 00:03]
+[ Foto ]
+
+Theodore, [2026.12.07 00:03]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.07 00:04]
+[ Foto ]
+```
+
