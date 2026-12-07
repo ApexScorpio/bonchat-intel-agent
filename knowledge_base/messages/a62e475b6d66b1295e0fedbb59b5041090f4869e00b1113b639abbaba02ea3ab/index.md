@@ -4458,3 +4458,147 @@ Aliona, [2026.12.06 20:30]
 sim também
 ```
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/1543f7b656a8bcad77f4d790c481ff311a0bb182d0b8ee8be3e407770702dfa2.png)
+
+```text
+heliodoro, [2026.12.06 20:30]
+também
+
+monteiro dos reis, [2026.12.06 20:30]
+tambem
+
+Santiago, [2026.12.06 20:30]
+Sim
+
+Sónia Santos, [2026.12.06 20:30]
+mais ou menos
+
+Freitas, [2026.12.06 20:30]
+sim
+
+Rafael Tico, [2026.12.06 20:30]
+No meu é
+
+Bruno, [2026.12.06 20:30]
+as opcoes estão escasas
+
+Paula Silva, [2026.12.06 20:30]
+sim
+
+CordeiroElizeu, [2026.12.06 20:30]
+sim
+
+Irailde, [2026.12.06 20:30]
+sim
+
+Lilia, [2026.12.06 20:30]
+Sim
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/4e679c8b393391922c12f9e9d3407605e37f2cda49ac51c9ae95d9233c8fa165.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:30]
+sim
+
+Bica, [2026.12.06 20:30]
+Em parte sim.
+
+Marco, [2026.12.06 20:30]
+Sim é um pouco isso
+
+Marcia, [2026.12.06 20:30]
+nao
+
+Alis, [2026.12.06 20:30]
+mais ou menos, temos que continuar a falar da TIMI
+
+Micaela, [2026.12.06 20:30]
+no meu é
+
+heliodoro, [2026.12.06 20:30]
+também
+
+monteiro dos reis, [2026.12.06 20:30]
+tambem
+
+Santiago, [2026.12.06 20:30]
+Sim
+
+Sónia Santos, [2026.12.06 20:30]
+mais ou menos
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/cc68dce49e8709d8e8e5669efe457a5babff2a6afbeeb0894f3e54cc8477a947.png)
+
+```text
+cruz, [2026.12.06 20:30]
+sim
+
+Aline, [2026.12.06 20:30]
+No meu, é
+
+Paulo, [2026.12.06 20:30]
+também
+
+Paulo, [2026.12.06 20:30]
+Sim, também
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Não é isso
+
+Paulo Ramalho, [2026.12.06 20:30]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:30]
+sim
+
+Bica, [2026.12.06 20:30]
+Em parte sim.
+
+Marco, [2026.12.06 20:30]
+Sim é um pouco isso
+
+Marcia, [2026.12.06 20:30]
+nao
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/fb1e5d9035ffabe5bfab904ce57cd5d0e5613047d59ef6967412aa8ddba6be78.png)
+
+```text
+Theodore, [2026.12.06 20:28]
+Em terceiro lugar, fazer um bom acompanhamento após a experiência. Prestar o apoio necessário durante o período de experiência e, no final, perceber a opinião real da pessoa. Para aqueles que demonstrarem interesse em continuar a saber mais, apresentar então a adesão formal à empresa.
+
+Theodore, [2026.12.06 20:29]
+Vou simplificar. Vocês podem ver estes 100 dólares como um investimento de três dias: carregam 100 dólares e ganham 90 dólares em três dias. Não é mais simples assim?
+
+Theodore, [2026.12.06 20:30]
+A lógica está clara. Qual é o próximo passo? Eu sei que o problema que muitos agentes enfrentam agora é que os amigos já aderiram todos e já não têm mais ninguém para apresentar. Acham que é esse o caso?
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Claro
+
+Nuno Rebelo, [2026.12.06 20:30]
+não
+
+cruz, [2026.12.06 20:30]
+sim
+
+Aline, [2026.12.06 20:30]
+No meu, é
+
+Paulo, [2026.12.06 20:30]
+também
+
+Paulo, [2026.12.06 20:30]
+Sim, também
+```
+
