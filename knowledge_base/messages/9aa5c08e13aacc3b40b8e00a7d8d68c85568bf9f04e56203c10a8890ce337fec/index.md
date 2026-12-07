@@ -3798,3 +3798,133 @@ TIMI, [2026.12.03 13:55]
 [ Vídeo ]
 ```
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/413e00258b769501448b8b47c9ddae6fd7afd4149a10b5e02269651d5afc3c54.png)
+
+```text
+TIMI, [2026.12.03 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.03 12:13]
+🎉🎉O responsável do Centro de Experiência apresenta-vos em detalhe: que benefícios podem ser obtidos ao convidar amigos para experimentarem o dispositivo T4.
+
+TIMI, [2026.12.03 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.03 13:54]
+Grupo Corrêa Serviços Contábeis e Jurídicos
+
+Nome: Grupo Corrêa Serviços Contábeis e Jurídicos _TIMI/NO.899
+
+Endereço no Google: https://maps.app.goo.gl/3UzzBPYG1a1BYuWa8
+
+Região: Brasil
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/a96d18a63743cb92710781286e3dfdca1d451dc40993862b4e4e467de9f4f56d.png)
+
+```text
+TIMI, [2026.12.02 22:52]
+[ Vídeo ]
+
+TIMI, [2026.12.02 22:52]
+🎉🎉O responsável do Centro de Experiência apresenta-vos em detalhe: que benefícios podem ser obtidos ao convidar amigos para experimentarem o dispositivo T4.
+
+TIMI, [2026.12.03 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.03 12:13]
+🎉🎉O responsável do Centro de Experiência apresenta-vos em detalhe: que benefícios podem ser obtidos ao convidar amigos para experimentarem o dispositivo T4.
+
+TIMI, [2026.12.03 13:54]
+[ Vídeo ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/afb3df2f67735a8f5507b0e4950a1a16e37a28642ba77dc4e0e23e8a26ce58da.png)
+
+```text
+TIMI, [2026.12.02 22:36]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+
+TIMI, [2026.12.02 22:52]
+[ Vídeo ]
+
+TIMI, [2026.12.02 22:52]
+🎉🎉O responsável do Centro de Experiência apresenta-vos em detalhe: que benefícios podem ser obtidos ao convidar amigos para experimentarem o dispositivo T4.
+
+TIMI, [2026.12.03 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.03 12:13]
+🎉🎉O responsável do Centro de Experiência apresenta-vos em detalhe: que benefícios podem ser obtidos ao convidar amigos para experimentarem o dispositivo T4.
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/dd4174a255591a564e7ede06fd59e7aaf857d1147a13ff1203cb86ead00e723b.png)
+
+```text
+TIMI, [2026.12.02 22:36]
+[ Foto ]
+
+TIMI, [2026.12.02 22:36]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+
+TIMI, [2026.12.02 22:52]
+[ Vídeo ]
+
+TIMI, [2026.12.02 22:52]
+🎉🎉O responsável do Centro de Experiência apresenta-vos em detalhe: que benefícios podem ser obtidos ao convidar amigos para experimentarem o dispositivo T4.
+
+TIMI, [2026.12.03 12:13]
+[ Vídeo ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/8e82fd2055ab21278c776c3810cba6e4e0fc89a77fd4e84fb1f15fa73e2a95f0.png)
+
+```text
+TIMI, [2026.12.02 22:36]
+[ Foto ]
+
+TIMI, [2026.12.02 22:36]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+
+TIMI, [2026.12.02 22:52]
+[ Vídeo ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/2d7981942e805f23eed9be4e2a2fa3f57b00ad1cfbc3fa4b781a0fcc8505f09d.png)
+
+```text
+TIMI, [2026.12.02 22:36]
+[ Foto ]
+
+TIMI, [2026.12.02 22:36]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+```
+
