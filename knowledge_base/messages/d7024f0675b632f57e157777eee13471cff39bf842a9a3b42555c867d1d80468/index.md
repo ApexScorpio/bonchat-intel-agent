@@ -352,3 +352,160 @@ TIMI, [2026.12.06 22:48]
 [ Vídeo ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/8a9fec2a1658c217c21e63e72f0b0a608cf673364d001fbda75bdb7a5a178acc.png)
+
+```text
+TIMI, [2026.12.06 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:46]
+🌟🌟🌟O parceiro Wanduo, da região de Alvica, partilha o processo completo de cada levantamento de fundos que fez na TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+📌📌📌Um excelente parceiro partilha contigo quais são as garantias de direitos e benefícios que podes obter ao juntar-te à empresa TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+🎉🎉🎉A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/83e4c3334735f392eb10277005d230fc7c74bc570345b0bb6f1b7c82da074e5a.png)
+
+```text
+TIMI, [2026.12.06 22:45]
+🎊🎊Os pontos não são apenas um número; são também um valor importante para acumular recompensas e trocar por artigos que desejamos. Ao participarmos ativamente nas atividades e acumularmos pontos, temos a oportunidade de trocar por prendas de que gostamos!
+
+TIMI, [2026.12.06 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:46]
+🌟🌟🌟O parceiro Wanduo, da região de Alvica, partilha o processo completo de cada levantamento de fundos que fez na TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+📌📌📌Um excelente parceiro partilha contigo quais são as garantias de direitos e benefícios que podes obter ao juntar-te à empresa TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/429359a8836baafe6881f367147c806794f887e4971e49060a80ca72f46dd2ca.png)
+
+```text
+TIMI, [2026.12.06 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:45]
+🎊🎊Os pontos não são apenas um número; são também um valor importante para acumular recompensas e trocar por artigos que desejamos. Ao participarmos ativamente nas atividades e acumularmos pontos, temos a oportunidade de trocar por prendas de que gostamos!
+
+TIMI, [2026.12.06 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:46]
+🌟🌟🌟O parceiro Wanduo, da região de Alvica, partilha o processo completo de cada levantamento de fundos que fez na TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:47]
+📌📌📌Um excelente parceiro partilha contigo quais são as garantias de direitos e benefícios que podes obter ao juntar-te à empresa TIMI.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e36820a1190f55afea7589f58f7de9e74330cd480f7bcb5737e120b6e9d518ae.png)
+
+```text
+TIMI, [2026.12.06 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:44]
+🎉🎉🎉Um agente de nível 3 partilha contigo quais são as vantagens de se tornar agente.
+
+TIMI, [2026.12.06 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:45]
+🎊🎊Os pontos não são apenas um número; são também um valor importante para acumular recompensas e trocar por artigos que desejamos. Ao participarmos ativamente nas atividades e acumularmos pontos, temos a oportunidade de trocar por prendas de que gostamos!
+
+TIMI, [2026.12.06 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:46]
+🌟🌟🌟O parceiro Wanduo, da região de Alvica, partilha o processo completo de cada levantamento de fundos que fez na TIMI.
+
+TIMI, [2026.12.06 22:47]
+[ Vídeo ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/2635bc356ccb03baae3d19c5d0f37095fb31b169856b61417f6851b50c185460.png)
+
+```text
+TIMI, [2026.12.06 22:43]
+📌📌📌 A melhor forma de conhecer realmente um produto é experimentá-lo pessoalmente.
+
+Bem-vindos ao Centro de Experiência TIMI para experimentarem pessoalmente a condução, conhecerem os produtos, sentirem a utilidade e a conveniência das bicicletas elétricas da TIMI e descobrirem juntos mais novas possibilidades de mobilidade! 💚
+
+TIMI, [2026.12.06 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:44]
+🎉🎉🎉Um agente de nível 3 partilha contigo quais são as vantagens de se tornar agente.
+
+TIMI, [2026.12.06 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:45]
+🎊🎊Os pontos não são apenas um número; são também um valor importante para acumular recompensas e trocar por artigos que desejamos. Ao participarmos ativamente nas atividades e acumularmos pontos, temos a oportunidade de trocar por prendas de que gostamos!
+
+TIMI, [2026.12.06 22:46]
+[ Vídeo ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/b41eabfc59e198d3b27f9ed4be5a148b27d0d83d999187aec7913bba4da1c11c.png)
+
+```text
+TIMI, [2026.12.06 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:43]
+📌📌📌 A melhor forma de conhecer realmente um produto é experimentá-lo pessoalmente.
+
+Bem-vindos ao Centro de Experiência TIMI para experimentarem pessoalmente a condução, conhecerem os produtos, sentirem a utilidade e a conveniência das bicicletas elétricas da TIMI e descobrirem juntos mais novas possibilidades de mobilidade! 💚
+
+TIMI, [2026.12.06 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:44]
+🎉🎉🎉Um agente de nível 3 partilha contigo quais são as vantagens de se tornar agente.
+
+TIMI, [2026.12.06 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.06 22:45]
+🎊🎊Os pontos não são apenas um número; são também um valor importante para acumular recompensas e trocar por artigos que desejamos. Ao participarmos ativamente nas atividades e acumularmos pontos, temos a oportunidade de trocar por prendas de que gostamos!
+```
+
