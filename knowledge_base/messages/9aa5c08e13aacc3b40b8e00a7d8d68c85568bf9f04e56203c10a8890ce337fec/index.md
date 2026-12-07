@@ -5698,3 +5698,78 @@ TIMI, [2026.12.02 10:44]
 [ Foto ]
 ```
 
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/51fa1cbc9260d47bd58b584a49f08e7dcf2f9d4333d7c1a06e2ff79104182bd7.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/98d266e0d13d4eb9b251d3dcb27e1dac0958b4b9ee4ddd0cc324405a9bc7f840.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/be997713bf97097b53a320ce3a861cd27a0b6b1f2fdbd391ba0a971ad65e07c8.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/8cea5584a0f5aad81dbba77d7fc5754280abd0cc8a3d85a16fae48d4b4fed8ea.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/c2be1c8949f40a7b2d0c4a36fed7d0ed9ab59c6aaeb9df64fd9e9c205190574f.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/d4f4a8338e7da784937c4373a7a16d42974f587be5e30a4235e7a6a5a244098e.png)
+
+```text
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+
+TIMI, [2026.12.02 10:44]
+[ Foto ]
+```
+
