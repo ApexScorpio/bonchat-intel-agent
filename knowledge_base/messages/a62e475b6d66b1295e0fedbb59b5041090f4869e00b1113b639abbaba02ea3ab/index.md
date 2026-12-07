@@ -1461,3 +1461,90 @@ Nuno Rebelo, [2026.12.06 20:58]
 💪
 ```
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/f238703ac4c99b3e1dc8a4afec11dd7dbe1c9578d3aa0e2aaa0002602c5313e4.png)
+
+```text
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+
+D. Reis, [2026.12.06 20:57]
+😎👍
+
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/af6cd28beee91209e644578c684b867115f82bd9c5fafc29d56c743a47cb8313.png)
+
+```text
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+
+D. Reis, [2026.12.06 20:57]
+😎👍
+
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/3f7208a46504db325f1c0e056e25229d501cabd4d8a2178fcd7117cbffff0835.png)
+
+```text
+Paula Silva, [2026.12.06 20:56]
+ok
+
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+
+D. Reis, [2026.12.06 20:57]
+😎👍
+
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+```
+
