@@ -10444,3 +10444,129 @@ Aline, [2026.12.04 10:30]
 [ Foto ]
 ```
 
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/57cfce49d1e4817c5d20d10220b4544fca2e55f18ae56fa25b6b9eba1caa8565.png)
+
+```text
+Daisy, [2026.12.04 10:01]
+Como estão?
+
+Carlos Brandão, [2026.12.04 10:17]
+Bom diaaa
+
+Carlos Brandão, [2026.12.04 10:17]
+💪💪💪💪
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/c979e683001bee13b246c042ddcda78fb11fe5e098de7d35ba5a459e0a9e85b9.png)
+
+```text
+Merlo, [2026.12.04 08:56]
+Mais uma retirada feito com sucesso 🥳✅
+
+Aline, [2026.12.04 09:46]
+@Anaisa Clementina 928 472 405
+
+Daisy, [2026.12.04 10:01]
+Bom dia
+
+Daisy, [2026.12.04 10:01]
+Como estão?
+
+Carlos Brandão, [2026.12.04 10:17]
+Bom diaaa
+
+Carlos Brandão, [2026.12.04 10:17]
+💪💪💪💪
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/3355cb0a7b1555cc09035f3650ac63f589cff146a3c248215f05768facbe2dd5.png)
+
+```text
+Merlo, [2026.12.04 08:56]
+[ Foto ]
+
+Merlo, [2026.12.04 08:56]
+Mais uma retirada feito com sucesso 🥳✅
+
+Aline, [2026.12.04 09:46]
+@Anaisa Clementina 928 472 405
+
+Daisy, [2026.12.04 10:01]
+Bom dia
+
+Daisy, [2026.12.04 10:01]
+Como estão?
+
+Carlos Brandão, [2026.12.04 10:17]
+Bom diaaa
+
+Carlos Brandão, [2026.12.04 10:17]
+💪💪💪💪
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/ec7862da2afa48249a3e77628d9987ee31c0253b18879aaec4306f24c45e6bfc.png)
+
+```text
+Merlo, [2026.12.04 08:56]
+[ Foto ]
+
+Merlo, [2026.12.04 08:56]
+Mais uma retirada feito com sucesso 🥳✅
+
+Aline, [2026.12.04 09:46]
+@Anaisa Clementina 928 472 405
+
+Daisy, [2026.12.04 10:01]
+Bom dia
+
+Daisy, [2026.12.04 10:01]
+Como estão?
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/893171bdac7bc9da6bfb45e89b0db2f510c0988639347cdefa182ae7ffbebb73.png)
+
+```text
+calais, [2026.12.04 08:45]
+[ Foto ]
+
+Merlo, [2026.12.04 08:56]
+[ Foto ]
+
+Merlo, [2026.12.04 08:56]
+Mais uma retirada feito com sucesso 🥳✅
+```
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/8d523e004a5bce2b429519b3535fc9ef115fdd6f8aaf1d2597414d87d0d19343.png)
+
+```text
+calais, [2026.12.04 08:45]
+[ Foto ]
+
+Merlo, [2026.12.04 08:56]
+[ Foto ]
+```
+
