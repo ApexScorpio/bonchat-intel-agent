@@ -7371,3 +7371,93 @@ Rodrigo, [2026.12.05 18:35]
 Top
 ```
 
+## Bloco 429
+
+[Imagem de contexto](../../assets/originals/c7fdacf1f35d600435c017e68bdcd3872331d7b48e247db670f41aa18e34322d.png)
+
+```text
+João, [2026.12.05 18:28]
+[ Foto ]
+
+João, [2026.12.05 18:28]
+[ Foto ]
+```
+
+## Bloco 430
+
+[Imagem de contexto](../../assets/originals/a841388cc9192469b83e30be657489d2e01f3bae740418ff4d8792e14edf6d82.png)
+
+```text
+iris, [2026.12.05 18:25]
+[ Foto ]
+
+João, [2026.12.05 18:28]
+[ Foto ]
+
+João, [2026.12.05 18:28]
+[ Foto ]
+```
+
+## Bloco 431
+
+[Imagem de contexto](../../assets/originals/2b2f120a0a2251ec60336c46c6d37e2dc0577b81827bd432e561a87a7dfdd2f9.png)
+
+```text
+iris, [2026.12.05 18:25]
+[ Foto ]
+
+João, [2026.12.05 18:28]
+[ Foto ]
+```
+
+## Bloco 432
+
+[Imagem de contexto](../../assets/originals/67f18a5dfa34968abc109f70e4aa21b471dfa1e397774223b3ad80acc27a31b5.png)
+
+```text
+iris, [2026.12.05 18:25]
+[ Foto ]
+
+João, [2026.12.05 18:28]
+[ Foto ]
+```
+
+## Bloco 433
+
+[Imagem de contexto](../../assets/originals/9b8df07c2cb9fcd2669567764ea1307fb1a2a55ecb65be858cc106adfcf88b34.png)
+
+```text
+ingred, [2026.12.05 18:21]
+[ Foto ]
+
+iris, [2026.12.05 18:24]
+clica em sacar.coloque o numero da carteira .
+
+iris, [2026.12.05 18:24]
+e confirma
+
+iris, [2026.12.05 18:25]
+[ Foto ]
+
+João, [2026.12.05 18:28]
+[ Foto ]
+```
+
+## Bloco 434
+
+[Imagem de contexto](../../assets/originals/e05cb32452b0e896c01058e577d4442844c6b27c86e003a63cb0f1f8ae91ea0d.png)
+
+```text
+ingred, [2026.12.05 18:21]
+[ Foto ]
+
+iris, [2026.12.05 18:24]
+clica em sacar.coloque o numero da carteira .
+
+iris, [2026.12.05 18:24]
+e confirma
+
+iris, [2026.12.05 18:25]
+[ Foto ]
+```
+
