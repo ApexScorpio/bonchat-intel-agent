@@ -4602,3 +4602,126 @@ Paulo, [2026.12.06 20:30]
 Sim, também
 ```
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/fe1ae99838a8324dc413ff85a041d3e180e22836daab4de322e6619c55b6c74d.png)
+
+```text
+Theodore, [2026.12.06 20:26]
+A campanha de experiência T4 de 100 dólares proporciona uma oportunidade de três dias para quem tem interesse em conhecer o modelo de operação da TIMI, sendo também um ponto de partida para os agentes expandirem o mercado.
+
+Theodore, [2026.12.06 20:27]
+Primeiro, encontrar os candidatos adequados para a experiência. Começar pelos amigos próximos que tenham um interesse genuíno, compreender as suas necessidades e não fazer convites cegos.
+
+Theodore, [2026.12.06 20:27]
+Em segundo lugar, apresentar a campanha com clareza. Explicar bem o valor de participação de 100 dólares, o período de experiência de três dias e quanto dinheiro se pode ganhar.
+
+Theodore, [2026.12.06 20:28]
+Em terceiro lugar, fazer um bom acompanhamento após a experiência. Prestar o apoio necessário durante o período de experiência e, no final, perceber a opinião real da pessoa. Para aqueles que demonstrarem interesse em continuar a saber mais, apresentar então a adesão formal à empresa.
+
+Theodore, [2026.12.06 20:29]
+Vou simplificar. Vocês podem ver estes 100 dólares como um investimento de três dias: carregam 100 dólares e ganham 90 dólares em três dias. Não é mais simples assim?
+
+Theodore, [2026.12.06 20:30]
+A lógica está clara. Qual é o próximo passo? Eu sei que o problema que muitos agentes enfrentam agora é que os amigos já aderiram todos e já não têm mais ninguém para apresentar. Acham que é esse o caso?
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/55c9ecab60298d58e7544c32379b90498934a64ebabcb0f9f42813fdb97f856f.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:25]
+3
+
+Naryman, [2026.12.06 20:25]
+Ainda não
+
+Preciosa Correia, [2026.12.06 20:25]
+eu ajudei um membro a entrar , paguei o valor e tudo o equipamento T4
+
+Theodore, [2026.12.06 20:26]
+Vou dizer o que penso. Se fosse eu, o que faria? Podem usar como referência.
+
+Theodore, [2026.12.06 20:26]
+A campanha de experiência T4 de 100 dólares proporciona uma oportunidade de três dias para quem tem interesse em conhecer o modelo de operação da TIMI, sendo também um ponto de partida para os agentes expandirem o mercado.
+
+Theodore, [2026.12.06 20:27]
+Primeiro, encontrar os candidatos adequados para a experiência. Começar pelos amigos próximos que tenham um interesse genuíno, compreender as suas necessidades e não fazer convites cegos.
+
+Theodore, [2026.12.06 20:27]
+Em segundo lugar, apresentar a campanha com clareza. Explicar bem o valor de participação de 100 dólares, o período de experiência de três dias e quanto dinheiro se pode ganhar.
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/c5de58893a090f53aaf63523ff880c81c4a06ae32290caf37525a9d94970da7b.png)
+
+```text
+Paulo, [2026.12.06 20:25]
+vários
+
+Paulo, [2026.12.06 20:25]
+um
+
+Alis, [2026.12.06 20:25]
+Ru consegui chegar a agente nível 1 graças a esa promoção, consegui recrutar 3 parceiros para minha equipa
+
+Rhayssa, [2026.12.06 20:25]
+Alguns pelo menos 5
+
+Paula Silva, [2026.12.06 20:25]
+varios
+
+Marcia, [2026.12.06 20:25]
+Os meus entraram direto
+
+Neuza Alexandra, [2026.12.06 20:25]
+3
+
+Naryman, [2026.12.06 20:25]
+Ainda não
+
+Preciosa Correia, [2026.12.06 20:25]
+eu ajudei um membro a entrar , paguei o valor e tudo o equipamento T4
+
+Theodore, [2026.12.06 20:26]
+Vou dizer o que penso. Se fosse eu, o que faria? Podem usar como referência.
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/1c52e07e9ac4d9f1a0b19b47f956089493b2743ce08962f881c883b0e4613a4a.png)
+
+```text
+Seyar, [2026.12.06 20:25]
+1
+
+Cristiana Calixto, [2026.12.06 20:25]
+vários
+
+Mónica Pinheiro, [2026.12.06 20:25]
+alguns
+
+monteiro dos reis, [2026.12.06 20:25]
+foram 2
+
+Liliana, [2026.12.06 20:25]
+na minha já houve alguns sim
+
+Silvia Marjineanu, [2026.12.06 20:25]
+varios
+
+Paulo, [2026.12.06 20:25]
+vários
+
+Paulo, [2026.12.06 20:25]
+um
+
+Alis, [2026.12.06 20:25]
+Ru consegui chegar a agente nível 1 graças a esa promoção, consegui recrutar 3 parceiros para minha equipa
+
+Rhayssa, [2026.12.06 20:25]
+Alguns pelo menos 5
+```
+
