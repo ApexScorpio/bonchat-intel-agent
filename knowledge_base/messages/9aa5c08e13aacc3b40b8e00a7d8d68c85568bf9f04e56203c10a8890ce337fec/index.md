@@ -4515,3 +4515,153 @@ Se levares 5 amigos para experimentarem as bicicletas partilhadas, podes receber
 Esperamos ver mais parceiros a receber recompensas.
 ```
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/4f5fa53483101ceb776a944131f1c02fb747dea5a42f43211837150a3114561b.png)
+
+```text
+TIMI, [2026.12.02 14:30]
+Loja de processamento de joias NO.1044
+
+Nome: Jk semi joia TIMI-NO.1044
+
+Endereço no Google: https://share.google/oDXIDoVRojsgjpJdJ
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:33]
+Caio barbearia
+
+Nome: Caio barbearia TIMI.NO 917
+
+Endereço no Google: https://maps.app.goo.gl/6E2DsRPNfKh3bfMQ9
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:35]
+Bem-vindos, parceiros, a trazer os vossos amigos ao Centro de Experiência para experimentarem pessoalmente as bicicletas partilhadas.
+
+Se levares 3 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 50 USDT.
+
+Se levares 5 amigos para experimentarem as bicicletas partilhadas, podes receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a receber recompensas.
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/86bcbf9eecafd78cd5f153441a28dc1561fcdcd8ce3e85883a0bb943278adf2c.png)
+
+```text
+TIMI, [2026.12.02 14:30]
+[ Foto ]
+
+TIMI, [2026.12.02 14:30]
+Loja de processamento de joias NO.1044
+
+Nome: Jk semi joia TIMI-NO.1044
+
+Endereço no Google: https://share.google/oDXIDoVRojsgjpJdJ
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:33]
+Caio barbearia
+
+Nome: Caio barbearia TIMI.NO 917
+
+Endereço no Google: https://maps.app.goo.gl/6E2DsRPNfKh3bfMQ9
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:34]
+[ Vídeo ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/190f2279bd25ec1ee3dda67db30b43bcb68e0fd2391e4fe7657d27919f1fa0b0.png)
+
+```text
+TIMI, [2026.12.02 14:30]
+[ Foto ]
+
+TIMI, [2026.12.02 14:30]
+Loja de processamento de joias NO.1044
+
+Nome: Jk semi joia TIMI-NO.1044
+
+Endereço no Google: https://share.google/oDXIDoVRojsgjpJdJ
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.02 14:33]
+Caio barbearia
+
+Nome: Caio barbearia TIMI.NO 917
+
+Endereço no Google: https://maps.app.goo.gl/6E2DsRPNfKh3bfMQ9
+
+Região: Brasil
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/c5036ef24559c76ad67ba71a6e6ab192eea9875644751a90d5ab4dece834f2ea.png)
+
+```text
+TIMI, [2026.12.02 14:30]
+[ Foto ]
+
+TIMI, [2026.12.02 14:30]
+Loja de processamento de joias NO.1044
+
+Nome: Jk semi joia TIMI-NO.1044
+
+Endereço no Google: https://share.google/oDXIDoVRojsgjpJdJ
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:33]
+[ Vídeo ]
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/8ebf6b6f4a0631d553472df5b60564cb82513effa937cf6dc2fafbee8727cca0.png)
+
+```text
+TIMI, [2026.12.02 14:13]
+Barbearia
+
+Nome: Barbearia 382 - Timi-NO 994
+
+Endereço no Google: https://share.google/RVapyIhzPd0Ly4Gfk
+
+Região: Brasil
+
+TIMI, [2026.12.02 14:30]
+[ Foto ]
+
+TIMI, [2026.12.02 14:30]
+Loja de processamento de joias NO.1044
+
+Nome: Jk semi joia TIMI-NO.1044
+
+Endereço no Google: https://share.google/oDXIDoVRojsgjpJdJ
+
+Região: Brasil
+```
+
