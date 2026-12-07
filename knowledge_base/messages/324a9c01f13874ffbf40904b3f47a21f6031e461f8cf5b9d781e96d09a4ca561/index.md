@@ -8085,3 +8085,137 @@ TIMI, [2026.12.04 18:22]
 [ Vídeo ]
 ```
 
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/641901a425457a097a56342a533a6fd4641d95eab3f29aed92b83eafb64d01c0.png)
+
+```text
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.04 18:09]
+Orgulho da Timi Brasil 💚
+
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Jessé, [2026.12.04 18:14]
+Boa noite, estou precisando ajudar a resolver um problema da minha dowline, preciso falar com Alexey. alguém pode me ajudar?
+
+joao, [2026.12.04 18:18]
+Olá a todos! Sou a João.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 382 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/d257fc89b650712e71e7c30025ad6828bb805d45d720b6748fa17d43da8ad219.png)
+
+```text
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.04 18:09]
+Orgulho da Timi Brasil 💚
+
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Jessé, [2026.12.04 18:14]
+Boa noite, estou precisando ajudar a resolver um problema da minha dowline, preciso falar com Alexey. alguém pode me ajudar?
+
+joao, [2026.12.04 18:18]
+Olá a todos! Sou a João.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 382 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/2e517760ccf46f2ed80b9e4ce21688d75b68b303b7b00120f40d6d945d554ece.png)
+
+```text
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.04 18:09]
+Orgulho da Timi Brasil 💚
+
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+
+TIMI, [2026.12.04 18:14]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/c16d0e06e3b424890fd76c410ee7b78aa13e02d9bc69290a11397e1709e2108c.png)
+
+```text
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.04 18:09]
+Orgulho da Timi Brasil 💚
+
+TIMI, [2026.12.04 18:14]
+[ Vídeo ]
+```
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/51562a4b82da5c1ead0554d9a4b6cd8c0448ad2da112b86b57c8f338faf27988.png)
+
+```text
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+```
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/1cfcd8da6b1c17a21694a5259edc47c2854955c3743e6953da00a719eefa4515.png)
+
+```text
+Iris, [2026.12.04 17:52]
+Maravilha
+
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+```
+
