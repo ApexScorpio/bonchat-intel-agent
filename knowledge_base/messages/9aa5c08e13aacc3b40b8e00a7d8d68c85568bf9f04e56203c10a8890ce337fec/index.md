@@ -4944,3 +4944,102 @@ TIMI, [2026.12.02 11:01]
 🎊🎊🎊A agente de nível 3, Raquel, partilha a conquista do troféu e do certificado exclusivos da TIMI. Vamos ver juntos o que a Raquel planeia fazer no próximo evento de lançamento.
 ```
 
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/b53059799512329fd09dccaac86767c67d1f9aa129ffecdbcf7e809b0ce23ddd.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:52]
+🎉🎉🎉Bem-vindos, parceiros, ao Centro de Experiência da TIMI para experimentarem as bicicletas partilhadas e conhecerem os produtos da TIMI; ao mesmo tempo, poderão receber um presente especial.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.02 10:54]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:54]
+👏👏👏A excelente agente Vanda partilha a sua experiência de receber o troféu e o certificado exclusivos da TIMI. Vamos aprender juntos como ela conquistou esta honra central.
+
+TIMI, [2026.12.02 11:01]
+[ Vídeo ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/d9e4dbb4c32cd51f438b8d8b0e22c4383bc81e40fec58ee79eec9a0865645c56.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:52]
+🎉🎉🎉Bem-vindos, parceiros, ao Centro de Experiência da TIMI para experimentarem as bicicletas partilhadas e conhecerem os produtos da TIMI; ao mesmo tempo, poderão receber um presente especial.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.02 10:54]
+[ Vídeo ]
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/90f0c93eeae223a5a378ffaf986657147201630d32f42e0b754a56f043095b59.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:52]
+🎉🎉🎉Bem-vindos, parceiros, ao Centro de Experiência da TIMI para experimentarem as bicicletas partilhadas e conhecerem os produtos da TIMI; ao mesmo tempo, poderão receber um presente especial.
+
+📍Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/24a05b18491042e540be820213a8cbd82d55b29d1649c24e5db97b54e5540f9e.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/671db919802fbc20ce9950bc9effb73ddd6dcf7193abebc77f30c34afdc83ac4.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/eca88cfde7cf710264ca6c7d051004104ccf8d6464dfa5fa53f144d854dec8ce.png)
+
+```text
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
