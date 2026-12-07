@@ -7560,3 +7560,81 @@ Luís Oliveira, [2026.12.05 18:20]
 [ Foto ]
 ```
 
+## Bloco 441
+
+[Imagem de contexto](../../assets/originals/3e28008e1af813cf916e0eee1f335878fbd33c6c7255559f6396e178e4c6f2d9.png)
+
+```text
+sousa, [2026.12.05 18:05]
+[ Foto ]
+
+Davi, [2026.12.05 18:07]
+[ Foto ]
+
+Luís Oliveira, [2026.12.05 18:19]
+Meu primeiro investimento no Timi Mall..
+
+Luís Oliveira, [2026.12.05 18:20]
+[ Foto ]
+```
+
+## Bloco 442
+
+[Imagem de contexto](../../assets/originals/ea2e8ea4221e4e3dcf4ba3728e7807a8566db716db87e2dbe0c0f40dab70a747.png)
+
+```text
+sousa, [2026.12.05 18:05]
+[ Foto ]
+
+Davi, [2026.12.05 18:07]
+[ Foto ]
+```
+
+## Bloco 443
+
+[Imagem de contexto](../../assets/originals/329bebb73c1045c7eadf9bfec12b781006cca7d9592016358b2812cf5cebdcd5.png)
+
+```text
+sousa, [2026.12.05 18:05]
+[ Foto ]
+
+Davi, [2026.12.05 18:07]
+[ Foto ]
+```
+
+## Bloco 444
+
+[Imagem de contexto](../../assets/originals/bba245c2f51f33748e9f7438c216dc307f67815dc85a5f24ed741080611bd7c3.png)
+
+```text
+tavares6300, [2026.12.05 17:57]
+Boa tarde alguém me sabe dizer porque me aparece isso
+
+António Gomes, [2026.12.05 17:59]
+Só consegues fazer levantamento de segunda a sexta.
+
+sousa, [2026.12.05 18:05]
+[ Foto ]
+
+Davi, [2026.12.05 18:07]
+[ Foto ]
+```
+
+## Bloco 445
+
+[Imagem de contexto](../../assets/originals/cac99910fb68015115d1f6927f230354caa59d14df40282d127bc46b59fe9708.png)
+
+```text
+tavares6300, [2026.12.05 17:57]
+[ Foto ]
+
+tavares6300, [2026.12.05 17:57]
+Boa tarde alguém me sabe dizer porque me aparece isso
+
+António Gomes, [2026.12.05 17:59]
+Só consegues fazer levantamento de segunda a sexta.
+
+sousa, [2026.12.05 18:05]
+[ Foto ]
+```
+
