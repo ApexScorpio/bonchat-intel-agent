@@ -187,3 +187,102 @@ TIMI Mall — Administrador, [2026.12.06 23:03]
 [ Vídeo ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/d146fd57f5c2d81bcf10ecbcbc3824a9fa6f6f8a02478b2b89cc74bdb583862a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+Hoje, a Catarina experimentou pessoalmente o capacete de segurança da TIMI. Depois de os funcionários o ajustarem com paciência, encontrou finalmente uma forma de o usar confortável e adequada. Ela ficou encantada com o capacete e já mal pode esperar para imaginar o efeito bonito que ele terá com a bicicleta cor-de-rosa! Todos também foram unânimes em dizer que ela será uma das ciclistas mais destacadas no Ironman.
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+📅17 de outubro de 2026 | Cascais, Portugal
+
+🔥Vamos testemunhar juntos o local da competição.
+
+🔥O verdadeiro reconhecimento do produto vem da experiência real fora da pista e será ainda posto à prova dentro da pista.
+
+TIMI × Lucas Souza | Apoiar o desafio com profissionalismo, testemunhar o crescimento com confiança.
+
+TIMI Mall — Administrador, [2026.12.06 23:03]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/7155c81c8bf5476d7b2cd2e6f6634dd0422ac432048190209014e8af02d162cf.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.06 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+Hoje, a Catarina experimentou pessoalmente o capacete de segurança da TIMI. Depois de os funcionários o ajustarem com paciência, encontrou finalmente uma forma de o usar confortável e adequada. Ela ficou encantada com o capacete e já mal pode esperar para imaginar o efeito bonito que ele terá com a bicicleta cor-de-rosa! Todos também foram unânimes em dizer que ela será uma das ciclistas mais destacadas no Ironman.
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+📅17 de outubro de 2026 | Cascais, Portugal
+
+🔥Vamos testemunhar juntos o local da competição.
+
+🔥O verdadeiro reconhecimento do produto vem da experiência real fora da pista e será ainda posto à prova dentro da pista.
+
+TIMI × Lucas Souza | Apoiar o desafio com profissionalismo, testemunhar o crescimento com confiança.
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/0ae812bee0237fd9b60b4978e67fccdb56201c03d6c600ec8c9def3b1f2efb9d.png)
+
+```text
+Leandro, [2026.12.06 22:54]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+Hoje, a Catarina experimentou pessoalmente o capacete de segurança da TIMI. Depois de os funcionários o ajustarem com paciência, encontrou finalmente uma forma de o usar confortável e adequada. Ela ficou encantada com o capacete e já mal pode esperar para imaginar o efeito bonito que ele terá com a bicicleta cor-de-rosa! Todos também foram unânimes em dizer que ela será uma das ciclistas mais destacadas no Ironman.
+
+TIMI Mall — Administrador, [2026.12.06 23:02]
+[ Vídeo ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/06b6c9cc03ce991957eb8ef9e7dcd6622bc32798ba9387c2896d333acce274e3.png)
+
+```text
+Generosa, [2026.12.06 22:28]
+Investimento concluído
+
+Leandro, [2026.12.06 22:54]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.06 23:01]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/901a098868c694a5384f660aef2feb36e04bd5e277cdedb849902eb33cf49b34.png)
+
+```text
+Generosa, [2026.12.06 22:28]
+[ Foto ]
+
+Generosa, [2026.12.06 22:28]
+Investimento concluído
+
+Leandro, [2026.12.06 22:54]
+[ Foto ]
+```
+
