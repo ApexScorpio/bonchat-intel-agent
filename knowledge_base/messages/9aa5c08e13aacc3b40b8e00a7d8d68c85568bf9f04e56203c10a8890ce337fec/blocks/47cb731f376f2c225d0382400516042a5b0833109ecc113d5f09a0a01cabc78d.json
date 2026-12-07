@@ -1,0 +1,54 @@
+{
+  "raw_text": "TIMI, [2026.12.03 17:07]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.03 17:07]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.03 17:08]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.03 17:12]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.03 17:30]\r\n[ Vídeo ]",
+  "raw_sha256": "60b46e3708a18ba8830b178076f5d03448b8f9d1559eefea3df5d801a4dab734",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-03",
+      "time": "17:07",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-03",
+      "time": "17:07",
+      "offset": 39
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-03",
+      "time": "17:08",
+      "offset": 78
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-03",
+      "time": "17:12",
+      "offset": 117
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-03",
+      "time": "17:30",
+      "offset": 156
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    298
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-07T00:48:04.293021",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.5497801000019535,
+  "clipboard_owner_pid": 40640,
+  "scan_key": "9aa5c08e13aacc3b40b8e00a7d8d68c85568bf9f04e56203c10a8890ce337fec",
+  "frame_hash": "40b8f70cfa3b084322e63f477963492ddc87af4fda3faaf4b849960bbf90c22d",
+  "block_id": "47cb731f376f2c225d0382400516042a5b0833109ecc113d5f09a0a01cabc78d",
+  "original_sha256": "b5762a5e8cab27ed726363ef02bc1e2ed1bfc875bf332807b893d013c0e91796",
+  "context_image": "knowledge_base/assets/originals/b5762a5e8cab27ed726363ef02bc1e2ed1bfc875bf332807b893d013c0e91796.png",
+  "context_image_kind": "conversation_screenshot"
+}
