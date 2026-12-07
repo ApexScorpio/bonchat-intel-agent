@@ -6478,3 +6478,90 @@ Karen, [2026.12.04 23:25]
 [ Foto ]
 ```
 
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/4c821cb703888c30aa351478a043437330f0fdecdcbed97290d6d71ce356c526.png)
+
+```text
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+E pelas terras lusitanas também temos conquistas! 🇵🇹🏆 Já temos L1 e L2 a brilhar por aqui!
+
+Farias, [2026.12.04 23:25]
+[ Foto ]
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/7b723ed412963eb80210b7a91b8a8f9830e303d0115e6ec9d7df1bd4fbf2b601.png)
+
+```text
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+E pelas terras lusitanas também temos conquistas! 🇵🇹🏆 Já temos L1 e L2 a brilhar por aqui!
+
+Farias, [2026.12.04 23:25]
+[ Foto ]
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/aed43652bb849177c6b6fc716768f5f3202e4ba1fabe663d73b055fb884a1df5.png)
+
+```text
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+E pelas terras lusitanas também temos conquistas! 🇵🇹🏆 Já temos L1 e L2 a brilhar por aqui!
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/b7a43fa2177f5d8014d6e92c03d77ea3227cf075c6e3eba14a253fc0c9fbdeb5.png)
+
+```text
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+[ Foto ]
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/b0624a1bcf251e4de4f30e6d5dd168dd3871814dcfd254d3afaabeb94df6bda1.png)
+
+```text
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+[ Foto ]
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/1ee1370e89a0a1faa2c5ca219ffbe48a210a73944d252be6b8a32b509266b4d8.png)
+
+```text
+Farias, [2026.12.04 23:24]
+[ Foto ]
+
+Farias, [2026.12.04 23:24]
+[ Foto ]
+```
+
