@@ -955,3 +955,155 @@ Binhanquerem, [2026.12.06 22:17]
 [ Foto ]
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/6d94f671937956eb1a76a4eed05a488f3cc494200f0d43fa27d6c688cee7f8a4.png)
+
+```text
+Francisca, [2026.12.06 22:13]
+[ Foto ]
+
+Francisca, [2026.12.06 22:13]
+Olá a todos sou a Francisca e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+Mylla, [2026.12.06 22:15]
+e pah! 😄😀🤩
+
+TIMI--NO.08, [2026.12.06 22:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 22:17]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/912eb6d10a9e1ffa26b96713fdb8a134c99a3addfe978b90ad8331371cb3f967.png)
+
+```text
+Sérgio, [2026.12.06 22:11]
+Precisas de voltar a carregar na TIMI MALL para poderes comprar produtos
+
+Francisca, [2026.12.06 22:13]
+[ Foto ]
+
+Francisca, [2026.12.06 22:13]
+Olá a todos sou a Francisca e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+Mylla, [2026.12.06 22:15]
+e pah! 😄😀🤩
+
+TIMI--NO.08, [2026.12.06 22:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.06 22:17]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/ceaa7031c42c0c084a1b8df6b7e88c73252ed3eaecf90eb5be932be84e78fb8e.png)
+
+```text
+Gabriel, [2026.12.06 22:09]
+👏🏻👏🏻
+
+Francisca, [2026.12.06 22:10]
+Ajudei o meu amigo a concluir a compra do equipamento T4 e amanhã ele já começa a ter o equipamento T4 e a ganhar rendimento na TIMI.
+
+Sérgio, [2026.12.06 22:11]
+Precisas de voltar a carregar na TIMI MALL para poderes comprar produtos
+
+Francisca, [2026.12.06 22:13]
+[ Foto ]
+
+Francisca, [2026.12.06 22:13]
+Olá a todos sou a Francisca e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+Mylla, [2026.12.06 22:15]
+e pah! 😄😀🤩
+
+TIMI--NO.08, [2026.12.06 22:17]
+[ Vídeo ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/cc48f1078a689b056e85772e294800d7413b75b4abc7dd8f6ed1d908eb33a51d.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:08]
+Já ajudei três membros a comprar o pacote de boasvindas para iniciantes
+
+Gabriel, [2026.12.06 22:09]
+👏🏻👏🏻
+
+Francisca, [2026.12.06 22:10]
+Ajudei o meu amigo a concluir a compra do equipamento T4 e amanhã ele já começa a ter o equipamento T4 e a ganhar rendimento na TIMI.
+
+Sérgio, [2026.12.06 22:11]
+Precisas de voltar a carregar na TIMI MALL para poderes comprar produtos
+
+Francisca, [2026.12.06 22:13]
+[ Foto ]
+
+Francisca, [2026.12.06 22:13]
+Olá a todos sou a Francisca e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/4ae5a522ec7919525ab4d1d467516abb270469dbe86f6167b4fc005a8d45ca96.png)
+
+```text
+Túlio Vaz, [2026.12.06 22:08]
+[ Foto ]
+
+Túlio Vaz, [2026.12.06 22:08]
+Já ajudei três membros a comprar o pacote de boasvindas para iniciantes
+
+Gabriel, [2026.12.06 22:09]
+👏🏻👏🏻
+
+Francisca, [2026.12.06 22:10]
+Ajudei o meu amigo a concluir a compra do equipamento T4 e amanhã ele já começa a ter o equipamento T4 e a ganhar rendimento na TIMI.
+
+Sérgio, [2026.12.06 22:11]
+Precisas de voltar a carregar na TIMI MALL para poderes comprar produtos
+
+Francisca, [2026.12.06 22:13]
+[ Foto ]
+```
+
