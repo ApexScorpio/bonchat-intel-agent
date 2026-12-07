@@ -8219,3 +8219,150 @@ Tamires Lorrany, [2026.12.04 18:08]
 [ Foto ]
 ```
 
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/8f30bada88dbfd0721186d4e222e530225e62f52ff53c1a88e227ccbfb24190e.png)
+
+```text
+Gisele, [2026.12.04 17:52]
+Caros colegas de equipa.
+Fiz esse vídeo para ajudar a minha equipa a apresentar a Timi.
+Sei que quando entramos em um modelo de negócios fica por vezes dificil juntar toda informação e repassar de forma eficiente.
+Com base nisso reuni no vídeo algumas informações importantes e que sempre vale a pena repassar quando estamos convidando alguém para conhecer o projeto.
+Com o video acredito que se torna fácil para os iniciantes na Timi conseguir levar a informação e finalizar o convite colocando algo mais relevante que queira repassar ao convidado.
+Podem compartilhar se assim desejarem com a vossa equipa.
+
+Iris, [2026.12.04 17:52]
+Maravilha
+
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/5a877d5adfa05bcaa9a0929f0636101e93c8a2ae61649ac14f0547b00c7d8073.png)
+
+```text
+Iris, [2026.12.04 17:52]
+Olá a todos! Sou a Iraildes.
+
+Hoje, consegui ajudar o meu colega de equipa Carlos a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Gisele, [2026.12.04 17:52]
+Caros colegas de equipa.
+Fiz esse vídeo para ajudar a minha equipa a apresentar a Timi.
+Sei que quando entramos em um modelo de negócios fica por vezes dificil juntar toda informação e repassar de forma eficiente.
+Com base nisso reuni no vídeo algumas informações importantes e que sempre vale a pena repassar quando estamos convidando alguém para conhecer o projeto.
+Com o video acredito que se torna fácil para os iniciantes na Timi conseguir levar a informação e finalizar o convite colocando algo mais relevante que queira repassar ao convidado.
+Podem compartilhar se assim desejarem com a vossa equipa.
+
+Iris, [2026.12.04 17:52]
+Maravilha
+
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/8d0d15b12a77861e8992f89dbdf5e772055699d1d23bc2140993348be9f07479.png)
+
+```text
+Tamires Lorrany, [2026.12.04 17:51]
+[ Foto ]
+
+Iris, [2026.12.04 17:52]
+Olá a todos! Sou a Iraildes.
+
+Hoje, consegui ajudar o meu colega de equipa Carlos a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Gisele, [2026.12.04 17:52]
+Caros colegas de equipa.
+Fiz esse vídeo para ajudar a minha equipa a apresentar a Timi.
+Sei que quando entramos em um modelo de negócios fica por vezes dificil juntar toda informação e repassar de forma eficiente.
+Com base nisso reuni no vídeo algumas informações importantes e que sempre vale a pena repassar quando estamos convidando alguém para conhecer o projeto.
+Com o video acredito que se torna fácil para os iniciantes na Timi conseguir levar a informação e finalizar o convite colocando algo mais relevante que queira repassar ao convidado.
+Podem compartilhar se assim desejarem com a vossa equipa.
+
+Iris, [2026.12.04 17:52]
+Maravilha
+
+Tamires Lorrany, [2026.12.04 18:08]
+[ Foto ]
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/29d53203d02062a9ff5170800af8e27545e75ef042f9d01a637c7ed6b364b4bd.png)
+
+```text
+Tamires Lorrany, [2026.12.04 17:51]
+[ Foto ]
+
+Iris, [2026.12.04 17:52]
+Olá a todos! Sou a Iraildes.
+
+Hoje, consegui ajudar o meu colega de equipa Carlos a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Gisele, [2026.12.04 17:52]
+Caros colegas de equipa.
+Fiz esse vídeo para ajudar a minha equipa a apresentar a Timi.
+Sei que quando entramos em um modelo de negócios fica por vezes dificil juntar toda informação e repassar de forma eficiente.
+Com base nisso reuni no vídeo algumas informações importantes e que sempre vale a pena repassar quando estamos convidando alguém para conhecer o projeto.
+Com o video acredito que se torna fácil para os iniciantes na Timi conseguir levar a informação e finalizar o convite colocando algo mais relevante que queira repassar ao convidado.
+Podem compartilhar se assim desejarem com a vossa equipa.
+```
+
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/36a5be7f2b0347b99133aa93b754486b87b923c0b5fb8a4192b02272d6dcb4ff.png)
+
+```text
+Tamires Lorrany, [2026.12.04 17:51]
+[ Foto ]
+
+Iris, [2026.12.04 17:52]
+Olá a todos! Sou a Iraildes.
+
+Hoje, consegui ajudar o meu colega de equipa Carlos a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Gisele, [2026.12.04 17:52]
+Caros colegas de equipa.
+Fiz esse vídeo para ajudar a minha equipa a apresentar a Timi.
+Sei que quando entramos em um modelo de negócios fica por vezes dificil juntar toda informação e repassar de forma eficiente.
+Com base nisso reuni no vídeo algumas informações importantes e que sempre vale a pena repassar quando estamos convidando alguém para conhecer o projeto.
+Com o video acredito que se torna fácil para os iniciantes na Timi conseguir levar a informação e finalizar o convite colocando algo mais relevante que queira repassar ao convidado.
+Podem compartilhar se assim desejarem com a vossa equipa.
+```
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/773bf63c33c701b2473ad9e02b8358a09392d94706f68ebad063e4ee4a90ecdb.png)
+
+```text
+Santiago, [2026.12.04 17:34]
+[ Foto ]
+
+Santiago, [2026.12.04 17:34]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+
+Tamires Lorrany, [2026.12.04 17:51]
+[ Foto ]
+
+Iris, [2026.12.04 17:52]
+Olá a todos! Sou a Iraildes.
+
+Hoje, consegui ajudar o meu colega de equipa Carlos a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
