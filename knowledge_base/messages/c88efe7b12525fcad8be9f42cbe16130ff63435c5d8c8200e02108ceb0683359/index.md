@@ -8901,3 +8901,90 @@ Davi, [2026.12.05 14:26]
 [ Foto ]
 ```
 
+## Bloco 529
+
+[Imagem de contexto](../../assets/originals/d11e8ea1a76070feaba450f6f80d7e60dae1f8b9df4a0a6b1a4038d65fec81bd.png)
+
+```text
+PHMLEITAO, [2026.12.05 14:17]
+[ Foto ]
+
+Davi, [2026.12.05 14:25]
+[ Foto ]
+```
+
+## Bloco 530
+
+[Imagem de contexto](../../assets/originals/e842aadf8fb6a8414e345acdc37698c9dfee226a075b2b6b3f8fb343f188ac98.png)
+
+```text
+João, [2026.12.05 14:10]
+Também comprei o pacote de boas-vindas para a família  😊👍
+
+PHMLEITAO, [2026.12.05 14:17]
+[ Foto ]
+
+Davi, [2026.12.05 14:25]
+[ Foto ]
+```
+
+## Bloco 531
+
+[Imagem de contexto](../../assets/originals/aabc93c52c4587a9e4fc67813c23a2cbc17d61bfdaea571ca545dabf23a7440c.png)
+
+```text
+João, [2026.12.05 14:10]
+[ Foto ]
+
+João, [2026.12.05 14:10]
+Também comprei o pacote de boas-vindas para a família  😊👍
+
+PHMLEITAO, [2026.12.05 14:17]
+[ Foto ]
+```
+
+## Bloco 532
+
+[Imagem de contexto](../../assets/originals/31d47bfea0c5193ca7eed62d932ad63d60e659966fce0ce42fbe4403ff892097.png)
+
+```text
+João, [2026.12.05 14:10]
+[ Foto ]
+
+João, [2026.12.05 14:10]
+Também comprei o pacote de boas-vindas para a família  😊👍
+
+PHMLEITAO, [2026.12.05 14:17]
+[ Foto ]
+```
+
+## Bloco 533
+
+[Imagem de contexto](../../assets/originals/38970b69108a7487a28a0b51c30926dc5ae3bd4b559bb2feb61085ca61932065.png)
+
+```text
+João, [2026.12.05 14:10]
+[ Foto ]
+
+João, [2026.12.05 14:10]
+[ Foto ]
+
+João, [2026.12.05 14:10]
+Também comprei o pacote de boas-vindas para a família  😊👍
+
+PHMLEITAO, [2026.12.05 14:17]
+[ Foto ]
+```
+
+## Bloco 534
+
+[Imagem de contexto](../../assets/originals/4b7a3cb8eeea71e5e6558f9f054c5ec53ce72707b2ca388f5ae0cbcd1c4fbbc5.png)
+
+```text
+João, [2026.12.05 14:10]
+[ Foto ]
+
+João, [2026.12.05 14:10]
+[ Foto ]
+```
+
