@@ -3626,3 +3626,181 @@ Theodore, [2026.12.06 20:43]
 Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
 ```
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/425425b2c07e936ce7791e52ae8c9150ec33d68ce434b6913556cd186fd51ddd.png)
+
+```text
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/5aedacae4dd249cb55fb4d8003b820851896ff4d60b835aba6d269255fbb1f0b.png)
+
+```text
+Adalberto, [2026.12.06 20:38]
+Eu comunico com a minha equipa sempre e pergunto se têm alguém para  colocar e se necessitam de ajuda.
+
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/74a2dbdbf84fbce97a2dcd94b3e2a6d8637f29a14266113a987022e93a456ad4.png)
+
+```text
+Solange, [2026.12.06 20:38]
+Estar sempre presente e disponível para os membros que apresentem dúvidas e dificuldades para avançar .
+
+Paula Duarte, [2026.12.06 20:38]
+Muito bom isso
+
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+
+Adalberto, [2026.12.06 20:38]
+Eu comunico com a minha equipa sempre e pergunto se têm alguém para  colocar e se necessitam de ajuda.
+
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/bc4acba07114e2cec876f6e4b5dea73d58ff3e93ace0137643905299b48066f5.png)
+
+```text
+Jhonatan, [2026.12.06 20:38]
+eu ajudei 3 membros da minha equipe com o depósito
+
+D. Reis, [2026.12.06 20:38]
+E também outra coisa. Garantir que a Timi está cá e não vai desaparecer, não é simplesmente temporário
+
+Paulo, [2026.12.06 20:38]
+Eu contribui para o desenvolvimento, nunca pedi nada de volta
+
+Theodore, [2026.12.06 20:38]
+Agora todas as lojas de experiências já têm serviço de empréstimo. Em Portimão, os empréstimos também vão começar na segunda-feira. Por isso, precisam de ir perceber, junto dos membros da equipa que já se registaram, que alguns querem aderir mas não têm dinheiro. Agora chegou a oportunidade.
+
+Solange, [2026.12.06 20:38]
+Estar sempre presente e disponível para os membros que apresentem dúvidas e dificuldades para avançar .
+
+Paula Duarte, [2026.12.06 20:38]
+Muito bom isso
+
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+
+Adalberto, [2026.12.06 20:38]
+Eu comunico com a minha equipa sempre e pergunto se têm alguém para  colocar e se necessitam de ajuda.
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/c30b2c3273fc6afb324369eac41489ec615797bad3869659f0f97e58166591f5.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:37]
+estar sempre actualizado com as campanhas a divulgar aos membros de equipa
+
+Silvia Marjineanu, [2026.12.06 20:37]
+Eu ja emprestei e correu bem
+
+TIMI-405-Estetica, [2026.12.06 20:37]
+Acompanhar é fundamental
+
+Andrei Marjineanu, [2026.12.06 20:38]
+tambem emprestei
+
+Santiago, [2026.12.06 20:38]
+Que projetos tem para o futuro repassar para todos os membros ativos e os que ainda vão entrar.
+
+Jhonatan, [2026.12.06 20:38]
+eu ajudei 3 membros da minha equipe com o depósito
+
+D. Reis, [2026.12.06 20:38]
+E também outra coisa. Garantir que a Timi está cá e não vai desaparecer, não é simplesmente temporário
+
+Paulo, [2026.12.06 20:38]
+Eu contribui para o desenvolvimento, nunca pedi nada de volta
+
+Theodore, [2026.12.06 20:38]
+Agora todas as lojas de experiências já têm serviço de empréstimo. Em Portimão, os empréstimos também vão começar na segunda-feira. Por isso, precisam de ir perceber, junto dos membros da equipa que já se registaram, que alguns querem aderir mas não têm dinheiro. Agora chegou a oportunidade.
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/ef6869054d06d519b14c60981e767ea0afc05b74e75eea06dcbd2b21139eb8d2.png)
+
+```text
+Liliana, [2026.12.06 20:37]
+Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista algum possível parceiro, se sim eu marco com esse parceiro e com a pessoa que está interessada.
+Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
+
+Fernanda, [2026.12.06 20:37]
+A interação entre os L1 e L2 é extremamente importante, acompanhar o caminho de cada um.
+
+maria quintinhas, [2026.12.06 20:37]
+e comprou a t4
+
+Lilia, [2026.12.06 20:37]
+Eu também emprestei muito
+
+Nuno Rebelo, [2026.12.06 20:37]
+estar sempre actualizado com as campanhas a divulgar aos membros de equipa
+
+Silvia Marjineanu, [2026.12.06 20:37]
+Eu ja emprestei e correu bem
+
+TIMI-405-Estetica, [2026.12.06 20:37]
+Acompanhar é fundamental
+
+Andrei Marjineanu, [2026.12.06 20:38]
+tambem emprestei
+```
+
