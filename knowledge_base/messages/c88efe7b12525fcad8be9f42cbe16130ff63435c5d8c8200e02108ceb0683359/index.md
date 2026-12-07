@@ -7089,3 +7089,105 @@ Leonor, [2026.12.05 19:25]
 [ Foto ]
 ```
 
+## Bloco 412
+
+[Imagem de contexto](../../assets/originals/4901f98bf29e3cbc8cf1b238271e68d0a1142ddbd2e84fbd95cced7cadcfc314.png)
+
+```text
+AmáliA, [2026.12.05 19:14]
+[ Foto ]
+
+Joaodelrei, [2026.12.05 19:15]
+boa noite
+
+Angela Sousa, [2026.12.05 19:18]
+[ Foto ]
+
+Leonor, [2026.12.05 19:25]
+[ Foto ]
+```
+
+## Bloco 413
+
+[Imagem de contexto](../../assets/originals/7fddda5c409c9250606ae39a98885c880bc18db3f2f769995b4e551df7062949.png)
+
+```text
+AmáliA, [2026.12.05 19:14]
+[ Foto ]
+
+Joaodelrei, [2026.12.05 19:15]
+boa noite
+
+Angela Sousa, [2026.12.05 19:18]
+[ Foto ]
+```
+
+## Bloco 414
+
+[Imagem de contexto](../../assets/originals/2bab795cc204b3339f4709660ab7968ef8198e84b91227de9ab9fafe4f2d86da.png)
+
+```text
+Gisele, [2026.12.05 19:13]
+Fiz mais um no timi mail!!
+
+AmáliA, [2026.12.05 19:14]
+[ Foto ]
+
+Joaodelrei, [2026.12.05 19:15]
+boa noite
+
+Angela Sousa, [2026.12.05 19:18]
+[ Foto ]
+```
+
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/10bee54e818c0685de91d119350cb6ad12b80c3708e13edb89a108d6feb9eceb.png)
+
+```text
+Gisele, [2026.12.05 19:13]
+[ Foto ]
+
+Gisele, [2026.12.05 19:13]
+Fiz mais um no timi mail!!
+
+AmáliA, [2026.12.05 19:14]
+[ Foto ]
+```
+
+## Bloco 416
+
+[Imagem de contexto](../../assets/originals/563f1a45739b46d1d79a06bf5ad0729c2fb544baa1613b251688d175cafee2c7.png)
+
+```text
+Gisele, [2026.12.05 19:13]
+[ Foto ]
+
+Gisele, [2026.12.05 19:13]
+Fiz mais um no timi mail!!
+
+AmáliA, [2026.12.05 19:14]
+[ Foto ]
+```
+
+## Bloco 417
+
+[Imagem de contexto](../../assets/originals/f8034e1719c32ab46e8fb0a25023991f5ad764b142e64285bb2238fa385b5cd2.png)
+
+```text
+Cido, [2026.12.05 19:10]
+[ Foto ]
+
+Cido, [2026.12.05 19:10]
+meu primeiro também
+
+Gisele, [2026.12.05 19:13]
+[ Foto ]
+
+Gisele, [2026.12.05 19:13]
+Fiz mais um no timi mail!!
+
+AmáliA, [2026.12.05 19:14]
+[ Foto ]
+```
+
