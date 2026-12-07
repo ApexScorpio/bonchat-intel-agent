@@ -1716,3 +1716,87 @@ Elis, [2026.12.06 20:56]
 Ok
 ```
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/03f4c7689780c67a9655cc02193761237384d8a986e5ba94ab1c90369d8f9dd1.png)
+
+```text
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/22609886c86766fd35deb3df456a196c6bdcf5666fa58c85d039cd42eddfc4e8.png)
+
+```text
+Svitlana, [2026.12.06 20:55]
+Emprestei também
+
+Marco, [2026.12.06 20:55]
+está bem
+
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/1d86fdcae10ac291c2180db8c5e94f9592626243e415c6423dd7f2cc0d33f0da.png)
+
+```text
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+
+Svitlana, [2026.12.06 20:55]
+Emprestei também
+
+Marco, [2026.12.06 20:55]
+está bem
+
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+```
+
