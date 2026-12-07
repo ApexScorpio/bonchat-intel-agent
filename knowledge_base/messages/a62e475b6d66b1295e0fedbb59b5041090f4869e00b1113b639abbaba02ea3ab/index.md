@@ -1960,3 +1960,99 @@ Anaisa Clementina, [2026.12.06 20:54]
 😅
 ```
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/a5128a7d98a187285d358dc066b7869bd4d90a5c2200ce55232acbf6569cefed.png)
+
+```text
+Fernando, [2026.12.06 20:53]
+Estou com 6 na agulha para entrarem.
+
+jhordan, [2026.12.06 20:53]
+Sim
+
+Elis, [2026.12.06 20:54]
+Ok
+
+Patricia, [2026.12.06 20:54]
+ok
+
+Paulo, [2026.12.06 20:54]
+Pois
+
+Lopes, [2026.12.06 20:54]
+Sim
+
+Santiago, [2026.12.06 20:54]
+😃😃
+
+Jacyra Sebastião, [2026.12.06 20:54]
+😂😂
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/625d044a6eb21edff865b73d1649efaa452c83cc6a2bcb5fad2a437844b3a019.png)
+
+```text
+Santiago, [2026.12.06 20:53]
+E isso utilizem todas as ferramentas que a empresa dispõe para desenvolver a equipa
+
+Alis, [2026.12.06 20:53]
+Eu já ajudei a 3
+
+Theodore, [2026.12.06 20:53]
+Mas têm de me avisar com antecedência. Caso contrário, todos os dias vou ter de pagar as vossas dívidas.
+
+Fernando, [2026.12.06 20:53]
+Estou com 6 na agulha para entrarem.
+
+jhordan, [2026.12.06 20:53]
+Sim
+
+Elis, [2026.12.06 20:54]
+Ok
+
+Patricia, [2026.12.06 20:54]
+ok
+
+Paulo, [2026.12.06 20:54]
+Pois
+
+Lopes, [2026.12.06 20:54]
+Sim
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/c5a7439d45158121bd6c1367dde6907087b42b30453f935a8ba7fdd6f9587aee.png)
+
+```text
+Da Silva, [2026.12.06 20:53]
+sim
+
+FabioPires, [2026.12.06 20:53]
+Claro que sim
+
+Santiago, [2026.12.06 20:53]
+E isso utilizem todas as ferramentas que a empresa dispõe para desenvolver a equipa
+
+Alis, [2026.12.06 20:53]
+Eu já ajudei a 3
+
+Theodore, [2026.12.06 20:53]
+Mas têm de me avisar com antecedência. Caso contrário, todos os dias vou ter de pagar as vossas dívidas.
+
+Fernando, [2026.12.06 20:53]
+Estou com 6 na agulha para entrarem.
+
+jhordan, [2026.12.06 20:53]
+Sim
+
+Elis, [2026.12.06 20:54]
+Ok
+
+Patricia, [2026.12.06 20:54]
+ok
+```
+
