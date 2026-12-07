@@ -2159,3 +2159,182 @@ Sérgio, [2026.12.06 21:34]
 [ Foto ]
 ```
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/73a4560db381b808bc2f1d39699439f5e9789717e7205f56670385ccfea50edc.png)
+
+```text
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Sérgio, [2026.12.06 21:33]
+👏🏻👏🏻
+
+Sandro, [2026.12.06 21:33]
+👏🏽👏🏽👏🏽👏🏽
+
+cleu, [2026.12.06 21:33]
+😍
+
+Castro, [2026.12.06 21:34]
+Então pessoal
+
+Sérgio, [2026.12.06 21:34]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/f571b861126b6a7c280a4f195f248e779a3d4018f40ac4251ad148bf11e59dbc.png)
+
+```text
+Soares, [2026.12.06 21:31]
+Só tem uma informação,mas não está acontecendo
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Sérgio, [2026.12.06 21:33]
+👏🏻👏🏻
+
+Sandro, [2026.12.06 21:33]
+👏🏽👏🏽👏🏽👏🏽
+
+cleu, [2026.12.06 21:33]
+😍
+
+Castro, [2026.12.06 21:34]
+Então pessoal
+
+Sérgio, [2026.12.06 21:34]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/57fec0dc92a5081e412f6304c53580a60aea2dc39d33ca6c6d840ee90e90b0b0.png)
+
+```text
+Silva, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+um pouquinho de nossa loja no Brasil
+
+Soares, [2026.12.06 21:31]
+Só tem uma informação,mas não está acontecendo
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+
+Sérgio, [2026.12.06 21:33]
+👏🏻👏🏻
+
+Sandro, [2026.12.06 21:33]
+👏🏽👏🏽👏🏽👏🏽
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/449cff0a1fb5278bab6a0c1e95c9c760ed5eb4eccd7d4d1dc0371a701412bfc7.png)
+
+```text
+Silva, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+um pouquinho de nossa loja no Brasil
+
+Soares, [2026.12.06 21:31]
+Só tem uma informação,mas não está acontecendo
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/384b9e259bc83bd36c4a29d5bd40f9ecdad138ffb9fab3852f74d402bb93335e.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Silva, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+um pouquinho de nossa loja no Brasil
+
+Soares, [2026.12.06 21:31]
+Só tem uma informação,mas não está acontecendo
+
+Gustavo Santos, [2026.12.06 21:33]
+Olá a todos! Sou o Gustavo.
+
+Consegui recrutar o meu 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer e a avançar junto com a equipa! 👏
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/7dc58ca501d05d52f81f34952b8bd23983243c18a01339704190e5e9071d360b.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+[ Foto ]
+
+Silva, [2026.12.06 21:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.06 21:30]
+um pouquinho de nossa loja no Brasil
+```
+
