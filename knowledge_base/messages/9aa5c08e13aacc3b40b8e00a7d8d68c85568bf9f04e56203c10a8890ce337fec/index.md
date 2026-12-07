@@ -5206,3 +5206,105 @@ TIMI, [2026.12.02 10:51]
 [ Foto ]
 ```
 
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/1121e32cbba7072cd6ee03645efc9bb103aba2c25f2b488fbe4cfb289cf8088b.png)
+
+```text
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:48]
+🎉🎉Entre no centro de experiência e inicie a sua jornada de aprendizagem! Através da aprendizagem e do intercâmbio no local, poderá conhecer a fundo os produtos e o conhecimento do negócio, para que todos possam desenvolver-se em conjunto.
+
+Morada detalhada: R. Eugénio Ribeiro, 3850-048 Albergaria-a-Velha
+
+https://maps.app.goo.gl/q6noXjUtRuDthuE8A?g_st=atm
+
+TIMI, [2026.12.02 10:50]
+[ Vídeo ]
+
+TIMI, [2026.12.02 10:50]
+🎊🎊🎊A excelente agente Gisele partilha a sua experiência de receber o troféu exclusivo da TIMI. Todos podem aprender com ela.
+
+TIMI, [2026.12.02 10:51]
+[ Foto ]
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/50cd2cba62aa189a19546758285412e13a2902f1fec58c0a887cb93384eee57d.png)
+
+```text
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:48]
+🎉🎉Entre no centro de experiência e inicie a sua jornada de aprendizagem! Através da aprendizagem e do intercâmbio no local, poderá conhecer a fundo os produtos e o conhecimento do negócio, para que todos possam desenvolver-se em conjunto.
+
+Morada detalhada: R. Eugénio Ribeiro, 3850-048 Albergaria-a-Velha
+
+https://maps.app.goo.gl/q6noXjUtRuDthuE8A?g_st=atm
+
+TIMI, [2026.12.02 10:50]
+[ Vídeo ]
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/7928b8603be16ceb8a7ee7db5244e54b94f1beda1fa3855a220c482f067aebe2.png)
+
+```text
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:48]
+🎉🎉Entre no centro de experiência e inicie a sua jornada de aprendizagem! Através da aprendizagem e do intercâmbio no local, poderá conhecer a fundo os produtos e o conhecimento do negócio, para que todos possam desenvolver-se em conjunto.
+
+Morada detalhada: R. Eugénio Ribeiro, 3850-048 Albergaria-a-Velha
+
+https://maps.app.goo.gl/q6noXjUtRuDthuE8A?g_st=atm
+```
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/edb4be1ec07f4c5eb71d144bef3f16ff8bd238f454bff09575a9f945e0e74e37.png)
+
+```text
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/b51df9e87b7071ec841ba51681e59050c53b4bb7fc03ea7e306ff55f70aa7686.png)
+
+```text
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/eeff11115b9b41b2bd8aaed4e38609f8d406edff998e1e78f59f1c4d316c5f13.png)
+
+```text
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+
+TIMI, [2026.12.02 10:46]
+[ Foto ]
+```
+
