@@ -3022,3 +3022,143 @@ TIMI--NO.08, [2026.12.03 22:48]
 O esforço compensa e os pontos podem transformar-se em prémios reais! Obrigado ao Samuel por partilhar esta conquista. Esperamos ver muitos mais membros a partilhar as suas recompensas! 👏💪
 ```
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/df3150c1f909534cca2678ea2eb7e952d23b3df3b21534379f212c2e964576e7.png)
+
+```text
+TIMI, [2026.12.03 21:49]
+[ Vídeo ]
+
+TIMI, [2026.12.03 22:12]
+[ Vídeo ]
+
+TIMI, [2026.12.03 22:24]
+🌟🌟A adesão à TIMI não representa apenas o apoio entre os membros da família, mas também uma demonstração de aprendizagem, crescimento e esforço em conjunto.
+
+Quando uma pessoa toma a iniciativa de agir, pode inspirar e motivar as pessoas à sua volta. E quando toda a família partilha um objetivo comum, ganha ainda mais apoio, motivação e força para avançar!
+
+TIMI--NO.08, [2026.12.03 22:48]
+[ Vídeo ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/428d9c5b29a90146e5119a6c83ca4b98dd94f12399f9e67c3b9481d7be94c4d1.png)
+
+```text
+TIMI, [2026.12.03 20:26]
+🎊🎊O parceiro Jonathan, do Brasil, organizou uma reunião de equipa presencial com mais de 20 participantes! 👏
+
+Um elogio ao empenho ativo do Jonathan e também a cada um dos parceiros participantes! Através do intercâmbio presencial, partilhamos experiências, unimos forças e firmamos os objetivos de desenvolvimento.
+
+💪 Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e criem melhores resultados em conjunto!
+
+TIMI, [2026.12.03 21:49]
+[ Vídeo ]
+
+TIMI, [2026.12.03 22:12]
+[ Vídeo ]
+
+TIMI, [2026.12.03 22:24]
+🌟🌟A adesão à TIMI não representa apenas o apoio entre os membros da família, mas também uma demonstração de aprendizagem, crescimento e esforço em conjunto.
+
+Quando uma pessoa toma a iniciativa de agir, pode inspirar e motivar as pessoas à sua volta. E quando toda a família partilha um objetivo comum, ganha ainda mais apoio, motivação e força para avançar!
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/15b7016456b68c35be5e34d6e5de83594160b08b36b552e6e326d270c9dca993.png)
+
+```text
+TIMI, [2026.12.03 20:22]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:26]
+🎊🎊O parceiro Jonathan, do Brasil, organizou uma reunião de equipa presencial com mais de 20 participantes! 👏
+
+Um elogio ao empenho ativo do Jonathan e também a cada um dos parceiros participantes! Através do intercâmbio presencial, partilhamos experiências, unimos forças e firmamos os objetivos de desenvolvimento.
+
+💪 Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e criem melhores resultados em conjunto!
+
+TIMI, [2026.12.03 21:49]
+[ Vídeo ]
+
+TIMI, [2026.12.03 22:12]
+[ Vídeo ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/3898d4bf4d098b69793f50d86922a2b3d2dabe1b4695559b463c225ae39fceb3.png)
+
+```text
+TIMI, [2026.12.03 20:15]
+🌟🌟O parceiro Narcilio, do Brasil, organizou ativamente uma reunião de equipa presencial!
+
+Através do intercâmbio presencial, da partilha de experiências, do aprofundamento do conhecimento mútuo e da criação de consenso, cada parceiro pode clarificar os seus objetivos e reforçar a confiança.
+
+Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e, de mãos dadas, impulsionem o crescimento contínuo da equipa e criem melhores resultados em conjunto! 💪
+
+TIMI, [2026.12.03 20:22]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:26]
+🎊🎊O parceiro Jonathan, do Brasil, organizou uma reunião de equipa presencial com mais de 20 participantes! 👏
+
+Um elogio ao empenho ativo do Jonathan e também a cada um dos parceiros participantes! Através do intercâmbio presencial, partilhamos experiências, unimos forças e firmamos os objetivos de desenvolvimento.
+
+💪 Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e criem melhores resultados em conjunto!
+
+TIMI, [2026.12.03 21:49]
+[ Vídeo ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/7d73338c248104b4a4905a59500a964939b12e5402fea36c85b58164442d995b.png)
+
+```text
+TIMI, [2026.12.03 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:15]
+🌟🌟O parceiro Narcilio, do Brasil, organizou ativamente uma reunião de equipa presencial!
+
+Através do intercâmbio presencial, da partilha de experiências, do aprofundamento do conhecimento mútuo e da criação de consenso, cada parceiro pode clarificar os seus objetivos e reforçar a confiança.
+
+Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e, de mãos dadas, impulsionem o crescimento contínuo da equipa e criem melhores resultados em conjunto! 💪
+
+TIMI, [2026.12.03 20:22]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:26]
+🎊🎊O parceiro Jonathan, do Brasil, organizou uma reunião de equipa presencial com mais de 20 participantes! 👏
+
+Um elogio ao empenho ativo do Jonathan e também a cada um dos parceiros participantes! Através do intercâmbio presencial, partilhamos experiências, unimos forças e firmamos os objetivos de desenvolvimento.
+
+💪 Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e criem melhores resultados em conjunto!
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/10c8d5d049a31e09879a095ba026e762a936acb93468bef2c879b36288167088.png)
+
+```text
+TIMI, [2026.12.03 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.03 20:15]
+🌟🌟O parceiro Narcilio, do Brasil, organizou ativamente uma reunião de equipa presencial!
+
+Através do intercâmbio presencial, da partilha de experiências, do aprofundamento do conhecimento mútuo e da criação de consenso, cada parceiro pode clarificar os seus objetivos e reforçar a confiança.
+
+Esperamos que mais parceiros tomem a iniciativa, organizem ativamente atividades presenciais e, de mãos dadas, impulsionem o crescimento contínuo da equipa e criem melhores resultados em conjunto! 💪
+
+TIMI, [2026.12.03 20:22]
+[ Vídeo ]
+```
+
