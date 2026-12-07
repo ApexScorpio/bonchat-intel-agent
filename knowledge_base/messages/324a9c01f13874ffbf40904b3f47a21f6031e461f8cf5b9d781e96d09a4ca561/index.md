@@ -8366,3 +8366,105 @@ Hoje, consegui ajudar o meu colega de equipa Carlos a alcançar a promoção a S
 💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
 ```
 
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/a571d1b9d5437e3e95b746d6443faf883053036800c36a77b2032ba5e70f69c1.png)
+
+```text
+Santiago, [2026.12.04 17:34]
+[ Foto ]
+
+Santiago, [2026.12.04 17:34]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+
+Tamires Lorrany, [2026.12.04 17:51]
+[ Foto ]
+```
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/7d0408244d8643b31a430e0167c2f0f7d489e9c37c49cafd5a6e11b02f64a081.png)
+
+```text
+Santiago, [2026.12.04 17:34]
+[ Foto ]
+
+Santiago, [2026.12.04 17:34]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+
+Tamires Lorrany, [2026.12.04 17:51]
+[ Foto ]
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/6d308a0b7c0f84015c3ff6e33e80f2db5d5f4be2d758c8b2cb948c0ff4bdebe6.png)
+
+```text
+Santiago, [2026.12.04 17:33]
+[ Foto ]
+
+Santiago, [2026.12.04 17:33]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+
+Santiago, [2026.12.04 17:34]
+[ Foto ]
+
+Santiago, [2026.12.04 17:34]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+```
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/58dda9d28107d71bc5d2536369476e588158abd0b2453aa53a02690d5206f8d9.png)
+
+```text
+Santiago, [2026.12.04 17:33]
+[ Foto ]
+
+Santiago, [2026.12.04 17:33]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+
+Santiago, [2026.12.04 17:34]
+[ Foto ]
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/2818b33a0c0d3f551a72f85bf3e5e8f8e210dce0bd60c4fb20db129d15581e62.png)
+
+```text
+Santiago, [2026.12.04 17:33]
+[ Foto ]
+
+Santiago, [2026.12.04 17:33]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+
+Santiago, [2026.12.04 17:34]
+[ Foto ]
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/dae78115275a9b3e5526f2fd21b64b46e6a30a41434428874565dc4aae8209b0.png)
+
+```text
+Dezirre, [2026.12.04 17:30]
+Olá a todos, sou a Alana.
+
+Consegui recrutar o 3.º membro e fui promovida a elite S júnior.
+Comissão de recrutamento: 56 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Metade da recompensa de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 286 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Santiago, [2026.12.04 17:33]
+[ Foto ]
+
+Santiago, [2026.12.04 17:33]
+Hoje ajudei  financeiramente com 365usdt um dos meus L1 a recrutar o seu primeiro membro após ter participado na experiência dias 3 dias com a T4 que eu também havia financiado com os 100usdt. Recebi meu bónus de 50 Usdt de apoio á equipa. Grato Theodore.
+```
+
