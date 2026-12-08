@@ -6467,3 +6467,81 @@ Inês Duarte, [2026.12.06 20:06]
 Rui
 ```
 
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/db4ce80ed7ff16dc0b1f2724f5165df3179d21449f8b9ed8f793bb5579ea6de4.png)
+
+```text
+Mendes, [2026.12.06 20:06]
+Sim
+
+Mariana Santos, [2026.12.06 20:06]
+Sim
+
+cruz, [2026.12.06 20:06]
+sum
+
+Selma Flor., [2026.12.06 20:06]
+Rui Santos
+
+Marcia, [2026.12.06 20:06]
+sim Rui Santos
+
+Rhayssa, [2026.12.06 20:06]
+Sim
+
+Miguel, [2026.12.06 20:06]
+Sim
+
+Andreia, [2026.12.06 20:06]
+Rui
+
+JE Castanheira, [2026.12.06 20:06]
+É o excelente Rui Santos
+
+Paula Afonso, [2026.12.06 20:06]
+sim
+
+eunice, [2026.12.06 20:06]
+Nao
+```
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/24ce955579b49defb6e439072bcf58105c80095c069d1ddfee40fc037b6fec7d.png)
+
+```text
+Paulo, [2026.12.06 20:06]
+rui
+
+monteiro dos reis, [2026.12.06 20:06]
+não
+
+Aliona, [2026.12.06 20:06]
+o Rui
+
+Santiago, [2026.12.06 20:06]
+Rui Santos
+
+Preciosa Correia, [2026.12.06 20:06]
+sim , o Rui Santos
+
+Jacyra Sebastião, [2026.12.06 20:06]
+Não
+
+Mendes, [2026.12.06 20:06]
+Sim
+
+Mariana Santos, [2026.12.06 20:06]
+Sim
+
+cruz, [2026.12.06 20:06]
+sum
+
+Selma Flor., [2026.12.06 20:06]
+Rui Santos
+
+Marcia, [2026.12.06 20:06]
+sim Rui Santos
+```
+
