@@ -1963,3 +1963,135 @@ Theodore, [2026.12.06 21:01]
 E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
 ```
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/d5fceab92bd82f1770c99bc4dd9ebde7bf79702639be9d65074a4db10817b3d8.png)
+
+```text
+Elis, [2026.12.06 21:00]
+😘
+
+Sirlei Aparecida Silva, [2026.12.06 21:01]
+😊
+
+Nataliya Voroshylova, [2026.12.06 21:01]
+Ótimo reunião
+
+Svetlana Percic, [2026.12.06 21:01]
+👏👏👏
+
+Fernando, [2026.12.06 21:01]
+Boa semana para todos.
+
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/184c2333c7f1ccbec0bfc154331224c60ce4e98ad2743dbdc831a5377fefbdc7.png)
+
+```text
+Theodore, [2026.12.06 21:00]
+Anima um pouco o ambiente.❤️
+
+Rick, [2026.12.06 21:00]
+obrigado pela reunião
+
+RBP, [2026.12.06 21:00]
+Theodore sempre TOP
+
+Seyar, [2026.12.06 21:00]
+Obrigado
+
+Muller, [2026.12.06 21:00]
+Eu só tenho a agradecer e a dizer bem
+
+Elis, [2026.12.06 21:00]
+😘
+
+Sirlei Aparecida Silva, [2026.12.06 21:01]
+😊
+
+Nataliya Voroshylova, [2026.12.06 21:01]
+Ótimo reunião
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/897a659e5c8687f1e46ccc802f4d9259c12ce22c892c336aebcc3e4a43cb2de1.png)
+
+```text
+Santiago, [2026.12.06 21:00]
+Cada ideia, é uma solução para outro.
+
+NENA, [2026.12.06 21:00]
+😎
+
+Silvia Marjineanu, [2026.12.06 21:00]
+Obrigada pelo reunião
+
+Aliona, [2026.12.06 21:00]
+Obrigada Theodore pêlo reunião
+
+Naryman, [2026.12.06 21:00]
+Obrigado
+
+maria quintinhas, [2026.12.06 21:00]
+ok
+
+Theodore, [2026.12.06 21:00]
+Anima um pouco o ambiente.❤️
+
+Rick, [2026.12.06 21:00]
+obrigado pela reunião
+
+RBP, [2026.12.06 21:00]
+Theodore sempre TOP
+
+Seyar, [2026.12.06 21:00]
+Obrigado
+
+Muller, [2026.12.06 21:00]
+Eu só tenho a agradecer e a dizer bem
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/39609829dc110a0bea2ac191d40dee6298680c32690274e94fe9e1c0123607c6.png)
+
+```text
+Luise, [2026.12.06 21:00]
+obrigada e boa noite a todos
+
+Rhayssa, [2026.12.06 21:00]
+Muito bom, obrigada mais uma vez Theodore! 🤩
+
+Neuza Alexandra, [2026.12.06 21:00]
+quero ajuda
+
+Theodore, [2026.12.06 21:00]
+Hoje à noite é a reunião de sorteio do grupo 68. Podem entrar e animar um pouco.
+
+FabioPires, [2026.12.06 21:00]
+Obrigado
+
+Santiago, [2026.12.06 21:00]
+Cada ideia, é uma solução para outro.
+
+NENA, [2026.12.06 21:00]
+😎
+
+Silvia Marjineanu, [2026.12.06 21:00]
+Obrigada pelo reunião
+
+Aliona, [2026.12.06 21:00]
+Obrigada Theodore pêlo reunião
+```
+
