@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "scan_key": "186c4845d5bc06c340252d43dbbb9cf3e0526ad7324423c3e329d748c435228f",
+  "channel": "Theodore.Grupo de Agentes20",
+  "target_date": "2026-12-07",
+  "scan_since": "2026-12-02",
+  "collector_version": 4,
+  "purpose": null,
+  "captured_at": "2026-12-08T18:26:24.908665",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-08"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "edd13f23d3976207ec60a44b2c7b93f24dbe4049d177619e4d5d09e848213bcd",
+      "file": "blocks/edd13f23d3976207ec60a44b2c7b93f24dbe4049d177619e4d5d09e848213bcd.json",
+      "raw_sha256": "66cad44704b72a3252dc35d4680d76d682d5a940252399a6385667b7ea238601",
+      "frame_hash": "8ab8bc497f2e0907c638dcc11bfeac0b1be8db5696238f3b4ce06d31cf169417"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "8ab8bc497f2e0907c638dcc11bfeac0b1be8db5696238f3b4ce06d31cf169417",
+      "original_sha256": "b3cf06a67d3228c394a29336d7267289ee182af8fbc9899da4d896f336eafd5c",
+      "image": "knowledge_base/assets/originals/b3cf06a67d3228c394a29336d7267289ee182af8fbc9899da4d896f336eafd5c.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": []
+}
