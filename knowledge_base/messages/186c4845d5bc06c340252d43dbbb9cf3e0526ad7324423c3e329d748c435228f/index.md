@@ -3188,3 +3188,87 @@ Inês Duarte, [2026.12.06 20:58]
 Sim 💪🏻
 ```
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/0e4733ac3e20bdb4855acd4061509ffe35cb0a2190b839f914ade42cffc0b03d.png)
+
+```text
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+
+D. Reis, [2026.12.06 20:57]
+😎👍
+
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/ba78f2b225c42e6fc975438ef3d5f9ee1631c58a2a77040dfda2b53d3db79d88.png)
+
+```text
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/9420fd45a58f6b5c7e2207f22fb7d3a0e338388677d858b2e4aaccceae24086f.png)
+
+```text
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+
+Neuza Alexandra, [2026.12.06 20:56]
+muito bom
+
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+```
+
