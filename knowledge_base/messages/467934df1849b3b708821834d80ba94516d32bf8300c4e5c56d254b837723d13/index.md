@@ -446,3 +446,75 @@ Anna, [2026.12.08 13:45]
 [ Foto ]
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7805873d8b1eea30ace16c8450f3cacae4d15c6385db30a60567a81e8de5a053.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/093142668f156184ca2cd23d44d7723f78e5360f0f55dfdc079fc57b39869049.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/2ab132b70a60f168ad27ea77e478e158d23aa629c89eb191be51189c8820b293.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
