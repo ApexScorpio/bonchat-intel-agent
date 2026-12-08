@@ -1252,3 +1252,75 @@ TIMI, [2026.12.08 13:33]
 [ Foto ]
 ```
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/a5c118dc4db3a3532a9dc6b4e039a86f81adf9966aefffd05e13d052933cd2aa.png)
+
+```text
+Costa, [2026.12.08 13:31]
+[ Foto ]
+
+Costa, [2026.12.08 13:31]
+Theodore eu também acertei
+
+TIMI, [2026.12.08 13:32]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:32]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/ded48da6d1a2d78774b7e8970173ddf648063fd3b7f8a71e011831da5c033fda.png)
+
+```text
+Pedro Esteves, [2026.12.08 13:29]
+boa tarde
+
+Costa, [2026.12.08 13:31]
+[ Foto ]
+
+Costa, [2026.12.08 13:31]
+Theodore eu também acertei
+
+TIMI, [2026.12.08 13:32]
+[ Vídeo ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/8d94eb59f5b18fad0f299409c57e4158af53155059d3845ecda0474a202f15e3.png)
+
+```text
+Dina Costa, [2026.12.08 13:27]
+[ Foto ]
+
+Dina Costa, [2026.12.08 13:27]
+Agradeço ao meu gestor Theodore e Timi  pelo recompensa de 10 USDT.
+
+Pedro Esteves, [2026.12.08 13:29]
+boa tarde
+
+Costa, [2026.12.08 13:31]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/800240e0363f219280bba971c9325f2f0db1f222fe5839ebed60e33d8d9eca65.png)
+
+```text
+Dina Costa, [2026.12.08 13:27]
+[ Foto ]
+
+Dina Costa, [2026.12.08 13:27]
+Agradeço ao meu gestor Theodore e Timi  pelo recompensa de 10 USDT.
+
+Pedro Esteves, [2026.12.08 13:29]
+boa tarde
+
+Costa, [2026.12.08 13:31]
+[ Foto ]
+```
+

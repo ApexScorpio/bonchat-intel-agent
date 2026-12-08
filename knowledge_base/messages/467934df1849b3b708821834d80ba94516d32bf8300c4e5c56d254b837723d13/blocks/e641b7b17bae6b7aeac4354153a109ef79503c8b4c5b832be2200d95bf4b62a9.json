@@ -1,0 +1,48 @@
+{
+  "raw_text": "Pedro Esteves, [2026.12.08 13:29]\r\nboa tarde\r\n\r\nCosta, [2026.12.08 13:31]\r\n[ Foto ]\r\n\r\nCosta, [2026.12.08 13:31]\r\nTheodore eu também acertei\r\n\r\nTIMI, [2026.12.08 13:32]\r\n[ Vídeo ]",
+  "raw_sha256": "8f23ddeb6679c40e7fbb4f11c8fc4056a8ab3f134e9f3c67f060b297e53adbbb",
+  "native_headers": [
+    {
+      "author": "Pedro Esteves",
+      "date": "2026-12-08",
+      "time": "13:29",
+      "offset": 0
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-08",
+      "time": "13:31",
+      "offset": 48
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-08",
+      "time": "13:31",
+      "offset": 87
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-08",
+      "time": "13:32",
+      "offset": 144
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    224
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-08T14:19:47.080556",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.152983499923721,
+  "clipboard_owner_pid": 36200,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "de693edbbcedba0a728d67cfe42d0f7dc4717971243be317faf7596f4ebf5207",
+  "block_id": "e641b7b17bae6b7aeac4354153a109ef79503c8b4c5b832be2200d95bf4b62a9",
+  "original_sha256": "ded48da6d1a2d78774b7e8970173ddf648063fd3b7f8a71e011831da5c033fda",
+  "context_image": "knowledge_base/assets/originals/ded48da6d1a2d78774b7e8970173ddf648063fd3b7f8a71e011831da5c033fda.png",
+  "context_image_kind": "conversation_screenshot"
+}
