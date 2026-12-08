@@ -2075,3 +2075,138 @@ Sílvia Diogo, [2026.12.07 21:58]
 Eu mais uma vez não tive sorte 😔😔 saiu-me 0,44€...fica para a próxima 🙏🙏🙏
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/7ca556b80ac364cc531ddc1d765e81f5f6f73afc831136eea4cbf1c8340c6daa.png)
+
+```text
+isaias, [2026.12.07 21:56]
+bela reunião
+
+Daisy, [2026.12.07 21:56]
+Obrigada Theodore pela reunião
+
+Erico_Filho, [2026.12.07 21:56]
+Boa noite
+
+nuñez, [2026.12.07 21:56]
+muito Obrigada Theodore.
+
+Sandra sousa, [2026.12.07 21:56]
+boa noite todos
+
+Landim, [2026.12.07 21:56]
+Boa noite
+
+carlos bastos, [2026.12.07 21:57]
+boa noite
+
+Joana, [2026.12.07 21:57]
+obrigada Theodore 🙏
+
+Nuno Rebelo, [2026.12.07 21:57]
+parabéns aos vencedores da terminação
+
+Xiomara, [2026.12.07 21:57]
+obrigada 🙏
+
+Dora, [2026.12.07 21:57]
+lquero agradecer a minha amiga claudilene grande  agente pelo o apoio tem-me ajudado muito gratidao
+
+Xinha, [2026.12.07 21:57]
+obrigado
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/55b8e6a7a2bc0abe047660f07cea15bd5067d54bfd32303f1435e4ea284e073c.png)
+
+```text
+Pedro Valente, [2026.12.07 21:56]
+[ Foto ]
+
+Nazar, [2026.12.07 21:56]
+Muchas gracias, Theodore
+
+isaias, [2026.12.07 21:56]
+bela reunião
+
+Daisy, [2026.12.07 21:56]
+Obrigada Theodore pela reunião
+
+Erico_Filho, [2026.12.07 21:56]
+Boa noite
+
+nuñez, [2026.12.07 21:56]
+muito Obrigada Theodore.
+
+Sandra sousa, [2026.12.07 21:56]
+boa noite todos
+
+Landim, [2026.12.07 21:56]
+Boa noite
+
+carlos bastos, [2026.12.07 21:57]
+boa noite
+
+Joana, [2026.12.07 21:57]
+obrigada Theodore 🙏
+
+Nuno Rebelo, [2026.12.07 21:57]
+parabéns aos vencedores da terminação
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/285f96cd8555a9e19210473ce6a3d061671ff06c59df835dc10bbde7ef05d779.png)
+
+```text
+Pedro Valente, [2026.12.07 21:56]
+[ Foto ]
+
+Nazar, [2026.12.07 21:56]
+Muchas gracias, Theodore
+
+isaias, [2026.12.07 21:56]
+bela reunião
+
+Daisy, [2026.12.07 21:56]
+Obrigada Theodore pela reunião
+
+Erico_Filho, [2026.12.07 21:56]
+Boa noite
+
+nuñez, [2026.12.07 21:56]
+muito Obrigada Theodore.
+
+Sandra sousa, [2026.12.07 21:56]
+boa noite todos
+
+Landim, [2026.12.07 21:56]
+Boa noite
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/6ea985e0615f19f6ce42896390bef87839413a715fb416d43c45d5927e3334f1.png)
+
+```text
+Moura, [2026.12.07 21:56]
+[ Foto ]
+
+Pedro Valente, [2026.12.07 21:56]
+[ Foto ]
+
+Nazar, [2026.12.07 21:56]
+Muchas gracias, Theodore
+
+isaias, [2026.12.07 21:56]
+bela reunião
+
+Daisy, [2026.12.07 21:56]
+Obrigada Theodore pela reunião
+
+Erico_Filho, [2026.12.07 21:56]
+Boa noite
+```
+
