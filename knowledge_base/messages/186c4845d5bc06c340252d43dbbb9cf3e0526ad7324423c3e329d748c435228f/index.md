@@ -3099,3 +3099,92 @@ Theodore, [2026.12.06 20:59]
 [ Foto ]
 ```
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/13db1bbde88ff9e6248340a81f7863d4b95646ffb859025b606ec6bb894c27a8.png)
+
+```text
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/2732d7bcfe313601f0c89b13f867e345f4967f024973fb42090bea9c4b18df49.png)
+
+```text
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+
+Sónia Santos, [2026.12.06 20:58]
+dar o nosso melhor
+
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/7b2308b0a7035d6fe59abdef10afe471d952edd982e861b28e32f255b3926b05.png)
+
+```text
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+```
+
