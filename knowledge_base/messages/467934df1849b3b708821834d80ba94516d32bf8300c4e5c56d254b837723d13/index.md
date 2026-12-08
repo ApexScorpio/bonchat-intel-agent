@@ -2168,3 +2168,54 @@ LLkk, [2026.12.08 13:17]
 [ Foto ]
 ```
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/e5df222ee42fe57970ff1ccc57b59fbd50037e716f5624b787ce32258e5dc34c.png)
+
+```text
+carlos, [2026.12.08 13:16]
+[ Arquivo : IMG_3603.PNG ]
+
+Esteves, [2026.12.08 13:16]
+parabéns a quem conseguiu
+
+Irene, [2026.12.08 13:16]
+Bom dia à todos
+
+Azorianguy, [2026.12.08 13:16]
+esgotado
+
+Angela Sousa, [2026.12.08 13:16]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/576f09feea48c2b290bf6b9cbbffe35f98654c52e2ff9e626aa3c6904b7e7c00.png)
+
+```text
+Dina Costa, [2026.12.08 13:16]
+[ Foto ]
+
+Alicia, [2026.12.08 13:16]
+Obrigada
+
+Cristian, [2026.12.08 13:16]
+esgotou muito rápido!
+
+carlos, [2026.12.08 13:16]
+[ Arquivo : IMG_3603.PNG ]
+
+Esteves, [2026.12.08 13:16]
+parabéns a quem conseguiu
+
+Irene, [2026.12.08 13:16]
+Bom dia à todos
+
+Azorianguy, [2026.12.08 13:16]
+esgotado
+
+Angela Sousa, [2026.12.08 13:16]
+[ Foto ]
+```
+
