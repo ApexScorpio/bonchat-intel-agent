@@ -485,3 +485,90 @@ Rhayssa, [2026.12.07 20:07]
 [ Vídeo ]
 ```
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/9bb913b099b2f38d7b53845cedbbdf63e6e6b69164c4621e13594192341b8f98.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/479e9b886eba3e81176ac66939554402866fbba290512d80bb8a014c8f87b438.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/4242c0e07e7d65ee3da8ae3ca57087310eacc1bbd5add572f676793f4ba60be8.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/5de392ac174b224b2c96058dcbfcad5710063e9a7d5986abfbc6c0c2e6fa9522.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/fc39dac08d77e2024270b5ce1f2f9d8437def6f0d6701518e945c9f3cc393c40.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/1ce66cafd460cea8aea26809c06946fe24684a752d7b2803b167a8082655ff63.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
