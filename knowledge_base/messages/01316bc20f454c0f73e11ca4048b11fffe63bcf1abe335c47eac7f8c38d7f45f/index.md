@@ -5077,3 +5077,151 @@ Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
 Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/312b5abc8313284ad33e421176d7a871c89d374d3004a020fbd24c3ea0d2cd1f.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/6779ae182d16b421faff56c8b376fe5ac75a703782c841c168da47e7d50a89c7.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/6e547c442c36a1de75d9444a902a79dfb5c47a0a49712d74705d291c1484c8a8.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/7983fecc0f572b5c9a7a273f6a385e803caea1aec40876c1ba851dfee388e767.png)
+
+```text
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/a4df5db9d4f321ce648c8bedfcc992b3a069dc904931be90d4613f762425ac8a.png)
+
+```text
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/ef964c5157e2d634876878ae8132c1129af2e12cfc6bc043e14166d7392fac13.png)
+
+```text
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+```
+
