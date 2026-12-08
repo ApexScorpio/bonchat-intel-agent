@@ -1433,3 +1433,102 @@ Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
 Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/936939c068ccc70a03a66e48eca283487efebaee0d529461a455263ed5e8f026.png)
+
+```text
+Irene, [2026.12.08 13:25]
+Ok
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/5b4f938c8a180a3d112cb4d525ec60fb0b65046269aa9f1001062bcb1db020be.png)
+
+```text
+Idalina, [2026.12.08 13:25]
+Olá a todos sou a Idalina e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa
+
+Nível de entrada do novo membro 1300 USDT T4
+Comissão de recrutamento obtida desta vez 195 USDT
+Bónus de convite de 50 porcento 97.5 USDT
+Rendimento acumulado 292.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+
+Irene, [2026.12.08 13:25]
+Ok
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/a66e323f1294e1072e48b7eabe3b544f1faf2d0cdeedae33dc0f8f7ad5fd7076.png)
+
+```text
+Idalina, [2026.12.08 13:25]
+[ Foto ]
+
+Idalina, [2026.12.08 13:25]
+Olá a todos sou a Idalina e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa
+
+Nível de entrada do novo membro 1300 USDT T4
+Comissão de recrutamento obtida desta vez 195 USDT
+Bónus de convite de 50 porcento 97.5 USDT
+Rendimento acumulado 292.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+
+Irene, [2026.12.08 13:25]
+Ok
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/0219714eccdca217a7259f99378eae61a6c48fdc045e388d580769d4c0f5f7d8.png)
+
+```text
+Eunice, [2026.12.08 13:25]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Idalina, [2026.12.08 13:25]
+[ Foto ]
+
+Idalina, [2026.12.08 13:25]
+Olá a todos sou a Idalina e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa
+
+Nível de entrada do novo membro 1300 USDT T4
+Comissão de recrutamento obtida desta vez 195 USDT
+Bónus de convite de 50 porcento 97.5 USDT
+Rendimento acumulado 292.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+
+Irene, [2026.12.08 13:25]
+Ok
+```
+
