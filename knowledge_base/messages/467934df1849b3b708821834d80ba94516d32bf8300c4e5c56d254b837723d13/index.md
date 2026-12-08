@@ -163,3 +163,57 @@ Infante, [2026.12.08 13:48]
 Parceiros aproveitem esta fantástica promoção para obterem mais rendimentos convidando os vossos amigo e familiares a aderir à Timi
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/358a107c0fcef49c59627fc4b37d3c8abf9edec6ff5da1e06042e45785fdc6f5.png)
+
+```text
+Anna, [2026.12.08 13:46]
+Convidei o colega para experimentar o equipamento T4 e depois da experiência ele quis logo juntar-se à TIMI como parceiro oficial da TIMI para ganhar rendimento na TIMI por isso ajudei o meu amigo a comprar o equipamento T4 com sucesso.
+
+Infante, [2026.12.08 13:48]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/49826b700234f232d15820188adbd35dbf43aa9e05e973666b57f9df0b85246b.png)
+
+```text
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:46]
+Convidei o colega para experimentar o equipamento T4 e depois da experiência ele quis logo juntar-se à TIMI como parceiro oficial da TIMI para ganhar rendimento na TIMI por isso ajudei o meu amigo a comprar o equipamento T4 com sucesso.
+
+Infante, [2026.12.08 13:48]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/31bba4f2af61590e23a7f8c96da5c3065aa52483bcee3a1c8d745c3750fbbba2.png)
+
+```text
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:46]
+Convidei o colega para experimentar o equipamento T4 e depois da experiência ele quis logo juntar-se à TIMI como parceiro oficial da TIMI para ganhar rendimento na TIMI por isso ajudei o meu amigo a comprar o equipamento T4 com sucesso.
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/77c51d1648a13e7f4eef2486157c5159b3d6479c8480ec8350ff1b319c860ad3.png)
+
+```text
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+```
+
