@@ -3232,3 +3232,135 @@ Samuel, [2026.12.07 13:30]
 [ Foto ]
 ```
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/3ba2a65342bd9d3a7a8cd4e90259698c2468c5a24f088f244e3665b3a1f7edc8.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/44c1b8c32b940868b57bcd7c6569aef42990ddc047d236187c7653b092c8ae65.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/1ed239ae6c5daadc40bcaa3784b070a15c3fab70207bc17c566a90e39c21fc09.png)
+
+```text
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/b3397793abd5bc758bdc935ea7393becb0c901485e8ecf5c9e45eb3f3c064173.png)
+
+```text
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/ecb4ace9f1e09d0964f2e9e04ff8a82812061edb200981eb6294f577d5e907b4.png)
+
+```text
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+```
+
