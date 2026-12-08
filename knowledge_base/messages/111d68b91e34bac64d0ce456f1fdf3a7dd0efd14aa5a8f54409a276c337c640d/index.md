@@ -417,3 +417,122 @@ D. Reis, [2026.12.07 20:56]
 Tudo a postos 👍👍
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0fd659306ec521f89216791b89d2d6f3a4489e3724a3899259d33443714cf0de.png)
+
+```text
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/37fbdbdb8cf4bd77c9f2c78548fa1bfbe72643975a49ebb1198e599cfcb3c7c0.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/903af4e04d04ced3581d8cb1e2c35851d0f3c5d7a824663f2a11dda873f8b0bd.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/bc55e61b507e98f5c6dd3d7d0290304024f85f22024b6bea39d34a98d693baf8.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/c2d08e3ebbb3bab0129c8812e785088558adb894af942ba5e64d9b0c63a7cbf3.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/a0084601ac9a1863fda7b686debfaf2b79670abef27409dbdb825edf7694aa9c.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
