@@ -2004,3 +2004,105 @@ Moura, [2026.12.07 15:41]
 [ Foto ]
 ```
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/c552804179f50ef87893f4c87e77ec9837f5bfae562eb2f73560582ecda63f8c.png)
+
+```text
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/5e418e33683534a39bcef06740e7531836c92257b39813e4d43876505b414694.png)
+
+```text
+JE Castanheira, [2026.12.07 15:26]
+Formação com os L1 da equipa
+
+Moura, [2026.12.07 15:41]
+[ Arquivo : VID-20261206-WA0008.mp4 ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/9f76a3b14a851881b06192a1ac8281961a91de8050654961f40c8afd3f796705.png)
+
+```text
+Moura, [2026.12.07 15:41]
+[ Arquivo : VID-20261206-WA0008.mp4 ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/3245af2249c0d1288b7c9b5d09a379ac55413434a92098058d741ae1e71a7452.png)
+
+```text
+Moura, [2026.12.07 15:41]
+[ Arquivo : VID-20261206-WA0008.mp4 ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/4f5385f25fc72ce98794df6ae8391a7c28ced00db79a621965b7193136f4cd86.png)
+
+```text
+JE Castanheira, [2026.12.07 15:26]
+[ Arquivo : VID-20261205-WA0005.mp4 ]
+
+JE Castanheira, [2026.12.07 15:26]
+Formação com os L1 da equipa
+
+Moura, [2026.12.07 15:41]
+[ Arquivo : VID-20261206-WA0008.mp4 ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/ff59a771cc4add525c7dfbe4c4b8288b69f4b3992299db08a35f7912b1469cd6.png)
+
+```text
+Rhayssa, [2026.12.07 15:21]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 15:24]
+Formação partilhada com colegas da equipa Praia da Rocha: Rui, Rhayssa, Jociel, Osvaldo, Paulo Bica, Preciosa e Fábio
+
+JE Castanheira, [2026.12.07 15:26]
+[ Arquivo : VID-20261205-WA0005.mp4 ]
+
+JE Castanheira, [2026.12.07 15:26]
+Formação com os L1 da equipa
+
+Moura, [2026.12.07 15:41]
+[ Arquivo : VID-20261206-WA0008.mp4 ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
