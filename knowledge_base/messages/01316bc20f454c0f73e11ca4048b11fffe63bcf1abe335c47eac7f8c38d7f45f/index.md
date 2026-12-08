@@ -4923,3 +4923,157 @@ TIMI, [2026.12.07 14:38]
 Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
 ```
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/9dbd36f4f6ac34c385f285902063fbb1338a7231bb6d3968cd9759f28f621ac6.png)
+
+```text
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.07 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:33]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+
+Moisés, [2026.12.07 14:37]
+boa tarde meu amigo
+
+TIMI, [2026.12.07 14:38]
+[ Vídeo ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/f02bcbe518d32ed50c9c19983c5c9039749bad4d574b18d9267d6a175e8fb132.png)
+
+```text
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.07 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:33]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/a8ff7ca21b5e86277969e2b89628b122062ee677108bb53aa03973dace8a4361.png)
+
+```text
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.07 14:33]
+[ Vídeo ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/303217fd2b842899e702db4709f1874bf9e3efe06db67b04f1602664ccd71bac.png)
+
+```text
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/bb4226d48ca32d077b82658f62796fb9fa840850ea77a35f6602b64fb27f925e.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
