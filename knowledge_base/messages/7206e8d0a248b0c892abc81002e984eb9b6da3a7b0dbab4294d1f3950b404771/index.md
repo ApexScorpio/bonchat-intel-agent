@@ -325,3 +325,135 @@ Aline, [2026.12.07 16:54]
 [ Foto ]
 ```
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/54e70db124bcf4f4552acdf7800f980d6f920c98e1ece9d89b28f51fc6c4c00a.png)
+
+```text
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rosamila, [2026.12.07 16:49]
+inflamação transmitida
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/015d03394bee157a722d4d3d4eb46bae95ddb7aa7870c0be1c292d704d4e60aa.png)
+
+```text
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/98c4c6a0788cefe5166c01a8c390f2fc648c1bef641a6e0be3f251f97d16a6e2.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/f887af5993216e784c5f7d352dc8f0a3e978557b696ba2dbcca6209e4db1649d.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/6d054b12eb044c46a6579547fdc34074cf6cefb33d3a3ab1e5bd77637280cd2a.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/c825c11877b83d89cd78a1e14c3f7707206ecb070596afaa6115e55c0d446c8b.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
