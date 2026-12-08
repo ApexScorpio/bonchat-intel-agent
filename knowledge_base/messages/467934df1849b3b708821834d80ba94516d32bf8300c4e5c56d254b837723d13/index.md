@@ -2387,3 +2387,60 @@ Rendimento acumulado 1187.5 USDT.
 Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
 ```
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/c8a9757e972a9c4ed6beb34ab1781e1764d80ceada6b56cf122cf4ffa99c1746.png)
+
+```text
+José, [2026.12.08 13:15]
+[ Foto ]
+
+Mary, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/93ab01f73b73c28a0b059c8ad909f64ac1dfccfd27afb4e2a25c4cbc48d6a506.png)
+
+```text
+José, [2026.12.08 13:15]
+[ Foto ]
+
+Mary, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/f7337e4ea191ad96267583583e7171eaa1e22c321f0569c38b32519c7b808a01.png)
+
+```text
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+
+Diana, [2026.12.08 13:15]
+Obrigada
+
+José, [2026.12.08 13:15]
+[ Foto ]
+
+Mary, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/98bf4728565595341a998f2b48f86e337a59c618f14fb498185ac876a1a75635.png)
+
+```text
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+
+Diana, [2026.12.08 13:15]
+Obrigada
+
+José, [2026.12.08 13:15]
+[ Foto ]
+```
+

@@ -1,0 +1,36 @@
+{
+  "raw_text": "José, [2026.12.08 13:15]\r\n[ Foto ]\r\n\r\nMary, [2026.12.08 13:15]\r\n[ Foto ]",
+  "raw_sha256": "e28cfc12070368d0917514fee64d961ba6560ef46eb8c3cbe090a09ed09b1370",
+  "native_headers": [
+    {
+      "author": "José",
+      "date": "2026-12-08",
+      "time": "13:15",
+      "offset": 0
+    },
+    {
+      "author": "Mary",
+      "date": "2026-12-08",
+      "time": "13:15",
+      "offset": 38
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    504,
+    576
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-08T14:40:51.518281",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.194728499976918,
+  "clipboard_owner_pid": 36200,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "fbcb2b747d894f48c73e1ec8811ef321cac09d74edec867e36740cdd7549f0dc",
+  "block_id": "9777962d965f479debeb407f93ee351557f968b6a48fdbd259a0ff008c3af97a",
+  "original_sha256": "93ab01f73b73c28a0b059c8ad909f64ac1dfccfd27afb4e2a25c4cbc48d6a506",
+  "context_image": "knowledge_base/assets/originals/93ab01f73b73c28a0b059c8ad909f64ac1dfccfd27afb4e2a25c4cbc48d6a506.png",
+  "context_image_kind": "conversation_screenshot"
+}
