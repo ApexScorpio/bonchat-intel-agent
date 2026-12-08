@@ -1310,3 +1310,87 @@ Osvaldo Neto, [2026.12.07 18:57]
 [ Foto ]
 ```
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/2de633984972d761ce95645e4df3d669d9ff43e623ca76cde7c7772d0759a7ca.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/5457fc76020b977caeb152da37e318c808b9ce01caf06667fbf75c40cb5a97d2.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/39af25fcaed321f380e332d863b44f03f45d9e9f418d332b668ef1363ac0e58d.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/cf370ddfd9faed7dd761a9e351b074830b4a2cc766fd3c3a21c83ee7272e95d3.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/986434a46f7ce0491d9f34a7f183d91340428ee684dab6306d21042b64770eb8.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/60e3a81c3b5d61de8afdd6cc14161085bfd20ef247bccf9f3721a5aed3b2e98b.png)
+
+```text
+Neuza Alexandra, [2026.12.07 18:57]
+ja avisei theodore 🥰
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
