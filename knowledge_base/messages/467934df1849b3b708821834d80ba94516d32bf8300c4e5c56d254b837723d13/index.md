@@ -2531,3 +2531,105 @@ Placido, [2026.12.08 13:15]
 certamente estarei:)
 ```
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/1058d699b547b19887752fae66307c29668560e78955e24ed3ce4a82604f6cd0.png)
+
+```text
+ekira, [2026.12.08 13:15]
+[ Foto ]
+
+maria Lourenço, [2026.12.08 13:15]
+Obrigada
+
+Diana Barbosa, [2026.12.08 13:15]
+obrigada!
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/9d4c3762fe169905ea86402ba7b9b6727b6d7d5231230fe031c73c7dfe0af421.png)
+
+```text
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+
+Graciano, [2026.12.08 13:15]
+Esgotou tão rápido hoje
+
+ekira, [2026.12.08 13:15]
+[ Foto ]
+
+maria Lourenço, [2026.12.08 13:15]
+Obrigada
+
+Diana Barbosa, [2026.12.08 13:15]
+obrigada!
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/5bd5910a9785dce9edc248e0ef86cd059cdc4205f1e71a037ba328b9c1747db7.png)
+
+```text
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+
+Graciano, [2026.12.08 13:15]
+Esgotou tão rápido hoje
+
+ekira, [2026.12.08 13:15]
+[ Foto ]
+
+maria Lourenço, [2026.12.08 13:15]
+Obrigada
+
+Diana Barbosa, [2026.12.08 13:15]
+obrigada!
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/784c99d837be2f063a9e1e0a146037cd09c04603c609bd1082d4614a81921299.png)
+
+```text
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+
+Graciano, [2026.12.08 13:15]
+Esgotou tão rápido hoje
+
+ekira, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/2f1877b9f72724120026a28d932426a91bc4d2ce1048b3a5ddfdc934009a771b.png)
+
+```text
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+```
+
