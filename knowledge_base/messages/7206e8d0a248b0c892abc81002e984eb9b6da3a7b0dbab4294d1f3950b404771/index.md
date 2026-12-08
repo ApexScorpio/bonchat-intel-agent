@@ -4437,3 +4437,96 @@ Fernando, [2026.12.06 20:36]
 Negativo.
 ```
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/14e51b0da744cfeb53607ea28a568e760e5a2caa8b954c49c193f70c990be3be.png)
+
+```text
+Bica, [2026.12.06 20:35]
+Eu faço imensos contactos e aproveito cada opurtunidade quando encontro alguém para falar da timi.
+
+CordeiroElizeu, [2026.12.06 20:35]
+acompanhando todos os dias para obter resultados satisfatório
+
+Theodore, [2026.12.06 20:35]
+Sim, as sessões de formação são uma excelente solução.
+
+heliodoro, [2026.12.06 20:36]
+emprestar o valor para começar
+
+D. Reis, [2026.12.06 20:36]
+Motivamos a equipa com casos reais de bons ganhos, e exemplos de evolução de outros membros da equipa
+
+Rodrigo Carvalho, [2026.12.06 20:36]
+Faço sempre acompanhamentos entro em contato com alguns colaboradores, mas sempre deixo claro que estamos juntos e podem vir a ter comigo qualquer dúvida, ajuda ou apoio 🤝🏻
+
+Marcia, [2026.12.06 20:36]
+sempre estou falando dos meus ganhos  que ja me ajudam a ajudar alguem sem o capital
+
+Alis, [2026.12.06 20:36]
+Formação constante e acompanhamento aos parceiros
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/721b18f9f9b6803f1745f883d7e53bcd21fb4f8d1abb8ac76af23c292f49cd65.png)
+
+```text
+Santiago, [2026.12.06 20:35]
+Acompanhamento diário de toda a informação atual e vigor na empresa.
+
+Paulo Ramalho, [2026.12.06 20:35]
+tento perceber,  o tempo que tem ,as suas dúvidas e e ajuda los
+
+Theodore, [2026.12.06 20:35]
+O foco principal é a discussão. Se não souberem, prestem atenção ao que os outros enviam. Se for tudo "OK" ou "boa noite", as informações úteis vão acabar por ser encobertas.
+
+Lilia, [2026.12.06 20:35]
+Fazer apresentação
+
+Nuno Rebelo, [2026.12.06 20:35]
+😳
+
+Bica, [2026.12.06 20:35]
+Eu faço imensos contactos e aproveito cada opurtunidade quando encontro alguém para falar da timi.
+
+CordeiroElizeu, [2026.12.06 20:35]
+acompanhando todos os dias para obter resultados satisfatório
+
+Theodore, [2026.12.06 20:35]
+Sim, as sessões de formação são uma excelente solução.
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/5906663946248c1225c6d229d15d521045f8cc4f9762aa847482c7f4548ef4e0.png)
+
+```text
+Naryman, [2026.12.06 20:35]
+Ajudar a equipa é fazer apresentação do TIMI
+
+Miguel, [2026.12.06 20:35]
+Por vezes acabo por fazer empréstimos para ajudar os l1 ou l2 a desenvolverem-se
+
+Andrei Marjineanu, [2026.12.06 20:35]
+procurar novos membros
+
+Mónica Pinheiro, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Nuno Rebelo, [2026.12.06 20:35]
+estar constantemente a apoiar os membros que colocamos
+
+Santiago, [2026.12.06 20:35]
+Acompanhamento diário de toda a informação atual e vigor na empresa.
+
+Paulo Ramalho, [2026.12.06 20:35]
+tento perceber,  o tempo que tem ,as suas dúvidas e e ajuda los
+
+Theodore, [2026.12.06 20:35]
+O foco principal é a discussão. Se não souberem, prestem atenção ao que os outros enviam. Se for tudo "OK" ou "boa noite", as informações úteis vão acabar por ser encobertas.
+
+Lilia, [2026.12.06 20:35]
+Fazer apresentação
+```
+
