@@ -475,3 +475,104 @@ Aline, [2026.12.08 10:59]
 [ Foto ]
 ```
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/73018aa34bcc7484cf5b37582e02a9d96b46c58c8732b18760f5b894154e0a7d.png)
+
+```text
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/3158635111775243d63ce84e12f95df59d8703db671c444e2ab6c0e304a3ce3d.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/0cb396bacf7a1217a87c22dff4b73cd79aac1bad0423f29de1cd67e71d447d53.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/e304c70e8222ef8707688f58189b86e6366c8a57955f38dfe7bd4e6b9057c939.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+```
+
