@@ -794,3 +794,90 @@ Neves, [2026.12.07 20:32]
 [ Foto ]
 ```
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/f0187b068ff9cd7621e328df7da3e6f2ca54daec13722b13cc4b1e0e93747e80.png)
+
+```text
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+
+Rosangela, [2026.12.07 20:31]
+Equipe alexey
+
+gomes, [2026.12.07 20:31]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/10027370742d203d90657ad703fea856767f09abd129b782924bc7a41b0dc8ef.png)
+
+```text
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+
+Rosangela, [2026.12.07 20:31]
+Equipe alexey
+
+gomes, [2026.12.07 20:31]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/3fcced736d8e5a9427c1aa4e653143864080e0ec6cc664250348c416d5607b1a.png)
+
+```text
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+
+Rosangela, [2026.12.07 20:31]
+Equipe alexey
+
+gomes, [2026.12.07 20:31]
+[ Foto ]
+```
+
