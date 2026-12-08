@@ -474,3 +474,139 @@ TIMI, [2026.12.07 22:24]
 [ Foto ]
 ```
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/880168d988077ecc418542dacc128d415334a65931eaa5ba0fa20e425c140730.png)
+
+```text
+TIMI, [2026.12.07 16:57]
+🎉🎉🎉Parabéns à parceira Mónica por ter trocado 200 pontos por um purificador de ar! Este não é apenas um presente prático, mas também um reconhecimento da participação ativa.
+
+A TIMI oferece a todos uma grande variedade de presentes para troca por pontos. Esperamos que todos participem ativamente, persistam na acumulação e aproveitem ao máximo cada ponto, transformando a acumulação diária em conquistas concretas!
+
+TIMI, [2026.12.07 19:42]
+[ Vídeo ]
+
+TIMI, [2026.12.07 19:42]
+🌍 TIMI Brasil | Confiança, apoio e crescimento conjunto!
+
+Cada etapa de crescimento não dispensa a perseverança e o apoio da equipa. De Brasília para um mercado cada vez mais amplo, a TIMI Brasil está a crescer continuamente.
+
+Agradecemos a confiança e o empenho de cada parceiro, bem como o acompanhamento, a orientação e o apoio constantes da equipa do James Vick. A verdadeira força de uma equipa não se reflete apenas no progresso individual, mas também na ajuda mútua e no crescimento conjunto.
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/5b6aeea0c95f5058384b84f02a26fc0b06f2762060533de3c79132cc20bd6139.png)
+
+```text
+TIMI, [2026.12.07 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 16:57]
+🎉🎉🎉Parabéns à parceira Mónica por ter trocado 200 pontos por um purificador de ar! Este não é apenas um presente prático, mas também um reconhecimento da participação ativa.
+
+A TIMI oferece a todos uma grande variedade de presentes para troca por pontos. Esperamos que todos participem ativamente, persistam na acumulação e aproveitem ao máximo cada ponto, transformando a acumulação diária em conquistas concretas!
+
+TIMI, [2026.12.07 19:42]
+[ Vídeo ]
+
+TIMI, [2026.12.07 19:42]
+🌍 TIMI Brasil | Confiança, apoio e crescimento conjunto!
+
+Cada etapa de crescimento não dispensa a perseverança e o apoio da equipa. De Brasília para um mercado cada vez mais amplo, a TIMI Brasil está a crescer continuamente.
+
+Agradecemos a confiança e o empenho de cada parceiro, bem como o acompanhamento, a orientação e o apoio constantes da equipa do James Vick. A verdadeira força de uma equipa não se reflete apenas no progresso individual, mas também na ajuda mútua e no crescimento conjunto.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/46c11a103054ce5ee18f1bc1f7cde94f5b9207bd07515dc0fecccd04c75433f2.png)
+
+```text
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+TIMI, [2026.12.07 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 16:57]
+🎉🎉🎉Parabéns à parceira Mónica por ter trocado 200 pontos por um purificador de ar! Este não é apenas um presente prático, mas também um reconhecimento da participação ativa.
+
+A TIMI oferece a todos uma grande variedade de presentes para troca por pontos. Esperamos que todos participem ativamente, persistam na acumulação e aproveitem ao máximo cada ponto, transformando a acumulação diária em conquistas concretas!
+
+TIMI, [2026.12.07 19:42]
+[ Vídeo ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/43bc789cd3938ec9d7be3e53765c6f6cc14203bfbce71588e8dc7330659b554d.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+TIMI, [2026.12.07 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 16:57]
+🎉🎉🎉Parabéns à parceira Mónica por ter trocado 200 pontos por um purificador de ar! Este não é apenas um presente prático, mas também um reconhecimento da participação ativa.
+
+A TIMI oferece a todos uma grande variedade de presentes para troca por pontos. Esperamos que todos participem ativamente, persistam na acumulação e aproveitem ao máximo cada ponto, transformando a acumulação diária em conquistas concretas!
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/25753e4257f89eaec8a697fa9ec2f717230dcf0c9e6e071d662658ec07dabcd2.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+TIMI, [2026.12.07 16:56]
+[ Vídeo ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/da6231c397b08cf93621323d1c9852196912c840f48898aa0c23f7b04f343b70.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+```
+
