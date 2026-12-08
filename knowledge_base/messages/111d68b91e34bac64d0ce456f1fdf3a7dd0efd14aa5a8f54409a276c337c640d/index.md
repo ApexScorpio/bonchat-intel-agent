@@ -67,3 +67,45 @@ Bica, [2026.12.07 23:52]
 [ Foto ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/2305f41f256045816f3cb3c1395fc2dcbff009f1746282fc2db8b971492d9f77.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/8d3d0b8959a194cfc179ec93c48ef709d85d75b3061fb32fee3ddc94e813697e.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/453ad327b84426578b1cb993f03afa72ae15593da97e6fd3a637b3f9a52eb123.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+```
+
