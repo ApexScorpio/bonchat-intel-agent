@@ -1,0 +1,42 @@
+{
+  "raw_text": "paka, [2026.12.08 13:35]\r\nOlá\r\n\r\nMaria, [2026.12.08 13:37]\r\n[ Foto ]\r\n\r\nNuno Rebelo, [2026.12.08 13:38]\r\n[ Foto ]",
+  "raw_sha256": "ba5134a94985d6f84f4d961bcc569d67e8aa0604e2b7540313e1fcb715631d9b",
+  "native_headers": [
+    {
+      "author": "paka",
+      "date": "2026-12-08",
+      "time": "13:35",
+      "offset": 0
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-08",
+      "time": "13:37",
+      "offset": 33
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-08",
+      "time": "13:38",
+      "offset": 72
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    532,
+    194
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-08T14:15:40.726002",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.394979599979706,
+  "clipboard_owner_pid": 36200,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "545da427760390a894d6b7f78fe52f10252c6adf75cf71b7b657749c71b2ae12",
+  "block_id": "65896779ababba371d5c9bab0be94584dfe255a4e77c785a41e2e1179a1af177",
+  "original_sha256": "e6597bdb566c9e94396ed13b3c905ecb56bf635427835f25f55211eabfc95fba",
+  "context_image": "knowledge_base/assets/originals/e6597bdb566c9e94396ed13b3c905ecb56bf635427835f25f55211eabfc95fba.png",
+  "context_image_kind": "conversation_screenshot"
+}

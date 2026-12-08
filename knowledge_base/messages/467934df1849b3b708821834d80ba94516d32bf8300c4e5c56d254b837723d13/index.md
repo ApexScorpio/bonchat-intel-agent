@@ -1042,3 +1042,57 @@ Nuno Rebelo, [2026.12.08 13:38]
 [ Foto ]
 ```
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/542c08a479ba13eebb1b5e59a17e576e3a10acfbec0883c1ba54a86da0ecff36.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/12bc885a9f9356529782d6c077b1a1290057b2693e0d6f479d7d8e51a6130bee.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/276b712400b419b9aa30ac8d5a208187788b501839aebfb4a6193ae2eac0b10a.png)
+
+```text
+Maria, [2026.12.08 13:37]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/e6597bdb566c9e94396ed13b3c905ecb56bf635427835f25f55211eabfc95fba.png)
+
+```text
+paka, [2026.12.08 13:35]
+Olá
+
+Maria, [2026.12.08 13:37]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
