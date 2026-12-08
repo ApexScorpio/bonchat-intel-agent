@@ -1611,3 +1611,99 @@ Grazielle Chaves, [2026.12.07 18:52]
 [ Foto ]
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/219a61f6efcd3b0089795bb2379e2e8a5e8c2bc8a1b8beac5119b8dd4263d65f.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Theodore, [2026.12.07 18:48]
+Parece que todos têm boas condições económicas, ao ponto de nem se darem ao trabalho de responder às mensagens. Quem não responder, terá o equipamento suspenso por um dia amanhã.
+
+Theodore, [2026.12.07 18:51]
+Considero que, como parceiros, devemos ter pelo menos respeito mútuo. Eu ajudo-vos a ganhar dinheiro e a desenvolver as vossas equipas, e no fim nem uma resposta consigo obter. Acham que isso é realmente adequado? Ou todos pensam que este trabalho não é importante?
+
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/066e094bfa1a29482ef025e5906d313c14987bb741eb7489c5f79e48c34fa31d.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Theodore, [2026.12.07 18:48]
+Parece que todos têm boas condições económicas, ao ponto de nem se darem ao trabalho de responder às mensagens. Quem não responder, terá o equipamento suspenso por um dia amanhã.
+
+Theodore, [2026.12.07 18:51]
+Considero que, como parceiros, devemos ter pelo menos respeito mútuo. Eu ajudo-vos a ganhar dinheiro e a desenvolver as vossas equipas, e no fim nem uma resposta consigo obter. Acham que isso é realmente adequado? Ou todos pensam que este trabalho não é importante?
+
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/589cd57d01ac1bf51c00358c08443801ee9c0566412761c17be1939017c4676f.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Theodore, [2026.12.07 18:48]
+Parece que todos têm boas condições económicas, ao ponto de nem se darem ao trabalho de responder às mensagens. Quem não responder, terá o equipamento suspenso por um dia amanhã.
+
+Theodore, [2026.12.07 18:51]
+Considero que, como parceiros, devemos ter pelo menos respeito mútuo. Eu ajudo-vos a ganhar dinheiro e a desenvolver as vossas equipas, e no fim nem uma resposta consigo obter. Acham que isso é realmente adequado? Ou todos pensam que este trabalho não é importante?
+
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/fc5a97c5575fee945e06d6fb41239d5fe72a7d1e5abccd6881c4a61e3f691446.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Theodore, [2026.12.07 18:48]
+Parece que todos têm boas condições económicas, ao ponto de nem se darem ao trabalho de responder às mensagens. Quem não responder, terá o equipamento suspenso por um dia amanhã.
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/9c25aa57efedc0e8aaab099865d57e2d76b45a46585beb650bf5c089f6f7ac4e.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/916654955dcdd944b9429d2b9b40ef4a9a20a4ddaa0e6c4652f7c44f0d1d2ca9.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
