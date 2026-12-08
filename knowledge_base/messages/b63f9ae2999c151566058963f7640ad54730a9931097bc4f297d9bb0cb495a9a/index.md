@@ -1890,3 +1890,188 @@ JE Castanheira, [2026.12.07 22:01]
 Obrigado Theodore
 ```
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/f8c8b19fcb2993445809a3772247ec48d17870f453072e74667f273490e9d8f7.png)
+
+```text
+cintia cortes, [2026.12.07 21:59]
+[ Foto ]
+
+Alicia, [2026.12.07 21:59]
+Boa noite obrigada
+
+Sílvia Diogo, [2026.12.07 22:00]
+Obrigada Theodore pela excelente reunião 🙏🙏🙏
+O meu plano para Agente 1 está elaborado falta apenas conseguir.... vou a caminho 🙏🙏🙏
+
+Muniz, [2026.12.07 22:00]
+boa noite
+
+JE Castanheira, [2026.12.07 22:01]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/92167d46959c9743f1aa840064f651b5140f7af0e9354720a58124624f321338.png)
+
+```text
+Sílvia Diogo, [2026.12.07 21:58]
+Eu mais uma vez não tive sorte 😔😔 saiu-me 0,44€...fica para a próxima 🙏🙏🙏
+
+cintia cortes, [2026.12.07 21:59]
+Obrigada theodore ganhei a máquina 😊
+
+cintia cortes, [2026.12.07 21:59]
+[ Foto ]
+
+Alicia, [2026.12.07 21:59]
+Boa noite obrigada
+
+Sílvia Diogo, [2026.12.07 22:00]
+Obrigada Theodore pela excelente reunião 🙏🙏🙏
+O meu plano para Agente 1 está elaborado falta apenas conseguir.... vou a caminho 🙏🙏🙏
+
+Muniz, [2026.12.07 22:00]
+boa noite
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/cd8264fb26ad23a6a012696b9378253480b9bc3b4d76d502f5ffeaf4af233b3b.png)
+
+```text
+Xinha, [2026.12.07 21:57]
+obrigado
+
+Bernardes, [2026.12.07 21:58]
+obrigado
+
+olga pitel, [2026.12.07 21:58]
+Boa noite. Obrigada Theodore
+
+Sílvia Diogo, [2026.12.07 21:58]
+Eu mais uma vez não tive sorte 😔😔 saiu-me 0,44€...fica para a próxima 🙏🙏🙏
+
+cintia cortes, [2026.12.07 21:59]
+Obrigada theodore ganhei a máquina 😊
+
+cintia cortes, [2026.12.07 21:59]
+[ Foto ]
+
+Alicia, [2026.12.07 21:59]
+Boa noite obrigada
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/0e2ae63d959688c20da2b3fcaf4be4a20c070278741f813e7f1bc60d6389d9cd.png)
+
+```text
+Xiomara, [2026.12.07 21:57]
+obrigada 🙏
+
+Dora, [2026.12.07 21:57]
+lquero agradecer a minha amiga claudilene grande  agente pelo o apoio tem-me ajudado muito gratidao
+
+Xinha, [2026.12.07 21:57]
+obrigado
+
+Bernardes, [2026.12.07 21:58]
+obrigado
+
+olga pitel, [2026.12.07 21:58]
+Boa noite. Obrigada Theodore
+
+Sílvia Diogo, [2026.12.07 21:58]
+Eu mais uma vez não tive sorte 😔😔 saiu-me 0,44€...fica para a próxima 🙏🙏🙏
+
+cintia cortes, [2026.12.07 21:59]
+Obrigada theodore ganhei a máquina 😊
+
+cintia cortes, [2026.12.07 21:59]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/1ee69f848a91b204a4684abbe1f9ee1603c5b588a89bcd6a365774b13eb115b6.png)
+
+```text
+carlos bastos, [2026.12.07 21:57]
+boa noite
+
+Joana, [2026.12.07 21:57]
+obrigada Theodore 🙏
+
+Nuno Rebelo, [2026.12.07 21:57]
+parabéns aos vencedores da terminação
+
+Xiomara, [2026.12.07 21:57]
+obrigada 🙏
+
+Dora, [2026.12.07 21:57]
+lquero agradecer a minha amiga claudilene grande  agente pelo o apoio tem-me ajudado muito gratidao
+
+Xinha, [2026.12.07 21:57]
+obrigado
+
+Bernardes, [2026.12.07 21:58]
+obrigado
+
+olga pitel, [2026.12.07 21:58]
+Boa noite. Obrigada Theodore
+
+Sílvia Diogo, [2026.12.07 21:58]
+Eu mais uma vez não tive sorte 😔😔 saiu-me 0,44€...fica para a próxima 🙏🙏🙏
+
+cintia cortes, [2026.12.07 21:59]
+Obrigada theodore ganhei a máquina 😊
+
+cintia cortes, [2026.12.07 21:59]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/255167127823ce45e6de917599316fd6732bd31ad63156ca764b0c0711652ef0.png)
+
+```text
+nuñez, [2026.12.07 21:56]
+muito Obrigada Theodore.
+
+Sandra sousa, [2026.12.07 21:56]
+boa noite todos
+
+Landim, [2026.12.07 21:56]
+Boa noite
+
+carlos bastos, [2026.12.07 21:57]
+boa noite
+
+Joana, [2026.12.07 21:57]
+obrigada Theodore 🙏
+
+Nuno Rebelo, [2026.12.07 21:57]
+parabéns aos vencedores da terminação
+
+Xiomara, [2026.12.07 21:57]
+obrigada 🙏
+
+Dora, [2026.12.07 21:57]
+lquero agradecer a minha amiga claudilene grande  agente pelo o apoio tem-me ajudado muito gratidao
+
+Xinha, [2026.12.07 21:57]
+obrigado
+
+Bernardes, [2026.12.07 21:58]
+obrigado
+
+olga pitel, [2026.12.07 21:58]
+Boa noite. Obrigada Theodore
+
+Sílvia Diogo, [2026.12.07 21:58]
+Eu mais uma vez não tive sorte 😔😔 saiu-me 0,44€...fica para a próxima 🙏🙏🙏
+```
+
