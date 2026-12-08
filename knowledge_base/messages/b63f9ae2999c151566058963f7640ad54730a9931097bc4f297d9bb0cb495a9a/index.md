@@ -5438,3 +5438,101 @@ Laura, [2026.12.07 21:52]
 obrigado
 ```
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/50ec28c81cfb448dd450cea963e1c3905e0713c6a2ed895bf6ce1b3c1e4e48ae.png)
+
+```text
+Mendes, [2026.12.07 21:52]
+boa noite a todos 
+obrigado theodore
+
+Cristina, [2026.12.07 21:52]
+gostei muito obrigado
+
+mariana, [2026.12.07 21:52]
+obrigada Theodore!
+
+lorena, [2026.12.07 21:52]
+boa reunião obrigada
+
+Gênero da Cruz, [2026.12.07 21:52]
+obrigado
+
+Sofia Pinto, [2026.12.07 21:52]
+Boa reunião
+
+Regina Marcelo, [2026.12.07 21:52]
+obrigada
+
+Lena Reis, [2026.12.07 21:52]
+parabéns 🥳🥳
+
+laudylene, [2026.12.07 21:52]
+obrigado theodoro, uma boa noite a todos.
+
+Natalya 🌺, [2026.12.07 21:52]
+Parabéns
+
+nicollas, [2026.12.07 21:52]
+Obrigado
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/2beefbd04c3380e0641e5e79b3c878bb9881e2fbca8c1e99568e071b450e6c60.png)
+
+```text
+Adelino Sousa, [2026.12.07 21:52]
+[ Foto ]
+
+Maria, [2026.12.07 21:52]
+boa noite....
+Obrigada
+
+Mendes, [2026.12.07 21:52]
+boa noite a todos 
+obrigado theodore
+
+Cristina, [2026.12.07 21:52]
+gostei muito obrigado
+
+mariana, [2026.12.07 21:52]
+obrigada Theodore!
+
+lorena, [2026.12.07 21:52]
+boa reunião obrigada
+
+Gênero da Cruz, [2026.12.07 21:52]
+obrigado
+
+Sofia Pinto, [2026.12.07 21:52]
+Boa reunião
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/61688bd48d6705c6ff904f457e08b9175d0ed6693e8c29d6e9b964b5f7029260.png)
+
+```text
+Gênero da Cruz, [2026.12.07 21:52]
+Ganhei 0.39
+
+Adelino Sousa, [2026.12.07 21:52]
+[ Foto ]
+
+Maria, [2026.12.07 21:52]
+boa noite....
+Obrigada
+
+Mendes, [2026.12.07 21:52]
+boa noite a todos 
+obrigado theodore
+
+Cristina, [2026.12.07 21:52]
+gostei muito obrigado
+
+mariana, [2026.12.07 21:52]
+obrigada Theodore!
+```
+
