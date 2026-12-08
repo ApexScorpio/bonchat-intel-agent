@@ -550,3 +550,103 @@ TIMI, [2026.12.07 23:10]
 Que garantias é que a TIMI pode oferecer aos parceiros?
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/e701057032caa72c9c8f49055ec40277c4fe136896fc66b5fa0356308a4fdb4c.png)
+
+```text
+ARL &ALA&JP, [2026.12.07 20:27]
+[ Foto ]
+
+TIMI, [2026.12.07 23:07]
+Alex e Jerusa partilham como, depois de se juntarem à TIMI, definir os seus próprios objetivos de desenvolvimento, expandir ativamente a equipa e, passo a passo, fortalecer a equipa, com as suas experiências e métodos.
+
+Esperamos que todos cliquem no vídeo para ver o conteúdo; acreditamos que vos será certamente muito útil.
+
+TIMI, [2026.12.07 23:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:09]
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.07 23:09]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/b0f98232ea3e936fb816c4a1db47b79947c9f1d5b1e9973b60c324f2c7544add.png)
+
+```text
+ARL &ALA&JP, [2026.12.07 20:27]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.07 20:29]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/b487435ff241815622decab0c8ad3cf67da9f7075e16ca1e978221b75a01d286.png)
+
+```text
+ARL &ALA&JP, [2026.12.07 20:27]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.07 20:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.07 20:29]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/7acf8a85b5bc58e7b00c76503020b7c76919dba523c4d1cd3d607d7aacc7f0a1.png)
+
+```text
+ARL &ALA&JP, [2026.12.07 20:27]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.07 20:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.07 20:29]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/cb27391a4fcc7a44d539c27c42597ddf779c9d3063ddcb769fff2c458bc0a3c3.png)
+
+```text
+ARL &ALA&JP, [2026.12.07 20:27]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.07 20:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.07 20:29]
+🎊🎊Uma agente de nível 3 da TIMI, da região da Lourinhã, organizou uma atividade de intercâmbio presencial da equipa!
+
+Através da comunicação presencial da equipa, da partilha de experiências e do aprofundamento do conhecimento mútuo, reforçamos em conjunto a coesão e a capacidade de colaboração da equipa.
+
+Esperamos que todos os parceiros organizem ativamente reuniões de equipa e ajudem os membros da equipa a desenvolverem-se em conjunto.
+```
+
