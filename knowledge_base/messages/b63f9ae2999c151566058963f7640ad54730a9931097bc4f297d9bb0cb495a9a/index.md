@@ -562,3 +562,93 @@ Ferr.:, [2026.12.07 22:58]
 Firme e forte na TIMI
 ```
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/7414ba81e3eb8a65e777d57dd054782fd88c919a33ebe91fa8b490f87a33e64c.png)
+
+```text
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Diogo maia, [2026.12.07 22:30]
+Obrigado
+
+Marlon, [2026.12.07 22:31]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/48250aee21f732c637c0a23e2dbd516abcf148d65575121b03f6f51b092173b7.png)
+
+```text
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Diogo maia, [2026.12.07 22:30]
+Obrigado
+
+Marlon, [2026.12.07 22:31]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/18bd68101229476d5b50dac99f12e1085126b3ae5a594ef850431b9e9c6f46a3.png)
+
+```text
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Diogo maia, [2026.12.07 22:30]
+Obrigado
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/3469eeb389c92881d7f163c064ea9b43b5cc7a90ba8bc8ea70ebba9315b63398.png)
+
+```text
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/2bebea63609af2250d69acefa9a61d321612e5ac59de7a6cb856e8a1f124152f.png)
+
+```text
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/8f7b22453d8ca3434205ca58363fbccce933de2a95b5fa476ca88d8b7ca1b4dc.png)
+
+```text
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+```
+
