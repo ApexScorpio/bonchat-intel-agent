@@ -4376,3 +4376,240 @@ Jesselainy Quaresma, [2026.12.07 21:53]
 0.3
 ```
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/6dcb3180ea61559eb88b77db3209cc2781665cccd7c744769159050f2c556b6a.png)
+
+```text
+Aliona, [2026.12.07 21:53]
+0.7 obrigada Theodore
+
+PC Cosmetics - Paula Cristina, [2026.12.07 21:53]
+Obrigado Theodore, excelente reunião
+
+Pedro Azevedo, [2026.12.07 21:53]
+obrigada pela reunião
+
+seven, [2026.12.07 21:53]
+ate amanhã a todos
+
+Áriana Stratan, [2026.12.07 21:53]
+Muito obrigada pela formação 👍
+
+Said Ali, [2026.12.07 21:53]
+Obrigada Theodore pela excelente reunião 👌👏👏😊🙋🚴
+
+Gicu, [2026.12.07 21:53]
+obrigado
+
+Cunha, [2026.12.07 21:53]
+Obrigado pelas informações
+
+Armando, [2026.12.07 21:53]
+Zero de resgate para hoje
+
+Elly, [2026.12.07 21:53]
+Obrigada Theodore pela reunião
+
+Marco, [2026.12.07 21:53]
+Obrigado pela reunião
+
+Sílvia Diogo, [2026.12.07 21:53]
+parabéns 🎉
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/9187befefd09a8de45c8509c2e2359ab44f84380d512b9f9636a310fbb89bb07.png)
+
+```text
+Rosangela, [2026.12.07 21:53]
+obrigada pela reunião
+
+Paulo Ramalho, [2026.12.07 21:53]
+Obrigado Thedoro
+
+Claudilene, [2026.12.07 21:53]
+obrigado pela reunião
+
+Aliona, [2026.12.07 21:53]
+0.7 obrigada Theodore
+
+PC Cosmetics - Paula Cristina, [2026.12.07 21:53]
+Obrigado Theodore, excelente reunião
+
+Pedro Azevedo, [2026.12.07 21:53]
+obrigada pela reunião
+
+seven, [2026.12.07 21:53]
+ate amanhã a todos
+
+Áriana Stratan, [2026.12.07 21:53]
+Muito obrigada pela formação 👍
+
+Said Ali, [2026.12.07 21:53]
+Obrigada Theodore pela excelente reunião 👌👏👏😊🙋🚴
+
+Gicu, [2026.12.07 21:53]
+obrigado
+
+Cunha, [2026.12.07 21:53]
+Obrigado pelas informações
+
+Armando, [2026.12.07 21:53]
+Zero de resgate para hoje
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/0e2cf7141fe1ff219234c316d55e3e5f39c05ea734cf46ef5a134d7a03fbfa6a.png)
+
+```text
+Fabiana Valente, [2026.12.07 21:53]
+Resumo – Estratégia de Crescimento na TIMI
+A estratégia da TIMI passa por três etapas principais. Primeiro, é importante aproveitar a campanha experimental de três dias para conhecer melhor o projeto, perceber como funciona, quais são as regras e quais os benefícios.
+Depois, o objetivo é desenvolver o primeiro membro da equipa, partilhando o que aprendemos, ajudando essa pessoa a compreender o funcionamento da TIMI e acompanhando-a nos primeiros passos. A ideia é não ficar apenas por convidar pessoas, mas também saber orientá-las e ajudá-las a crescer.
+Por fim, devemos trabalhar para fazer crescer a equipa e avançar no Plano de Realização de Elite, cumprindo os requisitos necessários para chegar aos níveis de Agente Júnior e Agente Nível 1. Para isso, é importante ter organização, definir objetivos, comunicar bem e apoiar os membros da equipa.
+Em resumo: primeiro conhecer o projeto, depois aprender a aplicá-lo, ajudar o primeiro membro e, a partir daí, construir uma equipa que cresça e permita alcançar os objetivos de rendimento apresentados pela TIMI.
+
+Rosangela, [2026.12.07 21:53]
+obrigada pela reunião
+
+Paulo Ramalho, [2026.12.07 21:53]
+Obrigado Thedoro
+
+Claudilene, [2026.12.07 21:53]
+obrigado pela reunião
+
+Aliona, [2026.12.07 21:53]
+0.7 obrigada Theodore
+
+PC Cosmetics - Paula Cristina, [2026.12.07 21:53]
+Obrigado Theodore, excelente reunião
+
+Pedro Azevedo, [2026.12.07 21:53]
+obrigada pela reunião
+
+seven, [2026.12.07 21:53]
+ate amanhã a todos
+
+Áriana Stratan, [2026.12.07 21:53]
+Muito obrigada pela formação 👍
+
+Said Ali, [2026.12.07 21:53]
+Obrigada Theodore pela excelente reunião 👌👏👏😊🙋🚴
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/6e91f4fb497cd311dbff6f9a475ec8f3f1cceda51dbb63f9afe834ca9a6f4ee4.png)
+
+```text
+Cabrita, [2026.12.07 21:52]
+esgotado
+
+Olinda, [2026.12.07 21:52]
+Obrigada Sr Theodore
+
+Edgar Afonso, [2026.12.07 21:53]
+Obrigado 0,92
+
+Fabiana Valente, [2026.12.07 21:53]
+Resumo – Estratégia de Crescimento na TIMI
+A estratégia da TIMI passa por três etapas principais. Primeiro, é importante aproveitar a campanha experimental de três dias para conhecer melhor o projeto, perceber como funciona, quais são as regras e quais os benefícios.
+Depois, o objetivo é desenvolver o primeiro membro da equipa, partilhando o que aprendemos, ajudando essa pessoa a compreender o funcionamento da TIMI e acompanhando-a nos primeiros passos. A ideia é não ficar apenas por convidar pessoas, mas também saber orientá-las e ajudá-las a crescer.
+Por fim, devemos trabalhar para fazer crescer a equipa e avançar no Plano de Realização de Elite, cumprindo os requisitos necessários para chegar aos níveis de Agente Júnior e Agente Nível 1. Para isso, é importante ter organização, definir objetivos, comunicar bem e apoiar os membros da equipa.
+Em resumo: primeiro conhecer o projeto, depois aprender a aplicá-lo, ajudar o primeiro membro e, a partir daí, construir uma equipa que cresça e permita alcançar os objetivos de rendimento apresentados pela TIMI.
+
+Rosangela, [2026.12.07 21:53]
+obrigada pela reunião
+
+Paulo Ramalho, [2026.12.07 21:53]
+Obrigado Thedoro
+
+Claudilene, [2026.12.07 21:53]
+obrigado pela reunião
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/884c5dca2d2df47ecfbf0380f3ffb6b0cf5a3a537c83adbd667d86a9fcd23a30.png)
+
+```text
+Radu, [2026.12.07 21:52]
+[ Foto ]
+
+Rogéria mendes, [2026.12.07 21:52]
+boa noite 
+Deus abençoe a todos
+
+Antonio Luis, [2026.12.07 21:52]
+Valeu a reunião
+
+Elsa, [2026.12.07 21:52]
+Obrigada Theodoro. Bom descanso
+
+Andrei Marjineanu, [2026.12.07 21:52]
+obrigado
+
+Rui Santos, [2026.12.07 21:52]
+quase saía a maquina do café
+
+Cabrita, [2026.12.07 21:52]
+esgotado
+
+Olinda, [2026.12.07 21:52]
+Obrigada Sr Theodore
+
+Edgar Afonso, [2026.12.07 21:53]
+Obrigado 0,92
+
+Fabiana Valente, [2026.12.07 21:53]
+Resumo – Estratégia de Crescimento na TIMI
+A estratégia da TIMI passa por três etapas principais. Primeiro, é importante aproveitar a campanha experimental de três dias para conhecer melhor o projeto, perceber como funciona, quais são as regras e quais os benefícios.
+Depois, o objetivo é desenvolver o primeiro membro da equipa, partilhando o que aprendemos, ajudando essa pessoa a compreender o funcionamento da TIMI e acompanhando-a nos primeiros passos. A ideia é não ficar apenas por convidar pessoas, mas também saber orientá-las e ajudá-las a crescer.
+Por fim, devemos trabalhar para fazer crescer a equipa e avançar no Plano de Realização de Elite, cumprindo os requisitos necessários para chegar aos níveis de Agente Júnior e Agente Nível 1. Para isso, é importante ter organização, definir objetivos, comunicar bem e apoiar os membros da equipa.
+Em resumo: primeiro conhecer o projeto, depois aprender a aplicá-lo, ajudar o primeiro membro e, a partir daí, construir uma equipa que cresça e permita alcançar os objetivos de rendimento apresentados pela TIMI.
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/19289a74d679333ce3978e89e0a770904316b1ad8ae0e52d25e441f35de3f043.png)
+
+```text
+Radu, [2026.12.07 21:52]
+[ Foto ]
+
+Rogéria mendes, [2026.12.07 21:52]
+boa noite 
+Deus abençoe a todos
+
+Antonio Luis, [2026.12.07 21:52]
+Valeu a reunião
+
+Elsa, [2026.12.07 21:52]
+Obrigada Theodoro. Bom descanso
+
+Andrei Marjineanu, [2026.12.07 21:52]
+obrigado
+
+Rui Santos, [2026.12.07 21:52]
+quase saía a maquina do café
+
+Cabrita, [2026.12.07 21:52]
+esgotado
+
+Olinda, [2026.12.07 21:52]
+Obrigada Sr Theodore
+
+Edgar Afonso, [2026.12.07 21:53]
+Obrigado 0,92
+
+Fabiana Valente, [2026.12.07 21:53]
+Resumo – Estratégia de Crescimento na TIMI
+A estratégia da TIMI passa por três etapas principais. Primeiro, é importante aproveitar a campanha experimental de três dias para conhecer melhor o projeto, perceber como funciona, quais são as regras e quais os benefícios.
+Depois, o objetivo é desenvolver o primeiro membro da equipa, partilhando o que aprendemos, ajudando essa pessoa a compreender o funcionamento da TIMI e acompanhando-a nos primeiros passos. A ideia é não ficar apenas por convidar pessoas, mas também saber orientá-las e ajudá-las a crescer.
+Por fim, devemos trabalhar para fazer crescer a equipa e avançar no Plano de Realização de Elite, cumprindo os requisitos necessários para chegar aos níveis de Agente Júnior e Agente Nível 1. Para isso, é importante ter organização, definir objetivos, comunicar bem e apoiar os membros da equipa.
+Em resumo: primeiro conhecer o projeto, depois aprender a aplicá-lo, ajudar o primeiro membro e, a partir daí, construir uma equipa que cresça e permita alcançar os objetivos de rendimento apresentados pela TIMI.
+```
+
