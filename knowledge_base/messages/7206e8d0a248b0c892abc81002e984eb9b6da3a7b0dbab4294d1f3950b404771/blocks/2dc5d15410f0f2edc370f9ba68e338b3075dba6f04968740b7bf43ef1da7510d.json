@@ -1,0 +1,48 @@
+{
+  "raw_text": "Theodore, [2026.12.06 20:00]\r\nCaros agentes, boa noite a todos!\r\n\r\nRui Santos, [2026.12.06 20:00]\r\n[ Foto ]\r\n\r\nMónica Pinheiro, [2026.12.06 20:01]\r\nboa noite Theodore\r\n\r\nNezinho_fonseca, [2026.12.06 20:01]\r\nBoa noite",
+  "raw_sha256": "1faaf911017aed20cacb77a3863047666b7123e256ed6c24be7b054fd7bc8efa",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "offset": 67
+    },
+    {
+      "author": "Mónica Pinheiro",
+      "date": "2026-12-06",
+      "time": "20:01",
+      "offset": 111
+    },
+    {
+      "author": "Nezinho_fonseca",
+      "date": "2026-12-06",
+      "time": "20:01",
+      "offset": 170
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    669,
+    216
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-08T02:07:53.345096",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.434382200008258,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "7206e8d0a248b0c892abc81002e984eb9b6da3a7b0dbab4294d1f3950b404771",
+  "frame_hash": "7377ede4a66a4d0ac1c2f9cce004b0b938c8c02205516ea76fc88f52075a4af9",
+  "block_id": "2dc5d15410f0f2edc370f9ba68e338b3075dba6f04968740b7bf43ef1da7510d",
+  "original_sha256": "cf06e9008d4362646fa903dcd0a13e0fef8f64fbab5e0d2be0ed3e50069059ec",
+  "context_image": "knowledge_base/assets/originals/cf06e9008d4362646fa903dcd0a13e0fef8f64fbab5e0d2be0ed3e50069059ec.png",
+  "context_image_kind": "conversation_screenshot"
+}

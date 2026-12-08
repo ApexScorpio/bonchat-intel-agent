@@ -6830,3 +6830,132 @@ Filipa pires, [2026.12.06 20:01]
 boa noite
 ```
 
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/c655e3c446a11ff0cc46c0a3324f077b10e27452c3da7c2a2f1eb22a6e1441d0.png)
+
+```text
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.06 20:01]
+boa noite Theodore
+
+Nezinho_fonseca, [2026.12.06 20:01]
+Boa noite
+
+Theodore, [2026.12.06 20:01]
+Há poucas pessoas na reunião. Dêem a todos três minutos para se telefonarem uns aos outros e avisarem.
+
+monteiro dos reis, [2026.12.06 20:01]
+boa noite
+
+Paulo, [2026.12.06 20:01]
+Olá
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/cf06e9008d4362646fa903dcd0a13e0fef8f64fbab5e0d2be0ed3e50069059ec.png)
+
+```text
+Theodore, [2026.12.06 20:00]
+Caros agentes, boa noite a todos!
+
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.06 20:01]
+boa noite Theodore
+
+Nezinho_fonseca, [2026.12.06 20:01]
+Boa noite
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/7d992d25789b7e3641c2502b98a727cf7c6eae0fb6fd8d9674024b433689d9a9.png)
+
+```text
+Pedro Santos, [2026.12.06 20:00]
+Olá
+
+F.lopes, [2026.12.06 20:00]
+boa noite
+
+Marcia, [2026.12.06 20:00]
+Boa noite
+
+Theodore, [2026.12.06 20:00]
+Caros agentes, boa noite a todos!
+
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/3b939b20fb41af40732a1fee2c6e1ab419f6eb4b195e2f1e125ce7ed1a987066.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:00]
+boa noite presente da reunião
+
+Tiago Ferreira, [2026.12.06 20:00]
+boa noite
+
+Paulo, [2026.12.06 20:00]
+boa noite
+
+Pedro Santos, [2026.12.06 20:00]
+Olá
+
+F.lopes, [2026.12.06 20:00]
+boa noite
+
+Marcia, [2026.12.06 20:00]
+Boa noite
+
+Theodore, [2026.12.06 20:00]
+Caros agentes, boa noite a todos!
+
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/de10b125d855d3a5c4ad668321200c1318f3902ced988049acf4d658ee535ca9.png)
+
+```text
+Coelho, [2026.12.06 20:00]
+Boa Noite
+
+Nataliya Voroshylova, [2026.12.06 20:00]
+Estamos à espera a reunião
+
+Mónica Pinheiro, [2026.12.06 20:00]
+boa noite presente da reunião
+
+Tiago Ferreira, [2026.12.06 20:00]
+boa noite
+
+Paulo, [2026.12.06 20:00]
+boa noite
+
+Pedro Santos, [2026.12.06 20:00]
+Olá
+
+F.lopes, [2026.12.06 20:00]
+boa noite
+
+Marcia, [2026.12.06 20:00]
+Boa noite
+
+Theodore, [2026.12.06 20:00]
+Caros agentes, boa noite a todos!
+
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+```
+
