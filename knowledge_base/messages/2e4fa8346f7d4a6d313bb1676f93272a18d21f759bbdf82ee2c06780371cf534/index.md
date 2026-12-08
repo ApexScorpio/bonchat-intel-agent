@@ -227,3 +227,72 @@ Nuno Ferreira TIMI, [2026.12.08 20:46]
 ❤️
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/a057394e4b2a5bc6a2221f857f6cbe4121a972be9c0f2f5185ffe4f71b210619.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/ac0b0ea2abea45742cd50661fd853fbf1c7da17271ffb0c48815414e2c02b5c9.png)
+
+```text
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a68dc68c0ba426a2588018d75ad609e84805f91c621068cd18053f1ae94d2143.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/6abefc7f24fb7b99a27aa4264b3990b230ab09df2dfe0c0492c7222bf4a490d9.png)
+
+```text
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+```
+
