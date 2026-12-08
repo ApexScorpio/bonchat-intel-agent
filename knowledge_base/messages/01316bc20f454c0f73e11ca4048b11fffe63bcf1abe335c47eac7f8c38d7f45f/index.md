@@ -3463,3 +3463,51 @@ Selma Flor., [2026.12.07 20:13]
 Pois!!!!
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/42c800f80598ec0a64fb67859ba67a55b1dc47f8a3899ccd74989fd2d37e09b6.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/6d107bcbddf4c0b25a69cef4b3ad738951994e1cf933d8b70db38b23e0fb9ced.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/bba264ec8024aaebd1346820270167b6793abe120ad66117ca7e3dbf12407a4d.png)
+
+```text
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
