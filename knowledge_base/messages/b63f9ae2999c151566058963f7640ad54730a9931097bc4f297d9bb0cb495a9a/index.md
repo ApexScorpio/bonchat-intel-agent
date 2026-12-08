@@ -8785,3 +8785,171 @@ Joana, [2026.12.07 21:50]
 [ Foto ]
 ```
 
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/a9d1f9ad1502ce01fc7d0a047f50c890b356d2c5473ed2f0ab470ce27ca48d72.png)
+
+```text
+Theodore, [2026.12.07 21:39]
+Daqui a dez minutos, vou enviar uma recompensa de sorte. Os parceiros que já receberam o bónus de progressão ou o bónus de elite devem preparar antecipadamente as capturas de ecrã da chegada dos fundos e, quando eu abrir o grupo para intervenções, partilhá-las no grupo.
+
+Theodore, [2026.12.07 21:49]
+Agora vou enviar uma recompensa da sorte. Quem receber a recompensa da sorte com o final 68 leva uma máquina de café no valor de 80 dólares.
+
+Theodore, [2026.12.07 21:50]
+Código de troca da sorte: 854364
+
+renato, [2026.12.07 21:50]
+Não fui eu
+
+carolina, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/b491f70bc2b9424b5a33dab8dea45472d8b661c45f969ba5687dab7e30cdf919.png)
+
+```text
+Theodore, [2026.12.07 21:38]
+Espero que cada parceiro consiga seguir bem os seus três passos do crescimento e progredir continuamente no caminho de desenvolvimento na TIMI.
+
+Theodore, [2026.12.07 21:39]
+A reunião de hoje fica por aqui!
+
+Theodore, [2026.12.07 21:39]
+Daqui a dez minutos, vou enviar uma recompensa de sorte. Os parceiros que já receberam o bónus de progressão ou o bónus de elite devem preparar antecipadamente as capturas de ecrã da chegada dos fundos e, quando eu abrir o grupo para intervenções, partilhá-las no grupo.
+
+Theodore, [2026.12.07 21:49]
+Agora vou enviar uma recompensa da sorte. Quem receber a recompensa da sorte com o final 68 leva uma máquina de café no valor de 80 dólares.
+
+Theodore, [2026.12.07 21:50]
+Código de troca da sorte: 854364
+
+renato, [2026.12.07 21:50]
+Não fui eu
+
+carolina, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/b26a3d966b836af29896ce2b34083fa75f4fd596a0fda98c55da4ab0a634a76d.png)
+
+```text
+Theodore, [2026.12.07 21:37]
+A empresa oferece a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Theodore, [2026.12.07 21:38]
+Não tenhas pressa em perseguir o resultado final; dá primeiro bem cada passo que tens à frente. Primeiro passo: agir. Segundo passo: desenvolver. Terceiro passo: melhorar!
+
+Theodore, [2026.12.07 21:38]
+Espero que cada parceiro consiga seguir bem os seus três passos do crescimento e progredir continuamente no caminho de desenvolvimento na TIMI.
+
+Theodore, [2026.12.07 21:39]
+A reunião de hoje fica por aqui!
+
+Theodore, [2026.12.07 21:39]
+Daqui a dez minutos, vou enviar uma recompensa de sorte. Os parceiros que já receberam o bónus de progressão ou o bónus de elite devem preparar antecipadamente as capturas de ecrã da chegada dos fundos e, quando eu abrir o grupo para intervenções, partilhá-las no grupo.
+
+Theodore, [2026.12.07 21:49]
+Agora vou enviar uma recompensa da sorte. Quem receber a recompensa da sorte com o final 68 leva uma máquina de café no valor de 80 dólares.
+
+Theodore, [2026.12.07 21:50]
+Código de troca da sorte: 854364
+
+renato, [2026.12.07 21:50]
+Não fui eu
+
+carolina, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/a07558356a18aa67032ba9bb3b7b1f367bd2f65c0a303367bf0cc1217d840fec.png)
+
+```text
+Theodore, [2026.12.07 21:37]
+Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+Theodore, [2026.12.07 21:37]
+Cada pessoa tem um ponto de partida diferente, mas todas podem definir o próximo objetivo de acordo com a sua situação real.
+
+Theodore, [2026.12.07 21:37]
+A empresa oferece a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Theodore, [2026.12.07 21:38]
+Não tenhas pressa em perseguir o resultado final; dá primeiro bem cada passo que tens à frente. Primeiro passo: agir. Segundo passo: desenvolver. Terceiro passo: melhorar!
+
+Theodore, [2026.12.07 21:38]
+Espero que cada parceiro consiga seguir bem os seus três passos do crescimento e progredir continuamente no caminho de desenvolvimento na TIMI.
+
+Theodore, [2026.12.07 21:39]
+A reunião de hoje fica por aqui!
+
+Theodore, [2026.12.07 21:39]
+Daqui a dez minutos, vou enviar uma recompensa de sorte. Os parceiros que já receberam o bónus de progressão ou o bónus de elite devem preparar antecipadamente as capturas de ecrã da chegada dos fundos e, quando eu abrir o grupo para intervenções, partilhá-las no grupo.
+
+Theodore, [2026.12.07 21:49]
+Agora vou enviar uma recompensa da sorte. Quem receber a recompensa da sorte com o final 68 leva uma máquina de café no valor de 80 dólares.
+```
+
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/4220360e2e9b2111ba58d8d83cdf83f5f9b87b9314f2d593d833f22a12c90af0.png)
+
+```text
+Theodore, [2026.12.07 21:35]
+Terceiro passo: aproveitar o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar de membro comum para agente de nível 1.
+
+Theodore, [2026.12.07 21:35]
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento.
+
+Theodore, [2026.12.07 21:36]
+Espero que não se limitem a ouvir a reunião e a achar que o conteúdo é bom; pelo contrário, devem realmente fazer um plano para vocês próprios.
+
+Theodore, [2026.12.07 21:37]
+Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+Theodore, [2026.12.07 21:37]
+Cada pessoa tem um ponto de partida diferente, mas todas podem definir o próximo objetivo de acordo com a sua situação real.
+
+Theodore, [2026.12.07 21:37]
+A empresa oferece a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Theodore, [2026.12.07 21:38]
+Não tenhas pressa em perseguir o resultado final; dá primeiro bem cada passo que tens à frente. Primeiro passo: agir. Segundo passo: desenvolver. Terceiro passo: melhorar!
+
+Theodore, [2026.12.07 21:38]
+Espero que cada parceiro consiga seguir bem os seus três passos do crescimento e progredir continuamente no caminho de desenvolvimento na TIMI.
+```
+
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/8bd59083c06b91d1ca73b98378b87fd8be54e4c8ffa7452776d863ad64f77548.png)
+
+```text
+Theodore, [2026.12.07 21:34]
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Theodore, [2026.12.07 21:34]
+Primeiro passo: aproveitar a campanha de experiência de 100 dólares durante três dias para iniciar o seu próprio caminho de desenvolvimento.
+
+Theodore, [2026.12.07 21:35]
+Segundo passo: desenvolver o primeiro membro, lutar pelo bónus de progressão e começar a construir a tua própria equipa. E o apoio do nível superior também permite receber uma recompensa ao mesmo tempo.
+
+Theodore, [2026.12.07 21:35]
+Terceiro passo: aproveitar o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar de membro comum para agente de nível 1.
+
+Theodore, [2026.12.07 21:35]
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento.
+
+Theodore, [2026.12.07 21:36]
+Espero que não se limitem a ouvir a reunião e a achar que o conteúdo é bom; pelo contrário, devem realmente fazer um plano para vocês próprios.
+
+Theodore, [2026.12.07 21:37]
+Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+```
+
