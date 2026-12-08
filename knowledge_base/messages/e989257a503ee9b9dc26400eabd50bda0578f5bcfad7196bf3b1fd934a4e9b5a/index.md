@@ -1707,3 +1707,84 @@ Eduardo Viegas, [2026.12.07 18:19]
 [ Foto ]
 ```
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/bff20f66b964f1878c70d3b0a245e1a95b926ea2c52cd7b234e79cf1d06c3f5d.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/d5e7c1b0a65065aae66da5045df159cd5f6d892944a64fceccf2b91b8ba84fae.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/35dd8dc03cc7dc9f22608386dfb81b59970f4f1c62775b8e660a0050f6d46d4f.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/34b3a63a61ffc109a034d1816a74326060bd4db06c2a532e0e8b93c82301f38e.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/16e441e18649b3df5abda00d27f25f082b288e1c271a920485ae154f891cef3b.png)
+
+```text
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/c5c72a634782d5a13f48fe0c5eceb2495ca4e2bd19ef5c36227589a021124205.png)
+
+```text
+Paulo Ramalho, [2026.12.07 17:43]
+eu nao consegui completar a formação.  Esta toda a gente a a trabalhar.  e conseguir reunir todos de uma so vez , nao estou a conseguir, devido a todos terem horarios de trabalho profissional diferentes . No f d semana o que me dizem e que so tem f d semana para tratar das compras de natal . Ta difícil.  Nao consigo obrigar ninguém.  Nao e desculpa e o que é
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
