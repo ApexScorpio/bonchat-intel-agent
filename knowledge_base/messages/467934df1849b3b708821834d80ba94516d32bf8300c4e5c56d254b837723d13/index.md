@@ -518,3 +518,51 @@ Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
 Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/33692a941373b4f7027daa14870e8fcbfad59695cbf25f17f42d0d7d1b126b34.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/c1aacd8197cfce5d959fa39c504fc2004a115e59ffe0aec24094a803d5790f8d.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/6958bab2dbfc7b1f8025ce4c724504feab23319a1c41b3e04e886be3c7cea694.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/c18cd58707a6700db49f2ef66e1cc80a2e9a7c30bd717d71d762ecd95717869f.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 13:44]
+[ Foto ]
+```
+
