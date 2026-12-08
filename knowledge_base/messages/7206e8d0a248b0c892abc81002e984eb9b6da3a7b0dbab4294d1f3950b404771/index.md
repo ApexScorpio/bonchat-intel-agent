@@ -4530,3 +4530,170 @@ Lilia, [2026.12.06 20:35]
 Fazer apresentação
 ```
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/fa4a05fc82c293d1beec54386f84b405c0b8d914eed30d5b384becf3b3d0db0f.png)
+
+```text
+TIMI-405-Estetica, [2026.12.06 20:35]
+Ok
+
+Marisa, [2026.12.06 20:35]
+Os empréstimos vão ser sem dúvida uma mais valia em vários pontos.
+
+Osvaldo Neto, [2026.12.06 20:35]
+A motivação vem com uma formação de uma boa equipe e sempre dando informações que mostre o resultado a frente.
+
+Anaisa Clementina, [2026.12.06 20:35]
+para que a minha equipa nunca esteja totalmente parada
+
+Merlo, [2026.12.06 20:35]
+Mostrar que deu certo, e se for alguém próximo até emprestar esse 100 de experiência. Para eles terem confiança no produto e em nós
+
+Naryman, [2026.12.06 20:35]
+Ajudar a equipa é fazer apresentação do TIMI
+
+Miguel, [2026.12.06 20:35]
+Por vezes acabo por fazer empréstimos para ajudar os l1 ou l2 a desenvolverem-se
+
+Andrei Marjineanu, [2026.12.06 20:35]
+procurar novos membros
+
+Mónica Pinheiro, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/2ad7ff0ce82c089a8a5cc0fd07d8a91ea385d4385acf394093959ea6e768dd91.png)
+
+```text
+RBP, [2026.12.06 20:34]
+Motivar e demonstrar os meus próprios ganhos
+
+Svetlana Percic, [2026.12.06 20:35]
+É muito importante ter 2-3 membro na equipa ativos e ajudar esses membros
+
+Nuno Ferreira TIMI, [2026.12.06 20:35]
+E ajudo
+
+Tania Martins, [2026.12.06 20:35]
+já fizemos concurso só da nossa equipa... atividades para todos ganharem
+
+Neuza Alexandra, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+TIMI-405-Estetica, [2026.12.06 20:35]
+Ok
+
+Marisa, [2026.12.06 20:35]
+Os empréstimos vão ser sem dúvida uma mais valia em vários pontos.
+
+Osvaldo Neto, [2026.12.06 20:35]
+A motivação vem com uma formação de uma boa equipe e sempre dando informações que mostre o resultado a frente.
+
+Anaisa Clementina, [2026.12.06 20:35]
+para que a minha equipa nunca esteja totalmente parada
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/bf541e94e8899109a7112545b07f4c39e33beb89df8fe33d9c1d1d13681e766f.png)
+
+```text
+Santiago, [2026.12.06 20:34]
+Apresentando todas as promoções em vigor na empresa. Ajudando financeiramente alguns deles.
+
+Nuno Ferreira TIMI, [2026.12.06 20:34]
+Eu também dou formação
+
+Theodore, [2026.12.06 20:34]
+Não respondas "OK".
+
+Preciosa Correia, [2026.12.06 20:34]
+procurando novos membros , oferecendo ajuda e muita informação sobre a empresa , mostrando os melhores resultados
+
+Anaisa Clementina, [2026.12.06 20:34]
+no meu caso mesmo no meu meio nao ter mais ninguém assim direto para apresentar eu incentivo os meus membros diretos a apresentar a mais alguem
+
+RBP, [2026.12.06 20:34]
+Motivar e demonstrar os meus próprios ganhos
+
+Svetlana Percic, [2026.12.06 20:35]
+É muito importante ter 2-3 membro na equipa ativos e ajudar esses membros
+
+Nuno Ferreira TIMI, [2026.12.06 20:35]
+E ajudo
+
+Tania Martins, [2026.12.06 20:35]
+já fizemos concurso só da nossa equipa... atividades para todos ganharem
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/61b6dcaeb6b0de3156017f8a5082a321ff3645d93cb4e23f9b9193a5ec5308a3.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:34]
+ok
+
+Rhayssa, [2026.12.06 20:34]
+Ok
+
+D. Reis, [2026.12.06 20:34]
+Não. Simplesmente as pessoas não tem montante disponível e tem receio de perder o investimento
+Apesar dos ganhos que mostramos
+
+Andréia Sousa, [2026.12.06 20:34]
+Ok
+
+Sónia Santos, [2026.12.06 20:34]
+ten de haver motivação
+
+Santiago, [2026.12.06 20:34]
+Apresentando todas as promoções em vigor na empresa. Ajudando financeiramente alguns deles.
+
+Nuno Ferreira TIMI, [2026.12.06 20:34]
+Eu também dou formação
+
+Theodore, [2026.12.06 20:34]
+Não respondas "OK".
+
+Preciosa Correia, [2026.12.06 20:34]
+procurando novos membros , oferecendo ajuda e muita informação sobre a empresa , mostrando os melhores resultados
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/934ca0b9f51b2a1f6c7a83aff8ac802fd00838f6311e809cfe6e9a0bcb7b53a4.png)
+
+```text
+carlos bastos, [2026.12.06 20:34]
+ok
+
+Tania Martins, [2026.12.06 20:34]
+formações, cafés individuais para poder ver individualmente a dificuldade de cada um, passar as informações diárias...
+
+Silvia Marjineanu, [2026.12.06 20:34]
+ok
+
+Svitlana, [2026.12.06 20:34]
+ok
+
+F.lopes, [2026.12.06 20:34]
+ok
+
+Neuza Alexandra, [2026.12.06 20:34]
+ok
+
+Rhayssa, [2026.12.06 20:34]
+Ok
+
+D. Reis, [2026.12.06 20:34]
+Não. Simplesmente as pessoas não tem montante disponível e tem receio de perder o investimento
+Apesar dos ganhos que mostramos
+
+Andréia Sousa, [2026.12.06 20:34]
+Ok
+```
+
