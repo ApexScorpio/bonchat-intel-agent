@@ -8227,3 +8227,105 @@ António Matias, [2026.12.07 21:51]
 0.80
 ```
 
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/9d34134e0280f8898f66f9b6473abb65aad13bc2d6194f31c3528d2761c2e7b2.png)
+
+```text
+deise, [2026.12.07 21:50]
+[ Foto ]
+
+Valentim, [2026.12.07 21:50]
+[ Foto ]
+
+mariana, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/5c9b56e392138fe68576f7e2f2c94120bb2a6fbee82ec08d0f8909b23a1b78e0.png)
+
+```text
+deise, [2026.12.07 21:50]
+[ Foto ]
+
+Valentim, [2026.12.07 21:50]
+[ Foto ]
+
+mariana, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/05c0ce3f0df0940aac9bdadbb0a8a01dd809824987ad8c2027a96a86e7966fe7.png)
+
+```text
+deise, [2026.12.07 21:50]
+[ Foto ]
+
+Valentim, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/7b36fb0ddb296567b378f39a3c766dba02b09f3187869e1a4880ada1b31e043e.png)
+
+```text
+diogo.31, [2026.12.07 21:50]
+[ Foto ]
+
+deise, [2026.12.07 21:50]
+[ Foto ]
+
+Valentim, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/fdc4c7d6859e97637d0d0f26d7d1b44a0f5c581828e79217be0dd02aa998f9cd.png)
+
+```text
+diogo.31, [2026.12.07 21:50]
+[ Foto ]
+
+deise, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/548eb3b2dbaeca22d888cdbcf29dd26a803d70b2ebb1a49c003d67e81c282979.png)
+
+```text
+Costa, [2026.12.07 21:50]
+0.47
+
+diogo.31, [2026.12.07 21:50]
+[ Foto ]
+
+deise, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/140d5660625c788cc4ab7113f5f1cdda9a88e1034b88ff12aa89dcc94395a14b.png)
+
+```text
+Alis, [2026.12.07 21:50]
+[ Foto ]
+
+Costa, [2026.12.07 21:50]
+0.47
+
+diogo.31, [2026.12.07 21:50]
+[ Foto ]
+
+deise, [2026.12.07 21:50]
+[ Foto ]
+```
+
