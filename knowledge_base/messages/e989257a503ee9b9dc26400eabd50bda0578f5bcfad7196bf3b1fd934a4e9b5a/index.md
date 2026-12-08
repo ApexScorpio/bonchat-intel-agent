@@ -190,3 +190,133 @@ Lopes, [2026.12.07 23:50]
 [ Foto ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/702fe83db82ef8d79742c43ba5fd63d27d1e27b0e9db980d8f1b1b94cf603e54.png)
+
+```text
+Bica, [2026.12.07 23:47]
+[ Foto ]
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+
+Bica, [2026.12.07 23:47]
+Jantar Timi.
+
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/0e2d8a7606a9c05ff6d86d6b70e79c36c526c3a8084cb49cfedf952c7ea7b830.png)
+
+```text
+Bica, [2026.12.07 23:47]
+[ Foto ]
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/fbb59a34fe19700cd78ad30aa7f0f38b4eebce978ed303690d3da8ad934a0450.png)
+
+```text
+Bica, [2026.12.07 23:47]
+[ Foto ]
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a72f00bd852196c7cd73fa62e35f5e0cbc19bdb27710544bf51401a75157df11.png)
+
+```text
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/850f0dabca6000f64e964e90eaac3dd209a02e3005c0141b674d3361380453fa.png)
+
+```text
+Ferr.:, [2026.12.07 22:58]
+Show
+
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/016f9012ec767c07b81952c3aad71240db7f48a7962294dbd943f968f24f4806.png)
+
+```text
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+
+Ferr.:, [2026.12.07 22:58]
+Show
+
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/864cdf7a7b6079ff162b57978ece7cee288213450fbead689b26af6b9cf47cd5.png)
+
+```text
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+
+Ferr.:, [2026.12.07 22:58]
+Show
+
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+```
+
