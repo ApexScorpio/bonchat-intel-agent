@@ -3910,3 +3910,79 @@ TIMI, [2026.12.07 11:57]
 [ Vídeo ]
 ```
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/9448c5bf948bd94140ea11f8c7011f4bb94693b06caf0a772144aa911ee7c557.png)
+
+```text
+TIMI, [2026.12.07 11:14]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:15]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+Arlete, [2026.12.07 11:24]
+Alexey bom dia, por favor me responda no privado, desde já agradeço.
+
+António Gomes, [2026.12.07 11:32]
+Quando colocarem @nome serao mais facilmente identificados. 😌
+
+TIMI, [2026.12.07 11:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:56]
+🎉🎉Plano de Crescimento de Elite TIMI; A excelente agente Liliya recebeu a recompensa de apoio a Elite SS: 500USDT
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/9527348f02aee33a6e540608db03f097aa2b979794135094867e199fc7ab1d1e.png)
+
+```text
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 11:14]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:15]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+Arlete, [2026.12.07 11:24]
+Alexey bom dia, por favor me responda no privado, desde já agradeço.
+
+António Gomes, [2026.12.07 11:32]
+Quando colocarem @nome serao mais facilmente identificados. 😌
+
+TIMI, [2026.12.07 11:56]
+[ Vídeo ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/98edcbc802a4ec56e2b2bb23297a8295944f1b92a0b38207c0b741bddb32f8ff.png)
+
+```text
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 11:14]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:15]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+Arlete, [2026.12.07 11:24]
+Alexey bom dia, por favor me responda no privado, desde já agradeço.
+```
+
