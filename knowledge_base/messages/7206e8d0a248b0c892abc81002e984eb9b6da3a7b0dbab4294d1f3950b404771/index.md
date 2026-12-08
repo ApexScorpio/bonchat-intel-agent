@@ -4377,3 +4377,63 @@ Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista 
 Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
 ```
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/605dff4eefb9150b7224b2a6926dd23cf8d900a161591466d290622a6ba93024.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:36]
+Concordo plenamente. É importante manter uma comunicação ativa, partilhar informações relevantes e aprender com a experiência dos outros. Assim, todos contribuímos para o crescimento da equipa.
+
+Micaela, [2026.12.06 20:36]
+fazer formação procurar saber as dificuldades e ajudar  e tar a par da situação de cada um
+
+Nuno Rebelo, [2026.12.06 20:36]
+ajudar a entenderem a timi apoiar na formação
+
+Fernando, [2026.12.06 20:36]
+Negativo.
+
+Muller, [2026.12.06 20:36]
+Os primeiros levantamentos motivam por si só
+
+Lilia, [2026.12.06 20:36]
+Mostrar os nossos resultados
+
+Theodore, [2026.12.06 20:36]
+Emprestar fundos também é uma boa solução para impulsionar o desenvolvimento da equipa. Mas têm de me avisar; eu garanto a segurança dos vossos fundos.
+
+Silvia Marjineanu, [2026.12.06 20:36]
+falar mais uma vez com as pessoas que não acriditaram
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/1276e638cd15fcb7dcf3d31eb9a12bf2797936da8ece1832459b294c038cb8aa.png)
+
+```text
+Rodrigo Carvalho, [2026.12.06 20:36]
+Faço sempre acompanhamentos entro em contato com alguns colaboradores, mas sempre deixo claro que estamos juntos e podem vir a ter comigo qualquer dúvida, ajuda ou apoio 🤝🏻
+
+Marcia, [2026.12.06 20:36]
+sempre estou falando dos meus ganhos  que ja me ajudam a ajudar alguem sem o capital
+
+Alis, [2026.12.06 20:36]
+Formação constante e acompanhamento aos parceiros
+
+Santiago, [2026.12.06 20:36]
+Entender quais dificuldades enfrentam os membros.
+
+Nataliya Voroshylova, [2026.12.06 20:36]
+Concordo plenamente. É importante manter uma comunicação ativa, partilhar informações relevantes e aprender com a experiência dos outros. Assim, todos contribuímos para o crescimento da equipa.
+
+Micaela, [2026.12.06 20:36]
+fazer formação procurar saber as dificuldades e ajudar  e tar a par da situação de cada um
+
+Nuno Rebelo, [2026.12.06 20:36]
+ajudar a entenderem a timi apoiar na formação
+
+Fernando, [2026.12.06 20:36]
+Negativo.
+```
+
