@@ -3829,3 +3829,277 @@ Ana Dantas, [2026.12.07 21:54]
 obrigada
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/ff7aa5ca99dc69909fd6d66ee0b4e0180e36dc14d63648e604c12546b6a1bf02.png)
+
+```text
+Patinhas, [2026.12.07 21:53]
+Obrigada
+
+Dora, [2026.12.07 21:53]
+boa noite
+
+Alciene Silva, [2026.12.07 21:53]
+Boa noite obrigada Theodore
+
+maria quintinhas, [2026.12.07 21:54]
+obrigada pela reunião
+
+Amaral, [2026.12.07 21:54]
+Não ganhei, mas obrigado pela reunião
+
+Anaisa Clementina, [2026.12.07 21:54]
+Obrigado boa noite a todos
+
+Viorica, [2026.12.07 21:54]
+obrigada!!!
+
+Dália Da Silva, [2026.12.07 21:54]
+O código da sorte, esgotou rápido.
+
+Denny, [2026.12.07 21:54]
+Obrigada pelo resumo pessoal !! 🙏🏼🙏🏼
+
+priscilla, [2026.12.07 21:54]
+Não ganhei
+
+Gusttavo, [2026.12.07 21:54]
+Obrigado
+
+cintia cortes, [2026.12.07 21:54]
+Obrigada theodore 🙌🏽🙏🏽
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/d48f9b3fe4193321b0b18d2ee19e79d1c5861002f1f5be6e21b19b98fbf88ffb.png)
+
+```text
+Suely Domingues, [2026.12.07 21:53]
+Obrigado Theodore reunião ótima
+
+Rodrigo Dias, [2026.12.07 21:53]
+0,76
+
+Márcio, [2026.12.07 21:53]
+não como funciona onde por o cod
+
+Patinhas, [2026.12.07 21:53]
+Obrigada
+
+Dora, [2026.12.07 21:53]
+boa noite
+
+Alciene Silva, [2026.12.07 21:53]
+Boa noite obrigada Theodore
+
+maria quintinhas, [2026.12.07 21:54]
+obrigada pela reunião
+
+Amaral, [2026.12.07 21:54]
+Não ganhei, mas obrigado pela reunião
+
+Anaisa Clementina, [2026.12.07 21:54]
+Obrigado boa noite a todos
+
+Viorica, [2026.12.07 21:54]
+obrigada!!!
+
+Dália Da Silva, [2026.12.07 21:54]
+O código da sorte, esgotou rápido.
+
+Denny, [2026.12.07 21:54]
+Obrigada pelo resumo pessoal !! 🙏🏼🙏🏼
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/90de5d45c4811286e62507e89b2dc1e0c29980370777a6cc54722d42907f2b82.png)
+
+```text
+Alessandro, [2026.12.07 21:53]
+agradeço reunião otima
+
+Anibal, [2026.12.07 21:53]
+miito boa a reunião
+
+iara isidro, [2026.12.07 21:53]
+nao consegui ...
+ mas foi uma boa reuniao.
+
+Suely Domingues, [2026.12.07 21:53]
+Obrigado Theodore reunião ótima
+
+Rodrigo Dias, [2026.12.07 21:53]
+0,76
+
+Márcio, [2026.12.07 21:53]
+não como funciona onde por o cod
+
+Patinhas, [2026.12.07 21:53]
+Obrigada
+
+Dora, [2026.12.07 21:53]
+boa noite
+
+Alciene Silva, [2026.12.07 21:53]
+Boa noite obrigada Theodore
+
+maria quintinhas, [2026.12.07 21:54]
+obrigada pela reunião
+
+Amaral, [2026.12.07 21:54]
+Não ganhei, mas obrigado pela reunião
+
+Anaisa Clementina, [2026.12.07 21:54]
+Obrigado boa noite a todos
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/bbae80336e890a5a130126583501e3222447596907e002e9b06efab8f226621c.png)
+
+```text
+Maria Patrocinio, [2026.12.07 21:53]
+Obrigada pela reunião
+
+Arlete, [2026.12.07 21:53]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+Neuza Alexandra, [2026.12.07 21:53]
+obrigada
+
+Alessandro, [2026.12.07 21:53]
+agradeço reunião otima
+
+Anibal, [2026.12.07 21:53]
+miito boa a reunião
+
+iara isidro, [2026.12.07 21:53]
+nao consegui ...
+ mas foi uma boa reuniao.
+
+Suely Domingues, [2026.12.07 21:53]
+Obrigado Theodore reunião ótima
+
+Rodrigo Dias, [2026.12.07 21:53]
+0,76
+
+Márcio, [2026.12.07 21:53]
+não como funciona onde por o cod
+
+Patinhas, [2026.12.07 21:53]
+Obrigada
+
+Dora, [2026.12.07 21:53]
+boa noite
+
+Alciene Silva, [2026.12.07 21:53]
+Boa noite obrigada Theodore
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/a853f4cce0ce8d59133bb57e383ed37a633e13a9ace133297fb1123bde6c814a.png)
+
+```text
+Junior Almeida, [2026.12.07 21:53]
+[ Arquivo : resumo_estrategia_crescimento_TIMI.pdf ]
+
+maria, [2026.12.07 21:53]
+[ Arquivo : Screenshot_2026-12-07-21-53-08-523_uni.app.UNI09E60B7.jpg ]
+
+Maria Patrocinio, [2026.12.07 21:53]
+Obrigada pela reunião
+
+Arlete, [2026.12.07 21:53]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+Neuza Alexandra, [2026.12.07 21:53]
+obrigada
+
+Alessandro, [2026.12.07 21:53]
+agradeço reunião otima
+
+Anibal, [2026.12.07 21:53]
+miito boa a reunião
+
+iara isidro, [2026.12.07 21:53]
+nao consegui ...
+ mas foi uma boa reuniao.
+
+Suely Domingues, [2026.12.07 21:53]
+Obrigado Theodore reunião ótima
+
+Rodrigo Dias, [2026.12.07 21:53]
+0,76
+
+Márcio, [2026.12.07 21:53]
+não como funciona onde por o cod
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/ab2849dfc70a5336293fdc45e4947035698ce1b1827710d979ed5c0e7f58df55.png)
+
+```text
+Cláudia, [2026.12.07 21:53]
+Obrigada pela reunião Theodoro,  mas até agora não consegui colocar a bicicleta para andar . . .😁😁
+
+Junior Almeida, [2026.12.07 21:53]
+[ Arquivo : resumo_estrategia_crescimento_TIMI.pdf ]
+
+maria, [2026.12.07 21:53]
+[ Arquivo : Screenshot_2026-12-07-21-53-08-523_uni.app.UNI09E60B7.jpg ]
+
+Maria Patrocinio, [2026.12.07 21:53]
+Obrigada pela reunião
+
+Arlete, [2026.12.07 21:53]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+Neuza Alexandra, [2026.12.07 21:53]
+obrigada
+
+Alessandro, [2026.12.07 21:53]
+agradeço reunião otima
+
+Anibal, [2026.12.07 21:53]
+miito boa a reunião
+
+iara isidro, [2026.12.07 21:53]
+nao consegui ...
+ mas foi uma boa reuniao.
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/ab0131c5b1735c0a275333ae1b23caeb1d5895353cb7cc10297cc79624616a49.png)
+
+```text
+Morais.H, [2026.12.07 21:53]
+[ Foto ]
+
+Lucymar, [2026.12.07 21:53]
+007
+
+Cláudia, [2026.12.07 21:53]
+Obrigada pela reunião Theodoro,  mas até agora não consegui colocar a bicicleta para andar . . .😁😁
+
+Junior Almeida, [2026.12.07 21:53]
+[ Arquivo : resumo_estrategia_crescimento_TIMI.pdf ]
+
+maria, [2026.12.07 21:53]
+[ Arquivo : Screenshot_2026-12-07-21-53-08-523_uni.app.UNI09E60B7.jpg ]
+
+Maria Patrocinio, [2026.12.07 21:53]
+Obrigada pela reunião
+
+Arlete, [2026.12.07 21:53]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+Neuza Alexandra, [2026.12.07 21:53]
+obrigada
+```
+
