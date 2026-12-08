@@ -2561,3 +2561,154 @@ Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
 Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
 ```
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/aa5065d8e924b7cb553d3f0dda24109f0c55409011389f163f172a92828666a6.png)
+
+```text
+Aline, [2026.12.07 16:54]
+[ Foto ]
+
+Diogo Barbosa, [2026.12.07 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 17:18]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.07 17:18]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/2e1c39c2c41aa9e1fb07f90190b4f7a409d5fe4e3511d9d92e15d2bd3f7ba635.png)
+
+```text
+Aline, [2026.12.07 16:54]
+[ Foto ]
+
+Diogo Barbosa, [2026.12.07 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 17:18]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.07 17:18]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/0b195d347049e9e23a0092a82d1e7d62eec5f07f63f13dd0e0ea1ac9dafb4ae7.png)
+
+```text
+CZ, [2026.12.07 16:35]
+Olá a todos! Sou Cinthia.
+
+Hoje consegui ajudar a integrante da minha equipe de nível inferior, Joana, a alcançar o nível Junior SS Elite!
+
+💰 Recebi com sucesso uma recompensa de USDT 200 pela formação de uma equipe Elite! 💰
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+
+Diogo Barbosa, [2026.12.07 17:13]
+[ Vídeo ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/3713d1b46861aa8d1b6dbf3d2497f7ebf52c798acc5dcbdeddb7b153275fc5ab.png)
+
+```text
+Joana Sofia, [2026.12.07 16:33]
+Olá a todos! Sou a Joana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a agente júnior S Elite!
+
+Recebi uma recompensa de 300 USDT do Plano de Desenvolvimento SS Elite Júnior.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 **Valor total das recompensas: 476 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+CZ, [2026.12.07 16:35]
+Olá a todos! Sou Cinthia.
+
+Hoje consegui ajudar a integrante da minha equipe de nível inferior, Joana, a alcançar o nível Junior SS Elite!
+
+💰 Recebi com sucesso uma recompensa de USDT 200 pela formação de uma equipe Elite! 💰
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/0fadffb8a293d19820f16931ad6b21bbb2bcd5ff33cea1eb1621c59cb96971b6.png)
+
+```text
+Joana Sofia, [2026.12.07 16:33]
+Olá a todos! Sou a Joana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a agente júnior S Elite!
+
+Recebi uma recompensa de 300 USDT do Plano de Desenvolvimento SS Elite Júnior.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 **Valor total das recompensas: 476 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+CZ, [2026.12.07 16:35]
+Olá a todos! Sou Cinthia.
+
+Hoje consegui ajudar a integrante da minha equipe de nível inferior, Joana, a alcançar o nível Junior SS Elite!
+
+💰 Recebi com sucesso uma recompensa de USDT 200 pela formação de uma equipe Elite! 💰
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
