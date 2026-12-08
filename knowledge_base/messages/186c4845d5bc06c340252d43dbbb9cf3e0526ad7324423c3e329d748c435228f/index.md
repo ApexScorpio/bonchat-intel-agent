@@ -966,3 +966,81 @@ Rosamila, [2026.12.07 16:49]
 inflamação transmitida
 ```
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/99e552ec4689bf3cb6fe0c83f53eee98636c2261f8fdbe52960e53b3f70a2f54.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/5eb5572f33449cab0130fb8cf7d11e97db0b1b2e2f3d00d16db53b2d452fc356.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/fc89473036b1621e950dae253ff21719359ca06da904871c7f82377f5e04b740.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/0602024529d43c124449d1b8b59474aadcd9fecf0d76971df75d67edcb4fdb19.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
