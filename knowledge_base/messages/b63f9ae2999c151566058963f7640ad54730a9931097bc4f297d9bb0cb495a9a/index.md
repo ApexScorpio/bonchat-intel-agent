@@ -5651,3 +5651,132 @@ renato, [2026.12.07 21:52]
 [ Foto ]
 ```
 
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/5624de16679c64c7b6c7bb48814e92d58dd15d46fdd1e6c088c0b12c949cb7f4.png)
+
+```text
+luana, [2026.12.07 21:52]
+Obrigada!!!!!)
+
+Maria Patrocinio, [2026.12.07 21:52]
+Obrigada pela reu
+
+Samuel jr, [2026.12.07 21:52]
+[ Foto ]
+
+Ligia, [2026.12.07 21:52]
+Obrigado Theodore pela reunião
+
+Welington, [2026.12.07 21:52]
+reunião muito boa
+
+renato, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/a0a2a18a832674d0ff32bbb82b86ef47e6bd1b4976f7c2e891b78814325ae33f.png)
+
+```text
+Joaquim Pita, [2026.12.07 21:52]
+[ Foto ]
+
+luciana, [2026.12.07 21:52]
+obrigada
+
+Sónia Santos, [2026.12.07 21:52]
+0.76
+
+Ana Mar, [2026.12.07 21:52]
+obrigada
+
+luana, [2026.12.07 21:52]
+Obrigada!!!!!)
+
+Maria Patrocinio, [2026.12.07 21:52]
+Obrigada pela reu
+
+Samuel jr, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/7cb8dbf0ba0261752517d18f9e6e1caf697f5e5952b5424cf031507a655834d0.png)
+
+```text
+Joaquim Pita, [2026.12.07 21:52]
+[ Foto ]
+
+luciana, [2026.12.07 21:52]
+obrigada
+
+Sónia Santos, [2026.12.07 21:52]
+0.76
+
+Ana Mar, [2026.12.07 21:52]
+obrigada
+
+luana, [2026.12.07 21:52]
+Obrigada!!!!!)
+
+Maria Patrocinio, [2026.12.07 21:52]
+Obrigada pela reu
+
+Samuel jr, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/2ea7e1ee564c499753ff0a1653a995863efabfe02737b41c266a9dc421b5a9e4.png)
+
+```text
+Joaquim Pita, [2026.12.07 21:52]
+[ Foto ]
+
+luciana, [2026.12.07 21:52]
+obrigada
+
+Sónia Santos, [2026.12.07 21:52]
+0.76
+
+Ana Mar, [2026.12.07 21:52]
+obrigada
+
+luana, [2026.12.07 21:52]
+Obrigada!!!!!)
+
+Maria Patrocinio, [2026.12.07 21:52]
+Obrigada pela reu
+
+Samuel jr, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/69905d61b6266de011a97138bf4d252e009b77129e488cb530c72e28f19c383f.png)
+
+```text
+Brice Cunha, [2026.12.07 21:52]
+[ Foto ]
+
+NENA, [2026.12.07 21:52]
+quase 😭😭😭😭 eu tirei 0,69
+
+Joaquim Pita, [2026.12.07 21:52]
+[ Foto ]
+
+luciana, [2026.12.07 21:52]
+obrigada
+
+Sónia Santos, [2026.12.07 21:52]
+0.76
+
+Ana Mar, [2026.12.07 21:52]
+obrigada
+```
+
