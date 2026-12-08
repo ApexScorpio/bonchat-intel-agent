@@ -1,0 +1,42 @@
+{
+  "raw_text": "Sophie, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\ncintia cortes, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nMélanie, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "f198d2697d61c662414e2696b54e2f398cc94edf9635b36171d19c88cf011676",
+  "native_headers": [
+    {
+      "author": "Sophie",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "cintia cortes",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 40
+    },
+    {
+      "author": "Mélanie",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 87
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    600,
+    290
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:46:13.507696",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5604974000016227,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "4eb94fdebfe4bfa895e25f0da2504e31eff7da9bf5324481696e8df608b525ab",
+  "block_id": "a86d01514856920e85410e10fa268d762948d799b0a7ad6c81c132e434eea3a9",
+  "original_sha256": "0836dd18442cbb19eab6ed8404cbd3af488d9e661eac1b2c275f914535bbdac5",
+  "context_image": "knowledge_base/assets/originals/0836dd18442cbb19eab6ed8404cbd3af488d9e661eac1b2c275f914535bbdac5.png",
+  "context_image_kind": "conversation_screenshot"
+}

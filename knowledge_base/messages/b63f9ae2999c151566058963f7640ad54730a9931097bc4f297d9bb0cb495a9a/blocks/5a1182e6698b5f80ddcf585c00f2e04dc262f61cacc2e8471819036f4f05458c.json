@@ -1,0 +1,42 @@
+{
+  "raw_text": "Mélanie, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nMendonca, [2026.12.07 21:51]\r\n0,74\r\n\r\nAnizalda Pires, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "ecbb12ac27d045beb351ee8c39b16aa1fe7b833397dff7370c556904905b7eb0",
+  "native_headers": [
+    {
+      "author": "Mélanie",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Mendonca",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 41
+    },
+    {
+      "author": "Anizalda Pires",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 79
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    541,
+    426
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:45:38.239956",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.533147200010717,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "95150d69d2bbc627194353bb67c133114e8b86189e3792d6dca6ca84798f2186",
+  "block_id": "5a1182e6698b5f80ddcf585c00f2e04dc262f61cacc2e8471819036f4f05458c",
+  "original_sha256": "585c34bfeec1116e9e8cd7f54778fa8b2e7e8e9f6d46188fcf6dff0e0170fb6a",
+  "context_image": "knowledge_base/assets/originals/585c34bfeec1116e9e8cd7f54778fa8b2e7e8e9f6d46188fcf6dff0e0170fb6a.png",
+  "context_image_kind": "conversation_screenshot"
+}
