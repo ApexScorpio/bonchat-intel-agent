@@ -6287,3 +6287,45 @@ Theodore, [2026.12.06 20:08]
 Na vossa opinião, o que é mais importante para um agente?
 ```
 
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/2aa1785376d6c8620939b471cba09b171206c12774cd3c36863d1ddd7f3860aa.png)
+
+```text
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+```
+
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/86600792534dbb4eff1f6ea2d462c6b7a66ffe1641b947ad78b5b397a7c365bd.png)
+
+```text
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+```
+
