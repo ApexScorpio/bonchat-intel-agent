@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T04:04:46.584397",
+  "at": "2026-12-08T04:05:01.372965",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-07",
@@ -84,7 +84,12 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
-      "frames": 426
+      "frames": 426,
+      "draft_exported": false,
+      "native_published": true,
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a/index.md",
+      "remote_commit": "6507f39dc3f70743ff371fc953ea4cdac67e4f2e"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -101,7 +106,8 @@
     "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606",
     "111d68b91e34bac64d0ce456f1fdf3a7dd0efd14aa5a8f54409a276c337c640d",
     "7206e8d0a248b0c892abc81002e984eb9b6da3a7b0dbab4294d1f3950b404771",
-    "dd3c0fffa8292a044505d32c98d57fb1da00efb6c67480636ea040f6717af361"
+    "dd3c0fffa8292a044505d32c98d57fb1da00efb6c67480636ea040f6717af361",
+    "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -394,17 +400,11 @@
       "captured_at": "2026-12-08T02:37:20.082140"
     },
     {
-      "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
-      "channel": "TIMI-68",
-      "frames": 426,
-      "captured_at": "2026-12-08T02:38:02.749613"
-    },
-    {
       "scan_key": "407f85c00fd912fda7666fbe463a3b4ed1973f6e7937bd5540de2bd74e6ea81c",
       "channel": "TIMI--NO.08",
       "frames": 1,
       "captured_at": "2026-12-08T04:03:48.121399"
     }
   ],
-  "latest_native_commit": "6ec535eeac90eafbb2e7383a25c0aea14dbad40d"
+  "latest_native_commit": "6507f39dc3f70743ff371fc953ea4cdac67e4f2e"
 }
