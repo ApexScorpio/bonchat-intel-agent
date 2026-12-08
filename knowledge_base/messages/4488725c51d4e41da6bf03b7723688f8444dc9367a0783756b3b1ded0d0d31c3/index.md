@@ -73,3 +73,60 @@ Repuche, [2026.12.08 12:50]
 fala com a Alice
 ```
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/a12c71e3f4feaeb9383cbd2848e9687feeb9406356626a86d9f89551fe988a7a.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/a989b547d77bcad73450c0490997b5ce07f138a2cdaa339ce9ea9f5f50eb9b28.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/34365b247e5cd470f5217a8ad0be398c997c019fc0b083a985bbe3860570756c.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
