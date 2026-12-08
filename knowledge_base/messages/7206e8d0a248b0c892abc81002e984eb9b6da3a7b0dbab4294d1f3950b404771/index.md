@@ -1684,3 +1684,145 @@ Theodore, [2026.12.07 14:21]
 [ Foto ]
 ```
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/01b1e819958cf2165e7f117dcc8de991641f327b1e12be1d06abd8939dc496f2.png)
+
+```text
+CordeiroElizeu, [2026.12.07 11:48]
+Bom dia
+
+vitinho, [2026.12.07 11:58]
+Bom dia meus amigos
+
+cavalcante, [2026.12.07 11:59]
+Bom dia
+
+Mónica Pinheiro, [2026.12.07 12:01]
+bom dia
+
+Inês Duarte, [2026.12.07 13:02]
+Bom dia
+
+igor igor, [2026.12.07 13:02]
+Bom dia
+
+Paula Duarte, [2026.12.07 13:02]
+Bom dia
+
+borges, [2026.12.07 13:02]
+Bom dia
+
+Marco, [2026.12.07 13:06]
+bom dia
+
+heliodoro, [2026.12.07 13:23]
+bom dia
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/6dfdc78355c62fb362ec1e0c7ddf17d895a3c02f870a87525775a59a4aed8e37.png)
+
+```text
+CordeiroElizeu, [2026.12.07 11:11]
+Bom dia
+
+Maria Esteves, [2026.12.07 11:12]
+Bom dia colegas e parceiros TIMI
+
+Carlos Brandão, [2026.12.07 11:13]
+Bom dia a todos
+
+Alis, [2026.12.07 11:14]
+Bom dia
+
+Geovanna, [2026.12.07 11:26]
+Bom dia meus amigos
+
+Alicia, [2026.12.07 11:27]
+Bom dia
+
+CordeiroElizeu, [2026.12.07 11:48]
+Bom dia
+
+vitinho, [2026.12.07 11:58]
+Bom dia meus amigos
+
+cavalcante, [2026.12.07 11:59]
+Bom dia
+
+Mónica Pinheiro, [2026.12.07 12:01]
+bom dia
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/911dbbbc163eea9a4ed85c2376fcb1688571063023a6990eead4123e5582f3f7.png)
+
+```text
+Theodore, [2026.12.07 10:30]
+Bom dia a todos
+
+lauri, [2026.12.07 10:31]
+Bom dia
+
+Jhonatan, [2026.12.07 10:33]
+bom dia
+
+Sandro, [2026.12.07 10:47]
+Bom dia
+
+Daisy, [2026.12.07 10:51]
+Bom dia
+
+Nuno, [2026.12.07 11:11]
+bom dia
+
+CordeiroElizeu, [2026.12.07 11:11]
+Bom dia
+
+Maria Esteves, [2026.12.07 11:12]
+Bom dia colegas e parceiros TIMI
+
+Carlos Brandão, [2026.12.07 11:13]
+Bom dia a todos
+
+Alis, [2026.12.07 11:14]
+Bom dia
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/bd2bd7ecb394fe31a5bbd9c762c17843967315498f37bf306ed781c73775c16d.png)
+
+```text
+Aline, [2026.12.06 21:28]
+Se precisar de ajuda, é só dizer. 😊
+
+Rafael Tico, [2026.12.06 21:41]
+Muito obrigado, aqui em Portimão já chegam amanhã, por isso já vou entrar em contacto com pessoas interessadas
+
+Ferr.:, [2026.12.07 10:15]
+Bom-dia 
+Novo dia 🌿
+
+Nuno Rebelo, [2026.12.07 10:19]
+Bom dia agentes TIMI'S ✨️🍀🪬💫
+
+Theodore, [2026.12.07 10:30]
+Bom dia a todos
+
+lauri, [2026.12.07 10:31]
+Bom dia
+
+Jhonatan, [2026.12.07 10:33]
+bom dia
+
+Sandro, [2026.12.07 10:47]
+Bom dia
+
+Daisy, [2026.12.07 10:51]
+Bom dia
+```
+
