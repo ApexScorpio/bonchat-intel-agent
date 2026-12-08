@@ -4056,3 +4056,76 @@ TIMI, [2026.12.07 11:10]
 [ Vídeo ]
 ```
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/84780752a8307fcdfd06caf31dba77b4c1845730d88f10dfd846c621be096c35.png)
+
+```text
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+
+TIMI, [2026.12.07 11:07]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 13 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/5a3fa0445cae863cb520758b82a65cdde290f930926aad0d8c091bb6252d8eaf.png)
+
+```text
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+
+TIMI, [2026.12.07 11:07]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 13 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/cbc22daf466a54e4320b30657c5ac26540e3bc3eac950b92fa8f92279d30ac27.png)
+
+```text
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/ffd1fea4fa29f0e24f99c362cf781e720ee026afd6c2bdf8cff50fcc1fce43f6.png)
+
+```text
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+```
+
