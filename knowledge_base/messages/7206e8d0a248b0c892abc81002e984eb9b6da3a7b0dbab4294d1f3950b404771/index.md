@@ -4958,3 +4958,81 @@ eunice, [2026.12.06 20:30]
 Sim
 ```
 
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/756762f5605b40f4dbfc81099f7ba2da4f5b3bb2baa4efb3843d9570cb599f28.png)
+
+```text
+monteiro dos reis, [2026.12.06 20:30]
+tambem
+
+Santiago, [2026.12.06 20:30]
+Sim
+
+Sónia Santos, [2026.12.06 20:30]
+mais ou menos
+
+Freitas, [2026.12.06 20:30]
+sim
+
+Rafael Tico, [2026.12.06 20:30]
+No meu é
+
+Bruno, [2026.12.06 20:30]
+as opcoes estão escasas
+
+Paula Silva, [2026.12.06 20:30]
+sim
+
+CordeiroElizeu, [2026.12.06 20:30]
+sim
+
+Irailde, [2026.12.06 20:30]
+sim
+
+Lilia, [2026.12.06 20:30]
+Sim
+
+Svitlana, [2026.12.06 20:30]
+sim também isso
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/892636f54426a018f94753592ffab657495ca697a57ad1302605c098c3626217.png)
+
+```text
+Bica, [2026.12.06 20:30]
+Em parte sim.
+
+Marco, [2026.12.06 20:30]
+Sim é um pouco isso
+
+Marcia, [2026.12.06 20:30]
+nao
+
+Alis, [2026.12.06 20:30]
+mais ou menos, temos que continuar a falar da TIMI
+
+Micaela, [2026.12.06 20:30]
+no meu é
+
+heliodoro, [2026.12.06 20:30]
+também
+
+monteiro dos reis, [2026.12.06 20:30]
+tambem
+
+Santiago, [2026.12.06 20:30]
+Sim
+
+Sónia Santos, [2026.12.06 20:30]
+mais ou menos
+
+Freitas, [2026.12.06 20:30]
+sim
+
+Rafael Tico, [2026.12.06 20:30]
+No meu é
+```
+

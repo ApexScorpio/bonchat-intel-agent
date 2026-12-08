@@ -1,0 +1,90 @@
+{
+  "raw_text": "Bica, [2026.12.06 20:30]\r\nEm parte sim.\r\n\r\nMarco, [2026.12.06 20:30]\r\nSim é um pouco isso\r\n\r\nMarcia, [2026.12.06 20:30]\r\nnao\r\n\r\nAlis, [2026.12.06 20:30]\r\nmais ou menos, temos que continuar a falar da TIMI\r\n\r\nMicaela, [2026.12.06 20:30]\r\nno meu é\r\n\r\nheliodoro, [2026.12.06 20:30]\r\ntambém\r\n\r\nmonteiro dos reis, [2026.12.06 20:30]\r\ntambem\r\n\r\nSantiago, [2026.12.06 20:30]\r\nSim\r\n\r\nSónia Santos, [2026.12.06 20:30]\r\nmais ou menos\r\n\r\nFreitas, [2026.12.06 20:30]\r\nsim\r\n\r\nRafael Tico, [2026.12.06 20:30]\r\nNo meu é",
+  "raw_sha256": "d4c8fa0bb0de713f44df6079f9823fd58d4fc6be70ae6343b053c64f4a49d90b",
+  "native_headers": [
+    {
+      "author": "Bica",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 0
+    },
+    {
+      "author": "Marco",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 43
+    },
+    {
+      "author": "Marcia",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 93
+    },
+    {
+      "author": "Alis",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 128
+    },
+    {
+      "author": "Micaela",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 208
+    },
+    {
+      "author": "heliodoro",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 249
+    },
+    {
+      "author": "monteiro dos reis",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 290
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 339
+    },
+    {
+      "author": "Sónia Santos",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 376
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 427
+    },
+    {
+      "author": "Rafael Tico",
+      "date": "2026-12-06",
+      "time": "20:30",
+      "offset": 463
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    591,
+    226
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-08T01:46:15.069120",
+  "selected_messages": 11,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 19.271363600040786,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "7206e8d0a248b0c892abc81002e984eb9b6da3a7b0dbab4294d1f3950b404771",
+  "frame_hash": "b1fd9312683c5bcc7eeb214100fd71f66d929cac9a39f1c30f4e851e2953b863",
+  "block_id": "85205eaacdc84b560611348584d9443753f6b32038f85c99eb5968be85bd7ae4",
+  "original_sha256": "892636f54426a018f94753592ffab657495ca697a57ad1302605c098c3626217",
+  "context_image": "knowledge_base/assets/originals/892636f54426a018f94753592ffab657495ca697a57ad1302605c098c3626217.png",
+  "context_image_kind": "conversation_screenshot"
+}
