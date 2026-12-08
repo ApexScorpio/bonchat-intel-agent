@@ -2633,3 +2633,90 @@ Fernando, [2026.12.08 13:15]
 [ Foto ]
 ```
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/f2eb91502ee86c5784cff0ce252f7226a44af293a0c67bd5412a80a09317fe66.png)
+
+```text
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/afd0fcae3b4fb9615748497c797dfb125dc1c2bf5c9f6f05b4d99d030aef6eaf.png)
+
+```text
+Silva, [2026.12.08 13:14]
+0.17
+
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/0c2e8cf58c7ff739cab0d74f04c523e86dcbc8e7b84fc074148f970a363b2cdc.png)
+
+```text
+Yolanda, [2026.12.08 13:14]
+esgotado
+
+Cristian, [2026.12.08 13:14]
+esgotado
+
+Pedro Tomas, [2026.12.08 13:14]
+esgotou cedo
+
+Silva, [2026.12.08 13:14]
+0.17
+
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/2341c5325df6354f6e39ffee92d68386c2f8447ef74b36d0790f24caa584f907.png)
+
+```text
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+
+Elisa, [2026.12.08 13:14]
+0,43
+
+Yolanda, [2026.12.08 13:14]
+esgotado
+
+Cristian, [2026.12.08 13:14]
+esgotado
+
+Pedro Tomas, [2026.12.08 13:14]
+esgotou cedo
+
+Silva, [2026.12.08 13:14]
+0.17
+
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+```
+
