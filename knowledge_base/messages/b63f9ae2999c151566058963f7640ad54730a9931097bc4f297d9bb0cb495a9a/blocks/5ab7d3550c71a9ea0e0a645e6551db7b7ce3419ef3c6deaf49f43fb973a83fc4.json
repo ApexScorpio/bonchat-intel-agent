@@ -1,0 +1,42 @@
+{
+  "raw_text": "eduarda, [2026.12.07 21:51]\r\n0,9\r\n\r\nNeuza Alexandra, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nJessica, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "d219bc3ae7644e40b4a6e53599d5cafc28ffb6da3ac719b77817f7fe45230a58",
+  "native_headers": [
+    {
+      "author": "eduarda",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Neuza Alexandra",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 36
+    },
+    {
+      "author": "Jessica",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 85
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    544,
+    120
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:42:23.582432",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.546124599990435,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "0869cac09ecbadd9de91f582329c0b870bf3970a728b2f6d3bb05839873e988b",
+  "block_id": "5ab7d3550c71a9ea0e0a645e6551db7b7ce3419ef3c6deaf49f43fb973a83fc4",
+  "original_sha256": "a475ab932758c5da62f027dbdf53af7fb634cddfd41aed3a25d6da43d29e17de",
+  "context_image": "knowledge_base/assets/originals/a475ab932758c5da62f027dbdf53af7fb634cddfd41aed3a25d6da43d29e17de.png",
+  "context_image_kind": "conversation_screenshot"
+}

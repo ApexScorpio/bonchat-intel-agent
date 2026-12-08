@@ -1,0 +1,48 @@
+{
+  "raw_text": "marinho, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nGustavo Gomes, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\neduarda, [2026.12.07 21:51]\r\n0,9\r\n\r\nNeuza Alexandra, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "1d8716bbc8c126f105f35c30cebada948ba3233eb5a79ad65d9335bb6dab2a2f",
+  "native_headers": [
+    {
+      "author": "marinho",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Gustavo Gomes",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 41
+    },
+    {
+      "author": "eduarda",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 88
+    },
+    {
+      "author": "Neuza Alexandra",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 124
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    596,
+    232
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:42:50.612475",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5774232000112534,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "41af6248fadbd681d7017b4a12b25ee116fb91b1491f2028a69cd6da6eed6daa",
+  "block_id": "37c0f786949dbeb1e5617dd8df1923a68c37780a8390f1008a5ad0d57616ed8b",
+  "original_sha256": "2285fb768e881e93e8bfebd66c0e3fcb4af18f67806c1c7fcb723bfeef3066d6",
+  "context_image": "knowledge_base/assets/originals/2285fb768e881e93e8bfebd66c0e3fcb4af18f67806c1c7fcb723bfeef3066d6.png",
+  "context_image_kind": "conversation_screenshot"
+}
