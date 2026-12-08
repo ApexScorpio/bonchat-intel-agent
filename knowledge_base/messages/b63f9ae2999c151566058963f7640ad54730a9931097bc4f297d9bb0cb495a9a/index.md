@@ -1138,3 +1138,81 @@ TIMI, [2026.12.07 22:23]
 [ Foto ]
 ```
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/7694adc1f99d1b4fc28dd30f9ea9d31cb2c4c7524696c2bcee93c0331d4c40de.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:21]
+👏
+
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/8c5b1052090fcf6f334d7ee3b93a9fcea511d1477cf5238cd01e92253dd9d397.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:21]
+👏
+
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/457792986236b20956c5e79f1134d172dc5d9298dfcdd3ab36b3ebbd54baccc9.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:21]
+👏
+
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/a4eecc3162e1e90ccd6519ad81ed8944fe24d85f4caa3d92797b1e61f955d7ab.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:21]
+👏
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/bc58a15fdef2cc09fb8c5b4ebe07af9463b11f5592a3085a6600587d94a10727.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+```
+
