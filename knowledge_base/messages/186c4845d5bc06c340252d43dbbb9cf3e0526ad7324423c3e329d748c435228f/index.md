@@ -3384,3 +3384,79 @@ Lilia, [2026.12.06 20:56]
 Eu também ajudei ontem três pessoas, mas pessoas muito sérias
 ```
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/e856c004fc0d57ea2cc7ce32cbcdfa161699c453c9845936e39726e2e2a00269.png)
+
+```text
+Theodore, [2026.12.06 20:55]
+Se tiverem alguma dúvida, podem colocá-la diretamente no grupo de agentes.
+
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+
+Svitlana, [2026.12.06 20:55]
+Emprestei também
+
+Marco, [2026.12.06 20:55]
+está bem
+
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/aea93f510656cd00fc4ab64f38728704eacd59f8d778720f230dfa79ba021094.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 20:54]
+eu emprestei 100 a um membro e já fizeste o recebimento
+
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+
+Solange, [2026.12.06 20:54]
+Já tenho ajudado .
+
+Agnalda, [2026.12.06 20:55]
+😂
+
+Theodore, [2026.12.06 20:55]
+Se tiverem alguma dúvida, podem colocá-la diretamente no grupo de agentes.
+
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/b5c9f203361adc3a1c0bfb2ab89484f6fe0761a82cc5c36091bbad0f1627248b.png)
+
+```text
+Santiago, [2026.12.06 20:54]
+😃😃
+
+Jacyra Sebastião, [2026.12.06 20:54]
+😂😂
+
+Aline, [2026.12.06 20:54]
+Sim
+
+Anaisa Clementina, [2026.12.06 20:54]
+😅
+
+Sirlei Aparecida Silva, [2026.12.06 20:54]
+eu emprestei 100 a um membro e já fizeste o recebimento
+
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+
+Solange, [2026.12.06 20:54]
+Já tenho ajudado .
+```
+
