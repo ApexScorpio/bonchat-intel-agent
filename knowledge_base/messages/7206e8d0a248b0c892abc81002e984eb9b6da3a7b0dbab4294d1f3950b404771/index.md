@@ -4853,3 +4853,108 @@ Aliona, [2026.12.06 20:34]
 OK
 ```
 
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/53a1db9d256111ac5cf92e21734654d830412ad5fb4d85d58d37202a7d68177d.png)
+
+```text
+Rhayssa, [2026.12.06 20:31]
+Sim
+
+Inês Duarte, [2026.12.06 20:31]
+Sim
+
+Lopes, [2026.12.06 20:31]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:31]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:31]
+Não
+
+Theodore, [2026.12.06 20:31]
+Sei que muitos agentes são muito responsáveis e se esforçam todos os dias para desenvolver a equipa, mas simplesmente não há resultados. Então, a rede de contactos também é um grande problema.
+
+Theodore, [2026.12.06 20:32]
+Então, se ainda quisermos ganhar dinheiro mas não soubermos como o fazer, precisamos de utilizar a força da equipa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:33]
+Atualmente, há muitos agentes a fazer um excelente trabalho. Podem partilhar os vossos métodos uns com os outros. Como é que motivam o desenvolvimento da equipa e que métodos utilizam para garantir um desenvolvimento estável da equipa?
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/f62ad4a7033efe964d8523a40c701107b91d3a01741d8620cf0354a67a827d3f.png)
+
+```text
+Anaisa Clementina, [2026.12.06 20:30]
+existe sempre novas pessoas para apresentar
+
+carlos bastos, [2026.12.06 20:30]
+acho que sim
+
+Aliona, [2026.12.06 20:30]
+sim também
+
+eunice, [2026.12.06 20:30]
+Sim
+
+Silvia Marjineanu, [2026.12.06 20:30]
+sim
+
+monteiro dos reis, [2026.12.06 20:31]
+e o fator natal não esta ajudando
+
+Rhayssa, [2026.12.06 20:31]
+Sim
+
+Inês Duarte, [2026.12.06 20:31]
+Sim
+
+Lopes, [2026.12.06 20:31]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:31]
+sim
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/e0048712c99c1b9a82f6bed5f7207e212042ce5c05ee8a7194bec3294faa3335.png)
+
+```text
+Paula Silva, [2026.12.06 20:30]
+sim
+
+CordeiroElizeu, [2026.12.06 20:30]
+sim
+
+Irailde, [2026.12.06 20:30]
+sim
+
+Lilia, [2026.12.06 20:30]
+Sim
+
+Svitlana, [2026.12.06 20:30]
+sim também isso
+
+Andrei Marjineanu, [2026.12.06 20:30]
+sim
+
+Tania Martins, [2026.12.06 20:30]
+sim , o circuito próximo está muito curto
+
+Anaisa Clementina, [2026.12.06 20:30]
+existe sempre novas pessoas para apresentar
+
+carlos bastos, [2026.12.06 20:30]
+acho que sim
+
+Aliona, [2026.12.06 20:30]
+sim também
+
+eunice, [2026.12.06 20:30]
+Sim
+```
+
