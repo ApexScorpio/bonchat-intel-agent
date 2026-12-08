@@ -1,0 +1,42 @@
+{
+  "raw_text": "Jvieira Assistente, [2026.12.07 20:35]\r\n[ Foto ]\r\n\r\nNhaka, [2026.12.07 20:37]\r\nHá reunião?\r\n\r\nRafael Reis, [2026.12.07 20:38]\r\n[ Foto ]",
+  "raw_sha256": "5be09cc7c301905d57bd822fd4fe777c578c5b54b72811d680170fc70b69ffc8",
+  "native_headers": [
+    {
+      "author": "Jvieira Assistente",
+      "date": "2026-12-07",
+      "time": "20:35",
+      "offset": 0
+    },
+    {
+      "author": "Nhaka",
+      "date": "2026-12-07",
+      "time": "20:37",
+      "offset": 52
+    },
+    {
+      "author": "Rafael Reis",
+      "date": "2026-12-07",
+      "time": "20:38",
+      "offset": 94
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    562,
+    338
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-08T18:12:12.639845",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.385298899956979,
+  "clipboard_owner_pid": 24944,
+  "scan_key": "01316bc20f454c0f73e11ca4048b11fffe63bcf1abe335c47eac7f8c38d7f45f",
+  "frame_hash": "44067cf79bd9bc9926e47195048f6e9d8ad860606217b443539ea50e2ca9b586",
+  "block_id": "18d5acc1a2b7fb2d4480409e05020cf33d11315088ea86fa29637cf0cebb922b",
+  "original_sha256": "e6ee1b429a4d98903e70ce37dee08ca30952ac2bbcbecbdeeb28e6dd23f0efdc",
+  "context_image": "knowledge_base/assets/originals/e6ee1b429a4d98903e70ce37dee08ca30952ac2bbcbecbdeeb28e6dd23f0efdc.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -2533,3 +2533,54 @@ Pedro Costa, [2026.12.07 20:43]
 nao ha reuniao
 ```
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/e6ee1b429a4d98903e70ce37dee08ca30952ac2bbcbecbdeeb28e6dd23f0efdc.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:35]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:37]
+Há reunião?
+
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/c22f076f0f882727b9e0a5971f9a0fab9ffbab4d73e145d4866782b638d6b950.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:35]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:37]
+Há reunião?
+
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/0d70ab609cb39e6b7083c6626101b969738fe4d672b0bd1bf83c6779a93ddd93.png)
+
+```text
+Marisa Sousa, [2026.12.07 20:32]
+Boa noite Aline . Enviei-lhe mensagem no WhatsApp 🙏
+
+Pedro Costa, [2026.12.07 20:35]
+@vick1478
+
+Jvieira Assistente, [2026.12.07 20:35]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:37]
+Há reunião?
+
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+```
+
