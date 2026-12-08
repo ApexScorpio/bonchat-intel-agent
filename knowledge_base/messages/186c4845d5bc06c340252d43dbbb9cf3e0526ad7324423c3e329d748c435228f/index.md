@@ -2157,3 +2157,105 @@ Rodrigo Carvalho, [2026.12.07 15:01]
 [ Foto ]
 ```
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/e1c69581c487c1346649e84779e9c8f7b68afbd5b8e5bc13c398eec580b6e88e.png)
+
+```text
+Theodore, [2026.12.07 14:21]
+[ Foto ]
+
+Theodore, [2026.12.07 14:22]
+Quem ainda não sabe criar mapas mentais pode descarregar este software
+
+CordeiroElizeu, [2026.12.07 14:29]
+baixando. obrigado
+
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/1039af3e16d380e75eec0ce7ab02cf9c4f66b6c8446150b81b0bd2d8003c0968.png)
+
+```text
+heliodoro, [2026.12.07 13:23]
+bom dia
+
+Theodore, [2026.12.07 14:21]
+[ Foto ]
+
+Theodore, [2026.12.07 14:22]
+Quem ainda não sabe criar mapas mentais pode descarregar este software
+
+CordeiroElizeu, [2026.12.07 14:29]
+baixando. obrigado
+
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/c4d52f4f9c5303c863d66902b59cf305a31c79af3c66df86dfc754be476a8f13.png)
+
+```text
+Paula Duarte, [2026.12.07 13:02]
+Bom dia
+
+borges, [2026.12.07 13:02]
+Bom dia
+
+Marco, [2026.12.07 13:06]
+bom dia
+
+heliodoro, [2026.12.07 13:23]
+bom dia
+
+Theodore, [2026.12.07 14:21]
+[ Foto ]
+
+Theodore, [2026.12.07 14:22]
+Quem ainda não sabe criar mapas mentais pode descarregar este software
+
+CordeiroElizeu, [2026.12.07 14:29]
+baixando. obrigado
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/08beaa2336cb0c71b368f563fb84ec0afe132250a30ac6af65615f19cc28ffa3.png)
+
+```text
+Mónica Pinheiro, [2026.12.07 12:01]
+bom dia
+
+Inês Duarte, [2026.12.07 13:02]
+Bom dia
+
+igor igor, [2026.12.07 13:02]
+Bom dia
+
+Paula Duarte, [2026.12.07 13:02]
+Bom dia
+
+borges, [2026.12.07 13:02]
+Bom dia
+
+Marco, [2026.12.07 13:06]
+bom dia
+
+heliodoro, [2026.12.07 13:23]
+bom dia
+
+Theodore, [2026.12.07 14:21]
+[ Foto ]
+```
+
