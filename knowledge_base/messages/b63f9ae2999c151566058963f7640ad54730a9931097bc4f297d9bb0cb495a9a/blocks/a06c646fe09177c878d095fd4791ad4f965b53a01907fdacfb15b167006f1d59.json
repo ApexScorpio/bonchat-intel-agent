@@ -1,0 +1,42 @@
+{
+  "raw_text": "jociel soares, [2026.12.07 22:18]\r\n[ Foto ]\r\n\r\nmicaela jimenez, [2026.12.07 22:19]\r\nboa noite\r\n\r\nNuno Rebelo, [2026.12.07 22:20]\r\n[ Foto ]",
+  "raw_sha256": "2dc09a9b4e9cc3fd8e130f07b709ef5491131580c9d0acd180b8134a6e433e29",
+  "native_headers": [
+    {
+      "author": "jociel soares",
+      "date": "2026-12-07",
+      "time": "22:18",
+      "offset": 0
+    },
+    {
+      "author": "micaela jimenez",
+      "date": "2026-12-07",
+      "time": "22:19",
+      "offset": 47
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-07",
+      "time": "22:20",
+      "offset": 97
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    432
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T02:54:56.795516",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.763372900080867,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "95486147add6148c9a562a47ae0c5e6fbd02b672a7738fa1ab1f4d3dbd4dba3b",
+  "block_id": "a06c646fe09177c878d095fd4791ad4f965b53a01907fdacfb15b167006f1d59",
+  "original_sha256": "b9ad33d07160d2c719b095ef11b4bade5eaffeb2e4ae7fa02c8d926940032b5a",
+  "context_image": "knowledge_base/assets/originals/b9ad33d07160d2c719b095ef11b4bade5eaffeb2e4ae7fa02c8d926940032b5a.png",
+  "context_image_kind": "conversation_screenshot"
+}
