@@ -296,3 +296,132 @@ Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que
 Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/782af4b92a3fb31c4f1d1da3e8dd40effec003081b6a5c21988fb9859c4cd0cc.png)
+
+```text
+igor igor, [2026.12.08 19:26]
+Ok
+
+Paula Duarte, [2026.12.08 19:27]
+Compreendido
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/d8cd459ff451d375e2d0a8da8d5daa8015ee293c17c92976519f685637fe5501.png)
+
+```text
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.08 16:52]
+Este é um modelo de mensagem de parabéns. Se alguém da sua equipa for promovido, é necessário preenchê-lo e enviá-lo para todos os grupos.
+
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+
+igor igor, [2026.12.08 19:26]
+Ok
+
+Paula Duarte, [2026.12.08 19:27]
+Compreendido
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/5ed40b563e3077dec220a86cbedb0398c2dc31615ef5f1ee516e74a0cdaacf27.png)
+
+```text
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.08 16:52]
+Este é um modelo de mensagem de parabéns. Se alguém da sua equipa for promovido, é necessário preenchê-lo e enviá-lo para todos os grupos.
+
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+
+igor igor, [2026.12.08 19:26]
+Ok
+
+Paula Duarte, [2026.12.08 19:27]
+Compreendido
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/842763f922b0f04e4c7eac8a9b89c5d3ba10b6cb70d15624e1303a9ce292173d.png)
+
+```text
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido a Elite ( )!
+
+💰 Recebi com sucesso ( ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.08 16:52]
+Este é um modelo de mensagem de parabéns. Se alguém da sua equipa for promovido, é necessário preenchê-lo e enviá-lo para todos os grupos.
+```
+
