@@ -2954,3 +2954,67 @@ Paulo Ramalho, [2026.12.06 20:59]
 Obrigado
 ```
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/ff3379875c0c4eed858aba8d9b053139cfac1b6c32271cfa2192c869d5063040.png)
+
+```text
+Elis, [2026.12.06 20:59]
+😍
+
+heliodoro, [2026.12.06 20:59]
+Obrigado
+
+Nuno Rebelo, [2026.12.06 20:59]
+boa noite parceiros timi e theodore
+
+Inês Duarte, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Patricia, [2026.12.06 20:59]
+obrigada
+
+Paulo, [2026.12.06 20:59]
+obrigado
+
+D. Reis, [2026.12.06 20:59]
+Boa noite a todos
+
+Alexandre Souza - Brasil, [2026.12.06 20:59]
+obrigado Theodore
+
+Coelho, [2026.12.06 20:59]
+Valeu Theodore
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/f0dd53b736fa4d8b94359f044ed1622d7479a15bc8cb9f34f5666c5c8afa9677.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+
+D. Reis, [2026.12.06 20:59]
+Obrigado Theodore 👍😎
+
+Jacyra Sebastião, [2026.12.06 20:59]
+Obrigada Theodore 
+Boa noite
+
+Elis, [2026.12.06 20:59]
+😍
+
+heliodoro, [2026.12.06 20:59]
+Obrigado
+
+Nuno Rebelo, [2026.12.06 20:59]
+boa noite parceiros timi e theodore
+```
+
