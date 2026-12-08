@@ -1106,3 +1106,69 @@ Afonso, [2026.12.07 20:23]
 boa noite
 ```
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/5cc0a225b2ff0211e90d4ad8016625b4edf6705a95ecbae57a55ed8d5d204ea4.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/0904572a309780da7e6f9fbf5acb3790f5319059cd44f2a5b7f6013fa283d669.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/237bc8d7e2f44c3acfbe6db33becdf0f6513aeee6ee41a4f256e38ccf8f52c27.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/1060cd53cbf7b84a842830209e1d1d42c4226c3e14e247c7429aa0f6846cb567.png)
+
+```text
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
