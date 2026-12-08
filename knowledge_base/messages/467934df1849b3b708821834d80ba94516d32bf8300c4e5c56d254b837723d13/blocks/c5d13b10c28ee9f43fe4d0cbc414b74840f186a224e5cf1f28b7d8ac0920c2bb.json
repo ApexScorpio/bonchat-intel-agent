@@ -1,0 +1,48 @@
+{
+  "raw_text": "TIMI, [2026.12.08 13:33]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.08 13:34]\r\nUsei os fundos que recebi ontem para hoje ajudar um colega a participar no período de experiência. Agradeço ao Alexey pelo método que me ensinou. O meu amigo gosta muito da TIMI e também está muito satisfeito com o dispositivo T4. Aguardo com expectativa o fim do período de experiência dele, pois quero ajudá-lo a juntar-se à minha equipa.\r\n\r\npaka, [2026.12.08 13:35]\r\nOlá\r\n\r\nMaria, [2026.12.08 13:37]\r\n[ Foto ]",
+  "raw_sha256": "af829091a5c1eabf444f7f0ffb22849d8bfdf87e8a7eae7b7f0ee0e5726ee637",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-08",
+      "time": "13:33",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-08",
+      "time": "13:34",
+      "offset": 38
+    },
+    {
+      "author": "paka",
+      "date": "2026-12-08",
+      "time": "13:35",
+      "offset": 408
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-08",
+      "time": "13:37",
+      "offset": 441
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    406
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-08T14:16:21.560734",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.049486300093122,
+  "clipboard_owner_pid": 36200,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "00babc828d5ad956d4a41882dfda9141055554fdc2b16191fd17c84e821f9295",
+  "block_id": "c5d13b10c28ee9f43fe4d0cbc414b74840f186a224e5cf1f28b7d8ac0920c2bb",
+  "original_sha256": "4f820978e0d2c464a41884ddb5eb0bcd349ffbe70b48764a24afc72c0803fc96",
+  "context_image": "knowledge_base/assets/originals/4f820978e0d2c464a41884ddb5eb0bcd349ffbe70b48764a24afc72c0803fc96.png",
+  "context_image_kind": "conversation_screenshot"
+}

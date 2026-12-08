@@ -1,0 +1,54 @@
+{
+  "raw_text": "TIMI, [2026.12.08 13:33]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.08 13:34]\r\nUsei os fundos que recebi ontem para hoje ajudar um colega a participar no período de experiência. Agradeço ao Alexey pelo método que me ensinou. O meu amigo gosta muito da TIMI e também está muito satisfeito com o dispositivo T4. Aguardo com expectativa o fim do período de experiência dele, pois quero ajudá-lo a juntar-se à minha equipa.\r\n\r\npaka, [2026.12.08 13:35]\r\nOlá\r\n\r\nMaria, [2026.12.08 13:37]\r\n[ Foto ]\r\n\r\nNuno Rebelo, [2026.12.08 13:38]\r\n[ Foto ]",
+  "raw_sha256": "49b0c696d59634d9bfe627b517dcd7aaeb3a0709db59190b877820c7b74715bf",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-08",
+      "time": "13:33",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-08",
+      "time": "13:34",
+      "offset": 38
+    },
+    {
+      "author": "paka",
+      "date": "2026-12-08",
+      "time": "13:35",
+      "offset": 408
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-08",
+      "time": "13:37",
+      "offset": 441
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-08",
+      "time": "13:38",
+      "offset": 480
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    226
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-08T14:16:08.243549",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.5974980000173673,
+  "clipboard_owner_pid": 36200,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "3ddac826308d0a2b692d2942f5a5f63291d5a4b9f81b78ab08d630f5cf23af70",
+  "block_id": "f9e7572069a425f7efeab9e471bfc0a94abcc6787067dbb716a0a96fe3f7b3af",
+  "original_sha256": "d840b81d0181a2322129f41451162a82ca3ec81c744ff742393f491339228483",
+  "context_image": "knowledge_base/assets/originals/d840b81d0181a2322129f41451162a82ca3ec81c744ff742393f491339228483.png",
+  "context_image_kind": "conversation_screenshot"
+}
