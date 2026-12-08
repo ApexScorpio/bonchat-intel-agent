@@ -265,3 +265,64 @@ Anna, [2026.12.08 13:45]
 [ Foto ]
 ```
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/34b050737398bcab4a83b173f682ed71d6b7c0db6270a57e141b8fb9feaf8370.png)
+
+```text
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/edd9ca3fc1229d72527c67ffdefb792ef0372f0e5ff1f65cf1df696db1fa8f94.png)
+
+```text
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/a98c474508cb7c31aaa5bbb00b2014fa8580d6299f8a09cdc17c99681145d443.png)
+
+```text
+TIMI Administrator, [2026.12.08 13:44]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/9b75a320bc990a788dc0b5bc38b6ec2fa6d2cf2364f60449fb68cec467515e17.png)
+
+```text
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+```
+
