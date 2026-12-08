@@ -3511,3 +3511,84 @@ Pedro Costa, [2026.12.07 20:09]
 [ Foto ]
 ```
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/dd076127033aa166912431bae1b122402a3233c9c766dc3f72ba05be316bbc08.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/6cf78c2f53b1d0a296322536db2c329f16751bd8c6a28919041b094f1c8a4e47.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/a694678b6abeed4fddb71781227619e81798d9e252bcf2326d5d98097cf4d7df.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/b66708794bd903bdce28c95a0f846bbcd5727da82e34b572e629d335c18adb1d.png)
+
+```text
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+```
+
