@@ -1946,3 +1946,114 @@ Rui Rodrigues, [2026.12.07 20:02]
 [ Foto ]
 ```
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/020804352f2fa64e59e605795353913f73a018d2a076f9bc3be19c725727a268.png)
+
+```text
+Mansata, [2026.12.07 20:00]
+Boa noite
+
+Rui Rodrigues, [2026.12.07 20:00]
+Boa noite equipa james Vick
+
+diogo, [2026.12.07 20:01]
+Boa noite a todos
+
+Pedro Costa, [2026.12.07 20:01]
+boa noite
+
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/b12f48cb6e8fa7ac987051ceb2dc7915fbbaadb5cb35dd8b035772463d081dd5.png)
+
+```text
+isac dantas, [2026.12.07 19:59]
+o pessoal da minha equipe não consegui ativar o equipamento
+
+maria quintinhas, [2026.12.07 19:59]
+.
+
+Alex Fernandes, [2026.12.07 19:59]
+Boa noite
+
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+
+Mansata, [2026.12.07 20:00]
+Boa noite
+
+Rui Rodrigues, [2026.12.07 20:00]
+Boa noite equipa james Vick
+
+diogo, [2026.12.07 20:01]
+Boa noite a todos
+
+Pedro Costa, [2026.12.07 20:01]
+boa noite
+
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/35fdfdf6fb3fd6ec08a6345711b80ea9c7ebc7dfda4d58971ad07093161bee1b.png)
+
+```text
+Yuri Sá, [2026.12.07 19:45]
+Obrigado, Solange
+
+Carlos, [2026.12.07 19:57]
+gostei aí porque si vc enserrar um equipamento já tendo 3 meses aí volta inicia de Cero Asim que vc compra outro equipo novo eita fica bom maravilhia
+
+Jerónimo, [2026.12.07 19:58]
+boa noite agentes
+
+isac dantas, [2026.12.07 19:58]
+estou tentando falar com alexey ele deve estar muito ocupado acredito vou aguardar
+
+isac dantas, [2026.12.07 19:59]
+o pessoal da minha equipe não consegui ativar o equipamento
+
+maria quintinhas, [2026.12.07 19:59]
+.
+
+Alex Fernandes, [2026.12.07 19:59]
+Boa noite
+
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+```
+
