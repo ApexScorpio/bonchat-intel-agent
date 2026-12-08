@@ -3742,3 +3742,147 @@ Rui Rodrigues, [2026.12.07 20:02]
 [ Foto ]
 ```
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/4b4b3d56ad52322bbfa74fde95385bfd694807a8ee0b8597219f5dfe6d4c5cb5.png)
+
+```text
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/82bb2e1e5fcb33ac7ad010da324ef739a49cbf1f4725f089d5ca4c52b6cd0fbb.png)
+
+```text
+diogo, [2026.12.07 20:01]
+Boa noite a todos
+
+Pedro Costa, [2026.12.07 20:01]
+boa noite
+
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/973001f5e90d036bc118d3466f8c5226f0302b921aee4708ec65942ba68c94f3.png)
+
+```text
+Alex Fernandes, [2026.12.07 19:59]
+Boa noite
+
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+
+Mansata, [2026.12.07 20:00]
+Boa noite
+
+Rui Rodrigues, [2026.12.07 20:00]
+Boa noite equipa james Vick
+
+diogo, [2026.12.07 20:01]
+Boa noite a todos
+
+Pedro Costa, [2026.12.07 20:01]
+boa noite
+
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/f97a848350ff1b8cf413b699c6a00fac3ba34b0a11c0743a2fb896ad0621aef2.png)
+
+```text
+Carlos, [2026.12.07 19:57]
+gostei aí porque si vc enserrar um equipamento já tendo 3 meses aí volta inicia de Cero Asim que vc compra outro equipo novo eita fica bom maravilhia
+
+Jerónimo, [2026.12.07 19:58]
+boa noite agentes
+
+isac dantas, [2026.12.07 19:58]
+estou tentando falar com alexey ele deve estar muito ocupado acredito vou aguardar
+
+isac dantas, [2026.12.07 19:59]
+o pessoal da minha equipe não consegui ativar o equipamento
+
+maria quintinhas, [2026.12.07 19:59]
+.
+
+Alex Fernandes, [2026.12.07 19:59]
+Boa noite
+
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+
+Mansata, [2026.12.07 20:00]
+Boa noite
+
+Rui Rodrigues, [2026.12.07 20:00]
+Boa noite equipa james Vick
+```
+
