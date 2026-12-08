@@ -1,0 +1,54 @@
+{
+  "raw_text": "Joana, [2026.12.07 21:50]\r\n[ Foto ]\r\n\r\nOlga, [2026.12.07 21:50]\r\n0.66\r\n\r\nPedro Valente, [2026.12.07 21:50]\r\n[ Foto ]\r\n\r\npaulo h, [2026.12.07 21:50]\r\nQuem ganhou ?\r\n\r\nVivianaSilva, [2026.12.07 21:50]\r\nboa noite",
+  "raw_sha256": "5540fb914806ceae24d570ce19bb4c4cf46e4259a3c54f37d79667851ca725ac",
+  "native_headers": [
+    {
+      "author": "Joana",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 0
+    },
+    {
+      "author": "Olga",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 39
+    },
+    {
+      "author": "Pedro Valente",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 73
+    },
+    {
+      "author": "paulo h",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 120
+    },
+    {
+      "author": "VivianaSilva",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 166
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    533,
+    244
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:53:01.937072",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.784035800024867,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "2df999996eccd7bf4da16459646ef379f80571dcf5102fe90b88b0646613b987",
+  "block_id": "e77e463fbabcd0e62beb7ef9c3052768b0f96d86dfaf258ed8217c2bf62e8be6",
+  "original_sha256": "6033c0789fad56ec3b1f9fea9fe41055b9dabcc48d507535fc896103f831b40c",
+  "context_image": "knowledge_base/assets/originals/6033c0789fad56ec3b1f9fea9fe41055b9dabcc48d507535fc896103f831b40c.png",
+  "context_image_kind": "conversation_screenshot"
+}

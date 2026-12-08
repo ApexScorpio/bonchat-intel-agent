@@ -1,0 +1,42 @@
+{
+  "raw_text": "Joana, [2026.12.07 21:50]\r\n[ Foto ]\r\n\r\nOlga, [2026.12.07 21:50]\r\n0.66\r\n\r\nPedro Valente, [2026.12.07 21:50]\r\n[ Foto ]",
+  "raw_sha256": "1c1728b155288a331ff59a4090c11f2bcd2ec8bfd723c6203de43fb338beeab0",
+  "native_headers": [
+    {
+      "author": "Joana",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 0
+    },
+    {
+      "author": "Olga",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 39
+    },
+    {
+      "author": "Pedro Valente",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 73
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    533,
+    424
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:53:10.069738",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.554237199947238,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "fc9bcba36de2a6e5c94ed2bf68bbfac545360d856d5c5270bb4ee510c0b7b7f3",
+  "block_id": "6dde377fcc0de8085f19abc7e957e1d2c1153ce8d0dd1d16e43078705cd64e03",
+  "original_sha256": "22e1dc5fea040fdacaa3c4652599536df1f7655e9e964aa1e275b3b74361d7b8",
+  "context_image": "knowledge_base/assets/originals/22e1dc5fea040fdacaa3c4652599536df1f7655e9e964aa1e275b3b74361d7b8.png",
+  "context_image_kind": "conversation_screenshot"
+}

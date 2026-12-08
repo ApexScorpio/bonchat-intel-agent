@@ -8677,3 +8677,111 @@ C Abreu, [2026.12.07 21:50]
 [ Foto ]
 ```
 
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/6033c0789fad56ec3b1f9fea9fe41055b9dabcc48d507535fc896103f831b40c.png)
+
+```text
+Joana, [2026.12.07 21:50]
+[ Foto ]
+
+Olga, [2026.12.07 21:50]
+0.66
+
+Pedro Valente, [2026.12.07 21:50]
+[ Foto ]
+
+paulo h, [2026.12.07 21:50]
+Quem ganhou ?
+
+VivianaSilva, [2026.12.07 21:50]
+boa noite
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/22e1dc5fea040fdacaa3c4652599536df1f7655e9e964aa1e275b3b74361d7b8.png)
+
+```text
+Joana, [2026.12.07 21:50]
+[ Foto ]
+
+Olga, [2026.12.07 21:50]
+0.66
+
+Pedro Valente, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/f626dccaf779aaa0829434dff143708de004ed760e9d74a3e4ca92b42191cbd6.png)
+
+```text
+Nadisonc7, [2026.12.07 21:50]
+93
+
+Joana, [2026.12.07 21:50]
+[ Foto ]
+
+Olga, [2026.12.07 21:50]
+0.66
+
+Pedro Valente, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/9019a5f9dfbefe8f178068908674ab890be91575badad08ab1ace99a58c034c4.png)
+
+```text
+carolina, [2026.12.07 21:50]
+[ Foto ]
+
+Nadisonc7, [2026.12.07 21:50]
+93
+
+Joana, [2026.12.07 21:50]
+[ Foto ]
+
+Olga, [2026.12.07 21:50]
+0.66
+```
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/985868b2d797bf3dcee8fd69ee3aea3872d66e2c3a8b75f845f3f62d96c970f3.png)
+
+```text
+carolina, [2026.12.07 21:50]
+[ Foto ]
+
+Nadisonc7, [2026.12.07 21:50]
+93
+
+Joana, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/f292d0cf5b4c139bd9e81ece8499548aaba9652159e6759ead84e3bcb98c6ddd.png)
+
+```text
+Theodore, [2026.12.07 21:50]
+Código de troca da sorte: 854364
+
+renato, [2026.12.07 21:50]
+Não fui eu
+
+carolina, [2026.12.07 21:50]
+[ Foto ]
+
+Nadisonc7, [2026.12.07 21:50]
+93
+
+Joana, [2026.12.07 21:50]
+[ Foto ]
+```
+
