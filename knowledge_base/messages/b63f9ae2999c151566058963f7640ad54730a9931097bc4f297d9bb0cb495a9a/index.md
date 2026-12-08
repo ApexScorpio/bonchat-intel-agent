@@ -9975,3 +9975,74 @@ Rhayssa, [2026.12.07 21:10]
 Quero encorajar-vos a acreditar no vosso potencial, a ultrapassar os vossos medos e a compreender que o crescimento exige dedicação, aprendizagem, disciplina e persistência.
 ```
 
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/ef1b6d2fc9de9bdb435f84b987e2a181a96a576d31355a6f9d8e813dabadaca4.png)
+
+```text
+Theodore, [2026.12.07 21:06]
+Muitos parceiros, quando começam a participar, querem ver resultados o mais depressa possível e também esperam conseguir melhores rendimentos e oportunidades de desenvolvimento.
+
+Theodore, [2026.12.07 21:07]
+A falar verdade, compreendo perfeitamente.
+
+Theodore, [2026.12.07 21:07]
+Mas temos de compreender que o verdadeiro sucesso não tem atalhos.
+
+Theodore, [2026.12.07 21:08]
+O sucesso de qualquer pessoa, equipa ou empresa não se alcança num dia. Exige um processo, aprendizagem contínua, ação ativa e, acima de tudo, acumular experiência passo a passo.
+
+Theodore, [2026.12.07 21:08]
+Só depois de dar o primeiro passo é que se tem a oportunidade de dar bem o segundo e o terceiro passo.
+
+Theodore, [2026.12.07 21:09]
+A seguir, vou convidar primeiro alguns membros excelentes a partilhar os vídeos que gravaram pessoalmente.
+
+Rhayssa, [2026.12.07 21:09]
+Olá a todos!
+
+O meu nome é Rhayssa , vivo em Portimão e atualmente sou Agente de Nível 3 da TIMI.
+
+Venho, através deste vídeo mostrar-vos como passei a receber cerca de 2.500 euros por mês através da TIMI.
+
+Solange, [2026.12.07 21:10]
+[ Vídeo ]
+```
+
+## Bloco 425
+
+[Imagem de contexto](../../assets/originals/9031533c4efde439248b54730f218aa4fd16b772bdcdef793c8e865a56f073f3.png)
+
+```text
+Theodore, [2026.12.07 21:05]
+Hoje, nesta reunião, vou partilhar convosco um tema muito importante:
+
+Theodore, [2026.12.07 21:06]
+Como é que uma pessoa pode crescer continuamente na TIMI? E como pode passar da participação individual inicial para desenvolver gradualmente a sua própria equipa e, por fim, lutar por um maior espaço de desenvolvimento?
+
+Theodore, [2026.12.07 21:06]
+Muitos parceiros, quando começam a participar, querem ver resultados o mais depressa possível e também esperam conseguir melhores rendimentos e oportunidades de desenvolvimento.
+
+Theodore, [2026.12.07 21:07]
+A falar verdade, compreendo perfeitamente.
+
+Theodore, [2026.12.07 21:07]
+Mas temos de compreender que o verdadeiro sucesso não tem atalhos.
+
+Theodore, [2026.12.07 21:08]
+O sucesso de qualquer pessoa, equipa ou empresa não se alcança num dia. Exige um processo, aprendizagem contínua, ação ativa e, acima de tudo, acumular experiência passo a passo.
+
+Theodore, [2026.12.07 21:08]
+Só depois de dar o primeiro passo é que se tem a oportunidade de dar bem o segundo e o terceiro passo.
+
+Theodore, [2026.12.07 21:09]
+A seguir, vou convidar primeiro alguns membros excelentes a partilhar os vídeos que gravaram pessoalmente.
+
+Rhayssa, [2026.12.07 21:09]
+Olá a todos!
+
+O meu nome é Rhayssa , vivo em Portimão e atualmente sou Agente de Nível 3 da TIMI.
+
+Venho, através deste vídeo mostrar-vos como passei a receber cerca de 2.500 euros por mês através da TIMI.
+```
+
