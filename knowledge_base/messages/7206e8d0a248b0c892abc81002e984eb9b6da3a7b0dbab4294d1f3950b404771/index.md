@@ -6329,3 +6329,69 @@ Marcia, [2026.12.06 20:07]
 [ Foto ]
 ```
 
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/ff7f31a47310845063f35353160b83c97ea3fa0c19bfc72b3f1489fb94fdc1ed.png)
+
+```text
+igor igor, [2026.12.06 20:06]
+Rui
+
+Micaela, [2026.12.06 20:06]
+Rui
+
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+```
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/a3d79f65762b376d5964ef8472aeab5f84400f969b756d3ef0a3f33356a22d50.png)
+
+```text
+Paula Silva, [2026.12.06 20:06]
+rui santos  algarve
+
+Paulo Ramalho, [2026.12.06 20:06]
+Rui
+
+Fernando, [2026.12.06 20:06]
+Sim, Rui.
+
+igor igor, [2026.12.06 20:06]
+Rui
+
+Micaela, [2026.12.06 20:06]
+Rui
+
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+```
+
