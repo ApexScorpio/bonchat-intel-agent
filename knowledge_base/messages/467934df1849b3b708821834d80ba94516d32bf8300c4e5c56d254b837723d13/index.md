@@ -1924,3 +1924,102 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido 
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/85287c9a9a9c0137270424a25d86b07d7d87d0e37ecd73fdcf80a2d308f009de.png)
+
+```text
+LLkk, [2026.12.08 13:19]
+[ Foto ]
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+Juliana, [2026.12.08 13:19]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/d094a9f4e21e2e6021f9968f0c6ea3052e54b0c9a0d77d0efbd9f7425b3e370c.png)
+
+```text
+LLkk, [2026.12.08 13:19]
+[ Foto ]
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/6a6a48486989e83309f688139c7d8467fbbd21f05b60163b2b27f862bb786a7d.png)
+
+```text
+Telma, [2026.12.08 13:18]
+olá, boa tarde!
+
+LLkk, [2026.12.08 13:19]
+[ Foto ]
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/e69a208262dbc6d3e7c5aed075c3613ac0231fe2f74e8170371c9658b63efef7.png)
+
+```text
+Graziele, [2026.12.08 13:18]
+[ Foto ]
+
+Telma, [2026.12.08 13:18]
+olá, boa tarde!
+
+LLkk, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/75525a2451e48f9d131b5752a199fea5259e4874b085ad07eee35702e09db486.png)
+
+```text
+Graziele, [2026.12.08 13:18]
+[ Foto ]
+
+Telma, [2026.12.08 13:18]
+olá, boa tarde!
+
+LLkk, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/2d4e386be6b98e4a15df219cf8eda59c74889c616827b75ec722bfb69f996e7d.png)
+
+```text
+Anabela Pires, [2026.12.08 13:18]
+Esgotado
+
+Roberto, [2026.12.08 13:18]
+esgotado
+
+Graziele, [2026.12.08 13:18]
+[ Foto ]
+
+Telma, [2026.12.08 13:18]
+olá, boa tarde!
+
+LLkk, [2026.12.08 13:19]
+[ Foto ]
+```
+
