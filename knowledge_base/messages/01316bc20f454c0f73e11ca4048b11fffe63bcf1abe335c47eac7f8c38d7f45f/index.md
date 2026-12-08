@@ -2443,3 +2443,93 @@ Da Silva, [2026.12.07 20:57]
 Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/b997a6a202159887af28cb94dff3169e2900b4758b5f304c905160ba45190dd0.png)
+
+```text
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/3ba585348c8fc200a12b8459ca3e5b09bccb680c42f8a01f34252abefcca0df5.png)
+
+```text
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/6db616f1ef589b2d2df88167fcef08f07e5b50cc0a4aa9b4529e29d1f47c4651.png)
+
+```text
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/9a4713929c252bcf1248761aed3acc4dfbd45f8f546753a4d33feb39e1bbaaae.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:35]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:37]
+Há reunião?
+
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+```
+
