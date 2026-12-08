@@ -1461,3 +1461,118 @@ como a Timi nao falha, ontem recebi o saque efetuado a 2 Dezembro.
 Obrigado à Timi
 ```
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/0813c33e46ac24c0be5d2660fa6e1bcf23e37ec5199381560f55ff3583b8a590.png)
+
+```text
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+Diego, [2026.12.08 11:01]
+Theodore, bom dia. 
+Preciso de sua atenção por um momento.
+Mandei mensagem no Telegram
+
+Josiane Borba, [2026.12.08 11:02]
+🙏
+
+RM, [2026.12.08 11:23]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/2b5d50bfb9244dfe20c1b93b83e65ac2c6bc48d569a8899063aec4116a921ace.png)
+
+```text
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+Diego, [2026.12.08 11:01]
+Theodore, bom dia. 
+Preciso de sua atenção por um momento.
+Mandei mensagem no Telegram
+
+Josiane Borba, [2026.12.08 11:02]
+🙏
+
+RM, [2026.12.08 11:23]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/33fe2d7efb943c8505a0ccdcb74e9124f7f66c2f064aa0a0d1d82fae746009d8.png)
+
+```text
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+Diego, [2026.12.08 11:01]
+Theodore, bom dia. 
+Preciso de sua atenção por um momento.
+Mandei mensagem no Telegram
+
+Josiane Borba, [2026.12.08 11:02]
+🙏
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/3b78e42250a192d7931f54df61aa74e46ca99df8cbd3971db9852365f76d5765.png)
+
+```text
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
