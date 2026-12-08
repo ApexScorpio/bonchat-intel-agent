@@ -2362,3 +2362,84 @@ Lurdes, [2026.12.07 21:50]
 [ Foto ]
 ```
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/9b4721ea2e3748b387913e4b62f39a093de2f3e266e0d218aff14c441357a8c7.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Bruna de Lima, [2026.12.07 21:48]
+Parabéns!
+
+Iris, [2026.12.07 21:49]
+Maravilha
+
+isac dantas, [2026.12.07 21:49]
+parabéns
+
+Lurdes, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/650e7049f885490e196d7d55f4aaa058bc15e13f29c697e5501ead6ced9cb7af.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Bruna de Lima, [2026.12.07 21:48]
+Parabéns!
+
+Iris, [2026.12.07 21:49]
+Maravilha
+
+isac dantas, [2026.12.07 21:49]
+parabéns
+
+Lurdes, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/88e8c93118c0a28df1bb452d0370431449a4d758bef43c7b0ff2ad4d9991b5ba.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Bruna de Lima, [2026.12.07 21:48]
+Parabéns!
+
+Iris, [2026.12.07 21:49]
+Maravilha
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/52a9bbae79b4b341fdc8e2248630da86018769fba74f9ce25046fadc637f2a00.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+```
+
