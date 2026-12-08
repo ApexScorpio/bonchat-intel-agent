@@ -2782,3 +2782,51 @@ Rosangela, [2026.12.07 20:31]
 Boa noite
 ```
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/09e597e1c1f97c17bdc4ce95cf6ba7366eace84f102ae4cadcef422b8469ff37.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/1d590f35a424cf1ae25a3978959bc0e3f06cf55633ca609a10322f540858e66c.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+```
+
