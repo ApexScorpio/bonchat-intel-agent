@@ -408,3 +408,70 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido 
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/fb54a48872e8f20d07594dbab544408b84e9741c59e91cd7a3b513ae0183aba3.png)
+
+```text
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d078bc357043550671d8e7d6a033b6d774dff8f4aeb10799de259c890f1fa0e2.png)
+
+```text
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/878d9cebc9bc5338961e45cf99afd05353e90fe937367d643df1b1ca395442eb.png)
+
+```text
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
