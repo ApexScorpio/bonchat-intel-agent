@@ -2219,3 +2219,66 @@ Angela Sousa, [2026.12.08 13:16]
 [ Foto ]
 ```
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/4567feb9e9ab465343eaa22d332b89347903992a8ef31d780f0c5263404acd52.png)
+
+```text
+Dina Costa, [2026.12.08 13:16]
+[ Foto ]
+
+Alicia, [2026.12.08 13:16]
+Obrigada
+
+Cristian, [2026.12.08 13:16]
+esgotou muito rápido!
+
+carlos, [2026.12.08 13:16]
+[ Arquivo : IMG_3603.PNG ]
+
+Esteves, [2026.12.08 13:16]
+parabéns a quem conseguiu
+
+Irene, [2026.12.08 13:16]
+Bom dia à todos
+
+Azorianguy, [2026.12.08 13:16]
+esgotado
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/5d5fddedea79881f5c22d07990179dc8afdc496790b2d2ffed107ec099082013.png)
+
+```text
+Dina Costa, [2026.12.08 13:16]
+[ Foto ]
+
+Alicia, [2026.12.08 13:16]
+Obrigada
+
+Cristian, [2026.12.08 13:16]
+esgotou muito rápido!
+
+carlos, [2026.12.08 13:16]
+[ Arquivo : IMG_3603.PNG ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/457029acf539d604268ad08fa0fb16b329236991b27b8cc1a577e269721ebbd9.png)
+
+```text
+nunes, [2026.12.08 13:15]
+esgotado pra mim parabéns a quem ganhou
+
+Santos, [2026.12.08 13:16]
+0.78
+
+Dina Costa, [2026.12.08 13:16]
+[ Foto ]
+
+Alicia, [2026.12.08 13:16]
+Obrigada
+```
+
