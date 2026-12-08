@@ -2057,3 +2057,105 @@ Ronaldo, [2026.12.07 20:00]
 Chama o Alexey no pv e ele ajuda
 ```
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/4ff31befe776462b4550b9a0471894c59d338040a9032cce90befadb52b405a2.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+
+Solange, [2026.12.07 19:42]
+Ajudei ?
+
+Yuri Sá, [2026.12.07 19:44]
+Então o Alexey não deve estar bem
+
+Yuri Sá, [2026.12.07 19:44]
+Sim🙏🏽
+
+Yuri Sá, [2026.12.07 19:45]
+Obrigado, Solange
+
+Carlos, [2026.12.07 19:57]
+gostei aí porque si vc enserrar um equipamento já tendo 3 meses aí volta inicia de Cero Asim que vc compra outro equipo novo eita fica bom maravilhia
+
+Jerónimo, [2026.12.07 19:58]
+boa noite agentes
+
+isac dantas, [2026.12.07 19:58]
+estou tentando falar com alexey ele deve estar muito ocupado acredito vou aguardar
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/b19592ba435dddb0ae32a5771aff63b3b107f19264f9965f0a708f4eb51123aa.png)
+
+```text
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+
+Solange, [2026.12.07 19:42]
+Ajudei ?
+
+Yuri Sá, [2026.12.07 19:44]
+Então o Alexey não deve estar bem
+
+Yuri Sá, [2026.12.07 19:44]
+Sim🙏🏽
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/306d317d988c2adcd120dc60bbbca7829bff2d1781cc0d4d72649edb168553fc.png)
+
+```text
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/c8789b9f3c9c5f8980b9984371ae56a3f56a06511668d08c7b758d7da31e3383.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+```
+
