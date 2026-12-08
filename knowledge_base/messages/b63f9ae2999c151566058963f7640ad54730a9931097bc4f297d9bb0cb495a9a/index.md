@@ -231,3 +231,111 @@ No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o depart
 Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/7f4bb8b3d91fb3147cb7a67bbb82d3d01031d32eddc5f177d8249c45f59674b8.png)
+
+```text
+Theodore, [2026.12.07 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.07 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.07 23:58]
+Cada viagem merece cuidado.
+
+A segurança começa antes de partires.
+
+Protege-te, usa sempre o capacete.
+
+Um pequeno gesto pode fazer toda a diferença.
+
+Theodore, [2026.12.08 00:07]
+🎉🎉 Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/968ea84168ad81a7a3d8e4650b216c88f7f261dea52cb570e32e603ae36073d6.png)
+
+```text
+Theodore, [2026.12.07 23:57]
+[ Foto ]
+
+Theodore, [2026.12.07 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.07 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.07 23:58]
+Cada viagem merece cuidado.
+
+A segurança começa antes de partires.
+
+Protege-te, usa sempre o capacete.
+
+Um pequeno gesto pode fazer toda a diferença.
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/5a558f84900d8887f7a5b320cfcba2520875171caa89c09b12d7abb650e8e737.png)
+
+```text
+Theodore, [2026.12.07 23:57]
+[ Foto ]
+
+Theodore, [2026.12.07 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.07 23:58]
+[ Vídeo ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/43aaf32a8da92340b1f5794b92c3e6bd7bca0fc065b20cba33e5b1f63e06f941.png)
+
+```text
+Andrea Bispo, [2026.12.07 23:51]
+☘️🐋🔎⌛️⌛️⌛️
+
+Theodore, [2026.12.07 23:57]
+[ Foto ]
+
+Theodore, [2026.12.07 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
