@@ -6545,3 +6545,75 @@ Marcia, [2026.12.06 20:06]
 sim Rui Santos
 ```
 
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/352158292495fcd4ee759fcdc1764789ecdf5876a04a46bf673aa1a473d67b37.png)
+
+```text
+Paula Duarte, [2026.12.06 20:05]
+Sim
+
+Alis, [2026.12.06 20:05]
+Rui
+
+Nuno Rebelo, [2026.12.06 20:05]
+o rui
+
+Aliona, [2026.12.06 20:05]
+sim
+
+Paula Silva, [2026.12.06 20:06]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:06]
+sim
+
+Paulo, [2026.12.06 20:06]
+rui
+
+monteiro dos reis, [2026.12.06 20:06]
+não
+
+Aliona, [2026.12.06 20:06]
+o Rui
+
+Santiago, [2026.12.06 20:06]
+Rui Santos
+```
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/c82396fa4586027911272023248419c1d514a93e4d5070a5e2ff72d5787aff57.png)
+
+```text
+Jacyra Sebastião, [2026.12.06 20:04]
+Boa noite
+
+maria quintinhas, [2026.12.06 20:04]
+boa noite
+
+Paula Afonso, [2026.12.06 20:04]
+Boa noite
+
+Theodore, [2026.12.06 20:05]
+Caros agentes e parceiros, boa noite a todos!
+
+Theodore, [2026.12.06 20:05]
+Neste grupo há agentes júniores, agentes de nível 1 e também agentes de nível 5. Sabem quem é o agente de nível 5 agora?
+
+Selma Flor., [2026.12.06 20:05]
+Boa noite.
+
+Paula Duarte, [2026.12.06 20:05]
+Sim
+
+Alis, [2026.12.06 20:05]
+Rui
+
+Nuno Rebelo, [2026.12.06 20:05]
+o rui
+
+Aliona, [2026.12.06 20:05]
+sim
+```
+
