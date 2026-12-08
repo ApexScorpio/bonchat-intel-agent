@@ -2741,3 +2741,71 @@ Luise, [2026.12.06 21:00]
 obrigada e boa noite a todos
 ```
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/8a225966fb6e67d4851af96b76c2e85f51acc79fd9f5d770da723ff99d580f8e.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 21:00]
+Sim ok
+
+Lopes, [2026.12.06 21:00]
+Boa noite Obrigada
+
+Santiago, [2026.12.06 21:00]
+Obrigado a todos pela vossa partilha, é fundamental para todos os presentes.
+
+Paula Duarte, [2026.12.06 21:00]
+Obrigada 🙏🏻
+
+Miguel, [2026.12.06 21:00]
+ok
+
+maria quintinhas, [2026.12.06 21:00]
+obrigada theodore boa noite
+
+Anaisa Clementina, [2026.12.06 21:00]
+Obrigado Theodore por mais uma reunião descontraída e esclarecedora
+
+Muller, [2026.12.06 21:00]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/4e04ad8ff5048b2175a3f61fb5a0c926c7b9222dadb71b48ed38da7f9d4f27ad.png)
+
+```text
+F.lopes, [2026.12.06 20:59]
+obrigado 🫂
+
+Mendes, [2026.12.06 20:59]
+muito obrigado 
+boa reunião theodore
+
+carlos bastos, [2026.12.06 20:59]
+boa noite, obrigado 👍🏼
+
+Svitlana, [2026.12.06 20:59]
+Obrigado Theodore
+
+Lilia, [2026.12.06 21:00]
+Obrigada Theodore, tu és melhor gestor 🙏🏼😊❤️
+
+Nataliya Voroshylova, [2026.12.06 21:00]
+Sim ok
+
+Lopes, [2026.12.06 21:00]
+Boa noite Obrigada
+
+Santiago, [2026.12.06 21:00]
+Obrigado a todos pela vossa partilha, é fundamental para todos os presentes.
+
+Paula Duarte, [2026.12.06 21:00]
+Obrigada 🙏🏻
+```
+
