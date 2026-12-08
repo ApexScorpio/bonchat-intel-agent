@@ -165,3 +165,65 @@ Nuno Ferreira TIMI, [2026.12.08 20:46]
 ❤️
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b12b98c38e0daa7be4586798fc0d2f44f3f04abb5fbb5da6eb63cd5c1eeeb07f.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Ferr.:, [2026.12.08 21:25]
+Show
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/f901e482f25f872d406db3f8a9593ad63c9c8a6593b6b66efd6831cfc2eee2ee.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/a1dc0b57e85b9275c2dbb0c7be8312c663dbe1b1a2d47629271d35d6924b392e.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
