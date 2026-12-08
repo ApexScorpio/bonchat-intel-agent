@@ -3691,3 +3691,54 @@ Pedro Costa, [2026.12.07 20:03]
 equipa James Vick...
 ```
 
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/2fcadf5ea61a4db73c159ac3c3d5f920fc735e62d5f229afab999580128aca68.png)
+
+```text
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/a08105eb544bda70eb385f056e42a6bb5c576886e0eb8962aaeb46cd72c530f4.png)
+
+```text
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+```
+
