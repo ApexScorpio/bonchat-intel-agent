@@ -1,0 +1,60 @@
+{
+  "raw_text": "Ricardo, [2026.12.07 21:52]\r\n[ Foto ]\r\n\r\nOlga, [2026.12.07 21:52]\r\nObrigada pela reunião\r\n\r\nCarla Góis, [2026.12.07 21:52]\r\n0.65\r\nObrigada Theodore\r\n\r\nAntonioBarreto, [2026.12.07 21:52]\r\nObrigada\r\n\r\nYARA VARELA, [2026.12.07 21:52]\r\nObrigada pela reunião\r\n\r\nArmando, [2026.12.07 21:52]\r\n[ Foto ]",
+  "raw_sha256": "3f8f65fc4fff5ed6ef967d08b58bac0b7d8e73365448b4593958fcc0ab7b1bed",
+  "native_headers": [
+    {
+      "author": "Ricardo",
+      "date": "2026-12-07",
+      "time": "21:52",
+      "offset": 0
+    },
+    {
+      "author": "Olga",
+      "date": "2026-12-07",
+      "time": "21:52",
+      "offset": 41
+    },
+    {
+      "author": "Carla Góis",
+      "date": "2026-12-07",
+      "time": "21:52",
+      "offset": 92
+    },
+    {
+      "author": "AntonioBarreto",
+      "date": "2026-12-07",
+      "time": "21:52",
+      "offset": 151
+    },
+    {
+      "author": "YARA VARELA",
+      "date": "2026-12-07",
+      "time": "21:52",
+      "offset": 199
+    },
+    {
+      "author": "Armando",
+      "date": "2026-12-07",
+      "time": "21:52",
+      "offset": 257
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    596,
+    162
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:18:21.847458",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6075831000925973,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "a127a7a75b458e11f5d515e972fac5dafe50f1dc0983be80d696c8cb35a99ade",
+  "block_id": "94fcaba09f0d646a5b2d3b04472e38ae9771a9bf7ad747f3df24dc31f110c6a2",
+  "original_sha256": "b774fa8e5db178b8e516068e2b7b97ba2f56551a54547a12203572e43e4a5615",
+  "context_image": "knowledge_base/assets/originals/b774fa8e5db178b8e516068e2b7b97ba2f56551a54547a12203572e43e4a5615.png",
+  "context_image_kind": "conversation_screenshot"
+}
