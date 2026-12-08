@@ -3732,3 +3732,118 @@ C Abreu, [2026.12.06 20:47]
 é  pois...
 ```
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/63839ec5cd0abcb0d253fcd0ccb7d724a37170537ab99c83dd3d4e3264379c26.png)
+
+```text
+Paulo Ramalho, [2026.12.06 20:47]
+sem duvida
+
+Fernando, [2026.12.06 20:47]
+É verdade!
+
+Gil, [2026.12.06 20:47]
+bastante
+
+Gustavo, [2026.12.06 20:47]
+Sim
+
+Merlo, [2026.12.06 20:47]
+sim!!
+
+Silvia Marjineanu, [2026.12.06 20:47]
+sim
+
+Ana B. Coelho, [2026.12.06 20:47]
+Sim
+
+Svitlana, [2026.12.06 20:47]
+sim serteza
+
+RBP, [2026.12.06 20:47]
+Eu falta me mais que um membro...
+Esse caso é obvio
+
+carlos bastos, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/d7caed3384ad872a5c3110e9d0cf543f4fbc2682cbfdbdad97d203ade8edec20.png)
+
+```text
+Jacyra Sebastião, [2026.12.06 20:47]
+É mais que uma grande perda
+
+Andrei Marjineanu, [2026.12.06 20:47]
+claro que sim
+
+Gil, [2026.12.06 20:47]
+bastsnte
+
+Muller, [2026.12.06 20:47]
+Sim
+
+Freitas, [2026.12.06 20:47]
+sim
+
+Inês Duarte, [2026.12.06 20:47]
+Sim
+
+Paulo Ramalho, [2026.12.06 20:47]
+sem duvida
+
+Fernando, [2026.12.06 20:47]
+É verdade!
+
+Gil, [2026.12.06 20:47]
+bastante
+
+Gustavo, [2026.12.06 20:47]
+Sim
+
+Merlo, [2026.12.06 20:47]
+sim!!
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/728c6722e163d748befc1b3455177c7dd95a5c0032e5922ac227cbd4bfce3e45.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:47]
+sim
+
+Claudilene, [2026.12.06 20:47]
+com certeza
+
+Andréia Sousa, [2026.12.06 20:47]
+Realmente é
+
+Agnalda, [2026.12.06 20:47]
+sim
+
+Nuno, [2026.12.06 20:47]
+sem dúvida
+
+Lopes, [2026.12.06 20:47]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:47]
+É mais que uma grande perda
+
+Andrei Marjineanu, [2026.12.06 20:47]
+claro que sim
+
+Gil, [2026.12.06 20:47]
+bastsnte
+
+Muller, [2026.12.06 20:47]
+Sim
+
+Freitas, [2026.12.06 20:47]
+sim
+```
+
