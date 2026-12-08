@@ -3592,3 +3592,102 @@ Neves, [2026.12.07 20:07]
 [ Foto ]
 ```
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/918288c3e41d95d6bf7aa0937e4c7826727997d64b3ad67e73759c146d476e3a.png)
+
+```text
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/913015cce6700c6023de3eaa0900c0cd6a8d77a59f9133b8c0f242ad8bc2a9ff.png)
+
+```text
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/b6a8792f1d51531a2a99abeb5e853e71887a5ef940875de9fc1df744b0bc4441.png)
+
+```text
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/2dd08c35cf08758c5bdc8580131aa25d616dfcf352c73a3766df26dcc544b11d.png)
+
+```text
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+```
+
