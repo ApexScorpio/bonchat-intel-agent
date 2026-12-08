@@ -26,3 +26,91 @@ Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 US
 Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/23c3522400840b70e3c9aae9845c9f0605300a7df782e96328ba0a8b5ecbf359.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/ef60788500ec149700103c5d9c4319c0e8285c3fd5da1d49d79b831ceae9c570.png)
+
+```text
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/9380e5e505e63cf19c7d8ddd4e134d8c944b9226bd723dad68b436e8f8f66fcb.png)
+
+```text
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/2c55e322c09361da215ef144e10f55004b517cf027164cdb96f0c6025ffb4781.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+```
+
