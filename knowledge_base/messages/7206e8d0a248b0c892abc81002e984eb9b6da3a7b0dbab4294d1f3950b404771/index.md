@@ -5636,3 +5636,183 @@ F.lopes, [2026.12.06 20:20]
 não
 ```
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/fdbd8e56d0e5c60de5dc88fa99d303ca33438a62a3230eb45450340f46435729.png)
+
+```text
+Ludovino, [2026.12.06 20:20]
+Não é aceitável
+
+Muller, [2026.12.06 20:20]
+Nop
+
+Andrei Marjineanu, [2026.12.06 20:20]
+não
+
+monteiro dos reis, [2026.12.06 20:20]
+não
+
+maria quintinhas, [2026.12.06 20:20]
+não
+
+Inês Duarte, [2026.12.06 20:20]
+Não
+
+Lopes, [2026.12.06 20:20]
+não
+
+Aline, [2026.12.06 20:20]
+Saí agora da loja um dia inteiro de trabalho e estou aqui.
+
+Diamantino, [2026.12.06 20:20]
+nao
+
+Svitlana, [2026.12.06 20:20]
+não
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/c717d79d62958d50e4f2ae15a26ce204e803fadcc91c1cbaef06bfc774c57b50.png)
+
+```text
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+
+cruz, [2026.12.06 20:20]
+não
+
+Jhonatan, [2026.12.06 20:20]
+não mesmo
+
+Neuza Alexandra, [2026.12.06 20:20]
+não
+
+TIMI-405-Estetica, [2026.12.06 20:20]
+Não
+
+Ludovino, [2026.12.06 20:20]
+Não é aceitável
+
+Muller, [2026.12.06 20:20]
+Nop
+
+Andrei Marjineanu, [2026.12.06 20:20]
+não
+
+monteiro dos reis, [2026.12.06 20:20]
+não
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/bb29b4fa4be59c3d9fdf7fed0efa8de905500ac779846fee3ef894b32dea7e1a.png)
+
+```text
+RBP, [2026.12.06 20:20]
+Não é
+
+Jhonatan, [2026.12.06 20:20]
+não
+
+Santiago, [2026.12.06 20:20]
+Não
+
+Seyar, [2026.12.06 20:20]
+Não
+
+Nuno, [2026.12.06 20:20]
+não
+
+Rhayssa, [2026.12.06 20:20]
+N
+
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+
+cruz, [2026.12.06 20:20]
+não
+
+Jhonatan, [2026.12.06 20:20]
+não mesmo
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/002a5ba73c53ec3a8512e05c00b950cf42c0025b3010dcd2c514b7e77f17b8c0.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:19]
+Não
+
+Nuno Rebelo, [2026.12.06 20:19]
+não
+
+Morais.H, [2026.12.06 20:20]
+não
+
+carlos bastos, [2026.12.06 20:20]
+não
+
+Paulo Ramalho, [2026.12.06 20:20]
+nao
+
+Paulo, [2026.12.06 20:20]
+não
+
+RBP, [2026.12.06 20:20]
+Não é
+
+Jhonatan, [2026.12.06 20:20]
+não
+
+Santiago, [2026.12.06 20:20]
+Não
+
+Seyar, [2026.12.06 20:20]
+Não
+```
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/490b3fb3128502adaf15cf8592a4d495536824b0c68c6c69c0eb8023a9425d52.png)
+
+```text
+igor igor, [2026.12.06 20:19]
+Não
+
+Cristiana Calixto, [2026.12.06 20:19]
+não
+
+Marco, [2026.12.06 20:19]
+não
+
+Andréia Sousa, [2026.12.06 20:19]
+Não
+
+Paulo, [2026.12.06 20:19]
+Não
+
+Alis, [2026.12.06 20:19]
+não
+
+Nataliya Voroshylova, [2026.12.06 20:19]
+Não
+
+Nuno Rebelo, [2026.12.06 20:19]
+não
+
+Morais.H, [2026.12.06 20:20]
+não
+
+carlos bastos, [2026.12.06 20:20]
+não
+```
+
