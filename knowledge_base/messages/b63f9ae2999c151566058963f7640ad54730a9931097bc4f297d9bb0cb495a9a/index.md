@@ -5780,3 +5780,114 @@ Ana Mar, [2026.12.07 21:52]
 obrigada
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/23281669e99629ed9e79cdad3479e06ff39d335614421807ffa3aa5ffbf38504.png)
+
+```text
+Brice Cunha, [2026.12.07 21:52]
+[ Foto ]
+
+NENA, [2026.12.07 21:52]
+quase 😭😭😭😭 eu tirei 0,69
+
+Joaquim Pita, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/9709b751a65ce564ea43e2d4fc8112a9992b968ebe8875218b647df6b9b671bb.png)
+
+```text
+Brice Cunha, [2026.12.07 21:52]
+[ Foto ]
+
+NENA, [2026.12.07 21:52]
+quase 😭😭😭😭 eu tirei 0,69
+
+Joaquim Pita, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/ce3ccfe59e2fc3b35f71f3d0613a44901900ef8d35a0101239e4cbcec6a8860f.png)
+
+```text
+Áriana Stratan, [2026.12.07 21:52]
+[ Foto ]
+
+António Matias, [2026.12.07 21:52]
+obrigado pela reunião e boa noite a todos
+
+Samuel, [2026.12.07 21:52]
+thedore obrigado
+
+Brice Cunha, [2026.12.07 21:52]
+[ Foto ]
+
+NENA, [2026.12.07 21:52]
+quase 😭😭😭😭 eu tirei 0,69
+
+Joaquim Pita, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/2c4af35b70021f8a8af32930e40ce477da6f96e39bef6b6b711dcc88e29ce07a.png)
+
+```text
+Áriana Stratan, [2026.12.07 21:52]
+[ Foto ]
+
+António Matias, [2026.12.07 21:52]
+obrigado pela reunião e boa noite a todos
+
+Samuel, [2026.12.07 21:52]
+thedore obrigado
+
+Brice Cunha, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/41619a8d2df20e81f5cd1fcd162e05361422f3a284a81948d7d3e398c34935a5.png)
+
+```text
+Áriana Stratan, [2026.12.07 21:52]
+[ Foto ]
+
+António Matias, [2026.12.07 21:52]
+obrigado pela reunião e boa noite a todos
+
+Samuel, [2026.12.07 21:52]
+thedore obrigado
+
+Brice Cunha, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/767a796f464f1a17047e90b7ce6eb348495386c099d84714653c65d5e768f662.png)
+
+```text
+cintia cortes, [2026.12.07 21:52]
+[ Foto ]
+
+Ligia, [2026.12.07 21:52]
+esgotado
+
+Áriana Stratan, [2026.12.07 21:52]
+[ Foto ]
+
+António Matias, [2026.12.07 21:52]
+obrigado pela reunião e boa noite a todos
+
+Samuel, [2026.12.07 21:52]
+thedore obrigado
+```
+
