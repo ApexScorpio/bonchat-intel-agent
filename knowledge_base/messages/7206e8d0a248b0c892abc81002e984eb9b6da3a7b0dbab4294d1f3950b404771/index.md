@@ -6047,3 +6047,84 @@ Ricardo, [2026.12.06 20:15]
 Não
 ```
 
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/c39c4f0e22b8d4b6448118f82423983c61b65c9643938c80159c942199f69a44.png)
+
+```text
+Theodore, [2026.12.06 20:11]
+Primeiro, garantir uma boa transmissão de informação. Estar a par das atividades e políticas da empresa em tempo útil, transmitir a informação com exatidão, não exagerar os rendimentos e não fazer promessas irrefletidas.
+
+Theodore, [2026.12.06 20:12]
+Em segundo lugar, fazer um bom trabalho de formação dos novos membros. Ajudar os novos parceiros a familiarizarem-se com as operações da plataforma, compreender o processo de rendimentos do equipamento e ajudá-los a dominar rapidamente os métodos básicos.
+
+Theodore, [2026.12.06 20:12]
+Em terceiro lugar, fazer um bom acompanhamento da equipa. Tomar a iniciativa de compreender o progresso e as dificuldades dos membros, prestar ajuda atempadamente e, se necessário, comunicar aos superiores.
+
+Theodore, [2026.12.06 20:13]
+Um excelente agente não só tem de fazer bem o seu próprio trabalho, como também tem de ter a capacidade de motivar a equipa a crescer em conjunto.
+
+Theodore, [2026.12.06 20:13]
+O meu objetivo é ajudar-vos a ganhar dinheiro, fazer com que os agentes ganhem dinheiro. Então, o vosso objetivo é liderar os membros da equipa a ganhar dinheiro, selecionar membros excelentes dentro da equipa para os formar. Só assim a equipa se tornará cada vez melhor.
+
+Theodore, [2026.12.06 20:14]
+Mas reparei que muitos agentes, eles próprios, nem sequer estão a par das últimas campanhas da empresa. Acham que um agente assim será responsável? Será responsável pela equipa?
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/e6e0c2c3f8c85c66a870b1e0a3724b93b7fe1b44afca3c7690bfdac61fc36829.png)
+
+```text
+Theodore, [2026.12.06 20:10]
+Como agente, formar novos membros é apenas o começo; o que é realmente importante é fazer um bom trabalho de gestão e acompanhamento contínuo.
+
+Theodore, [2026.12.06 20:10]
+O objetivo principal de um agente júnior é ser promovido a agente de nível 1. O principal objetivo de um agente de nível 1 é ser promovido a agente de nível 2. O principal objetivo de um agente de nível 3 é ser promovido a agente de nível 4. Estas são verdades muito simples; acredito que todos sabem.
+
+Theodore, [2026.12.06 20:11]
+Então, o que é que um agente qualificado deve fazer?
+
+Theodore, [2026.12.06 20:11]
+É muito simples. Três passos.
+
+Theodore, [2026.12.06 20:11]
+Primeiro, garantir uma boa transmissão de informação. Estar a par das atividades e políticas da empresa em tempo útil, transmitir a informação com exatidão, não exagerar os rendimentos e não fazer promessas irrefletidas.
+
+Theodore, [2026.12.06 20:12]
+Em segundo lugar, fazer um bom trabalho de formação dos novos membros. Ajudar os novos parceiros a familiarizarem-se com as operações da plataforma, compreender o processo de rendimentos do equipamento e ajudá-los a dominar rapidamente os métodos básicos.
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/c6fe3ba68c0a789cd6234a45d759121d468d438c888513d4effabc02850905d9.png)
+
+```text
+cruz, [2026.12.06 20:09]
+equipa
+
+Preciosa Correia, [2026.12.06 20:09]
+ajudar no desenvolvimento da equipa e apoiar
+
+D. Reis, [2026.12.06 20:09]
+Apoiar a equipa, estar sempre presente para ajudar e esclarecer dúvidas e ajudar a evoluir
+
+Cristiana Calixto, [2026.12.06 20:09]
+equipa
+
+Gil, [2026.12.06 20:09]
+fazer crescer a equipa
+
+eunice, [2026.12.06 20:09]
+Ajudar a  sua équipa
+
+Theodore, [2026.12.06 20:10]
+Como agente, formar novos membros é apenas o começo; o que é realmente importante é fazer um bom trabalho de gestão e acompanhamento contínuo.
+
+Theodore, [2026.12.06 20:10]
+O objetivo principal de um agente júnior é ser promovido a agente de nível 1. O principal objetivo de um agente de nível 1 é ser promovido a agente de nível 2. O principal objetivo de um agente de nível 3 é ser promovido a agente de nível 4. Estas são verdades muito simples; acredito que todos sabem.
+
+Theodore, [2026.12.06 20:11]
+Então, o que é que um agente qualificado deve fazer?
+```
+
