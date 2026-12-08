@@ -141,3 +141,45 @@ Rumo ao topo!
 Bora TIMI!!!
 ```
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/1d51c9f227920c6bbc9c1a5ca5c445d139dbfef68acdcd9e50fdb5a13bea2ce9.png)
+
+```text
+Raquel Raimundo, [2026.12.07 23:21]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.07 23:22]
+Obrigada Alexey pelo apoio e confiança 🤝🚀💰
+
+Raquel Raimundo, [2026.12.07 23:22]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.07 23:23]
+Obrigado Alexey pelo apoio e confiança 🤝🚀💰
+
+yvann, [2026.12.07 23:30]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/a2ee037be2854bf825fcf1e6b58e0e2c92f0edf3c3755b8b93255e539ee95a1c.png)
+
+```text
+Raquel Raimundo, [2026.12.07 23:21]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.07 23:22]
+Obrigada Alexey pelo apoio e confiança 🤝🚀💰
+
+Raquel Raimundo, [2026.12.07 23:22]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.07 23:23]
+Obrigado Alexey pelo apoio e confiança 🤝🚀💰
+
+yvann, [2026.12.07 23:30]
+[ Foto ]
+```
+
