@@ -5162,3 +5162,75 @@ Theodore, [2026.12.06 20:28]
 Em terceiro lugar, fazer um bom acompanhamento após a experiência. Prestar o apoio necessário durante o período de experiência e, no final, perceber a opinião real da pessoa. Para aqueles que demonstrarem interesse em continuar a saber mais, apresentar então a adesão formal à empresa.
 ```
 
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/6875c890f12d49d4219b4fa9726ba77921469c04824858a0f0d76cd5c3eefb58.png)
+
+```text
+Paulo, [2026.12.06 20:25]
+um
+
+Alis, [2026.12.06 20:25]
+Ru consegui chegar a agente nível 1 graças a esa promoção, consegui recrutar 3 parceiros para minha equipa
+
+Rhayssa, [2026.12.06 20:25]
+Alguns pelo menos 5
+
+Paula Silva, [2026.12.06 20:25]
+varios
+
+Marcia, [2026.12.06 20:25]
+Os meus entraram direto
+
+Neuza Alexandra, [2026.12.06 20:25]
+3
+
+Naryman, [2026.12.06 20:25]
+Ainda não
+
+Preciosa Correia, [2026.12.06 20:25]
+eu ajudei um membro a entrar , paguei o valor e tudo o equipamento T4
+
+Theodore, [2026.12.06 20:26]
+Vou dizer o que penso. Se fosse eu, o que faria? Podem usar como referência.
+
+Theodore, [2026.12.06 20:26]
+A campanha de experiência T4 de 100 dólares proporciona uma oportunidade de três dias para quem tem interesse em conhecer o modelo de operação da TIMI, sendo também um ponto de partida para os agentes expandirem o mercado.
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/1de405500b53b81896f21dc04f377ce47fa13ba8af89498c55fc169bea16b652.png)
+
+```text
+Cristiana Calixto, [2026.12.06 20:25]
+vários
+
+Mónica Pinheiro, [2026.12.06 20:25]
+alguns
+
+monteiro dos reis, [2026.12.06 20:25]
+foram 2
+
+Liliana, [2026.12.06 20:25]
+na minha já houve alguns sim
+
+Silvia Marjineanu, [2026.12.06 20:25]
+varios
+
+Paulo, [2026.12.06 20:25]
+vários
+
+Paulo, [2026.12.06 20:25]
+um
+
+Alis, [2026.12.06 20:25]
+Ru consegui chegar a agente nível 1 graças a esa promoção, consegui recrutar 3 parceiros para minha equipa
+
+Rhayssa, [2026.12.06 20:25]
+Alguns pelo menos 5
+
+Paula Silva, [2026.12.06 20:25]
+varios
+```
+
