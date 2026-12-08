@@ -7573,3 +7573,102 @@ Marcia, [2026.12.07 21:51]
 [ Foto ]
 ```
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/1e0b33f561177a1e73599c36ecf4619a09b860e76c3e92b5c96233e757a2a9ad.png)
+
+```text
+Santos, [2026.12.07 21:51]
+[ Foto ]
+
+Tiago, [2026.12.07 21:51]
+[ Foto ]
+
+Trizy, [2026.12.07 21:51]
+Obrigada! 💪🏻
+
+Marcia, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/d097778488ada0727aeddbff8250df359d84110e22621cde472a10df41a2f010.png)
+
+```text
+Santos, [2026.12.07 21:51]
+[ Foto ]
+
+Tiago, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/7d360fd5fcd6a2ca847031c869f4c39e439a60f4a3e2e4cf5a3537415a89ee7b.png)
+
+```text
+Jessica, [2026.12.07 21:51]
+[ Foto ]
+
+Adelino Sousa, [2026.12.07 21:51]
+Ganhei 0,83 $
+
+Santos, [2026.12.07 21:51]
+[ Foto ]
+
+Tiago, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/b820d865a95728ea01232e5342f0aa9de70283918c4d19ac376f468d03a42379.png)
+
+```text
+Jessica, [2026.12.07 21:51]
+[ Foto ]
+
+Adelino Sousa, [2026.12.07 21:51]
+Ganhei 0,83 $
+
+Santos, [2026.12.07 21:51]
+[ Foto ]
+
+Tiago, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/ba8df549fe516c005b7052278e2a1d21a581c0903e84141907c012f5781a43b2.png)
+
+```text
+Jessica, [2026.12.07 21:51]
+[ Foto ]
+
+Adelino Sousa, [2026.12.07 21:51]
+Ganhei 0,83 $
+
+Santos, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/0104cb61e9b4678be989688b62d2b510cc61a44266001db2a18ed1ad6801bc4e.png)
+
+```text
+Neuza Alexandra, [2026.12.07 21:51]
+[ Foto ]
+
+Jessica, [2026.12.07 21:51]
+[ Foto ]
+
+Adelino Sousa, [2026.12.07 21:51]
+Ganhei 0,83 $
+
+Santos, [2026.12.07 21:51]
+[ Foto ]
+```
+

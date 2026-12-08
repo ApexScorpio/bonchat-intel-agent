@@ -1,0 +1,48 @@
+{
+  "raw_text": "Jessica, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nAdelino Sousa, [2026.12.07 21:51]\r\nGanhei 0,83 $\r\n\r\nSantos, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nTiago, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "456064e159db8d99bedc3d1d3a6c5b9cf87e3afe59b0f202ad7f55dd482406c6",
+  "native_headers": [
+    {
+      "author": "Jessica",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Adelino Sousa",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 41
+    },
+    {
+      "author": "Santos",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 93
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 133
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    557,
+    134
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:41:29.631365",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.532461900031194,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "60ce9912d222c6a5cc7f071d2280c3e40c93fb8062fc140b71aa18c2e2dffb75",
+  "block_id": "42a4e87450ae5d2670d1e12568e5aea2dda4757e9eacf0a0e888d4d4b5729453",
+  "original_sha256": "7d360fd5fcd6a2ca847031c869f4c39e439a60f4a3e2e4cf5a3537415a89ee7b",
+  "context_image": "knowledge_base/assets/originals/7d360fd5fcd6a2ca847031c869f4c39e439a60f4a3e2e4cf5a3537415a89ee7b.png",
+  "context_image_kind": "conversation_screenshot"
+}
