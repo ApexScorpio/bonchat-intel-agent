@@ -1509,3 +1509,105 @@ Solange, [2026.12.07 18:57]
 [ Foto ]
 ```
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/d4613a34c554cac2c21ce6dcbba31b2d18a8c179315eef227f85e4c5667dd059.png)
+
+```text
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+
+Solange, [2026.12.07 18:53]
+Caro gestor , como a equipe não conseguiu acertar um horário , estive fazendo acompanhamento individual . Amanhã como será feriado , eu , o Rios , Rodrigo , Dani e o João nos reuniremos aqui em casa para fazer uma atualização da equipe e almoçarmos juntos .
+
+Theodore, [2026.12.07 18:54]
+Todos neste grupo recebem apenas com o rendimento fixo do equipamento 150 dólares, o que dá 3300 dólares por mês. Mesmo depois de descontadas as comissões, ultrapassam facilmente os 2500 euros, e isto sem contar com os diversos bónus e o salário de agente. Os vossos rendimentos superam o rendimento principal da maioria das pessoas locais. Mas vocês não tratam a TIMI como um trabalho, e nem sequer demonstram o mínimo de respeito. Isso é demais.
+
+Morais.H, [2026.12.07 18:55]
+mano a nossa formação está agendada como é do teu conhecimento.
+
+Theodore, [2026.12.07 18:55]
+Se houver problemas, podemos coordenar. Se houver dificuldades, podemos resolvê-las. Se realmente for impossível organizar, então uma simples videochamada acredito que também seja possível. Mesmo que não consigam nem fazer uma videochamada, avisem-me com antecedência, também serve. Nós tentaremos compreender todos. Mas não haver sequer uma resposta, acham que isso está correto?
+
+Solange, [2026.12.07 18:55]
+Só posso falar por mim e tenho a TIMI como compromisso e respeito isso .
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/d6815b1f843adb773dab02b2b49fd87b40d4bf5c2784c2b77ae1ef47ef1685b9.png)
+
+```text
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+
+Solange, [2026.12.07 18:53]
+Caro gestor , como a equipe não conseguiu acertar um horário , estive fazendo acompanhamento individual . Amanhã como será feriado , eu , o Rios , Rodrigo , Dani e o João nos reuniremos aqui em casa para fazer uma atualização da equipe e almoçarmos juntos .
+
+Theodore, [2026.12.07 18:54]
+Todos neste grupo recebem apenas com o rendimento fixo do equipamento 150 dólares, o que dá 3300 dólares por mês. Mesmo depois de descontadas as comissões, ultrapassam facilmente os 2500 euros, e isto sem contar com os diversos bónus e o salário de agente. Os vossos rendimentos superam o rendimento principal da maioria das pessoas locais. Mas vocês não tratam a TIMI como um trabalho, e nem sequer demonstram o mínimo de respeito. Isso é demais.
+
+Morais.H, [2026.12.07 18:55]
+mano a nossa formação está agendada como é do teu conhecimento.
+
+Theodore, [2026.12.07 18:55]
+Se houver problemas, podemos coordenar. Se houver dificuldades, podemos resolvê-las. Se realmente for impossível organizar, então uma simples videochamada acredito que também seja possível. Mesmo que não consigam nem fazer uma videochamada, avisem-me com antecedência, também serve. Nós tentaremos compreender todos. Mas não haver sequer uma resposta, acham que isso está correto?
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/46df7626e6d3c43a4f0ad43e8f5c6b8a81335747548ef04e92d77f7e91b8d034.png)
+
+```text
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+
+Solange, [2026.12.07 18:53]
+Caro gestor , como a equipe não conseguiu acertar um horário , estive fazendo acompanhamento individual . Amanhã como será feriado , eu , o Rios , Rodrigo , Dani e o João nos reuniremos aqui em casa para fazer uma atualização da equipe e almoçarmos juntos .
+
+Theodore, [2026.12.07 18:54]
+Todos neste grupo recebem apenas com o rendimento fixo do equipamento 150 dólares, o que dá 3300 dólares por mês. Mesmo depois de descontadas as comissões, ultrapassam facilmente os 2500 euros, e isto sem contar com os diversos bónus e o salário de agente. Os vossos rendimentos superam o rendimento principal da maioria das pessoas locais. Mas vocês não tratam a TIMI como um trabalho, e nem sequer demonstram o mínimo de respeito. Isso é demais.
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/0317154b2777c817872036c3dda1088df94e69c230061946b09eaf2950f56457.png)
+
+```text
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+
+Solange, [2026.12.07 18:53]
+Caro gestor , como a equipe não conseguiu acertar um horário , estive fazendo acompanhamento individual . Amanhã como será feriado , eu , o Rios , Rodrigo , Dani e o João nos reuniremos aqui em casa para fazer uma atualização da equipe e almoçarmos juntos .
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/11355a97d84012ffe386686914c4d12999a3607648d7744783fdad85a98a0646.png)
+
+```text
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/2c21155d10e2674c7e6d68bbce8d18b764e2623b0fafd2e328b4db1df4d0ad73.png)
+
+```text
+Theodore, [2026.12.07 18:51]
+Considero que, como parceiros, devemos ter pelo menos respeito mútuo. Eu ajudo-vos a ganhar dinheiro e a desenvolver as vossas equipas, e no fim nem uma resposta consigo obter. Acham que isso é realmente adequado? Ou todos pensam que este trabalho não é importante?
+
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.07 18:52]
+[ Foto ]
+```
+
