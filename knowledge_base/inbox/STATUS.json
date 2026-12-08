@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T00:12:10.420893",
+  "at": "2026-12-08T00:32:28.210948",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-07",
@@ -14,42 +14,54 @@
       "reason": "grupo/conta não confirmado"
     },
     "Grupo de reuniões": {
-      "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "complete": true,
+      "read_complete": true,
+      "reason": "duas mensagens completas da fronteira nativa confirmadas",
+      "group_header_verified": true,
+      "scan_key": "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
+      "frames": 1,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8/index.md",
+      "remote_commit": "fbf77e6170190391813e4bd425e1ea00de817505"
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [],
+  "scans": [
+    "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8"
+  ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
     {
@@ -334,5 +346,6 @@
       "frames": 16,
       "captured_at": "2026-12-07T06:45:04.949577"
     }
-  ]
+  ],
+  "latest_native_commit": "fbf77e6170190391813e4bd425e1ea00de817505"
 }
