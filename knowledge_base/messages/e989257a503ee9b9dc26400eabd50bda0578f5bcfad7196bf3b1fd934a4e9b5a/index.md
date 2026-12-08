@@ -2106,3 +2106,138 @@ Moura, [2026.12.07 15:41]
 [ Foto ]
 ```
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/aae642b29629f502282723dff7aa82a9eedec0a28029b25878e6be5f147ebd94.png)
+
+```text
+Theodore, [2026.12.07 15:03]
+Por favor, partilhem isto entre vocês.  Consultem as informações deste grupo.
+
+Rhayssa, [2026.12.07 15:21]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 15:24]
+Formação partilhada com colegas da equipa Praia da Rocha: Rui, Rhayssa, Jociel, Osvaldo, Paulo Bica, Preciosa e Fábio
+
+JE Castanheira, [2026.12.07 15:26]
+[ Arquivo : VID-20261205-WA0005.mp4 ]
+
+JE Castanheira, [2026.12.07 15:26]
+Formação com os L1 da equipa
+
+Moura, [2026.12.07 15:41]
+[ Arquivo : VID-20261206-WA0008.mp4 ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/081c435a447166acbfc3bdca7fcc878e542f3a8f4eeb78e82c52f6a7697d8039.png)
+
+```text
+Theodore, [2026.12.07 15:03]
+Começou uma nova semana.   Já concluíram todos a sessão de formação da última vez?   Quem já a concluiu, envie as imagens da formação para este grupo.   Virei ver antes das 18:00.   Quem não tiver concluído a tarefa,   terá o equipamento suspenso por um dia.
+
+Theodore, [2026.12.07 15:03]
+Por favor, partilhem isto entre vocês.  Consultem as informações deste grupo.
+
+Rhayssa, [2026.12.07 15:21]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 15:24]
+Formação partilhada com colegas da equipa Praia da Rocha: Rui, Rhayssa, Jociel, Osvaldo, Paulo Bica, Preciosa e Fábio
+
+JE Castanheira, [2026.12.07 15:26]
+[ Arquivo : VID-20261205-WA0005.mp4 ]
+
+JE Castanheira, [2026.12.07 15:26]
+Formação com os L1 da equipa
+
+Moura, [2026.12.07 15:41]
+[ Arquivo : VID-20261206-WA0008.mp4 ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/f641cabd144ab55405a7901ad350af8fc54c592ad18845cabde63a948656825f.png)
+
+```text
+Theodore, [2026.12.07 15:01]
+[ Foto ]
+
+Theodore, [2026.12.07 15:01]
+É surpreendente que ainda haja tantos agentes de primeiro nível que nem sequer sabem o que é o Plano de Crescimento de Elite
+
+Theodore, [2026.12.07 15:03]
+Começou uma nova semana.   Já concluíram todos a sessão de formação da última vez?   Quem já a concluiu, envie as imagens da formação para este grupo.   Virei ver antes das 18:00.   Quem não tiver concluído a tarefa,   terá o equipamento suspenso por um dia.
+
+Theodore, [2026.12.07 15:03]
+Por favor, partilhem isto entre vocês.  Consultem as informações deste grupo.
+
+Rhayssa, [2026.12.07 15:21]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 15:24]
+Formação partilhada com colegas da equipa Praia da Rocha: Rui, Rhayssa, Jociel, Osvaldo, Paulo Bica, Preciosa e Fábio
+
+JE Castanheira, [2026.12.07 15:26]
+[ Arquivo : VID-20261205-WA0005.mp4 ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/5097ab09c669bde75f6e22a75a0a8150d5946bf748b4c42bb5989958fef88050.png)
+
+```text
+Esteves, [2026.12.07 11:35]
+eu ajudei a fazer só 4 😔, mas espero até ao final do dia conseguir mais
+
+Santiago, [2026.12.07 12:00]
+ok.
+
+Theodore, [2026.12.07 15:01]
+[ Foto ]
+
+Theodore, [2026.12.07 15:01]
+É surpreendente que ainda haja tantos agentes de primeiro nível que nem sequer sabem o que é o Plano de Crescimento de Elite
+
+Theodore, [2026.12.07 15:03]
+Começou uma nova semana.   Já concluíram todos a sessão de formação da última vez?   Quem já a concluiu, envie as imagens da formação para este grupo.   Virei ver antes das 18:00.   Quem não tiver concluído a tarefa,   terá o equipamento suspenso por um dia.
+
+Theodore, [2026.12.07 15:03]
+Por favor, partilhem isto entre vocês.  Consultem as informações deste grupo.
+
+Rhayssa, [2026.12.07 15:21]
+[ Vídeo ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/cebfa39d7395092f75387eaf8cbd7ec5667ba1610ac91ef384cec41a681e2155.png)
+
+```text
+Theodore, [2026.12.07 10:31]
+👍👍👍
+
+Solange, [2026.12.07 10:38]
+Mais um membro da equipe vai aproveitar o pacote de boas vindas .🙏🏻
+
+Esteves, [2026.12.07 11:35]
+eu ajudei a fazer só 4 😔, mas espero até ao final do dia conseguir mais
+
+Santiago, [2026.12.07 12:00]
+ok.
+
+Theodore, [2026.12.07 15:01]
+[ Foto ]
+
+Theodore, [2026.12.07 15:01]
+É surpreendente que ainda haja tantos agentes de primeiro nível que nem sequer sabem o que é o Plano de Crescimento de Elite
+
+Theodore, [2026.12.07 15:03]
+Começou uma nova semana.   Já concluíram todos a sessão de formação da última vez?   Quem já a concluiu, envie as imagens da formação para este grupo.   Virei ver antes das 18:00.   Quem não tiver concluído a tarefa,   terá o equipamento suspenso por um dia.
+```
+
