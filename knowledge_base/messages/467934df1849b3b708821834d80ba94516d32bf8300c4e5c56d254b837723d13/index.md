@@ -1729,3 +1729,72 @@ TIMI, [2026.12.08 13:22]
 [ Foto ]
 ```
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/be462ba6c79b5363f4bac587e2299dd6c2051b892e09b3593a9ae2a159b5987e.png)
+
+```text
+TIMI, [2026.12.08 13:22]
+[ Foto ]
+
+TIMI, [2026.12.08 13:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.08 13:22]
+[ Vídeo ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/0fa792a9b4c28ebe267d81855d8a33bf6371cc7e93911aaf78ea37fa49ed695e.png)
+
+```text
+Idalina, [2026.12.08 13:22]
+O meu amigo já terminou os 3 dias de experiência do equipamento T4. A conta dele tem 190 USDT ao todo 90 USDT são do rendimento do equipamento e 100 USDT fui eu que ajudei a carregar na conta TIMI dele. Basta ele pagar a diferença de 1110 USDT para comprar o equipamento T4.
+
+TIMI, [2026.12.08 13:22]
+[ Foto ]
+
+TIMI, [2026.12.08 13:22]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/ce648220065d295bd32dd6c5636d6f3bf171abbb9fd66e47c799c8f2a44e7a22.png)
+
+```text
+Ana, [2026.12.08 13:20]
+0.58 obrigado 🙏
+
+Idalina, [2026.12.08 13:22]
+O meu amigo já terminou os 3 dias de experiência do equipamento T4. A conta dele tem 190 USDT ao todo 90 USDT são do rendimento do equipamento e 100 USDT fui eu que ajudei a carregar na conta TIMI dele. Basta ele pagar a diferença de 1110 USDT para comprar o equipamento T4.
+
+TIMI, [2026.12.08 13:22]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/6efdd1043e29a297b3b1b5fbfe43f0ed2509d21fc2e6bd02d8ce817af131c72c.png)
+
+```text
+Idalina, [2026.12.08 13:19]
+[ Foto ]
+
+Vítor Garcia, [2026.12.08 13:19]
+0.56
+
+João F., [2026.12.08 13:20]
+bom dia a todos
+
+Ana, [2026.12.08 13:20]
+0.58 obrigado 🙏
+
+Idalina, [2026.12.08 13:22]
+O meu amigo já terminou os 3 dias de experiência do equipamento T4. A conta dele tem 190 USDT ao todo 90 USDT são do rendimento do equipamento e 100 USDT fui eu que ajudei a carregar na conta TIMI dele. Basta ele pagar a diferença de 1110 USDT para comprar o equipamento T4.
+
+TIMI, [2026.12.08 13:22]
+[ Foto ]
+```
+
