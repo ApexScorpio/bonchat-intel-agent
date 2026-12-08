@@ -3326,3 +3326,61 @@ maria quintinhas, [2026.12.06 20:56]
 ok
 ```
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/7f9e3a67737cd20ca2adc91516d3d663a248c4f6714c6617d4159c750d60dd28.png)
+
+```text
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/dde3e7f80d3e66df52bf415cc294abb3b4404b872c5625c311a22f9d882eacad.png)
+
+```text
+Marco, [2026.12.06 20:55]
+está bem
+
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+```
+
