@@ -5036,3 +5036,129 @@ Rafael Tico, [2026.12.06 20:30]
 No meu é
 ```
 
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/a794b84e273b1f8fab6ddea6fa1c8220c9c72ce78eb0ae711b8d3877b57845a1.png)
+
+```text
+Aline, [2026.12.06 20:30]
+No meu, é
+
+Paulo, [2026.12.06 20:30]
+também
+
+Paulo, [2026.12.06 20:30]
+Sim, também
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Não é isso
+
+Paulo Ramalho, [2026.12.06 20:30]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:30]
+sim
+
+Bica, [2026.12.06 20:30]
+Em parte sim.
+
+Marco, [2026.12.06 20:30]
+Sim é um pouco isso
+
+Marcia, [2026.12.06 20:30]
+nao
+
+Alis, [2026.12.06 20:30]
+mais ou menos, temos que continuar a falar da TIMI
+
+Micaela, [2026.12.06 20:30]
+no meu é
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/cc8fb8437400fa3e2b9a29d88c76702d0492b80bd34a3cff2193a02d067e592c.png)
+
+```text
+Theodore, [2026.12.06 20:29]
+Vou simplificar. Vocês podem ver estes 100 dólares como um investimento de três dias: carregam 100 dólares e ganham 90 dólares em três dias. Não é mais simples assim?
+
+Theodore, [2026.12.06 20:30]
+A lógica está clara. Qual é o próximo passo? Eu sei que o problema que muitos agentes enfrentam agora é que os amigos já aderiram todos e já não têm mais ninguém para apresentar. Acham que é esse o caso?
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Claro
+
+Nuno Rebelo, [2026.12.06 20:30]
+não
+
+cruz, [2026.12.06 20:30]
+sim
+
+Aline, [2026.12.06 20:30]
+No meu, é
+
+Paulo, [2026.12.06 20:30]
+também
+
+Paulo, [2026.12.06 20:30]
+Sim, também
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Não é isso
+
+Paulo Ramalho, [2026.12.06 20:30]
+sim
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/4d4f597633d6596bb931d1fb348b4303a7f045a269f07fe93acc86cf555e90e4.png)
+
+```text
+Theodore, [2026.12.06 20:27]
+Primeiro, encontrar os candidatos adequados para a experiência. Começar pelos amigos próximos que tenham um interesse genuíno, compreender as suas necessidades e não fazer convites cegos.
+
+Theodore, [2026.12.06 20:27]
+Em segundo lugar, apresentar a campanha com clareza. Explicar bem o valor de participação de 100 dólares, o período de experiência de três dias e quanto dinheiro se pode ganhar.
+
+Theodore, [2026.12.06 20:28]
+Em terceiro lugar, fazer um bom acompanhamento após a experiência. Prestar o apoio necessário durante o período de experiência e, no final, perceber a opinião real da pessoa. Para aqueles que demonstrarem interesse em continuar a saber mais, apresentar então a adesão formal à empresa.
+
+Theodore, [2026.12.06 20:29]
+Vou simplificar. Vocês podem ver estes 100 dólares como um investimento de três dias: carregam 100 dólares e ganham 90 dólares em três dias. Não é mais simples assim?
+
+Theodore, [2026.12.06 20:30]
+A lógica está clara. Qual é o próximo passo? Eu sei que o problema que muitos agentes enfrentam agora é que os amigos já aderiram todos e já não têm mais ninguém para apresentar. Acham que é esse o caso?
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Claro
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/da1eacb5229efbbdad9a1690b1a5638d63884019620e9cd9b6dccf78600301b0.png)
+
+```text
+Naryman, [2026.12.06 20:25]
+Ainda não
+
+Preciosa Correia, [2026.12.06 20:25]
+eu ajudei um membro a entrar , paguei o valor e tudo o equipamento T4
+
+Theodore, [2026.12.06 20:26]
+Vou dizer o que penso. Se fosse eu, o que faria? Podem usar como referência.
+
+Theodore, [2026.12.06 20:26]
+A campanha de experiência T4 de 100 dólares proporciona uma oportunidade de três dias para quem tem interesse em conhecer o modelo de operação da TIMI, sendo também um ponto de partida para os agentes expandirem o mercado.
+
+Theodore, [2026.12.06 20:27]
+Primeiro, encontrar os candidatos adequados para a experiência. Começar pelos amigos próximos que tenham um interesse genuíno, compreender as suas necessidades e não fazer convites cegos.
+
+Theodore, [2026.12.06 20:27]
+Em segundo lugar, apresentar a campanha com clareza. Explicar bem o valor de participação de 100 dólares, o período de experiência de três dias e quanto dinheiro se pode ganhar.
+
+Theodore, [2026.12.06 20:28]
+Em terceiro lugar, fazer um bom acompanhamento após a experiência. Prestar o apoio necessário durante o período de experiência e, no final, perceber a opinião real da pessoa. Para aqueles que demonstrarem interesse em continuar a saber mais, apresentar então a adesão formal à empresa.
+```
+
