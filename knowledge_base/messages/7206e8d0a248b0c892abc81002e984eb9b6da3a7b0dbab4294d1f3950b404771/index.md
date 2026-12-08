@@ -3847,3 +3847,141 @@ Freitas, [2026.12.06 20:47]
 sim
 ```
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/49a68ed9305f222a8e713fc18bb1fe788fe9eb65cfab1fddcb1c8e2132d6a514.png)
+
+```text
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+
+jhordan, [2026.12.06 20:47]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:47]
+sim
+
+Rick, [2026.12.06 20:47]
+com certeza
+
+Nillander, [2026.12.06 20:47]
+Sim
+
+Mónica Pinheiro, [2026.12.06 20:47]
+sim
+
+Claudilene, [2026.12.06 20:47]
+com certeza
+
+Andréia Sousa, [2026.12.06 20:47]
+Realmente é
+
+Agnalda, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/8742de69c33403700382001b2414f8aea64616f473cac17991e4c383b5d831a9.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+
+Miguel, [2026.12.06 20:47]
+sim
+
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+
+jhordan, [2026.12.06 20:47]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/e700bff16620777a135f2bd7718183ae1f056d0358441307729995303c47b7e1.png)
+
+```text
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+
+Miguel, [2026.12.06 20:47]
+sim
+
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/28d296399de1ec1f62d013d6fad10c23d69e511a8f4a82560c508e49b5b19176.png)
+
+```text
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+```
+
