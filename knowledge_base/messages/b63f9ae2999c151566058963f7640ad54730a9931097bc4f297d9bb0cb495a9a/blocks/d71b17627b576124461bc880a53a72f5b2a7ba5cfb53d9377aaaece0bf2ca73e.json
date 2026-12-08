@@ -1,0 +1,36 @@
+{
+  "raw_text": "Sandra, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nGustavo henrique, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "a4b182bdc1c571c5e4f8e83c0591da93644b4fd5769eaa98343f9c75cf9e4a17",
+  "native_headers": [
+    {
+      "author": "Sandra",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Gustavo henrique",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    606,
+    388
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:44:07.161362",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6727701999479905,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "f9fa7ca739b502d5fe7a1a7d76858a17547cfeb5012bb6eabcc267ab320e1105",
+  "block_id": "d71b17627b576124461bc880a53a72f5b2a7ba5cfb53d9377aaaece0bf2ca73e",
+  "original_sha256": "86c55acd87c8255fba3e6a42426f6cb89e1e4cda8c35290db8478e58f6a660e9",
+  "context_image": "knowledge_base/assets/originals/86c55acd87c8255fba3e6a42426f6cb89e1e4cda8c35290db8478e58f6a660e9.png",
+  "context_image_kind": "conversation_screenshot"
+}
