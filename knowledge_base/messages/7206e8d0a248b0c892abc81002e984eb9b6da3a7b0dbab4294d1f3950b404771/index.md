@@ -6728,3 +6728,105 @@ Marisa, [2026.12.06 20:03]
 vai sim Rui...
 ```
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/d9fd842684f29823d43c8d2dbe687905a4ca68e272d6fe51b7149f1b65c564ae.png)
+
+```text
+heliodoro, [2026.12.06 20:02]
+boa noite
+
+Paulo Ramalho, [2026.12.06 20:02]
+presente
+
+Preciosa Correia, [2026.12.06 20:02]
+boa noite presente
+
+Muller, [2026.12.06 20:02]
+Boa noite
+
+Anaisa Clementina, [2026.12.06 20:02]
+boa noite a todos
+
+Gil, [2026.12.06 20:02]
+boa noite
+
+Merlo, [2026.12.06 20:02]
+Boa noite
+
+Rui Santos, [2026.12.06 20:02]
+3 minutos,  façam um xixizinho rápido e venham a correr para a reunião 😅😅😅😅
+
+Theodore, [2026.12.06 20:03]
+Agora, muitos dos nossos agentes de nível 2, 3 e 4 têm menos proatividade do que um agente júnior e um agente de nível 1.
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/6ba3292e0a8551012fd8df8d596c059c31a8e0cd732bd942aa59c634754382bb.png)
+
+```text
+Ana Silva, [2026.12.06 20:01]
+boa noite Theodore
+
+Mónica Pinheiro, [2026.12.06 20:01]
+ok Theodore
+
+Aliona, [2026.12.06 20:01]
+Estou presente
+
+Filipa pires, [2026.12.06 20:01]
+boa noite
+
+Nuno Rebelo, [2026.12.06 20:01]
+boa noite theodore
+
+Bruno, [2026.12.06 20:01]
+alo
+
+heliodoro, [2026.12.06 20:02]
+boa noite
+
+Paulo Ramalho, [2026.12.06 20:02]
+presente
+
+Preciosa Correia, [2026.12.06 20:02]
+boa noite presente
+
+Muller, [2026.12.06 20:02]
+Boa noite
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/0618b85694c4528612f698dc8189b939a0e354d78b4574db011965a29df6695c.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:01]
+boa noite Theodore
+
+Nezinho_fonseca, [2026.12.06 20:01]
+Boa noite
+
+Theodore, [2026.12.06 20:01]
+Há poucas pessoas na reunião. Dêem a todos três minutos para se telefonarem uns aos outros e avisarem.
+
+monteiro dos reis, [2026.12.06 20:01]
+boa noite
+
+Paulo, [2026.12.06 20:01]
+Olá
+
+Ana Silva, [2026.12.06 20:01]
+boa noite Theodore
+
+Mónica Pinheiro, [2026.12.06 20:01]
+ok Theodore
+
+Aliona, [2026.12.06 20:01]
+Estou presente
+
+Filipa pires, [2026.12.06 20:01]
+boa noite
+```
+
