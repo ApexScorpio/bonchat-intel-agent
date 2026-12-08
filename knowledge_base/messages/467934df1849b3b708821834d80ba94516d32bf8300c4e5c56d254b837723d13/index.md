@@ -1532,3 +1532,64 @@ Irene, [2026.12.08 13:25]
 Ok
 ```
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/a6d41f6744b67d3df394291a73ce2362ce97ec5ded2a9a729311713a86c2ca4d.png)
+
+```text
+Eunice, [2026.12.08 13:24]
+[ Foto ]
+
+Eunice, [2026.12.08 13:25]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Idalina, [2026.12.08 13:25]
+[ Foto ]
+
+Idalina, [2026.12.08 13:25]
+Olá a todos sou a Idalina e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa
+
+Nível de entrada do novo membro 1300 USDT T4
+Comissão de recrutamento obtida desta vez 195 USDT
+Bónus de convite de 50 porcento 97.5 USDT
+Rendimento acumulado 292.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/44cec37d2629fa024fc3a017d7fea7adf3faeab1d8d9a80a32c9ee35522f7de8.png)
+
+```text
+Eunice, [2026.12.08 13:24]
+[ Foto ]
+
+Eunice, [2026.12.08 13:25]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Idalina, [2026.12.08 13:25]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/69ba792eaae2086ee29617b999dea108df9a92eed2c1e29d83a2129c3c6ff394.png)
+
+```text
+Eunice, [2026.12.08 13:24]
+[ Foto ]
+
+Eunice, [2026.12.08 13:25]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Idalina, [2026.12.08 13:25]
+[ Foto ]
+```
+
