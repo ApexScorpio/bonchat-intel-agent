@@ -2774,3 +2774,110 @@ Theodore, [2026.12.06 20:56]
 [ Foto ]
 ```
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/a6fdb71d5efd47bb0560b0741907630786df5126a7678861f8f1b491067849d2.png)
+
+```text
+Marco, [2026.12.06 20:55]
+está bem
+
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/9d2c9a388e572bdbd2765d4385671a337754e4f91499e93ba0c2ee4356b17e33.png)
+
+```text
+Theodore, [2026.12.06 20:55]
+Se tiverem alguma dúvida, podem colocá-la diretamente no grupo de agentes.
+
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+
+Svitlana, [2026.12.06 20:55]
+Emprestei também
+
+Marco, [2026.12.06 20:55]
+está bem
+
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/4f5fdae4337f58f157f013c3a4377617d9ffab3f495ce49c28d06102c14daefb.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 20:54]
+eu emprestei 100 a um membro e já fizeste o recebimento
+
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+
+Solange, [2026.12.06 20:54]
+Já tenho ajudado .
+
+Agnalda, [2026.12.06 20:55]
+😂
+
+Theodore, [2026.12.06 20:55]
+Se tiverem alguma dúvida, podem colocá-la diretamente no grupo de agentes.
+
+D. Reis, [2026.12.06 20:55]
+Claro que sim, vamos lá malta, vamos fazer esta nova sugestão que o Theodore pôs na mesa, vamos ajudar pessoas a desenvolver, tirarmos partido disto e ajudar a Timi a crescer com mais pessoas, com mais conhecimento, dar mais formações, apresentar novas sugestões e ideias, e evoluir quanto agentes que somos. Aqui partilhamos o mesmo. Evolução
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/51f44d62508f7f6c379747e3f8705a4c7c717acf0633ab4efcecd224cac49d87.png)
+
+```text
+Santiago, [2026.12.06 20:54]
+😃😃
+
+Jacyra Sebastião, [2026.12.06 20:54]
+😂😂
+
+Aline, [2026.12.06 20:54]
+Sim
+
+Anaisa Clementina, [2026.12.06 20:54]
+😅
+
+Sirlei Aparecida Silva, [2026.12.06 20:54]
+eu emprestei 100 a um membro e já fizeste o recebimento
+
+Lilia, [2026.12.06 20:54]
+🤦🏻‍♀️😂
+
+Solange, [2026.12.06 20:54]
+Já tenho ajudado .
+```
+
