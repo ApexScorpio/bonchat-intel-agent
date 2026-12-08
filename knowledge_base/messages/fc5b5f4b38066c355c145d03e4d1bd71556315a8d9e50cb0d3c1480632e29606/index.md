@@ -855,3 +855,86 @@ TIMI, [2026.12.07 12:00]
 [ Vídeo ]
 ```
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/5faf3e146dada0683f0392c20c188ab3152dca4ff256cbed8347fb9d49de84d1.png)
+
+```text
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+TIMI Administrator, [2026.12.07 10:27]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/c18cbb9c09b525e93611e3591ac80d93f579baa670c25ea580bcfaefcc512e4b.png)
+
+```text
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+TIMI Administrator, [2026.12.07 10:27]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/60b4cc8e66cbb6b5187a7258a1680dbf40acc432c783d148b99fa9951d6c8720.png)
+
+```text
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+TIMI Administrator, [2026.12.07 10:27]
+[ Vídeo ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/d0cd496ec848828953f8b50b7f1120f06e72c4de3f27b044a09f2eb719f16f59.png)
+
+```text
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+```
+
