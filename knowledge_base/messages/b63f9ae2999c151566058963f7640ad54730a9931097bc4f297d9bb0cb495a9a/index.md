@@ -79,3 +79,155 @@ Theodore, [2026.12.08 00:08]
 [ Foto ]
 ```
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/044bdec9d8deb65670467013674f0a0297a4e6247e12d87bde8ad067e252b02a.png)
+
+```text
+Theodore, [2026.12.08 00:07]
+🎉🎉 Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Theodore, [2026.12.08 00:08]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+Theodore, [2026.12.08 00:08]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f444a85ec7a47b218b970622208a31a22018a5cea4ab462196edc8591197ea14.png)
+
+```text
+Theodore, [2026.12.07 23:58]
+Cada viagem merece cuidado.
+
+A segurança começa antes de partires.
+
+Protege-te, usa sempre o capacete.
+
+Um pequeno gesto pode fazer toda a diferença.
+
+Theodore, [2026.12.08 00:07]
+🎉🎉 Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Theodore, [2026.12.08 00:08]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+Theodore, [2026.12.08 00:08]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/3ee1c436afe382ab42dc11f3bc839f4dbc9d13e529ffd070f3f3a63353885096.png)
+
+```text
+Theodore, [2026.12.07 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.07 23:58]
+Cada viagem merece cuidado.
+
+A segurança começa antes de partires.
+
+Protege-te, usa sempre o capacete.
+
+Um pequeno gesto pode fazer toda a diferença.
+
+Theodore, [2026.12.08 00:07]
+🎉🎉 Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Theodore, [2026.12.08 00:08]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/a9c5fa6cb57cbf14d5f97b7b682d17445eaa3df44341e368a00cfb8ba3908890.png)
+
+```text
+Theodore, [2026.12.07 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.07 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.07 23:58]
+Cada viagem merece cuidado.
+
+A segurança começa antes de partires.
+
+Protege-te, usa sempre o capacete.
+
+Um pequeno gesto pode fazer toda a diferença.
+
+Theodore, [2026.12.08 00:07]
+🎉🎉 Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Theodore, [2026.12.08 00:08]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+```
+
