@@ -2968,3 +2968,63 @@ Ronaldo, [2026.12.07 20:19]
 [ Foto ]
 ```
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/40bd0c491e4e31a6c8bdb1e823d6773322300324eb59fdc1b2000cb69ba7069c.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/fc946c6d613fe3153304819cb41bc30273ba359676b73014b8607895aee445ee.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/dc74796fc673cf6dbced098a2997ef126ac2eaae94e8ff511d8f9e4b0d93931f.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+```
+
