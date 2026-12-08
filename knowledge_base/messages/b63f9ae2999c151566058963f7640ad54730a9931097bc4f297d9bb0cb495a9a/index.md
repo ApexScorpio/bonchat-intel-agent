@@ -871,3 +871,99 @@ Dayana, [2026.12.07 22:29]
 [ Foto ]
 ```
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/a15878084cf696bfd0e4969df57e2a78d2aff12b3268bc4c7f02581261887d15.png)
+
+```text
+Agnalda, [2026.12.07 22:26]
+[ Foto ]
+
+Agnalda, [2026.12.07 22:27]
+Obrigada pela reunião Theodore
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/230a162c8a0ca5d4400c6378a9888adaa58cf5952f0fcd175b5f7b2cd25144b2.png)
+
+```text
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+
+TIMI, [2026.12.07 22:23]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+Agnalda, [2026.12.07 22:26]
+[ Foto ]
+
+Agnalda, [2026.12.07 22:27]
+Obrigada pela reunião Theodore
+
+Dayana, [2026.12.07 22:29]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/bb2e1bd836a8e7080f8e70c007e61ce19a070dd51b62406e2cf9180b33e08f50.png)
+
+```text
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+
+TIMI, [2026.12.07 22:23]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+Agnalda, [2026.12.07 22:26]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/a6b04fc9579c7410cc05004475b96878c2811aec7b0ed361f3e04f5d75eb3c5b.png)
+
+```text
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+
+TIMI, [2026.12.07 22:23]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+Agnalda, [2026.12.07 22:26]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/ac4b7d0f8fa832bce2638395f3e57d4dd0cb89925a69c3de62f9be67e66ab552.png)
+
+```text
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+
+TIMI, [2026.12.07 22:23]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+Agnalda, [2026.12.07 22:26]
+[ Foto ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/235f20f4bb9422c8da74abcc9bc209350ad1f60c2c3675e5394f3828db1f0e1f.png)
+
+```text
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+
+TIMI, [2026.12.07 22:23]
+[ Foto ]
+```
+
