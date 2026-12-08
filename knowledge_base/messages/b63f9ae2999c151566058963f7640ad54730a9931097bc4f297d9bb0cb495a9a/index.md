@@ -8329,3 +8329,150 @@ deise, [2026.12.07 21:50]
 [ Foto ]
 ```
 
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/6ff2434741c08e680296184d172678223b5dd849a94a94eda704dac6c103223a.png)
+
+```text
+Alis, [2026.12.07 21:50]
+[ Foto ]
+
+Costa, [2026.12.07 21:50]
+0.47
+
+diogo.31, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/fa0a48ca6b89edb0f244dc19844d95c66a3102bdffb94e714ede54b0ceee11ea.png)
+
+```text
+Leandra, [2026.12.07 21:50]
+0,59
+
+Mariana Paladii, [2026.12.07 21:50]
+Obrigada
+
+Alis, [2026.12.07 21:50]
+[ Foto ]
+
+Costa, [2026.12.07 21:50]
+0.47
+
+diogo.31, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/7c3a34ea6c301cdc50d103d2e163cfb1779cc9c0ba1da81763b42c6df425684c.png)
+
+```text
+sandra, [2026.12.07 21:50]
+95
+
+Cunha, [2026.12.07 21:50]
+Obrigado
+
+Gustavo Gomes, [2026.12.07 21:50]
+ganhei
+
+Leandra, [2026.12.07 21:50]
+0,59
+
+Mariana Paladii, [2026.12.07 21:50]
+Obrigada
+
+Alis, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/92270d9a4caf50185c2a02347d1f293d6998068f464375da1303ca7c4fb95c22.png)
+
+```text
+Nàdiia Pinto 🦋, [2026.12.07 21:50]
+[ Foto ]
+
+sandra, [2026.12.07 21:50]
+95
+
+Cunha, [2026.12.07 21:50]
+Obrigado
+
+Gustavo Gomes, [2026.12.07 21:50]
+ganhei
+
+Leandra, [2026.12.07 21:50]
+0,59
+
+Mariana Paladii, [2026.12.07 21:50]
+Obrigada
+
+Alis, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/a14331f4031dad309c3713c6d086ee7d806157954b9cf25ebacfcf463243023c.png)
+
+```text
+Nàdiia Pinto 🦋, [2026.12.07 21:50]
+[ Foto ]
+
+sandra, [2026.12.07 21:50]
+95
+
+Cunha, [2026.12.07 21:50]
+Obrigado
+
+Gustavo Gomes, [2026.12.07 21:50]
+ganhei
+
+Leandra, [2026.12.07 21:50]
+0,59
+
+Mariana Paladii, [2026.12.07 21:50]
+Obrigada
+
+Alis, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/1d68e6618d3350a74a647d1e65f5b2c183a7e6df63196abcea8edebe57e40d35.png)
+
+```text
+Paulo, [2026.12.07 21:50]
+[ Foto ]
+
+Nàdiia Pinto 🦋, [2026.12.07 21:50]
+[ Foto ]
+
+sandra, [2026.12.07 21:50]
+95
+
+Cunha, [2026.12.07 21:50]
+Obrigado
+
+Gustavo Gomes, [2026.12.07 21:50]
+ganhei
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/5fc5ac5b1a86e7c94a0330c5cd883f742d93c53a442c615bdc7361e9caa95059.png)
+
+```text
+Paulo, [2026.12.07 21:50]
+[ Foto ]
+
+Nàdiia Pinto 🦋, [2026.12.07 21:50]
+[ Foto ]
+```
+
