@@ -4282,3 +4282,98 @@ Nuno Rebelo, [2026.12.06 20:38]
 ajudar os membros de equipa a chegar a agentes
 ```
 
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/307bed479e7fbdb2968c9ca7fa85ca9e263fb0a21a20fd22b26215046dac3d43.png)
+
+```text
+maria quintinhas, [2026.12.06 20:37]
+e comprou a t4
+
+Lilia, [2026.12.06 20:37]
+Eu também emprestei muito
+
+Nuno Rebelo, [2026.12.06 20:37]
+estar sempre actualizado com as campanhas a divulgar aos membros de equipa
+
+Silvia Marjineanu, [2026.12.06 20:37]
+Eu ja emprestei e correu bem
+
+TIMI-405-Estetica, [2026.12.06 20:37]
+Acompanhar é fundamental
+
+Andrei Marjineanu, [2026.12.06 20:38]
+tambem emprestei
+
+Santiago, [2026.12.06 20:38]
+Que projetos tem para o futuro repassar para todos os membros ativos e os que ainda vão entrar.
+
+Jhonatan, [2026.12.06 20:38]
+eu ajudei 3 membros da minha equipe com o depósito
+
+D. Reis, [2026.12.06 20:38]
+E também outra coisa. Garantir que a Timi está cá e não vai desaparecer, não é simplesmente temporário
+
+Paulo, [2026.12.06 20:38]
+Eu contribui para o desenvolvimento, nunca pedi nada de volta
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/fa19e35996b09fa91295bc76d4c8888a613fb79ac2261b155d85bd1978b0e986.png)
+
+```text
+maria quintinhas, [2026.12.06 20:37]
+eu quando ganhei o dinheiro do meu equipamento ajudei outra psoa que nao tinha e empretei
+
+Liliana, [2026.12.06 20:37]
+Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista algum possível parceiro, se sim eu marco com esse parceiro e com a pessoa que está interessada.
+Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
+
+Fernanda, [2026.12.06 20:37]
+A interação entre os L1 e L2 é extremamente importante, acompanhar o caminho de cada um.
+
+maria quintinhas, [2026.12.06 20:37]
+e comprou a t4
+
+Lilia, [2026.12.06 20:37]
+Eu também emprestei muito
+
+Nuno Rebelo, [2026.12.06 20:37]
+estar sempre actualizado com as campanhas a divulgar aos membros de equipa
+
+Silvia Marjineanu, [2026.12.06 20:37]
+Eu ja emprestei e correu bem
+
+TIMI-405-Estetica, [2026.12.06 20:37]
+Acompanhar é fundamental
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/1fc612dfb7bf187ee2df6cd9a671ccd37e914d2d1c340d489ea72177fe6d0bed.png)
+
+```text
+Lilia, [2026.12.06 20:36]
+Mostrar os nossos resultados
+
+Theodore, [2026.12.06 20:36]
+Emprestar fundos também é uma boa solução para impulsionar o desenvolvimento da equipa. Mas têm de me avisar; eu garanto a segurança dos vossos fundos.
+
+Silvia Marjineanu, [2026.12.06 20:36]
+falar mais uma vez com as pessoas que não acriditaram
+
+Andréia Sousa, [2026.12.06 20:36]
+Reunir para discutir o desenvolvimento.
+
+Santiago, [2026.12.06 20:37]
+O básico também é essencial. Que empresa é a Timi.
+
+maria quintinhas, [2026.12.06 20:37]
+eu quando ganhei o dinheiro do meu equipamento ajudei outra psoa que nao tinha e empretei
+
+Liliana, [2026.12.06 20:37]
+Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista algum possível parceiro, se sim eu marco com esse parceiro e com a pessoa que está interessada.
+Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
+```
+
