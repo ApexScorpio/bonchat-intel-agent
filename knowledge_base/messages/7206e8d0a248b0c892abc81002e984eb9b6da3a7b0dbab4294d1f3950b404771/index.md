@@ -2977,3 +2977,201 @@ Theodore, [2026.12.06 20:53]
 Mas têm de me avisar com antecedência. Caso contrário, todos os dias vou ter de pagar as vossas dívidas.
 ```
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/23b55f7ee10f7ad821b2182f8bc3bc3dcc6c2daf29c6e08a997b24461dc2945d.png)
+
+```text
+maria quintinhas, [2026.12.06 20:53]
+a manha vou a judar algem
+
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+
+eunice, [2026.12.06 20:53]
+Sim
+
+carlos bastos, [2026.12.06 20:53]
+s
+
+F.lopes, [2026.12.06 20:53]
+certo
+
+Sirlei Aparecida Silva, [2026.12.06 20:53]
+sim
+
+Micaela, [2026.12.06 20:53]
+com certeza
+
+heliodoro, [2026.12.06 20:53]
+é optimo
+
+D. Reis, [2026.12.06 20:53]
+Claro que é excelente, Theodore. Nós ajudamos as pessoas, a Timi ajuda nos a nos 👍👍😎😎😎
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/fb77e1f0c941c22ad8e3447c9362ef290916068931bc20a8d5e10ef7ef1e92a4.png)
+
+```text
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+
+Rick, [2026.12.06 20:53]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:53]
+sim mt bom
+
+Aliona, [2026.12.06 20:53]
+Claro que sim
+
+Irailde, [2026.12.06 20:53]
+com certeza
+
+maria quintinhas, [2026.12.06 20:53]
+a manha vou a judar algem
+
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+
+eunice, [2026.12.06 20:53]
+Sim
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/d2806f1f3fa350901c79b8f7486194b6edec16e357e594e7cd6874f5c42e23f9.png)
+
+```text
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+
+Rick, [2026.12.06 20:53]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:53]
+sim mt bom
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/76b1ae6580b3aaf174460572138fc3fd3f5f75cf5a6635a2733980c7c1ebe3cd.png)
+
+```text
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/595f008bc082a4aabbe2f5c680bd4e5a24b28842ea61688a041daeb11cd9ad6f.png)
+
+```text
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/d9dfe7087382d181bc96a17bdd869bd3005f61bb287d7d5ae4b1cfa3e8d737a6.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+```
+
