@@ -6617,3 +6617,114 @@ Aliona, [2026.12.06 20:05]
 sim
 ```
 
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/3d82f175ddd90927c6ef81fdcbc5061c6d15eb31d31eb71ecb84b3e8f8834b35.png)
+
+```text
+JE Castanheira, [2026.12.06 20:03]
+Olá Theodore,  estou cá 👍
+
+Cristiana Calixto, [2026.12.06 20:03]
+boas
+
+Xanda Moura, [2026.12.06 20:04]
+boa noite!!
+
+D. Reis, [2026.12.06 20:04]
+Boa noite a todos, espero que se encontrem bem 👍👍
+
+Andreia, [2026.12.06 20:04]
+Olá Theodore.
+
+Micaela, [2026.12.06 20:04]
+boa noite Theodore
+
+Jacyra Sebastião, [2026.12.06 20:04]
+Boa noite
+
+maria quintinhas, [2026.12.06 20:04]
+boa noite
+
+Paula Afonso, [2026.12.06 20:04]
+Boa noite
+
+Theodore, [2026.12.06 20:05]
+Caros agentes e parceiros, boa noite a todos!
+
+Theodore, [2026.12.06 20:05]
+Neste grupo há agentes júniores, agentes de nível 1 e também agentes de nível 5. Sabem quem é o agente de nível 5 agora?
+```
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/af1d47cc6c43159125b12acfdf1cbaaff97b44e36edfab96582aea57472777bc.png)
+
+```text
+Rhayssa, [2026.12.06 20:03]
+Boa noite
+
+Mendes, [2026.12.06 20:03]
+Boa noite
+
+D. Reis, [2026.12.06 20:03]
+Cá estou 👍👍👍👍👍
+
+cruz, [2026.12.06 20:03]
+boa noite
+
+Marisa, [2026.12.06 20:03]
+vai sim Rui...
+
+JE Castanheira, [2026.12.06 20:03]
+Olá Theodore,  estou cá 👍
+
+Cristiana Calixto, [2026.12.06 20:03]
+boas
+
+Xanda Moura, [2026.12.06 20:04]
+boa noite!!
+
+D. Reis, [2026.12.06 20:04]
+Boa noite a todos, espero que se encontrem bem 👍👍
+
+Andreia, [2026.12.06 20:04]
+Olá Theodore.
+```
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/47a196c10a9e5dace2d03dc2753fe572478bedaff3e3110116540f640671574e.png)
+
+```text
+Merlo, [2026.12.06 20:02]
+Boa noite
+
+Rui Santos, [2026.12.06 20:02]
+3 minutos,  façam um xixizinho rápido e venham a correr para a reunião 😅😅😅😅
+
+Theodore, [2026.12.06 20:03]
+Agora, muitos dos nossos agentes de nível 2, 3 e 4 têm menos proatividade do que um agente júnior e um agente de nível 1.
+
+FabioPires, [2026.12.06 20:03]
+Boa noite a todos
+
+Ana B. Coelho, [2026.12.06 20:03]
+Boa noite
+
+Rhayssa, [2026.12.06 20:03]
+Boa noite
+
+Mendes, [2026.12.06 20:03]
+Boa noite
+
+D. Reis, [2026.12.06 20:03]
+Cá estou 👍👍👍👍👍
+
+cruz, [2026.12.06 20:03]
+boa noite
+
+Marisa, [2026.12.06 20:03]
+vai sim Rui...
+```
+
