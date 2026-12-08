@@ -339,3 +339,69 @@ Se também quiseres organizar um encontro ou precisares de apoio para atividades
 Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/4a3ee1a201ca2e301224115379c6e636a0afc21fe77e52d053221781fef85315.png)
+
+```text
+TIMI, [2026.12.07 23:20]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Fernanda, [2026.12.07 23:43]
+👍
+
+Andrea Bispo, [2026.12.07 23:51]
+☘️🐋🔎⌛️⌛️⌛️
+
+Theodore, [2026.12.07 23:57]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/3b36422a27013c5f389de11eb3eda2e880cf658ac49e86331190780f2677f2b3.png)
+
+```text
+TIMI, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI, [2026.12.07 23:20]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Fernanda, [2026.12.07 23:43]
+👍
+
+Andrea Bispo, [2026.12.07 23:51]
+☘️🐋🔎⌛️⌛️⌛️
+
+Theodore, [2026.12.07 23:57]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/c69705d9fbfddedff560086c5da629eb908776e2cff50f0128fcd917f4e2827c.png)
+
+```text
+TIMI, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI, [2026.12.07 23:20]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Fernanda, [2026.12.07 23:43]
+👍
+
+Andrea Bispo, [2026.12.07 23:51]
+☘️🐋🔎⌛️⌛️⌛️
+
+Theodore, [2026.12.07 23:57]
+[ Foto ]
+```
+
