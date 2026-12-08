@@ -5378,3 +5378,120 @@ Neuza Alexandra, [2026.12.06 20:25]
 alguns
 ```
 
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/d44346731a76167079fa9b9b96b97645bf5de63a6f110e189b818f56415f419a.png)
+
+```text
+Theodore, [2026.12.06 20:23]
+Vamos parar com este assunto por agora. Espero que todos se compreendam mutuamente. Mesmo que não consigam participar na reunião, basta avisar-me com antecedência. Não vou punir ninguém. E se o departamento administrativo vos aplicar alguma punição, digam-me e eu ajudo-vos a resolver.
+
+Theodore, [2026.12.06 20:24]
+A seguir, vamos falar dos nossos pontos principais: a campanha de experiência de 100 dólares e o plano de crescimento de elite. Podem falar sobre o vosso desempenho na semana passada. Quantos membros é que a vossa equipa desenvolveu que carregaram 100 dólares para participar na experiência?
+
+Tania Martins, [2026.12.06 20:24]
+alguns já
+
+Nataliya Voroshylova, [2026.12.06 20:24]
+Eu
+
+Lilia, [2026.12.06 20:24]
+Alguns
+
+Nuno Ferreira TIMI, [2026.12.06 20:25]
+Eu
+
+Svitlana, [2026.12.06 20:25]
+eu
+
+Da Silva, [2026.12.06 20:25]
+alguns
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/484bd6acdc201dfe5da84fdc05c98c561b8555ca58b7519e2c648fb9b40af097.png)
+
+```text
+Rui Santos, [2026.12.06 20:21]
+ru Já avisei deveres e responsabilidades
+
+Theodore, [2026.12.06 20:21]
+Eu sei a situação de muitas pessoas. Sinceramente, consigo lembrar-me claramente de cada agente e também sei qual era a situação de cada um antes de se juntar à empresa. Não somos pessoas particularmente ricas. Por isso, nunca tomo a iniciativa de punir ninguém; mesmo que se trate de retirar pontos, também não o faço de bom grado.
+
+Theodore, [2026.12.06 20:21]
+Espero que todos consigam ganhar dinheiro e obter na minha equipa os rendimentos que vos satisfaçam.
+
+Theodore, [2026.12.06 20:23]
+Vamos parar com este assunto por agora. Espero que todos se compreendam mutuamente. Mesmo que não consigam participar na reunião, basta avisar-me com antecedência. Não vou punir ninguém. E se o departamento administrativo vos aplicar alguma punição, digam-me e eu ajudo-vos a resolver.
+
+Theodore, [2026.12.06 20:24]
+A seguir, vamos falar dos nossos pontos principais: a campanha de experiência de 100 dólares e o plano de crescimento de elite. Podem falar sobre o vosso desempenho na semana passada. Quantos membros é que a vossa equipa desenvolveu que carregaram 100 dólares para participar na experiência?
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/7c06884f6c3fe71d54bf565679a593a36641afcf1fb7fdaa6704e5ad03e03c01.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:20]
+tem razão theodore
+
+Marisa, [2026.12.06 20:20]
+Inaceitável
+
+Yuliia, [2026.12.06 20:20]
+Nao
+
+Aliona, [2026.12.06 20:20]
+Eu também são dê nivel 1 estão aqui Theodore
+
+Naryman, [2026.12.06 20:20]
+Não
+
+Grazielle Chaves, [2026.12.06 20:20]
+Não
+
+Rui Santos, [2026.12.06 20:21]
+ru Já avisei deveres e responsabilidades
+
+Theodore, [2026.12.06 20:21]
+Eu sei a situação de muitas pessoas. Sinceramente, consigo lembrar-me claramente de cada agente e também sei qual era a situação de cada um antes de se juntar à empresa. Não somos pessoas particularmente ricas. Por isso, nunca tomo a iniciativa de punir ninguém; mesmo que se trate de retirar pontos, também não o faço de bom grado.
+```
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/1e9572aeadf3364d69aeab49f08766d5b213788f677ef638fdca07a0be8295c8.png)
+
+```text
+maria quintinhas, [2026.12.06 20:20]
+não  acho bem
+
+Merlo, [2026.12.06 20:20]
+nem pensar
+
+Lilia, [2026.12.06 20:20]
+Não
+
+Ricardo, [2026.12.06 20:20]
+Não
+
+Marcia, [2026.12.06 20:20]
+nao
+
+Anaisa Clementina, [2026.12.06 20:20]
+não
+
+Neuza Alexandra, [2026.12.06 20:20]
+tem razão theodore
+
+Marisa, [2026.12.06 20:20]
+Inaceitável
+
+Yuliia, [2026.12.06 20:20]
+Nao
+
+Aliona, [2026.12.06 20:20]
+Eu também são dê nivel 1 estão aqui Theodore
+```
+
