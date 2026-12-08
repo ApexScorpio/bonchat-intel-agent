@@ -5816,3 +5816,63 @@ carlos bastos, [2026.12.06 20:20]
 não
 ```
 
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/9b701c47ac60e330fd1c6def8b9724525f3f42e21dca4540e92dd0b8674a7a51.png)
+
+```text
+Theodore, [2026.12.06 20:18]
+Avisiei com antecedência na noite passada sobre a reunião de hoje à noite, mas mesmo assim alguns agentes não vieram participar e também não me avisaram com antecedência. Isto demonstra uma enorme falta de respeito mútuo.
+
+Theodore, [2026.12.06 20:19]
+Muitos agentes da minha equipa são membros com equipamento T6 e podem ganhar facilmente mais de 3000 euros por mês, mas não conseguem participar numa reunião. Acham que isso é aceitável?
+
+Aline, [2026.12.06 20:19]
+Não
+
+Tania Martins, [2026.12.06 20:19]
+não não é!
+
+Liliana, [2026.12.06 20:19]
+nao
+
+igor igor, [2026.12.06 20:19]
+Não
+
+Cristiana Calixto, [2026.12.06 20:19]
+não
+
+Marco, [2026.12.06 20:19]
+não
+
+Andréia Sousa, [2026.12.06 20:19]
+Não
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/e714e67217b4ac9ace8e09013a2137a471962aa0ca1f0abd73dfd2f6812dab73.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:15]
+nao
+
+Marisa, [2026.12.06 20:15]
+NÃO
+
+Theodore, [2026.12.06 20:16]
+Sim. Quando a equipa não avança, a primeira coisa a considerar é: haverá algum problema? Precisarão de ajuda? Em vez de simplesmente ignorarmos. Se tiveres receio ou medo que a empresa vá à falência, então vem dizer-me. Nesse caso, toda a tua equipa pode optar por sair primeiro e ficar a observar.
+
+Theodore, [2026.12.06 20:17]
+Vou devolver integralmente a diferença do investimento.
+
+Theodore, [2026.12.06 20:18]
+Avisiei com antecedência na noite passada sobre a reunião de hoje à noite, mas mesmo assim alguns agentes não vieram participar e também não me avisaram com antecedência. Isto demonstra uma enorme falta de respeito mútuo.
+
+Theodore, [2026.12.06 20:19]
+Muitos agentes da minha equipa são membros com equipamento T6 e podem ganhar facilmente mais de 3000 euros por mês, mas não conseguem participar numa reunião. Acham que isso é aceitável?
+
+Aline, [2026.12.06 20:19]
+Não
+```
+
