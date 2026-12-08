@@ -3490,3 +3490,167 @@ A empresa oferece-vos a plataforma e os planos relevantes, o gestor dá orienta�
 Não tenham pressa em perseguirem o resultado final; dêem primeiro bem cada passo que teem à frente. Primeiro passo: agirem, Segundo passo desenvolverem Terceiro passo melhorarem.
 ```
 
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/06c06ff6369132cf31b685f89aa3ae6407e1e7caa5bb939bf31e6a882a4cdece.png)
+
+```text
+Alis, [2026.12.07 21:54]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 21:54]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 21:54]
+Na reunião de hoje o gestor theodore falou basicamente três passos importantes para os parceiros desenvolverem-se.
+
+Os três passos do crescimento — de participante experimental a agente sénior, e alcançarem um rendimento fixo mensal superior a 2500 dólares.
+
+Primeiro passo: aproveitarem a campanha de experiência de 100 dólares durante três dias para iniciarem o seu próprio caminho de desenvolvimento.
+
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensas e as escolhas seguintes.
+
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativas, fazer boas apresentações e responderem às perguntas com atenção.
+
+O ponto central do primeiro passo é começarem pela campanha de experiência de 100 dólares: primeiro conhecerem o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro e lutarem pelo bónus de progressão.
+
+Depois dos parceiros concluírem o primeiro passo e de terem uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é darem o primeiro passo no desenvolvimento da equipa.
+
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprenderem a partilhar o que já dominaam, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Porque significa que começam a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+O primeiro passo é começarem por vocês próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transformar gradualmente em desenvolvimento de equipa.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprirem as condições relevantes, podem primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+A seguir, conhecerem os critérios de promoção a agente de nível 1, continuem a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalharem para atingir um rendimento mensal mínimo superior a 2500 euros.
+
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro, lutarem pelo bónus de progressão e começarem a construir a tua própria equipa. E o apoio do nível superior também permite receberem uma recompensa ao mesmo tempo.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutarem pela recompensa de promoção e avançarem de membro comum para agente de nível 1.
+
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento não se limitando só a ouvir as reuniões. Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+A empresa oferece-vos a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Não tenham pressa em perseguirem o resultado final; dêem primeiro bem cada passo que teem à frente. Primeiro passo: agirem, Segundo passo desenvolverem Terceiro passo melhorarem.
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/b1fcfe93c7a7059ea23df1f4e52fb58d2d11ebaa2d5641d885dcf104cd1798f3.png)
+
+```text
+Alis, [2026.12.07 21:54]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 21:54]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/3f4756079b6db9eadbcbb9050686e23105c47bd004efa0ff910862d3a9d866a6.png)
+
+```text
+Rosina, [2026.12.07 21:54]
+Parabéns
+
+cala gamito, [2026.12.07 21:54]
+Obrigada  theodore pela reunião.
+
+Alis, [2026.12.07 21:54]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 21:54]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/7eee42864df55c5344d5b119b57c4aa344dd5421c5ce99b2e6c25c768c3706a4.png)
+
+```text
+maria, [2026.12.07 21:54]
+[ Foto ]
+
+Sérgio Sofia, [2026.12.07 21:54]
+obrigado
+
+nuñez, [2026.12.07 21:54]
+boa noite e Obrigada Theodore.
+
+Rosina, [2026.12.07 21:54]
+Parabéns
+
+cala gamito, [2026.12.07 21:54]
+Obrigada  theodore pela reunião.
+
+Alis, [2026.12.07 21:54]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/5c4e54efb7d835c789db3c0f64cf0985c65bca7e9ab27a1ef4a6ed0fd4efc767.png)
+
+```text
+maria, [2026.12.07 21:54]
+[ Foto ]
+
+Sérgio Sofia, [2026.12.07 21:54]
+obrigado
+
+nuñez, [2026.12.07 21:54]
+boa noite e Obrigada Theodore.
+
+Rosina, [2026.12.07 21:54]
+Parabéns
+
+cala gamito, [2026.12.07 21:54]
+Obrigada  theodore pela reunião.
+
+Alis, [2026.12.07 21:54]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/c5fb7eea9d1e89650964a7c2f70a6e03a429267889b7be2fb43ec958c857567c.png)
+
+```text
+maria, [2026.12.07 21:54]
+[ Foto ]
+
+Sérgio Sofia, [2026.12.07 21:54]
+obrigado
+
+nuñez, [2026.12.07 21:54]
+boa noite e Obrigada Theodore.
+
+Rosina, [2026.12.07 21:54]
+Parabéns
+
+cala gamito, [2026.12.07 21:54]
+Obrigada  theodore pela reunião.
+```
+
