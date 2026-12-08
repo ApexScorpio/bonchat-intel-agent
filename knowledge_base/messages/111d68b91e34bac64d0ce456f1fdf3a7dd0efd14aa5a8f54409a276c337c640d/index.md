@@ -265,3 +265,155 @@ Bica, [2026.12.07 23:47]
 [ Foto ]
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/436a0929083bf86273e11879c0e3803124b653369b0ec35f3170e57455bb589a.png)
+
+```text
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/6428438c78ad3dc4539c6fa0bf1e5a10dbe7b3ba52b84b53f9e094bcf8dc4f86.png)
+
+```text
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+
+Ferr.:, [2026.12.07 22:58]
+Show
+
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/dd634e5f4e0156797697a12f7e200a0ea9a0a011f0890cb0df76a868f47a1622.png)
+
+```text
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+
+Ferr.:, [2026.12.07 22:58]
+Show
+
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+
+Bica, [2026.12.07 23:47]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/676c823e500250865b91b669ed80410b2ea6322f1171e1d51449630577bcd097.png)
+
+```text
+Lilia, [2026.12.07 20:55]
+Eu realizo formações presenciais todas as sextas-feiras na minha Loja 298, em Portimão. Estas formações decorrem regularmente, todas as semanas. Quem quiser participar e aprender, pode vir.
+
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+
+Ferr.:, [2026.12.07 22:58]
+Show
+
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/3be98d0c7cd7afc9d65830a6d6605e1463037d6f99d7f4a3d077374f62d6243c.png)
+
+```text
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Lilia, [2026.12.07 20:55]
+Eu realizo formações presenciais todas as sextas-feiras na minha Loja 298, em Portimão. Estas formações decorrem regularmente, todas as semanas. Quem quiser participar e aprender, pode vir.
+
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/d4820c9ac38e813e5b3e642871ceee67af8b50486f74e10e27f01efba0b6eb7c.png)
+
+```text
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Lilia, [2026.12.07 20:55]
+Eu realizo formações presenciais todas as sextas-feiras na minha Loja 298, em Portimão. Estas formações decorrem regularmente, todas as semanas. Quem quiser participar e aprender, pode vir.
+
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+```
+
