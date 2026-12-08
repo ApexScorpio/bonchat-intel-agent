@@ -449,3 +449,129 @@ Antonio Cordeiro, [2026.12.07 21:56]
 Hoje, por ter ajudado um Parceiro a recrutar mais um elemento, recebi 100 Usd de recompensa, que muito agradeço á TIMI e ao James. Muito obrigado. Mais uma vez, na TIMI, ajudar compensa.
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/86a055182bf20510cdc97e7907a64c4c502231969221f5a705ce33782c7a8772.png)
+
+```text
+Iris, [2026.12.07 21:49]
+Maravilha
+
+isac dantas, [2026.12.07 21:49]
+parabéns
+
+Lurdes, [2026.12.07 21:50]
+[ Foto ]
+
+Wellington, [2026.12.07 21:55]
+Olá a todos, sou o Wellington.
+
+Hoje consegui ajudar o membro da equipa Pablo a atingir o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/3776400bdbcf01bc1dd7f8be45d858f3f56020bc36754944de24c857eb7602cb.png)
+
+```text
+Bruna de Lima, [2026.12.07 21:48]
+Parabéns!
+
+Iris, [2026.12.07 21:49]
+Maravilha
+
+isac dantas, [2026.12.07 21:49]
+parabéns
+
+Lurdes, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/f0c7c8398b2e352fedb4cae3b1e58f28b66b8c1fd54e7c26f39caff266604e35.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Bruna de Lima, [2026.12.07 21:48]
+Parabéns!
+
+Iris, [2026.12.07 21:49]
+Maravilha
+
+isac dantas, [2026.12.07 21:49]
+parabéns
+
+Lurdes, [2026.12.07 21:50]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/7263341c4b34c0a90d03d401c8722ee55062d9afca7f2f7bbcf049a0fa0c7309.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Bruna de Lima, [2026.12.07 21:48]
+Parabéns!
+
+Iris, [2026.12.07 21:49]
+Maravilha
+
+isac dantas, [2026.12.07 21:49]
+parabéns
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/28df2692b370e62411d9d340034651db3668e74bd1f9d7254eab0198f3095f36.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Bruna de Lima, [2026.12.07 21:48]
+Parabéns!
+
+Iris, [2026.12.07 21:49]
+Maravilha
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/21a760d2de7353351b2b453bd0b1827159339ace92accebd4882cc483ee1b614.png)
+
+```text
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+```
+
