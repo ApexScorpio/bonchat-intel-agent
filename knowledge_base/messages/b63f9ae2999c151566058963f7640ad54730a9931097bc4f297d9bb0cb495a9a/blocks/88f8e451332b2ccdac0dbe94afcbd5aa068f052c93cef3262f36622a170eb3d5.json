@@ -1,0 +1,42 @@
+{
+  "raw_text": "Paulo Ramalho, [2026.12.07 21:50]\r\n[ Foto ]\r\n\r\nHélder, [2026.12.07 21:50]\r\n0.48\r\n\r\nPaulo, [2026.12.07 21:50]\r\n[ Foto ]",
+  "raw_sha256": "11c16521e05eadffc2c7a06b12fd01ec76ab93d08934867dfe72657ea645c042",
+  "native_headers": [
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 0
+    },
+    {
+      "author": "Hélder",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 47
+    },
+    {
+      "author": "Paulo",
+      "date": "2026-12-07",
+      "time": "21:50",
+      "offset": 83
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    542,
+    460
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:51:12.171988",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5150301000103354,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "0bb52edac0538c5116b859ed71c99ba3950452fa7cf57b69fc6f228404030b0d",
+  "block_id": "88f8e451332b2ccdac0dbe94afcbd5aa068f052c93cef3262f36622a170eb3d5",
+  "original_sha256": "929f30f58a990431a539f3b9fb80da8e10a69c81fb17471ad82f28ae84ae7f5a",
+  "context_image": "knowledge_base/assets/originals/929f30f58a990431a539f3b9fb80da8e10a69c81fb17471ad82f28ae84ae7f5a.png",
+  "context_image_kind": "conversation_screenshot"
+}
