@@ -8,10 +8,19 @@
   "purpose": null,
   "captured_at": "2026-12-08T04:11:04.555546",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
-    "continuity_confirmed_pairs": 6,
+    "complete": true,
+    "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+    "hashes": [
+      "3ef94364d45e614e09cb3349a7ef2bfbfa7103dc6856a8c2f7a7e10b52c198d2",
+      "9fcb612616d625d2794cc5457dccc15b5675353ba1cf0c061c2d7c5a0fd57c24",
+      "faf96ca04c19b4d72ceccbe34ac97b9da59395aa1dab7a1c5b201a5489f005e6",
+      "dacc03bca25197a1d1d11bcd6284c23ccd3c0d40b92c5972b870f6608af30053",
+      "20a86010e8db62c11411dc8b971e3b03f6b12d3f0d4cfed08d23cc63e7e1cd93",
+      "a089f2fd191e0f2dccfdc9712198a9d02d0e870b7f85b5ffb6c75a852ccb4f86",
+      "481bf775971cbe79f2d98a1d92db116e6971a5caa57195c9fec9d45654572deb",
+      "25b44c79640d33351da5877848e9c17b97226dd2022186323b7f69ff63684733"
+    ],
+    "continuity_confirmed_pairs": 7,
     "native_dates": [
       "2026-11-26",
       "2026-12-04",
@@ -21,7 +30,7 @@
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
+  "complete": true,
   "blocks": [
     {
       "block_id": "925ac22592409f12bc9524960b45d6f2ae8297a616e432851690cc262f7d2113",
