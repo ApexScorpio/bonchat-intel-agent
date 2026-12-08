@@ -2351,3 +2351,213 @@ isac dantas, [2026.12.07 19:24]
 [ Foto ]
 ```
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/78531d7d88601746fc21cae1ea83aea9a0f0d3b84bdc642b4b26d757c9a695ca.png)
+
+```text
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/4a69b64ec493307bf7acfc86712622a782000c395fc7a49c5cce9867f6453394.png)
+
+```text
+Brito, [2026.12.07 18:13]
+Boa noite família,
+Tenho alguns membros que relataram que não conseguiram por a bike a trabalhar hoje.
+
+Mais alguém aqui com o mesmo prob?
+
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/bee383e8262f459604a7e927c4acf5d4bee0d6448f0540c04bd7fa05bf27dbaa.png)
+
+```text
+TIMI, [2026.12.07 17:18]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Eliana, [2026.12.07 18:03]
+Eu Eliana nível 2,  já paguei 100 Uddt para mas de 5 pessoas para o dispositivo t4 durante 3 dias e ganhem 90 Usdt de rendimentos. Após o período de experiência, podem escolher livremente: levanta os fundos ou junta-se à nossa equipa.....
+
+Brito, [2026.12.07 18:13]
+Boa noite família,
+Tenho alguns membros que relataram que não conseguiram por a bike a trabalhar hoje.
+
+Mais alguém aqui com o mesmo prob?
+
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/cb6740e0f890667929f721cc582ce40e0769d51783efc51096eb65f7a4da70d2.png)
+
+```text
+TIMI, [2026.12.07 17:18]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.07 17:18]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Eliana, [2026.12.07 18:03]
+Eu Eliana nível 2,  já paguei 100 Uddt para mas de 5 pessoas para o dispositivo t4 durante 3 dias e ganhem 90 Usdt de rendimentos. Após o período de experiência, podem escolher livremente: levanta os fundos ou junta-se à nossa equipa.....
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/eeafb6708ebaa1d18ccce3f44ccea5f1b5f72ea7195c3f190ee93575c8584c0a.png)
+
+```text
+Diogo Barbosa, [2026.12.07 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 17:18]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.07 17:18]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
