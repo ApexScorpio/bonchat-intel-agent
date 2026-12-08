@@ -2829,3 +2829,298 @@ mais uma boa reunião , obrigado Theodore
 uma boa noite
 ```
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/1fe00cfec12fcff52f514eadb17911a9372eb83f07aa1a0c23d6232d70a92200.png)
+
+```text
+Nuno Rebelo, [2026.12.07 21:54]
+Na reunião de hoje o gestor theodore falou basicamente três passos importantes para os parceiros desenvolverem-se.
+
+Os três passos do crescimento — de participante experimental a agente sénior, e alcançarem um rendimento fixo mensal superior a 2500 dólares.
+
+Primeiro passo: aproveitarem a campanha de experiência de 100 dólares durante três dias para iniciarem o seu próprio caminho de desenvolvimento.
+
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensas e as escolhas seguintes.
+
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativas, fazer boas apresentações e responderem às perguntas com atenção.
+
+O ponto central do primeiro passo é começarem pela campanha de experiência de 100 dólares: primeiro conhecerem o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro e lutarem pelo bónus de progressão.
+
+Depois dos parceiros concluírem o primeiro passo e de terem uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é darem o primeiro passo no desenvolvimento da equipa.
+
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprenderem a partilhar o que já dominaam, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Porque significa que começam a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+O primeiro passo é começarem por vocês próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transformar gradualmente em desenvolvimento de equipa.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprirem as condições relevantes, podem primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+A seguir, conhecerem os critérios de promoção a agente de nível 1, continuem a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalharem para atingir um rendimento mensal mínimo superior a 2500 euros.
+
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro, lutarem pelo bónus de progressão e começarem a construir a tua própria equipa. E o apoio do nível superior também permite receberem uma recompensa ao mesmo tempo.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutarem pela recompensa de promoção e avançarem de membro comum para agente de nível 1.
+
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento não se limitando só a ouvir as reuniões. Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+A empresa oferece-vos a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Não tenham pressa em perseguirem o resultado final; dêem primeiro bem cada passo que teem à frente. Primeiro passo: agirem, Segundo passo desenvolverem Terceiro passo melhorarem.
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/7cd4096cca69d9644431c96cce162b31d7b346138855b8f32e2fa5c395230094.png)
+
+```text
+Nuno Rebelo, [2026.12.07 21:54]
+Na reunião de hoje o gestor theodore falou basicamente três passos importantes para os parceiros desenvolverem-se.
+
+Os três passos do crescimento — de participante experimental a agente sénior, e alcançarem um rendimento fixo mensal superior a 2500 dólares.
+
+Primeiro passo: aproveitarem a campanha de experiência de 100 dólares durante três dias para iniciarem o seu próprio caminho de desenvolvimento.
+
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensas e as escolhas seguintes.
+
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativas, fazer boas apresentações e responderem às perguntas com atenção.
+
+O ponto central do primeiro passo é começarem pela campanha de experiência de 100 dólares: primeiro conhecerem o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro e lutarem pelo bónus de progressão.
+
+Depois dos parceiros concluírem o primeiro passo e de terem uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é darem o primeiro passo no desenvolvimento da equipa.
+
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprenderem a partilhar o que já dominaam, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Porque significa que começam a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+O primeiro passo é começarem por vocês próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transformar gradualmente em desenvolvimento de equipa.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprirem as condições relevantes, podem primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+A seguir, conhecerem os critérios de promoção a agente de nível 1, continuem a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalharem para atingir um rendimento mensal mínimo superior a 2500 euros.
+
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro, lutarem pelo bónus de progressão e começarem a construir a tua própria equipa. E o apoio do nível superior também permite receberem uma recompensa ao mesmo tempo.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutarem pela recompensa de promoção e avançarem de membro comum para agente de nível 1.
+
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento não se limitando só a ouvir as reuniões. Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+A empresa oferece-vos a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Não tenham pressa em perseguirem o resultado final; dêem primeiro bem cada passo que teem à frente. Primeiro passo: agirem, Segundo passo desenvolverem Terceiro passo melhorarem.
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/6589bd0e276cf2a4998ff84c8cf4ef049d1cf4a31d427044cbe1ee56555be8bc.png)
+
+```text
+Nuno Rebelo, [2026.12.07 21:54]
+Na reunião de hoje o gestor theodore falou basicamente três passos importantes para os parceiros desenvolverem-se.
+
+Os três passos do crescimento — de participante experimental a agente sénior, e alcançarem um rendimento fixo mensal superior a 2500 dólares.
+
+Primeiro passo: aproveitarem a campanha de experiência de 100 dólares durante três dias para iniciarem o seu próprio caminho de desenvolvimento.
+
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensas e as escolhas seguintes.
+
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativas, fazer boas apresentações e responderem às perguntas com atenção.
+
+O ponto central do primeiro passo é começarem pela campanha de experiência de 100 dólares: primeiro conhecerem o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro e lutarem pelo bónus de progressão.
+
+Depois dos parceiros concluírem o primeiro passo e de terem uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é darem o primeiro passo no desenvolvimento da equipa.
+
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprenderem a partilhar o que já dominaam, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Porque significa que começam a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+O primeiro passo é começarem por vocês próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transformar gradualmente em desenvolvimento de equipa.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprirem as condições relevantes, podem primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+A seguir, conhecerem os critérios de promoção a agente de nível 1, continuem a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalharem para atingir um rendimento mensal mínimo superior a 2500 euros.
+
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro, lutarem pelo bónus de progressão e começarem a construir a tua própria equipa. E o apoio do nível superior também permite receberem uma recompensa ao mesmo tempo.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutarem pela recompensa de promoção e avançarem de membro comum para agente de nível 1.
+
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento não se limitando só a ouvir as reuniões. Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+A empresa oferece-vos a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Não tenham pressa em perseguirem o resultado final; dêem primeiro bem cada passo que teem à frente. Primeiro passo: agirem, Segundo passo desenvolverem Terceiro passo melhorarem.
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/f36270681b40ca23941dcf367b6df4c71175ea0b2677b3939d3edcb7b682d389.png)
+
+```text
+Nuno Rebelo, [2026.12.07 21:54]
+Na reunião de hoje o gestor theodore falou basicamente três passos importantes para os parceiros desenvolverem-se.
+
+Os três passos do crescimento — de participante experimental a agente sénior, e alcançarem um rendimento fixo mensal superior a 2500 dólares.
+
+Primeiro passo: aproveitarem a campanha de experiência de 100 dólares durante três dias para iniciarem o seu próprio caminho de desenvolvimento.
+
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensas e as escolhas seguintes.
+
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativas, fazer boas apresentações e responderem às perguntas com atenção.
+
+O ponto central do primeiro passo é começarem pela campanha de experiência de 100 dólares: primeiro conhecerem o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro e lutarem pelo bónus de progressão.
+
+Depois dos parceiros concluírem o primeiro passo e de terem uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é darem o primeiro passo no desenvolvimento da equipa.
+
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprenderem a partilhar o que já dominaam, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Porque significa que começam a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+O primeiro passo é começarem por vocês próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transformar gradualmente em desenvolvimento de equipa.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprirem as condições relevantes, podem primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+A seguir, conhecerem os critérios de promoção a agente de nível 1, continuem a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalharem para atingir um rendimento mensal mínimo superior a 2500 euros.
+
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro, lutarem pelo bónus de progressão e começarem a construir a tua própria equipa. E o apoio do nível superior também permite receberem uma recompensa ao mesmo tempo.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutarem pela recompensa de promoção e avançarem de membro comum para agente de nível 1.
+
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento não se limitando só a ouvir as reuniões. Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+A empresa oferece-vos a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Não tenham pressa em perseguirem o resultado final; dêem primeiro bem cada passo que teem à frente. Primeiro passo: agirem, Segundo passo desenvolverem Terceiro passo melhorarem.
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/aab6f083b4889a41159bda0541bd2aac058422598a469c8177c3e9e5dc039353.png)
+
+```text
+Nuno Rebelo, [2026.12.07 21:54]
+Na reunião de hoje o gestor theodore falou basicamente três passos importantes para os parceiros desenvolverem-se.
+
+Os três passos do crescimento — de participante experimental a agente sénior, e alcançarem um rendimento fixo mensal superior a 2500 dólares.
+
+Primeiro passo: aproveitarem a campanha de experiência de 100 dólares durante três dias para iniciarem o seu próprio caminho de desenvolvimento.
+
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensas e as escolhas seguintes.
+
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativas, fazer boas apresentações e responderem às perguntas com atenção.
+
+O ponto central do primeiro passo é começarem pela campanha de experiência de 100 dólares: primeiro conhecerem o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro e lutarem pelo bónus de progressão.
+
+Depois dos parceiros concluírem o primeiro passo e de terem uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é darem o primeiro passo no desenvolvimento da equipa.
+
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprenderem a partilhar o que já dominaam, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Porque significa que começam a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+O primeiro passo é começarem por vocês próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transformar gradualmente em desenvolvimento de equipa.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprirem as condições relevantes, podem primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+A seguir, conhecerem os critérios de promoção a agente de nível 1, continuem a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalharem para atingir um rendimento mensal mínimo superior a 2500 euros.
+
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Segundo passo: desenvolverem o primeiro membro, lutarem pelo bónus de progressão e começarem a construir a tua própria equipa. E o apoio do nível superior também permite receberem uma recompensa ao mesmo tempo.
+
+Terceiro passo: aproveitarem o Plano de Realização de Elite, lutarem pela recompensa de promoção e avançarem de membro comum para agente de nível 1.
+
+Estas três fases estão interligadas. Começa-se por si próprio, depois dinamiza-se o primeiro membro, torna-se agente júnior, depois agente de nível 1 e, por fim, através do Plano de Realização de Elite, luta-se por um maior espaço de desenvolvimento não se limitando só a ouvir as reuniões. Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
+
+A empresa oferece-vos a plataforma e os planos relevantes, o gestor dá orientação, mas o verdadeiro crescimento exige que cada pessoa aprenda de forma proativa, execute com seriedade e assuma a responsabilidade pelas suas próprias escolhas.
+
+Não tenham pressa em perseguirem o resultado final; dêem primeiro bem cada passo que teem à frente. Primeiro passo: agirem, Segundo passo desenvolverem Terceiro passo melhorarem.
+```
+
