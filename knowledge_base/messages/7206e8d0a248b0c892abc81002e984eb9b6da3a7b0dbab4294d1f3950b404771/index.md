@@ -283,3 +283,45 @@ Carlos Brandão, [2026.12.07 19:06]
 [ Foto ]
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/ed8eec214a841caa2ccc04cb114dbe5d56e58c21c136cec64c5c932febd186ae.png)
+
+```text
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rosamila, [2026.12.07 16:49]
+inflamação transmitida
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/e567327b7ff5eace960d4a1efe13f2dec7c6e69ea8cd737913efd255a660ca71.png)
+
+```text
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rosamila, [2026.12.07 16:49]
+inflamação transmitida
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
