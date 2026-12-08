@@ -108,3 +108,58 @@ TIMI--NO.08, [2026.12.08 13:54]
 [ Foto ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/e05de452190f84af601804259916496df2c27ec4ca9591b4e75d62653500710a.png)
+
+```text
+Infante, [2026.12.08 13:48]
+[ Foto ]
+
+Infante, [2026.12.08 13:48]
+Parceiros aproveitem esta fantástica promoção para obterem mais rendimentos convidando os vossos amigo e familiares a aderir à Timi
+
+Anna, [2026.12.08 13:50]
+[ Foto ]
+
+Anna, [2026.12.08 13:50]
+Olá a todos sou a Anna e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Bónus de convite de 50 porcento 97.5.
+Rendimento acumulado 292.5 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/fb26cd5e57288ad554252c8fe6c5f4c89ebc37ad717552a829548e5b262dcc4b.png)
+
+```text
+Infante, [2026.12.08 13:48]
+[ Foto ]
+
+Infante, [2026.12.08 13:48]
+Parceiros aproveitem esta fantástica promoção para obterem mais rendimentos convidando os vossos amigo e familiares a aderir à Timi
+
+Anna, [2026.12.08 13:50]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/047ea0e5098db9d3a173ce27cd20e4c6501e7dfda46544646fa1259caef3140d.png)
+
+```text
+Anna, [2026.12.08 13:46]
+Convidei o colega para experimentar o equipamento T4 e depois da experiência ele quis logo juntar-se à TIMI como parceiro oficial da TIMI para ganhar rendimento na TIMI por isso ajudei o meu amigo a comprar o equipamento T4 com sucesso.
+
+Infante, [2026.12.08 13:48]
+[ Foto ]
+
+Infante, [2026.12.08 13:48]
+Parceiros aproveitem esta fantástica promoção para obterem mais rendimentos convidando os vossos amigo e familiares a aderir à Timi
+```
+
