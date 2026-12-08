@@ -1,0 +1,54 @@
+{
+  "raw_text": "Vale, [2026.12.07 21:51]\r\nesgotado\r\n\r\nGustavo henrique, [2026.12.07 21:51]\r\nObrigado Theodore!\r\n\r\nHelenice, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\ncintia cortes, [2026.12.07 21:51]\r\nFoi eu\r\n\r\nSaid Ali, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "e59c159638d467554bbc40382e563dd8fbfe4f1a28525aa0dcbe82b05c049d50",
+  "native_headers": [
+    {
+      "author": "Vale",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Gustavo henrique",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 38
+    },
+    {
+      "author": "Helenice",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 98
+    },
+    {
+      "author": "cintia cortes",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 140
+    },
+    {
+      "author": "Said Ali",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 185
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    106
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:38:14.235708",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5858698999509215,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "ca183ac7bc30cf1e407decf14e65f0eae2a27a58d0b8075f2d162190715b00a1",
+  "block_id": "147e43bdba8cdf5cafac910e050332f99cf7552c6d788c684f9fdb423b7275e4",
+  "original_sha256": "4a687571a42efe5c0d9f06a9b452ec6786f3d944453f44a80a4164c42405dec3",
+  "context_image": "knowledge_base/assets/originals/4a687571a42efe5c0d9f06a9b452ec6786f3d944453f44a80a4164c42405dec3.png",
+  "context_image_kind": "conversation_screenshot"
+}
