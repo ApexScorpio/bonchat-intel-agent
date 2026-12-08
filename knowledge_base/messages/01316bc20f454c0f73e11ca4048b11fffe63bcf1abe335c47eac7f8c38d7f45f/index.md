@@ -968,3 +968,66 @@ Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
 Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/b4013a3db79722e09e7d3068737174a249e0975707009d0a46179e7b8337e5ea.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/6b270b0bdb5037823718e2c0826e320e1130b641b1e62e3e06ca0940bee9e0f1.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/e8ad8043f062e9e0f2beb75f55a8f9163c896024a2cf2aad64de6eff22adcf60.png)
+
+```text
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/53c0c4908e3176bcd3d034a3d6b5ea7a34416ed5900d0c91ce31ea8e8c549a5a.png)
+
+```text
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
