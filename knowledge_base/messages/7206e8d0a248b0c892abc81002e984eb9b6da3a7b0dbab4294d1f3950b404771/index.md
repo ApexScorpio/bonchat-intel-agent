@@ -2881,3 +2881,99 @@ Solange, [2026.12.06 20:54]
 Já tenho ajudado .
 ```
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/3934f61c80825e589c1d7559958264b93b3a6932fed10e79f0bc0b2d55e8807d.png)
+
+```text
+jhordan, [2026.12.06 20:53]
+Sim
+
+Elis, [2026.12.06 20:54]
+Ok
+
+Patricia, [2026.12.06 20:54]
+ok
+
+Paulo, [2026.12.06 20:54]
+Pois
+
+Lopes, [2026.12.06 20:54]
+Sim
+
+Santiago, [2026.12.06 20:54]
+😃😃
+
+Jacyra Sebastião, [2026.12.06 20:54]
+😂😂
+
+Aline, [2026.12.06 20:54]
+Sim
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/80932bfd8f689fd2aa905123a48578c6e293810caa749e3e3d0ad3ed1899e145.png)
+
+```text
+FabioPires, [2026.12.06 20:53]
+Claro que sim
+
+Santiago, [2026.12.06 20:53]
+E isso utilizem todas as ferramentas que a empresa dispõe para desenvolver a equipa
+
+Alis, [2026.12.06 20:53]
+Eu já ajudei a 3
+
+Theodore, [2026.12.06 20:53]
+Mas têm de me avisar com antecedência. Caso contrário, todos os dias vou ter de pagar as vossas dívidas.
+
+Fernando, [2026.12.06 20:53]
+Estou com 6 na agulha para entrarem.
+
+jhordan, [2026.12.06 20:53]
+Sim
+
+Elis, [2026.12.06 20:54]
+Ok
+
+Patricia, [2026.12.06 20:54]
+ok
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/2dbbed3f4de136eb46420af0766c1c8a6834b5fbe93c066ee4ba43dfee6b111c.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 20:53]
+sim
+
+Micaela, [2026.12.06 20:53]
+com certeza
+
+heliodoro, [2026.12.06 20:53]
+é optimo
+
+D. Reis, [2026.12.06 20:53]
+Claro que é excelente, Theodore. Nós ajudamos as pessoas, a Timi ajuda nos a nos 👍👍😎😎😎
+
+Elis, [2026.12.06 20:53]
+Sim
+
+Da Silva, [2026.12.06 20:53]
+sim
+
+FabioPires, [2026.12.06 20:53]
+Claro que sim
+
+Santiago, [2026.12.06 20:53]
+E isso utilizem todas as ferramentas que a empresa dispõe para desenvolver a equipa
+
+Alis, [2026.12.06 20:53]
+Eu já ajudei a 3
+
+Theodore, [2026.12.06 20:53]
+Mas têm de me avisar com antecedência. Caso contrário, todos os dias vou ter de pagar as vossas dívidas.
+```
+
