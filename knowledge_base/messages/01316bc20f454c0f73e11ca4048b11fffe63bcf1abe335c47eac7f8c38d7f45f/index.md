@@ -442,3 +442,84 @@ Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
 Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/053282aace685b0d6d861e04ae63800b0d4c22bd6cc852690197034e08fb32a7.png)
+
+```text
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/9d079f0ae820a13fff5bb8558780d60bc0bdf277d9b7c7981b8de7b5bad83277.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/fb96f3af58954665426d448d6c28ac1ea9023852c2396e8af1a7fed53c2a6605.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/1cf366d3c2e6b47df4c08bbaf1e36e64fc9ecc4a446d1c8bd39651793da6ee6c.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
