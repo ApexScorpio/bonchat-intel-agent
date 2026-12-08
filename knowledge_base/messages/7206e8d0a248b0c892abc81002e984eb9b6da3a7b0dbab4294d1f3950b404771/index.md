@@ -3175,3 +3175,132 @@ Rodrigo Carvalho, [2026.12.06 20:53]
 [ Foto ]
 ```
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/ee3078dda366923dd0c6f980c9009dea62df19b1b3491311eeaca4670ed51d5d.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 20:53]
+Claro que é
+
+Lilia, [2026.12.06 20:53]
+Ótimo!!!!
+
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/5ad9076ea5e3582e4edf64ffba44123d49086fc7c324dd3290312aa595b0e85a.png)
+
+```text
+Rui Santos, [2026.12.06 20:52]
+vai passar por ai, as formações
+
+RBP, [2026.12.06 20:52]
+Formação Mapa Mental com Rui Santos 🤩
+
+Theodore, [2026.12.06 20:53]
+Depois de estas três pessoas aderirem à empresa, ainda podes ganhar o bónus de apoio. Não é ótimo?
+
+Ana Silva, [2026.12.06 20:53]
+sim
+
+Alessandro, [2026.12.06 20:53]
+concertza
+
+Marco, [2026.12.06 20:53]
+sim é verdade
+
+Nuno Ferreira TIMI, [2026.12.06 20:53]
+Claro que é
+
+Lilia, [2026.12.06 20:53]
+Ótimo!!!!
+
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/aa699233174506714fad06ec0dce6ef9af2288f742a60490b074947cb77e3a8c.png)
+
+```text
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+
+Nuno Rebelo, [2026.12.06 20:52]
+já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
+
+Lilia, [2026.12.06 20:52]
+Mas outros todos voltaram
+
+Rui Santos, [2026.12.06 20:52]
+vai passar por ai, as formações
+
+RBP, [2026.12.06 20:52]
+Formação Mapa Mental com Rui Santos 🤩
+
+Theodore, [2026.12.06 20:53]
+Depois de estas três pessoas aderirem à empresa, ainda podes ganhar o bónus de apoio. Não é ótimo?
+
+Ana Silva, [2026.12.06 20:53]
+sim
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/1a52b43b1589020ab2424ffe2188416b06683feab1d3d57165ba74ab432e566b.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 20:52]
+fiz e já recebi
+
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+
+Lilia, [2026.12.06 20:52]
+Eu também emprestei a uma, agora não atende o telefone 🤦🏻‍♀️
+
+Alexandre Souza - Brasil, [2026.12.06 20:52]
+emprestei e deu super certo
+
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+
+Nuno Rebelo, [2026.12.06 20:52]
+já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
+```
+
