@@ -3703,3 +3703,75 @@ Sónia Santos, [2026.12.06 20:53]
 e otimo
 ```
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/63400ff48d1c50656eae36247264166fcb30e6408a68a4eba0df1691dfd6d9e5.png)
+
+```text
+Gustavo, [2026.12.06 20:53]
+Sim
+
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/6d4371a31dcd987db44aee3f535dcdbe90c50f2fa8a70e31b67a2417fa6f780b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 20:53]
+Claro que é
+
+Lilia, [2026.12.06 20:53]
+Ótimo!!!!
+
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+```
+
