@@ -7031,3 +7031,105 @@ Coelho, [2026.12.06 20:00]
 Boa Noite
 ```
 
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/cdd967d562c168d671d5f8dcc3faefa2f3e6cd2b2650ad7cb82a8a00473a4e92.png)
+
+```text
+maria quintinhas, [2026.12.06 19:56]
+presente pra reunião
+
+RBP, [2026.12.06 19:56]
+Boa noite
+
+Diamantino, [2026.12.06 19:57]
+Boa noite
+
+Micaela, [2026.12.06 19:57]
+presente
+
+Paulo, [2026.12.06 19:58]
+presente
+
+Santiago, [2026.12.06 19:58]
+Boa noite
+
+Alis, [2026.12.06 19:58]
+Boa noite a todos
+
+Marisa, [2026.12.06 19:58]
+Boa Noite!
+
+eunice, [2026.12.06 19:59]
+Boa noite
+
+guerreirofrancisco77@gmail.com, [2026.12.06 19:59]
+Boa noite
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/9d3dbcf815427e3be498fac55ad9daed253bd55d8786e21a11b0f6935e50dac2.png)
+
+```text
+Gil, [2026.12.06 19:54]
+vamos 💪
+
+heliodoro, [2026.12.06 19:54]
+boa noite
+
+C Abreu, [2026.12.06 19:55]
+boa noite
+
+Mimi, [2026.12.06 19:55]
+olá a todps
+
+CordeiroElizeu, [2026.12.06 19:55]
+Boa noite
+
+Aliona, [2026.12.06 19:55]
+Boa noite á todos
+
+maria quintinhas, [2026.12.06 19:56]
+presente pra reunião
+
+RBP, [2026.12.06 19:56]
+Boa noite
+
+Diamantino, [2026.12.06 19:57]
+Boa noite
+
+Micaela, [2026.12.06 19:57]
+presente
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/77c2fe48d02e839b8f10335f21ad93bd3e0aefb02d4e8a23279092d74d6db64d.png)
+
+```text
+Paula Duarte, [2026.12.06 19:52]
+Está bem
+
+igor igor, [2026.12.06 19:53]
+Ok
+
+Nuno Rebelo, [2026.12.06 19:53]
+presente theodore
+
+Aliona, [2026.12.06 19:54]
+Presente Theodore
+
+Gil, [2026.12.06 19:54]
+vamos 💪
+
+heliodoro, [2026.12.06 19:54]
+boa noite
+
+C Abreu, [2026.12.06 19:55]
+boa noite
+
+Mimi, [2026.12.06 19:55]
+olá a todps
+```
+
