@@ -1697,3 +1697,63 @@ debora almada, [2026.12.07 20:08]
 [ Foto ]
 ```
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/f93a313f10b870799cb320d5e16c4e51b62b18238d182eb57a0197e2080fc346.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/3930d4367f1b46d4add71bdc9a348f4642203f0d5e542bee8b1d6ad3f375ac63.png)
+
+```text
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/acb5761c096d9a6d4ff156799c36bef6e584ef4d026a9c871fe91884fbaa49ee.png)
+
+```text
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+```
+
