@@ -130,3 +130,42 @@ Iulian ghet, [2026.12.08 12:45]
 [ Foto ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/c7c1b03cf3d234eb7787d95fa9750f982e0e625816e4f1b37087e505c11e0bed.png)
+
+```text
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/cc0f953886ac9bf5ec593d4ab5b70ea9bf9e6f4c247eba9128a48f36ac34fd4b.png)
+
+```text
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/4de9524b071954bf905adcb4825dbd4f7195e6428524547f6eb8176fa2df678f.png)
+
+```text
+Graciano, [2026.12.08 12:38]
+Um ótimo dia pessoal
+
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+```
+
