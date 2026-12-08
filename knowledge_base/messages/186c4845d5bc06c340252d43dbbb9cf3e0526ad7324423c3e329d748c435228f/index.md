@@ -2677,3 +2677,67 @@ Rick, [2026.12.06 21:00]
 obrigado pela reunião
 ```
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/b3f85574bd2f6600d879015ee5ca65ad273cea53c82f8ba336ab5d79145ef38f.png)
+
+```text
+Yuliia, [2026.12.06 21:00]
+Muito obrigada 🙏💞
+
+monteiro dos reis, [2026.12.06 21:00]
+💪💪💪💪 obrigado theodore
+
+Merlo, [2026.12.06 21:00]
+obrigado 🙏🏽
+
+Luise, [2026.12.06 21:00]
+obrigada e boa noite a todos
+
+Rhayssa, [2026.12.06 21:00]
+Muito bom, obrigada mais uma vez Theodore! 🤩
+
+Neuza Alexandra, [2026.12.06 21:00]
+quero ajuda
+
+Theodore, [2026.12.06 21:00]
+Hoje à noite é a reunião de sorteio do grupo 68. Podem entrar e animar um pouco.
+
+FabioPires, [2026.12.06 21:00]
+Obrigado
+
+Santiago, [2026.12.06 21:00]
+Cada ideia, é uma solução para outro.
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/4cb0af34c846bcb2e269f5e1fa0dae77b30c7fd8618ace6deab0e958836be6bb.png)
+
+```text
+Anaisa Clementina, [2026.12.06 21:00]
+Obrigado Theodore por mais uma reunião descontraída e esclarecedora
+
+Muller, [2026.12.06 21:00]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+
+Yuliia, [2026.12.06 21:00]
+Muito obrigada 🙏💞
+
+monteiro dos reis, [2026.12.06 21:00]
+💪💪💪💪 obrigado theodore
+
+Merlo, [2026.12.06 21:00]
+obrigado 🙏🏽
+
+Luise, [2026.12.06 21:00]
+obrigada e boa noite a todos
+```
+
