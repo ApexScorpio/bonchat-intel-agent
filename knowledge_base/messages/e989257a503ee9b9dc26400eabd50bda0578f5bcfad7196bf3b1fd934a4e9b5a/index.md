@@ -97,3 +97,96 @@ Bica, [2026.12.07 23:52]
 [ Foto ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/453ad327b84426578b1cb993f03afa72ae15593da97e6fd3a637b3f9a52eb123.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/798a1f59a365c597183cb37df73d493b6526d13d6113848d967b38a1124fe968.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:50]
+jantar/formação de equipa hoje
+
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/caa58986f8cbcfcdd6be1969a857bc68be4a162bfca2e34dcf0ac7a0a02a70c3.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:50]
+jantar/formação de equipa hoje
+
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/5d37780a173594ac1436dc18c008ae1833960151fc8579742d330f9378d2742b.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:50]
+jantar/formação de equipa hoje
+
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/7d8414385a16bd7a9695ecb9b2344d03f1a9c8c83b0697b81c6d36f331649760.png)
+
+```text
+Bica, [2026.12.07 23:47]
+[ Foto ]
+
+Bica, [2026.12.07 23:47]
+Jantar Timi.
+
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:50]
+jantar/formação de equipa hoje
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/72905bc35189ad698ec394a279894a8eb8c01a8642a86deb9d9b83e209f8b4aa.png)
+
+```text
+Bica, [2026.12.07 23:47]
+[ Foto ]
+
+Bica, [2026.12.07 23:47]
+Jantar Timi.
+
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+```
+

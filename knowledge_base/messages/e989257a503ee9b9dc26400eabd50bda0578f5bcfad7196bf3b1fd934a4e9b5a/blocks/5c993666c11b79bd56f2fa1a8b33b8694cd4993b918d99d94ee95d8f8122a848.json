@@ -1,0 +1,42 @@
+{
+  "raw_text": "Bica, [2026.12.07 23:47]\r\n[ Foto ]\r\n\r\nBica, [2026.12.07 23:47]\r\nJantar Timi.\r\n\r\nLopes, [2026.12.07 23:50]\r\n[ Foto ]",
+  "raw_sha256": "bf66ec4567e4de8ea2dfb5f073a4dde3860513b3f8ed0c621e00572efb197a3c",
+  "native_headers": [
+    {
+      "author": "Bica",
+      "date": "2026-12-07",
+      "time": "23:47",
+      "offset": 0
+    },
+    {
+      "author": "Bica",
+      "date": "2026-12-07",
+      "time": "23:47",
+      "offset": 38
+    },
+    {
+      "author": "Lopes",
+      "date": "2026-12-07",
+      "time": "23:50",
+      "offset": 80
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    566,
+    416
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-08T04:14:58.802457",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6228153000120074,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "e989257a503ee9b9dc26400eabd50bda0578f5bcfad7196bf3b1fd934a4e9b5a",
+  "frame_hash": "ad8598623fad66b8ca6c7ac6c0f4c83ff3035f4bd49eeb30d115ef35ad2c71c4",
+  "block_id": "5c993666c11b79bd56f2fa1a8b33b8694cd4993b918d99d94ee95d8f8122a848",
+  "original_sha256": "72905bc35189ad698ec394a279894a8eb8c01a8642a86deb9d9b83e209f8b4aa",
+  "context_image": "knowledge_base/assets/originals/72905bc35189ad698ec394a279894a8eb8c01a8642a86deb9d9b83e209f8b4aa.png",
+  "context_image_kind": "conversation_screenshot"
+}
