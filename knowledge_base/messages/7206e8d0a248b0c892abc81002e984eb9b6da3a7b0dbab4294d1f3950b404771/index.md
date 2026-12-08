@@ -3587,3 +3587,148 @@ Liliana, [2026.12.06 20:48]
 🤣🤣🤣🤣
 ```
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/ca1b7702e2651ff6069d1d23f735349251204b49a28284bad5264655f2dfd45c.png)
+
+```text
+Theodore, [2026.12.06 20:48]
+😄😄
+
+Aliona, [2026.12.06 20:48]
+Sim com certeza uma perda grande
+
+Xanda Moura, [2026.12.06 20:48]
+pois
+
+Mónica Pinheiro, [2026.12.06 20:48]
+com tuda a certeza
+
+Bruno, [2026.12.06 20:48]
+quais são as possibilidades?
+
+Da Silva, [2026.12.06 20:48]
+sim
+
+Theodore, [2026.12.06 20:48]
+Desculpa, mas posso usar o mapa mental da tua equipa para dar uma vista de olhos😄
+
+Bica, [2026.12.06 20:48]
+Eu tenho o meu mapa mental feito, deu um pouco de trabalho mas é mais uma excelente ferramenta.
+
+Micaela, [2026.12.06 20:48]
+Mónica se colocares 2 T4 tornas agente elite Ss
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/3cadb70769b882b6b35d3e8e094206a87b92ec4522b637d82696e3385352035a.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:48]
+pois é
+
+Liliana, [2026.12.06 20:48]
+sim
+
+Nataliya Voroshylova, [2026.12.06 20:48]
+Serteza
+
+igor igor, [2026.12.06 20:48]
+Sim
+
+TIMI-405-Estetica, [2026.12.06 20:48]
+Concerteza
+
+Theodore, [2026.12.06 20:48]
+😄😄
+
+Aliona, [2026.12.06 20:48]
+Sim com certeza uma perda grande
+
+Xanda Moura, [2026.12.06 20:48]
+pois
+
+Mónica Pinheiro, [2026.12.06 20:48]
+com tuda a certeza
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/2c495e1dfbbdfd4746138d08ba84a563295645b19c32e298f28a7387ea5d5455.png)
+
+```text
+borges, [2026.12.06 20:47]
+S
+
+eunice, [2026.12.06 20:47]
+SIM
+
+maria quintinhas, [2026.12.06 20:47]
+e mesmo
+
+Mimi, [2026.12.06 20:47]
+é
+
+C Abreu, [2026.12.06 20:47]
+é  pois...
+
+F.lopes, [2026.12.06 20:48]
+sim
+
+Miguel, [2026.12.06 20:48]
+Sim, é uma grande perda
+
+Preciosa Correia, [2026.12.06 20:48]
+pois é
+
+Liliana, [2026.12.06 20:48]
+sim
+
+Nataliya Voroshylova, [2026.12.06 20:48]
+Serteza
+
+igor igor, [2026.12.06 20:48]
+Sim
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/cb64a0f7d8c9292ced2d6150647f2f22245bdf03f4c1cd2df16b3e9d80fa7bd5.png)
+
+```text
+Ana B. Coelho, [2026.12.06 20:47]
+Sim
+
+Svitlana, [2026.12.06 20:47]
+sim serteza
+
+RBP, [2026.12.06 20:47]
+Eu falta me mais que um membro...
+Esse caso é obvio
+
+carlos bastos, [2026.12.06 20:47]
+sim
+
+Irailde, [2026.12.06 20:47]
+sim
+
+heliodoro, [2026.12.06 20:47]
+claro que sim
+
+borges, [2026.12.06 20:47]
+S
+
+eunice, [2026.12.06 20:47]
+SIM
+
+maria quintinhas, [2026.12.06 20:47]
+e mesmo
+
+Mimi, [2026.12.06 20:47]
+é
+
+C Abreu, [2026.12.06 20:47]
+é  pois...
+```
+
