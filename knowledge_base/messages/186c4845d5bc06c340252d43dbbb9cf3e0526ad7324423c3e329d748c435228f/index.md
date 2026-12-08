@@ -3018,3 +3018,84 @@ Nuno Rebelo, [2026.12.06 20:59]
 boa noite parceiros timi e theodore
 ```
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/ad79f43bbaf943a58686a7b6630bb2bb676347509b642fd9e7da07203f381edf.png)
+
+```text
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/65b0ded9ab55e01fc956dd7bd331abc42fa16a55d75ba4b55dd575b0ac281113.png)
+
+```text
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/75bfc17f1d1527e1aba61f1434320e6dd44783d63abed1631120431456a024f5.png)
+
+```text
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+```
+
