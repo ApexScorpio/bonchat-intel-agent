@@ -5876,3 +5876,108 @@ Aline, [2026.12.06 20:19]
 Não
 ```
 
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/9b422bf7cc857cca1c6b7660cf7093cf6419c8be26c3a958dcf6e15da9cb645f.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 20:15]
+Não será mesmo
+
+Svitlana, [2026.12.06 20:15]
+não
+
+Xanda Moura, [2026.12.06 20:15]
+nunca
+
+TIMI-405-Estetica, [2026.12.06 20:15]
+Não
+
+Paulo, [2026.12.06 20:15]
+não
+
+Anaisa Clementina, [2026.12.06 20:15]
+com certeza não
+
+Neuza Alexandra, [2026.12.06 20:15]
+nao
+
+Marisa, [2026.12.06 20:15]
+NÃO
+
+Theodore, [2026.12.06 20:16]
+Sim. Quando a equipa não avança, a primeira coisa a considerar é: haverá algum problema? Precisarão de ajuda? Em vez de simplesmente ignorarmos. Se tiveres receio ou medo que a empresa vá à falência, então vem dizer-me. Nesse caso, toda a tua equipa pode optar por sair primeiro e ficar a observar.
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/6cdff53e63fa0c817ddc4ef04a0d745a600836fc8f344d72f48d105e49e56b73.png)
+
+```text
+Andréia Sousa, [2026.12.06 20:15]
+Não
+
+eunice, [2026.12.06 20:15]
+Nao
+
+Silvia Marjineanu, [2026.12.06 20:15]
+não
+
+Preciosa Correia, [2026.12.06 20:15]
+claro que não
+
+F.lopes, [2026.12.06 20:15]
+não
+
+Ion Ursu, [2026.12.06 20:15]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:15]
+Não será mesmo
+
+Svitlana, [2026.12.06 20:15]
+não
+
+Xanda Moura, [2026.12.06 20:15]
+nunca
+
+TIMI-405-Estetica, [2026.12.06 20:15]
+Não
+```
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/6a3f60447fd93f1959729a51c51e98e6e3c406bc3cf2c6534c2a0e78bf2fd627.png)
+
+```text
+Aliona, [2026.12.06 20:15]
+não
+
+Rhayssa, [2026.12.06 20:15]
+Não
+
+Micaela, [2026.12.06 20:15]
+não
+
+Paula Duarte, [2026.12.06 20:15]
+Não
+
+carlos bastos, [2026.12.06 20:15]
+não
+
+D. Reis, [2026.12.06 20:15]
+Claro que não
+
+Andréia Sousa, [2026.12.06 20:15]
+Não
+
+eunice, [2026.12.06 20:15]
+Nao
+
+Silvia Marjineanu, [2026.12.06 20:15]
+não
+
+Preciosa Correia, [2026.12.06 20:15]
+claro que não
+```
+
