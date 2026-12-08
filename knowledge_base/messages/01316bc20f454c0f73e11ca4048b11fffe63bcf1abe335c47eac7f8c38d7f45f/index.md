@@ -3223,3 +3223,126 @@ gomes, [2026.12.07 20:31]
 [ Foto ]
 ```
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/863e63445d0cd53a7c07d2cd5bd2664fa8ee52ecfb5f5e6e16421adaa8065480.png)
+
+```text
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+
+Rosangela, [2026.12.07 20:31]
+Equipe alexey
+
+gomes, [2026.12.07 20:31]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/77b2872ecb9a46549597575d948944516c0c6acb596f19290dc88fafebd63c39.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/f73a7617aa8bfabc70ce579a8143eb864b3b2875960079d0b5ea2b98c5753cdb.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/103e9a188b0c39c217567e8faabb8ffd9df374a234ec606477547749291808a2.png)
+
+```text
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+```
+
