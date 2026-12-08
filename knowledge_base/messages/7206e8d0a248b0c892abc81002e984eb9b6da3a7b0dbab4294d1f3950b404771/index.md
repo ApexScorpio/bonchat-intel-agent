@@ -3451,3 +3451,139 @@ Marco, [2026.12.06 20:51]
 sim
 ```
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/bc810d7ee148abae5abc34116da92fd1308279df6e619fd6d1ceba6aa5185629.png)
+
+```text
+Theodore, [2026.12.06 20:50]
+Podem emprestar dinheiro à vontade para as pessoas participarem na experiência da campanha de 100 dólares. Vocês têm de saber que, em três dias, ganham 90 dólares e já podem fazer o levantamento. Se, depois do levantamento, não vos devolverem o dinheiro, eu assumo a responsabilidade.
+
+heliodoro, [2026.12.06 20:50]
+eu sigo o mapa
+
+Aliona, [2026.12.06 20:50]
+Agora percebi
+
+Santiago, [2026.12.06 20:50]
+Ok.
+
+Nuno Rebelo, [2026.12.06 20:50]
+😍
+
+Nuno Ferreira TIMI, [2026.12.06 20:50]
+Fiz isso ontem
+
+Paulo, [2026.12.06 20:50]
+Ok
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/f854de35f9df052377905071e2bdc93d13f521cd18d3eea83d0c88934302c8f6.png)
+
+```text
+Paula Duarte, [2026.12.06 20:49]
+Sim
+
+Lilia, [2026.12.06 20:49]
+Falta só um com T4
+
+Cleitin, [2026.12.06 20:49]
+sim
+
+Nuno Rebelo, [2026.12.06 20:50]
+eu sigo esse exemplo do mapa mental
+
+Paulo, [2026.12.06 20:50]
+Sim
+
+Patricia, [2026.12.06 20:50]
+A mim também me falta 🥲
+
+Theodore, [2026.12.06 20:50]
+Podem emprestar dinheiro à vontade para as pessoas participarem na experiência da campanha de 100 dólares. Vocês têm de saber que, em três dias, ganham 90 dólares e já podem fazer o levantamento. Se, depois do levantamento, não vos devolverem o dinheiro, eu assumo a responsabilidade.
+
+heliodoro, [2026.12.06 20:50]
+eu sigo o mapa
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/7eb9cbf46c2f120bb2cef7d37f9e70545aaca9139c9753e897938f169cced63c.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:49]
+sim
+
+Micaela, [2026.12.06 20:49]
+🤣🤣🤣
+
+Neuza Alexandra, [2026.12.06 20:49]
+si. ja disse a ela
+
+Paula Duarte, [2026.12.06 20:49]
+Sim
+
+Lilia, [2026.12.06 20:49]
+Falta só um com T4
+
+Cleitin, [2026.12.06 20:49]
+sim
+
+Nuno Rebelo, [2026.12.06 20:50]
+eu sigo esse exemplo do mapa mental
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/c8684cb171db196d5ce08e9e5773cff51bf343ec598b0d65764f3d95b8aacc6f.png)
+
+```text
+D. Reis, [2026.12.06 20:48]
+Claro que sim
+
+Mónica Pinheiro, [2026.12.06 20:48]
+não era pra enviar Theodore 😅
+
+Liliana, [2026.12.06 20:48]
+🤣🤣🤣🤣
+
+Theodore, [2026.12.06 20:49]
+Sim👍
+
+Mónica Pinheiro, [2026.12.06 20:49]
+sim
+
+Micaela, [2026.12.06 20:49]
+🤣🤣🤣
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/33689a7a23e9a43471b0ff4991ccddf8f264a90c2ed53f6642d6dbeb3530e783.png)
+
+```text
+Theodore, [2026.12.06 20:48]
+Desculpa, mas posso usar o mapa mental da tua equipa para dar uma vista de olhos😄
+
+Bica, [2026.12.06 20:48]
+Eu tenho o meu mapa mental feito, deu um pouco de trabalho mas é mais uma excelente ferramenta.
+
+Micaela, [2026.12.06 20:48]
+Mónica se colocares 2 T4 tornas agente elite Ss
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim Theodore, claro que sim
+Temos que fazer um mapa para evoluir tudo, porque se evoluirmos tudo também nos evoluímos a nós próprios
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim
+
+Mónica Pinheiro, [2026.12.06 20:48]
+não era pra enviar Theodore 😅
+
+Liliana, [2026.12.06 20:48]
+🤣🤣🤣🤣
+```
+
