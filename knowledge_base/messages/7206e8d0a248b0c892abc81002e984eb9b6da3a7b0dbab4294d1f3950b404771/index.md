@@ -2544,3 +2544,94 @@ JE Castanheira, [2026.12.06 20:59]
 👏👏👏👏
 ```
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/df4376cd63f564f5aeb751490976bb53a3a1c0b7f85d16fa04d91095a26254dd.png)
+
+```text
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+
+Sónia Santos, [2026.12.06 20:58]
+dar o nosso melhor
+
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/64e1388e2dc7d4212cbc2b406188dcf08c45c72fa61420486e4bf227110555de.png)
+
+```text
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/85ef26a4e139d197893b1ab8c9ba50c8720a05215ae592593ec4f1f034c7734e.png)
+
+```text
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+
+D. Reis, [2026.12.06 20:57]
+😎👍
+
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+```
+
