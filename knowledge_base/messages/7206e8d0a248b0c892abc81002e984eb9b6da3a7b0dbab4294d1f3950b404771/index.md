@@ -2635,3 +2635,142 @@ Neuza Alexandra, [2026.12.06 20:57]
 claro que sim
 ```
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/44562877d9f162495be741e6997591ca071f76578bb2321d0566791e7fac36c0.png)
+
+```text
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/bcd8b0dfee5d4840073257960a3b71b645b2b488ac7fc32874d4e2c76346ae35.png)
+
+```text
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+
+Neuza Alexandra, [2026.12.06 20:56]
+muito bom
+
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/205fd35319413e792187cc371376770939d63c8ea8e51f9f05c5c54375edba45.png)
+
+```text
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/51151447363caacb3f2d0c0c4865aea8b0848da35a7e3fb56fcd0eb357275856.png)
+
+```text
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/69474234cc3d3a0ef65b1fb2b06d953cc50740d686b5eaf914a8e5de7150b9e6.png)
+
+```text
+Elis, [2026.12.06 20:55]
+Amanhã tenho uma reunião com 
+Um possível parceiro , vou emprestar
+
+FabioPires, [2026.12.06 20:55]
+👍
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+```
+
