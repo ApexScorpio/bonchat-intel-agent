@@ -1,10 +1,14 @@
 {
-  "at": "2026-12-08T04:45:16.091407",
+  "at": "2026-12-08T13:49:58.026030",
   "mode": "text_only",
-  "shift": "FECHO DIARIO (00:00)",
+  "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
   "collector_version": 4,
   "channels": {
+    "Equipa de Agentes de Elite da TIMI": {
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
+    },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
       "read_complete": true,
@@ -77,58 +81,32 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "scan_key": "09732c82b22bdc937842f4606994a1e1daa2dd80a55c9eb4fa53492ec708d4fd",
-      "frames": 1
-    },
-    "Equipa de Agentes de Elite da TIMI": {
-      "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI Mall": {
       "complete": false,
-      "read_complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
-      "group_header_verified": true,
-      "scan_key": "7f949dab20b76c2196e140882476b68c9a7eac581610722ddbd0698c1fabab72",
-      "frames": 5,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/7f949dab20b76c2196e140882476b68c9a7eac581610722ddbd0698c1fabab72/index.md",
-      "remote_commit": "47203c23ba31a7ce35f69867f05558448ef09fe3"
+      "reason": "erro RuntimeError",
+      "scan_key": "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
+      "frames": 11
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "read_complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
-      "group_header_verified": true,
-      "scan_key": "c351f9eb3053912166dc3051246d1271bb3430f1692b8abf2a59d585f0914492",
-      "frames": 26,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/c351f9eb3053912166dc3051246d1271bb3430f1692b8abf2a59d585f0914492/index.md",
-      "remote_commit": "c4f4f86d23e30703cb0940979f7e21c25c1ef23d"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
-    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606",
     "69169e345e30b11d790d2da4b867ab700eb1c96af81f7fe2d5c420bbf8d74e30",
     "77e7dad2d8dccc42b583c386952acdba9ae2aa0c1607baa06ac01d7d664b00b8",
+    "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
     "e989257a503ee9b9dc26400eabd50bda0578f5bcfad7196bf3b1fd934a4e9b5a",
-    "7f949dab20b76c2196e140882476b68c9a7eac581610722ddbd0698c1fabab72",
-    "c351f9eb3053912166dc3051246d1271bb3430f1692b8abf2a59d585f0914492"
+    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -455,7 +433,25 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 1,
       "captured_at": "2026-12-08T04:37:18.982328"
+    },
+    {
+      "scan_key": "7f949dab20b76c2196e140882476b68c9a7eac581610722ddbd0698c1fabab72",
+      "channel": "TIMI Mall",
+      "frames": 5,
+      "captured_at": "2026-12-08T04:38:17.206855"
+    },
+    {
+      "scan_key": "c351f9eb3053912166dc3051246d1271bb3430f1692b8abf2a59d585f0914492",
+      "channel": "TIMI--NO.08",
+      "frames": 26,
+      "captured_at": "2026-12-08T04:40:12.085891"
+    },
+    {
+      "scan_key": "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
+      "channel": "TIMI Mall",
+      "frames": 11,
+      "captured_at": "2026-12-08T13:42:26.756477"
     }
   ],
-  "latest_native_commit": "c4f4f86d23e30703cb0940979f7e21c25c1ef23d"
+  "latest_native_commit": "5c7c54412673889fd9ff4282ec4aa5c3292315d3"
 }
