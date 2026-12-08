@@ -3477,3 +3477,129 @@ TIMI, [2026.12.07 13:13]
 [ Vídeo ]
 ```
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/1df1fa2bda190b4cd32e0690be468f67ad28c9fb434bc93a7b371358c01d6091.png)
+
+```text
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/9e48203846b673c44111fb15279eb0d3dc73df6b514d6b710ac7584d4f682c7c.png)
+
+```text
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/3c9315aa6c8f319e7201e6a818ba4bef9b2bd4fc2c029dccb6c1d5b7d758cfd5.png)
+
+```text
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/44bb31ba92f4434f06b836edeaa0d4f238eb5bf937e379b06b6d48c1b7cc37ae.png)
+
+```text
+Aline, [2026.12.07 12:21]
+939 206 830
+
+Aline, [2026.12.07 12:22]
+A compra pode ser feita por link
+
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+```
+
