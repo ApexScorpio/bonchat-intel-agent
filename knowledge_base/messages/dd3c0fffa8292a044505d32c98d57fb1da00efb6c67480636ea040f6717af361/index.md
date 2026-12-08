@@ -2282,3 +2282,72 @@ Natasha, [2026.12.07 19:28]
 Acho que deves contactar o teu gestor sobre este problema.
 ```
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/dd69642ef39052b553a8dee2e134e60be02c313b18238e675e7cd2bca4f4abd5.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/187b7e03021d8f8ff11de591b94ce49d368e5ff66a08ade5b9ce327f33662874.png)
+
+```text
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/187b7e03021d8f8ff11de591b94ce49d368e5ff66a08ade5b9ce327f33662874.png)
+
+```text
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
