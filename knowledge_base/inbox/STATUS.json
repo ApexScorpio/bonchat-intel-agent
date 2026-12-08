@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T04:03:59.454158",
+  "at": "2026-12-08T04:04:14.089771",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-07",
@@ -31,7 +31,12 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "scan_key": "111d68b91e34bac64d0ce456f1fdf3a7dd0efd14aa5a8f54409a276c337c640d",
-      "frames": 32
+      "frames": 32,
+      "draft_exported": false,
+      "native_published": true,
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/111d68b91e34bac64d0ce456f1fdf3a7dd0efd14aa5a8f54409a276c337c640d/index.md",
+      "remote_commit": "241c5bd749f1d130a5fc48738996c7b076240cc3"
     },
     "TIMI-NeWs": {
       "complete": true,
@@ -83,7 +88,8 @@
   "native_message_copy_complete": false,
   "scans": [
     "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
-    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606"
+    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606",
+    "111d68b91e34bac64d0ce456f1fdf3a7dd0efd14aa5a8f54409a276c337c640d"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -370,12 +376,6 @@
       "captured_at": "2026-12-07T06:45:04.949577"
     },
     {
-      "scan_key": "111d68b91e34bac64d0ce456f1fdf3a7dd0efd14aa5a8f54409a276c337c640d",
-      "channel": "Parceiro sénior.",
-      "frames": 32,
-      "captured_at": "2026-12-08T00:32:48.548704"
-    },
-    {
       "scan_key": "7206e8d0a248b0c892abc81002e984eb9b6da3a7b0dbab4294d1f3950b404771",
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 289,
@@ -406,5 +406,5 @@
       "captured_at": "2026-12-08T04:03:48.121399"
     }
   ],
-  "latest_native_commit": "3ab5a49e8ef988c09fbc8facbee2a71c54a91ef8"
+  "latest_native_commit": "241c5bd749f1d130a5fc48738996c7b076240cc3"
 }
