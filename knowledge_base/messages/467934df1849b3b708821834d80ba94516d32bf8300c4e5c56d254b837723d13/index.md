@@ -994,3 +994,51 @@ LLkk, [2026.12.08 13:41]
 [ Foto ]
 ```
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/481ef05e00dbb1ab0932e6008d5cad30026c65e6a3ba497240eb77f149772e2d.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Maria, [2026.12.08 13:38]
+Agradeço ao gerente pela recompensa
+
+ARL &ALA&JP, [2026.12.08 13:39]
+0,37
+
+LLkk, [2026.12.08 13:41]
+[ Foto ]
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/10d97f6fbcd5cc108f66fc7ed00ca9a45a399bf84d1bcfa71632d9098ff554f9.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Maria, [2026.12.08 13:38]
+Agradeço ao gerente pela recompensa
+
+ARL &ALA&JP, [2026.12.08 13:39]
+0,37
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c4128a06810fcd0b4ffc4041d7a83a46edc5d00150e6656bbb471bb539410570.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
