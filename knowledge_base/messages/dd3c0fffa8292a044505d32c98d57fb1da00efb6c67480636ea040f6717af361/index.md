@@ -1646,3 +1646,54 @@ Pedro Costa, [2026.12.07 20:09]
 [ Foto ]
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/84991e042cda375e0b1d6d86e164415395bab3476ef484f72d9c294fe0b0a6cc.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/0b596b60a1f5327c73d46678a140c8c31746cb4dba6ebb643d86d2a67027e1d4.png)
+
+```text
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/fdf2a2c7e4d8929fb1ca0ce3d3e467fdf30efeef4d200021ac9e2c9401027c46.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
