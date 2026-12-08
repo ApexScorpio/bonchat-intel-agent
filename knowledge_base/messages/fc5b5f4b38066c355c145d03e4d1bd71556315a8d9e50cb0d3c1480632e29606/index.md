@@ -114,3 +114,73 @@ TIMI, [2026.12.08 00:00]
 [ Foto ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/835c96b134e7bf57f1ce3eaef1578f2cbed5cbae7b7d4501a2c4754913651667.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/1bbb03701b028f9c9b63c51e53f96408a5b8d8fdfedfc779d1c1cb1a00c003fc.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/6ab6d03b2681bc3bfadd14f003c45f40f557fa53f4ff2773d3f8b59b43849608.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/2eea24a41e0b99108c5822af2fffd4a7e8bc0244ab9b9ccdf687ade213fb6b2e.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
