@@ -3028,3 +3028,33 @@ Ronaldo, [2026.12.07 20:19]
 [ Foto ]
 ```
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/6ec30bf3ed9d3dc706c3f7bb8cd5f21eb453464566f4003426d8761a9b329e02.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/ed5764d7a18835a7adb6aa5a8fb17a1bcbc3027f6048393bc4489bd235bab98f.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
