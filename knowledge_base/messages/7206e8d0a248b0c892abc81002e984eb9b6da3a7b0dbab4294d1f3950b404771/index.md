@@ -3985,3 +3985,159 @@ Alis, [2026.12.06 20:47]
 sim
 ```
 
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/04a332af0f2f6d219dd9a58dd9ce019233e9c6590fd496b83749f2be6cae30f0.png)
+
+```text
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/7ddef8348958c4a33ecebfbb77263f2da41e65532afd3f977ea42050944cd164.png)
+
+```text
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/93cb901671cc0a76df615642fb6892d99834c7fd6fbbab4ffe38ef6bb8215730.png)
+
+```text
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/8f011c3209acee29b5160e50882e679666bd37d74ef5cd058b964556f257b76d.png)
+
+```text
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/29e1919c7f96b0d01734522c8afee4d7be1abdb49a5aee4ce1ce3fbea2d9c937.png)
+
+```text
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/da06cbd953cb4405da7c5b0fcf6aca3879d48b1f6a6dd7d6846f903efa879ed9.png)
+
+```text
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+```
+
