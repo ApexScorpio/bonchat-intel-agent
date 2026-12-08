@@ -3603,3 +3603,100 @@ mucaji, [2026.12.07 12:58]
 posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
 ```
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/99395ba419526459d7603d4432bd4bbeefd297cfdefbafed39173acbff1af8ab.png)
+
+```text
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+
+Aline, [2026.12.07 12:21]
+💪🫶👏👏👏👏👏👏👏✨
+
+Aline, [2026.12.07 12:21]
+939 206 830
+
+Aline, [2026.12.07 12:22]
+A compra pode ser feita por link
+
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/b9879ca83c4968c79ab1bb17c97ac95d612bb063ef1b849ce85362247a0b7e66.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+
+Aline, [2026.12.07 12:21]
+💪🫶👏👏👏👏👏👏👏✨
+
+Aline, [2026.12.07 12:21]
+939 206 830
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/b8b78c040528f9f46a58064f1d3561903febb14e57d8ad10761482e34c78d484.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/810896bada80e1d3c7536458e76ea845aa92136d46860efc599a7a74246baab9.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+```
+
