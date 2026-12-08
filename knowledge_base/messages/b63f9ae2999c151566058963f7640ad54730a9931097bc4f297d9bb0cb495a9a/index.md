@@ -1216,3 +1216,78 @@ Nuno Rebelo, [2026.12.07 22:20]
 [ Foto ]
 ```
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/5dd17196da7f2795b73a169c7329e14704d12ed7c606d511e4d5566cbcdee1ec.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/b10c3c573359651fadaf4945676994208551fe30be7bc21c493f440dfd4e643e.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/b1d76cab807c062badf2d8968eda9755cc875b089de741364240630aeab0cca0.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/9de8c45b25b36e8bdfd72e51de4cae4312a57817db931a8d388dc722b3f2e1a9.png)
+
+```text
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/b750f7dfe5b735796ab3f6bf3bbde6fe652eb0c672092d10ecad253772c32611.png)
+
+```text
+jociel soares, [2026.12.07 22:18]
+[ Foto ]
+
+micaela jimenez, [2026.12.07 22:19]
+boa noite
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.07 22:20]
+[ Foto ]
+```
+
