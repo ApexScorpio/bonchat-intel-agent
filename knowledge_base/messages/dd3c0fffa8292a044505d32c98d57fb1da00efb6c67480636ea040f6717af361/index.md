@@ -2823,3 +2823,79 @@ Recebi uma recompensa de 300 USDT do Plano de Desenvolvimento SS Elite Júnior.
 Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
 ```
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/af27feec352c75afb19f10cbedad427636cb180ec3f4d19a111ecacef03d2a8a.png)
+
+```text
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 15:16]
+Mais do que uma reunião, um verdadeiro momento de equipa 🎥✨
+Entre alinhamentos importantes, partilha de conhecimento e muitas dúvidas esclarecidas, o que mais marcou este encontro foi a energia e o ambiente familiar que criámos juntos.
+É no contacto próximo que fortalecemos laços e ganhamos impulso para continuar a crescer. 
+Obrigado a todos pela entrega, pelo entusiasmo e por fazerem acontecer todos os dias.
+
+Rosi Soares, [2026.12.07 16:12]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/7b69ac2ed59d264d486dde4c31e7797ab49ff6dbaf9ed723b5549e98bc3d856e.png)
+
+```text
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 15:16]
+Mais do que uma reunião, um verdadeiro momento de equipa 🎥✨
+Entre alinhamentos importantes, partilha de conhecimento e muitas dúvidas esclarecidas, o que mais marcou este encontro foi a energia e o ambiente familiar que criámos juntos.
+É no contacto próximo que fortalecemos laços e ganhamos impulso para continuar a crescer. 
+Obrigado a todos pela entrega, pelo entusiasmo e por fazerem acontecer todos os dias.
+
+Rosi Soares, [2026.12.07 16:12]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/eb3cae7382f83e6a5f1ae33a523a912866ec63e6dfc953a999b12a8976885540.png)
+
+```text
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 15:16]
+Mais do que uma reunião, um verdadeiro momento de equipa 🎥✨
+Entre alinhamentos importantes, partilha de conhecimento e muitas dúvidas esclarecidas, o que mais marcou este encontro foi a energia e o ambiente familiar que criámos juntos.
+É no contacto próximo que fortalecemos laços e ganhamos impulso para continuar a crescer. 
+Obrigado a todos pela entrega, pelo entusiasmo e por fazerem acontecer todos os dias.
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/8a3f94c5e688cbea7598c4d29b23d8527eadf2e76fb3d3fdd7086774da0cd1a2.png)
+
+```text
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+```
+
