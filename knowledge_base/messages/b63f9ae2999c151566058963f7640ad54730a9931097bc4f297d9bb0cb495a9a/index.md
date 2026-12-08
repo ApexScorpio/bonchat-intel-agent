@@ -405,3 +405,79 @@ Theodore, [2026.12.07 23:57]
 [ Foto ]
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/6716b18c4ae764b0da24edef399ca74f7af0c557c70e3b8ef32a9ee2a94f3e26.png)
+
+```text
+TIMI, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI, [2026.12.07 23:20]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Fernanda, [2026.12.07 23:43]
+👍
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/c173740a5148f0e5a86d911de8ad3673be92e09f7cff5a3079e2d94437953a82.png)
+
+```text
+Paula Ferreira, [2026.12.07 23:13]
+Sejas bem vinda
+
+Nuno Ferreira TIMI, [2026.12.07 23:13]
+Bem vinda a Família TIMI quero acrescentar também a exelente ajuda da Paula Ferreira
+
+TIMI, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI, [2026.12.07 23:20]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/698a8e5dcd33f33d558643b759fc03fa2abba1bb89fb23ed14c0daf3b0756520.png)
+
+```text
+Bruno, [2026.12.07 23:11]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.07 23:13]
+Sejas bem vinda
+
+Nuno Ferreira TIMI, [2026.12.07 23:13]
+Bem vinda a Família TIMI quero acrescentar também a exelente ajuda da Paula Ferreira
+
+TIMI, [2026.12.07 23:20]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/de369f234a681c1973100497105864ecbf0daf83c13bacb3a67a81d70e2a15be.png)
+
+```text
+Edna, [2026.12.07 23:09]
+Boa noite , hoje entrei para a Família TIMI com a ajuda da minha agente Fatima Carvalho e com a ajuda do agente Nuno Ferreira , quero agradecer pela oportunidade , obrigado TIMI , obrigado Gestor Theodore
+
+Bruno, [2026.12.07 23:11]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.07 23:13]
+Sejas bem vinda
+
+Nuno Ferreira TIMI, [2026.12.07 23:13]
+Bem vinda a Família TIMI quero acrescentar também a exelente ajuda da Paula Ferreira
+
+TIMI, [2026.12.07 23:20]
+[ Foto ]
+```
+

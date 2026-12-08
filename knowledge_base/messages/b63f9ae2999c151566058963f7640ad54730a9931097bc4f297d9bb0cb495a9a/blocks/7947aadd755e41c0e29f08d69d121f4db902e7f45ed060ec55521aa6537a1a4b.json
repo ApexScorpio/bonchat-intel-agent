@@ -1,0 +1,48 @@
+{
+  "raw_text": "Bruno, [2026.12.07 23:11]\r\n[ Vídeo ]\r\n\r\nPaula Ferreira, [2026.12.07 23:13]\r\nSejas bem vinda\r\n\r\nNuno Ferreira TIMI, [2026.12.07 23:13]\r\nBem vinda a Família TIMI quero acrescentar também a exelente ajuda da Paula Ferreira\r\n\r\nTIMI, [2026.12.07 23:20]\r\n[ Foto ]",
+  "raw_sha256": "69b4d41d37dad68e42831d1d418c9f5104b11eb1dab70ad1bf9bf3b3c522582d",
+  "native_headers": [
+    {
+      "author": "Bruno",
+      "date": "2026-12-07",
+      "time": "23:11",
+      "offset": 0
+    },
+    {
+      "author": "Paula Ferreira",
+      "date": "2026-12-07",
+      "time": "23:13",
+      "offset": 40
+    },
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-07",
+      "time": "23:13",
+      "offset": 95
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-07",
+      "time": "23:20",
+      "offset": 223
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    537,
+    216
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T02:43:51.640228",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.3289837999036536,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "226322141c19eb60cd2833fa5e53d6fa43f18614e7d5741ec319676229b60f8c",
+  "block_id": "7947aadd755e41c0e29f08d69d121f4db902e7f45ed060ec55521aa6537a1a4b",
+  "original_sha256": "698a8e5dcd33f33d558643b759fc03fa2abba1bb89fb23ed14c0daf3b0756520",
+  "context_image": "knowledge_base/assets/originals/698a8e5dcd33f33d558643b759fc03fa2abba1bb89fb23ed14c0daf3b0756520.png",
+  "context_image_kind": "conversation_screenshot"
+}
