@@ -4129,3 +4129,108 @@ TIMI, [2026.12.07 11:07]
 [ Foto ]
 ```
 
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/4a9079896f3aa2b79658eb968bdc870f8b4a8d929ff7aa142f812d1acf1ea169.png)
+
+```text
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/fee0f87530c59c8dcbbe67995153c0651564239753404a6b7ba65a8432986fe7.png)
+
+```text
+Branca Correia, [2026.12.07 10:42]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/040ab7823c15b63f12cd02eab38dbaccef4e14ef45a891694245cb3f13f82aa5.png)
+
+```text
+Branca Correia, [2026.12.07 10:42]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 10:42]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/a8c0bbc9afc8102910effebd2d2f0f4cf3a2adf8a93587035974dcea995591d8.png)
+
+```text
+Beto, [2026.12.07 10:21]
+Bom dia
+
+Branca Correia, [2026.12.07 10:42]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 10:42]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+```
+
