@@ -1908,3 +1908,99 @@ joao, [2026.12.07 17:41]
 [ Foto ]
 ```
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/bee753c87f80cc4d537b7796e9b93f599021a033067807958e49f4e8f43edbf2.png)
+
+```text
+Moura, [2026.12.07 15:42]
+[ Foto ]
+
+Moura, [2026.12.07 15:43]
+Reunião de formação organizada com a participação dos agentes Patrocínia, Carlos Abreu, José Miguel Moura, Matilde Moura, Alexandra Moura e José Moura!
+
+Moura, [2026.12.07 15:44]
+Envolveu cerca de 20 participantes, rntre parceiros e convidados!
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rhayssa, [2026.12.07 16:38]
+Ok 🫡
+
+Jhonatan, [2026.12.07 16:39]
+eu não consegui completar a formação, devido o pessoal da minha equipe não conseguirem um dia para fazermos , como já avisei por ser fim de ano todos estao com uma carga horária do trabalho elevada , estou marcando uma data para todos participarem , e que seja propício para todos .
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/1e6727d69164acf0a79e06bbf9a2d3a18db4f9a24008ad708a6ab7b46d1f8a5d.png)
+
+```text
+Moura, [2026.12.07 15:42]
+[ Foto ]
+
+Moura, [2026.12.07 15:43]
+Reunião de formação organizada com a participação dos agentes Patrocínia, Carlos Abreu, José Miguel Moura, Matilde Moura, Alexandra Moura e José Moura!
+
+Moura, [2026.12.07 15:44]
+Envolveu cerca de 20 participantes, rntre parceiros e convidados!
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/5fcebe7e487ba0ab4d098c0a3d5e6635199da8d2299ab2fe78b05618b654be41.png)
+
+```text
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:42]
+[ Foto ]
+
+Moura, [2026.12.07 15:43]
+Reunião de formação organizada com a participação dos agentes Patrocínia, Carlos Abreu, José Miguel Moura, Matilde Moura, Alexandra Moura e José Moura!
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/9aa2661f3eddef1566c540cff84a2823c69760e9d4c6781235c9fbf0ec7a66e9.png)
+
+```text
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:42]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/e319c86e0d31ee4d861b31de8a7d8451d97e034b25bceb0b159812d44a4b8c53.png)
+
+```text
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:42]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/d275fb09a54d7ed4a25ea0718ceac53020b16b4ca63cbe1bfad80d9067f776d9.png)
+
+```text
+Moura, [2026.12.07 15:41]
+[ Foto ]
+
+Moura, [2026.12.07 15:41]
+[ Foto ]
+```
+
