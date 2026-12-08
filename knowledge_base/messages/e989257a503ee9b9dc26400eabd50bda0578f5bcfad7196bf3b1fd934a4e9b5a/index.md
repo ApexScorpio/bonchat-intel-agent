@@ -1195,3 +1195,118 @@ Osvaldo Neto, [2026.12.07 19:01]
 [ Foto ]
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/def790bd1b3072644326be0f9dfc7b2255c58ca7f1608987aec3c50640d01ae2.png)
+
+```text
+D. Reis, [2026.12.07 19:01]
+Olá boa noite a todos, vamos lá trabalhar malta, não custa nada é só orientar a equipa, tirar dúvidas aos nossos membros e pouco mais que isso, a Timi trata-nos super bem, sei que todos temos trabalho e horários complicados, falo por mim também, sou motorista e o horário é muitas das vezes incompatível por ser um horário muito dinâmico, não é fixo.
+Mesmo assim consigo apoiar a equipa, outras equipas e assistir a reuniões.
+Quando vocês não conseguirem assistir a reuniões por exemplo, é só avisar o nosso chefe Theodore e quando tiverem tempo é só ir dar uma olhada na reunião para ficarem a par das coisas, das novas novidades, novas campanhas e promoções
+Se eu agente nível 1 consigo, vocês também conseguem
+Vá malta toquem a mexer um agente tem um papel maior que simplesmente meter as bicicletas a rodar.
+Vocês conseguem 👍👍👍
+
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/d11d15b7d0c4daef32a65570dc6e7561e23eee69cac0728b453b4f20619f3d23.png)
+
+```text
+Morais.H, [2026.12.07 18:57]
+obviamente que não. estás completamente certo. é um mal que se tá a ver muito nos agentes ultimamente.
+
+D. Reis, [2026.12.07 19:01]
+Olá boa noite a todos, vamos lá trabalhar malta, não custa nada é só orientar a equipa, tirar dúvidas aos nossos membros e pouco mais que isso, a Timi trata-nos super bem, sei que todos temos trabalho e horários complicados, falo por mim também, sou motorista e o horário é muitas das vezes incompatível por ser um horário muito dinâmico, não é fixo.
+Mesmo assim consigo apoiar a equipa, outras equipas e assistir a reuniões.
+Quando vocês não conseguirem assistir a reuniões por exemplo, é só avisar o nosso chefe Theodore e quando tiverem tempo é só ir dar uma olhada na reunião para ficarem a par das coisas, das novas novidades, novas campanhas e promoções
+Se eu agente nível 1 consigo, vocês também conseguem
+Vá malta toquem a mexer um agente tem um papel maior que simplesmente meter as bicicletas a rodar.
+Vocês conseguem 👍👍👍
+
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/7958c852111d17e8388c80161ceecd726c09d15220694ae03941097bd485c2d7.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Morais.H, [2026.12.07 18:57]
+obviamente que não. estás completamente certo. é um mal que se tá a ver muito nos agentes ultimamente.
+
+D. Reis, [2026.12.07 19:01]
+Olá boa noite a todos, vamos lá trabalhar malta, não custa nada é só orientar a equipa, tirar dúvidas aos nossos membros e pouco mais que isso, a Timi trata-nos super bem, sei que todos temos trabalho e horários complicados, falo por mim também, sou motorista e o horário é muitas das vezes incompatível por ser um horário muito dinâmico, não é fixo.
+Mesmo assim consigo apoiar a equipa, outras equipas e assistir a reuniões.
+Quando vocês não conseguirem assistir a reuniões por exemplo, é só avisar o nosso chefe Theodore e quando tiverem tempo é só ir dar uma olhada na reunião para ficarem a par das coisas, das novas novidades, novas campanhas e promoções
+Se eu agente nível 1 consigo, vocês também conseguem
+Vá malta toquem a mexer um agente tem um papel maior que simplesmente meter as bicicletas a rodar.
+Vocês conseguem 👍👍👍
+
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/dce0a5b3c57eb86492f1eeccfb1618118512abfda4048164deffb02b50fb2b5a.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Morais.H, [2026.12.07 18:57]
+obviamente que não. estás completamente certo. é um mal que se tá a ver muito nos agentes ultimamente.
+
+D. Reis, [2026.12.07 19:01]
+Olá boa noite a todos, vamos lá trabalhar malta, não custa nada é só orientar a equipa, tirar dúvidas aos nossos membros e pouco mais que isso, a Timi trata-nos super bem, sei que todos temos trabalho e horários complicados, falo por mim também, sou motorista e o horário é muitas das vezes incompatível por ser um horário muito dinâmico, não é fixo.
+Mesmo assim consigo apoiar a equipa, outras equipas e assistir a reuniões.
+Quando vocês não conseguirem assistir a reuniões por exemplo, é só avisar o nosso chefe Theodore e quando tiverem tempo é só ir dar uma olhada na reunião para ficarem a par das coisas, das novas novidades, novas campanhas e promoções
+Se eu agente nível 1 consigo, vocês também conseguem
+Vá malta toquem a mexer um agente tem um papel maior que simplesmente meter as bicicletas a rodar.
+Vocês conseguem 👍👍👍
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/198eee01135e2e04b8ca96b270a26627e893799afbeecfe0b0eb5dc10cca1256.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Morais.H, [2026.12.07 18:57]
+obviamente que não. estás completamente certo. é um mal que se tá a ver muito nos agentes ultimamente.
+
+D. Reis, [2026.12.07 19:01]
+Olá boa noite a todos, vamos lá trabalhar malta, não custa nada é só orientar a equipa, tirar dúvidas aos nossos membros e pouco mais que isso, a Timi trata-nos super bem, sei que todos temos trabalho e horários complicados, falo por mim também, sou motorista e o horário é muitas das vezes incompatível por ser um horário muito dinâmico, não é fixo.
+Mesmo assim consigo apoiar a equipa, outras equipas e assistir a reuniões.
+Quando vocês não conseguirem assistir a reuniões por exemplo, é só avisar o nosso chefe Theodore e quando tiverem tempo é só ir dar uma olhada na reunião para ficarem a par das coisas, das novas novidades, novas campanhas e promoções
+Se eu agente nível 1 consigo, vocês também conseguem
+Vá malta toquem a mexer um agente tem um papel maior que simplesmente meter as bicicletas a rodar.
+Vocês conseguem 👍👍👍
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/ec79d6e48222f0a3be4ca91e09cf8344dce9c9621842687feb8aa375a9aa01a4.png)
+
+```text
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
