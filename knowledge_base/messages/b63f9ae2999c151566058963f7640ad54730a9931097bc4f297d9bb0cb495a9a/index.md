@@ -9079,3 +9079,159 @@ Theodore, [2026.12.07 21:31]
 [ Vídeo ]
 ```
 
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/2b8744084a74d0adc80fabce98ee41167c83971574139b1881babc108872cb2c.png)
+
+```text
+Theodore, [2026.12.07 21:29]
+O primeiro passo é começar por ti próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transforme gradualmente em desenvolvimento de equipa.
+
+Theodore, [2026.12.07 21:30]
+Terceiro passo: aproveitar o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.07 21:30]
+[ Foto ]
+
+Theodore, [2026.12.07 21:30]
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Theodore, [2026.12.07 21:31]
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+```
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/27068564b685861a6203803e1be2dde2aca7fdc2bc6c7128a98483bc1a6672f6.png)
+
+```text
+Theodore, [2026.12.07 21:29]
+Porque significa que começas a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+Theodore, [2026.12.07 21:29]
+O primeiro passo é começar por ti próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transforme gradualmente em desenvolvimento de equipa.
+
+Theodore, [2026.12.07 21:30]
+Terceiro passo: aproveitar o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.07 21:30]
+[ Foto ]
+```
+
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/88429e38b920f821c454c415f667deefb33efbc6d7161069707911827d6ef7d4.png)
+
+```text
+Theodore, [2026.12.07 21:27]
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprender a partilhar o que já dominas, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Theodore, [2026.12.07 21:28]
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Theodore, [2026.12.07 21:28]
+Este passo é muito importante.
+
+Theodore, [2026.12.07 21:29]
+Porque significa que começas a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+Theodore, [2026.12.07 21:29]
+O primeiro passo é começar por ti próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transforme gradualmente em desenvolvimento de equipa.
+
+Theodore, [2026.12.07 21:30]
+Terceiro passo: aproveitar o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.07 21:30]
+[ Foto ]
+```
+
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/696d05aec7e256bcfe67f1058a16d3ed47cbbcfd1972a9f95c94dab9ddfe58a6.png)
+
+```text
+Theodore, [2026.12.07 21:26]
+Depois de concluíres o primeiro passo e de teres uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é dar o primeiro passo no desenvolvimento da equipa.
+
+Theodore, [2026.12.07 21:27]
+Ou seja, desenvolver o teu primeiro membro.
+
+Theodore, [2026.12.07 21:27]
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprender a partilhar o que já dominas, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Theodore, [2026.12.07 21:28]
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Theodore, [2026.12.07 21:28]
+Este passo é muito importante.
+
+Theodore, [2026.12.07 21:29]
+Porque significa que começas a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+Theodore, [2026.12.07 21:29]
+O primeiro passo é começar por ti próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transforme gradualmente em desenvolvimento de equipa.
+
+Theodore, [2026.12.07 21:30]
+Terceiro passo: aproveitar o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.07 21:30]
+[ Foto ]
+```
+
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/b8d6683133ee7e308a131339e4d66198689464c0fa87332de7199c2b38db9126.png)
+
+```text
+Theodore, [2026.12.07 21:26]
+[ Foto ]
+
+Theodore, [2026.12.07 21:26]
+Depois de concluíres o primeiro passo e de teres uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é dar o primeiro passo no desenvolvimento da equipa.
+
+Theodore, [2026.12.07 21:27]
+Ou seja, desenvolver o teu primeiro membro.
+
+Theodore, [2026.12.07 21:27]
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprender a partilhar o que já dominas, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Theodore, [2026.12.07 21:28]
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Theodore, [2026.12.07 21:28]
+Este passo é muito importante.
+
+Theodore, [2026.12.07 21:29]
+Porque significa que começas a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+
+Theodore, [2026.12.07 21:29]
+O primeiro passo é começar por ti próprio; o segundo é dinamizar o primeiro membro, para que a ação individual se transforme gradualmente em desenvolvimento de equipa.
+```
+
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/72366b6f73adaa36be575283fdc8ab3b8725cf06f95833961f4dc4ef26c62ab9.png)
+
+```text
+Theodore, [2026.12.07 21:26]
+[ Foto ]
+
+Theodore, [2026.12.07 21:26]
+Depois de concluíres o primeiro passo e de teres uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é dar o primeiro passo no desenvolvimento da equipa.
+
+Theodore, [2026.12.07 21:27]
+Ou seja, desenvolver o teu primeiro membro.
+
+Theodore, [2026.12.07 21:27]
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprender a partilhar o que já dominas, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+
+Theodore, [2026.12.07 21:28]
+Quando desenvolves o teu primeiro membro, podes vir receber a primeira recompensa de progressão.
+
+Theodore, [2026.12.07 21:28]
+Este passo é muito importante.
+
+Theodore, [2026.12.07 21:29]
+Porque significa que começas a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
+```
+
