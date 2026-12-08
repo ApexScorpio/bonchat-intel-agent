@@ -8134,3 +8134,96 @@ Vanessa Cardoso, [2026.12.07 21:51]
 [ Foto ]
 ```
 
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/52434af20a1195e364e37bb382dc67266d91d7cc62d851dfdc7b1180624dd7d6.png)
+
+```text
+António Matias, [2026.12.07 21:51]
+0.80
+
+PC Cosmetics - Paula Cristina, [2026.12.07 21:51]
+0.81
+
+MarcoGaspar, [2026.12.07 21:51]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/dda48088abfa1a286b43d6be70ad2581eb332d96a30283f707d2b756b22bfa3d.png)
+
+```text
+mariana, [2026.12.07 21:51]
+[ Foto ]
+
+António Matias, [2026.12.07 21:51]
+0.80
+
+PC Cosmetics - Paula Cristina, [2026.12.07 21:51]
+0.81
+
+MarcoGaspar, [2026.12.07 21:51]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/2b302baa4585c810e5fd5a485b6079be6325abf0c2b9e621818364dc1bc3da06.png)
+
+```text
+mariana, [2026.12.07 21:51]
+[ Foto ]
+
+António Matias, [2026.12.07 21:51]
+0.80
+
+PC Cosmetics - Paula Cristina, [2026.12.07 21:51]
+0.81
+
+MarcoGaspar, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/7942a04f0482e681a6a4449e0847e32def480df7528ec6cddb1626d60e894b2d.png)
+
+```text
+Valentim, [2026.12.07 21:50]
+[ Foto ]
+
+mariana, [2026.12.07 21:51]
+[ Foto ]
+
+António Matias, [2026.12.07 21:51]
+0.80
+
+PC Cosmetics - Paula Cristina, [2026.12.07 21:51]
+0.81
+
+MarcoGaspar, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/ba56fbd697063d5cb8dcc4a440f70d650c620cad2e4da886e19525e730562f62.png)
+
+```text
+Valentim, [2026.12.07 21:50]
+[ Foto ]
+
+mariana, [2026.12.07 21:51]
+[ Foto ]
+
+António Matias, [2026.12.07 21:51]
+0.80
+```
+
