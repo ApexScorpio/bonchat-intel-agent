@@ -9346,3 +9346,111 @@ Theodore, [2026.12.07 21:26]
 Segundo passo: desenvolver o teu primeiro membro e lutar pelo bónus de progressão.
 ```
 
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/148f321cca2d466e84d2d753018f29419a180c40543dad70ba79d1e5dcfb878c.png)
+
+```text
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:25]
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativa, fazer boas apresentações e responder às perguntas com atenção.
+
+Theodore, [2026.12.07 21:25]
+O ponto central do primeiro passo é começar pela campanha de experiência de 100 dólares: primeiro conhecer o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+```
+
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/da6b7134db76e37e4f5375a7cdf1f2db297a5a99b18fdfe6e8f2ae3c62ed3878.png)
+
+```text
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+```
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/35c4eb0d5234001336183ed657893d2bd675cd0ff3cf0f9af211e956b98fb552.png)
+
+```text
+Theodore, [2026.12.07 21:24]
+Ao mesmo tempo, também temos de aprender a organizar refeições em grupo, encontros e pequenas reuniões de formação, para que os amigos interessados em conhecer a TIMI tenham a oportunidade de comunicar presencialmente, ouvir apresentações e compreender a forma real de participação.
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+```
+
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/0096b01722c5f354d3e647bfbd7808656b09629160a084e90775c76453904f8f.png)
+
+```text
+Theodore, [2026.12.07 21:23]
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.07 21:23]
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensa e as escolhas seguintes.
+
+Theodore, [2026.12.07 21:24]
+Ao mesmo tempo, também temos de aprender a organizar refeições em grupo, encontros e pequenas reuniões de formação, para que os amigos interessados em conhecer a TIMI tenham a oportunidade de comunicar presencialmente, ouvir apresentações e compreender a forma real de participação.
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+```
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/c3c42cb58d69c2507e75a38ed6ddb7a31cfa3794841b3f82e612b48623901bd2.png)
+
+```text
+Theodore, [2026.12.07 21:23]
+[ Foto ]
+
+Theodore, [2026.12.07 21:23]
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.07 21:23]
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensa e as escolhas seguintes.
+
+Theodore, [2026.12.07 21:24]
+Ao mesmo tempo, também temos de aprender a organizar refeições em grupo, encontros e pequenas reuniões de formação, para que os amigos interessados em conhecer a TIMI tenham a oportunidade de comunicar presencialmente, ouvir apresentações e compreender a forma real de participação.
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+```
+
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/8d3d811dae1eb5f26670c967d8aff287d7d395c0c1d9f944ad6fdec6ed4bdfaf.png)
+
+```text
+Theodore, [2026.12.07 21:23]
+[ Foto ]
+
+Theodore, [2026.12.07 21:23]
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.07 21:23]
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensa e as escolhas seguintes.
+
+Theodore, [2026.12.07 21:24]
+Ao mesmo tempo, também temos de aprender a organizar refeições em grupo, encontros e pequenas reuniões de formação, para que os amigos interessados em conhecer a TIMI tenham a oportunidade de comunicar presencialmente, ouvir apresentações e compreender a forma real de participação.
+
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+```
+
