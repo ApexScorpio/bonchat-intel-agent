@@ -5225,3 +5225,144 @@ Fábio Dias, [2026.12.07 13:29]
 [ Foto ]
 ```
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/055bc71978ea51628779639825d9be7267b98e41fbfa3d0ec7511e4059c71134.png)
+
+```text
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/abb329cf842e1bb19d3e40bc29e9ae8c49142ce0f20008960d806c9c7b1ebcd0.png)
+
+```text
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/1f3cddbda08027ffd2e9ef3fec7674d981b9f11571e9d039510f38da8757911a.png)
+
+```text
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/2212fe0f1a626a1996c3089b813490eb6f405d1881064def34589d8f981afb45.png)
+
+```text
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/d3bf1cbdb8c2f2883a6c4d7fb7992491dde4a94eb0c2de5c64e3797d18bdfccf.png)
+
+```text
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
