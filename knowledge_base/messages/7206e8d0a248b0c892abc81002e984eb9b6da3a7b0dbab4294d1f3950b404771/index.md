@@ -73,3 +73,129 @@ Da Silva, [2026.12.07 20:57]
 [ Foto ]
 ```
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/a3ca8cd70090aaf59073abdd892887172cf1fd42446c743802dfa9a44cf5536f.png)
+
+```text
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+
+maria, [2026.12.07 20:31]
+estão todos informados
+
+Daisy, [2026.12.07 20:49]
+🫡🫡👍
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Alis, [2026.12.07 20:50]
+Feito 👌
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/caf6253cf3c23a1376f6b801f1629c9c60b4781793b31bac194cb7faa199c517.png)
+
+```text
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+
+maria, [2026.12.07 20:31]
+estão todos informados
+
+Daisy, [2026.12.07 20:49]
+🫡🫡👍
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/d7fa5339bee5600166e61aa319db4dbcf72c04ac6c425d20cb3f4c7a1aad9b90.png)
+
+```text
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+
+maria, [2026.12.07 20:31]
+estão todos informados
+
+Daisy, [2026.12.07 20:49]
+🫡🫡👍
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/3ab8f11d38b24d4f046c26fe35e0970706639a8e6cc97b264870674379a82c66.png)
+
+```text
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/ec268b1c0b0d5c832fdaa717035fa36f5ea24f1c5828e49c3fe6148ab9054426.png)
+
+```text
+FabioPires, [2026.12.07 19:17]
+Feito
+
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/88d66d8029b4e0ac50e1ad1e84d39b39cd1fb5f7a49a862741363a55748825ad.png)
+
+```text
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+Patricia, [2026.12.07 19:16]
+👍🏼👍🏼👍🏼
+
+FabioPires, [2026.12.07 19:17]
+Feito
+
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+```
+
