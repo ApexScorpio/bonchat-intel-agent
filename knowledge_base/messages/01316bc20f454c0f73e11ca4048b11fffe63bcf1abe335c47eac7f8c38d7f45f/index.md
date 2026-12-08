@@ -5524,3 +5524,29 @@ Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alca
 💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
 ```
 
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/cead1e8e515d8b91080c5928d361136f0193dad348d2a145af68709aeab09f30.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+
+Aline, [2026.12.07 12:21]
+💪🫶👏👏👏👏👏👏👏✨
+```
+
