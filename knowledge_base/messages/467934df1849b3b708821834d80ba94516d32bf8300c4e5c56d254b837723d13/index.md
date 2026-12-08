@@ -1798,3 +1798,129 @@ TIMI, [2026.12.08 13:22]
 [ Foto ]
 ```
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/7413f9a8c5a07b38dbc270f54303668196884cb0a273ea3bb809e1270ea4977d.png)
+
+```text
+Idalina, [2026.12.08 13:19]
+[ Foto ]
+
+Vítor Garcia, [2026.12.08 13:19]
+0.56
+
+João F., [2026.12.08 13:20]
+bom dia a todos
+
+Ana, [2026.12.08 13:20]
+0.58 obrigado 🙏
+
+Idalina, [2026.12.08 13:22]
+O meu amigo já terminou os 3 dias de experiência do equipamento T4. A conta dele tem 190 USDT ao todo 90 USDT são do rendimento do equipamento e 100 USDT fui eu que ajudei a carregar na conta TIMI dele. Basta ele pagar a diferença de 1110 USDT para comprar o equipamento T4.
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/0235ce76f118559fe3b250069b953a5152a6186dba46a9294d50f9fd5b2356df.png)
+
+```text
+Idalina, [2026.12.08 13:19]
+[ Foto ]
+
+Vítor Garcia, [2026.12.08 13:19]
+0.56
+
+João F., [2026.12.08 13:20]
+bom dia a todos
+
+Ana, [2026.12.08 13:20]
+0.58 obrigado 🙏
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/ebd2758c9750513baf9126b2d1fe81a495f4743644952dad346534f180279650.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+LLkk, [2026.12.08 13:19]
+👏🏻👏🏻
+
+Idalina, [2026.12.08 13:19]
+[ Foto ]
+
+Vítor Garcia, [2026.12.08 13:19]
+0.56
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/46b5df53c576cbbce100e142a42558dd048eaa7948d85934dbb01a7585ed1c01.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+LLkk, [2026.12.08 13:19]
+👏🏻👏🏻
+
+Idalina, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/83b8947dcf644f37488fad8114f0def5e0ae7d25384b9a36c75d10e44018b4ee.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+Juliana, [2026.12.08 13:19]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+LLkk, [2026.12.08 13:19]
+👏🏻👏🏻
+
+Idalina, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/fda1886315abce96aaf89b32811a40ad2ef168fca8f8fec06a214b0b404e0ab6.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+Juliana, [2026.12.08 13:19]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
