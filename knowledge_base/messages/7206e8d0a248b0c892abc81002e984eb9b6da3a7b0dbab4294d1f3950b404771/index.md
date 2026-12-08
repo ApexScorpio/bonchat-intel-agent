@@ -5234,3 +5234,147 @@ Paula Silva, [2026.12.06 20:25]
 varios
 ```
 
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/6e07aa0f09e4b7966966c9a2d46e97ff08db93340af685a61ca299403602a142.png)
+
+```text
+Ion Ursu, [2026.12.06 20:25]
+2 membros
+
+heliodoro, [2026.12.06 20:25]
+alguns
+
+Nuno Rebelo, [2026.12.06 20:25]
+varios 3
+
+F.lopes, [2026.12.06 20:25]
+alguns
+
+Inês Duarte, [2026.12.06 20:25]
+Alguns
+
+Seyar, [2026.12.06 20:25]
+1
+
+Cristiana Calixto, [2026.12.06 20:25]
+vários
+
+Mónica Pinheiro, [2026.12.06 20:25]
+alguns
+
+monteiro dos reis, [2026.12.06 20:25]
+foram 2
+
+Liliana, [2026.12.06 20:25]
+na minha já houve alguns sim
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/9a0afff18f17db3d0c05afb449cb7a86b4b8e52bfc38e5dbbb7a84042e960495.png)
+
+```text
+Bruno, [2026.12.06 20:25]
+já pus 3
+
+Merlo, [2026.12.06 20:25]
+4
+
+Paulo Ramalho, [2026.12.06 20:25]
+alguns
+
+Andrei Marjineanu, [2026.12.06 20:25]
+varios
+
+Andreia, [2026.12.06 20:25]
+1
+
+Ana Silva, [2026.12.06 20:25]
+neste momento um novo membro da minha equipa está a adquirir um T3
+
+Ion Ursu, [2026.12.06 20:25]
+2 membros
+
+heliodoro, [2026.12.06 20:25]
+alguns
+
+Nuno Rebelo, [2026.12.06 20:25]
+varios 3
+
+F.lopes, [2026.12.06 20:25]
+alguns
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/58f071dbee1512f33be053be1381986653119ede859c12e45b68e2f1b81e7249.png)
+
+```text
+Paula Ferreira, [2026.12.06 20:25]
+Na minha já  alguns o fizeram
+
+Marisa, [2026.12.06 20:25]
+Vários
+
+Micaela, [2026.12.06 20:25]
+alguns
+
+Neuza Alexandra, [2026.12.06 20:25]
+alguns
+
+Paula Duarte, [2026.12.06 20:25]
+Alguns
+
+Nataliya Voroshylova, [2026.12.06 20:25]
+Minha equipa
+
+Bruno, [2026.12.06 20:25]
+já pus 3
+
+Merlo, [2026.12.06 20:25]
+4
+
+Paulo Ramalho, [2026.12.06 20:25]
+alguns
+
+Andrei Marjineanu, [2026.12.06 20:25]
+varios
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/dd60488c0169b7d4599b6fcca738dce1e1c986040028999761063f134b27b4a6.png)
+
+```text
+Lilia, [2026.12.06 20:24]
+Alguns
+
+Nuno Ferreira TIMI, [2026.12.06 20:25]
+Eu
+
+Svitlana, [2026.12.06 20:25]
+eu
+
+Da Silva, [2026.12.06 20:25]
+alguns
+
+Rui Santos, [2026.12.06 20:25]
+vários
+
+Santiago, [2026.12.06 20:25]
+Alguns também
+
+Paula Ferreira, [2026.12.06 20:25]
+Na minha já  alguns o fizeram
+
+Marisa, [2026.12.06 20:25]
+Vários
+
+Micaela, [2026.12.06 20:25]
+alguns
+
+Neuza Alexandra, [2026.12.06 20:25]
+alguns
+```
+
