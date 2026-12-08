@@ -1394,3 +1394,118 @@ Osvaldo Neto, [2026.12.07 18:57]
 [ Foto ]
 ```
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/40ea5d919cf981b0bb9681b6f0f0191737122b928770f266018c9ec684ab05df.png)
+
+```text
+Solange, [2026.12.07 18:57]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.07 18:57]
+ja avisei theodore 🥰
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/0b72a5dea039bc9f0992c7e1c5fb8e56e25684d75111033828b48d8a67a049c9.png)
+
+```text
+Solange, [2026.12.07 18:57]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.07 18:57]
+ja avisei theodore 🥰
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/3394c91bb70ca46185884bd8c247ba1847bba3578252d1453bfa970b5307980c.png)
+
+```text
+Ludovino, [2026.12.07 18:55]
+Boa noite
+Está transmitido
+
+Solange, [2026.12.07 18:57]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.07 18:57]
+ja avisei theodore 🥰
+
+Osvaldo Neto, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/e1568ef09c8a26526c0dbeb8651e4157775d2a0712fc5e2421f6ee62adcf215c.png)
+
+```text
+Theodore, [2026.12.07 18:55]
+Se houver problemas, podemos coordenar. Se houver dificuldades, podemos resolvê-las. Se realmente for impossível organizar, então uma simples videochamada acredito que também seja possível. Mesmo que não consigam nem fazer uma videochamada, avisem-me com antecedência, também serve. Nós tentaremos compreender todos. Mas não haver sequer uma resposta, acham que isso está correto?
+
+Solange, [2026.12.07 18:55]
+Só posso falar por mim e tenho a TIMI como compromisso e respeito isso .
+
+Ludovino, [2026.12.07 18:55]
+Boa noite
+Está transmitido
+
+Solange, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/deee5bb5604b71bb5885fb9f9067cb9daecac249feaf19ec262bb10a7c91f621.png)
+
+```text
+Morais.H, [2026.12.07 18:55]
+mano a nossa formação está agendada como é do teu conhecimento.
+
+Theodore, [2026.12.07 18:55]
+Se houver problemas, podemos coordenar. Se houver dificuldades, podemos resolvê-las. Se realmente for impossível organizar, então uma simples videochamada acredito que também seja possível. Mesmo que não consigam nem fazer uma videochamada, avisem-me com antecedência, também serve. Nós tentaremos compreender todos. Mas não haver sequer uma resposta, acham que isso está correto?
+
+Solange, [2026.12.07 18:55]
+Só posso falar por mim e tenho a TIMI como compromisso e respeito isso .
+
+Ludovino, [2026.12.07 18:55]
+Boa noite
+Está transmitido
+
+Solange, [2026.12.07 18:57]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/cbc1f6983d615ae4b4a3054e20ca9d86089f0b1c999eed176ab1df1a9e413e93.png)
+
+```text
+Theodore, [2026.12.07 18:54]
+Todos neste grupo recebem apenas com o rendimento fixo do equipamento 150 dólares, o que dá 3300 dólares por mês. Mesmo depois de descontadas as comissões, ultrapassam facilmente os 2500 euros, e isto sem contar com os diversos bónus e o salário de agente. Os vossos rendimentos superam o rendimento principal da maioria das pessoas locais. Mas vocês não tratam a TIMI como um trabalho, e nem sequer demonstram o mínimo de respeito. Isso é demais.
+
+Morais.H, [2026.12.07 18:55]
+mano a nossa formação está agendada como é do teu conhecimento.
+
+Theodore, [2026.12.07 18:55]
+Se houver problemas, podemos coordenar. Se houver dificuldades, podemos resolvê-las. Se realmente for impossível organizar, então uma simples videochamada acredito que também seja possível. Mesmo que não consigam nem fazer uma videochamada, avisem-me com antecedência, também serve. Nós tentaremos compreender todos. Mas não haver sequer uma resposta, acham que isso está correto?
+
+Solange, [2026.12.07 18:55]
+Só posso falar por mim e tenho a TIMI como compromisso e respeito isso .
+
+Ludovino, [2026.12.07 18:55]
+Boa noite
+Está transmitido
+
+Solange, [2026.12.07 18:57]
+[ Foto ]
+```
+
