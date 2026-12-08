@@ -1,0 +1,48 @@
+{
+  "raw_text": "Marco, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\ncarlos bastos, [2026.12.07 21:51]\r\n1.35\r\n\r\nnunes, [2026.12.07 21:51]\r\n0.55 obrigado Teodoro\r\n\r\nEdmilson, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "b916fb9ae19eaab541a6e69d7040dbf4a650af7edcce4fa8faadae5d04cb2aff",
+  "native_headers": [
+    {
+      "author": "Marco",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "carlos bastos",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 39
+    },
+    {
+      "author": "nunes",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 82
+    },
+    {
+      "author": "Edmilson",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 134
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    531,
+    512
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:39:30.670686",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5427042999072,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "01e3b69f3adf7342f70eb664b055c425f81b485cb102a9c3442fea4569a40506",
+  "block_id": "4dbeb20ce0bfb4c824c3198a45815abb10f1431578a1ca52fbb95ee85cf1eb57",
+  "original_sha256": "af41af66cdf24e32187fa754e80d47cf961991d50a57ffbdc1f2787df45deee6",
+  "context_image": "knowledge_base/assets/originals/af41af66cdf24e32187fa754e80d47cf961991d50a57ffbdc1f2787df45deee6.png",
+  "context_image_kind": "conversation_screenshot"
+}

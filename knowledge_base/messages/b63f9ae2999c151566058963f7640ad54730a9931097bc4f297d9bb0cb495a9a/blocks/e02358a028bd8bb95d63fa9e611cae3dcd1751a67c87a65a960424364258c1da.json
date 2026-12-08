@@ -1,0 +1,60 @@
+{
+  "raw_text": "Marco, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\ncarlos bastos, [2026.12.07 21:51]\r\n1.35\r\n\r\nnunes, [2026.12.07 21:51]\r\n0.55 obrigado Teodoro\r\n\r\nEdmilson, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nSantos, [2026.12.07 21:51]\r\nObrigado\r\n\r\nGustavo Gomes, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "2ce60e0c02cef8266884778b5bcc6dbb419bb5f94b3e1ae5e3aae7f8249dbca2",
+  "native_headers": [
+    {
+      "author": "Marco",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "carlos bastos",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 39
+    },
+    {
+      "author": "nunes",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 82
+    },
+    {
+      "author": "Edmilson",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 134
+    },
+    {
+      "author": "Santos",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 176
+    },
+    {
+      "author": "Gustavo Gomes",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 216
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    531,
+    152
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:39:13.906772",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.556122299982235,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "85af0a92bb831acdbe781ec72a5b0eb4663fa7ea611059e814dca28e2d8f895c",
+  "block_id": "e02358a028bd8bb95d63fa9e611cae3dcd1751a67c87a65a960424364258c1da",
+  "original_sha256": "b199cbf5977ac2845d1abecf29a98ca5efdc2494bbeddd2a3cf316624bad1123",
+  "context_image": "knowledge_base/assets/originals/b199cbf5977ac2845d1abecf29a98ca5efdc2494bbeddd2a3cf316624bad1123.png",
+  "context_image_kind": "conversation_screenshot"
+}
