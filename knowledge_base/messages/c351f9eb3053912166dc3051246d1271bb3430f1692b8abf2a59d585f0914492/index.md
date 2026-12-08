@@ -221,3 +221,170 @@ Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de
 Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/38fc6cbfd33815ec49600925f4ffcb269d7db26fea206eca855bb7cf63ea69b7.png)
+
+```text
+TIMI, [2026.12.07 23:16]
+🎉🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.07 23:17]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/a4ca0abcdcdb3f69eac6dde0b41406b774739c756db978c716c77e51a5e814bd.png)
+
+```text
+TIMI, [2026.12.07 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:16]
+🎉🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.07 23:17]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/c243c9e278627f0c9265d657a0ceb733ac9fab07d91944045b0c41d5d678f075.png)
+
+```text
+TIMI, [2026.12.07 23:15]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:16]
+🎉🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.07 23:17]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/1ba3c74ccdb329fb69115387abef99da7be80f1409047858e26ca9a02bb77319.png)
+
+```text
+TIMI, [2026.12.07 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:13]
+🎉🎉🎉Depois de se juntar à TIMI, o rendimento mensal dela ultrapassa os 3480 USDT.
+
+Todos podem ver, através do vídeo de partilha dela, se isto vos pode ajudar a aumentar o rendimento.
+
+TIMI, [2026.12.07 23:15]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:16]
+🎉🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/dc1762b2c990da5d2059ff9c8e84e690bd2dcfafb1b422b1b6927646ef3a8e9a.png)
+
+```text
+TIMI, [2026.12.07 23:11]
+🎊🎊🎊Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:13]
+🎉🎉🎉Depois de se juntar à TIMI, o rendimento mensal dela ultrapassa os 3480 USDT.
+
+Todos podem ver, através do vídeo de partilha dela, se isto vos pode ajudar a aumentar o rendimento.
+
+TIMI, [2026.12.07 23:15]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:16]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/5d8aa17a34f29488906bcf92e41888f5a39a79f22d4dcfbb625a3ab92b7b432d.png)
+
+```text
+TIMI, [2026.12.07 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:11]
+🎊🎊🎊Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:13]
+🎉🎉🎉Depois de se juntar à TIMI, o rendimento mensal dela ultrapassa os 3480 USDT.
+
+Todos podem ver, através do vídeo de partilha dela, se isto vos pode ajudar a aumentar o rendimento.
+
+TIMI, [2026.12.07 23:15]
+[ Vídeo ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/189f86913b275514d78fce30c78626827af1c6b3e6f5ca4c23bbc86eb1851c96.png)
+
+```text
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:11]
+🔥🔥🔥Todos se juntam à TIMI para ganhar dinheiro. Como empresário, se a empresa TIMI não desse lucro, eu também não trabalharia 9 horas por dia na TIMI. Por isso, espero que todos possam usar as suas próprias ações para se ajudarem a ganhar os resultados que lhes pertencem.
+
+TIMI, [2026.12.07 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:11]
+🎊🎊🎊Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:13]
+🎉🎉🎉Depois de se juntar à TIMI, o rendimento mensal dela ultrapassa os 3480 USDT.
+
+Todos podem ver, através do vídeo de partilha dela, se isto vos pode ajudar a aumentar o rendimento.
+```
+
