@@ -115,3 +115,42 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/1a76ebe882f3fd21f4444bb70ae113d60d53e234d651414bf9aebdef4c0b86eb.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/18e724936f7eab128341f6f0fd19750f194cccae6c57019407f4c032b11455d5.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/b6742b0460158798954dba5d045ba4a28d1c7062569df4acce785f144930e1db.png)
+
+```text
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
