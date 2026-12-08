@@ -1,0 +1,60 @@
+{
+  "raw_text": "Jackson, [2026.12.07 22:09]\r\n[ Foto ]\r\n\r\nTomás Riscado, [2026.12.07 22:11]\r\nboa noite\r\n\r\nVargas, [2026.12.07 22:11]\r\nboa noite\r\n\r\nAlmas, [2026.12.07 22:15]\r\nObrigado pela reunião até amanhã\r\n\r\nLuciano, [2026.12.07 22:15]\r\nBoa noite a todos\r\n\r\nSERGIOSILVA, [2026.12.07 22:16]\r\n[ Foto ]",
+  "raw_sha256": "58e25b8bd1e9d4d188b1f0d30d5fda377faff5c8fb1d02c31b9ee5caf4b545ec",
+  "native_headers": [
+    {
+      "author": "Jackson",
+      "date": "2026-12-07",
+      "time": "22:09",
+      "offset": 0
+    },
+    {
+      "author": "Tomás Riscado",
+      "date": "2026-12-07",
+      "time": "22:11",
+      "offset": 41
+    },
+    {
+      "author": "Vargas",
+      "date": "2026-12-07",
+      "time": "22:11",
+      "offset": 89
+    },
+    {
+      "author": "Almas",
+      "date": "2026-12-07",
+      "time": "22:15",
+      "offset": 130
+    },
+    {
+      "author": "Luciano",
+      "date": "2026-12-07",
+      "time": "22:15",
+      "offset": 193
+    },
+    {
+      "author": "SERGIOSILVA",
+      "date": "2026-12-07",
+      "time": "22:16",
+      "offset": 243
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    559,
+    348
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T02:56:04.346958",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.808656799956225,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "f4a1b5fefaaf5d14ff97e05175fe97cd864ac92a8fe419e98b474c5bf4cfa151",
+  "block_id": "b71757a3adccda0c011a0e28d30a13eaf09685db563b1bc3fad189a616d38ca5",
+  "original_sha256": "5637c91b846fb1f73fa930ee5d5b4373aca7b18e3713f32e06e3a622b0ed62bd",
+  "context_image": "knowledge_base/assets/originals/5637c91b846fb1f73fa930ee5d5b4373aca7b18e3713f32e06e3a622b0ed62bd.png",
+  "context_image_kind": "conversation_screenshot"
+}
