@@ -203,3 +203,104 @@ Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
 Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/e4f3646a962df57f30c953f46e0ee0fc4d582b7428e332543867a069a5891321.png)
+
+```text
+TIMI, [2026.12.08 17:05]
+[ Foto ]
+
+TIMI, [2026.12.08 17:05]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.08 17:05]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/d0865ac35a67962dfd9680c7e3be82f6859b30e1ed37b051d02074b5d2e3ce68.png)
+
+```text
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 16:58]
+Quero agradecer ao James e a TIMI por mais uma recompensa de apoio ao um membro, e a comissão pelo meu membro por conquistar mais um para a TIMI 🙏 
+Muito obrigado!! 
+Vamos equipe BRASIL- LONDRINA/PR ❤️👏
+
+TIMI, [2026.12.08 17:05]
+[ Foto ]
+
+TIMI, [2026.12.08 17:05]
+[ Arquivo : Lista do sorteio da sorte.png ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e0341c5074af30f94a03ca4c824d2acb8d4dd7a4af17f914c97c840c685d8aa9.png)
+
+```text
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 16:58]
+Quero agradecer ao James e a TIMI por mais uma recompensa de apoio ao um membro, e a comissão pelo meu membro por conquistar mais um para a TIMI 🙏 
+Muito obrigado!! 
+Vamos equipe BRASIL- LONDRINA/PR ❤️👏
+
+TIMI, [2026.12.08 17:05]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/1216f2d6718e57aa82dbe239b9b8bc0d56ff83ec810a429f96dc9932fb1cc236.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 16:58]
+Quero agradecer ao James e a TIMI por mais uma recompensa de apoio ao um membro, e a comissão pelo meu membro por conquistar mais um para a TIMI 🙏 
+Muito obrigado!! 
+Vamos equipe BRASIL- LONDRINA/PR ❤️👏
+
+TIMI, [2026.12.08 17:05]
+[ Foto ]
+```
+
