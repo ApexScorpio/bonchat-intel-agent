@@ -9454,3 +9454,159 @@ Theodore, [2026.12.07 21:24]
 [ Foto ]
 ```
 
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/d2216baa22c82145a6a544ff8cd07486534d6b416be882338d72b2c357084928.png)
+
+```text
+Theodore, [2026.12.07 21:22]
+Primeiro passo: aproveitar a campanha de experiência de 100 dólares durante três dias para iniciar o seu próprio caminho de desenvolvimento.
+
+Theodore, [2026.12.07 21:23]
+[ Foto ]
+
+Theodore, [2026.12.07 21:23]
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.07 21:23]
+Neste passo, a primeira coisa a fazer é familiarizar-se com todo o processo da campanha, incluindo a forma de participação, as regras da experiência, as condições de recompensa e as escolhas seguintes.
+
+Theodore, [2026.12.07 21:24]
+Ao mesmo tempo, também temos de aprender a organizar refeições em grupo, encontros e pequenas reuniões de formação, para que os amigos interessados em conhecer a TIMI tenham a oportunidade de comunicar presencialmente, ouvir apresentações e compreender a forma real de participação.
+```
+
+## Bloco 407
+
+[Imagem de contexto](../../assets/originals/a4e35be8c7414c1137544e2b7297cf441de34c68f5569b3dce815179487afc07.png)
+
+```text
+Theodore, [2026.12.07 21:22]
+Três passos do crescimento — de participante experimental a agente sénior, e alcançar um rendimento fixo mensal superior a 2500 dólares.
+
+Theodore, [2026.12.07 21:22]
+Primeiro passo: aproveitar a campanha de experiência de 100 dólares durante três dias para iniciar o seu próprio caminho de desenvolvimento.
+
+Theodore, [2026.12.07 21:23]
+[ Foto ]
+
+Theodore, [2026.12.07 21:23]
+Tudo tem um início. Para os parceiros que estão agora a conhecer a TIMI, a campanha de experiência de 100 dólares durante três dias é um ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+```
+
+## Bloco 408
+
+[Imagem de contexto](../../assets/originals/5fd5eed92bc9b38d592fbb2d717822f3609772ad74e2fe04ce6486949ac0f483.png)
+
+```text
+Theodore, [2026.12.07 21:20]
+Agora vou ensinar-vos alguns métodos. Precisam de assistir à reunião com atenção e tomar boas notas. No futuro, este método será usado nas nossas reuniões de formação e nos vídeos.
+
+Theodore, [2026.12.07 21:21]
+Se houver membros que saibam fazer PPT ou vídeos, podem ajudar-me a fazer um vídeo. Também darei uma recompensa.
+
+Theodore, [2026.12.07 21:21]
+Resumi este processo em três fases, que é precisamente o tema que vou partilhar hoje:
+
+Theodore, [2026.12.07 21:22]
+Três passos do crescimento — de participante experimental a agente sénior, e alcançar um rendimento fixo mensal superior a 2500 dólares.
+
+Theodore, [2026.12.07 21:22]
+Primeiro passo: aproveitar a campanha de experiência de 100 dólares durante três dias para iniciar o seu próprio caminho de desenvolvimento.
+
+Theodore, [2026.12.07 21:23]
+[ Foto ]
+```
+
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/7e59046d2840141f9faeb908c95287f578f663b7e8b0218a57afd0d4ce5e1cf2.png)
+
+```text
+Theodore, [2026.12.07 21:18]
+A reunião de hoje à noite está um pouco longa. Vou enviar primeiro uma recompensa de sorte para todos receberem. Depois de terminar a reunião, vou enviar outra recompensa de sorte e escolher alguns espectadores sortudos para oferecer alguns prémios físicos. Todos devem assistir à reunião com atenção.
+
+Theodore, [2026.12.07 21:19]
+Código da sorte: 545735
+
+Theodore, [2026.12.07 21:20]
+Agora vou ensinar-vos alguns métodos. Precisam de assistir à reunião com atenção e tomar boas notas. No futuro, este método será usado nas nossas reuniões de formação e nos vídeos.
+
+Theodore, [2026.12.07 21:21]
+Se houver membros que saibam fazer PPT ou vídeos, podem ajudar-me a fazer um vídeo. Também darei uma recompensa.
+
+Theodore, [2026.12.07 21:21]
+Resumi este processo em três fases, que é precisamente o tema que vou partilhar hoje:
+
+Theodore, [2026.12.07 21:22]
+Três passos do crescimento — de participante experimental a agente sénior, e alcançar um rendimento fixo mensal superior a 2500 dólares.
+
+Theodore, [2026.12.07 21:22]
+Primeiro passo: aproveitar a campanha de experiência de 100 dólares durante três dias para iniciar o seu próprio caminho de desenvolvimento.
+
+Theodore, [2026.12.07 21:23]
+[ Foto ]
+```
+
+## Bloco 410
+
+[Imagem de contexto](../../assets/originals/3073b567127cba4e74d56a97dc60d39c0c8a8fc4b834ea0e1eb64332e81dbfd7.png)
+
+```text
+Theodore, [2026.12.07 21:17]
+Muito obrigado pela vossa partilha.
+
+Theodore, [2026.12.07 21:18]
+A reunião de hoje à noite está um pouco longa. Vou enviar primeiro uma recompensa de sorte para todos receberem. Depois de terminar a reunião, vou enviar outra recompensa de sorte e escolher alguns espectadores sortudos para oferecer alguns prémios físicos. Todos devem assistir à reunião com atenção.
+
+Theodore, [2026.12.07 21:19]
+Código da sorte: 545735
+
+Theodore, [2026.12.07 21:20]
+Agora vou ensinar-vos alguns métodos. Precisam de assistir à reunião com atenção e tomar boas notas. No futuro, este método será usado nas nossas reuniões de formação e nos vídeos.
+
+Theodore, [2026.12.07 21:21]
+Se houver membros que saibam fazer PPT ou vídeos, podem ajudar-me a fazer um vídeo. Também darei uma recompensa.
+
+Theodore, [2026.12.07 21:21]
+Resumi este processo em três fases, que é precisamente o tema que vou partilhar hoje:
+
+Theodore, [2026.12.07 21:22]
+Três passos do crescimento — de participante experimental a agente sénior, e alcançar um rendimento fixo mensal superior a 2500 dólares.
+
+Theodore, [2026.12.07 21:22]
+Primeiro passo: aproveitar a campanha de experiência de 100 dólares durante três dias para iniciar o seu próprio caminho de desenvolvimento.
+```
+
+## Bloco 411
+
+[Imagem de contexto](../../assets/originals/8a44f46a177d7f6f3446658f30269ed30796233a5b29cad20caa6c72b02c9abe.png)
+
+```text
+Theodore, [2026.12.07 21:14]
+[ Foto ]
+
+Theodore, [2026.12.07 21:15]
+Todos devem ver bem estes vídeos. Porque é que eles conseguem e vocês não?
+
+Theodore, [2026.12.07 21:15]
+Todos vocês têm capacidades muito fortes, disso tenho eu plena consciência. Acreditem em vocês próprios.
+
+Theodore, [2026.12.07 21:16]
+Eles ouviram atentamente os conselhos e têm uma forte capacidade de execução. Através de esforço contínuo, já alcançaram o objetivo de um rendimento mensal de 2500 euros.
+
+Theodore, [2026.12.07 21:16]
+Espero que todos vejam com atenção e tirem inspiração das suas experiências e ações.
+
+Theodore, [2026.12.07 21:17]
+Muito obrigado pela vossa partilha.
+
+Theodore, [2026.12.07 21:18]
+A reunião de hoje à noite está um pouco longa. Vou enviar primeiro uma recompensa de sorte para todos receberem. Depois de terminar a reunião, vou enviar outra recompensa de sorte e escolher alguns espectadores sortudos para oferecer alguns prémios físicos. Todos devem assistir à reunião com atenção.
+
+Theodore, [2026.12.07 21:19]
+Código da sorte: 545735
+
+Theodore, [2026.12.07 21:20]
+Agora vou ensinar-vos alguns métodos. Precisam de assistir à reunião com atenção e tomar boas notas. No futuro, este método será usado nas nossas reuniões de formação e nos vídeos.
+```
+
