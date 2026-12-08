@@ -1788,3 +1788,123 @@ Eduardo Viegas, [2026.12.07 18:19]
 [ Foto ]
 ```
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/82f7d6226c38e53d41cfa81a00fc569f9f4e093ba7e25b4462543d7ad0274f25.png)
+
+```text
+joao, [2026.12.07 17:41]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.07 17:43]
+eu nao consegui completar a formação.  Esta toda a gente a a trabalhar.  e conseguir reunir todos de uma so vez , nao estou a conseguir, devido a todos terem horarios de trabalho profissional diferentes . No f d semana o que me dizem e que so tem f d semana para tratar das compras de natal . Ta difícil.  Nao consigo obrigar ninguém.  Nao e desculpa e o que é
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/6199513d8dd41310fc17378639fbd17683c1a2960bd40258cb7baf0aa83e66e7.png)
+
+```text
+joao, [2026.12.07 17:41]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.07 17:43]
+eu nao consegui completar a formação.  Esta toda a gente a a trabalhar.  e conseguir reunir todos de uma so vez , nao estou a conseguir, devido a todos terem horarios de trabalho profissional diferentes . No f d semana o que me dizem e que so tem f d semana para tratar das compras de natal . Ta difícil.  Nao consigo obrigar ninguém.  Nao e desculpa e o que é
+
+Eduardo Viegas, [2026.12.07 18:19]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/dc55defc842f6f7654e27afe1d6a5079b03c59982d051d980375fe4b724388bf.png)
+
+```text
+Tania Martins, [2026.12.07 16:43]
+informação transmitida
+
+joao, [2026.12.07 17:41]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.07 17:43]
+eu nao consegui completar a formação.  Esta toda a gente a a trabalhar.  e conseguir reunir todos de uma so vez , nao estou a conseguir, devido a todos terem horarios de trabalho profissional diferentes . No f d semana o que me dizem e que so tem f d semana para tratar das compras de natal . Ta difícil.  Nao consigo obrigar ninguém.  Nao e desculpa e o que é
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/3b6ac60d11f9ad9b9c22bf136c80e74797381bd62a9227da691b52bd4f295fc9.png)
+
+```text
+Rhayssa, [2026.12.07 16:38]
+Ok 🫡
+
+Jhonatan, [2026.12.07 16:39]
+eu não consegui completar a formação, devido o pessoal da minha equipe não conseguirem um dia para fazermos , como já avisei por ser fim de ano todos estao com uma carga horária do trabalho elevada , estou marcando uma data para todos participarem , e que seja propício para todos .
+
+Tania Martins, [2026.12.07 16:43]
+informação transmitida
+
+joao, [2026.12.07 17:41]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/bdd791d1ef51da346ad93d67915bbdcaa764bd678db2142cc04f65b69e95cabd.png)
+
+```text
+Moura, [2026.12.07 15:44]
+Envolveu cerca de 20 participantes, rntre parceiros e convidados!
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rhayssa, [2026.12.07 16:38]
+Ok 🫡
+
+Jhonatan, [2026.12.07 16:39]
+eu não consegui completar a formação, devido o pessoal da minha equipe não conseguirem um dia para fazermos , como já avisei por ser fim de ano todos estao com uma carga horária do trabalho elevada , estou marcando uma data para todos participarem , e que seja propício para todos .
+
+Tania Martins, [2026.12.07 16:43]
+informação transmitida
+
+joao, [2026.12.07 17:41]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/2d76fad82824cddd78827e4884625bfbf3760ca817e531f5eed4dbff88d83e90.png)
+
+```text
+Moura, [2026.12.07 15:42]
+[ Foto ]
+
+Moura, [2026.12.07 15:43]
+Reunião de formação organizada com a participação dos agentes Patrocínia, Carlos Abreu, José Miguel Moura, Matilde Moura, Alexandra Moura e José Moura!
+
+Moura, [2026.12.07 15:44]
+Envolveu cerca de 20 participantes, rntre parceiros e convidados!
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rhayssa, [2026.12.07 16:38]
+Ok 🫡
+
+Jhonatan, [2026.12.07 16:39]
+eu não consegui completar a formação, devido o pessoal da minha equipe não conseguirem um dia para fazermos , como já avisei por ser fim de ano todos estao com uma carga horária do trabalho elevada , estou marcando uma data para todos participarem , e que seja propício para todos .
+
+Tania Martins, [2026.12.07 16:43]
+informação transmitida
+
+joao, [2026.12.07 17:41]
+[ Foto ]
+```
+
