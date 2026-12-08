@@ -9803,3 +9803,175 @@ JE Castanheira, [2026.12.07 21:13]
 Mas acredito que o sucesso não depende apenas dos equipamentos ou dos objetivos financeiros. Depende também da nossa capacidade de aprender, de liderar, de integrar novos parceiros e de construir uma equipa forte e unida.
 ```
 
+## Bloco 418
+
+[Imagem de contexto](../../assets/originals/c98d20ca11c7e4164528d49edfa0f599c6f349dabf2bee122f6c714d65f2d564.png)
+
+```text
+Osvaldo Neto, [2026.12.07 21:11]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:11]
+[ Vídeo ]
+
+JE Castanheira, [2026.12.07 21:12]
+[ Arquivo : VID-20261125-WA0007.mp4 ]
+
+JE Castanheira, [2026.12.07 21:12]
+Olá a todos!
+O meu nome é José Eduardo Castanheira, sou de Santa Comba Dão, distrito de Viseu, Portugal.
+
+Entrei na TIMI em abril deste ano, a convite de um amigo. Eu na altura não andava a procura de nada, mas achei o projeto interesssante e confiei em quem me apresentou o projeto.
+
+JE Castanheira, [2026.12.07 21:12]
+Sou agente de Nivel 1 e tenho atualmente o equipamento T6, mas entrei no T4 e aos poucos consegui ir fazendo o upgrade até ao T6.
+
+Para mim, o crescimento na TIMI e a forma de garantir rendimentos seguros passa por três objetivos fundamentais: alcançar o nível de Agente Nível 1 e evoluir o equipamento até ao T6 e ensinar/propor a equipa a fazer o mesmo.
+```
+
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/7f93734236790111f764e8f4c296284ff9a7a76731559df29a0665e51b537623.png)
+
+```text
+Rhayssa, [2026.12.07 21:10]
+Espero que a minha história vos inspire a definir novos objetivos, a desenvolver as vossas capacidades e a trabalhar com determinação para os alcançar.
+
+Nunca subestimem a vossa capacidade de crescer. Toda grande conquista começa com um primeiro passo!
+
+Osvaldo Neto, [2026.12.07 21:11]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:11]
+[ Vídeo ]
+
+JE Castanheira, [2026.12.07 21:12]
+[ Arquivo : VID-20261125-WA0007.mp4 ]
+
+JE Castanheira, [2026.12.07 21:12]
+Olá a todos!
+O meu nome é José Eduardo Castanheira, sou de Santa Comba Dão, distrito de Viseu, Portugal.
+
+Entrei na TIMI em abril deste ano, a convite de um amigo. Eu na altura não andava a procura de nada, mas achei o projeto interesssante e confiei em quem me apresentou o projeto.
+```
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/1249801d6a63e214b17e41823fbe74827c5b6b8d985e152b04fb61dcb7ad9a2b.png)
+
+```text
+Solange, [2026.12.07 21:10]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:10]
+Quero encorajar-vos a acreditar no vosso potencial, a ultrapassar os vossos medos e a compreender que o crescimento exige dedicação, aprendizagem, disciplina e persistência.
+
+Rhayssa, [2026.12.07 21:10]
+Espero que a minha história vos inspire a definir novos objetivos, a desenvolver as vossas capacidades e a trabalhar com determinação para os alcançar.
+
+Nunca subestimem a vossa capacidade de crescer. Toda grande conquista começa com um primeiro passo!
+
+Osvaldo Neto, [2026.12.07 21:11]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:11]
+[ Vídeo ]
+
+JE Castanheira, [2026.12.07 21:12]
+[ Arquivo : VID-20261125-WA0007.mp4 ]
+```
+
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/1238d81a4e50f2d1be35df70ad44190b1fa0d8bcd3155dd82d20aefaa981ab2f.png)
+
+```text
+Rhayssa, [2026.12.07 21:09]
+Olá a todos!
+
+O meu nome é Rhayssa , vivo em Portimão e atualmente sou Agente de Nível 3 da TIMI.
+
+Venho, através deste vídeo mostrar-vos como passei a receber cerca de 2.500 euros por mês através da TIMI.
+
+Solange, [2026.12.07 21:10]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:10]
+Quero encorajar-vos a acreditar no vosso potencial, a ultrapassar os vossos medos e a compreender que o crescimento exige dedicação, aprendizagem, disciplina e persistência.
+
+Rhayssa, [2026.12.07 21:10]
+Espero que a minha história vos inspire a definir novos objetivos, a desenvolver as vossas capacidades e a trabalhar com determinação para os alcançar.
+
+Nunca subestimem a vossa capacidade de crescer. Toda grande conquista começa com um primeiro passo!
+
+Osvaldo Neto, [2026.12.07 21:11]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:11]
+[ Vídeo ]
+```
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/5f5aa433310d6044dc3efc5f9834d32412fb698cc5f250ca7918fd6f8ff389b2.png)
+
+```text
+Theodore, [2026.12.07 21:08]
+Só depois de dar o primeiro passo é que se tem a oportunidade de dar bem o segundo e o terceiro passo.
+
+Theodore, [2026.12.07 21:09]
+A seguir, vou convidar primeiro alguns membros excelentes a partilhar os vídeos que gravaram pessoalmente.
+
+Rhayssa, [2026.12.07 21:09]
+Olá a todos!
+
+O meu nome é Rhayssa , vivo em Portimão e atualmente sou Agente de Nível 3 da TIMI.
+
+Venho, através deste vídeo mostrar-vos como passei a receber cerca de 2.500 euros por mês através da TIMI.
+
+Solange, [2026.12.07 21:10]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:10]
+Quero encorajar-vos a acreditar no vosso potencial, a ultrapassar os vossos medos e a compreender que o crescimento exige dedicação, aprendizagem, disciplina e persistência.
+
+Rhayssa, [2026.12.07 21:10]
+Espero que a minha história vos inspire a definir novos objetivos, a desenvolver as vossas capacidades e a trabalhar com determinação para os alcançar.
+
+Nunca subestimem a vossa capacidade de crescer. Toda grande conquista começa com um primeiro passo!
+
+Osvaldo Neto, [2026.12.07 21:11]
+[ Vídeo ]
+```
+
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/0651502421a4fb7d5c0b1f90823d2f18784e251ec22d21f55e739106245e1aef.png)
+
+```text
+Theodore, [2026.12.07 21:07]
+Mas temos de compreender que o verdadeiro sucesso não tem atalhos.
+
+Theodore, [2026.12.07 21:08]
+O sucesso de qualquer pessoa, equipa ou empresa não se alcança num dia. Exige um processo, aprendizagem contínua, ação ativa e, acima de tudo, acumular experiência passo a passo.
+
+Theodore, [2026.12.07 21:08]
+Só depois de dar o primeiro passo é que se tem a oportunidade de dar bem o segundo e o terceiro passo.
+
+Theodore, [2026.12.07 21:09]
+A seguir, vou convidar primeiro alguns membros excelentes a partilhar os vídeos que gravaram pessoalmente.
+
+Rhayssa, [2026.12.07 21:09]
+Olá a todos!
+
+O meu nome é Rhayssa , vivo em Portimão e atualmente sou Agente de Nível 3 da TIMI.
+
+Venho, através deste vídeo mostrar-vos como passei a receber cerca de 2.500 euros por mês através da TIMI.
+
+Solange, [2026.12.07 21:10]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 21:10]
+Quero encorajar-vos a acreditar no vosso potencial, a ultrapassar os vossos medos e a compreender que o crescimento exige dedicação, aprendizagem, disciplina e persistência.
+```
+
