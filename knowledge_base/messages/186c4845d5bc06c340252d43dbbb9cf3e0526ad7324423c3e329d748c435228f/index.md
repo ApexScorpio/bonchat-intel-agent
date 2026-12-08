@@ -2404,3 +2404,117 @@ Maria Esteves, [2026.12.07 11:12]
 Bom dia colegas e parceiros TIMI
 ```
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/809221d78df1ac40debf404276289ecdf6690725eef2db2a9167e0d5291fe2ec.png)
+
+```text
+Daisy, [2026.12.06 21:25]
+Sim
+
+Daisy, [2026.12.06 21:26]
+Já relembrei a todos
+
+Aline, [2026.12.06 21:28]
+Se precisar de ajuda, é só dizer. 😊
+
+Rafael Tico, [2026.12.06 21:41]
+Muito obrigado, aqui em Portimão já chegam amanhã, por isso já vou entrar em contacto com pessoas interessadas
+
+Ferr.:, [2026.12.07 10:15]
+Bom-dia 
+Novo dia 🌿
+
+Nuno Rebelo, [2026.12.07 10:19]
+Bom dia agentes TIMI'S ✨️🍀🪬💫
+
+Theodore, [2026.12.07 10:30]
+Bom dia a todos
+
+lauri, [2026.12.07 10:31]
+Bom dia
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/f74f1817081df508c615470785794ad38ea7b32d75610affe019b905fb03393e.png)
+
+```text
+Preciosa Correia, [2026.12.06 21:04]
+já informei os que ainda não compraram 3 parceiros , mas não me atendem as ligações e outros dizem que não estão interessados, mas mesmo assim tenho continuado a insistir
+
+Afonso, [2026.12.06 21:05]
+siga
+
+Daisy, [2026.12.06 21:16]
+Boa noite
+
+Rafael Tico, [2026.12.06 21:23]
+Top, gostei da parte dos empréstimos, ajuda bastante algumas pessoas que queiram entrar mas que não tenham fundos a poder ingressar nesta empresa que nos ajuda bastante
+
+Daisy, [2026.12.06 21:25]
+Sim
+
+Daisy, [2026.12.06 21:26]
+Já relembrei a todos
+
+Aline, [2026.12.06 21:28]
+Se precisar de ajuda, é só dizer. 😊
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/1e3ca6d1975999e2d3f7b2c180b5c9ee586a09af905fad2ed6141e7443bcbd3c.png)
+
+```text
+Santiago, [2026.12.06 21:02]
+Ou será que é necessário um anfitrião para vos ajudar. Vamos colocar os assistentes de grupos para puxar assuntos e dúvidas.
+
+Jacyra Sebastião, [2026.12.06 21:02]
+Sim, ao falar nisso 
+Vou verificar na minha equipa
+
+Santiago, [2026.12.06 21:03]
+👍
+
+Preciosa Correia, [2026.12.06 21:04]
+já informei os que ainda não compraram 3 parceiros , mas não me atendem as ligações e outros dizem que não estão interessados, mas mesmo assim tenho continuado a insistir
+
+Afonso, [2026.12.06 21:05]
+siga
+
+Daisy, [2026.12.06 21:16]
+Boa noite
+
+Rafael Tico, [2026.12.06 21:23]
+Top, gostei da parte dos empréstimos, ajuda bastante algumas pessoas que queiram entrar mas que não tenham fundos a poder ingressar nesta empresa que nos ajuda bastante
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/1b7df86a2305464b79c4ce373b2965d6f1b0ab7f4da22f11deaf7a5a3c272210.png)
+
+```text
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+luff, [2026.12.06 21:02]
+ótima reunião,
+
+Neuza Alexandra, [2026.12.06 21:02]
+ok
+
+Rui Santos, [2026.12.06 21:02]
+sempre bom o Theodore a puxar pelo pessoal,
+
+Santiago, [2026.12.06 21:02]
+Ou será que é necessário um anfitrião para vos ajudar. Vamos colocar os assistentes de grupos para puxar assuntos e dúvidas.
+
+Jacyra Sebastião, [2026.12.06 21:02]
+Sim, ao falar nisso 
+Vou verificar na minha equipa
+
+Santiago, [2026.12.06 21:03]
+👍
+```
+
