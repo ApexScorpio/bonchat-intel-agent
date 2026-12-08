@@ -576,3 +576,54 @@ Ilto, [2026.12.08 10:22]
 Bom dia Boss, bom feriado
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/ba16371dd90af90d2607512a457fbde848bdfb6e9d6582e301a744f02edf8f94.png)
+
+```text
+Ferr.:, [2026.12.07 22:58]
+Forte
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/08b712612e38ec789394cf4a946074a30c03ab8402117e74ef642f90d02054cf.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+
+Ferr.:, [2026.12.07 22:58]
+Forte
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/8f22190363444bb875453e49860967082560b0d7bf9eebabb3c074de7e85ad45.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+
+Ferr.:, [2026.12.07 22:58]
+Forte
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+```
+
