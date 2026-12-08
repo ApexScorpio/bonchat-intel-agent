@@ -5550,3 +5550,82 @@ Aline, [2026.12.07 12:21]
 💪🫶👏👏👏👏👏👏👏✨
 ```
 
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/90b72e109ddd16491a0098186b8606f4cc482c9e9cd28896e609bea4883fb44a.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/b93f47e6e7aa7cb255ac5c8c9af6b2ce83630e5a2fcc72b6e96531d79a764e4d.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/1228e451cbf20f02ff9225febf504b26e047c52bd8fa3ebb8087407afba5754a.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/1db60dcc9eb7aef9d9edbbcd30df876cc7ef359811d0cef1f322dfaee7ef35f7.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/51461404add86726d2714f17c1bf1107770f6a2d4f8df92190ceb00501ce83e2.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
