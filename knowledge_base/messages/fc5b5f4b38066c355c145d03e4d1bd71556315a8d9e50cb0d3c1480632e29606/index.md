@@ -610,3 +610,82 @@ TIMI, [2026.12.07 14:43]
 🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
 ```
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/38dc7fc5bfdce1eeea5e4f2841faa99c1be8550c6a2aae68cb4512fa9e3f8215.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/08617c7360ba206de0c4534b05e322593e9ba27524ccdf80fa5918749ae56b9e.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/6beabea2bcf007d6f8686f5e0f74d7843078320e1ee824e80a4dcd48a0cdf9e6.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/54b6bdeddbd5adfc6446b3a85d0200d89ba17c919eae0e74901e268003390fd9.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/b216d38e37dda0fe8df2d20c04f60ca3a9eb994fc4bf3a9da6096ec45070116a.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/64d073a78e02f43ddf204a9f45f0610677919c03221bb2d5ae2a38abed49b8d5.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
