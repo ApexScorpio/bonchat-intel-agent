@@ -9610,3 +9610,196 @@ Theodore, [2026.12.07 21:20]
 Agora vou ensinar-vos alguns métodos. Precisam de assistir à reunião com atenção e tomar boas notas. No futuro, este método será usado nas nossas reuniões de formação e nos vídeos.
 ```
 
+## Bloco 412
+
+[Imagem de contexto](../../assets/originals/106c312d2e821766285072a892a479e4a4718ef1e66d7205d653530c2c0906d2.png)
+
+```text
+JE Castanheira, [2026.12.07 21:14]
+O meu compromisso é continuar a evoluir, partilhar experiências, apoiar os meus parceiros e trabalhar diariamente para alcançar novos objetivos.
+
+Acredito que, com ambição, trabalho e união, podemos alcançar novos objetivos e crescer juntos.
+Juntos somos mais fortes!
+Obrigado a todos e a todas
+
+Theodore, [2026.12.07 21:14]
+[ Foto ]
+
+Theodore, [2026.12.07 21:15]
+Todos devem ver bem estes vídeos. Porque é que eles conseguem e vocês não?
+
+Theodore, [2026.12.07 21:15]
+Todos vocês têm capacidades muito fortes, disso tenho eu plena consciência. Acreditem em vocês próprios.
+
+Theodore, [2026.12.07 21:16]
+Eles ouviram atentamente os conselhos e têm uma forte capacidade de execução. Através de esforço contínuo, já alcançaram o objetivo de um rendimento mensal de 2500 euros.
+
+Theodore, [2026.12.07 21:16]
+Espero que todos vejam com atenção e tirem inspiração das suas experiências e ações.
+
+Theodore, [2026.12.07 21:17]
+Muito obrigado pela vossa partilha.
+
+Theodore, [2026.12.07 21:18]
+A reunião de hoje à noite está um pouco longa. Vou enviar primeiro uma recompensa de sorte para todos receberem. Depois de terminar a reunião, vou enviar outra recompensa de sorte e escolher alguns espectadores sortudos para oferecer alguns prémios físicos. Todos devem assistir à reunião com atenção.
+```
+
+## Bloco 413
+
+[Imagem de contexto](../../assets/originals/06c235eb76e5f9d72917d7cc2af33dbacd8086330794a23f0824a98233c6a40c.png)
+
+```text
+JE Castanheira, [2026.12.07 21:13]
+Mas acredito que o sucesso não depende apenas dos equipamentos ou dos objetivos financeiros. Depende também da nossa capacidade de aprender, de liderar, de integrar novos parceiros e de construir uma equipa forte e unida.
+
+JE Castanheira, [2026.12.07 21:14]
+O meu compromisso é continuar a evoluir, partilhar experiências, apoiar os meus parceiros e trabalhar diariamente para alcançar novos objetivos.
+
+Acredito que, com ambição, trabalho e união, podemos alcançar novos objetivos e crescer juntos.
+Juntos somos mais fortes!
+Obrigado a todos e a todas
+
+Theodore, [2026.12.07 21:14]
+[ Foto ]
+
+Theodore, [2026.12.07 21:15]
+Todos devem ver bem estes vídeos. Porque é que eles conseguem e vocês não?
+
+Theodore, [2026.12.07 21:15]
+Todos vocês têm capacidades muito fortes, disso tenho eu plena consciência. Acreditem em vocês próprios.
+
+Theodore, [2026.12.07 21:16]
+Eles ouviram atentamente os conselhos e têm uma forte capacidade de execução. Através de esforço contínuo, já alcançaram o objetivo de um rendimento mensal de 2500 euros.
+
+Theodore, [2026.12.07 21:16]
+Espero que todos vejam com atenção e tirem inspiração das suas experiências e ações.
+```
+
+## Bloco 414
+
+[Imagem de contexto](../../assets/originals/2376bd7fa32ddefb8d0950df1c1d64100d8d81746be19eeb4b2566ee012d4396.png)
+
+```text
+JE Castanheira, [2026.12.07 21:12]
+Sou agente de Nivel 1 e tenho atualmente o equipamento T6, mas entrei no T4 e aos poucos consegui ir fazendo o upgrade até ao T6.
+
+Para mim, o crescimento na TIMI e a forma de garantir rendimentos seguros passa por três objetivos fundamentais: alcançar o nível de Agente Nível 1 e evoluir o equipamento até ao T6 e ensinar/propor a equipa a fazer o mesmo.
+
+JE Castanheira, [2026.12.07 21:13]
+Considero que estes são passos importantes para quem pretende desenvolver o seu percurso na TIMI e procurar atingir um rendimento mensal na ordem dos 2.500 euros.
+
+JE Castanheira, [2026.12.07 21:13]
+Mas acredito que o sucesso não depende apenas dos equipamentos ou dos objetivos financeiros. Depende também da nossa capacidade de aprender, de liderar, de integrar novos parceiros e de construir uma equipa forte e unida.
+
+JE Castanheira, [2026.12.07 21:14]
+O meu compromisso é continuar a evoluir, partilhar experiências, apoiar os meus parceiros e trabalhar diariamente para alcançar novos objetivos.
+
+Acredito que, com ambição, trabalho e união, podemos alcançar novos objetivos e crescer juntos.
+Juntos somos mais fortes!
+Obrigado a todos e a todas
+
+Theodore, [2026.12.07 21:14]
+[ Foto ]
+
+Theodore, [2026.12.07 21:15]
+Todos devem ver bem estes vídeos. Porque é que eles conseguem e vocês não?
+
+Theodore, [2026.12.07 21:15]
+Todos vocês têm capacidades muito fortes, disso tenho eu plena consciência. Acreditem em vocês próprios.
+```
+
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/2cb01f0b60879aad46e55307239c76fb791335bc85cc23e684d4e41103293262.png)
+
+```text
+JE Castanheira, [2026.12.07 21:12]
+Olá a todos!
+O meu nome é José Eduardo Castanheira, sou de Santa Comba Dão, distrito de Viseu, Portugal.
+
+Entrei na TIMI em abril deste ano, a convite de um amigo. Eu na altura não andava a procura de nada, mas achei o projeto interesssante e confiei em quem me apresentou o projeto.
+
+JE Castanheira, [2026.12.07 21:12]
+Sou agente de Nivel 1 e tenho atualmente o equipamento T6, mas entrei no T4 e aos poucos consegui ir fazendo o upgrade até ao T6.
+
+Para mim, o crescimento na TIMI e a forma de garantir rendimentos seguros passa por três objetivos fundamentais: alcançar o nível de Agente Nível 1 e evoluir o equipamento até ao T6 e ensinar/propor a equipa a fazer o mesmo.
+
+JE Castanheira, [2026.12.07 21:13]
+Considero que estes são passos importantes para quem pretende desenvolver o seu percurso na TIMI e procurar atingir um rendimento mensal na ordem dos 2.500 euros.
+
+JE Castanheira, [2026.12.07 21:13]
+Mas acredito que o sucesso não depende apenas dos equipamentos ou dos objetivos financeiros. Depende também da nossa capacidade de aprender, de liderar, de integrar novos parceiros e de construir uma equipa forte e unida.
+
+JE Castanheira, [2026.12.07 21:14]
+O meu compromisso é continuar a evoluir, partilhar experiências, apoiar os meus parceiros e trabalhar diariamente para alcançar novos objetivos.
+
+Acredito que, com ambição, trabalho e união, podemos alcançar novos objetivos e crescer juntos.
+Juntos somos mais fortes!
+Obrigado a todos e a todas
+
+Theodore, [2026.12.07 21:14]
+[ Foto ]
+```
+
+## Bloco 416
+
+[Imagem de contexto](../../assets/originals/0213fb151a22ea89baff6c1dd1d7090316a9c2705d60762946a03191a7ba1664.png)
+
+```text
+JE Castanheira, [2026.12.07 21:12]
+[ Arquivo : VID-20261125-WA0007.mp4 ]
+
+JE Castanheira, [2026.12.07 21:12]
+Olá a todos!
+O meu nome é José Eduardo Castanheira, sou de Santa Comba Dão, distrito de Viseu, Portugal.
+
+Entrei na TIMI em abril deste ano, a convite de um amigo. Eu na altura não andava a procura de nada, mas achei o projeto interesssante e confiei em quem me apresentou o projeto.
+
+JE Castanheira, [2026.12.07 21:12]
+Sou agente de Nivel 1 e tenho atualmente o equipamento T6, mas entrei no T4 e aos poucos consegui ir fazendo o upgrade até ao T6.
+
+Para mim, o crescimento na TIMI e a forma de garantir rendimentos seguros passa por três objetivos fundamentais: alcançar o nível de Agente Nível 1 e evoluir o equipamento até ao T6 e ensinar/propor a equipa a fazer o mesmo.
+
+JE Castanheira, [2026.12.07 21:13]
+Considero que estes são passos importantes para quem pretende desenvolver o seu percurso na TIMI e procurar atingir um rendimento mensal na ordem dos 2.500 euros.
+
+JE Castanheira, [2026.12.07 21:13]
+Mas acredito que o sucesso não depende apenas dos equipamentos ou dos objetivos financeiros. Depende também da nossa capacidade de aprender, de liderar, de integrar novos parceiros e de construir uma equipa forte e unida.
+
+JE Castanheira, [2026.12.07 21:14]
+O meu compromisso é continuar a evoluir, partilhar experiências, apoiar os meus parceiros e trabalhar diariamente para alcançar novos objetivos.
+
+Acredito que, com ambição, trabalho e união, podemos alcançar novos objetivos e crescer juntos.
+Juntos somos mais fortes!
+Obrigado a todos e a todas
+```
+
+## Bloco 417
+
+[Imagem de contexto](../../assets/originals/9e481c791e2df88273aa347b28dc8c315965a2826de52041057574a747291af4.png)
+
+```text
+Rhayssa, [2026.12.07 21:11]
+[ Vídeo ]
+
+JE Castanheira, [2026.12.07 21:12]
+[ Arquivo : VID-20261125-WA0007.mp4 ]
+
+JE Castanheira, [2026.12.07 21:12]
+Olá a todos!
+O meu nome é José Eduardo Castanheira, sou de Santa Comba Dão, distrito de Viseu, Portugal.
+
+Entrei na TIMI em abril deste ano, a convite de um amigo. Eu na altura não andava a procura de nada, mas achei o projeto interesssante e confiei em quem me apresentou o projeto.
+
+JE Castanheira, [2026.12.07 21:12]
+Sou agente de Nivel 1 e tenho atualmente o equipamento T6, mas entrei no T4 e aos poucos consegui ir fazendo o upgrade até ao T6.
+
+Para mim, o crescimento na TIMI e a forma de garantir rendimentos seguros passa por três objetivos fundamentais: alcançar o nível de Agente Nível 1 e evoluir o equipamento até ao T6 e ensinar/propor a equipa a fazer o mesmo.
+
+JE Castanheira, [2026.12.07 21:13]
+Considero que estes são passos importantes para quem pretende desenvolver o seu percurso na TIMI e procurar atingir um rendimento mensal na ordem dos 2.500 euros.
+
+JE Castanheira, [2026.12.07 21:13]
+Mas acredito que o sucesso não depende apenas dos equipamentos ou dos objetivos financeiros. Depende também da nossa capacidade de aprender, de liderar, de integrar novos parceiros e de construir uma equipa forte e unida.
+```
+
