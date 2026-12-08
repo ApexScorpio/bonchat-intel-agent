@@ -650,3 +650,87 @@ F.lopes, [2026.12.07 19:53]
 [ Foto ]
 ```
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/3f14a0fb0414fe5c866011b95f6d5b0d36b6f3cfc1dac1e40f24b6a812f261d6.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/0e0f708cfe79d7bdaca155148f0938fe525620f9417936e61748480c66712a6e.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/dd20d069900956e54873af812d95078ffa1fef79bbbc36bb97ae490dab90908b.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/4a1aff4043ecfe804ab96041129b7808a3ac3f8e17e281cc4c6de55db32bfbfa.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/e7aebce101eedf8f04de36225c039fa26cb54eac7718e15b23bafc88b7f100d6.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/e72b370a834bea7cafba82f175ebe331ee61bbdf1b35d9301fd38cdfd2078956.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+```
+
