@@ -321,3 +321,131 @@ Claudilene, [2026.12.07 22:58]
 [ Foto ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/e52ef6e6f4055b5c57e41e49cd31cb2953890e597fefc951e81d20d1f6c1b1d7.png)
+
+```text
+Wellington, [2026.12.07 22:04]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.07 22:46]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.07 22:46]
+Salário de assistente recebido.
+Obrigado Theodore, TIMI e toda a equipa.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/b9451ef52af2cb1679d2db01e972257c6ca195d2045a32f7bde5a9ddf0094789.png)
+
+```text
+Saba, [2026.12.07 21:58]
+👏👏👏Parabéns meu irmão!!
+👏👏👏Bor pra cima!
+
+Wellington, [2026.12.07 22:04]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.07 22:46]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/c264bd1ab94c08ecf8da9e6e043d9553826ba52f499112c09d15cb37dd274125.png)
+
+```text
+Wellington, [2026.12.07 21:55]
+Olá a todos, sou o Wellington.
+
+Hoje consegui ajudar o membro da equipa Pablo a atingir o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+
+Antonio Cordeiro, [2026.12.07 21:56]
+Hoje, por ter ajudado um Parceiro a recrutar mais um elemento, recebi 100 Usd de recompensa, que muito agradeço á TIMI e ao James. Muito obrigado. Mais uma vez, na TIMI, ajudar compensa.
+
+Saba, [2026.12.07 21:58]
+👏👏👏Parabéns meu irmão!!
+👏👏👏Bor pra cima!
+
+Wellington, [2026.12.07 22:04]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/513a921d66ddb3396dafde61997dc5d3405c1cd88bd1d76b08d8037c7284683f.png)
+
+```text
+Wellington, [2026.12.07 21:55]
+Olá a todos, sou o Wellington.
+
+Hoje consegui ajudar o membro da equipa Pablo a atingir o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+
+Antonio Cordeiro, [2026.12.07 21:56]
+Hoje, por ter ajudado um Parceiro a recrutar mais um elemento, recebi 100 Usd de recompensa, que muito agradeço á TIMI e ao James. Muito obrigado. Mais uma vez, na TIMI, ajudar compensa.
+
+Saba, [2026.12.07 21:58]
+👏👏👏Parabéns meu irmão!!
+👏👏👏Bor pra cima!
+
+Wellington, [2026.12.07 22:04]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/bc01d4f445b858c711971283a61023a5c94ccfc188259ac584526a9585d319df.png)
+
+```text
+Lurdes, [2026.12.07 21:50]
+[ Foto ]
+
+Wellington, [2026.12.07 21:55]
+Olá a todos, sou o Wellington.
+
+Hoje consegui ajudar o membro da equipa Pablo a atingir o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+
+Antonio Cordeiro, [2026.12.07 21:56]
+Hoje, por ter ajudado um Parceiro a recrutar mais um elemento, recebi 100 Usd de recompensa, que muito agradeço á TIMI e ao James. Muito obrigado. Mais uma vez, na TIMI, ajudar compensa.
+
+Saba, [2026.12.07 21:58]
+👏👏👏Parabéns meu irmão!!
+👏👏👏Bor pra cima!
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f3400f220b9d5a303e1d107da3bcc1cc61d9d12671aab569f21994247638e3fc.png)
+
+```text
+Lurdes, [2026.12.07 21:50]
+[ Foto ]
+
+Wellington, [2026.12.07 21:55]
+Olá a todos, sou o Wellington.
+
+Hoje consegui ajudar o membro da equipa Pablo a atingir o nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+
+Antonio Cordeiro, [2026.12.07 21:56]
+Hoje, por ter ajudado um Parceiro a recrutar mais um elemento, recebi 100 Usd de recompensa, que muito agradeço á TIMI e ao James. Muito obrigado. Mais uma vez, na TIMI, ajudar compensa.
+```
+
