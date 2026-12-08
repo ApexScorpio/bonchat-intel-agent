@@ -3104,3 +3104,131 @@ TIMI, [2026.12.07 14:33]
 🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
 ```
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/3dd3d8b1a6b0a384e3c26679d2dcca3d6dfe250b53550469fd5627e4ebc8ec48.png)
+
+```text
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.07 14:33]
+[ Vídeo ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/17d44839e491855478a7517bf4f378dd234ea866426872a659864c507383a8f6.png)
+
+```text
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/2911027cbefbf7a930b7cf5c4409103e2b6d2511f1a54d74d893013fab419fbc.png)
+
+```text
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+
+joaquim, [2026.12.07 14:32]
+Olá a todos! Sou a Abicinia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/a3b0e4ac46e9f515cffe74b952a37010081bcc4e52d6b197ec58c2b19c6ae6b7.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+
+Samuel, [2026.12.07 13:31]
+recompensa de 250usdt de apoio a equipa. um muito obrigado 🙂
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/66d4fbec732ef151c068dee473cdccb5e6dbc2d7f3db170abb17de3d5d58a9b3.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+```
+
