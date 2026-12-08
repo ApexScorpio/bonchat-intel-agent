@@ -4141,3 +4141,144 @@ Theodore, [2026.12.06 20:44]
 E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
 ```
 
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/b01ef12c6416c38182e0a80fa668a4614877b04ad81fb502bf50359f9ba3f7e8.png)
+
+```text
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/e7152625538842a3296e5b2802413518a762e12adfbae02439b198edce8ec468.png)
+
+```text
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/85360408878c292cfc9b8cd53c544c9c41938eecd5af7c87861374c51a5b3508.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+
+Adalberto, [2026.12.06 20:38]
+Eu comunico com a minha equipa sempre e pergunto se têm alguém para  colocar e se necessitam de ajuda.
+
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/3ea28f9ede5186f61f60fb306bb9b5c5dfbcd2de8b3d119e63ddadbe4e0f590b.png)
+
+```text
+Theodore, [2026.12.06 20:38]
+Agora todas as lojas de experiências já têm serviço de empréstimo. Em Portimão, os empréstimos também vão começar na segunda-feira. Por isso, precisam de ir perceber, junto dos membros da equipa que já se registaram, que alguns querem aderir mas não têm dinheiro. Agora chegou a oportunidade.
+
+Solange, [2026.12.06 20:38]
+Estar sempre presente e disponível para os membros que apresentem dúvidas e dificuldades para avançar .
+
+Paula Duarte, [2026.12.06 20:38]
+Muito bom isso
+
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+
+Adalberto, [2026.12.06 20:38]
+Eu comunico com a minha equipa sempre e pergunto se têm alguém para  colocar e se necessitam de ajuda.
+
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/0ad0135f859a5544a33ac3cb214e6db393ee4316be50bfe3db0cc237fd702d14.png)
+
+```text
+Santiago, [2026.12.06 20:38]
+Que projetos tem para o futuro repassar para todos os membros ativos e os que ainda vão entrar.
+
+Jhonatan, [2026.12.06 20:38]
+eu ajudei 3 membros da minha equipe com o depósito
+
+D. Reis, [2026.12.06 20:38]
+E também outra coisa. Garantir que a Timi está cá e não vai desaparecer, não é simplesmente temporário
+
+Paulo, [2026.12.06 20:38]
+Eu contribui para o desenvolvimento, nunca pedi nada de volta
+
+Theodore, [2026.12.06 20:38]
+Agora todas as lojas de experiências já têm serviço de empréstimo. Em Portimão, os empréstimos também vão começar na segunda-feira. Por isso, precisam de ir perceber, junto dos membros da equipa que já se registaram, que alguns querem aderir mas não têm dinheiro. Agora chegou a oportunidade.
+
+Solange, [2026.12.06 20:38]
+Estar sempre presente e disponível para os membros que apresentem dúvidas e dificuldades para avançar .
+
+Paula Duarte, [2026.12.06 20:38]
+Muito bom isso
+
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+```
+
