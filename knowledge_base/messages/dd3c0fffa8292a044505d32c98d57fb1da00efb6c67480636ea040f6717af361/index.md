@@ -3986,3 +3986,73 @@ Arlete, [2026.12.07 11:24]
 Alexey bom dia, por favor me responda no privado, desde já agradeço.
 ```
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/36cf22ac8108c6c9648fa978233c8011d5435ecf91b5d226e002816c5dec037a.png)
+
+```text
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 11:14]
+[ Vídeo ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/5a003d87c74e1ece8a830a2c419fbb66c56ed94fa0b717892da7eae920084ab4.png)
+
+```text
+TIMI, [2026.12.07 11:07]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 13 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/134e3608ded94ef4b6e7c080896db44b30ee8c01e5145a05f6d0293a01682da1.png)
+
+```text
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+
+TIMI, [2026.12.07 11:07]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 13 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:10]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+```
+
