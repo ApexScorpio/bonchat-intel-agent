@@ -5981,3 +5981,69 @@ Preciosa Correia, [2026.12.06 20:15]
 claro que não
 ```
 
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/7e072bdc3c40800b41f1f194b709766102ec09bc835ca42b26bd25519dbfbcb7.png)
+
+```text
+Muller, [2026.12.06 20:15]
+Não
+
+Mónica Pinheiro, [2026.12.06 20:15]
+não
+
+monteiro dos reis, [2026.12.06 20:15]
+não
+
+Ricardo, [2026.12.06 20:15]
+Não
+
+Andrei Marjineanu, [2026.12.06 20:15]
+não
+
+Jacyra Sebastião, [2026.12.06 20:15]
+Não será
+
+Aliona, [2026.12.06 20:15]
+não
+
+Rhayssa, [2026.12.06 20:15]
+Não
+
+Micaela, [2026.12.06 20:15]
+não
+
+Paula Duarte, [2026.12.06 20:15]
+Não
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/b5df17be29b0a8b46d9ab40f179cf2113c09592615894de2ac9138d466a5bb10.png)
+
+```text
+Theodore, [2026.12.06 20:13]
+Um excelente agente não só tem de fazer bem o seu próprio trabalho, como também tem de ter a capacidade de motivar a equipa a crescer em conjunto.
+
+Theodore, [2026.12.06 20:13]
+O meu objetivo é ajudar-vos a ganhar dinheiro, fazer com que os agentes ganhem dinheiro. Então, o vosso objetivo é liderar os membros da equipa a ganhar dinheiro, selecionar membros excelentes dentro da equipa para os formar. Só assim a equipa se tornará cada vez melhor.
+
+Theodore, [2026.12.06 20:14]
+Mas reparei que muitos agentes, eles próprios, nem sequer estão a par das últimas campanhas da empresa. Acham que um agente assim será responsável? Será responsável pela equipa?
+
+Nuno Rebelo, [2026.12.06 20:14]
+não
+
+Muller, [2026.12.06 20:15]
+Não
+
+Mónica Pinheiro, [2026.12.06 20:15]
+não
+
+monteiro dos reis, [2026.12.06 20:15]
+não
+
+Ricardo, [2026.12.06 20:15]
+Não
+```
+
