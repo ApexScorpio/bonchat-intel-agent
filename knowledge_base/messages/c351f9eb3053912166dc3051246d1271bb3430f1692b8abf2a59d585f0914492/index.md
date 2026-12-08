@@ -388,3 +388,165 @@ TIMI, [2026.12.07 23:13]
 Todos podem ver, através do vídeo de partilha dela, se isto vos pode ajudar a aumentar o rendimento.
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b2175022c66443386e057e903ef86a99b7bd9bdb726cd960c655e813d6d7d291.png)
+
+```text
+TIMI, [2026.12.07 23:10]
+👏👏👏Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à empresa TIMI?
+
+Vejam como este parceiro o conseguiu fazer.
+
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:11]
+🔥🔥🔥Todos se juntam à TIMI para ganhar dinheiro. Como empresário, se a empresa TIMI não desse lucro, eu também não trabalharia 9 horas por dia na TIMI. Por isso, espero que todos possam usar as suas próprias ações para se ajudarem a ganhar os resultados que lhes pertencem.
+
+TIMI, [2026.12.07 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:11]
+🎊🎊🎊Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 23:12]
+[ Vídeo ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/438fc88e79161f6d6270cc659c2833f590f91f44f28a875262056d594472d8b7.png)
+
+```text
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:10]
+👏👏👏Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à empresa TIMI?
+
+Vejam como este parceiro o conseguiu fazer.
+
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:11]
+🔥🔥🔥Todos se juntam à TIMI para ganhar dinheiro. Como empresário, se a empresa TIMI não desse lucro, eu também não trabalharia 9 horas por dia na TIMI. Por isso, espero que todos possam usar as suas próprias ações para se ajudarem a ganhar os resultados que lhes pertencem.
+
+TIMI, [2026.12.07 23:11]
+[ Vídeo ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/fa77bdd0848b87504cfe0ae24e41e274a970d505aef5bd584b69d18db2bf0150.png)
+
+```text
+TIMI, [2026.12.07 23:09]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:10]
+Que garantias é que a TIMI pode oferecer aos parceiros?
+
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:10]
+👏👏👏Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à empresa TIMI?
+
+Vejam como este parceiro o conseguiu fazer.
+
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:11]
+🔥🔥🔥Todos se juntam à TIMI para ganhar dinheiro. Como empresário, se a empresa TIMI não desse lucro, eu também não trabalharia 9 horas por dia na TIMI. Por isso, espero que todos possam usar as suas próprias ações para se ajudarem a ganhar os resultados que lhes pertencem.
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/5c287589b171880be35fe522e141cbc7a7757047b1e557930d637ddb2c05128a.png)
+
+```text
+TIMI, [2026.12.07 23:09]
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.07 23:09]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:10]
+Que garantias é que a TIMI pode oferecer aos parceiros?
+
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:10]
+👏👏👏Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à empresa TIMI?
+
+Vejam como este parceiro o conseguiu fazer.
+
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/67e2c4ff54538ad3bcc84295e92856c7c3a980cc371a386f34a316132d945968.png)
+
+```text
+TIMI, [2026.12.07 23:09]
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.07 23:09]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:10]
+Que garantias é que a TIMI pode oferecer aos parceiros?
+
+TIMI, [2026.12.07 23:10]
+[ Vídeo ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/c46cbd15360edeb09b378883a40295f09f0b50554c569a981a89a87a8ec8f4cf.png)
+
+```text
+TIMI, [2026.12.07 23:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:09]
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.07 23:09]
+[ Vídeo ]
+
+TIMI, [2026.12.07 23:10]
+Que garantias é que a TIMI pode oferecer aos parceiros?
+```
+
