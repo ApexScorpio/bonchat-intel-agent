@@ -1076,3 +1076,122 @@ Selma Flor., [2026.12.07 19:39]
 [ Foto ]
 ```
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/98ccb3182c0c997e0f2b601cb47cb9d8be61085cef0861b1aeb229335ea2b1ad.png)
+
+```text
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+
+Jhonatan, [2026.12.07 19:11]
+minha resposta foi dada
+
+Theodore, [2026.12.07 19:12]
+Este grupo é o mais importante para vocês. Em qualquer assunto, devem dar prioridade a este grupo. Espero que todos lhe deem importância. Se alguém considerar que as minhas decisões têm problemas, pode vir falar comigo para tratar da saída.
+
+Solange, [2026.12.07 19:14]
+Ok!
+
+Jhonatan, [2026.12.07 19:15]
+suas decisões são de extrema importância theodore , compreendemos perfeitamente que queres nossa evolução como agentes oque tiver em meu alcance farei para fazer valer a pena o seu esforço em nos ajudar .
+
+Noleto, [2026.12.07 19:18]
+Isso é vrd o senhor só quer nossa involução ver nós crescendo na empresa
+
+Selma Flor., [2026.12.07 19:39]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/b65d6140c48747422a3b76ac3dbd1ef7b3d74c30a7d62d2f3bf25ff6f90774fe.png)
+
+```text
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+
+Jhonatan, [2026.12.07 19:11]
+minha resposta foi dada
+
+Theodore, [2026.12.07 19:12]
+Este grupo é o mais importante para vocês. Em qualquer assunto, devem dar prioridade a este grupo. Espero que todos lhe deem importância. Se alguém considerar que as minhas decisões têm problemas, pode vir falar comigo para tratar da saída.
+
+Solange, [2026.12.07 19:14]
+Ok!
+
+Jhonatan, [2026.12.07 19:15]
+suas decisões são de extrema importância theodore , compreendemos perfeitamente que queres nossa evolução como agentes oque tiver em meu alcance farei para fazer valer a pena o seu esforço em nos ajudar .
+
+Noleto, [2026.12.07 19:18]
+Isso é vrd o senhor só quer nossa involução ver nós crescendo na empresa
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/0dbc50a5331b441a7d44815082f8666a1a2adab0dd7e6b2a2a13e416cdff089b.png)
+
+```text
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+
+Jhonatan, [2026.12.07 19:11]
+minha resposta foi dada
+
+Theodore, [2026.12.07 19:12]
+Este grupo é o mais importante para vocês. Em qualquer assunto, devem dar prioridade a este grupo. Espero que todos lhe deem importância. Se alguém considerar que as minhas decisões têm problemas, pode vir falar comigo para tratar da saída.
+
+Solange, [2026.12.07 19:14]
+Ok!
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/540d723b225951b45488960b0025326ea34c13fcd4ebe1b81a077f86b5a6758f.png)
+
+```text
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+
+Jhonatan, [2026.12.07 19:11]
+minha resposta foi dada
+
+Theodore, [2026.12.07 19:12]
+Este grupo é o mais importante para vocês. Em qualquer assunto, devem dar prioridade a este grupo. Espero que todos lhe deem importância. Se alguém considerar que as minhas decisões têm problemas, pode vir falar comigo para tratar da saída.
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/2ec51a38365c17122f9edce1652dd1cdacefe3f1dc2efeb31d93ccd598d92dbc.png)
+
+```text
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/b80cccf60850ebdf218dc00b5841b505f07370d2b297037e9c14c5c2dc10e22d.png)
+
+```text
+D. Reis, [2026.12.07 19:01]
+Olá boa noite a todos, vamos lá trabalhar malta, não custa nada é só orientar a equipa, tirar dúvidas aos nossos membros e pouco mais que isso, a Timi trata-nos super bem, sei que todos temos trabalho e horários complicados, falo por mim também, sou motorista e o horário é muitas das vezes incompatível por ser um horário muito dinâmico, não é fixo.
+Mesmo assim consigo apoiar a equipa, outras equipas e assistir a reuniões.
+Quando vocês não conseguirem assistir a reuniões por exemplo, é só avisar o nosso chefe Theodore e quando tiverem tempo é só ir dar uma olhada na reunião para ficarem a par das coisas, das novas novidades, novas campanhas e promoções
+Se eu agente nível 1 consigo, vocês também conseguem
+Vá malta toquem a mexer um agente tem um papel maior que simplesmente meter as bicicletas a rodar.
+Vocês conseguem 👍👍👍
+
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.07 19:01]
+[ Foto ]
+```
+
