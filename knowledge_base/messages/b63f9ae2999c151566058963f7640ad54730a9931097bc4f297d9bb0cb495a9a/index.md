@@ -9235,3 +9235,114 @@ Theodore, [2026.12.07 21:29]
 Porque significa que começas a passar da participação individual para o desenvolvimento de equipa. Não só tens de saber o que fazer tu, como também tens de aprender a ajudar os outros membros a familiarizarem-se com o processo e a dominar os métodos.
 ```
 
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/24ed04aa304432b0944446c07e368ae3df54fbd7122fc091d177273cbbab2f2c.png)
+
+```text
+Theodore, [2026.12.07 21:26]
+Segundo passo: desenvolver o teu primeiro membro e lutar pelo bónus de progressão.
+
+Theodore, [2026.12.07 21:26]
+[ Foto ]
+
+Theodore, [2026.12.07 21:26]
+Depois de concluíres o primeiro passo e de teres uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é dar o primeiro passo no desenvolvimento da equipa.
+
+Theodore, [2026.12.07 21:27]
+Ou seja, desenvolver o teu primeiro membro.
+
+Theodore, [2026.12.07 21:27]
+Não se trata simplesmente de convidar alguém para entrar na tua equipa, mas de aprender a partilhar o que já dominas, para que a outra pessoa compreenda bem a TIMI, as regras da campanha e as condições de participação.
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/bf7faab28ad9e9f31151c9a2f198c88d524bf98a57cc29f84eefe7741fc3cc33.png)
+
+```text
+Theodore, [2026.12.07 21:25]
+O ponto central do primeiro passo é começar pela campanha de experiência de 100 dólares: primeiro conhecer o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Theodore, [2026.12.07 21:25]
+Acredito que todos já conhecem bem esta campanha.
+
+Theodore, [2026.12.07 21:26]
+Segundo passo: desenvolver o teu primeiro membro e lutar pelo bónus de progressão.
+
+Theodore, [2026.12.07 21:26]
+[ Foto ]
+
+Theodore, [2026.12.07 21:26]
+Depois de concluíres o primeiro passo e de teres uma compreensão mais clara do projeto e do processo da campanha, o passo seguinte é dar o primeiro passo no desenvolvimento da equipa.
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/e60e71f2c221932ec51d9a5cc3f805df3b69c34d82c4a470768b546e5a5e871c.png)
+
+```text
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:25]
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativa, fazer boas apresentações e responder às perguntas com atenção.
+
+Theodore, [2026.12.07 21:25]
+O ponto central do primeiro passo é começar pela campanha de experiência de 100 dólares: primeiro conhecer o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Theodore, [2026.12.07 21:25]
+Acredito que todos já conhecem bem esta campanha.
+
+Theodore, [2026.12.07 21:26]
+Segundo passo: desenvolver o teu primeiro membro e lutar pelo bónus de progressão.
+
+Theodore, [2026.12.07 21:26]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/625bcfa4ae599c3629e9610d6771eaf772e43603656948640c86f1e89e8e0187.png)
+
+```text
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:25]
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativa, fazer boas apresentações e responder às perguntas com atenção.
+
+Theodore, [2026.12.07 21:25]
+O ponto central do primeiro passo é começar pela campanha de experiência de 100 dólares: primeiro conhecer o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Theodore, [2026.12.07 21:25]
+Acredito que todos já conhecem bem esta campanha.
+
+Theodore, [2026.12.07 21:26]
+Segundo passo: desenvolver o teu primeiro membro e lutar pelo bónus de progressão.
+
+Theodore, [2026.12.07 21:26]
+[ Foto ]
+```
+
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/7444c0b4ceea20e5be1ffe221ec8c90d5276e05f7360f28b649f8ce36aea8361.png)
+
+```text
+Theodore, [2026.12.07 21:24]
+[ Foto ]
+
+Theodore, [2026.12.07 21:25]
+Não se limitem a reencaminhar informações online; é preciso organizar atividades de forma proativa, fazer boas apresentações e responder às perguntas com atenção.
+
+Theodore, [2026.12.07 21:25]
+O ponto central do primeiro passo é começar pela campanha de experiência de 100 dólares: primeiro conhecer o projeto e depois preparar-se para o passo seguinte do desenvolvimento.
+
+Theodore, [2026.12.07 21:25]
+Acredito que todos já conhecem bem esta campanha.
+
+Theodore, [2026.12.07 21:26]
+Segundo passo: desenvolver o teu primeiro membro e lutar pelo bónus de progressão.
+```
+
