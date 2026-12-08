@@ -8953,3 +8953,129 @@ Theodore, [2026.12.07 21:37]
 Se ainda não começaste, familiariza-te primeiro com o primeiro passo; se já começaste o primeiro passo, pensa em subir a agente júnior; se já és agente júnior, pensa em agente de nível 1.
 ```
 
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/238352d0ae8c35db95e2fc37922cf4d72a8930ffa0c9e44d0843c1c00c6892ac.png)
+
+```text
+Theodore, [2026.12.07 21:32]
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+Theodore, [2026.12.07 21:32]
+Primeiro, é preciso definir claramente que condições são necessárias para atingir o nível de agente júnior, estabelecer os teus próprios objetivos e esforçar-te por cumprir os requisitos de promoção da primeira fase.
+
+Theodore, [2026.12.07 21:33]
+A seguir, conhece os critérios de promoção a agente de nível 1, continua a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+Theodore, [2026.12.07 21:33]
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalhar para atingir um rendimento mensal mínimo superior a 2500 euros.
+
+Theodore, [2026.12.07 21:34]
+Por isso, o que temos de fazer agora é seguir bem os três passos do crescimento e definir claramente os nossos objetivos de desenvolvimento.
+
+Theodore, [2026.12.07 21:34]
+Primeiro passo: aproveitar a campanha de experiência de 100 dólares durante três dias para iniciar o seu próprio caminho de desenvolvimento.
+
+Theodore, [2026.12.07 21:35]
+Segundo passo: desenvolver o primeiro membro, lutar pelo bónus de progressão e começar a construir a tua própria equipa. E o apoio do nível superior também permite receber uma recompensa ao mesmo tempo.
+
+Theodore, [2026.12.07 21:35]
+Terceiro passo: aproveitar o Plano de Realização de Elite, lutar pela recompensa de promoção e avançar de membro comum para agente de nível 1.
+```
+
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/696746cf41a6e4c118a2e49a07674be39c5658ab3a5756020610e19ea4b98e43.png)
+
+```text
+Theodore, [2026.12.07 21:31]
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+Theodore, [2026.12.07 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.07 21:32]
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprir as condições relevantes, podes primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Theodore, [2026.12.07 21:32]
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+Theodore, [2026.12.07 21:32]
+Primeiro, é preciso definir claramente que condições são necessárias para atingir o nível de agente júnior, estabelecer os teus próprios objetivos e esforçar-te por cumprir os requisitos de promoção da primeira fase.
+
+Theodore, [2026.12.07 21:33]
+A seguir, conhece os critérios de promoção a agente de nível 1, continua a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+
+Theodore, [2026.12.07 21:33]
+O nosso objetivo a longo prazo é, através da aprendizagem contínua, do desenvolvimento da equipa e de promoções conformes às regras, trabalhar para atingir um rendimento mensal mínimo superior a 2500 euros.
+```
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/b5ad2ad7f7e4a61698d9cf8ea504a43d9465a7085064624b52f3f2ac1bd5a921.png)
+
+```text
+Theodore, [2026.12.07 21:30]
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Theodore, [2026.12.07 21:31]
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+Theodore, [2026.12.07 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.07 21:32]
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprir as condições relevantes, podes primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Theodore, [2026.12.07 21:32]
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+
+Theodore, [2026.12.07 21:32]
+Primeiro, é preciso definir claramente que condições são necessárias para atingir o nível de agente júnior, estabelecer os teus próprios objetivos e esforçar-te por cumprir os requisitos de promoção da primeira fase.
+
+Theodore, [2026.12.07 21:33]
+A seguir, conhece os critérios de promoção a agente de nível 1, continua a melhorar a tua capacidade de organização, comunicação e gestão de equipa, e prepara-te para a fase seguinte.
+```
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/fadb18eab8699b08e3d6149f0c86241627b50e710d0a7d2a27e25dd460a92535.png)
+
+```text
+Theodore, [2026.12.07 21:30]
+[ Foto ]
+
+Theodore, [2026.12.07 21:30]
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Theodore, [2026.12.07 21:31]
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+Theodore, [2026.12.07 21:31]
+[ Vídeo ]
+
+Theodore, [2026.12.07 21:32]
+De acordo com a introdução do plano, ao alcançar o nível de agente júnior e cumprir as condições relevantes, podes primeiro requerer metade da recompensa correspondente; mais tarde, ao alcançar o nível de agente de nível 1, requerer a recompensa restante segundo as regras.
+
+Theodore, [2026.12.07 21:32]
+Por isso, todos precisam de conhecer antecipadamente os requisitos concretos das duas fases.
+```
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/ee2aae1d5d7603beec1f8efb86177880f39047d57aaf4c00883970020c22d2f5.png)
+
+```text
+Theodore, [2026.12.07 21:30]
+[ Foto ]
+
+Theodore, [2026.12.07 21:30]
+Quando já concluíste as duas primeiras fases, o passo seguinte é olhar mais longe.
+
+Theodore, [2026.12.07 21:31]
+Neste momento, precisamos de conhecer bem o Plano de Realização de Elite da empresa. Este plano oferece aos parceiros com objetivos de desenvolvimento a oportunidade de ganhar mais e elevados bónus.
+
+Theodore, [2026.12.07 21:31]
+[ Vídeo ]
+```
+
