@@ -3700,3 +3700,58 @@ Pode me mandar seu numero tenho algumas pessoas
 Interessadas
 ```
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/9ffa3f2af8ba750eb2fac9dc7510a04442c7f0442efb938e0a1d0545e8a89e16.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/80ac2bb6fe2fc767e5fd5cbbf43b771053f9826c514a6f01b94e25fc129cee60.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/dc187bf9c25ba7f71e5cbf7dde8d8b6533543e75076179c24e89a260ff26671e.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/c89e006ea3a502f87b4d038a9e94cedd8f6e5ccb60359244672c54beb1c91fb7.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
