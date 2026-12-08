@@ -2159,3 +2159,126 @@ TIMI Administrator, [2026.12.07 19:40]
 365 dias úteis equivalem a 511 dias de calendário.
 ```
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/010d6b8a944da87d3db75e170a48052c0d1e76ce275f2869fb42dfde32b9036e.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/cc89d7b3012ffab6fb826414d159f334fe0d8e7a3a9e723836c37d67deb05ef8.png)
+
+```text
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/eaa772dad64d7a15c1b4afeccd7b5995f48c4af1e98cc295ce5c8d715db0ffe5.png)
+
+```text
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/41fb178552d9c7d095e95baf0fc08b97ca810ebcacc20c9c9f61d5e63deb8983.png)
+
+```text
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/e165e914f12f58f0a4ed21d080f14a55a96ce97b66280613ac6292974f5e14ae.png)
+
+```text
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+```
+
