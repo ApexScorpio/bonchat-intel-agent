@@ -320,3 +320,168 @@ Liliana, [2026.12.07 23:24]
 Está bem Theodore.
 ```
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/e319a1d4a080dd6b394f92f55996b8e6cb4f0a10acbbd60ff7f91ca13a46aaf8.png)
+
+```text
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Lilia, [2026.12.07 20:55]
+Eu realizo formações presenciais todas as sextas-feiras na minha Loja 298, em Portimão. Estas formações decorrem regularmente, todas as semanas. Quem quiser participar e aprender, pode vir.
+
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/6223dc311bf279062fba5ebb6f5262b581fd4f5b7b5c0ec2a0ac5c9337fb3825.png)
+
+```text
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Lilia, [2026.12.07 20:55]
+Eu realizo formações presenciais todas as sextas-feiras na minha Loja 298, em Portimão. Estas formações decorrem regularmente, todas as semanas. Quem quiser participar e aprender, pode vir.
+
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/be9028f0342a621f777f4d746ef9b9c4424ecaaf8c17286341219f9b638046cd.png)
+
+```text
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Lilia, [2026.12.07 20:55]
+Eu realizo formações presenciais todas as sextas-feiras na minha Loja 298, em Portimão. Estas formações decorrem regularmente, todas as semanas. Quem quiser participar e aprender, pode vir.
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/caf0c28c554b2d139d861eb336ddc60a44c23217a63e7321307ae562e5d4b3f5.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+
+JE Castanheira, [2026.12.07 20:16]
+Eu fiz 👍
+
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/838c352aa3de605c0d002daebf727eb55fdcc0dfb9672a69168e95dbfc8de834.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+
+Rhayssa, [2026.12.07 20:10]
+Todos que fizeram esse vídeo devem dizer aqui no grupo por favor para ser feito o levantamento do número de parceiros que o fizeram. 
+Obrigada. 🙏🏽
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/de84e92f317f05d2755fdcf9763566d8b9bfac198f90e5f3ddffe7be86b1bb76.png)
+
+```text
+F.lopes, [2026.12.07 19:53]
+[ Foto ]
+
+Rhayssa, [2026.12.07 20:05]
+⚠️⚠️⚠️⚠️⚠️ 📣📣📣📣📣
+Atenção a todos os parceiros,
+
+Hoje na reunião o nosso Gestor Theodore pede que todos os parceiros que gravaram seus vídeos a explicar como ganhar 2500€ por mês no dia 24/11 partilhe o mesmo durante a reunião
+
+Rhayssa, [2026.12.07 20:07]
+[ Vídeo ]
+```
+
