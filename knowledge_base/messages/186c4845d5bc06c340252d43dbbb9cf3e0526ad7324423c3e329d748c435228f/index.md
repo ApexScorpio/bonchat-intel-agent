@@ -2518,3 +2518,63 @@ Santiago, [2026.12.06 21:03]
 👍
 ```
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/b7b2f6a67248e20b7375b90f04f28b8b306f8747579f662ea71e829b0b6300a4.png)
+
+```text
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+
+Preciosa Correia, [2026.12.06 21:01]
+muto obrigada pela reunião , vem esclarecedora e incentivante
+
+luff, [2026.12.06 21:01]
+boa noite
+
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+luff, [2026.12.06 21:02]
+ótima reunião,
+
+Neuza Alexandra, [2026.12.06 21:02]
+ok
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/97bdde3c6e4d3018fe1209e8d478010ed0f8b1de0190ff802753bdc45dbbe876.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 21:01]
+Ótimo reunião
+
+Svetlana Percic, [2026.12.06 21:01]
+👏👏👏
+
+Fernando, [2026.12.06 21:01]
+Boa semana para todos.
+
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+```
+
