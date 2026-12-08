@@ -2720,3 +2720,69 @@ Paula Nunes, [2026.12.08 13:14]
 [ Foto ]
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/6c5b9e5be2fcbbd3f0bc580a99e01a5eb45100225326a9c42aeba63a2b467651.png)
+
+```text
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+
+Elisa, [2026.12.08 13:14]
+0,43
+
+Yolanda, [2026.12.08 13:14]
+esgotado
+
+Cristian, [2026.12.08 13:14]
+esgotado
+
+Pedro Tomas, [2026.12.08 13:14]
+esgotou cedo
+
+Silva, [2026.12.08 13:14]
+0.17
+
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/7c295e0eef6478cc7e8c3d44543b60cc3cb69446baddb1e0f3b2ac7996958950.png)
+
+```text
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+
+Elisa, [2026.12.08 13:14]
+0,43
+
+Yolanda, [2026.12.08 13:14]
+esgotado
+
+Cristian, [2026.12.08 13:14]
+esgotado
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/94880361e7dd605dc0228078df03f1ec87f0a62d66a73e8d5421d3829652692f.png)
+
+```text
+Gabriele, [2026.12.08 13:14]
+[ Foto ]
+
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+```
+
