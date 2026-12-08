@@ -6796,3 +6796,141 @@ Eduardo Pita, [2026.12.07 21:51]
 [ Foto ]
 ```
 
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/480a0107fe2d4cb90eef6d8a84655cf8c70d95252469116b4da56cdf6ba0a7fb.png)
+
+```text
+VivianaSilva, [2026.12.07 21:51]
+presente
+
+Jorge Santos, [2026.12.07 21:51]
+obrigado
+
+nuñez, [2026.12.07 21:51]
+0.27
+
+CordeiroElizeu, [2026.12.07 21:51]
+obrigado
+
+seven, [2026.12.07 21:51]
+esgotado
+
+SERGIOSILVA, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/af10837f3b194b0a8022449ed7a7de9311599578707acfe0e7baeae700e14a08.png)
+
+```text
+Nanda, [2026.12.07 21:51]
+[ Foto ]
+
+Jessica, [2026.12.07 21:51]
+boa noite, obrigado Teodore
+
+VivianaSilva, [2026.12.07 21:51]
+presente
+
+Jorge Santos, [2026.12.07 21:51]
+obrigado
+
+nuñez, [2026.12.07 21:51]
+0.27
+
+CordeiroElizeu, [2026.12.07 21:51]
+obrigado
+
+seven, [2026.12.07 21:51]
+esgotado
+
+SERGIOSILVA, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/bd33c6b11fad109769b45368b1cbdfb9504c179abb23ce713a3c41d4b848da0c.png)
+
+```text
+Nanda, [2026.12.07 21:51]
+[ Foto ]
+
+Jessica, [2026.12.07 21:51]
+boa noite, obrigado Teodore
+
+VivianaSilva, [2026.12.07 21:51]
+presente
+
+Jorge Santos, [2026.12.07 21:51]
+obrigado
+
+nuñez, [2026.12.07 21:51]
+0.27
+
+CordeiroElizeu, [2026.12.07 21:51]
+obrigado
+
+seven, [2026.12.07 21:51]
+esgotado
+
+SERGIOSILVA, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/c9e7dd3f3f2d3635f6df52dd65871bb3b9d64c98d828345e13d650b337c986fe.png)
+
+```text
+Zuleica, [2026.12.07 21:51]
+0,96
+
+Nanda, [2026.12.07 21:51]
+[ Foto ]
+
+Jessica, [2026.12.07 21:51]
+boa noite, obrigado Teodore
+
+VivianaSilva, [2026.12.07 21:51]
+presente
+
+Jorge Santos, [2026.12.07 21:51]
+obrigado
+
+nuñez, [2026.12.07 21:51]
+0.27
+
+CordeiroElizeu, [2026.12.07 21:51]
+obrigado
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/d86f4b69bf93cc9c81ba6e5184d142fe7d0dc6c0476b89a54270913aa9412ff2.png)
+
+```text
+MORETTO, [2026.12.07 21:51]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+sandra, [2026.12.07 21:51]
+Obrigada theodore
+
+Nuno, [2026.12.07 21:51]
+0,81
+
+Zuleica, [2026.12.07 21:51]
+0,96
+
+Nanda, [2026.12.07 21:51]
+[ Foto ]
+
+Jessica, [2026.12.07 21:51]
+boa noite, obrigado Teodore
+
+VivianaSilva, [2026.12.07 21:51]
+presente
+```
+
