@@ -6128,3 +6128,162 @@ Theodore, [2026.12.06 20:11]
 Então, o que é que um agente qualificado deve fazer?
 ```
 
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/9336da093f03e37faf126ec04206cdaf91c671256177b2875da2d0ee0404a734.png)
+
+```text
+Aliona, [2026.12.06 20:09]
+Á equipa ajudar á subir
+
+Paulo Ramalho, [2026.12.06 20:09]
+a equipa e fazer crescer
+
+Bruno, [2026.12.06 20:09]
+desenvolvimento da minha equipa
+
+Osvaldo Neto, [2026.12.06 20:09]
+equipe
+
+Rhayssa, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+heliodoro, [2026.12.06 20:09]
+ajudar a subir
+
+cruz, [2026.12.06 20:09]
+equipa
+
+Preciosa Correia, [2026.12.06 20:09]
+ajudar no desenvolvimento da equipa e apoiar
+
+D. Reis, [2026.12.06 20:09]
+Apoiar a equipa, estar sempre presente para ajudar e esclarecer dúvidas e ajudar a evoluir
+
+Cristiana Calixto, [2026.12.06 20:09]
+equipa
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/58ce74777181461137c47200233087fbd4c50d5507549053975bfff6206070f5.png)
+
+```text
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+
+Jacyra Sebastião, [2026.12.06 20:09]
+Desenvolvimento da sua capacidade
+
+Mariana Santos, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+monteiro dos reis, [2026.12.06 20:09]
+fazer a sua equipa crescer
+
+Mónica Pinheiro, [2026.12.06 20:09]
+sua equipa e ajudar
+
+Aliona, [2026.12.06 20:09]
+Á equipa ajudar á subir
+
+Paulo Ramalho, [2026.12.06 20:09]
+a equipa e fazer crescer
+
+Bruno, [2026.12.06 20:09]
+desenvolvimento da minha equipa
+
+Osvaldo Neto, [2026.12.06 20:09]
+equipe
+```
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/7c0cfe7fa1b8b8243fcc77a78ccc81c0668cd4297b86fe76528379c4443a9ae5.png)
+
+```text
+Micaela, [2026.12.06 20:09]
+a equipa
+
+heliodoro, [2026.12.06 20:09]
+a equipa
+
+Muller, [2026.12.06 20:09]
+Ajudar a equipa a desenvolver
+
+Paula Silva, [2026.12.06 20:09]
+equipa
+
+Andrei Marjineanu, [2026.12.06 20:09]
+Equipa
+
+Marcia, [2026.12.06 20:09]
+A equipa desenvolver
+
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+
+Jacyra Sebastião, [2026.12.06 20:09]
+Desenvolvimento da sua capacidade
+
+Mariana Santos, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/5fc78365f4ac91ae740f27713da14a8bc88b55377cde547d4aa8f256a3df90f2.png)
+
+```text
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+
+Theodore, [2026.12.06 20:08]
+Na vossa opinião, o que é mais importante para um agente?
+
+RBP, [2026.12.06 20:09]
+A equipa
+
+Tania Martins, [2026.12.06 20:09]
+a sua equipa
+
+Micaela, [2026.12.06 20:09]
+a equipa
+
+heliodoro, [2026.12.06 20:09]
+a equipa
+
+Muller, [2026.12.06 20:09]
+Ajudar a equipa a desenvolver
+
+Paula Silva, [2026.12.06 20:09]
+equipa
+```
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/a063af64fb11266c4d60e0c6dfb07269bf856a944d5805cc34c10d2ec74730fd.png)
+
+```text
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+
+Theodore, [2026.12.06 20:08]
+Na vossa opinião, o que é mais importante para um agente?
+```
+
