@@ -3272,3 +3272,57 @@ Paula Silva, [2026.12.06 20:56]
 ok
 ```
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/91afe436799a28f4bd51a16a4dd181b46ecd0e521946c424f84716b536bfbacd.png)
+
+```text
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/0809944ca9fe66f187da0fbe0604c57d97d540c56433ea48ae5cab83673bfb38.png)
+
+```text
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+```
+
