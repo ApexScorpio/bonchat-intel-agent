@@ -4165,3 +4165,159 @@ isac dantas, [2026.12.07 19:24]
 [ Foto ]
 ```
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/230bcc30c32775300b989f22fc17598f9e91d52830bbf134ae745448b0704efb.png)
+
+```text
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/ec7fb7d1e0616f9c7a358338dff25ca5cc1b45083391d8a4131e768c0f450a2b.png)
+
+```text
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/29524a255bdd5efa2dd30a821a257b3c464fd5c47dbcf5d40335633b64c60a12.png)
+
+```text
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/dc5f2cd145ac82b3cda24ebf3e4a36816380c5a48b4b43f997495846cda844bf.png)
+
+```text
+Eliana, [2026.12.07 18:03]
+Eu Eliana nível 2,  já paguei 100 Uddt para mas de 5 pessoas para o dispositivo t4 durante 3 dias e ganhem 90 Usdt de rendimentos. Após o período de experiência, podem escolher livremente: levanta os fundos ou junta-se à nossa equipa.....
+
+Brito, [2026.12.07 18:13]
+Boa noite família,
+Tenho alguns membros que relataram que não conseguiram por a bike a trabalhar hoje.
+
+Mais alguém aqui com o mesmo prob?
+
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+```
+
