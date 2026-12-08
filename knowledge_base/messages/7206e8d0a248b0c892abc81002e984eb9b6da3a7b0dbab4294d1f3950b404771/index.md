@@ -6959,3 +6959,75 @@ Rui Santos, [2026.12.06 20:00]
 [ Foto ]
 ```
 
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/2ff5a7a29611e34b94d504ff718208e8c5a2c43bcf7612bc1188edd020e5a975.png)
+
+```text
+Sónia Santos, [2026.12.06 19:59]
+boa noite
+
+Dinis, [2026.12.06 19:59]
+boa noite presente
+
+Ana Silva, [2026.12.06 19:59]
+boa noite
+
+Coelho, [2026.12.06 20:00]
+Boa Noite
+
+Nataliya Voroshylova, [2026.12.06 20:00]
+Estamos à espera a reunião
+
+Mónica Pinheiro, [2026.12.06 20:00]
+boa noite presente da reunião
+
+Tiago Ferreira, [2026.12.06 20:00]
+boa noite
+
+Paulo, [2026.12.06 20:00]
+boa noite
+
+Pedro Santos, [2026.12.06 20:00]
+Olá
+
+F.lopes, [2026.12.06 20:00]
+boa noite
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/1f683bf97d0299ebb86b3a03e8811a3b77d73bff91aea3e57c3398b4693db85a.png)
+
+```text
+Alis, [2026.12.06 19:58]
+Boa noite a todos
+
+Marisa, [2026.12.06 19:58]
+Boa Noite!
+
+eunice, [2026.12.06 19:59]
+Boa noite
+
+guerreirofrancisco77@gmail.com, [2026.12.06 19:59]
+Boa noite
+
+Mariana Santos, [2026.12.06 19:59]
+Boa noite
+
+Sandro, [2026.12.06 19:59]
+Boa noite
+
+Sónia Santos, [2026.12.06 19:59]
+boa noite
+
+Dinis, [2026.12.06 19:59]
+boa noite presente
+
+Ana Silva, [2026.12.06 19:59]
+boa noite
+
+Coelho, [2026.12.06 20:00]
+Boa Noite
+```
+
