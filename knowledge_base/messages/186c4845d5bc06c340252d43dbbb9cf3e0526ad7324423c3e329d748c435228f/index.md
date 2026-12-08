@@ -1998,3 +1998,51 @@ Rodrigo Carvalho, [2026.12.07 15:01]
 [ Foto ]
 ```
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/ef4e930a49ce796181bcb88a6fe3444cde2698ae5cacc7a106aed6e38b8a6777.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/11316acdc1697126faedb080f0ef33c3e678f3b92e4aa81b84fb0c156eb6d968.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/6c7db923a9123efd76fadfd46675c0e77bd0d9e197e26cd5998f600084f868c6.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/3dbaaf7e8912a02f39302a0bdb7ee384d7df48343ef5cd696e52690981a67edb.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
