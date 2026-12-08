@@ -1826,3 +1826,140 @@ Daisy, [2026.12.07 10:51]
 Bom dia
 ```
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/4c4c3d0814f2e23bf2f874e45ac6fe4aff7642df7e57290332e679b008f9136f.png)
+
+```text
+Daisy, [2026.12.06 21:16]
+Boa noite
+
+Rafael Tico, [2026.12.06 21:23]
+Top, gostei da parte dos empréstimos, ajuda bastante algumas pessoas que queiram entrar mas que não tenham fundos a poder ingressar nesta empresa que nos ajuda bastante
+
+Daisy, [2026.12.06 21:25]
+Sim
+
+Daisy, [2026.12.06 21:26]
+Já relembrei a todos
+
+Aline, [2026.12.06 21:28]
+Se precisar de ajuda, é só dizer. 😊
+
+Rafael Tico, [2026.12.06 21:41]
+Muito obrigado, aqui em Portimão já chegam amanhã, por isso já vou entrar em contacto com pessoas interessadas
+
+Ferr.:, [2026.12.07 10:15]
+Bom-dia 
+Novo dia 🌿
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/db541c5defc9fd5e53382fe72501a8fb9d8966af00723618f8b69f8e652279d3.png)
+
+```text
+Santiago, [2026.12.06 21:03]
+👍
+
+Preciosa Correia, [2026.12.06 21:04]
+já informei os que ainda não compraram 3 parceiros , mas não me atendem as ligações e outros dizem que não estão interessados, mas mesmo assim tenho continuado a insistir
+
+Afonso, [2026.12.06 21:05]
+siga
+
+Daisy, [2026.12.06 21:16]
+Boa noite
+
+Rafael Tico, [2026.12.06 21:23]
+Top, gostei da parte dos empréstimos, ajuda bastante algumas pessoas que queiram entrar mas que não tenham fundos a poder ingressar nesta empresa que nos ajuda bastante
+
+Daisy, [2026.12.06 21:25]
+Sim
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/dad6ccdfe8564e10e6be0d2f46dc19bdc43590e585de424eb307c90e949b526a.png)
+
+```text
+Neuza Alexandra, [2026.12.06 21:02]
+ok
+
+Rui Santos, [2026.12.06 21:02]
+sempre bom o Theodore a puxar pelo pessoal,
+
+Santiago, [2026.12.06 21:02]
+Ou será que é necessário um anfitrião para vos ajudar. Vamos colocar os assistentes de grupos para puxar assuntos e dúvidas.
+
+Jacyra Sebastião, [2026.12.06 21:02]
+Sim, ao falar nisso 
+Vou verificar na minha equipa
+
+Santiago, [2026.12.06 21:03]
+👍
+
+Preciosa Correia, [2026.12.06 21:04]
+já informei os que ainda não compraram 3 parceiros , mas não me atendem as ligações e outros dizem que não estão interessados, mas mesmo assim tenho continuado a insistir
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/445ba9511a37a1f74cadcad904159cce25631182644f0dd8a7d2239605845c72.png)
+
+```text
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+
+Preciosa Correia, [2026.12.06 21:01]
+muto obrigada pela reunião , vem esclarecedora e incentivante
+
+luff, [2026.12.06 21:01]
+boa noite
+
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+luff, [2026.12.06 21:02]
+ótima reunião,
+
+Neuza Alexandra, [2026.12.06 21:02]
+ok
+
+Rui Santos, [2026.12.06 21:02]
+sempre bom o Theodore a puxar pelo pessoal,
+
+Santiago, [2026.12.06 21:02]
+Ou será que é necessário um anfitrião para vos ajudar. Vamos colocar os assistentes de grupos para puxar assuntos e dúvidas.
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/fc5af7e4d3985850d7368b4999ce010ab8abf074c511003c044b39d0bc795524.png)
+
+```text
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+
+Preciosa Correia, [2026.12.06 21:01]
+muto obrigada pela reunião , vem esclarecedora e incentivante
+
+luff, [2026.12.06 21:01]
+boa noite
+
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+```
+
