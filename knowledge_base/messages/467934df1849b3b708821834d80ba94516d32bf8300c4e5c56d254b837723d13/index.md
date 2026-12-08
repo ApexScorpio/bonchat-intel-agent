@@ -2444,3 +2444,90 @@ José, [2026.12.08 13:15]
 [ Foto ]
 ```
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/fcef5507fc8bb867aa76231659da4ecef2c1fccb61fa8d7d537e0554b5581a47.png)
+
+```text
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+
+Diana, [2026.12.08 13:15]
+Obrigada
+
+José, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/81ebbb91dcb430d11e15d2dcc3bbc158f5368cbd2969403c4909bc8b95eccdb6.png)
+
+```text
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/b46844f7e47bc2a9b478adb402f214879930754318862ec4cde5b5407be99fa6.png)
+
+```text
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/9f036dfd23f3a3a5ab782321906e65a512df2b5949c97b8133548a7bf8a9e5ee.png)
+
+```text
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/c30f0beb4d86f3aab985bf8feaee233e47b378340ea085f488dd1d30cbec767f.png)
+
+```text
+Diana Barbosa, [2026.12.08 13:15]
+obrigada!
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+```
+
