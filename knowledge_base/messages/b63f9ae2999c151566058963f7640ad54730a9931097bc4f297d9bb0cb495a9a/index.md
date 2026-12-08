@@ -4613,3 +4613,125 @@ Por fim, devemos trabalhar para fazer crescer a equipa e avançar no Plano de Re
 Em resumo: primeiro conhecer o projeto, depois aprender a aplicá-lo, ajudar o primeiro membro e, a partir daí, construir uma equipa que cresça e permita alcançar os objetivos de rendimento apresentados pela TIMI.
 ```
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/28adbfb2654e54079a3518b528d346fb9f9af6e172fe33c5bd93f2747525c9f7.png)
+
+```text
+Radu, [2026.12.07 21:52]
+[ Foto ]
+
+Rogéria mendes, [2026.12.07 21:52]
+boa noite 
+Deus abençoe a todos
+
+Antonio Luis, [2026.12.07 21:52]
+Valeu a reunião
+
+Elsa, [2026.12.07 21:52]
+Obrigada Theodoro. Bom descanso
+
+Andrei Marjineanu, [2026.12.07 21:52]
+obrigado
+
+Rui Santos, [2026.12.07 21:52]
+quase saía a maquina do café
+
+Cabrita, [2026.12.07 21:52]
+esgotado
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/3b3242cad16e1d704d471b6e748f810b501b0e578586d71afe5f181bf3a6245c.png)
+
+```text
+maria quintinhas, [2026.12.07 21:52]
+[ Foto ]
+
+Radu, [2026.12.07 21:52]
+[ Foto ]
+
+Rogéria mendes, [2026.12.07 21:52]
+boa noite 
+Deus abençoe a todos
+
+Antonio Luis, [2026.12.07 21:52]
+Valeu a reunião
+
+Elsa, [2026.12.07 21:52]
+Obrigada Theodoro. Bom descanso
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/391b9f9b4a009f0136b50af958b3cd59bd3c5b89ef28e455b93f1df10359fdaf.png)
+
+```text
+maria quintinhas, [2026.12.07 21:52]
+[ Foto ]
+
+Radu, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/52fcaf778f326dff4e5428b8268dd76a05b2bb52a9af77b817b6a874340bd1d7.png)
+
+```text
+renato, [2026.12.07 21:52]
+Obrigada pela reunião de hoje
+
+maria quintinhas, [2026.12.07 21:52]
+[ Foto ]
+
+Radu, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/b4d4979b0fd581bc8f6ab878ca6a8410655253216a3d74dc45f13cf0f6585bd1.png)
+
+```text
+Mily, [2026.12.07 21:52]
+[ Foto ]
+
+Dangelo, [2026.12.07 21:52]
+Muito Produtiva a Reunião 👏🏻👏🏻👏🏻
+
+Gustavo Gomes, [2026.12.07 21:52]
+muito obrigado
+
+renato, [2026.12.07 21:52]
+Obrigada pela reunião de hoje
+
+maria quintinhas, [2026.12.07 21:52]
+[ Foto ]
+
+Radu, [2026.12.07 21:52]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/1f768ed435531ec8dbff0b67feabc9c1ca45c0e521a029a48e86c776417472af.png)
+
+```text
+Mily, [2026.12.07 21:52]
+[ Foto ]
+
+Dangelo, [2026.12.07 21:52]
+Muito Produtiva a Reunião 👏🏻👏🏻👏🏻
+
+Gustavo Gomes, [2026.12.07 21:52]
+muito obrigado
+
+renato, [2026.12.07 21:52]
+Obrigada pela reunião de hoje
+
+maria quintinhas, [2026.12.07 21:52]
+[ Foto ]
+```
+
