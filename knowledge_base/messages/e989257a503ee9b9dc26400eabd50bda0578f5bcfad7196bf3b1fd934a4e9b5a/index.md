@@ -2241,3 +2241,108 @@ Theodore, [2026.12.07 15:03]
 Começou uma nova semana.   Já concluíram todos a sessão de formação da última vez?   Quem já a concluiu, envie as imagens da formação para este grupo.   Virei ver antes das 18:00.   Quem não tiver concluído a tarefa,   terá o equipamento suspenso por um dia.
 ```
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/be6caa171e2863b572e9cfd99a42cdff3b675a48ef1f15af14db7ae6edbbcd44.png)
+
+```text
+Tania Martins, [2026.12.06 22:12]
+consegui cerca de 12 compras está semana 😉
+
+Tania Martins, [2026.12.06 22:13]
+sei que na minha equipa a Liliana também colocou algumas
+
+Theodore, [2026.12.07 10:31]
+👍👍👍
+
+Solange, [2026.12.07 10:38]
+Mais um membro da equipe vai aproveitar o pacote de boas vindas .🙏🏻
+
+Esteves, [2026.12.07 11:35]
+eu ajudei a fazer só 4 😔, mas espero até ao final do dia conseguir mais
+
+Santiago, [2026.12.07 12:00]
+ok.
+
+Theodore, [2026.12.07 15:01]
+[ Foto ]
+
+Theodore, [2026.12.07 15:01]
+É surpreendente que ainda haja tantos agentes de primeiro nível que nem sequer sabem o que é o Plano de Crescimento de Elite
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/ba6f11de36b670bf107bd6896cdd1dc9a50c837eb5197b65f797c2109b0af39e.png)
+
+```text
+Preciosa Correia, [2026.12.06 21:34]
+da minha parte apenas 4 não compraram o pacote de boas vindas , já falei pessoalmente com ele disse que não sabia ainda se iria comprar entretanto voltou a ficar disponível voltei a entrar em contato com ele antes da reunião começar , não me respondeu  , ainda lhe disse se ele não tivesse disponibilidade , que eu lhe emprestaria o valor , tenho outra pessoa que até se registou e combinamos nos encontrar para fazer a compra na terça feira passada ou seja dia 1 de Dezembro , liguei varias vezes até às 23 .40 h mas não me atendeu , enviei mensagem não respondeu, já  voltei a ligar ontem e hoje também  não atende , vou tentar mais vezes pode ser que consiga falar com ela ,   vou entrar em contato com outro  membro  que também liguei mas não atendeu , vou voltar a insistir, e há uma parceira que disse que não era obrigatório então não comprava .
+
+Tania Martins, [2026.12.06 22:12]
+consegui cerca de 12 compras está semana 😉
+
+Tania Martins, [2026.12.06 22:13]
+sei que na minha equipa a Liliana também colocou algumas
+
+Theodore, [2026.12.07 10:31]
+👍👍👍
+
+Solange, [2026.12.07 10:38]
+Mais um membro da equipe vai aproveitar o pacote de boas vindas .🙏🏻
+
+Esteves, [2026.12.07 11:35]
+eu ajudei a fazer só 4 😔, mas espero até ao final do dia conseguir mais
+
+Santiago, [2026.12.07 12:00]
+ok.
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/4a2bc377b4255f4b8d0d2b2f8f0bf6c8853343c797935a3af2202e2b72b785d5.png)
+
+```text
+Inês Duarte, [2026.12.06 21:03]
+Ok
+
+Rhayssa, [2026.12.06 21:10]
+Ok, amanhã irei entrar em contacto com cada um
+
+Preciosa Correia, [2026.12.06 21:34]
+da minha parte apenas 4 não compraram o pacote de boas vindas , já falei pessoalmente com ele disse que não sabia ainda se iria comprar entretanto voltou a ficar disponível voltei a entrar em contato com ele antes da reunião começar , não me respondeu  , ainda lhe disse se ele não tivesse disponibilidade , que eu lhe emprestaria o valor , tenho outra pessoa que até se registou e combinamos nos encontrar para fazer a compra na terça feira passada ou seja dia 1 de Dezembro , liguei varias vezes até às 23 .40 h mas não me atendeu , enviei mensagem não respondeu, já  voltei a ligar ontem e hoje também  não atende , vou tentar mais vezes pode ser que consiga falar com ela ,   vou entrar em contato com outro  membro  que também liguei mas não atendeu , vou voltar a insistir, e há uma parceira que disse que não era obrigatório então não comprava .
+
+Tania Martins, [2026.12.06 22:12]
+consegui cerca de 12 compras está semana 😉
+
+Tania Martins, [2026.12.06 22:13]
+sei que na minha equipa a Liliana também colocou algumas
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/cf0ce13a2a53d938f5b0371a3dd76b1d5374cee3ab8a4f35b8f4d069f2f8ff4b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 17:30]
+[ Foto ]
+
+Theodore, [2026.12.06 20:01]
+Todos não sabiam que hoje à noite era a reunião de agentes?
+
+Theodore, [2026.12.06 20:03]
+Para quem não participou e não avisou com antecedência, o equipamento será suspenso por um dia na segunda-feira.
+
+Theodore, [2026.12.06 21:02]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+
+Inês Duarte, [2026.12.06 21:03]
+Ok
+
+Rhayssa, [2026.12.06 21:10]
+Ok, amanhã irei entrar em contacto com cada um
+
+Preciosa Correia, [2026.12.06 21:34]
+da minha parte apenas 4 não compraram o pacote de boas vindas , já falei pessoalmente com ele disse que não sabia ainda se iria comprar entretanto voltou a ficar disponível voltei a entrar em contato com ele antes da reunião começar , não me respondeu  , ainda lhe disse se ele não tivesse disponibilidade , que eu lhe emprestaria o valor , tenho outra pessoa que até se registou e combinamos nos encontrar para fazer a compra na terça feira passada ou seja dia 1 de Dezembro , liguei varias vezes até às 23 .40 h mas não me atendeu , enviei mensagem não respondeu, já  voltei a ligar ontem e hoje também  não atende , vou tentar mais vezes pode ser que consiga falar com ela ,   vou entrar em contato com outro  membro  que também liguei mas não atendeu , vou voltar a insistir, e há uma parceira que disse que não era obrigatório então não comprava .
+```
+
