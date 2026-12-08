@@ -23,3 +23,88 @@ Os parceiros que não comparecerem à reunião sem justificação serão penaliz
 Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/45e24249c645a4a8362c01e74a15662f3fa435c1a926c518c566c7c394dd2648.png)
+
+```text
+TIMI--NO.08, [2026.12.08 13:54]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.08 13:54]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/2b76677a607c5b8f7a6a62c0fe193eb10f31f149d99f9c32f62a5ae6765034ef.png)
+
+```text
+Anna, [2026.12.08 13:50]
+Olá a todos sou a Anna e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Bónus de convite de 50 porcento 97.5.
+Rendimento acumulado 292.5 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI--NO.08, [2026.12.08 13:54]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/a0867c58b512af229a1e5dcd79086277c5102eac73d6e27b54d6647f810715fc.png)
+
+```text
+Anna, [2026.12.08 13:50]
+[ Foto ]
+
+Anna, [2026.12.08 13:50]
+Olá a todos sou a Anna e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Bónus de convite de 50 porcento 97.5.
+Rendimento acumulado 292.5 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI--NO.08, [2026.12.08 13:54]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f83d314066e6582b400697f1d6549c2e7447cf72f9b63466767f89b960acd506.png)
+
+```text
+Infante, [2026.12.08 13:48]
+Parceiros aproveitem esta fantástica promoção para obterem mais rendimentos convidando os vossos amigo e familiares a aderir à Timi
+
+Anna, [2026.12.08 13:50]
+[ Foto ]
+
+Anna, [2026.12.08 13:50]
+Olá a todos sou a Anna e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Bónus de convite de 50 porcento 97.5.
+Rendimento acumulado 292.5 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI--NO.08, [2026.12.08 13:54]
+[ Foto ]
+```
+
