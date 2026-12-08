@@ -2830,3 +2830,75 @@ Rafael Reis, [2026.12.07 20:29]
 Equipe Alexey 💪
 ```
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/9b8600b9f01e046e4a50e9de68132d23a138ce3948fb471a417ea8ab7d2425b1.png)
+
+```text
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/f47478cf66d388b3112b66f966796834aa080661f6ab297e0e2e6b79404a64f8.png)
+
+```text
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/ca320ca062aab070195f21fc4e43f66ea209b9d4018404fef4046cc98b8190e6.png)
+
+```text
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+```
+
