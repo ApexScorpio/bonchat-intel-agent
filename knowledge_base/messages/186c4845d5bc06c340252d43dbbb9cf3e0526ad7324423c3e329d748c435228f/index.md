@@ -627,3 +627,51 @@ Nuno Ferreira TIMI, [2026.12.08 09:19]
 [ Foto ]
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/80c25a60358e327927a88a7e51b7560158e273523db9d15103849d6d60eae06e.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+
+Ferr.:, [2026.12.07 22:58]
+Forte
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/83a5137c144aae473b3fdc7d5ec8e462c7e647e8d67eff930a0aae66fe56172a.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/7f08712dfa7fd9f39dff1e2a070906148d63f131a302794c030acdeab11fbbee.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Alis, [2026.12.07 20:50]
+Feito 👌
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
