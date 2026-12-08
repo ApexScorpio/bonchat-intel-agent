@@ -3058,3 +3058,36 @@ Pedro Costa, [2026.12.07 20:09]
 [ Foto ]
 ```
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/4ffbcb6baadc631de342f0c493d4b8d3597e990a8137abd14f9b897332de3090.png)
+
+```text
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/d14db240394c9d25bdefe1b74ad42201ae9ce89b7090d11ea5f5d3bb15f4c9db.png)
+
+```text
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
