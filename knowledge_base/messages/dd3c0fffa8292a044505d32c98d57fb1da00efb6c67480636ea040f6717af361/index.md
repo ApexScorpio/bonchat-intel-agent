@@ -2712,3 +2712,114 @@ Aline, [2026.12.07 16:54]
 [ Foto ]
 ```
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/2c410a2abc0e02b3400c7ec3da6715e60e28b13d6ab8321a7cfb2429a8567bfe.png)
+
+```text
+Rosi Soares, [2026.12.07 16:12]
+[ Foto ]
+
+Joana Sofia, [2026.12.07 16:33]
+Olá a todos! Sou a Joana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a agente júnior S Elite!
+
+Recebi uma recompensa de 300 USDT do Plano de Desenvolvimento SS Elite Júnior.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 **Valor total das recompensas: 476 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+CZ, [2026.12.07 16:35]
+Olá a todos! Sou Cinthia.
+
+Hoje consegui ajudar a integrante da minha equipe de nível inferior, Joana, a alcançar o nível Junior SS Elite!
+
+💰 Recebi com sucesso uma recompensa de USDT 200 pela formação de uma equipe Elite! 💰
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/12a1157d89db3cb3d8bc010a37989a83b23124af70f0e26a715de48d9757e1de.png)
+
+```text
+Rosi Soares, [2026.12.07 16:12]
+[ Foto ]
+
+Joana Sofia, [2026.12.07 16:33]
+Olá a todos! Sou a Joana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a agente júnior S Elite!
+
+Recebi uma recompensa de 300 USDT do Plano de Desenvolvimento SS Elite Júnior.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 **Valor total das recompensas: 476 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+CZ, [2026.12.07 16:35]
+Olá a todos! Sou Cinthia.
+
+Hoje consegui ajudar a integrante da minha equipe de nível inferior, Joana, a alcançar o nível Junior SS Elite!
+
+💰 Recebi com sucesso uma recompensa de USDT 200 pela formação de uma equipe Elite! 💰
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/eb3b2f4a83bdd05e0c6d86cbc26e925a67b5eb6d34cfaa35fd8be09494f3ee1e.png)
+
+```text
+Rosi Soares, [2026.12.07 16:12]
+[ Foto ]
+
+Joana Sofia, [2026.12.07 16:33]
+Olá a todos! Sou a Joana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a agente júnior S Elite!
+
+Recebi uma recompensa de 300 USDT do Plano de Desenvolvimento SS Elite Júnior.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 **Valor total das recompensas: 476 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/a5764a04c2188bf04b80a6bfebad3864e88003cba86f9f77f3b9e8359db731ec.png)
+
+```text
+Branca Correia, [2026.12.07 15:16]
+Mais do que uma reunião, um verdadeiro momento de equipa 🎥✨
+Entre alinhamentos importantes, partilha de conhecimento e muitas dúvidas esclarecidas, o que mais marcou este encontro foi a energia e o ambiente familiar que criámos juntos.
+É no contacto próximo que fortalecemos laços e ganhamos impulso para continuar a crescer. 
+Obrigado a todos pela entrega, pelo entusiasmo e por fazerem acontecer todos os dias.
+
+Rosi Soares, [2026.12.07 16:12]
+[ Foto ]
+
+Joana Sofia, [2026.12.07 16:33]
+Olá a todos! Sou a Joana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a agente júnior S Elite!
+
+Recebi uma recompensa de 300 USDT do Plano de Desenvolvimento SS Elite Júnior.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 **Valor total das recompensas: 476 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
