@@ -400,3 +400,77 @@ TIMI, [2026.12.07 22:24]
 [ Foto ]
 ```
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/6680248392c1db1be848a598016d9d7c3511848555e45f8b822d9e60c526bbaf.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/4a69a5402ea2585bf71a09de761216bcd01ac9df6b55d64a9fe3718904e7141b.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/068f788b5be2d83e8ae15834d237dcec3fb531bc71d4d4bbf74f0818ac8e378c.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/c8dbca719eba547a3edf1367833fa723b5c55982c0987ee5597944a61b1f60f7.png)
+
+```text
+TIMI, [2026.12.07 19:42]
+🌍 TIMI Brasil | Confiança, apoio e crescimento conjunto!
+
+Cada etapa de crescimento não dispensa a perseverança e o apoio da equipa. De Brasília para um mercado cada vez mais amplo, a TIMI Brasil está a crescer continuamente.
+
+Agradecemos a confiança e o empenho de cada parceiro, bem como o acompanhamento, a orientação e o apoio constantes da equipa do James Vick. A verdadeira força de uma equipa não se reflete apenas no progresso individual, mas também na ajuda mútua e no crescimento conjunto.
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/b22bfabc0150fc61afe63d29fc76573a11670d3d4c72331e9bb5be0908a9c0b6.png)
+
+```text
+TIMI, [2026.12.07 19:42]
+[ Vídeo ]
+
+TIMI, [2026.12.07 19:42]
+🌍 TIMI Brasil | Confiança, apoio e crescimento conjunto!
+
+Cada etapa de crescimento não dispensa a perseverança e o apoio da equipa. De Brasília para um mercado cada vez mais amplo, a TIMI Brasil está a crescer continuamente.
+
+Agradecemos a confiança e o empenho de cada parceiro, bem como o acompanhamento, a orientação e o apoio constantes da equipa do James Vick. A verdadeira força de uma equipa não se reflete apenas no progresso individual, mas também na ajuda mútua e no crescimento conjunto.
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
