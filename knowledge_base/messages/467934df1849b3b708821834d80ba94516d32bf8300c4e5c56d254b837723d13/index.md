@@ -253,3 +253,15 @@ Anna, [2026.12.08 13:45]
 [ Foto ]
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/83e87b63e84b13806a475be4e348ef379d9aa0f5600a0ee0254ffaec8354e3fb.png)
+
+```text
+Anna, [2026.12.08 13:45]
+[ Foto ]
+
+Anna, [2026.12.08 13:45]
+[ Foto ]
+```
+
