@@ -16,3 +16,241 @@ Rui Santos, [2026.12.08 01:45]
 [ Foto ]
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/7d073fcfa98f0aeef7dd8eef5397e1c4bf27d4a2d590c093cbffac40dc498490.png)
+
+```text
+Rui Santos, [2026.12.08 01:44]
+Olá, amigos e parceiros 😊
+Parceria TIMI . PRAIA DA ROCHA Portimão/🤝 MAXFINANCE.
+( 11 Bancos e 3 Financeiras)
+
+Já está disponível o simulador de crédito desenvolvido para os vossos clientes, através do seguinte link:
+
+🔗 https://maxfinance-eleven.pt/simulador-timi/
+
+Podem pedir informações para o número da nossa loja 👉Timi 928227096
+👉Loja 4S . Praia da Rocha.  PORTIMÃO 
+
+👉No simulador podem calcular para terem uma ideia de uma estimativa quanto pode ficar a mensalidade. 
+👉 Em cima podem clicar em pedir contacto 
+👉 Introduzem o vosso nome, email e contacto
+👉Serão contactos pelo nosso parceiro Paulo Anastácio intermediário de crédito da MAXFINANCE  que fará um estudo e atendimento personalizado e adapta as melhores condições de forma a satisfazer as vossas necessidades 
+
+Abraço e bons negócios 
+RS.
+
+Rui Santos, [2026.12.08 01:44]
+[ Foto ]
+
+Rui Santos, [2026.12.08 01:45]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/58882bd7a44555940974f811363f8118384b8b3ccca7e972c19dc11743811a53.png)
+
+```text
+Rui Santos, [2026.12.08 01:44]
+Olá, amigos e parceiros 😊
+Parceria TIMI . PRAIA DA ROCHA Portimão/🤝 MAXFINANCE.
+( 11 Bancos e 3 Financeiras)
+
+Já está disponível o simulador de crédito desenvolvido para os vossos clientes, através do seguinte link:
+
+🔗 https://maxfinance-eleven.pt/simulador-timi/
+
+Podem pedir informações para o número da nossa loja 👉Timi 928227096
+👉Loja 4S . Praia da Rocha.  PORTIMÃO 
+
+👉No simulador podem calcular para terem uma ideia de uma estimativa quanto pode ficar a mensalidade. 
+👉 Em cima podem clicar em pedir contacto 
+👉 Introduzem o vosso nome, email e contacto
+👉Serão contactos pelo nosso parceiro Paulo Anastácio intermediário de crédito da MAXFINANCE  que fará um estudo e atendimento personalizado e adapta as melhores condições de forma a satisfazer as vossas necessidades 
+
+Abraço e bons negócios 
+RS.
+
+Rui Santos, [2026.12.08 01:44]
+[ Foto ]
+
+Rui Santos, [2026.12.08 01:45]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/61f90e7bcede077d6b8795450d60fb29e320a494ea1bce3098d2050f8123a6c6.png)
+
+```text
+Rui Santos, [2026.12.08 01:44]
+Olá, amigos e parceiros 😊
+Parceria TIMI . PRAIA DA ROCHA Portimão/🤝 MAXFINANCE.
+( 11 Bancos e 3 Financeiras)
+
+Já está disponível o simulador de crédito desenvolvido para os vossos clientes, através do seguinte link:
+
+🔗 https://maxfinance-eleven.pt/simulador-timi/
+
+Podem pedir informações para o número da nossa loja 👉Timi 928227096
+👉Loja 4S . Praia da Rocha.  PORTIMÃO 
+
+👉No simulador podem calcular para terem uma ideia de uma estimativa quanto pode ficar a mensalidade. 
+👉 Em cima podem clicar em pedir contacto 
+👉 Introduzem o vosso nome, email e contacto
+👉Serão contactos pelo nosso parceiro Paulo Anastácio intermediário de crédito da MAXFINANCE  que fará um estudo e atendimento personalizado e adapta as melhores condições de forma a satisfazer as vossas necessidades 
+
+Abraço e bons negócios 
+RS.
+
+Rui Santos, [2026.12.08 01:44]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/7a07e7ac2b30c8d6bf6c94ea4c7e208cf9934f5d57ca2d3464cb3bee654139e9.png)
+
+```text
+Rui Santos, [2026.12.04 20:55]
+[ Foto ]
+
+Rui Santos, [2026.12.08 01:44]
+Olá, amigos e parceiros 😊
+Parceria TIMI . PRAIA DA ROCHA Portimão/🤝 MAXFINANCE.
+( 11 Bancos e 3 Financeiras)
+
+Já está disponível o simulador de crédito desenvolvido para os vossos clientes, através do seguinte link:
+
+🔗 https://maxfinance-eleven.pt/simulador-timi/
+
+Podem pedir informações para o número da nossa loja 👉Timi 928227096
+👉Loja 4S . Praia da Rocha.  PORTIMÃO 
+
+👉No simulador podem calcular para terem uma ideia de uma estimativa quanto pode ficar a mensalidade. 
+👉 Em cima podem clicar em pedir contacto 
+👉 Introduzem o vosso nome, email e contacto
+👉Serão contactos pelo nosso parceiro Paulo Anastácio intermediário de crédito da MAXFINANCE  que fará um estudo e atendimento personalizado e adapta as melhores condições de forma a satisfazer as vossas necessidades 
+
+Abraço e bons negócios 
+RS.
+
+Rui Santos, [2026.12.08 01:44]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/c1f5fba0718373787d264b27f7cc44fcee5e0cbe2b229985518a67a579fdb15a.png)
+
+```text
+Rui Santos, [2026.12.04 20:55]
+[ Foto ]
+
+Rui Santos, [2026.12.08 01:44]
+Olá, amigos e parceiros 😊
+Parceria TIMI . PRAIA DA ROCHA Portimão/🤝 MAXFINANCE.
+( 11 Bancos e 3 Financeiras)
+
+Já está disponível o simulador de crédito desenvolvido para os vossos clientes, através do seguinte link:
+
+🔗 https://maxfinance-eleven.pt/simulador-timi/
+
+Podem pedir informações para o número da nossa loja 👉Timi 928227096
+👉Loja 4S . Praia da Rocha.  PORTIMÃO 
+
+👉No simulador podem calcular para terem uma ideia de uma estimativa quanto pode ficar a mensalidade. 
+👉 Em cima podem clicar em pedir contacto 
+👉 Introduzem o vosso nome, email e contacto
+👉Serão contactos pelo nosso parceiro Paulo Anastácio intermediário de crédito da MAXFINANCE  que fará um estudo e atendimento personalizado e adapta as melhores condições de forma a satisfazer as vossas necessidades 
+
+Abraço e bons negócios 
+RS.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/70c5e8cf61b830a61d07c2effce588e5eafe8d7b8fbd92d159adbf4262e0200b.png)
+
+```text
+Rui Santos, [2026.12.04 20:55]
+[ Foto ]
+
+Rui Santos, [2026.12.08 01:44]
+Olá, amigos e parceiros 😊
+Parceria TIMI . PRAIA DA ROCHA Portimão/🤝 MAXFINANCE.
+( 11 Bancos e 3 Financeiras)
+
+Já está disponível o simulador de crédito desenvolvido para os vossos clientes, através do seguinte link:
+
+🔗 https://maxfinance-eleven.pt/simulador-timi/
+
+Podem pedir informações para o número da nossa loja 👉Timi 928227096
+👉Loja 4S . Praia da Rocha.  PORTIMÃO 
+
+👉No simulador podem calcular para terem uma ideia de uma estimativa quanto pode ficar a mensalidade. 
+👉 Em cima podem clicar em pedir contacto 
+👉 Introduzem o vosso nome, email e contacto
+👉Serão contactos pelo nosso parceiro Paulo Anastácio intermediário de crédito da MAXFINANCE  que fará um estudo e atendimento personalizado e adapta as melhores condições de forma a satisfazer as vossas necessidades 
+
+Abraço e bons negócios 
+RS.
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/bfdbad98dad9c34de1860514eff1389f0949b0739e52b0b7dd1b7044142d9a61.png)
+
+```text
+Rui Santos, [2026.11.26 13:04]
+[26/11, 12:42] Rui Santos:
+ Se já é T3 está no bom caminho para ganhar dinheiro, agora T1 a 1,80 dolares por dia ( média se rodar a bicicleta 22 dias sem falhar são 39,60$ por mês  menos 25% taxa retirada, 29,70$ = 27,33€ limpos por mês ( acham que é um bom negócio??) 22 dias sem falhar,  assistir reuniões,  e tudo mais para ganhar 27€ por mês!!!
+
+Na T2 a 5 por dia x 22 dias são 110$ por mês,  menos 25% taxa de retirada são 82,50$ mês,  = já são 74€ limpos por mês) não é muito mas ja começa a  animar, mas nao deixa ainda de serem migalhas,  embora já dê para pagar a luz ou o gás,  ou água,  mas muito pouco
+
+A partir da T3 ( o que eu quero ajudar a subirem quem está nas T1 ou T2) nas T3 ja são 13$ por dia x 22 dias sao 286$ mês menos 25% são 214,50$ líquidos ou seja  195€ por mês) aqui já começa a ficar interessante
+
+É um esforço,  mas na T4 são 30 por dia 660 por mês,  menos 25% 495$ = 451€ por mês limpos) METADA DE UM SALÁRIO EM PORTUGAL E QUASE 2 SALÁRIOS MÍNIMOS NO BRASIL
+
+E com uma equipa de 5 pessoas passa a Agente nivel 1 e Olha a diferença:
+Bicicleta de 30 passa para 38$ por dia x 22 dias sao 836$ mais 90$ do salario de Agente = 926$ menos 25% retirada sao 695$ = 633€ limpos na conta) tirando as comissões que ganham pelo meio.
+
+T4 sem ser Agente sao 451€ por mês 
+T4 SENDO AGENTE  sao 633€ por mês 
+
+Ganham mais 243€ extra por mês e ainda se habilitam aos sorteios de iphone18,  TVs,  prémios em dinheiro
+
+A falta de formação de muitos parceiros ainda nao perceberam como podem ganhar dinheiro aqui na Timi.
+
+Temos aqui Agentes na NOSSA EQUIPA a meterem numa casa entre 3000 a 5000€ limpos por mês) e um dia começaram com uma T1 de 1,80 dolares,  MAS PROCURARAM ME pedem informações,  evoluem. Aproveitam campanhas,  e ainda têm os rendimentos dos seus próprios trabalhos
+
+😓Outros parece que ficam contentinhos com 27€ por mês de uma T1 ou 74€ de uma T2.... 🙆‍♂️🙆‍♂️🙆‍♂️🙆‍♂️🙆‍♂️🙈🙈🙈🙈🙈🙈🙈
+
+😥E não passam disso, esses parceiros será uma questão de tempo a irem abaixo,  têm as oportunidades nas mãos e deixam fugir
+
+Rui Santos, [2026.12.04 20:55]
+[ Foto ]
+
+Rui Santos, [2026.12.08 01:44]
+Olá, amigos e parceiros 😊
+Parceria TIMI . PRAIA DA ROCHA Portimão/🤝 MAXFINANCE.
+( 11 Bancos e 3 Financeiras)
+
+Já está disponível o simulador de crédito desenvolvido para os vossos clientes, através do seguinte link:
+
+🔗 https://maxfinance-eleven.pt/simulador-timi/
+
+Podem pedir informações para o número da nossa loja 👉Timi 928227096
+👉Loja 4S . Praia da Rocha.  PORTIMÃO 
+
+👉No simulador podem calcular para terem uma ideia de uma estimativa quanto pode ficar a mensalidade. 
+👉 Em cima podem clicar em pedir contacto 
+👉 Introduzem o vosso nome, email e contacto
+👉Serão contactos pelo nosso parceiro Paulo Anastácio intermediário de crédito da MAXFINANCE  que fará um estudo e atendimento personalizado e adapta as melhores condições de forma a satisfazer as vossas necessidades 
+
+Abraço e bons negócios 
+RS.
+```
+
