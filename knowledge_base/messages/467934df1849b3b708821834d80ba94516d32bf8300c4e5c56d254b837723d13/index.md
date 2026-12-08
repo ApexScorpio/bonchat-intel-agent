@@ -2120,3 +2120,51 @@ carina almada, [2026.12.08 13:17]
 esgotou fg
 ```
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/4ac14a777bb76c12a513eec067aa51bc31610804593c409caab9e5161435c61d.png)
+
+```text
+Angela Sousa, [2026.12.08 13:16]
+[ Foto ]
+
+Mariama, [2026.12.08 13:17]
+Bom dia
+
+LLkk, [2026.12.08 13:17]
+[ Foto ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/dbc93a8ac376ec2a26b03f415a37bb3fc3b4ca4a600b60625586d44a4104f34e.png)
+
+```text
+Angela Sousa, [2026.12.08 13:16]
+[ Foto ]
+
+Mariama, [2026.12.08 13:17]
+Bom dia
+
+LLkk, [2026.12.08 13:17]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/ebfcac5e8491a30e0d0a48f97179f85ffc428ba1f9f78a9f954883c40e15619b.png)
+
+```text
+Azorianguy, [2026.12.08 13:16]
+esgotado
+
+Angela Sousa, [2026.12.08 13:16]
+[ Foto ]
+
+Mariama, [2026.12.08 13:17]
+Bom dia
+
+LLkk, [2026.12.08 13:17]
+[ Foto ]
+```
+
