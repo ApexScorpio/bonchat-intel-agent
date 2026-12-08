@@ -2095,3 +2095,100 @@ Aliona, [2026.12.06 21:00]
 Obrigada Theodore pêlo reunião
 ```
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/fd605a8332ae1e823eb0383bc84058d0d863101d85ea2be883f5fe88a3439730.png)
+
+```text
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+
+Yuliia, [2026.12.06 21:00]
+Muito obrigada 🙏💞
+
+monteiro dos reis, [2026.12.06 21:00]
+💪💪💪💪 obrigado theodore
+
+Merlo, [2026.12.06 21:00]
+obrigado 🙏🏽
+
+Luise, [2026.12.06 21:00]
+obrigada e boa noite a todos
+
+Rhayssa, [2026.12.06 21:00]
+Muito bom, obrigada mais uma vez Theodore! 🤩
+
+Neuza Alexandra, [2026.12.06 21:00]
+quero ajuda
+
+Theodore, [2026.12.06 21:00]
+Hoje à noite é a reunião de sorteio do grupo 68. Podem entrar e animar um pouco.
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/af2982568ab44d5046bef7bf31daa7f5db02fbbd10da4d68a2b88bdb721a52ff.png)
+
+```text
+Paula Duarte, [2026.12.06 21:00]
+Obrigada 🙏🏻
+
+Miguel, [2026.12.06 21:00]
+ok
+
+maria quintinhas, [2026.12.06 21:00]
+obrigada theodore boa noite
+
+Anaisa Clementina, [2026.12.06 21:00]
+Obrigado Theodore por mais uma reunião descontraída e esclarecedora
+
+Muller, [2026.12.06 21:00]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Selma Flor., [2026.12.06 21:00]
+Com certeza.
+
+Sirlei Aparecida Silva, [2026.12.06 21:00]
+obrigada pela reunião Theodore  muito produtiva
+
+Yuliia, [2026.12.06 21:00]
+Muito obrigada 🙏💞
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/3471be896eb17eb4b6ff3afdea1d33d3a89e667e4449980f581e7e54c55208ba.png)
+
+```text
+Svitlana, [2026.12.06 20:59]
+Obrigado Theodore
+
+Lilia, [2026.12.06 21:00]
+Obrigada Theodore, tu és melhor gestor 🙏🏼😊❤️
+
+Nataliya Voroshylova, [2026.12.06 21:00]
+Sim ok
+
+Lopes, [2026.12.06 21:00]
+Boa noite Obrigada
+
+Santiago, [2026.12.06 21:00]
+Obrigado a todos pela vossa partilha, é fundamental para todos os presentes.
+
+Paula Duarte, [2026.12.06 21:00]
+Obrigada 🙏🏻
+
+Miguel, [2026.12.06 21:00]
+ok
+
+maria quintinhas, [2026.12.06 21:00]
+obrigada theodore boa noite
+
+Anaisa Clementina, [2026.12.06 21:00]
+Obrigado Theodore por mais uma reunião descontraída e esclarecedora
+```
+
