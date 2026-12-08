@@ -7160,3 +7160,66 @@ Nuno Rebelo, [2026.12.06 19:53]
 presente theodore
 ```
 
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/4ccaf45d96a4c7a7f0c715eac4735c42f911dff225b8b73ca0fed1c5bcf741b5.png)
+
+```text
+Marcia, [2026.12.06 19:49]
+[ Foto ]
+
+Theodore, [2026.12.06 19:51]
+Boa noite a todos. Avisem uns aos outros: daqui a pouco teremos a reunião de interação de agentes.
+
+Nuno Rebelo, [2026.12.06 19:51]
+Olá agentes TIMI'S eTheodore
+
+Inês Duarte, [2026.12.06 19:52]
+Ok
+
+Paula Duarte, [2026.12.06 19:52]
+Está bem
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/cfe1d301ea4dcc3850339743a3bfe9df05a55e8a7e3c45012dc5b700c1279b0c.png)
+
+```text
+Sónia Santos, [2026.12.06 19:47]
+boa noite
+
+Marcia, [2026.12.06 19:49]
+[ Foto ]
+
+Theodore, [2026.12.06 19:51]
+Boa noite a todos. Avisem uns aos outros: daqui a pouco teremos a reunião de interação de agentes.
+
+Nuno Rebelo, [2026.12.06 19:51]
+Olá agentes TIMI'S eTheodore
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/901e0eb2b7d6d9ea327e8981a06508156e30e0d9da067d86b816a73c9dd947d1.png)
+
+```text
+borges, [2026.12.06 18:10]
+Olá a todos, eu sou Borges
+
+Hoje ajudei com sucesso o membro da minha equipa João Pedro a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a meu recomendador Alexandre, Claudilene ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paula Ferreira, [2026.12.06 18:10]
+Tu mereces
+
+Sónia Santos, [2026.12.06 19:47]
+boa noite
+
+Marcia, [2026.12.06 19:49]
+[ Foto ]
+```
+
