@@ -3304,3 +3304,150 @@ Nuno Rebelo, [2026.12.06 20:52]
 já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/0f77e252848dfe29a6286a3ea485596f1474223bcd30840a421c4761e05b85b3.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:52]
+muito bom ,grande ajuda para o crescimento e incentivo da equipa
+
+Santiago, [2026.12.06 20:52]
+mesmo
+
+Claudilene, [2026.12.06 20:52]
+meu mapa está feito também
+
+Sirlei Aparecida Silva, [2026.12.06 20:52]
+fiz e já recebi
+
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+
+Lilia, [2026.12.06 20:52]
+Eu também emprestei a uma, agora não atende o telefone 🤦🏻‍♀️
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/95a640829ac8454e59a0e45181bf4303bac45f0b70f8d3574e7e53106ceb01e4.png)
+
+```text
+Rui Santos, [2026.12.06 20:51]
+???
+
+Svitlana, [2026.12.06 20:51]
+sim tenho mapa
+
+Theodore, [2026.12.06 20:51]
+O mapa mental do Rui está muito bem feito. Podem aprender mais com ele.
+
+Andrei Marjineanu, [2026.12.06 20:51]
+estou a ajudar dois membros da minha equipa
+
+Paula Silva, [2026.12.06 20:51]
+sim
+
+Miguel, [2026.12.06 20:51]
+??
+
+Preciosa Correia, [2026.12.06 20:52]
+muito bom ,grande ajuda para o crescimento e incentivo da equipa
+
+Santiago, [2026.12.06 20:52]
+mesmo
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/bfdb5397bceb3603bcb5974c60514447698de2138c67218283b2695b435f3795.png)
+
+```text
+Theodore, [2026.12.06 20:51]
+Quanto mais membros participarem na experiência, melhor será o desenvolvimento da vossa equipa. Mesmo que, após o período de experiência, não queiram aderir, também podem fazer o levantamento e sair a qualquer momento, sem necessidade de esperar. Após fazerem o levantamento, avisem-me; o dinheiro chegará à vossa conta em 30 minutos.
+
+jhordan, [2026.12.06 20:51]
+Ok
+
+Bruno, [2026.12.06 20:51]
+tenho 3 nessa situação
+
+Claudilene, [2026.12.06 20:51]
+já emprestei varias vezes e sempre comunico
+
+maria quintinhas, [2026.12.06 20:51]
+eu emprestei 1700 dólares  pra a judar  um amigo
+
+Rui Santos, [2026.12.06 20:51]
+???
+
+Svitlana, [2026.12.06 20:51]
+sim tenho mapa
+
+Theodore, [2026.12.06 20:51]
+O mapa mental do Rui está muito bem feito. Podem aprender mais com ele.
+
+Andrei Marjineanu, [2026.12.06 20:51]
+estou a ajudar dois membros da minha equipa
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/51defad24f474d49464085eb9ef055dc8a1c83881f83e2020c89a77c9bff0de6.png)
+
+```text
+Fernanda, [2026.12.06 20:50]
+Tenho um membro nessa situação e amanhã vaamos ajuda-lo.
+
+Elis, [2026.12.06 20:50]
+Sim
+
+Silvia Marjineanu, [2026.12.06 20:50]
+eu sigo a mapa
+
+Marco, [2026.12.06 20:51]
+sim
+
+Theodore, [2026.12.06 20:51]
+Quanto mais membros participarem na experiência, melhor será o desenvolvimento da vossa equipa. Mesmo que, após o período de experiência, não queiram aderir, também podem fazer o levantamento e sair a qualquer momento, sem necessidade de esperar. Após fazerem o levantamento, avisem-me; o dinheiro chegará à vossa conta em 30 minutos.
+
+jhordan, [2026.12.06 20:51]
+Ok
+
+Bruno, [2026.12.06 20:51]
+tenho 3 nessa situação
+
+Claudilene, [2026.12.06 20:51]
+já emprestei varias vezes e sempre comunico
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/83362a00eb794179fd33795de5f4108e0f2acab20089f736015e9cf363e01af0.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:50]
+😍
+
+Nuno Ferreira TIMI, [2026.12.06 20:50]
+Fiz isso ontem
+
+Paulo, [2026.12.06 20:50]
+Ok
+
+Lilia, [2026.12.06 20:50]
+Eu também tenho o meu mapa mental feito, obrigada a Rui, deu muito de trabalho mas é mais uma excelente ferramenta.
+
+Fernanda, [2026.12.06 20:50]
+Tenho um membro nessa situação e amanhã vaamos ajuda-lo.
+
+Elis, [2026.12.06 20:50]
+Sim
+
+Silvia Marjineanu, [2026.12.06 20:50]
+eu sigo a mapa
+
+Marco, [2026.12.06 20:51]
+sim
+```
+
