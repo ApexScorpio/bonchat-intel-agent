@@ -1576,3 +1576,112 @@ Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunid
 Não deixes passar a oportunidade de hoje! 💚
 ```
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/32fe90b922177e4dbe98f970201bb7ea2c67602b0962d6e63ee3b0530c374108.png)
+
+```text
+Sandra Rod., [2026.12.08 10:34]
+Fantástico 👏👏👏
+
+Luana💕, [2026.12.08 10:36]
+Bom dia bom feriado
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/155596b0a1de4a0ea74a2b53c077e19cf66ddc30883032d572bc34d5eb637a8e.png)
+
+```text
+jackson junio silva, [2026.12.08 09:24]
+Bom dia!!
+
+Manuel 👑, [2026.12.08 09:52]
+bom dia
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom feriado malta 😍
+
+Sandra Rod., [2026.12.08 10:34]
+Fantástico 👏👏👏
+
+Luana💕, [2026.12.08 10:36]
+Bom dia bom feriado
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/795f16f512156273a954c6cdb29687405480b60dd2bc4f2eebf62f61ada2e367.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:18]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+Hoje mais que nunca dia para ganharmos parceiros e dinheiro
+
+jackson junio silva, [2026.12.08 09:24]
+Bom dia!!
+
+Manuel 👑, [2026.12.08 09:52]
+bom dia
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom feriado malta 😍
+
+Sandra Rod., [2026.12.08 10:34]
+Fantástico 👏👏👏
+
+Luana💕, [2026.12.08 10:36]
+Bom dia bom feriado
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/bcfbb0c0ccabe63e279ae78ce103fa6bb44d4bb46c7fb3f01500917a0ed6b8af.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:18]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+Hoje mais que nunca dia para ganharmos parceiros e dinheiro
+
+jackson junio silva, [2026.12.08 09:24]
+Bom dia!!
+
+Manuel 👑, [2026.12.08 09:52]
+bom dia
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom feriado malta 😍
+
+Sandra Rod., [2026.12.08 10:34]
+Fantástico 👏👏👏
+
+Luana💕, [2026.12.08 10:36]
+Bom dia bom feriado
+```
+
