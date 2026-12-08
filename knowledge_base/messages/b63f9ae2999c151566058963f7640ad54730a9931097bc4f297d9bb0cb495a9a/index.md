@@ -6934,3 +6934,138 @@ VivianaSilva, [2026.12.07 21:51]
 presente
 ```
 
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/9af7c639c41154bf3a825c24d1c4b127d9491876bab586a53855396126761113.png)
+
+```text
+Abreu, [2026.12.07 21:51]
+[ Foto ]
+
+Mariana Paladii, [2026.12.07 21:51]
+Obrigada Theodore boa noite
+
+Abril, [2026.12.07 21:51]
+0.51
+
+MORETTO, [2026.12.07 21:51]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+sandra, [2026.12.07 21:51]
+Obrigada theodore
+
+Nuno, [2026.12.07 21:51]
+0,81
+
+Zuleica, [2026.12.07 21:51]
+0,96
+
+Nanda, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/8193913f29668dbf300941be4bfd1c2fe05558679e1d8b9ef770e133e4229ab7.png)
+
+```text
+Abreu, [2026.12.07 21:51]
+[ Foto ]
+
+Mariana Paladii, [2026.12.07 21:51]
+Obrigada Theodore boa noite
+
+Abril, [2026.12.07 21:51]
+0.51
+
+MORETTO, [2026.12.07 21:51]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+sandra, [2026.12.07 21:51]
+Obrigada theodore
+
+Nuno, [2026.12.07 21:51]
+0,81
+
+Zuleica, [2026.12.07 21:51]
+0,96
+
+Nanda, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/670712635b3f8bc423cf8221043525a952048ad80fd4ea43b1b7e9d599502fe7.png)
+
+```text
+Abreu, [2026.12.07 21:51]
+[ Foto ]
+
+Mariana Paladii, [2026.12.07 21:51]
+Obrigada Theodore boa noite
+
+Abril, [2026.12.07 21:51]
+0.51
+
+MORETTO, [2026.12.07 21:51]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+
+sandra, [2026.12.07 21:51]
+Obrigada theodore
+
+Nuno, [2026.12.07 21:51]
+0,81
+
+Zuleica, [2026.12.07 21:51]
+0,96
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/87b3e31213332b18c4dcac5701f4f60df3b845b92695c30947444c84c05616b1.png)
+
+```text
+calais, [2026.12.07 21:51]
+[ Foto ]
+
+Abreu, [2026.12.07 21:51]
+[ Foto ]
+
+Mariana Paladii, [2026.12.07 21:51]
+Obrigada Theodore boa noite
+
+Abril, [2026.12.07 21:51]
+0.51
+
+MORETTO, [2026.12.07 21:51]
+Valeu Theodore....participei da reunião mas num consegui votar la em cima héinn
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/bc6c4edee66de5dfb10f59fdf2dff76b972369c47591679b7739f8f8ff090d0d.png)
+
+```text
+calais, [2026.12.07 21:51]
+[ Foto ]
+
+Abreu, [2026.12.07 21:51]
+[ Foto ]
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/a27e3a28ed49fceabe0570dcd18569d774eb4aea0347b508e533c4cc5fc3e55c.png)
+
+```text
+Iuliana Sacara, [2026.12.07 21:51]
+obrigada Theodore
+
+calais, [2026.12.07 21:51]
+[ Foto ]
+
+Abreu, [2026.12.07 21:51]
+[ Foto ]
+```
+

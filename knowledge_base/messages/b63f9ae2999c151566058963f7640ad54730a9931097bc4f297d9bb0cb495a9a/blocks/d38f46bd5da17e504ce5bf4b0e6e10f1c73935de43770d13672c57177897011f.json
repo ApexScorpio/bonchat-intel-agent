@@ -1,0 +1,36 @@
+{
+  "raw_text": "calais, [2026.12.07 21:51]\r\n[ Foto ]\r\n\r\nAbreu, [2026.12.07 21:51]\r\n[ Foto ]",
+  "raw_sha256": "a9f2ef941fbbde17749bcf45f9ba02404d788dbabad3d11b2bfb5701c3ad9c37",
+  "native_headers": [
+    {
+      "author": "calais",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Abreu",
+      "date": "2026-12-07",
+      "time": "21:51",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    747,
+    430
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-08T03:36:26.218124",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5884647000348195,
+  "clipboard_owner_pid": 8804,
+  "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+  "frame_hash": "06e14845e0d80bc5c353788ea86fde5634999a624c9f99cdc970be5dc7dbc0f2",
+  "block_id": "d38f46bd5da17e504ce5bf4b0e6e10f1c73935de43770d13672c57177897011f",
+  "original_sha256": "bc6c4edee66de5dfb10f59fdf2dff76b972369c47591679b7739f8f8ff090d0d",
+  "context_image": "knowledge_base/assets/originals/bc6c4edee66de5dfb10f59fdf2dff76b972369c47591679b7739f8f8ff090d0d.png",
+  "context_image_kind": "conversation_screenshot"
+}
