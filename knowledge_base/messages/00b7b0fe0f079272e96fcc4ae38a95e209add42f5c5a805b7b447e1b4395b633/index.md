@@ -3509,3 +3509,108 @@ Suzana Alcantara, [2026.12.07 22:38]
 Podes contactar o teu convidador para te ajudar a comprar eu ajudo sempre os membros da minha equipa a comprar o pacote de boas-vindas para iniciantes
 ```
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/53843b9b51bf58435508f315ee42aca1d1eaee3aa79ea9327a25cf73546cda7d.png)
+
+```text
+Bia, [2026.12.07 22:28]
+[ Foto ]
+
+Bia, [2026.12.07 22:29]
+Consegui ajudar o novo membro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+Jadhy, [2026.12.07 22:35]
+Queria investir na timi mall mas minha okx está fora do ar
+
+Jadhy, [2026.12.07 22:35]
+e resta pouco tempo pra acabar a promoção de boas vindas
+
+Jadhy, [2026.12.07 22:35]
+oque fazer??
+
+Aguilar, [2026.12.07 22:36]
+também queria saber.
+
+Pedro Valente, [2026.12.07 22:37]
+Abrir outra carteira de StableCoins
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/37b2bb8fd79b9ed0bbd6dc4f68561f1144886a130277f1c4c3280edb17228678.png)
+
+```text
+Bia, [2026.12.07 22:28]
+[ Foto ]
+
+Bia, [2026.12.07 22:29]
+Consegui ajudar o novo membro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+Jadhy, [2026.12.07 22:35]
+Queria investir na timi mall mas minha okx está fora do ar
+
+Jadhy, [2026.12.07 22:35]
+e resta pouco tempo pra acabar a promoção de boas vindas
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/e9d014ed14055fc6aaebbb75d200b00635c6ae5f2c728d61c8c3a7e1ea6cf5c8.png)
+
+```text
+SERGIOSILVA, [2026.12.07 22:18]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:19]
+primeiro saque da TIMI MALL bem sucedido 👏👏👏👏
+
+Bia, [2026.12.07 22:28]
+[ Foto ]
+
+Bia, [2026.12.07 22:29]
+Consegui ajudar o novo membro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/1ce33cfd70dac120a208d3d6b37cfe135675b2ad81597c01f593bf0a79a2bd6d.png)
+
+```text
+SERGIOSILVA, [2026.12.07 22:18]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:19]
+primeiro saque da TIMI MALL bem sucedido 👏👏👏👏
+
+Bia, [2026.12.07 22:28]
+[ Foto ]
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/65b2dc881795e8de061c745d880775a3524dc6201af4215ae9bcaf8781ee751d.png)
+
+```text
+SERGIOSILVA, [2026.12.07 22:18]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:19]
+primeiro saque da TIMI MALL bem sucedido 👏👏👏👏
+
+Bia, [2026.12.07 22:28]
+[ Foto ]
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/8c050c1bc3d8ae410a642b5cee83eef3963fac9bbd8e017ea3bbedf44e73f73d.png)
+
+```text
+Alzira, [2026.12.07 22:17]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:18]
+[ Foto ]
+```
+
