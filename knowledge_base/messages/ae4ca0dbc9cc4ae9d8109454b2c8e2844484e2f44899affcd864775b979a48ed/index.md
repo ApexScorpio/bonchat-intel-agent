@@ -873,3 +873,70 @@ TIMI, [2026.12.07 22:24]
 [ Foto ]
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/7b2fafcd03c2625b3f84e58c19100a36991865bb8ac6b449cebce20acaf12d47.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/0e5deae9bc05b48fd03c1d52892e1d69190d845351da53c29bec3678db8f4de0.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/6041d10c7430b960d87de4cdbb3c30dc0a77bc1859412c9599e67d988f2f7f83.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/4337d42fe66aea057866332c832c59f6d0b3972823c7dbfc58bcb4935cc25387.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+```
+
