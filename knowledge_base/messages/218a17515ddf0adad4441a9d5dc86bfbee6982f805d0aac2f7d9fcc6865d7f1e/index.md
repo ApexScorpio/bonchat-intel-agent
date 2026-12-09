@@ -8401,3 +8401,144 @@ Rosi Soares, [2026.12.07 16:12]
 [ Foto ]
 ```
 
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/34c37bf4990a9a50428439ab9e53ca03c2761504f199d6d02db85e756e44ddaf.png)
+
+```text
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 15:16]
+Mais do que uma reunião, um verdadeiro momento de equipa 🎥✨
+Entre alinhamentos importantes, partilha de conhecimento e muitas dúvidas esclarecidas, o que mais marcou este encontro foi a energia e o ambiente familiar que criámos juntos.
+É no contacto próximo que fortalecemos laços e ganhamos impulso para continuar a crescer. 
+Obrigado a todos pela entrega, pelo entusiasmo e por fazerem acontecer todos os dias.
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/8006d95f0bc0ee0045acc634b0c7d0b2affc36ab3bab64233bb001737d029a08.png)
+
+```text
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+```
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/e139db63fbefd7dc6e8e040c1360e6c9c005e36f17347422d7be6d745942dca7.png)
+
+```text
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/7697942eabef8c8ff2008cab328c01999e8ca151144fdabf0a05c676bcc374bd.png)
+
+```text
+TIMI, [2026.12.07 14:38]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+```
+
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/4f22b2ab172f6ab1355cd5e8a531be7856e94febfca50116a10be673dcd6ab83.png)
+
+```text
+TIMI, [2026.12.07 14:38]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:38]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/7a17e3a25251bba9f270edd80943291786138dc4837ecbedef4d907bd08dff6f.png)
+
+```text
+TIMI, [2026.12.07 14:33]
+👏👏👏Alex e Jerusa partilham a sua experiência ao juntarem-se à TIMI e como, através do trabalho em equipa e da ação ativa, fortalecem continuamente a sua equipa.
+
+🔥🔥🔥A experiência da Jerusa, desde a participação no evento de lançamento no Porto até à adesão formal à equipa, tem que aspetos que vale a pena aprender?
+
+Moisés, [2026.12.07 14:37]
+boa tarde meu amigo
+
+TIMI, [2026.12.07 14:38]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:38]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+```
+
