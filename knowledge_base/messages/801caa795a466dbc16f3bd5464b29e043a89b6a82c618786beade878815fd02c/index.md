@@ -6206,3 +6206,126 @@ Nezinho_fonseca, [2026.12.08 21:21]
 Não
 ```
 
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/2683b718e6ef74408160a5ee4629f97895ba2b404d7234ddb38887d77106bd8d.png)
+
+```text
+Carlos, [2026.12.08 21:21]
+não
+
+YARA VARELA, [2026.12.08 21:21]
+não
+
+Papi, [2026.12.08 21:21]
+não
+
+Edgar Afonso, [2026.12.08 21:21]
+não
+
+Suely Domingues, [2026.12.08 21:21]
+Não porque se não tem conhecimento não tem como.
+
+Ana María, [2026.12.08 21:21]
+Não
+
+Márcia Pereira, [2026.12.08 21:21]
+Óbvio que não
+
+Denis Cabral, [2026.12.08 21:21]
+não, óbviamente
+
+Oliveira, [2026.12.08 21:21]
+não , por que é que nem quando vc é dono de empresa. o que engorda a porcada é os olhos do.dono
+
+Natalya 🌺, [2026.12.08 21:21]
+Não
+
+Andrea Bispo, [2026.12.08 21:21]
+Não!
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/8dded5f0f69e15b4b04f3d711ef194f24564083eba2ad1709b305a0b28135d6a.png)
+
+```text
+monteiro dos reis, [2026.12.08 21:21]
+não
+
+Maria, [2026.12.08 21:21]
+não
+
+Alessandro, [2026.12.08 21:21]
+não
+
+Claudilene, [2026.12.08 21:21]
+nao
+
+carla, [2026.12.08 21:21]
+Claro que não, necessita do nosso apoio
+
+Lucília, [2026.12.08 21:21]
+não
+
+Carlos, [2026.12.08 21:21]
+não
+
+YARA VARELA, [2026.12.08 21:21]
+não
+
+Papi, [2026.12.08 21:21]
+não
+
+Edgar Afonso, [2026.12.08 21:21]
+não
+
+Suely Domingues, [2026.12.08 21:21]
+Não porque se não tem conhecimento não tem como.
+
+Ana María, [2026.12.08 21:21]
+Não
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/9a58cf2f3d37f56ba5fa9efa6ab71d72814039eac1f80a4bb4b5123b215bd4d6.png)
+
+```text
+Vale, [2026.12.08 21:21]
+dúvido
+
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+
+luana, [2026.12.08 21:21]
+não vai
+
+monteiro dos reis, [2026.12.08 21:21]
+não
+
+Maria, [2026.12.08 21:21]
+não
+
+Alessandro, [2026.12.08 21:21]
+não
+
+Claudilene, [2026.12.08 21:21]
+nao
+
+carla, [2026.12.08 21:21]
+Claro que não, necessita do nosso apoio
+
+Lucília, [2026.12.08 21:21]
+não
+
+Carlos, [2026.12.08 21:21]
+não
+
+YARA VARELA, [2026.12.08 21:21]
+não
+
+Papi, [2026.12.08 21:21]
+não
+```
+
