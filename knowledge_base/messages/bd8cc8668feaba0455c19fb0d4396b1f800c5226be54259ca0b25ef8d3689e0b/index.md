@@ -1770,3 +1770,118 @@ juvina, [2026.12.08 21:44]
 Obrigada pela reunião
 ```
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/33a2ed78e40edb2304ef7a6be4f24db802044b39b92bd21f473db3af0b36009a.png)
+
+```text
+serrano, [2026.12.08 21:42]
+Obrigada theodoro
+
+Dangelo, [2026.12.08 21:42]
+Parabéns Amigo 👏🏻👏🏻👏🏻👏🏻👏🏻🚀🚀🚀🚀
+
+catia, [2026.12.08 21:42]
+obrigado Theodore
+
+Alessandro, [2026.12.08 21:42]
+Obrigado mas não fui a tempo
+
+oliveira, [2026.12.08 21:43]
+0.63
+
+iara isidro, [2026.12.08 21:43]
+obrigado
+
+Guilherme silva, [2026.12.08 21:43]
+Boa noite
+
+Fernanda, [2026.12.08 21:43]
+tristeza toda tempo na reunião  esgota cedo
+
+Amaral, [2026.12.08 21:43]
+Obrigado por me enriquecer mas ao nível de conhecimento sobre o TIMI
+
+Amaral, [2026.12.08 21:44]
+foi a minha segunda reunião
+
+Cunha, [2026.12.08 21:44]
+Boa noite Theodore, Depois do evento da TIMI na praia da Rocha, já não fui a tempo. desculpe
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/a1cc33dcd3e22aa9495611d6489ad5dd18136bd03e44fd9fed2c5f77e4dff99f.png)
+
+```text
+santiago Lourenço, [2026.12.08 21:42]
+Obrigada Senhor Therodore pela reunião e pelos codigos. 🙏🏼
+
+Nezinho_fonseca, [2026.12.08 21:42]
+Obrigado Theodore pela reunião boa noite
+
+Gênero da Cruz, [2026.12.08 21:42]
+esgotado
+
+Claudilene, [2026.12.08 21:42]
+Obrigado pela reunião desta noite
+
+Cláudia, [2026.12.08 21:42]
+Eu tb cheguei atrasada Theodoro!
+
+Duarte, [2026.12.08 21:42]
+esgotado :(
+
+serrano, [2026.12.08 21:42]
+Obrigada theodoro
+
+Dangelo, [2026.12.08 21:42]
+Parabéns Amigo 👏🏻👏🏻👏🏻👏🏻👏🏻🚀🚀🚀🚀
+
+catia, [2026.12.08 21:42]
+obrigado Theodore
+
+Alessandro, [2026.12.08 21:42]
+Obrigado mas não fui a tempo
+
+oliveira, [2026.12.08 21:43]
+0.63
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/cc1e412bc36a640c5e04c49f1a4178cb80e495f2e3936b69f967c5e695fa710c.png)
+
+```text
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+
+Priscila, [2026.12.08 21:42]
+👏🏽👏🏽👏🏽👏🏽
+
+cala gamito, [2026.12.08 21:42]
+Obrigada  theodore
+
+santiago Lourenço, [2026.12.08 21:42]
+Obrigada Senhor Therodore pela reunião e pelos codigos. 🙏🏼
+
+Nezinho_fonseca, [2026.12.08 21:42]
+Obrigado Theodore pela reunião boa noite
+
+Gênero da Cruz, [2026.12.08 21:42]
+esgotado
+
+Claudilene, [2026.12.08 21:42]
+Obrigado pela reunião desta noite
+
+Cláudia, [2026.12.08 21:42]
+Eu tb cheguei atrasada Theodoro!
+
+Duarte, [2026.12.08 21:42]
+esgotado :(
+```
+
