@@ -11,7 +11,7 @@
     "complete": false,
     "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 167,
+    "continuity_confirmed_pairs": 170,
     "native_dates": [
       "2026-12-08",
       "2026-12-09"
@@ -1059,6 +1059,24 @@
       "file": "blocks/354bd3561d38ef36729705204d28347bee092939a4f1fcab0d0bcc6c16e92bc8.json",
       "raw_sha256": "11fc3e71bcb6f78543138b63c2e3f45e6729f3ff3c789f99a5a1f4f492aa4aa9",
       "frame_hash": "3cf8714f3ea84ece9f44e1f85e49e533d2c758ae5724c8a9845e3b3fe0b70f30"
+    },
+    {
+      "block_id": "81bc1f1a9c007b06499c3797b796446aaf15e64a8b94e9246d1cc7d47c36bea7",
+      "file": "blocks/81bc1f1a9c007b06499c3797b796446aaf15e64a8b94e9246d1cc7d47c36bea7.json",
+      "raw_sha256": "72b1fbd6274389579b35ec1269beace4b8f8f23d6358c72478048070b3c6f082",
+      "frame_hash": "b3efefe3269709a2a870213c9b0592b549786c987d7b0a78898b98cfe563ae89"
+    },
+    {
+      "block_id": "c9d7c76d52d8f4426ec9537c508c1641bc76001b74bf592e04da1e3f0e8992d3",
+      "file": "blocks/c9d7c76d52d8f4426ec9537c508c1641bc76001b74bf592e04da1e3f0e8992d3.json",
+      "raw_sha256": "7573e23852d0be877c8f5eda6457162e7b221f7d321005aab98fcfcfaa11403d",
+      "frame_hash": "b74856edab2eda89f7c3b6d91ff1a38c794214fe5f76b24f130f2066ef0fb11a"
+    },
+    {
+      "block_id": "4b9993f667556b2d8daf2c52f3c73f3e31f25a1f1a501b0d78b36fcffde8f637",
+      "file": "blocks/4b9993f667556b2d8daf2c52f3c73f3e31f25a1f1a501b0d78b36fcffde8f637.json",
+      "raw_sha256": "fd9c140d4815a8d8a6932f2ecda55b80d3de39b8a2ac57ae8d6100429d69646b",
+      "frame_hash": "f010d126b2a274663ce974a59ffd71d663af10f73b15f2a93af673ce7ed842a9"
     }
   ],
   "images": [
@@ -1926,6 +1944,21 @@
       "frame_hash": "3cf8714f3ea84ece9f44e1f85e49e533d2c758ae5724c8a9845e3b3fe0b70f30",
       "original_sha256": "b7e6431221cdd8d1e86e4aca63dcd3fd13b3055721248d1574171567e6ab929c",
       "image": "knowledge_base/assets/originals/b7e6431221cdd8d1e86e4aca63dcd3fd13b3055721248d1574171567e6ab929c.png"
+    },
+    {
+      "frame_hash": "b3efefe3269709a2a870213c9b0592b549786c987d7b0a78898b98cfe563ae89",
+      "original_sha256": "ce1b1b34f942702083f66e3d6001bc77ebd5afa1a9f16b8298f06ccce8f5ed95",
+      "image": "knowledge_base/assets/originals/ce1b1b34f942702083f66e3d6001bc77ebd5afa1a9f16b8298f06ccce8f5ed95.png"
+    },
+    {
+      "frame_hash": "b74856edab2eda89f7c3b6d91ff1a38c794214fe5f76b24f130f2066ef0fb11a",
+      "original_sha256": "5ad7747a95e8d3cc2b59d9d104b0c3fdca7385e035a7905c674bd0eca6014ae5",
+      "image": "knowledge_base/assets/originals/5ad7747a95e8d3cc2b59d9d104b0c3fdca7385e035a7905c674bd0eca6014ae5.png"
+    },
+    {
+      "frame_hash": "f010d126b2a274663ce974a59ffd71d663af10f73b15f2a93af673ce7ed842a9",
+      "original_sha256": "533baa852604fc6a2c1de0956f0512997aa894719eb430e85bf5fc97d110c8c8",
+      "image": "knowledge_base/assets/originals/533baa852604fc6a2c1de0956f0512997aa894719eb430e85bf5fc97d110c8c8.png"
     }
   ],
   "missing_native_frames": [],
@@ -1938,7 +1971,8 @@
     "5aa99cbfbc1c76a15193cad23a9cda75976c856316a1b82666fe98b77c058688",
     "5bb29fc75c347da0103c1b25c55f3af20c6dcbd8c916de0f5bdaf190dcd86bfc",
     "c3d1aebc28e97854923a005a0083aab3b9646824c834b23208175095d95298e3",
-    "d238c3ffed4d3a7a95fb4c6525f89639981ea03016ac156c4cf9b1b43737efe1"
+    "d238c3ffed4d3a7a95fb4c6525f89639981ea03016ac156c4cf9b1b43737efe1",
+    "f010d126b2a274663ce974a59ffd71d663af10f73b15f2a93af673ce7ed842a9"
   ],
   "copy_confirmations": [],
   "native_errors": [
@@ -2008,6 +2042,14 @@
     },
     {
       "frame_hash": "5bb29fc75c347da0103c1b25c55f3af20c6dcbd8c916de0f5bdaf190dcd86bfc",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 125,
+      "copied_headers": 12,
+      "acquisition_continued": true
+    },
+    {
+      "frame_hash": "f010d126b2a274663ce974a59ffd71d663af10f73b15f2a93af673ce7ed842a9",
       "error_type": "NativeCopyGap",
       "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
       "selected_messages": 125,
