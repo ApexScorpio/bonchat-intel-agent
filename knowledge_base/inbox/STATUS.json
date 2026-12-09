@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:15:00.240235",
+  "at": "2026-12-09T23:18:50.946068",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -118,7 +118,13 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "b7561e0bfe9eb3e4c84ecf5a858b107ed5ab7873d90afb19e644cbb03ebc9c11",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     }
   },
   "complete": false,
@@ -564,6 +570,12 @@
       "channel": "TIMI-68",
       "frames": 136,
       "captured_at": "2026-12-09T19:16:41.369388"
+    },
+    {
+      "scan_key": "b7561e0bfe9eb3e4c84ecf5a858b107ed5ab7873d90afb19e644cbb03ebc9c11",
+      "channel": "TIMI--NO.08",
+      "frames": 1,
+      "captured_at": "2026-12-09T23:18:22.404281"
     }
   ],
   "latest_native_commit": "b27770520cb88b24315747b76868063c3ac8030c"
