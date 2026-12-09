@@ -4769,3 +4769,135 @@ nuñez, [2026.12.08 13:12]
 ok
 ```
 
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/1e94273296428bb721873ecc02e5cfb664fc6c85325546e232d4aa18d77cf9b1.png)
+
+```text
+TIMI, [2026.12.08 13:12]
+[ Foto ]
+
+TIMI, [2026.12.08 13:12]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/3820c1936ab15f8157e5a2a7d569bc6bcdd815f71549ba5eacb4f0997daf7ee4.png)
+
+```text
+TIMI, [2026.12.08 13:12]
+[ Foto ]
+
+TIMI, [2026.12.08 13:12]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/a07f497e267e971f60008b406e431337f4552f34372c4ed8e9f54e84e3174e71.png)
+
+```text
+TIMI, [2026.12.08 13:11]
+Região: Portimão — Rui
+
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.08 13:11]
+Esperamos que todos os parceiros guardem os endereços acima. Se quiserem ajudar os vossos amigos, podem levá-los ao Centro de Experiência para procurar a ajuda deles. Podem obter os contactos detalhados dos responsáveis dos Centros de Experiência junto do vosso gestor.
+
+TIMI, [2026.12.08 13:12]
+[ Foto ]
+
+TIMI, [2026.12.08 13:12]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/8a600d063d19c64f20b92593cfe025498f25b089dacec4c19c3d6c779535c059.png)
+
+```text
+TIMI, [2026.12.08 13:11]
+Região: Portimão — Rui
+
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.08 13:11]
+Esperamos que todos os parceiros guardem os endereços acima. Se quiserem ajudar os vossos amigos, podem levá-los ao Centro de Experiência para procurar a ajuda deles. Podem obter os contactos detalhados dos responsáveis dos Centros de Experiência junto do vosso gestor.
+
+TIMI, [2026.12.08 13:12]
+[ Foto ]
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/e007838d84550fb5790ed09cd96aa0e36667610a970577fa53585764e04fc81f.png)
+
+```text
+TIMI, [2026.12.08 13:10]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+TIMI, [2026.12.08 13:11]
+Região: Portimão — Rui
+
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.08 13:11]
+Esperamos que todos os parceiros guardem os endereços acima. Se quiserem ajudar os vossos amigos, podem levá-los ao Centro de Experiência para procurar a ajuda deles. Podem obter os contactos detalhados dos responsáveis dos Centros de Experiência junto do vosso gestor.
+
+TIMI, [2026.12.08 13:12]
+[ Foto ]
+```
+
