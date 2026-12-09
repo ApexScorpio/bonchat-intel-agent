@@ -2078,3 +2078,72 @@ Jackson, [2026.12.07 22:09]
 [ Foto ]
 ```
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/c940b55d0064a5b14ee123736763f8a7aa636e8fddb67d7d202fe23e6715cd3f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 2 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Jackson, [2026.12.07 22:09]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/78a693e7a1e5cb878439c50413e88ceb152acd3bc26a915034018abf07ec8352.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 2 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Jackson, [2026.12.07 22:09]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/f23acb38bd0ee2db7d51a8c64617dcacc748f29d2c0e594720d9ae1a5eb6c14f.png)
+
+```text
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+
+Susanna, [2026.12.07 21:45]
+Voltei a ajudar o meu amigo a comprar o pacote de boas-vindas.
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 2 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/d7ae9b7969d899ea4e8f20e56da931a9122de7060c86b2766c2ec44d047c43fd.png)
+
+```text
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+
+Susanna, [2026.12.07 21:45]
+Voltei a ajudar o meu amigo a comprar o pacote de boas-vindas.
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+```
+
