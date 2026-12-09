@@ -2856,3 +2856,99 @@ Santiago, [2026.12.06 21:02]
 Ou será que é necessário um anfitrião para vos ajudar. Vamos colocar os assistentes de grupos para puxar assuntos e dúvidas.
 ```
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/b801fe4bcbf20bf828d014629db291c8b5c5435a22e77523a0a9631e4326778a.png)
+
+```text
+Fernando, [2026.12.06 21:01]
+Boa semana para todos.
+
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+
+Neuza Alexandra, [2026.12.06 21:01]
+ok
+
+Gustavo, [2026.12.06 21:01]
+Boa noite boa semana para todos
+
+Preciosa Correia, [2026.12.06 21:01]
+muto obrigada pela reunião , vem esclarecedora e incentivante
+
+luff, [2026.12.06 21:01]
+boa noite
+
+Theodore, [2026.12.06 21:01]
+E há mais uma coisa: amanhã é o último dia do MALL. Precisam de ver uns com os outros quem ainda não comprou o pacote de boas-vindas para novos membros e ajudarem-se mutuamente a comprar um.
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/e829a06ddad1cc11eb2c369f58e96aa7d5507bade7f9ce4042658df27297d52c.png)
+
+```text
+Elis, [2026.12.06 21:00]
+😘
+
+Sirlei Aparecida Silva, [2026.12.06 21:01]
+😊
+
+Nataliya Voroshylova, [2026.12.06 21:01]
+Ótimo reunião
+
+Svetlana Percic, [2026.12.06 21:01]
+👏👏👏
+
+Fernando, [2026.12.06 21:01]
+Boa semana para todos.
+
+Rhayssa, [2026.12.06 21:01]
+Se precisares de ajuda posso ajudar, sem problemas
+
+Neuza Alexandra, [2026.12.06 21:01]
+🥰🥰🥰
+
+Santiago, [2026.12.06 21:01]
+Mas não vejo isso no dia a dia dos grupos. Participem.
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/e6a1dee3fd70afbcbbb10ad05826c39e1d8989073ff23069800664ddbae5ac9a.png)
+
+```text
+Theodore, [2026.12.06 21:00]
+Anima um pouco o ambiente.❤️
+
+Rick, [2026.12.06 21:00]
+obrigado pela reunião
+
+RBP, [2026.12.06 21:00]
+Theodore sempre TOP
+
+Seyar, [2026.12.06 21:00]
+Obrigado
+
+Muller, [2026.12.06 21:00]
+Eu só tenho a agradecer e a dizer bem
+
+Elis, [2026.12.06 21:00]
+😘
+
+Sirlei Aparecida Silva, [2026.12.06 21:01]
+😊
+
+Nataliya Voroshylova, [2026.12.06 21:01]
+Ótimo reunião
+
+Svetlana Percic, [2026.12.06 21:01]
+👏👏👏
+```
+
