@@ -22,3 +22,157 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a s
 Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/ffcd70abfe434f50ad511442f23f6b54eda8cbb287b42fb011158c762a7d5ac8.png)
+
+```text
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/5a965037ce4327b98243b5d79d97c2acb3ca3a6fedc43bd76ab83fcf0bdcf5c2.png)
+
+```text
+Ludovino, [2026.12.09 15:05]
+Olá a todos, eu sou o Ludovino
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Marreiro a ser promovido a Elite S! 
+
+💰Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao Gestor Theodore e aos parceiros da equipa pelo apoio! 
+Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/445398fc722d7ef5b2f9a6dc7c2af58b427f7457c6fcf592edfa72b1101c6c00.png)
+
+```text
+Theodore, [2026.12.09 15:00]
+Boa tarde a todos. Ontem o desempenho de todas as equipas foi muito bom; hoje é preciso fazer um bom trabalho na formação dos novos membros.
+
+Ludovino, [2026.12.09 15:05]
+Olá a todos, eu sou o Ludovino
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Marreiro a ser promovido a Elite S! 
+
+💰Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao Gestor Theodore e aos parceiros da equipa pelo apoio! 
+Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/e012c032f38039638da712ee951bd41613e026f2c7a2ac4172625433ef31ffa9.png)
+
+```text
+Daisy, [2026.12.09 14:44]
+Parabéns Rayssa 💪🏼💪🏼
+
+Rhayssa, [2026.12.09 14:54]
+Vamos a isso
+
+Beatriz, [2026.12.09 14:57]
+Muito bom
+
+Theodore, [2026.12.09 15:00]
+Boa tarde a todos. Ontem o desempenho de todas as equipas foi muito bom; hoje é preciso fazer um bom trabalho na formação dos novos membros.
+
+Ludovino, [2026.12.09 15:05]
+Olá a todos, eu sou o Ludovino
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Marreiro a ser promovido a Elite S! 
+
+💰Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao Gestor Theodore e aos parceiros da equipa pelo apoio! 
+Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/f55ec973c4ca1dfcbfe717b6cda84d275f743a611b22cab848014ff1bc68305d.png)
+
+```text
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Daisy, [2026.12.09 14:44]
+Boa tarde
+
+Daisy, [2026.12.09 14:44]
+Parabéns Rayssa 💪🏼💪🏼
+
+Rhayssa, [2026.12.09 14:54]
+Vamos a isso
+
+Beatriz, [2026.12.09 14:57]
+Muito bom
+
+Theodore, [2026.12.09 15:00]
+Boa tarde a todos. Ontem o desempenho de todas as equipas foi muito bom; hoje é preciso fazer um bom trabalho na formação dos novos membros.
+
+Ludovino, [2026.12.09 15:05]
+Olá a todos, eu sou o Ludovino
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Marreiro a ser promovido a Elite S! 
+
+💰Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao Gestor Theodore e aos parceiros da equipa pelo apoio! 
+Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/c1721c2e5584e1483706c4b99a9e18fed1bead5a4017407d476b75398eb1457e.png)
+
+```text
+Gustavo, [2026.12.09 13:50]
+[ Foto ]
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Daisy, [2026.12.09 14:44]
+Boa tarde
+
+Daisy, [2026.12.09 14:44]
+Parabéns Rayssa 💪🏼💪🏼
+```
+
