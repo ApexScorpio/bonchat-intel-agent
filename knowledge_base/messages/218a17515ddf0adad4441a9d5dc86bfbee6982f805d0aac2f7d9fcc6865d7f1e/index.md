@@ -6722,3 +6722,81 @@ Pedro Costa, [2026.12.07 20:09]
 [ Foto ]
 ```
 
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/b7d19c632ce92da0e021c3bd4dd77ac97334434e58a85c6f381ca97900b72446.png)
+
+```text
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/affab02cb13ca57780d8f5f8be0495761963595cdd8198c335b334e219878572.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/7e43e1cce65270cbda6168b096fea85ab2ad19075324dbd28a4efb023a999e62.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/8856468cb4d4082750574ca6104279a8eee9dbc58841ac18b6a1dea1f6078f4f.png)
+
+```text
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+```
+

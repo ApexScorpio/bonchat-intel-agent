@@ -1,0 +1,48 @@
+{
+  "raw_text": "Neves, [2026.12.07 20:07]\r\n[ Foto ]\r\n\r\nZenilda, [2026.12.07 20:08]\r\noa noite\r\n\r\ndebora almada, [2026.12.07 20:08]\r\n[ Foto ]\r\n\r\nPedro Costa, [2026.12.07 20:09]\r\n[ Foto ]",
+  "raw_sha256": "8ebc88485066383ed264758858c0c68fc8586ab1593408f94ed999ffff10bc92",
+  "native_headers": [
+    {
+      "author": "Neves",
+      "date": "2026-12-07",
+      "time": "20:07",
+      "offset": 0
+    },
+    {
+      "author": "Zenilda",
+      "date": "2026-12-07",
+      "time": "20:08",
+      "offset": 39
+    },
+    {
+      "author": "debora almada",
+      "date": "2026-12-07",
+      "time": "20:08",
+      "offset": 80
+    },
+    {
+      "author": "Pedro Costa",
+      "date": "2026-12-07",
+      "time": "20:09",
+      "offset": 127
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    581,
+    110
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-09T14:39:54.355784",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 15.505027300096117,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "218a17515ddf0adad4441a9d5dc86bfbee6982f805d0aac2f7d9fcc6865d7f1e",
+  "frame_hash": "4499a2fccfdc1b3aa976626e5f13f04892fdcb44d44030c71298937f20398105",
+  "block_id": "dc751be3cd6274a2d65cf62f52a608fb7c11e534391a98edc396685d43f72921",
+  "original_sha256": "b7d19c632ce92da0e021c3bd4dd77ac97334434e58a85c6f381ca97900b72446",
+  "context_image": "knowledge_base/assets/originals/b7d19c632ce92da0e021c3bd4dd77ac97334434e58a85c6f381ca97900b72446.png",
+  "context_image_kind": "conversation_screenshot"
+}
