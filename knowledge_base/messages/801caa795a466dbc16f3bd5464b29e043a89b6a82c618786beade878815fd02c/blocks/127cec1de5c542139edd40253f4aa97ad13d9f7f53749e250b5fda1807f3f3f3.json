@@ -1,0 +1,48 @@
+{
+  "raw_text": "carla, [2026.12.08 21:35]\r\n[ Vídeo ]\r\n\r\nVanessa Cardoso, [2026.12.08 21:35]\r\nestou na serra da estrela\r\n\r\nTheodore, [2026.12.08 21:35]\r\n[ Foto ]\r\n\r\nRamos, [2026.12.08 21:35]\r\nsim",
+  "raw_sha256": "e0f5be9c324a07087e901265e4c7323d42d07f21e6891cac761ada74aaf7e45e",
+  "native_headers": [
+    {
+      "author": "carla",
+      "date": "2026-12-08",
+      "time": "21:35",
+      "offset": 0
+    },
+    {
+      "author": "Vanessa Cardoso",
+      "date": "2026-12-08",
+      "time": "21:35",
+      "offset": 40
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-08",
+      "time": "21:35",
+      "offset": 106
+    },
+    {
+      "author": "Ramos",
+      "date": "2026-12-08",
+      "time": "21:35",
+      "offset": 148
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    544,
+    246
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T04:03:45.604564",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.2001329000340775,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c",
+  "frame_hash": "5a6416bb4d0443046ab8773f9db7dcb5fd9e18b7592e3ce5fed906c013b731f5",
+  "block_id": "127cec1de5c542139edd40253f4aa97ad13d9f7f53749e250b5fda1807f3f3f3",
+  "original_sha256": "6f1a07d10377e6ca17cc8b1596a1ac95ab2ece0d9b8b674054830a58447d9ee9",
+  "context_image": "knowledge_base/assets/originals/6f1a07d10377e6ca17cc8b1596a1ac95ab2ece0d9b8b674054830a58447d9ee9.png",
+  "context_image_kind": "conversation_screenshot"
+}
