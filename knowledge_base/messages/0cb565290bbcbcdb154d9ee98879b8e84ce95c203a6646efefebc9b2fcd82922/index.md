@@ -904,3 +904,111 @@ Já recebi (300) USDT do prémio do plano de crescimento de Elite.
 Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/7c37245314d5e932948bc6d65161142edfe843b4d2d033f99531e5130a8879b8.png)
+
+```text
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+
+Santiago, [2026.12.09 00:21]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/86dc426ac89126d5ee35d761977592c0f74310d5c88858c60602c08db3288d9e.png)
+
+```text
+Esteves, [2026.12.08 22:27]
+parabéns a todos que conseguiram alcançar os objetivos
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/e679d73b8968dca323191ffb356ae5890c5e5d0a1abb59efa5238d19d8a73cbb.png)
+
+```text
+Silvia Marjineanu, [2026.12.08 21:47]
+ok
+
+Esteves, [2026.12.08 22:27]
+eu também recrutei 2 membros e passei a agente nv2
+
+Esteves, [2026.12.08 22:27]
+parabéns a todos que conseguiram alcançar os objetivos
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/efa0ae1127a7d84eb1af4a4f568a80d3af0031cac2d7bb9c705819771b5b399f.png)
+
+```text
+Antonio Luis, [2026.12.08 21:43]
+Ola todos , hoje recrutei com sucesso o 3 membro e fui promovido a agente Júnior . Já recebi 607 usdt do plano de crescimento  de agente Júnior,esta recompensa deriva  do recrutamento e da promoção, de agente Júnior. Agradeço ao meu convidaste e ao gestor theodore , por vamos em frente e força parceiros com Fe a gente chega lá  abraço.
+
+Andrei Marjineanu, [2026.12.08 21:45]
+ok
+
+Silvia Marjineanu, [2026.12.08 21:47]
+ok
+
+Esteves, [2026.12.08 22:27]
+eu também recrutei 2 membros e passei a agente nv2
+
+Esteves, [2026.12.08 22:27]
+parabéns a todos que conseguiram alcançar os objetivos
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/e138847f67c63b334b1035b0cac9e0ca69263744278231d10f0a3a71e76e5c84.png)
+
+```text
+Bruno, [2026.12.08 21:43]
+[ Foto ]
+
+Antonio Luis, [2026.12.08 21:43]
+Ola todos , hoje recrutei com sucesso o 3 membro e fui promovido a agente Júnior . Já recebi 607 usdt do plano de crescimento  de agente Júnior,esta recompensa deriva  do recrutamento e da promoção, de agente Júnior. Agradeço ao meu convidaste e ao gestor theodore , por vamos em frente e força parceiros com Fe a gente chega lá  abraço.
+
+Andrei Marjineanu, [2026.12.08 21:45]
+ok
+
+Silvia Marjineanu, [2026.12.08 21:47]
+ok
+
+Esteves, [2026.12.08 22:27]
+eu também recrutei 2 membros e passei a agente nv2
+
+Esteves, [2026.12.08 22:27]
+parabéns a todos que conseguiram alcançar os objetivos
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+```
+
