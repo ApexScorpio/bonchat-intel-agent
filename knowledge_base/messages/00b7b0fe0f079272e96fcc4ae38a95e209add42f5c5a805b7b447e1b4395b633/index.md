@@ -4539,3 +4539,117 @@ Andrezza Hastenreiter, [2026.12.07 21:13]
 [ Foto ]
 ```
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/b9ec5286fa40e184ad1a28b300e19f857578331fec74cdd5aa7e46b7275f0255.png)
+
+```text
+Pedro, [2026.12.07 21:12]
+[ Foto ]
+
+Andrezza Hastenreiter, [2026.12.07 21:12]
+@Gia consegui, muito, muito obrigado mesmo
+
+Andrezza Hastenreiter, [2026.12.07 21:12]
+[ Foto ]
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/e49a1e0df55f7e6548e8c62e35e72b47022136c8edb885c428da4a48e489d62b.png)
+
+```text
+Pedro, [2026.12.07 21:12]
+[ Foto ]
+
+Andrezza Hastenreiter, [2026.12.07 21:12]
+@Gia consegui, muito, muito obrigado mesmo
+
+Andrezza Hastenreiter, [2026.12.07 21:12]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/34ce48baeb53a010475e820455ffcd59e15a72e6fd20b9a001cac23f1994bd39.png)
+
+```text
+idelma, [2026.12.07 21:11]
+ola a todos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:12]
+sim, eu tenho Millie, você  Alice. mas qualquer uma ajuda!
+
+Pedro, [2026.12.07 21:12]
+[ Foto ]
+
+Andrezza Hastenreiter, [2026.12.07 21:12]
+@Gia consegui, muito, muito obrigado mesmo
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/5279867f351960c4a87e6c6aaf889e6768047e13254da8092b1b22633d3144da.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.07 21:10]
+obrigada
+
+Andrezza Hastenreiter, [2026.12.07 21:10]
+Quem é Millie, deve ser a Alice, por eu ser de outro Gestor
+
+idelma, [2026.12.07 21:11]
+ola a todos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:12]
+sim, eu tenho Millie, você  Alice. mas qualquer uma ajuda!
+
+Pedro, [2026.12.07 21:12]
+[ Foto ]
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/00b55e16d41dec160e4214932f6e5a769f90a150e39d9da772d35070d8bb2db8.png)
+
+```text
+Tkapa, [2026.12.07 21:07]
+[ Foto ]
+
+Andrezza Hastenreiter, [2026.12.07 21:10]
+obrigada
+
+Andrezza Hastenreiter, [2026.12.07 21:10]
+Quem é Millie, deve ser a Alice, por eu ser de outro Gestor
+
+idelma, [2026.12.07 21:11]
+ola a todos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:12]
+sim, eu tenho Millie, você  Alice. mas qualquer uma ajuda!
+
+Pedro, [2026.12.07 21:12]
+[ Foto ]
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/ee445b580e40bf1f6a3f9c289c65616097ddb2818f1860f3bf53d4bb9548bf12.png)
+
+```text
+Tkapa, [2026.12.07 21:07]
+[ Foto ]
+
+Andrezza Hastenreiter, [2026.12.07 21:10]
+obrigada
+
+Andrezza Hastenreiter, [2026.12.07 21:10]
+Quem é Millie, deve ser a Alice, por eu ser de outro Gestor
+
+idelma, [2026.12.07 21:11]
+ola a todos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:12]
+sim, eu tenho Millie, você  Alice. mas qualquer uma ajuda!
+```
+
