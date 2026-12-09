@@ -389,3 +389,126 @@ isaias, [2026.12.09 11:44]
 [ Foto ]
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/5ca066dd829fdc9444f0c797568dc5950efc8b8940804945f6860def3593d0b2.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/4f511749772987f915f3dc8657d82c7f2f6de400f98f42908af4b1cf97ad1872.png)
+
+```text
+Svitlana, [2026.12.09 11:16]
+Bom dia
+
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/81082cfef4897002aef73be418c574103ae587e30502fdea8763ad6b5802a1c9.png)
+
+```text
+Inês Duarte, [2026.12.09 11:14]
+Bom dia
+
+Seyar, [2026.12.09 11:14]
+Bom dia
+
+CordeiroElizeu, [2026.12.09 11:14]
+Bom dia a Todos
+
+Svitlana, [2026.12.09 11:16]
+Bom dia
+
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/7686a0a23b5230cbb9f35f79f292f621cd8b7931edc84456cbac697f68fcc725.png)
+
+```text
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+
+Lilia, [2026.12.09 11:06]
+Bom dia
+
+Sónia Santos, [2026.12.09 11:12]
+bom dia a todos
+
+Inês Duarte, [2026.12.09 11:14]
+Bom dia
+
+Seyar, [2026.12.09 11:14]
+Bom dia
+
+CordeiroElizeu, [2026.12.09 11:14]
+Bom dia a Todos
+
+Svitlana, [2026.12.09 11:16]
+Bom dia
+
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/e9739499de89d9bebec21fa28717b42813a9d278471460086d638f163f0abc70.png)
+
+```text
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+
+Lilia, [2026.12.09 11:06]
+Bom dia
+
+Sónia Santos, [2026.12.09 11:12]
+bom dia a todos
+
+Inês Duarte, [2026.12.09 11:14]
+Bom dia
+
+Seyar, [2026.12.09 11:14]
+Bom dia
+
+CordeiroElizeu, [2026.12.09 11:14]
+Bom dia a Todos
+
+Svitlana, [2026.12.09 11:16]
+Bom dia
+```
+
