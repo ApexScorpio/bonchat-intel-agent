@@ -7259,3 +7259,123 @@ debora almada, [2026.12.07 20:08]
 [ Foto ]
 ```
 
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/3b1e83c47e4bb8eb5c32b7cefac2c4c30bffe6aca77532ea66849a8b01dd5f52.png)
+
+```text
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/d4ada382e0fe137c60e03fd2d96c4e412f8c6ee99555245109ee208174b22834.png)
+
+```text
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/a904664ffefcff7533582cc0ea83ba9202b11773e1eb3c5d9316c295b8d62d01.png)
+
+```text
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/8eaaedb175228866861a5e2719269d85ab53d2025cc96148ba98ad3e4cf1f09b.png)
+
+```text
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+
+Gonçalo, [2026.12.07 20:04]
+boa noite
+
+A.moreno, [2026.12.07 20:04]
+Olá camaradas
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/15d099a8ee19db044a41dabe47f9da0262948829eac72104d719257a95db7db4.png)
+
+```text
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+
+Pedro Costa, [2026.12.07 20:03]
+equipa James Vick...
+```
+
