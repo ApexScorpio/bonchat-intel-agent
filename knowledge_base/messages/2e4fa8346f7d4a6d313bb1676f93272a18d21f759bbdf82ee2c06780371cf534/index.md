@@ -9429,3 +9429,142 @@ JE Castanheira, [2026.12.06 12:53]
 [ Foto ]
 ```
 
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/c85b2c578fbaf4e021e6635f7d8d7f7ae9411490996f27c445a72646f36fe0e2.png)
+
+```text
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+Nataliya Voroshylova, [2026.12.06 12:13]
+Concordo
+
+Nataliya Voroshylova, [2026.12.06 12:14]
+Bom dia
+E boa fim de semana 
+Vamos trabalhar juntos
+
+JE Castanheira, [2026.12.06 12:53]
+[ Foto ]
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/b2c51a8291b8a9fe263f215e21b3ef7c8d381d9e5c7c6d5540c8fdffaccc4050.png)
+
+```text
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+
+Albertino Costa, [2026.12.06 10:18]
+Bom dia agentes
+
+Nataliya Voroshylova, [2026.12.06 12:13]
+Concordo
+
+Nataliya Voroshylova, [2026.12.06 12:14]
+Bom dia
+E boa fim de semana 
+Vamos trabalhar juntos
+```
+
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/652a6d8e421db7db77241cbfa8f55206024d260ec1371b375c1c439bffd01058.png)
+
+```text
+D. Reis, [2026.12.05 23:25]
+Claro, vamos a isso
+
+Liliana, [2026.12.05 23:49]
+Eu não estive lá foram parceiras da minha equipa que estiveram.
+
+Ferr.:, [2026.12.06 00:01]
+Ok
+
+Theodore, [2026.12.06 00:15]
+Queridos parceiros agentes:
+
+Ao longo deste caminho, sei que cada um de vocês deu o seu melhor e também passou por dificuldades, momentos de dúvida e pressão. Mas sempre acreditei que cada esforço tem sentido e que cada tentativa merece respeito.
+
+Não neguem o vosso próprio empenho só porque, por enquanto, ainda não alcançaram os resultados desejados. O crescimento leva tempo, e o sucesso também se constrói passo a passo.
+
+Como membros da equipa, nunca estão sozinhos nesta luta. Desde que estejam dispostos a aprender e a agir com coragem, eu estarei disponível para dar o meu melhor apoio, acompanhando-vos a crescerem juntos.
+
+Espero que, um dia no futuro, quando olharem para trás e virem o hoje, consigam sentir orgulho na persistência que tiveram.
+
+Não precisamos de dar todos os passos depressa, mas desde que não desistamos, continuaremos sempre a avançar. Que haja confiança mútua e apoio entre nós, para nos tornarmos, juntos, numa versão melhor de nós mesmos!
+```
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/5b0f338369bd29206a8a09eaad591023c24dd4d577053aa8bb32130f998135e5.png)
+
+```text
+Rhayssa, [2026.12.05 22:53]
+[ Vídeo ]
+
+Theodore, [2026.12.05 22:55]
+[ Foto ]
+
+D. Reis, [2026.12.05 23:25]
+Claro, vamos a isso
+
+Liliana, [2026.12.05 23:49]
+Eu não estive lá foram parceiras da minha equipa que estiveram.
+
+Ferr.:, [2026.12.06 00:01]
+Ok
+```
+
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/1aad5b8dc4791e939ff612764aef47dc9870a42e30668ea4d751441b6b37b746.png)
+
+```text
+Carlos Brandão, [2026.12.05 22:11]
+👍
+
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+
+Lilia, [2026.12.05 22:46]
+Ok
+
+Rhayssa, [2026.12.05 22:53]
+[ Vídeo ]
+
+Theodore, [2026.12.05 22:55]
+[ Foto ]
+
+D. Reis, [2026.12.05 23:25]
+Claro, vamos a isso
+
+Liliana, [2026.12.05 23:49]
+Eu não estive lá foram parceiras da minha equipa que estiveram.
+```
+
