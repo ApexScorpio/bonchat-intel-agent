@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T06:19:09.823439",
+  "at": "2026-12-09T06:20:10.863946",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -117,8 +117,8 @@
       "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
-      "frames": 136,
-      "native_blocks": 136,
+      "frames": 140,
+      "native_blocks": 140,
       "native_error_count": 4,
       "native_text_complete": false
     },
@@ -532,9 +532,9 @@
     {
       "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
       "channel": "TIMI-68",
-      "frames": 136,
+      "frames": 140,
       "captured_at": "2026-12-09T05:48:22.784126"
     }
   ],
-  "latest_native_commit": "19c6063d20b4666406cdf1a3b460611af6be2aa9"
+  "latest_native_commit": "96f9f2cbc3d9d2b6fe140b11f90a71d6dc0d2c47"
 }

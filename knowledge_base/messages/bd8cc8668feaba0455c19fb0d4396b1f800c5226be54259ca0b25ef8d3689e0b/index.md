@@ -3565,3 +3565,87 @@ Theodore, [2026.12.08 21:35]
 [ Foto ]
 ```
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/47987fe5c26f262a6e039c98853ce4d5252262d692621373923b85425528787d.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Dulce, [2026.12.08 21:35]
+Sim
+
+carla, [2026.12.08 21:35]
+[ Vídeo ]
+
+Vanessa Cardoso, [2026.12.08 21:35]
+estou na serra da estrela
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/143e61bab884f74401bb2c15dc38aa1e9cd7598dcee8466b71abd5df5af1a6ab.png)
+
+```text
+Mendonca, [2026.12.08 21:35]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Dulce, [2026.12.08 21:35]
+Sim
+
+carla, [2026.12.08 21:35]
+[ Vídeo ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/1d63dab7f4f203839b233a9dc74a4ecdbf3354d19064ee6f424e849d4e8f8326.png)
+
+```text
+deise, [2026.12.08 21:35]
+Sim
+
+oliveira, [2026.12.08 21:35]
+não
+
+Mendonca, [2026.12.08 21:35]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Dulce, [2026.12.08 21:35]
+Sim
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/421213ef83f8640233fcb0b638e23fff47a4880869d8e48e3d45380dcfa804c1.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Daisy, [2026.12.08 21:35]
+Eu não sabia
+
+deise, [2026.12.08 21:35]
+Sim
+
+oliveira, [2026.12.08 21:35]
+não
+
+Mendonca, [2026.12.08 21:35]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
