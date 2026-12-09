@@ -2242,3 +2242,143 @@ ana martins, [2026.12.09 15:10]
 🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
 ```
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/1ba4f1defd58d67450a1e9687382ce56448ffb5b9929d0e0bcb04aa177d3f173.png)
+
+```text
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+
+Neves, [2026.12.09 15:09]
+Boa tarde 💪🏼
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/ed45bb91bdb682759d57fc960f150bc58e878184a01f52b56214b4a281d4fc24.png)
+
+```text
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+
+Neves, [2026.12.09 15:09]
+Boa tarde 💪🏼
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/ba350804c99ee6ee67c017a9c8f436484412cc62bfd1949f2f8bd0a39b490160.png)
+
+```text
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+
+Neves, [2026.12.09 15:09]
+Boa tarde 💪🏼
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/b5c3817d3fea69b65a9f3faba9347a56a2479b7f0ea8f1d939507b281196f578.png)
+
+```text
+Ludovino, [2026.12.09 15:06]
+Olá a todos, eu sou o Ludovino
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Marreiro a ser promovido a Elite S! 
+
+💰Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao Gestor Theodore e aos parceiros da equipa pelo apoio! 
+Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+
+Neves, [2026.12.09 15:09]
+Boa tarde 💪🏼
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/cf2fbe7f8daeeecc162fb7255f3abf00303f7a6b5c8f861b9071c3a84cce08ae.png)
+
+```text
+Brice Cunha, [2026.12.09 15:06]
+Olá a todos, eu sou Brice,
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 370 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 370 USDT!
+
+Agradeço ao meu convidante Albertino e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ludovino, [2026.12.09 15:06]
+Olá a todos, eu sou o Ludovino
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Marreiro a ser promovido a Elite S! 
+
+💰Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao Gestor Theodore e aos parceiros da equipa pelo apoio! 
+Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+```
+
