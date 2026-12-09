@@ -5736,3 +5736,66 @@ Ronaldo, [2026.12.07 20:19]
 [ Foto ]
 ```
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/e62eb85f54c7a1958b03dce99e52d595709b880ce8f0893f94c05cc307d2a24e.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/16c2c5f89c5a74e22dad8372891c308f79c12b3ac3d5fed0d54a7df1aaa3290c.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/9379c659b98437109bdd08c7de9136d6ca297d6161bcd83a01a308706c27badd.png)
+
+```text
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/09c8be68b528645ecfae35fa5871734a8226794911d3bf97f889a391c0ff55a4.png)
+
+```text
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
