@@ -2302,3 +2302,74 @@ TIMI Mall — Administrador, [2026.12.08 10:43]
 Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
 ```
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/6ffc33868168241b064188b8bfc05741df98b005b29a495f7f80e1df4d3956a0.png)
+
+```text
+Haian, [2026.12.08 10:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/4dde81c095ab75fc8547fcf9f2ae70f16708cf6ac5b2b0597682c2eeb0a97895.png)
+
+```text
+Haian, [2026.12.08 10:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/99aefc979a8c6f995c877ad873c17634af40cae3271a32cd83e772a5691ad04b.png)
+
+```text
+Haian, [2026.12.08 10:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/c398aadc6590d43a8d47e5832589c6461544bf2d2746adfa9b710bae3c9e2c64.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+
+Haian, [2026.12.08 10:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+```
+
