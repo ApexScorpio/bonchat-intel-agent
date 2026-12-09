@@ -5670,3 +5670,69 @@ Theodore, [2026.12.08 21:28]
 Todos devem lembrar-se: um verdadeiro líder de equipa competente não se mede pelo muito que faz sozinho, mas por quantas pessoas tão boas como tu é capaz de formar.
 ```
 
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/dc0910d3774390f3d870993e4d343d5d8d54c07c92b25afc8832d8aa8d2ec7b1.png)
+
+```text
+Theodore, [2026.12.08 21:25]
+Por exemplo, incentiva-o a organizar primeiro um jantar, a participar numa formação, a fazer uma partilha de experiência, ou a levar a família à loja de experiência para um test drive.
+
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+
+Theodore, [2026.12.08 21:27]
+Em terceiro lugar, transmite-lhe a tua experiência.
+
+Theodore, [2026.12.08 21:27]
+Quando ele desenvolver o seu primeiro membro, tens de o ajudar a repetir os mesmos passos: dar as boas-vindas ao novo membro, apresentar o processo, responder às perguntas e organizar a aprendizagem.
+
+Theodore, [2026.12.08 21:27]
+Assim, a equipa terá a oportunidade de crescer de uma pessoa para duas, três, e depois formar gradualmente uma equipa capaz de se entreajudar e aprender em conjunto.
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/0cd970e2392d037c149e62d185b92efdf5e508c123cce9ddcee6498924f0c215.png)
+
+```text
+Theodore, [2026.12.08 21:24]
+O teu objetivo não é fazer com que ele dependa de ti, mas sim que ele vá adquirindo aos poucos a capacidade de aprender e comunicar de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
+
+Theodore, [2026.12.08 21:25]
+Por exemplo, incentiva-o a organizar primeiro um jantar, a participar numa formação, a fazer uma partilha de experiência, ou a levar a família à loja de experiência para um test drive.
+
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/74b3e2f6bbdfd6eb62e04d12bd9c2b28109763cb98f56852b95b22eceec39a86.png)
+
+```text
+Theodore, [2026.12.08 21:23]
+Resumi três pequenos métodos; podem ver com atenção.
+
+Theodore, [2026.12.08 21:23]
+Primeiro, ajuda-o a crescer de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Não faças tudo por ele; em vez disso, ensina-o a conhecer a empresa, a apresentar os produtos e a responder às perguntas mais frequentes.
+
+Theodore, [2026.12.08 21:24]
+O teu objetivo não é fazer com que ele dependa de ti, mas sim que ele vá adquirindo aos poucos a capacidade de aprender e comunicar de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
+
+Theodore, [2026.12.08 21:25]
+Por exemplo, incentiva-o a organizar primeiro um jantar, a participar numa formação, a fazer uma partilha de experiência, ou a levar a família à loja de experiência para um test drive.
+
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+```
+
