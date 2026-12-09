@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T04:32:14.781475",
+  "at": "2026-12-09T04:33:11.315273",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -124,7 +124,8 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
     }
   },
   "complete": false,
