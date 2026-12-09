@@ -8415,3 +8415,108 @@ Merlo, [2026.12.06 20:02]
 Boa noite
 ```
 
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/ec4a8b0ef25727201978bf0a7a17fedb3664cd073a6b32083e603cda326dff7c.png)
+
+```text
+monteiro dos reis, [2026.12.06 20:01]
+boa noite
+
+Paulo, [2026.12.06 20:01]
+Olá
+
+Ana Silva, [2026.12.06 20:01]
+boa noite Theodore
+
+Mónica Pinheiro, [2026.12.06 20:01]
+ok Theodore
+
+Aliona, [2026.12.06 20:01]
+Estou presente
+
+Filipa pires, [2026.12.06 20:01]
+boa noite
+
+Nuno Rebelo, [2026.12.06 20:01]
+boa noite theodore
+
+Bruno, [2026.12.06 20:01]
+alo
+
+heliodoro, [2026.12.06 20:02]
+boa noite
+```
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/e15a1caf9f7e8f47ee1785c108081aecb21418b2bb3e2c434e5f35e1d9620d54.png)
+
+```text
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.06 20:01]
+boa noite Theodore
+
+Nezinho_fonseca, [2026.12.06 20:01]
+Boa noite
+
+Theodore, [2026.12.06 20:01]
+Há poucas pessoas na reunião. Dêem a todos três minutos para se telefonarem uns aos outros e avisarem.
+
+monteiro dos reis, [2026.12.06 20:01]
+boa noite
+
+Paulo, [2026.12.06 20:01]
+Olá
+
+Ana Silva, [2026.12.06 20:01]
+boa noite Theodore
+
+Mónica Pinheiro, [2026.12.06 20:01]
+ok Theodore
+```
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/7f917bdcdbdb1696540f2ae7493dc5896f10dd64608374eb7fbcb98575e26cdf.png)
+
+```text
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.06 20:01]
+boa noite Theodore
+
+Nezinho_fonseca, [2026.12.06 20:01]
+Boa noite
+
+Theodore, [2026.12.06 20:01]
+Há poucas pessoas na reunião. Dêem a todos três minutos para se telefonarem uns aos outros e avisarem.
+
+monteiro dos reis, [2026.12.06 20:01]
+boa noite
+
+Paulo, [2026.12.06 20:01]
+Olá
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/292ad7acb283ba765931f0d99777beca2c4bd8756a5c1dda068c1e6f49b46aca.png)
+
+```text
+Theodore, [2026.12.06 20:00]
+Caros agentes, boa noite a todos!
+
+Rui Santos, [2026.12.06 20:00]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.06 20:01]
+boa noite Theodore
+
+Nezinho_fonseca, [2026.12.06 20:01]
+Boa noite
+```
+
