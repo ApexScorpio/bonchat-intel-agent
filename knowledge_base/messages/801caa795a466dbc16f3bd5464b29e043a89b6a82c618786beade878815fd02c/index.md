@@ -1677,3 +1677,98 @@ Said Ali, [2026.12.08 21:45]
 [ Foto ]
 ```
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/ed97600c6f0642ca2328f5b04f7d44308b6559233500c1361c00cdad3a9225ce.png)
+
+```text
+Morais.H, [2026.12.08 21:45]
+[ Foto ]
+
+Sandra sousa, [2026.12.08 21:45]
+boa noite a todos
+
+Anizalda Pires, [2026.12.08 21:45]
+Obrigada pela reunião
+
+Said Ali, [2026.12.08 21:45]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/d125a11daec79577fc40f8e98eeae6ea3845b520185a18866f7c16ac664f2c51.png)
+
+```text
+Pedro Valente, [2026.12.08 21:45]
+🙏
+
+Lopes, [2026.12.08 21:45]
+Obrigada boa noite
+
+Morais.H, [2026.12.08 21:45]
+[ Foto ]
+
+Sandra sousa, [2026.12.08 21:45]
+boa noite a todos
+
+Anizalda Pires, [2026.12.08 21:45]
+Obrigada pela reunião
+
+Said Ali, [2026.12.08 21:45]
+[ Foto ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/1e148b29bb191528731876ea91b4f974c17d48538cf830751f88a7c227cde26e.png)
+
+```text
+Andrea Bispo, [2026.12.08 21:45]
+Top,  muito divertido , obrigado pelo evento. 🙏
+Parabéns TIMI Rocha. 💪🥂🍾♥️
+
+seven, [2026.12.08 21:45]
+até amanhã theodore e familia timi
+
+Pedro Valente, [2026.12.08 21:45]
+🙏
+
+Lopes, [2026.12.08 21:45]
+Obrigada boa noite
+
+Morais.H, [2026.12.08 21:45]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/f5373bb1d73dd4a880fcd3b28a1b4489626021dd8daa95bf5bd96417dfcfcee1.png)
+
+```text
+YARA VARELA, [2026.12.08 21:44]
+Obrigada pela reunião
+
+juvina, [2026.12.08 21:44]
+Obrigada pela reunião
+
+kaue, [2026.12.08 21:45]
+Boa noite
+
+Andrea Bispo, [2026.12.08 21:45]
+Top,  muito divertido , obrigado pelo evento. 🙏
+Parabéns TIMI Rocha. 💪🥂🍾♥️
+
+seven, [2026.12.08 21:45]
+até amanhã theodore e familia timi
+
+Pedro Valente, [2026.12.08 21:45]
+🙏
+
+Lopes, [2026.12.08 21:45]
+Obrigada boa noite
+
+Morais.H, [2026.12.08 21:45]
+[ Foto ]
+```
+
