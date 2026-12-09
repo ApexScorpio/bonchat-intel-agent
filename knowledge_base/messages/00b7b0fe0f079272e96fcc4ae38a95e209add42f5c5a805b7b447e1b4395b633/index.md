@@ -4050,3 +4050,75 @@ Minda, [2026.12.07 21:36]
 [ Foto ]
 ```
 
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/9ff17c03bb82af2e6132e919b00709c72247c6c82101e63ae9dfe39469d66618.png)
+
+```text
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+
+Minda, [2026.12.07 21:36]
+[ Foto ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/842a0c63efeeaefee22335c828f775e05cfb2bd75a1319e79b64d3b0cabca3da.png)
+
+```text
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+
+Minda, [2026.12.07 21:36]
+[ Foto ]
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/d9d34d4394009bdfa862f17c804470028499de14e264caa620ba05992f4c4ce4.png)
+
+```text
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/d95016ee514e2381c2f4a8c952de46569212dfb6582f99dc446281e898d2031c.png)
+
+```text
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+```
+
