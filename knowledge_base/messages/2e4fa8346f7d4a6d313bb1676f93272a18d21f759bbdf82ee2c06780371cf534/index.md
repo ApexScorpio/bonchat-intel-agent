@@ -3922,3 +3922,111 @@ Patricia, [2026.12.06 20:54]
 ok
 ```
 
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/66eec19298cb5969ab2bd2486a46ff036694a0acefede5eca9967f9d519bdfbc.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 20:53]
+sim
+
+Micaela, [2026.12.06 20:53]
+com certeza
+
+heliodoro, [2026.12.06 20:53]
+é optimo
+
+D. Reis, [2026.12.06 20:53]
+Claro que é excelente, Theodore. Nós ajudamos as pessoas, a Timi ajuda nos a nos 👍👍😎😎😎
+
+Elis, [2026.12.06 20:53]
+Sim
+
+Da Silva, [2026.12.06 20:53]
+sim
+
+FabioPires, [2026.12.06 20:53]
+Claro que sim
+
+Santiago, [2026.12.06 20:53]
+E isso utilizem todas as ferramentas que a empresa dispõe para desenvolver a equipa
+
+Alis, [2026.12.06 20:53]
+Eu já ajudei a 3
+
+Theodore, [2026.12.06 20:53]
+Mas têm de me avisar com antecedência. Caso contrário, todos os dias vou ter de pagar as vossas dívidas.
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/9eb0dd516d40b39086608afcc64e3fa8d21fdf3659a7d27cbee21fb0d282c3e0.png)
+
+```text
+Irailde, [2026.12.06 20:53]
+com certeza
+
+maria quintinhas, [2026.12.06 20:53]
+a manha vou a judar algem
+
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+
+eunice, [2026.12.06 20:53]
+Sim
+
+carlos bastos, [2026.12.06 20:53]
+s
+
+F.lopes, [2026.12.06 20:53]
+certo
+
+Sirlei Aparecida Silva, [2026.12.06 20:53]
+sim
+
+Micaela, [2026.12.06 20:53]
+com certeza
+
+heliodoro, [2026.12.06 20:53]
+é optimo
+
+D. Reis, [2026.12.06 20:53]
+Claro que é excelente, Theodore. Nós ajudamos as pessoas, a Timi ajuda nos a nos 👍👍😎😎😎
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/530d8d76a5f30b779c0cae5ec2e2c2c3444532176c77982605630c1245d080aa.png)
+
+```text
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+
+Rick, [2026.12.06 20:53]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:53]
+sim mt bom
+
+Aliona, [2026.12.06 20:53]
+Claro que sim
+
+Irailde, [2026.12.06 20:53]
+com certeza
+
+maria quintinhas, [2026.12.06 20:53]
+a manha vou a judar algem
+
+Paulo Ramalho, [2026.12.06 20:53]
+sim
+
+eunice, [2026.12.06 20:53]
+Sim
+
+carlos bastos, [2026.12.06 20:53]
+s
+```
+
