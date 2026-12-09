@@ -1,0 +1,48 @@
+{
+  "raw_text": "Dora, [2026.12.04 20:51]\r\n[ Arquivo : VID_20261204_204516.mp4 ]\r\n\r\nMoura, [2026.12.05 00:26]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.05 10:22]\r\nBom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.\r\n\r\nDaisy, [2026.12.05 10:56]\r\nBom dia",
+  "raw_sha256": "4658bda3601044c2a8bb662de57f784e9fd4cf3d0d418ec403a3c397d9b3ee72",
+  "native_headers": [
+    {
+      "author": "Dora",
+      "date": "2026-12-04",
+      "time": "20:51",
+      "offset": 0
+    },
+    {
+      "author": "Moura",
+      "date": "2026-12-05",
+      "time": "00:26",
+      "offset": 67
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-05",
+      "time": "10:22",
+      "offset": 106
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-05",
+      "time": "10:56",
+      "offset": 248
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    614,
+    264
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-09T01:57:17.270237",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8178691000211984,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534",
+  "frame_hash": "5a999c87f34a67f9c3ee7121666f248bd65f61ec034dcc9861acbb01a9ddad2a",
+  "block_id": "3620b2c16e43971341b42979d3abfe5b54a2c3a646aa1583f6d28c2018391e36",
+  "original_sha256": "6724fb4dd6f17bc98737d05749eb2edc1abf0fedc0cfb0c5d007412ccde6d930",
+  "context_image": "knowledge_base/assets/originals/6724fb4dd6f17bc98737d05749eb2edc1abf0fedc0cfb0c5d007412ccde6d930.png",
+  "context_image_kind": "conversation_screenshot"
+}

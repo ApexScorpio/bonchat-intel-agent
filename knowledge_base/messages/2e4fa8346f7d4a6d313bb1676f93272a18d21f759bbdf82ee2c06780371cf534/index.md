@@ -10413,3 +10413,114 @@ Aline, [2026.12.05 11:01]
 [ Foto ]
 ```
 
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/d6f94d4db6a06c49d361c7edcfb2ddc898716ba09bf9e7801c08df1153676791.png)
+
+```text
+Aline, [2026.12.05 11:00]
+[ Foto ]
+
+Aline, [2026.12.05 11:01]
+[ Foto ]
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/7d8526242761e5bbb425ea6dc66b7b2f2111da6541e9a9d0f7b630cafc21b00d.png)
+
+```text
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Daisy, [2026.12.05 10:56]
+Bom dia
+
+Daisy, [2026.12.05 10:57]
+Já partilhei. Obrigada
+
+Aline, [2026.12.05 11:00]
+[ Foto ]
+
+Aline, [2026.12.05 11:01]
+[ Foto ]
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/b7458d96f7902ad28162d57a6712259ce2288c62a6587ef3122567b9a8eeedca.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Daisy, [2026.12.05 10:56]
+Bom dia
+
+Daisy, [2026.12.05 10:57]
+Já partilhei. Obrigada
+
+Aline, [2026.12.05 11:00]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/8b6a00489b393dc6e7ddf91fa34b9efc91290914e682a6d85faf16cbdb342af9.png)
+
+```text
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Daisy, [2026.12.05 10:56]
+Bom dia
+
+Daisy, [2026.12.05 10:57]
+Já partilhei. Obrigada
+
+Aline, [2026.12.05 11:00]
+[ Foto ]
+```
+
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/6724fb4dd6f17bc98737d05749eb2edc1abf0fedc0cfb0c5d007412ccde6d930.png)
+
+```text
+Dora, [2026.12.04 20:51]
+[ Arquivo : VID_20261204_204516.mp4 ]
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+
+Theodore, [2026.12.05 10:22]
+Bom dia a todos. Os parceiros que já receberam o levantamento podem partilhar a captura de ecrã no grupo 68.
+
+Daisy, [2026.12.05 10:56]
+Bom dia
+```
+
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/f9dea7f7c0e5844c60d283a7956bdc84d4217a722b6544dd25dc3791c2657fc9.png)
+
+```text
+Ferr.:, [2026.12.04 20:45]
+Boa noite
+
+Marisa, [2026.12.04 20:47]
+Boa Noite!
+
+Dora, [2026.12.04 20:51]
+[ Arquivo : VID_20261204_204516.mp4 ]
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+```
+
