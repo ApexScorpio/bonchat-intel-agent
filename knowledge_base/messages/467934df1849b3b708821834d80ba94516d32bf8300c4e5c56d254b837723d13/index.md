@@ -4540,3 +4540,120 @@ LenaMoreira, [2026.12.08 13:12]
 ok
 ```
 
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/deed5543930d39236861eb7202c6ab18eed1f4ebfdc537cd44894704cbbacc2d.png)
+
+```text
+Costinha, [2026.12.08 13:12]
+ok
+
+soares, [2026.12.08 13:12]
+Ok
+
+marylene, [2026.12.08 13:12]
+ok
+
+Mota, [2026.12.08 13:12]
+ok
+
+kleber Serrão, [2026.12.08 13:12]
+Ok
+
+Gabriel, [2026.12.08 13:12]
+Certo
+
+Angela Sousa, [2026.12.08 13:12]
+Ok
+
+Vieira, [2026.12.08 13:12]
+irei comparecer
+
+REMO, [2026.12.08 13:12]
+ok
+
+Victor De Avila, [2026.12.08 13:12]
+Ok, aguardando o código
+
+Fidalgo, [2026.12.08 13:12]
+ok.
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/f05b59c9c7f10a7a984599624f25a39c1f9af71dad7e267ae099baf65dcd6b70.png)
+
+```text
+Hernani, [2026.12.08 13:12]
+sim
+
+João silva, [2026.12.08 13:12]
+OK
+
+Williams, [2026.12.08 13:12]
+ok
+
+Rosi Soares, [2026.12.08 13:12]
+certo
+
+Almeida, [2026.12.08 13:12]
+ok
+
+Cido, [2026.12.08 13:12]
+ok
+
+Costinha, [2026.12.08 13:12]
+ok
+
+soares, [2026.12.08 13:12]
+Ok
+
+marylene, [2026.12.08 13:12]
+ok
+
+Mota, [2026.12.08 13:12]
+ok
+
+kleber Serrão, [2026.12.08 13:12]
+Ok
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/8662d825615fbd89e8354c563f4b803fbecf86dde439564a7eced0c8678b1041.png)
+
+```text
+pedrini, [2026.12.08 13:12]
+ok
+
+Marta, [2026.12.08 13:12]
+Ok
+
+Neves, [2026.12.08 13:12]
+ok
+
+Daniela, [2026.12.08 13:12]
+Ok
+
+Camila, [2026.12.08 13:12]
+Ok
+
+Bruno Ribeiro, [2026.12.08 13:12]
+correto
+
+Hernani, [2026.12.08 13:12]
+sim
+
+João silva, [2026.12.08 13:12]
+OK
+
+Williams, [2026.12.08 13:12]
+ok
+
+Rosi Soares, [2026.12.08 13:12]
+certo
+
+Almeida, [2026.12.08 13:12]
+ok
+```
+
