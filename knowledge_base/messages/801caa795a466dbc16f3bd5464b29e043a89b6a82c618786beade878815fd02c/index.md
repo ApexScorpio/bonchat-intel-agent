@@ -3002,3 +3002,132 @@ Aliona, [2026.12.08 21:40]
 0.54 Obrigada Theodore
 ```
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/d925c63efaedcd65c2d8724ab20c77207aa4ff78af86310bc840c85c0495016c.png)
+
+```text
+Suely Domingues, [2026.12.08 21:39]
+Obrigado Theodore pela reunião
+
+Ligia, [2026.12.08 21:39]
+0.97
+
+Dulce, [2026.12.08 21:39]
+Obrigada
+
+Maria, [2026.12.08 21:39]
+obrigada Theodore
+
+seven, [2026.12.08 21:39]
+1.56
+
+Sandra, [2026.12.08 21:39]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/1c1c34ab5dfd8f939e5e9618f02110e9a2578e9bffb8f9c35a3a64efcaffc329.png)
+
+```text
+cintia cortes, [2026.12.08 21:39]
+0,20
+
+Fábio, [2026.12.08 21:39]
+1.67🙏
+
+Machado, [2026.12.08 21:39]
+1.68
+
+Suely Domingues, [2026.12.08 21:39]
+Obrigado Theodore pela reunião
+
+Ligia, [2026.12.08 21:39]
+0.97
+
+Dulce, [2026.12.08 21:39]
+Obrigada
+
+Maria, [2026.12.08 21:39]
+obrigada Theodore
+
+seven, [2026.12.08 21:39]
+1.56
+
+Sandra, [2026.12.08 21:39]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/38d03dfcf3fda165764200a1a3c5a3a6f9a015f9a0fb803918ab066d153e5f52.png)
+
+```text
+Sílvia Diogo, [2026.12.08 21:39]
+[ Foto ]
+
+David, [2026.12.08 21:39]
+1,43
+
+cintia cortes, [2026.12.08 21:39]
+0,20
+
+Fábio, [2026.12.08 21:39]
+1.67🙏
+
+Machado, [2026.12.08 21:39]
+1.68
+
+Suely Domingues, [2026.12.08 21:39]
+Obrigado Theodore pela reunião
+
+Ligia, [2026.12.08 21:39]
+0.97
+
+Dulce, [2026.12.08 21:39]
+Obrigada
+
+Maria, [2026.12.08 21:39]
+obrigada Theodore
+
+seven, [2026.12.08 21:39]
+1.56
+
+Sandra, [2026.12.08 21:39]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/657f80871dec8cc98572f3443039f14443d7772b4700122fe9b4c584048b09cf.png)
+
+```text
+Sílvia Diogo, [2026.12.08 21:39]
+[ Foto ]
+
+David, [2026.12.08 21:39]
+1,43
+
+cintia cortes, [2026.12.08 21:39]
+0,20
+
+Fábio, [2026.12.08 21:39]
+1.67🙏
+
+Machado, [2026.12.08 21:39]
+1.68
+
+Suely Domingues, [2026.12.08 21:39]
+Obrigado Theodore pela reunião
+
+Ligia, [2026.12.08 21:39]
+0.97
+
+Dulce, [2026.12.08 21:39]
+Obrigada
+
+Maria, [2026.12.08 21:39]
+obrigada Theodore
+```
+
