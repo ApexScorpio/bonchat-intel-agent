@@ -5871,3 +5871,168 @@ TIMI--NO.08, [2026.12.08 21:22]
 [ Foto ]
 ```
 
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/db05279308bf766e1a77f6d9735d29a4f26b004c11966f83e4155b0eb03d96b8.png)
+
+```text
+Fatima Carvalho, [2026.12.08 21:22]
+Não
+
+Machado, [2026.12.08 21:22]
+não
+
+luiza, [2026.12.08 21:22]
+jamais,pois o interesse tem que ser nosso
+
+Natércia, [2026.12.08 21:22]
+não
+
+Dulce, [2026.12.08 21:22]
+Não
+
+kaue, [2026.12.08 21:22]
+Não , devo passar clareza e tirar todas as dúvidas 
+Se eu não crescer ele também não crescerá
+
+Juliana, [2026.12.08 21:22]
+nao
+
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/347ac75503340f0ab7c9ee0990afa095d8de9f7b0239b859a8e4f661ad4b3938.png)
+
+```text
+seven, [2026.12.08 21:22]
+não
+
+Lopes, [2026.12.08 21:22]
+não
+
+Abreu, [2026.12.08 21:22]
+nao
+
+Fatima Carvalho, [2026.12.08 21:22]
+Não
+
+Machado, [2026.12.08 21:22]
+não
+
+luiza, [2026.12.08 21:22]
+jamais,pois o interesse tem que ser nosso
+
+Natércia, [2026.12.08 21:22]
+não
+
+Dulce, [2026.12.08 21:22]
+Não
+
+kaue, [2026.12.08 21:22]
+Não , devo passar clareza e tirar todas as dúvidas 
+Se eu não crescer ele também não crescerá
+
+Juliana, [2026.12.08 21:22]
+nao
+
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/1b089fb907ca0d91d958e01245fd8b47b01869ae56db78e6ec0f1754c7bbf7be.png)
+
+```text
+Filipe, [2026.12.08 21:22]
+não
+
+sandro, [2026.12.08 21:22]
+nao
+
+Micaela.Costa, [2026.12.08 21:22]
+nao
+
+seven, [2026.12.08 21:22]
+não
+
+Lopes, [2026.12.08 21:22]
+não
+
+Abreu, [2026.12.08 21:22]
+nao
+
+Fatima Carvalho, [2026.12.08 21:22]
+Não
+
+Machado, [2026.12.08 21:22]
+não
+
+luiza, [2026.12.08 21:22]
+jamais,pois o interesse tem que ser nosso
+
+Natércia, [2026.12.08 21:22]
+não
+
+Dulce, [2026.12.08 21:22]
+Não
+
+kaue, [2026.12.08 21:22]
+Não , devo passar clareza e tirar todas as dúvidas 
+Se eu não crescer ele também não crescerá
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/57cdb59e802a973fc888a1314ea19a4bebe2a7e92c859ebfd012aac56470b905.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+
+Filipe, [2026.12.08 21:22]
+não
+
+sandro, [2026.12.08 21:22]
+nao
+
+Micaela.Costa, [2026.12.08 21:22]
+nao
+
+seven, [2026.12.08 21:22]
+não
+
+Lopes, [2026.12.08 21:22]
+não
+
+Abreu, [2026.12.08 21:22]
+nao
+
+Fatima Carvalho, [2026.12.08 21:22]
+Não
+
+Machado, [2026.12.08 21:22]
+não
+
+luiza, [2026.12.08 21:22]
+jamais,pois o interesse tem que ser nosso
+```
+
