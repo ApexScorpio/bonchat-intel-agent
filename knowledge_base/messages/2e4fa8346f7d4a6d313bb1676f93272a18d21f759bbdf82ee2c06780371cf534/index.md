@@ -6243,3 +6243,138 @@ Marco, [2026.12.06 20:30]
 Sim é um pouco isso
 ```
 
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/3f6eb6586df114da9b657e76f1164a363424a1256077121028ab8ecc79efff80.png)
+
+```text
+Theodore, [2026.12.06 20:27]
+Em segundo lugar, apresentar a campanha com clareza. Explicar bem o valor de participação de 100 dólares, o período de experiência de três dias e quanto dinheiro se pode ganhar.
+
+Theodore, [2026.12.06 20:28]
+Em terceiro lugar, fazer um bom acompanhamento após a experiência. Prestar o apoio necessário durante o período de experiência e, no final, perceber a opinião real da pessoa. Para aqueles que demonstrarem interesse em continuar a saber mais, apresentar então a adesão formal à empresa.
+
+Theodore, [2026.12.06 20:29]
+Vou simplificar. Vocês podem ver estes 100 dólares como um investimento de três dias: carregam 100 dólares e ganham 90 dólares em três dias. Não é mais simples assim?
+
+Theodore, [2026.12.06 20:30]
+A lógica está clara. Qual é o próximo passo? Eu sei que o problema que muitos agentes enfrentam agora é que os amigos já aderiram todos e já não têm mais ninguém para apresentar. Acham que é esse o caso?
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Claro
+
+Nuno Rebelo, [2026.12.06 20:30]
+não
+
+cruz, [2026.12.06 20:30]
+sim
+
+Aline, [2026.12.06 20:30]
+No meu, é
+
+Paulo, [2026.12.06 20:30]
+também
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/18078b49d71c3ca4620b1790290da4d6bda8006f8ed39a07378988eb4dac647d.png)
+
+```text
+Theodore, [2026.12.06 20:26]
+Vou dizer o que penso. Se fosse eu, o que faria? Podem usar como referência.
+
+Theodore, [2026.12.06 20:26]
+A campanha de experiência T4 de 100 dólares proporciona uma oportunidade de três dias para quem tem interesse em conhecer o modelo de operação da TIMI, sendo também um ponto de partida para os agentes expandirem o mercado.
+
+Theodore, [2026.12.06 20:27]
+Primeiro, encontrar os candidatos adequados para a experiência. Começar pelos amigos próximos que tenham um interesse genuíno, compreender as suas necessidades e não fazer convites cegos.
+
+Theodore, [2026.12.06 20:27]
+Em segundo lugar, apresentar a campanha com clareza. Explicar bem o valor de participação de 100 dólares, o período de experiência de três dias e quanto dinheiro se pode ganhar.
+
+Theodore, [2026.12.06 20:28]
+Em terceiro lugar, fazer um bom acompanhamento após a experiência. Prestar o apoio necessário durante o período de experiência e, no final, perceber a opinião real da pessoa. Para aqueles que demonstrarem interesse em continuar a saber mais, apresentar então a adesão formal à empresa.
+
+Theodore, [2026.12.06 20:29]
+Vou simplificar. Vocês podem ver estes 100 dólares como um investimento de três dias: carregam 100 dólares e ganham 90 dólares em três dias. Não é mais simples assim?
+
+Theodore, [2026.12.06 20:30]
+A lógica está clara. Qual é o próximo passo? Eu sei que o problema que muitos agentes enfrentam agora é que os amigos já aderiram todos e já não têm mais ninguém para apresentar. Acham que é esse o caso?
+```
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/9d5fc818838267e5e9abbf7d0c979e6df788db5c81dd6e21d9c28764bc118b6c.png)
+
+```text
+Rhayssa, [2026.12.06 20:25]
+Alguns pelo menos 5
+
+Paula Silva, [2026.12.06 20:25]
+varios
+
+Marcia, [2026.12.06 20:25]
+Os meus entraram direto
+
+Neuza Alexandra, [2026.12.06 20:25]
+3
+
+Naryman, [2026.12.06 20:25]
+Ainda não
+
+Preciosa Correia, [2026.12.06 20:25]
+eu ajudei um membro a entrar , paguei o valor e tudo o equipamento T4
+
+Theodore, [2026.12.06 20:26]
+Vou dizer o que penso. Se fosse eu, o que faria? Podem usar como referência.
+
+Theodore, [2026.12.06 20:26]
+A campanha de experiência T4 de 100 dólares proporciona uma oportunidade de três dias para quem tem interesse em conhecer o modelo de operação da TIMI, sendo também um ponto de partida para os agentes expandirem o mercado.
+
+Theodore, [2026.12.06 20:27]
+Primeiro, encontrar os candidatos adequados para a experiência. Começar pelos amigos próximos que tenham um interesse genuíno, compreender as suas necessidades e não fazer convites cegos.
+```
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/8f93ca8cf69e9e0ae333cf7a71b64616cd5ca71f7d7769001dd65c30ecce1cfc.png)
+
+```text
+monteiro dos reis, [2026.12.06 20:25]
+foram 2
+
+Liliana, [2026.12.06 20:25]
+na minha já houve alguns sim
+
+Silvia Marjineanu, [2026.12.06 20:25]
+varios
+
+Paulo, [2026.12.06 20:25]
+vários
+
+Paulo, [2026.12.06 20:25]
+um
+
+Alis, [2026.12.06 20:25]
+Ru consegui chegar a agente nível 1 graças a esa promoção, consegui recrutar 3 parceiros para minha equipa
+
+Rhayssa, [2026.12.06 20:25]
+Alguns pelo menos 5
+
+Paula Silva, [2026.12.06 20:25]
+varios
+
+Marcia, [2026.12.06 20:25]
+Os meus entraram direto
+
+Neuza Alexandra, [2026.12.06 20:25]
+3
+
+Naryman, [2026.12.06 20:25]
+Ainda não
+
+Preciosa Correia, [2026.12.06 20:25]
+eu ajudei um membro a entrar , paguei o valor e tudo o equipamento T4
+```
+
