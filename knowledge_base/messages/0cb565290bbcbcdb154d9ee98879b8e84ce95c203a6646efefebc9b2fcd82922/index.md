@@ -2798,3 +2798,66 @@ Rodrigo Carvalho, [2026.12.07 15:01]
 [ Foto ]
 ```
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/a7dcd2f502a830c09da65194d334ae2212e9500454e80b01993b8186a1a231d8.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/049d738f6facecc10e214159c525bf4772920d6064dde2659f3465ad81c23bff.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/d3afb3abe335883462c1d831b027a87022e7581881fc2c7ce40262a38bec69bb.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/47715c09343d5438b9afc9f587551b3f55a5db42a4269a5b561482635dcf64b7.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/3957c99c41e820765ebe9691f6143ce686f3ac6df99b6913c639846567e863e6.png)
+
+```text
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
