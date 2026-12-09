@@ -1,0 +1,42 @@
+{
+  "raw_text": "Lisa, [2026.12.08 11:58]\r\n[ Foto ]\r\n\r\nGraciano, [2026.12.08 12:38]\r\nUm ótimo dia pessoal\r\n\r\nIulian ghet, [2026.12.08 12:41]\r\n[ Foto ]",
+  "raw_sha256": "2d520df777656b6858267b7819dcecb918e3e1b2283599d0d63864101b3eadbd",
+  "native_headers": [
+    {
+      "author": "Lisa",
+      "date": "2026-12-08",
+      "time": "11:58",
+      "offset": 0
+    },
+    {
+      "author": "Graciano",
+      "date": "2026-12-08",
+      "time": "12:38",
+      "offset": 38
+    },
+    {
+      "author": "Iulian ghet",
+      "date": "2026-12-08",
+      "time": "12:41",
+      "offset": 92
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    600,
+    374
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T05:04:50.483332",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5810877999756485,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+  "frame_hash": "31c7d7ecd932aeb525f9672b0f5d65759a70631ce76c83802439f3171842ab15",
+  "block_id": "3687d811377779e61a18a0c897e7caf2d12a144bc662ddebc2cb73fdd843973a",
+  "original_sha256": "a6f61174442cbf9250f464dba3d696b801e1626ccf27a0954a9f1dfdcc9d39e0",
+  "context_image": "knowledge_base/assets/originals/a6f61174442cbf9250f464dba3d696b801e1626ccf27a0954a9f1dfdcc9d39e0.png",
+  "context_image_kind": "conversation_screenshot"
+}
