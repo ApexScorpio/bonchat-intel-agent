@@ -6165,3 +6165,81 @@ CordeiroElizeu, [2026.12.06 20:30]
 sim
 ```
 
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/cf7e010e1ad9af9d73c13c449136d7d7c89f32c67e1e354d37f9a54b97d6ab19.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:30]
+Não é isso
+
+Paulo Ramalho, [2026.12.06 20:30]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:30]
+sim
+
+Bica, [2026.12.06 20:30]
+Em parte sim.
+
+Marco, [2026.12.06 20:30]
+Sim é um pouco isso
+
+Marcia, [2026.12.06 20:30]
+nao
+
+Alis, [2026.12.06 20:30]
+mais ou menos, temos que continuar a falar da TIMI
+
+Micaela, [2026.12.06 20:30]
+no meu é
+
+heliodoro, [2026.12.06 20:30]
+também
+
+monteiro dos reis, [2026.12.06 20:30]
+tambem
+
+Santiago, [2026.12.06 20:30]
+Sim
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/0863e215aa3460932821b9a81521746e5863909911525596d14ea06caf9fdec1.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:30]
+Claro
+
+Nuno Rebelo, [2026.12.06 20:30]
+não
+
+cruz, [2026.12.06 20:30]
+sim
+
+Aline, [2026.12.06 20:30]
+No meu, é
+
+Paulo, [2026.12.06 20:30]
+também
+
+Paulo, [2026.12.06 20:30]
+Sim, também
+
+Nataliya Voroshylova, [2026.12.06 20:30]
+Não é isso
+
+Paulo Ramalho, [2026.12.06 20:30]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:30]
+sim
+
+Bica, [2026.12.06 20:30]
+Em parte sim.
+
+Marco, [2026.12.06 20:30]
+Sim é um pouco isso
+```
+
