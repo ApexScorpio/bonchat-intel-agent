@@ -3171,3 +3171,78 @@ Nataliya Voroshylova, [2026.12.06 21:00]
 Sim ok
 ```
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/fdda6724f74702dce91b1a6375465695f1fab04d7e6bedc074ee4c99ef590964.png)
+
+```text
+eunice, [2026.12.06 20:59]
+Boa noite a todos
+
+Alis, [2026.12.06 20:59]
+Obrigada pela reunião, boa noite
+
+igor igor, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Theodore, [2026.12.06 20:59]
+Transmitam a informação entre os agentes da equipa que ainda não sabem fazer mapas mentais. Aprendam uns com os outros.
+
+Andrei Marjineanu, [2026.12.06 20:59]
+Obrigado e boa noite
+
+cruz, [2026.12.06 20:59]
+obrigado
+
+Marco, [2026.12.06 20:59]
+Obrigado
+
+Dinis, [2026.12.06 20:59]
+boa noite theodore obrigado pela reunião muito positiva
+
+Mónica Pinheiro, [2026.12.06 20:59]
+obrigado Theodore foi muito boa a reunião
+
+F.lopes, [2026.12.06 20:59]
+obrigado 🫂
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/cfc3ceadf02cea22163053e897742dc6e8dc2f11ff6908fe9ef35349baf8d1fd.png)
+
+```text
+Andreia, [2026.12.06 20:59]
+Obrigada
+
+Paulo Ramalho, [2026.12.06 20:59]
+Obrigado
+
+Neuza Alexandra, [2026.12.06 20:59]
+obrigada theodore
+
+D. Reis, [2026.12.06 20:59]
+Excelente reunião
+
+Ana Silva, [2026.12.06 20:59]
+Obrigada Theodore
+
+Claudilene, [2026.12.06 20:59]
+obrigado, boa noite
+
+eunice, [2026.12.06 20:59]
+Boa noite a todos
+
+Alis, [2026.12.06 20:59]
+Obrigada pela reunião, boa noite
+
+igor igor, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Theodore, [2026.12.06 20:59]
+Transmitam a informação entre os agentes da equipa que ainda não sabem fazer mapas mentais. Aprendam uns com os outros.
+
+Andrei Marjineanu, [2026.12.06 20:59]
+Obrigado e boa noite
+```
+
