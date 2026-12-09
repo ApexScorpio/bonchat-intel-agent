@@ -1,0 +1,42 @@
+{
+  "raw_text": "Lucia, [2026.12.08 13:15]\r\n[ Foto ]\r\n\r\nDiana, [2026.12.08 13:15]\r\nObrigada\r\n\r\nJosé, [2026.12.08 13:15]\r\n[ Foto ]",
+  "raw_sha256": "bc61dfa93345d83f454b14ff9c85264b471e5627d7e23875121fd514fbc6858e",
+  "native_headers": [
+    {
+      "author": "Lucia",
+      "date": "2026-12-08",
+      "time": "13:15",
+      "offset": 0
+    },
+    {
+      "author": "Diana",
+      "date": "2026-12-08",
+      "time": "13:15",
+      "offset": 39
+    },
+    {
+      "author": "José",
+      "date": "2026-12-08",
+      "time": "13:15",
+      "offset": 78
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    548,
+    587
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:43:45.625810",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9621137001086026,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "4f319d7be1381e00fe599402737f4074ab92b4cfd4bcf4ea8d780b4c531db431",
+  "block_id": "6a04229224cec72a1707b1080f6c412f280deff388e957aed371a88a570b2d2b",
+  "original_sha256": "18dd01642ff674107c55f695fe8feb8edd3b98c40790406841943a1e045dcd4d",
+  "context_image": "knowledge_base/assets/originals/18dd01642ff674107c55f695fe8feb8edd3b98c40790406841943a1e045dcd4d.png",
+  "context_image_kind": "conversation_screenshot"
+}

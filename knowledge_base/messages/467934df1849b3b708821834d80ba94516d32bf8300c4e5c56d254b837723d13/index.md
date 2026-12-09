@@ -2870,3 +2870,87 @@ Mary, [2026.12.08 13:15]
 [ Foto ]
 ```
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/59f0976d4b17bae9ca66bd384928d37fca639513962507a2c0045065395cf57a.png)
+
+```text
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+
+Diana, [2026.12.08 13:15]
+Obrigada
+
+José, [2026.12.08 13:15]
+[ Foto ]
+
+Mary, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/940e33ae4af45f5971c298ee28dd6d9120f9ceece488bea8584ee7e597332d74.png)
+
+```text
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+
+Diana, [2026.12.08 13:15]
+Obrigada
+
+José, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/18dd01642ff674107c55f695fe8feb8edd3b98c40790406841943a1e045dcd4d.png)
+
+```text
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+
+Diana, [2026.12.08 13:15]
+Obrigada
+
+José, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/de5cc2b501c30d87af5332129e774ddb784f5ad85eedace8eb25bad7677e87c4.png)
+
+```text
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+
+Diana, [2026.12.08 13:15]
+Obrigada
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/cd07b020aa51b9a5ecfdab5652cbe89c6e392e68e062a49c4c31a3708ff5fbc8.png)
+
+```text
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+```
+
