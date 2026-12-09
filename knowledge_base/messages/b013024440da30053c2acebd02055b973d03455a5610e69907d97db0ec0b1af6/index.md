@@ -4018,3 +4018,145 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido 
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/e4ba08bd578c17824804c171280bf4d15b8a37846d7eb78edbfcd34365dfd444.png)
+
+```text
+Diego, [2026.12.08 12:48]
+[ Foto ]
+
+Diego, [2026.12.08 12:49]
+Feriado é dia de ganhar dinheiro!👏🏼💰💰💰💰💰
+Obrigado Theodore pelo apoio.
+
+Ana Carolina, [2026.12.08 12:53]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:53]
+obrigado ao meu gestor James e a Timi pela comissão
+
+REMO, [2026.12.08 12:57]
+bom dia
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/1b2681c50ea9ef9ab266d7d0244a1374dc92c6b8a569aeb6d971acac5adf4bc9.png)
+
+```text
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+
+Diego, [2026.12.08 12:49]
+Feriado é dia de ganhar dinheiro!👏🏼💰💰💰💰💰
+Obrigado Theodore pelo apoio.
+
+Ana Carolina, [2026.12.08 12:53]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/c41b6bcb304151a12afc5b8a7ceef0d8a672b51bb75a54049e5406860a21b85f.png)
+
+```text
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+
+Diego, [2026.12.08 12:49]
+Feriado é dia de ganhar dinheiro!👏🏼💰💰💰💰💰
+Obrigado Theodore pelo apoio.
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/61f6972bc72598c36da43e13c61c5a7cd483e9f9742edc7b1b0d2cdd2d615f7d.png)
+
+```text
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/50bff4fce53540eb6a2a0a311343821b10427ba07b6ae9c0b57dc019cacb174d.png)
+
+```text
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+```
+
