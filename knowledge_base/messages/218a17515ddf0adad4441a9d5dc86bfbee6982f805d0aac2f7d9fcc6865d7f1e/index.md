@@ -7850,3 +7850,249 @@ isac dantas, [2026.12.07 19:24]
 [ Foto ]
 ```
 
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/361cbd2c51dafaa426a434ea4be791aeffeab50e1f38d634c11c8529da274765.png)
+
+```text
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/f78b28493fc6e4a1a53431589eb26ecc36544458ebeb5dada33941a6840fcb8a.png)
+
+```text
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/731e93488ad0e238df0c2c4c6749aa37433089e942b33b691ff4ce9451c46150.png)
+
+```text
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/1e3f363d4accb27b7a2494442d2640df559120daa87993cc5ecd3cf7e29148a4.png)
+
+```text
+Eliana, [2026.12.07 18:03]
+Eu Eliana nível 2,  já paguei 100 Uddt para mas de 5 pessoas para o dispositivo t4 durante 3 dias e ganhem 90 Usdt de rendimentos. Após o período de experiência, podem escolher livremente: levanta os fundos ou junta-se à nossa equipa.....
+
+Brito, [2026.12.07 18:13]
+Boa noite família,
+Tenho alguns membros que relataram que não conseguiram por a bike a trabalhar hoje.
+
+Mais alguém aqui com o mesmo prob?
+
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/22c0dd108a2505f6fbfd7f6bb0812856c0efb4ebdd8b6e2fe07e12ee3634eb0d.png)
+
+```text
+TIMI, [2026.12.07 17:18]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Eliana, [2026.12.07 18:03]
+Eu Eliana nível 2,  já paguei 100 Uddt para mas de 5 pessoas para o dispositivo t4 durante 3 dias e ganhem 90 Usdt de rendimentos. Após o período de experiência, podem escolher livremente: levanta os fundos ou junta-se à nossa equipa.....
+
+Brito, [2026.12.07 18:13]
+Boa noite família,
+Tenho alguns membros que relataram que não conseguiram por a bike a trabalhar hoje.
+
+Mais alguém aqui com o mesmo prob?
+
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/9b60f8b84afcdb8f31f2ef9cceb28b81a8acc29818f64853464fddf5561a5a82.png)
+
+```text
+Diogo Barbosa, [2026.12.07 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 17:18]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.07 17:18]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
