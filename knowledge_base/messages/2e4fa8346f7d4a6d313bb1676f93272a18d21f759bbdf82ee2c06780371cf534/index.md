@@ -7284,3 +7284,141 @@ carlos bastos, [2026.12.06 20:20]
 não
 ```
 
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/9df42781934af2172dcaea87fdbfea71298086ab46d017d8b14a09e254df6f61.png)
+
+```text
+Theodore, [2026.12.06 20:18]
+Avisiei com antecedência na noite passada sobre a reunião de hoje à noite, mas mesmo assim alguns agentes não vieram participar e também não me avisaram com antecedência. Isto demonstra uma enorme falta de respeito mútuo.
+
+Theodore, [2026.12.06 20:19]
+Muitos agentes da minha equipa são membros com equipamento T6 e podem ganhar facilmente mais de 3000 euros por mês, mas não conseguem participar numa reunião. Acham que isso é aceitável?
+
+Aline, [2026.12.06 20:19]
+Não
+
+Tania Martins, [2026.12.06 20:19]
+não não é!
+
+Liliana, [2026.12.06 20:19]
+nao
+
+igor igor, [2026.12.06 20:19]
+Não
+
+Cristiana Calixto, [2026.12.06 20:19]
+não
+
+Marco, [2026.12.06 20:19]
+não
+
+Andréia Sousa, [2026.12.06 20:19]
+Não
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/8dc32110e92e61251d35dbc280535531a9950a271fb09a93b08d0a1675958fd6.png)
+
+```text
+Anaisa Clementina, [2026.12.06 20:15]
+com certeza não
+
+Neuza Alexandra, [2026.12.06 20:15]
+nao
+
+Marisa, [2026.12.06 20:15]
+NÃO
+
+Theodore, [2026.12.06 20:16]
+Sim. Quando a equipa não avança, a primeira coisa a considerar é: haverá algum problema? Precisarão de ajuda? Em vez de simplesmente ignorarmos. Se tiveres receio ou medo que a empresa vá à falência, então vem dizer-me. Nesse caso, toda a tua equipa pode optar por sair primeiro e ficar a observar.
+
+Theodore, [2026.12.06 20:17]
+Vou devolver integralmente a diferença do investimento.
+
+Theodore, [2026.12.06 20:18]
+Avisiei com antecedência na noite passada sobre a reunião de hoje à noite, mas mesmo assim alguns agentes não vieram participar e também não me avisaram com antecedência. Isto demonstra uma enorme falta de respeito mútuo.
+
+Theodore, [2026.12.06 20:19]
+Muitos agentes da minha equipa são membros com equipamento T6 e podem ganhar facilmente mais de 3000 euros por mês, mas não conseguem participar numa reunião. Acham que isso é aceitável?
+
+Aline, [2026.12.06 20:19]
+Não
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/570a3eb9ef936fedb79b6d6c3a66ca7d7445d1cf249d06f2812453adbba5a018.png)
+
+```text
+Ion Ursu, [2026.12.06 20:15]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:15]
+Não será mesmo
+
+Svitlana, [2026.12.06 20:15]
+não
+
+Xanda Moura, [2026.12.06 20:15]
+nunca
+
+TIMI-405-Estetica, [2026.12.06 20:15]
+Não
+
+Paulo, [2026.12.06 20:15]
+não
+
+Anaisa Clementina, [2026.12.06 20:15]
+com certeza não
+
+Neuza Alexandra, [2026.12.06 20:15]
+nao
+
+Marisa, [2026.12.06 20:15]
+NÃO
+
+Theodore, [2026.12.06 20:16]
+Sim. Quando a equipa não avança, a primeira coisa a considerar é: haverá algum problema? Precisarão de ajuda? Em vez de simplesmente ignorarmos. Se tiveres receio ou medo que a empresa vá à falência, então vem dizer-me. Nesse caso, toda a tua equipa pode optar por sair primeiro e ficar a observar.
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/c1ddb3f63d799c0a261b24c553f3a06b8ae0a870198b1f3ac2f32a967a755281.png)
+
+```text
+D. Reis, [2026.12.06 20:15]
+Claro que não
+
+Andréia Sousa, [2026.12.06 20:15]
+Não
+
+eunice, [2026.12.06 20:15]
+Nao
+
+Silvia Marjineanu, [2026.12.06 20:15]
+não
+
+Preciosa Correia, [2026.12.06 20:15]
+claro que não
+
+F.lopes, [2026.12.06 20:15]
+não
+
+Ion Ursu, [2026.12.06 20:15]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:15]
+Não será mesmo
+
+Svitlana, [2026.12.06 20:15]
+não
+
+Xanda Moura, [2026.12.06 20:15]
+nunca
+
+TIMI-405-Estetica, [2026.12.06 20:15]
+Não
+```
+
