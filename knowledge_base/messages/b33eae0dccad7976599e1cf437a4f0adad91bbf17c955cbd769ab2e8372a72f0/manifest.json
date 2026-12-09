@@ -8,17 +8,20 @@
   "purpose": null,
   "captured_at": "2026-12-09T12:08:12.519796",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "duas mensagens completas da fronteira nativa confirmadas",
+    "hashes": [
+      "62674be36f0a00069ca8c22ea5d46aa1a51963f02c1da2df0e93251d292ffd64"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-09-16"
-    ]
+    ],
+    "text_source": "bonchat_native_copy"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
+  "complete": true,
   "blocks": [
     {
       "block_id": "9283407f1d14089ba5040f656fc8103a77f055a582bbe49435dc00a13b75e025",
