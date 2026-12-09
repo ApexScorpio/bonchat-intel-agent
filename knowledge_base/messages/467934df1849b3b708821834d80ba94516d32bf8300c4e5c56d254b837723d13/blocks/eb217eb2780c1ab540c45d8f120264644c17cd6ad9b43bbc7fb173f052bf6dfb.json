@@ -1,0 +1,60 @@
+{
+  "raw_text": "Alice, [2026.12.08 13:14]\r\n[ Foto ]\r\n\r\nedu, [2026.12.08 13:14]\r\n10\r\n\r\njuh, [2026.12.08 13:14]\r\n0,08\r\n\r\nAlessandra, [2026.12.08 13:14]\r\n0,16\r\n\r\nNeto, [2026.12.08 13:14]\r\n1.1\r\n\r\nCosta, [2026.12.08 13:14]\r\nObrigado Timi",
+  "raw_sha256": "c815e0c8887659270146c527969b0661a33ca62e6278355ee687808a64e8b89a",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 0
+    },
+    {
+      "author": "edu",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 39
+    },
+    {
+      "author": "juh",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 70
+    },
+    {
+      "author": "Alessandra",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 103
+    },
+    {
+      "author": "Neto",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 143
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 176
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    536,
+    572
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:51:30.671156",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.439314499963075,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "0147a34f8602877c296f00e4da8e9dfc37785c8866110c6b96de9739e9bd9f94",
+  "block_id": "eb217eb2780c1ab540c45d8f120264644c17cd6ad9b43bbc7fb173f052bf6dfb",
+  "original_sha256": "f51c5aa4c5ed23736a0e964202ae97226571294cea5cf44458e85b9de1f6f873",
+  "context_image": "knowledge_base/assets/originals/f51c5aa4c5ed23736a0e964202ae97226571294cea5cf44458e85b9de1f6f873.png",
+  "context_image_kind": "conversation_screenshot"
+}

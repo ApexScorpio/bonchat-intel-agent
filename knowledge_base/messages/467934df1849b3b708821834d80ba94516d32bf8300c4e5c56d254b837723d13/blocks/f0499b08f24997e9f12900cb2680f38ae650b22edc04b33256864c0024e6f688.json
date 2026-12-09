@@ -1,0 +1,78 @@
+{
+  "raw_text": "Alice, [2026.12.08 13:14]\r\n[ Foto ]\r\n\r\nedu, [2026.12.08 13:14]\r\n10\r\n\r\njuh, [2026.12.08 13:14]\r\n0,08\r\n\r\nAlessandra, [2026.12.08 13:14]\r\n0,16\r\n\r\nNeto, [2026.12.08 13:14]\r\n1.1\r\n\r\nCosta, [2026.12.08 13:14]\r\nObrigado Timi\r\n\r\nGabriela, [2026.12.08 13:14]\r\n1,36 obrigado\r\n\r\nJesselainy Quaresma, [2026.12.08 13:14]\r\nObrigado 0.98\r\n\r\nGodinho, [2026.12.08 13:14]\r\n[ Foto ]",
+  "raw_sha256": "288dd38e97cfd2cd12d8369bcb943cb1c4d45d59e69970b803d2394cb740fccf",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 0
+    },
+    {
+      "author": "edu",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 39
+    },
+    {
+      "author": "juh",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 70
+    },
+    {
+      "author": "Alessandra",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 103
+    },
+    {
+      "author": "Neto",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 143
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 176
+    },
+    {
+      "author": "Gabriela",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 220
+    },
+    {
+      "author": "Jesselainy Quaresma",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 267
+    },
+    {
+      "author": "Godinho",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 325
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    536,
+    392
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:51:17.894116",
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.465276599978097,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "a185fa3a09cffdd8435b5bdbd599121c1f5ab9be70e89d90ddb117e67dd4a0b9",
+  "block_id": "f0499b08f24997e9f12900cb2680f38ae650b22edc04b33256864c0024e6f688",
+  "original_sha256": "4c05a0492bf61acfc2a91c85b48ac08594f0804acab3764f10c309f69d728212",
+  "context_image": "knowledge_base/assets/originals/4c05a0492bf61acfc2a91c85b48ac08594f0804acab3764f10c309f69d728212.png",
+  "context_image_kind": "conversation_screenshot"
+}
