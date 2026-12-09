@@ -1,0 +1,54 @@
+{
+  "raw_text": "Amaral, [2026.12.08 21:50]\r\nAgradecido\r\n\r\nAmaral, [2026.12.08 21:50]\r\nBoa noite Teodoro\r\n\r\nangilo, [2026.12.08 21:50]\r\nninguém ganhou\r\n\r\nLana, [2026.12.08 21:50]\r\n[ Foto ]\r\n\r\nLana, [2026.12.08 21:51]\r\n[ Foto ]",
+  "raw_sha256": "99971a59dfab4e41de2690fc2aaeb7979abee3b131c888b737e9f991ada6099b",
+  "native_headers": [
+    {
+      "author": "Amaral",
+      "date": "2026-12-08",
+      "time": "21:50",
+      "offset": 0
+    },
+    {
+      "author": "Amaral",
+      "date": "2026-12-08",
+      "time": "21:50",
+      "offset": 42
+    },
+    {
+      "author": "angilo",
+      "date": "2026-12-08",
+      "time": "21:50",
+      "offset": 91
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-08",
+      "time": "21:50",
+      "offset": 137
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-08",
+      "time": "21:51",
+      "offset": 175
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    569,
+    112
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T05:58:11.260251",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9439296000637114,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
+  "frame_hash": "e31e11f63b4d23ce29a83a1291181877a7cec20004801d28814275272f4bdc98",
+  "block_id": "cf191ea19cb7b32e857e7da3fe34c6357ca404343ee7ba66ed4b1471a55564cc",
+  "original_sha256": "bf42be9432a9d07fb2fc78b26014a17bd47ce988379f166fe4e3a0d8f0d81129",
+  "context_image": "knowledge_base/assets/originals/bf42be9432a9d07fb2fc78b26014a17bd47ce988379f166fe4e3a0d8f0d81129.png",
+  "context_image_kind": "conversation_screenshot"
+}
