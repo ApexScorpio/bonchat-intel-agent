@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:56:42.273970",
+  "at": "2026-12-09T23:59:16.307310",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -129,7 +129,7 @@
       "frames": 136,
       "draft_exported": true,
       "boundary_review_required": false,
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED",
+      "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED",
       "native_published": true,
       "native_text_complete": true,
       "archive": "knowledge_base/messages/85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce/index.md",
