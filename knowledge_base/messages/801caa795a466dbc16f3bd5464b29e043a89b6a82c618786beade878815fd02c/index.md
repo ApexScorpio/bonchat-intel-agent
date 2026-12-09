@@ -4342,3 +4342,123 @@ Ketiene, [2026.12.08 21:33]
 Obrigado pela reunião
 ```
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/8c61f11e8dc3f4841e07720d185008fa4374f0fae236040fdb0d080ed0cfca05.png)
+
+```text
+Daisy, [2026.12.08 21:33]
+O meu plano é fazer com que os meus L1 também se tornem agentes para também receberem o prémio de Natal da TIMI
+
+Pedro Tomas, [2026.12.08 21:33]
+a reunião muito importante
+
+Svetlana Percic, [2026.12.08 21:33]
+Ganhar um iPhone 🤩
+
+Jorgedias, [2026.12.08 21:33]
+estar com a família e tentar ter alguém na minha equipa
+
+Maria, [2026.12.08 21:33]
+obrigada pelaa reunião
+
+Edgar Afonso, [2026.12.08 21:33]
+reunir com a família
+
+Neuza Alexandra, [2026.12.08 21:33]
+objetivo é ensinar, acompanhar e garantir que cada novo membro ganha conhecimento, confiança
+
+Amaral, [2026.12.08 21:33]
+O plano para este natal, estar  com a minha família  e amigos
+
+Sónia Santos, [2026.12.08 21:33]
+obrigada
+
+ana martins, [2026.12.08 21:33]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa.
+
+kaue, [2026.12.08 21:33]
+Vamos fazer planos e alcançar as metas
+
+Ivanete, [2026.12.08 21:33]
+otima reunião
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/af8e467d1b3bb4098cff08d922a65263129d5386b7beccb8b5de1740ee38a58d.png)
+
+```text
+Geovanna, [2026.12.08 21:33]
+Toda reunião nos impulsiona a evoluir mais
+
+MurilloCosta, [2026.12.08 21:33]
+Obrigado
+
+Daisy, [2026.12.08 21:33]
+O meu plano é fazer com que os meus L1 também se tornem agentes para também receberem o prémio de Natal da TIMI
+
+Pedro Tomas, [2026.12.08 21:33]
+a reunião muito importante
+
+Svetlana Percic, [2026.12.08 21:33]
+Ganhar um iPhone 🤩
+
+Jorgedias, [2026.12.08 21:33]
+estar com a família e tentar ter alguém na minha equipa
+
+Maria, [2026.12.08 21:33]
+obrigada pelaa reunião
+
+Edgar Afonso, [2026.12.08 21:33]
+reunir com a família
+
+Neuza Alexandra, [2026.12.08 21:33]
+objetivo é ensinar, acompanhar e garantir que cada novo membro ganha conhecimento, confiança
+
+Amaral, [2026.12.08 21:33]
+O plano para este natal, estar  com a minha família  e amigos
+
+Sónia Santos, [2026.12.08 21:33]
+obrigada
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/74729b231ae57a0415929d1729bd2e7ed8b77399e44e46d5f694b6172e0ccbbf.png)
+
+```text
+carla, [2026.12.08 21:32]
+O meu plano de natal é estar reunida em família, com saúde, segurança e sem me preocupar com falta de dinheiro para pagar minhas contas
+
+Suely Domingues, [2026.12.08 21:32]
+Confraternizar com a equipe
+
+Frank, [2026.12.08 21:32]
+como sempre a reunião foi maravilhosa meus parabéns meu querido gestor
+
+Leni, [2026.12.08 21:33]
+Ano novo iremos em equipe para a praia!
+
+bicicleta, [2026.12.08 21:33]
+Obrigado Theodore pela reunião merciii
+
+Geovanna, [2026.12.08 21:33]
+Toda reunião nos impulsiona a evoluir mais
+
+MurilloCosta, [2026.12.08 21:33]
+Obrigado
+
+Daisy, [2026.12.08 21:33]
+O meu plano é fazer com que os meus L1 também se tornem agentes para também receberem o prémio de Natal da TIMI
+
+Pedro Tomas, [2026.12.08 21:33]
+a reunião muito importante
+
+Svetlana Percic, [2026.12.08 21:33]
+Ganhar um iPhone 🤩
+
+Jorgedias, [2026.12.08 21:33]
+estar com a família e tentar ter alguém na minha equipa
+```
+
