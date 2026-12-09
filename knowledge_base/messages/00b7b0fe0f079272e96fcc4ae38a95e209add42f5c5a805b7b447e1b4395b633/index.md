@@ -1229,3 +1229,102 @@ Natali, [2026.12.08 16:13]
 A feriado e fim de semana conta para 5 dias ou não?
 ```
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/02fddf83f6380d02a6faefba2d7222402c77f07eb4123532a84e1550a77c30fb.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Lili, [2026.12.08 15:58]
+são 72h, então vai cair na quinta dia 10.
+
+Lili, [2026.12.08 15:59]
+72 horas, partir do saque.
+
+Marcelino, [2026.12.08 16:00]
+olá boa tarde estes são os reinvestimentos de ontem da minha equipa, os meus ganhos e o meu revestimento. 😊
+
+Natali, [2026.12.08 16:02]
+quem pode ajudar como posso principar?
+
+Repuche, [2026.12.08 16:03]
+fale com o seu gestor
+
+Repuche, [2026.12.08 16:05]
+quer entrar com o meu convite?
+
+Natali, [2026.12.08 16:06]
+Eu já registei me
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/0a66b8e13951e85cb71907e13bca56a0a1660207d929eebcf5755bbc2c6df7b2.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Lili, [2026.12.08 15:58]
+são 72h, então vai cair na quinta dia 10.
+
+Lili, [2026.12.08 15:59]
+72 horas, partir do saque.
+
+Marcelino, [2026.12.08 16:00]
+olá boa tarde estes são os reinvestimentos de ontem da minha equipa, os meus ganhos e o meu revestimento. 😊
+
+Natali, [2026.12.08 16:02]
+quem pode ajudar como posso principar?
+
+Repuche, [2026.12.08 16:03]
+fale com o seu gestor
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/9f5a1d50e0653e70c0d9a0cfb9531372321450810289bf53b3b9a60d701fea48.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Lili, [2026.12.08 15:58]
+são 72h, então vai cair na quinta dia 10.
+
+Lili, [2026.12.08 15:59]
+72 horas, partir do saque.
+
+Marcelino, [2026.12.08 16:00]
+olá boa tarde estes são os reinvestimentos de ontem da minha equipa, os meus ganhos e o meu revestimento. 😊
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/af620fffe9e2a620d4a95f55a8360b2fda055fabdc93fa50d9a00ce56aebc2ba.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Lili, [2026.12.08 15:58]
+são 72h, então vai cair na quinta dia 10.
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/cc3aaba8ef56b494482f5961974c3c8e2963ff0168e8604e8be8e0e2d21aa8ab.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
