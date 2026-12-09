@@ -1769,3 +1769,192 @@ Hoje, consegui ajudar o meu colega de equipa Zito a alcançar a promoção a S E
 💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
 ```
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/09c2611d16fbd49764d8c87021388670613ce3bc2121af4b37ca13dc380524ff.png)
+
+```text
+TIMI, [2026.12.08 21:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/7dbbcf6bc93a4988e0befe99b83a00da157cf1c1b599f93d0b142cbfb5f9ce58.png)
+
+```text
+Morais.H, [2026.12.08 21:48]
+👏🏻👏🏻👏🏻 grande Theodore 💪🏻
+
+TIMI, [2026.12.08 21:53]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.08 21:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/eedcc48aa44d24ff09de9243e5cacbace5ea54e7187f053b68930c7548072034.png)
+
+```text
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+
+Morais.H, [2026.12.08 21:48]
+👏🏻👏🏻👏🏻 grande Theodore 💪🏻
+
+TIMI, [2026.12.08 21:53]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.08 21:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/e8128d6e6e441a39c3d512e8e3cf62fb196d356a3688a3eac34b5f6d6737bdd5.png)
+
+```text
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+
+Morais.H, [2026.12.08 21:48]
+👏🏻👏🏻👏🏻 grande Theodore 💪🏻
+
+TIMI, [2026.12.08 21:53]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.08 21:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/6108ce3254090aa821c8405521f9c19ffc328b23177d3ad8bdc0cf1a7e47cf4c.png)
+
+```text
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+
+Morais.H, [2026.12.08 21:48]
+👏🏻👏🏻👏🏻 grande Theodore 💪🏻
+
+TIMI, [2026.12.08 21:53]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/79df6d6704399aec92f4f2c4d5a0a36c51f0c4cb2827abdb78a81c7b5ee6840e.png)
+
+```text
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+```
+
