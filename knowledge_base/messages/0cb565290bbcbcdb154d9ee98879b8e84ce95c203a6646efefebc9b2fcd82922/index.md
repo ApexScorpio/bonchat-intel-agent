@@ -2183,3 +2183,129 @@ Nuno Ferreira TIMI, [2026.12.07 20:50]
 [ Vídeo ]
 ```
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/1d936c80ffd6338f3b8405c37f2eb70be1bdf14499547c38d1eabc62f538075c.png)
+
+```text
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+
+maria, [2026.12.07 20:31]
+estão todos informados
+
+Daisy, [2026.12.07 20:49]
+🫡🫡👍
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/f575600da084d143fb7a000aa788868b00d79ea9b86f6ac552350096306cb8cd.png)
+
+```text
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/17044884e31259d69b8069b718ed28f2dfbcde594fa30ffe144e8c8c7583b991.png)
+
+```text
+FabioPires, [2026.12.07 19:17]
+Feito
+
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/454f713e582d1b1e6764264aa8845c6d5a3d27c4aecf2c7db51dc8df4112cc6d.png)
+
+```text
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+Patricia, [2026.12.07 19:16]
+👍🏼👍🏼👍🏼
+
+FabioPires, [2026.12.07 19:17]
+Feito
+
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/c592741110a09f8ee41f0ced65a3a286138624b91201e8f490d290baf882fe46.png)
+
+```text
+isaias, [2026.12.07 17:57]
+[ Foto ]
+
+Carlos Brandão, [2026.12.07 19:06]
+[ Foto ]
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+Patricia, [2026.12.07 19:16]
+👍🏼👍🏼👍🏼
+
+FabioPires, [2026.12.07 19:17]
+Feito
+
+Fernando, [2026.12.07 19:29]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/88b5da4e58714702d9c00b0abf2303bcda113ebf7ce5ff368a22a69fd8af426a.png)
+
+```text
+Aline, [2026.12.07 16:54]
+[ Foto ]
+
+isaias, [2026.12.07 17:57]
+[ Foto ]
+
+Carlos Brandão, [2026.12.07 19:06]
+[ Foto ]
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+Patricia, [2026.12.07 19:16]
+👍🏼👍🏼👍🏼
+
+FabioPires, [2026.12.07 19:17]
+Feito
+```
+
