@@ -1,0 +1,42 @@
+{
+  "raw_text": "Lana, [2026.12.08 21:51]\r\n[ Foto ]\r\n\r\nGuilherme silva, [2026.12.08 21:51]\r\nTiMI 🙏\r\n\r\nLana, [2026.12.08 21:52]\r\n[ Foto ]",
+  "raw_sha256": "3f4674e65b9ac13af60deb37fac21364d8f5110e337da33866a77c49b1f309ea",
+  "native_headers": [
+    {
+      "author": "Lana",
+      "date": "2026-12-08",
+      "time": "21:51",
+      "offset": 0
+    },
+    {
+      "author": "Guilherme silva",
+      "date": "2026-12-08",
+      "time": "21:51",
+      "offset": 38
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-08",
+      "time": "21:52",
+      "offset": 85
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    543,
+    424
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T03:38:59.425300",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.938148299930617,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c",
+  "frame_hash": "8140a7d463cd801ff72b3b365db22959f32a5c6a60c61949088164822da92428",
+  "block_id": "238ab52b3d5d87172e50056dccfb0ad6a64e32224e4709c078b76f7b1a66f58a",
+  "original_sha256": "279ae6b4ba9b5157409fa0f0c156f5e28570e6fdac5a90aa6ef1f8cca7e206d8",
+  "context_image": "knowledge_base/assets/originals/279ae6b4ba9b5157409fa0f0c156f5e28570e6fdac5a90aa6ef1f8cca7e206d8.png",
+  "context_image_kind": "conversation_screenshot"
+}
