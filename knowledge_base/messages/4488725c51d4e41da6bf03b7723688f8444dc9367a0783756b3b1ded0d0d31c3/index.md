@@ -3103,3 +3103,77 @@ Gia ❤️🎶💚🎶❤️, [2026.12.07 21:04]
 está foto envia para Millie ou para telegram atendimento
 ```
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/552e5c4317fb54e63be29566cbd6fc1056b3b28ae909c05b25b8afa7481cb427.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:03]
+eu entendo que é difícil para quem é novo nas carteiras crypto. eu também recebi ajuda no início,  não custa nada ajudar também
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+😍
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 3 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/b1353cd31230011194ce2a240f6b7d92b9d3b89386c23003a277ce70b44ff33a.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.07 21:03]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:03]
+eu entendo que é difícil para quem é novo nas carteiras crypto. eu também recebi ajuda no início,  não custa nada ajudar também
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+😍
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/24f861bcdac329655c7dd64262e1f9f47a202ca97bdf667dbf7c206045eaeae0.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.07 21:03]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:03]
+eu entendo que é difícil para quem é novo nas carteiras crypto. eu também recebi ajuda no início,  não custa nada ajudar também
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+😍
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/53e53497b902b3189a5f594660de9f0dc4e03704a6db4e83f2cca7a7fd9c30cd.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:02]
+e tem até meia noite então não se preocupe.
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+diz estar concluído mas não caiu nada😞
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:03]
+eu entendo que é difícil para quem é novo nas carteiras crypto. eu também recebi ajuda no início,  não custa nada ajudar também
+```
+
