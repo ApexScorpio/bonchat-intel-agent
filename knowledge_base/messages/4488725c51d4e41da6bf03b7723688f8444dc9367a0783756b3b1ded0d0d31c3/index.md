@@ -754,3 +754,90 @@ Haian, [2026.12.08 10:28]
 [ Foto ]
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/24635d0265e8ef776e475c7b109edac027156713904b3e84959dea73291f3d06.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/d636afc3f1f4730a2e7f38433cb0d1dab2d1ea44f96b4db010c09318cadf1931.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/d8e99cd443f79a9f6ea4df5cbe7712770c3162c6c6ea3f2660d114e0a386000c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/8a650ee3ed7bca75a2c7a38068440173843856868622da54ed59765f42a46f90.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/811bf19faa8d4e06b0dbf16df463d1663051bef109539218f4e088dd9452a377.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/47cf0d307093b60c68bf3cdd5d56a46931e8f98f3b911808979f7544e733be7e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
