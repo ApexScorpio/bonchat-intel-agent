@@ -752,3 +752,124 @@ Endereço no Google: https://maps.app.goo.gl/NWYP7puy4HP46pMS7
 Região: Brasil
 ```
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/7228c3176174b8901bfbceaeaef87142af5e6879a8cf7e590df4a3b77f866b96.png)
+
+```text
+TIMI, [2026.12.08 15:24]
+Nutton
+
+Nome: Nutton/TIMI NO.1027
+
+Endereço no Google: https://maps.app.goo.gl/EP4vz9V75CFmgDZ38
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:31]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:31]
+🎉 Desde que me juntei à TIMI, já concluí um total de 23 levantamentos! Cada chegada à conta é um registo real e também testemunha a minha experiência de participação. Todos são bem-vindos a conhecer, trocar impressões e verificar pessoalmente os registos e o processo de levantamento, para testemunharmos juntos cada passo do crescimento!
+
+TIMI, [2026.12.08 15:37]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:43]
+[ Vídeo ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/c0c9c20db88b5152e4640b80d0da0865ebb43800c29591d934d803b7a33efbae.png)
+
+```text
+TIMI, [2026.12.08 15:24]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:24]
+Nutton
+
+Nome: Nutton/TIMI NO.1027
+
+Endereço no Google: https://maps.app.goo.gl/EP4vz9V75CFmgDZ38
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:31]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:31]
+🎉 Desde que me juntei à TIMI, já concluí um total de 23 levantamentos! Cada chegada à conta é um registo real e também testemunha a minha experiência de participação. Todos são bem-vindos a conhecer, trocar impressões e verificar pessoalmente os registos e o processo de levantamento, para testemunharmos juntos cada passo do crescimento!
+
+TIMI, [2026.12.08 15:37]
+[ Vídeo ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/6594b48b125ef08053a4497e298df1eb24647a65560b73e2e1a95c454de7504b.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+TIMI, [2026.12.08 15:24]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:24]
+Nutton
+
+Nome: Nutton/TIMI NO.1027
+
+Endereço no Google: https://maps.app.goo.gl/EP4vz9V75CFmgDZ38
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:31]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:31]
+🎉 Desde que me juntei à TIMI, já concluí um total de 23 levantamentos! Cada chegada à conta é um registo real e também testemunha a minha experiência de participação. Todos são bem-vindos a conhecer, trocar impressões e verificar pessoalmente os registos e o processo de levantamento, para testemunharmos juntos cada passo do crescimento!
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/ee1bc47dfc9d47b9a48e657b7f1068be68db4a7b51e76375d338a170c6c0a8ad.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+TIMI, [2026.12.08 15:24]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:24]
+Nutton
+
+Nome: Nutton/TIMI NO.1027
+
+Endereço no Google: https://maps.app.goo.gl/EP4vz9V75CFmgDZ38
+
+Região: Brasil
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/4bb0d71e771ceb1a9c4ce067e1aaedd8cc1e923a37e104e6e78c02762a252ecd.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
