@@ -4093,3 +4093,78 @@ Alis, [2026.12.08 21:34]
 O Convívio de natal na Loja TIMI de Praia da Rocha foi tudo um sucesso, muito bem organizada, excelente música e companhia.
 ```
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/4141c720adfe007a41d50aadf800fddc2fd3b035694981feb2d162566c981851.png)
+
+```text
+cintia cortes, [2026.12.08 21:34]
+Obrigado pela reunião theodore
+
+Zânia, [2026.12.08 21:34]
+otima reunião
+
+Nuno Rebelo, [2026.12.08 21:34]
+comer beber e familia
+
+Lara, [2026.12.08 21:34]
+Otimooo 👏🏼👏🏼
+
+Aliona, [2026.12.08 21:34]
+O Natal sempre com família
+
+Luiz, [2026.12.08 21:34]
+otimo
+
+João Victor, [2026.12.08 21:34]
+obrigado pela reunião
+
+Marco, [2026.12.08 21:34]
+os meus planos para o natal são estar com a família, apresentar a TIMI a alguns membros que ainda não conhecem, e conseguir recrutar mais parceiros, chegar a agente nível 1
+
+Sirlei Aparecida Silva, [2026.12.08 21:34]
+excelente
+
+Stianeth, [2026.12.08 21:34]
+Meu plano é comprar o equipamento seguinte
+
+Said Ali, [2026.12.08 21:34]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa🙋🚴😊
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/c82cd5feca424f78a8ce63d5b8e6caa05e2244dfcf72970f2a6182e5d6ee560b.png)
+
+```text
+Mendonca, [2026.12.08 21:34]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Rosangela, [2026.12.08 21:34]
+estar com a familia
+
+Denis Cabral, [2026.12.08 21:34]
+Será ótimo 2 amigos bem próximos de aderir concretizarem a adesão antes do dia 15. Meh natalve da família será mais agradável. 🤞🤞🤞
+
+cintia cortes, [2026.12.08 21:34]
+Obrigado pela reunião theodore
+
+Zânia, [2026.12.08 21:34]
+otima reunião
+
+Nuno Rebelo, [2026.12.08 21:34]
+comer beber e familia
+
+Lara, [2026.12.08 21:34]
+Otimooo 👏🏼👏🏼
+
+Aliona, [2026.12.08 21:34]
+O Natal sempre com família
+
+Luiz, [2026.12.08 21:34]
+otimo
+
+João Victor, [2026.12.08 21:34]
+obrigado pela reunião
+```
+
