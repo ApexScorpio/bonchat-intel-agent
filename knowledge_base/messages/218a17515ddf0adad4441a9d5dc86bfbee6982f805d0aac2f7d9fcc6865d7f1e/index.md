@@ -3242,3 +3242,170 @@ Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S 
 💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
 ```
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/dabd12408e94465029e86519c81e96919538228826550d17bd056f7f6baefeb5.png)
+
+```text
+Santiago, [2026.12.08 19:18]
+Boa noite
+
+Carvalho etc, [2026.12.08 19:48]
+Olá a todos, sou o Roger e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovido a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência: 10
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa adicional: 28 dólares
+Recompensa de promoção: 120 dólares
+Recompensa de formação de equipa de elite: 150 dólares
+
+Total de hoje: 364 dólares
+
+Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
+
+Andre Oliveira, [2026.12.08 19:50]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/4de28939d4f90d23ccfcb1657ec513eff761e4e9780346570f3c4aa693737eeb.png)
+
+```text
+TIMI, [2026.12.08 19:15]
+Hoje convidei um colega para se juntar à empresa TIMI;
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Comissão de recrutamento obtida desta vez: 607,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado: 1187,5 USDT
+
+Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Santiago, [2026.12.08 19:18]
+Boa noite
+
+Carvalho etc, [2026.12.08 19:48]
+Olá a todos, sou o Roger e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovido a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência: 10
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa adicional: 28 dólares
+Recompensa de promoção: 120 dólares
+Recompensa de formação de equipa de elite: 150 dólares
+
+Total de hoje: 364 dólares
+
+Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
+
+Andre Oliveira, [2026.12.08 19:50]
+[ Vídeo ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/fedaca74f3413427b71a23d448f1fff6f14754e27068abf0d84fe353416340ce.png)
+
+```text
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+
+TIMI, [2026.12.08 19:15]
+Hoje convidei um colega para se juntar à empresa TIMI;
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Comissão de recrutamento obtida desta vez: 607,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado: 1187,5 USDT
+
+Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Santiago, [2026.12.08 19:18]
+Boa noite
+
+Carvalho etc, [2026.12.08 19:48]
+Olá a todos, sou o Roger e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovido a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência: 10
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa adicional: 28 dólares
+Recompensa de promoção: 120 dólares
+Recompensa de formação de equipa de elite: 150 dólares
+
+Total de hoje: 364 dólares
+
+Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/40ac6b031778486b2c9e50cb6693493bb6b11fc4513046342bb14af65c3b4300.png)
+
+```text
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+
+TIMI, [2026.12.08 19:15]
+Hoje convidei um colega para se juntar à empresa TIMI;
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Comissão de recrutamento obtida desta vez: 607,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado: 1187,5 USDT
+
+Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Santiago, [2026.12.08 19:18]
+Boa noite
+
+Carvalho etc, [2026.12.08 19:48]
+Olá a todos, sou o Roger e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovido a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência: 10
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa adicional: 28 dólares
+Recompensa de promoção: 120 dólares
+Recompensa de formação de equipa de elite: 150 dólares
+
+Total de hoje: 364 dólares
+
+Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/d22d6411f370223581e78dc47a9ecf0cf8443b6f55a9284100ed5dbc023bfa6a.png)
+
+```text
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+
+TIMI, [2026.12.08 19:15]
+Hoje convidei um colega para se juntar à empresa TIMI;
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Comissão de recrutamento obtida desta vez: 607,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado: 1187,5 USDT
+
+Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
