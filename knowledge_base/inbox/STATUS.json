@@ -1,165 +1,55 @@
 {
-  "at": "2026-12-09T11:54:09.511899",
+  "at": "2026-12-09T11:54:20.978473",
   "mode": "text_only",
-  "shift": "RECUPERACAO NATIVA 2026-12-07",
-  "target_date": "2026-12-07",
+  "shift": "FECHO DIARIO (00:00)",
+  "target_date": "2026-12-08",
   "collector_version": 4,
   "channels": {
-    "Equipa de Agentes de Elite da TIMI": {
-      "complete": false,
-      "reason": "grupo/conta não confirmado",
-      "read_complete": false,
-      "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
-      "frames": 216,
-      "native_blocks": 216,
-      "native_error_count": 0,
-      "native_text_complete": true,
-      "error_code": "NATIVE_RESUME_ACCOUNT_NOT_CONFIRMED",
-      "draft_exported": true,
-      "native_published": true,
-      "archive": "knowledge_base/messages/b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6/index.md",
-      "remote_commit": "7d1b5b659c03419a712271b80c5d3d39343b635d"
-    },
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "duas mensagens completas da fronteira nativa confirmadas",
-      "group_header_verified": true,
-      "scan_key": "69169e345e30b11d790d2da4b867ab700eb1c96af81f7fe2d5c420bbf8d74e30",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/69169e345e30b11d790d2da4b867ab700eb1c96af81f7fe2d5c420bbf8d74e30/index.md",
-      "remote_commit": "2d04b6e2be98e544fd202392e677772a48686ad7"
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
-      "group_header_verified": true,
-      "scan_key": "77e7dad2d8dccc42b583c386952acdba9ae2aa0c1607baa06ac01d7d664b00b8",
-      "frames": 8,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/77e7dad2d8dccc42b583c386952acdba9ae2aa0c1607baa06ac01d7d664b00b8/index.md",
-      "remote_commit": "e608503b047400fcd7e4432d7c48ac9b57f7a9e5"
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
     },
     "Grupo de reuniões": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "duas mensagens completas da fronteira nativa confirmadas",
-      "group_header_verified": true,
-      "scan_key": "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8/index.md",
-      "remote_commit": "fbf77e6170190391813e4bd425e1ea00de817505"
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
     },
     "Parceiro sénior.": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "duas mensagens completas da fronteira nativa confirmadas",
-      "group_header_verified": true,
-      "scan_key": "e989257a503ee9b9dc26400eabd50bda0578f5bcfad7196bf3b1fd934a4e9b5a",
-      "frames": 137,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/e989257a503ee9b9dc26400eabd50bda0578f5bcfad7196bf3b1fd934a4e9b5a/index.md",
-      "remote_commit": "fc2ee761195236b06a92bf5c2b9fdeab34e54b3b"
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-NeWs": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "duas mensagens completas da fronteira nativa confirmadas",
-      "group_header_verified": true,
-      "scan_key": "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606",
-      "frames": 55,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606/index.md",
-      "remote_commit": "2a18f2d007dc14fbb8ef535ea9480c75b5a0394a"
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
+    },
+    "Equipa de Agentes de Elite da TIMI": {
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "read_complete": false,
-      "reason": "grupo/conta não confirmado",
-      "group_header_verified": true,
-      "scan_key": "2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534",
-      "frames": 553,
-      "draft_exported": false,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534/index.md",
-      "remote_commit": "45d70e7b40b991522bebc20db46f146c3f93b85c",
-      "error_code": "BONCHAT_NATIVE_SEARCH_FOCUS_NOT_CONFIRMED"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "grupo/conta não confirmado",
-      "read_complete": false,
-      "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
-      "frames": 286,
-      "native_blocks": 285,
-      "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_UNICODE_TEXT_MISSING",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633/index.md",
-      "remote_commit": "3acc8246ceee2b3af03c078a91834a725b9e3105"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado",
-      "read_complete": false,
-      "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
-      "frames": 238,
-      "native_blocks": 237,
-      "native_error_count": 39,
-      "native_text_complete": false,
-      "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b/index.md",
-      "remote_commit": "2dd750287127191433a7c8ba00a23872f546b2e0"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "read_complete": false,
-      "reason": "grupo/conta não confirmado",
-      "group_header_verified": true,
-      "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
-      "frames": 274,
-      "draft_exported": false,
-      "boundary_review_required": false,
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13/index.md",
-      "remote_commit": "3f91c2d4ff0f1e432f15ebbe40d3803e2357d26a"
+      "reason": "grupo/conta não confirmado"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
-  "scans": [
-    "69169e345e30b11d790d2da4b867ab700eb1c96af81f7fe2d5c420bbf8d74e30",
-    "77e7dad2d8dccc42b583c386952acdba9ae2aa0c1607baa06ac01d7d664b00b8",
-    "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
-    "e989257a503ee9b9dc26400eabd50bda0578f5bcfad7196bf3b1fd934a4e9b5a",
-    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606"
-  ],
+  "scans": [],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
     {
