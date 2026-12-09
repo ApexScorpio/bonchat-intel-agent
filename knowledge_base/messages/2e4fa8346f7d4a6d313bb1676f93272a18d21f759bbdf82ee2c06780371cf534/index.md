@@ -10035,3 +10035,183 @@ Theodore, [2026.12.05 18:24]
 [ Foto ]
 ```
 
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/1896ebaa92ff8f5f3438245ccb5a72f33054ec07ef71fef32823f93cf1cf5337.png)
+
+```text
+Anaisa Clementina, [2026.12.05 17:25]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+maria, [2026.12.05 17:36]
+Olá a todos, eu sou a Maria João 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Rosário e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/d4c5065a63cb39a8dbf0db55555f521b15fd1728ebbb5fef771e708ec0517cd5.png)
+
+```text
+Anaisa Clementina, [2026.12.05 17:25]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+maria, [2026.12.05 17:36]
+Olá a todos, eu sou a Maria João 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Rosário e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/5d84b46b267c6068b6b53d4835a15b542f68b0412d0e29ff428ef8ee228afe50.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nuno Rebelo, [2026.12.05 17:06]
+Hoje ajudei um membro L1 a colocar 2 novos membros em experiência com T4 💫🍀✨️🤗
+
+Anaisa Clementina, [2026.12.05 17:25]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+maria, [2026.12.05 17:36]
+Olá a todos, eu sou a Maria João 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Rosário e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/fa148ab7c5f9b4333e1c1cf5a2d716aa73372dbf071e86653b81ec7874ebf5f8.png)
+
+```text
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nuno Rebelo, [2026.12.05 17:06]
+Hoje ajudei um membro L1 a colocar 2 novos membros em experiência com T4 💫🍀✨️🤗
+
+Anaisa Clementina, [2026.12.05 17:25]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/c0b0be21532eb4407f2e001c409bbd4b33e2f05359c62a7636cdcb7a09e85b1b.png)
+
+```text
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/d4976239264071caa8de64a93c5f5d41f7412b0e989814436f494ddd4876b18c.png)
+
+```text
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+
+Agnalda, [2026.12.05 14:02]
+Feito, chefe
+
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
