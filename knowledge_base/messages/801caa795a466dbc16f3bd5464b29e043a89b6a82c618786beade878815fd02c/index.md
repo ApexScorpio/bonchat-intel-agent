@@ -4462,3 +4462,217 @@ Jorgedias, [2026.12.08 21:33]
 estar com a família e tentar ter alguém na minha equipa
 ```
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/6506333581fea5eda00672da06cabd9bfc10c44596c0f0f5d56c2cb986d705f6.png)
+
+```text
+Aliona, [2026.12.08 21:32]
+Obrigada Theodore pêlo reunião foi muito claro
+
+Queieoz, [2026.12.08 21:32]
+Olá boa noite a todos
+
+Nezinho_fonseca, [2026.12.08 21:32]
+Meus plano é ter um jantar de Natal familiar e estar na paz e com a benção de Deus
+
+Geovanna, [2026.12.08 21:32]
+Vamos crescer mais ano que vem 🔥🔥🔥
+
+Olga, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Maria, [2026.12.08 21:32]
+excelente
+
+carla, [2026.12.08 21:32]
+O meu plano de natal é estar reunida em família, com saúde, segurança e sem me preocupar com falta de dinheiro para pagar minhas contas
+
+Suely Domingues, [2026.12.08 21:32]
+Confraternizar com a equipe
+
+Frank, [2026.12.08 21:32]
+como sempre a reunião foi maravilhosa meus parabéns meu querido gestor
+
+Leni, [2026.12.08 21:33]
+Ano novo iremos em equipe para a praia!
+
+bicicleta, [2026.12.08 21:33]
+Obrigado Theodore pela reunião merciii
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/372459c5364602e81396b0ab6bbb8b77f2ea9216ab09fb19872c25343afcea15.png)
+
+```text
+Marcia, [2026.12.08 21:32]
+fazer confraternizaçao de Natal com equipa, e tirarmos duvidas
+
+Luísa Montenegro, [2026.12.08 21:32]
+obrigada
+
+Filipe, [2026.12.08 21:32]
+excelente
+
+nuñez, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Edineia, [2026.12.08 21:32]
+Excelente reunião
+
+Leni, [2026.12.08 21:32]
+Passar o Natal com a família e, se meu superior na equipe organizar uma confraternização de Natal com a equipe seria muito legal!
+
+Aliona, [2026.12.08 21:32]
+Obrigada Theodore pêlo reunião foi muito claro
+
+Queieoz, [2026.12.08 21:32]
+Olá boa noite a todos
+
+Nezinho_fonseca, [2026.12.08 21:32]
+Meus plano é ter um jantar de Natal familiar e estar na paz e com a benção de Deus
+
+Geovanna, [2026.12.08 21:32]
+Vamos crescer mais ano que vem 🔥🔥🔥
+
+Olga, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Maria, [2026.12.08 21:32]
+excelente
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/4c867f9bc4d7f4cc1acbd92448f8d551db870471a3263c0989a5652a1ccffff1.png)
+
+```text
+vitinho, [2026.12.08 21:32]
+Vamos crescer mais
+
+Gouveia, [2026.12.08 21:32]
+Consegui ter toda a minha família comigo .
+
+Fernanda, [2026.12.08 21:32]
+so um jantar familiar
+
+Marcia, [2026.12.08 21:32]
+fazer confraternizaçao de Natal com equipa, e tirarmos duvidas
+
+Luísa Montenegro, [2026.12.08 21:32]
+obrigada
+
+Filipe, [2026.12.08 21:32]
+excelente
+
+nuñez, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Edineia, [2026.12.08 21:32]
+Excelente reunião
+
+Leni, [2026.12.08 21:32]
+Passar o Natal com a família e, se meu superior na equipe organizar uma confraternização de Natal com a equipe seria muito legal!
+
+Aliona, [2026.12.08 21:32]
+Obrigada Theodore pêlo reunião foi muito claro
+
+Queieoz, [2026.12.08 21:32]
+Olá boa noite a todos
+
+Nezinho_fonseca, [2026.12.08 21:32]
+Meus plano é ter um jantar de Natal familiar e estar na paz e com a benção de Deus
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/5211600b965d399dca52d2df8b7dd1340ccbaa99007755692de450864eda6f72.png)
+
+```text
+Suely Domingues, [2026.12.08 21:32]
+Meus planos para o Natal, é convidar membros pra mim equipe,pra que todos tenham um final de ano feliz,com a renda familiar aumentando
+
+Marcos, [2026.12.08 21:32]
+excelente
+
+YARA VARELA, [2026.12.08 21:32]
+Espero poder passar em família
+
+vitinho, [2026.12.08 21:32]
+Vamos crescer mais
+
+Gouveia, [2026.12.08 21:32]
+Consegui ter toda a minha família comigo .
+
+Fernanda, [2026.12.08 21:32]
+so um jantar familiar
+
+Marcia, [2026.12.08 21:32]
+fazer confraternizaçao de Natal com equipa, e tirarmos duvidas
+
+Luísa Montenegro, [2026.12.08 21:32]
+obrigada
+
+Filipe, [2026.12.08 21:32]
+excelente
+
+nuñez, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Edineia, [2026.12.08 21:32]
+Excelente reunião
+
+Leni, [2026.12.08 21:32]
+Passar o Natal com a família e, se meu superior na equipe organizar uma confraternização de Natal com a equipe seria muito legal!
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/b7e6431221cdd8d1e86e4aca63dcd3fd13b3055721248d1574171567e6ab929c.png)
+
+```text
+TIMI Administrator, [2026.12.08 21:32]
+Olá a todos! Sou a Sebastião.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior SS Elite! 🎉
+
+Já recebi a recompensa de 1000 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1412.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Suely Domingues, [2026.12.08 21:32]
+Meus planos para o Natal, é convidar membros pra mim equipe,pra que todos tenham um final de ano feliz,com a renda familiar aumentando
+
+Marcos, [2026.12.08 21:32]
+excelente
+
+YARA VARELA, [2026.12.08 21:32]
+Espero poder passar em família
+
+vitinho, [2026.12.08 21:32]
+Vamos crescer mais
+
+Gouveia, [2026.12.08 21:32]
+Consegui ter toda a minha família comigo .
+
+Fernanda, [2026.12.08 21:32]
+so um jantar familiar
+
+Marcia, [2026.12.08 21:32]
+fazer confraternizaçao de Natal com equipa, e tirarmos duvidas
+
+Luísa Montenegro, [2026.12.08 21:32]
+obrigada
+
+Filipe, [2026.12.08 21:32]
+excelente
+
+nuñez, [2026.12.08 21:32]
+Obrigada pela reunião
+```
+
