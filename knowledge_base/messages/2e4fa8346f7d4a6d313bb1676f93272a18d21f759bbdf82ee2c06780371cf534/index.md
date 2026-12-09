@@ -12060,3 +12060,111 @@ Obrigada pela confiança! ❤️
 Aline | Centro de Formação TIMI – Sintra
 ```
 
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/1af3445b9adc3d98d5d6027faf279a6ecfc5a57e9cbe4f98b26001c495ee494b.png)
+
+```text
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/7943786e20b4776189cdef5a9930fcf9a5bd7db817fa12b948de76a62ca9cb3f.png)
+
+```text
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/5d5215627d3100b5fe364656a93b053047e4c3e52f4da20897e0a67ff05d829e.png)
+
+```text
+Carlos Brandão, [2026.12.04 10:17]
+Bom diaaa
+
+Carlos Brandão, [2026.12.04 10:17]
+💪💪💪💪
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/4a7ad33d3d18243ba7c8ff7088f0662f2261ea815543769fd88c67191c1a7201.png)
+
+```text
+Aline, [2026.12.04 09:46]
+@Anaisa Clementina 928 472 405
+
+Daisy, [2026.12.04 10:01]
+Bom dia
+
+Daisy, [2026.12.04 10:01]
+Como estão?
+
+Carlos Brandão, [2026.12.04 10:17]
+Bom diaaa
+
+Carlos Brandão, [2026.12.04 10:17]
+💪💪💪💪
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/b04de80ba33f987aaa843e340fa224e7ca00c571c77eba834bfaed9961149852.png)
+
+```text
+Merlo, [2026.12.04 08:56]
+[ Foto ]
+
+Merlo, [2026.12.04 08:56]
+Mais uma retirada feito com sucesso 🥳✅
+
+Aline, [2026.12.04 09:46]
+@Anaisa Clementina 928 472 405
+
+Daisy, [2026.12.04 10:01]
+Bom dia
+
+Daisy, [2026.12.04 10:01]
+Como estão?
+
+Carlos Brandão, [2026.12.04 10:17]
+Bom diaaa
+
+Carlos Brandão, [2026.12.04 10:17]
+💪💪💪💪
+
+Theodore, [2026.12.04 10:22]
+Todos podem partilhar a captura de ecrã do levantamento no grupo 68.
+
+Aline, [2026.12.04 10:30]
+[ Foto ]
+```
+
