@@ -2373,3 +2373,69 @@ TIMI Mall — Administrador, [2026.12.08 10:30]
 [ Vídeo ]
 ```
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/7fab608f0466231605c959bdb04548b42a83631d143fb893d81baf4d23990d57.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+
+Haian, [2026.12.08 10:28]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/ef17fc17770c3411de84d16b2a724f0f17809dfac85369cad923a46b91546b6d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+
+Haian, [2026.12.08 10:28]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/8f3fbbe94bf268d7a51a36d2e57cef99f13a4d7b9204a8b75912c316931468d4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/fe4f34e52ef02480e57dc69c0df757de5f8552df40be49ae653a3a0f5e20a8e6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/107d11f64f54672f32e5284e384cc0efaa2361aa334a13281bd8134b6db09ed0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
