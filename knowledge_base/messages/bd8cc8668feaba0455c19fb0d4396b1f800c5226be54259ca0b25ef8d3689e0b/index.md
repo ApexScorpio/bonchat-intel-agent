@@ -6369,3 +6369,87 @@ Maria, [2026.12.08 21:21]
 não
 ```
 
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/6a19c2045de2cda6c574f55bc927666f811a63c434cc409555e5cca870a9268b.png)
+
+```text
+Mariana, [2026.12.08 21:21]
+não
+
+Alberto, [2026.12.08 21:21]
+Não
+
+Gustavo Gomes, [2026.12.08 21:21]
+não ...
+
+Snejana, [2026.12.08 21:21]
+Não
+
+Braz, [2026.12.08 21:21]
+não claro que não
+
+Omar, [2026.12.08 21:21]
+Só sim dás apoio
+
+Nuno Rebelo, [2026.12.08 21:21]
+claro que não
+
+Bruna, [2026.12.08 21:21]
+Não
+
+Carlos Sampaio, [2026.12.08 21:21]
+Nao
+
+Irailde, [2026.12.08 21:21]
+com certeza que não.
+
+Vale, [2026.12.08 21:21]
+dúvido
+
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/e6b0779c5ed44353dd7ab0684eb457eb65c093528effc62a1d678e8a0babd305.png)
+
+```text
+Marlon Domingues, [2026.12.08 21:21]
+provavelmente não vai
+
+MORETTO, [2026.12.08 21:21]
+não
+
+Ana Goreti, [2026.12.08 21:21]
+não
+
+Mariana, [2026.12.08 21:21]
+não
+
+Alberto, [2026.12.08 21:21]
+Não
+
+Gustavo Gomes, [2026.12.08 21:21]
+não ...
+
+Snejana, [2026.12.08 21:21]
+Não
+
+Braz, [2026.12.08 21:21]
+não claro que não
+
+Omar, [2026.12.08 21:21]
+Só sim dás apoio
+
+Nuno Rebelo, [2026.12.08 21:21]
+claro que não
+
+Bruna, [2026.12.08 21:21]
+Não
+
+Carlos Sampaio, [2026.12.08 21:21]
+Nao
+```
+
