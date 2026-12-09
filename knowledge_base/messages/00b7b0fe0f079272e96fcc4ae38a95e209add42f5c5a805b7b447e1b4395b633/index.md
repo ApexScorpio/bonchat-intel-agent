@@ -683,3 +683,82 @@ OLIM, [2026.12.08 18:55]
 quantos dias leva para recber
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/330efdc9f038f3c0f343db1df69a175084b8ee6f7f077f15187063d61a15f0a0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:51]
+[ Foto ]
+
+OLIM, [2026.12.08 18:54]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/068cbc8428dedf4028fb8f62a8fe2dd6b574bac1456759b5c08c4d622d143fb7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.08 18:51]
+[ Foto ]
+
+OLIM, [2026.12.08 18:54]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/044c2687b32a40a8261d79b9ba080caf0dc6ea65cfd25c25185cbbb08599e5a2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.08 18:51]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/ea34075b81cad573d4dd88545b02c92a3836184e0e3fbb1da9f3733d427a1047.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.08 18:51]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/f849d35a7c69a6e691d8342ad95cb7c02826ee0b57d0bd7eb6d64b55a58fc4e0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.08 18:51]
+[ Foto ]
+```
+
