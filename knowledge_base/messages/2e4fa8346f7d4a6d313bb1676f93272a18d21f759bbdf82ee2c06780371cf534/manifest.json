@@ -11,7 +11,7 @@
     "complete": false,
     "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 155,
+    "continuity_confirmed_pairs": 158,
     "native_dates": [
       "2026-12-06",
       "2026-12-07",
@@ -20,7 +20,7 @@
     "text_source": "bonchat_native_copy"
   },
   "source": "bonchat_native_copy",
-  "native_text_complete": true,
+  "native_text_complete": false,
   "complete": false,
   "blocks": [
     {
@@ -1294,6 +1294,24 @@
       "file": "blocks/c70d3d0d7ee6e974d2b35097f153df903cad760331e526c4a9abfd322aa3124b.json",
       "raw_sha256": "5100b8ed0b28840ae7d9c7004357018e86a0f56febe1d4b20f3b7bfda468877c",
       "frame_hash": "e02183756087149fdd1233bb6ca4f7c37516f91a6034da5b119f67a9af01e9b6"
+    },
+    {
+      "block_id": "c1a6063f9047f9ace77bf04b2d667adc79841a4d210ed625eab008de5987778f",
+      "file": "blocks/c1a6063f9047f9ace77bf04b2d667adc79841a4d210ed625eab008de5987778f.json",
+      "raw_sha256": "6a8baaefa9a280e78be9ebf8f81b5b6d4e97e961c1369365c25d08a76f2f0cd6",
+      "frame_hash": "942b9192b165059ca2eaee7bedccff49e2e782ac9e88986b31f0400bc7ca5b54"
+    },
+    {
+      "block_id": "18c8b1cd7ea225f4adbb1d828c6fed5875ec765bca622ec1b31d205bf5c783ec",
+      "file": "blocks/18c8b1cd7ea225f4adbb1d828c6fed5875ec765bca622ec1b31d205bf5c783ec.json",
+      "raw_sha256": "fec521e7705e1c25259338d81f73a1679504ee74519b75c9b3e252cee2ce9f80",
+      "frame_hash": "0e67fe4921634d41d65729cef3d3892308c35f01dead77de7223eaced6642683"
+    },
+    {
+      "block_id": "84e057fe85f4fe7832371466462cbb15b499b9b6959e4720775573e425d283d3",
+      "file": "blocks/84e057fe85f4fe7832371466462cbb15b499b9b6959e4720775573e425d283d3.json",
+      "raw_sha256": "db4123f0dff27857f11ac2f8e4e3fdcceda0820ec0d809b15e49e1fed893ed6c",
+      "frame_hash": "a1d716bce7ebb6088e322b63accfbb29980a763912a6142630edd149005973e9"
     }
   ],
   "images": [
@@ -2311,10 +2329,45 @@
       "frame_hash": "e02183756087149fdd1233bb6ca4f7c37516f91a6034da5b119f67a9af01e9b6",
       "original_sha256": "643384eb5fc20d71871b131231fbf0167c26375f941334c79ed86dd1bda9ee6d",
       "image": "knowledge_base/assets/originals/643384eb5fc20d71871b131231fbf0167c26375f941334c79ed86dd1bda9ee6d.png"
+    },
+    {
+      "frame_hash": "942b9192b165059ca2eaee7bedccff49e2e782ac9e88986b31f0400bc7ca5b54",
+      "original_sha256": "46aff7f05bc97b6b207e5f8d61e26543318ea2fd82fee1c7f49db75b4467f587",
+      "image": "knowledge_base/assets/originals/46aff7f05bc97b6b207e5f8d61e26543318ea2fd82fee1c7f49db75b4467f587.png"
+    },
+    {
+      "frame_hash": "0e67fe4921634d41d65729cef3d3892308c35f01dead77de7223eaced6642683",
+      "original_sha256": "e959d1f3e31f4e4ae89a94f6e6312558da26ea04a20d50c389dafae0ecccecf3",
+      "image": "knowledge_base/assets/originals/e959d1f3e31f4e4ae89a94f6e6312558da26ea04a20d50c389dafae0ecccecf3.png"
+    },
+    {
+      "frame_hash": "a1d716bce7ebb6088e322b63accfbb29980a763912a6142630edd149005973e9",
+      "original_sha256": "38d3b57baa88781214678c31620c4bac325c26c918d3c3bbbce0fa2534c5f87c",
+      "image": "knowledge_base/assets/originals/38d3b57baa88781214678c31620c4bac325c26c918d3c3bbbce0fa2534c5f87c.png"
     }
   ],
   "missing_native_frames": [],
-  "incomplete_native_frames": [],
+  "incomplete_native_frames": [
+    "0e67fe4921634d41d65729cef3d3892308c35f01dead77de7223eaced6642683",
+    "a1d716bce7ebb6088e322b63accfbb29980a763912a6142630edd149005973e9"
+  ],
   "copy_confirmations": [],
-  "native_errors": []
+  "native_errors": [
+    {
+      "frame_hash": "0e67fe4921634d41d65729cef3d3892308c35f01dead77de7223eaced6642683",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 125,
+      "copied_headers": 12,
+      "acquisition_continued": true
+    },
+    {
+      "frame_hash": "a1d716bce7ebb6088e322b63accfbb29980a763912a6142630edd149005973e9",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 125,
+      "copied_headers": 12,
+      "acquisition_continued": true
+    }
+  ]
 }

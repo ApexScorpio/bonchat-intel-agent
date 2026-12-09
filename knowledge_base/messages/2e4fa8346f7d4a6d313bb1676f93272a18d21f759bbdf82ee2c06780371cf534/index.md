@@ -4838,3 +4838,126 @@ Merlo, [2026.12.06 20:47]
 sim!!
 ```
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/46aff7f05bc97b6b207e5f8d61e26543318ea2fd82fee1c7f49db75b4467f587.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:47]
+sim
+
+Claudilene, [2026.12.06 20:47]
+com certeza
+
+Andréia Sousa, [2026.12.06 20:47]
+Realmente é
+
+Agnalda, [2026.12.06 20:47]
+sim
+
+Nuno, [2026.12.06 20:47]
+sem dúvida
+
+Lopes, [2026.12.06 20:47]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:47]
+É mais que uma grande perda
+
+Andrei Marjineanu, [2026.12.06 20:47]
+claro que sim
+
+Gil, [2026.12.06 20:47]
+bastsnte
+
+Muller, [2026.12.06 20:47]
+Sim
+
+Freitas, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/e959d1f3e31f4e4ae89a94f6e6312558da26ea04a20d50c389dafae0ecccecf3.png)
+
+```text
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+
+jhordan, [2026.12.06 20:47]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:47]
+sim
+
+Rick, [2026.12.06 20:47]
+com certeza
+
+Nillander, [2026.12.06 20:47]
+Sim
+
+Mónica Pinheiro, [2026.12.06 20:47]
+sim
+
+Claudilene, [2026.12.06 20:47]
+com certeza
+
+Andréia Sousa, [2026.12.06 20:47]
+Realmente é
+
+Agnalda, [2026.12.06 20:47]
+sim
+
+Nuno, [2026.12.06 20:47]
+sem dúvida
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/38d3b57baa88781214678c31620c4bac325c26c918d3c3bbbce0fa2534c5f87c.png)
+
+```text
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+
+Miguel, [2026.12.06 20:47]
+sim
+
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+
+jhordan, [2026.12.06 20:47]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:47]
+sim
+
+Rick, [2026.12.06 20:47]
+com certeza
+
+Nillander, [2026.12.06 20:47]
+Sim
+
+Mónica Pinheiro, [2026.12.06 20:47]
+sim
+
+Claudilene, [2026.12.06 20:47]
+com certeza
+```
+
