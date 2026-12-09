@@ -6036,3 +6036,126 @@ luiza, [2026.12.08 21:22]
 jamais,pois o interesse tem que ser nosso
 ```
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/d943ad63a2f0bfcb3f78e8a3dec170505bf02cf0f2f01ead019b97e8ac1ce798.png)
+
+```text
+Ilto, [2026.12.08 21:21]
+não
+
+Maria Soares, [2026.12.08 21:21]
+nao
+
+lauri, [2026.12.08 21:21]
+não
+
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+
+Filipe, [2026.12.08 21:22]
+não
+
+sandro, [2026.12.08 21:22]
+nao
+
+Micaela.Costa, [2026.12.08 21:22]
+nao
+
+seven, [2026.12.08 21:22]
+não
+
+Lopes, [2026.12.08 21:22]
+não
+
+Abreu, [2026.12.08 21:22]
+nao
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/d43e1c7c04f0f85ac1d58213d7a2cce3bf711766378125bdead8178a7529beb3.png)
+
+```text
+Andrea Bispo, [2026.12.08 21:21]
+Não!
+
+Ferr.:, [2026.12.08 21:21]
+Não
+
+Amaral, [2026.12.08 21:21]
+Acredito que não
+
+Ilto, [2026.12.08 21:21]
+não
+
+Maria Soares, [2026.12.08 21:21]
+nao
+
+lauri, [2026.12.08 21:21]
+não
+
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+
+Filipe, [2026.12.08 21:22]
+não
+
+sandro, [2026.12.08 21:22]
+nao
+
+Micaela.Costa, [2026.12.08 21:22]
+nao
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/93fd1948710efd02326b3257439fa5cabb607d4eeecc4951863ac1b44606d20c.png)
+
+```text
+Oliveira, [2026.12.08 21:21]
+não , por que é que nem quando vc é dono de empresa. o que engorda a porcada é os olhos do.dono
+
+Natalya 🌺, [2026.12.08 21:21]
+Não
+
+Andrea Bispo, [2026.12.08 21:21]
+Não!
+
+Ferr.:, [2026.12.08 21:21]
+Não
+
+Amaral, [2026.12.08 21:21]
+Acredito que não
+
+Ilto, [2026.12.08 21:21]
+não
+
+Maria Soares, [2026.12.08 21:21]
+nao
+
+lauri, [2026.12.08 21:21]
+não
+
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+```
+
