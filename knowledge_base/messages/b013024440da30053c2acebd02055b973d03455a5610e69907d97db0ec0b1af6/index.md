@@ -2569,3 +2569,192 @@ Rendimento acumulado: 1187,5 USDT
 Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
 ```
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/3dc4bce8950c7cbb8743e1e2a599703f9ac83255699348b831a46e12ba5e6b9b.png)
+
+```text
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/828ab757b15a63e6e24657783b11747435e6c1f60343dcf35e4d9bff00b6fb7a.png)
+
+```text
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/8c19269fe0ce2372ecf4d390b4646edd50acf5e82d7c769b4cc6257a25588f54.png)
+
+```text
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/5063fc4970d3e9e30491d5f89601d61353f55ddfd07ee8fbbce228d813184b4c.png)
+
+```text
+João, [2026.12.08 18:42]
+Olá a todos, sou o João.
+
+A minha equipa tinha antes 1 membro. Hoje consegui recrutar 2 membros e fui promovido a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de crescimento de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Almeida, [2026.12.08 18:48]
+Boaaaa
+
+Celia, [2026.12.08 19:01]
+Olá
+
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/d0aafe628b78089e8a9c86b8bf2f81a27ab2723cc813334a16615337132d5f19.png)
+
+```text
+Rick, [2026.12.08 18:41]
+[ Foto ]
+
+João, [2026.12.08 18:42]
+Olá a todos, sou o João.
+
+A minha equipa tinha antes 1 membro. Hoje consegui recrutar 2 membros e fui promovido a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de crescimento de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Almeida, [2026.12.08 18:48]
+Boaaaa
+
+Celia, [2026.12.08 19:01]
+Olá
+
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
