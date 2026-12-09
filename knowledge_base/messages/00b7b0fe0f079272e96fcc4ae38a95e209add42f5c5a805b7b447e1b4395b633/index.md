@@ -2185,3 +2185,120 @@ Jose Antonio, [2026.12.08 10:57]
 Fiz o investimento com sucesso
 ```
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/86f1811a4ae4ac516574343b96c8786805f8370677cd6b76e8533811d8715cff.png)
+
+```text
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/0379c9950708fd627f45b5b472cca229962d3aa668440af884b14bfc00182eb1.png)
+
+```text
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/317ff79e81bfa0854723589b3dc93e73e7c83f51a8aac4d67a84f1e55790f717.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/0850c2b162c1df6ef7e65c3b8d4b75b1409d47d1bf0135e270604037916bd3b8.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/d95ff217c78baf5fbbacc1cbbe392af435ed7816569b811d703deb1e6a5e8c6f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+```
+
