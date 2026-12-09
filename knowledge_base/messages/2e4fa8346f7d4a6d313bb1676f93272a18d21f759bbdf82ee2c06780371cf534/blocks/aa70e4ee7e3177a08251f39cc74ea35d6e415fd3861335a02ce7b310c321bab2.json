@@ -1,0 +1,36 @@
+{
+  "raw_text": "Ion Ursu, [2026.12.04 02:45]\r\n[ Foto ]\r\n\r\nRicardo, [2026.12.04 06:55]\r\n[ Foto ]",
+  "raw_sha256": "5e202d467617404b81f16506c244acfacec1d94d91920facf76de38259669b7e",
+  "native_headers": [
+    {
+      "author": "Ion Ursu",
+      "date": "2026-12-04",
+      "time": "02:45",
+      "offset": 0
+    },
+    {
+      "author": "Ricardo",
+      "date": "2026-12-04",
+      "time": "06:55",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    536
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-09T02:12:27.291147",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9033326000208035,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534",
+  "frame_hash": "9d606b70537ed35ceacd9ee7971cfd0d12cc511f17cccbbf92de15f1ee946b9c",
+  "block_id": "aa70e4ee7e3177a08251f39cc74ea35d6e415fd3861335a02ce7b310c321bab2",
+  "original_sha256": "f37bc53fc3f5f13ab6520929794aeec7d495777d7a3fa3890fc03f7d28183921",
+  "context_image": "knowledge_base/assets/originals/f37bc53fc3f5f13ab6520929794aeec7d495777d7a3fa3890fc03f7d28183921.png",
+  "context_image_kind": "conversation_screenshot"
+}
