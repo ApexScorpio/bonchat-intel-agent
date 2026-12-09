@@ -581,3 +581,174 @@ TIMI, [2026.12.08 17:18]
 [ Foto ]
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/24df82a20366d761fdf37449d83fa91c0c3df30c476542b49baa30c545dbddea.png)
+
+```text
+TIMI, [2026.12.08 15:44]
+Loja de animais
+
+Nome: Opet - Acessórios para Pets - TIMI-NO.1100
+
+Endereço no Google: https://maps.app.goo.gl/ZApLqkaHCirdmnBF9
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:47]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:47]
+Loja de telemóveis NO.1109
+
+Nome: TIMI-NO.1109 WCELULARES ASSISTENCIA
+
+Endereço no Google: https://maps.app.goo.gl/qj8cS5qqgvrKXAMK8
+
+Região: Brasil
+
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/ca3546372fefda40cc5267a090ab93625782f3dec53ee060a90acdde05316126.png)
+
+```text
+TIMI, [2026.12.08 15:44]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:44]
+Loja de animais
+
+Nome: Opet - Acessórios para Pets - TIMI-NO.1100
+
+Endereço no Google: https://maps.app.goo.gl/ZApLqkaHCirdmnBF9
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:47]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:47]
+Loja de telemóveis NO.1109
+
+Nome: TIMI-NO.1109 WCELULARES ASSISTENCIA
+
+Endereço no Google: https://maps.app.goo.gl/qj8cS5qqgvrKXAMK8
+
+Região: Brasil
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/2efd99d1091a6e45b746315c970da8125775d4313fbb1ba4494d15a418b36728.png)
+
+```text
+TIMI, [2026.12.08 15:43]
+Erica Miguel Hair
+
+Nome: Erica Miguel Hair/TIMI NO.980
+
+Endereço no Google: https://maps.app.goo.gl/NWYP7puy4HP46pMS7
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:44]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:44]
+Loja de animais
+
+Nome: Opet - Acessórios para Pets - TIMI-NO.1100
+
+Endereço no Google: https://maps.app.goo.gl/ZApLqkaHCirdmnBF9
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:47]
+[ Vídeo ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/692dd06cff67f4463d468a13be81a58d4e209e46cecfc90c5a04857a9ca8e9b1.png)
+
+```text
+TIMI, [2026.12.08 15:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:43]
+Erica Miguel Hair
+
+Nome: Erica Miguel Hair/TIMI NO.980
+
+Endereço no Google: https://maps.app.goo.gl/NWYP7puy4HP46pMS7
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:44]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:44]
+Loja de animais
+
+Nome: Opet - Acessórios para Pets - TIMI-NO.1100
+
+Endereço no Google: https://maps.app.goo.gl/ZApLqkaHCirdmnBF9
+
+Região: Brasil
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/c218df786f5005d2e491efa1bd2a28024018738e64accce5536836ed8e6e5f8d.png)
+
+```text
+TIMI, [2026.12.08 15:37]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:43]
+Erica Miguel Hair
+
+Nome: Erica Miguel Hair/TIMI NO.980
+
+Endereço no Google: https://maps.app.goo.gl/NWYP7puy4HP46pMS7
+
+Região: Brasil
+
+TIMI, [2026.12.08 15:44]
+[ Vídeo ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/04aedc10fac22bd0262e80d267e0fd791f3331a38236d517f3e93f1b1f6e2126.png)
+
+```text
+TIMI, [2026.12.08 15:31]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:31]
+🎉 Desde que me juntei à TIMI, já concluí um total de 23 levantamentos! Cada chegada à conta é um registo real e também testemunha a minha experiência de participação. Todos são bem-vindos a conhecer, trocar impressões e verificar pessoalmente os registos e o processo de levantamento, para testemunharmos juntos cada passo do crescimento!
+
+TIMI, [2026.12.08 15:37]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:43]
+Erica Miguel Hair
+
+Nome: Erica Miguel Hair/TIMI NO.980
+
+Endereço no Google: https://maps.app.goo.gl/NWYP7puy4HP46pMS7
+
+Região: Brasil
+```
+
