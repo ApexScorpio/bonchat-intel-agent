@@ -3498,3 +3498,100 @@ JE Castanheira, [2026.12.06 20:59]
 👏👏👏👏
 ```
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/62684876df08c486a03a64d438d4bcfc71d51edfcce204e8ca234dfc23d0ff40.png)
+
+```text
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+
+Sónia Santos, [2026.12.06 20:58]
+dar o nosso melhor
+
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/5ca836f223225b91682c1736e1f0fc23bec67fc8a0b4f8b94988e4990222e251.png)
+
+```text
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+
+Paula Duarte, [2026.12.06 20:57]
+Está bem 😊
+
+heliodoro, [2026.12.06 20:57]
+vamos continuar a  partilhar experiências
+
+igor igor, [2026.12.06 20:57]
+💪🏻💪🏻💪🏻
+
+Nuno Rebelo, [2026.12.06 20:58]
+💪
+
+Inês Duarte, [2026.12.06 20:58]
+Sim 💪🏻
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/17dba2583e46d560c708e0e6b65fe3da8cf91a41a8b7cd39ce92de06a0703239.png)
+
+```text
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+
+D. Reis, [2026.12.06 20:57]
+😎👍
+
+Santiago, [2026.12.06 20:57]
+Isso é trabalho de equipa. Todos ganham.😷👏👏
+
+maria quintinhas, [2026.12.06 20:57]
+ok
+
+maria quintinhas, [2026.12.06 20:57]
+vamos la
+
+Neuza Alexandra, [2026.12.06 20:57]
+claro que sim
+```
+
