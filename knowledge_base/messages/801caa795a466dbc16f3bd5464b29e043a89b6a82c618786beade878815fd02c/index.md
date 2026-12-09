@@ -4168,3 +4168,100 @@ João Victor, [2026.12.08 21:34]
 obrigado pela reunião
 ```
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/3dafd9516ba8ac4cd2650936f02af66bb53c8b6eb5e32bd455d57e4c44737b58.png)
+
+```text
+Ketiene, [2026.12.08 21:33]
+Obrigado pela reunião
+
+Everton, [2026.12.08 21:33]
+Bora!
+
+Theodore, [2026.12.08 21:33]
+[ Vídeo ]
+
+Claudia, [2026.12.08 21:33]
+excelente
+
+Ligia, [2026.12.08 21:33]
+reunir com a família
+
+Mendonca, [2026.12.08 21:34]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Rosangela, [2026.12.08 21:34]
+estar com a familia
+
+Denis Cabral, [2026.12.08 21:34]
+Será ótimo 2 amigos bem próximos de aderir concretizarem a adesão antes do dia 15. Meh natalve da família será mais agradável. 🤞🤞🤞
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/f21bcdf42445388f958f1f3a3ab53f4b632bb1069f82079c4cf961443893a547.png)
+
+```text
+Pedro Azevedo, [2026.12.08 21:33]
+obrigado pela reuniao
+
+Fatima Carvalho, [2026.12.08 21:33]
+Natal com familia mas antes jantar de natal com a nossa equipa 🙃🙃🙃
+
+Ketiene, [2026.12.08 21:33]
+Obrigado pela reunião
+
+Everton, [2026.12.08 21:33]
+Bora!
+
+Theodore, [2026.12.08 21:33]
+[ Vídeo ]
+
+Claudia, [2026.12.08 21:33]
+excelente
+
+Ligia, [2026.12.08 21:33]
+reunir com a família
+
+Mendonca, [2026.12.08 21:34]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/e99fc987626739656df345d8ec774c6dece61daf0a100d978fe924ba13ef05b7.png)
+
+```text
+Ivanete, [2026.12.08 21:33]
+otima reunião
+
+Ludmila, [2026.12.08 21:33]
+Adorei a reunião, bastante explicita. 
+Não basta sermos lideres, temos que ajudar e acompanhar a nossa equipa para crescer juntos. 👍
+
+Edgar, [2026.12.08 21:33]
+estar em familia
+
+Pedro Azevedo, [2026.12.08 21:33]
+obrigado pela reuniao
+
+Fatima Carvalho, [2026.12.08 21:33]
+Natal com familia mas antes jantar de natal com a nossa equipa 🙃🙃🙃
+
+Ketiene, [2026.12.08 21:33]
+Obrigado pela reunião
+
+Everton, [2026.12.08 21:33]
+Bora!
+
+Theodore, [2026.12.08 21:33]
+[ Vídeo ]
+
+Claudia, [2026.12.08 21:33]
+excelente
+
+Ligia, [2026.12.08 21:33]
+reunir com a família
+```
+
