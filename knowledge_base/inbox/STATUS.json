@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T04:41:13.898636",
+  "at": "2026-12-09T04:41:40.782227",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -7,13 +7,14 @@
   "channels": {
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "leitura em curso",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "0bc6356b4ff6f20a7819f6eb327eaa12e0e40a10e64e88272a2ce8465904a682",
-      "frames": 24,
-      "native_blocks": 24,
+      "frames": 26,
+      "native_blocks": 25,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_SELECTION_NOT_VISIBLE"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -527,9 +528,9 @@
     {
       "scan_key": "0bc6356b4ff6f20a7819f6eb327eaa12e0e40a10e64e88272a2ce8465904a682",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 24,
+      "frames": 26,
       "captured_at": "2026-12-09T04:36:41.868790"
     }
   ],
-  "latest_native_commit": "8596a3afbbbc261c15ad909c87e7a66850169bbd"
+  "latest_native_commit": "cab6291b6848f58124dd548328ea9f7fd2e73281"
 }
