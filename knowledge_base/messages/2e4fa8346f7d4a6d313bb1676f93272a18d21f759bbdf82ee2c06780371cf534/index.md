@@ -693,3 +693,81 @@ Nuno Rebelo, [2026.12.08 13:38]
 [ Foto ]
 ```
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/110b6e07dcebd07d994a1d200d80f3bb9e518a89405831523eac4b47545b93db.png)
+
+```text
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/9c5d010b91e34049a9561bbe22e226150c19cea1d83cf93c7fe27df70463663b.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/f51845bd5f7da795659457739df82199d3c16d5760d74e98d10f053de6ef2ecf.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/258bc22b0b5fbfdb278704f7b39ccfcab83d017a8b91ac683e53ca6f9abfe79f.png)
+
+```text
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/deedaac23271ed9811121609032e846f18a12b28e6f79c27b182759f20639821.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/ce3c32b9ea2114050df9b7835e14f392c6a65db6d608fe88c1104512493d4f6c.png)
+
+```text
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
