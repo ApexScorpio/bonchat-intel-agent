@@ -123,3 +123,130 @@ Lopes, [2026.12.09 00:18]
 [ Foto ]
 ```
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/9e0a367ac2a2f307023a069e0f3b5dac5fd766f111a7b107db7cf9790cb0f991.png)
+
+```text
+Esteves, [2026.12.08 20:56]
+Theodore por favor veja a mensagem privada
+
+Ferr.:, [2026.12.08 21:25]
+Show
+
+Esteves, [2026.12.08 22:24]
+hoje foi um grande dia para mim, consegui ajudar um membro a chegar a agente nv1 e outro a ter o seu primeiro membro que comprou uma ti5...
+
+Assim consegui alcançar o estatuto de agente nv2
+
+Morais.H, [2026.12.08 23:15]
+Parabéns pela conquista 💪🏻
+
+Esteves, [2026.12.08 23:16]
+obrigado
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/8322b92e7837ca9e0ab6a8c098153e02d7f89e2b8cd809fb7940dd4bff3c7393.png)
+
+```text
+D. Reis, [2026.12.08 20:16]
+Sucesso a formação e entrada de um membro a t4 👍
+
+Morais.H, [2026.12.08 20:28]
+ok patrão
+
+Esteves, [2026.12.08 20:56]
+Theodore por favor veja a mensagem privada
+
+Ferr.:, [2026.12.08 21:25]
+Show
+
+Esteves, [2026.12.08 22:24]
+hoje foi um grande dia para mim, consegui ajudar um membro a chegar a agente nv1 e outro a ter o seu primeiro membro que comprou uma ti5...
+
+Assim consegui alcançar o estatuto de agente nv2
+
+Morais.H, [2026.12.08 23:15]
+Parabéns pela conquista 💪🏻
+
+Esteves, [2026.12.08 23:16]
+obrigado
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/506d73bfad74037d95a52fb3960edd5979aef670e3c57c19b66214b8e4cc3ec5.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Juliana, [2026.12.08 20:01]
+👍
+
+D. Reis, [2026.12.08 20:16]
+Sucesso a formação e entrada de um membro a t4 👍
+
+Morais.H, [2026.12.08 20:28]
+ok patrão
+
+Esteves, [2026.12.08 20:56]
+Theodore por favor veja a mensagem privada
+
+Ferr.:, [2026.12.08 21:25]
+Show
+
+Esteves, [2026.12.08 22:24]
+hoje foi um grande dia para mim, consegui ajudar um membro a chegar a agente nv1 e outro a ter o seu primeiro membro que comprou uma ti5...
+
+Assim consegui alcançar o estatuto de agente nv2
+
+Morais.H, [2026.12.08 23:15]
+Parabéns pela conquista 💪🏻
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/f7087d5095bab499c0a75735e023ecf41ae94b3317fb3a0e11d1b52db16dc6ae.png)
+
+```text
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Juliana, [2026.12.08 20:01]
+👍
+
+D. Reis, [2026.12.08 20:16]
+Sucesso a formação e entrada de um membro a t4 👍
+
+Morais.H, [2026.12.08 20:28]
+ok patrão
+
+Esteves, [2026.12.08 20:56]
+Theodore por favor veja a mensagem privada
+
+Ferr.:, [2026.12.08 21:25]
+Show
+
+Esteves, [2026.12.08 22:24]
+hoje foi um grande dia para mim, consegui ajudar um membro a chegar a agente nv1 e outro a ter o seu primeiro membro que comprou uma ti5...
+
+Assim consegui alcançar o estatuto de agente nv2
+```
+
