@@ -1586,3 +1586,108 @@ Rosamila, [2026.12.07 16:49]
 inflamação transmitida
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/0a309216ada6544c8c8619fb7426288e258e6366f098b1592a9a41a1d7913b68.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/83d056771d67b804223ace5ab5054564693545ee4a6376d5539349de37fe847e.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/1a4fa432268cb151a8d8894e43d4c26af585acd1fdb322ab750c06c0251b079b.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/d85f558ec295a997c3c306487a469d310a6d9d42f6b8e7ae5efaef6a6dd45862.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/151ccd54f7d7c24d63c3a8054d43ac5e664ad6662ef71fd9f17479dbee02f6ad.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
