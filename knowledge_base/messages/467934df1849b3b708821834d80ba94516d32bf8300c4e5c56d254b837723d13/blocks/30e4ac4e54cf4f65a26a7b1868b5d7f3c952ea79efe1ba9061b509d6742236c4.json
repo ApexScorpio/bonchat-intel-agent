@@ -1,0 +1,54 @@
+{
+  "raw_text": "Lucília, [2026.12.08 13:13]\r\n[ Foto ]\r\n\r\ndiego, [2026.12.08 13:13]\r\n0,44 obrigado timi\r\n\r\nianna, [2026.12.08 13:13]\r\n0.16\r\n\r\nAgnalda, [2026.12.08 13:13]\r\n0.73 obrigada\r\n\r\nREMO, [2026.12.08 13:13]\r\nobrigado",
+  "raw_sha256": "069e3dd086ae9c25cba39e64b04af55568fae3cb6bab63e29c5a425222f315c6",
+  "native_headers": [
+    {
+      "author": "Lucília",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 0
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 41
+    },
+    {
+      "author": "ianna",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 90
+    },
+    {
+      "author": "Agnalda",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 125
+    },
+    {
+      "author": "REMO",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    585,
+    592
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:54:43.594100",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.7937663999618962,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "78992477faf1994249f57a8efcef323170530bce704e297332264dee48cd4758",
+  "block_id": "30e4ac4e54cf4f65a26a7b1868b5d7f3c952ea79efe1ba9061b509d6742236c4",
+  "original_sha256": "ab20c3dd5acec521631ff10acb285e7ec42f49e8f729a884397b0b519a9d55fe",
+  "context_image": "knowledge_base/assets/originals/ab20c3dd5acec521631ff10acb285e7ec42f49e8f729a884397b0b519a9d55fe.png",
+  "context_image_kind": "conversation_screenshot"
+}

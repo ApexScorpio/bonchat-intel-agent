@@ -3853,3 +3853,126 @@ Sandra Pereira, [2026.12.08 13:13]
 [ Foto ]
 ```
 
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/9770b10d0549a4071c1ffb7e4928f8bee619fae8e1757fb5b83bd1587b5af70a.png)
+
+```text
+Lucília, [2026.12.08 13:13]
+[ Foto ]
+
+diego, [2026.12.08 13:13]
+0,44 obrigado timi
+
+ianna, [2026.12.08 13:13]
+0.16
+
+Agnalda, [2026.12.08 13:13]
+0.73 obrigada
+
+REMO, [2026.12.08 13:13]
+obrigado
+
+Dália Da Silva, [2026.12.08 13:13]
+0,66 obrigada timi
+
+Maria, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/dfc3a889bfb6e1d768c356ae1b6b6b820e6744f6851926a1d4ee3bba5e86fae9.png)
+
+```text
+Lucília, [2026.12.08 13:13]
+[ Foto ]
+
+diego, [2026.12.08 13:13]
+0,44 obrigado timi
+
+ianna, [2026.12.08 13:13]
+0.16
+
+Agnalda, [2026.12.08 13:13]
+0.73 obrigada
+
+REMO, [2026.12.08 13:13]
+obrigado
+
+Dália Da Silva, [2026.12.08 13:13]
+0,66 obrigada timi
+
+Maria, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/ab20c3dd5acec521631ff10acb285e7ec42f49e8f729a884397b0b519a9d55fe.png)
+
+```text
+Lucília, [2026.12.08 13:13]
+[ Foto ]
+
+diego, [2026.12.08 13:13]
+0,44 obrigado timi
+
+ianna, [2026.12.08 13:13]
+0.16
+
+Agnalda, [2026.12.08 13:13]
+0.73 obrigada
+
+REMO, [2026.12.08 13:13]
+obrigado
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/8ccc8e0cad7649b2713c09005c77dccc1588fd59502edf53d6a8765d5efb9b29.png)
+
+```text
+lew, [2026.12.08 13:13]
+0.8
+
+diego, [2026.12.08 13:13]
+ok
+
+Almeida, [2026.12.08 13:13]
+1.0 obrigado timi
+
+Lucília, [2026.12.08 13:13]
+[ Foto ]
+
+diego, [2026.12.08 13:13]
+0,44 obrigado timi
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/6a6fe7041a41c435b07edcc86f03f74e3194646183298220d113d61cdb1819eb.png)
+
+```text
+Gabriela, [2026.12.08 13:13]
+155756
+
+Tiago, [2026.12.08 13:13]
+0.89
+
+Poppie, [2026.12.08 13:13]
+certo
+
+lew, [2026.12.08 13:13]
+0.8
+
+diego, [2026.12.08 13:13]
+ok
+
+Almeida, [2026.12.08 13:13]
+1.0 obrigado timi
+
+Lucília, [2026.12.08 13:13]
+[ Foto ]
+```
+
