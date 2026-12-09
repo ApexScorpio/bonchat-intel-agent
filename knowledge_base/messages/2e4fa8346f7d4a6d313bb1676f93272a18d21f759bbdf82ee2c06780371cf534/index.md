@@ -3595,3 +3595,120 @@ Neuza Alexandra, [2026.12.06 20:57]
 claro que sim
 ```
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/634567f273098dc6b5b0af57e74dd1fa2c1167203eb587acaabaed4adee7c343.png)
+
+```text
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+
+D. Reis, [2026.12.06 20:56]
+Correto, a dúvida de 1 agente pode ser de outro agente também, é isso mesmo malta
+
+Solange, [2026.12.06 20:57]
+🤔
+
+D. Reis, [2026.12.06 20:57]
+Vamos ajudar uns aos outros nisto
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/21101f77ae34d2dcb2ca5e41c75bd772bf71cfaeaf1ed7c6db6eb4dbe4912739.png)
+
+```text
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+
+Neuza Alexandra, [2026.12.06 20:56]
+muito bom
+
+Santiago, [2026.12.06 20:56]
+Ao colocarem as vossas dúvidas no grupo de agentes irão de certeza esclarecer a dúvida de outros.
+
+RBP, [2026.12.06 20:56]
+Eu tb emprestei
+
+Paula Silva, [2026.12.06 20:56]
+ok
+
+Silvia Marjineanu, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/cc6b913f0223ef4d2f38933a268165a67616b85e45e2eb273a6d837386259b1e.png)
+
+```text
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+
+Claudilene, [2026.12.06 20:56]
+muito bom
+
+Andrei Marjineanu, [2026.12.06 20:56]
+ok
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/1920e7c731f0928fc446dcfc50b614e12ad95f58640b7686982c0cd2d43eac1f.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+não tenho dúvidas
+
+Theodore, [2026.12.06 20:55]
+Mesmo que eu não esteja, os agentes que virem também vos responderão. Há muitos agentes muito profissionais, até mais do que eu.
+
+Alexandre Souza - Brasil, [2026.12.06 20:55]
+está bem claro
+
+Luise, [2026.12.06 20:55]
+gostei dessa opção tbm
+
+Lilia, [2026.12.06 20:56]
+Eu também ajudei ontem três pessoas, mas pessoas muito sérias
+
+Theodore, [2026.12.06 20:56]
+[ Foto ]
+
+Elis, [2026.12.06 20:56]
+Ok
+
+maria quintinhas, [2026.12.06 20:56]
+ok
+```
+
