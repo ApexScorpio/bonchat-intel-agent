@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T04:42:01.270082",
+  "at": "2026-12-09T04:42:31.399473",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -103,18 +103,13 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
-      "frames": 198,
-      "native_blocks": 196,
-      "native_error_count": 1,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_UNICODE_TEXT_MISSING",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3/index.md",
-      "remote_commit": "872fe92643c8c07af7ac3b844c1a3c5fce3a84e2"
+      "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI-68": {
       "complete": false,
@@ -531,6 +526,12 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 26,
       "captured_at": "2026-12-09T04:36:41.868790"
+    },
+    {
+      "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+      "channel": "TIMI Mall",
+      "frames": 1,
+      "captured_at": "2026-12-09T04:42:19.942299"
     }
   ],
   "latest_native_commit": "cab6291b6848f58124dd548328ea9f7fd2e73281"
