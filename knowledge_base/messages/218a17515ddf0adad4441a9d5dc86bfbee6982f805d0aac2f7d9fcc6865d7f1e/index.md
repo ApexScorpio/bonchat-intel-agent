@@ -6896,3 +6896,114 @@ Gonçalo, [2026.12.07 20:04]
 boa noite
 ```
 
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/3e4107fe6990a7577a4024504da7f6f6ce9b55a2f9f21d703d8669813742b17d.png)
+
+```text
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+
+Jerónimo, [2026.12.07 20:02]
+equipa james
+
+santos, [2026.12.07 20:03]
+Olá
+
+Pedro Costa, [2026.12.07 20:03]
+gostei deste logo
+```
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/d32fd9ca974bbe0e7222f58dbb5de1851dc859672ecceef5f48dc062e22ce952.png)
+
+```text
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+```
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/7725f806a674f99facb53db681fd88bc0734340eaca6996a1959527e7450e512.png)
+
+```text
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+```
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/cd4592f98315645806ad6ca0f07a280ccdcaed41198eff2059e89be0b57e74e4.png)
+
+```text
+Pedro Costa, [2026.12.07 20:01]
+boa noite
+
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+```
+
