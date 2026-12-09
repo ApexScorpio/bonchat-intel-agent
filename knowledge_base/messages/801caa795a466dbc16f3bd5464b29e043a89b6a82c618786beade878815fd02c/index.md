@@ -2630,3 +2630,156 @@ Nezinho_fonseca, [2026.12.08 21:40]
 😞
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/6e04ad7f22616587785bfa075df6b1e06fbc757cb8777fef1923d6f2ba1c2bfe.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 21:40]
+Esgotado
+
+Fatima Carvalho, [2026.12.08 21:40]
+🙌👏👏
+
+Daisy, [2026.12.08 21:40]
+Obrigada Theodore
+
+Alicia, [2026.12.08 21:40]
+Obrigada
+
+Cláudia, [2026.12.08 21:40]
+Theodoro não estou participando, não consigo abrir o meu link.
+
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/88935504faa297b4c17676979a98e7c72d2f2582645c3709c9306ea09a8e15c5.png)
+
+```text
+Laura, [2026.12.08 21:40]
+1,54
+
+Maria jose, [2026.12.08 21:40]
+Obrigado
+
+Ester Nunes, [2026.12.08 21:40]
+0.89
+obrigada 
+boa noite a todos bjs
+
+Nezinho_fonseca, [2026.12.08 21:40]
+Esgotado
+
+Fatima Carvalho, [2026.12.08 21:40]
+🙌👏👏
+
+Daisy, [2026.12.08 21:40]
+Obrigada Theodore
+
+Alicia, [2026.12.08 21:40]
+Obrigada
+
+Cláudia, [2026.12.08 21:40]
+Theodoro não estou participando, não consigo abrir o meu link.
+
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/b0c95ee9ba4193417cd1990eb5ad6ab1db7426133ac2e540d14a1e0d9afa02e2.png)
+
+```text
+Snejana, [2026.12.08 21:40]
+1.40
+
+MORETTO, [2026.12.08 21:40]
+Brigado Theodore pela instrução epelo bônus
+
+Jesselainy Quaresma, [2026.12.08 21:40]
+0.00
+
+Laura, [2026.12.08 21:40]
+1,54
+
+Maria jose, [2026.12.08 21:40]
+Obrigado
+
+Ester Nunes, [2026.12.08 21:40]
+0.89
+obrigada 
+boa noite a todos bjs
+
+Nezinho_fonseca, [2026.12.08 21:40]
+Esgotado
+
+Fatima Carvalho, [2026.12.08 21:40]
+🙌👏👏
+
+Daisy, [2026.12.08 21:40]
+Obrigada Theodore
+
+Alicia, [2026.12.08 21:40]
+Obrigada
+
+Cláudia, [2026.12.08 21:40]
+Theodoro não estou participando, não consigo abrir o meu link.
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/0c58423954ac3fa4ec9172852faab4e27b63f391ab58c1f82403b941f075cdf7.png)
+
+```text
+Bruno, [2026.12.08 21:40]
+[ Foto ]
+
+Snejana, [2026.12.08 21:40]
+1.40
+
+MORETTO, [2026.12.08 21:40]
+Brigado Theodore pela instrução epelo bônus
+
+Jesselainy Quaresma, [2026.12.08 21:40]
+0.00
+
+Laura, [2026.12.08 21:40]
+1,54
+
+Maria jose, [2026.12.08 21:40]
+Obrigado
+
+Ester Nunes, [2026.12.08 21:40]
+0.89
+obrigada 
+boa noite a todos bjs
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/a570052ad53b8f7726ca6c2d0d51800b6385853bfef4017435f8e5f1648256c7.png)
+
+```text
+Daisy, [2026.12.08 21:40]
+[ Foto ]
+
+Bruno, [2026.12.08 21:40]
+[ Foto ]
+
+Snejana, [2026.12.08 21:40]
+1.40
+
+MORETTO, [2026.12.08 21:40]
+Brigado Theodore pela instrução epelo bônus
+
+Jesselainy Quaresma, [2026.12.08 21:40]
+0.00
+
+Laura, [2026.12.08 21:40]
+1,54
+```
+
