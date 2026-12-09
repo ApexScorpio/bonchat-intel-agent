@@ -4961,3 +4961,81 @@ Claudilene, [2026.12.06 20:47]
 com certeza
 ```
 
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/3f669727c49d7ae2a7c940ea3d59922cfbb97888b143d2ef683669d95967473e.png)
+
+```text
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+
+Miguel, [2026.12.06 20:47]
+sim
+
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+
+jhordan, [2026.12.06 20:47]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:47]
+sim
+
+Rick, [2026.12.06 20:47]
+com certeza
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/ff326021fe0cbcbc66455e5d35c13b2fd5da93c2eefdce29879bc003512454b6.png)
+
+```text
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+
+Miguel, [2026.12.06 20:47]
+sim
+
+Alessandro, [2026.12.06 20:47]
+sim
+
+Ana Silva, [2026.12.06 20:47]
+sim
+
+Patricia, [2026.12.06 20:47]
+Sim é
+```
+
