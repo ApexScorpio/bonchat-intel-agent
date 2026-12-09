@@ -2212,3 +2212,97 @@ Ian, [2026.12.08 21:06]
 [ Foto ]
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/c4c631c3e577b09d346648811c86d79ec8fe70dd2ad1da4dfb8bf1147cd79d6d.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/d3e9bc8b58de8c8ddab03aec4ef5faf6e6bd51b7ad6c02e9b0f2e692f8df1818.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/34854939189b6b10d4ba49de9addab47222c487e59335edc093fa66efe84ce38.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/46d89f0775d381c06c4b17080697c6657a36c0f0c7653fa609497f4d3474daa8.png)
+
+```text
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+```
+
