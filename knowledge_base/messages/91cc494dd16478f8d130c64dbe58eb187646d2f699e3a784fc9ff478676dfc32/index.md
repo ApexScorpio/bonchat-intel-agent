@@ -748,3 +748,62 @@ Bica, [2026.12.07 23:47]
 [ Foto ]
 ```
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/443b2f60e2d5c2d6f07a8b5dc16e7b25374d69a8e0268ea46d0ce52664a2fa55.png)
+
+```text
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+
+Ferr.:, [2026.12.07 22:58]
+Show
+
+Juliana, [2026.12.07 23:09]
+boa noite, chefe. Sim estou a ter dificuldades em agendar com todis, por causa dos horários.  Mas tenho feito justamente isto, individualmente.  Consegui ajudar um membro a subir a Agente nivel 1, fiz um call com outro membro e eka está prestes a adicionar seu primeiro membro e quinta vou almoçar com umas amigas para apresentar a Timi. Tudo tenho compartilhado consigo no privado. 😊
+
+Liliana, [2026.12.07 23:24]
+Está bem Theodore.
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/adfb426e1aaecf58344ad639520c10768e45bff1ca4cc7862bdcd7e2c525ddbe.png)
+
+```text
+Rhayssa, [2026.12.07 20:32]
+Prepare-se para participar na reunião, com uma pequena apresentação sua e o vídeo
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Lilia, [2026.12.07 20:55]
+Eu realizo formações presenciais todas as sextas-feiras na minha Loja 298, em Portimão. Estas formações decorrem regularmente, todas as semanas. Quem quiser participar e aprender, pode vir.
+
+D. Reis, [2026.12.07 20:56]
+Tudo a postos 👍👍
+
+RBP, [2026.12.07 20:58]
+Eu envie as 2 formações que dei.
+Correu tudo bem.
+
+Rui Santos, [2026.12.07 21:07]
+nós também fazemos formação regularmente na loja
+
+Tania Martins, [2026.12.07 21:09]
+👏🏼👏🏼
+
+Ferr.:, [2026.12.07 22:58]
+Show
+```
+
