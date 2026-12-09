@@ -2910,3 +2910,131 @@ Emilia Verão, [2026.12.07 23:19]
 Muito obrigada TIMI, a minha questão já. Foi resolvida pela Alice
 ```
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/2a330c35e0a184c2851b86ae53e74b32923e95818c50fe8e2d29441d52b83d72.png)
+
+```text
+Emilia Verão, [2026.12.07 23:11]
+[ Vídeo ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:13]
+da aplicação envia mensagem no telegram para o atendimento Timi. eles trabalham 24/ 24 e ajudam com isso
+
+TIMI Mall — Administrador, [2026.12.07 23:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Emilia Verão, [2026.12.07 23:17]
+Obrigada
+
+Emilia Verão, [2026.12.07 23:18]
+[ Foto ]
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/19d0e449850b1935e171460ee20188ff67607f7932371ed9431a157e98819c26.png)
+
+```text
+Emilia Verão, [2026.12.07 23:10]
+Eu usei as duas e não deu , tanto essa quanto a palavra passe para entrar na TIMI Mall
+
+Emilia Verão, [2026.12.07 23:11]
+[ Vídeo ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:13]
+da aplicação envia mensagem no telegram para o atendimento Timi. eles trabalham 24/ 24 e ajudam com isso
+
+TIMI Mall — Administrador, [2026.12.07 23:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Emilia Verão, [2026.12.07 23:17]
+Obrigada
+
+Emilia Verão, [2026.12.07 23:18]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/79b387c9deba82fb497b0b855c01182bdd03f9a1756237651ff00bbc7ee5ea57.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:08]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Emilia Verão, [2026.12.07 23:10]
+Eu usei as duas e não deu , tanto essa quanto a palavra passe para entrar na TIMI Mall
+
+Emilia Verão, [2026.12.07 23:11]
+[ Vídeo ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:13]
+da aplicação envia mensagem no telegram para o atendimento Timi. eles trabalham 24/ 24 e ajudam com isso
+
+TIMI Mall — Administrador, [2026.12.07 23:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/74afea8050c27492b64a4448ac09ccf9ff6690268aea8121bf0c110570387035.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Emilia Verão, [2026.12.07 23:10]
+Eu usei as duas e não deu , tanto essa quanto a palavra passe para entrar na TIMI Mall
+
+Emilia Verão, [2026.12.07 23:11]
+[ Vídeo ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:13]
+da aplicação envia mensagem no telegram para o atendimento Timi. eles trabalham 24/ 24 e ajudam com isso
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/eed433d71cd6fac22930b4e2a85197bce7ff2226e5baf93db7750571ce55ced3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Emilia Verão, [2026.12.07 23:10]
+Eu usei as duas e não deu , tanto essa quanto a palavra passe para entrar na TIMI Mall
+
+Emilia Verão, [2026.12.07 23:11]
+[ Vídeo ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/2ea0c4d512fb9af6295a0d98730a246f404ec1e4f0e7d6ad43915c144e46d0c1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Emilia Verão, [2026.12.07 23:10]
+Eu usei as duas e não deu , tanto essa quanto a palavra passe para entrar na TIMI Mall
+```
+
