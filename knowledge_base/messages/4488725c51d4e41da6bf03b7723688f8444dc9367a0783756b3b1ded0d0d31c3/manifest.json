@@ -9,13 +9,12 @@
   "captured_at": "2026-12-08T13:42:26.756477",
   "coverage": {
     "complete": false,
-    "reason": "erro RuntimeError",
+    "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 9,
+    "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-08"
-    ],
-    "text_source": "bonchat_native_copy"
+    ]
   },
   "source": "bonchat_native_copy",
   "native_text_complete": false,
@@ -80,6 +79,12 @@
       "file": "blocks/3ca95afb154d3bfced28566ec38cb1f79312c411dcb7aace63c3bd000d2dea09.json",
       "raw_sha256": "c541edcb5536830108d355e1d721875acb591247f9f71359b6911f3818fec3e2",
       "frame_hash": "a83b5f6ea77e88f6412787d6f926d35c825015aa7038c89eac237f3caa5435e5"
+    },
+    {
+      "block_id": "977fe26aab47c3837f6663c3c873ba3f98626d72223187ed0781fa9049943f49",
+      "file": "blocks/977fe26aab47c3837f6663c3c873ba3f98626d72223187ed0781fa9049943f49.json",
+      "raw_sha256": "56f75119826c49b983c13448b6b6245c32059d55af7a53864220cd3dfd2b06ad",
+      "frame_hash": "78e4f2e45f0b98ba643061021f088c2e0f2f4f367df242a0f0d9840d0e95fc36"
     }
   ],
   "images": [
@@ -137,11 +142,20 @@
       "frame_hash": "a0aab2a58efc280518287d0275ea86d696c48cdc14bc3af6f848eeb38f65a0d7",
       "original_sha256": "a871a2e3c71d2b538d76850e04772e3fcba6642ae4bf1dce8c175ca230db1da5",
       "image": "knowledge_base/assets/originals/a871a2e3c71d2b538d76850e04772e3fcba6642ae4bf1dce8c175ca230db1da5.png"
+    },
+    {
+      "frame_hash": "78e4f2e45f0b98ba643061021f088c2e0f2f4f367df242a0f0d9840d0e95fc36",
+      "original_sha256": "694e2b3256d1ae906be1a27fa2b8f6eca22bb51910abcc5ac7b674fda206e4d8",
+      "image": "knowledge_base/assets/originals/694e2b3256d1ae906be1a27fa2b8f6eca22bb51910abcc5ac7b674fda206e4d8.png"
     }
   ],
   "missing_native_frames": [
     "a0aab2a58efc280518287d0275ea86d696c48cdc14bc3af6f848eeb38f65a0d7"
   ],
+  "incomplete_native_frames": [
+    "a0aab2a58efc280518287d0275ea86d696c48cdc14bc3af6f848eeb38f65a0d7"
+  ],
+  "copy_confirmations": [],
   "native_errors": [
     {
       "frame_hash": "a0aab2a58efc280518287d0275ea86d696c48cdc14bc3af6f848eeb38f65a0d7",
