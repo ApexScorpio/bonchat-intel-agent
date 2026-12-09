@@ -8145,3 +8145,123 @@ Marcia, [2026.12.06 20:06]
 sim Rui Santos
 ```
 
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/3574cec96f2d1003c9ea672c1c45618eb219959b66a96719de2afa5384a568bb.png)
+
+```text
+Selma Flor., [2026.12.06 20:05]
+Boa noite.
+
+Paula Duarte, [2026.12.06 20:05]
+Sim
+
+Alis, [2026.12.06 20:05]
+Rui
+
+Nuno Rebelo, [2026.12.06 20:05]
+o rui
+
+Aliona, [2026.12.06 20:05]
+sim
+
+Paula Silva, [2026.12.06 20:06]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:06]
+sim
+
+Paulo, [2026.12.06 20:06]
+rui
+
+monteiro dos reis, [2026.12.06 20:06]
+não
+
+Aliona, [2026.12.06 20:06]
+o Rui
+
+Santiago, [2026.12.06 20:06]
+Rui Santos
+
+Preciosa Correia, [2026.12.06 20:06]
+sim , o Rui Santos
+```
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/a00a0e60dfa08595236a4644463147fe89da5dfedf84694f1de9d0152598d2b1.png)
+
+```text
+Theodore, [2026.12.06 20:05]
+Caros agentes e parceiros, boa noite a todos!
+
+Theodore, [2026.12.06 20:05]
+Neste grupo há agentes júniores, agentes de nível 1 e também agentes de nível 5. Sabem quem é o agente de nível 5 agora?
+
+Selma Flor., [2026.12.06 20:05]
+Boa noite.
+
+Paula Duarte, [2026.12.06 20:05]
+Sim
+
+Alis, [2026.12.06 20:05]
+Rui
+
+Nuno Rebelo, [2026.12.06 20:05]
+o rui
+
+Aliona, [2026.12.06 20:05]
+sim
+
+Paula Silva, [2026.12.06 20:06]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:06]
+sim
+
+Paulo, [2026.12.06 20:06]
+rui
+
+monteiro dos reis, [2026.12.06 20:06]
+não
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/c8f59993ea7045c0d3241b6d61ea2853a363a7a54d225b09aed61e9f7d4b87fa.png)
+
+```text
+D. Reis, [2026.12.06 20:04]
+Boa noite a todos, espero que se encontrem bem 👍👍
+
+Andreia, [2026.12.06 20:04]
+Olá Theodore.
+
+Micaela, [2026.12.06 20:04]
+boa noite Theodore
+
+Jacyra Sebastião, [2026.12.06 20:04]
+Boa noite
+
+maria quintinhas, [2026.12.06 20:04]
+boa noite
+
+Paula Afonso, [2026.12.06 20:04]
+Boa noite
+
+Theodore, [2026.12.06 20:05]
+Caros agentes e parceiros, boa noite a todos!
+
+Theodore, [2026.12.06 20:05]
+Neste grupo há agentes júniores, agentes de nível 1 e também agentes de nível 5. Sabem quem é o agente de nível 5 agora?
+
+Selma Flor., [2026.12.06 20:05]
+Boa noite.
+
+Paula Duarte, [2026.12.06 20:05]
+Sim
+
+Alis, [2026.12.06 20:05]
+Rui
+```
+
