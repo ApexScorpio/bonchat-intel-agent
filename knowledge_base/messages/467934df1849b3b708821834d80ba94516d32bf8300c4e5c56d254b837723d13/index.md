@@ -5497,3 +5497,78 @@ Telmo, [2026.12.08 13:05]
 292.5
 ```
 
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/a1fef464e4f7b783a30b27c99f5fe1e8b254ade80a1eda5a0a953962c5ed902a.png)
+
+```text
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.08 13:02]
+No final do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 USDT.
+
+TIMI, [2026.12.08 13:03]
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar estes fundos como desconto para comprar o dispositivo, bastando pagar a diferença.
+
+TIMI, [2026.12.08 13:03]
+Por exemplo:
+T3 no valor de 560 USDT-190 USDT=370 USDT.
+T4 no valor de 1300 USDT-190 USDT=1110 USDT.
+T5 no valor de 2700 USDT-190 USDT=2510 USDT.
+
+TIMI, [2026.12.08 13:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:04]
+Pergunto a todos os parceiros: se o nosso novo amigo se juntar hoje à vossa equipa, calculando com base no dispositivo T4, quanta comissão de recrutamento podem receber?
+```
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/324e0126951c9f899efa232f5538dec1ed6daf9b9dc627e5f7b9d52299a9d961.png)
+
+```text
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.08 13:02]
+No final do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 USDT.
+
+TIMI, [2026.12.08 13:03]
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar estes fundos como desconto para comprar o dispositivo, bastando pagar a diferença.
+
+TIMI, [2026.12.08 13:03]
+Por exemplo:
+T3 no valor de 560 USDT-190 USDT=370 USDT.
+T4 no valor de 1300 USDT-190 USDT=1110 USDT.
+T5 no valor de 2700 USDT-190 USDT=2510 USDT.
+
+TIMI, [2026.12.08 13:04]
+[ Vídeo ]
+```
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/7aefaf3c6e25ff84c0d4ecd7410f5294f2b68d1271cf7f279cf4d68f94a97ea0.png)
+
+```text
+TIMI, [2026.12.08 13:02]
+[ Foto ]
+
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.08 13:02]
+No final do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 USDT.
+
+TIMI, [2026.12.08 13:03]
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar estes fundos como desconto para comprar o dispositivo, bastando pagar a diferença.
+```
+
