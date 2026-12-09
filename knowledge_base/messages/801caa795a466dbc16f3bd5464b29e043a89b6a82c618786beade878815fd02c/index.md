@@ -333,3 +333,92 @@ Theodore, [2026.12.09 00:56]
 [ Foto ]
 ```
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/af0a9261538726649e9c20f0f9c56afb732e5a149cebfe297a7010041bc43a26.png)
+
+```text
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/2c149ac4b0d3293ca3a2ef2c2c990bfb2a1cdd869672a6d22de14bf73a645c2a.png)
+
+```text
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/7f20e9954197d46a7ab697d193e0799a0bdc037b0e4f28b74a19d0db6f000e23.png)
+
+```text
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/0d685b2f4864d0f01b344ad3a27da761d37ebb23aca2f00ecc41802323422e92.png)
+
+```text
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a795f5e9c755ee4ce8c372a51eec95d6e57c30f2b6dff517a2287c34f65c4696.png)
+
+```text
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+```
+
