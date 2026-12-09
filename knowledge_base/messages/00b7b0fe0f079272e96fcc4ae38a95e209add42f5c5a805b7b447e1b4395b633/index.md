@@ -1722,3 +1722,90 @@ Anabela, [2026.12.08 14:05]
 [ Foto ]
 ```
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/4b8989dd7dfd197992debb776b20c4d881471a432288d44f814f1b0b71afe94c.png)
+
+```text
+Anabela, [2026.12.08 14:00]
+[ Foto ]
+
+Anabela, [2026.12.08 14:00]
+agora vou investir nas luvas
+
+Luisane santos, [2026.12.08 14:03]
+Boa tarde grupo
+
+Anabela, [2026.12.08 14:04]
+[ Foto ]
+
+Anabela, [2026.12.08 14:04]
+agora é só esperar 5 dias
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/48d2d9db036b522f7d6706b67569de3f54e5e3d744e4a828460541c2f9f12d56.png)
+
+```text
+Anabela, [2026.12.08 14:00]
+[ Foto ]
+
+Anabela, [2026.12.08 14:00]
+agora vou investir nas luvas
+
+Luisane santos, [2026.12.08 14:03]
+Boa tarde grupo
+
+Anabela, [2026.12.08 14:04]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/9398381269aac924fdb80bd038d3f34ff758199cd9387001b4ce9457f1f02b7f.png)
+
+```text
+Anabela, [2026.12.08 14:00]
+[ Foto ]
+
+Anabela, [2026.12.08 14:00]
+agora vou investir nas luvas
+
+Luisane santos, [2026.12.08 14:03]
+Boa tarde grupo
+
+Anabela, [2026.12.08 14:04]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/a35810dd9f02ab9cf7d4f0c0a8f4dc24f01349fd97b979c2f54810630c51b473.png)
+
+```text
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+
+Anabela, [2026.12.08 14:00]
+[ Foto ]
+
+Anabela, [2026.12.08 14:00]
+agora vou investir nas luvas
+
+Luisane santos, [2026.12.08 14:03]
+Boa tarde grupo
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/b7d2c56d73998e833ef6d93b2af101d9950109feec61b9c94d782ac8255cd91f.png)
+
+```text
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+
+Anabela, [2026.12.08 14:00]
+[ Foto ]
+```
+
