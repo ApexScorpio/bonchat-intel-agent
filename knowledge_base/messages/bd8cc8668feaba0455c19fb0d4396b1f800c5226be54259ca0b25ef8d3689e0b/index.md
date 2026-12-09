@@ -5109,3 +5109,174 @@ Marlon Domingues, [2026.12.08 21:31]
 muito boa as explicações suas
 ```
 
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/987732651243ce14a5173a94e5231dcad3d9c900af92ef3f07109e85381677e1.png)
+
+```text
+Jorgedias, [2026.12.08 21:30]
+obrigado pela experiência
+
+Elly, [2026.12.08 21:30]
+muito bom
+
+carla, [2026.12.08 21:30]
+Obrigada pela reunião
+
+Lana, [2026.12.08 21:31]
+Super
+
+Boy on Fleek, [2026.12.08 21:31]
+Top, gostei..
+
+Carlos Sampaio, [2026.12.08 21:31]
+Mto bom
+
+Claudilene, [2026.12.08 21:31]
+convivios são muito bons
+
+Juliana, [2026.12.08 21:31]
+Pretendo fazer um jantar de natal com minha equipa, e se possível,  lhes dar um miminho.
+
+Brito, [2026.12.08 21:31]
+Frase muito importante para terminar a óptima reunião!
+
+Nini, [2026.12.08 21:31]
+ótima reunião
+
+Carlos, [2026.12.08 21:31]
+obrigado
+
+Simão, [2026.12.08 21:31]
+o.meu plano vai ser passar o meu Natal com a minha família
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/a7a2e5742f1b794f03e81d02babed194b65f139a26a7f25b149b19c94471ffee.png)
+
+```text
+Ion Ursu, [2026.12.08 21:30]
+top
+
+Anizalda Pires, [2026.12.08 21:30]
+Maravilhoso.
+
+Jacyra Sebastião, [2026.12.08 21:30]
+Muito bom
+
+Jorgedias, [2026.12.08 21:30]
+obrigado pela experiência
+
+Elly, [2026.12.08 21:30]
+muito bom
+
+carla, [2026.12.08 21:30]
+Obrigada pela reunião
+
+Lana, [2026.12.08 21:31]
+Super
+
+Boy on Fleek, [2026.12.08 21:31]
+Top, gostei..
+
+Carlos Sampaio, [2026.12.08 21:31]
+Mto bom
+
+Claudilene, [2026.12.08 21:31]
+convivios são muito bons
+
+Juliana, [2026.12.08 21:31]
+Pretendo fazer um jantar de natal com minha equipa, e se possível,  lhes dar um miminho.
+
+Brito, [2026.12.08 21:31]
+Frase muito importante para terminar a óptima reunião!
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/91a57b8fc1f675c0ced93ae32a100bee0c8034842da9f576e760879c64341a1a.png)
+
+```text
+Lopes, [2026.12.08 21:30]
+Muito bom
+
+Aliona, [2026.12.08 21:30]
+Excelente
+
+Sandra sousa, [2026.12.08 21:30]
+ótimo
+
+Ion Ursu, [2026.12.08 21:30]
+top
+
+Anizalda Pires, [2026.12.08 21:30]
+Maravilhoso.
+
+Jacyra Sebastião, [2026.12.08 21:30]
+Muito bom
+
+Jorgedias, [2026.12.08 21:30]
+obrigado pela experiência
+
+Elly, [2026.12.08 21:30]
+muito bom
+
+carla, [2026.12.08 21:30]
+Obrigada pela reunião
+
+Lana, [2026.12.08 21:31]
+Super
+
+Boy on Fleek, [2026.12.08 21:31]
+Top, gostei..
+
+Carlos Sampaio, [2026.12.08 21:31]
+Mto bom
+
+Claudilene, [2026.12.08 21:31]
+convivios são muito bons
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/1054b99306120a6a55eeb5144af3f799c973cbc2b1b6d08ceed9c2112049aab0.png)
+
+```text
+rufinocá, [2026.12.08 21:30]
+bom
+
+Elly, [2026.12.08 21:30]
+muito nom
+
+thiagopetrucci, [2026.12.08 21:30]
+muito bem explicado
+
+MurilloCosta, [2026.12.08 21:30]
+Top top kkk
+
+YARA VARELA, [2026.12.08 21:30]
+Obrigada pela partilha de experiência
+
+Lopes, [2026.12.08 21:30]
+Muito bom
+
+Aliona, [2026.12.08 21:30]
+Excelente
+
+Sandra sousa, [2026.12.08 21:30]
+ótimo
+
+Ion Ursu, [2026.12.08 21:30]
+top
+
+Anizalda Pires, [2026.12.08 21:30]
+Maravilhoso.
+
+Jacyra Sebastião, [2026.12.08 21:30]
+Muito bom
+
+Jorgedias, [2026.12.08 21:30]
+obrigado pela experiência
+```
+
