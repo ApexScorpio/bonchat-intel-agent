@@ -2635,3 +2635,128 @@ TIMI, [2026.12.09 15:00]
 [ Vídeo ]
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/ab7cd0f02757388b74e6d59d79031ea0d4a54e4320e99022398c93864518a1f5.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+📌📌📌Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/f4bd9c16aaa900ed3af701cef2be93e791a46bb8fde503f8494821a9aa8f8668.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+📌📌📌Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/349d6f3d9586217d47d960d84b6baa126a96e5881d7ec2e2fe3157744f112816.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:51]
+📌📌📌Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/590766d5026b6cabbfa39017b9ebadc2165416ab0a82a2b1c3b6a3bc355fe6a0.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:51]
+📌📌📌Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+
+TIMI, [2026.12.09 15:00]
+[ Vídeo ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/b843bbfd67d327baba2938f9fd402402605691e093b2c9f93dbd288e0b7c40b5.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:51]
+📌📌📌Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/0d4da2be718d1bec5116590b91982c73a58af8002e7b628a8778d312af4f3b92.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Vídeo ]
+```
+
