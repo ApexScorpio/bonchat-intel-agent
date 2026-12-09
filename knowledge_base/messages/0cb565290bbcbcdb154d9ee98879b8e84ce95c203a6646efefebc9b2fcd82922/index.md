@@ -1230,3 +1230,154 @@ Fatima Carvalho, [2026.12.08 20:41]
 [ Vídeo ]
 ```
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/567287532bccc69027341980d9f79d311a2928d543b2349b35b99d38b3631e22.png)
+
+```text
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/71d68d1729038e25fc97ee81aec4bdd7473fe7d46f6b004b67e8a3a63b0f96ab.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/b3e744d05263e165cc9cf7b078c0da3c42552748634d2fadbefec8f378e4fc6b.png)
+
+```text
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c8fce5591875e4f71380d858a8bbb09e6cdb87376534781c609d4771369c49d8.png)
+
+```text
+igor igor, [2026.12.08 19:26]
+Ok
+
+Paula Duarte, [2026.12.08 19:27]
+Compreendido
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/bbbcaa4604a7ea35ffe88c6b2cf98097fce26ec33d7de4e2358b7159140bb606.png)
+
+```text
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.08 16:52]
+Este é um modelo de mensagem de parabéns. Se alguém da sua equipa for promovido, é necessário preenchê-lo e enviá-lo para todos os grupos.
+
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+
+igor igor, [2026.12.08 19:26]
+Ok
+
+Paula Duarte, [2026.12.08 19:27]
+Compreendido
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/5a3ce2bbabf6412600397516ff29fe4c9ca841e2df05a3c5d7047a18064442da.png)
+
+```text
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.08 16:52]
+Este é um modelo de mensagem de parabéns. Se alguém da sua equipa for promovido, é necessário preenchê-lo e enviá-lo para todos os grupos.
+
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+
+igor igor, [2026.12.08 19:26]
+Ok
+
+Paula Duarte, [2026.12.08 19:27]
+Compreendido
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+```
+
