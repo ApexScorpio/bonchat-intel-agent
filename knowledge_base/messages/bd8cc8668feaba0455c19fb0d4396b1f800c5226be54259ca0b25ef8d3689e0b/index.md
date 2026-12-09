@@ -3649,3 +3649,99 @@ Theodore, [2026.12.08 21:35]
 [ Foto ]
 ```
 
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/317a0920cc823c69a7dd5fb3c600b1585e2b5a76de3541aa5a69af320d6473dc.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Daisy, [2026.12.08 21:35]
+Eu não sabia
+
+deise, [2026.12.08 21:35]
+Sim
+
+oliveira, [2026.12.08 21:35]
+não
+
+Mendonca, [2026.12.08 21:35]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/759424dab623ae17ae02303934f86ea2e5667dc1710097866122906913e70506.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Daisy, [2026.12.08 21:35]
+Eu não sabia
+
+deise, [2026.12.08 21:35]
+Sim
+
+oliveira, [2026.12.08 21:35]
+não
+
+Mendonca, [2026.12.08 21:35]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/adfb663c2e630296f4e3fb619d99e191501327d183edf0e34719897be577695b.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Marco, [2026.12.08 21:35]
+sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Daisy, [2026.12.08 21:35]
+Eu não sabia
+
+deise, [2026.12.08 21:35]
+Sim
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/4801eef354eb2b52485ce0eb04f2f3f108e4098d208bd9731e6820837f9adba5.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Marco, [2026.12.08 21:35]
+sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/4dcb3d7c7383a5917ad6256bfce118e5b4e874a859d21be4a4dd98a8e8208269.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Marco, [2026.12.08 21:35]
+sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
