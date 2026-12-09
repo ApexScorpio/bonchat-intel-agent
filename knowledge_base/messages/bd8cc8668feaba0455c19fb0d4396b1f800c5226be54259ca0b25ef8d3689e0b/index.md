@@ -6453,3 +6453,87 @@ Carlos Sampaio, [2026.12.08 21:21]
 Nao
 ```
 
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/313d87e3cbf3990f7bc5142cda218842b89a25753d7613cea6a9045612d0320e.png)
+
+```text
+Nini, [2026.12.08 21:21]
+não tem que orientalo
+
+Edgar, [2026.12.08 21:21]
+não
+
+Luísa Montenegro, [2026.12.08 21:21]
+não
+
+Marlon Domingues, [2026.12.08 21:21]
+provavelmente não vai
+
+MORETTO, [2026.12.08 21:21]
+não
+
+Ana Goreti, [2026.12.08 21:21]
+não
+
+Mariana, [2026.12.08 21:21]
+não
+
+Alberto, [2026.12.08 21:21]
+Não
+
+Gustavo Gomes, [2026.12.08 21:21]
+não ...
+
+Snejana, [2026.12.08 21:21]
+Não
+
+Braz, [2026.12.08 21:21]
+não claro que não
+
+Omar, [2026.12.08 21:21]
+Só sim dás apoio
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/45e7f48305b8de90bf156252a4defe9cdb59198efd5b11648155f0ae3ff8eae4.png)
+
+```text
+Joao Ursu, [2026.12.08 21:21]
+claro  não
+
+Ligia, [2026.12.08 21:21]
+não
+
+barata, [2026.12.08 21:21]
+Não
+
+Nini, [2026.12.08 21:21]
+não tem que orientalo
+
+Edgar, [2026.12.08 21:21]
+não
+
+Luísa Montenegro, [2026.12.08 21:21]
+não
+
+Marlon Domingues, [2026.12.08 21:21]
+provavelmente não vai
+
+MORETTO, [2026.12.08 21:21]
+não
+
+Ana Goreti, [2026.12.08 21:21]
+não
+
+Mariana, [2026.12.08 21:21]
+não
+
+Alberto, [2026.12.08 21:21]
+Não
+
+Gustavo Gomes, [2026.12.08 21:21]
+não ...
+```
+
