@@ -6621,3 +6621,255 @@ Luísa Montenegro, [2026.12.08 21:21]
 não
 ```
 
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/09e472441102108bd97eb38f7d5e274dbbf63437035fe02e109dab296c8f5c13.png)
+
+```text
+raphiki, [2026.12.08 21:21]
+Claro que não
+
+Lana, [2026.12.08 21:21]
+Não
+
+Cristina, [2026.12.08 21:21]
+nao
+
+Elly, [2026.12.08 21:21]
+não
+
+Edineia, [2026.12.08 21:21]
+Não
+
+Agnalda, [2026.12.08 21:21]
+não
+
+Vale, [2026.12.08 21:21]
+divido
+
+Ketiene, [2026.12.08 21:21]
+Não
+
+Welington, [2026.12.08 21:21]
+nao
+
+Joao Ursu, [2026.12.08 21:21]
+claro  não
+
+Ligia, [2026.12.08 21:21]
+não
+
+barata, [2026.12.08 21:21]
+Não
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/fc86732d74aea2aacb8b506879f581b96387fe30779fb5375d461d01a50e89df.png)
+
+```text
+Rick, [2026.12.08 21:21]
+Claro q não
+
+Telma Queiroz, [2026.12.08 21:21]
+Não
+
+Marcia, [2026.12.08 21:21]
+jamas
+
+raphiki, [2026.12.08 21:21]
+Claro que não
+
+Lana, [2026.12.08 21:21]
+Não
+
+Cristina, [2026.12.08 21:21]
+nao
+
+Elly, [2026.12.08 21:21]
+não
+
+Edineia, [2026.12.08 21:21]
+Não
+
+Agnalda, [2026.12.08 21:21]
+não
+
+Vale, [2026.12.08 21:21]
+divido
+
+Ketiene, [2026.12.08 21:21]
+Não
+
+Welington, [2026.12.08 21:21]
+nao
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/f4b79002774d2c8b00c8342ea4fc2fb74ae4b572c4d07a09e1dda0b13482d186.png)
+
+```text
+Valter, [2026.12.08 21:21]
+Certamente que não
+
+Sandra Silva, [2026.12.08 21:21]
+Não
+
+Gouveia, [2026.12.08 21:21]
+Não
+
+Rick, [2026.12.08 21:21]
+Claro q não
+
+Telma Queiroz, [2026.12.08 21:21]
+Não
+
+Marcia, [2026.12.08 21:21]
+jamas
+
+raphiki, [2026.12.08 21:21]
+Claro que não
+
+Lana, [2026.12.08 21:21]
+Não
+
+Cristina, [2026.12.08 21:21]
+nao
+
+Elly, [2026.12.08 21:21]
+não
+
+Edineia, [2026.12.08 21:21]
+Não
+
+Agnalda, [2026.12.08 21:21]
+não
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/f391948e86331d5fb72423109aa9b153df634ce5d8e9cfb5027c2dbd4a292a33.png)
+
+```text
+Samuel, [2026.12.08 21:21]
+nao
+
+Ana B. Coelho, [2026.12.08 21:21]
+Não
+
+Jesselainy Quaresma, [2026.12.08 21:21]
+não
+
+Valter, [2026.12.08 21:21]
+Certamente que não
+
+Sandra Silva, [2026.12.08 21:21]
+Não
+
+Gouveia, [2026.12.08 21:21]
+Não
+
+Rick, [2026.12.08 21:21]
+Claro q não
+
+Telma Queiroz, [2026.12.08 21:21]
+Não
+
+Marcia, [2026.12.08 21:21]
+jamas
+
+raphiki, [2026.12.08 21:21]
+Claro que não
+
+Lana, [2026.12.08 21:21]
+Não
+
+Cristina, [2026.12.08 21:21]
+nao
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/9e3c70d13ec94131808a185af6c83ac7436ca5f444b2735499586db5115ae428.png)
+
+```text
+Davi, [2026.12.08 21:21]
+não
+
+Elisângela Gonçalves, [2026.12.08 21:21]
+não
+
+Dangelo, [2026.12.08 21:21]
+não
+
+Samuel, [2026.12.08 21:21]
+nao
+
+Ana B. Coelho, [2026.12.08 21:21]
+Não
+
+Jesselainy Quaresma, [2026.12.08 21:21]
+não
+
+Valter, [2026.12.08 21:21]
+Certamente que não
+
+Sandra Silva, [2026.12.08 21:21]
+Não
+
+Gouveia, [2026.12.08 21:21]
+Não
+
+Rick, [2026.12.08 21:21]
+Claro q não
+
+Telma Queiroz, [2026.12.08 21:21]
+Não
+
+Marcia, [2026.12.08 21:21]
+jamas
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/4b0d4b9c14f735645da742202123b27c40bfd6a5722cd4c713eda2bb37525e08.png)
+
+```text
+Ludmila, [2026.12.08 21:21]
+claro que não
+
+Olga, [2026.12.08 21:21]
+não
+
+Costa, [2026.12.08 21:21]
+não
+
+Davi, [2026.12.08 21:21]
+não
+
+Elisângela Gonçalves, [2026.12.08 21:21]
+não
+
+Dangelo, [2026.12.08 21:21]
+não
+
+Samuel, [2026.12.08 21:21]
+nao
+
+Ana B. Coelho, [2026.12.08 21:21]
+Não
+
+Jesselainy Quaresma, [2026.12.08 21:21]
+não
+
+Valter, [2026.12.08 21:21]
+Certamente que não
+
+Sandra Silva, [2026.12.08 21:21]
+Não
+
+Gouveia, [2026.12.08 21:21]
+Não
+```
+
