@@ -1,0 +1,54 @@
+{
+  "raw_text": "FerMatos, [2026.12.08 13:14]\r\n[ Foto ]\r\n\r\nnuñez, [2026.12.08 13:14]\r\n[ Foto ]\r\n\r\nRozelia, [2026.12.08 13:14]\r\n0,57 obrigado\r\n\r\nFerMatos, [2026.12.08 13:14]\r\nGratidão\r\n\r\nnuñez, [2026.12.08 13:14]\r\nObrigada",
+  "raw_sha256": "5b602c7d650f76a92a8476fa952995fb8cb8c38a3644ce6466e4fd50fc2a7315",
+  "native_headers": [
+    {
+      "author": "FerMatos",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 0
+    },
+    {
+      "author": "nuñez",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 42
+    },
+    {
+      "author": "Rozelia",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 81
+    },
+    {
+      "author": "FerMatos",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 127
+    },
+    {
+      "author": "nuñez",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 169
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    254
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:49:22.144526",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.482567899976857,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "85b97737ab31457d0be4cf8f8b64c893eef1a96746e5280a1a45886a86bb62c9",
+  "block_id": "6f9bfb4a2c49ff8267841a4cd3413cec380202dd4757a71623b4ebfdc6c30dfa",
+  "original_sha256": "4fb993fee8a774b863a9e8d92a8ce93ec8d15f1d506fc5cd06599d91fe466f5e",
+  "context_image": "knowledge_base/assets/originals/4fb993fee8a774b863a9e8d92a8ce93ec8d15f1d506fc5cd06599d91fe466f5e.png",
+  "context_image_kind": "conversation_screenshot"
+}

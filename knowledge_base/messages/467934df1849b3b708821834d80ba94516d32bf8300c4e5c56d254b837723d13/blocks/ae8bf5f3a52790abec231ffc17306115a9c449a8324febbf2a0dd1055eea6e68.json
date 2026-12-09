@@ -1,0 +1,36 @@
+{
+  "raw_text": "FerMatos, [2026.12.08 13:14]\r\n[ Foto ]\r\n\r\nnuñez, [2026.12.08 13:14]\r\n[ Foto ]",
+  "raw_sha256": "350458da8c26a6b4f2a7adb523613ff8aa7c9890a563ce4941b5be2f734fc103",
+  "native_headers": [
+    {
+      "author": "FerMatos",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 0
+    },
+    {
+      "author": "nuñez",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    434
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:49:32.024314",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.0249420000473037,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "901bed73bba2933e47338fe36f56afca9f8f1ad42b0b61227bc0fbb9fdcc321f",
+  "block_id": "ae8bf5f3a52790abec231ffc17306115a9c449a8324febbf2a0dd1055eea6e68",
+  "original_sha256": "17881248a97197f9f96b0618021c6e9d5f10a465b5cb28ab7c57c972ef2ab089",
+  "context_image": "knowledge_base/assets/originals/17881248a97197f9f96b0618021c6e9d5f10a465b5cb28ab7c57c972ef2ab089.png",
+  "context_image_kind": "conversation_screenshot"
+}
