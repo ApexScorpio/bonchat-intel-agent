@@ -3358,3 +3358,143 @@ D. Reis, [2026.12.06 20:59]
 Boa noite a todos
 ```
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/cbf1ee99e833a3d30cd94e173aa114bdfc9f275a0cc57231df77eb998ba531e4.png)
+
+```text
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+
+D. Reis, [2026.12.06 20:59]
+Obrigado Theodore 👍😎
+
+Jacyra Sebastião, [2026.12.06 20:59]
+Obrigada Theodore 
+Boa noite
+
+Elis, [2026.12.06 20:59]
+😍
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/8fbe03eb96b3e5f384ac6f48c322e97e1c4ea907dab45065bf5090e74c884de4.png)
+
+```text
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+
+Marisa, [2026.12.06 20:59]
+E aprenderem a fazer os próprios mapas mentais.
+
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/5b7c584f1fae5a0e99a4bde7ce49e4799926c816b74067c7b38061a418a0722b.png)
+
+```text
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.06 20:59]
+❤️
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/e75626d83b9d4777e0bcd90db1c7920714fd960cc104c1278901ddbfd04825b7.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+
+Theodore, [2026.12.06 20:59]
+Muito bem, a reunião de hoje fica por aqui. Espero que amanhã me possam dar uma surpresa.
+
+Rhayssa, [2026.12.06 20:59]
+Eu tenho o meu mapa mental também atualizado
+
+Theodore, [2026.12.06 20:59]
+[ Foto ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/06ef360d33f529a88a0cdef13903fe8bad779ca912d9423f17f1d5358a9a8d70.png)
+
+```text
+Lilia, [2026.12.06 20:58]
+Tem aqui agentes da minha equipa que ajudei, mas não sei porque eles não disseram nada 😂👍
+Eu só quero que todos trabalhem com eu e ganhe também com eu🙏🏼😊
+
+Preciosa Correia, [2026.12.06 20:58]
+sim , a entreajuda de todos é fundamental , é preciso muita persistência , porque eu tenho alguém interessado em entrar , mas diz que não tem dinheiro eu ofereço - me para emprestar , e mesmo assim não aceita
+
+Rui Santos, [2026.12.06 20:58]
+😎
+
+Santiago, [2026.12.06 20:58]
+Importante passarem á prática tudo o que se debate aqui. Essa é a parte fundamental.
+
+Bica, [2026.12.06 20:59]
+Hehe também me aconteceu.
+
+JE Castanheira, [2026.12.06 20:59]
+👏👏👏👏
+```
+
