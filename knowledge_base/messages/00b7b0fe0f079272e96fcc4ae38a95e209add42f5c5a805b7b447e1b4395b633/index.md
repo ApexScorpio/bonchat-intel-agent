@@ -4161,3 +4161,75 @@ Jorge Sampaio, [2026.12.07 21:34]
 [ Foto ]
 ```
 
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/68d5db446cbd136f5bd659f6dc511cc157cc562a7f54c02538a30205bf532698.png)
+
+```text
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/93ba49091c50f9e1b389d7d501d45dc34d1602ea47e307ce3d94003fe791af57.png)
+
+```text
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/7b0dadc78e3eb76130de6d23f6967cba24cb39ef3495b07ed4144c10df12f867.png)
+
+```text
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/f609472a40d9f1d7c9cea5410ebd9372996f37a0ffe0abc55e50076e84740027.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.07 21:21]
+❤️
+
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+```
+
