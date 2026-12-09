@@ -2504,3 +2504,129 @@ Said Ali, [2026.12.08 21:41]
 [ Foto ]
 ```
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/7e8dff67705b73bb10d1c7a22d3b8be411203753c9eab9f32c410e8b1e4d1ad6.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+
+joao, [2026.12.08 21:40]
+esgotado
+
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+
+Edgar Afonso, [2026.12.08 21:40]
+0,1
+
+Lets, [2026.12.08 21:40]
+esgotou muito rápido
+
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+
+kaue, [2026.12.08 21:40]
+Boa noite
+
+Amaral, [2026.12.08 21:40]
+Esgotado
+
+iara isidro, [2026.12.08 21:40]
+0.33
+
+nunes, [2026.12.08 21:40]
+0.21
+
+Said Ali, [2026.12.08 21:40]
+Obrigada Theodore pela reunião 👏👌🙋
+
+Carlos Sampaio, [2026.12.08 21:41]
+Nooohhh top em
+
+António Matias, [2026.12.08 21:41]
+obrigado pela reunião sempre muito produtiva
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/009f1afa04ce9281e141ffe007113bf23b7c22c16e22a8d0d3364357d9dbd611.png)
+
+```text
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+
+joao pedro, [2026.12.08 21:40]
+Já Tas esgotado
+
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+
+joao, [2026.12.08 21:40]
+esgotado
+
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+
+Edgar Afonso, [2026.12.08 21:40]
+0,1
+
+Lets, [2026.12.08 21:40]
+esgotou muito rápido
+
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+
+kaue, [2026.12.08 21:40]
+Boa noite
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/8dff0d2bb230249928d3b19fd2850e3afc02beb8461ecd79967c20fdb6d9834a.png)
+
+```text
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+
+joao pedro, [2026.12.08 21:40]
+Já Tas esgotado
+
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+
+joao, [2026.12.08 21:40]
+esgotado
+
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+
+Edgar Afonso, [2026.12.08 21:40]
+0,1
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/5c018bc64c1ca87341b7a3cea399bab9a7996c351c2cb0fc51ee0014d1039162.png)
+
+```text
+Daisy, [2026.12.08 21:40]
+Obrigada Theodore
+
+Alicia, [2026.12.08 21:40]
+Obrigada
+
+Cláudia, [2026.12.08 21:40]
+Theodoro não estou participando, não consigo abrir o meu link.
+
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+
+joao pedro, [2026.12.08 21:40]
+Já Tas esgotado
+
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+```
+
