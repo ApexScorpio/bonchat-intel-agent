@@ -2439,3 +2439,87 @@ TIMI Mall — Administrador, [2026.12.07 23:53]
 [ Foto ]
 ```
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/56aeee008a9ea4239a2ad9923df76eeafb945066bd38956f1fb458087116fa33.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/5d73e5e81b51e67af8667df30dccc16900b5489241b8e4214a99453acde9fed0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/fc38e7c35e749ea64c9dd4723cbb1c3c553ab60e828a3cb62430a0296527bc1f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/11381bee94b9419b0022d252bf83d6a0b7dbe86fd139a52f212d788ef1cd3ff3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/5241eb16419adcb6d1b0018232317826a3296e02bcaf3cbde8534589c8bd5751.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+```
+
