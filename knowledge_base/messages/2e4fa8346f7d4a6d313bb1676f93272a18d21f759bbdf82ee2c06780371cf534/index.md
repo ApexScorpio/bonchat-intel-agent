@@ -14849,3 +14849,120 @@ Theodore, [2026.12.02 14:38]
 [ Foto ]
 ```
 
+## Bloco 555
+
+[Imagem de contexto](../../assets/originals/4cd63dfe125f29eb9f8d02a310039200baf47f8bb85d717081df3308dfd3ce3f.png)
+
+```text
+Theodore, [2026.12.02 10:37]
+Caros responsáveis, por favor transmitam atempadamente a informação da campanha às equipas. Hoje é o último dia da campanha de 100 dólares. Contactem proativamente os membros que foram convidados a registar-se anteriormente e que têm interesse em saber mais, apresentem com paciência as regras da campanha e as condições de participação, e ajudem os parceiros interessados a compreender o processo de carregamento de 100 dólares e a organização da experiência de três dias com o dispositivo T4.
+
+Ferr.:, [2026.12.02 10:55]
+👍👍👍👍
+
+Rodrigo Carvalho, [2026.12.02 13:44]
+[ Foto ]
+
+Mimi, [2026.12.02 14:29]
+informados!
+
+Theodore, [2026.12.02 14:38]
+[ Foto ]
+```
+
+## Bloco 556
+
+[Imagem de contexto](../../assets/originals/388915ccc48ec53219b03ee41b6b44a0e6509aa531d8f2fd3559076567a9318e.png)
+
+```text
+Theodore, [2026.12.02 10:16]
+[ Foto ]
+
+Theodore, [2026.12.02 10:37]
+Caros responsáveis, por favor transmitam atempadamente a informação da campanha às equipas. Hoje é o último dia da campanha de 100 dólares. Contactem proativamente os membros que foram convidados a registar-se anteriormente e que têm interesse em saber mais, apresentem com paciência as regras da campanha e as condições de participação, e ajudem os parceiros interessados a compreender o processo de carregamento de 100 dólares e a organização da experiência de três dias com o dispositivo T4.
+
+Ferr.:, [2026.12.02 10:55]
+👍👍👍👍
+
+Rodrigo Carvalho, [2026.12.02 13:44]
+[ Foto ]
+```
+
+## Bloco 557
+
+[Imagem de contexto](../../assets/originals/ffca4c8089194fb0594e5dabdbcd1222d16ead60f40c13bbe7dcde85f4c974cd.png)
+
+```text
+Paula Ferreira, [2026.12.02 10:14]
+Olá a todos, eu sou Paula Ferreira 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Nuno Ferreira e ao  meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos!
+
+Theodore, [2026.12.02 10:16]
+[ Foto ]
+
+Theodore, [2026.12.02 10:37]
+Caros responsáveis, por favor transmitam atempadamente a informação da campanha às equipas. Hoje é o último dia da campanha de 100 dólares. Contactem proativamente os membros que foram convidados a registar-se anteriormente e que têm interesse em saber mais, apresentem com paciência as regras da campanha e as condições de participação, e ajudem os parceiros interessados a compreender o processo de carregamento de 100 dólares e a organização da experiência de três dias com o dispositivo T4.
+
+Ferr.:, [2026.12.02 10:55]
+👍👍👍👍
+```
+
+## Bloco 558
+
+[Imagem de contexto](../../assets/originals/d571d7f990a7d58a77ef2fed712169e27fb920371be7caf09cc93b90bf6b91fd.png)
+
+```text
+Paula Ferreira, [2026.12.02 10:14]
+Olá a todos, eu sou Paula Ferreira 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Nuno Ferreira e ao  meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos!
+
+Theodore, [2026.12.02 10:16]
+[ Foto ]
+
+Theodore, [2026.12.02 10:37]
+Caros responsáveis, por favor transmitam atempadamente a informação da campanha às equipas. Hoje é o último dia da campanha de 100 dólares. Contactem proativamente os membros que foram convidados a registar-se anteriormente e que têm interesse em saber mais, apresentem com paciência as regras da campanha e as condições de participação, e ajudem os parceiros interessados a compreender o processo de carregamento de 100 dólares e a organização da experiência de três dias com o dispositivo T4.
+```
+
+## Bloco 559
+
+[Imagem de contexto](../../assets/originals/5eafac3ec73471aa2a68dabadd380ba42b68c4ccbebb0a864fb783f2ce5d222a.png)
+
+```text
+Paula Ferreira, [2026.12.02 10:14]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.02 10:14]
+Olá a todos, eu sou Paula Ferreira 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Nuno Ferreira e ao  meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos!
+
+Theodore, [2026.12.02 10:16]
+[ Foto ]
+```
+
