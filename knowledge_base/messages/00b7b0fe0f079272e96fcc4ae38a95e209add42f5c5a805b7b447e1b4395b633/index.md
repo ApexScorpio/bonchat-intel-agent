@@ -1409,3 +1409,117 @@ Marcelino, [2026.12.08 15:58]
 [ Foto ]
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/92c403736ba891507be3446b5f4d231e068073cee354d001f6e4448d21b1b07a.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/2e30073e990116aae2688bc0a5874880b5bc1eff4fd8c050e8c76ab3ca00d149.png)
+
+```text
+Antonio Luis, [2026.12.08 15:05]
+Ola todos , hoje recrutei com sucesso o 3 membro e fui promovido a agente Júnior . Já recebi 607 usdt do plano de crescimento  de agente Júnior,esta recompensa deriva  do recrutamento e da promoção, de agente Júnior. Agradeço ao meu convidaste e ao gestor theodore , por vamos em frente e força parceiros com Fe a gente chega lá  abraço.
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/3f476d7616351ae0187411fe7ec3d52abab8019f9e6b24356b5b9b68f8814246.png)
+
+```text
+Tania Martins, [2026.12.08 14:59]
+72horas úteis
+
+Antonio Luis, [2026.12.08 15:05]
+Ola todos , hoje recrutei com sucesso o 3 membro e fui promovido a agente Júnior . Já recebi 607 usdt do plano de crescimento  de agente Júnior,esta recompensa deriva  do recrutamento e da promoção, de agente Júnior. Agradeço ao meu convidaste e ao gestor theodore , por vamos em frente e força parceiros com Fe a gente chega lá  abraço.
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/3155c75b452437c5dbd8aad78e8f97b5a90b0ad27a279ae4cc3b36db1d7cc681.png)
+
+```text
+Gonçalves, [2026.12.08 14:47]
+[ Foto ]
+
+Gonçalves, [2026.12.08 14:47]
+Investimentos TIMI MALL. 
+São um excelente investimento, com excelente retorno. Sem contar com os bónus de compra dos L1
+
+Rui, [2026.12.08 14:54]
+Qual o tempo para receber o valor dos levantamentos na conta?
+
+Tania Martins, [2026.12.08 14:59]
+72horas úteis
+
+Antonio Luis, [2026.12.08 15:05]
+Ola todos , hoje recrutei com sucesso o 3 membro e fui promovido a agente Júnior . Já recebi 607 usdt do plano de crescimento  de agente Júnior,esta recompensa deriva  do recrutamento e da promoção, de agente Júnior. Agradeço ao meu convidaste e ao gestor theodore , por vamos em frente e força parceiros com Fe a gente chega lá  abraço.
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/8eea6c244d4489bfcf751d83f68e6272f69abf638023f6d27cea95d94e55e1bd.png)
+
+```text
+Gonçalves, [2026.12.08 14:47]
+[ Foto ]
+
+Gonçalves, [2026.12.08 14:47]
+Investimentos TIMI MALL. 
+São um excelente investimento, com excelente retorno. Sem contar com os bónus de compra dos L1
+
+Rui, [2026.12.08 14:54]
+Qual o tempo para receber o valor dos levantamentos na conta?
+
+Tania Martins, [2026.12.08 14:59]
+72horas úteis
+
+Antonio Luis, [2026.12.08 15:05]
+Ola todos , hoje recrutei com sucesso o 3 membro e fui promovido a agente Júnior . Já recebi 607 usdt do plano de crescimento  de agente Júnior,esta recompensa deriva  do recrutamento e da promoção, de agente Júnior. Agradeço ao meu convidaste e ao gestor theodore , por vamos em frente e força parceiros com Fe a gente chega lá  abraço.
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/b7297435972e22d98d3cdcb84fd39b777c7d3f4520c1f2ab87db76f6a8a79855.png)
+
+```text
+Gonçalves, [2026.12.08 14:47]
+[ Foto ]
+
+Gonçalves, [2026.12.08 14:47]
+Investimentos TIMI MALL. 
+São um excelente investimento, com excelente retorno. Sem contar com os bónus de compra dos L1
+
+Rui, [2026.12.08 14:54]
+Qual o tempo para receber o valor dos levantamentos na conta?
+
+Tania Martins, [2026.12.08 14:59]
+72horas úteis
+
+Antonio Luis, [2026.12.08 15:05]
+Ola todos , hoje recrutei com sucesso o 3 membro e fui promovido a agente Júnior . Já recebi 607 usdt do plano de crescimento  de agente Júnior,esta recompensa deriva  do recrutamento e da promoção, de agente Júnior. Agradeço ao meu convidaste e ao gestor theodore , por vamos em frente e força parceiros com Fe a gente chega lá  abraço.
+```
+
