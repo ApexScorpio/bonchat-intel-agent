@@ -194,3 +194,167 @@ Região: Sintra — Aline
 Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/9a089e5456fc55a911b71849aac10df7144c833735da63aade07e701e9edf6bc.png)
+
+```text
+Theodore, [2026.12.09 00:56]
+[ Foto ]
+
+Theodore, [2026.12.09 00:56]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.09 00:56]
+🎉🎉 Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/c40422ef580d78a4ce718714a9236e06795d8195a2894de72a223c4eb15149c4.png)
+
+```text
+J.Victor, [2026.12.09 00:41]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.09 00:56]
+[ Foto ]
+
+Theodore, [2026.12.09 00:56]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/17ef8b8ee6b88665e2907c98f9b3e7e6bc44dc6902548a31d92b043b7ac070c9.png)
+
+```text
+J.Victor, [2026.12.09 00:41]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.09 00:56]
+[ Foto ]
+
+Theodore, [2026.12.09 00:56]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/c8deb7bddc28f5acdeb430161a43924ca5d1e32e8315c6e660c7507659116430.png)
+
+```text
+J.Victor, [2026.12.09 00:41]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.09 00:56]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/398d843b077e9fddc90521bd861e478c02799cba92e2b95d5bde4f3650713e64.png)
+
+```text
+J.Victor, [2026.12.09 00:41]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.09 00:56]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/af0a9261538726649e9c20f0f9c56afb732e5a149cebfe297a7010041bc43a26.png)
+
+```text
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+[ Foto ]
+
+J.Victor, [2026.12.09 00:41]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
