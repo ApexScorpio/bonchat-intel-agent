@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T04:33:53.699322",
+  "at": "2026-12-09T04:34:13.760902",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -128,7 +128,11 @@
       "native_blocks": 227,
       "native_error_count": 26,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c/index.md",
+      "remote_commit": "199778d195245381a97a803bbaa98de3c402300a"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -147,7 +151,8 @@
     "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606",
     "2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534",
     "01316bc20f454c0f73e11ca4048b11fffe63bcf1abe335c47eac7f8c38d7f45f",
-    "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3"
+    "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
+    "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -504,13 +509,7 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 174,
       "captured_at": "2026-12-08T18:26:24.908665"
-    },
-    {
-      "scan_key": "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c",
-      "channel": "TIMI-68",
-      "frames": 228,
-      "captured_at": "2026-12-09T03:29:27.093741"
     }
   ],
-  "latest_native_commit": "872fe92643c8c07af7ac3b844c1a3c5fce3a84e2"
+  "latest_native_commit": "199778d195245381a97a803bbaa98de3c402300a"
 }
