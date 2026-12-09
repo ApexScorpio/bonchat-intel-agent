@@ -9967,3 +9967,146 @@ Aline, [2026.12.07 12:09]
 [ Foto ]
 ```
 
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/400a24ade304d7b1dbaaf128604ce3499dfdce507eb17f2ec84aa7022047a148.png)
+
+```text
+Leandro, [2026.12.07 12:00]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/5cd584ff2667a6be0f55306aff931124e12b3c9b74b6dcf5e043269165434b28.png)
+
+```text
+Leandro, [2026.12.07 12:00]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/f3b1fba32f7b7426c05d01c0d3e1cc0dd68b8e728140d8ca70cf505fe7c1f9d2.png)
+
+```text
+Leandro, [2026.12.07 12:00]
+bom dia a todos mais um nível alcançado
+
+Leandro, [2026.12.07 12:00]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/f5adec7e57e9fcbaf62c7a9049b7410551f8f78da98f2a9e7c1ee5c68c03a87d.png)
+
+```text
+TIMI, [2026.12.07 11:57]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:57]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+Leandro, [2026.12.07 12:00]
+bom dia a todos mais um nível alcançado
+
+Leandro, [2026.12.07 12:00]
+[ Foto ]
+```
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/b98c5cad7d68bbe6fee7290675a4b9210d96d328bc80c99f508f59f3940d6ec4.png)
+
+```text
+TIMI, [2026.12.07 11:56]
+🎉🎉Plano de Crescimento de Elite TIMI; A excelente agente Liliya recebeu a recompensa de apoio a Elite SS: 500USDT
+
+TIMI, [2026.12.07 11:57]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:57]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+Leandro, [2026.12.07 12:00]
+bom dia a todos mais um nível alcançado
+
+Leandro, [2026.12.07 12:00]
+[ Foto ]
+```
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/6f67137c403b3df5428d9914823cc4d8958c324c20f5c1bbbb858349c1336f99.png)
+
+```text
+António Gomes, [2026.12.07 11:32]
+Quando colocarem @nome serao mais facilmente identificados. 😌
+
+TIMI, [2026.12.07 11:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:56]
+🎉🎉Plano de Crescimento de Elite TIMI; A excelente agente Liliya recebeu a recompensa de apoio a Elite SS: 500USDT
+
+TIMI, [2026.12.07 11:57]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:57]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+Leandro, [2026.12.07 12:00]
+bom dia a todos mais um nível alcançado
+
+Leandro, [2026.12.07 12:00]
+[ Foto ]
+```
+
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/d0da81237b7001dffaaec1c141af082a8d21ec573e6427a417c0a0992ee134f9.png)
+
+```text
+TIMI, [2026.12.07 11:15]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+Arlete, [2026.12.07 11:24]
+Alexey bom dia, por favor me responda no privado, desde já agradeço.
+
+António Gomes, [2026.12.07 11:32]
+Quando colocarem @nome serao mais facilmente identificados. 😌
+
+TIMI, [2026.12.07 11:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:56]
+🎉🎉Plano de Crescimento de Elite TIMI; A excelente agente Liliya recebeu a recompensa de apoio a Elite SS: 500USDT
+
+TIMI, [2026.12.07 11:57]
+[ Vídeo ]
+
+TIMI, [2026.12.07 11:57]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+```
+

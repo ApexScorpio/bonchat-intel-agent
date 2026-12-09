@@ -1,0 +1,42 @@
+{
+  "raw_text": "Leandro, [2026.12.07 12:00]\r\nbom dia a todos mais um nível alcançado\r\n\r\nLeandro, [2026.12.07 12:00]\r\n[ Foto ]\r\n\r\nAline, [2026.12.07 12:09]\r\n[ Foto ]",
+  "raw_sha256": "5b8ffee09358015c0bcf0a01e4018fa907f610b9793a6d45ac6b0bfa26e5b84f",
+  "native_headers": [
+    {
+      "author": "Leandro",
+      "date": "2026-12-07",
+      "time": "12:00",
+      "offset": 0
+    },
+    {
+      "author": "Leandro",
+      "date": "2026-12-07",
+      "time": "12:00",
+      "offset": 72
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-07",
+      "time": "12:09",
+      "offset": 113
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    649,
+    120
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-09T18:37:17.876677",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.853025900083594,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "218a17515ddf0adad4441a9d5dc86bfbee6982f805d0aac2f7d9fcc6865d7f1e",
+  "frame_hash": "5177f5dd57e0fe1df1c9aa62f4173d024fcea6fcbe095e056e499774245a3a48",
+  "block_id": "3f6758e6c4d7945997ab0c10a1378f087f3777991a769c299d04501dd6645187",
+  "original_sha256": "f3b1fba32f7b7426c05d01c0d3e1cc0dd68b8e728140d8ca70cf505fe7c1f9d2",
+  "context_image": "knowledge_base/assets/originals/f3b1fba32f7b7426c05d01c0d3e1cc0dd68b8e728140d8ca70cf505fe7c1f9d2.png",
+  "context_image_kind": "conversation_screenshot"
+}
