@@ -1,0 +1,42 @@
+{
+  "raw_text": "Pedro, [2026.12.07 21:12]\r\n[ Foto ]\r\n\r\nAndrezza Hastenreiter, [2026.12.07 21:12]\r\n@Gia consegui, muito, muito obrigado mesmo\r\n\r\nAndrezza Hastenreiter, [2026.12.07 21:12]\r\n[ Foto ]",
+  "raw_sha256": "2de43e772cf578b82a72807149e61251931324529005648a66ce5d4aed9cf06d",
+  "native_headers": [
+    {
+      "author": "Pedro",
+      "date": "2026-12-07",
+      "time": "21:12",
+      "offset": 0
+    },
+    {
+      "author": "Andrezza Hastenreiter",
+      "date": "2026-12-07",
+      "time": "21:12",
+      "offset": 39
+    },
+    {
+      "author": "Andrezza Hastenreiter",
+      "date": "2026-12-07",
+      "time": "21:12",
+      "offset": 128
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    683,
+    478
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T03:20:27.235412",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9007580999750644,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
+  "frame_hash": "6215af292e8ebb29e57657ca372e2faa8226cfba756431ceb57213d5e9a1eeb8",
+  "block_id": "d02db0997ed17190865e29948f17af868b4eacaec207d0d37f209172cd83ca14",
+  "original_sha256": "0b621da39d1796f4eac873aa6ed5bb334904a37361e507406da0c2625854f840",
+  "context_image": "knowledge_base/assets/originals/0b621da39d1796f4eac873aa6ed5bb334904a37361e507406da0c2625854f840.png",
+  "context_image_kind": "conversation_screenshot"
+}
