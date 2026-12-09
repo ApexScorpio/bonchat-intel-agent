@@ -182,3 +182,116 @@ TIMI, [2026.12.08 23:23]
 💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/fe45efa15d1b21d2328175ca267ddc7770e5f0b0631587bbd86aa0618fc004a2.png)
+
+```text
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:04]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:05]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:23]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/64d86b7e1678b7d9b72ef66608c8401796b1114e1293c627722f8dc48ceeabdd.png)
+
+```text
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:04]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:05]
+[ Vídeo ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b8558253a6f41d60fa1a20abb4465a2f2f83c11693e9eedb187407bfa7dce7bc.png)
+
+```text
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:04]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/230edc9d1c07824066da2859a6b34460f9e715a53303af317534bfbbf33a5c00.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/794375fe6aacc4e6430518bc5d35a42c7977c3e852b4f6770c16ea23551f9fa2.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+```
+
