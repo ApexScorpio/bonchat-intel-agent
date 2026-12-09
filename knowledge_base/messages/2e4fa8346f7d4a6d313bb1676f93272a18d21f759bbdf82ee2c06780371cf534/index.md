@@ -6843,3 +6843,159 @@ Marisa, [2026.12.06 20:20]
 Inaceitável
 ```
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/971e30865170f6512af28ab85395b00f7cbd4a4a41725f308675bcf93f9845b1.png)
+
+```text
+Paula Silva, [2026.12.06 20:20]
+não
+
+Mimi, [2026.12.06 20:20]
+não
+
+Da Silva, [2026.12.06 20:20]
+nao
+
+Paula Ferreira, [2026.12.06 20:20]
+Não
+
+Guerreiro, [2026.12.06 20:20]
+não
+
+Ana Silva, [2026.12.06 20:20]
+nao
+
+Gil, [2026.12.06 20:20]
+não
+
+CordeiroElizeu, [2026.12.06 20:20]
+não
+
+heliodoro, [2026.12.06 20:20]
+não
+
+maria quintinhas, [2026.12.06 20:20]
+não  acho bem
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/748ba6602c175c42bb527480772026b524b97904d30a16fb1819a920ad5ae967.png)
+
+```text
+F.lopes, [2026.12.06 20:20]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:20]
+Não mesmo
+
+Paula Duarte, [2026.12.06 20:20]
+Nao
+
+eunice, [2026.12.06 20:20]
+Nao
+
+D. Reis, [2026.12.06 20:20]
+Claro que não. Por isso é que os bons agentes estão nesta reunião!!😎
+
+Paula Silva, [2026.12.06 20:20]
+não
+
+Mimi, [2026.12.06 20:20]
+não
+
+Da Silva, [2026.12.06 20:20]
+nao
+
+Paula Ferreira, [2026.12.06 20:20]
+Não
+
+Guerreiro, [2026.12.06 20:20]
+não
+
+Ana Silva, [2026.12.06 20:20]
+nao
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/673387b8becee97a0b2a33e59798a0fd4d1dafd94b36444e158ef584ae14a651.png)
+
+```text
+Diamantino, [2026.12.06 20:20]
+nao
+
+Svitlana, [2026.12.06 20:20]
+não
+
+Mathew, [2026.12.06 20:20]
+Não
+
+Preciosa Correia, [2026.12.06 20:20]
+não é não
+
+Jacyra Sebastião, [2026.12.06 20:20]
+Acredito que não é aceitável
+
+Bruno, [2026.12.06 20:20]
+eu sou nivel 1 e estou aqui com uma T5
+
+Silvia Marjineanu, [2026.12.06 20:20]
+não
+
+F.lopes, [2026.12.06 20:20]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:20]
+Não mesmo
+
+Paula Duarte, [2026.12.06 20:20]
+Nao
+
+eunice, [2026.12.06 20:20]
+Nao
+
+D. Reis, [2026.12.06 20:20]
+Claro que não. Por isso é que os bons agentes estão nesta reunião!!😎
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/19d76451823a338e7cf04360143164eda18feb69b1e5aed32c02647df3434623.png)
+
+```text
+Lopes, [2026.12.06 20:20]
+não
+
+Aline, [2026.12.06 20:20]
+Saí agora da loja um dia inteiro de trabalho e estou aqui.
+
+Diamantino, [2026.12.06 20:20]
+nao
+
+Svitlana, [2026.12.06 20:20]
+não
+
+Mathew, [2026.12.06 20:20]
+Não
+
+Preciosa Correia, [2026.12.06 20:20]
+não é não
+
+Jacyra Sebastião, [2026.12.06 20:20]
+Acredito que não é aceitável
+
+Bruno, [2026.12.06 20:20]
+eu sou nivel 1 e estou aqui com uma T5
+
+Silvia Marjineanu, [2026.12.06 20:20]
+não
+
+F.lopes, [2026.12.06 20:20]
+não
+
+Nuno Ferreira TIMI, [2026.12.06 20:20]
+Não mesmo
+```
+
