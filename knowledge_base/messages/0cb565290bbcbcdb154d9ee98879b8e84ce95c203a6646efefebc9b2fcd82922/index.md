@@ -1966,3 +1966,121 @@ Aline, [2026.12.08 10:59]
 [ Foto ]
 ```
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/47170a93400541f361ee351884d4754a7385713a9675f62f176fccde45c2ad3c.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/c79c1ec384226e38ccfb6a7cae51cd472f42a049b8c75acf9dba8fae59952986.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/18a9ab6149b8e5a76cd17453c22012e0f7f314978d9c8ec9d2bfaf2258a8dbbc.png)
+
+```text
+Ferr.:, [2026.12.07 22:58]
+Forte
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/fb33a963a18c8628032df262439eb5f9cff7b329fc6bee52e9ff2d67022fee86.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+
+Ferr.:, [2026.12.07 22:58]
+Forte
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/257f2b4a3e4c2340834a6f22b67b0572c7d66ab5d60ff68fddeb16be94d327c8.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+
+Ferr.:, [2026.12.07 22:58]
+Forte
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/74fa0ea932358d18423ab48c0dde2b05e827caa2be6059c41d9d6bfec0472c5c.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+
+Ferr.:, [2026.12.07 22:58]
+Forte
+```
+
