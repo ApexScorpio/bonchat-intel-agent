@@ -1754,3 +1754,101 @@ Fatima Carvalho, [2026.12.08 20:43]
 [ Vídeo ]
 ```
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/0228a66e4339c4cd5a93a7f51ba7c80be670a7f786700a3be38ac4cf313da9bb.png)
+
+```text
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/8e65bbf61075dcad2f7cc80fa6ce2fb764c56ddffffec533df8c70eab77cfdad.png)
+
+```text
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/8dd5ff938cd3c7beff9346d0ff4c026e2db04ac41236a329b08f9b8380ed23c2.png)
+
+```text
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/cc0e8722735c7a95e1e683ef1bfabf2e132a6188a3d02d16bb87f4d565289dd2.png)
+
+```text
+Uellington Silvestre, [2026.12.08 20:32]
+Olá
+
+Geovanna, [2026.12.08 20:34]
+Olá
+
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
