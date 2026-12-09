@@ -1,0 +1,42 @@
+{
+  "raw_text": "Andreia, [2026.12.09 15:33]\r\n[ Foto ]\r\n\r\nAndreia, [2026.12.09 15:34]\r\nquando carrega coloque o valor que tem disponível para sacar\r\n\r\nCátia, [2026.12.09 15:41]\r\n[ Foto ]",
+  "raw_sha256": "4e99f7652f6b17a3a1902b798e07737ddb79567cb04ba7c37ff1b1ba209d8ff5",
+  "native_headers": [
+    {
+      "author": "Andreia",
+      "date": "2026-12-09",
+      "time": "15:33",
+      "offset": 0
+    },
+    {
+      "author": "Andreia",
+      "date": "2026-12-09",
+      "time": "15:34",
+      "offset": 41
+    },
+    {
+      "author": "Cátia",
+      "date": "2026-12-09",
+      "time": "15:41",
+      "offset": 134
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    710,
+    436
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T19:16:06.993400",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9677233999827877,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "cf34c19b3786e2aa7dd196ae5f14b7c49663bf82d1e246b98bd4b1a362ed6e60",
+  "frame_hash": "b619878e7e333dd876ea00de1116e1b1648e6145a014e49138b5499bf09cc836",
+  "block_id": "8b26974128ee38158e2d4c35c89310355b3763c21eb61075dea8b8ddf27a9acf",
+  "original_sha256": "acd7b139482ccb77ab8b63829e7220b9385db430215fb683e5aeb3fda1337337",
+  "context_image": "knowledge_base/assets/originals/acd7b139482ccb77ab8b63829e7220b9385db430215fb683e5aeb3fda1337337.png",
+  "context_image_kind": "conversation_screenshot"
+}
