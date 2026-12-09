@@ -13779,3 +13779,212 @@ Alessandro, [2026.12.02 19:07]
 boas
 ```
 
+## Bloco 525
+
+[Imagem de contexto](../../assets/originals/a45f9055b455eb149e3a16073179d4f7c927b43344df5731eca72d044b02145d.png)
+
+```text
+Aline, [2026.12.02 17:24]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+Aline, [2026.12.02 17:24]
+E vamos ter código de resgate!
+
+Theodore, [2026.12.02 18:16]
+Todos já avisaram os membros da equipa para participarem na reunião do Jonathan desta noite?
+
+Aline, [2026.12.02 18:22]
+Sim
+
+Marco, [2026.12.02 18:29]
+sim
+```
+
+## Bloco 526
+
+[Imagem de contexto](../../assets/originals/5ceb6412ad9b61acb73cfbbc34f5c15a8c38534324812b110eb2ebba83549f55.png)
+
+```text
+Aline, [2026.12.02 17:24]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
+## Bloco 527
+
+[Imagem de contexto](../../assets/originals/d37ae770fcc71c42bf8c5a3dd95419bcfa34c39c5ca952c935dcfe75e63ae718.png)
+
+```text
+Aline, [2026.12.02 17:24]
+[ Foto ]
+
+Aline, [2026.12.02 17:24]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
+## Bloco 528
+
+[Imagem de contexto](../../assets/originals/8b1bc96cebaa02c44db19c2e3cc50ef4dc5bf88be1c1497b2a74699638c7c4e7.png)
+
+```text
+Aline, [2026.12.02 17:24]
+[ Foto ]
+
+Aline, [2026.12.02 17:24]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
+## Bloco 529
+
+[Imagem de contexto](../../assets/originals/d10392add13b29ff85c7ca5cf4b3ffcce305da504b556aa34c7a6748caa5dfbb.png)
+
+```text
+Aline, [2026.12.02 17:24]
+[ Vídeo ]
+
+Aline, [2026.12.02 17:24]
+[ Foto ]
+
+Aline, [2026.12.02 17:24]
+📢 ATENÇÃO, EQUIPA TIMI! 💚
+
+Hoje temos uma LIVE muito especial de A Conversa com a Aline, com a participação especial do Fernando!
+
+🎯 O tema de hoje será: PAGAMENTOS E PRESTAÇÕES DOS DISPOSITIVOS TIMI.
+
+Vamos dedicar esta LIVE exclusivamente a explicar tudo o que precisam de saber sobre esta possibilidade de adquirir os vossos dispositivos através de pagamentos em prestações.
+
+Durante a transmissão, vamos:
+
+✅ Explicar como funciona todo o processo de pagamento.
+✅ Mostrar, através de imagens, os passos que devem seguir.
+✅ Explicar quais são as condições e os requisitos necessários.
+✅ Esclarecer que cartões, aplicações e meios de pagamento podem ser utilizados.
+✅ Explicar o que precisam de ter e fazer para conseguirem pagar os dispositivos em prestações.
+✅ Responder às vossas perguntas e esclarecer todas as dúvidas.
+
+Queremos que todos terminem esta LIVE devidamente informados, sem dúvidas e com uma compreensão clara de todo o processo.
+
+Não queremos deixar nenhuma pergunta por responder! Por isso, aproveitem esta oportunidade para participar, perguntar e esclarecer tudo aquilo que ainda não perceberam.
+
+📍 Hoje, às 19H00.
+🎙 A Conversa com a Aline — participação especial do Fernando!
+
+Contamos convosco! 💚💛
+
+Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em prestações dos dispositivos TIMI.
+
+Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
