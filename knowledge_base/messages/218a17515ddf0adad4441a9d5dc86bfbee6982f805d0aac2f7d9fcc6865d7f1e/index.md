@@ -9690,3 +9690,190 @@ Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
 Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
 ```
 
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/84acc4b97ee976a32b6c7fa8c770069859e28280f95a4130b230d0205cbce925.png)
+
+```text
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/fdfa51b274b2cd8ab1e0749e8bfec9d8a4dbea90a387e1d5547c031ac60330b0.png)
+
+```text
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/439f4b0c60822130b92810e710e128b5adf4b2aa858d41426ef3e362d80dd71b.png)
+
+```text
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+```
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/6d742c8be69121c71dcb726219d45da3426ab4920791c7f05da6643319e9028d.png)
+
+```text
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/ca1769bf2469ed0bd6ca704a78d20c7d5e3cc03752c8a1b9c96f9daf8b482e22.png)
+
+```text
+Aline, [2026.12.07 12:22]
+A compra pode ser feita por link
+
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/e9eb04ca5079b8b2deaece80bc69b89ba4fac7d208dc3d7c41d1701e606d76f4.png)
+
+```text
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+
+Aline, [2026.12.07 12:21]
+💪🫶👏👏👏👏👏👏👏✨
+
+Aline, [2026.12.07 12:21]
+939 206 830
+
+Aline, [2026.12.07 12:22]
+A compra pode ser feita por link
+
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Iris, [2026.12.07 12:41]
+Muito bem
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/e691b408275e5271865e77db2aa7bd6c9fd0d509c700a2ff7b61ba6b75b3b7b1.png)
+
+```text
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+
+Aline, [2026.12.07 12:21]
+💪🫶👏👏👏👏👏👏👏✨
+
+Aline, [2026.12.07 12:21]
+939 206 830
+```
+
