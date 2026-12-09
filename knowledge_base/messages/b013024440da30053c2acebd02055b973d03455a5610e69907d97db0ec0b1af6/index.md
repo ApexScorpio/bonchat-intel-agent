@@ -4622,3 +4622,184 @@ jackson junio silva, [2026.12.08 09:24]
 Bom dia!!
 ```
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/658e4f47337e869bee3cd75f71610f1173d87f8ce4e93c421ad8674cbe30e348.png)
+
+```text
+Barros, [2026.12.07 23:53]
+Olá a todos, sou a Lidice.
+
+Hoje consegui ajudar o membro da minha equipa, o Alexandre, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+Consegui subir a agente de nível 2 e recebi 200 USDT de recompensa de promoção.
+
+Nuno Ferreira TIMI, [2026.12.08 09:18]
+[ Foto ]
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/8e4bd7486a17d290e978b97e817977d1ea9e03ac63ede62cfdc4ec27d8414c54.png)
+
+```text
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+
+Barros, [2026.12.07 23:53]
+Olá a todos, sou a Lidice.
+
+Hoje consegui ajudar o membro da minha equipa, o Alexandre, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+Consegui subir a agente de nível 2 e recebi 200 USDT de recompensa de promoção.
+
+Nuno Ferreira TIMI, [2026.12.08 09:18]
+[ Foto ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/1c01ed589d5c0772149eae814c14a5ae16ab51f0cdb1dd5c0a39e5065f12ba93.png)
+
+```text
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+
+Barros, [2026.12.07 23:53]
+Olá a todos, sou a Lidice.
+
+Hoje consegui ajudar o membro da minha equipa, o Alexandre, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+Consegui subir a agente de nível 2 e recebi 200 USDT de recompensa de promoção.
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/c55f4e082d0f915ee4e1473378a97d0bf2fe480bccf6ead9a7cd2e0b6d487784.png)
+
+```text
+yvann, [2026.12.07 23:30]
+[ Foto ]
+
+yvann, [2026.12.07 23:30]
+💪💪
+
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+
+Barros, [2026.12.07 23:53]
+Olá a todos, sou a Lidice.
+
+Hoje consegui ajudar o membro da minha equipa, o Alexandre, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+Consegui subir a agente de nível 2 e recebi 200 USDT de recompensa de promoção.
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/c6ccdca17f066e583a99a240dbe29cfcc9f978a2dc6018e7639b587b58640eb6.png)
+
+```text
+yvann, [2026.12.07 23:30]
+[ Foto ]
+
+yvann, [2026.12.07 23:30]
+💪💪
+
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/ba02d4199e7cecd065b50667d0ee4411bc1aedc2cef5debe85b10156259ce4d0.png)
+
+```text
+yvann, [2026.12.07 23:30]
+[ Foto ]
+
+yvann, [2026.12.07 23:30]
+💪💪
+
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+```
+
