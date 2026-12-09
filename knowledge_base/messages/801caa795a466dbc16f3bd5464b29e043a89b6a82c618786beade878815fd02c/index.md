@@ -4804,3 +4804,125 @@ Albertino Costa, [2026.12.08 21:32]
 Excelente reunião é de reflexão
 ```
 
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/7b52988198516bc4c5970460cec3309e8c970413c6a653e0039a8f77f017397e.png)
+
+```text
+Gabriel, [2026.12.08 21:31]
+O meu plano será reunir a família e amigos para confraternizar.
+
+Edgar Afonso, [2026.12.08 21:31]
+ótimo
+
+nunes, [2026.12.08 21:31]
+Gostou espectacular
+
+Joao Ursu, [2026.12.08 21:31]
+otimo
+
+Jacyra Sebastião, [2026.12.08 21:31]
+Gostaria de fazer um jantar com família e oferecer trocas de presentes 🎁
+
+lucio, [2026.12.08 21:31]
+reunião gratificante excelente
+
+NENA, [2026.12.08 21:31]
+quero viajar
+
+vitinho, [2026.12.08 21:31]
+Obrigado pela reunião
+
+Frank, [2026.12.08 21:31]
+o meu presente de natal e bater a gente nível 2
+
+Alicia, [2026.12.08 21:31]
+Obrigada pela reunião
+
+Anizalda Pires, [2026.12.08 21:32]
+Obrigada pela reunião.
+
+monteiro dos reis, [2026.12.08 21:32]
+pretendo fazer a minha equipa crescer e ficarem mais evoluidos para subirmos juntos
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/4af384d781f4493051b91248b42897de886fe800e747a5bce8ac6818851592f3.png)
+
+```text
+Vanessa Cardoso, [2026.12.08 21:31]
+o meu plano para o natal e ter comida na mesa ver as minhas filhas felizes com o pouco que posso dar!
+porque só o pouco elas ficam muito felizes
+
+raphiki, [2026.12.08 21:31]
+Obrigado pela reunião
+
+isaias, [2026.12.08 21:31]
+[ Foto ]
+
+Gabriel, [2026.12.08 21:31]
+O meu plano será reunir a família e amigos para confraternizar.
+
+Edgar Afonso, [2026.12.08 21:31]
+ótimo
+
+nunes, [2026.12.08 21:31]
+Gostou espectacular
+
+Joao Ursu, [2026.12.08 21:31]
+otimo
+
+Jacyra Sebastião, [2026.12.08 21:31]
+Gostaria de fazer um jantar com família e oferecer trocas de presentes 🎁
+
+lucio, [2026.12.08 21:31]
+reunião gratificante excelente
+
+NENA, [2026.12.08 21:31]
+quero viajar
+
+vitinho, [2026.12.08 21:31]
+Obrigado pela reunião
+
+Frank, [2026.12.08 21:31]
+o meu presente de natal e bater a gente nível 2
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/7bc18d08f724d4de6f65aa775216288785444cb687f422c8ae32f3d30e84d171.png)
+
+```text
+costa, [2026.12.08 21:31]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.08 21:31]
+o meu plano para o natal e ter comida na mesa ver as minhas filhas felizes com o pouco que posso dar!
+porque só o pouco elas ficam muito felizes
+
+raphiki, [2026.12.08 21:31]
+Obrigado pela reunião
+
+isaias, [2026.12.08 21:31]
+[ Foto ]
+
+Gabriel, [2026.12.08 21:31]
+O meu plano será reunir a família e amigos para confraternizar.
+
+Edgar Afonso, [2026.12.08 21:31]
+ótimo
+
+nunes, [2026.12.08 21:31]
+Gostou espectacular
+
+Joao Ursu, [2026.12.08 21:31]
+otimo
+
+Jacyra Sebastião, [2026.12.08 21:31]
+Gostaria de fazer um jantar com família e oferecer trocas de presentes 🎁
+
+lucio, [2026.12.08 21:31]
+reunião gratificante excelente
+```
+
