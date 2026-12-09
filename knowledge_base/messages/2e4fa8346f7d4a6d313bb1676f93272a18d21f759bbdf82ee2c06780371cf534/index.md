@@ -9568,3 +9568,93 @@ Liliana, [2026.12.05 23:49]
 Eu não estive lá foram parceiras da minha equipa que estiveram.
 ```
 
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/fbe0478f9f5c8db8814cd89abb12fc8ee119c13174dbae5553ac023250ecd96b.png)
+
+```text
+Theodore, [2026.12.05 21:58]
+Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
+
+Inês Duarte, [2026.12.05 22:02]
+Ok
+
+Carlos Brandão, [2026.12.05 22:11]
+👍
+
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+
+Lilia, [2026.12.05 22:46]
+Ok
+
+Rhayssa, [2026.12.05 22:53]
+[ Vídeo ]
+
+Theodore, [2026.12.05 22:55]
+[ Foto ]
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/37a725fced59906e9708b036e044712833de4af765b29dfbc01da22d8d462239.png)
+
+```text
+Rhayssa, [2026.12.05 21:45]
+[ Foto ]
+
+Theodore, [2026.12.05 21:58]
+Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
+
+Inês Duarte, [2026.12.05 22:02]
+Ok
+
+Carlos Brandão, [2026.12.05 22:11]
+👍
+
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+
+Lilia, [2026.12.05 22:46]
+Ok
+
+Rhayssa, [2026.12.05 22:53]
+[ Vídeo ]
+```
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/7afc9f9691a16112bd976ff8369a6e96ce3942c1ee7b54c7d48ffee97784277f.png)
+
+```text
+Rhayssa, [2026.12.05 21:45]
+[ Foto ]
+
+Theodore, [2026.12.05 21:58]
+Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
+
+Inês Duarte, [2026.12.05 22:02]
+Ok
+
+Carlos Brandão, [2026.12.05 22:11]
+👍
+
+maria quintinhas, [2026.12.05 22:14]
+la estarei
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/8d9849c07dc3b199a193827ff83d050f0e2a0ad8d46287c6e931378c48982638.png)
+
+```text
+Aline, [2026.12.05 21:04]
+Obrigada Duarte, foi um gosto estar com vocês. 🤝🙏✨
+
+Rhayssa, [2026.12.05 21:45]
+[ Foto ]
+
+Theodore, [2026.12.05 21:58]
+Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
+```
+
