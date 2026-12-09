@@ -762,3 +762,79 @@ TIMI Mall — Administrador, [2026.12.08 18:51]
 [ Foto ]
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/44f3a281091a51927a56e4bcc169ecc5119f9f084de91aa750b9d302ec66f7da.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:45]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/720d7775c2bc4193ec03eab3a2f29432e77168f460dcea0200e0863e594ce526.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:45]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/2b1cd863efa695de60d7b033dac989dfec6c0ad007eb1e5e7760b9a95d716b21.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:30]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/cb78a6384e42b8b09254f3e932d5c9f3c1bfda3f3b25816c9753a105ebe9f7bb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:30]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/4e0ff129c2da93579ddaaabb012c125025ab01aed777ef8d51b37dea69ae8ac6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 18:30]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/e83abbef23ea4809d55209aa34544e5d2728a379036b768bdceb4a485bc02d43.png)
+
+```text
+Silva, [2026.12.08 18:16]
+Boa tarde
+
+Marcelino, [2026.12.08 18:17]
+olá entras na tua aplicação Timi Mall. 
+vais em baixo , promoção depois clica em cartão de promoção, aparece o QR code e o endereço eletrônico, manda o endereço, se for pessoalmente é melhor QR code 😊
+
+TIMI Mall — Administrador, [2026.12.08 18:22]
+[ Foto ]
+```
+
