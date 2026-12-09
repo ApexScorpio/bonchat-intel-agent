@@ -2100,3 +2100,115 @@ Susana Cardoso, [2026.12.08 21:21]
 [ Foto ]
 ```
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/827a51a400a0d90b60dcf78e703a1641eb01160958a88bec77cfba494427c08d.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/89c358ced596b2dd5a896adfd5ca5bbf78d5e729e5a19be1ea4288815ecdf617.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/c1571979141178895648b5dba175885cce945964c97b56aeffdd384b8a635aa4.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/fccc4a3993dbf135a1f5a339b2853ef138feb0cb3a7d60999f8901e11e10f4ba.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/654820c70dcdcedac6749f3766c845fb98dee2389c7a533d1d70c4ae908fd118.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+```
+
