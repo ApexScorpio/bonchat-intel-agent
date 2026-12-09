@@ -9,9 +9,9 @@
   "captured_at": "2026-12-09T05:48:22.784126",
   "coverage": {
     "complete": false,
-    "reason": "leitura interrompida",
+    "reason": "erro RuntimeError",
     "hashes": [],
-    "continuity_confirmed_pairs": 235,
+    "continuity_confirmed_pairs": 236,
     "native_dates": [
       "2026-12-08",
       "2026-12-09"
@@ -2630,9 +2630,16 @@
       "frame_hash": "18031a9b3d7596d51cbb8a6463cd69012c3aa2606fbc6a9ae2e41ef22d9100dd",
       "original_sha256": "7104552c4ede101d9b1718a95d9ad97491f15807a8d0f111c17317f3d022d73d",
       "image": "knowledge_base/assets/originals/7104552c4ede101d9b1718a95d9ad97491f15807a8d0f111c17317f3d022d73d.png"
+    },
+    {
+      "frame_hash": "3b0e57f5f0a60bf56e6438ca4babf1ac1f831675d71f41dfb4c17c17302df7b2",
+      "original_sha256": "b72ee0865ec67047b11d3a9b10b314e82c2567c7229630e5ab9d6ca5eee4b9a0",
+      "image": "knowledge_base/assets/originals/b72ee0865ec67047b11d3a9b10b314e82c2567c7229630e5ab9d6ca5eee4b9a0.png"
     }
   ],
-  "missing_native_frames": [],
+  "missing_native_frames": [
+    "3b0e57f5f0a60bf56e6438ca4babf1ac1f831675d71f41dfb4c17c17302df7b2"
+  ],
   "incomplete_native_frames": [
     "060b11288a8f9602257763fc8cf5c01208b63e5af1b26553e49f0be2f1ab3b30",
     "18031a9b3d7596d51cbb8a6463cd69012c3aa2606fbc6a9ae2e41ef22d9100dd",
@@ -2641,6 +2648,7 @@
     "258c3c09a863796637044c790e77d06231fc7d37835a5ad2ce15e4c6793c9110",
     "2bf8d697a046fdaefacaee2c08b5392e1addd3c725f0bdd83a7cb11438b5ebd0",
     "3278a92824cd9946bd1cb095ecf376b55ede758e94ee0c6538702ef197b0721e",
+    "3b0e57f5f0a60bf56e6438ca4babf1ac1f831675d71f41dfb4c17c17302df7b2",
     "3be3efbbbacf1054a33a5983dd39dee4ec6dccb16927a79a8905be6518989532",
     "3c8cb8b99ea777532abc4c249c972bb57cd66d7a5a6511907379b262d8df2df2",
     "45fc76b5807fa8384b6c282a305a2137825fcaecd6f614b97ac1535ea9e3cb34",
@@ -2987,6 +2995,11 @@
       "selected_messages": 125,
       "copied_headers": 12,
       "acquisition_continued": true
+    },
+    {
+      "frame_hash": "3b0e57f5f0a60bf56e6438ca4babf1ac1f831675d71f41dfb4c17c17302df7b2",
+      "error_type": "RuntimeError",
+      "reason": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED"
     }
   ]
 }
