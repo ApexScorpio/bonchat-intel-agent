@@ -6329,3 +6329,129 @@ Papi, [2026.12.08 21:21]
 não
 ```
 
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/32f819d51b76875fedf0399360adc2d3cdb5041f84a1579554a54a583e207db8.png)
+
+```text
+Bruna, [2026.12.08 21:21]
+Não
+
+Carlos Sampaio, [2026.12.08 21:21]
+Nao
+
+Irailde, [2026.12.08 21:21]
+com certeza que não.
+
+Vale, [2026.12.08 21:21]
+dúvido
+
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+
+luana, [2026.12.08 21:21]
+não vai
+
+monteiro dos reis, [2026.12.08 21:21]
+não
+
+Maria, [2026.12.08 21:21]
+não
+
+Alessandro, [2026.12.08 21:21]
+não
+
+Claudilene, [2026.12.08 21:21]
+nao
+
+carla, [2026.12.08 21:21]
+Claro que não, necessita do nosso apoio
+
+Lucília, [2026.12.08 21:21]
+não
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/f82def90323a5e126153561564d9d9fc10e3b4195b1fd0100a6e82bd46716511.png)
+
+```text
+Braz, [2026.12.08 21:21]
+não claro que não
+
+Omar, [2026.12.08 21:21]
+Só sim dás apoio
+
+Nuno Rebelo, [2026.12.08 21:21]
+claro que não
+
+Bruna, [2026.12.08 21:21]
+Não
+
+Carlos Sampaio, [2026.12.08 21:21]
+Nao
+
+Irailde, [2026.12.08 21:21]
+com certeza que não.
+
+Vale, [2026.12.08 21:21]
+dúvido
+
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+
+luana, [2026.12.08 21:21]
+não vai
+
+monteiro dos reis, [2026.12.08 21:21]
+não
+
+Maria, [2026.12.08 21:21]
+não
+
+Alessandro, [2026.12.08 21:21]
+não
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/c7b8b05ae0893da68df3216a45aeef91c3b215ca10b9759d329633b9cd26ef3c.png)
+
+```text
+Alberto, [2026.12.08 21:21]
+Não
+
+Gustavo Gomes, [2026.12.08 21:21]
+não ...
+
+Snejana, [2026.12.08 21:21]
+Não
+
+Braz, [2026.12.08 21:21]
+não claro que não
+
+Omar, [2026.12.08 21:21]
+Só sim dás apoio
+
+Nuno Rebelo, [2026.12.08 21:21]
+claro que não
+
+Bruna, [2026.12.08 21:21]
+Não
+
+Carlos Sampaio, [2026.12.08 21:21]
+Nao
+
+Irailde, [2026.12.08 21:21]
+com certeza que não.
+
+Vale, [2026.12.08 21:21]
+dúvido
+
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+
+luana, [2026.12.08 21:21]
+não vai
+```
+
