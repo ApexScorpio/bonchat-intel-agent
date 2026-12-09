@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:27:26.903586",
+  "at": "2026-12-09T23:27:40.518213",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -148,8 +148,8 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
-  "native_message_copy_complete": false,
+  "review_status": "native_clipboard_published",
+  "native_message_copy_complete": true,
   "scans": [
     "9669c105055c98ef4e87b2f1ce1686d2018a3798701b133d7329cb3085420b97",
     "8fc5ba5cb13adabaf30f376a66d2b7b99ac55d33e21a35d78ef85760d9132241",
