@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:37:13.036909",
+  "at": "2026-12-09T23:38:53.770879",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -108,7 +108,7 @@
     "TIMI Mall": {
       "complete": false,
       "read_complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "reason": "erro RuntimeError",
       "group_header_verified": true,
       "scan_key": "cf34c19b3786e2aa7dd196ae5f14b7c49663bf82d1e246b98bd4b1a362ed6e60",
       "frames": 5,
@@ -117,7 +117,8 @@
       "native_published": true,
       "native_text_complete": true,
       "archive": "knowledge_base/messages/cf34c19b3786e2aa7dd196ae5f14b7c49663bf82d1e246b98bd4b1a362ed6e60/index.md",
-      "remote_commit": "43628c92965ef1f45fd2ccf43470100f578fb5ca"
+      "remote_commit": "43628c92965ef1f45fd2ccf43470100f578fb5ca",
+      "error_code": "BONCHAT_GROUP_CHANGED_DURING_NATIVE_COPY"
     },
     "TIMI-68": {
       "complete": false,
