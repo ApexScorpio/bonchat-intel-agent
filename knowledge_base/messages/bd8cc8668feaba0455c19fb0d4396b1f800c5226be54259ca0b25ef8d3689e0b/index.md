@@ -4899,3 +4899,213 @@ costa, [2026.12.08 21:31]
 [ Foto ]
 ```
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/f3f48d95f54c593bbd6cacc80d33078190eed552bb7192381bfba85fd49f34b0.png)
+
+```text
+Natércia, [2026.12.08 21:31]
+Espetacular
+
+Everton, [2026.12.08 21:31]
+Muito bom!
+
+Rosilene, [2026.12.08 21:31]
+Excelente
+
+Ana Silva, [2026.12.08 21:31]
+o meu plano é estar em família
+
+Ester Nunes, [2026.12.08 21:31]
+Meu plano é colocar uma pessoa e formar minha primeira equipa
+
+mariana, [2026.12.08 21:31]
+obrigada pela reunião!
+
+ANGELINA GOMEZ, [2026.12.08 21:31]
+😎
+
+Alessandro, [2026.12.08 21:31]
+excelente
+
+Miguel, [2026.12.08 21:31]
+Excelente
+
+Ligia, [2026.12.08 21:31]
+Obrigado
+
+karen, [2026.12.08 21:31]
+Boa noite
+
+Marlon Domingues, [2026.12.08 21:31]
+mais na prática não é bem assim
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/b70791011ac9bd34e048ae25c62cfe391cedf36b09538133764ffe5fb7319dc9.png)
+
+```text
+Marlon Domingues, [2026.12.08 21:31]
+muito boa as explicações suas
+
+cala gamito, [2026.12.08 21:31]
+excelente
+
+Ilto, [2026.12.08 21:31]
+se eu conseguir actualizar meu equipamento para Ti.06 será meu melhor presente de Natal.
+
+Natércia, [2026.12.08 21:31]
+Espetacular
+
+Everton, [2026.12.08 21:31]
+Muito bom!
+
+Rosilene, [2026.12.08 21:31]
+Excelente
+
+Ana Silva, [2026.12.08 21:31]
+o meu plano é estar em família
+
+Ester Nunes, [2026.12.08 21:31]
+Meu plano é colocar uma pessoa e formar minha primeira equipa
+
+mariana, [2026.12.08 21:31]
+obrigada pela reunião!
+
+ANGELINA GOMEZ, [2026.12.08 21:31]
+😎
+
+Alessandro, [2026.12.08 21:31]
+excelente
+
+Miguel, [2026.12.08 21:31]
+Excelente
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/4525822e223d8beabcf12bfdcacea89cbaccec97a8b1f91b0355ea4907890589.png)
+
+```text
+Snejana, [2026.12.08 21:31]
+Bom
+
+Machado, [2026.12.08 21:31]
+reunião muito motivadora, obrigada theodre
+
+Zuleica, [2026.12.08 21:31]
+Excelente
+
+Marlon Domingues, [2026.12.08 21:31]
+muito boa as explicações suas
+
+cala gamito, [2026.12.08 21:31]
+excelente
+
+Ilto, [2026.12.08 21:31]
+se eu conseguir actualizar meu equipamento para Ti.06 será meu melhor presente de Natal.
+
+Natércia, [2026.12.08 21:31]
+Espetacular
+
+Everton, [2026.12.08 21:31]
+Muito bom!
+
+Rosilene, [2026.12.08 21:31]
+Excelente
+
+Ana Silva, [2026.12.08 21:31]
+o meu plano é estar em família
+
+Ester Nunes, [2026.12.08 21:31]
+Meu plano é colocar uma pessoa e formar minha primeira equipa
+
+mariana, [2026.12.08 21:31]
+obrigada pela reunião!
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/e3586cd3747ef0d350854883aaf03c3245696f7536e310ebbf94723f81eede88.png)
+
+```text
+Simão, [2026.12.08 21:31]
+o.meu plano vai ser passar o meu Natal com a minha família
+
+Ana Goreti, [2026.12.08 21:31]
+Obrigada pela reunião
+
+Brice Cunha, [2026.12.08 21:31]
+Muito bom
+
+Snejana, [2026.12.08 21:31]
+Bom
+
+Machado, [2026.12.08 21:31]
+reunião muito motivadora, obrigada theodre
+
+Zuleica, [2026.12.08 21:31]
+Excelente
+
+Marlon Domingues, [2026.12.08 21:31]
+muito boa as explicações suas
+
+cala gamito, [2026.12.08 21:31]
+excelente
+
+Ilto, [2026.12.08 21:31]
+se eu conseguir actualizar meu equipamento para Ti.06 será meu melhor presente de Natal.
+
+Natércia, [2026.12.08 21:31]
+Espetacular
+
+Everton, [2026.12.08 21:31]
+Muito bom!
+
+Rosilene, [2026.12.08 21:31]
+Excelente
+
+Ana Silva, [2026.12.08 21:31]
+o meu plano é estar em família
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/6c486f7283744c0d540c0fadfc21af106b145771781867d4f136d753e82b229e.png)
+
+```text
+Juliana, [2026.12.08 21:31]
+Pretendo fazer um jantar de natal com minha equipa, e se possível,  lhes dar um miminho.
+
+Brito, [2026.12.08 21:31]
+Frase muito importante para terminar a óptima reunião!
+
+Nini, [2026.12.08 21:31]
+ótima reunião
+
+Carlos, [2026.12.08 21:31]
+obrigado
+
+Simão, [2026.12.08 21:31]
+o.meu plano vai ser passar o meu Natal com a minha família
+
+Ana Goreti, [2026.12.08 21:31]
+Obrigada pela reunião
+
+Brice Cunha, [2026.12.08 21:31]
+Muito bom
+
+Snejana, [2026.12.08 21:31]
+Bom
+
+Machado, [2026.12.08 21:31]
+reunião muito motivadora, obrigada theodre
+
+Zuleica, [2026.12.08 21:31]
+Excelente
+
+Marlon Domingues, [2026.12.08 21:31]
+muito boa as explicações suas
+```
+
