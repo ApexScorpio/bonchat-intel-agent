@@ -1,0 +1,42 @@
+{
+  "raw_text": "Anya, [2026.12.07 22:38]\r\n[ Foto ]\r\n\r\nSuzana Dos Anjos Rodrigues, [2026.12.07 22:40]\r\n[ Foto ]\r\n\r\nMaria, [2026.12.07 22:53]\r\n[ Foto ]",
+  "raw_sha256": "effc23c363f6813e3a1eaa2fcc52f611c681bfeb4e876a1238db85333428fe79",
+  "native_headers": [
+    {
+      "author": "Anya",
+      "date": "2026-12-07",
+      "time": "22:38",
+      "offset": 0
+    },
+    {
+      "author": "Suzana Dos Anjos Rodrigues",
+      "date": "2026-12-07",
+      "time": "22:40",
+      "offset": 38
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-07",
+      "time": "22:53",
+      "offset": 98
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    587,
+    218
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T05:21:06.382155",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.7236716999905184,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+  "frame_hash": "96b3a7e7f86b17e0f5488dbf86bb61d852e13526cf8a9e4839adb6229a41b987",
+  "block_id": "a215267c708b3c92c3e38365b2bfa07305a5b53db829f9274cbb5665ce49c869",
+  "original_sha256": "9e58bf15f369bb6d5fcd8b7f19c875d291f2e82434bac01c7986497f3bcbc427",
+  "context_image": "knowledge_base/assets/originals/9e58bf15f369bb6d5fcd8b7f19c875d291f2e82434bac01c7986497f3bcbc427.png",
+  "context_image_kind": "conversation_screenshot"
+}
