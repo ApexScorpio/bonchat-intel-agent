@@ -3261,3 +3261,149 @@ Muito obrigado!!
 Vamos equipe BRASIL- LONDRINA/PR ❤️👏
 ```
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/56b75435dd7d5e0fe46c5ec5cc056a559971815d487f0aef062296f3c2a7fd48.png)
+
+```text
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/5402200fa2b1bdfa21db3a2114b42a931f9540db787ac807fcc71ff17352bb95.png)
+
+```text
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/8f5adaac1bfb987bfd7b61a16aaf9da4c0acc732d1f784471769e7f4c05d9d9a.png)
+
+```text
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/2926b3fde3fdf9c337ab5c2e29217fc0926f631dcef64c5c2462eb3d3827e01e.png)
+
+```text
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/0b2265944d0a0d13559faed63795409a1babf2a1443f0911690403f91c4aafea.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+```
+
