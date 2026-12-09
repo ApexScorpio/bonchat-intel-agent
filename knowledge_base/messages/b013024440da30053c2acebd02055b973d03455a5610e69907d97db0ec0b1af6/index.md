@@ -1353,3 +1353,128 @@ Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
 Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/723d4e0fcdfce9d9fc3e13d3b07e37195066083130cc57c2aa79787766b183fc.png)
+
+```text
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+
+Morais.H, [2026.12.08 21:48]
+👏🏻👏🏻👏🏻 grande Theodore 💪🏻
+
+TIMI, [2026.12.08 21:53]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/9d19d0e4292dbabe68d1f82179a486afee6ee1d25cdcb572cbcb22fdf7e71d46.png)
+
+```text
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+
+Morais.H, [2026.12.08 21:48]
+👏🏻👏🏻👏🏻 grande Theodore 💪🏻
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/2648bdbedf140918d525d3e5c71d5d08e506c6a166842d79494a75cc76bb8b0f.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/d8d26a224d41bd8b1b1dcdac2bb797a5dcc9918207de3d2f0869a7a52fe211c1.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/3e12a799d650e420c86ca49cfbb9e9b5b80c4641347844a3f7023892c1a1977e.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
