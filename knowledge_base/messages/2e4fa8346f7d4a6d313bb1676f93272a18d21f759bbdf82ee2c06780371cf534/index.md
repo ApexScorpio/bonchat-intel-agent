@@ -7917,3 +7917,114 @@ Marcia, [2026.12.06 20:07]
 [ Foto ]
 ```
 
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/a02ed5e433656a5888654656911ea60bdf86d549289cf8475985f7fa03cf59f0.png)
+
+```text
+Fernando, [2026.12.06 20:06]
+Sim, Rui.
+
+igor igor, [2026.12.06 20:06]
+Rui
+
+Micaela, [2026.12.06 20:06]
+Rui
+
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/2c7e55dd342da04359280a8a0b2b60194ee2a66fc094685d345f8a7719a3b06a.png)
+
+```text
+Abreu, [2026.12.06 20:06]
+Rui Santos
+
+Paula Silva, [2026.12.06 20:06]
+rui santos  algarve
+
+Paulo Ramalho, [2026.12.06 20:06]
+Rui
+
+Fernando, [2026.12.06 20:06]
+Sim, Rui.
+
+igor igor, [2026.12.06 20:06]
+Rui
+
+Micaela, [2026.12.06 20:06]
+Rui
+
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/7f4082de6e7ee5d8263403f0aafe66edf0f06eabb08f91210b3b92e512e727e5.png)
+
+```text
+D. Reis, [2026.12.06 20:06]
+Rui!!😎
+
+Inês Duarte, [2026.12.06 20:06]
+Sim
+
+RBP, [2026.12.06 20:06]
+Sim
+
+Grazielle Chaves, [2026.12.06 20:06]
+Boa noite
+
+Inês Duarte, [2026.12.06 20:06]
+Rui
+
+Muller, [2026.12.06 20:06]
+Sim
+
+Abreu, [2026.12.06 20:06]
+Rui Santos
+
+Paula Silva, [2026.12.06 20:06]
+rui santos  algarve
+
+Paulo Ramalho, [2026.12.06 20:06]
+Rui
+
+Fernando, [2026.12.06 20:06]
+Sim, Rui.
+
+igor igor, [2026.12.06 20:06]
+Rui
+```
+
