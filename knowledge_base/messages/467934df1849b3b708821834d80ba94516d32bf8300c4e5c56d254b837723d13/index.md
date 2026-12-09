@@ -4218,3 +4218,82 @@ Ruben Silva, [2026.12.08 13:13]
 T bem
 ```
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/9558be7ed1a89be0eef1481fac14c805daf45304c288aeb6cf9d4aed3f048abb.png)
+
+```text
+Jamily Nascimento, [2026.12.08 13:12]
+comparecerei à reunião
+
+Elisa, [2026.12.08 13:12]
+ok
+
+Vailavai, [2026.12.08 13:12]
+ok
+
+Carlos, [2026.12.08 13:13]
+ok
+
+Diane, [2026.12.08 13:13]
+Ok
+
+Franco, [2026.12.08 13:13]
+ok
+
+Mendes, [2026.12.08 13:13]
+tá bom
+
+Mauro Moreira, [2026.12.08 13:13]
+ok
+
+keliane, [2026.12.08 13:13]
+Ok
+
+TIMI, [2026.12.08 13:13]
+Número da sorte de hoje:  155756 
+
+Número da sorte especial de hoje: xx.56=10 USDT
+
+Atenção, parceiros: os parceiros que receberam a recompensa de sorte especial devem contactar o seu gestor no prazo de 3 horas para a receber. Se não a receberem dentro de 3 horas, a recompensa será inválida. Esperamos que todos se avisem uns aos outros.
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/dc8b7c04fe971eb55c4dc974087ba9c975c4352f000ae7ba40526d6335753591.png)
+
+```text
+Max, [2026.12.08 13:12]
+ok
+
+Jadhy, [2026.12.08 13:12]
+ok
+
+Saira, [2026.12.08 13:12]
+ok
+
+Guilherme, [2026.12.08 13:12]
+OK
+
+Quintino, [2026.12.08 13:12]
+ok
+
+Sousa, [2026.12.08 13:12]
+Ok
+
+Jamily Nascimento, [2026.12.08 13:12]
+comparecerei à reunião
+
+Elisa, [2026.12.08 13:12]
+ok
+
+Vailavai, [2026.12.08 13:12]
+ok
+
+Carlos, [2026.12.08 13:13]
+ok
+
+Diane, [2026.12.08 13:13]
+Ok
+```
+
