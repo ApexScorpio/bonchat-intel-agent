@@ -2942,3 +2942,30 @@ Rodrigo Carvalho, [2026.12.07 15:01]
 [ Foto ]
 ```
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/a26daa090ec5f1a9b2e947c6f425f627e741105cdf26e9d3e0f3c1a410760f56.png)
+
+```text
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/5871f180969187b9138c37a0254330ae92b36d63d1a3446341ae493915cee874.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
