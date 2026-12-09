@@ -1,0 +1,60 @@
+{
+  "raw_text": "Ronaldo, [2026.12.07 20:19]\r\n[ Foto ]\r\n\r\nsantos, [2026.12.07 20:22]\r\nnada né?\r\n\r\nAfonso, [2026.12.07 20:23]\r\nboa noite\r\n\r\nJvieira Assistente, [2026.12.07 20:23]\r\n[ Foto ]\r\n\r\nluis, [2026.12.07 20:26]\r\nequipa James Vick\r\n\r\nazarela, [2026.12.07 20:27]\r\nJames Vick",
+  "raw_sha256": "c2cf48cc2bdd1068f244af1b9d1eaf7afe171945ba63e7952e8906efbdd38a01",
+  "native_headers": [
+    {
+      "author": "Ronaldo",
+      "date": "2026-12-07",
+      "time": "20:19",
+      "offset": 0
+    },
+    {
+      "author": "santos",
+      "date": "2026-12-07",
+      "time": "20:22",
+      "offset": 41
+    },
+    {
+      "author": "Afonso",
+      "date": "2026-12-07",
+      "time": "20:23",
+      "offset": 81
+    },
+    {
+      "author": "Jvieira Assistente",
+      "date": "2026-12-07",
+      "time": "20:23",
+      "offset": 122
+    },
+    {
+      "author": "luis",
+      "date": "2026-12-07",
+      "time": "20:26",
+      "offset": 174
+    },
+    {
+      "author": "azarela",
+      "date": "2026-12-07",
+      "time": "20:27",
+      "offset": 221
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    156
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-09T11:07:58.695302",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.724250999977812,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
+  "frame_hash": "f3689311dde309acec383c89f83bf9ddee5893524fd87c4c1ff5dfaee4f87bbc",
+  "block_id": "c683c872c461e16f1874349b60cf5741e713aec5cf56da564c61a95538910da8",
+  "original_sha256": "e16ac6ea4b4adc8bfc71cffeec9bbd0e7195067bec6e1c829cbc8135225f4d07",
+  "context_image": "knowledge_base/assets/originals/e16ac6ea4b4adc8bfc71cffeec9bbd0e7195067bec6e1c829cbc8135225f4d07.png",
+  "context_image_kind": "conversation_screenshot"
+}

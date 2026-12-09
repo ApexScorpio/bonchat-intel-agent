@@ -5616,3 +5616,123 @@ Neves, [2026.12.07 20:30]
 há reunião?
 ```
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/e16ac6ea4b4adc8bfc71cffeec9bbd0e7195067bec6e1c829cbc8135225f4d07.png)
+
+```text
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/9d1dd93e77f51b6d84c18fd7ae1b05c9b1e774547fa0a9ce72eea5fd7556cc76.png)
+
+```text
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/5d0c7f92d0b7a6625d83e6e704a71c4849eb6dd8a2a464f8abc9f8e50a41652d.png)
+
+```text
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/aaf601cf5695fb5f4ba89b4bf5b5905a015f81400ba9b9ee937a9186a8e79273.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/960d54fba1ca2e03dea5b204f7facf4e4da6436653a93c05b59330f106209ccf.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+```
+
