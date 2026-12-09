@@ -949,3 +949,96 @@ Roberto, [2026.12.08 18:15]
 [ Foto ]
 ```
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/cdc18384825a8ffcfcca8fb9e7acf1a1ac260bbc565625dce1e17aa84e02f96a.png)
+
+```text
+José Gonçalves, [2026.12.08 16:47]
+[ Foto ]
+
+Sula Fontes, [2026.12.08 18:11]
+como eu envio o link do Timi mall pra uma cliente fazer ?
+
+Sula Fontes, [2026.12.08 18:11]
+alguém pode me enviar ?
+
+JE Castanheira, [2026.12.08 18:14]
+Deve pedir ao seu superior
+
+JE Castanheira, [2026.12.08 18:14]
+ou de preferência o link da sua conta mall
+
+Silva, [2026.12.08 18:14]
+Boa tarde
+
+Roberto, [2026.12.08 18:15]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/a0a612adde9f93f22e7c0e48f17b9433eabe985168146c60303f3391b69b4e52.png)
+
+```text
+José Gonçalves, [2026.12.08 16:47]
+[ Foto ]
+
+Sula Fontes, [2026.12.08 18:11]
+como eu envio o link do Timi mall pra uma cliente fazer ?
+
+Sula Fontes, [2026.12.08 18:11]
+alguém pode me enviar ?
+
+JE Castanheira, [2026.12.08 18:14]
+Deve pedir ao seu superior
+
+JE Castanheira, [2026.12.08 18:14]
+ou de preferência o link da sua conta mall
+
+Silva, [2026.12.08 18:14]
+Boa tarde
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/8ced61d699fcad90dfa313c4ba0b8eaf06391babe0c81088f23baf69a44424ed.png)
+
+```text
+Galyna, [2026.12.08 16:23]
+[ Foto ]
+
+José Gonçalves, [2026.12.08 16:47]
+[ Foto ]
+
+Sula Fontes, [2026.12.08 18:11]
+como eu envio o link do Timi mall pra uma cliente fazer ?
+
+Sula Fontes, [2026.12.08 18:11]
+alguém pode me enviar ?
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/bbd0cbb623ffff2c78b565e869afb96d1cc0f89709140b1d44069b4fd2e9cbbf.png)
+
+```text
+Galyna, [2026.12.08 16:23]
+[ Foto ]
+
+José Gonçalves, [2026.12.08 16:47]
+[ Foto ]
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/f7bc5e15e2460cb629204d165e10c5c0953fd53ddc62cbe327b02799652bbccb.png)
+
+```text
+Galyna, [2026.12.08 16:23]
+[ Foto ]
+
+José Gonçalves, [2026.12.08 16:47]
+[ Foto ]
+```
+
