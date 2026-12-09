@@ -7002,3 +7002,87 @@ Sandra, [2026.12.08 21:21]
 não
 ```
 
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/d8e33ef81e9e755075c5bd273df1a91997c7114be6a8ccb0c5509fad7c328f50.png)
+
+```text
+Sandra de Sá Pereira, [2026.12.08 21:21]
+Não
+
+Paulo Ramalho, [2026.12.08 21:21]
+nao
+
+Vady, [2026.12.08 21:21]
+Nao
+
+Williams, [2026.12.08 21:21]
+não
+
+Frank, [2026.12.08 21:21]
+não
+
+Fabiana, [2026.12.08 21:21]
+Não
+
+Jacyra Sebastião, [2026.12.08 21:21]
+Não
+
+Carolina, [2026.12.08 21:21]
+não
+
+Arsénia Brandão, [2026.12.08 21:21]
+não
+
+Alessandro, [2026.12.08 21:21]
+nao
+
+Daisy, [2026.12.08 21:21]
+De certeza que não
+
+carlos bastos, [2026.12.08 21:21]
+não
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/7104552c4ede101d9b1718a95d9ad97491f15807a8d0f111c17317f3d022d73d.png)
+
+```text
+Alessandra, [2026.12.08 21:21]
+não
+
+bi, [2026.12.08 21:21]
+Não
+
+nuñez, [2026.12.08 21:21]
+não
+
+Sandra de Sá Pereira, [2026.12.08 21:21]
+Não
+
+Paulo Ramalho, [2026.12.08 21:21]
+nao
+
+Vady, [2026.12.08 21:21]
+Nao
+
+Williams, [2026.12.08 21:21]
+não
+
+Frank, [2026.12.08 21:21]
+não
+
+Fabiana, [2026.12.08 21:21]
+Não
+
+Jacyra Sebastião, [2026.12.08 21:21]
+Não
+
+Carolina, [2026.12.08 21:21]
+não
+
+Arsénia Brandão, [2026.12.08 21:21]
+não
+```
+

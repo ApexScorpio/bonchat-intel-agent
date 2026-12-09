@@ -11,7 +11,7 @@
     "complete": false,
     "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 233,
+    "continuity_confirmed_pairs": 235,
     "native_dates": [
       "2026-12-08",
       "2026-12-09"
@@ -1431,6 +1431,18 @@
       "file": "blocks/5ea6f1e99cff706c068cfcd9ccd405f13f07b07a45fc510ba2032ae393793d21.json",
       "raw_sha256": "f490543692d4388966c2f1153328f8411ca396c1ff6d51b57917901811f8d0b6",
       "frame_hash": "6b8cdb8362d328a839099466fedffdaf84dc6d47b62b72c459733b85a3e10616"
+    },
+    {
+      "block_id": "83f02f03f508151e92166f9feed80f9c25a92622c3da6337b83688fc031da9e2",
+      "file": "blocks/83f02f03f508151e92166f9feed80f9c25a92622c3da6337b83688fc031da9e2.json",
+      "raw_sha256": "6d9b8b4d5e9477d05885276fa1d07ac84356747c184f53b1eeeae86aaedf4ada",
+      "frame_hash": "46e7cbd9f4436f816d3af234acddcb456e7e68e5426ac8982db2f0ba9ea3f664"
+    },
+    {
+      "block_id": "2675389624357ec3428149c07761722ef4f44ba83f6197a6e50d9c591067db84",
+      "file": "blocks/2675389624357ec3428149c07761722ef4f44ba83f6197a6e50d9c591067db84.json",
+      "raw_sha256": "743fa88e88fdf74f9235bc16e316e91d28b6683de69ca73a89b138db76059928",
+      "frame_hash": "18031a9b3d7596d51cbb8a6463cd69012c3aa2606fbc6a9ae2e41ef22d9100dd"
     }
   ],
   "images": [
@@ -2608,11 +2620,22 @@
       "frame_hash": "6b8cdb8362d328a839099466fedffdaf84dc6d47b62b72c459733b85a3e10616",
       "original_sha256": "383f24d4b8e5a4d1ee0848fc2fd9700cc94d116fc2ef631f9607286fd408e86c",
       "image": "knowledge_base/assets/originals/383f24d4b8e5a4d1ee0848fc2fd9700cc94d116fc2ef631f9607286fd408e86c.png"
+    },
+    {
+      "frame_hash": "46e7cbd9f4436f816d3af234acddcb456e7e68e5426ac8982db2f0ba9ea3f664",
+      "original_sha256": "d8e33ef81e9e755075c5bd273df1a91997c7114be6a8ccb0c5509fad7c328f50",
+      "image": "knowledge_base/assets/originals/d8e33ef81e9e755075c5bd273df1a91997c7114be6a8ccb0c5509fad7c328f50.png"
+    },
+    {
+      "frame_hash": "18031a9b3d7596d51cbb8a6463cd69012c3aa2606fbc6a9ae2e41ef22d9100dd",
+      "original_sha256": "7104552c4ede101d9b1718a95d9ad97491f15807a8d0f111c17317f3d022d73d",
+      "image": "knowledge_base/assets/originals/7104552c4ede101d9b1718a95d9ad97491f15807a8d0f111c17317f3d022d73d.png"
     }
   ],
   "missing_native_frames": [],
   "incomplete_native_frames": [
     "060b11288a8f9602257763fc8cf5c01208b63e5af1b26553e49f0be2f1ab3b30",
+    "18031a9b3d7596d51cbb8a6463cd69012c3aa2606fbc6a9ae2e41ef22d9100dd",
     "1b6e91b4bdf737dfffe181889308d61438f80cf8b9c2524c68f46f2a1827b5cb",
     "1de95acad679963b492be3aa39572d28f0338cbd89202c0c0cedc8685dc7215c",
     "258c3c09a863796637044c790e77d06231fc7d37835a5ad2ce15e4c6793c9110",
@@ -2621,6 +2644,7 @@
     "3be3efbbbacf1054a33a5983dd39dee4ec6dccb16927a79a8905be6518989532",
     "3c8cb8b99ea777532abc4c249c972bb57cd66d7a5a6511907379b262d8df2df2",
     "45fc76b5807fa8384b6c282a305a2137825fcaecd6f614b97ac1535ea9e3cb34",
+    "46e7cbd9f4436f816d3af234acddcb456e7e68e5426ac8982db2f0ba9ea3f664",
     "47d203cbf218a5b84b73c178d3577720ba6dd625ca6d8d18195f095fe3bf41e1",
     "4a49fd73c33be6e1207504feb27c3831b85f13d646e16e3bb55ade542a6a3c84",
     "56b7e635e1f5e6dbae132178a9f8e07179c0fc14c1c340544829e89adfd58c7c",
@@ -2942,6 +2966,22 @@
     },
     {
       "frame_hash": "6b8cdb8362d328a839099466fedffdaf84dc6d47b62b72c459733b85a3e10616",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 125,
+      "copied_headers": 12,
+      "acquisition_continued": true
+    },
+    {
+      "frame_hash": "46e7cbd9f4436f816d3af234acddcb456e7e68e5426ac8982db2f0ba9ea3f664",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 125,
+      "copied_headers": 12,
+      "acquisition_continued": true
+    },
+    {
+      "frame_hash": "18031a9b3d7596d51cbb8a6463cd69012c3aa2606fbc6a9ae2e41ef22d9100dd",
       "error_type": "NativeCopyGap",
       "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
       "selected_messages": 125,
