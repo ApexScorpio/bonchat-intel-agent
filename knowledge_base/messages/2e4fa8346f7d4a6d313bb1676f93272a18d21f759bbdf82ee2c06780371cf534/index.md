@@ -4453,3 +4453,127 @@ Marco, [2026.12.06 20:51]
 sim
 ```
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/c2629fb0a94169c221936935f7b563b49f179915a37676e2ecbdcde4be5fceff.png)
+
+```text
+Patricia, [2026.12.06 20:50]
+A mim também me falta 🥲
+
+Theodore, [2026.12.06 20:50]
+Podem emprestar dinheiro à vontade para as pessoas participarem na experiência da campanha de 100 dólares. Vocês têm de saber que, em três dias, ganham 90 dólares e já podem fazer o levantamento. Se, depois do levantamento, não vos devolverem o dinheiro, eu assumo a responsabilidade.
+
+heliodoro, [2026.12.06 20:50]
+eu sigo o mapa
+
+Aliona, [2026.12.06 20:50]
+Agora percebi
+
+Santiago, [2026.12.06 20:50]
+Ok.
+
+Nuno Rebelo, [2026.12.06 20:50]
+😍
+
+Nuno Ferreira TIMI, [2026.12.06 20:50]
+Fiz isso ontem
+
+Paulo, [2026.12.06 20:50]
+Ok
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/f4a60f90809e0817b38546932e37fc6ce77cc4d0dded2b5e17e1ac01e360961e.png)
+
+```text
+Paula Duarte, [2026.12.06 20:49]
+Sim
+
+Lilia, [2026.12.06 20:49]
+Falta só um com T4
+
+Cleitin, [2026.12.06 20:49]
+sim
+
+Nuno Rebelo, [2026.12.06 20:50]
+eu sigo esse exemplo do mapa mental
+
+Paulo, [2026.12.06 20:50]
+Sim
+
+Patricia, [2026.12.06 20:50]
+A mim também me falta 🥲
+
+Theodore, [2026.12.06 20:50]
+Podem emprestar dinheiro à vontade para as pessoas participarem na experiência da campanha de 100 dólares. Vocês têm de saber que, em três dias, ganham 90 dólares e já podem fazer o levantamento. Se, depois do levantamento, não vos devolverem o dinheiro, eu assumo a responsabilidade.
+
+heliodoro, [2026.12.06 20:50]
+eu sigo o mapa
+
+Aliona, [2026.12.06 20:50]
+Agora percebi
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/c6157a03c8a9637b26590a7282287ce03a02b9439a9230515a8039602284d252.png)
+
+```text
+Theodore, [2026.12.06 20:49]
+Sim👍
+
+Mónica Pinheiro, [2026.12.06 20:49]
+sim
+
+Micaela, [2026.12.06 20:49]
+🤣🤣🤣
+
+Neuza Alexandra, [2026.12.06 20:49]
+si. ja disse a ela
+
+Paula Duarte, [2026.12.06 20:49]
+Sim
+
+Lilia, [2026.12.06 20:49]
+Falta só um com T4
+
+Cleitin, [2026.12.06 20:49]
+sim
+
+Nuno Rebelo, [2026.12.06 20:50]
+eu sigo esse exemplo do mapa mental
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/b5b79ab4eb7acc837c77376cb71384836c37580de848ae4068d0b6320fc4d9a3.png)
+
+```text
+D. Reis, [2026.12.06 20:48]
+Claro que sim Theodore, claro que sim
+Temos que fazer um mapa para evoluir tudo, porque se evoluirmos tudo também nos evoluímos a nós próprios
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim
+
+Mónica Pinheiro, [2026.12.06 20:48]
+não era pra enviar Theodore 😅
+
+Liliana, [2026.12.06 20:48]
+🤣🤣🤣🤣
+
+Theodore, [2026.12.06 20:49]
+Sim👍
+
+Mónica Pinheiro, [2026.12.06 20:49]
+sim
+
+Micaela, [2026.12.06 20:49]
+🤣🤣🤣
+
+Neuza Alexandra, [2026.12.06 20:49]
+si. ja disse a ela
+```
+
