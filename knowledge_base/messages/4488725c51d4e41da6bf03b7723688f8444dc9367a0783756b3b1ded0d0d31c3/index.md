@@ -3177,3 +3177,108 @@ Gia ❤️🎶💚🎶❤️, [2026.12.07 21:03]
 eu entendo que é difícil para quem é novo nas carteiras crypto. eu também recebi ajuda no início,  não custa nada ajudar também
 ```
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/fbb5042826b3dc043684da0b716da6316f281582ebcee7cd6e8146ad9a214aa1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:02]
+És muito inteligente. Hoje este parceiro também recebeu a tua ajuda. Espero que, no futuro, possas usar o teu conhecimento para ajudar mais parceiros.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:02]
+e tem até meia noite então não se preocupe.
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+diz estar concluído mas não caiu nada😞
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/2c3fc385b0d2f83e306064ef3067244672af58d86d08f72ae5abcd01b616ea0d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:01]
+Por favor, aguarda 2 minutos. O assistente da loja do teu gestor está a ajudar-te a completar a taxa; dentro em pouco poderás comprar o pacote de boas-vindas para principiantes.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:02]
+meu parceiro usa Revolut, e uma luta só com ajuda de Telegram numa hora conseguiu comprar porque o dinheiro demorou a entrar
+
+TIMI Mall — Administrador, [2026.12.07 21:02]
+És muito inteligente. Hoje este parceiro também recebeu a tua ajuda. Espero que, no futuro, possas usar o teu conhecimento para ajudar mais parceiros.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:02]
+e tem até meia noite então não se preocupe.
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+diz estar concluído mas não caiu nada😞
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/0963ad82955275f96165319c71ddb7294c859c46222cfe0f5ce88854c509af87.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:00]
+pode sempre mandar mensagem para telegram do sea aplicação Timi mall que eles respondem logo e ajudam
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:01]
+eu uso Binance,  e maravilhoso em 2 minutos enviei e comprei o pacote.
+
+TIMI Mall — Administrador, [2026.12.07 21:01]
+Por favor, aguarda 2 minutos. O assistente da loja do teu gestor está a ajudar-te a completar a taxa; dentro em pouco poderás comprar o pacote de boas-vindas para principiantes.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:02]
+meu parceiro usa Revolut, e uma luta só com ajuda de Telegram numa hora conseguiu comprar porque o dinheiro demorou a entrar
+
+TIMI Mall — Administrador, [2026.12.07 21:02]
+És muito inteligente. Hoje este parceiro também recebeu a tua ajuda. Espero que, no futuro, possas usar o teu conhecimento para ajudar mais parceiros.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:02]
+e tem até meia noite então não se preocupe.
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+diz estar concluído mas não caiu nada😞
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/7156679c04dff00cda053a37a0d128753311a8ed851f0a1038af767b5c0da88b.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.07 20:58]
+Aguardamos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 20:59]
+muito obrigada 👏👏💚💚💚
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:00]
+pode sempre mandar mensagem para telegram do sea aplicação Timi mall que eles respondem logo e ajudam
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:01]
+eu uso Binance,  e maravilhoso em 2 minutos enviei e comprei o pacote.
+
+TIMI Mall — Administrador, [2026.12.07 21:01]
+Por favor, aguarda 2 minutos. O assistente da loja do teu gestor está a ajudar-te a completar a taxa; dentro em pouco poderás comprar o pacote de boas-vindas para principiantes.
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/6e26fe656f0272f24d6d62172d7c721ef1a07c99dcb67ee1077081bf7ef5facb.png)
+
+```text
+Daniel, [2026.12.07 20:57]
+[ Foto ]
+
+Andrezza Hastenreiter, [2026.12.07 20:58]
+Aguardamos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 20:59]
+muito obrigada 👏👏💚💚💚
+```
+
