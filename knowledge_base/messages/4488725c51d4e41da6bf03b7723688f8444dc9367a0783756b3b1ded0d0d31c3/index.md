@@ -1675,3 +1675,99 @@ Emilia Verão, [2026.12.07 23:05]
 [ Foto ]
 ```
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/b7d57bc0c097be067433fd4f5337eb4576633d33d4f9441992636622ec2ce5a8.png)
+
+```text
+Maria, [2026.12.07 22:53]
+[ Foto ]
+
+maria quintinhas, [2026.12.07 22:54]
+.
+
+Edson oliveira, [2026.12.07 23:02]
+Alguém pode me mandar o link da TIMI Mall ?
+
+Edson oliveira, [2026.12.07 23:03]
+Teu telemóvel veio a baixo e perdi tudo 😔
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/cd8cf53e4170db764af13c6adcd7e99e1c96f80a4489b835814aafe8947299f7.png)
+
+```text
+Maria, [2026.12.07 22:53]
+[ Foto ]
+
+maria quintinhas, [2026.12.07 22:54]
+.
+
+Edson oliveira, [2026.12.07 23:02]
+Alguém pode me mandar o link da TIMI Mall ?
+
+Edson oliveira, [2026.12.07 23:03]
+Teu telemóvel veio a baixo e perdi tudo 😔
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/91317ea5d63f5ca34b06e23b42d71504312191751f365565401113d1a282e648.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.07 22:40]
+[ Foto ]
+
+Maria, [2026.12.07 22:53]
+[ Foto ]
+
+maria quintinhas, [2026.12.07 22:54]
+.
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/f1f5ccccd92b371b573f60f9eda1517572984ff6fca5cf56b4abf9b7db489d84.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.07 22:40]
+[ Foto ]
+
+Maria, [2026.12.07 22:53]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/ce28ce7e43cf3d69a2e46b0bdd31e6c4e3aed1059a1069761df9cdb856010c2e.png)
+
+```text
+Anya, [2026.12.07 22:38]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.07 22:40]
+[ Foto ]
+
+Maria, [2026.12.07 22:53]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/76c227d4cf47ae2fb34b731d707fdfc351da089cfd924033633376899f69460d.png)
+
+```text
+Anya, [2026.12.07 22:38]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.07 22:40]
+[ Foto ]
+```
+
