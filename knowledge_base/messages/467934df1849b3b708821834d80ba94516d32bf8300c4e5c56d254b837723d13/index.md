@@ -5359,3 +5359,75 @@ Lu, [2026.12.08 13:06]
 292.5
 ```
 
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/453d72b6b12bd9eff86b36cd05a7031e7733874068e0130ba28ae86d64ccf387.png)
+
+```text
+Simão, [2026.12.08 13:05]
+292.5
+
+Carlos, [2026.12.08 13:05]
+292,50
+
+CordeiroElizeu, [2026.12.08 13:05]
+292.50
+
+K Ferreira, [2026.12.08 13:05]
+292,5
+
+Helenita, [2026.12.08 13:05]
+Boa tarde família Timi
+
+Dayellen, [2026.12.08 13:05]
+292.5
+
+Yolanda, [2026.12.08 13:05]
+292,5
+
+Mily, [2026.12.08 13:05]
+292,5 UDTS
+
+Bruno Ribeiro, [2026.12.08 13:05]
+292.5
+
+FSousa, [2026.12.08 13:06]
+292,5
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/d1cf6af0759f629b8892bc7260ad38e68cace7460300a1a641ccdaffd42a746b.png)
+
+```text
+Sally, [2026.12.08 13:05]
+292.5
+
+Elena, [2026.12.08 13:05]
+195
+
+jhenifer, [2026.12.08 13:05]
+292,5
+
+Cátia, [2026.12.08 13:05]
+292,5
+
+Juliana, [2026.12.08 13:05]
+292,50 + 10 do teste
+
+Nuno Rebelo, [2026.12.08 13:05]
+293.5
+
+Simão, [2026.12.08 13:05]
+292.5
+
+Carlos, [2026.12.08 13:05]
+292,50
+
+CordeiroElizeu, [2026.12.08 13:05]
+292.50
+
+K Ferreira, [2026.12.08 13:05]
+292,5
+```
+
