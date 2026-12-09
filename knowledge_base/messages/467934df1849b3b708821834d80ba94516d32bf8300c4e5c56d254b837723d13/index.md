@@ -2954,3 +2954,111 @@ Lucia, [2026.12.08 13:15]
 [ Foto ]
 ```
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/f1354e59c59a3215b2cfec1da6318999c753e7aaaa22773b7684f296d63da37c.png)
+
+```text
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Lucia, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/d5554c8c6c41a999c8d87da85235d6592a77eb9dbc8969aefba6c8762389c825.png)
+
+```text
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+
+Placido, [2026.12.08 13:15]
+certamente estarei:)
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/34a1512fc764f8381612f02248801c3f87b117d2139c6905cf60f5b67741c039.png)
+
+```text
+ekira, [2026.12.08 13:15]
+[ Foto ]
+
+maria Lourenço, [2026.12.08 13:15]
+Obrigada
+
+Diana Barbosa, [2026.12.08 13:15]
+obrigada!
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/1951cccf326af2bd40b6192535e38b23fcc09a5f0d2feae54ffb74769035d9fe.png)
+
+```text
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+
+Graciano, [2026.12.08 13:15]
+Esgotou tão rápido hoje
+
+ekira, [2026.12.08 13:15]
+[ Foto ]
+
+maria Lourenço, [2026.12.08 13:15]
+Obrigada
+
+Diana Barbosa, [2026.12.08 13:15]
+obrigada!
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+
+Vasco, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/3d5b1fc7166f68e4834e602560f81a680a42fbc0d490cae7994360fc18deeba8.png)
+
+```text
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+
+Graciano, [2026.12.08 13:15]
+Esgotou tão rápido hoje
+
+ekira, [2026.12.08 13:15]
+[ Foto ]
+
+maria Lourenço, [2026.12.08 13:15]
+Obrigada
+
+Diana Barbosa, [2026.12.08 13:15]
+obrigada!
+
+António Gomes, [2026.12.08 13:15]
+🚀🚀🚀
+```
+
