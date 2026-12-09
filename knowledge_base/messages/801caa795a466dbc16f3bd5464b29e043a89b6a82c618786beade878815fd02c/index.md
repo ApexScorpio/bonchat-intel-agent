@@ -852,3 +852,154 @@ D. Reis, [2026.12.08 23:28]
 [ Vídeo ]
 ```
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/3cd5d7513f9824121db788e273c4a8d83bab6c94e7ece73e6396e29a3a7c5c93.png)
+
+```text
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:08]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.08 23:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/b01b2847fb2de998482eacd54d2188f1155ccd56569414eda16109078eb66cde.png)
+
+```text
+carla, [2026.12.08 22:06]
+Olá a todos! Sou a Carla e hoje consegui o meu primeiro L1, aproveitei a campanha relâmpago de hoje na TIMI dá 50% de bônus exclusivo para quem trouxer novos parceiros:
+Consegui um parceiro com T3
+
+Parceiro com T3: bônus de 84 USDT
+
+Ainda ganhei um bônus de 50 USDT 
+
+Agradeço a minha amiga Paula Ferreira que me ajudou e claro ao meu gestor Theodore por me apoiar!
+
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:08]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.08 23:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/1f7c21a222acf94e0c84ef31dc13e11ec30e6056d4521ffb348c319e8f93bc01.png)
+
+```text
+carla, [2026.12.08 22:06]
+Olá a todos! Sou a Carla e hoje consegui o meu primeiro L1, aproveitei a campanha relâmpago de hoje na TIMI dá 50% de bônus exclusivo para quem trouxer novos parceiros:
+Consegui um parceiro com T3
+
+Parceiro com T3: bônus de 84 USDT
+
+Ainda ganhei um bônus de 50 USDT 
+
+Agradeço a minha amiga Paula Ferreira que me ajudou e claro ao meu gestor Theodore por me apoiar!
+
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:08]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.08 23:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/46d95a37cbaf4db8a4d01d021115c84fd008a66e1432ecc2df88b4296c599978.png)
+
+```text
+TIMI, [2026.12.08 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:06]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+carla, [2026.12.08 22:06]
+Olá a todos! Sou a Carla e hoje consegui o meu primeiro L1, aproveitei a campanha relâmpago de hoje na TIMI dá 50% de bônus exclusivo para quem trouxer novos parceiros:
+Consegui um parceiro com T3
+
+Parceiro com T3: bônus de 84 USDT
+
+Ainda ganhei um bônus de 50 USDT 
+
+Agradeço a minha amiga Paula Ferreira que me ajudou e claro ao meu gestor Theodore por me apoiar!
+
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:08]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/a934ea723d8aa864b0b3a28bee9927bf41892773e1e69f6c30fb0b6b42204670.png)
+
+```text
+TIMI, [2026.12.08 22:01]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 2 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+Andrea, [2026.12.08 22:06]
+Obrigada por la reunião theodore 💪💪
+
+TIMI, [2026.12.08 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:06]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+carla, [2026.12.08 22:06]
+Olá a todos! Sou a Carla e hoje consegui o meu primeiro L1, aproveitei a campanha relâmpago de hoje na TIMI dá 50% de bônus exclusivo para quem trouxer novos parceiros:
+Consegui um parceiro com T3
+
+Parceiro com T3: bônus de 84 USDT
+
+Ainda ganhei um bônus de 50 USDT 
+
+Agradeço a minha amiga Paula Ferreira que me ajudou e claro ao meu gestor Theodore por me apoiar!
+
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+```
+
