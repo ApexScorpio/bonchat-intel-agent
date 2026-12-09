@@ -387,3 +387,130 @@ TIMI Mall — Administrador, [2026.12.08 20:50]
 [ Foto ]
 ```
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/ef1639addd10e8cb1d1b57a2b12f9ca1c474dc3e7ba62cd561f0c70658671163.png)
+
+```text
+Sula Fontes, [2026.12.08 20:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 20:42]
+O tempo de levantamento de fundos da loja TIMI é igual ao da TIMI Bicicletas Partilhadas. Solicitaste o levantamento no dia 4 de dezembro; normalmente, deverias receber os fundos amanhã à tarde ou à noite, mas hoje é feriado, por isso há um atraso de um dia. Terás de esperar até quinta-feira à tarde ou à noite para receber os fundos. Portanto, por favor, aguarda com paciência.
+
+TIMI Mall — Administrador, [2026.12.08 20:50]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/d6abdf619294d86717811faafbe66f6a142b57a7be6fd04041c8d9c0b608e4d0.png)
+
+```text
+Sula Fontes, [2026.12.08 20:10]
+consegui recrutar uma cliente
+
+Sula Fontes, [2026.12.08 20:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 20:42]
+O tempo de levantamento de fundos da loja TIMI é igual ao da TIMI Bicicletas Partilhadas. Solicitaste o levantamento no dia 4 de dezembro; normalmente, deverias receber os fundos amanhã à tarde ou à noite, mas hoje é feriado, por isso há um atraso de um dia. Terás de esperar até quinta-feira à tarde ou à noite para receber os fundos. Portanto, por favor, aguarda com paciência.
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/9a0d34eb0569e835008d7a6bd5156c5db588dd9c127ce50d89506d6bfe5604cb.png)
+
+```text
+Fonseca, [2026.12.08 20:00]
+Olá a todos! Sou o Kleiton. Hoje consegui recrutar com sucesso um novo membro para a equipa!
+
+Nível de adesão do novo membro: 1.300 USDT (T4)
+
+Recompensas recebidas:
+
+Prémio de recrutamento: 195 USDT
+
+Bónus adicional: 97,5 USDT
+
+Prémio de gestão: 100 USDT
+
+💰 Total acumulado: 392,5 USDT
+
+Agradeço ao meu gestor Alexey e à empresa TIMI! 👏
+
+Sula Fontes, [2026.12.08 20:10]
+consegui recrutar uma cliente
+
+Sula Fontes, [2026.12.08 20:10]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/3e8f2a402b6530bba4a38715bc2c4b0a70e8a92467b09cd6280412499826fd9d.png)
+
+```text
+Fonseca, [2026.12.08 20:00]
+Olá a todos! Sou o Kleiton. Hoje consegui recrutar com sucesso um novo membro para a equipa!
+
+Nível de adesão do novo membro: 1.300 USDT (T4)
+
+Recompensas recebidas:
+
+Prémio de recrutamento: 195 USDT
+
+Bónus adicional: 97,5 USDT
+
+Prémio de gestão: 100 USDT
+
+💰 Total acumulado: 392,5 USDT
+
+Agradeço ao meu gestor Alexey e à empresa TIMI! 👏
+
+Sula Fontes, [2026.12.08 20:10]
+consegui recrutar uma cliente
+
+Sula Fontes, [2026.12.08 20:10]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/136f5f42100fb2a320caab47bf01d082a7528749633caf1fdeb2f4d41a7a4ed4.png)
+
+```text
+Dom, [2026.12.08 19:52]
+Olá a todos! Sou a Patrick.
+
+Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+paka, [2026.12.08 19:54]
+Meus parabéns viu👌🥳🥳
+
+Fonseca, [2026.12.08 20:00]
+Olá a todos! Sou o Kleiton. Hoje consegui recrutar com sucesso um novo membro para a equipa!
+
+Nível de adesão do novo membro: 1.300 USDT (T4)
+
+Recompensas recebidas:
+
+Prémio de recrutamento: 195 USDT
+
+Bónus adicional: 97,5 USDT
+
+Prémio de gestão: 100 USDT
+
+💰 Total acumulado: 392,5 USDT
+
+Agradeço ao meu gestor Alexey e à empresa TIMI! 👏
+
+Sula Fontes, [2026.12.08 20:10]
+consegui recrutar uma cliente
+
+Sula Fontes, [2026.12.08 20:10]
+[ Foto ]
+```
+
