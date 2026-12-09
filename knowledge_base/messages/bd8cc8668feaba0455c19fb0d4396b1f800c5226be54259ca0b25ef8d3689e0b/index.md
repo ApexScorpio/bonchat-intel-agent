@@ -4006,3 +4006,105 @@ Suely Domingues, [2026.12.08 21:34]
 Excelente
 ```
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/08c46a3fcb58e3bd2553e953fb284d59e07f973194f25644383d331b837805aa.png)
+
+```text
+Mendonca, [2026.12.08 21:34]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Rosangela, [2026.12.08 21:34]
+estar com a familia
+
+Denis Cabral, [2026.12.08 21:34]
+Será ótimo 2 amigos bem próximos de aderir concretizarem a adesão antes do dia 15. Meh natalve da família será mais agradável. 🤞🤞🤞
+
+cintia cortes, [2026.12.08 21:34]
+Obrigado pela reunião theodore
+
+Zânia, [2026.12.08 21:34]
+otima reunião
+
+Nuno Rebelo, [2026.12.08 21:34]
+comer beber e familia
+
+Lara, [2026.12.08 21:34]
+Otimooo 👏🏼👏🏼
+
+Aliona, [2026.12.08 21:34]
+O Natal sempre com família
+
+Luiz, [2026.12.08 21:34]
+otimo
+
+João Victor, [2026.12.08 21:34]
+obrigado pela reunião
+
+Marco, [2026.12.08 21:34]
+os meus planos para o natal são estar com a família, apresentar a TIMI a alguns membros que ainda não conhecem, e conseguir recrutar mais parceiros, chegar a agente nível 1
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/879b47220631584501b3d87035ec8dc99677f1d5042fb548f006a4d225a12254.png)
+
+```text
+Theodore, [2026.12.08 21:33]
+[ Vídeo ]
+
+Claudia, [2026.12.08 21:33]
+excelente
+
+Ligia, [2026.12.08 21:33]
+reunir com a família
+
+Mendonca, [2026.12.08 21:34]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Rosangela, [2026.12.08 21:34]
+estar com a familia
+
+Denis Cabral, [2026.12.08 21:34]
+Será ótimo 2 amigos bem próximos de aderir concretizarem a adesão antes do dia 15. Meh natalve da família será mais agradável. 🤞🤞🤞
+
+cintia cortes, [2026.12.08 21:34]
+Obrigado pela reunião theodore
+
+Zânia, [2026.12.08 21:34]
+otima reunião
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/41d13c081d367abc2b6c82d31715920e4ed92313bfa36c0142c6ffb99802fe1c.png)
+
+```text
+Fatima Carvalho, [2026.12.08 21:33]
+Natal com familia mas antes jantar de natal com a nossa equipa 🙃🙃🙃
+
+Ketiene, [2026.12.08 21:33]
+Obrigado pela reunião
+
+Everton, [2026.12.08 21:33]
+Bora!
+
+Theodore, [2026.12.08 21:33]
+[ Vídeo ]
+
+Claudia, [2026.12.08 21:33]
+excelente
+
+Ligia, [2026.12.08 21:33]
+reunir com a família
+
+Mendonca, [2026.12.08 21:34]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Rosangela, [2026.12.08 21:34]
+estar com a familia
+
+Denis Cabral, [2026.12.08 21:34]
+Será ótimo 2 amigos bem próximos de aderir concretizarem a adesão antes do dia 15. Meh natalve da família será mais agradável. 🤞🤞🤞
+```
+
