@@ -4657,3 +4657,115 @@ Almeida, [2026.12.08 13:12]
 ok
 ```
 
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/e954fb645e7110124dafbbc7a5b390203fa49a8d9e5794e7c58b14e912189d7a.png)
+
+```text
+César Pereira, [2026.12.08 13:12]
+ok
+
+Yes, [2026.12.08 13:12]
+Ok
+
+Pedro Tiago, [2026.12.08 13:12]
+assim o farei
+
+Victória Alves ✨, [2026.12.08 13:12]
+ok
+
+Dias, [2026.12.08 13:12]
+ok
+
+Rozelia, [2026.12.08 13:12]
+ok
+
+pedrini, [2026.12.08 13:12]
+ok
+
+Marta, [2026.12.08 13:12]
+Ok
+
+Neves, [2026.12.08 13:12]
+ok
+
+Daniela, [2026.12.08 13:12]
+Ok
+
+Camila, [2026.12.08 13:12]
+Ok
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/f287fe9e1c1a96e2ce1d2ead6d18135d70cad55e5909a7a13ab53c65208d225f.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:12]
+sim
+
+lauri, [2026.12.08 13:12]
+ok
+
+Sally, [2026.12.08 13:12]
+ok
+
+Olga, [2026.12.08 13:12]
+ok
+
+nuñez, [2026.12.08 13:12]
+ok
+
+Jéssica Ramos, [2026.12.08 13:12]
+ok
+
+César Pereira, [2026.12.08 13:12]
+ok
+
+Yes, [2026.12.08 13:12]
+Ok
+
+Pedro Tiago, [2026.12.08 13:12]
+assim o farei
+
+Victória Alves ✨, [2026.12.08 13:12]
+ok
+
+Dias, [2026.12.08 13:12]
+ok
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/031d862fc1cd9d34f582979e5fba3838d64b0deac60ac2e838c53e19d39ad128.png)
+
+```text
+TIMI, [2026.12.08 13:12]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+
+Joyce, [2026.12.08 13:12]
+Ok
+
+Nuno Rebelo, [2026.12.08 13:12]
+sim
+
+lauri, [2026.12.08 13:12]
+ok
+
+Sally, [2026.12.08 13:12]
+ok
+
+Olga, [2026.12.08 13:12]
+ok
+
+nuñez, [2026.12.08 13:12]
+ok
+```
+
