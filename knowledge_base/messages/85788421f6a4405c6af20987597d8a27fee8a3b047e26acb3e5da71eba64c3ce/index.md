@@ -2760,3 +2760,99 @@ TIMI, [2026.12.09 14:51]
 [ Vídeo ]
 ```
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/09e646de28a5ff8a3c692b6db5e4e69495ae0f543d6c934f56fbacdf10934197.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/164335caea16a74128963540782043c2a5372f2fd830d24eee6d89bdf738c7c2.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/cd527547d9bae029e2a3fc5e840255e9b32fc17caabce65e436646a5a11dee2a.png)
+
+```text
+Filipa, [2026.12.09 14:51]
+Olá a todos sou a Filipa e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Rendimento de hoje até agora 195 USDT.
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/166b4ed5905b1b6f653e2c62fa4812e7d19fa4dcba475b41dedc37c75015c6ca.png)
+
+```text
+Filipa, [2026.12.09 14:49]
+Voltei a ajudar o meu amigo a comprar o equipamento T4 pagou a diferença de 1110 USDT e tornou-se parceiro da TIMI.
+
+Filipa, [2026.12.09 14:50]
+[ Foto ]
+
+Filipa, [2026.12.09 14:51]
+Olá a todos sou a Filipa e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Rendimento de hoje até agora 195 USDT.
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/c85ea5ecc55fe69e31192e200cbcaddf075d90d593a31da9df7914445c1c7045.png)
+
+```text
+Filipa, [2026.12.09 14:49]
+[ Foto ]
+
+Filipa, [2026.12.09 14:49]
+Voltei a ajudar o meu amigo a comprar o equipamento T4 pagou a diferença de 1110 USDT e tornou-se parceiro da TIMI.
+
+Filipa, [2026.12.09 14:50]
+[ Foto ]
+
+Filipa, [2026.12.09 14:51]
+Olá a todos sou a Filipa e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Rendimento de hoje até agora 195 USDT.
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
