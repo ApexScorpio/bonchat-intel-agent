@@ -3746,3 +3746,84 @@ Theodore, [2026.12.08 21:35]
 [ Foto ]
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/e035e0fb45b24a5004b823d81a028ff824d3223e9dc862dabe581fff81827202.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Daisy, [2026.12.08 21:35]
+Eu não sabia
+
+deise, [2026.12.08 21:35]
+Sim
+
+oliveira, [2026.12.08 21:35]
+não
+
+Mendonca, [2026.12.08 21:35]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/6b84950bb5655bda551d27c0c831e6bb995916cce238ac45b246d12ec5f8b05f.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Daisy, [2026.12.08 21:35]
+Eu não sabia
+
+deise, [2026.12.08 21:35]
+Sim
+
+oliveira, [2026.12.08 21:35]
+não
+
+Mendonca, [2026.12.08 21:35]
+aqui no  Brasil várias pessoas ficam receiosas de entrar na TIMI, a primeira pergunta que fazem, é se a TIMI é uma piramide, são desconfiados, pois além de ser ilegal judicialmente, muitos perderam muito dinheiro... vou pesquisar e estudar para poder explicar o que seria a TIMI, mas é complexo. outro problema é a questão da moeda, diferente de Portugal, a moeda REAL frente ao Dólar, mais ou menos  1 DÓLAR  vale 5,85 Reais...
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/a2fd50c631c8cd0a690ea9f54d0c1832f703031ec59523a686d1f80b393d22af.png)
+
+```text
+Marco, [2026.12.08 21:35]
+sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Daisy, [2026.12.08 21:35]
+Eu não sabia
+
+deise, [2026.12.08 21:35]
+Sim
+
+oliveira, [2026.12.08 21:35]
+não
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/d28383c85572ec888fdbc9f37a16043f96009e2396fc0d40554fb11e9b2e1ade.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Marco, [2026.12.08 21:35]
+sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
