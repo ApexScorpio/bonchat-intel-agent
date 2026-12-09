@@ -606,3 +606,90 @@ Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
 Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/efda1b9fc8f2277a110d1828b159f40f3faf982c313a67d1f4d78abf508687f9.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido a Elite ( )!
+
+💰 Recebi com sucesso ( ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/1b08df86a18b4e698e8e3571e04ea1ab6771f78a4dbcae67422c65f345db68bc.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido a Elite ( )!
+
+💰 Recebi com sucesso ( ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/b0d6f42c8c0a64a4963782b800e329cb6532ff0490253209e7fb6c1d1789805b.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/e32bd5c8a9c132feb11d38c2fd33d70f711407a9123d14fd8e988e1491b0d75b.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/9c5d010b91e34049a9561bbe22e226150c19cea1d83cf93c7fe27df70463663b.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/ed9f06c9cd92aee26744cbcb3a6329c4cfa31e765d4ff706c3c023b3c49e41e3.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
