@@ -4026,3 +4026,150 @@ Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
 Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
 ```
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/ff5e490bddded1ab7675fbbc4806c28b849c94eba7ad2beeb22ad530dc48f959.png)
+
+```text
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 16:58]
+Quero agradecer ao James e a TIMI por mais uma recompensa de apoio ao um membro, e a comissão pelo meu membro por conquistar mais um para a TIMI 🙏 
+Muito obrigado!! 
+Vamos equipe BRASIL- LONDRINA/PR ❤️👏
+
+TIMI, [2026.12.08 17:05]
+[ Foto ]
+
+TIMI, [2026.12.08 17:05]
+[ Arquivo : Lista do sorteio da sorte.png ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/01b91b3a38ae0c0d3b9c54fbaceb2bb75cee1eb95746dbfb4e1a076beb2db638.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 16:58]
+Quero agradecer ao James e a TIMI por mais uma recompensa de apoio ao um membro, e a comissão pelo meu membro por conquistar mais um para a TIMI 🙏 
+Muito obrigado!! 
+Vamos equipe BRASIL- LONDRINA/PR ❤️👏
+
+TIMI, [2026.12.08 17:05]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/a40c08048683258bd9ce74b7baee140879866db7db4d29de941d4f28582a670b.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 16:58]
+Quero agradecer ao James e a TIMI por mais uma recompensa de apoio ao um membro, e a comissão pelo meu membro por conquistar mais um para a TIMI 🙏 
+Muito obrigado!! 
+Vamos equipe BRASIL- LONDRINA/PR ❤️👏
+
+TIMI, [2026.12.08 17:05]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/d622f68856496adf6f0f5fe0677f6d696839737d289e08a5ba8b22334be57cd8.png)
+
+```text
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 16:58]
+Quero agradecer ao James e a TIMI por mais uma recompensa de apoio ao um membro, e a comissão pelo meu membro por conquistar mais um para a TIMI 🙏 
+Muito obrigado!! 
+Vamos equipe BRASIL- LONDRINA/PR ❤️👏
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/9660f0e6cf35456078f72dcf6bdf55cfb940f778a98b0ec6d6c23d75e0747ede.png)
+
+```text
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ana Carolina, [2026.12.08 16:58]
+[ Foto ]
+```
+
