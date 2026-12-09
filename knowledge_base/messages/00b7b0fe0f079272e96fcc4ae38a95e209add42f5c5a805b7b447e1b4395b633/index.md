@@ -1878,3 +1878,106 @@ Sirius, [2026.12.08 13:31]
 [ Foto ]
 ```
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/c23a3f52d24e35c8723cef5eefece6db5715a3a50f39bf20050dc7e7e31410a3.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+
+Repuche, [2026.12.08 12:50]
+fala com a Alice
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/a138071e4e225b007c94292933bcbeec7b7061020eff20bda0e08ed26c0d0d8e.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/f8e302644d4ed1952b4fa9b4d8bbbb0111b52fa85fb6f2c68bd1ca3963f924be.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/c62ef16fa0bf70055282cce6b3ce471deb2806670401db08e75d1fe4eadf9452.png)
+
+```text
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/b4daf1e9ce83b66a0d9532441f3ce0aa0a9d1af817c021150642b8d7d233eb56.png)
+
+```text
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/23fdef195218802f92315e8f8fd3a372ce2e5ab204280f2970c2d764acd5e839.png)
+
+```text
+Graciano, [2026.12.08 12:38]
+Um ótimo dia pessoal
+
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+```
+
