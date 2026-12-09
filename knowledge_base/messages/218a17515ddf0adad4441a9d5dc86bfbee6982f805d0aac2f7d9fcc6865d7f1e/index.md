@@ -6095,3 +6095,108 @@ Da Silva, [2026.12.07 20:57]
 Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
 ```
 
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/fff0d1bcb97386bc0649ebbe02edf2cdb240c0dd254adb64f2a7f4db5b665f1c.png)
+
+```text
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/786cd12edffa4c04fb6a705522c2e9a52ef349e5cce288aefb409d6db87ce761.png)
+
+```text
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/59b44723e1db89e32097045d239d51f0a4d99644f8881f0d4b42f0d3b8bd269e.png)
+
+```text
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+
+Nuno Ferreira TIMI, [2026.12.07 20:49]
+[ Vídeo ]
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/9dedf5b23d74ed11c0cd87b547ea5efa869b90b9f67971db885910293efe57d8.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:35]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:37]
+Há reunião?
+
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+
+Timóteo, [2026.12.07 20:39]
+Pelo visto já não há reunião
+
+santos, [2026.12.07 20:39]
+até às 21
+
+Pedro Costa, [2026.12.07 20:43]
+nao ha reuniao
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/58b4955b29875e1f232945a307e40673420776a68a715abe792aa7de191e6a76.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:35]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:37]
+Há reunião?
+
+Rafael Reis, [2026.12.07 20:38]
+[ Foto ]
+```
+
