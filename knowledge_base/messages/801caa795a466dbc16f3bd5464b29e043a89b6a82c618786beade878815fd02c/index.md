@@ -422,3 +422,214 @@ Denis Cabral, [2026.12.09 00:40]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1bcafc6c5b1884084e5c1b5d718163fed38f338fa31437647bf4d7fac4fcc11f.png)
+
+```text
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/fe6a3e0fab0c07f6f49ddb21980debc49902dd550e40a68986ccce30c598c91f.png)
+
+```text
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/976c1cdbbae1813c977e64613674eed13e06ef457b2b28c38af992da4d17f66c.png)
+
+```text
+J.Victor, [2026.12.09 00:21]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/541bda252a76ea5d4fdb968d1fe0aaf8111e03945ee6ae3f325968f377f6414d.png)
+
+```text
+Santiago, [2026.12.09 00:20]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+J.Victor, [2026.12.09 00:21]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Denis Cabral, [2026.12.09 00:40]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/570e9d06789bef395ee3d3c306d06f69b132a32328f449fa9465ef002a8b658e.png)
+
+```text
+Santiago, [2026.12.09 00:20]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+J.Victor, [2026.12.09 00:21]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/bb4d4926f7c19304a5dfaf20e65fcb3cd03a752e1a6fc962a1efaee446fc752e.png)
+
+```text
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+
+Santiago, [2026.12.09 00:20]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+J.Victor, [2026.12.09 00:21]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
