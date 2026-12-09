@@ -269,3 +269,121 @@ Silva, [2026.12.08 21:15]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a18bd395389a990b6039595639860377028e71025c93c4f8337feec16284b6d3.png)
+
+```text
+Marques, [2026.12.08 21:01]
+Podemos fazer retirada hoje ou somente a partir de amanhã, por ser feriado hoje
+
+iris, [2026.12.08 21:02]
+amanhã
+
+Marques, [2026.12.08 21:02]
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 21:05]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/7e35fc05bcb9d69289ce4785fb854d42467a10446e903118cb937a81ae423875.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 20:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 20:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Marques, [2026.12.08 21:01]
+Podemos fazer retirada hoje ou somente a partir de amanhã, por ser feriado hoje
+
+iris, [2026.12.08 21:02]
+amanhã
+
+Marques, [2026.12.08 21:02]
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 21:05]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/76b1c656a67984ea9abd39b81c577acbbfee6ffe4781c1a305cbe81fc328a033.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 20:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 20:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Marques, [2026.12.08 21:01]
+Podemos fazer retirada hoje ou somente a partir de amanhã, por ser feriado hoje
+
+iris, [2026.12.08 21:02]
+amanhã
+
+Marques, [2026.12.08 21:02]
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 21:05]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/268ba98a49938cf0de501e72217695734d3b80c0eaca5b125028fccb939d1f52.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 20:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 20:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Marques, [2026.12.08 21:01]
+Podemos fazer retirada hoje ou somente a partir de amanhã, por ser feriado hoje
+
+iris, [2026.12.08 21:02]
+amanhã
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/23cd4fe42720504bd73d18afb0d930c6fb52493fdb6225c46e8c04ec752f5ae3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 20:42]
+O tempo de levantamento de fundos da loja TIMI é igual ao da TIMI Bicicletas Partilhadas. Solicitaste o levantamento no dia 4 de dezembro; normalmente, deverias receber os fundos amanhã à tarde ou à noite, mas hoje é feriado, por isso há um atraso de um dia. Terás de esperar até quinta-feira à tarde ou à noite para receber os fundos. Portanto, por favor, aguarda com paciência.
+
+TIMI Mall — Administrador, [2026.12.08 20:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 20:50]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/86dde420e5cd3e96835601806856ffc9a02b812170288893c53ef84156098f55.png)
+
+```text
+Sula Fontes, [2026.12.08 20:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 20:42]
+O tempo de levantamento de fundos da loja TIMI é igual ao da TIMI Bicicletas Partilhadas. Solicitaste o levantamento no dia 4 de dezembro; normalmente, deverias receber os fundos amanhã à tarde ou à noite, mas hoje é feriado, por isso há um atraso de um dia. Terás de esperar até quinta-feira à tarde ou à noite para receber os fundos. Portanto, por favor, aguarda com paciência.
+
+TIMI Mall — Administrador, [2026.12.08 20:50]
+[ Foto ]
+```
+
