@@ -1812,3 +1812,157 @@ Juliana, [2026.12.08 13:27]
 [ Foto ]
 ```
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/f5ae733c25132a6b89ee37df377bd1ca93c1279d950d03a05a0f4afb714f1676.png)
+
+```text
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+CordeiroElizeu, [2026.12.08 11:52]
+Bom dia equipa
+
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/9b0c3e0d4215ad82419dc8188eabb2c3b5e7114b96f81e2ee99a072b350d04df.png)
+
+```text
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+CordeiroElizeu, [2026.12.08 11:52]
+Bom dia equipa
+
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/dd27275bdf0229a8e669fdcfc91ffbf3ba77df98a2b3a1fbb1be2c99d98ce90c.png)
+
+```text
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/35b81cad40b423cba6ffb1a4af87451d61ed2c7957b1d9726e28e62a9b170ff4.png)
+
+```text
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/88dc5732188c1901b7368589498d12b7b2e31394311c609801c59b744e58b479.png)
+
+```text
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/cfe297ecb6127a7f86be72923ceead460584ba5e1661299a08d99dc54c50e4fa.png)
+
+```text
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+

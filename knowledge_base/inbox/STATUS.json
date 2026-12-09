@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T19:01:41.263614",
+  "at": "2026-12-09T19:02:51.562196",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -91,10 +91,10 @@
       "reason": "leitura em curso",
       "group_header_verified": true,
       "scan_key": "0cb565290bbcbcdb154d9ee98879b8e84ce95c203a6646efefebc9b2fcd82922",
-      "frames": 84,
+      "frames": 90,
       "draft_exported": false,
       "boundary_review_required": false,
-      "native_blocks": 84,
+      "native_blocks": 90,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -540,9 +540,9 @@
     {
       "scan_key": "0cb565290bbcbcdb154d9ee98879b8e84ce95c203a6646efefebc9b2fcd82922",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 84,
+      "frames": 90,
       "captured_at": "2026-12-09T18:45:00.149493"
     }
   ],
-  "latest_native_commit": "92b09353f0a2f46e07deec4b08349e347c6bc654"
+  "latest_native_commit": "a7853a0f333d92c9b4ea778c775c97aafe512788"
 }
