@@ -14102,3 +14102,120 @@ Aline, [2026.12.02 15:46]
 Verdade, sempre a cumpriu metas!
 ```
 
+## Bloco 535
+
+[Imagem de contexto](../../assets/originals/046303e87367233256fa679978488b8bade4c3984b93f8ca19f881737cdc5156.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 15:03]
+[ Foto ]
+
+Aline, [2026.12.02 15:09]
+Obrigada Nuno 🙏🙏🙏🙏💪💪💪💪🥰
+
+Aline, [2026.12.02 15:10]
+O Nuno ontem levou 3 parceiros à loja, foram 3 equipamentos vendidos ás prestações! 💪
+
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Verdade é com um apontamento importante um deles fez a minha L1 subir a agente nível 1
+```
+
+## Bloco 536
+
+[Imagem de contexto](../../assets/originals/fbe47ad72e63de3947d07538276b57c70e0795ef4ef5744d66632d407865537e.png)
+
+```text
+Marcia, [2026.12.02 14:56]
+informados
+
+Nuno Ferreira TIMI, [2026.12.02 15:02]
+https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+Nuno Ferreira TIMI, [2026.12.02 15:03]
+[ Foto ]
+
+Aline, [2026.12.02 15:09]
+Obrigada Nuno 🙏🙏🙏🙏💪💪💪💪🥰
+```
+
+## Bloco 537
+
+[Imagem de contexto](../../assets/originals/f862aed2f5f758deba440adf467381f0acac7dc65a1ca16875646db9c9c5876b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 14:54]
+Basta seguir os passos da nossa agente e simples e muito muito bom para o nosso crescimento
+
+Nuno Ferreira TIMI, [2026.12.02 14:55]
+Participem é uma sessão de esclarecimento top
+
+Marcia, [2026.12.02 14:56]
+informados
+
+Nuno Ferreira TIMI, [2026.12.02 15:02]
+https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+Nuno Ferreira TIMI, [2026.12.02 15:03]
+[ Foto ]
+```
+
+## Bloco 538
+
+[Imagem de contexto](../../assets/originals/8ecc5b18b75ecc438c9b961c80954958b9fc2b02586629dc23181e2d015410e7.png)
+
+```text
+Anaisa Clementina, [2026.12.02 14:49]
+ok Obrigada era isso que precisava saber para passar aos meus membros diretos  , porque podendo fazer a compra usando o seu próprio código de convite e muito bom porque tem pessoas que nao tem o montante total disponível. 
+e assim ajuda a conseguirem formar a sua própria equipa com mais facilidade  .
+Obrigado pela informação
+
+Aline, [2026.12.02 14:50]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.02 14:54]
+Basta seguir os passos da nossa agente e simples e muito muito bom para o nosso crescimento
+
+Nuno Ferreira TIMI, [2026.12.02 14:55]
+Participem é uma sessão de esclarecimento top
+
+Marcia, [2026.12.02 14:56]
+informados
+
+Nuno Ferreira TIMI, [2026.12.02 15:02]
+https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+
+Nuno Ferreira TIMI, [2026.12.02 15:03]
+[ Foto ]
+```
+
+## Bloco 539
+
+[Imagem de contexto](../../assets/originals/4f39f0b30040f47786c5fa942ec7493e999160ba000a4ca99230eba8e9abc6e4.png)
+
+```text
+Aline, [2026.12.02 14:46]
+Com o vosso código, sempre. O processo é o mesmo.
+Não somos nós quem emprestamos o dinheiro.
+Na live explicamos tudo direitinho e depois vamos deixando aqui as informações na mesma
+
+Anaisa Clementina, [2026.12.02 14:49]
+ok Obrigada era isso que precisava saber para passar aos meus membros diretos  , porque podendo fazer a compra usando o seu próprio código de convite e muito bom porque tem pessoas que nao tem o montante total disponível. 
+e assim ajuda a conseguirem formar a sua própria equipa com mais facilidade  .
+Obrigado pela informação
+
+Aline, [2026.12.02 14:50]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.02 14:54]
+Basta seguir os passos da nossa agente e simples e muito muito bom para o nosso crescimento
+
+Nuno Ferreira TIMI, [2026.12.02 14:55]
+Participem é uma sessão de esclarecimento top
+
+Marcia, [2026.12.02 14:56]
+informados
+
+Nuno Ferreira TIMI, [2026.12.02 15:02]
+https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
+```
+
