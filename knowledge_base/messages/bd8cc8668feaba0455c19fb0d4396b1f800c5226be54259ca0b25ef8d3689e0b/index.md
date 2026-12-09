@@ -6537,3 +6537,87 @@ Gustavo Gomes, [2026.12.08 21:21]
 não ...
 ```
 
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/5f2d74164632c1ae20f682f92e5792750bdb32f52ffd16acd615d956f3224c37.png)
+
+```text
+Vale, [2026.12.08 21:21]
+divido
+
+Ketiene, [2026.12.08 21:21]
+Não
+
+Welington, [2026.12.08 21:21]
+nao
+
+Joao Ursu, [2026.12.08 21:21]
+claro  não
+
+Ligia, [2026.12.08 21:21]
+não
+
+barata, [2026.12.08 21:21]
+Não
+
+Nini, [2026.12.08 21:21]
+não tem que orientalo
+
+Edgar, [2026.12.08 21:21]
+não
+
+Luísa Montenegro, [2026.12.08 21:21]
+não
+
+Marlon Domingues, [2026.12.08 21:21]
+provavelmente não vai
+
+MORETTO, [2026.12.08 21:21]
+não
+
+Ana Goreti, [2026.12.08 21:21]
+não
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/dfe070751145421d300a3927390c551d37bed578a7a77d5712086fad09d77229.png)
+
+```text
+Elly, [2026.12.08 21:21]
+não
+
+Edineia, [2026.12.08 21:21]
+Não
+
+Agnalda, [2026.12.08 21:21]
+não
+
+Vale, [2026.12.08 21:21]
+divido
+
+Ketiene, [2026.12.08 21:21]
+Não
+
+Welington, [2026.12.08 21:21]
+nao
+
+Joao Ursu, [2026.12.08 21:21]
+claro  não
+
+Ligia, [2026.12.08 21:21]
+não
+
+barata, [2026.12.08 21:21]
+Não
+
+Nini, [2026.12.08 21:21]
+não tem que orientalo
+
+Edgar, [2026.12.08 21:21]
+não
+
+Luísa Montenegro, [2026.12.08 21:21]
+não
+```
+
