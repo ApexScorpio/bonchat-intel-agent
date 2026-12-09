@@ -5580,3 +5580,117 @@ Hoje consegui ajudar o membro da minha equipa, o Alexandre, a subir a elite S!
 Consegui subir a agente de nível 2 e recebi 200 USDT de recompensa de promoção.
 ```
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/9ce5597570daa0789cf70a69ef844da786ddcce2b0995f0a9376dfe6695a3386.png)
+
+```text
+yvann, [2026.12.07 23:30]
+💪💪
+
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+
+Barros, [2026.12.07 23:53]
+Olá a todos, sou a Lidice.
+
+Hoje consegui ajudar o membro da minha equipa, o Alexandre, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+Consegui subir a agente de nível 2 e recebi 200 USDT de recompensa de promoção.
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/de2f8365be92f0a61aeb6396b2e481f6565321a40d9972318ffedde5dac5ae3f.png)
+
+```text
+yvann, [2026.12.07 23:30]
+[ Foto ]
+
+yvann, [2026.12.07 23:30]
+💪💪
+
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/cc354af4ece4b7cc0f13be83b85fd45fc8437073e56cbf1f2391a825466057cd.png)
+
+```text
+Raquel Raimundo, [2026.12.07 23:23]
+Obrigado Alexey pelo apoio e confiança 🤝🚀💰
+
+yvann, [2026.12.07 23:30]
+[ Foto ]
+
+yvann, [2026.12.07 23:30]
+💪💪
+
+Saba, [2026.12.07 23:41]
+Boa noite a todos sou Pablo!
+Venho com muita alegria compartilhar com todos vcs que hoje me tornei: Agente Junior!
+
+👏🏼👏🏼👏🏼👏🏼👏🏼✌🏼🤩✅
+
+Quero agradecer ao meu agente Wellington prlo apoio e ao meu Gestor Alexey pelo incentivo e orientações!
+
+*Recebi Comissão por recrutamento ( 56 )  + Recompensa de Promoção de Agente ( 80 ) + Fui Promovido a Agente Ranking S ( 150 ): Totalizado: 286USDT*
+
+🤜🏼🤛🏼😁
+Bora pra cima galera!
+Rumo ao topo!
+👏👏👏👏
+
+Bora TIMI!!!
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/01b9a4b28647e9d581ff28e5c88a2d5071861f96f2bbada745ef4340eda4e728.png)
+
+```text
+Raquel Raimundo, [2026.12.07 23:22]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.07 23:23]
+Obrigado Alexey pelo apoio e confiança 🤝🚀💰
+
+yvann, [2026.12.07 23:30]
+[ Foto ]
+
+yvann, [2026.12.07 23:30]
+💪💪
+```
+
