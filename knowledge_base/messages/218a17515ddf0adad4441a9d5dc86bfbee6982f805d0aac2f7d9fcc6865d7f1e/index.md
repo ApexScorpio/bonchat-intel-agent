@@ -2848,3 +2848,144 @@ TIMI, [2026.12.08 20:15]
 [ Vídeo ]
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/0229e71e4167627e13f724da7c5b7b897e2cb2869583ba834caa06c5afb8014e.png)
+
+```text
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/fff6e0bd5053ee55bf02b5c98ba6e0a3515bce180727908760c844263e2330b8.png)
+
+```text
+Carolina, [2026.12.08 20:10]
+Olá a todos, sou a Maria.
+
+Antes, a minha equipa tinha 3 membros. Hoje consegui recrutar 2 membros e fui promovida a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 588 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/ea30eba074c7832a8f17fa6fd315a567c6d4250734d2bfb0c492d35702d0f40c.png)
+
+```text
+Brenda Maciel, [2026.12.08 20:07]
+Olá a todos, sou a Brenda.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 862,5 USDT!
+
+Obrigado ao meu convidante Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Carolina, [2026.12.08 20:10]
+Olá a todos, sou a Maria.
+
+Antes, a minha equipa tinha 3 membros. Hoje consegui recrutar 2 membros e fui promovida a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 588 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/828af5ed6ee3d0bfcd9be9fe27d1ce7fe499b9facc5933f90e995914f846abc4.png)
+
+```text
+Brenda Maciel, [2026.12.08 20:07]
+Olá a todos, sou a Brenda.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 862,5 USDT!
+
+Obrigado ao meu convidante Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Carolina, [2026.12.08 20:10]
+Olá a todos, sou a Maria.
+
+Antes, a minha equipa tinha 3 membros. Hoje consegui recrutar 2 membros e fui promovida a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 588 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/aa19f9e63ed4a024d4beffe8c2eb35a37b3c67e88414ab5cbefb5eefe859678b.png)
+
+```text
+Paula Ferreira, [2026.12.08 20:05]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+Já está partilhado
+
+Brenda Maciel, [2026.12.08 20:07]
+Olá a todos, sou a Brenda.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 862,5 USDT!
+
+Obrigado ao meu convidante Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Carolina, [2026.12.08 20:10]
+Olá a todos, sou a Maria.
+
+Antes, a minha equipa tinha 3 membros. Hoje consegui recrutar 2 membros e fui promovida a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 588 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
