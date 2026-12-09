@@ -2441,3 +2441,126 @@ Rodrigo Carvalho, [2026.12.07 15:01]
 [ Foto ]
 ```
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/b9d860828a7e8151c80c3f962d62aa669b103e9b6fa7a69a268fc91c123bdb92.png)
+
+```text
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/b52362772be0ccc6670ac0fb05191e15b7eec41fc9d5905078d6cf8377481694.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/fe7c22ef80cbe8aa8fc7631068fe1e22b70f365927a79b62efeb93d2e62d6fe9.png)
+
+```text
+CordeiroElizeu, [2026.12.07 14:29]
+baixando. obrigado
+
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/5c8a92da58070d73a4510b69f16e2a169f16a1b51824cd0df46eec84cd48acc4.png)
+
+```text
+Theodore, [2026.12.07 14:21]
+[ Foto ]
+
+Theodore, [2026.12.07 14:22]
+Quem ainda não sabe criar mapas mentais pode descarregar este software
+
+CordeiroElizeu, [2026.12.07 14:29]
+baixando. obrigado
+
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/c5b338221ad77d91bcf16288e86a93cf3d28ab4b8d807ee5880b4ed24cd944ee.png)
+
+```text
+Marco, [2026.12.07 13:06]
+bom dia
+
+heliodoro, [2026.12.07 13:23]
+bom dia
+
+Theodore, [2026.12.07 14:21]
+[ Foto ]
+
+Theodore, [2026.12.07 14:22]
+Quem ainda não sabe criar mapas mentais pode descarregar este software
+
+CordeiroElizeu, [2026.12.07 14:29]
+baixando. obrigado
+
+JE Castanheira, [2026.12.07 14:57]
+Eu também uso esse software e é bastante simples e prático 👍
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/5b4b0ecfd9cb7bf975071b98f7dc39aeabf518b7da47f448ada82c6b53be2971.png)
+
+```text
+igor igor, [2026.12.07 13:02]
+Bom dia
+
+Paula Duarte, [2026.12.07 13:02]
+Bom dia
+
+borges, [2026.12.07 13:02]
+Bom dia
+
+Marco, [2026.12.07 13:06]
+bom dia
+
+heliodoro, [2026.12.07 13:23]
+bom dia
+
+Theodore, [2026.12.07 14:21]
+[ Foto ]
+
+Theodore, [2026.12.07 14:22]
+Quem ainda não sabe criar mapas mentais pode descarregar este software
+
+CordeiroElizeu, [2026.12.07 14:29]
+baixando. obrigado
+```
+
