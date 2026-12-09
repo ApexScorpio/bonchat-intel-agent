@@ -2273,3 +2273,120 @@ Fatima Carvalho, [2026.12.08 21:41]
 Obrigada Throdore pela reunião e pelos codigos
 ```
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/61c84d897fe71f1b22754a4a4188dc11fdd47a0007a3cf27b0c8cec43014bd4b.png)
+
+```text
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+
+kaue, [2026.12.08 21:40]
+Boa noite
+
+Amaral, [2026.12.08 21:40]
+Esgotado
+
+iara isidro, [2026.12.08 21:40]
+0.33
+
+nunes, [2026.12.08 21:40]
+0.21
+
+Said Ali, [2026.12.08 21:40]
+Obrigada Theodore pela reunião 👏👌🙋
+
+Carlos Sampaio, [2026.12.08 21:41]
+Nooohhh top em
+
+António Matias, [2026.12.08 21:41]
+obrigado pela reunião sempre muito produtiva
+
+Said Ali, [2026.12.08 21:41]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/c791ccf08c3903226d4da234fefd02ba176e23e3d012b073308e759e2f276c76.png)
+
+```text
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+
+Edgar Afonso, [2026.12.08 21:40]
+0,1
+
+Lets, [2026.12.08 21:40]
+esgotou muito rápido
+
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+
+kaue, [2026.12.08 21:40]
+Boa noite
+
+Amaral, [2026.12.08 21:40]
+Esgotado
+
+iara isidro, [2026.12.08 21:40]
+0.33
+
+nunes, [2026.12.08 21:40]
+0.21
+
+Said Ali, [2026.12.08 21:40]
+Obrigada Theodore pela reunião 👏👌🙋
+
+Carlos Sampaio, [2026.12.08 21:41]
+Nooohhh top em
+
+António Matias, [2026.12.08 21:41]
+obrigado pela reunião sempre muito produtiva
+
+Said Ali, [2026.12.08 21:41]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/6190f18aec7720906cd2ddf697ccea209f71c563845c2615c898d84f854f814e.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+
+joao, [2026.12.08 21:40]
+esgotado
+
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+
+Edgar Afonso, [2026.12.08 21:40]
+0,1
+
+Lets, [2026.12.08 21:40]
+esgotou muito rápido
+
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+
+kaue, [2026.12.08 21:40]
+Boa noite
+
+Amaral, [2026.12.08 21:40]
+Esgotado
+
+iara isidro, [2026.12.08 21:40]
+0.33
+
+nunes, [2026.12.08 21:40]
+0.21
+
+Said Ali, [2026.12.08 21:40]
+Obrigada Theodore pela reunião 👏👌🙋
+
+Carlos Sampaio, [2026.12.08 21:41]
+Nooohhh top em
+```
+
