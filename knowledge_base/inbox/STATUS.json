@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:26:23.467893",
+  "at": "2026-12-09T23:27:00.041074",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -124,9 +124,13 @@
       "group_header_verified": true,
       "scan_key": "85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce",
       "frames": 136,
-      "draft_exported": false,
+      "draft_exported": true,
       "boundary_review_required": false,
-      "error_code": "BONCHAT_GROUP_CHANGED_DURING_NATIVE_COPY"
+      "error_code": "BONCHAT_GROUP_CHANGED_DURING_NATIVE_COPY",
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce/index.md",
+      "remote_commit": "f155c472094a722445943401ebe3ffe22e285d7b"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -150,7 +154,8 @@
     "ae4ca0dbc9cc4ae9d8109454b2c8e2844484e2f44899affcd864775b979a48ed",
     "218a17515ddf0adad4441a9d5dc86bfbee6982f805d0aac2f7d9fcc6865d7f1e",
     "0cb565290bbcbcdb154d9ee98879b8e84ce95c203a6646efefebc9b2fcd82922",
-    "cf34c19b3786e2aa7dd196ae5f14b7c49663bf82d1e246b98bd4b1a362ed6e60"
+    "cf34c19b3786e2aa7dd196ae5f14b7c49663bf82d1e246b98bd4b1a362ed6e60",
+    "85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -563,17 +568,11 @@
       "captured_at": "2026-12-09T12:21:03.845626"
     },
     {
-      "scan_key": "85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce",
-      "channel": "TIMI-68",
-      "frames": 136,
-      "captured_at": "2026-12-09T19:16:41.369388"
-    },
-    {
       "scan_key": "b7561e0bfe9eb3e4c84ecf5a858b107ed5ab7873d90afb19e644cbb03ebc9c11",
       "channel": "TIMI--NO.08",
       "frames": 10,
       "captured_at": "2026-12-09T23:18:22.404281"
     }
   ],
-  "latest_native_commit": "43628c92965ef1f45fd2ccf43470100f578fb5ca"
+  "latest_native_commit": "f155c472094a722445943401ebe3ffe22e285d7b"
 }
