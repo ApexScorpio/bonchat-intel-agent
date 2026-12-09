@@ -4666,3 +4666,112 @@ Nuno Rebelo, [2026.12.08 13:39]
 [ Foto ]
 ```
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/21f803ebb24da97b8ae047d1d242779e645456191f0ecefcc5e9f50f653c6f8c.png)
+
+```text
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Nuno Rebelo, [2026.12.08 13:39]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/4df766f31aac2944483163156f63c71b61bd5c5dbb567f12e743172b3f7f5bf3.png)
+
+```text
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Nuno Rebelo, [2026.12.08 13:39]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/4251db8c1a31f8b2908014073302dfccb4591bc1514689575a19985eccaacf8b.png)
+
+```text
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/c222f6fef2d44cfe8f50452c4834187ffa1fc1a4c2f2bdd8d7d7a9bddc1a15b1.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/cdda3d1a2f8af2eb368c2eb54da06491917afad277cda2d55c66525409161748.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
