@@ -9877,3 +9877,93 @@ Aline, [2026.12.07 12:21]
 939 206 830
 ```
 
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/f3fcf106b57a2ba4fdea8c488a6ea0ec5a5f3b08ec458fd9475a39ce9c7d52de.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/a2bd6267e7d6a6a9e941df43b289c7a7df7c3bbd66f8f99a9ac05ede82515f21.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/9f38e51cbbb941c54ea2a636162b810202a5a8f18080c891c94f431d719db38e.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/b91d7e0b6e7caddbf61c3e60c84876a50254eb7ba83a5ed97233b186e9b34708.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/1e433751ccb3225d4ecd7306fdd8699de32fe029ba0138c10ec9472707e63ba9.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/945f0dfb01b5d6de428f4bdb3bb41d56ebd006aeeb1bdd5c9426528f99766884.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+[ Foto ]
+```
+
