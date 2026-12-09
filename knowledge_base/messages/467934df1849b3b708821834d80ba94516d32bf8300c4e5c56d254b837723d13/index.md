@@ -3976,3 +3976,99 @@ Lucília, [2026.12.08 13:13]
 [ Foto ]
 ```
 
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/4345b4b7998083ffa1406fd54d70738fd388b1ef99971cda9ca1721a0433826d.png)
+
+```text
+Costa, [2026.12.08 13:13]
+[ Foto ]
+
+Gabriela, [2026.12.08 13:13]
+155756
+
+Tiago, [2026.12.08 13:13]
+0.89
+
+Poppie, [2026.12.08 13:13]
+certo
+
+lew, [2026.12.08 13:13]
+0.8
+
+diego, [2026.12.08 13:13]
+ok
+
+Almeida, [2026.12.08 13:13]
+1.0 obrigado timi
+
+Lucília, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/1ac4967ddb83d5cd24ad3e560bae5830f598ca1141d9181d6e2653807cae696a.png)
+
+```text
+Costa, [2026.12.08 13:13]
+[ Foto ]
+
+Gabriela, [2026.12.08 13:13]
+155756
+
+Tiago, [2026.12.08 13:13]
+0.89
+
+Poppie, [2026.12.08 13:13]
+certo
+
+lew, [2026.12.08 13:13]
+0.8
+
+diego, [2026.12.08 13:13]
+ok
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/a5206d8a59c60b2132ecfa8924007fc0b651010df6af4e85112e845d3d54788f.png)
+
+```text
+Junior Almeida, [2026.12.08 13:13]
+[ Foto ]
+
+Costa, [2026.12.08 13:13]
+[ Foto ]
+
+Gabriela, [2026.12.08 13:13]
+155756
+
+Tiago, [2026.12.08 13:13]
+0.89
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/42f38ec84f219f76c5c054f38f40d97220ad14a50eb5c64a284959f4b0a5aed7.png)
+
+```text
+Junior Almeida, [2026.12.08 13:13]
+[ Foto ]
+
+Costa, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/b113f9cf9c29ac0e6bd74630671ba472f9f0cff55e875c508ec9e7b4b7790519.png)
+
+```text
+Junior Almeida, [2026.12.08 13:13]
+[ Foto ]
+
+Costa, [2026.12.08 13:13]
+[ Foto ]
+```
+
