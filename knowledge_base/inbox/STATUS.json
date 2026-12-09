@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T11:09:55.350246",
+  "at": "2026-12-09T11:50:53.990100",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -7,13 +7,14 @@
   "channels": {
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "leitura em curso",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
       "frames": 216,
       "native_blocks": 216,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "NATIVE_RESUME_ACCOUNT_NOT_CONFIRMED"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -560,5 +561,5 @@
       "captured_at": "2026-12-09T10:21:39.908619"
     }
   ],
-  "latest_native_commit": "4d95cfbfe3867ca57902b91e2add2d8a767877ef"
+  "latest_native_commit": "55c72a87098cfb483a48695e3a82009a2c606849"
 }
