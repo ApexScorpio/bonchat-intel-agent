@@ -4459,3 +4459,84 @@ Deus e fiel, [2026.12.08 13:12]
 ok
 ```
 
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/f60b9e8234630f7e49b838cd4a78232c1efa20a6ff8dfd3c17d9bb78a6a36629.png)
+
+```text
+Victor De Avila, [2026.12.08 13:12]
+Ok, aguardando o código
+
+Fidalgo, [2026.12.08 13:12]
+ok.
+
+Nelson Rodrigues, [2026.12.08 13:12]
+ok
+
+Lilian, [2026.12.08 13:12]
+Ok
+
+Cristian, [2026.12.08 13:12]
+ok
+
+Ana Cunha, [2026.12.08 13:12]
+ok
+
+Bruno Cardoso, [2026.12.08 13:12]
+OK
+
+LenaMoreira, [2026.12.08 13:12]
+ok
+
+cardoso, [2026.12.08 13:12]
+Certo
+
+Paulo, [2026.12.08 13:12]
+ok
+
+Mily, [2026.12.08 13:12]
+Ok
+
+Sâmara, [2026.12.08 13:12]
+ok
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/211ec04626f86cd99e7d13964f1a0c697bb172d5a14e60215c0828ba54c84225.png)
+
+```text
+Angela Sousa, [2026.12.08 13:12]
+Ok
+
+Vieira, [2026.12.08 13:12]
+irei comparecer
+
+REMO, [2026.12.08 13:12]
+ok
+
+Victor De Avila, [2026.12.08 13:12]
+Ok, aguardando o código
+
+Fidalgo, [2026.12.08 13:12]
+ok.
+
+Nelson Rodrigues, [2026.12.08 13:12]
+ok
+
+Lilian, [2026.12.08 13:12]
+Ok
+
+Cristian, [2026.12.08 13:12]
+ok
+
+Ana Cunha, [2026.12.08 13:12]
+ok
+
+Bruno Cardoso, [2026.12.08 13:12]
+OK
+
+LenaMoreira, [2026.12.08 13:12]
+ok
+```
+
