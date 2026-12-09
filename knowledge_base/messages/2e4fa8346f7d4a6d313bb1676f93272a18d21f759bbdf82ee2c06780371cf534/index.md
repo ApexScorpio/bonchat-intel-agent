@@ -11003,3 +11003,146 @@ Santiago, [2026.12.04 17:34]
 [ Foto ]
 ```
 
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/afd34947c876d94c4fca6b2d8683a856ca8c0c818814ddbe8822db99a2f4dd60.png)
+
+```text
+Nuno Rebelo, [2026.12.04 12:39]
+Bom dia TIMI'S ✨️🍀💫💪🏽
+
+Ferr.:, [2026.12.04 13:22]
+Bom-dia
+
+Eduardo Pita, [2026.12.04 13:37]
+Mais um levantamento bem sucedido. Obrigado Theodore e obrigado à TIMI.
+
+Eduardo Pita, [2026.12.04 13:39]
+[ Foto ]
+
+Santiago, [2026.12.04 17:28]
+Hoje ajudei financeiramente um L2 a financiar um convidado para a experiência da T4 , pelo período de 3 dias.
+```
+
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/2f2fccff2d8aeeddcc5b53965495007a70d97e70373c6199ee9f281ffaac4bdf.png)
+
+```text
+Alessandro, [2026.12.04 11:48]
+Olá a todos, eu sou Alessandro
+
+Hoje ajudei com sucesso o membro da minha equipa Vitor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a minha superior Claudilene, ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nuno Rebelo, [2026.12.04 12:39]
+Bom dia TIMI'S ✨️🍀💫💪🏽
+
+Ferr.:, [2026.12.04 13:22]
+Bom-dia
+
+Eduardo Pita, [2026.12.04 13:37]
+Mais um levantamento bem sucedido. Obrigado Theodore e obrigado à TIMI.
+
+Eduardo Pita, [2026.12.04 13:39]
+[ Foto ]
+```
+
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/15f2380896f4d1fe58d56d7d9e607c4c1b258b9c632103c3f1441c704d321eaa.png)
+
+```text
+Theodore, [2026.12.04 11:27]
+[ Vídeo ]
+
+Alessandro, [2026.12.04 11:48]
+Olá a todos, eu sou Alessandro
+
+Hoje ajudei com sucesso o membro da minha equipa Vitor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a minha superior Claudilene, ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nuno Rebelo, [2026.12.04 12:39]
+Bom dia TIMI'S ✨️🍀💫💪🏽
+
+Ferr.:, [2026.12.04 13:22]
+Bom-dia
+
+Eduardo Pita, [2026.12.04 13:37]
+Mais um levantamento bem sucedido. Obrigado Theodore e obrigado à TIMI.
+
+Eduardo Pita, [2026.12.04 13:39]
+[ Foto ]
+```
+
+## Bloco 425
+
+[Imagem de contexto](../../assets/originals/4d394dff43fb8baea99359e296bed94592001e8f54161bca735e39992c7c6cb6.png)
+
+```text
+Aline, [2026.12.04 10:31]
+📢 COMUNICADO IMPORTANTE – ATUALIZAÇÃO DAS TABELAS DE FINANCIAMENTO
+
+Antes de mais, quero pedir desculpa a todos por um lapso da minha parte.
+
+Ontem partilhei convosco, nos grupos de WhatsApp, as tabelas de simulação dos empréstimos dos equipamentos TIMI. No entanto, ao preparar os cálculos, esqueci-me de deduzir a taxa de 25% aplicada aos levantamentos.
+
+Como considero que a transparência e a clareza são fundamentais, não quero que ninguém tome decisões com base em valores que não correspondem ao rendimento efetivamente disponível.
+
+Por esse motivo, refiz todas as tabelas, tanto em dólares como em euros, e apresento agora os valores atualizados, já com os 25% da taxa de levantamento descontados.
+
+Assim, conseguem perceber exatamente quanto fica disponível mensalmente e quanto sobra depois de pagar cada prestação, tanto na modalidade de 3 como na de 6 meses.
+
+Mas há ainda outro ponto importante que quero relembrar: a atividade do TEST DRIVE! 🚲
+
+Esta é uma oportunidade adicional de conseguir aumentar os rendimentos e ajudar a pagar o financiamento mais rapidamente.
+
+Funciona de uma forma muito simples:
+
+- Levas 3 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 50 USD.
+- Levas 5 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 100 USD.
+
+Os teus amigos só precisam de experimentar as bicicletas e dar a sua opinião, dizendo se gostaram ou não da experiência. É uma atividade que pode ser repetida várias vezes ao mês, de acordo com as regras da campanha.
+
+Imagina o que estas atividades adicionais podem representar no final do mês! Para além do rendimento do equipamento, tens a possibilidade de conseguir recompensas extra que podem ajudar a suportar as prestações e aumentar o dinheiro que te sobra.
+
+Quero que fique uma coisa bem clara:
+
+Prefiro reconhecer um erro, corrigir os cálculos e apresentar-vos os valores reais do que deixar circular informações incompletas.
+
+Peço novamente desculpa pelo lapso e agradeço a compreensão de todos.
+
+O meu compromisso é que tenham sempre informação clara, transparente e o mais rigorosa possível para poderem tomar as vossas decisões de forma consciente.
+
+Obrigada pela confiança! ❤️
+
+Aline | Centro de Formação TIMI – Sintra
+
+Theodore, [2026.12.04 11:27]
+[ Vídeo ]
+
+Alessandro, [2026.12.04 11:48]
+Olá a todos, eu sou Alessandro
+
+Hoje ajudei com sucesso o membro da minha equipa Vitor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço a minha superior Claudilene, ao meu gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nuno Rebelo, [2026.12.04 12:39]
+Bom dia TIMI'S ✨️🍀💫💪🏽
+
+Ferr.:, [2026.12.04 13:22]
+Bom-dia
+
+Eduardo Pita, [2026.12.04 13:37]
+Mais um levantamento bem sucedido. Obrigado Theodore e obrigado à TIMI.
+```
+
