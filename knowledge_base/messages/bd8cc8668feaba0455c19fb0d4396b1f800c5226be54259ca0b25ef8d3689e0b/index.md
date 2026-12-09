@@ -3352,3 +3352,99 @@ MurilloCosta, [2026.12.08 21:39]
 Boa noite
 ```
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/ef984be6fa1c2b47e4009a9f1ff08c12e42301ab4aecc85e8f194bc56da8182b.png)
+
+```text
+Suely Domingues, [2026.12.08 21:35]
+sim
+
+Alis, [2026.12.08 21:35]
+Foi um sucesso 👌👌👌
+
+Theodore, [2026.12.08 21:35]
+Há ainda uma coisa importante que preciso de vos dizer.
+
+Theodore, [2026.12.08 21:36]
+O Natal está quase a chegar, por isso todos podem organizar atividades de Natal, bailes, e podem ir à loja de experiência para isso.
+
+Theodore, [2026.12.08 21:37]
+Quem quiser organizar já pode começar a planear e avisar-me com antecedência; eu assumo os custos. E já agora, digo-vos: gosto de coisas em grande — quanto mais gente nas atividades, mais gosto.
+
+Theodore, [2026.12.08 21:37]
+[ Foto ]
+
+Theodore, [2026.12.08 21:38]
+Código da sorte: 870747. O número da sorte terminado em 68 pode receber uma máquina de café no valor de 60 dólares.
+
+Ilto, [2026.12.08 21:39]
+1.55
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/b2d57ea5b31188b38fe0bdcac888885f55fe1ea99b857dc516aa0a158407e35f.png)
+
+```text
+Gustavo Gomes, [2026.12.08 21:35]
+sim
+
+Sílvia Diogo, [2026.12.08 21:35]
+sim estava um festa excelente
+
+Ester Nunes, [2026.12.08 21:35]
+que bom
+
+Suely Domingues, [2026.12.08 21:35]
+sim
+
+Alis, [2026.12.08 21:35]
+Foi um sucesso 👌👌👌
+
+Theodore, [2026.12.08 21:35]
+Há ainda uma coisa importante que preciso de vos dizer.
+
+Theodore, [2026.12.08 21:36]
+O Natal está quase a chegar, por isso todos podem organizar atividades de Natal, bailes, e podem ir à loja de experiência para isso.
+
+Theodore, [2026.12.08 21:37]
+Quem quiser organizar já pode começar a planear e avisar-me com antecedência; eu assumo os custos. E já agora, digo-vos: gosto de coisas em grande — quanto mais gente nas atividades, mais gosto.
+
+Theodore, [2026.12.08 21:37]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/afa2af9e8204121b52a675ef679f7d6946a09592cc4592bbf21d4091f0b64f8b.png)
+
+```text
+Everton, [2026.12.08 21:35]
+Opa
+
+Andrea Bispo, [2026.12.08 21:35]
+♥️👍
+
+Gustavo Gomes, [2026.12.08 21:35]
+sim
+
+Sílvia Diogo, [2026.12.08 21:35]
+sim estava um festa excelente
+
+Ester Nunes, [2026.12.08 21:35]
+que bom
+
+Suely Domingues, [2026.12.08 21:35]
+sim
+
+Alis, [2026.12.08 21:35]
+Foi um sucesso 👌👌👌
+
+Theodore, [2026.12.08 21:35]
+Há ainda uma coisa importante que preciso de vos dizer.
+
+Theodore, [2026.12.08 21:36]
+O Natal está quase a chegar, por isso todos podem organizar atividades de Natal, bailes, e podem ir à loja de experiência para isso.
+```
+
