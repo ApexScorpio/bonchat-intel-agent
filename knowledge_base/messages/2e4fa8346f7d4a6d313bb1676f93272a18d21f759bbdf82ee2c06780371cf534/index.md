@@ -7206,3 +7206,81 @@ Mónica Pinheiro, [2026.12.06 20:20]
 não
 ```
 
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/b442dadb8e56229b57aff45ee522871f7be37d4d0152fb95aab45e07117028e7.png)
+
+```text
+Alis, [2026.12.06 20:19]
+não
+
+Nataliya Voroshylova, [2026.12.06 20:19]
+Não
+
+Nuno Rebelo, [2026.12.06 20:19]
+não
+
+Morais.H, [2026.12.06 20:20]
+não
+
+carlos bastos, [2026.12.06 20:20]
+não
+
+Paulo Ramalho, [2026.12.06 20:20]
+nao
+
+Paulo, [2026.12.06 20:20]
+não
+
+RBP, [2026.12.06 20:20]
+Não é
+
+Jhonatan, [2026.12.06 20:20]
+não
+
+Santiago, [2026.12.06 20:20]
+Não
+
+Seyar, [2026.12.06 20:20]
+Não
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/2ab614329997f6dba8adb06e1b4e55de00ef6b2c2609d71b9527eefba4d655eb.png)
+
+```text
+Liliana, [2026.12.06 20:19]
+nao
+
+igor igor, [2026.12.06 20:19]
+Não
+
+Cristiana Calixto, [2026.12.06 20:19]
+não
+
+Marco, [2026.12.06 20:19]
+não
+
+Andréia Sousa, [2026.12.06 20:19]
+Não
+
+Paulo, [2026.12.06 20:19]
+Não
+
+Alis, [2026.12.06 20:19]
+não
+
+Nataliya Voroshylova, [2026.12.06 20:19]
+Não
+
+Nuno Rebelo, [2026.12.06 20:19]
+não
+
+Morais.H, [2026.12.06 20:20]
+não
+
+carlos bastos, [2026.12.06 20:20]
+não
+```
+
