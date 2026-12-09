@@ -5863,3 +5863,99 @@ Rendimento acumulado 607.5 USDT
 Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
 ```
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/917022d81725a651ada7b68f208d16a3507c2a41f7aea9b3fb7cecf889d96727.png)
+
+```text
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+O colega depois de terminar a experiência do equipamento T4 comprou o equipamento T5 e entrou na TIMI como parceiro da TIMI o meu amigo ficou maluco de contente.
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+Olá a todos sou o António e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa
+
+Nível de entrada do novo membro 2700 USDT T5
+Desta vez recebi 405 USDT de comissão de recrutamento
+Bónus de comissão de convite de 50 porcento 202.5 USDT
+Rendimento acumulado 607.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/1c1319978d056d6c3be36875a3b88dfde679f373466269b850007320d51c6b94.png)
+
+```text
+Dulce, [2026.12.08 21:22]
+Não
+
+kaue, [2026.12.08 21:22]
+Não , devo passar clareza e tirar todas as dúvidas 
+Se eu não crescer ele também não crescerá
+
+Juliana, [2026.12.08 21:22]
+nao
+
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+O colega depois de terminar a experiência do equipamento T4 comprou o equipamento T5 e entrou na TIMI como parceiro da TIMI o meu amigo ficou maluco de contente.
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/bc063cb347af15aaa64837bf17dad394475b0b59e47106d32dbc3a217a1121f9.png)
+
+```text
+Machado, [2026.12.08 21:22]
+não
+
+luiza, [2026.12.08 21:22]
+jamais,pois o interesse tem que ser nosso
+
+Natércia, [2026.12.08 21:22]
+não
+
+Dulce, [2026.12.08 21:22]
+Não
+
+kaue, [2026.12.08 21:22]
+Não , devo passar clareza e tirar todas as dúvidas 
+Se eu não crescer ele também não crescerá
+
+Juliana, [2026.12.08 21:22]
+nao
+
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+```
+
