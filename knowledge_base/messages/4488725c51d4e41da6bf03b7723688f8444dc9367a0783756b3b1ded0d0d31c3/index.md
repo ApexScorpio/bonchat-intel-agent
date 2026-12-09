@@ -2147,3 +2147,111 @@ TIMI Mall — Administrador, [2026.12.07 22:03]
 [ Foto ]
 ```
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/802728fed3a173328971c858c25b329271b7afb91d237fd8eafe25571aaf51fc.png)
+
+```text
+Glória, [2026.12.07 21:41]
+[ Foto ]
+
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+
+Susanna, [2026.12.07 21:45]
+Voltei a ajudar o meu amigo a comprar o pacote de boas-vindas.
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/f42d8ac912931275922c01b1db9192f48dcba3768c8068c9b3d53f9ff19a5fb1.png)
+
+```text
+Glória, [2026.12.07 21:41]
+[ Foto ]
+
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/82984cf0e87c11f4a9a7c0d4babe8269a3a84c6f0770fc3e73e62137b39c932d.png)
+
+```text
+Glória, [2026.12.07 21:41]
+[ Foto ]
+
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/6deae10b984330046af3a3335892fd127eea2225cf068e9446890829630e6085.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Podes dizer-me quando levantaste o teu primeiro montante? Eu ajudo-te a calcular quando poderás levantar fundos da próxima vez.
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Sim.
+
+Glória, [2026.12.07 21:41]
+[ Foto ]
+
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/57bc420eaa0e34ced5e0bf268f6c5362f0c89fd7a3a2fba4f6fbf9e87d41b145.png)
+
+```text
+Jorge Sampaio, [2026.12.07 21:39]
+ok
+
+Jorge Sampaio, [2026.12.07 21:39]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Podes dizer-me quando levantaste o teu primeiro montante? Eu ajudo-te a calcular quando poderás levantar fundos da próxima vez.
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Sim.
+
+Glória, [2026.12.07 21:41]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/5a51e945622218b205c8f67ebe37fc32af7e3d53b68a388713ba86ce3b826bae.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:39]
+Sim.
+
+Jorge Sampaio, [2026.12.07 21:39]
+só depois posso retirar este
+
+Jorge Sampaio, [2026.12.07 21:39]
+ok
+
+Jorge Sampaio, [2026.12.07 21:39]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Podes dizer-me quando levantaste o teu primeiro montante? Eu ajudo-te a calcular quando poderás levantar fundos da próxima vez.
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Sim.
+
+Glória, [2026.12.07 21:41]
+[ Foto ]
+```
+
