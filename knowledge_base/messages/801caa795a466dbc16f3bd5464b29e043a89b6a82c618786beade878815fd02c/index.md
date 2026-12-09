@@ -2402,3 +2402,105 @@ Lucília, [2026.12.08 21:41]
 [ Foto ]
 ```
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/2a924ca80636f6cba69f331c811c02d8b14d0b8a7db36dece142f18632283129.png)
+
+```text
+Said Ali, [2026.12.08 21:41]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.08 21:41]
+Obrigada Throdore pela reunião e pelos codigos
+
+Lucília, [2026.12.08 21:41]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/164c866985cd5fdc72717dd04cd77558bfada897b5fe5a26fe0cc5a421c8347f.png)
+
+```text
+Said Ali, [2026.12.08 21:40]
+Obrigada Theodore pela reunião 👏👌🙋
+
+Carlos Sampaio, [2026.12.08 21:41]
+Nooohhh top em
+
+António Matias, [2026.12.08 21:41]
+obrigado pela reunião sempre muito produtiva
+
+Said Ali, [2026.12.08 21:41]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.08 21:41]
+Obrigada Throdore pela reunião e pelos codigos
+
+Lucília, [2026.12.08 21:41]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/bb3773ab64f9f00e97e5649591e2aa50ac86159dcf53fa573cc91a7685b662ee.png)
+
+```text
+Amaral, [2026.12.08 21:40]
+Esgotado
+
+iara isidro, [2026.12.08 21:40]
+0.33
+
+nunes, [2026.12.08 21:40]
+0.21
+
+Said Ali, [2026.12.08 21:40]
+Obrigada Theodore pela reunião 👏👌🙋
+
+Carlos Sampaio, [2026.12.08 21:41]
+Nooohhh top em
+
+António Matias, [2026.12.08 21:41]
+obrigado pela reunião sempre muito produtiva
+
+Said Ali, [2026.12.08 21:41]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/d8854d86e5fcf3ea0e4ded1dff5e8d11b8c7900dd3cda6236a57ae096a64b3c1.png)
+
+```text
+Lets, [2026.12.08 21:40]
+esgotou muito rápido
+
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+
+kaue, [2026.12.08 21:40]
+Boa noite
+
+Amaral, [2026.12.08 21:40]
+Esgotado
+
+iara isidro, [2026.12.08 21:40]
+0.33
+
+nunes, [2026.12.08 21:40]
+0.21
+
+Said Ali, [2026.12.08 21:40]
+Obrigada Theodore pela reunião 👏👌🙋
+
+Carlos Sampaio, [2026.12.08 21:41]
+Nooohhh top em
+
+António Matias, [2026.12.08 21:41]
+obrigado pela reunião sempre muito produtiva
+
+Said Ali, [2026.12.08 21:41]
+[ Foto ]
+```
+
