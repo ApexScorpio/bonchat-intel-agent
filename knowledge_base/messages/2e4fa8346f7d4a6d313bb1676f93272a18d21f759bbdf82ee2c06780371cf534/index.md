@@ -5351,3 +5351,131 @@ Theodore, [2026.12.06 20:40]
 Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
 ```
 
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/d314f17cf7e6392344abb51683db0f1ca14c1687b27fccd6d9c50b326a3fb748.png)
+
+```text
+Santiago, [2026.12.06 20:38]
+Que projetos tem para o futuro repassar para todos os membros ativos e os que ainda vão entrar.
+
+Jhonatan, [2026.12.06 20:38]
+eu ajudei 3 membros da minha equipe com o depósito
+
+D. Reis, [2026.12.06 20:38]
+E também outra coisa. Garantir que a Timi está cá e não vai desaparecer, não é simplesmente temporário
+
+Paulo, [2026.12.06 20:38]
+Eu contribui para o desenvolvimento, nunca pedi nada de volta
+
+Theodore, [2026.12.06 20:38]
+Agora todas as lojas de experiências já têm serviço de empréstimo. Em Portimão, os empréstimos também vão começar na segunda-feira. Por isso, precisam de ir perceber, junto dos membros da equipa que já se registaram, que alguns querem aderir mas não têm dinheiro. Agora chegou a oportunidade.
+
+Solange, [2026.12.06 20:38]
+Estar sempre presente e disponível para os membros que apresentem dúvidas e dificuldades para avançar .
+
+Paula Duarte, [2026.12.06 20:38]
+Muito bom isso
+
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/1674ef2b9e93e357049e111eaea3b068c13693289ef3514ed7e5c12e6e57f155.png)
+
+```text
+maria quintinhas, [2026.12.06 20:37]
+e comprou a t4
+
+Lilia, [2026.12.06 20:37]
+Eu também emprestei muito
+
+Nuno Rebelo, [2026.12.06 20:37]
+estar sempre actualizado com as campanhas a divulgar aos membros de equipa
+
+Silvia Marjineanu, [2026.12.06 20:37]
+Eu ja emprestei e correu bem
+
+TIMI-405-Estetica, [2026.12.06 20:37]
+Acompanhar é fundamental
+
+Andrei Marjineanu, [2026.12.06 20:38]
+tambem emprestei
+
+Santiago, [2026.12.06 20:38]
+Que projetos tem para o futuro repassar para todos os membros ativos e os que ainda vão entrar.
+
+Jhonatan, [2026.12.06 20:38]
+eu ajudei 3 membros da minha equipe com o depósito
+
+D. Reis, [2026.12.06 20:38]
+E também outra coisa. Garantir que a Timi está cá e não vai desaparecer, não é simplesmente temporário
+
+Paulo, [2026.12.06 20:38]
+Eu contribui para o desenvolvimento, nunca pedi nada de volta
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/d265c3d2c95eeaaf4d28500856d6b5c1065f0d2007fa892c06e7be7fc1c785ba.png)
+
+```text
+Santiago, [2026.12.06 20:37]
+O básico também é essencial. Que empresa é a Timi.
+
+maria quintinhas, [2026.12.06 20:37]
+eu quando ganhei o dinheiro do meu equipamento ajudei outra psoa que nao tinha e empretei
+
+Liliana, [2026.12.06 20:37]
+Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista algum possível parceiro, se sim eu marco com esse parceiro e com a pessoa que está interessada.
+Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
+
+Fernanda, [2026.12.06 20:37]
+A interação entre os L1 e L2 é extremamente importante, acompanhar o caminho de cada um.
+
+maria quintinhas, [2026.12.06 20:37]
+e comprou a t4
+
+Lilia, [2026.12.06 20:37]
+Eu também emprestei muito
+
+Nuno Rebelo, [2026.12.06 20:37]
+estar sempre actualizado com as campanhas a divulgar aos membros de equipa
+
+Silvia Marjineanu, [2026.12.06 20:37]
+Eu ja emprestei e correu bem
+
+TIMI-405-Estetica, [2026.12.06 20:37]
+Acompanhar é fundamental
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/12c5470862756e0c17eec9bc6ecf08aab870883f2fc64ad0b446b32d2b4b16ea.png)
+
+```text
+Lilia, [2026.12.06 20:36]
+Mostrar os nossos resultados
+
+Theodore, [2026.12.06 20:36]
+Emprestar fundos também é uma boa solução para impulsionar o desenvolvimento da equipa. Mas têm de me avisar; eu garanto a segurança dos vossos fundos.
+
+Silvia Marjineanu, [2026.12.06 20:36]
+falar mais uma vez com as pessoas que não acriditaram
+
+Andréia Sousa, [2026.12.06 20:36]
+Reunir para discutir o desenvolvimento.
+
+Santiago, [2026.12.06 20:37]
+O básico também é essencial. Que empresa é a Timi.
+
+maria quintinhas, [2026.12.06 20:37]
+eu quando ganhei o dinheiro do meu equipamento ajudei outra psoa que nao tinha e empretei
+
+Liliana, [2026.12.06 20:37]
+Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista algum possível parceiro, se sim eu marco com esse parceiro e com a pessoa que está interessada.
+Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
+```
+
