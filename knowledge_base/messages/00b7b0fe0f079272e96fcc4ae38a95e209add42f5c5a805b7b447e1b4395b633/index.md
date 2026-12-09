@@ -188,3 +188,84 @@ Artur, [2026.12.08 22:20]
 [ Foto ]
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/5ae66f25596f935f13fbeb745aead2f279ee62cc78762257b35daf0a25014328.png)
+
+```text
+Liliana, [2026.12.08 21:51]
+[ Foto ]
+
+Artur, [2026.12.08 22:20]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f18d9a2778a47d489c5edaaea3ec2dbc505dbfd8f3dedac675e50841ae3de270.png)
+
+```text
+Silva, [2026.12.08 21:15]
+[ Foto ]
+
+Liliana, [2026.12.08 21:51]
+[ Foto ]
+
+Artur, [2026.12.08 22:20]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/cf14dd4d2d6ae54a9c05223513170fc506e800ffa18a31a8d1b6640acf89b0d5.png)
+
+```text
+Silva, [2026.12.08 21:15]
+[ Foto ]
+
+Liliana, [2026.12.08 21:51]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/3e44039d28951b130531898896e4dc3faed3ad69b9b2e10e735a478c47473abe.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 21:05]
+[ Foto ]
+
+Silva, [2026.12.08 21:15]
+[ Foto ]
+
+Liliana, [2026.12.08 21:51]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/6d11edb0f0a9b72ee2f4126cdf3cbcfade0a701d0cc7fd2a7273689f7301b08a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 21:05]
+[ Foto ]
+
+Silva, [2026.12.08 21:15]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/d97d90a04d10b706998486593aef3da131da323a884433da801ea8ff8a7d91a5.png)
+
+```text
+Marques, [2026.12.08 21:02]
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 21:05]
+[ Foto ]
+
+Silva, [2026.12.08 21:15]
+[ Foto ]
+```
+
