@@ -8028,3 +8028,120 @@ igor igor, [2026.12.06 20:06]
 Rui
 ```
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/d860859527b91e7a5c23186606c000ee3576f38cb422a9123cb418796733a4f7.png)
+
+```text
+Miguel, [2026.12.06 20:06]
+Sim
+
+Andreia, [2026.12.06 20:06]
+Rui
+
+JE Castanheira, [2026.12.06 20:06]
+É o excelente Rui Santos
+
+Paula Afonso, [2026.12.06 20:06]
+sim
+
+eunice, [2026.12.06 20:06]
+Nao
+
+Guerreiro, [2026.12.06 20:06]
+não
+
+D. Reis, [2026.12.06 20:06]
+Rui!!😎
+
+Inês Duarte, [2026.12.06 20:06]
+Sim
+
+RBP, [2026.12.06 20:06]
+Sim
+
+Grazielle Chaves, [2026.12.06 20:06]
+Boa noite
+
+Inês Duarte, [2026.12.06 20:06]
+Rui
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/717dc9a93074370fc5f451720c7cc9a37b4ce1ded82edddf762604f90ba315fb.png)
+
+```text
+Mendes, [2026.12.06 20:06]
+Sim
+
+Mariana Santos, [2026.12.06 20:06]
+Sim
+
+cruz, [2026.12.06 20:06]
+sum
+
+Selma Flor., [2026.12.06 20:06]
+Rui Santos
+
+Marcia, [2026.12.06 20:06]
+sim Rui Santos
+
+Rhayssa, [2026.12.06 20:06]
+Sim
+
+Miguel, [2026.12.06 20:06]
+Sim
+
+Andreia, [2026.12.06 20:06]
+Rui
+
+JE Castanheira, [2026.12.06 20:06]
+É o excelente Rui Santos
+
+Paula Afonso, [2026.12.06 20:06]
+sim
+
+eunice, [2026.12.06 20:06]
+Nao
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/dbc696d5da9d5a78b055590a468bc573269fde216b1cd3bb96b74d338f882224.png)
+
+```text
+Paulo, [2026.12.06 20:06]
+rui
+
+monteiro dos reis, [2026.12.06 20:06]
+não
+
+Aliona, [2026.12.06 20:06]
+o Rui
+
+Santiago, [2026.12.06 20:06]
+Rui Santos
+
+Preciosa Correia, [2026.12.06 20:06]
+sim , o Rui Santos
+
+Jacyra Sebastião, [2026.12.06 20:06]
+Não
+
+Mendes, [2026.12.06 20:06]
+Sim
+
+Mariana Santos, [2026.12.06 20:06]
+Sim
+
+cruz, [2026.12.06 20:06]
+sum
+
+Selma Flor., [2026.12.06 20:06]
+Rui Santos
+
+Marcia, [2026.12.06 20:06]
+sim Rui Santos
+```
+
