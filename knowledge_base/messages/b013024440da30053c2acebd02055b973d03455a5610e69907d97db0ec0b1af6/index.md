@@ -346,3 +346,148 @@ cardoso, [2026.12.09 08:45]
 [ Foto ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/fd5e895b355342d75dfcded2286fb9a37c6243557e969bda3904858e4c94d967.png)
+
+```text
+Davi, [2026.12.09 07:56]
+Olá a todos, sou o Davi.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Antonio, obrigado ao agente da equipa Sanley, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+cardoso, [2026.12.09 08:45]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+
+cardoso, [2026.12.09 08:45]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/75e8bb6ff2e2d597d5126433137dff3579ca2a2d3ce7483332d44b7b173a5cc7.png)
+
+```text
+João Dias, [2026.12.09 07:29]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Davi, [2026.12.09 07:56]
+Olá a todos, sou o Davi.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Antonio, obrigado ao agente da equipa Sanley, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+cardoso, [2026.12.09 08:45]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/8bd11a6545869d55b81f9ae41f1ea30a393ba1153a6221fac5c4b100f71578c8.png)
+
+```text
+Aline, [2026.12.09 06:47]
+👏👏👏👏👏👏👏 🏆✨✨✨✨ Parabéns 🥳
+
+João Dias, [2026.12.09 07:29]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Davi, [2026.12.09 07:56]
+Olá a todos, sou o Davi.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Antonio, obrigado ao agente da equipa Sanley, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+cardoso, [2026.12.09 08:45]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/16cd7b2a97c6848ffa22fc0c049dbf4b4ace01c03eb0105820b012082bcdcb2b.png)
+
+```text
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Aline, [2026.12.09 06:47]
+👏👏👏👏👏👏👏 🏆✨✨✨✨ Parabéns 🥳
+
+João Dias, [2026.12.09 07:29]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+```
+
