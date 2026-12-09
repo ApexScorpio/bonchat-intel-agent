@@ -1328,3 +1328,84 @@ Marcelino, [2026.12.08 15:58]
 [ Foto ]
 ```
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/89e1e7f359034d81e98a2c3e3967ad53404bc5ce3cecda33ccdc489e9efabf12.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/3db5db0a04d5785360ae5441f6eadc18ddf04571f1354225664c6e70e51e1439.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/a8f2477ba245fdc4d47f2793027b5b44ca97316ffc3e931c45353871d45c9930.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/d8f8be849c032e8a6961bcd41c9df6ca93fd0af8423668d2e27619d7fb9d5215.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/0953e0c75a9ecc8bf65fa8c3045f89d46b1904717d7241882446dd46e54aaf2e.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/f20f2e97936cd0a52747f9e8c8dcd4575e0a59c77802dbed62756a284a77de58.png)
+
+```text
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+
+Marcelino, [2026.12.08 15:58]
+[ Foto ]
+```
+
