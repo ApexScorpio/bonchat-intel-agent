@@ -2811,3 +2811,102 @@ Luís Gustavo, [2026.12.07 23:24]
 Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
 ```
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/d724eb21c021aaaf703728fe637f726198f529cde6768a050c91205c1c96ecfe.png)
+
+```text
+Ramos, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:22]
+De nada. Se tiveres qualquer problema, podes colocá-lo; todos nós ajudaremos.
+
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/313e514c8a926540a307253f7f02304b229bbc5b01e7bdb5e4e91a08a80f6174.png)
+
+```text
+Ramos, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:22]
+De nada. Se tiveres qualquer problema, podes colocá-lo; todos nós ajudaremos.
+
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/8fcaa26ff477d4319e47e26f6eefa135248293d95a6d9832c5d2935cb4490c73.png)
+
+```text
+Emilia Verão, [2026.12.07 23:18]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:19]
+Muito obrigada TIMI, a minha questão já. Foi resolvida pela Alice
+
+Ramos, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:22]
+De nada. Se tiveres qualquer problema, podes colocá-lo; todos nós ajudaremos.
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/5ce3171c690b671e07a6e92522d7faa00239e4f10065039bec2e89ead595717f.png)
+
+```text
+Emilia Verão, [2026.12.07 23:18]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:19]
+Muito obrigada TIMI, a minha questão já. Foi resolvida pela Alice
+
+Ramos, [2026.12.07 23:20]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/586e3136caca5a2bcb0ff490cb89bd3ae5544d5b806d0bc9f6ac982fbf69d5cb.png)
+
+```text
+Emilia Verão, [2026.12.07 23:17]
+Obrigada
+
+Emilia Verão, [2026.12.07 23:18]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:19]
+Muito obrigada TIMI, a minha questão já. Foi resolvida pela Alice
+
+Ramos, [2026.12.07 23:20]
+[ Foto ]
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/d50168d60161c2ad47c114b7e87b2eaa2e8ea766748c5b2a2acd464de7104977.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Emilia Verão, [2026.12.07 23:17]
+Obrigada
+
+Emilia Verão, [2026.12.07 23:18]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:19]
+Muito obrigada TIMI, a minha questão já. Foi resolvida pela Alice
+```
+
