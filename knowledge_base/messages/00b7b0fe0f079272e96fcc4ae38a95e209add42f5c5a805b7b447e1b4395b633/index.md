@@ -2733,3 +2733,81 @@ Gia ❤️🎶💚🎶❤️, [2026.12.07 23:29]
 [ Foto ]
 ```
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/4b734b82bfc3632324779097fc89e5904de695049ef80ea5dd8962fe265b62fb.png)
+
+```text
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:25]
+123456
+
+Luís Gustavo, [2026.12.07 23:25]
+Muito obrigado
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/8e2f16e45bde6e3cb48a01d59ffcf14772bd3dc3a9a3afcd0857d23f75cde790.png)
+
+```text
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/8c6b715dd3ae390676b355ff57cda184301ef04fba7b49a1f8a3651a3884cc63.png)
+
+```text
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/abd0a2ad919a57667cc7cfc7e7ce556142303343d5ce7ccf3128863d5e878586.png)
+
+```text
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/7e185ff612c0a9e8c7875609c31676bfd5cb2eda2437239c98d706467b72c9be.png)
+
+```text
+Ramos, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:22]
+De nada. Se tiveres qualquer problema, podes colocá-lo; todos nós ajudaremos.
+
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+```
+
