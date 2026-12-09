@@ -1381,3 +1381,116 @@ Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescim
 Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
 ```
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/796f488a4e400f98c2bf87864cae54258455057affa842b9f8db24ef1ee0e7c6.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido a Elite ( )!
+
+💰 Recebi com sucesso ( ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/50dbd2ce94507057b0618fb4a9a7d53d0bb9f3a797ad32368dbe9ede8735e5b2.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido a Elite ( )!
+
+💰 Recebi com sucesso ( ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/ee90d8ed0513fe023df787bf52e6db2b6f2cd4d7c93ed40064347834adcb742a.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido a Elite ( )!
+
+💰 Recebi com sucesso ( ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/f2b963815e268f461752292228c7eddc888024b9c171a48dfb0c99ae02b831de.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Theodore, [2026.12.08 16:51]
+Olá a todos, eu sou ( )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( ) a ser promovido a Elite ( )!
+
+💰 Recebi com sucesso ( ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/835a98185839617f15ba04367399386907aadfaa2593963dc3f52906d03ade87.png)
+
+```text
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
