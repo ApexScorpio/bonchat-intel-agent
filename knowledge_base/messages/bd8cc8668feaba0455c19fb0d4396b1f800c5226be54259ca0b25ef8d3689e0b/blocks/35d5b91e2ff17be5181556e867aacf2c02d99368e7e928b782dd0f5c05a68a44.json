@@ -1,0 +1,48 @@
+{
+  "raw_text": "Ketiene, [2026.12.08 21:40]\r\n0.96\r\n\r\nRosamila, [2026.12.08 21:40]\r\nobrigada chefe\r\n\r\nDaisy, [2026.12.08 21:40]\r\n[ Foto ]\r\n\r\nBruno, [2026.12.08 21:40]\r\n[ Foto ]",
+  "raw_sha256": "a39b90e2009f5c30d7d5d5c1bd43bafed2a0a483113713ac8b96b79b1eaff2d5",
+  "native_headers": [
+    {
+      "author": "Ketiene",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 0
+    },
+    {
+      "author": "Rosamila",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 37
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 85
+    },
+    {
+      "author": "Bruno",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 124
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    571,
+    154
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T06:11:40.070327",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.798079799977131,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
+  "frame_hash": "012088df6c03c21ce4e1872ef69bd795c509844f1824edca6e60a6c419499dfa",
+  "block_id": "35d5b91e2ff17be5181556e867aacf2c02d99368e7e928b782dd0f5c05a68a44",
+  "original_sha256": "100513d0f97f0d5298e5cc7bc3a16c9f8cee161cb6a83f28c1631c563054ff9b",
+  "context_image": "knowledge_base/assets/originals/100513d0f97f0d5298e5cc7bc3a16c9f8cee161cb6a83f28c1631c563054ff9b.png",
+  "context_image_kind": "conversation_screenshot"
+}

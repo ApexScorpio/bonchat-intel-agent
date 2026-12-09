@@ -1,0 +1,36 @@
+{
+  "raw_text": "Daisy, [2026.12.08 21:40]\r\n[ Foto ]\r\n\r\nBruno, [2026.12.08 21:40]\r\n[ Foto ]",
+  "raw_sha256": "9a52095d24a85a9bb59aa743037caa82b152e15d4241dd93f086cff9945b1f21",
+  "native_headers": [
+    {
+      "author": "Daisy",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 0
+    },
+    {
+      "author": "Bruno",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    674,
+    460
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T06:11:30.784389",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.0336926999734715,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
+  "frame_hash": "91563a2d5b105c5a4842900bd8342e2fe61cd86fab5f31a8ab8011cd8a4b8359",
+  "block_id": "d29afb0238694cf047a44aa240bdcc1b264b6e4288d3ee47bb0ea74a9fe933ab",
+  "original_sha256": "b034ffd7a7f1d997e7a2d9cd7fe37cb5d3e6d196fb07e5805daf1e5433cab126",
+  "context_image": "knowledge_base/assets/originals/b034ffd7a7f1d997e7a2d9cd7fe37cb5d3e6d196fb07e5805daf1e5433cab126.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -2674,3 +2674,120 @@ Maria jose, [2026.12.08 21:40]
 Obrigado
 ```
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/822f6acb0ce7fb948c50e9374856fa969b79b2631d767060816e31d749049592.png)
+
+```text
+Daisy, [2026.12.08 21:40]
+[ Foto ]
+
+Bruno, [2026.12.08 21:40]
+[ Foto ]
+
+Snejana, [2026.12.08 21:40]
+1.40
+
+MORETTO, [2026.12.08 21:40]
+Brigado Theodore pela instrução epelo bônus
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/b034ffd7a7f1d997e7a2d9cd7fe37cb5d3e6d196fb07e5805daf1e5433cab126.png)
+
+```text
+Daisy, [2026.12.08 21:40]
+[ Foto ]
+
+Bruno, [2026.12.08 21:40]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/100513d0f97f0d5298e5cc7bc3a16c9f8cee161cb6a83f28c1631c563054ff9b.png)
+
+```text
+Ketiene, [2026.12.08 21:40]
+0.96
+
+Rosamila, [2026.12.08 21:40]
+obrigada chefe
+
+Daisy, [2026.12.08 21:40]
+[ Foto ]
+
+Bruno, [2026.12.08 21:40]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/489f6e2c991fc77172b3c59c693bb47c737eed9e4d351058a304355a2a4b833f.png)
+
+```text
+Rick, [2026.12.08 21:40]
+[ Foto ]
+
+Bruna, [2026.12.08 21:40]
+1.7
+
+Ketiene, [2026.12.08 21:40]
+0.96
+
+Rosamila, [2026.12.08 21:40]
+obrigada chefe
+
+Daisy, [2026.12.08 21:40]
+[ Foto ]
+
+Bruno, [2026.12.08 21:40]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/3aa67fa370fd943d5b103b731e70e09a603e00d603b434c0dfb6ad6e1aca2a10.png)
+
+```text
+Rick, [2026.12.08 21:40]
+[ Foto ]
+
+Bruna, [2026.12.08 21:40]
+1.7
+
+Ketiene, [2026.12.08 21:40]
+0.96
+
+Rosamila, [2026.12.08 21:40]
+obrigada chefe
+
+Daisy, [2026.12.08 21:40]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/b54d88e275001b74a0168e7e682aece6a32474c9368e9c02dcb7e63e7b374a4f.png)
+
+```text
+Sílvia Diogo, [2026.12.08 21:40]
+ainda não foi hoje 🫣🫣
+
+Rick, [2026.12.08 21:40]
+[ Foto ]
+
+Bruna, [2026.12.08 21:40]
+1.7
+
+Ketiene, [2026.12.08 21:40]
+0.96
+
+Rosamila, [2026.12.08 21:40]
+obrigada chefe
+
+Daisy, [2026.12.08 21:40]
+[ Foto ]
+```
+
