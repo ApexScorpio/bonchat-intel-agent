@@ -5280,3 +5280,122 @@ Jorgedias, [2026.12.08 21:30]
 obrigado pela experiência
 ```
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/c9119f91e532f3b6f684fb5f4ea6e7ce520cdb3c67c0630560029ea46be42af7.png)
+
+```text
+Ilto, [2026.12.08 21:30]
+espetacular
+
+Jorge Santos, [2026.12.08 21:30]
+👏
+
+nuñez, [2026.12.08 21:30]
+óptimo
+
+rufinocá, [2026.12.08 21:30]
+bom
+
+Elly, [2026.12.08 21:30]
+muito nom
+
+thiagopetrucci, [2026.12.08 21:30]
+muito bem explicado
+
+MurilloCosta, [2026.12.08 21:30]
+Top top kkk
+
+YARA VARELA, [2026.12.08 21:30]
+Obrigada pela partilha de experiência
+
+Lopes, [2026.12.08 21:30]
+Muito bom
+
+Aliona, [2026.12.08 21:30]
+Excelente
+
+Sandra sousa, [2026.12.08 21:30]
+ótimo
+
+Ion Ursu, [2026.12.08 21:30]
+top
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/3f0e7e316f5d967e11dbe957655f9b1a673731b379c1d014527e881c3d3544a8.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 21:30]
+exelente reuniao com medidas certissimas
+
+Daisy, [2026.12.08 21:30]
+Óptimo
+
+Alberto, [2026.12.08 21:30]
+Gostei muito do convívio, muito bem organizado!
+Parabéns
+
+Dani, [2026.12.08 21:30]
+Boa noite
+
+Ilto, [2026.12.08 21:30]
+espetacular
+
+Jorge Santos, [2026.12.08 21:30]
+👏
+
+nuñez, [2026.12.08 21:30]
+óptimo
+
+rufinocá, [2026.12.08 21:30]
+bom
+
+Elly, [2026.12.08 21:30]
+muito nom
+
+thiagopetrucci, [2026.12.08 21:30]
+muito bem explicado
+
+MurilloCosta, [2026.12.08 21:30]
+Top top kkk
+
+YARA VARELA, [2026.12.08 21:30]
+Obrigada pela partilha de experiência
+
+Lopes, [2026.12.08 21:30]
+Muito bom
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/0db7b49593ffc69d3372a3cc551640e270eafbeb66d2ebf440f133d7a378a53e.png)
+
+```text
+Ferr.:, [2026.12.08 21:30]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 21:30]
+exelente reuniao com medidas certissimas
+
+Daisy, [2026.12.08 21:30]
+Óptimo
+
+Alberto, [2026.12.08 21:30]
+Gostei muito do convívio, muito bem organizado!
+Parabéns
+
+Dani, [2026.12.08 21:30]
+Boa noite
+
+Ilto, [2026.12.08 21:30]
+espetacular
+
+Jorge Santos, [2026.12.08 21:30]
+👏
+
+nuñez, [2026.12.08 21:30]
+óptimo
+```
+

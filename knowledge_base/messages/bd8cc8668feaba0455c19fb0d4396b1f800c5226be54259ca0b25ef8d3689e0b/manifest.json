@@ -11,7 +11,7 @@
     "complete": false,
     "reason": "leitura interrompida",
     "hashes": [],
-    "continuity_confirmed_pairs": 184,
+    "continuity_confirmed_pairs": 187,
     "native_dates": [
       "2026-12-08",
       "2026-12-09"
@@ -1137,6 +1137,24 @@
       "file": "blocks/5f772854c8eba56b6f884b7dbcd8604927f0c4636d298b6ad2dd7f98088d03e3.json",
       "raw_sha256": "9510239171315cc306412978394a6f52bf50f3a780e2b2978d48b83ec63f08d0",
       "frame_hash": "2bf8d697a046fdaefacaee2c08b5392e1addd3c725f0bdd83a7cb11438b5ebd0"
+    },
+    {
+      "block_id": "7beb0315f2917c3377575be693ed0f0b2372a4f96dd49503a26c4c21d58fa533",
+      "file": "blocks/7beb0315f2917c3377575be693ed0f0b2372a4f96dd49503a26c4c21d58fa533.json",
+      "raw_sha256": "d4fbc2b30a7b34fd124cec4401fabfd3abb368237ff4e7d8896c97287d91157b",
+      "frame_hash": "45fc76b5807fa8384b6c282a305a2137825fcaecd6f614b97ac1535ea9e3cb34"
+    },
+    {
+      "block_id": "b23fee95b540c0c174bb8c9ed2bbac7fe54390cffda6cae6467cc2256588ea1f",
+      "file": "blocks/b23fee95b540c0c174bb8c9ed2bbac7fe54390cffda6cae6467cc2256588ea1f.json",
+      "raw_sha256": "a3b128a5d06c9215763fd4450ab512053281ea32b264d33a3e7c7906649490fc",
+      "frame_hash": "f218ad0e051d8f90dc443bf0d19ec73490d9ce7a803930cdd9fb7b6e4a6d1169"
+    },
+    {
+      "block_id": "7e18fbc8725e55eed3596ebdf048800845cf5e6667de7013acefc0970dbda1b3",
+      "file": "blocks/7e18fbc8725e55eed3596ebdf048800845cf5e6667de7013acefc0970dbda1b3.json",
+      "raw_sha256": "933bdc2387adee7a4bf04c9d7d48ab05991b7d7e93a64f832741995bd8997899",
+      "frame_hash": "8a11765f790bff6088128625eeab4ea7fb448b3cd61b77d9efd5c5cd47b19998"
     }
   ],
   "images": [
@@ -2069,6 +2087,21 @@
       "frame_hash": "2bf8d697a046fdaefacaee2c08b5392e1addd3c725f0bdd83a7cb11438b5ebd0",
       "original_sha256": "1054b99306120a6a55eeb5144af3f799c973cbc2b1b6d08ceed9c2112049aab0",
       "image": "knowledge_base/assets/originals/1054b99306120a6a55eeb5144af3f799c973cbc2b1b6d08ceed9c2112049aab0.png"
+    },
+    {
+      "frame_hash": "45fc76b5807fa8384b6c282a305a2137825fcaecd6f614b97ac1535ea9e3cb34",
+      "original_sha256": "c9119f91e532f3b6f684fb5f4ea6e7ce520cdb3c67c0630560029ea46be42af7",
+      "image": "knowledge_base/assets/originals/c9119f91e532f3b6f684fb5f4ea6e7ce520cdb3c67c0630560029ea46be42af7.png"
+    },
+    {
+      "frame_hash": "f218ad0e051d8f90dc443bf0d19ec73490d9ce7a803930cdd9fb7b6e4a6d1169",
+      "original_sha256": "3f0e7e316f5d967e11dbe957655f9b1a673731b379c1d014527e881c3d3544a8",
+      "image": "knowledge_base/assets/originals/3f0e7e316f5d967e11dbe957655f9b1a673731b379c1d014527e881c3d3544a8.png"
+    },
+    {
+      "frame_hash": "8a11765f790bff6088128625eeab4ea7fb448b3cd61b77d9efd5c5cd47b19998",
+      "original_sha256": "0db7b49593ffc69d3372a3cc551640e270eafbeb66d2ebf440f133d7a378a53e",
+      "image": "knowledge_base/assets/originals/0db7b49593ffc69d3372a3cc551640e270eafbeb66d2ebf440f133d7a378a53e.png"
     }
   ],
   "missing_native_frames": [],
@@ -2076,6 +2109,7 @@
     "1b6e91b4bdf737dfffe181889308d61438f80cf8b9c2524c68f46f2a1827b5cb",
     "258c3c09a863796637044c790e77d06231fc7d37835a5ad2ce15e4c6793c9110",
     "2bf8d697a046fdaefacaee2c08b5392e1addd3c725f0bdd83a7cb11438b5ebd0",
+    "45fc76b5807fa8384b6c282a305a2137825fcaecd6f614b97ac1535ea9e3cb34",
     "47d203cbf218a5b84b73c178d3577720ba6dd625ca6d8d18195f095fe3bf41e1",
     "4a49fd73c33be6e1207504feb27c3831b85f13d646e16e3bb55ade542a6a3c84",
     "920567970777400b539412d11a24802fa6135a51f6b720b473361d6cdf50a82b",
@@ -2196,6 +2230,14 @@
     },
     {
       "frame_hash": "2bf8d697a046fdaefacaee2c08b5392e1addd3c725f0bdd83a7cb11438b5ebd0",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 125,
+      "copied_headers": 12,
+      "acquisition_continued": true
+    },
+    {
+      "frame_hash": "45fc76b5807fa8384b6c282a305a2137825fcaecd6f614b97ac1535ea9e3cb34",
       "error_type": "NativeCopyGap",
       "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
       "selected_messages": 125,
