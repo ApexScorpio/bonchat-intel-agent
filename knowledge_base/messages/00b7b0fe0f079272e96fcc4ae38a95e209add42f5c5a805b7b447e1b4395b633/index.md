@@ -2089,3 +2089,99 @@ TIMI Mall — Administrador, [2026.12.08 11:46]
 [ Vídeo ]
 ```
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/81cbc0bae021fd2a3c27ac6a87974b15cc7d132799c47f4ae675fd3e98ea1491.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+
+TIMI Mall — Administrador, [2026.12.08 11:00]
+Estás a fazer muito bem. Agora só precisas de esperar 5 dias e depois poderás levantar o capital de 100 USDT + 38 USDT de rendimento, num total de 138 USDT.
+
+Amandinha, [2026.12.08 11:19]
+Bom dia! dia abençoado pra todos 🙏🏾
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/e804bc5397fc8723d1c975cb68130efa3ece1780a34287f9fff117dede42a36e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+Jose Antonio, [2026.12.08 10:57]
+Fiz o investimento com sucesso
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/4390f853f23632e4a4448e1ec0ad0f1cfff7820c19058cfbf2051d181af87d30.png)
+
+```text
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+Jose Antonio, [2026.12.08 10:57]
+Fiz o investimento com sucesso
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/abbe43c02d7e1884f1c07f1bf5df626193c2ecbdccf7d6f75dd8db298db978d0.png)
+
+```text
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+Jose Antonio, [2026.12.08 10:57]
+Fiz o investimento com sucesso
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/4b7a666ccd2098ebabb49dbf32de2bdaab086716e1edba1906ae363a26fadbf1.png)
+
+```text
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+Jose Antonio, [2026.12.08 10:57]
+Fiz o investimento com sucesso
+```
+
