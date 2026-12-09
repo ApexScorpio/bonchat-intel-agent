@@ -6498,3 +6498,171 @@ Mónica Pinheiro, [2026.12.06 20:25]
 alguns
 ```
 
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/412d4a804df5b1c8f33580d7b7e851aedcffb78504770cd3451b8a0067adf6cf.png)
+
+```text
+Micaela, [2026.12.06 20:25]
+alguns
+
+Neuza Alexandra, [2026.12.06 20:25]
+alguns
+
+Paula Duarte, [2026.12.06 20:25]
+Alguns
+
+Nataliya Voroshylova, [2026.12.06 20:25]
+Minha equipa
+
+Bruno, [2026.12.06 20:25]
+já pus 3
+
+Merlo, [2026.12.06 20:25]
+4
+
+Paulo Ramalho, [2026.12.06 20:25]
+alguns
+
+Andrei Marjineanu, [2026.12.06 20:25]
+varios
+
+Andreia, [2026.12.06 20:25]
+1
+
+Ana Silva, [2026.12.06 20:25]
+neste momento um novo membro da minha equipa está a adquirir um T3
+
+Ion Ursu, [2026.12.06 20:25]
+2 membros
+
+heliodoro, [2026.12.06 20:25]
+alguns
+```
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/ff7f240a788a7d5b7aa5de9dfb4055b9ccca40799a4d34c5936a7482acf03814.png)
+
+```text
+Santiago, [2026.12.06 20:25]
+Alguns também
+
+Paula Ferreira, [2026.12.06 20:25]
+Na minha já  alguns o fizeram
+
+Marisa, [2026.12.06 20:25]
+Vários
+
+Micaela, [2026.12.06 20:25]
+alguns
+
+Neuza Alexandra, [2026.12.06 20:25]
+alguns
+
+Paula Duarte, [2026.12.06 20:25]
+Alguns
+
+Nataliya Voroshylova, [2026.12.06 20:25]
+Minha equipa
+
+Bruno, [2026.12.06 20:25]
+já pus 3
+
+Merlo, [2026.12.06 20:25]
+4
+
+Paulo Ramalho, [2026.12.06 20:25]
+alguns
+
+Andrei Marjineanu, [2026.12.06 20:25]
+varios
+
+Andreia, [2026.12.06 20:25]
+1
+```
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/f7e6dd6a21eec0a753ea0d10bd5dd85c56c569bf41ef030680f20d4fca227349.png)
+
+```text
+Svitlana, [2026.12.06 20:25]
+eu
+
+Da Silva, [2026.12.06 20:25]
+alguns
+
+Rui Santos, [2026.12.06 20:25]
+vários
+
+Santiago, [2026.12.06 20:25]
+Alguns também
+
+Paula Ferreira, [2026.12.06 20:25]
+Na minha já  alguns o fizeram
+
+Marisa, [2026.12.06 20:25]
+Vários
+
+Micaela, [2026.12.06 20:25]
+alguns
+
+Neuza Alexandra, [2026.12.06 20:25]
+alguns
+
+Paula Duarte, [2026.12.06 20:25]
+Alguns
+
+Nataliya Voroshylova, [2026.12.06 20:25]
+Minha equipa
+
+Bruno, [2026.12.06 20:25]
+já pus 3
+
+Merlo, [2026.12.06 20:25]
+4
+```
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/f208615f24203dd0007e61010c3e1218397687063199e4ccb1e928a705cae077.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:24]
+Eu
+
+Lilia, [2026.12.06 20:24]
+Alguns
+
+Nuno Ferreira TIMI, [2026.12.06 20:25]
+Eu
+
+Svitlana, [2026.12.06 20:25]
+eu
+
+Da Silva, [2026.12.06 20:25]
+alguns
+
+Rui Santos, [2026.12.06 20:25]
+vários
+
+Santiago, [2026.12.06 20:25]
+Alguns também
+
+Paula Ferreira, [2026.12.06 20:25]
+Na minha já  alguns o fizeram
+
+Marisa, [2026.12.06 20:25]
+Vários
+
+Micaela, [2026.12.06 20:25]
+alguns
+
+Neuza Alexandra, [2026.12.06 20:25]
+alguns
+
+Paula Duarte, [2026.12.06 20:25]
+Alguns
+```
+
