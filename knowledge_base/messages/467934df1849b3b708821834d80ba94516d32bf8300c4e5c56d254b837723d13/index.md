@@ -5113,3 +5113,141 @@ Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 US
 Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
 ```
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/e1acf2dcdcb1c156d5e0f3acd7c328e19a83c3dacc55c4a145f7dd8a0dd8809b.png)
+
+```text
+TIMI, [2026.12.08 13:06]
+Todos são muito inteligentes. Ontem ou amanhã, ao convidarmos um parceiro com dispositivo T4, podemos receber 195 USDT.
+
+TIMI, [2026.12.08 13:07]
+[ Foto ]
+
+TIMI, [2026.12.08 13:07]
+Como hoje é a Solenidade da Imaculada Conceição, ao recrutarmos hoje um parceiro com qualquer dispositivo, podemos receber uma recompensa extra de 50% de comissão.
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/65d83a4d8bc11526250f53ddb809f48ab3e4589e6331dead9ebb5c5498c2ed01.png)
+
+```text
+Marianne Leal, [2026.12.08 13:06]
+195 + 50% hoje
+
+Silva, [2026.12.08 13:06]
+292.5
+
+juh, [2026.12.08 13:06]
+292,5
+
+TIMI, [2026.12.08 13:06]
+Todos são muito inteligentes. Ontem ou amanhã, ao convidarmos um parceiro com dispositivo T4, podemos receber 195 USDT.
+
+TIMI, [2026.12.08 13:07]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/3a00ac24ac70f5e9ca53bb5c27731054d91c720c72a740f7d2568c2d62054b24.png)
+
+```text
+Lucília, [2026.12.08 13:06]
+292,5
+
+ismael, [2026.12.08 13:06]
+292,5
+
+JosFer, [2026.12.08 13:06]
+292.5
+
+Marianne Leal, [2026.12.08 13:06]
+195 + 50% hoje
+
+Silva, [2026.12.08 13:06]
+292.5
+
+juh, [2026.12.08 13:06]
+292,5
+
+TIMI, [2026.12.08 13:06]
+Todos são muito inteligentes. Ontem ou amanhã, ao convidarmos um parceiro com dispositivo T4, podemos receber 195 USDT.
+
+TIMI, [2026.12.08 13:07]
+[ Foto ]
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/db881125e0e166bfb56306d90bbe90fa80c519c474642509a24b925286320cd2.png)
+
+```text
+Luciane, [2026.12.08 13:06]
+292,50
+
+Jessica, [2026.12.08 13:06]
+292.5
+
+Tiago Oliveira, [2026.12.08 13:06]
+292,5
+
+Lucília, [2026.12.08 13:06]
+292,5
+
+ismael, [2026.12.08 13:06]
+292,5
+
+JosFer, [2026.12.08 13:06]
+292.5
+
+Marianne Leal, [2026.12.08 13:06]
+195 + 50% hoje
+
+Silva, [2026.12.08 13:06]
+292.5
+
+juh, [2026.12.08 13:06]
+292,5
+
+TIMI, [2026.12.08 13:06]
+Todos são muito inteligentes. Ontem ou amanhã, ao convidarmos um parceiro com dispositivo T4, podemos receber 195 USDT.
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/24e22d3957b04464d559e1e301a370def4f5593dad9a4332913331c0f342c416.png)
+
+```text
+Elisa, [2026.12.08 13:06]
+292,50
+
+Bruno Cardoso, [2026.12.08 13:06]
+292.50
+
+Moraes, [2026.12.08 13:06]
+292,5
+
+Max, [2026.12.08 13:06]
+292.5
+
+quaresma, [2026.12.08 13:06]
+292.5
+
+Markinho, [2026.12.08 13:06]
+292.5. + 50%
+
+Luciane, [2026.12.08 13:06]
+292,50
+
+Jessica, [2026.12.08 13:06]
+292.5
+
+Tiago Oliveira, [2026.12.08 13:06]
+292,5
+
+Lucília, [2026.12.08 13:06]
+292,5
+```
+
