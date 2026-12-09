@@ -13716,3 +13716,66 @@ Agnalda, [2026.12.02 21:55]
 Sim
 ```
 
+## Bloco 523
+
+[Imagem de contexto](../../assets/originals/c611e155717a76843f81025e07f3e46ff3c5fe6d5bffb2e6e3f1f8b4632dd64d.png)
+
+```text
+Nuno Rebelo, [2026.12.02 18:36]
+sim meu grupo todos avisados✨️☝️💫🤗
+
+Roberta, [2026.12.02 18:36]
+Sim, todos avisados
+
+Alessandro, [2026.12.02 19:07]
+sim
+
+Alessandro, [2026.12.02 19:07]
+boas
+
+Patricia, [2026.12.02 19:21]
+sim
+
+Tania Martins, [2026.12.02 19:35]
+sim
+
+maria quintinhas, [2026.12.02 19:36]
+boa tarde
+
+maria quintinhas, [2026.12.02 19:37]
+sim
+
+Diamantino, [2026.12.02 19:41]
+sim
+```
+
+## Bloco 524
+
+[Imagem de contexto](../../assets/originals/c90b3c18d618c56018c837b14702fdbf94cbb361561942aeceb21e1155c4c0a9.png)
+
+```text
+Aline, [2026.12.02 17:24]
+E vamos ter código de resgate!
+
+Theodore, [2026.12.02 18:16]
+Todos já avisaram os membros da equipa para participarem na reunião do Jonathan desta noite?
+
+Aline, [2026.12.02 18:22]
+Sim
+
+Marco, [2026.12.02 18:29]
+sim
+
+Nuno Rebelo, [2026.12.02 18:36]
+sim meu grupo todos avisados✨️☝️💫🤗
+
+Roberta, [2026.12.02 18:36]
+Sim, todos avisados
+
+Alessandro, [2026.12.02 19:07]
+sim
+
+Alessandro, [2026.12.02 19:07]
+boas
+```
+
