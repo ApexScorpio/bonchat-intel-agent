@@ -6159,3 +6159,84 @@ Eduardo maia, [2026.12.08 21:22]
 Não
 ```
 
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/260389c0af8b1525bd736652e9a8261eecb0644b0e8598289401586ea9a312a9.png)
+
+```text
+Papi, [2026.12.08 21:21]
+não
+
+Edgar Afonso, [2026.12.08 21:21]
+não
+
+Suely Domingues, [2026.12.08 21:21]
+Não porque se não tem conhecimento não tem como.
+
+Ana María, [2026.12.08 21:21]
+Não
+
+Márcia Pereira, [2026.12.08 21:21]
+Óbvio que não
+
+Denis Cabral, [2026.12.08 21:21]
+não, óbviamente
+
+Oliveira, [2026.12.08 21:21]
+não , por que é que nem quando vc é dono de empresa. o que engorda a porcada é os olhos do.dono
+
+Natalya 🌺, [2026.12.08 21:21]
+Não
+
+Andrea Bispo, [2026.12.08 21:21]
+Não!
+
+Ferr.:, [2026.12.08 21:21]
+Não
+
+Amaral, [2026.12.08 21:21]
+Acredito que não
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/129df1687b00960ebd5a01c6141a9af0a51bc859fb6b832e0ef6334523d6c4bb.png)
+
+```text
+Alessandro, [2026.12.08 21:21]
+não
+
+Claudilene, [2026.12.08 21:21]
+nao
+
+carla, [2026.12.08 21:21]
+Claro que não, necessita do nosso apoio
+
+Lucília, [2026.12.08 21:21]
+não
+
+Carlos, [2026.12.08 21:21]
+não
+
+YARA VARELA, [2026.12.08 21:21]
+não
+
+Papi, [2026.12.08 21:21]
+não
+
+Edgar Afonso, [2026.12.08 21:21]
+não
+
+Suely Domingues, [2026.12.08 21:21]
+Não porque se não tem conhecimento não tem como.
+
+Ana María, [2026.12.08 21:21]
+Não
+
+Márcia Pereira, [2026.12.08 21:21]
+Óbvio que não
+
+Denis Cabral, [2026.12.08 21:21]
+não, óbviamente
+```
+
