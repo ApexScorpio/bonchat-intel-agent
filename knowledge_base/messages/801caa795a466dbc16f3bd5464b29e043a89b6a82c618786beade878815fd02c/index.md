@@ -1003,3 +1003,143 @@ TIMI, [2026.12.08 22:08]
 [ Vídeo ]
 ```
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c25868340b88f54d50e8b7cc1418c2991ebcf6cb279128911515cdae8c6888c7.png)
+
+```text
+TIMI, [2026.12.08 22:01]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 2 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+Andrea, [2026.12.08 22:06]
+Obrigada por la reunião theodore 💪💪
+
+TIMI, [2026.12.08 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:06]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+carla, [2026.12.08 22:06]
+Olá a todos! Sou a Carla e hoje consegui o meu primeiro L1, aproveitei a campanha relâmpago de hoje na TIMI dá 50% de bônus exclusivo para quem trouxer novos parceiros:
+Consegui um parceiro com T3
+
+Parceiro com T3: bônus de 84 USDT
+
+Ainda ganhei um bônus de 50 USDT 
+
+Agradeço a minha amiga Paula Ferreira que me ajudou e claro ao meu gestor Theodore por me apoiar!
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/b2669313bbf97359b2800b01451051a4f08d167bbc6730f06035881e7a4fcae2.png)
+
+```text
+TIMI, [2026.12.08 22:01]
+[ Foto ]
+
+TIMI, [2026.12.08 22:01]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 2 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+Andrea, [2026.12.08 22:06]
+Obrigada por la reunião theodore 💪💪
+
+TIMI, [2026.12.08 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:06]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/afb50a6d424c672cbf5f7e21285f30710b409cd4d28590149810e66277d09a31.png)
+
+```text
+TIMI, [2026.12.08 22:01]
+[ Foto ]
+
+TIMI, [2026.12.08 22:01]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 2 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+Andrea, [2026.12.08 22:06]
+Obrigada por la reunião theodore 💪💪
+
+TIMI, [2026.12.08 22:06]
+[ Vídeo ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/1e773e31fc5ba15e0fc02426520b5f111cada3c73b94827049da30e35caf268f.png)
+
+```text
+Ediney007, [2026.12.08 22:01]
+boa noite
+
+TIMI, [2026.12.08 22:01]
+[ Foto ]
+
+TIMI, [2026.12.08 22:01]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 2 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/2b2c96302c2a019087eb15b4931de76ca6221952a5addf5101011584d0f7a9e5.png)
+
+```text
+Lana, [2026.12.08 21:52]
+[ Foto ]
+
+Ediney007, [2026.12.08 22:01]
+boa noite
+
+TIMI, [2026.12.08 22:01]
+[ Foto ]
+
+TIMI, [2026.12.08 22:01]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 2 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
