@@ -4030,3 +4030,99 @@ carlos bastos, [2026.12.06 20:53]
 s
 ```
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/aa35c67943d998115f6da78d18efb663217162fa66a6d8b7dd8c082380812bc0.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+
+Rick, [2026.12.06 20:53]
+sim
+
+Mónica Pinheiro, [2026.12.06 20:53]
+sim mt bom
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/3d1194f7e63c5e9c43286fefa90faaf23f9c6d586bdee4044abe23cec05e60d3.png)
+
+```text
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+
+Jacyra Sebastião, [2026.12.06 20:53]
+Certo
+
+Andrei Marjineanu, [2026.12.06 20:53]
+claro
+
+Paulo, [2026.12.06 20:53]
+Sim, é verdade
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/b1c65f4c6b52a9169fe3f5dbb40986396418807802408217f16976f12a694ec3.png)
+
+```text
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+
+Sónia Santos, [2026.12.06 20:53]
+e otimo
+```
+
