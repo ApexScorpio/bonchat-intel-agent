@@ -4997,3 +4997,119 @@ TIMI, [2026.12.08 13:09]
 [ Vídeo ]
 ```
 
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/9b9590a33d1663b00d02524d4a6d0014dec343cf4615e76d096127d04041b261.png)
+
+```text
+TIMI, [2026.12.08 13:08]
+Muitos parceiros podem dizer que os seus amigos não têm atualmente fundos suficientes, por isso agora quero dar-vos uma boa notícia.
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/5f3c770d550decc552738edb4b20939ea271ddcedf5d1d4c5343061c1a33f97b.png)
+
+```text
+TIMI, [2026.12.08 13:07]
+Por exemplo:
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+TIMI, [2026.12.08 13:07]
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, para ajudarem-se a si próprios e aos membros da equipa a ganhar mais recompensas!
+
+TIMI, [2026.12.08 13:08]
+Muitos parceiros podem dizer que os seus amigos não têm atualmente fundos suficientes, por isso agora quero dar-vos uma boa notícia.
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/6b4b1d8e925366be51c223e05d2c30585075cdd5f8b04c79860c61b73ae1e97f.png)
+
+```text
+TIMI, [2026.12.08 13:07]
+Como hoje é a Solenidade da Imaculada Conceição, ao recrutarmos hoje um parceiro com qualquer dispositivo, podemos receber uma recompensa extra de 50% de comissão.
+
+TIMI, [2026.12.08 13:07]
+Por exemplo:
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+TIMI, [2026.12.08 13:07]
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, para ajudarem-se a si próprios e aos membros da equipa a ganhar mais recompensas!
+
+TIMI, [2026.12.08 13:08]
+Muitos parceiros podem dizer que os seus amigos não têm atualmente fundos suficientes, por isso agora quero dar-vos uma boa notícia.
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/76b0c7485f05464cda8e333fddeff5e68ea221fb69aaf3b214f9135ec97293fb.png)
+
+```text
+TIMI, [2026.12.08 13:07]
+[ Foto ]
+
+TIMI, [2026.12.08 13:07]
+Como hoje é a Solenidade da Imaculada Conceição, ao recrutarmos hoje um parceiro com qualquer dispositivo, podemos receber uma recompensa extra de 50% de comissão.
+
+TIMI, [2026.12.08 13:07]
+Por exemplo:
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+TIMI, [2026.12.08 13:07]
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, para ajudarem-se a si próprios e aos membros da equipa a ganhar mais recompensas!
+
+TIMI, [2026.12.08 13:08]
+Muitos parceiros podem dizer que os seus amigos não têm atualmente fundos suficientes, por isso agora quero dar-vos uma boa notícia.
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/788c114686d8a511a5a55828a633bded4e3fa10276c8fe0f428864d71e74516a.png)
+
+```text
+TIMI, [2026.12.08 13:07]
+[ Foto ]
+
+TIMI, [2026.12.08 13:07]
+Como hoje é a Solenidade da Imaculada Conceição, ao recrutarmos hoje um parceiro com qualquer dispositivo, podemos receber uma recompensa extra de 50% de comissão.
+
+TIMI, [2026.12.08 13:07]
+Por exemplo:
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+```
+
