@@ -3038,3 +3038,84 @@ Emilia Verão, [2026.12.07 23:10]
 Eu usei as duas e não deu , tanto essa quanto a palavra passe para entrar na TIMI Mall
 ```
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/1c9a2dec29c2d1e4d93add477cff567a797707e02051c27572a9899b29a69487.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:07]
+usa a mesma!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/89a74cb98d131cb99ef92816d01c8d133c919191c503341894c6fb195bfbad14.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:07]
+Preciso de ver aqui a indicação completa para conseguir perceber o teu problema. Por favor, envia-me a captura de ecrã completa.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:07]
+usa a mesma!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/a369771bbc67f9a48b05f2cd81cf31e60e1e91dc7dc6188213d0285233798007.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+Preciso de ver aqui a indicação completa para conseguir perceber o teu problema. Por favor, envia-me a captura de ecrã completa.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:07]
+usa a mesma!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/3c115b2775178cb9684283cfbb2bd97bc5f95eab5059fe6db6a6bfe63e100029.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+Preciso de ver aqui a indicação completa para conseguir perceber o teu problema. Por favor, envia-me a captura de ecrã completa.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:07]
+usa a mesma!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+```
+
