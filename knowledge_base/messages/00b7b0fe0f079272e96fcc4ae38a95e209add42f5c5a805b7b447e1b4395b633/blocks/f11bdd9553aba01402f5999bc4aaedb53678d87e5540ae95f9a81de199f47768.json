@@ -1,0 +1,42 @@
+{
+  "raw_text": "Sara Mira, [2026.12.08 14:31]\r\n[ Foto ]\r\n\r\nSara Mira, [2026.12.08 14:31]\r\nBom dia. Ontem efectuei mais um investimento na Timi Mall\r\n\r\nGonçalves, [2026.12.08 14:47]\r\n[ Foto ]",
+  "raw_sha256": "efd8e547479ab50ce1a6a4084386dc6463f6fe69d8c70846ecf2f9c0432ef435",
+  "native_headers": [
+    {
+      "author": "Sara Mira",
+      "date": "2026-12-08",
+      "time": "14:31",
+      "offset": 0
+    },
+    {
+      "author": "Sara Mira",
+      "date": "2026-12-08",
+      "time": "14:31",
+      "offset": 43
+    },
+    {
+      "author": "Gonçalves",
+      "date": "2026-12-08",
+      "time": "14:47",
+      "offset": 135
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    701,
+    552
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T04:59:51.315552",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8212423000950366,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+  "frame_hash": "fd0af9fcbcc147abcad9c2ef00a2c20cefe6303406259a3b14795d5dc3ab0b47",
+  "block_id": "f11bdd9553aba01402f5999bc4aaedb53678d87e5540ae95f9a81de199f47768",
+  "original_sha256": "e31a49f331a40c520eb92366a04da768e8bb74c2f9020017a20b3fcf417fe2c5",
+  "context_image": "knowledge_base/assets/originals/e31a49f331a40c520eb92366a04da768e8bb74c2f9020017a20b3fcf417fe2c5.png",
+  "context_image_kind": "conversation_screenshot"
+}
