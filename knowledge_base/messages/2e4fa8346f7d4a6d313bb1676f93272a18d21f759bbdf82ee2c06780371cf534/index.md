@@ -2060,3 +2060,84 @@ Rodrigo Carvalho, [2026.12.07 15:01]
 [ Foto ]
 ```
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/9fe4924a1039aecdffa88ed285a86f903591d097dcdf3d503974af5ee40fd243.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/2236504369dae3356896c331c6571e36938ad7b305128901da0b7f1e380d2571.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/f88ca448863bb6be17f14ec5448140426756440807db3a173869d4097dc454d8.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/d6747add6451b6d02915712c457d1134cbb4a47ffea9bb18d3d1c809c26152d8.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/8c01990703d65bd96cdd476c6de120743ad822511c38380d54949d915a048eef.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/f82114cddf1fdb645b01337569dbadc73106b3b1c74cd7582942d5623b34c946.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
