@@ -3028,3 +3028,181 @@ Total de hoje: 364 dólares
 Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/06b2f07498e1f673efa77693dff77579544d9aa374f2dd2ca4c61263453d3f38.png)
+
+```text
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+
+TIMI, [2026.12.08 19:15]
+Hoje convidei um colega para se juntar à empresa TIMI;
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Comissão de recrutamento obtida desta vez: 607,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado: 1187,5 USDT
+
+Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Santiago, [2026.12.08 19:18]
+Boa noite
+
+Carvalho etc, [2026.12.08 19:48]
+Olá a todos, sou o Roger e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovido a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência: 10
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa adicional: 28 dólares
+Recompensa de promoção: 120 dólares
+Recompensa de formação de equipa de elite: 150 dólares
+
+Total de hoje: 364 dólares
+
+Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/a7e16886bd413f9e62cc5e692ffff75539c79fe5bbc7740001eb508c360a2f44.png)
+
+```text
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+
+TIMI, [2026.12.08 19:15]
+Hoje convidei um colega para se juntar à empresa TIMI;
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Comissão de recrutamento obtida desta vez: 607,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado: 1187,5 USDT
+
+Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/bcb89bebba58ece4c92c8e9c06ec1a201cf260a8a2ed2ca1b3018d7a6f639a9c.png)
+
+```text
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+
+TIMI, [2026.12.08 19:15]
+Hoje convidei um colega para se juntar à empresa TIMI;
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Comissão de recrutamento obtida desta vez: 607,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado: 1187,5 USDT
+
+Agradeço ao meu amigo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/f556c8c125556f000882665b27414cb1bbc4fbeeef486e2317634121d4a34d15.png)
+
+```text
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/8a2a9a4ad4fea78e93503e778e93f95dda29137415f6bd031eb78f1521566351.png)
+
+```text
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+```
+
