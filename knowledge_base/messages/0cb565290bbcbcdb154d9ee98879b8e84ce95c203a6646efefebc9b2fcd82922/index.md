@@ -2084,3 +2084,102 @@ Ferr.:, [2026.12.07 22:58]
 Forte
 ```
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/73d502826148643bb49a086f91f2f0fdd88e976aa972c39afb8442b63dfa3500.png)
+
+```text
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+
+Rodrigo Carvalho, [2026.12.07 21:18]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/08e88895bb485183eefee82b6aa6e4839bc3d61f6db9d0c9787836b7abf6801b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Alis, [2026.12.07 20:50]
+Feito 👌
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+
+Da Silva, [2026.12.07 20:57]
+Boa noite, troquei os meus 150 pontos por uma coluna de som, obrigado Theodore 🫂 obrigado TIMI.
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/b1b0db04c1469a5932515bf939cfaa3cda5756fceb36a3570ab4062316c69634.png)
+
+```text
+Daisy, [2026.12.07 20:49]
+🫡🫡👍
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Alis, [2026.12.07 20:50]
+Feito 👌
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/d3af000fa60fadab33cedf099708914d8c16bbb5660806b3bf32c1af5cc92d97.png)
+
+```text
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+
+maria, [2026.12.07 20:31]
+estão todos informados
+
+Daisy, [2026.12.07 20:49]
+🫡🫡👍
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+
+Alis, [2026.12.07 20:50]
+Feito 👌
+
+Da Silva, [2026.12.07 20:57]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/f361bd25c635ce923597b8871dd1a34c3e6f2e4bcff6903dcefc44385737d4d6.png)
+
+```text
+Marco, [2026.12.07 19:44]
+Feito
+
+Preciosa Correia, [2026.12.07 20:06]
+todos informados
+
+Agnalda, [2026.12.07 20:18]
+👍🏾👍🏾
+
+maria, [2026.12.07 20:31]
+estão todos informados
+
+Daisy, [2026.12.07 20:49]
+🫡🫡👍
+
+Nuno Ferreira TIMI, [2026.12.07 20:50]
+[ Vídeo ]
+```
+
