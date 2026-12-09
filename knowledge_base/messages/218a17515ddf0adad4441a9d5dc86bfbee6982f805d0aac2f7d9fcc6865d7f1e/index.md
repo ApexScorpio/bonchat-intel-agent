@@ -7502,3 +7502,186 @@ Rui Rodrigues, [2026.12.07 20:02]
 É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
 ```
 
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/4704ab8606e97e965d119d10566cf1767dfa2dcf09867c62a2090058815618ea.png)
+
+```text
+maria quintinhas, [2026.12.07 19:59]
+.
+
+Alex Fernandes, [2026.12.07 19:59]
+Boa noite
+
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+
+Mansata, [2026.12.07 20:00]
+Boa noite
+
+Rui Rodrigues, [2026.12.07 20:00]
+Boa noite equipa james Vick
+
+diogo, [2026.12.07 20:01]
+Boa noite a todos
+
+Pedro Costa, [2026.12.07 20:01]
+boa noite
+
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/0da9a50ac1fd96fdaf45f78120d03ac523a9fa71a9d9f3c8d309666c69dd1659.png)
+
+```text
+Carlos, [2026.12.07 19:57]
+gostei aí porque si vc enserrar um equipamento já tendo 3 meses aí volta inicia de Cero Asim que vc compra outro equipo novo eita fica bom maravilhia
+
+Jerónimo, [2026.12.07 19:58]
+boa noite agentes
+
+isac dantas, [2026.12.07 19:58]
+estou tentando falar com alexey ele deve estar muito ocupado acredito vou aguardar
+
+isac dantas, [2026.12.07 19:59]
+o pessoal da minha equipe não consegui ativar o equipamento
+
+maria quintinhas, [2026.12.07 19:59]
+.
+
+Alex Fernandes, [2026.12.07 19:59]
+Boa noite
+
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+
+Mansata, [2026.12.07 20:00]
+Boa noite
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/fca33b451df117f8133afc37aab748de860c667f7056d62a91505f0ffcd84d6b.png)
+
+```text
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+
+Solange, [2026.12.07 19:42]
+Ajudei ?
+
+Yuri Sá, [2026.12.07 19:44]
+Então o Alexey não deve estar bem
+
+Yuri Sá, [2026.12.07 19:44]
+Sim🙏🏽
+
+Yuri Sá, [2026.12.07 19:45]
+Obrigado, Solange
+
+Carlos, [2026.12.07 19:57]
+gostei aí porque si vc enserrar um equipamento já tendo 3 meses aí volta inicia de Cero Asim que vc compra outro equipo novo eita fica bom maravilhia
+
+Jerónimo, [2026.12.07 19:58]
+boa noite agentes
+
+isac dantas, [2026.12.07 19:58]
+estou tentando falar com alexey ele deve estar muito ocupado acredito vou aguardar
+
+isac dantas, [2026.12.07 19:59]
+o pessoal da minha equipe não consegui ativar o equipamento
+```
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/0872a9fc556bdb172f00fcbdd99dd86de024c059988004e212d76b027d36102d.png)
+
+```text
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+
+Solange, [2026.12.07 19:42]
+Ajudei ?
+
+Yuri Sá, [2026.12.07 19:44]
+Então o Alexey não deve estar bem
+
+Yuri Sá, [2026.12.07 19:44]
+Sim🙏🏽
+
+Yuri Sá, [2026.12.07 19:45]
+Obrigado, Solange
+```
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/af5c09c3f3094f96d6b441fd8fea029da1ff6741acdb56385f4a9c519915191d.png)
+
+```text
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+
+Solange, [2026.12.07 19:42]
+Ajudei ?
+
+Yuri Sá, [2026.12.07 19:44]
+Então o Alexey não deve estar bem
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/0c1d45770ca00da38ece319873f1650dc75cced4b6c1cc1445ffea6a218ecfa9.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+```
+
