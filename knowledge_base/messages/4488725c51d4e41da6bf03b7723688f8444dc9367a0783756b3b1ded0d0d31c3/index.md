@@ -3591,3 +3591,60 @@ Diogo Paiva, [2026.12.07 20:54]
 [ Foto ]
 ```
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/b08cf6fc197b475912b0c21a2d385efc35089eddc7f9c85e67de58d63a90a02d.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 20:53]
+agora vai abrir o Timi mall para ver se entrou
+
+Diogo Paiva, [2026.12.07 20:54]
+Olá boa noite
+Enviei fundos da okx para a timi mall e os fundos não caíram
+
+Diogo Paiva, [2026.12.07 20:54]
+[ Foto ]
+
+Diogo Paiva, [2026.12.07 20:54]
+[ Foto ]
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/bda0bf741a49f0b1c7de39215da2a7ee3a4491da64cc0e3b3ee4e64062d0e674.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.07 20:51]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 20:53]
+agora vai abrir o Timi mall para ver se entrou
+
+Diogo Paiva, [2026.12.07 20:54]
+Olá boa noite
+Enviei fundos da okx para a timi mall e os fundos não caíram
+
+Diogo Paiva, [2026.12.07 20:54]
+[ Foto ]
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/b60edfeee9daf76eee541ba4e898f155b649aaaeadd8063ea47db715e9410d82.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.07 20:51]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 20:53]
+agora vai abrir o Timi mall para ver se entrou
+
+Diogo Paiva, [2026.12.07 20:54]
+Olá boa noite
+Enviei fundos da okx para a timi mall e os fundos não caíram
+
+Diogo Paiva, [2026.12.07 20:54]
+[ Foto ]
+```
+

@@ -9,9 +9,9 @@
   "captured_at": "2026-12-08T13:42:26.756477",
   "coverage": {
     "complete": false,
-    "reason": "leitura interrompida",
+    "reason": "erro RuntimeError",
     "hashes": [],
-    "continuity_confirmed_pairs": 181,
+    "continuity_confirmed_pairs": 185,
     "native_dates": [
       "2026-12-07",
       "2026-12-08"
@@ -1179,6 +1179,24 @@
       "file": "blocks/22764cad57eb877bf23b6b874426742a9c9cdaad8752cb27d031a8a3c1bad520.json",
       "raw_sha256": "3fd0c334527af9ee6df90a23468cde33735d7c592a99d28313d6ec3ce1a4c220",
       "frame_hash": "31dc8a6ab9a2d77824638cd8830c1acb505d0caf9821f5a5a5efa85a34b33bb0"
+    },
+    {
+      "block_id": "f17147f2c901b3b397acb52f32cab3ab8c0a449a5dd19114b82048302cf73173",
+      "file": "blocks/f17147f2c901b3b397acb52f32cab3ab8c0a449a5dd19114b82048302cf73173.json",
+      "raw_sha256": "19663e5d8ca4385c491fc841471359e3e9ef636ddc816a8be298cfa1ce746943",
+      "frame_hash": "5e4bb29b2bea9d552089cfc947aef7b088e2ca44a6cb0670de285c3c5d955f01"
+    },
+    {
+      "block_id": "799932e511477a8ffa6cc0084daeaee4daf96615fa5c544deed5a84afd38ec19",
+      "file": "blocks/799932e511477a8ffa6cc0084daeaee4daf96615fa5c544deed5a84afd38ec19.json",
+      "raw_sha256": "33f0eb55077c9341ee3a5bd2e1c1913e02c2682cb86ac13a28fb3cb9774f08fc",
+      "frame_hash": "67f721bf222ced3a8c3496812d43b87fedee5a8805f8eaa3a4bef07b71504c5c"
+    },
+    {
+      "block_id": "7c38df00029bf20952e861e41d7513f7a4fed4270eb6a66f7a9ff12c1e61d4e2",
+      "file": "blocks/7c38df00029bf20952e861e41d7513f7a4fed4270eb6a66f7a9ff12c1e61d4e2.json",
+      "raw_sha256": "33f0eb55077c9341ee3a5bd2e1c1913e02c2682cb86ac13a28fb3cb9774f08fc",
+      "frame_hash": "c7574b460d995db6f045c0f8dca955449ec06d9ce492885a8f5d7740a9fa2a8c"
     }
   ],
   "images": [
@@ -2151,12 +2169,34 @@
       "frame_hash": "31dc8a6ab9a2d77824638cd8830c1acb505d0caf9821f5a5a5efa85a34b33bb0",
       "original_sha256": "9e75fb1f28c61d54e48a8bb25e147d7130261d094cc1bfba292abc9a9563aca1",
       "image": "knowledge_base/assets/originals/9e75fb1f28c61d54e48a8bb25e147d7130261d094cc1bfba292abc9a9563aca1.png"
+    },
+    {
+      "frame_hash": "5e4bb29b2bea9d552089cfc947aef7b088e2ca44a6cb0670de285c3c5d955f01",
+      "original_sha256": "b08cf6fc197b475912b0c21a2d385efc35089eddc7f9c85e67de58d63a90a02d",
+      "image": "knowledge_base/assets/originals/b08cf6fc197b475912b0c21a2d385efc35089eddc7f9c85e67de58d63a90a02d.png"
+    },
+    {
+      "frame_hash": "67f721bf222ced3a8c3496812d43b87fedee5a8805f8eaa3a4bef07b71504c5c",
+      "original_sha256": "bda0bf741a49f0b1c7de39215da2a7ee3a4491da64cc0e3b3ee4e64062d0e674",
+      "image": "knowledge_base/assets/originals/bda0bf741a49f0b1c7de39215da2a7ee3a4491da64cc0e3b3ee4e64062d0e674.png"
+    },
+    {
+      "frame_hash": "c7574b460d995db6f045c0f8dca955449ec06d9ce492885a8f5d7740a9fa2a8c",
+      "original_sha256": "b60edfeee9daf76eee541ba4e898f155b649aaaeadd8063ea47db715e9410d82",
+      "image": "knowledge_base/assets/originals/b60edfeee9daf76eee541ba4e898f155b649aaaeadd8063ea47db715e9410d82.png"
+    },
+    {
+      "frame_hash": "91b505ccca30e4d4ba8fc4a604fe369930a333aa88aea5f381a91fc0d136d8c0",
+      "original_sha256": "57e9666bcd40a3437c7dbb4d097fbb79c86741da144c2492d1b2c2827cf7f7bf",
+      "image": "knowledge_base/assets/originals/57e9666bcd40a3437c7dbb4d097fbb79c86741da144c2492d1b2c2827cf7f7bf.png"
     }
   ],
   "missing_native_frames": [
+    "91b505ccca30e4d4ba8fc4a604fe369930a333aa88aea5f381a91fc0d136d8c0",
     "a0aab2a58efc280518287d0275ea86d696c48cdc14bc3af6f848eeb38f65a0d7"
   ],
   "incomplete_native_frames": [
+    "91b505ccca30e4d4ba8fc4a604fe369930a333aa88aea5f381a91fc0d136d8c0",
     "a0aab2a58efc280518287d0275ea86d696c48cdc14bc3af6f848eeb38f65a0d7"
   ],
   "copy_confirmations": [],
@@ -2165,6 +2205,11 @@
       "frame_hash": "a0aab2a58efc280518287d0275ea86d696c48cdc14bc3af6f848eeb38f65a0d7",
       "error_type": "RuntimeError",
       "reason": "BONCHAT_NATIVE_SELECTION_NOT_CONFIRMED"
+    },
+    {
+      "frame_hash": "91b505ccca30e4d4ba8fc4a604fe369930a333aa88aea5f381a91fc0d136d8c0",
+      "error_type": "RuntimeError",
+      "reason": "BONCHAT_NATIVE_UNICODE_TEXT_MISSING"
     }
   ]
 }
