@@ -13988,3 +13988,117 @@ Não faltem! Esta LIVE é mesmo para esclarecer tudo sobre os pagamentos em pres
 Link da transmissão : https://www.tiktok.com/@alineab84?_r=1&_t=ZG-9BtTpt7vh1l
 ```
 
+## Bloco 530
+
+[Imagem de contexto](../../assets/originals/c4486a2757a9a8885505cef4054e870bb54ab6e96582db25bbe631a89bea8b68.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 15:56]
+💪❤️
+
+Aline, [2026.12.02 17:24]
+[ Vídeo ]
+
+Aline, [2026.12.02 17:24]
+[ Foto ]
+```
+
+## Bloco 531
+
+[Imagem de contexto](../../assets/originals/82124d9c9fd1e3bddc05e7bd9624bf835691810a8d0f99254806838e9ae0d648.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Uma tarde / Noite brilhante em excelente companhia obrigado Aline , obrigado Fernando obrigado TIMI por nos fazer realizar mais sonhos ainda
+
+Aline, [2026.12.02 15:46]
+Verdade, sempre a cumpriu metas!
+
+Nuno Ferreira TIMI, [2026.12.02 15:56]
+💪❤️
+
+Aline, [2026.12.02 17:24]
+[ Vídeo ]
+
+Aline, [2026.12.02 17:24]
+[ Foto ]
+```
+
+## Bloco 532
+
+[Imagem de contexto](../../assets/originals/4e95444c1cc0f9f32b9a6774c78481b52ae0f3deb1dba57d33f436c6e47b8534.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Verdade é com um apontamento importante um deles fez a minha L1 subir a agente nível 1
+
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Uma tarde / Noite brilhante em excelente companhia obrigado Aline , obrigado Fernando obrigado TIMI por nos fazer realizar mais sonhos ainda
+
+Aline, [2026.12.02 15:46]
+Verdade, sempre a cumpriu metas!
+
+Nuno Ferreira TIMI, [2026.12.02 15:56]
+💪❤️
+
+Aline, [2026.12.02 17:24]
+[ Vídeo ]
+
+Aline, [2026.12.02 17:24]
+[ Foto ]
+```
+
+## Bloco 533
+
+[Imagem de contexto](../../assets/originals/9535e7a6da171f0a50f0218368d214fd26e941da181d47a0578119e992a02276.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 15:03]
+[ Foto ]
+
+Aline, [2026.12.02 15:09]
+Obrigada Nuno 🙏🙏🙏🙏💪💪💪💪🥰
+
+Aline, [2026.12.02 15:10]
+O Nuno ontem levou 3 parceiros à loja, foram 3 equipamentos vendidos ás prestações! 💪
+
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Verdade é com um apontamento importante um deles fez a minha L1 subir a agente nível 1
+
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Uma tarde / Noite brilhante em excelente companhia obrigado Aline , obrigado Fernando obrigado TIMI por nos fazer realizar mais sonhos ainda
+
+Aline, [2026.12.02 15:46]
+Verdade, sempre a cumpriu metas!
+
+Nuno Ferreira TIMI, [2026.12.02 15:56]
+💪❤️
+
+Aline, [2026.12.02 17:24]
+[ Vídeo ]
+```
+
+## Bloco 534
+
+[Imagem de contexto](../../assets/originals/4ea9c021654b39b4ec47547c2943294145ef1c7cbb242053ac0ed2bc5d70cdc4.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 15:03]
+[ Foto ]
+
+Aline, [2026.12.02 15:09]
+Obrigada Nuno 🙏🙏🙏🙏💪💪💪💪🥰
+
+Aline, [2026.12.02 15:10]
+O Nuno ontem levou 3 parceiros à loja, foram 3 equipamentos vendidos ás prestações! 💪
+
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Verdade é com um apontamento importante um deles fez a minha L1 subir a agente nível 1
+
+Nuno Ferreira TIMI, [2026.12.02 15:25]
+Uma tarde / Noite brilhante em excelente companhia obrigado Aline , obrigado Fernando obrigado TIMI por nos fazer realizar mais sonhos ainda
+
+Aline, [2026.12.02 15:46]
+Verdade, sempre a cumpriu metas!
+```
+
