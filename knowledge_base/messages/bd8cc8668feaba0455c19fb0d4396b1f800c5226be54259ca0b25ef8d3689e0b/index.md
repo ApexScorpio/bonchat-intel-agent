@@ -2390,3 +2390,120 @@ Carlos Sampaio, [2026.12.08 21:41]
 Nooohhh top em
 ```
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/234ee71049efe87a041dc211bda0770b909a413b31c863f9f1158c9c0088adca.png)
+
+```text
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+
+joao pedro, [2026.12.08 21:40]
+Já Tas esgotado
+
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+
+joao, [2026.12.08 21:40]
+esgotado
+
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+
+Edgar Afonso, [2026.12.08 21:40]
+0,1
+
+Lets, [2026.12.08 21:40]
+esgotou muito rápido
+
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+
+kaue, [2026.12.08 21:40]
+Boa noite
+
+Amaral, [2026.12.08 21:40]
+Esgotado
+
+iara isidro, [2026.12.08 21:40]
+0.33
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/3d2a697fea871ed84ebc8ce8c9015a47b89344553fcb383aef865a4c9cd32f9a.png)
+
+```text
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+
+joao pedro, [2026.12.08 21:40]
+Já Tas esgotado
+
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+
+joao, [2026.12.08 21:40]
+esgotado
+
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+
+Edgar Afonso, [2026.12.08 21:40]
+0,1
+
+Lets, [2026.12.08 21:40]
+esgotou muito rápido
+
+Ligia, [2026.12.08 21:40]
+Obrigado Theodore pela reunião
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/6067d9411f13b5ab6de41677e9076dffa7170f4ebc77efce863ff8269fe8d0cf.png)
+
+```text
+Cláudia, [2026.12.08 21:40]
+Theodoro não estou participando, não consigo abrir o meu link.
+
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+
+joao pedro, [2026.12.08 21:40]
+Já Tas esgotado
+
+Nezinho_fonseca, [2026.12.08 21:40]
+😞
+
+joao, [2026.12.08 21:40]
+esgotado
+
+Marlon Domingues, [2026.12.08 21:40]
+obrigado Theodore pela reunião e pelos códigos
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/65e3ff29bd01c285842f65b30a7e9937b5bda33f74de476f6e41c1e60b503017.png)
+
+```text
+Fatima Carvalho, [2026.12.08 21:40]
+🙌👏👏
+
+Daisy, [2026.12.08 21:40]
+Obrigada Theodore
+
+Alicia, [2026.12.08 21:40]
+Obrigada
+
+Cláudia, [2026.12.08 21:40]
+Theodoro não estou participando, não consigo abrir o meu link.
+
+Sónia Santos, [2026.12.08 21:40]
+[ Foto ]
+
+joao pedro, [2026.12.08 21:40]
+Já Tas esgotado
+```
+
