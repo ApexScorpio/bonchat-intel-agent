@@ -1,0 +1,48 @@
+{
+  "raw_text": "Iulian ghet, [2026.12.08 12:45]\r\n[ Foto ]\r\n\r\nRepuche, [2026.12.08 12:50]\r\nfala com a Alice\r\n\r\nJose Antonio, [2026.12.08 12:57]\r\nEstá bem então\r\n\r\nSirius, [2026.12.08 13:31]\r\n[ Foto ]",
+  "raw_sha256": "91d3af35b91a37e3037f43df51bebb6ef7adb57787746519b2685bb7c266c353",
+  "native_headers": [
+    {
+      "author": "Iulian ghet",
+      "date": "2026-12-08",
+      "time": "12:45",
+      "offset": 0
+    },
+    {
+      "author": "Repuche",
+      "date": "2026-12-08",
+      "time": "12:50",
+      "offset": 45
+    },
+    {
+      "author": "Jose Antonio",
+      "date": "2026-12-08",
+      "time": "12:57",
+      "offset": 94
+    },
+    {
+      "author": "Sirius",
+      "date": "2026-12-08",
+      "time": "13:31",
+      "offset": 146
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    232
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T05:02:53.980410",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.633457399904728,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+  "frame_hash": "0210d380a03135198860e9c1723b4b60057052f6368e1c5cb5695f2cc703b8fd",
+  "block_id": "86bf1563b8c002cd0abe1e9c6d900af9af6c3a6db74919bfefe2ff82c4aa14e4",
+  "original_sha256": "e65327ffb567fa70bc74589568bdf5c2b2f113b2b2f2b8515aed4ecf305d7d5c",
+  "context_image": "knowledge_base/assets/originals/e65327ffb567fa70bc74589568bdf5c2b2f113b2b2f2b8515aed4ecf305d7d5c.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1809,3 +1809,72 @@ Anabela, [2026.12.08 14:00]
 [ Foto ]
 ```
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/b8aa119b1037906e1ccec3bb1c5c379a226c617c08cdcdb3cc52161d4a042bac.png)
+
+```text
+Jose Antonio, [2026.12.08 12:57]
+Está bem então
+
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+
+Anabela, [2026.12.08 14:00]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/e65327ffb567fa70bc74589568bdf5c2b2f113b2b2f2b8515aed4ecf305d7d5c.png)
+
+```text
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+
+Repuche, [2026.12.08 12:50]
+fala com a Alice
+
+Jose Antonio, [2026.12.08 12:57]
+Está bem então
+
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/4f4cf0930fee7f4a31ec61992b87735cc46cf0bb06f5017ac9c61ad37d993bb4.png)
+
+```text
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+
+Repuche, [2026.12.08 12:50]
+fala com a Alice
+
+Jose Antonio, [2026.12.08 12:57]
+Está bem então
+
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/9d22627b3c1873e13b8fe8405e83927df7c2584b9779218efb1c36ccdedd8e35.png)
+
+```text
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+
+Repuche, [2026.12.08 12:50]
+fala com a Alice
+
+Jose Antonio, [2026.12.08 12:57]
+Está bem então
+
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+```
+

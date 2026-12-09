@@ -1,0 +1,42 @@
+{
+  "raw_text": "Jose Antonio, [2026.12.08 12:57]\r\nEstá bem então\r\n\r\nSirius, [2026.12.08 13:31]\r\n[ Foto ]\r\n\r\nAnabela, [2026.12.08 14:00]\r\n[ Foto ]",
+  "raw_sha256": "cde18cb8d62115a2aaa39bf9b336b91a904f88085d9bb2d43d9d18838e3fc9a7",
+  "native_headers": [
+    {
+      "author": "Jose Antonio",
+      "date": "2026-12-08",
+      "time": "12:57",
+      "offset": 0
+    },
+    {
+      "author": "Sirius",
+      "date": "2026-12-08",
+      "time": "13:31",
+      "offset": 52
+    },
+    {
+      "author": "Anabela",
+      "date": "2026-12-08",
+      "time": "14:00",
+      "offset": 92
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    264
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T05:02:45.354146",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6956203998997808,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+  "frame_hash": "5234d68a2d5c9d46a22ef8b611b2a506db73fcb6e7fd9d9dd9426be041514efc",
+  "block_id": "57c6f102b12e8606e64d7603a9d7aa5ef9f7f59c0e677ad03f9de4ebadfb5f5a",
+  "original_sha256": "b8aa119b1037906e1ccec3bb1c5c379a226c617c08cdcdb3cc52161d4a042bac",
+  "context_image": "knowledge_base/assets/originals/b8aa119b1037906e1ccec3bb1c5c379a226c617c08cdcdb3cc52161d4a042bac.png",
+  "context_image_kind": "conversation_screenshot"
+}
