@@ -514,3 +514,172 @@ Sula Fontes, [2026.12.08 20:10]
 [ Foto ]
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7b1d23fd81539af601f56ad58ee001b65a88bd1624764ca310c6b7aa4aa1e768.png)
+
+```text
+Micaela Meireles, [2026.12.08 19:34]
+é feriado hoje,acho que não
+
+Rafael Reis, [2026.12.08 19:47]
+Acredito que na quinta-feira
+
+Dom, [2026.12.08 19:52]
+Olá a todos! Sou a Patrick.
+
+Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+paka, [2026.12.08 19:54]
+Meus parabéns viu👌🥳🥳
+
+Fonseca, [2026.12.08 20:00]
+Olá a todos! Sou o Kleiton. Hoje consegui recrutar com sucesso um novo membro para a equipa!
+
+Nível de adesão do novo membro: 1.300 USDT (T4)
+
+Recompensas recebidas:
+
+Prémio de recrutamento: 195 USDT
+
+Bónus adicional: 97,5 USDT
+
+Prémio de gestão: 100 USDT
+
+💰 Total acumulado: 392,5 USDT
+
+Agradeço ao meu gestor Alexey e à empresa TIMI! 👏
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/a6f8529e55c0d75a71cdb364098ecbc5755f082266ce4967d88d799e7ea68350.png)
+
+```text
+OLIM, [2026.12.08 19:01]
+fiz o levantamento  dia 4 as 7 da manhã
+
+OLIM, [2026.12.08 19:02]
+ok
+
+Nataliya, [2026.12.08 19:02]
+Boa noite!
+
+Davi, [2026.12.08 19:33]
+se não me engano os três dias fecham amanhã ou estou enganado?
+
+Micaela Meireles, [2026.12.08 19:34]
+é feriado hoje,acho que não
+
+Rafael Reis, [2026.12.08 19:47]
+Acredito que na quinta-feira
+
+Dom, [2026.12.08 19:52]
+Olá a todos! Sou a Patrick.
+
+Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/21936cd54ef24d80f4054da0e9994b1b17a8167c10faa61bf89e48e625b585a0.png)
+
+```text
+OLIM, [2026.12.08 18:54]
+[ Foto ]
+
+OLIM, [2026.12.08 18:55]
+quantos dias leva para recber
+
+OLIM, [2026.12.08 18:56]
+@TIMI Mall — Administrador 
+gostaria de saber si vou receber  hoje o dinheiro  da Timi  mall obrigada
+
+vania reis, [2026.12.08 18:58]
+Boa noite
+
+Rafael Reis, [2026.12.08 18:58]
+São 3 dias úteis, minha cara.
+
+OLIM, [2026.12.08 19:01]
+fiz o levantamento  dia 4 as 7 da manhã
+
+OLIM, [2026.12.08 19:02]
+ok
+
+Nataliya, [2026.12.08 19:02]
+Boa noite!
+
+Davi, [2026.12.08 19:33]
+se não me engano os três dias fecham amanhã ou estou enganado?
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/b6e331689c3e444610c36452b61786301eceacd3b414590b970594e915dfa5b6.png)
+
+```text
+OLIM, [2026.12.08 18:54]
+[ Foto ]
+
+OLIM, [2026.12.08 18:55]
+quantos dias leva para recber
+
+OLIM, [2026.12.08 18:56]
+@TIMI Mall — Administrador 
+gostaria de saber si vou receber  hoje o dinheiro  da Timi  mall obrigada
+
+vania reis, [2026.12.08 18:58]
+Boa noite
+
+Rafael Reis, [2026.12.08 18:58]
+São 3 dias úteis, minha cara.
+
+OLIM, [2026.12.08 19:01]
+fiz o levantamento  dia 4 as 7 da manhã
+
+OLIM, [2026.12.08 19:02]
+ok
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/44427b056ae79cb0e1fcb04528cac7f03eb77d394c4173a09bac1970a1efc0b4.png)
+
+```text
+OLIM, [2026.12.08 18:54]
+[ Foto ]
+
+OLIM, [2026.12.08 18:55]
+quantos dias leva para recber
+
+OLIM, [2026.12.08 18:56]
+@TIMI Mall — Administrador 
+gostaria de saber si vou receber  hoje o dinheiro  da Timi  mall obrigada
+
+vania reis, [2026.12.08 18:58]
+Boa noite
+
+Rafael Reis, [2026.12.08 18:58]
+São 3 dias úteis, minha cara.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/88d095883b3f117ec6824ecd641860613b2dbd94db5d233fc46625b8c9473e85.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 18:51]
+[ Foto ]
+
+OLIM, [2026.12.08 18:54]
+[ Foto ]
+
+OLIM, [2026.12.08 18:55]
+quantos dias leva para recber
+```
+
