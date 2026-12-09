@@ -5007,3 +5007,116 @@ Diego, [2026.12.08 12:48]
 [ Foto ]
 ```
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/f2d051c8eb42abf36d8ae3f7c290c85288128b98587c137cd448b274d33d935c.png)
+
+```text
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/fade588cf37f866a8365bba619f141cd4c110865ea81e860819d11c677c5bc7c.png)
+
+```text
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/281934e5f720e45a3c62f6522b680c4c1d9e30e7a9ddee57f2e70cf13aecc3b3.png)
+
+```text
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/e32849c0dee2cae0e6a1dd40a87a0aea6986f6e8ac4361a8012e9555c31c8c10.png)
+
+```text
+Nicoly Breve, [2026.12.08 12:15]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/c059536dfd0e81524c00a0890c0632ee1c15178f37f4cac6119a537770d0a435.png)
+
+```text
+Nicoly Breve, [2026.12.08 12:15]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+[ Foto ]
+```
+
