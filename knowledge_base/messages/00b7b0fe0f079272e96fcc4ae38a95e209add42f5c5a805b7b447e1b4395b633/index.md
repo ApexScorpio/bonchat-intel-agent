@@ -3978,3 +3978,75 @@ TIMI Mall — Administrador, [2026.12.07 21:38]
 Cada pessoa só pode levantar um montante de fundos ao mesmo tempo. Já tens um montante à espera de revisão; quando receberes o montante que está em revisão, poderás continuar a levantar o montante seguinte.
 ```
 
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/884a772593e4609a150162f859269f66ec573a2ea60f5cdc9e23694fa0fa2385.png)
+
+```text
+Minda, [2026.12.07 21:36]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:36]
+tem de preencher o valor de saque e depois a sua senha
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Precisas de esperar que o montante que está em revisão seja recebido para depois poderes continuar a levantar os fundos pela segunda vez.
+
+Rasteirinha, [2026.12.07 21:37]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/90e28e6fa3434370fe1144aca5a72b8439e5f55c02bd9cf54d7660319fd01110.png)
+
+```text
+Minda, [2026.12.07 21:36]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:36]
+tem de preencher o valor de saque e depois a sua senha
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Precisas de esperar que o montante que está em revisão seja recebido para depois poderes continuar a levantar os fundos pela segunda vez.
+
+Rasteirinha, [2026.12.07 21:37]
+[ Foto ]
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/177897cc7de719382ee4fcca20d1ae63a659efa06c39824f99cf572af5179513.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+
+Minda, [2026.12.07 21:36]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:36]
+tem de preencher o valor de saque e depois a sua senha
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/dbb6409d4b65c453328ea814bc8989631bcc98c0e272fcd37ffe2c0d19ec6ac7.png)
+
+```text
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+
+Minda, [2026.12.07 21:36]
+[ Foto ]
+```
+
