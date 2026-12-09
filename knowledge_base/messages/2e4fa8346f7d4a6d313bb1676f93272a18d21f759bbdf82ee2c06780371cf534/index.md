@@ -5479,3 +5479,132 @@ Eu falo com a minha equipa todos os dias, procuro saber se alguém tem em vista 
 Como já tenho alguma experiência eu falo sobre a empresa, sobre os rendimentos que eu tenho ganho e a partir daí mesmo que a pessoa não entre nesse dia normalmente ela volta a contactar-nos e compra o equipamento.
 ```
 
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/94dbabd70920dae53999971eb60fe1c73b96bd6933ad6f3cab4d0509f3098ddc.png)
+
+```text
+Nataliya Voroshylova, [2026.12.06 20:36]
+Concordo plenamente. É importante manter uma comunicação ativa, partilhar informações relevantes e aprender com a experiência dos outros. Assim, todos contribuímos para o crescimento da equipa.
+
+Micaela, [2026.12.06 20:36]
+fazer formação procurar saber as dificuldades e ajudar  e tar a par da situação de cada um
+
+Nuno Rebelo, [2026.12.06 20:36]
+ajudar a entenderem a timi apoiar na formação
+
+Fernando, [2026.12.06 20:36]
+Negativo.
+
+Muller, [2026.12.06 20:36]
+Os primeiros levantamentos motivam por si só
+
+Lilia, [2026.12.06 20:36]
+Mostrar os nossos resultados
+
+Theodore, [2026.12.06 20:36]
+Emprestar fundos também é uma boa solução para impulsionar o desenvolvimento da equipa. Mas têm de me avisar; eu garanto a segurança dos vossos fundos.
+
+Silvia Marjineanu, [2026.12.06 20:36]
+falar mais uma vez com as pessoas que não acriditaram
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/1da72a85fd94b67cb4b9308d837053e5bb440bdf454c9284456aac7c50fd77cb.png)
+
+```text
+D. Reis, [2026.12.06 20:36]
+Motivamos a equipa com casos reais de bons ganhos, e exemplos de evolução de outros membros da equipa
+
+Rodrigo Carvalho, [2026.12.06 20:36]
+Faço sempre acompanhamentos entro em contato com alguns colaboradores, mas sempre deixo claro que estamos juntos e podem vir a ter comigo qualquer dúvida, ajuda ou apoio 🤝🏻
+
+Marcia, [2026.12.06 20:36]
+sempre estou falando dos meus ganhos  que ja me ajudam a ajudar alguem sem o capital
+
+Alis, [2026.12.06 20:36]
+Formação constante e acompanhamento aos parceiros
+
+Santiago, [2026.12.06 20:36]
+Entender quais dificuldades enfrentam os membros.
+
+Nataliya Voroshylova, [2026.12.06 20:36]
+Concordo plenamente. É importante manter uma comunicação ativa, partilhar informações relevantes e aprender com a experiência dos outros. Assim, todos contribuímos para o crescimento da equipa.
+
+Micaela, [2026.12.06 20:36]
+fazer formação procurar saber as dificuldades e ajudar  e tar a par da situação de cada um
+
+Nuno Rebelo, [2026.12.06 20:36]
+ajudar a entenderem a timi apoiar na formação
+
+Fernando, [2026.12.06 20:36]
+Negativo.
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/aaf2a45dd47bfc97440c678f3bc06af7affd9e1d9661aad83d046fe9f3a9c626.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:35]
+😳
+
+Bica, [2026.12.06 20:35]
+Eu faço imensos contactos e aproveito cada opurtunidade quando encontro alguém para falar da timi.
+
+CordeiroElizeu, [2026.12.06 20:35]
+acompanhando todos os dias para obter resultados satisfatório
+
+Theodore, [2026.12.06 20:35]
+Sim, as sessões de formação são uma excelente solução.
+
+heliodoro, [2026.12.06 20:36]
+emprestar o valor para começar
+
+D. Reis, [2026.12.06 20:36]
+Motivamos a equipa com casos reais de bons ganhos, e exemplos de evolução de outros membros da equipa
+
+Rodrigo Carvalho, [2026.12.06 20:36]
+Faço sempre acompanhamentos entro em contato com alguns colaboradores, mas sempre deixo claro que estamos juntos e podem vir a ter comigo qualquer dúvida, ajuda ou apoio 🤝🏻
+
+Marcia, [2026.12.06 20:36]
+sempre estou falando dos meus ganhos  que ja me ajudam a ajudar alguem sem o capital
+
+Alis, [2026.12.06 20:36]
+Formação constante e acompanhamento aos parceiros
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/cc682cb30a14a8d9ee4760719966bbce9fc88fb306bcc687dd45a9ccbb576f4b.png)
+
+```text
+Santiago, [2026.12.06 20:35]
+Acompanhamento diário de toda a informação atual e vigor na empresa.
+
+Paulo Ramalho, [2026.12.06 20:35]
+tento perceber,  o tempo que tem ,as suas dúvidas e e ajuda los
+
+Theodore, [2026.12.06 20:35]
+O foco principal é a discussão. Se não souberem, prestem atenção ao que os outros enviam. Se for tudo "OK" ou "boa noite", as informações úteis vão acabar por ser encobertas.
+
+Lilia, [2026.12.06 20:35]
+Fazer apresentação
+
+Nuno Rebelo, [2026.12.06 20:35]
+😳
+
+Bica, [2026.12.06 20:35]
+Eu faço imensos contactos e aproveito cada opurtunidade quando encontro alguém para falar da timi.
+
+CordeiroElizeu, [2026.12.06 20:35]
+acompanhando todos os dias para obter resultados satisfatório
+
+Theodore, [2026.12.06 20:35]
+Sim, as sessões de formação são uma excelente solução.
+
+heliodoro, [2026.12.06 20:36]
+emprestar o valor para começar
+```
+
