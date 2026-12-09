@@ -256,3 +256,166 @@ Tania Martins, [2026.12.09 12:46]
 [ Foto ]
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/33ea6a4c3b51d88b13b3eddcad4a21f97b9cdc7b87e91e80d1899400fcc574a6.png)
+
+```text
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+
+Márcio, [2026.12.09 12:46]
+🤝🤝🤝👍👍💰💰💰
+
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/b1788d3d90975bc32492a2f97e35e3ec6d5d569ecdfda5ed2bb159610247aa96.png)
+
+```text
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+
+Márcio, [2026.12.09 12:46]
+🤝🤝🤝👍👍💰💰💰
+
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/edec249bedb245a02ea8e94bde28806afaa24a44c47028bebc059a4993b336fd.png)
+
+```text
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/0d99c54294ef893514397134ee8c3a1d8b283355ebb72dfbf9c0c6a824c204fe.png)
+
+```text
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/64950e89fdb4248e158255a8a619c991b7fa0fe3f585ade3314e95cf9c866769.png)
+
+```text
+Marcio Souza, [2026.12.09 11:38]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
