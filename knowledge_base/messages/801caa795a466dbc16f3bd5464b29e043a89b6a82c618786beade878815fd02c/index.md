@@ -5959,3 +5959,250 @@ TIMI--NO.08, [2026.12.08 21:22]
 [ Vídeo ]
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/1623df2bfde9944c9145df009d37f6e425f0a919baa114688d8202050501a832.png)
+
+```text
+Lopes, [2026.12.08 21:22]
+não
+
+Abreu, [2026.12.08 21:22]
+nao
+
+Fatima Carvalho, [2026.12.08 21:22]
+Não
+
+Machado, [2026.12.08 21:22]
+não
+
+luiza, [2026.12.08 21:22]
+jamais,pois o interesse tem que ser nosso
+
+Natércia, [2026.12.08 21:22]
+não
+
+Dulce, [2026.12.08 21:22]
+Não
+
+kaue, [2026.12.08 21:22]
+Não , devo passar clareza e tirar todas as dúvidas 
+Se eu não crescer ele também não crescerá
+
+Juliana, [2026.12.08 21:22]
+nao
+
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/79c1ea21607a2135bb7215cde8d3c816c1241ef33ff43b081d190ffb502b7dae.png)
+
+```text
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+
+Filipe, [2026.12.08 21:22]
+não
+
+sandro, [2026.12.08 21:22]
+nao
+
+Micaela.Costa, [2026.12.08 21:22]
+nao
+
+seven, [2026.12.08 21:22]
+não
+
+Lopes, [2026.12.08 21:22]
+não
+
+Abreu, [2026.12.08 21:22]
+nao
+
+Fatima Carvalho, [2026.12.08 21:22]
+Não
+
+Machado, [2026.12.08 21:22]
+não
+
+luiza, [2026.12.08 21:22]
+jamais,pois o interesse tem que ser nosso
+
+Natércia, [2026.12.08 21:22]
+não
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/d08e5950ea39d627d850d1064cfbdfe018c4192837ff53a2da40623fc59dda21.png)
+
+```text
+Maria Soares, [2026.12.08 21:21]
+nao
+
+lauri, [2026.12.08 21:21]
+não
+
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+
+Filipe, [2026.12.08 21:22]
+não
+
+sandro, [2026.12.08 21:22]
+nao
+
+Micaela.Costa, [2026.12.08 21:22]
+nao
+
+seven, [2026.12.08 21:22]
+não
+
+Lopes, [2026.12.08 21:22]
+não
+
+Abreu, [2026.12.08 21:22]
+nao
+
+Fatima Carvalho, [2026.12.08 21:22]
+Não
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/3f730273711eadf4ac608fc3a77f8c8cf938da70529e9f2cfedbb315676d87d3.png)
+
+```text
+Ferr.:, [2026.12.08 21:21]
+Não
+
+Amaral, [2026.12.08 21:21]
+Acredito que não
+
+Ilto, [2026.12.08 21:21]
+não
+
+Maria Soares, [2026.12.08 21:21]
+nao
+
+lauri, [2026.12.08 21:21]
+não
+
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+
+Filipe, [2026.12.08 21:22]
+não
+
+sandro, [2026.12.08 21:22]
+nao
+
+Micaela.Costa, [2026.12.08 21:22]
+nao
+
+seven, [2026.12.08 21:22]
+não
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/56925d504fef127a4351efbec230dd2a1f54e6fbcba7efbe0f6b0960b927a7cb.png)
+
+```text
+Oliveira, [2026.12.08 21:21]
+não , por que é que nem quando vc é dono de empresa. o que engorda a porcada é os olhos do.dono
+
+Natalya 🌺, [2026.12.08 21:21]
+Não
+
+Andrea Bispo, [2026.12.08 21:21]
+Não!
+
+Ferr.:, [2026.12.08 21:21]
+Não
+
+Amaral, [2026.12.08 21:21]
+Acredito que não
+
+Ilto, [2026.12.08 21:21]
+não
+
+Maria Soares, [2026.12.08 21:21]
+nao
+
+lauri, [2026.12.08 21:21]
+não
+
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+
+correia, [2026.12.08 21:22]
+N
+
+Eduardo maia, [2026.12.08 21:22]
+Não
+
+Filipe, [2026.12.08 21:22]
+não
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/33b72fd9f796ec32db723541ac253e910af1e9c19512117e2fd4a43829162951.png)
+
+```text
+Márcia Pereira, [2026.12.08 21:21]
+Óbvio que não
+
+Denis Cabral, [2026.12.08 21:21]
+não, óbviamente
+
+Oliveira, [2026.12.08 21:21]
+não , por que é que nem quando vc é dono de empresa. o que engorda a porcada é os olhos do.dono
+
+Natalya 🌺, [2026.12.08 21:21]
+Não
+
+Andrea Bispo, [2026.12.08 21:21]
+Não!
+
+Ferr.:, [2026.12.08 21:21]
+Não
+
+Amaral, [2026.12.08 21:21]
+Acredito que não
+
+Ilto, [2026.12.08 21:21]
+não
+
+Maria Soares, [2026.12.08 21:21]
+nao
+
+lauri, [2026.12.08 21:21]
+não
+
+Nezinho_fonseca, [2026.12.08 21:21]
+Não
+```
+
