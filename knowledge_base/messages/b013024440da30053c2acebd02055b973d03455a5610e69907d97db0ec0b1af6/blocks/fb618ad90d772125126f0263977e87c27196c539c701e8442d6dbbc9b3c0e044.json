@@ -1,0 +1,36 @@
+{
+  "raw_text": "cardoso, [2026.12.09 08:45]\r\n[ Foto ]\r\n\r\nPedro Soares, [2026.12.09 09:02]\r\n[ Foto ]",
+  "raw_sha256": "45aba1aaea1fe0a0d000ca28eba91e99da0ea780eee13df298a4780506a9544d",
+  "native_headers": [
+    {
+      "author": "cardoso",
+      "date": "2026-12-09",
+      "time": "08:45",
+      "offset": 0
+    },
+    {
+      "author": "Pedro Soares",
+      "date": "2026-12-09",
+      "time": "09:02",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    112
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-09T10:23:42.944051",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.865207300055772,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
+  "frame_hash": "0f4f7cffd838c73dbaf916ca5313b53d39433e810019e2a041c5de1f416869a4",
+  "block_id": "fb618ad90d772125126f0263977e87c27196c539c701e8442d6dbbc9b3c0e044",
+  "original_sha256": "5fdcb86b7f250e0733e3be5b49c2267d8dc657b71eb72a4d76daf737c452b149",
+  "context_image": "knowledge_base/assets/originals/5fdcb86b7f250e0733e3be5b49c2267d8dc657b71eb72a4d76daf737c452b149.png",
+  "context_image_kind": "conversation_screenshot"
+}
