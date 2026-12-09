@@ -3684,3 +3684,83 @@ juh, [2026.12.08 13:14]
 0,08
 ```
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/f53c50f0f10e732fe0166f9a01943b6a16d9676cd9d6a16f6714b738ae15342c.png)
+
+```text
+Tasha, [2026.12.08 13:14]
+[ Foto ]
+
+Deus e fiel, [2026.12.08 13:14]
+.5
+
+marcia, [2026.12.08 13:14]
+1.0
+
+Alice, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/2f0998ee0a23f906d59d789fb4b75f4703df2f3ea08dc81d35595e0dcb94ba44.png)
+
+```text
+Tasha, [2026.12.08 13:14]
+[ Foto ]
+
+Deus e fiel, [2026.12.08 13:14]
+.5
+
+marcia, [2026.12.08 13:14]
+1.0
+
+Alice, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/a13512bdb78cc41d06a425f6e0d765ec700d50967558f563c6f68563aaa4f202.png)
+
+```text
+val, [2026.12.08 13:13]
+1.25
+Obrigada
+
+Gouveia, [2026.12.08 13:14]
+0,28
+
+Tasha, [2026.12.08 13:14]
+[ Foto ]
+
+Deus e fiel, [2026.12.08 13:14]
+.5
+
+marcia, [2026.12.08 13:14]
+1.0
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/e4aa33338d1ae6593191dfb36a452768fa42bd1384ce6e368b36d036995b39f3.png)
+
+```text
+Sandra Pereira, [2026.12.08 13:13]
+[ Foto ]
+
+ana, [2026.12.08 13:13]
+ok
+
+val, [2026.12.08 13:13]
+1.25
+Obrigada
+
+Gouveia, [2026.12.08 13:14]
+0,28
+
+Tasha, [2026.12.08 13:14]
+[ Foto ]
+```
+

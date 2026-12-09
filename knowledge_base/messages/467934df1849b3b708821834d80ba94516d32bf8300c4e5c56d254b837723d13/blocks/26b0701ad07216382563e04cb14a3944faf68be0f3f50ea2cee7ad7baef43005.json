@@ -1,0 +1,48 @@
+{
+  "raw_text": "Tasha, [2026.12.08 13:14]\r\n[ Foto ]\r\n\r\nDeus e fiel, [2026.12.08 13:14]\r\n.5\r\n\r\nmarcia, [2026.12.08 13:14]\r\n1.0\r\n\r\nAlice, [2026.12.08 13:14]\r\n[ Foto ]",
+  "raw_sha256": "b43f8d5a5701ec5e9e0697fbfac61ee8e8c3c6633d6977fe6db82bf097303030",
+  "native_headers": [
+    {
+      "author": "Tasha",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 0
+    },
+    {
+      "author": "Deus e fiel",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 39
+    },
+    {
+      "author": "marcia",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 78
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 113
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    602,
+    566
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:52:23.517204",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.870148599962704,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "1171e5d5ffa6f32fe16e36861079d6c16d406d1fdc6ba6d89d4e6edf888133ee",
+  "block_id": "26b0701ad07216382563e04cb14a3944faf68be0f3f50ea2cee7ad7baef43005",
+  "original_sha256": "2f0998ee0a23f906d59d789fb4b75f4703df2f3ea08dc81d35595e0dcb94ba44",
+  "context_image": "knowledge_base/assets/originals/2f0998ee0a23f906d59d789fb4b75f4703df2f3ea08dc81d35595e0dcb94ba44.png",
+  "context_image_kind": "conversation_screenshot"
+}
