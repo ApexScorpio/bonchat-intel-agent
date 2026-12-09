@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T04:41:40.782227",
+  "at": "2026-12-09T04:42:01.270082",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -89,7 +89,7 @@
     "Theodore.Grupo de Agentes20": {
       "complete": false,
       "read_complete": false,
-      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "reason": "erro RuntimeError",
       "group_header_verified": true,
       "scan_key": "2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534",
       "frames": 553,
@@ -98,7 +98,8 @@
       "native_published": true,
       "native_text_complete": false,
       "archive": "knowledge_base/messages/2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534/index.md",
-      "remote_commit": "45d70e7b40b991522bebc20db46f146c3f93b85c"
+      "remote_commit": "45d70e7b40b991522bebc20db46f146c3f93b85c",
+      "error_code": "BONCHAT_NATIVE_SEARCH_FOCUS_NOT_CONFIRMED"
     },
     "TIMI Mall": {
       "complete": false,
