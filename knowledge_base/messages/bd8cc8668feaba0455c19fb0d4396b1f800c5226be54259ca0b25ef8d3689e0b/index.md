@@ -5726,3 +5726,148 @@ Theodore, [2026.12.08 21:24]
 Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
 ```
 
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/2e4b7345f102dfb64a898932cc21e849c68987d20777eba4117565b049ab399a.png)
+
+```text
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+Olá a todos sou o António e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa
+
+Nível de entrada do novo membro 2700 USDT T5
+Desta vez recebi 405 USDT de comissão de recrutamento
+Bónus de comissão de convite de 50 porcento 202.5 USDT
+Rendimento acumulado 607.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+
+Theodore, [2026.12.08 21:22]
+Portanto, desenvolver novos membros não é simplesmente acrescentar um nome, mas sim assumir a responsabilidade pelas pessoas que convidas.
+
+Theodore, [2026.12.08 21:23]
+Resumi três pequenos métodos; podem ver com atenção.
+
+Theodore, [2026.12.08 21:23]
+Primeiro, ajuda-o a crescer de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Não faças tudo por ele; em vez disso, ensina-o a conhecer a empresa, a apresentar os produtos e a responder às perguntas mais frequentes.
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/29ee4fea5f185784ec454044151b7e7efa19d8dd0d9cdaf61aa81d0598a027f3.png)
+
+```text
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+O colega depois de terminar a experiência do equipamento T4 comprou o equipamento T5 e entrou na TIMI como parceiro da TIMI o meu amigo ficou maluco de contente.
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+Olá a todos sou o António e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa
+
+Nível de entrada do novo membro 2700 USDT T5
+Desta vez recebi 405 USDT de comissão de recrutamento
+Bónus de comissão de convite de 50 porcento 202.5 USDT
+Rendimento acumulado 607.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+
+Theodore, [2026.12.08 21:22]
+Portanto, desenvolver novos membros não é simplesmente acrescentar um nome, mas sim assumir a responsabilidade pelas pessoas que convidas.
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/98ee04d0fc55e9116dba084470ee9fa8151450fec05abaa05946e3be59528755.png)
+
+```text
+Theodore, [2026.12.08 21:22]
+👍👍👍
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+O colega depois de terminar a experiência do equipamento T4 comprou o equipamento T5 e entrou na TIMI como parceiro da TIMI o meu amigo ficou maluco de contente.
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+Olá a todos sou o António e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa
+
+Nível de entrada do novo membro 2700 USDT T5
+Desta vez recebi 405 USDT de comissão de recrutamento
+Bónus de comissão de convite de 50 porcento 202.5 USDT
+Rendimento acumulado 607.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/122387e4918a78642ef3772652c4b7e890098b177fc2380143f32d95a07d9664.png)
+
+```text
+Juliana, [2026.12.08 21:22]
+nao
+
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+O colega depois de terminar a experiência do equipamento T4 comprou o equipamento T5 e entrou na TIMI como parceiro da TIMI o meu amigo ficou maluco de contente.
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/ef78540090d0e1c418fad440d64751a459d83cf782eadd099c26504fcdfcae8f.png)
+
+```text
+Natércia, [2026.12.08 21:22]
+não
+
+Dulce, [2026.12.08 21:22]
+Não
+
+kaue, [2026.12.08 21:22]
+Não , devo passar clareza e tirar todas as dúvidas 
+Se eu não crescer ele também não crescerá
+
+Juliana, [2026.12.08 21:22]
+nao
+
+MVale, [2026.12.08 21:22]
+nao
+
+Theodore, [2026.12.08 21:22]
+👍👍👍
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+O colega depois de terminar a experiência do equipamento T4 comprou o equipamento T5 e entrou na TIMI como parceiro da TIMI o meu amigo ficou maluco de contente.
+
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+```
+
