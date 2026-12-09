@@ -4899,3 +4899,111 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido 
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/2441ddad5416d851b309beee642d0bb85de1a5c598a582581bfa2f6091a9501f.png)
+
+```text
+Diego, [2026.12.08 12:48]
+[ Foto ]
+
+Diego, [2026.12.08 12:49]
+Feriado é dia de ganhar dinheiro!👏🏼💰💰💰💰💰
+Obrigado Theodore pelo apoio.
+
+Ana Carolina, [2026.12.08 12:53]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:53]
+obrigado ao meu gestor James e a Timi pela comissão
+
+REMO, [2026.12.08 12:57]
+bom dia
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/aceea106f7e3177090b7cb5f3a7fa617e06e1e19979fcfe057726385eca53451.png)
+
+```text
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+
+Diego, [2026.12.08 12:49]
+Feriado é dia de ganhar dinheiro!👏🏼💰💰💰💰💰
+Obrigado Theodore pelo apoio.
+
+Ana Carolina, [2026.12.08 12:53]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/373a55155d368a8e40aa1f14f6bace2145ee60cf4696a86241f89b379c474c1e.png)
+
+```text
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+
+Diego, [2026.12.08 12:49]
+Feriado é dia de ganhar dinheiro!👏🏼💰💰💰💰💰
+Obrigado Theodore pelo apoio.
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/70cfd82b30cef79fd25d5a99bf6deeb0321076584a812a044bb84f6410ead71d.png)
+
+```text
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Diego, [2026.12.08 12:48]
+[ Foto ]
+```
+
