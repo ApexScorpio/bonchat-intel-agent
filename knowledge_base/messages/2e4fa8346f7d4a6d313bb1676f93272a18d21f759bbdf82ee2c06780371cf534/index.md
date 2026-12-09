@@ -4577,3 +4577,185 @@ Neuza Alexandra, [2026.12.06 20:49]
 si. ja disse a ela
 ```
 
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/40e54f6a1970380994933cca7d689e8ff294e07958f1aa4810d30d13eb699d9f.png)
+
+```text
+Da Silva, [2026.12.06 20:48]
+sim
+
+Theodore, [2026.12.06 20:48]
+Desculpa, mas posso usar o mapa mental da tua equipa para dar uma vista de olhos😄
+
+Bica, [2026.12.06 20:48]
+Eu tenho o meu mapa mental feito, deu um pouco de trabalho mas é mais uma excelente ferramenta.
+
+Micaela, [2026.12.06 20:48]
+Mónica se colocares 2 T4 tornas agente elite Ss
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim Theodore, claro que sim
+Temos que fazer um mapa para evoluir tudo, porque se evoluirmos tudo também nos evoluímos a nós próprios
+
+D. Reis, [2026.12.06 20:48]
+Claro que sim
+
+Mónica Pinheiro, [2026.12.06 20:48]
+não era pra enviar Theodore 😅
+
+Liliana, [2026.12.06 20:48]
+🤣🤣🤣🤣
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/7c19c8da9f980bd64218611755e5f0e89f9d22d0d7e8131d6560f580de2ed4de.png)
+
+```text
+Theodore, [2026.12.06 20:48]
+😄😄
+
+Aliona, [2026.12.06 20:48]
+Sim com certeza uma perda grande
+
+Xanda Moura, [2026.12.06 20:48]
+pois
+
+Mónica Pinheiro, [2026.12.06 20:48]
+com tuda a certeza
+
+Bruno, [2026.12.06 20:48]
+quais são as possibilidades?
+
+Da Silva, [2026.12.06 20:48]
+sim
+
+Theodore, [2026.12.06 20:48]
+Desculpa, mas posso usar o mapa mental da tua equipa para dar uma vista de olhos😄
+
+Bica, [2026.12.06 20:48]
+Eu tenho o meu mapa mental feito, deu um pouco de trabalho mas é mais uma excelente ferramenta.
+
+Micaela, [2026.12.06 20:48]
+Mónica se colocares 2 T4 tornas agente elite Ss
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/a08333bd76722727bbb0bcc4cb1e7161bdc68c795cce3df62ae0fbf07cfa6d8a.png)
+
+```text
+Miguel, [2026.12.06 20:48]
+Sim, é uma grande perda
+
+Preciosa Correia, [2026.12.06 20:48]
+pois é
+
+Liliana, [2026.12.06 20:48]
+sim
+
+Nataliya Voroshylova, [2026.12.06 20:48]
+Serteza
+
+igor igor, [2026.12.06 20:48]
+Sim
+
+TIMI-405-Estetica, [2026.12.06 20:48]
+Concerteza
+
+Theodore, [2026.12.06 20:48]
+😄😄
+
+Aliona, [2026.12.06 20:48]
+Sim com certeza uma perda grande
+
+Xanda Moura, [2026.12.06 20:48]
+pois
+
+Mónica Pinheiro, [2026.12.06 20:48]
+com tuda a certeza
+
+Bruno, [2026.12.06 20:48]
+quais são as possibilidades?
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/1079c91532aab9d2122f0461fd834bb0f010fe0a868e9e3871a5113ee5811b25.png)
+
+```text
+borges, [2026.12.06 20:47]
+S
+
+eunice, [2026.12.06 20:47]
+SIM
+
+maria quintinhas, [2026.12.06 20:47]
+e mesmo
+
+Mimi, [2026.12.06 20:47]
+é
+
+C Abreu, [2026.12.06 20:47]
+é  pois...
+
+F.lopes, [2026.12.06 20:48]
+sim
+
+Miguel, [2026.12.06 20:48]
+Sim, é uma grande perda
+
+Preciosa Correia, [2026.12.06 20:48]
+pois é
+
+Liliana, [2026.12.06 20:48]
+sim
+
+Nataliya Voroshylova, [2026.12.06 20:48]
+Serteza
+
+igor igor, [2026.12.06 20:48]
+Sim
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/4e8a1edc2216095a9edd660fbdad30852e30fae253ceecb349f6afacae200d71.png)
+
+```text
+Ana B. Coelho, [2026.12.06 20:47]
+Sim
+
+Svitlana, [2026.12.06 20:47]
+sim serteza
+
+RBP, [2026.12.06 20:47]
+Eu falta me mais que um membro...
+Esse caso é obvio
+
+carlos bastos, [2026.12.06 20:47]
+sim
+
+Irailde, [2026.12.06 20:47]
+sim
+
+heliodoro, [2026.12.06 20:47]
+claro que sim
+
+borges, [2026.12.06 20:47]
+S
+
+eunice, [2026.12.06 20:47]
+SIM
+
+maria quintinhas, [2026.12.06 20:47]
+e mesmo
+
+Mimi, [2026.12.06 20:47]
+é
+
+C Abreu, [2026.12.06 20:47]
+é  pois...
+```
+
