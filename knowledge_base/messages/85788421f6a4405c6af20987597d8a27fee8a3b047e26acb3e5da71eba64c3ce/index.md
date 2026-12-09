@@ -2998,3 +2998,171 @@ TIMI, [2026.12.09 14:49]
 Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
 ```
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/a8e4731f0aded19941c96c60991a0b5ba08f12b3de1597271707b561dab06c82.png)
+
+```text
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:38]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+Moura, [2026.12.09 14:48]
+Grande Rui!
+Muitos parabéns pela promoção!
+É o resultado de trabalho, empenho e muita ajuda!
+Continuação de muitos sucessos!
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/1fb07ae4a35c8befd73241c82a1334aaebdb9b867b80a5e8c151b4823cf6fa97.png)
+
+```text
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:38]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/25d7a4a2526e9e5fd67c7ddbbce7f2bd322248d85bda1ad1a629c517685f27a0.png)
+
+```text
+Lima, [2026.12.09 13:56]
+onde posso levar pessoas para experimentar?
+
+Dayana, [2026.12.09 14:10]
+Na loja mais próxima
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:38]
+[ Vídeo ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/812d7ad17404296f08d07d50f94d12b4237d4e085f717d6aae77345a4a9fd545.png)
+
+```text
+TIMI, [2026.12.09 13:53]
+📌📌📌Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+📌📌📌Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Todos são bem-vindos a agir ativamente e a ajudarem-se a ganhar mais recompensas.
+
+Lima, [2026.12.09 13:56]
+onde posso levar pessoas para experimentar?
+
+Dayana, [2026.12.09 14:10]
+Na loja mais próxima
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/787345b68ca06574410b954d85785a542c9e9160ec7b05108e9b701127335904.png)
+
+```text
+TIMI, [2026.12.09 13:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 13:53]
+📌📌📌Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+📌📌📌Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Todos são bem-vindos a agir ativamente e a ajudarem-se a ganhar mais recompensas.
+
+Lima, [2026.12.09 13:56]
+onde posso levar pessoas para experimentar?
+
+Dayana, [2026.12.09 14:10]
+Na loja mais próxima
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/68b41c9d9424d2c369034df9ef40b4b5bc0d4fe2a04d552c3b876f598b1855af.png)
+
+```text
+TIMI, [2026.12.09 13:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 13:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 13:53]
+📌📌📌Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+📌📌📌Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Todos são bem-vindos a agir ativamente e a ajudarem-se a ganhar mais recompensas.
+
+Lima, [2026.12.09 13:56]
+onde posso levar pessoas para experimentar?
+
+Dayana, [2026.12.09 14:10]
+Na loja mais próxima
+```
+
