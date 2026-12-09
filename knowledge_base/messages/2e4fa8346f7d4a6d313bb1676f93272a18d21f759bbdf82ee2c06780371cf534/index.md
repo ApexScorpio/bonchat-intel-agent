@@ -3246,3 +3246,115 @@ Andrei Marjineanu, [2026.12.06 20:59]
 Obrigado e boa noite
 ```
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/5910e1d235cd1c55ff3c133c9c3ce9c69675bf87b8b877cea2b1a3b4fa819e11.png)
+
+```text
+Coelho, [2026.12.06 20:59]
+Valeu Theodore
+
+Marco, [2026.12.06 20:59]
+vamos fazer por isso
+
+maria quintinhas, [2026.12.06 20:59]
+boa noite
+
+Sónia Santos, [2026.12.06 20:59]
+obrigada
+
+Paula Silva, [2026.12.06 20:59]
+obrigado
+
+Andreia, [2026.12.06 20:59]
+Obrigada
+
+Paulo Ramalho, [2026.12.06 20:59]
+Obrigado
+
+Neuza Alexandra, [2026.12.06 20:59]
+obrigada theodore
+
+D. Reis, [2026.12.06 20:59]
+Excelente reunião
+
+Ana Silva, [2026.12.06 20:59]
+Obrigada Theodore
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/35bcbcc4c99ba9876db08922708684abeddf39f1d908fad0c8e5959fd38428ba.png)
+
+```text
+heliodoro, [2026.12.06 20:59]
+Obrigado
+
+Nuno Rebelo, [2026.12.06 20:59]
+boa noite parceiros timi e theodore
+
+Inês Duarte, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Patricia, [2026.12.06 20:59]
+obrigada
+
+Paulo, [2026.12.06 20:59]
+obrigado
+
+D. Reis, [2026.12.06 20:59]
+Boa noite a todos
+
+Alexandre Souza - Brasil, [2026.12.06 20:59]
+obrigado Theodore
+
+Coelho, [2026.12.06 20:59]
+Valeu Theodore
+
+Marco, [2026.12.06 20:59]
+vamos fazer por isso
+
+maria quintinhas, [2026.12.06 20:59]
+boa noite
+
+Sónia Santos, [2026.12.06 20:59]
+obrigada
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/de6221cc2660f4eef74b2970cac31b68503fcaa7825ed737674b000727f7cabf.png)
+
+```text
+Solange, [2026.12.06 20:59]
+Verdade . Isso tb me acontece .
+
+D. Reis, [2026.12.06 20:59]
+Obrigado Theodore 👍😎
+
+Jacyra Sebastião, [2026.12.06 20:59]
+Obrigada Theodore 
+Boa noite
+
+Elis, [2026.12.06 20:59]
+😍
+
+heliodoro, [2026.12.06 20:59]
+Obrigado
+
+Nuno Rebelo, [2026.12.06 20:59]
+boa noite parceiros timi e theodore
+
+Inês Duarte, [2026.12.06 20:59]
+Obrigada 🙏🏻
+
+Patricia, [2026.12.06 20:59]
+obrigada
+
+Paulo, [2026.12.06 20:59]
+obrigado
+
+D. Reis, [2026.12.06 20:59]
+Boa noite a todos
+```
+
