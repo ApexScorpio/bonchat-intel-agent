@@ -11393,3 +11393,203 @@ Obrigada pela confiança! ❤️
 Aline | Centro de Formação TIMI – Sintra
 ```
 
+## Bloco 431
+
+[Imagem de contexto](../../assets/originals/7344099eef63de15b7ff18a530f1d7e478176075d04609c9d2eed1003ed66410.png)
+
+```text
+Aline, [2026.12.04 10:31]
+📢 COMUNICADO IMPORTANTE – ATUALIZAÇÃO DAS TABELAS DE FINANCIAMENTO
+
+Antes de mais, quero pedir desculpa a todos por um lapso da minha parte.
+
+Ontem partilhei convosco, nos grupos de WhatsApp, as tabelas de simulação dos empréstimos dos equipamentos TIMI. No entanto, ao preparar os cálculos, esqueci-me de deduzir a taxa de 25% aplicada aos levantamentos.
+
+Como considero que a transparência e a clareza são fundamentais, não quero que ninguém tome decisões com base em valores que não correspondem ao rendimento efetivamente disponível.
+
+Por esse motivo, refiz todas as tabelas, tanto em dólares como em euros, e apresento agora os valores atualizados, já com os 25% da taxa de levantamento descontados.
+
+Assim, conseguem perceber exatamente quanto fica disponível mensalmente e quanto sobra depois de pagar cada prestação, tanto na modalidade de 3 como na de 6 meses.
+
+Mas há ainda outro ponto importante que quero relembrar: a atividade do TEST DRIVE! 🚲
+
+Esta é uma oportunidade adicional de conseguir aumentar os rendimentos e ajudar a pagar o financiamento mais rapidamente.
+
+Funciona de uma forma muito simples:
+
+- Levas 3 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 50 USD.
+- Levas 5 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 100 USD.
+
+Os teus amigos só precisam de experimentar as bicicletas e dar a sua opinião, dizendo se gostaram ou não da experiência. É uma atividade que pode ser repetida várias vezes ao mês, de acordo com as regras da campanha.
+
+Imagina o que estas atividades adicionais podem representar no final do mês! Para além do rendimento do equipamento, tens a possibilidade de conseguir recompensas extra que podem ajudar a suportar as prestações e aumentar o dinheiro que te sobra.
+
+Quero que fique uma coisa bem clara:
+
+Prefiro reconhecer um erro, corrigir os cálculos e apresentar-vos os valores reais do que deixar circular informações incompletas.
+
+Peço novamente desculpa pelo lapso e agradeço a compreensão de todos.
+
+O meu compromisso é que tenham sempre informação clara, transparente e o mais rigorosa possível para poderem tomar as vossas decisões de forma consciente.
+
+Obrigada pela confiança! ❤️
+
+Aline | Centro de Formação TIMI – Sintra
+```
+
+## Bloco 432
+
+[Imagem de contexto](../../assets/originals/61b055b16dc6f4ed310abdf25f7b7cbe59fa98b4859b7aa9f5f5a6f5296e218c.png)
+
+```text
+Aline, [2026.12.04 10:31]
+[ Foto ]
+
+Aline, [2026.12.04 10:31]
+📢 COMUNICADO IMPORTANTE – ATUALIZAÇÃO DAS TABELAS DE FINANCIAMENTO
+
+Antes de mais, quero pedir desculpa a todos por um lapso da minha parte.
+
+Ontem partilhei convosco, nos grupos de WhatsApp, as tabelas de simulação dos empréstimos dos equipamentos TIMI. No entanto, ao preparar os cálculos, esqueci-me de deduzir a taxa de 25% aplicada aos levantamentos.
+
+Como considero que a transparência e a clareza são fundamentais, não quero que ninguém tome decisões com base em valores que não correspondem ao rendimento efetivamente disponível.
+
+Por esse motivo, refiz todas as tabelas, tanto em dólares como em euros, e apresento agora os valores atualizados, já com os 25% da taxa de levantamento descontados.
+
+Assim, conseguem perceber exatamente quanto fica disponível mensalmente e quanto sobra depois de pagar cada prestação, tanto na modalidade de 3 como na de 6 meses.
+
+Mas há ainda outro ponto importante que quero relembrar: a atividade do TEST DRIVE! 🚲
+
+Esta é uma oportunidade adicional de conseguir aumentar os rendimentos e ajudar a pagar o financiamento mais rapidamente.
+
+Funciona de uma forma muito simples:
+
+- Levas 3 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 50 USD.
+- Levas 5 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 100 USD.
+
+Os teus amigos só precisam de experimentar as bicicletas e dar a sua opinião, dizendo se gostaram ou não da experiência. É uma atividade que pode ser repetida várias vezes ao mês, de acordo com as regras da campanha.
+
+Imagina o que estas atividades adicionais podem representar no final do mês! Para além do rendimento do equipamento, tens a possibilidade de conseguir recompensas extra que podem ajudar a suportar as prestações e aumentar o dinheiro que te sobra.
+
+Quero que fique uma coisa bem clara:
+
+Prefiro reconhecer um erro, corrigir os cálculos e apresentar-vos os valores reais do que deixar circular informações incompletas.
+
+Peço novamente desculpa pelo lapso e agradeço a compreensão de todos.
+
+O meu compromisso é que tenham sempre informação clara, transparente e o mais rigorosa possível para poderem tomar as vossas decisões de forma consciente.
+
+Obrigada pela confiança! ❤️
+
+Aline | Centro de Formação TIMI – Sintra
+```
+
+## Bloco 433
+
+[Imagem de contexto](../../assets/originals/fe195c5017983c92b61c611ce8693bd1391ce787907db8fb560d42464d0d238b.png)
+
+```text
+Aline, [2026.12.04 10:31]
+[ Foto ]
+
+Aline, [2026.12.04 10:31]
+📢 COMUNICADO IMPORTANTE – ATUALIZAÇÃO DAS TABELAS DE FINANCIAMENTO
+
+Antes de mais, quero pedir desculpa a todos por um lapso da minha parte.
+
+Ontem partilhei convosco, nos grupos de WhatsApp, as tabelas de simulação dos empréstimos dos equipamentos TIMI. No entanto, ao preparar os cálculos, esqueci-me de deduzir a taxa de 25% aplicada aos levantamentos.
+
+Como considero que a transparência e a clareza são fundamentais, não quero que ninguém tome decisões com base em valores que não correspondem ao rendimento efetivamente disponível.
+
+Por esse motivo, refiz todas as tabelas, tanto em dólares como em euros, e apresento agora os valores atualizados, já com os 25% da taxa de levantamento descontados.
+
+Assim, conseguem perceber exatamente quanto fica disponível mensalmente e quanto sobra depois de pagar cada prestação, tanto na modalidade de 3 como na de 6 meses.
+
+Mas há ainda outro ponto importante que quero relembrar: a atividade do TEST DRIVE! 🚲
+
+Esta é uma oportunidade adicional de conseguir aumentar os rendimentos e ajudar a pagar o financiamento mais rapidamente.
+
+Funciona de uma forma muito simples:
+
+- Levas 3 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 50 USD.
+- Levas 5 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 100 USD.
+
+Os teus amigos só precisam de experimentar as bicicletas e dar a sua opinião, dizendo se gostaram ou não da experiência. É uma atividade que pode ser repetida várias vezes ao mês, de acordo com as regras da campanha.
+
+Imagina o que estas atividades adicionais podem representar no final do mês! Para além do rendimento do equipamento, tens a possibilidade de conseguir recompensas extra que podem ajudar a suportar as prestações e aumentar o dinheiro que te sobra.
+
+Quero que fique uma coisa bem clara:
+
+Prefiro reconhecer um erro, corrigir os cálculos e apresentar-vos os valores reais do que deixar circular informações incompletas.
+
+Peço novamente desculpa pelo lapso e agradeço a compreensão de todos.
+
+O meu compromisso é que tenham sempre informação clara, transparente e o mais rigorosa possível para poderem tomar as vossas decisões de forma consciente.
+
+Obrigada pela confiança! ❤️
+
+Aline | Centro de Formação TIMI – Sintra
+```
+
+## Bloco 434
+
+[Imagem de contexto](../../assets/originals/6e52a8ff6a78da9454aa3ea2549c2a10eacf27d451602fd1dc243bf3f80240f0.png)
+
+```text
+Aline, [2026.12.04 10:31]
+[ Foto ]
+
+Aline, [2026.12.04 10:31]
+[ Foto ]
+
+Aline, [2026.12.04 10:31]
+📢 COMUNICADO IMPORTANTE – ATUALIZAÇÃO DAS TABELAS DE FINANCIAMENTO
+
+Antes de mais, quero pedir desculpa a todos por um lapso da minha parte.
+
+Ontem partilhei convosco, nos grupos de WhatsApp, as tabelas de simulação dos empréstimos dos equipamentos TIMI. No entanto, ao preparar os cálculos, esqueci-me de deduzir a taxa de 25% aplicada aos levantamentos.
+
+Como considero que a transparência e a clareza são fundamentais, não quero que ninguém tome decisões com base em valores que não correspondem ao rendimento efetivamente disponível.
+
+Por esse motivo, refiz todas as tabelas, tanto em dólares como em euros, e apresento agora os valores atualizados, já com os 25% da taxa de levantamento descontados.
+
+Assim, conseguem perceber exatamente quanto fica disponível mensalmente e quanto sobra depois de pagar cada prestação, tanto na modalidade de 3 como na de 6 meses.
+
+Mas há ainda outro ponto importante que quero relembrar: a atividade do TEST DRIVE! 🚲
+
+Esta é uma oportunidade adicional de conseguir aumentar os rendimentos e ajudar a pagar o financiamento mais rapidamente.
+
+Funciona de uma forma muito simples:
+
+- Levas 3 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 50 USD.
+- Levas 5 amigos para experimentar as bicicletas TIMI e recebes uma recompensa de 100 USD.
+
+Os teus amigos só precisam de experimentar as bicicletas e dar a sua opinião, dizendo se gostaram ou não da experiência. É uma atividade que pode ser repetida várias vezes ao mês, de acordo com as regras da campanha.
+
+Imagina o que estas atividades adicionais podem representar no final do mês! Para além do rendimento do equipamento, tens a possibilidade de conseguir recompensas extra que podem ajudar a suportar as prestações e aumentar o dinheiro que te sobra.
+
+Quero que fique uma coisa bem clara:
+
+Prefiro reconhecer um erro, corrigir os cálculos e apresentar-vos os valores reais do que deixar circular informações incompletas.
+
+Peço novamente desculpa pelo lapso e agradeço a compreensão de todos.
+
+O meu compromisso é que tenham sempre informação clara, transparente e o mais rigorosa possível para poderem tomar as vossas decisões de forma consciente.
+
+Obrigada pela confiança! ❤️
+
+Aline | Centro de Formação TIMI – Sintra
+```
+
+## Bloco 435
+
+[Imagem de contexto](../../assets/originals/06040a67bfbe512e625de2ce3dba5991681359b658e9c84147ed54b9ed7ddcfe.png)
+
+```text
+Aline, [2026.12.04 10:31]
+[ Foto ]
+
+Aline, [2026.12.04 10:31]
+[ Foto ]
+```
+
