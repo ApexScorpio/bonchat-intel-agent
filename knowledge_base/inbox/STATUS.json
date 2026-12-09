@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T12:05:39.576459",
+  "at": "2026-12-09T12:06:13.728425",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -21,7 +21,13 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "8fc5ba5cb13adabaf30f376a66d2b7b99ac55d33e21a35d78ef85760d9132241",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -465,6 +471,12 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 216,
       "captured_at": "2026-12-09T10:21:39.908619"
+    },
+    {
+      "scan_key": "8fc5ba5cb13adabaf30f376a66d2b7b99ac55d33e21a35d78ef85760d9132241",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-09T12:06:03.879092"
     }
   ],
   "latest_native_commit": "ec59eb60927a7e287287ecc571228eb731796450"
