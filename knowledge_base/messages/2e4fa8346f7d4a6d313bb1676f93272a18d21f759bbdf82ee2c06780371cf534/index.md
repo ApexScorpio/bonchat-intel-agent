@@ -7656,3 +7656,168 @@ Gil, [2026.12.06 20:09]
 fazer crescer a equipa
 ```
 
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/4ceba87d426288b795bf045a65ec49316d77ad79fb555efc645ea5e0b6970c52.png)
+
+```text
+Marcia, [2026.12.06 20:09]
+A equipa desenvolver
+
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+
+Jacyra Sebastião, [2026.12.06 20:09]
+Desenvolvimento da sua capacidade
+
+Mariana Santos, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+monteiro dos reis, [2026.12.06 20:09]
+fazer a sua equipa crescer
+
+Mónica Pinheiro, [2026.12.06 20:09]
+sua equipa e ajudar
+
+Aliona, [2026.12.06 20:09]
+Á equipa ajudar á subir
+
+Paulo Ramalho, [2026.12.06 20:09]
+a equipa e fazer crescer
+
+Bruno, [2026.12.06 20:09]
+desenvolvimento da minha equipa
+
+Osvaldo Neto, [2026.12.06 20:09]
+equipe
+
+Rhayssa, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/b202ef64833de096d1e11ca40f19100ef858d5976eca7783a5ba5180e885ad91.png)
+
+```text
+Muller, [2026.12.06 20:09]
+Ajudar a equipa a desenvolver
+
+Paula Silva, [2026.12.06 20:09]
+equipa
+
+Andrei Marjineanu, [2026.12.06 20:09]
+Equipa
+
+Marcia, [2026.12.06 20:09]
+A equipa desenvolver
+
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+
+Jacyra Sebastião, [2026.12.06 20:09]
+Desenvolvimento da sua capacidade
+
+Mariana Santos, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+monteiro dos reis, [2026.12.06 20:09]
+fazer a sua equipa crescer
+
+Mónica Pinheiro, [2026.12.06 20:09]
+sua equipa e ajudar
+
+Aliona, [2026.12.06 20:09]
+Á equipa ajudar á subir
+
+Paulo Ramalho, [2026.12.06 20:09]
+a equipa e fazer crescer
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/4950fe12551f72e9c142442cec51921bc368e344ac2734300fe523ae7855d2ab.png)
+
+```text
+Tania Martins, [2026.12.06 20:09]
+a sua equipa
+
+Micaela, [2026.12.06 20:09]
+a equipa
+
+heliodoro, [2026.12.06 20:09]
+a equipa
+
+Muller, [2026.12.06 20:09]
+Ajudar a equipa a desenvolver
+
+Paula Silva, [2026.12.06 20:09]
+equipa
+
+Andrei Marjineanu, [2026.12.06 20:09]
+Equipa
+
+Marcia, [2026.12.06 20:09]
+A equipa desenvolver
+
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+
+Jacyra Sebastião, [2026.12.06 20:09]
+Desenvolvimento da sua capacidade
+
+Mariana Santos, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+monteiro dos reis, [2026.12.06 20:09]
+fazer a sua equipa crescer
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/18883268674d86bb4c526fd595dfe1c8326e6c166300847a17c9866f40aaa5b2.png)
+
+```text
+Theodore, [2026.12.06 20:08]
+Na vossa opinião, o que é mais importante para um agente?
+
+RBP, [2026.12.06 20:09]
+A equipa
+
+Tania Martins, [2026.12.06 20:09]
+a sua equipa
+
+Micaela, [2026.12.06 20:09]
+a equipa
+
+heliodoro, [2026.12.06 20:09]
+a equipa
+
+Muller, [2026.12.06 20:09]
+Ajudar a equipa a desenvolver
+
+Paula Silva, [2026.12.06 20:09]
+equipa
+
+Andrei Marjineanu, [2026.12.06 20:09]
+Equipa
+
+Marcia, [2026.12.06 20:09]
+A equipa desenvolver
+
+Ion Ursu, [2026.12.06 20:09]
+a equipa
+
+Svitlana, [2026.12.06 20:09]
+equipa
+```
+
