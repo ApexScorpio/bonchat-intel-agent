@@ -4072,3 +4072,149 @@ Costa, [2026.12.08 13:13]
 [ Foto ]
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/5391601ff3187844c3c6ddcfbb47c897decc4373a86a0a5b85b80b6a7bc58628.png)
+
+```text
+Juli4no, [2026.12.08 13:13]
+Ok
+
+rosi, [2026.12.08 13:13]
+0.78
+
+Junior Almeida, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/4adcf8625896df9cbbe6e3f0f1b742aabb00d6939d0ea33ff0d3790739878f0d.png)
+
+```text
+Jessica, [2026.12.08 13:13]
+Ok
+
+JosFer, [2026.12.08 13:13]
+ok
+
+Sergio Santos, [2026.12.08 13:13]
+Compreendi
+
+Juli4no, [2026.12.08 13:13]
+Ok
+
+rosi, [2026.12.08 13:13]
+0.78
+
+Junior Almeida, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/89ac8c92b77b5d23ea178d5fa144e84bb623f7f35a1a43b07b8592c822d9750c.png)
+
+```text
+Iolanda V., [2026.12.08 13:13]
+sim
+
+Ruben Silva, [2026.12.08 13:13]
+T bem
+
+alexandre, [2026.12.08 13:13]
+Estarei presente
+
+Jessica, [2026.12.08 13:13]
+Ok
+
+JosFer, [2026.12.08 13:13]
+ok
+
+Sergio Santos, [2026.12.08 13:13]
+Compreendi
+
+Juli4no, [2026.12.08 13:13]
+Ok
+
+rosi, [2026.12.08 13:13]
+0.78
+
+Junior Almeida, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/5a5041f76e4b144512a4771acc32cd10462a771788cffbdd20389499f872c43d.png)
+
+```text
+TIMI, [2026.12.08 13:13]
+Número da sorte de hoje:  155756 
+
+Número da sorte especial de hoje: xx.56=10 USDT
+
+Atenção, parceiros: os parceiros que receberam a recompensa de sorte especial devem contactar o seu gestor no prazo de 3 horas para a receber. Se não a receberem dentro de 3 horas, a recompensa será inválida. Esperamos que todos se avisem uns aos outros.
+
+lew, [2026.12.08 13:13]
+ok
+
+Iolanda V., [2026.12.08 13:13]
+sim
+
+Ruben Silva, [2026.12.08 13:13]
+T bem
+
+alexandre, [2026.12.08 13:13]
+Estarei presente
+
+Jessica, [2026.12.08 13:13]
+Ok
+
+JosFer, [2026.12.08 13:13]
+ok
+
+Sergio Santos, [2026.12.08 13:13]
+Compreendi
+
+Juli4no, [2026.12.08 13:13]
+Ok
+
+rosi, [2026.12.08 13:13]
+0.78
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/84ea33fe156423a0c32a69192fbee5c959ab9ad45665536b1b4ce512514d2acc.png)
+
+```text
+Franco, [2026.12.08 13:13]
+ok
+
+Mendes, [2026.12.08 13:13]
+tá bom
+
+Mauro Moreira, [2026.12.08 13:13]
+ok
+
+keliane, [2026.12.08 13:13]
+Ok
+
+TIMI, [2026.12.08 13:13]
+Número da sorte de hoje:  155756 
+
+Número da sorte especial de hoje: xx.56=10 USDT
+
+Atenção, parceiros: os parceiros que receberam a recompensa de sorte especial devem contactar o seu gestor no prazo de 3 horas para a receber. Se não a receberem dentro de 3 horas, a recompensa será inválida. Esperamos que todos se avisem uns aos outros.
+
+lew, [2026.12.08 13:13]
+ok
+
+Iolanda V., [2026.12.08 13:13]
+sim
+
+Ruben Silva, [2026.12.08 13:13]
+T bem
+```
+
