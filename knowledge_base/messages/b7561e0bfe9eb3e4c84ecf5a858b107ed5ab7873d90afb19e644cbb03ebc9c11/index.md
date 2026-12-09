@@ -196,3 +196,34 @@ TIMI-Jonathan, [2026.12.09 20:35]
 Além disso, há outro assunto ao qual todos devem prestar especial atenção: o TIMI MALL.
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b6945dd7362d5b2eef07b6e2c16860651aa92f6bce70dbef9332d83daef10a40.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:32]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+
+TIMI-Jonathan, [2026.12.09 20:32]
+De seguida, gostaria de partilhar convosco um vídeo com os melhores momentos da terceira apresentação de lançamento de produtos da TIMI, realizada no dia 29 de novembro.
+
+TIMI-Jonathan, [2026.12.09 20:33]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:33]
+Desde a primeira até à terceira apresentação de lançamento de produtos, cada evento representa uma etapa do crescimento da TIMI no desenvolvimento do mercado, bem como o envolvimento, a dedicação e o contributo de cada um dos nossos parceiros.
+
+TIMI-Jonathan, [2026.12.09 20:33]
+Hoje, o fotógrafo reuniu os melhores momentos do evento e editou-os num vídeo especial. Todos podem guardá-lo nos seus telemóveis como recordação ou partilhá-lo com familiares e amigos, para que mais pessoas possam testemunhar o crescimento e o desenvolvimento da TIMI.
+```
+
