@@ -3407,3 +3407,92 @@ António Vicente, [2026.12.08 16:17]
 Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
 ```
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/e8d093421f76f1763b9dfdfeb35319c26b696caae1f0a2624da00a1f7e8ea3d6.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/ff303d92a0e874526da94ef8b883e8748b33babc91d252bdfad2aafdc846dd09.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/90b607d1c24cb10f2c4568d2832b8bc6412ee9b7c45808bcb7eee097103db9aa.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/e1def7edef04b28c5eeff3d310b7250448d6957b9d77afd9c3adea5f695737f7.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/3961a33fc5ee91ef49bbf72c099b74c6f4ad797c5aef24f3174809d583bbb8c8.png)
+
+```text
+Duda, [2026.12.08 14:22]
+[ Foto ]
+
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+```
+
