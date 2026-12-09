@@ -5572,3 +5572,129 @@ TIMI, [2026.12.08 13:03]
 Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar estes fundos como desconto para comprar o dispositivo, bastando pagar a diferença.
 ```
 
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/a4099701bf683d4caf808cab8dc8868df35ff92c255d78eae4babbb00a8f249a.png)
+
+```text
+TIMI, [2026.12.08 13:02]
+[ Foto ]
+
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+```
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/ab39159c37fc2566d1a997ba12b97cd696a20b54ddb48e7c0b6b46cc226a499e.png)
+
+```text
+mimi, [2026.12.08 13:02]
+Simmmm
+
+Gabriel, [2026.12.08 13:02]
+Ok
+
+TIMI, [2026.12.08 13:02]
+[ Foto ]
+
+TIMI, [2026.12.08 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+```
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/6292f8705eaa19b5459fa5a1625f62221a502f448bfcbc46df05fb7d8553e15a.png)
+
+```text
+Iolanda V., [2026.12.08 13:02]
+sim
+
+Magda, [2026.12.08 13:02]
+ok
+
+Antonio Jimenez, [2026.12.08 13:02]
+sim
+
+mimi, [2026.12.08 13:02]
+Simmmm
+
+Gabriel, [2026.12.08 13:02]
+Ok
+
+TIMI, [2026.12.08 13:02]
+[ Foto ]
+```
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/0f148ba4b5b2ff2c5b16947b3e2a5725564349d8ac9a17bd195891dc8fbcb2b8.png)
+
+```text
+Binhanquerem, [2026.12.08 13:01]
+Sim
+
+Cido, [2026.12.08 13:01]
+sim
+
+Placido, [2026.12.08 13:02]
+certo
+
+Iolanda V., [2026.12.08 13:02]
+sim
+
+Magda, [2026.12.08 13:02]
+ok
+
+Antonio Jimenez, [2026.12.08 13:02]
+sim
+
+mimi, [2026.12.08 13:02]
+Simmmm
+
+Gabriel, [2026.12.08 13:02]
+Ok
+
+TIMI, [2026.12.08 13:02]
+[ Foto ]
+```
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/7a5f717416ac4958c97e121b1e0652a10cb7864a6a919d30250f44b38a9510e5.png)
+
+```text
+sofia, [2026.12.08 13:01]
+sim
+
+Sergio Santos, [2026.12.08 13:01]
+sim
+
+Laura, [2026.12.08 13:01]
+sim
+
+Binhanquerem, [2026.12.08 13:01]
+Sim
+
+Cido, [2026.12.08 13:01]
+sim
+
+Placido, [2026.12.08 13:02]
+certo
+
+Iolanda V., [2026.12.08 13:02]
+sim
+
+Magda, [2026.12.08 13:02]
+ok
+
+Antonio Jimenez, [2026.12.08 13:02]
+sim
+
+mimi, [2026.12.08 13:02]
+Simmmm
+```
+
