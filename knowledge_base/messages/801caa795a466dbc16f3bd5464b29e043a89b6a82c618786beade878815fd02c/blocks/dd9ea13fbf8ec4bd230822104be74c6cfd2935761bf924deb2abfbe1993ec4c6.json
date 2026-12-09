@@ -1,0 +1,60 @@
+{
+  "raw_text": "Maria, [2026.12.08 21:39]\r\nobrigada Theodore\r\n\r\nseven, [2026.12.08 21:39]\r\n1.56\r\n\r\nSandra, [2026.12.08 21:39]\r\n[ Foto ]\r\n\r\nLuise, [2026.12.08 21:40]\r\n1.98\r\n\r\nNatalya 🌺, [2026.12.08 21:40]\r\n0.76\r\n\r\nAliona, [2026.12.08 21:40]\r\n0.54 Obrigada Theodore",
+  "raw_sha256": "365748585466d12482c21c0585dd861f9a66f29e2473d3512968735e09781cb6",
+  "native_headers": [
+    {
+      "author": "Maria",
+      "date": "2026-12-08",
+      "time": "21:39",
+      "offset": 0
+    },
+    {
+      "author": "seven",
+      "date": "2026-12-08",
+      "time": "21:39",
+      "offset": 48
+    },
+    {
+      "author": "Sandra",
+      "date": "2026-12-08",
+      "time": "21:39",
+      "offset": 83
+    },
+    {
+      "author": "Luise",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 123
+    },
+    {
+      "author": "Natalya 🌺",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 158
+    },
+    {
+      "author": "Aliona",
+      "date": "2026-12-08",
+      "time": "21:40",
+      "offset": 197
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    152
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T03:57:27.590282",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 18.770932200015523,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c",
+  "frame_hash": "e1efdf969a9dfbfbaccd4dcdfe5792881c21b480458c8b8832c798c472a1521d",
+  "block_id": "dd9ea13fbf8ec4bd230822104be74c6cfd2935761bf924deb2abfbe1993ec4c6",
+  "original_sha256": "0ad31cdbcbd485fc9657c8ca3e70f0445fd6a41b19c68027bc84f5133e7d1267",
+  "context_image": "knowledge_base/assets/originals/0ad31cdbcbd485fc9657c8ca3e70f0445fd6a41b19c68027bc84f5133e7d1267.png",
+  "context_image_kind": "conversation_screenshot"
+}
