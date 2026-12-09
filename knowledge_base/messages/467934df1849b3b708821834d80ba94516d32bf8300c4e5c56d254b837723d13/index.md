@@ -5833,3 +5833,33 @@ Neves, [2026.12.08 13:01]
 sim
 ```
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/1c33afa4e822d5456ee8c49c241df6c12b7fba4feed75ab417fcf8ad9f04457b.png)
+
+```text
+Ferr.:, [2026.12.08 12:59]
+Bom-dia
+
+Antonieta, [2026.12.08 12:59]
+😂😂😂😂😂
+
+Poppie, [2026.12.08 12:59]
+boa tarde.
+
+mimi, [2026.12.08 13:00]
+Buenas tardes
+
+Yolanda, [2026.12.08 13:00]
+quando for retirado os  pontos aí vem falar que não sabe o porquê de ter desaparecido os ponto
+
+TIMI, [2026.12.08 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Dias, [2026.12.08 13:00]
+e continua a dança  da boa tarde...sera que nao leem???
+
+MORETTO, [2026.12.08 13:00]
+👍
+```
+
