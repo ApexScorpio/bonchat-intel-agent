@@ -101,3 +101,90 @@ TIMI Mall — Administrador, [2026.12.08 23:02]
 [ Foto ]
 ```
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/452570e92d3c0f169f89e73c4b68e4472dd7cbec9dc15036e07299472d2403c4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:02]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:02]
+[ Vídeo ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/330a3dca06c9d33047cd37c6b81eb60420183887be4b75a132ac71d14fee2f0f.png)
+
+```text
+Artur, [2026.12.08 22:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:02]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/d06904f3a18130ea913e7976f1622de2eb3167f96b6ba5819eebf7ac67621622.png)
+
+```text
+Artur, [2026.12.08 22:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/4802efa191118257af08c194d4f3d601ec027f344c434f729ca4170bb2d3ed0b.png)
+
+```text
+Liliana, [2026.12.08 21:51]
+[ Foto ]
+
+Artur, [2026.12.08 22:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 23:01]
+[ Vídeo ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/a91aa2565efa0e71e7ba5f828524363f7d7db3edf4c73e5053394aa916b340c6.png)
+
+```text
+Liliana, [2026.12.08 21:51]
+[ Foto ]
+
+Artur, [2026.12.08 22:20]
+[ Foto ]
+```
+
