@@ -794,3 +794,151 @@ Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
 Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/bab097ebce37dbfe744a35e0b793918754e6b4102ba48f5803fc554120ec1fcf.png)
+
+```text
+Alex, [2026.12.08 23:33]
+Olá a todos! Sou a Alexandre.
+
+Hoje, consegui ajudar o meu colega de equipa Carla a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Rui Santos, [2026.12.08 23:39]
+[ Foto ]
+
+Rui Santos, [2026.12.08 23:39]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/bcad80cb5ef2cbd0062e605e0532a4f710f62d3cfa01bf6fa18cfe41b3e1d515.png)
+
+```text
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Alex, [2026.12.08 23:33]
+Olá a todos! Sou a Alexandre.
+
+Hoje, consegui ajudar o meu colega de equipa Carla a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Rui Santos, [2026.12.08 23:39]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/8b4b6694f7a164e7810d242d54718efcffeb4aa5c58ded1cb549a2dd9deb6c54.png)
+
+```text
+Any_123, [2026.12.08 23:23]
+Olá a todos! Sou a Anivania.
+
+Hoje, consegui ajudar o meu colega de equipa Sebastião a alcançar a promoção a Elite SS!
+
+💰 Também recebi com sucesso uma recompensa de 500 USDT pela formação de uma equipa Elite SS! 💰
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Alex, [2026.12.08 23:33]
+Olá a todos! Sou a Alexandre.
+
+Hoje, consegui ajudar o meu colega de equipa Carla a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Rui Santos, [2026.12.08 23:39]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/f907338de4b18e72ad2fa1a34fd6a5dfb8b7c00caa05fcae2dca12037f748df2.png)
+
+```text
+Carla, [2026.12.08 23:22]
+Olá a todos! Sou a Carla.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Any_123, [2026.12.08 23:23]
+Hj vou partilhar a minha vitoria 🥳🥳🥳🥳
+
+Any_123, [2026.12.08 23:23]
+Olá a todos! Sou a Anivania.
+
+Hoje, consegui ajudar o meu colega de equipa Sebastião a alcançar a promoção a Elite SS!
+
+💰 Também recebi com sucesso uma recompensa de 500 USDT pela formação de uma equipa Elite SS! 💰
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Alex, [2026.12.08 23:33]
+Olá a todos! Sou a Alexandre.
+
+Hoje, consegui ajudar o meu colega de equipa Carla a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Rui Santos, [2026.12.08 23:39]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/96dfb69f2ace5f533246ea1cde662576405422c926d9bf23bd5bb600f486651d.png)
+
+```text
+Carla, [2026.12.08 23:22]
+Olá a todos! Sou a Carla.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Any_123, [2026.12.08 23:23]
+Hj vou partilhar a minha vitoria 🥳🥳🥳🥳
+
+Any_123, [2026.12.08 23:23]
+Olá a todos! Sou a Anivania.
+
+Hoje, consegui ajudar o meu colega de equipa Sebastião a alcançar a promoção a Elite SS!
+
+💰 Também recebi com sucesso uma recompensa de 500 USDT pela formação de uma equipa Elite SS! 💰
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Alex, [2026.12.08 23:33]
+Olá a todos! Sou a Alexandre.
+
+Hoje, consegui ajudar o meu colega de equipa Carla a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
