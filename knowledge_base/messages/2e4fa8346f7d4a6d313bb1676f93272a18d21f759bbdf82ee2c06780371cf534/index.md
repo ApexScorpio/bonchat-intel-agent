@@ -7122,3 +7122,87 @@ Muller, [2026.12.06 20:20]
 Nop
 ```
 
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/073261930406e61bb8448fe4cb84f34e1039d53ac211b1ae5ee8c0652fbcd7e1.png)
+
+```text
+Paulo, [2026.12.06 20:20]
+não
+
+RBP, [2026.12.06 20:20]
+Não é
+
+Jhonatan, [2026.12.06 20:20]
+não
+
+Santiago, [2026.12.06 20:20]
+Não
+
+Seyar, [2026.12.06 20:20]
+Não
+
+Nuno, [2026.12.06 20:20]
+não
+
+Rhayssa, [2026.12.06 20:20]
+N
+
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+
+cruz, [2026.12.06 20:20]
+não
+
+Jhonatan, [2026.12.06 20:20]
+não mesmo
+
+Neuza Alexandra, [2026.12.06 20:20]
+não
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/6a04520aa323bc2882b104637a2ce5d50be3e369f1effc488ab2c2b91bcf9850.png)
+
+```text
+Morais.H, [2026.12.06 20:20]
+não
+
+carlos bastos, [2026.12.06 20:20]
+não
+
+Paulo Ramalho, [2026.12.06 20:20]
+nao
+
+Paulo, [2026.12.06 20:20]
+não
+
+RBP, [2026.12.06 20:20]
+Não é
+
+Jhonatan, [2026.12.06 20:20]
+não
+
+Santiago, [2026.12.06 20:20]
+Não
+
+Seyar, [2026.12.06 20:20]
+Não
+
+Nuno, [2026.12.06 20:20]
+não
+
+Rhayssa, [2026.12.06 20:20]
+N
+
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+```
+
