@@ -998,3 +998,109 @@ Já recebi USDT do prémio do plano de crescimento de Elite 492,50usd.
 Agradeço ao meu convidante Mathew McAleer e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/dd283726c42600b4fc0e7af027b13845216cc8d908e92c019a3dbc979ffbbafa.png)
+
+```text
+Bob, [2026.12.09 17:11]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/c3b85c876211581914347d43ebe45e6aecc8e90ee51bb758c65cb2a5deaba092.png)
+
+```text
+Bob, [2026.12.09 17:11]
+Olá a todos! 😊
+Vou contar-vos o que decidi fazer com o meu pagamento.
+Pelo pacote de 250 USDT, recebi 314,03 USDT. Pensei inicialmente em colocar logo o valor para levantamento, mas acabei por decidir acrescentar mais 186 USDT e comprar um pacote de 500 USDT na TIMI MALL, com duração de 15 dias.
+Daqui a duas semanas, no dia 22 de dezembro, receberei 626,50 USDT. 😊⤵️⤵️
+
+Bob, [2026.12.09 17:11]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/602150063ed8073140d58407e05d5be7c8f0925e8d375f72466f49aaad248f96.png)
+
+```text
+Bob, [2026.12.09 17:09]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Bob, [2026.12.09 17:11]
+Olá a todos! 😊
+Vou contar-vos o que decidi fazer com o meu pagamento.
+Pelo pacote de 250 USDT, recebi 314,03 USDT. Pensei inicialmente em colocar logo o valor para levantamento, mas acabei por decidir acrescentar mais 186 USDT e comprar um pacote de 500 USDT na TIMI MALL, com duração de 15 dias.
+Daqui a duas semanas, no dia 22 de dezembro, receberei 626,50 USDT. 😊⤵️⤵️
+
+Bob, [2026.12.09 17:11]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/585a079c9de6ac4ae64a377276d963570a41a04457e617cb5f0e17403a1fcf69.png)
+
+```text
+TIMI--NO.08, [2026.12.09 17:06]
+Olá a todos sou a Joana e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa.
+
+Nível de entrada do novo membro 2700 USDT T5.
+Desta vez recebi 405 USDT de comissão de recrutamento.
+Rendimento de hoje até agora 405 USDT.
+
+Obrigado ao meu gestor e obrigado à empresa TIMI.
+
+Bob, [2026.12.09 17:09]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Bob, [2026.12.09 17:11]
+Olá a todos! 😊
+Vou contar-vos o que decidi fazer com o meu pagamento.
+Pelo pacote de 250 USDT, recebi 314,03 USDT. Pensei inicialmente em colocar logo o valor para levantamento, mas acabei por decidir acrescentar mais 186 USDT e comprar um pacote de 500 USDT na TIMI MALL, com duração de 15 dias.
+Daqui a duas semanas, no dia 22 de dezembro, receberei 626,50 USDT. 😊⤵️⤵️
+
+Bob, [2026.12.09 17:11]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+```
+
