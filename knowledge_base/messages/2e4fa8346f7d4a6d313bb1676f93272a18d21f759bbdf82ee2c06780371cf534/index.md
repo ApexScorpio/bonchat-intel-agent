@@ -12738,3 +12738,78 @@ Tania Martins, [2026.12.03 20:58]
 parabéns Aline e Fernando excelente iniciativa
 ```
 
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/739c07f6da117ea2377e67f3f3cb7021686f58de322fc75de8038f4daf62e0b3.png)
+
+```text
+Aline, [2026.12.03 20:02]
+[ Foto ]
+
+Aline, [2026.12.03 20:02]
+Como prometido na live, aqui estão as tabelas, em dólar e em euros 🙌
+
+Gil, [2026.12.03 20:15]
+[ Foto ]
+
+Gil, [2026.12.03 20:15]
+nao percam a oportunidade,  até dia 12 Dezembro 💪
+```
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/62ec99c30991220e21bd10fcaaf1d2b8bfc1d3a5a29e45ee23353164d7fa2e1b.png)
+
+```text
+Aline, [2026.12.03 20:02]
+[ Foto ]
+
+Aline, [2026.12.03 20:02]
+Como prometido na live, aqui estão as tabelas, em dólar e em euros 🙌
+
+Gil, [2026.12.03 20:15]
+[ Foto ]
+```
+
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/aaeb9bc5bc6f4984cb248576bf840b7501a0d73a0e2a50c2ce499db748774975.png)
+
+```text
+Aline, [2026.12.03 20:02]
+[ Foto ]
+
+Aline, [2026.12.03 20:02]
+[ Foto ]
+
+Aline, [2026.12.03 20:02]
+Como prometido na live, aqui estão as tabelas, em dólar e em euros 🙌
+
+Gil, [2026.12.03 20:15]
+[ Foto ]
+```
+
+## Bloco 486
+
+[Imagem de contexto](../../assets/originals/442e2ea4622e2fbc731956bb50c85c87d2fedbab62a8465224794f375d7c4425.png)
+
+```text
+Aline, [2026.12.03 20:02]
+[ Foto ]
+
+Aline, [2026.12.03 20:02]
+[ Foto ]
+```
+
+## Bloco 487
+
+[Imagem de contexto](../../assets/originals/e509f9f6ebc7d6863ed5dfd9bb9a38fb68a14dce2715ffa8ba2ead8bd7882e22.png)
+
+```text
+Aline, [2026.12.03 20:02]
+[ Foto ]
+
+Aline, [2026.12.03 20:02]
+[ Foto ]
+```
+
