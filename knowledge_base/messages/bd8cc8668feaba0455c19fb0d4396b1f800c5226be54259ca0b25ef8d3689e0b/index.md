@@ -3241,3 +3241,114 @@ sandro, [2026.12.08 21:39]
 1.41
 ```
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/cc63cf2efef00f7074401928d11f585b8b687ce19cab9af507c5069168a5bd11.png)
+
+```text
+Theodore, [2026.12.08 21:37]
+[ Foto ]
+
+Theodore, [2026.12.08 21:38]
+Código da sorte: 870747. O número da sorte terminado em 68 pode receber uma máquina de café no valor de 60 dólares.
+
+Ilto, [2026.12.08 21:39]
+1.55
+
+MurilloCosta, [2026.12.08 21:39]
+Mt obrigado
+
+Papi, [2026.12.08 21:39]
+0,32
+
+MurilloCosta, [2026.12.08 21:39]
+Boa noite
+
+Ilto, [2026.12.08 21:39]
+obrigado Theodore
+
+Marlon Domingues, [2026.12.08 21:39]
+0,06
+
+Lana, [2026.12.08 21:39]
+0.88
+
+Marlon Domingues, [2026.12.08 21:39]
+obr
+
+Costa, [2026.12.08 21:39]
+0.55
+
+Nadisonc7, [2026.12.08 21:39]
+1. 44
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/c5ba2209bfe8e1da8867aca15fe19b4ce9c64aee51a8d4c18f324d6e6e196763.png)
+
+```text
+Theodore, [2026.12.08 21:37]
+Quem quiser organizar já pode começar a planear e avisar-me com antecedência; eu assumo os custos. E já agora, digo-vos: gosto de coisas em grande — quanto mais gente nas atividades, mais gosto.
+
+Theodore, [2026.12.08 21:37]
+[ Foto ]
+
+Theodore, [2026.12.08 21:38]
+Código da sorte: 870747. O número da sorte terminado em 68 pode receber uma máquina de café no valor de 60 dólares.
+
+Ilto, [2026.12.08 21:39]
+1.55
+
+MurilloCosta, [2026.12.08 21:39]
+Mt obrigado
+
+Papi, [2026.12.08 21:39]
+0,32
+
+MurilloCosta, [2026.12.08 21:39]
+Boa noite
+
+Ilto, [2026.12.08 21:39]
+obrigado Theodore
+
+Marlon Domingues, [2026.12.08 21:39]
+0,06
+
+Lana, [2026.12.08 21:39]
+0.88
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/404efb419aa3c5997ff4acacd0f0ff693f02b66ae6ec22b3b95260596c5075be.png)
+
+```text
+Theodore, [2026.12.08 21:35]
+Há ainda uma coisa importante que preciso de vos dizer.
+
+Theodore, [2026.12.08 21:36]
+O Natal está quase a chegar, por isso todos podem organizar atividades de Natal, bailes, e podem ir à loja de experiência para isso.
+
+Theodore, [2026.12.08 21:37]
+Quem quiser organizar já pode começar a planear e avisar-me com antecedência; eu assumo os custos. E já agora, digo-vos: gosto de coisas em grande — quanto mais gente nas atividades, mais gosto.
+
+Theodore, [2026.12.08 21:37]
+[ Foto ]
+
+Theodore, [2026.12.08 21:38]
+Código da sorte: 870747. O número da sorte terminado em 68 pode receber uma máquina de café no valor de 60 dólares.
+
+Ilto, [2026.12.08 21:39]
+1.55
+
+MurilloCosta, [2026.12.08 21:39]
+Mt obrigado
+
+Papi, [2026.12.08 21:39]
+0,32
+
+MurilloCosta, [2026.12.08 21:39]
+Boa noite
+```
+
