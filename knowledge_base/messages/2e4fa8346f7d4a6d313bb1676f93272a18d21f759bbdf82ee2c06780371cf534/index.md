@@ -4237,3 +4237,93 @@ Gustavo, [2026.12.06 20:53]
 Sim
 ```
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/7bd803aca38ff520d74a6b3e6088b2646a6963e753ea956cd05403e2440af000.png)
+
+```text
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+
+Nuno Rebelo, [2026.12.06 20:52]
+já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
+
+Lilia, [2026.12.06 20:52]
+Mas outros todos voltaram
+
+Rui Santos, [2026.12.06 20:52]
+vai passar por ai, as formações
+
+RBP, [2026.12.06 20:52]
+Formação Mapa Mental com Rui Santos 🤩
+
+Theodore, [2026.12.06 20:53]
+Depois de estas três pessoas aderirem à empresa, ainda podes ganhar o bónus de apoio. Não é ótimo?
+
+Ana Silva, [2026.12.06 20:53]
+sim
+
+Alessandro, [2026.12.06 20:53]
+concertza
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/ddaddf25dcfec4746cfa6df2042686e8759883b6bb387cb640d215d550a40e4e.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.06 20:52]
+fiz e já recebi
+
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+
+Lilia, [2026.12.06 20:52]
+Eu também emprestei a uma, agora não atende o telefone 🤦🏻‍♀️
+
+Alexandre Souza - Brasil, [2026.12.06 20:52]
+emprestei e deu super certo
+
+Theodore, [2026.12.06 20:52]
+Hoje emprestaste 1000 dólares a dez pessoas para participarem na experiência. Daqui a três dias, pelo menos três delas vão aderir à tua equipa. E os fundos que emprestaste, eu assumo todas as consequências. Por isso, o que todos têm de fazer agora é desenvolver fortemente os participantes da experiência.
+
+Ana Silva, [2026.12.06 20:52]
+já emprestei...
+
+Nuno Rebelo, [2026.12.06 20:52]
+já coloquei 3 novos membros Teste t4 um já é parceiro isto num dia
+
+Lilia, [2026.12.06 20:52]
+Mas outros todos voltaram
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/3aa5a835c99ccb6af12cc7c6e5e175ac09b25e235a3be6545831d3ae9d68565e.png)
+
+```text
+Miguel, [2026.12.06 20:51]
+??
+
+Preciosa Correia, [2026.12.06 20:52]
+muito bom ,grande ajuda para o crescimento e incentivo da equipa
+
+Santiago, [2026.12.06 20:52]
+mesmo
+
+Claudilene, [2026.12.06 20:52]
+meu mapa está feito também
+
+Sirlei Aparecida Silva, [2026.12.06 20:52]
+fiz e já recebi
+
+FabioPires, [2026.12.06 20:52]
+Ainda a semana passada emprestei para uma experiência dos 100
+
+Lilia, [2026.12.06 20:52]
+Eu também emprestei a uma, agora não atende o telefone 🤦🏻‍♀️
+```
+
