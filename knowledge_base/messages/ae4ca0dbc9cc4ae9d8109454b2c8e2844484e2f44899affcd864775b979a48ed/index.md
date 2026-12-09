@@ -295,3 +295,151 @@ TIMI, [2026.12.08 22:42]
 💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
 ```
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/127b50a03bfe6a043a93e8a50d5d724e528d2e31cff0cf948f0c9a437fd19aeb.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/cbac0c23ae18e8bc1b7337a43ccaa154dac0a88e984186a17ac571d5d5e5a64d.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/859a524ac046a3a5d3e2efa78665767fffc3e3e426769a28941846ed58546c4e.png)
+
+```text
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/6f36a14470dacd4957e717e62fb94d6799f696fe475a8ae21dbbb80bb2ce4765.png)
+
+```text
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b25a665072f0946384fc646a0ad4f0c451b949c3014af7190e927c9c0fcd08ef.png)
+
+```text
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/60989e63052a2fba1e26f4c997081524fbe00b48fb3555dfa0f2e306b305bede.png)
+
+```text
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+```
+
