@@ -1,0 +1,48 @@
+{
+  "raw_text": "Brunynho, [2026.12.09 18:09]\r\nQual é o código da noite ?\r\n\r\nSiriusBar, [2026.12.09 18:10]\r\na partir das 19h..\r\n\r\nBrunynho, [2026.12.09 18:10]\r\n🫡\r\n\r\nJoana, [2026.12.09 18:20]\r\n[ Foto ]",
+  "raw_sha256": "b5f4f60b9256a736bb0544794fee5496b33c1c1a8517bc193a48c9697b3b7f85",
+  "native_headers": [
+    {
+      "author": "Brunynho",
+      "date": "2026-12-09",
+      "time": "18:09",
+      "offset": 0
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-09",
+      "time": "18:10",
+      "offset": 60
+    },
+    {
+      "author": "Brunynho",
+      "date": "2026-12-09",
+      "time": "18:10",
+      "offset": 113
+    },
+    {
+      "author": "Joana",
+      "date": "2026-12-09",
+      "time": "18:20",
+      "offset": 148
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    610,
+    124
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T19:21:27.405433",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.450344600016251,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce",
+  "frame_hash": "a179d05c4ed120efce75b8ae93d0e92c9ed487ae83688e7c0bf6b60e628ee013",
+  "block_id": "8a3d1434d2c32c339fb5f6c29af6f87510e9e31142d0a15aa9c811eee577a965",
+  "original_sha256": "c562c96deef4ace8077e26259ce127005c096a0a8f990e47b768133fda31d9db",
+  "context_image": "knowledge_base/assets/originals/c562c96deef4ace8077e26259ce127005c096a0a8f990e47b768133fda31d9db.png",
+  "context_image_kind": "conversation_screenshot"
+}
