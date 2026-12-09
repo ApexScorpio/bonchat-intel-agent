@@ -1,0 +1,48 @@
+{
+  "raw_text": "SiriusBar, [2026.12.08 23:19]\r\n[ Foto ]\r\n\r\nSiriusBar, [2026.12.08 23:20]\r\nMais um investimento.\r\n\r\nD. Reis, [2026.12.08 23:28]\r\n[ Vídeo ]\r\n\r\nRui Santos, [2026.12.08 23:38]\r\n[ Foto ]",
+  "raw_sha256": "17d4b560d388e20315a76a3121b3cb3d592e8c888c1493cc16a4328520d36ba6",
+  "native_headers": [
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-08",
+      "time": "23:19",
+      "offset": 0
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-08",
+      "time": "23:20",
+      "offset": 43
+    },
+    {
+      "author": "D. Reis",
+      "date": "2026-12-08",
+      "time": "23:28",
+      "offset": 99
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-08",
+      "time": "23:38",
+      "offset": 141
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    611,
+    466
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T03:35:51.749730",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.0184278999222443,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c",
+  "frame_hash": "437d362732ea43fcf46384a2913ddedc3fd856727017706d4993245ee9dfb3e0",
+  "block_id": "6b95f56b0518151c5b95eb8996cb46099071584bd12ab2a1983220603e0ec4be",
+  "original_sha256": "e9759b1f7525b6db3b68f6deaa69e0f84faeec5f915cc082be1e9bb3505490ba",
+  "context_image": "knowledge_base/assets/originals/e9759b1f7525b6db3b68f6deaa69e0f84faeec5f915cc082be1e9bb3505490ba.png",
+  "context_image_kind": "conversation_screenshot"
+}
