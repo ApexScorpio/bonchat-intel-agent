@@ -293,3 +293,99 @@ Tania Martins, [2026.12.09 12:47]
 [ Foto ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/9b067d6eef10f26b1cf966a606d75b20477025556cc5b1a488dc93a0cf07b039.png)
+
+```text
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/05aeb07105ce535c7613b0faa5eff7763b5a71389381ed5d4307ee3f227f99b7.png)
+
+```text
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/2984dae1c09d7b66aa3c026a47e3b1a27ac0bed520804b237d78040185484cc5.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/f2b9573e240dd5e3ef44732244ec32a5c12467a94c5ecdb66f0b0f43c3c47b06.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/f746a31f7de5f60af3b5bb248caa2f4d0c9db95a12719528e25a74e37d45409d.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/c27a1c653ab21a4b2c30f73b2169dfd7fb1900eec2624ace7bc82b4c3048476c.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
