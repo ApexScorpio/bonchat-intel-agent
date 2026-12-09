@@ -7821,3 +7821,99 @@ Svitlana, [2026.12.06 20:09]
 equipa
 ```
 
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/0e304b169be6ec2ad8d42261aa7970647d648871ffba438f4b8854bae31f927d.png)
+
+```text
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+
+Theodore, [2026.12.06 20:08]
+Na vossa opinião, o que é mais importante para um agente?
+
+RBP, [2026.12.06 20:09]
+A equipa
+
+Tania Martins, [2026.12.06 20:09]
+a sua equipa
+
+Micaela, [2026.12.06 20:09]
+a equipa
+
+heliodoro, [2026.12.06 20:09]
+a equipa
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/a559e4d446f0bf8ebe3377fd543da9ce7cc4ad2f5ec1a50f1254e07f744def29.png)
+
+```text
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+
+Theodore, [2026.12.06 20:08]
+Na vossa opinião, o que é mais importante para um agente?
+
+RBP, [2026.12.06 20:09]
+A equipa
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/d084fb3d6801c492f387c17c89f2ef21e794a0b91145bc07d444afd0e90f487e.png)
+
+```text
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+
+Aliona, [2026.12.06 20:07]
+é vose Rui Santos
+
+Theodore, [2026.12.06 20:07]
+Hoje vamos focar-nos em três pontos principais: as responsabilidades dos agentes, como utilizar a campanha de experiência T4 de 100 dólares para expandir o mercado, e como obter o bónus de crescimento de elite através da construção de equipa.
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/b97d02b136204b3445e006668530b0ebedac25929cfcb200fb5f85cf1c7e7167.png)
+
+```text
+Rui Santos, [2026.12.06 20:06]
+Quem é o Rui? 😎
+
+Xanda Moura, [2026.12.06 20:06]
+o grande Rui!!
+
+Andréia Sousa, [2026.12.06 20:06]
+Rui
+
+Theodore, [2026.12.06 20:06]
+Ainda há quem não saiba. Isso prova que quase não prestam atenção às informações da empresa, e até nem devem ter visto as informações da conferência de lançamento.
+
+heliodoro, [2026.12.06 20:06]
+sim o Rui santos
+
+Marcia, [2026.12.06 20:07]
+[ Foto ]
+```
+
