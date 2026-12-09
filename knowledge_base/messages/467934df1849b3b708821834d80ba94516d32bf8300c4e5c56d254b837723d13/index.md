@@ -5863,3 +5863,81 @@ MORETTO, [2026.12.08 13:00]
 👍
 ```
 
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/6e1b43dbebbe0ed9a9ac40a17ec653395b5dd32994573961883d5078ac0d53b7.png)
+
+```text
+Ana Carolina, [2026.12.08 12:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:58]
+obrigado ao meu gestor James e a Timi pela comissão.
+
+Eunice, [2026.12.08 12:58]
+Eles não leem as mensagens
+
+Ferr.:, [2026.12.08 12:59]
+Bom-dia
+
+Antonieta, [2026.12.08 12:59]
+😂😂😂😂😂
+
+Poppie, [2026.12.08 12:59]
+boa tarde.
+
+mimi, [2026.12.08 13:00]
+Buenas tardes
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/5647543f67799842fcc8c3dc5f6dc75bdadd4ebd3cc5f470e605a8676da54c6b.png)
+
+```text
+Mary, [2026.12.08 12:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:58]
+obrigado ao meu gestor James e a Timi pela comissão.
+
+Eunice, [2026.12.08 12:58]
+Eles não leem as mensagens
+
+Ferr.:, [2026.12.08 12:59]
+Bom-dia
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/15d32939945f79eb4a88b996f558aa6fb28a4250246157118510397d3c3e2fbe.png)
+
+```text
+Mary, [2026.12.08 12:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:58]
+obrigado ao meu gestor James e a Timi pela comissão.
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/f44615d1b17c7f5ae50c795c0cb6f5c53c6c2039617d6303af8609ba7621a4d5.png)
+
+```text
+Mary, [2026.12.08 12:58]
+[ Foto ]
+
+Mary, [2026.12.08 12:58]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:58]
+[ Foto ]
+```
+

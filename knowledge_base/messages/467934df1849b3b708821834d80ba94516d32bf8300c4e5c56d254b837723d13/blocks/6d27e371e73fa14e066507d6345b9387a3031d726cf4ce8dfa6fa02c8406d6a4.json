@@ -1,0 +1,42 @@
+{
+  "raw_text": "Mary, [2026.12.08 12:58]\r\n[ Foto ]\r\n\r\nMary, [2026.12.08 12:58]\r\n[ Foto ]\r\n\r\nAna Carolina, [2026.12.08 12:58]\r\n[ Foto ]",
+  "raw_sha256": "6d40f697b01be09a1f53b73102c0d865486bc5cf41afebc3bef5227ec48f5216",
+  "native_headers": [
+    {
+      "author": "Mary",
+      "date": "2026-12-08",
+      "time": "12:58",
+      "offset": 0
+    },
+    {
+      "author": "Mary",
+      "date": "2026-12-08",
+      "time": "12:58",
+      "offset": 38
+    },
+    {
+      "author": "Ana Carolina",
+      "date": "2026-12-08",
+      "time": "12:58",
+      "offset": 76
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    664,
+    272
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T10:16:43.525102",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.775343000073917,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "3ffdf4e6b3bd66ec6582505a97f1c3222e8d30c084aa9953ea9734847620689e",
+  "block_id": "6d27e371e73fa14e066507d6345b9387a3031d726cf4ce8dfa6fa02c8406d6a4",
+  "original_sha256": "f44615d1b17c7f5ae50c795c0cb6f5c53c6c2039617d6303af8609ba7621a4d5",
+  "context_image": "knowledge_base/assets/originals/f44615d1b17c7f5ae50c795c0cb6f5c53c6c2039617d6303af8609ba7621a4d5.png",
+  "context_image_kind": "conversation_screenshot"
+}
