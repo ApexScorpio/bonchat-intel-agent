@@ -393,3 +393,209 @@ Adelino Sousa, [2026.12.09 18:57]
 [ Foto ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/1922a7ca76dd15273fc8f019d194b39abc68e3cbefa5fcfc0824ec9f6607493c.png)
+
+```text
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:57]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:57]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/de95881f1aea87f246edf6582c94739ff63d4371faa470f3b0c2f5fd3a285572.png)
+
+```text
+TIMI, [2026.12.09 18:32]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:57]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/6149a92a2618faefdbcf459a285afc7d9de86f6db971d09f77f884cbcef5d199.png)
+
+```text
+Joana, [2026.12.09 18:24]
+Olá a todos sou a Joana e acabei de convidar 1 amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Rendimento de hoje até agora 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI, [2026.12.09 18:32]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:57]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/fb7c123a77ea5e22b7bd27eb5b8811d327ee9798525f3582936abf6f45f8ae70.png)
+
+```text
+Joana, [2026.12.09 18:22]
+Daqui a 40 minutos sai o código e o meu amigo já pode ativar o equipamento para ganhar rendimento. Ele pagou sem problemas a diferença de 1110 USDT comprou o equipamento T4 e tornou-se parceiro está tudo tratado.
+
+Joana, [2026.12.09 18:23]
+[ Foto ]
+
+Joana, [2026.12.09 18:24]
+Olá a todos sou a Joana e acabei de convidar 1 amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Rendimento de hoje até agora 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI, [2026.12.09 18:32]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/0a122bfb9bf91fc6a32264db4ce7f6245c0bdef4f42d5ab611ab152bc2fe85b0.png)
+
+```text
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:22]
+Daqui a 40 minutos sai o código e o meu amigo já pode ativar o equipamento para ganhar rendimento. Ele pagou sem problemas a diferença de 1110 USDT comprou o equipamento T4 e tornou-se parceiro está tudo tratado.
+
+Joana, [2026.12.09 18:23]
+[ Foto ]
+
+Joana, [2026.12.09 18:24]
+Olá a todos sou a Joana e acabei de convidar 1 amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Rendimento de hoje até agora 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+TIMI, [2026.12.09 18:32]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/ed9cbc3bc1d7877e6b291282278d95fbcb52aaf594efea12fef15e7ae560b383.png)
+
+```text
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:22]
+Daqui a 40 minutos sai o código e o meu amigo já pode ativar o equipamento para ganhar rendimento. Ele pagou sem problemas a diferença de 1110 USDT comprou o equipamento T4 e tornou-se parceiro está tudo tratado.
+
+Joana, [2026.12.09 18:23]
+[ Foto ]
+
+Joana, [2026.12.09 18:24]
+Olá a todos sou a Joana e acabei de convidar 1 amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+Rendimento de hoje até agora 195 USDT.
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+```
+
