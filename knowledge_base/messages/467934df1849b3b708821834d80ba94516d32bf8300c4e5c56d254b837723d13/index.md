@@ -3272,3 +3272,69 @@ gkajx, [2026.12.08 13:14]
 [ Foto ]
 ```
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/b7a430ae43f635d5e52e197424c8601bbbd60ab9cdc8ba607539a2c01220c2f0.png)
+
+```text
+marylene, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/1535318e004e7ec257568c0efbc4f2922d9ade8825cdfa3742733caf8449c3b1.png)
+
+```text
+marylene, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/afdc374f989a84f28f3c69ceddf5ae31fa547f346f43dd6ce1dc827fcfd1df93.png)
+
+```text
+Marques, [2026.12.08 13:14]
+0.94
+
+Lisley Silva, [2026.12.08 13:14]
+Uaaaaaau..
+
+marylene, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/baecfcf0abc44ae34085a1e3d9370dd691c3e8e1b963b74a3c569de5022149a4.png)
+
+```text
+Gabriela, [2026.12.08 13:14]
+155756
+
+Jesus, [2026.12.08 13:14]
+0,57
+
+António Gomes, [2026.12.08 13:14]
+OK
+
+Marques, [2026.12.08 13:14]
+0.94
+
+Lisley Silva, [2026.12.08 13:14]
+Uaaaaaau..
+
+marylene, [2026.12.08 13:14]
+[ Foto ]
+```
+

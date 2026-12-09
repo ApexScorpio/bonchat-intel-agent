@@ -1,0 +1,48 @@
+{
+  "raw_text": "Marques, [2026.12.08 13:14]\r\n0.94\r\n\r\nLisley Silva, [2026.12.08 13:14]\r\nUaaaaaau..\r\n\r\nmarylene, [2026.12.08 13:14]\r\n[ Foto ]\r\n\r\nGabriele, [2026.12.08 13:14]\r\n[ Foto ]",
+  "raw_sha256": "d2c73ffad375cf21ccc79ed7aa6abe288015c28dc82462639aa662c0045f93d4",
+  "native_headers": [
+    {
+      "author": "Marques",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 0
+    },
+    {
+      "author": "Lisley Silva",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 37
+    },
+    {
+      "author": "marylene",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 85
+    },
+    {
+      "author": "Gabriele",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 127
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    540,
+    196
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:48:13.054262",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 14.59684389992617,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "29664f5e76ff858ea175581e71eb71d0b11d65f9b6b0bddcdc80363aa7e76136",
+  "block_id": "4bf3de2f19fba3d31728a95cc0b29e40996a4e6664a8ea9b373c4176f53b9768",
+  "original_sha256": "afdc374f989a84f28f3c69ceddf5ae31fa547f346f43dd6ce1dc827fcfd1df93",
+  "context_image": "knowledge_base/assets/originals/afdc374f989a84f28f3c69ceddf5ae31fa547f346f43dd6ce1dc827fcfd1df93.png",
+  "context_image_kind": "conversation_screenshot"
+}
