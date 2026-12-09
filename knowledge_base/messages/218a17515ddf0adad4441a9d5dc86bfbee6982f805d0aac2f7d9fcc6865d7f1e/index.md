@@ -7148,3 +7148,114 @@ Selma Flor., [2026.12.07 20:13]
 Pois!!!!
 ```
 
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/b4e993676e16aca71bc53b1591fb42751a398e43009c1b4d37e4adec1d6d2ddd.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/93181cf6742ccd86180e2405aea09e49f033969e9b6121a8cfc2807316e74b15.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/8ec7b3f35476934373ead30fcb13fe0d400650bfdaec2d264523d2ef18477f0f.png)
+
+```text
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/d5263c06248a0790f48d56c68a8f58db406e186f8110c1f47b114e8c763e7311.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/1b9fbde74714b130832763c651e70a4487da4984defe212ab070c1f3bdbadcf4.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/763d5b8468737465037afa322ab81a987fab4bcf15797d5b6bf6b0de92122c07.png)
+
+```text
+Fortunato, [2026.12.07 20:04]
+[ Foto ]
+
+RRego, [2026.12.07 20:05]
+Boa noite a todos.
+
+Neves, [2026.12.07 20:07]
+[ Foto ]
+
+Zenilda, [2026.12.07 20:08]
+oa noite
+
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+```
+

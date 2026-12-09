@@ -1,0 +1,54 @@
+{
+  "raw_text": "Fortunato, [2026.12.07 20:04]\r\n[ Foto ]\r\n\r\nRRego, [2026.12.07 20:05]\r\nBoa noite a todos.\r\n\r\nNeves, [2026.12.07 20:07]\r\n[ Foto ]\r\n\r\nZenilda, [2026.12.07 20:08]\r\noa noite\r\n\r\ndebora almada, [2026.12.07 20:08]\r\n[ Foto ]",
+  "raw_sha256": "e234c3510ff84f64e1580fb0e7af9e6d040cee468c1d35b698020dbcc41f6cba",
+  "native_headers": [
+    {
+      "author": "Fortunato",
+      "date": "2026-12-07",
+      "time": "20:04",
+      "offset": 0
+    },
+    {
+      "author": "RRego",
+      "date": "2026-12-07",
+      "time": "20:05",
+      "offset": 43
+    },
+    {
+      "author": "Neves",
+      "date": "2026-12-07",
+      "time": "20:07",
+      "offset": 92
+    },
+    {
+      "author": "Zenilda",
+      "date": "2026-12-07",
+      "time": "20:08",
+      "offset": 131
+    },
+    {
+      "author": "debora almada",
+      "date": "2026-12-07",
+      "time": "20:08",
+      "offset": 172
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    576,
+    138
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-09T15:35:04.392564",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8202761999564245,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "218a17515ddf0adad4441a9d5dc86bfbee6982f805d0aac2f7d9fcc6865d7f1e",
+  "frame_hash": "0fe0d2b613c76ad23f2044b78b994ae2c2498a945b258cb52571d7014ef3c412",
+  "block_id": "295ad667c73fbc73770b304e42e8b6a582648193039ff3c3f08d2a709df100eb",
+  "original_sha256": "d5263c06248a0790f48d56c68a8f58db406e186f8110c1f47b114e8c763e7311",
+  "context_image": "knowledge_base/assets/originals/d5263c06248a0790f48d56c68a8f58db406e186f8110c1f47b114e8c763e7311.png",
+  "context_image_kind": "conversation_screenshot"
+}
