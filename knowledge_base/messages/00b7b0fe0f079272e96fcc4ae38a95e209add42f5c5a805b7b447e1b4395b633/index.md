@@ -3119,3 +3119,114 @@ igual no Timi a mesma password de inscrição e a mesma da retirada.
 ela só muda se você ir nas definições depois e escolher outra!
 ```
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/3206f1862cb1a2d2b7de4ff74d6b4e8e2d18f97f2746f1233f0df859ab42880a.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:06]
+estas a usar a mesma senha com qual te inscreveste?
+
+Emilia Verão, [2026.12.07 23:07]
+Não, estou a usar 123456
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+Preciso de ver aqui a indicação completa para conseguir perceber o teu problema. Por favor, envia-me a captura de ecrã completa.
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/ab1cdf93287ba989cd522fb39d96ce6cafbd2ba8b597c72baf5bd2f467056e7f.png)
+
+```text
+Emilia Verão, [2026.12.07 23:06]
+Estou tentando tirar o dinheiro da TIMI Mall porém me diz sempre que a senha está inválida, alguém pode me ajudar  a entender ?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:06]
+estas a usar a mesma senha com qual te inscreveste?
+
+Emilia Verão, [2026.12.07 23:07]
+Não, estou a usar 123456
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/6354893ecdf98f07d03e97707a10c44b778c195e1c846a8447c7c7e67677222b.png)
+
+```text
+Suzana Alcantara, [2026.12.07 23:06]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor copia este link e abreo no navegador do teu telemóvel não cliques diretamente para entrar
+
+Emilia Verão, [2026.12.07 23:06]
+Estou tentando tirar o dinheiro da TIMI Mall porém me diz sempre que a senha está inválida, alguém pode me ajudar  a entender ?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:06]
+estas a usar a mesma senha com qual te inscreveste?
+
+Emilia Verão, [2026.12.07 23:07]
+Não, estou a usar 123456
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/a46c7f1d70d1b6d8468f8b9abf205ffe301c030731d79e984077c5e84304cbbe.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:06]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor copia este link e abreo no navegador do teu telemóvel não cliques diretamente para entrar
+
+Emilia Verão, [2026.12.07 23:06]
+Estou tentando tirar o dinheiro da TIMI Mall porém me diz sempre que a senha está inválida, alguém pode me ajudar  a entender ?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:06]
+estas a usar a mesma senha com qual te inscreveste?
+
+Emilia Verão, [2026.12.07 23:07]
+Não, estou a usar 123456
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/5ed81a6ec155ceed96f6e7faa2dcd4f51182c2681e36ac81adfc62f541e64752.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:06]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor copia este link e abreo no navegador do teu telemóvel não cliques diretamente para entrar
+
+Emilia Verão, [2026.12.07 23:06]
+Estou tentando tirar o dinheiro da TIMI Mall porém me diz sempre que a senha está inválida, alguém pode me ajudar  a entender ?
+```
+
