@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T06:52:54.237530",
+  "at": "2026-12-09T09:43:03.329691",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -125,7 +125,13 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+      "frames": 148,
+      "native_blocks": 154,
+      "native_error_count": 0,
+      "native_text_complete": false
     }
   },
   "complete": false,
@@ -491,7 +497,7 @@
     {
       "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
       "channel": "TIMI--NO.08",
-      "frames": 147,
+      "frames": 148,
       "captured_at": "2026-12-08T13:55:09.079194"
     },
     {
