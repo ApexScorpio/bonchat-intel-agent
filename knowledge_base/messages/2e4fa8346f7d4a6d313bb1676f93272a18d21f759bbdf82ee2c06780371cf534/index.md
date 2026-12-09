@@ -14966,3 +14966,104 @@ Theodore, [2026.12.02 10:16]
 [ Foto ]
 ```
 
+## Bloco 560
+
+[Imagem de contexto](../../assets/originals/bd485b659100540b56fe910ae8b4dd0d0481cc1ee0b5e486c4d8f76c9d3a2b1f.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.02 08:43]
+❤️
+
+Ferr.:, [2026.12.02 09:50]
+Bom-dia
+
+Esteves, [2026.12.02 10:00]
+bom dia
+
+Paula Ferreira, [2026.12.02 10:14]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.02 10:14]
+Olá a todos, eu sou Paula Ferreira 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Nuno Ferreira e ao  meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos!
+```
+
+## Bloco 561
+
+[Imagem de contexto](../../assets/originals/037b4e1cfdcb021d4ac76f78c6d2211dd24f4c5706bbd4603bef004a9c17240f.png)
+
+```text
+Aline, [2026.12.02 07:59]
+💪💪👏👏👏👏👏
+
+Marco, [2026.12.02 08:42]
+👏👏👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.02 08:43]
+❤️
+
+Ferr.:, [2026.12.02 09:50]
+Bom-dia
+
+Esteves, [2026.12.02 10:00]
+bom dia
+
+Paula Ferreira, [2026.12.02 10:14]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.02 10:14]
+Olá a todos, eu sou Paula Ferreira 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Nuno Ferreira e ao  meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos!
+```
+
+## Bloco 562
+
+[Imagem de contexto](../../assets/originals/fd0adf5f4fbcce92282c4b3457040fdab22500fd2ab0ae91730515e4c16a1f4b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.01 23:40]
+Olá a todos, eu sou Nuno Ferreira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Paula Ferreira a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos meus parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏 carrega Turma TIMI
+
+Aline, [2026.12.02 07:59]
+💪💪👏👏👏👏👏
+
+Marco, [2026.12.02 08:42]
+👏👏👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.02 08:43]
+❤️
+
+Ferr.:, [2026.12.02 09:50]
+Bom-dia
+
+Esteves, [2026.12.02 10:00]
+bom dia
+
+Paula Ferreira, [2026.12.02 10:14]
+[ Vídeo ]
+```
+
