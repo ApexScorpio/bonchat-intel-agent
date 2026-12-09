@@ -1,0 +1,48 @@
+{
+  "raw_text": "Hugo, [2026.12.07 21:24]\r\n[ Foto ]\r\n\r\nJorge Sampaio, [2026.12.07 21:27]\r\nnão consigo retirar o dinheiro porquê?\r\n\r\nTIMI Mall — Administrador, [2026.12.07 21:29]\r\nPodes enviar-me uma captura de ecrã para eu ver?\r\n\r\nHilda, [2026.12.07 21:32]\r\n[ Foto ]",
+  "raw_sha256": "08d432c0fedc4474004032f7993c9347548262bb28323933df91a62bf5a7ae1d",
+  "native_headers": [
+    {
+      "author": "Hugo",
+      "date": "2026-12-07",
+      "time": "21:24",
+      "offset": 0
+    },
+    {
+      "author": "Jorge Sampaio",
+      "date": "2026-12-07",
+      "time": "21:27",
+      "offset": 38
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-07",
+      "time": "21:29",
+      "offset": 115
+    },
+    {
+      "author": "Hilda",
+      "date": "2026-12-07",
+      "time": "21:32",
+      "offset": 214
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    649,
+    602
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T03:16:47.976853",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 13.320107399951667,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
+  "frame_hash": "06a487f9817d10955127a4397e86095e4522c60b37ae950c44c3d48950e828d7",
+  "block_id": "41a893839be0bf78c4c075bb7738ecf8bef4e2d7ce25cfa0102c4c7dedb418ae",
+  "original_sha256": "045fbf6e015f6f92bd68a64fe3f2319f4a2a2f93a7b85e2c6419c735a7ca937d",
+  "context_image": "knowledge_base/assets/originals/045fbf6e015f6f92bd68a64fe3f2319f4a2a2f93a7b85e2c6419c735a7ca937d.png",
+  "context_image_kind": "conversation_screenshot"
+}

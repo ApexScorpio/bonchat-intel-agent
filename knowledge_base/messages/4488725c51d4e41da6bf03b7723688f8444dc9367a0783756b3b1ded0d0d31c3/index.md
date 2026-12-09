@@ -2546,3 +2546,96 @@ Jorge Sampaio, [2026.12.07 21:34]
 [ Foto ]
 ```
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/e335796db26498821fedadaa2d9e081a9a031d07b87280f2d42f34d2539032e3.png)
+
+```text
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/769287f4f2724b41f3f37bb9406cfc84e2c8435736a992338c5fce6a26feb0c8.png)
+
+```text
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/045fbf6e015f6f92bd68a64fe3f2319f4a2a2f93a7b85e2c6419c735a7ca937d.png)
+
+```text
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/26d9f9ebdf69c9571be08c08de268e9d4e25f94cc4089e77841d34a2c2e24726.png)
+
+```text
+sirlene, [2026.12.07 21:20]
+estou na reunião depois vou olhar tudo,  obrigado pela atenção de vocês que se colocaram a disposição em ajudar
+
+Andrezza Hastenreiter, [2026.12.07 21:21]
+❤️
+
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:27]
+não consigo retirar o dinheiro porquê?
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/a9cb848e4942229f7092c194afc6ad92761f7ceef16878828fd359cea5aa5de6.png)
+
+```text
+André, [2026.12.07 21:18]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:18]
+tudo e ter paciência e não entrar em pânico! é nunca desistir! vamos aprender e tentar até conseguir!
+
+sirlene, [2026.12.07 21:20]
+estou na reunião depois vou olhar tudo,  obrigado pela atenção de vocês que se colocaram a disposição em ajudar
+
+Andrezza Hastenreiter, [2026.12.07 21:21]
+❤️
+
+Hugo, [2026.12.07 21:24]
+[ Foto ]
+```
+
