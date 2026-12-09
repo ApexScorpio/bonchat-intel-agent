@@ -1104,3 +1104,148 @@ Bob, [2026.12.09 17:11]
 🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/7f71052e3116c1bb0f00d8e33b35ce625b541521b927b76522a4493876da3e9c.png)
+
+```text
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.09 17:06]
+O meu amigo depois dos 3 dias de experiência do equipamento T4 pediu-me para o ajudar a comprar o equipamento T5 porque ainda lhe faltavam alguns USDT por isso emprestei-lhe 900 USDT e a compra do equipamento T5 ficou concluída. O meu amigo também ficou muito contente.
+
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.09 17:06]
+Olá a todos sou a Joana e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa.
+
+Nível de entrada do novo membro 2700 USDT T5.
+Desta vez recebi 405 USDT de comissão de recrutamento.
+Rendimento de hoje até agora 405 USDT.
+
+Obrigado ao meu gestor e obrigado à empresa TIMI.
+
+Bob, [2026.12.09 17:09]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Bob, [2026.12.09 17:11]
+Olá a todos! 😊
+Vou contar-vos o que decidi fazer com o meu pagamento.
+Pelo pacote de 250 USDT, recebi 314,03 USDT. Pensei inicialmente em colocar logo o valor para levantamento, mas acabei por decidir acrescentar mais 186 USDT e comprar um pacote de 500 USDT na TIMI MALL, com duração de 15 dias.
+Daqui a duas semanas, no dia 22 de dezembro, receberei 626,50 USDT. 😊⤵️⤵️
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/d8ab7b27aad33cd22f8d41171cf9d3bb652e032996622e5d57b692bd1d4396dd.png)
+
+```text
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.09 17:06]
+O meu amigo depois dos 3 dias de experiência do equipamento T4 pediu-me para o ajudar a comprar o equipamento T5 porque ainda lhe faltavam alguns USDT por isso emprestei-lhe 900 USDT e a compra do equipamento T5 ficou concluída. O meu amigo também ficou muito contente.
+
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.09 17:06]
+Olá a todos sou a Joana e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa.
+
+Nível de entrada do novo membro 2700 USDT T5.
+Desta vez recebi 405 USDT de comissão de recrutamento.
+Rendimento de hoje até agora 405 USDT.
+
+Obrigado ao meu gestor e obrigado à empresa TIMI.
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/75842809035859ddb5a887a18f9874f0732a49c55c006128e94aaeb7313c67a9.png)
+
+```text
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.09 17:06]
+O meu amigo depois dos 3 dias de experiência do equipamento T4 pediu-me para o ajudar a comprar o equipamento T5 porque ainda lhe faltavam alguns USDT por isso emprestei-lhe 900 USDT e a compra do equipamento T5 ficou concluída. O meu amigo também ficou muito contente.
+
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/c5f2a3a4b881c232705ec8610248a3b7d38352c965254a8f101c6ea57b974f60.png)
+
+```text
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.09 17:06]
+O meu amigo depois dos 3 dias de experiência do equipamento T4 pediu-me para o ajudar a comprar o equipamento T5 porque ainda lhe faltavam alguns USDT por isso emprestei-lhe 900 USDT e a compra do equipamento T5 ficou concluída. O meu amigo também ficou muito contente.
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/7527513be1225a5236fc347ffc3d997e67b6d8f38c1af89b68056245aff44e6b.png)
+
+```text
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/42053b06ef16d147d67a3d51760641194684aa952593e39e984d4b50a2d3284f.png)
+
+```text
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI--NO.08, [2026.12.09 17:06]
+[ Foto ]
+```
+
