@@ -940,3 +940,161 @@ TIMI, [2026.12.08 22:42]
 [ Vídeo ]
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/9b3230ea4f337cad639200e27dbfc9ae7105c3707e4fa881834f2e211ef12faf.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/20b8343a07fe4cd84999b80d09f9a1dbec6abc646900dc63606b30b1309e989d.png)
+
+```text
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/e2f8d63e853dd7f45f0a1701234ab51f7bd2c5433a3a593d64e18fc4bdacb4b5.png)
+
+```text
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/78c8a7f56ca5c8175b05f08fee79c18ac7d83c399854f262e628a561f7f3be18.png)
+
+```text
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/b2a5cff82ee89c95eb0a96b91d2956bddb4e3209dc0f3f4b51790f1be07b895a.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/f455b6fbd532c936a740bb6a7646b180362342772157bd406ac2c030b78a2763.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI Administrator, [2026.12.08 11:00]
+[ Foto ]
+```
+
