@@ -512,3 +512,127 @@ Svitlana, [2026.12.09 11:16]
 Bom dia
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/299d1f9f2ad787d1de5ff69a9856c75e20157520075da4a500423cf36091d3b7.png)
+
+```text
+Reis, [2026.12.09 10:39]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+Olá a todos, eu sou Jorge
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite s!
+
+Já recebi 438USDT do prémio do plano de crescimento de Elite s.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite s.
+
+💰 Total desta recompensa: 438 USDT!
+
+Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+
+Lilia, [2026.12.09 11:06]
+Bom dia
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/689995561b86fb03e6b51814a708560da303736247e27afb4cf586eccaccd27b.png)
+
+```text
+Reis, [2026.12.09 10:39]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+Olá a todos, eu sou Jorge
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite s!
+
+Já recebi 438USDT do prémio do plano de crescimento de Elite s.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite s.
+
+💰 Total desta recompensa: 438 USDT!
+
+Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/a122c7a9e11fbd9080f0eb0ccf6c96e103582372056e89d28f6837b0867a529b.png)
+
+```text
+Reis, [2026.12.09 10:39]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+Olá a todos, eu sou Jorge
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite s!
+
+Já recebi 438USDT do prémio do plano de crescimento de Elite s.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite s.
+
+💰 Total desta recompensa: 438 USDT!
+
+Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e0e9e89b24cc7633af5061dcc3dd693aba0f1343199ceaef98aed711b7a1b409.png)
+
+```text
+Moura, [2026.12.09 10:22]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+Olá a todos, eu sou Jorge
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite s!
+
+Já recebi 438USDT do prémio do plano de crescimento de Elite s.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite s.
+
+💰 Total desta recompensa: 438 USDT!
+
+Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/3c88f17ace405bb309d5ceb430a7a0b0b4a062299a7edb695406f8d6af1e56d0.png)
+
+```text
+Moura, [2026.12.09 10:22]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+[ Foto ]
+```
+
