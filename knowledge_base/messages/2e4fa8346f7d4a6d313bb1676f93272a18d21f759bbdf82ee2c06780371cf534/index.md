@@ -5916,3 +5916,99 @@ Paulo, [2026.12.06 20:34]
 ok
 ```
 
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/398d84b8a267f92c9a942ebda15472b99ba1ce78480741d8c1acb466270b354a.png)
+
+```text
+heliodoro, [2026.12.06 20:34]
+ok
+
+Nataliya Voroshylova, [2026.12.06 20:34]
+Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Aliona, [2026.12.06 20:34]
+OK
+
+maria quintinhas, [2026.12.06 20:34]
+ok
+
+Miguel, [2026.12.06 20:34]
+Ok
+
+Bruno, [2026.12.06 20:34]
+Eu motiva a minha equipa dando casos reais e mostrando, com exemplos, que aqueles de quem estamos menos à espera são aqueles que costumam entrar. Devemos procurar aqueles que precisam de dinheiro, porque esses também estão à espera para entrar e, às vezes, falta o ponto de contacto.
+
+Nuno Rebelo, [2026.12.06 20:34]
+entreajuda em equipa crescendo a todos em paralelo
+
+Da Silva, [2026.12.06 20:34]
+sim, chefe
+
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+```
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/ff02fe7226193684bf390a0033263513ac5dfdcd20b2f54625508a8feb09a4ea.png)
+
+```text
+Theodore, [2026.12.06 20:33]
+Atualmente, há muitos agentes a fazer um excelente trabalho. Podem partilhar os vossos métodos uns com os outros. Como é que motivam o desenvolvimento da equipa e que métodos utilizam para garantir um desenvolvimento estável da equipa?
+
+Liliana, [2026.12.06 20:33]
+está bem
+
+heliodoro, [2026.12.06 20:34]
+ok
+
+Nataliya Voroshylova, [2026.12.06 20:34]
+Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Aliona, [2026.12.06 20:34]
+OK
+
+maria quintinhas, [2026.12.06 20:34]
+ok
+
+Miguel, [2026.12.06 20:34]
+Ok
+
+Bruno, [2026.12.06 20:34]
+Eu motiva a minha equipa dando casos reais e mostrando, com exemplos, que aqueles de quem estamos menos à espera são aqueles que costumam entrar. Devemos procurar aqueles que precisam de dinheiro, porque esses também estão à espera para entrar e, às vezes, falta o ponto de contacto.
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/7f7830998a511138530020c8408532a512de984293bc3d00af195ad0357927ec.png)
+
+```text
+Lopes, [2026.12.06 20:31]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:31]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:31]
+Não
+
+Theodore, [2026.12.06 20:31]
+Sei que muitos agentes são muito responsáveis e se esforçam todos os dias para desenvolver a equipa, mas simplesmente não há resultados. Então, a rede de contactos também é um grande problema.
+
+Theodore, [2026.12.06 20:32]
+Então, se ainda quisermos ganhar dinheiro mas não soubermos como o fazer, precisamos de utilizar a força da equipa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:33]
+Atualmente, há muitos agentes a fazer um excelente trabalho. Podem partilhar os vossos métodos uns com os outros. Como é que motivam o desenvolvimento da equipa e que métodos utilizam para garantir um desenvolvimento estável da equipa?
+
+Liliana, [2026.12.06 20:33]
+está bem
+
+heliodoro, [2026.12.06 20:34]
+ok
+
+Nataliya Voroshylova, [2026.12.06 20:34]
+Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
+```
+
