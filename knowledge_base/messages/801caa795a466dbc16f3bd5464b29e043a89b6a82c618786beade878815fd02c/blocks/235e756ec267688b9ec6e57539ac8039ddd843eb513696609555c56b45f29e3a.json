@@ -1,0 +1,72 @@
+{
+  "raw_text": "Alessandro, [2026.12.08 21:31]\r\nexcelente\r\n\r\nMiguel, [2026.12.08 21:31]\r\nExcelente\r\n\r\nLigia, [2026.12.08 21:31]\r\nObrigado\r\n\r\nkaren, [2026.12.08 21:31]\r\nBoa noite\r\n\r\nMarlon Domingues, [2026.12.08 21:31]\r\nmais na prática não é bem assim\r\n\r\nLudovino, [2026.12.08 21:31]\r\nExcelente reunião\r\n\r\nAmaral, [2026.12.08 21:31]\r\nExcelente\r\n\r\ncosta, [2026.12.08 21:31]\r\n[ Foto ]",
+  "raw_sha256": "b5d3c1be76100468820b6dc490ca3e14c41dd99dd943bc65acd55767001eb34a",
+  "native_headers": [
+    {
+      "author": "Alessandro",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 0
+    },
+    {
+      "author": "Miguel",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 45
+    },
+    {
+      "author": "Ligia",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 86
+    },
+    {
+      "author": "karen",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 125
+    },
+    {
+      "author": "Marlon Domingues",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 165
+    },
+    {
+      "author": "Ludovino",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 238
+    },
+    {
+      "author": "Amaral",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 289
+    },
+    {
+      "author": "costa",
+      "date": "2026-12-08",
+      "time": "21:31",
+      "offset": 330
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    557,
+    160
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T04:18:04.640009",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.189195499988273,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c",
+  "frame_hash": "ff2a2a32c4ba391a8bdbae209229dfb8c71963c6d734d2063477fcaffbe11da1",
+  "block_id": "235e756ec267688b9ec6e57539ac8039ddd843eb513696609555c56b45f29e3a",
+  "original_sha256": "2494c272bf1a844ca17af47bb1e1eb7b1018585a7ae3a06812cd0a6758febea9",
+  "context_image": "knowledge_base/assets/originals/2494c272bf1a844ca17af47bb1e1eb7b1018585a7ae3a06812cd0a6758febea9.png",
+  "context_image_kind": "conversation_screenshot"
+}

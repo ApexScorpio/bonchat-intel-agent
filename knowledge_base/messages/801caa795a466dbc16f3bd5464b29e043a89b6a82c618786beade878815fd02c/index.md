@@ -4926,3 +4926,147 @@ lucio, [2026.12.08 21:31]
 reunião gratificante excelente
 ```
 
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/a1525a005a89e406da73d0faf0f639dbee93fa614bebcc42bd9f5f8bb9fce4dd.png)
+
+```text
+costa, [2026.12.08 21:31]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.08 21:31]
+o meu plano para o natal e ter comida na mesa ver as minhas filhas felizes com o pouco que posso dar!
+porque só o pouco elas ficam muito felizes
+
+raphiki, [2026.12.08 21:31]
+Obrigado pela reunião
+
+isaias, [2026.12.08 21:31]
+[ Foto ]
+
+Gabriel, [2026.12.08 21:31]
+O meu plano será reunir a família e amigos para confraternizar.
+
+Edgar Afonso, [2026.12.08 21:31]
+ótimo
+
+nunes, [2026.12.08 21:31]
+Gostou espectacular
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/727c5dd2692a6a3ec9fdffa7d94a2d8c1c6f503596749756a4292a5016ba93ee.png)
+
+```text
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.08 21:31]
+o meu plano para o natal e ter comida na mesa ver as minhas filhas felizes com o pouco que posso dar!
+porque só o pouco elas ficam muito felizes
+
+raphiki, [2026.12.08 21:31]
+Obrigado pela reunião
+
+isaias, [2026.12.08 21:31]
+[ Foto ]
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/c2bcdaadfe508abc82432f011542404aa8351d536757ba12aac57d30f36360c9.png)
+
+```text
+karen, [2026.12.08 21:31]
+Boa noite
+
+Marlon Domingues, [2026.12.08 21:31]
+mais na prática não é bem assim
+
+Ludovino, [2026.12.08 21:31]
+Excelente reunião
+
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.08 21:31]
+o meu plano para o natal e ter comida na mesa ver as minhas filhas felizes com o pouco que posso dar!
+porque só o pouco elas ficam muito felizes
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/2494c272bf1a844ca17af47bb1e1eb7b1018585a7ae3a06812cd0a6758febea9.png)
+
+```text
+Alessandro, [2026.12.08 21:31]
+excelente
+
+Miguel, [2026.12.08 21:31]
+Excelente
+
+Ligia, [2026.12.08 21:31]
+Obrigado
+
+karen, [2026.12.08 21:31]
+Boa noite
+
+Marlon Domingues, [2026.12.08 21:31]
+mais na prática não é bem assim
+
+Ludovino, [2026.12.08 21:31]
+Excelente reunião
+
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/6d37a6649cc7fd16a421d91a2d41ce723c36a4449845ec27d3d632cdfa9ba6b1.png)
+
+```text
+Ester Nunes, [2026.12.08 21:31]
+Meu plano é colocar uma pessoa e formar minha primeira equipa
+
+mariana, [2026.12.08 21:31]
+obrigada pela reunião!
+
+ANGELINA GOMEZ, [2026.12.08 21:31]
+😎
+
+Alessandro, [2026.12.08 21:31]
+excelente
+
+Miguel, [2026.12.08 21:31]
+Excelente
+
+Ligia, [2026.12.08 21:31]
+Obrigado
+
+karen, [2026.12.08 21:31]
+Boa noite
+
+Marlon Domingues, [2026.12.08 21:31]
+mais na prática não é bem assim
+
+Ludovino, [2026.12.08 21:31]
+Excelente reunião
+
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+```
+
