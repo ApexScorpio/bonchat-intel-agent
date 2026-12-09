@@ -9082,3 +9082,110 @@ Rosi Soares, [2026.12.07 16:12]
 [ Foto ]
 ```
 
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/caa3594abc6f8c60f80602647c88ee777fe7f7fee92f2e39f5f7aa5172d3584f.png)
+
+```text
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 15:16]
+Mais do que uma reunião, um verdadeiro momento de equipa 🎥✨
+Entre alinhamentos importantes, partilha de conhecimento e muitas dúvidas esclarecidas, o que mais marcou este encontro foi a energia e o ambiente familiar que criámos juntos.
+É no contacto próximo que fortalecemos laços e ganhamos impulso para continuar a crescer. 
+Obrigado a todos pela entrega, pelo entusiasmo e por fazerem acontecer todos os dias.
+
+Rosi Soares, [2026.12.07 16:12]
+[ Foto ]
+```
+
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/ed1beec18020b1080e4f157c75bd3cf1ace3bafa9437cd11a6e0743ace44a2d5.png)
+
+```text
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 15:16]
+Mais do que uma reunião, um verdadeiro momento de equipa 🎥✨
+Entre alinhamentos importantes, partilha de conhecimento e muitas dúvidas esclarecidas, o que mais marcou este encontro foi a energia e o ambiente familiar que criámos juntos.
+É no contacto próximo que fortalecemos laços e ganhamos impulso para continuar a crescer. 
+Obrigado a todos pela entrega, pelo entusiasmo e por fazerem acontecer todos os dias.
+```
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/808bbb75ea6d02222d44f52edbc6f5a0d5c8949c5236dacf1b720caa4deb48a7.png)
+
+```text
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+
+Branca Correia, [2026.12.07 15:16]
+[ Vídeo ]
+```
+
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/0df60a13294464cfd9b1fe2cfda2598725cd955f572b59afda45e2b79e31fde4.png)
+
+```text
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+```
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/b524f462ec3557c70b1a7b218fa97cb5c8b844be8fceb5215e9e6c2b124636e5.png)
+
+```text
+TIMI, [2026.12.07 14:38]
+🚀🚀🚀Alex e Jerusa vão partilhar a experiência real de se juntarem à TIMI, as suas impressões sobre o evento de lançamento no Porto, bem como as suas reflexões sobre o desenvolvimento da equipa e o crescimento pessoal.
+
+Reserve alguns minutos para ver este vídeo, conhecer a história deles, tirar inspiração e encontrar uma nova direção para o desenvolvimento da sua equipa! 💪🚀
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+Darcylene, [2026.12.07 14:52]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Abicinia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Joana Sofia, [2026.12.07 14:57]
+[ Foto ]
+```
+
