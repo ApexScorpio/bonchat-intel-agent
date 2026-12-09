@@ -3980,3 +3980,116 @@ correia, [2026.12.08 21:35]
 Meu plano é subir de equipamento até o final de janeiro
 ```
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/6ae44606326df44e60de4d101b60e7004da66564bcf9bb09986e1c12f1595a74.png)
+
+```text
+Alis, [2026.12.08 21:34]
+O Convívio de natal na Loja TIMI de Praia da Rocha foi tudo um sucesso, muito bem organizada, excelente música e companhia.
+
+barata, [2026.12.08 21:34]
+Bravo
+
+Alicia, [2026.12.08 21:34]
+Verdade, muitas pessoas ficam com medo
+
+Theodore, [2026.12.08 21:34]
+A loja de experiência de Portimão organizou hoje uma festa — foi espetacular! Todos sabiam?
+
+Lucília, [2026.12.08 21:34]
+O meu Natal é sempre em família.
+Com o meu neto, que tem 2 aninhos.
+
+Alicia, [2026.12.08 21:34]
+Sim
+
+MurilloCosta, [2026.12.08 21:34]
+Top demais
+
+Vale, [2026.12.08 21:35]
+sim
+
+Alessandra, [2026.12.08 21:35]
+sim
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/6ba3d787722260541fff766c969af31560f862dec9087f894c9d8bbb993b9563.png)
+
+```text
+Stianeth, [2026.12.08 21:34]
+Meu plano é comprar o equipamento seguinte
+
+Said Ali, [2026.12.08 21:34]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa🙋🚴😊
+
+Paula, [2026.12.08 21:34]
+Tudo bem dito. Sempre só querem números
+
+Suely Domingues, [2026.12.08 21:34]
+Excelente
+
+barata, [2026.12.08 21:34]
+Maravilha
+
+Alis, [2026.12.08 21:34]
+O Convívio de natal na Loja TIMI de Praia da Rocha foi tudo um sucesso, muito bem organizada, excelente música e companhia.
+
+barata, [2026.12.08 21:34]
+Bravo
+
+Alicia, [2026.12.08 21:34]
+Verdade, muitas pessoas ficam com medo
+
+Theodore, [2026.12.08 21:34]
+A loja de experiência de Portimão organizou hoje uma festa — foi espetacular! Todos sabiam?
+
+Lucília, [2026.12.08 21:34]
+O meu Natal é sempre em família.
+Com o meu neto, que tem 2 aninhos.
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/a12a8114b36c45095e461ebac4cf580d49df92fd3227d095d35ead807dcb4943.png)
+
+```text
+Lara, [2026.12.08 21:34]
+Otimooo 👏🏼👏🏼
+
+Aliona, [2026.12.08 21:34]
+O Natal sempre com família
+
+Luiz, [2026.12.08 21:34]
+otimo
+
+João Victor, [2026.12.08 21:34]
+obrigado pela reunião
+
+Marco, [2026.12.08 21:34]
+os meus planos para o natal são estar com a família, apresentar a TIMI a alguns membros que ainda não conhecem, e conseguir recrutar mais parceiros, chegar a agente nível 1
+
+Sirlei Aparecida Silva, [2026.12.08 21:34]
+excelente
+
+Stianeth, [2026.12.08 21:34]
+Meu plano é comprar o equipamento seguinte
+
+Said Ali, [2026.12.08 21:34]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa🙋🚴😊
+
+Paula, [2026.12.08 21:34]
+Tudo bem dito. Sempre só querem números
+
+Suely Domingues, [2026.12.08 21:34]
+Excelente
+
+barata, [2026.12.08 21:34]
+Maravilha
+
+Alis, [2026.12.08 21:34]
+O Convívio de natal na Loja TIMI de Praia da Rocha foi tudo um sucesso, muito bem organizada, excelente música e companhia.
+```
+
