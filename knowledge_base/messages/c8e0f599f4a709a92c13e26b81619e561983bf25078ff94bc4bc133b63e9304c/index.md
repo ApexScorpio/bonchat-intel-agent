@@ -651,3 +651,190 @@ Moura, [2026.12.09 10:21]
 [ Foto ]
 ```
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/c7f1ffb649dc97e5286a55177fbc39c57aade6a25118c3268b0f964cac7a32a7.png)
+
+```text
+Wellington, [2026.12.09 10:08]
+Olá a todos, sou o Wellington.
+
+Hoje ajudei a membro da equipa Cindy a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Wellington, [2026.12.09 10:14]
+[ Foto ]
+
+João Dias, [2026.12.09 10:21]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Moura, [2026.12.09 10:21]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/010b0d36b0d29609c25e084f056a1b4e81270b73e7a42338e4b7ebe514176ba6.png)
+
+```text
+Felix De Jesus Cardoso, [2026.12.09 09:48]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+
+Wellington, [2026.12.09 10:08]
+Olá a todos, sou o Wellington.
+
+Hoje ajudei a membro da equipa Cindy a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Wellington, [2026.12.09 10:14]
+[ Foto ]
+
+João Dias, [2026.12.09 10:21]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/2456958403dc94093dfcbbf7e2515591dcbcaa5a3be7d658ab66740bb85e5cb9.png)
+
+```text
+Felix De Jesus Cardoso, [2026.12.09 09:48]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+
+Wellington, [2026.12.09 10:08]
+Olá a todos, sou o Wellington.
+
+Hoje ajudei a membro da equipa Cindy a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Wellington, [2026.12.09 10:14]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/563d8d65a1445753a63fe50952da4cb1136ae13c41ac343302d35755f09d4776.png)
+
+```text
+Pedro Soares, [2026.12.09 09:02]
+[ Foto ]
+
+Felix De Jesus Cardoso, [2026.12.09 09:48]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+
+Wellington, [2026.12.09 10:08]
+Olá a todos, sou o Wellington.
+
+Hoje ajudei a membro da equipa Cindy a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Wellington, [2026.12.09 10:14]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e7a5dadb516c0d74811b0650efc5ca7bcd84037cf77b1a34cd4907b33eda5b8f.png)
+
+```text
+Pedro Soares, [2026.12.09 09:02]
+[ Foto ]
+
+Felix De Jesus Cardoso, [2026.12.09 09:48]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+
+Wellington, [2026.12.09 10:08]
+Olá a todos, sou o Wellington.
+
+Hoje ajudei a membro da equipa Cindy a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/f1d6dd058d716209cd4f6f5e26c547ba76f1da28ce6688c3861adce78410c3c9.png)
+
+```text
+cardoso, [2026.12.09 08:45]
+[ Foto ]
+
+Pedro Soares, [2026.12.09 09:02]
+[ Foto ]
+
+Felix De Jesus Cardoso, [2026.12.09 09:48]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+```
+
