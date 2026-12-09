@@ -841,3 +841,153 @@ TIMI Mall — Administrador, [2026.12.07 23:53]
 [ Foto ]
 ```
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/7dcd14a1d379f71996f3ba820067016cc77c7ef61dcf25a6dca87f545731a655.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/32ea7c831eb9cd5a3b70d73a6ced418bce2e77e2665d40da6ac2f9c0b66279e7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Vídeo ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/4219167fe539c0107b65a590b5f4ebeffe3063e8722f7e4be79b8253a4c691d1.png)
+
+```text
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/58559674952d78eb3e883c6f644c094bed5333abce2ff5b9d865f3e0a91aad88.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.07 23:39]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/08e7f7a9bedf5e2889e3d189f9b97324654406be266a639a45dceeb6845d618e.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.07 23:39]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/a28aab1225b2c8f226982638391fb7ce2528033fc82ce399cfaa6e911ead135b.png)
+
+```text
+Adzicler, [2026.12.07 23:36]
+[ Foto ]
+
+M. Fernanda Fernandes, [2026.12.07 23:39]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+```
+
