@@ -1,0 +1,36 @@
+{
+  "raw_text": "Maria, [2026.12.08 13:13]\r\n[ Foto ]\r\n\r\nSandra Pereira, [2026.12.08 13:13]\r\n[ Foto ]",
+  "raw_sha256": "45babc585ff3c8d0763add8037db72dae426ae038184bc924092a8e092de5217",
+  "native_headers": [
+    {
+      "author": "Maria",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 0
+    },
+    {
+      "author": "Sandra Pereira",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    594
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:53:50.244528",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8687116999644786,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "780a6c4c2fdd39f3b62641003301fb0be301eff5e44b25ffde7ea70ab6eef152",
+  "block_id": "a4277030bd5df5d64ec965aefbd20952010d24fde86f5ab1cbedb9c3cca5fd82",
+  "original_sha256": "be025a4deb09447e3bb4ba6262390267b4ce10569c4a1b4e48d25fb450f84759",
+  "context_image": "knowledge_base/assets/originals/be025a4deb09447e3bb4ba6262390267b4ce10569c4a1b4e48d25fb450f84759.png",
+  "context_image_kind": "conversation_screenshot"
+}

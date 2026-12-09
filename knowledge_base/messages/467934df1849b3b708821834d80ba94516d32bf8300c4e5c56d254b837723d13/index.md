@@ -3764,3 +3764,92 @@ Tasha, [2026.12.08 13:14]
 [ Foto ]
 ```
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/9bcf86b49ad0addfda48ea9b810d1436855b9471ba9d051c59fc8337225cec67.png)
+
+```text
+Sandra Pereira, [2026.12.08 13:13]
+[ Foto ]
+
+ana, [2026.12.08 13:13]
+ok
+
+val, [2026.12.08 13:13]
+1.25
+Obrigada
+
+Gouveia, [2026.12.08 13:14]
+0,28
+
+Tasha, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/cfbd6057756ca6c1e101c029a3c6120544580d9d3dcb1cd8ee04a6564517ea35.png)
+
+```text
+Maria, [2026.12.08 13:13]
+[ Foto ]
+
+Sandra Pereira, [2026.12.08 13:13]
+[ Foto ]
+
+ana, [2026.12.08 13:13]
+ok
+
+val, [2026.12.08 13:13]
+1.25
+Obrigada
+
+Gouveia, [2026.12.08 13:14]
+0,28
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/aaebd8bb1cff0b3b92a1fb21e8f02dec65ccfb890aae33a1fc82adeb11b7990d.png)
+
+```text
+Maria, [2026.12.08 13:13]
+[ Foto ]
+
+Sandra Pereira, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/be025a4deb09447e3bb4ba6262390267b4ce10569c4a1b4e48d25fb450f84759.png)
+
+```text
+Maria, [2026.12.08 13:13]
+[ Foto ]
+
+Sandra Pereira, [2026.12.08 13:13]
+[ Foto ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/8023541f42ffa5f7cad4505637619e9288c45ac61e0bf13435bf483ca4b551f4.png)
+
+```text
+Agnalda, [2026.12.08 13:13]
+0.73 obrigada
+
+REMO, [2026.12.08 13:13]
+obrigado
+
+Dália Da Silva, [2026.12.08 13:13]
+0,66 obrigada timi
+
+Maria, [2026.12.08 13:13]
+[ Foto ]
+
+Sandra Pereira, [2026.12.08 13:13]
+[ Foto ]
+```
+

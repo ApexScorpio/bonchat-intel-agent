@@ -1,0 +1,54 @@
+{
+  "raw_text": "Agnalda, [2026.12.08 13:13]\r\n0.73 obrigada\r\n\r\nREMO, [2026.12.08 13:13]\r\nobrigado\r\n\r\nDália Da Silva, [2026.12.08 13:13]\r\n0,66 obrigada timi\r\n\r\nMaria, [2026.12.08 13:13]\r\n[ Foto ]\r\n\r\nSandra Pereira, [2026.12.08 13:13]\r\n[ Foto ]",
+  "raw_sha256": "0981062d3b336bb7266cf6b41de5101444d0a034b54907fc8082a5232367bc48",
+  "native_headers": [
+    {
+      "author": "Agnalda",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 0
+    },
+    {
+      "author": "REMO",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 46
+    },
+    {
+      "author": "Dália Da Silva",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 84
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 142
+    },
+    {
+      "author": "Sandra Pereira",
+      "date": "2026-12-08",
+      "time": "13:13",
+      "offset": 181
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    228
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:54:00.563478",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.11951919994317,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "b4dd730f349818e7cb49b924bd6db16ba8c286bbe5df83af79e72a9ba5e059ca",
+  "block_id": "ec33afaf6bb9f1f35a1404c9af4ee20787ff77363e99c3366b9537eefc21d06b",
+  "original_sha256": "8023541f42ffa5f7cad4505637619e9288c45ac61e0bf13435bf483ca4b551f4",
+  "context_image": "knowledge_base/assets/originals/8023541f42ffa5f7cad4505637619e9288c45ac61e0bf13435bf483ca4b551f4.png",
+  "context_image_kind": "conversation_screenshot"
+}
