@@ -611,3 +611,186 @@ u
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/fd90e859bef5f1ef593d2b10b928d7e945a795206b2bcd87da0ee2aac350ddf5.png)
+
+```text
+Ricardo92, [2026.12.08 23:44]
+Olá a todos! Sou o Ricardo🙂
+
+Consegui recrutar o meu terceiro membro e fui promovido a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/c178b0a4e683267c4afe8060eb88aa8efcc16b8c265b2c4d3de03f57adeddade.png)
+
+```text
+Costa, [2026.12.08 23:40]
+Olá a todos! Sou a Ibrain.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Ricardo92, [2026.12.08 23:44]
+Olá a todos! Sou o Ricardo🙂
+
+Consegui recrutar o meu terceiro membro e fui promovido a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/744de535514e49d3b899e8f417b6040f83fc78379d0ebba7699a2fcd282eb9c2.png)
+
+```text
+Costa, [2026.12.08 23:40]
+Olá a todos! Sou a Ibrain.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Ricardo92, [2026.12.08 23:44]
+Olá a todos! Sou o Ricardo🙂
+
+Consegui recrutar o meu terceiro membro e fui promovido a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/ec9bd15d8f2de4ef77d5df3c95e2b32f2035fbc910e102d6af9055d9884c60eb.png)
+
+```text
+Rui Santos, [2026.12.08 23:39]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+
+Costa, [2026.12.08 23:40]
+Olá a todos! Sou a Ibrain.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Ricardo92, [2026.12.08 23:44]
+Olá a todos! Sou o Ricardo🙂
+
+Consegui recrutar o meu terceiro membro e fui promovido a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigado ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/b8cc4985dae7dafa1719b506765190d6058cf99c0f4305e156adda54898d2866.png)
+
+```text
+Rui Santos, [2026.12.08 23:39]
+[ Foto ]
+
+Rui Santos, [2026.12.08 23:39]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+
+Costa, [2026.12.08 23:40]
+Olá a todos! Sou a Ibrain.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/dcccf0d64dda55dc98d0411643fdeed2efe6f9ac3c07cc0dadbba2fb443f0282.png)
+
+```text
+Rui Santos, [2026.12.08 23:39]
+[ Foto ]
+
+Rui Santos, [2026.12.08 23:39]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+
+Costa, [2026.12.08 23:40]
+Olá a todos! Sou a Ibrain.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
