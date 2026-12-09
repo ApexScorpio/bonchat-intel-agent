@@ -6240,3 +6240,132 @@ Denis Cabral, [2026.12.08 21:21]
 não, óbviamente
 ```
 
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/4f4d1a8781fcfbec8ada1778d13097cc9026734faf1d4f5a6c58ec177eb3c4e2.png)
+
+```text
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+
+luana, [2026.12.08 21:21]
+não vai
+
+monteiro dos reis, [2026.12.08 21:21]
+não
+
+Maria, [2026.12.08 21:21]
+não
+
+Alessandro, [2026.12.08 21:21]
+não
+
+Claudilene, [2026.12.08 21:21]
+nao
+
+carla, [2026.12.08 21:21]
+Claro que não, necessita do nosso apoio
+
+Lucília, [2026.12.08 21:21]
+não
+
+Carlos, [2026.12.08 21:21]
+não
+
+YARA VARELA, [2026.12.08 21:21]
+não
+
+Papi, [2026.12.08 21:21]
+não
+
+Edgar Afonso, [2026.12.08 21:21]
+não
+
+Suely Domingues, [2026.12.08 21:21]
+Não porque se não tem conhecimento não tem como.
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/6e52f1e30574bb1c044047b751fcb2ab3c90066e7c47e6249f44a422fe2fa15a.png)
+
+```text
+Nuno Rebelo, [2026.12.08 21:21]
+claro que não
+
+Bruna, [2026.12.08 21:21]
+Não
+
+Carlos Sampaio, [2026.12.08 21:21]
+Nao
+
+Irailde, [2026.12.08 21:21]
+com certeza que não.
+
+Vale, [2026.12.08 21:21]
+dúvido
+
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+
+luana, [2026.12.08 21:21]
+não vai
+
+monteiro dos reis, [2026.12.08 21:21]
+não
+
+Maria, [2026.12.08 21:21]
+não
+
+Alessandro, [2026.12.08 21:21]
+não
+
+Claudilene, [2026.12.08 21:21]
+nao
+
+carla, [2026.12.08 21:21]
+Claro que não, necessita do nosso apoio
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/2d722caeb1b633d6b7bd8e1c3a22482cfda80fa61ddfc9cf8dbe55a63a67d1a3.png)
+
+```text
+Snejana, [2026.12.08 21:21]
+Não
+
+Braz, [2026.12.08 21:21]
+não claro que não
+
+Omar, [2026.12.08 21:21]
+Só sim dás apoio
+
+Nuno Rebelo, [2026.12.08 21:21]
+claro que não
+
+Bruna, [2026.12.08 21:21]
+Não
+
+Carlos Sampaio, [2026.12.08 21:21]
+Nao
+
+Irailde, [2026.12.08 21:21]
+com certeza que não.
+
+Vale, [2026.12.08 21:21]
+dúvido
+
+Gabriel, [2026.12.08 21:21]
+Claro que não.
+
+luana, [2026.12.08 21:21]
+não vai
+
+monteiro dos reis, [2026.12.08 21:21]
+não
+
+Maria, [2026.12.08 21:21]
+não
+```
+
