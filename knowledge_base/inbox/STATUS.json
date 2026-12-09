@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T11:51:30.770713",
+  "at": "2026-12-09T11:51:53.440986",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -13,8 +13,12 @@
       "frames": 216,
       "native_blocks": 216,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "NATIVE_RESUME_ACCOUNT_NOT_CONFIRMED"
+      "native_text_complete": true,
+      "error_code": "NATIVE_RESUME_ACCOUNT_NOT_CONFIRMED",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6/index.md",
+      "remote_commit": "7d1b5b659c03419a712271b80c5d3d39343b635d"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -134,7 +138,7 @@
     "TIMI--NO.08": {
       "complete": false,
       "read_complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "reason": "grupo/conta não confirmado",
       "group_header_verified": true,
       "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
       "frames": 274,
@@ -154,7 +158,8 @@
     "77e7dad2d8dccc42b583c386952acdba9ae2aa0c1607baa06ac01d7d664b00b8",
     "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
     "e989257a503ee9b9dc26400eabd50bda0578f5bcfad7196bf3b1fd934a4e9b5a",
-    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606"
+    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606",
+    "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -553,13 +558,7 @@
       "channel": "TIMI-68",
       "frames": 238,
       "captured_at": "2026-12-09T05:48:22.784126"
-    },
-    {
-      "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
-      "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 216,
-      "captured_at": "2026-12-09T10:21:39.908619"
     }
   ],
-  "latest_native_commit": "55c72a87098cfb483a48695e3a82009a2c606849"
+  "latest_native_commit": "7d1b5b659c03419a712271b80c5d3d39343b635d"
 }
