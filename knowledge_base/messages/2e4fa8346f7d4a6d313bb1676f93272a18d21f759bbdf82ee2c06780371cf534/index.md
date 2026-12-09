@@ -5210,3 +5210,144 @@ Theodore, [2026.12.06 20:45]
 [ Foto ]
 ```
 
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/b9df8d93fedac625837e43321dc565e72c6aca315a1c5036cbbd2940f279affd.png)
+
+```text
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/cf36b8907f8557390936123adae3b90e2c335a0aaee448c41aff7b85393ef393.png)
+
+```text
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/fefc9f6776d97f0a3986fba30dc16f7f523dec9308932330359b769e1c65afe7.png)
+
+```text
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+
+Theodore, [2026.12.06 20:41]
+Todos sabem o plano de crescimento de elite. Ao apoiar um Elite SS, pode-se receber um bónus de apoio de 500 dólares. Ao tornarem-se agentes júniores, podem receber primeiro metade, ou seja, 250 dólares.
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/d35bf99fbc697c0ecc63fd48ad05c3cf07bc4ade3011e314ad4a91f076219bf8.png)
+
+```text
+Paula Duarte, [2026.12.06 20:38]
+Muito bom isso
+
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+
+Adalberto, [2026.12.06 20:38]
+Eu comunico com a minha equipa sempre e pergunto se têm alguém para  colocar e se necessitam de ajuda.
+
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:40]
+[ Foto ]
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/626e79cf42578eb8d383e6ab97275d6fe8349a5b918e7a63481bdbc6758b07ae.png)
+
+```text
+Theodore, [2026.12.06 20:38]
+Agora todas as lojas de experiências já têm serviço de empréstimo. Em Portimão, os empréstimos também vão começar na segunda-feira. Por isso, precisam de ir perceber, junto dos membros da equipa que já se registaram, que alguns querem aderir mas não têm dinheiro. Agora chegou a oportunidade.
+
+Solange, [2026.12.06 20:38]
+Estar sempre presente e disponível para os membros que apresentem dúvidas e dificuldades para avançar .
+
+Paula Duarte, [2026.12.06 20:38]
+Muito bom isso
+
+Nuno Rebelo, [2026.12.06 20:38]
+ajudar os membros de equipa a chegar a agentes
+
+Adalberto, [2026.12.06 20:38]
+Eu comunico com a minha equipa sempre e pergunto se têm alguém para  colocar e se necessitam de ajuda.
+
+Lilia, [2026.12.06 20:38]
+Fazer almoços e jantares ajuda também muito
+
+maria quintinhas, [2026.12.06 20:38]
+o empresstimo que fis fo de 1700 dólares
+
+Theodore, [2026.12.06 20:39]
+Deixa-me falar sobre qual é a maior dificuldade de todos.
+
+Theodore, [2026.12.06 20:39]
+Na minha opinião, é que vocês não sabem fazer mapas mentais.
+
+Theodore, [2026.12.06 20:40]
+Se não souberem fazer mapas mentais, não conhecem a situação da equipa. Se não conhecerem a situação da equipa, não conseguem utilizar o plano de crescimento de elite para ganhar dinheiro.
+```
+
