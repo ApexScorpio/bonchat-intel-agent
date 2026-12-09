@@ -8643,3 +8643,129 @@ F.lopes, [2026.12.06 20:00]
 boa noite
 ```
 
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/3c8a24bdaea574ebc1a644ca32c7be62135ec7dcd077f14b131ee46bbfef8d53.png)
+
+```text
+Santiago, [2026.12.06 19:58]
+Boa noite
+
+Alis, [2026.12.06 19:58]
+Boa noite a todos
+
+Marisa, [2026.12.06 19:58]
+Boa Noite!
+
+eunice, [2026.12.06 19:59]
+Boa noite
+
+guerreirofrancisco77@gmail.com, [2026.12.06 19:59]
+Boa noite
+
+Mariana Santos, [2026.12.06 19:59]
+Boa noite
+
+Sandro, [2026.12.06 19:59]
+Boa noite
+
+Sónia Santos, [2026.12.06 19:59]
+boa noite
+
+Dinis, [2026.12.06 19:59]
+boa noite presente
+
+Ana Silva, [2026.12.06 19:59]
+boa noite
+
+Coelho, [2026.12.06 20:00]
+Boa Noite
+
+Nataliya Voroshylova, [2026.12.06 20:00]
+Estamos à espera a reunião
+```
+
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/6384a5bfda5d26e430a174feaa5a7aadfb2f2c09fc60aa5dc32e8fdcd6aee831.png)
+
+```text
+Diamantino, [2026.12.06 19:57]
+Boa noite
+
+Micaela, [2026.12.06 19:57]
+presente
+
+Paulo, [2026.12.06 19:58]
+presente
+
+Santiago, [2026.12.06 19:58]
+Boa noite
+
+Alis, [2026.12.06 19:58]
+Boa noite a todos
+
+Marisa, [2026.12.06 19:58]
+Boa Noite!
+
+eunice, [2026.12.06 19:59]
+Boa noite
+
+guerreirofrancisco77@gmail.com, [2026.12.06 19:59]
+Boa noite
+
+Mariana Santos, [2026.12.06 19:59]
+Boa noite
+
+Sandro, [2026.12.06 19:59]
+Boa noite
+
+Sónia Santos, [2026.12.06 19:59]
+boa noite
+
+Dinis, [2026.12.06 19:59]
+boa noite presente
+```
+
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/066eb3b2b9a2b42316052de75650885aa770d42078b46024581106ab387d2555.png)
+
+```text
+Aliona, [2026.12.06 19:55]
+Boa noite á todos
+
+maria quintinhas, [2026.12.06 19:56]
+presente pra reunião
+
+RBP, [2026.12.06 19:56]
+Boa noite
+
+Diamantino, [2026.12.06 19:57]
+Boa noite
+
+Micaela, [2026.12.06 19:57]
+presente
+
+Paulo, [2026.12.06 19:58]
+presente
+
+Santiago, [2026.12.06 19:58]
+Boa noite
+
+Alis, [2026.12.06 19:58]
+Boa noite a todos
+
+Marisa, [2026.12.06 19:58]
+Boa Noite!
+
+eunice, [2026.12.06 19:59]
+Boa noite
+
+guerreirofrancisco77@gmail.com, [2026.12.06 19:59]
+Boa noite
+
+Mariana Santos, [2026.12.06 19:59]
+Boa noite
+```
+
