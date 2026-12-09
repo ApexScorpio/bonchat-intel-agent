@@ -10666,3 +10666,93 @@ Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio pre
 Continuamos a crescer juntos!
 ```
 
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/735b54afaad71895eafe0c9c59f7bde15859b1d3f09714a14c4e19372923add4.png)
+
+```text
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+💪💪
+
+Abreu, [2026.12.04 20:31]
+[ Foto ]
+```
+
+## Bloco 407
+
+[Imagem de contexto](../../assets/originals/e33de2c50d0fe3e80366d8e43f9c61995c997028d277eba0fe54680a3103af77.png)
+
+```text
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+💪💪
+
+Abreu, [2026.12.04 20:31]
+[ Foto ]
+```
+
+## Bloco 408
+
+[Imagem de contexto](../../assets/originals/75b352caf7e2a5f0c89392dd89926885685faaa9d38fa0c5819db718be02086f.png)
+
+```text
+Theodore, [2026.12.04 20:27]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+💪💪
+
+Abreu, [2026.12.04 20:31]
+[ Foto ]
+```
+
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/7ee289834456efea34584d813c61cf97b36037625a393422760b176c66eabbcc.png)
+
+```text
+Theodore, [2026.12.04 20:27]
+recompensa de $20
+
+Carlos Brandão, [2026.12.04 20:27]
+Obrigado  chefe 🙏
+
+Theodore, [2026.12.04 20:27]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+```
+
+## Bloco 410
+
+[Imagem de contexto](../../assets/originals/a6af910e97ec594abd57679b835b496e8ad3105b5ec0e0fb8f828e89be05e44a.png)
+
+```text
+Agnalda, [2026.12.04 20:20]
+Está bem
+
+Theodore, [2026.12.04 20:24]
+👍👍
+
+Theodore, [2026.12.04 20:27]
+recompensa de $20
+
+Carlos Brandão, [2026.12.04 20:27]
+Obrigado  chefe 🙏
+
+Theodore, [2026.12.04 20:27]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+```
+
