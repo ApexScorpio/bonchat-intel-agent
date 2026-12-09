@@ -2477,3 +2477,72 @@ TIMI Mall — Administrador, [2026.12.07 21:36]
 Ainda tens um montante à espera de revisão?
 ```
 
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/4e55516f43ae403c31ab7e8a0c872c5887514cb4ed6d4ac750e84cff4bae9264.png)
+
+```text
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/719d73ed36bd1cb84892da1a6522ec1851501edc75e26a3a194c45477881c6e3.png)
+
+```text
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/208308e3db7ecfcf9d3cbf2db3237db7af012987c4d68ed612911cde5e48ba67.png)
+
+```text
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/86a760757b23a6d7d7969cec1fa10204b916dfdd6cddb9a904b2ebfe42643c24.png)
+
+```text
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/3dcfe5e9e1c819c9326788670dd3fa0036fa882453dec705babed4e2b973234f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:29]
+Podes enviar-me uma captura de ecrã para eu ver?
+
+Hilda, [2026.12.07 21:32]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:34]
+[ Foto ]
+```
+
