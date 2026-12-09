@@ -685,3 +685,72 @@ TIMI Mall — Administrador, [2026.12.08 10:33]
 Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
 ```
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/60ead23434fc54a5c1c882a60950321b3ea4940b87cca989ced26eeb5d924da6.png)
+
+```text
+Haian, [2026.12.08 10:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/3e58079e00ba320d9a41fe1010f766de21489888f7159584103e68336c60b53e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+
+Haian, [2026.12.08 10:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/3364de448f47ffce63c7d1c17d5b54f6e4d79d1334bc348b2e57ee4e0ee283a6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+
+Haian, [2026.12.08 10:28]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/169513e98db61393074e4e4f5b31c741c14566813ebc8f27285768ed4d38552c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+
+Haian, [2026.12.08 10:28]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/9d80b03cb1c88ef949da3f485f67c73fd2d884f6db6b18b7e194ce6627c913d2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:01]
+[ Foto ]
+
+Haian, [2026.12.08 10:28]
+[ Foto ]
+```
+
