@@ -6032,3 +6032,81 @@ TIMI, [2026.12.07 11:07]
 [ Foto ]
 ```
 
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/75919da9e98122526abe4e54ebbc2de2993a6db4e43d48afc826e075bd978980.png)
+
+```text
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+```
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/a696798ecc8147e99f12eb8473e1e2fee8457babdbed71b43e8e4cc1d48ad146.png)
+
+```text
+Branca Correia, [2026.12.07 10:42]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/5ade88d97a148660e7d7a75def3f68c0fee6ab788fb111353c6ea15f37abbfdf.png)
+
+```text
+Branca Correia, [2026.12.07 10:42]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 10:42]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+```
+
