@@ -2423,3 +2423,138 @@ Susana Cardoso, [2026.12.08 21:21]
 [ Foto ]
 ```
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/b0349ef1cd0981ce902ba90fa40133164a948c3f073179c5583f7d0581c7d96f.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/97a4dbfad75c6cd6ec23905e98f4f3f099a25e365370eff480a6a04240e80ddc.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/5c608b088f6c1e314a66d8f3398d60f622084f5f3ff803aa5095f336e93d32fc.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/55921e226ebdc17465ac54e1db2960f372116c8528e2774c59a13ae94a547142.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/e90850de01c318a9c0e9c76b14d4dd666d76eb2a9ffcf13920c84c75225a9c27.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/8ba420aede1975e2201ad9f5dbd12bad2f1fc36d67ea5d1ecfbe113e99101bfd.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+```
+
