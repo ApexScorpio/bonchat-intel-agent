@@ -5608,3 +5608,172 @@ heliodoro, [2026.12.06 20:36]
 emprestar o valor para começar
 ```
 
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/1ead4e07c86541a3c12f33fc6990d88feb3bafc11b3bb9271da5547fc6f8cc38.png)
+
+```text
+Merlo, [2026.12.06 20:35]
+Mostrar que deu certo, e se for alguém próximo até emprestar esse 100 de experiência. Para eles terem confiança no produto e em nós
+
+Naryman, [2026.12.06 20:35]
+Ajudar a equipa é fazer apresentação do TIMI
+
+Miguel, [2026.12.06 20:35]
+Por vezes acabo por fazer empréstimos para ajudar os l1 ou l2 a desenvolverem-se
+
+Andrei Marjineanu, [2026.12.06 20:35]
+procurar novos membros
+
+Mónica Pinheiro, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+Nuno Rebelo, [2026.12.06 20:35]
+estar constantemente a apoiar os membros que colocamos
+
+Santiago, [2026.12.06 20:35]
+Acompanhamento diário de toda a informação atual e vigor na empresa.
+
+Paulo Ramalho, [2026.12.06 20:35]
+tento perceber,  o tempo que tem ,as suas dúvidas e e ajuda los
+
+Theodore, [2026.12.06 20:35]
+O foco principal é a discussão. Se não souberem, prestem atenção ao que os outros enviam. Se for tudo "OK" ou "boa noite", as informações úteis vão acabar por ser encobertas.
+
+Lilia, [2026.12.06 20:35]
+Fazer apresentação
+```
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/71cf942201f542caabd2b386652e4b86e746a8dbf7b9724213bbcc07743337f7.png)
+
+```text
+TIMI-405-Estetica, [2026.12.06 20:35]
+Ok
+
+Marisa, [2026.12.06 20:35]
+Os empréstimos vão ser sem dúvida uma mais valia em vários pontos.
+
+Osvaldo Neto, [2026.12.06 20:35]
+A motivação vem com uma formação de uma boa equipe e sempre dando informações que mostre o resultado a frente.
+
+Anaisa Clementina, [2026.12.06 20:35]
+para que a minha equipa nunca esteja totalmente parada
+
+Merlo, [2026.12.06 20:35]
+Mostrar que deu certo, e se for alguém próximo até emprestar esse 100 de experiência. Para eles terem confiança no produto e em nós
+
+Naryman, [2026.12.06 20:35]
+Ajudar a equipa é fazer apresentação do TIMI
+
+Miguel, [2026.12.06 20:35]
+Por vezes acabo por fazer empréstimos para ajudar os l1 ou l2 a desenvolverem-se
+
+Andrei Marjineanu, [2026.12.06 20:35]
+procurar novos membros
+
+Mónica Pinheiro, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/03f75401d5a2f0c7ea8fb72e95ead690480d1aa21c6356ee2f63077dbb139f11.png)
+
+```text
+RBP, [2026.12.06 20:34]
+Motivar e demonstrar os meus próprios ganhos
+
+Svetlana Percic, [2026.12.06 20:35]
+É muito importante ter 2-3 membro na equipa ativos e ajudar esses membros
+
+Nuno Ferreira TIMI, [2026.12.06 20:35]
+E ajudo
+
+Tania Martins, [2026.12.06 20:35]
+já fizemos concurso só da nossa equipa... atividades para todos ganharem
+
+Neuza Alexandra, [2026.12.06 20:35]
+O sucesso da equipa depende da união, confiança e crescimento conjunto.
+
+TIMI-405-Estetica, [2026.12.06 20:35]
+Ok
+
+Marisa, [2026.12.06 20:35]
+Os empréstimos vão ser sem dúvida uma mais valia em vários pontos.
+
+Osvaldo Neto, [2026.12.06 20:35]
+A motivação vem com uma formação de uma boa equipe e sempre dando informações que mostre o resultado a frente.
+
+Anaisa Clementina, [2026.12.06 20:35]
+para que a minha equipa nunca esteja totalmente parada
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/30ee9135baecf1b367e13c9c806fdb011b30f288ee1a1eba88b83fd33a6a04f3.png)
+
+```text
+Santiago, [2026.12.06 20:34]
+Apresentando todas as promoções em vigor na empresa. Ajudando financeiramente alguns deles.
+
+Nuno Ferreira TIMI, [2026.12.06 20:34]
+Eu também dou formação
+
+Theodore, [2026.12.06 20:34]
+Não respondas "OK".
+
+Preciosa Correia, [2026.12.06 20:34]
+procurando novos membros , oferecendo ajuda e muita informação sobre a empresa , mostrando os melhores resultados
+
+Anaisa Clementina, [2026.12.06 20:34]
+no meu caso mesmo no meu meio nao ter mais ninguém assim direto para apresentar eu incentivo os meus membros diretos a apresentar a mais alguem
+
+RBP, [2026.12.06 20:34]
+Motivar e demonstrar os meus próprios ganhos
+
+Svetlana Percic, [2026.12.06 20:35]
+É muito importante ter 2-3 membro na equipa ativos e ajudar esses membros
+
+Nuno Ferreira TIMI, [2026.12.06 20:35]
+E ajudo
+
+Tania Martins, [2026.12.06 20:35]
+já fizemos concurso só da nossa equipa... atividades para todos ganharem
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/bead21f40b3184a27fd1bcfe4b59b88267cb4e9473c778297580c9ec9fb66f52.png)
+
+```text
+Neuza Alexandra, [2026.12.06 20:34]
+ok
+
+Rhayssa, [2026.12.06 20:34]
+Ok
+
+D. Reis, [2026.12.06 20:34]
+Não. Simplesmente as pessoas não tem montante disponível e tem receio de perder o investimento
+Apesar dos ganhos que mostramos
+
+Andréia Sousa, [2026.12.06 20:34]
+Ok
+
+Sónia Santos, [2026.12.06 20:34]
+ten de haver motivação
+
+Santiago, [2026.12.06 20:34]
+Apresentando todas as promoções em vigor na empresa. Ajudando financeiramente alguns deles.
+
+Nuno Ferreira TIMI, [2026.12.06 20:34]
+Eu também dou formação
+
+Theodore, [2026.12.06 20:34]
+Não respondas "OK".
+
+Preciosa Correia, [2026.12.06 20:34]
+procurando novos membros , oferecendo ajuda e muita informação sobre a empresa , mostrando os melhores resultados
+```
+
