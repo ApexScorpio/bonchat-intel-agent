@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T14:42:55.579192",
+  "at": "2026-12-09T14:44:18.473392",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -50,12 +50,15 @@
     "Parceiro sénior.": {
       "complete": false,
       "read_complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "reason": "leitura em curso",
       "group_header_verified": true,
       "scan_key": "91cc494dd16478f8d130c64dbe58eb187646d2f699e3a784fc9ff478676dfc32",
-      "frames": 19,
+      "frames": 20,
       "draft_exported": false,
-      "boundary_review_required": false
+      "boundary_review_required": false,
+      "native_blocks": 20,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -511,7 +514,7 @@
     {
       "scan_key": "91cc494dd16478f8d130c64dbe58eb187646d2f699e3a784fc9ff478676dfc32",
       "channel": "Parceiro sénior.",
-      "frames": 19,
+      "frames": 20,
       "captured_at": "2026-12-09T12:08:57.381909"
     },
     {
@@ -532,6 +535,5 @@
       "frames": 263,
       "captured_at": "2026-12-09T13:41:01.372331"
     }
-  ],
-  "latest_native_commit": "93c5c3aac75d0ed63cdf5e4b4732d9b0a8bb7ec6"
+  ]
 }
