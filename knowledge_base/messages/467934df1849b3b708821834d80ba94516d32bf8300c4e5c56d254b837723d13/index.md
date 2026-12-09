@@ -3143,3 +3143,132 @@ Paula Nunes, [2026.12.08 13:14]
 [ Foto ]
 ```
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/3bd0cd4c24b6d40434a2043895488ce5475005c37b82df5d80a3865e40f45ff1.png)
+
+```text
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+
+Elisa, [2026.12.08 13:14]
+0,43
+
+Yolanda, [2026.12.08 13:14]
+esgotado
+
+Cristian, [2026.12.08 13:14]
+esgotado
+
+Pedro Tomas, [2026.12.08 13:14]
+esgotou cedo
+
+Silva, [2026.12.08 13:14]
+0.17
+
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/55a38baffa7e1f03da9d2bba1307dbbce3dea5c6c1395a5490e6c7037741bf33.png)
+
+```text
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+
+Elisa, [2026.12.08 13:14]
+0,43
+
+Yolanda, [2026.12.08 13:14]
+esgotado
+
+Cristian, [2026.12.08 13:14]
+esgotado
+
+Pedro Tomas, [2026.12.08 13:14]
+esgotou cedo
+
+Silva, [2026.12.08 13:14]
+0.17
+
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/877173f31f0555ced4624a9e8fc92c6c958d153c45cfdd3ece44fa4cd586729d.png)
+
+```text
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+
+Elisa, [2026.12.08 13:14]
+0,43
+
+Yolanda, [2026.12.08 13:14]
+esgotado
+
+Cristian, [2026.12.08 13:14]
+esgotado
+
+Pedro Tomas, [2026.12.08 13:14]
+esgotou cedo
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/f2ec4e4190e2075b45bcf515c008f0b71796e22b58df6443de5006333428ed5e.png)
+
+```text
+Gabriele, [2026.12.08 13:14]
+[ Foto ]
+
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+obrigadaa
+
+Elisa, [2026.12.08 13:14]
+0,43
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/1786f065df35ed267724f3077d4031eaf34050c753f933ed8cb26f7830740d5c.png)
+
+```text
+Gabriele, [2026.12.08 13:14]
+[ Foto ]
+
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/8bf73dbded99353039cdcc6aca582bdb83245febcc3c23d355f2d53800ffb602.png)
+
+```text
+marylene, [2026.12.08 13:14]
+[ Foto ]
+
+Gabriele, [2026.12.08 13:14]
+[ Foto ]
+
+gkajx, [2026.12.08 13:14]
+[ Foto ]
+```
+
