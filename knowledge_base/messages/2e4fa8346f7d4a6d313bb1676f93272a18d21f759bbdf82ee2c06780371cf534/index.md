@@ -8265,3 +8265,153 @@ Alis, [2026.12.06 20:05]
 Rui
 ```
 
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/db418960d989e1e8b4d9b931481540d18a6c83a0644d4d632f414d10a98f49f4.png)
+
+```text
+cruz, [2026.12.06 20:03]
+boa noite
+
+Marisa, [2026.12.06 20:03]
+vai sim Rui...
+
+JE Castanheira, [2026.12.06 20:03]
+Olá Theodore,  estou cá 👍
+
+Cristiana Calixto, [2026.12.06 20:03]
+boas
+
+Xanda Moura, [2026.12.06 20:04]
+boa noite!!
+
+D. Reis, [2026.12.06 20:04]
+Boa noite a todos, espero que se encontrem bem 👍👍
+
+Andreia, [2026.12.06 20:04]
+Olá Theodore.
+
+Micaela, [2026.12.06 20:04]
+boa noite Theodore
+
+Jacyra Sebastião, [2026.12.06 20:04]
+Boa noite
+
+maria quintinhas, [2026.12.06 20:04]
+boa noite
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/0de5690d11df949cd4ba9d4962a7210b81ed142f0b20b26f63849cbaf43b145a.png)
+
+```text
+Theodore, [2026.12.06 20:03]
+Agora, muitos dos nossos agentes de nível 2, 3 e 4 têm menos proatividade do que um agente júnior e um agente de nível 1.
+
+FabioPires, [2026.12.06 20:03]
+Boa noite a todos
+
+Ana B. Coelho, [2026.12.06 20:03]
+Boa noite
+
+Rhayssa, [2026.12.06 20:03]
+Boa noite
+
+Mendes, [2026.12.06 20:03]
+Boa noite
+
+D. Reis, [2026.12.06 20:03]
+Cá estou 👍👍👍👍👍
+
+cruz, [2026.12.06 20:03]
+boa noite
+
+Marisa, [2026.12.06 20:03]
+vai sim Rui...
+
+JE Castanheira, [2026.12.06 20:03]
+Olá Theodore,  estou cá 👍
+
+Cristiana Calixto, [2026.12.06 20:03]
+boas
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/2cae9950188285e09f338332c3e432079ffe0a380de519f5a2a4aa0adbdc2df4.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:02]
+boa noite presente
+
+Muller, [2026.12.06 20:02]
+Boa noite
+
+Anaisa Clementina, [2026.12.06 20:02]
+boa noite a todos
+
+Gil, [2026.12.06 20:02]
+boa noite
+
+Merlo, [2026.12.06 20:02]
+Boa noite
+
+Rui Santos, [2026.12.06 20:02]
+3 minutos,  façam um xixizinho rápido e venham a correr para a reunião 😅😅😅😅
+
+Theodore, [2026.12.06 20:03]
+Agora, muitos dos nossos agentes de nível 2, 3 e 4 têm menos proatividade do que um agente júnior e um agente de nível 1.
+
+FabioPires, [2026.12.06 20:03]
+Boa noite a todos
+
+Ana B. Coelho, [2026.12.06 20:03]
+Boa noite
+
+Rhayssa, [2026.12.06 20:03]
+Boa noite
+
+Mendes, [2026.12.06 20:03]
+Boa noite
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/21b1e62659ad7c0fc22c0a07d8b56c3885b2eb9e2c1a9418819fc4515922067c.png)
+
+```text
+Aliona, [2026.12.06 20:01]
+Estou presente
+
+Filipa pires, [2026.12.06 20:01]
+boa noite
+
+Nuno Rebelo, [2026.12.06 20:01]
+boa noite theodore
+
+Bruno, [2026.12.06 20:01]
+alo
+
+heliodoro, [2026.12.06 20:02]
+boa noite
+
+Paulo Ramalho, [2026.12.06 20:02]
+presente
+
+Preciosa Correia, [2026.12.06 20:02]
+boa noite presente
+
+Muller, [2026.12.06 20:02]
+Boa noite
+
+Anaisa Clementina, [2026.12.06 20:02]
+boa noite a todos
+
+Gil, [2026.12.06 20:02]
+boa noite
+
+Merlo, [2026.12.06 20:02]
+Boa noite
+```
+
