@@ -5399,3 +5399,88 @@ nuñez, [2026.12.08 21:30]
 óptimo
 ```
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/6e59e5fa742e9936ef368ab99e071a680184908aa46b7ff4cc6f251c6c55d236.png)
+
+```text
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+
+Ferr.:, [2026.12.08 21:30]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 21:30]
+exelente reuniao com medidas certissimas
+
+Daisy, [2026.12.08 21:30]
+Óptimo
+
+Alberto, [2026.12.08 21:30]
+Gostei muito do convívio, muito bem organizado!
+Parabéns
+
+Dani, [2026.12.08 21:30]
+Boa noite
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/68fcf6b3c694cc252e6d970a9bf5cb025e3ad30583b3989342946861d039c4db.png)
+
+```text
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+
+Ferr.:, [2026.12.08 21:30]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 21:30]
+exelente reuniao com medidas certissimas
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/2df2cc0368ff5d661dd80609b950d0bb2da07d8f4ee40c2d4e712ccf941b317c.png)
+
+```text
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+
+Ferr.:, [2026.12.08 21:30]
+[ Foto ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/28f023066ac892048b57bc20aaeef3ee4c3485bd6151da0701e7afc56d757bd7.png)
+
+```text
+Theodore, [2026.12.08 21:29]
+[ Vídeo ]
+
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+
+Ferr.:, [2026.12.08 21:30]
+[ Foto ]
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/d69e002bffba18f169441cd71d4cc9b05a0b95cd5453aedfd5b666aec9ee4146.png)
+
+```text
+Theodore, [2026.12.08 21:28]
+Todos devem lembrar-se: um verdadeiro líder de equipa competente não se mede pelo muito que faz sozinho, mas por quantas pessoas tão boas como tu é capaz de formar.
+
+Theodore, [2026.12.08 21:29]
+A seguir, o Natal está quase a chegar, todos podem falar dos vossos planos. Vamos discutir durante cinco minutos; ao fim de cinco minutos, envio uma recompensa da sorte a todos e continuo a escolher membros com sorte para oferecer máquinas de café.
+
+Theodore, [2026.12.08 21:29]
+[ Vídeo ]
+
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+```
+
