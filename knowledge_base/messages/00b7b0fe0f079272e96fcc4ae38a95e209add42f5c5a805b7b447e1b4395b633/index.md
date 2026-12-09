@@ -1131,3 +1131,101 @@ Galyna, [2026.12.08 16:23]
 [ Foto ]
 ```
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/a83eb662e9c71429f81918b71918fa702fbab7f18113bd5cfa9fb7a8b0f490ac.png)
+
+```text
+Natali, [2026.12.08 16:13]
+Ja tenho descaregado a aplicação
+
+Natali, [2026.12.08 16:13]
+A feriado e fim de semana conta para 5 dias ou não?
+
+Marcelino, [2026.12.08 16:13]
+sim conta
+
+Marcelino, [2026.12.08 16:14]
+na Timi Mall conta
+
+iris, [2026.12.08 16:14]
+sim
+
+Gia ❤️🎶💚🎶❤️, [2026.12.08 16:16]
+o Timi mall trabalha nas férias e nos fins de semana!
+mas a retirar e igual Timi, 72 h )fim de semana e feriados não contam!)
+
+Galyna, [2026.12.08 16:23]
+Olá a todos! 😊
+Vou contar-vos o que decidi fazer com o meu pagamento.
+Pelo pacote de 250 USDT, recebi 314,03 USDT. Pensei inicialmente em colocar logo o valor para levantamento, mas acabei por decidir acrescentar mais 186 USDT e comprar um pacote de 500 USDT na TIMI MALL, com duração de 15 dias.
+Daqui a duas semanas, no dia 22 de dezembro, receberei 626,50 USDT. 😊⤵️⤵️
+
+Galyna, [2026.12.08 16:23]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/6632a1e183f1dbf863bdc7d1d07c104896d1c082024bfa1d8735320f950f1868.png)
+
+```text
+Natali, [2026.12.08 16:07]
+Não sei o que fazer seguir
+
+Repuche, [2026.12.08 16:07]
+agora tem de fazer a recarga como faz na timi e depois faz o investimento
+
+Natali, [2026.12.08 16:13]
+Ja tenho descaregado a aplicação
+
+Natali, [2026.12.08 16:13]
+A feriado e fim de semana conta para 5 dias ou não?
+
+Marcelino, [2026.12.08 16:13]
+sim conta
+
+Marcelino, [2026.12.08 16:14]
+na Timi Mall conta
+
+iris, [2026.12.08 16:14]
+sim
+
+Gia ❤️🎶💚🎶❤️, [2026.12.08 16:16]
+o Timi mall trabalha nas férias e nos fins de semana!
+mas a retirar e igual Timi, 72 h )fim de semana e feriados não contam!)
+
+Galyna, [2026.12.08 16:23]
+Olá a todos! 😊
+Vou contar-vos o que decidi fazer com o meu pagamento.
+Pelo pacote de 250 USDT, recebi 314,03 USDT. Pensei inicialmente em colocar logo o valor para levantamento, mas acabei por decidir acrescentar mais 186 USDT e comprar um pacote de 500 USDT na TIMI MALL, com duração de 15 dias.
+Daqui a duas semanas, no dia 22 de dezembro, receberei 626,50 USDT. 😊⤵️⤵️
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/a58c073aac34146967222d31377a1e34e704834df8b32f645bf75b9f42b6a8e9.png)
+
+```text
+Repuche, [2026.12.08 16:03]
+fale com o seu gestor
+
+Repuche, [2026.12.08 16:05]
+quer entrar com o meu convite?
+
+Natali, [2026.12.08 16:06]
+Eu já registei me
+
+Natali, [2026.12.08 16:07]
+Não sei o que fazer seguir
+
+Repuche, [2026.12.08 16:07]
+agora tem de fazer a recarga como faz na timi e depois faz o investimento
+
+Natali, [2026.12.08 16:13]
+Ja tenho descaregado a aplicação
+
+Natali, [2026.12.08 16:13]
+A feriado e fim de semana conta para 5 dias ou não?
+```
+
