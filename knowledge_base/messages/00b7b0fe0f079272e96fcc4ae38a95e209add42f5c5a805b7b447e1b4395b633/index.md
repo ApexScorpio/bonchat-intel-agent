@@ -2523,3 +2523,108 @@ TIMI Mall — Administrador, [2026.12.07 23:53]
 [ Vídeo ]
 ```
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/ec203a316ba47d823a982773a3c21caea09dfd9acd2216f6daf23e17aad3c052.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/9b0684339a5d80c48baa410813b2bfdc45ec13f51ce5b1d8011749d5d388e159.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.07 23:39]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.07 23:52]
+[ Vídeo ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/2b092f7db10a1ddfce84a6edea1e2922460309106c4df0824d84ee1a6e2cce15.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.07 23:39]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.07 23:44]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/50c973b8a4155ac777808a928878fd510d97b38dd9c5b2d6838da7d49416e677.png)
+
+```text
+M. Fernanda Fernandes, [2026.12.07 23:39]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+
+TIMI Mall — Administrador, [2026.12.07 23:43]
+[ Vídeo ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/d4e6d3677ef43e0b1589887016dd1364a2e8bbb73090802ed90d7fbdde8e30bd.png)
+
+```text
+Adzicler, [2026.12.07 23:36]
+[ Foto ]
+
+M. Fernanda Fernandes, [2026.12.07 23:39]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:41]
+Obrigada ☺️
+```
+
