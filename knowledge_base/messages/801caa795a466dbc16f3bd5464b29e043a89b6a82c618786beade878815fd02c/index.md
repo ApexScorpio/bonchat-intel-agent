@@ -5157,3 +5157,129 @@ karen, [2026.12.08 21:31]
 Boa noite
 ```
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/eef2e429703c44ac0a3b2e53554ec9f70aac7c71041ec3a4af72a37c22cddc7e.png)
+
+```text
+Brice Cunha, [2026.12.08 21:31]
+Muito bom
+
+Snejana, [2026.12.08 21:31]
+Bom
+
+Machado, [2026.12.08 21:31]
+reunião muito motivadora, obrigada theodre
+
+Zuleica, [2026.12.08 21:31]
+Excelente
+
+Marlon Domingues, [2026.12.08 21:31]
+muito boa as explicações suas
+
+cala gamito, [2026.12.08 21:31]
+excelente
+
+Ilto, [2026.12.08 21:31]
+se eu conseguir actualizar meu equipamento para Ti.06 será meu melhor presente de Natal.
+
+Natércia, [2026.12.08 21:31]
+Espetacular
+
+Everton, [2026.12.08 21:31]
+Muito bom!
+
+Rosilene, [2026.12.08 21:31]
+Excelente
+
+Ana Silva, [2026.12.08 21:31]
+o meu plano é estar em família
+
+Ester Nunes, [2026.12.08 21:31]
+Meu plano é colocar uma pessoa e formar minha primeira equipa
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/8ef7fff5f47ab1351b5fc2c8b98f8bdba985af8bdd4abc6fa8fec3d1daf6f0d5.png)
+
+```text
+Nini, [2026.12.08 21:31]
+ótima reunião
+
+Carlos, [2026.12.08 21:31]
+obrigado
+
+Simão, [2026.12.08 21:31]
+o.meu plano vai ser passar o meu Natal com a minha família
+
+Ana Goreti, [2026.12.08 21:31]
+Obrigada pela reunião
+
+Brice Cunha, [2026.12.08 21:31]
+Muito bom
+
+Snejana, [2026.12.08 21:31]
+Bom
+
+Machado, [2026.12.08 21:31]
+reunião muito motivadora, obrigada theodre
+
+Zuleica, [2026.12.08 21:31]
+Excelente
+
+Marlon Domingues, [2026.12.08 21:31]
+muito boa as explicações suas
+
+cala gamito, [2026.12.08 21:31]
+excelente
+
+Ilto, [2026.12.08 21:31]
+se eu conseguir actualizar meu equipamento para Ti.06 será meu melhor presente de Natal.
+
+Natércia, [2026.12.08 21:31]
+Espetacular
+
+Everton, [2026.12.08 21:31]
+Muito bom!
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/a8dc0f2b0e19fbf60fd4e38bf141369543ddafa6cf325f01134e4e8344450519.png)
+
+```text
+Carlos Sampaio, [2026.12.08 21:31]
+Mto bom
+
+Claudilene, [2026.12.08 21:31]
+convivios são muito bons
+
+Juliana, [2026.12.08 21:31]
+Pretendo fazer um jantar de natal com minha equipa, e se possível,  lhes dar um miminho.
+
+Brito, [2026.12.08 21:31]
+Frase muito importante para terminar a óptima reunião!
+
+Nini, [2026.12.08 21:31]
+ótima reunião
+
+Carlos, [2026.12.08 21:31]
+obrigado
+
+Simão, [2026.12.08 21:31]
+o.meu plano vai ser passar o meu Natal com a minha família
+
+Ana Goreti, [2026.12.08 21:31]
+Obrigada pela reunião
+
+Brice Cunha, [2026.12.08 21:31]
+Muito bom
+
+Snejana, [2026.12.08 21:31]
+Bom
+
+Machado, [2026.12.08 21:31]
+reunião muito motivadora, obrigada theodre
+```
+
