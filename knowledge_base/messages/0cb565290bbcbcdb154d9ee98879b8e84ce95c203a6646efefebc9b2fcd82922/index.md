@@ -756,3 +756,151 @@ Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser pro
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/6c9f573a79f03cbfb2f3ab9e8866b28072b42a971a60adcbb78d8bf428162180.png)
+
+```text
+Theodore, [2026.12.09 00:38]
+Mas quero lembrar-vos que o desenvolvimento da equipa não pode focar-se apenas na promoção individual — a formação de novos membros é igualmente importante. Já receberam os respetivos bónus de promoção e bónus de apoio; a seguir, é preciso colocar a responsabilidade em ação.
+
+Theodore, [2026.12.09 00:38]
+Espero que amanhã tomem a iniciativa de contactar os novos membros, organizem uma pequena formação para os ajudar a compreender as informações básicas da empresa, as regras de participação no desafio de progressão e os mecanismos de recompensa relevantes, para que os novos membros tenham claro como devem aprender e agir a seguir.
+
+Theodore, [2026.12.09 00:39]
+Incentivo extra: por cada novo membro cuja formação seja concluída com sucesso e de quem se garanta que compreendeu o conteúdo, podem contactar-me para receber 10 dólares de bónus de formação.
+
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 01:07]
+https://academia-timi.netlify.app/
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/d8b593a57b2015b5e57bbf50ece4e7418a3a74c5a8f2980303abe50daf9c5006.png)
+
+```text
+CordeiroElizeu, [2026.12.09 00:26]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.09 00:38]
+Boa noite a todos os patrões. Hoje, muitos membros da equipa conseguiram ser promovidos com sucesso a agentes júnior e agentes de nível um, e o desempenho de todos foi excelente! Parabéns a todos pelo novo progresso!
+
+Theodore, [2026.12.09 00:38]
+Mas quero lembrar-vos que o desenvolvimento da equipa não pode focar-se apenas na promoção individual — a formação de novos membros é igualmente importante. Já receberam os respetivos bónus de promoção e bónus de apoio; a seguir, é preciso colocar a responsabilidade em ação.
+
+Theodore, [2026.12.09 00:38]
+Espero que amanhã tomem a iniciativa de contactar os novos membros, organizem uma pequena formação para os ajudar a compreender as informações básicas da empresa, as regras de participação no desafio de progressão e os mecanismos de recompensa relevantes, para que os novos membros tenham claro como devem aprender e agir a seguir.
+
+Theodore, [2026.12.09 00:39]
+Incentivo extra: por cada novo membro cuja formação seja concluída com sucesso e de quem se garanta que compreendeu o conteúdo, podem contactar-me para receber 10 dólares de bónus de formação.
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/7da942a30fba66853baa1694a779cd2a082b170e11b38466e31bd25a3db836f1.png)
+
+```text
+Santiago, [2026.12.09 00:21]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:26]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.09 00:38]
+Boa noite a todos os patrões. Hoje, muitos membros da equipa conseguiram ser promovidos com sucesso a agentes júnior e agentes de nível um, e o desempenho de todos foi excelente! Parabéns a todos pelo novo progresso!
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/e018299c28bfe92d4d4d8e2bc411ea50fbb817ff237967a9dc3d6cc4905c6450.png)
+
+```text
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+
+Santiago, [2026.12.09 00:21]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:26]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/65359b7397a77423d71f010dc0bef0550f2e247a62c540f5d75f7fd793c8eaf4.png)
+
+```text
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+
+Santiago, [2026.12.09 00:21]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:26]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
