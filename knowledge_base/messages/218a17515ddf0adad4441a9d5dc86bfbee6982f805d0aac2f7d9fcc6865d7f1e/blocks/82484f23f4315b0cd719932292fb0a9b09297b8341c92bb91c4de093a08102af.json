@@ -1,0 +1,60 @@
+{
+  "raw_text": "santos, [2026.12.07 20:03]\r\nOlá\r\n\r\nPedro Costa, [2026.12.07 20:03]\r\ngostei deste logo\r\n\r\nPedro Costa, [2026.12.07 20:03]\r\nequipa James Vick...\r\n\r\nGonçalo, [2026.12.07 20:04]\r\nboa noite\r\n\r\nA.moreno, [2026.12.07 20:04]\r\nOlá camaradas\r\n\r\nFortunato, [2026.12.07 20:04]\r\n[ Foto ]",
+  "raw_sha256": "2c7e205af9709afebf5e3397eba1d32f219c01ead3c9e200544389e751ec06fb",
+  "native_headers": [
+    {
+      "author": "santos",
+      "date": "2026-12-07",
+      "time": "20:03",
+      "offset": 0
+    },
+    {
+      "author": "Pedro Costa",
+      "date": "2026-12-07",
+      "time": "20:03",
+      "offset": 35
+    },
+    {
+      "author": "Pedro Costa",
+      "date": "2026-12-07",
+      "time": "20:03",
+      "offset": 89
+    },
+    {
+      "author": "Gonçalo",
+      "date": "2026-12-07",
+      "time": "20:04",
+      "offset": 146
+    },
+    {
+      "author": "A.moreno",
+      "date": "2026-12-07",
+      "time": "20:04",
+      "offset": 188
+    },
+    {
+      "author": "Fortunato",
+      "date": "2026-12-07",
+      "time": "20:04",
+      "offset": 235
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    541,
+    127
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-09T14:41:16.686664",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4446753000374883,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "218a17515ddf0adad4441a9d5dc86bfbee6982f805d0aac2f7d9fcc6865d7f1e",
+  "frame_hash": "f461501ca4515eb842bebeccd2ebc42efa5dc623c9dae53aa742dbf6deb4a136",
+  "block_id": "82484f23f4315b0cd719932292fb0a9b09297b8341c92bb91c4de093a08102af",
+  "original_sha256": "5af87543e4e2830a89d432a7711b724d79ab6301af902b23a837e45182591b8f",
+  "context_image": "knowledge_base/assets/originals/5af87543e4e2830a89d432a7711b724d79ab6301af902b23a837e45182591b8f.png",
+  "context_image_kind": "conversation_screenshot"
+}
