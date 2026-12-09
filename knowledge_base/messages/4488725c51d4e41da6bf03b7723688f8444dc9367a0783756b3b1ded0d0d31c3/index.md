@@ -560,3 +560,128 @@ Jose Antonio, [2026.12.08 10:57]
 [ Foto ]
 ```
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/d7f4acc661391f6516350ff1613bbdc24396c6f7326629394ef06c1ad4d006c1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/aee94a86f181b535152515a7e29ede26c8eb59b86da9a1d1b536dcb810821042.png)
+
+```text
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/7e273e415fbc395ec7fa75d299b9c0f3a472b70d770d233c330507955aafcf0b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/2960a53435acb2bf25e8bb6724cd864ad0c2e1ce87717cf13bbf9c2beb8254be.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+
+Diana Pereira, [2026.12.08 10:41]
+Preciso de restauração da minha senha 
+Estou bloqueada da minha senha
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/154e629e698369b9515ac4cbeb4ae931ab9fa878085275df31762763b8b9a961.png)
+
+```text
+Haian, [2026.12.08 10:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:30]
+[ Vídeo ]
+
+Diana Pereira, [2026.12.08 10:33]
+Preciso de ajuda no privado urgente 
+Obrigado
+
+TIMI Mall — Administrador, [2026.12.08 10:33]
+Podes dizer-me qualquer problema que tenhas, ou posso agora ajudar-te a contactar o assistente da loja do teu gestor; podes contar-lhe o teu problema e ele ajudar-te-á a resolvê-lo.
+```
+
