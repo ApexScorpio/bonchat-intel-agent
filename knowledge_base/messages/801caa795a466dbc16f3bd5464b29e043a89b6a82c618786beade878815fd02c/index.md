@@ -5544,3 +5544,129 @@ Ferr.:, [2026.12.08 21:30]
 [ Foto ]
 ```
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/2b4e632fba9ec53088a59bec53c5c59f2ba02b1b89dbdbffb13cf3d8d98a1599.png)
+
+```text
+Theodore, [2026.12.08 21:29]
+[ Vídeo ]
+
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+
+Ferr.:, [2026.12.08 21:30]
+[ Foto ]
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/646dfe0e633c1a32034c3519abf6f6ec0a888ba5ff8d84c6f4aadfa09623b581.png)
+
+```text
+Theodore, [2026.12.08 21:29]
+A seguir, o Natal está quase a chegar, todos podem falar dos vossos planos. Vamos discutir durante cinco minutos; ao fim de cinco minutos, envio uma recompensa da sorte a todos e continuo a escolher membros com sorte para oferecer máquinas de café.
+
+Theodore, [2026.12.08 21:29]
+[ Vídeo ]
+
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/8c19cce8dac2ab316330856f9c3020a038f1e9810ef3f7030009c89ddcde8af9.png)
+
+```text
+Theodore, [2026.12.08 21:27]
+Assim, a equipa terá a oportunidade de crescer de uma pessoa para duas, três, e depois formar gradualmente uma equipa capaz de se entreajudar e aprender em conjunto.
+
+Theodore, [2026.12.08 21:28]
+Todos devem lembrar-se: um verdadeiro líder de equipa competente não se mede pelo muito que faz sozinho, mas por quantas pessoas tão boas como tu é capaz de formar.
+
+Theodore, [2026.12.08 21:29]
+A seguir, o Natal está quase a chegar, todos podem falar dos vossos planos. Vamos discutir durante cinco minutos; ao fim de cinco minutos, envio uma recompensa da sorte a todos e continuo a escolher membros com sorte para oferecer máquinas de café.
+
+Theodore, [2026.12.08 21:29]
+[ Vídeo ]
+
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/ff2ca3e0c468af50bfcfd4b4e7c481dd9e633ee134a8e2dbac483a686854dba7.png)
+
+```text
+Theodore, [2026.12.08 21:27]
+Em terceiro lugar, transmite-lhe a tua experiência.
+
+Theodore, [2026.12.08 21:27]
+Quando ele desenvolver o seu primeiro membro, tens de o ajudar a repetir os mesmos passos: dar as boas-vindas ao novo membro, apresentar o processo, responder às perguntas e organizar a aprendizagem.
+
+Theodore, [2026.12.08 21:27]
+Assim, a equipa terá a oportunidade de crescer de uma pessoa para duas, três, e depois formar gradualmente uma equipa capaz de se entreajudar e aprender em conjunto.
+
+Theodore, [2026.12.08 21:28]
+Todos devem lembrar-se: um verdadeiro líder de equipa competente não se mede pelo muito que faz sozinho, mas por quantas pessoas tão boas como tu é capaz de formar.
+
+Theodore, [2026.12.08 21:29]
+A seguir, o Natal está quase a chegar, todos podem falar dos vossos planos. Vamos discutir durante cinco minutos; ao fim de cinco minutos, envio uma recompensa da sorte a todos e continuo a escolher membros com sorte para oferecer máquinas de café.
+
+Theodore, [2026.12.08 21:29]
+[ Vídeo ]
+
+Theodore, [2026.12.08 21:29]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/366f2aea102c87048e330e47ece1db654e0dfd8a16f0aff92a8edf9a8eb957b2.png)
+
+```text
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+
+Theodore, [2026.12.08 21:27]
+Em terceiro lugar, transmite-lhe a tua experiência.
+
+Theodore, [2026.12.08 21:27]
+Quando ele desenvolver o seu primeiro membro, tens de o ajudar a repetir os mesmos passos: dar as boas-vindas ao novo membro, apresentar o processo, responder às perguntas e organizar a aprendizagem.
+
+Theodore, [2026.12.08 21:27]
+Assim, a equipa terá a oportunidade de crescer de uma pessoa para duas, três, e depois formar gradualmente uma equipa capaz de se entreajudar e aprender em conjunto.
+
+Theodore, [2026.12.08 21:28]
+Todos devem lembrar-se: um verdadeiro líder de equipa competente não se mede pelo muito que faz sozinho, mas por quantas pessoas tão boas como tu é capaz de formar.
+
+Theodore, [2026.12.08 21:29]
+A seguir, o Natal está quase a chegar, todos podem falar dos vossos planos. Vamos discutir durante cinco minutos; ao fim de cinco minutos, envio uma recompensa da sorte a todos e continuo a escolher membros com sorte para oferecer máquinas de café.
+
+Theodore, [2026.12.08 21:29]
+[ Vídeo ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/a8f322fdfa324da91db39704066d01242927e40f14bfe916ec6e8aa0d59485df.png)
+
+```text
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+
+Theodore, [2026.12.08 21:27]
+Em terceiro lugar, transmite-lhe a tua experiência.
+
+Theodore, [2026.12.08 21:27]
+Quando ele desenvolver o seu primeiro membro, tens de o ajudar a repetir os mesmos passos: dar as boas-vindas ao novo membro, apresentar o processo, responder às perguntas e organizar a aprendizagem.
+
+Theodore, [2026.12.08 21:27]
+Assim, a equipa terá a oportunidade de crescer de uma pessoa para duas, três, e depois formar gradualmente uma equipa capaz de se entreajudar e aprender em conjunto.
+
+Theodore, [2026.12.08 21:28]
+Todos devem lembrar-se: um verdadeiro líder de equipa competente não se mede pelo muito que faz sozinho, mas por quantas pessoas tão boas como tu é capaz de formar.
+```
+
