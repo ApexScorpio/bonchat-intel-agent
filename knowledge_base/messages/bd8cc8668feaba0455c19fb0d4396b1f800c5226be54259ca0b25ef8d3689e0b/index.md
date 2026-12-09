@@ -3745,3 +3745,152 @@ Theodore, [2026.12.08 21:35]
 [ Foto ]
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/975851517c84c4b1e9f63303b3b5f5ff706b0dcd304917c7fb96fd65ed05b9e3.png)
+
+```text
+bicicleta, [2026.12.08 21:35]
+Estou colocando 5 parceiros novos 
+Mas ainda nao sei abri conta 
+De transferência mas vou aprender e serei muitíssimo grato por tudo Sr. Theodore e meus amigos parceiros obrigado!
+
+correia, [2026.12.08 21:35]
+Meu plano é subir de equipamento até o final de janeiro
+
+Ferr.:, [2026.12.08 21:35]
+Sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+
+Marco, [2026.12.08 21:35]
+sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/1b790be533b4099daba7478977d10f4c19105898a8f086ce1b2d8648b5cb976d.png)
+
+```text
+kaue, [2026.12.08 21:35]
+Sim
+
+bicicleta, [2026.12.08 21:35]
+Estou colocando 5 parceiros novos 
+Mas ainda nao sei abri conta 
+De transferência mas vou aprender e serei muitíssimo grato por tudo Sr. Theodore e meus amigos parceiros obrigado!
+
+correia, [2026.12.08 21:35]
+Meu plano é subir de equipamento até o final de janeiro
+
+Ferr.:, [2026.12.08 21:35]
+Sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/b03978afd66e7e5e01838f236ad8310c44c50757ba7e9c811e6448e8c36acce5.png)
+
+```text
+Alessandra, [2026.12.08 21:35]
+sim
+
+Miguel Libanio, [2026.12.08 21:35]
+Simmmm eu vi
+
+kaue, [2026.12.08 21:35]
+Sim
+
+bicicleta, [2026.12.08 21:35]
+Estou colocando 5 parceiros novos 
+Mas ainda nao sei abri conta 
+De transferência mas vou aprender e serei muitíssimo grato por tudo Sr. Theodore e meus amigos parceiros obrigado!
+
+correia, [2026.12.08 21:35]
+Meu plano é subir de equipamento até o final de janeiro
+
+Ferr.:, [2026.12.08 21:35]
+Sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/899eea0b67de4b44bd91dddfd1f11374222ad2ee15b85cede113d91794ba8ce2.png)
+
+```text
+Alicia, [2026.12.08 21:34]
+Sim
+
+MurilloCosta, [2026.12.08 21:34]
+Top demais
+
+Vale, [2026.12.08 21:35]
+sim
+
+Alessandra, [2026.12.08 21:35]
+sim
+
+Miguel Libanio, [2026.12.08 21:35]
+Simmmm eu vi
+
+kaue, [2026.12.08 21:35]
+Sim
+
+bicicleta, [2026.12.08 21:35]
+Estou colocando 5 parceiros novos 
+Mas ainda nao sei abri conta 
+De transferência mas vou aprender e serei muitíssimo grato por tudo Sr. Theodore e meus amigos parceiros obrigado!
+
+correia, [2026.12.08 21:35]
+Meu plano é subir de equipamento até o final de janeiro
+
+Ferr.:, [2026.12.08 21:35]
+Sim
+
+Theodore, [2026.12.08 21:35]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/bd2d6307bacda1fc3f39a092d5e5e204491fde0eb21152a7e15736f8a5b06b14.png)
+
+```text
+Lucília, [2026.12.08 21:34]
+O meu Natal é sempre em família.
+Com o meu neto, que tem 2 aninhos.
+
+Alicia, [2026.12.08 21:34]
+Sim
+
+MurilloCosta, [2026.12.08 21:34]
+Top demais
+
+Vale, [2026.12.08 21:35]
+sim
+
+Alessandra, [2026.12.08 21:35]
+sim
+
+Miguel Libanio, [2026.12.08 21:35]
+Simmmm eu vi
+
+kaue, [2026.12.08 21:35]
+Sim
+
+bicicleta, [2026.12.08 21:35]
+Estou colocando 5 parceiros novos 
+Mas ainda nao sei abri conta 
+De transferência mas vou aprender e serei muitíssimo grato por tudo Sr. Theodore e meus amigos parceiros obrigado!
+```
+
