@@ -151,3 +151,48 @@ TIMI-Jonathan, [2026.12.09 20:36]
 [ Foto ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/2da522c69d55d0324833b88d52adb8347decec1633740c68009a893bd1306cf9.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:33]
+Hoje, o fotógrafo reuniu os melhores momentos do evento e editou-os num vídeo especial. Todos podem guardá-lo nos seus telemóveis como recordação ou partilhá-lo com familiares e amigos, para que mais pessoas possam testemunhar o crescimento e o desenvolvimento da TIMI.
+
+TIMI-Jonathan, [2026.12.09 20:33]
+Espero que cada parceiro, ao assistir a este vídeo, sinta orgulho por fazer parte da TIMI e também por ter contribuído para o seu crescimento e desenvolvimento!
+
+TIMI-Jonathan, [2026.12.09 20:34]
+Além disso, há muitas outras fotografias dos melhores momentos do evento. Vou pedir aos administradores que as partilhem gradualmente no grupo, para que todos possam vê-las. Vamos registar juntos cada momento marcante do crescimento da TIMI e testemunhar muitos mais marcos importantes no futuro!
+
+TIMI-Jonathan, [2026.12.09 20:35]
+Além disso, há outro assunto ao qual todos devem prestar especial atenção: o TIMI MALL.
+
+TIMI-Jonathan, [2026.12.09 20:35]
+Recentemente, muitos parceiros têm-me mencionado (@) no grupo para perguntar quando serão disponibilizados novos produtos promocionais no MALL.
+
+TIMI-Jonathan, [2026.12.09 20:36]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/7c8334495fa01505e46e0ed97d41d165a2115cbdbb2e6a266a92f9f7ca91b5c8.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:33]
+Desde a primeira até à terceira apresentação de lançamento de produtos, cada evento representa uma etapa do crescimento da TIMI no desenvolvimento do mercado, bem como o envolvimento, a dedicação e o contributo de cada um dos nossos parceiros.
+
+TIMI-Jonathan, [2026.12.09 20:33]
+Hoje, o fotógrafo reuniu os melhores momentos do evento e editou-os num vídeo especial. Todos podem guardá-lo nos seus telemóveis como recordação ou partilhá-lo com familiares e amigos, para que mais pessoas possam testemunhar o crescimento e o desenvolvimento da TIMI.
+
+TIMI-Jonathan, [2026.12.09 20:33]
+Espero que cada parceiro, ao assistir a este vídeo, sinta orgulho por fazer parte da TIMI e também por ter contribuído para o seu crescimento e desenvolvimento!
+
+TIMI-Jonathan, [2026.12.09 20:34]
+Além disso, há muitas outras fotografias dos melhores momentos do evento. Vou pedir aos administradores que as partilhem gradualmente no grupo, para que todos possam vê-las. Vamos registar juntos cada momento marcante do crescimento da TIMI e testemunhar muitos mais marcos importantes no futuro!
+
+TIMI-Jonathan, [2026.12.09 20:35]
+Além disso, há outro assunto ao qual todos devem prestar especial atenção: o TIMI MALL.
+```
+
