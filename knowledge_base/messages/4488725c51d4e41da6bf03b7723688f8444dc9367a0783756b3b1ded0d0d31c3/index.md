@@ -1090,3 +1090,99 @@ Gia ❤️🎶💚🎶❤️, [2026.12.07 23:29]
 [ Foto ]
 ```
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/3b3c10789781ef181003dd86332000cbad44c63b04259db6874a0b2685cd71bb.png)
+
+```text
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:25]
+123456
+
+Luís Gustavo, [2026.12.07 23:25]
+Muito obrigado
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:29]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/2dad1357d3a55beb461d82b4f9cb02ab6d3723a66edf74d2f92b03d4d4b0a487.png)
+
+```text
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:25]
+123456
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/ef52824897bdbc9a6f27a3b92fe2dbe822f88254251f81c54b98963a77ec0a2f.png)
+
+```text
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/dcd3638841555fab1ebf863a1c80e2e76348e162b9935d4a9a7fc6fe6e2a0f31.png)
+
+```text
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/de125af6d69c59a929b70962549b484e12a7baf67569d30fd78e46bcf2b3363b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:22]
+De nada. Se tiveres qualquer problema, podes colocá-lo; todos nós ajudaremos.
+
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+
+Luís Gustavo, [2026.12.07 23:24]
+Olá, alguém pode me enviar aquela imagem com a tabela dos valores de todos os equipamentos e quanto cada um rende por favor?
+
+Lucy MArie, [2026.12.07 23:25]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/c2b239957d7d86f37cbaa1444f5ba00af9747d1d2a8fd3293fc212d45b4a7299.png)
+
+```text
+Ramos, [2026.12.07 23:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:22]
+De nada. Se tiveres qualquer problema, podes colocá-lo; todos nós ajudaremos.
+
+Sandra Rodrigues, [2026.12.07 23:23]
+[ Foto ]
+```
+
