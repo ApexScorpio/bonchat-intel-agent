@@ -3867,3 +3867,114 @@ Glória, [2026.12.07 21:41]
 [ Foto ]
 ```
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/de2d9ad15f9212ccc29eda23c216d800dcf911fbc8213b7503f1901f52f98763.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:38]
+igual na Timi.
+
+Jorge Sampaio, [2026.12.07 21:39]
+realmente tem um valor em análise não me apercebi demora 72 horas
+
+TIMI Mall — Administrador, [2026.12.07 21:39]
+Sim.
+
+Jorge Sampaio, [2026.12.07 21:39]
+só depois posso retirar este
+
+Jorge Sampaio, [2026.12.07 21:39]
+ok
+
+Jorge Sampaio, [2026.12.07 21:39]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Podes dizer-me quando levantaste o teu primeiro montante? Eu ajudo-te a calcular quando poderás levantar fundos da próxima vez.
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Sim.
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/02e7a2516daa5c8ba447cbcc17dcaa2193d5ca9c1defe805e8139f43434e6d47.png)
+
+```text
+Rasteirinha, [2026.12.07 21:37]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:38]
+Cada pessoa só pode levantar um montante de fundos ao mesmo tempo. Já tens um montante à espera de revisão; quando receberes o montante que está em revisão, poderás continuar a levantar o montante seguinte.
+
+Jorge Sampaio, [2026.12.07 21:38]
+há ok
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:38]
+igual na Timi.
+
+Jorge Sampaio, [2026.12.07 21:39]
+realmente tem um valor em análise não me apercebi demora 72 horas
+
+TIMI Mall — Administrador, [2026.12.07 21:39]
+Sim.
+
+Jorge Sampaio, [2026.12.07 21:39]
+só depois posso retirar este
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/a5a0cba82164ee7a19178b2f5570f9af2ae35330d35067625abac503e485290b.png)
+
+```text
+Rasteirinha, [2026.12.07 21:37]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:38]
+Cada pessoa só pode levantar um montante de fundos ao mesmo tempo. Já tens um montante à espera de revisão; quando receberes o montante que está em revisão, poderás continuar a levantar o montante seguinte.
+
+Jorge Sampaio, [2026.12.07 21:38]
+há ok
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:38]
+igual na Timi.
+
+Jorge Sampaio, [2026.12.07 21:39]
+realmente tem um valor em análise não me apercebi demora 72 horas
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/37441a5da7a3fc0b233e0ee75364b9ad35b4176cd8e6b0b3f25199b7e9eaa89f.png)
+
+```text
+Rasteirinha, [2026.12.07 21:37]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:38]
+Cada pessoa só pode levantar um montante de fundos ao mesmo tempo. Já tens um montante à espera de revisão; quando receberes o montante que está em revisão, poderás continuar a levantar o montante seguinte.
+
+Jorge Sampaio, [2026.12.07 21:38]
+há ok
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/76e6ee4c748a97df996986e21aed271dca9f52f1797e3a8707c4bbdb374c29ae.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:36]
+tem de preencher o valor de saque e depois a sua senha
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Precisas de esperar que o montante que está em revisão seja recebido para depois poderes continuar a levantar os fundos pela segunda vez.
+
+Rasteirinha, [2026.12.07 21:37]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:38]
+Cada pessoa só pode levantar um montante de fundos ao mesmo tempo. Já tens um montante à espera de revisão; quando receberes o montante que está em revisão, poderás continuar a levantar o montante seguinte.
+```
+
