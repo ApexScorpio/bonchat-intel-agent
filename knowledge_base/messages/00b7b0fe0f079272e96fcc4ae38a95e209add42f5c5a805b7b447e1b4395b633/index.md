@@ -3780,3 +3780,90 @@ TIMI Mall — Administrador, [2026.12.07 22:03]
 [ Foto ]
 ```
 
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/3e3fd369bc5a24f62afd5c687cede9bf6f2a419968c43a48ba1a62dbc1e37e48.png)
+
+```text
+Glória, [2026.12.07 21:41]
+[ Foto ]
+
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+
+Susanna, [2026.12.07 21:45]
+Voltei a ajudar o meu amigo a comprar o pacote de boas-vindas.
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/277d0100b0cb959cdf0b8df66741b711c6423acd3f9a372803ad8442d765b704.png)
+
+```text
+Glória, [2026.12.07 21:41]
+[ Foto ]
+
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/f85625b2e055be48c46809524961ca79e2ac3d29436fa13b3261c4aa240e9f5f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Sim.
+
+Glória, [2026.12.07 21:41]
+[ Foto ]
+
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/3412082bd766834345c01e4a9ee5bda1256015eb1002738eb36ca758328700e7.png)
+
+```text
+Jorge Sampaio, [2026.12.07 21:39]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Podes dizer-me quando levantaste o teu primeiro montante? Eu ajudo-te a calcular quando poderás levantar fundos da próxima vez.
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Sim.
+
+Glória, [2026.12.07 21:41]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/e10cec183bc1f969c6a78e2e1f817e36b087733d86811f4adb029f278b6f868e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:39]
+Sim.
+
+Jorge Sampaio, [2026.12.07 21:39]
+só depois posso retirar este
+
+Jorge Sampaio, [2026.12.07 21:39]
+ok
+
+Jorge Sampaio, [2026.12.07 21:39]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Podes dizer-me quando levantaste o teu primeiro montante? Eu ajudo-te a calcular quando poderás levantar fundos da próxima vez.
+
+TIMI Mall — Administrador, [2026.12.07 21:40]
+Sim.
+
+Glória, [2026.12.07 21:41]
+[ Foto ]
+```
+
