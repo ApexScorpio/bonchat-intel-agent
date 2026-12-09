@@ -4901,3 +4901,99 @@ TIMI, [2026.12.08 13:12]
 [ Foto ]
 ```
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/20debb206a67b6914a2a54043b7e10aec24ec86c4831af48bbc27ff523aeb5c6.png)
+
+```text
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:10]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+TIMI, [2026.12.08 13:11]
+Região: Portimão — Rui
+
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/c7381adf21e79ad2bb7b3c08d405f3df2642ac13004ed2276f9cf4fa6fb93601.png)
+
+```text
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:10]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+
+TIMI, [2026.12.08 13:11]
+Região: Portimão — Rui
+
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/21a9adefbf3a55526aafc34fac81618d6529b730363cb5e60e017e8272422abd.png)
+
+```text
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:10]
+Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, que te ajudará a resolver o problema.
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/13c38a0b9017aa2335a6a089aeb75613aa06ffb8963bcce1be224882bcdf8b5f.png)
+
+```text
+TIMI, [2026.12.08 13:07]
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, para ajudarem-se a si próprios e aos membros da equipa a ganhar mais recompensas!
+
+TIMI, [2026.12.08 13:08]
+Muitos parceiros podem dizer que os seus amigos não têm atualmente fundos suficientes, por isso agora quero dar-vos uma boa notícia.
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+
+TIMI, [2026.12.08 13:09]
+[ Vídeo ]
+```
+
