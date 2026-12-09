@@ -4418,3 +4418,87 @@ carla, [2026.12.08 21:32]
 O meu plano de natal é estar reunida em família, com saúde, segurança e sem me preocupar com falta de dinheiro para pagar minhas contas
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/bd06e458d460bdec7ebd8d1a03d0c7c5e566a0337d58d2e305f0f90a21b34c1d.png)
+
+```text
+YARA VARELA, [2026.12.08 21:32]
+Espero poder passar em família
+
+vitinho, [2026.12.08 21:32]
+Vamos crescer mais
+
+Gouveia, [2026.12.08 21:32]
+Consegui ter toda a minha família comigo .
+
+Fernanda, [2026.12.08 21:32]
+so um jantar familiar
+
+Marcia, [2026.12.08 21:32]
+fazer confraternizaçao de Natal com equipa, e tirarmos duvidas
+
+Luísa Montenegro, [2026.12.08 21:32]
+obrigada
+
+Filipe, [2026.12.08 21:32]
+excelente
+
+nuñez, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Edineia, [2026.12.08 21:32]
+Excelente reunião
+
+Leni, [2026.12.08 21:32]
+Passar o Natal com a família e, se meu superior na equipe organizar uma confraternização de Natal com a equipe seria muito legal!
+
+Aliona, [2026.12.08 21:32]
+Obrigada Theodore pêlo reunião foi muito claro
+
+Queieoz, [2026.12.08 21:32]
+Olá boa noite a todos
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/a2131252980c665048e7beb5578d3acafc7ef9c3c503f7d1fef67b98417bc29f.png)
+
+```text
+Suely Domingues, [2026.12.08 21:32]
+Meus planos para o Natal, é convidar membros pra mim equipe,pra que todos tenham um final de ano feliz,com a renda familiar aumentando
+
+Marcos, [2026.12.08 21:32]
+excelente
+
+YARA VARELA, [2026.12.08 21:32]
+Espero poder passar em família
+
+vitinho, [2026.12.08 21:32]
+Vamos crescer mais
+
+Gouveia, [2026.12.08 21:32]
+Consegui ter toda a minha família comigo .
+
+Fernanda, [2026.12.08 21:32]
+so um jantar familiar
+
+Marcia, [2026.12.08 21:32]
+fazer confraternizaçao de Natal com equipa, e tirarmos duvidas
+
+Luísa Montenegro, [2026.12.08 21:32]
+obrigada
+
+Filipe, [2026.12.08 21:32]
+excelente
+
+nuñez, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Edineia, [2026.12.08 21:32]
+Excelente reunião
+
+Leni, [2026.12.08 21:32]
+Passar o Natal com a família e, se meu superior na equipe organizar uma confraternização de Natal com a equipe seria muito legal!
+```
+
