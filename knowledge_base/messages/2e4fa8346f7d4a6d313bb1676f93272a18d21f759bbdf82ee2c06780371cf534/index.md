@@ -8769,3 +8769,132 @@ Mariana Santos, [2026.12.06 19:59]
 Boa noite
 ```
 
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/c0fcde4a99dcd61edd9d1a63e698bd16a99e4a53ea555bcdbc22423f59e53db5.png)
+
+```text
+C Abreu, [2026.12.06 19:55]
+boa noite
+
+Mimi, [2026.12.06 19:55]
+olá a todps
+
+CordeiroElizeu, [2026.12.06 19:55]
+Boa noite
+
+Aliona, [2026.12.06 19:55]
+Boa noite á todos
+
+maria quintinhas, [2026.12.06 19:56]
+presente pra reunião
+
+RBP, [2026.12.06 19:56]
+Boa noite
+
+Diamantino, [2026.12.06 19:57]
+Boa noite
+
+Micaela, [2026.12.06 19:57]
+presente
+
+Paulo, [2026.12.06 19:58]
+presente
+
+Santiago, [2026.12.06 19:58]
+Boa noite
+
+Alis, [2026.12.06 19:58]
+Boa noite a todos
+```
+
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/a10a0bb016bb1d6af8867ef043485e466ef752b6096917647b754fa3af6b08b9.png)
+
+```text
+igor igor, [2026.12.06 19:53]
+Ok
+
+Nuno Rebelo, [2026.12.06 19:53]
+presente theodore
+
+Aliona, [2026.12.06 19:54]
+Presente Theodore
+
+Gil, [2026.12.06 19:54]
+vamos 💪
+
+heliodoro, [2026.12.06 19:54]
+boa noite
+
+C Abreu, [2026.12.06 19:55]
+boa noite
+
+Mimi, [2026.12.06 19:55]
+olá a todps
+
+CordeiroElizeu, [2026.12.06 19:55]
+Boa noite
+
+Aliona, [2026.12.06 19:55]
+Boa noite á todos
+
+maria quintinhas, [2026.12.06 19:56]
+presente pra reunião
+
+RBP, [2026.12.06 19:56]
+Boa noite
+```
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/3db8251fe28b066c78a5937545f6dc90fa02a10ea659900aecff8b881e98a3f9.png)
+
+```text
+Theodore, [2026.12.06 19:51]
+Boa noite a todos. Avisem uns aos outros: daqui a pouco teremos a reunião de interação de agentes.
+
+Nuno Rebelo, [2026.12.06 19:51]
+Olá agentes TIMI'S eTheodore
+
+Inês Duarte, [2026.12.06 19:52]
+Ok
+
+Paula Duarte, [2026.12.06 19:52]
+Está bem
+
+igor igor, [2026.12.06 19:53]
+Ok
+
+Nuno Rebelo, [2026.12.06 19:53]
+presente theodore
+
+Aliona, [2026.12.06 19:54]
+Presente Theodore
+
+Gil, [2026.12.06 19:54]
+vamos 💪
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/8a4e055e524c4d0a2eeb6ea934015c533863f664da6f3db7274a4ca691c5452d.png)
+
+```text
+Marcia, [2026.12.06 19:49]
+[ Foto ]
+
+Theodore, [2026.12.06 19:51]
+Boa noite a todos. Avisem uns aos outros: daqui a pouco teremos a reunião de interação de agentes.
+
+Nuno Rebelo, [2026.12.06 19:51]
+Olá agentes TIMI'S eTheodore
+
+Inês Duarte, [2026.12.06 19:52]
+Ok
+
+Paula Duarte, [2026.12.06 19:52]
+Está bem
+```
+
