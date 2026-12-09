@@ -5580,3 +5580,149 @@ Theodore, [2026.12.08 21:28]
 Todos devem lembrar-se: um verdadeiro líder de equipa competente não se mede pelo muito que faz sozinho, mas por quantas pessoas tão boas como tu é capaz de formar.
 ```
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/610acd6330d0563329d926dcdf208b2e810424e71c550509bb98b75acd998a5a.png)
+
+```text
+Theodore, [2026.12.08 21:24]
+Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
+
+Theodore, [2026.12.08 21:25]
+Por exemplo, incentiva-o a organizar primeiro um jantar, a participar numa formação, a fazer uma partilha de experiência, ou a levar a família à loja de experiência para um test drive.
+
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+
+Theodore, [2026.12.08 21:27]
+Em terceiro lugar, transmite-lhe a tua experiência.
+
+Theodore, [2026.12.08 21:27]
+Quando ele desenvolver o seu primeiro membro, tens de o ajudar a repetir os mesmos passos: dar as boas-vindas ao novo membro, apresentar o processo, responder às perguntas e organizar a aprendizagem.
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/1da54c989cd9c17aa62fe07f4feb04bde069bc51cc5fa5bf66d2a602a0303f3e.png)
+
+```text
+Theodore, [2026.12.08 21:24]
+Não faças tudo por ele; em vez disso, ensina-o a conhecer a empresa, a apresentar os produtos e a responder às perguntas mais frequentes.
+
+Theodore, [2026.12.08 21:24]
+O teu objetivo não é fazer com que ele dependa de ti, mas sim que ele vá adquirindo aos poucos a capacidade de aprender e comunicar de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
+
+Theodore, [2026.12.08 21:25]
+Por exemplo, incentiva-o a organizar primeiro um jantar, a participar numa formação, a fazer uma partilha de experiência, ou a levar a família à loja de experiência para um test drive.
+
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/d88d0d4d4d3ee7d837896bff465957803e916f5c62f8b62a95c32bc3bf63d4b0.png)
+
+```text
+Theodore, [2026.12.08 21:23]
+Resumi três pequenos métodos; podem ver com atenção.
+
+Theodore, [2026.12.08 21:23]
+Primeiro, ajuda-o a crescer de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Não faças tudo por ele; em vez disso, ensina-o a conhecer a empresa, a apresentar os produtos e a responder às perguntas mais frequentes.
+
+Theodore, [2026.12.08 21:24]
+O teu objetivo não é fazer com que ele dependa de ti, mas sim que ele vá adquirindo aos poucos a capacidade de aprender e comunicar de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
+
+Theodore, [2026.12.08 21:25]
+Por exemplo, incentiva-o a organizar primeiro um jantar, a participar numa formação, a fazer uma partilha de experiência, ou a levar a família à loja de experiência para um test drive.
+
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/58544b63a6904baf8a92df66dbe4c70fa09e47750e228ebf8b4bc372ada37439.png)
+
+```text
+TIMI--NO.08, [2026.12.08 21:22]
+Olá a todos sou o António e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa
+
+Nível de entrada do novo membro 2700 USDT T5
+Desta vez recebi 405 USDT de comissão de recrutamento
+Bónus de comissão de convite de 50 porcento 202.5 USDT
+Rendimento acumulado 607.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+
+Theodore, [2026.12.08 21:22]
+Portanto, desenvolver novos membros não é simplesmente acrescentar um nome, mas sim assumir a responsabilidade pelas pessoas que convidas.
+
+Theodore, [2026.12.08 21:23]
+Resumi três pequenos métodos; podem ver com atenção.
+
+Theodore, [2026.12.08 21:23]
+Primeiro, ajuda-o a crescer de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Não faças tudo por ele; em vez disso, ensina-o a conhecer a empresa, a apresentar os produtos e a responder às perguntas mais frequentes.
+
+Theodore, [2026.12.08 21:24]
+O teu objetivo não é fazer com que ele dependa de ti, mas sim que ele vá adquirindo aos poucos a capacidade de aprender e comunicar de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
+
+Theodore, [2026.12.08 21:25]
+Por exemplo, incentiva-o a organizar primeiro um jantar, a participar numa formação, a fazer uma partilha de experiência, ou a levar a família à loja de experiência para um test drive.
+
+Theodore, [2026.12.08 21:26]
+[ Foto ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/bc3cc097d5e781dee35baed91740abc94568114b9fe174cf4be67247a5ef7893.png)
+
+```text
+TIMI--NO.08, [2026.12.08 21:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.08 21:22]
+Olá a todos sou o António e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa
+
+Nível de entrada do novo membro 2700 USDT T5
+Desta vez recebi 405 USDT de comissão de recrutamento
+Bónus de comissão de convite de 50 porcento 202.5 USDT
+Rendimento acumulado 607.5 USDT
+
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI
+
+Theodore, [2026.12.08 21:22]
+Portanto, desenvolver novos membros não é simplesmente acrescentar um nome, mas sim assumir a responsabilidade pelas pessoas que convidas.
+
+Theodore, [2026.12.08 21:23]
+Resumi três pequenos métodos; podem ver com atenção.
+
+Theodore, [2026.12.08 21:23]
+Primeiro, ajuda-o a crescer de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Não faças tudo por ele; em vez disso, ensina-o a conhecer a empresa, a apresentar os produtos e a responder às perguntas mais frequentes.
+
+Theodore, [2026.12.08 21:24]
+O teu objetivo não é fazer com que ele dependa de ti, mas sim que ele vá adquirindo aos poucos a capacidade de aprender e comunicar de forma independente.
+
+Theodore, [2026.12.08 21:24]
+Em segundo lugar, ajuda-o a estabelecer os seus próprios pequenos objetivos e a dar o primeiro passo.
+```
+
