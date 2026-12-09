@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T11:50:53.990100",
+  "at": "2026-12-09T11:51:30.770713",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -89,7 +89,7 @@
     "Theodore.Grupo de Agentes20": {
       "complete": false,
       "read_complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "group_header_verified": true,
       "scan_key": "2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534",
       "frames": 553,
@@ -103,7 +103,7 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "read_complete": false,
       "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
       "frames": 286,
@@ -125,7 +125,7 @@
       "native_blocks": 237,
       "native_error_count": 39,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED",
+      "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED",
       "draft_exported": false,
       "native_published": true,
       "archive": "knowledge_base/messages/bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b/index.md",
