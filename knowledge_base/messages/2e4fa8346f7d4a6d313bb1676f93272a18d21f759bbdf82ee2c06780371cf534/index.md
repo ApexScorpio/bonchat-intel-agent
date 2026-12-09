@@ -6999,3 +6999,126 @@ Nuno Ferreira TIMI, [2026.12.06 20:20]
 Não mesmo
 ```
 
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/bc30bc87ecbfa8dc4597cabafea16ffe91cc8d1c6b36e298c9467e3b4a7eb9ce.png)
+
+```text
+Ludovino, [2026.12.06 20:20]
+Não é aceitável
+
+Muller, [2026.12.06 20:20]
+Nop
+
+Andrei Marjineanu, [2026.12.06 20:20]
+não
+
+monteiro dos reis, [2026.12.06 20:20]
+não
+
+maria quintinhas, [2026.12.06 20:20]
+não
+
+Inês Duarte, [2026.12.06 20:20]
+Não
+
+Lopes, [2026.12.06 20:20]
+não
+
+Aline, [2026.12.06 20:20]
+Saí agora da loja um dia inteiro de trabalho e estou aqui.
+
+Diamantino, [2026.12.06 20:20]
+nao
+
+Svitlana, [2026.12.06 20:20]
+não
+
+Mathew, [2026.12.06 20:20]
+Não
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/ba8da961f18e915f675f09fcba1c55464e2e0e864d13a9a9b89c5653d7788530.png)
+
+```text
+Rhayssa, [2026.12.06 20:20]
+N
+
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+
+cruz, [2026.12.06 20:20]
+não
+
+Jhonatan, [2026.12.06 20:20]
+não mesmo
+
+Neuza Alexandra, [2026.12.06 20:20]
+não
+
+TIMI-405-Estetica, [2026.12.06 20:20]
+Não
+
+Ludovino, [2026.12.06 20:20]
+Não é aceitável
+
+Muller, [2026.12.06 20:20]
+Nop
+
+Andrei Marjineanu, [2026.12.06 20:20]
+não
+
+monteiro dos reis, [2026.12.06 20:20]
+não
+
+maria quintinhas, [2026.12.06 20:20]
+não
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/015768fbd023ef3ff191f9009a00d05e476dbb4cdcf39988df3a0b7608272fb3.png)
+
+```text
+Santiago, [2026.12.06 20:20]
+Não
+
+Seyar, [2026.12.06 20:20]
+Não
+
+Nuno, [2026.12.06 20:20]
+não
+
+Rhayssa, [2026.12.06 20:20]
+N
+
+Aliona, [2026.12.06 20:20]
+não
+
+Mónica Pinheiro, [2026.12.06 20:20]
+não
+
+cruz, [2026.12.06 20:20]
+não
+
+Jhonatan, [2026.12.06 20:20]
+não mesmo
+
+Neuza Alexandra, [2026.12.06 20:20]
+não
+
+TIMI-405-Estetica, [2026.12.06 20:20]
+Não
+
+Ludovino, [2026.12.06 20:20]
+Não é aceitável
+
+Muller, [2026.12.06 20:20]
+Nop
+```
+
