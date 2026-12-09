@@ -1478,3 +1478,148 @@ Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
 Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
 ```
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/f256566e37f17cdb44915b4e988c6e80d41d1558c062aedaeae6877e7b7e8259.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/def6b34d4789badfebee354b9938316c4d3d691bf0c9529887bf37b1e62f451f.png)
+
+```text
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/3f195ad6f48144ad6b8ddb68560213fbc61370281d1c4533bdc4e931d6242116.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/36a2802f122b0ef33852606a82682ed1f673d031db68a2ca5b16d1ff4617d4e2.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/4854ef5ec72907863421659dfce85846778fd607c9cf48cdf6cb34c583ac1f2e.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+```
+
