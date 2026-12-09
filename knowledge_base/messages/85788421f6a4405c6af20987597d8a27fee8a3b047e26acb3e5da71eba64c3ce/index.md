@@ -1721,3 +1721,126 @@ Gustavo Gomes, [2026.12.09 16:19]
 [ Foto ]
 ```
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/163c3bfff034164275301757544ea0cce4eab949e662022107e6f18b74d64cb4.png)
+
+```text
+Joana, [2026.12.09 16:06]
+[ Foto ]
+
+Joana, [2026.12.09 16:08]
+O meu amigo terminou os 3 dias de experiência do equipamento T4 e quis comprar o equipamento T5 mas não tinha USDT suficientes por isso emprestei-lhe 1200 USDT para ele comprar o equipamento T5 e tornar-se parceiro.
+
+Joana, [2026.12.09 16:09]
+[ Foto ]
+
+Nabiça, [2026.12.09 16:09]
+boa tarde a todos
+
+Joana, [2026.12.09 16:09]
+Olá a todos sou a Joana e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 2700 USDT T5.
+Desta vez recebi 405 USDT de comissão de recrutamento.
+Rendimento de hoje até agora 405 USDT.
+
+Obrigado ao meu gestor e obrigado à empresa TIMI.
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/b9476ccaf0c993df0bd3c0421973d82f5fd4f50942c6916c79b66958ae00ca53.png)
+
+```text
+Joana, [2026.12.09 16:06]
+[ Foto ]
+
+Joana, [2026.12.09 16:08]
+O meu amigo terminou os 3 dias de experiência do equipamento T4 e quis comprar o equipamento T5 mas não tinha USDT suficientes por isso emprestei-lhe 1200 USDT para ele comprar o equipamento T5 e tornar-se parceiro.
+
+Joana, [2026.12.09 16:09]
+[ Foto ]
+
+Nabiça, [2026.12.09 16:09]
+boa tarde a todos
+
+Joana, [2026.12.09 16:09]
+Olá a todos sou a Joana e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 2700 USDT T5.
+Desta vez recebi 405 USDT de comissão de recrutamento.
+Rendimento de hoje até agora 405 USDT.
+
+Obrigado ao meu gestor e obrigado à empresa TIMI.
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/681b30688faad6fe4254c09f6b02f7322bebbf0ab150e7303a05078364233807.png)
+
+```text
+Sónia Santos, [2026.12.09 16:02]
+boa tarde
+
+MurilloCosta, [2026.12.09 16:05]
+Boa tarde
+
+Joana, [2026.12.09 16:06]
+[ Foto ]
+
+Joana, [2026.12.09 16:08]
+O meu amigo terminou os 3 dias de experiência do equipamento T4 e quis comprar o equipamento T5 mas não tinha USDT suficientes por isso emprestei-lhe 1200 USDT para ele comprar o equipamento T5 e tornar-se parceiro.
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/ee4facb9659dabc069e2ae0fb1f2af76179c1945f2ef8daf5341db7de54de5ac.png)
+
+```text
+TIMI, [2026.12.09 16:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:00]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Nini, [2026.12.09 16:01]
+.
+
+Sónia Santos, [2026.12.09 16:02]
+boa tarde
+
+MurilloCosta, [2026.12.09 16:05]
+Boa tarde
+
+Joana, [2026.12.09 16:06]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/92c360926c9a50d91f029fb10603edb07112006d7816bc529dab8cbb7173e026.png)
+
+```text
+Anibal, [2026.12.09 15:59]
+boas familia timi
+
+TIMI, [2026.12.09 16:00]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:00]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Nini, [2026.12.09 16:01]
+.
+
+Sónia Santos, [2026.12.09 16:02]
+boa tarde
+
+MurilloCosta, [2026.12.09 16:05]
+Boa tarde
+
+Joana, [2026.12.09 16:06]
+[ Foto ]
+```
+
