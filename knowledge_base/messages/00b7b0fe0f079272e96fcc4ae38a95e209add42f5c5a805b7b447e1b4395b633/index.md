@@ -4653,3 +4653,116 @@ Gia ❤️🎶💚🎶❤️, [2026.12.07 21:12]
 sim, eu tenho Millie, você  Alice. mas qualquer uma ajuda!
 ```
 
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/fcdf97049ec55e14cf2688139b598765161fe80b6aa9ecebabc7754e4deee4e1.png)
+
+```text
+Flavia, [2026.12.07 21:06]
+Normalmente, quando usamos a OKX para concluir uma transferência, só precisamos de esperar alguns minutos, por isso não te preocupes.
+
+Tkapa, [2026.12.07 21:07]
+[ Foto ]
+
+Andrezza Hastenreiter, [2026.12.07 21:10]
+obrigada
+
+Andrezza Hastenreiter, [2026.12.07 21:10]
+Quem é Millie, deve ser a Alice, por eu ser de outro Gestor
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/0ff79b0ef6725d3bdd226b2bafde1f597f831c10c96ab6e000e84a9def793d6b.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:04]
+está foto envia para Millie ou para telegram atendimento
+
+Flavia, [2026.12.07 21:06]
+Normalmente, quando usamos a OKX para concluir uma transferência, só precisamos de esperar alguns minutos, por isso não te preocupes.
+
+Tkapa, [2026.12.07 21:07]
+[ Foto ]
+```
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/ed8808ba6119933c131d46528ecafcd4f202842c73906215b245612a40d0ba68.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:04]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 3 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:04]
+está foto envia para Millie ou para telegram atendimento
+
+Flavia, [2026.12.07 21:06]
+Normalmente, quando usamos a OKX para concluir uma transferência, só precisamos de esperar alguns minutos, por isso não te preocupes.
+
+Tkapa, [2026.12.07 21:07]
+[ Foto ]
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/bd53eb7c7c0cee73469cd57ecd2665cece7083d0df502ecc595af2692a57da6f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 3 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:04]
+está foto envia para Millie ou para telegram atendimento
+
+Flavia, [2026.12.07 21:06]
+Normalmente, quando usamos a OKX para concluir uma transferência, só precisamos de esperar alguns minutos, por isso não te preocupes.
+
+Tkapa, [2026.12.07 21:07]
+[ Foto ]
+```
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/16ddf099b926bd5c05fddcbfb57c2c738dd2bd0a7127c7c2aff9808190fe8862.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 21:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 3 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:04]
+está foto envia para Millie ou para telegram atendimento
+```
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/06a53db19249f2ac88bb7946d3b91be0aef981f98c698b48fcea748b974e6f0c.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:03]
+eu entendo que é difícil para quem é novo nas carteiras crypto. eu também recebi ajuda no início,  não custa nada ajudar também
+
+Andrezza Hastenreiter, [2026.12.07 21:03]
+😍
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 21:04]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 3 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
