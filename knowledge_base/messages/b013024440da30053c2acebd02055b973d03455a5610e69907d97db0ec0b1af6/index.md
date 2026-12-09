@@ -4160,3 +4160,100 @@ Diego, [2026.12.08 12:48]
 [ Foto ]
 ```
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/beabd1402ae14aa119f00e3eb3049426bb7ae5d0bb022b7f94f8cb55579c42db.png)
+
+```text
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+
+JosiAdauto, [2026.12.08 12:47]
+Olá a todos, sou a Josimare.
+
+Hoje consegui subir a agente de nível 2.
+
+Desta vez recebi uma recompensa de promoção: 200 USDT.
+A cada 10 dias recebo 60 USDT de salário de agente.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/66b8de7d486862492e5a86f504d00e3ea55ee3006b5f92baad8190fe2f37a28a.png)
+
+```text
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+
+Diego, [2026.12.08 12:39]
+Olá a todos, sou o Diego.
+
+Hoje consegui ajudar o membro da minha equipa, o Alex, a subir a elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa por formar a equipa de elite! 💰
+
+E tornei-me agente de nível 3, recebi 400 USDT de recompensa e a recompensa de contribuição de agente de nível 3. O salário de agente é de 120 USDT a cada 10 dias
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/d9ad7ad7a90596a1654b2b1f983b4a43ade57562edc80cc2e44186cd283d4fd0.png)
+
+```text
+Nicoly Breve, [2026.12.08 12:15]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+Saque concluído pessoal
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/ef9c5e59d1b93ff27827d11db8c6e4e20f79b574a5cc06f8c1e9a09a9a11da9b.png)
+
+```text
+Nicoly Breve, [2026.12.08 12:15]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/49bc6c6c3f26d2eb5dcdfd3461eb164abf0ce4647f87a42e209c26f82bd2fa75.png)
+
+```text
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.08 12:15]
+Mais um levantamento bem sucedido! Obrigada, James e Timi por tudo💚
+
+Nicoly Breve, [2026.12.08 12:15]
+[ Foto ]
+
+Iris, [2026.12.08 12:30]
+[ Foto ]
+```
+
