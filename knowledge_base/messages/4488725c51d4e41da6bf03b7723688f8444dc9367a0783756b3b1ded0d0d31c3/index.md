@@ -1891,3 +1891,93 @@ Suzana Alcantara, [2026.12.07 22:38]
 Podes contactar o teu convidador para te ajudar a comprar eu ajudo sempre os membros da minha equipa a comprar o pacote de boas-vindas para iniciantes
 ```
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/2dc04cd9787203b060a5bec28811f6603a40caf7c3a94a4e455b7ef7be182208.png)
+
+```text
+Bia, [2026.12.07 22:28]
+[ Foto ]
+
+Bia, [2026.12.07 22:29]
+Consegui ajudar o novo membro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+Jadhy, [2026.12.07 22:35]
+Queria investir na timi mall mas minha okx está fora do ar
+
+Jadhy, [2026.12.07 22:35]
+e resta pouco tempo pra acabar a promoção de boas vindas
+
+Jadhy, [2026.12.07 22:35]
+oque fazer??
+
+Aguilar, [2026.12.07 22:36]
+também queria saber.
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/f2ecc54dbcaf019460a82f18d9bfb647767106d1572713956763101483ead18e.png)
+
+```text
+SERGIOSILVA, [2026.12.07 22:19]
+primeiro saque da TIMI MALL bem sucedido 👏👏👏👏
+
+Bia, [2026.12.07 22:28]
+[ Foto ]
+
+Bia, [2026.12.07 22:29]
+Consegui ajudar o novo membro da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+Jadhy, [2026.12.07 22:35]
+Queria investir na timi mall mas minha okx está fora do ar
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/614233445532a9ef9ae38dd7db068b1faeb6d13128bfe2f5a42e598999bd7937.png)
+
+```text
+SERGIOSILVA, [2026.12.07 22:18]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:19]
+primeiro saque da TIMI MALL bem sucedido 👏👏👏👏
+
+Bia, [2026.12.07 22:28]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/e935221a07320277855952ae7f2fb1d7c7fe61b79a62c4f69d0b8de57f712155.png)
+
+```text
+SERGIOSILVA, [2026.12.07 22:18]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:19]
+primeiro saque da TIMI MALL bem sucedido 👏👏👏👏
+
+Bia, [2026.12.07 22:28]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/ff3c6f08d7fb71cb693d8cbd2fc7a7e79fb452cf1eb8664a4278acbdc2f7dbd0.png)
+
+```text
+Alzira, [2026.12.07 22:17]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:18]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.07 22:19]
+primeiro saque da TIMI MALL bem sucedido 👏👏👏👏
+
+Bia, [2026.12.07 22:28]
+[ Foto ]
+```
+
