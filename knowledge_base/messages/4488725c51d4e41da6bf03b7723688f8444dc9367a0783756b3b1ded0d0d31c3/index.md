@@ -2381,3 +2381,99 @@ Rasteirinha, [2026.12.07 21:37]
 [ Foto ]
 ```
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/55c9f26e2af93057f3e9f7a6e7c2aae60c193b397f4e0c57a76dda82a9411aae.png)
+
+```text
+Minda, [2026.12.07 21:36]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:36]
+tem de preencher o valor de saque e depois a sua senha
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Precisas de esperar que o montante que está em revisão seja recebido para depois poderes continuar a levantar os fundos pela segunda vez.
+
+Rasteirinha, [2026.12.07 21:37]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/7660057129573dd3854eb4f26c5e68944a53f4e2a5dd5cc10c87eda5d65d9d80.png)
+
+```text
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+
+Minda, [2026.12.07 21:36]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 21:36]
+tem de preencher o valor de saque e depois a sua senha
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/51eeeb9da7a6a9bf9f9906ada76d7afd6ab9229c533cc44c6f1df05c157ab5bc.png)
+
+```text
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+
+Minda, [2026.12.07 21:36]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/361867fbe172e846ba3a5670cc27004039abdd08b06da90450dfc48a28fb5c14.png)
+
+```text
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+
+Minda, [2026.12.07 21:36]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/0af491de6b1aa86d2104f4d87717448544dfcea81d4bdbb6d613de6cfb8d0378.png)
+
+```text
+Sunil, [2026.12.07 21:35]
+[ Foto ]
+
+Jorge Sampaio, [2026.12.07 21:35]
+aparece isto e não deixa retirar
+
+Sunil, [2026.12.07 21:35]
+Ajudei os membros da equipa a comprar o pacote de boas-vindas da TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.07 21:36]
+Ainda tens um montante à espera de revisão?
+```
+
