@@ -1098,3 +1098,92 @@ TIMI Administrator, [2026.12.08 11:00]
 [ Foto ]
 ```
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/c54c0e18f8441855eea8b3f32e78be26d184b6a36472b8b7613c0028cc180470.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI Administrator, [2026.12.08 11:00]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/e34d50c8a367bb26d727d7ec0c21d40cd5760a3407e5749a3e51b91e69d29bb7.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/7d5f4b5e72144f46e8521852246ac2b9e645484f218ef5dd0905ee7a0a21f1e2.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/b3de977244c1424456819e591eddeef28e921fb81f858226e410c104d4ac433a.png)
+
+```text
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+```
+
