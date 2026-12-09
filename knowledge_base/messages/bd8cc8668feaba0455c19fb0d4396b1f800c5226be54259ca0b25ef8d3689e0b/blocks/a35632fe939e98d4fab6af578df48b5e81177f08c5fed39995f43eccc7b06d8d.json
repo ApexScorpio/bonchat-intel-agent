@@ -1,0 +1,42 @@
+{
+  "raw_text": "Lana, [2026.12.08 21:52]\r\n[ Foto ]\r\n\r\nEdiney007, [2026.12.08 22:01]\r\nboa noite\r\n\r\nTIMI, [2026.12.08 22:01]\r\n[ Foto ]",
+  "raw_sha256": "67d212fc4b700a2b21a17049febd47ad498579f7aa9e4afcf3b6fa9f78a0b938",
+  "native_headers": [
+    {
+      "author": "Lana",
+      "date": "2026-12-08",
+      "time": "21:52",
+      "offset": 0
+    },
+    {
+      "author": "Ediney007",
+      "date": "2026-12-08",
+      "time": "22:01",
+      "offset": 38
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-08",
+      "time": "22:01",
+      "offset": 82
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    124
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T05:57:01.063827",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.880134699982591,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
+  "frame_hash": "b0a2ab0185e84c6a058bca83ec17cea51db461570db2b6d8d6b532cf00d1c67e",
+  "block_id": "a35632fe939e98d4fab6af578df48b5e81177f08c5fed39995f43eccc7b06d8d",
+  "original_sha256": "ddfb7c1d65b218ff78b23787ebefea7e3d4ef3eb1e56f9687f2c54cd0fa9ac26",
+  "context_image": "knowledge_base/assets/originals/ddfb7c1d65b218ff78b23787ebefea7e3d4ef3eb1e56f9687f2c54cd0fa9ac26.png",
+  "context_image_kind": "conversation_screenshot"
+}
