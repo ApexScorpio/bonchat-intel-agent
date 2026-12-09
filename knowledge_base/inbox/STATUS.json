@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T10:19:21.805628",
+  "at": "2026-12-09T10:21:49.707165",
   "mode": "text_only",
   "shift": "RECUPERACAO NATIVA 2026-12-07",
   "target_date": "2026-12-07",
@@ -7,18 +7,13 @@
   "channels": {
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "0bc6356b4ff6f20a7819f6eb327eaa12e0e40a10e64e88272a2ce8465904a682",
-      "frames": 26,
-      "native_blocks": 25,
+      "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
+      "frames": 1,
+      "native_blocks": 1,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SELECTION_NOT_VISIBLE",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/0bc6356b4ff6f20a7819f6eb327eaa12e0e40a10e64e88272a2ce8465904a682/index.md",
-      "remote_commit": "116e738d96230b472cc280223f2bb739c66d8d51"
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -151,18 +146,14 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "69169e345e30b11d790d2da4b867ab700eb1c96af81f7fe2d5c420bbf8d74e30",
     "77e7dad2d8dccc42b583c386952acdba9ae2aa0c1607baa06ac01d7d664b00b8",
     "5e4d4155085f294a69410de648aea1e52ccbc9b668f7e12d2a866d229a4324e8",
     "e989257a503ee9b9dc26400eabd50bda0578f5bcfad7196bf3b1fd934a4e9b5a",
-    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606",
-    "0bc6356b4ff6f20a7819f6eb327eaa12e0e40a10e64e88272a2ce8465904a682",
-    "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
-    "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
-    "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13"
+    "fc5b5f4b38066c355c145d03e4d1bd71556315a8d9e50cb0d3c1480632e29606"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -515,6 +506,12 @@
       "captured_at": "2026-12-08T13:51:19.042891"
     },
     {
+      "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+      "channel": "TIMI--NO.08",
+      "frames": 274,
+      "captured_at": "2026-12-08T13:55:09.079194"
+    },
+    {
       "scan_key": "01316bc20f454c0f73e11ca4048b11fffe63bcf1abe335c47eac7f8c38d7f45f",
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 293,
@@ -537,7 +534,30 @@
       "channel": "TIMI-68",
       "frames": 228,
       "captured_at": "2026-12-09T03:29:27.093741"
+    },
+    {
+      "scan_key": "0bc6356b4ff6f20a7819f6eb327eaa12e0e40a10e64e88272a2ce8465904a682",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 26,
+      "captured_at": "2026-12-09T04:36:41.868790"
+    },
+    {
+      "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+      "channel": "TIMI Mall",
+      "frames": 286,
+      "captured_at": "2026-12-09T04:42:19.942299"
+    },
+    {
+      "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
+      "channel": "TIMI-68",
+      "frames": 238,
+      "captured_at": "2026-12-09T05:48:22.784126"
+    },
+    {
+      "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 1,
+      "captured_at": "2026-12-09T10:21:39.908619"
     }
-  ],
-  "latest_native_commit": "3f91c2d4ff0f1e432f15ebbe40d3803e2357d26a"
+  ]
 }
