@@ -4173,3 +4173,138 @@ Ana Carolina, [2026.12.08 16:58]
 [ Foto ]
 ```
 
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/bf6d361fc186f4aa712bbd4e828e9232e9e23cc064aeb9b80685c617c10527e3.png)
+
+```text
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/dc0d85085c3e8dfa4c87d87e8a0e9d58aa97d70d716c4c43dbc565d46b550c56.png)
+
+```text
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Nezinho_fonseca, [2026.12.08 16:43]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/9354f1dc5b2268b8a6a3c3396b3da67df5aa2e3fcb71de0758ca5e5a04660d05.png)
+
+```text
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+
+TIMI, [2026.12.08 16:41]
+Olá a todos, eu sou Irina
+
+Hoje ajudei com sucesso o membro da  equipa  a ser promovido a Elite
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/0d042470902756e2316ad81b6743982a768415c662858a9280db2a23c045e514.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+[ Foto ]
+
+António Vicente, [2026.12.08 16:17]
+Boa tarde a todos. Mais um levantamento efetuado com sucesso. Muito obrigada Alexey.
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/c4fca1b5827c5b5e0717fce5611a686abb50c7e31fe2b10a62f2e71cb604f90e.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
