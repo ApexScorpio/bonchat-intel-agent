@@ -9,24 +9,12 @@
   "captured_at": "2026-12-09T23:18:22.404281",
   "coverage": {
     "complete": false,
-    "reason": "falha de captura",
-    "hashes": [
-      "049ee68eff3b027c3ed8b4e1fab7c747331c227768f0e03bb875c86bb37737a3",
-      "bd3c3f0a9cbee8628e542d471329a770c0feb002d84c1efa8f650dcb6b89dd11",
-      "c73fb2cccfd4da8596702b9b6c8cba736cab9c400611b142b5057fab2f0ec61d",
-      "f59441c1d66524770e895f694513daf823b9269c7b9de2508df0647d32b681ac",
-      "475db7dffe55c211d7bea65c8077c8a757ed6b2625e514909eb70022f9aeed69",
-      "61c412af2186fa23f1e833ada4c3fcf7277b936ff9dbaa22f095d29c37c94af1",
-      "d02205762c4e84201ee40cea9a8f7f002694e0849cbefa4f3ba10673eeab8fe2",
-      "f576534b48c8346db7a14e027b834f075737eaee854a4aa686c40c8411c76eba",
-      "f495e38a280ed97f442e458c298bd5b0f216971eb53f092fd0c7be55de62a4bb",
-      "871a7660721ed2e041903691ca57665e771d67fac9f0c584f8e056663fde70c6"
-    ],
-    "continuity_confirmed_pairs": 9,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-09"
-    ],
-    "text_source": "bonchat_native_copy"
+    ]
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
