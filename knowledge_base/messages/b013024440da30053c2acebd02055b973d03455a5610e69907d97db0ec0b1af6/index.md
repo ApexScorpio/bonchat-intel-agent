@@ -2245,3 +2245,151 @@ Paula Ferreira, [2026.12.08 20:05]
 [ Vídeo ]
 ```
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/75075eb8d82a7c655a958c3df7cc08c5d74ada50050f0f54ccb4ee5997fe1af7.png)
+
+```text
+António Gomes, [2026.12.08 19:52]
+[ Foto ]
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/39921ea2cd7726d776ed6d3259cb92a470ab21fcdb3a327ae2d264b450c331cf.png)
+
+```text
+Dom, [2026.12.08 19:52]
+Olá a todos! Sou a Patrick.
+
+Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+António Gomes, [2026.12.08 19:52]
+[ Foto ]
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/76cc178178f0c9bc6ec1cbf2fc726593c013610da96e59d3363c500d10b17c63.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Almeida, [2026.12.08 19:51]
+Parabéns!!
+
+Dom, [2026.12.08 19:52]
+Olá a todos! Sou a Patrick.
+
+Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+António Gomes, [2026.12.08 19:52]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/9e8be73039ba84ee7658fe8eaf79a8c802ea82583c17a0b93e7571e7f4b7d328.png)
+
+```text
+Andre Oliveira, [2026.12.08 19:50]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Almeida, [2026.12.08 19:51]
+Parabéns!!
+
+Dom, [2026.12.08 19:52]
+Olá a todos! Sou a Patrick.
+
+Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+António Gomes, [2026.12.08 19:52]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/cd91e99457d6e743e02f5c33b5ed097fbeb0cb8b086effd394d6bb33c4ac46ed.png)
+
+```text
+Carvalho etc, [2026.12.08 19:48]
+Olá a todos, sou o Roger e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovido a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência: 10
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa adicional: 28 dólares
+Recompensa de promoção: 120 dólares
+Recompensa de formação de equipa de elite: 150 dólares
+
+Total de hoje: 364 dólares
+
+Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
+
+Andre Oliveira, [2026.12.08 19:50]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Almeida, [2026.12.08 19:51]
+Parabéns!!
+
+Dom, [2026.12.08 19:52]
+Olá a todos! Sou a Patrick.
+
+Hoje, consegui ajudar o meu colega de equipa Bruno a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/4bdd96d6565135ae380fe0dd1a0d3e3f94e01f3380a51d7d4e2104e1b0b11e97.png)
+
+```text
+Santiago, [2026.12.08 19:18]
+Boa noite
+
+Carvalho etc, [2026.12.08 19:48]
+Olá a todos, sou o Roger e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovido a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência: 10
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa adicional: 28 dólares
+Recompensa de promoção: 120 dólares
+Recompensa de formação de equipa de elite: 150 dólares
+
+Total de hoje: 364 dólares
+
+Agradeço ao meu convidante Luís, ao meu gestor Theodore e à empresa TIMI.
+
+Andre Oliveira, [2026.12.08 19:50]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+```
+
