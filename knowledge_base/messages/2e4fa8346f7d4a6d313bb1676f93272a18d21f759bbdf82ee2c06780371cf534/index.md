@@ -13407,3 +13407,100 @@ Theodore, [2026.12.03 00:47]
 [ Foto ]
 ```
 
+## Bloco 513
+
+[Imagem de contexto](../../assets/originals/9cdcb028ec2045d6cef6465eeb0474ec3933729e6b9c56dcbe6c9df701236468.png)
+
+```text
+Grazielle Chaves, [2026.12.02 23:12]
+[ Foto ]
+
+Moura, [2026.12.03 00:26]
+Olá a todos, eu sou o José Manuel Moura
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada o Adelino a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.03 00:40]
+[ Foto ]
+```
+
+## Bloco 514
+
+[Imagem de contexto](../../assets/originals/c745ccbf88b27a0b06a048115ec9edd0fa26b0d49c301c3a9e0faaad3ae57b12.png)
+
+```text
+Grazielle Chaves, [2026.12.02 23:12]
+Olá a todos, eu sou Grazielle
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luise a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 500 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Grazielle Chaves, [2026.12.02 23:12]
+[ Foto ]
+
+Moura, [2026.12.03 00:26]
+Olá a todos, eu sou o José Manuel Moura
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada o Adelino a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 515
+
+[Imagem de contexto](../../assets/originals/5a3f627c119da0863c747cae50b41b11b9785eb9cbeaab01db0741f553f3e83c.png)
+
+```text
+Grazielle Chaves, [2026.12.02 23:12]
+Olá a todos, eu sou Grazielle
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luise a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 500 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Grazielle Chaves, [2026.12.02 23:12]
+[ Foto ]
+```
+
+## Bloco 516
+
+[Imagem de contexto](../../assets/originals/6bb34a0ac32742eb161165df23a4babf7ec44731875babb19c926aa6304fb7d6.png)
+
+```text
+Luise, [2026.12.02 22:27]
+Olá a todos, sou a Luise
+
+Hoje consegui recrutar o 5.º membro e fui promovida a agente de nível SS Elite Elite!
+
+Já recebi 1000 USDT como recompensa do «Plano de Crescimento de Elite
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o bónus pela promoção a agente e o prémio da equipa de elite 1 175 USDT
+
+💰 Valor total do prémio: 2 175 USDT!
+
+Obrigada à minha patrocinadora Graziela e ao meu gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescer em conjunto com todos vocês! 👏
+
+Grazielle Chaves, [2026.12.02 23:12]
+Olá a todos, eu sou Grazielle
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luise a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 500 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Grazielle Chaves, [2026.12.02 23:12]
+[ Foto ]
+```
+
