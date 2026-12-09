@@ -1772,3 +1772,122 @@ Morais.H, [2026.12.08 21:45]
 [ Foto ]
 ```
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/81bac702d26cda0385f48bad8738d3dabd681b20c4431178a1844cc7abceebc6.png)
+
+```text
+bicicleta, [2026.12.08 21:44]
+Çava? Estava em aula mas não pude abrir o celular, mas li todas as informações da reunião obrigado 🙏 gratidão. Vou em frente…
+
+Fernanda, [2026.12.08 21:44]
+obgado
+
+YARA VARELA, [2026.12.08 21:44]
+Obrigada pela reunião
+
+juvina, [2026.12.08 21:44]
+Obrigada pela reunião
+
+kaue, [2026.12.08 21:45]
+Boa noite
+
+Andrea Bispo, [2026.12.08 21:45]
+Top,  muito divertido , obrigado pelo evento. 🙏
+Parabéns TIMI Rocha. 💪🥂🍾♥️
+
+seven, [2026.12.08 21:45]
+até amanhã theodore e familia timi
+
+Pedro Valente, [2026.12.08 21:45]
+🙏
+
+Lopes, [2026.12.08 21:45]
+Obrigada boa noite
+
+Morais.H, [2026.12.08 21:45]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/7d73e8cedf3d6ff0fb511283c52e7531058a21a7605ea264cdf6ee59c3a9dea8.png)
+
+```text
+Amaral, [2026.12.08 21:44]
+foi a minha segunda reunião
+
+Cunha, [2026.12.08 21:44]
+Boa noite Theodore, Depois do evento da TIMI na praia da Rocha, já não fui a tempo. desculpe
+
+Diogo maia, [2026.12.08 21:44]
+Obrigado
+
+bicicleta, [2026.12.08 21:44]
+Çava? Estava em aula mas não pude abrir o celular, mas li todas as informações da reunião obrigado 🙏 gratidão. Vou em frente…
+
+Fernanda, [2026.12.08 21:44]
+obgado
+
+YARA VARELA, [2026.12.08 21:44]
+Obrigada pela reunião
+
+juvina, [2026.12.08 21:44]
+Obrigada pela reunião
+
+kaue, [2026.12.08 21:45]
+Boa noite
+
+Andrea Bispo, [2026.12.08 21:45]
+Top,  muito divertido , obrigado pelo evento. 🙏
+Parabéns TIMI Rocha. 💪🥂🍾♥️
+
+seven, [2026.12.08 21:45]
+até amanhã theodore e familia timi
+
+Pedro Valente, [2026.12.08 21:45]
+🙏
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/db9287c5bb38249f4f02f53106be03e1f88d0a96540dd12a7211fea68ffe5087.png)
+
+```text
+Alessandro, [2026.12.08 21:42]
+Obrigado mas não fui a tempo
+
+oliveira, [2026.12.08 21:43]
+0.63
+
+iara isidro, [2026.12.08 21:43]
+obrigado
+
+Guilherme silva, [2026.12.08 21:43]
+Boa noite
+
+Fernanda, [2026.12.08 21:43]
+tristeza toda tempo na reunião  esgota cedo
+
+Amaral, [2026.12.08 21:43]
+Obrigado por me enriquecer mas ao nível de conhecimento sobre o TIMI
+
+Amaral, [2026.12.08 21:44]
+foi a minha segunda reunião
+
+Cunha, [2026.12.08 21:44]
+Boa noite Theodore, Depois do evento da TIMI na praia da Rocha, já não fui a tempo. desculpe
+
+Diogo maia, [2026.12.08 21:44]
+Obrigado
+
+bicicleta, [2026.12.08 21:44]
+Çava? Estava em aula mas não pude abrir o celular, mas li todas as informações da reunião obrigado 🙏 gratidão. Vou em frente…
+
+Fernanda, [2026.12.08 21:44]
+obgado
+
+YARA VARELA, [2026.12.08 21:44]
+Obrigada pela reunião
+```
+
