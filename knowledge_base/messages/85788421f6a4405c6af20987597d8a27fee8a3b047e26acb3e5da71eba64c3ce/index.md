@@ -2856,3 +2856,145 @@ TIMI, [2026.12.09 14:51]
 [ Foto ]
 ```
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/1ee8b6ec35d3ce5c1319e0ec7009339bae960a6ad2a7aedd8d4990ae62ffd1c0.png)
+
+```text
+Filipa, [2026.12.09 14:49]
+[ Foto ]
+
+Filipa, [2026.12.09 14:49]
+Voltei a ajudar o meu amigo a comprar o equipamento T4 pagou a diferença de 1110 USDT e tornou-se parceiro da TIMI.
+
+Filipa, [2026.12.09 14:50]
+[ Foto ]
+
+Filipa, [2026.12.09 14:51]
+Olá a todos sou a Filipa e acabei de convidar dois amigos que concluíram o período de experiência para se juntarem à TIMI e fazerem parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Rendimento de hoje até agora 195 USDT.
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/9843403f36baf7a4c8b368c0f91023eb70667fad601b73bf0302e6380c0f04ed.png)
+
+```text
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+Filipa, [2026.12.09 14:49]
+[ Foto ]
+
+Filipa, [2026.12.09 14:49]
+Voltei a ajudar o meu amigo a comprar o equipamento T4 pagou a diferença de 1110 USDT e tornou-se parceiro da TIMI.
+
+Filipa, [2026.12.09 14:50]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/95f79481d2e8cab0ea1115f32feb2e9f21091c26b8a3aee6f1c3f692c7489edd.png)
+
+```text
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+Filipa, [2026.12.09 14:49]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/909c416cc4ec7a2e52b94dd1dab331b206d0802c5309ec14bfae6cc97ab3e0a4.png)
+
+```text
+Moura, [2026.12.09 14:48]
+Grande Rui!
+Muitos parabéns pela promoção!
+É o resultado de trabalho, empenho e muita ajuda!
+Continuação de muitos sucessos!
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+Filipa, [2026.12.09 14:49]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/5ff640ce3609256db9a99f7989c8a973599ab83d8d91a2970efbf64dbddbbf49.png)
+
+```text
+TIMI, [2026.12.09 14:38]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+Moura, [2026.12.09 14:48]
+Grande Rui!
+Muitos parabéns pela promoção!
+É o resultado de trabalho, empenho e muita ajuda!
+Continuação de muitos sucessos!
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+Filipa, [2026.12.09 14:49]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/f56560fc16a76576b82f3c2eaa659bcba6442e4c7169b6d9299af200df5c1d2b.png)
+
+```text
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:38]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+Moura, [2026.12.09 14:48]
+Grande Rui!
+Muitos parabéns pela promoção!
+É o resultado de trabalho, empenho e muita ajuda!
+Continuação de muitos sucessos!
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+```
+
