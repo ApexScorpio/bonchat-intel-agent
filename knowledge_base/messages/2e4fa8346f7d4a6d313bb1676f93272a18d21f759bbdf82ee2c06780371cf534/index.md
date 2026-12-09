@@ -10524,3 +10524,145 @@ Moura, [2026.12.05 00:26]
 [ Foto ]
 ```
 
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/8b28b0263d4afa42ae45e38599e9bf77fca094815aedf37d20a00c9923b60bf8.png)
+
+```text
+Abreu, [2026.12.04 20:31]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Ferr.:, [2026.12.04 20:45]
+Boa noite
+
+Marisa, [2026.12.04 20:47]
+Boa Noite!
+
+Dora, [2026.12.04 20:51]
+[ Arquivo : VID_20261204_204516.mp4 ]
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+```
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/20c82817ca0ac6bd03f8ede1e94bc4222165b5e75aba2526ab5f0ee412455687.png)
+
+```text
+Abreu, [2026.12.04 20:31]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Ferr.:, [2026.12.04 20:45]
+Boa noite
+
+Marisa, [2026.12.04 20:47]
+Boa Noite!
+
+Dora, [2026.12.04 20:51]
+[ Arquivo : VID_20261204_204516.mp4 ]
+
+Moura, [2026.12.05 00:26]
+[ Foto ]
+```
+
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/ee591b3b08ca8580454ad778f9cd665bfa9327105efbbb769d8376f1c9e1038b.png)
+
+```text
+Abreu, [2026.12.04 20:31]
+[ Foto ]
+
+Abreu, [2026.12.04 20:31]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+
+Ferr.:, [2026.12.04 20:45]
+Boa noite
+
+Marisa, [2026.12.04 20:47]
+Boa Noite!
+```
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/16ff4c05ffe68434107ff977ee346d5a30d7b300e16b5f772975b6c7a6ba156c.png)
+
+```text
+Abreu, [2026.12.04 20:31]
+[ Foto ]
+
+Abreu, [2026.12.04 20:31]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+
+Rui Santos, [2026.12.04 20:45]
+boa noite
+```
+
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/0c77d67d5b544967598b3b8672e3fdcf0b27335119c73e59042bcf4d1dbb5d71.png)
+
+```text
+Carlos Brandão, [2026.12.04 20:28]
+[ Foto ]
+
+Carlos Brandão, [2026.12.04 20:28]
+💪💪
+
+Abreu, [2026.12.04 20:31]
+[ Foto ]
+
+Abreu, [2026.12.04 20:31]
+Ontem foi dia de mais um Jantar/reunião de parceiros TIMI e convidados em Tábua. 
+
+Foi uma noite de partilha, convívio, troca de ideias e novas oportunidades! 
+Após o jantar foi feita uma reunião presencial para dar a conhecer a TIMI, explicar como funciona o projeto, as formas de obter rendimentos e a importância de expandirmos a nossa rede.
+O resultado foi bastante positivo!! 💪
+
+Um agradecimento especial ao Theodore, pelo apoio em mais este jantar e pelo reembolso disponibilizado. 
+Agradeço ainda aos meus agentes Carlos Abreu e José Moura por todo o apoio prestado.
+Continuamos a crescer juntos!
+```
+
