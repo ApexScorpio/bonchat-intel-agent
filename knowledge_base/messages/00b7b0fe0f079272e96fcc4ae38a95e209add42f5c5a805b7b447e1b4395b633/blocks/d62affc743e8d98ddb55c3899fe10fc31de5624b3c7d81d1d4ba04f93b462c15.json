@@ -1,0 +1,54 @@
+{
+  "raw_text": "Roberto, [2026.12.08 18:15]\r\n[ Foto ]\r\n\r\nRoberto, [2026.12.08 18:15]\r\nPode ir em Promoção --> Cartão de Promoção e pegar seu link para enviar para sua amiga\r\n\r\nRoberto, [2026.12.08 18:16]\r\nAcredito que essa seja a melhor forma caso vc ja tenha a conta\r\n\r\nSilva, [2026.12.08 18:16]\r\nBoa tarde\r\n\r\nMarcelino, [2026.12.08 18:17]\r\nolá entras na tua aplicação Timi Mall. \r\nvais em baixo , promoção depois clica em cartão de promoção, aparece o QR code e o endereço eletrônico, manda o endereço, se for pessoalmente é melhor QR code 😊",
+  "raw_sha256": "2515d1d3bff0cfe84341d9dfb508096c5cf9aa30ec3aff1b9e637ab505287593",
+  "native_headers": [
+    {
+      "author": "Roberto",
+      "date": "2026-12-08",
+      "time": "18:15",
+      "offset": 0
+    },
+    {
+      "author": "Roberto",
+      "date": "2026-12-08",
+      "time": "18:15",
+      "offset": 41
+    },
+    {
+      "author": "Roberto",
+      "date": "2026-12-08",
+      "time": "18:16",
+      "offset": 160
+    },
+    {
+      "author": "Silva",
+      "date": "2026-12-08",
+      "time": "18:16",
+      "offset": 255
+    },
+    {
+      "author": "Marcelino",
+      "date": "2026-12-08",
+      "time": "18:17",
+      "offset": 295
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    706,
+    558
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T04:51:51.966155",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.651081299991347,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+  "frame_hash": "aea284f7ac17dda41a2d2c54c5330781e0f4f0afb92233f2d69e2f2e0fa54bc0",
+  "block_id": "d62affc743e8d98ddb55c3899fe10fc31de5624b3c7d81d1d4ba04f93b462c15",
+  "original_sha256": "b307f7493a5e7d3f7ae71db3e43871d83c6c5a4b9740a7aeddfb209dd2a17065",
+  "context_image": "knowledge_base/assets/originals/b307f7493a5e7d3f7ae71db3e43871d83c6c5a4b9740a7aeddfb209dd2a17065.png",
+  "context_image_kind": "conversation_screenshot"
+}

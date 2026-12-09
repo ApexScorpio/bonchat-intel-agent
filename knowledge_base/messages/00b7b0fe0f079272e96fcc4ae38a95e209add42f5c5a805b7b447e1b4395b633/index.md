@@ -838,3 +838,114 @@ TIMI Mall — Administrador, [2026.12.08 18:22]
 [ Foto ]
 ```
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/f769da2cd4b92b258da2b78e51abfd9906d33c87b6aaf5af4a9a3b22a5dd988b.png)
+
+```text
+Roberto, [2026.12.08 18:15]
+Pode ir em Promoção --> Cartão de Promoção e pegar seu link para enviar para sua amiga
+
+Roberto, [2026.12.08 18:16]
+Acredito que essa seja a melhor forma caso vc ja tenha a conta
+
+Silva, [2026.12.08 18:16]
+Boa tarde
+
+Marcelino, [2026.12.08 18:17]
+olá entras na tua aplicação Timi Mall. 
+vais em baixo , promoção depois clica em cartão de promoção, aparece o QR code e o endereço eletrônico, manda o endereço, se for pessoalmente é melhor QR code 😊
+
+TIMI Mall — Administrador, [2026.12.08 18:22]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/809b0e1a9d83af2bfbe310e2861fd0bb0ad51bcb870c2ad046ea4cc37870ed59.png)
+
+```text
+Roberto, [2026.12.08 18:15]
+[ Foto ]
+
+Roberto, [2026.12.08 18:15]
+Pode ir em Promoção --> Cartão de Promoção e pegar seu link para enviar para sua amiga
+
+Roberto, [2026.12.08 18:16]
+Acredito que essa seja a melhor forma caso vc ja tenha a conta
+
+Silva, [2026.12.08 18:16]
+Boa tarde
+
+Marcelino, [2026.12.08 18:17]
+olá entras na tua aplicação Timi Mall. 
+vais em baixo , promoção depois clica em cartão de promoção, aparece o QR code e o endereço eletrônico, manda o endereço, se for pessoalmente é melhor QR code 😊
+
+TIMI Mall — Administrador, [2026.12.08 18:22]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/b307f7493a5e7d3f7ae71db3e43871d83c6c5a4b9740a7aeddfb209dd2a17065.png)
+
+```text
+Roberto, [2026.12.08 18:15]
+[ Foto ]
+
+Roberto, [2026.12.08 18:15]
+Pode ir em Promoção --> Cartão de Promoção e pegar seu link para enviar para sua amiga
+
+Roberto, [2026.12.08 18:16]
+Acredito que essa seja a melhor forma caso vc ja tenha a conta
+
+Silva, [2026.12.08 18:16]
+Boa tarde
+
+Marcelino, [2026.12.08 18:17]
+olá entras na tua aplicação Timi Mall. 
+vais em baixo , promoção depois clica em cartão de promoção, aparece o QR code e o endereço eletrônico, manda o endereço, se for pessoalmente é melhor QR code 😊
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/b156a1b756f2206bde2128bf94d140f332b2ffba98c54ace77314771c3d87f3f.png)
+
+```text
+JE Castanheira, [2026.12.08 18:14]
+ou de preferência o link da sua conta mall
+
+Silva, [2026.12.08 18:14]
+Boa tarde
+
+Roberto, [2026.12.08 18:15]
+[ Foto ]
+
+Roberto, [2026.12.08 18:15]
+Pode ir em Promoção --> Cartão de Promoção e pegar seu link para enviar para sua amiga
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/39967415ce9a0dbe435176211bd8a053bf4afd41e1d07de85655b670bb766d16.png)
+
+```text
+Sula Fontes, [2026.12.08 18:11]
+como eu envio o link do Timi mall pra uma cliente fazer ?
+
+Sula Fontes, [2026.12.08 18:11]
+alguém pode me enviar ?
+
+JE Castanheira, [2026.12.08 18:14]
+Deve pedir ao seu superior
+
+JE Castanheira, [2026.12.08 18:14]
+ou de preferência o link da sua conta mall
+
+Silva, [2026.12.08 18:14]
+Boa tarde
+
+Roberto, [2026.12.08 18:15]
+[ Foto ]
+```
+
