@@ -6378,3 +6378,123 @@ Preciosa Correia, [2026.12.06 20:25]
 eu ajudei um membro a entrar , paguei o valor e tudo o equipamento T4
 ```
 
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/ba1dcfe1b50e3ce466ecdbe95658363e6e244eb81880843538850f4031b2fc5b.png)
+
+```text
+Seyar, [2026.12.06 20:25]
+1
+
+Cristiana Calixto, [2026.12.06 20:25]
+vários
+
+Mónica Pinheiro, [2026.12.06 20:25]
+alguns
+
+monteiro dos reis, [2026.12.06 20:25]
+foram 2
+
+Liliana, [2026.12.06 20:25]
+na minha já houve alguns sim
+
+Silvia Marjineanu, [2026.12.06 20:25]
+varios
+
+Paulo, [2026.12.06 20:25]
+vários
+
+Paulo, [2026.12.06 20:25]
+um
+
+Alis, [2026.12.06 20:25]
+Ru consegui chegar a agente nível 1 graças a esa promoção, consegui recrutar 3 parceiros para minha equipa
+
+Rhayssa, [2026.12.06 20:25]
+Alguns pelo menos 5
+
+Paula Silva, [2026.12.06 20:25]
+varios
+```
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/2c6f64efbd56c5fab20872f9b9a84891bee160b953af45cc805b6b43ee0bc0d2.png)
+
+```text
+Ana Silva, [2026.12.06 20:25]
+neste momento um novo membro da minha equipa está a adquirir um T3
+
+Ion Ursu, [2026.12.06 20:25]
+2 membros
+
+heliodoro, [2026.12.06 20:25]
+alguns
+
+Nuno Rebelo, [2026.12.06 20:25]
+varios 3
+
+F.lopes, [2026.12.06 20:25]
+alguns
+
+Inês Duarte, [2026.12.06 20:25]
+Alguns
+
+Seyar, [2026.12.06 20:25]
+1
+
+Cristiana Calixto, [2026.12.06 20:25]
+vários
+
+Mónica Pinheiro, [2026.12.06 20:25]
+alguns
+
+monteiro dos reis, [2026.12.06 20:25]
+foram 2
+
+Liliana, [2026.12.06 20:25]
+na minha já houve alguns sim
+
+Silvia Marjineanu, [2026.12.06 20:25]
+varios
+```
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/9d91d857f0a6cc7b4fd6110c669f7b58c7b09e248addac01d9b3659637c9d4ee.png)
+
+```text
+Andrei Marjineanu, [2026.12.06 20:25]
+varios
+
+Andreia, [2026.12.06 20:25]
+1
+
+Ana Silva, [2026.12.06 20:25]
+neste momento um novo membro da minha equipa está a adquirir um T3
+
+Ion Ursu, [2026.12.06 20:25]
+2 membros
+
+heliodoro, [2026.12.06 20:25]
+alguns
+
+Nuno Rebelo, [2026.12.06 20:25]
+varios 3
+
+F.lopes, [2026.12.06 20:25]
+alguns
+
+Inês Duarte, [2026.12.06 20:25]
+Alguns
+
+Seyar, [2026.12.06 20:25]
+1
+
+Cristiana Calixto, [2026.12.06 20:25]
+vários
+
+Mónica Pinheiro, [2026.12.06 20:25]
+alguns
+```
+
