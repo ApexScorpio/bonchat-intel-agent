@@ -4257,3 +4257,121 @@ Iris, [2026.12.08 12:30]
 [ Foto ]
 ```
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/528cb2fa5eda4e49a66f485190a9deb53f9f23af9d57a1c5b0c82a31454ae4a2.png)
+
+```text
+RM, [2026.12.08 11:23]
+como a Timi nao falha, ontem recebi o saque efetuado a 2 Dezembro. 
+
+Obrigado à Timi
+
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.08 12:15]
+Mais um levantamento bem sucedido! Obrigada, James e Timi por tudo💚
+
+Nicoly Breve, [2026.12.08 12:15]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/d61a4325ae0f345015308d51011bfc1e90d74318abe182a071c01adeb40f845a.png)
+
+```text
+RM, [2026.12.08 11:23]
+[ Foto ]
+
+RM, [2026.12.08 11:23]
+como a Timi nao falha, ontem recebi o saque efetuado a 2 Dezembro. 
+
+Obrigado à Timi
+
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.08 12:15]
+Mais um levantamento bem sucedido! Obrigada, James e Timi por tudo💚
+
+Nicoly Breve, [2026.12.08 12:15]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/c95092d21eb0d5ebc5129e140462c7fa111ab9869668501aa940db0067cc23ae.png)
+
+```text
+RM, [2026.12.08 11:23]
+[ Foto ]
+
+RM, [2026.12.08 11:23]
+como a Timi nao falha, ontem recebi o saque efetuado a 2 Dezembro. 
+
+Obrigado à Timi
+
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+
+Nicoly Breve, [2026.12.08 12:15]
+Mais um levantamento bem sucedido! Obrigada, James e Timi por tudo💚
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/161a823caa07f9d31e3adc22a1ba5e20e1e290b4b6f3261462c544031fe0b9c6.png)
+
+```text
+Diego, [2026.12.08 11:01]
+Theodore, bom dia. 
+Preciso de sua atenção por um momento.
+Mandei mensagem no Telegram
+
+Josiane Borba, [2026.12.08 11:02]
+🙏
+
+RM, [2026.12.08 11:23]
+[ Foto ]
+
+RM, [2026.12.08 11:23]
+como a Timi nao falha, ontem recebi o saque efetuado a 2 Dezembro. 
+
+Obrigado à Timi
+
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/2f398d50ed5236a1b58a4298c8f7e24f29bd0b3cdf155c75f4768052edb9c482.png)
+
+```text
+Aline, [2026.12.08 10:59]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+Diego, [2026.12.08 11:01]
+Theodore, bom dia. 
+Preciso de sua atenção por um momento.
+Mandei mensagem no Telegram
+
+Josiane Borba, [2026.12.08 11:02]
+🙏
+
+RM, [2026.12.08 11:23]
+[ Foto ]
+```
+
