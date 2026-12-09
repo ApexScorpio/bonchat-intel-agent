@@ -3230,3 +3230,69 @@ Emilia Verão, [2026.12.07 23:06]
 Estou tentando tirar o dinheiro da TIMI Mall porém me diz sempre que a senha está inválida, alguém pode me ajudar  a entender ?
 ```
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/7bd2525bfc16e6df5376c7d843983c4e9e567e2c862190f07d90ed158bd823d1.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:06]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor copia este link e abreo no navegador do teu telemóvel não cliques diretamente para entrar
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/3232ea83791c4231abf4518a6283cdeb5956eda1e565b4dcd83b900fbd51f6bc.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/01870018dd0190e0f4f9b2b7aec1300ab2c766a19090ebdbbccb58ef732bff39.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/f86807536329591b71ee01da0e730e50fd840728eacf9d35e5e88bd621c6fac9.png)
+
+```text
+maria quintinhas, [2026.12.07 22:54]
+.
+
+Edson oliveira, [2026.12.07 23:02]
+Alguém pode me mandar o link da TIMI Mall ?
+
+Edson oliveira, [2026.12.07 23:03]
+Teu telemóvel veio a baixo e perdi tudo 😔
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
