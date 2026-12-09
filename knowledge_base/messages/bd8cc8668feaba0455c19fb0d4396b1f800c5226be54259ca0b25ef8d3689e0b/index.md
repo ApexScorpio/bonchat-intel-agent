@@ -3894,3 +3894,115 @@ Mas ainda nao sei abri conta
 De transferência mas vou aprender e serei muitíssimo grato por tudo Sr. Theodore e meus amigos parceiros obrigado!
 ```
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/4899fa226d374c4849d0c677012b82f28e194bec4899ff2796b4bb6ecf4b7dac.png)
+
+```text
+barata, [2026.12.08 21:34]
+Maravilha
+
+Alis, [2026.12.08 21:34]
+O Convívio de natal na Loja TIMI de Praia da Rocha foi tudo um sucesso, muito bem organizada, excelente música e companhia.
+
+barata, [2026.12.08 21:34]
+Bravo
+
+Alicia, [2026.12.08 21:34]
+Verdade, muitas pessoas ficam com medo
+
+Theodore, [2026.12.08 21:34]
+A loja de experiência de Portimão organizou hoje uma festa — foi espetacular! Todos sabiam?
+
+Lucília, [2026.12.08 21:34]
+O meu Natal é sempre em família.
+Com o meu neto, que tem 2 aninhos.
+
+Alicia, [2026.12.08 21:34]
+Sim
+
+MurilloCosta, [2026.12.08 21:34]
+Top demais
+
+Vale, [2026.12.08 21:35]
+sim
+
+Alessandra, [2026.12.08 21:35]
+sim
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/80818bdd58e71d718d1f5e1c4e47bdaf41ec52ddb4bb7e4548664b358b1e1b69.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.08 21:34]
+excelente
+
+Stianeth, [2026.12.08 21:34]
+Meu plano é comprar o equipamento seguinte
+
+Said Ali, [2026.12.08 21:34]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa🙋🚴😊
+
+Paula, [2026.12.08 21:34]
+Tudo bem dito. Sempre só querem números
+
+Suely Domingues, [2026.12.08 21:34]
+Excelente
+
+barata, [2026.12.08 21:34]
+Maravilha
+
+Alis, [2026.12.08 21:34]
+O Convívio de natal na Loja TIMI de Praia da Rocha foi tudo um sucesso, muito bem organizada, excelente música e companhia.
+
+barata, [2026.12.08 21:34]
+Bravo
+
+Alicia, [2026.12.08 21:34]
+Verdade, muitas pessoas ficam com medo
+
+Theodore, [2026.12.08 21:34]
+A loja de experiência de Portimão organizou hoje uma festa — foi espetacular! Todos sabiam?
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/c0bf6facf8498e2e3e5fba31988be886850b9adfa5f9fce57dbd8b6da14fb6bc.png)
+
+```text
+Nuno Rebelo, [2026.12.08 21:34]
+comer beber e familia
+
+Lara, [2026.12.08 21:34]
+Otimooo 👏🏼👏🏼
+
+Aliona, [2026.12.08 21:34]
+O Natal sempre com família
+
+Luiz, [2026.12.08 21:34]
+otimo
+
+João Victor, [2026.12.08 21:34]
+obrigado pela reunião
+
+Marco, [2026.12.08 21:34]
+os meus planos para o natal são estar com a família, apresentar a TIMI a alguns membros que ainda não conhecem, e conseguir recrutar mais parceiros, chegar a agente nível 1
+
+Sirlei Aparecida Silva, [2026.12.08 21:34]
+excelente
+
+Stianeth, [2026.12.08 21:34]
+Meu plano é comprar o equipamento seguinte
+
+Said Ali, [2026.12.08 21:34]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa🙋🚴😊
+
+Paula, [2026.12.08 21:34]
+Tudo bem dito. Sempre só querem números
+
+Suely Domingues, [2026.12.08 21:34]
+Excelente
+```
+
