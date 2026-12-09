@@ -6012,3 +6012,156 @@ Nataliya Voroshylova, [2026.12.06 20:34]
 Acredito que o segredo é manter uma boa comunicação, apoiar e motivar cada membro da equipa, partilhar experiências e conhecimentos e definir objetivos claros. O sucesso da equipa depende da união, confiança e crescimento conjunto.
 ```
 
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/d9d8120d38a126a32e07be4b323098ea3f82deea5dc36cde30941cd6bafa6176.png)
+
+```text
+Aliona, [2026.12.06 20:30]
+sim também
+
+eunice, [2026.12.06 20:30]
+Sim
+
+Silvia Marjineanu, [2026.12.06 20:30]
+sim
+
+monteiro dos reis, [2026.12.06 20:31]
+e o fator natal não esta ajudando
+
+Rhayssa, [2026.12.06 20:31]
+Sim
+
+Inês Duarte, [2026.12.06 20:31]
+Sim
+
+Lopes, [2026.12.06 20:31]
+Sim
+
+Neuza Alexandra, [2026.12.06 20:31]
+sim
+
+Jacyra Sebastião, [2026.12.06 20:31]
+Não
+
+Theodore, [2026.12.06 20:31]
+Sei que muitos agentes são muito responsáveis e se esforçam todos os dias para desenvolver a equipa, mas simplesmente não há resultados. Então, a rede de contactos também é um grande problema.
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/b0fe8efb04447340a238eaa5c215150740bb308472eedd084f9c7b20b3d1ead7.png)
+
+```text
+Lilia, [2026.12.06 20:30]
+Sim
+
+Svitlana, [2026.12.06 20:30]
+sim também isso
+
+Andrei Marjineanu, [2026.12.06 20:30]
+sim
+
+Tania Martins, [2026.12.06 20:30]
+sim , o circuito próximo está muito curto
+
+Anaisa Clementina, [2026.12.06 20:30]
+existe sempre novas pessoas para apresentar
+
+carlos bastos, [2026.12.06 20:30]
+acho que sim
+
+Aliona, [2026.12.06 20:30]
+sim também
+
+eunice, [2026.12.06 20:30]
+Sim
+
+Silvia Marjineanu, [2026.12.06 20:30]
+sim
+
+monteiro dos reis, [2026.12.06 20:31]
+e o fator natal não esta ajudando
+
+Rhayssa, [2026.12.06 20:31]
+Sim
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/d3991fc1c18da83cd62beeb7d728b809728860cd2621d3cef516da533285604b.png)
+
+```text
+Freitas, [2026.12.06 20:30]
+sim
+
+Rafael Tico, [2026.12.06 20:30]
+No meu é
+
+Bruno, [2026.12.06 20:30]
+as opcoes estão escasas
+
+Paula Silva, [2026.12.06 20:30]
+sim
+
+CordeiroElizeu, [2026.12.06 20:30]
+sim
+
+Irailde, [2026.12.06 20:30]
+sim
+
+Lilia, [2026.12.06 20:30]
+Sim
+
+Svitlana, [2026.12.06 20:30]
+sim também isso
+
+Andrei Marjineanu, [2026.12.06 20:30]
+sim
+
+Tania Martins, [2026.12.06 20:30]
+sim , o circuito próximo está muito curto
+
+Anaisa Clementina, [2026.12.06 20:30]
+existe sempre novas pessoas para apresentar
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/9d848b994b1466993fda6b7e0461ddc311707359308432a81df9f2c540370831.png)
+
+```text
+Alis, [2026.12.06 20:30]
+mais ou menos, temos que continuar a falar da TIMI
+
+Micaela, [2026.12.06 20:30]
+no meu é
+
+heliodoro, [2026.12.06 20:30]
+também
+
+monteiro dos reis, [2026.12.06 20:30]
+tambem
+
+Santiago, [2026.12.06 20:30]
+Sim
+
+Sónia Santos, [2026.12.06 20:30]
+mais ou menos
+
+Freitas, [2026.12.06 20:30]
+sim
+
+Rafael Tico, [2026.12.06 20:30]
+No meu é
+
+Bruno, [2026.12.06 20:30]
+as opcoes estão escasas
+
+Paula Silva, [2026.12.06 20:30]
+sim
+
+CordeiroElizeu, [2026.12.06 20:30]
+sim
+```
+
