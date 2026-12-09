@@ -1373,3 +1373,104 @@ Gia ❤️🎶💚🎶❤️, [2026.12.07 23:13]
 da aplicação envia mensagem no telegram para o atendimento Timi. eles trabalham 24/ 24 e ajudam com isso
 ```
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/119bbd31683845ecc23d337137b39b1a0dd64806a2408506baec29b156ba5344.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Emilia Verão, [2026.12.07 23:10]
+Eu usei as duas e não deu , tanto essa quanto a palavra passe para entrar na TIMI Mall
+
+Emilia Verão, [2026.12.07 23:11]
+[ Vídeo ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/0c260bc1581625dbfad1401cf28f2fb257420c2a8c1801685b07c7b4ea9a2833.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 1 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/4834936cc0c3fbd3405bac9e8e5d43522075f8e37d3dc98db6efc517d61d1748.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:07]
+Preciso de ver aqui a indicação completa para conseguir perceber o teu problema. Por favor, envia-me a captura de ecrã completa.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:07]
+usa a mesma!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/71f879aa44ba66e8ea7601aa97542432526e7929c5b56ecf227e2c80521cab78.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+Preciso de ver aqui a indicação completa para conseguir perceber o teu problema. Por favor, envia-me a captura de ecrã completa.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:07]
+usa a mesma!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/44e2778ad4d2293078a9bb34dc76cb563245216aeea8f98b86b1406ea29644e1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 23:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 23:07]
+Preciso de ver aqui a indicação completa para conseguir perceber o teu problema. Por favor, envia-me a captura de ecrã completa.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:07]
+usa a mesma!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:08]
+igual no Timi a mesma password de inscrição e a mesma da retirada. 
+ela só muda se você ir nas definições depois e escolher outra!
+
+TIMI Mall — Administrador, [2026.12.07 23:08]
+[ Foto ]
+```
+
