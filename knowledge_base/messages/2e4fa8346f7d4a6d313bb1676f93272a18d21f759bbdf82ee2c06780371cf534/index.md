@@ -4126,3 +4126,114 @@ Sónia Santos, [2026.12.06 20:53]
 e otimo
 ```
 
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/6fbe0fc85842bcab23f8fbbc631cd19b77014e63b351ee6725abbfb11f2e6bb9.png)
+
+```text
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+
+Liliana, [2026.12.06 20:53]
+sim
+
+Neuza Alexandra, [2026.12.06 20:53]
+e bom
+
+Rodrigo Carvalho, [2026.12.06 20:53]
+[ Foto ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/3cf9828dd918bfff3a838206a4f2161b7808400162721de32ee24d0cc382467b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.06 20:53]
+Claro que é
+
+Lilia, [2026.12.06 20:53]
+Ótimo!!!!
+
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+
+maria quintinhas, [2026.12.06 20:53]
+sim
+
+heliodoro, [2026.12.06 20:53]
+claro
+
+Silvia Marjineanu, [2026.12.06 20:53]
+sim
+
+Nuno Rebelo, [2026.12.06 20:53]
+sim
+
+C Abreu, [2026.12.06 20:53]
+sim
+
+Bruno, [2026.12.06 20:53]
+sim muito
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/41d9aaa8556bd0813b4db61ade58dc26cec031bfe8c766ff43752f89a3f021f4.png)
+
+```text
+Rui Santos, [2026.12.06 20:52]
+vai passar por ai, as formações
+
+RBP, [2026.12.06 20:52]
+Formação Mapa Mental com Rui Santos 🤩
+
+Theodore, [2026.12.06 20:53]
+Depois de estas três pessoas aderirem à empresa, ainda podes ganhar o bónus de apoio. Não é ótimo?
+
+Ana Silva, [2026.12.06 20:53]
+sim
+
+Alessandro, [2026.12.06 20:53]
+concertza
+
+Marco, [2026.12.06 20:53]
+sim é verdade
+
+Nuno Ferreira TIMI, [2026.12.06 20:53]
+Claro que é
+
+Lilia, [2026.12.06 20:53]
+Ótimo!!!!
+
+Preciosa Correia, [2026.12.06 20:53]
+também tenho casos iguais ,
+
+Gustavo, [2026.12.06 20:53]
+Sim
+```
+
