@@ -3696,3 +3696,87 @@ Jessica, [2026.12.07 22:11]
 noite feliz pra todos família
 ```
 
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/86d7eddb6617cf68cc9719f8394dfeca2d2ae184a35a17642c3b3e1e44f72341.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 2 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Jackson, [2026.12.07 22:09]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/f3a9b3964f2a217abb8ddd5d89c74d2c8f023d5dae8d08000f69d4ac3630ec0d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 2 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+Jackson, [2026.12.07 22:09]
+[ Foto ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/762bc63fd861be3c384539158af3555d885b89ece748aaf2071d2c655519d24b.png)
+
+```text
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+
+Susanna, [2026.12.07 21:45]
+Voltei a ajudar o meu amigo a comprar o pacote de boas-vindas.
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 2 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/e6ea0c91914379cc1b8cd765f0607672665d7623fbace99e36e38cdeac1a4708.png)
+
+```text
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+
+Susanna, [2026.12.07 21:45]
+Voltei a ajudar o meu amigo a comprar o pacote de boas-vindas.
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/b2967a39e38011dddcdde032934078121184bd642add8ae80f470c224b12aaa2.png)
+
+```text
+Susanna, [2026.12.07 21:44]
+[ Foto ]
+
+Susanna, [2026.12.07 21:45]
+Voltei a ajudar o meu amigo a comprar o pacote de boas-vindas.
+
+TIMI Mall — Administrador, [2026.12.07 22:03]
+[ Foto ]
+```
+
