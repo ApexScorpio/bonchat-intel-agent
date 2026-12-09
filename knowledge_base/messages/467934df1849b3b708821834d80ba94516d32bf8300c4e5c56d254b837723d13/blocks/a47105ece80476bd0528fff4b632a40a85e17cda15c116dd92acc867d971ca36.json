@@ -1,0 +1,54 @@
+{
+  "raw_text": "Cristian, [2026.12.08 13:14]\r\nesgotado\r\n\r\nPedro Tomas, [2026.12.08 13:14]\r\nesgotou cedo\r\n\r\nSilva, [2026.12.08 13:14]\r\n0.17\r\n\r\nAntónio Gomes, [2026.12.08 13:14]\r\n🚀🚀🚀\r\n\r\nPaula Nunes, [2026.12.08 13:14]\r\n[ Foto ]",
+  "raw_sha256": "ea9c3cd95616e70fcd3da1def7172d8a633b0ba7ab3279017baacd859b7769be",
+  "native_headers": [
+    {
+      "author": "Cristian",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 0
+    },
+    {
+      "author": "Pedro Tomas",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 42
+    },
+    {
+      "author": "Silva",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 91
+    },
+    {
+      "author": "António Gomes",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 126
+    },
+    {
+      "author": "Paula Nunes",
+      "date": "2026-12-08",
+      "time": "13:14",
+      "offset": 168
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    236
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-09T09:46:10.602929",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8785633000079542,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+  "frame_hash": "37fc655abc0db8080e9be0f71b0fc1d1486550fd5e97dc3c6d44a8f3a62e842b",
+  "block_id": "a47105ece80476bd0528fff4b632a40a85e17cda15c116dd92acc867d971ca36",
+  "original_sha256": "8b9cb6781b39f6e55601fd77e6b1ab96f47799df3137923f5f7346f0f89bc588",
+  "context_image": "knowledge_base/assets/originals/8b9cb6781b39f6e55601fd77e6b1ab96f47799df3137923f5f7346f0f89bc588.png",
+  "context_image_kind": "conversation_screenshot"
+}

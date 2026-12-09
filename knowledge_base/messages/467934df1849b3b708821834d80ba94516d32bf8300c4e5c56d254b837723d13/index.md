@@ -3062,3 +3062,84 @@ António Gomes, [2026.12.08 13:15]
 🚀🚀🚀
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/0f04efd5aebd66c81f978202fe54209c02cb20148925205a3023e686e6d74ed9.png)
+
+```text
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+
+Graciano, [2026.12.08 13:15]
+Esgotou tão rápido hoje
+
+ekira, [2026.12.08 13:15]
+[ Foto ]
+
+maria Lourenço, [2026.12.08 13:15]
+Obrigada
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/9074e8b6472160532fabb8b2115d076b10f506e1be4e2bf134c7bef3578d9e40.png)
+
+```text
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+
+Graciano, [2026.12.08 13:15]
+Esgotou tão rápido hoje
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/94402c2c936051ec6599235a8ff378aec6aa53decfa2512c0b6c4e4ea6ffd35d.png)
+
+```text
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/b229cad8d3ca3dfab4248b686f0724d79165b5bcb2bb39e0027b044cdb75677f.png)
+
+```text
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+
+Fernando, [2026.12.08 13:15]
+[ Foto ]
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/8b9cb6781b39f6e55601fd77e6b1ab96f47799df3137923f5f7346f0f89bc588.png)
+
+```text
+Cristian, [2026.12.08 13:14]
+esgotado
+
+Pedro Tomas, [2026.12.08 13:14]
+esgotou cedo
+
+Silva, [2026.12.08 13:14]
+0.17
+
+António Gomes, [2026.12.08 13:14]
+🚀🚀🚀
+
+Paula Nunes, [2026.12.08 13:14]
+[ Foto ]
+```
+
