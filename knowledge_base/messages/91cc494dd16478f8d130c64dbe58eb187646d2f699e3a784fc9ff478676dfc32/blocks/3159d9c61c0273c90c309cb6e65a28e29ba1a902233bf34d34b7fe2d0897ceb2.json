@@ -1,0 +1,42 @@
+{
+  "raw_text": "Esteves, [2026.12.08 23:16]\r\nobrigado\r\n\r\nD. Reis, [2026.12.08 23:28]\r\n[ Vídeo ]\r\n\r\nLopes, [2026.12.09 00:18]\r\n[ Foto ]",
+  "raw_sha256": "3c377eaa1e33cd1727d332f145c95ff2e24810ed849c179f2be1f351451fef00",
+  "native_headers": [
+    {
+      "author": "Esteves",
+      "date": "2026-12-08",
+      "time": "23:16",
+      "offset": 0
+    },
+    {
+      "author": "D. Reis",
+      "date": "2026-12-08",
+      "time": "23:28",
+      "offset": 41
+    },
+    {
+      "author": "Lopes",
+      "date": "2026-12-09",
+      "time": "00:18",
+      "offset": 83
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    544,
+    120
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-09T12:09:54.366540",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.733247899916023,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "91cc494dd16478f8d130c64dbe58eb187646d2f699e3a784fc9ff478676dfc32",
+  "frame_hash": "69ffa0bda4305c13520644c108c8cf9f5d9d73160897843cb5acd6d530ecf61d",
+  "block_id": "3159d9c61c0273c90c309cb6e65a28e29ba1a902233bf34d34b7fe2d0897ceb2",
+  "original_sha256": "3ec60d557aef8f05e0a92abad1c5c1f1931b226af733a5eafb312b7bdb447b43",
+  "context_image": "knowledge_base/assets/originals/3ec60d557aef8f05e0a92abad1c5c1f1931b226af733a5eafb312b7bdb447b43.png",
+  "context_image_kind": "conversation_screenshot"
+}
