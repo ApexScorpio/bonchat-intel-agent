@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T23:51:12.343050",
+  "at": "2026-12-09T23:54:05.989080",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -103,7 +103,7 @@
       "native_text_complete": true,
       "archive": "knowledge_base/messages/0cb565290bbcbcdb154d9ee98879b8e84ce95c203a6646efefebc9b2fcd82922/index.md",
       "remote_commit": "9a96e7d0b248cb35c51e32429eb3c743b825fd83",
-      "error_code": "BONCHAT_GROUP_CHANGED_DURING_NATIVE_COPY"
+      "error_code": "BONCHAT_NATIVE_SEARCH_CONTROL_NOT_CONFIRMED"
     },
     "TIMI Mall": {
       "complete": false,
