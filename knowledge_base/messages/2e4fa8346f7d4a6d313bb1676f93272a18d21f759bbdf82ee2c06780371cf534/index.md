@@ -5777,3 +5777,142 @@ Preciosa Correia, [2026.12.06 20:34]
 procurando novos membros , oferecendo ajuda e muita informação sobre a empresa , mostrando os melhores resultados
 ```
 
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/73bea2db8c5e2f82db0c0f40abaa0c00ada78e9cc70d4bbff1f4477e41acbd26.png)
+
+```text
+Micaela, [2026.12.06 20:34]
+ok
+
+carlos bastos, [2026.12.06 20:34]
+ok
+
+Tania Martins, [2026.12.06 20:34]
+formações, cafés individuais para poder ver individualmente a dificuldade de cada um, passar as informações diárias...
+
+Silvia Marjineanu, [2026.12.06 20:34]
+ok
+
+Svitlana, [2026.12.06 20:34]
+ok
+
+F.lopes, [2026.12.06 20:34]
+ok
+
+Neuza Alexandra, [2026.12.06 20:34]
+ok
+
+Rhayssa, [2026.12.06 20:34]
+Ok
+
+D. Reis, [2026.12.06 20:34]
+Não. Simplesmente as pessoas não tem montante disponível e tem receio de perder o investimento
+Apesar dos ganhos que mostramos
+
+Andréia Sousa, [2026.12.06 20:34]
+Ok
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/b8d1bb5f07b9b1bbb07d96553921148f3f61169fef76cfcd25bc96bdb84dd51c.png)
+
+```text
+Da Silva, [2026.12.06 20:34]
+sim, chefe
+
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+
+Ion Ursu, [2026.12.06 20:34]
+ok
+
+Paulo, [2026.12.06 20:34]
+ok
+
+Andrei Marjineanu, [2026.12.06 20:34]
+ok
+
+Micaela, [2026.12.06 20:34]
+ok
+
+carlos bastos, [2026.12.06 20:34]
+ok
+
+Tania Martins, [2026.12.06 20:34]
+formações, cafés individuais para poder ver individualmente a dificuldade de cada um, passar as informações diárias...
+
+Silvia Marjineanu, [2026.12.06 20:34]
+ok
+
+Svitlana, [2026.12.06 20:34]
+ok
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/3476930f702f0444a3799cd673cab2dcfe3fb2474d449aa399f062eea00bd7ed.png)
+
+```text
+Bruno, [2026.12.06 20:34]
+Eu motiva a minha equipa dando casos reais e mostrando, com exemplos, que aqueles de quem estamos menos à espera são aqueles que costumam entrar. Devemos procurar aqueles que precisam de dinheiro, porque esses também estão à espera para entrar e, às vezes, falta o ponto de contacto.
+
+Nuno Rebelo, [2026.12.06 20:34]
+entreajuda em equipa crescendo a todos em paralelo
+
+Da Silva, [2026.12.06 20:34]
+sim, chefe
+
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+
+Ion Ursu, [2026.12.06 20:34]
+ok
+
+Paulo, [2026.12.06 20:34]
+ok
+
+Andrei Marjineanu, [2026.12.06 20:34]
+ok
+
+Micaela, [2026.12.06 20:34]
+ok
+
+carlos bastos, [2026.12.06 20:34]
+ok
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/e229c0b455a776f7b8e457f50355f9f8f04ea38b03824ca175bfcbad4565fa33.png)
+
+```text
+Aliona, [2026.12.06 20:34]
+OK
+
+maria quintinhas, [2026.12.06 20:34]
+ok
+
+Miguel, [2026.12.06 20:34]
+Ok
+
+Bruno, [2026.12.06 20:34]
+Eu motiva a minha equipa dando casos reais e mostrando, com exemplos, que aqueles de quem estamos menos à espera são aqueles que costumam entrar. Devemos procurar aqueles que precisam de dinheiro, porque esses também estão à espera para entrar e, às vezes, falta o ponto de contacto.
+
+Nuno Rebelo, [2026.12.06 20:34]
+entreajuda em equipa crescendo a todos em paralelo
+
+Da Silva, [2026.12.06 20:34]
+sim, chefe
+
+Rodrigo Carvalho, [2026.12.06 20:34]
+[ Foto ]
+
+Ion Ursu, [2026.12.06 20:34]
+ok
+
+Paulo, [2026.12.06 20:34]
+ok
+```
+
