@@ -4297,3 +4297,165 @@ Diane, [2026.12.08 13:13]
 Ok
 ```
 
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/7d183b21eed004e50cb94cf1a0ed9130880af6220d56360d6eec99e12e3a3377.png)
+
+```text
+TIMI, [2026.12.08 13:12]
+Número da sorte de hoje:  155756 
+
+Número da sorte especial de hoje: xx.56=10 USDT
+
+Atenção, parceiros: os parceiros que receberam a recompensa de sorte especial devem contactar o seu gestor no prazo de 3 horas para a receber. Se não a receberem dentro de 3 horas, a recompensa será inválida. Esperamos que todos se avisem uns aos outros.
+
+Ediney007, [2026.12.08 13:12]
+bom dia sim
+
+Tavares, [2026.12.08 13:12]
+certo, lá estaremos
+
+Marcelino, [2026.12.08 13:12]
+ok
+
+Alessandra, [2026.12.08 13:12]
+ok
+
+Rita Costa, [2026.12.08 13:12]
+Ok
+
+Max, [2026.12.08 13:12]
+ok
+
+Jadhy, [2026.12.08 13:12]
+ok
+
+Saira, [2026.12.08 13:12]
+ok
+
+Guilherme, [2026.12.08 13:12]
+OK
+
+Quintino, [2026.12.08 13:12]
+ok
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/460e53bc48ba8ab27377f25c99067fde39adfe10ddec221dd2319490a31327aa.png)
+
+```text
+Cleo, [2026.12.08 13:12]
+Ok
+
+clinger, [2026.12.08 13:12]
+ok
+
+djalo1, [2026.12.08 13:12]
+ok
+
+TIMI, [2026.12.08 13:12]
+Número da sorte de hoje:  155756 
+
+Número da sorte especial de hoje: xx.56=10 USDT
+
+Atenção, parceiros: os parceiros que receberam a recompensa de sorte especial devem contactar o seu gestor no prazo de 3 horas para a receber. Se não a receberem dentro de 3 horas, a recompensa será inválida. Esperamos que todos se avisem uns aos outros.
+
+Ediney007, [2026.12.08 13:12]
+bom dia sim
+
+Tavares, [2026.12.08 13:12]
+certo, lá estaremos
+
+Marcelino, [2026.12.08 13:12]
+ok
+
+Alessandra, [2026.12.08 13:12]
+ok
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/9ff90c8e740f190293829bc87987b06e3de987a07a2c192991eb4bf874e8c8a3.png)
+
+```text
+Paulo, [2026.12.08 13:12]
+ok
+
+Mily, [2026.12.08 13:12]
+Ok
+
+Sâmara, [2026.12.08 13:12]
+ok
+
+maria Lourenço, [2026.12.08 13:12]
+ok
+
+Bertha Perez Machiz, [2026.12.08 13:12]
+ok
+
+Deus e fiel, [2026.12.08 13:12]
+ok
+
+eduardo, [2026.12.08 13:12]
+Ok
+
+Cleo, [2026.12.08 13:12]
+Ok
+
+clinger, [2026.12.08 13:12]
+ok
+
+djalo1, [2026.12.08 13:12]
+ok
+
+TIMI, [2026.12.08 13:12]
+Número da sorte de hoje:  155756 
+
+Número da sorte especial de hoje: xx.56=10 USDT
+
+Atenção, parceiros: os parceiros que receberam a recompensa de sorte especial devem contactar o seu gestor no prazo de 3 horas para a receber. Se não a receberem dentro de 3 horas, a recompensa será inválida. Esperamos que todos se avisem uns aos outros.
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/4aa9d73e72e00ba4358c84298e2966d2c8436ed7aaab5eaeccc8c7dedf904e0b.png)
+
+```text
+Lilian, [2026.12.08 13:12]
+Ok
+
+Cristian, [2026.12.08 13:12]
+ok
+
+Ana Cunha, [2026.12.08 13:12]
+ok
+
+Bruno Cardoso, [2026.12.08 13:12]
+OK
+
+LenaMoreira, [2026.12.08 13:12]
+ok
+
+cardoso, [2026.12.08 13:12]
+Certo
+
+Paulo, [2026.12.08 13:12]
+ok
+
+Mily, [2026.12.08 13:12]
+Ok
+
+Sâmara, [2026.12.08 13:12]
+ok
+
+maria Lourenço, [2026.12.08 13:12]
+ok
+
+Bertha Perez Machiz, [2026.12.08 13:12]
+ok
+
+Deus e fiel, [2026.12.08 13:12]
+ok
+```
+
