@@ -1979,3 +1979,124 @@ carla, [2026.12.09 15:57]
 [ Foto ]
 ```
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/2491a058c7f4b13a40a11def46d2fc5a95f9197db8baa4a1b92e5304feffa0e3.png)
+
+```text
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+🎉 Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/d5b4bba41efc4787d6baa36a3cb36df5ffb99771e81a839f2bf71ee61d98fba7.png)
+
+```text
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+🎉 Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/560a8f1f95d2103990ecb13619e98dd9d50099e1855888c1d2da5d7dbb7b03d8.png)
+
+```text
+Bob, [2026.12.09 15:36]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+🎉 Bem-vindos, parceiros, aos Centros de Experiência da TIMI em diversas localidades para visitarem e trocarem impressões!
+
+No local, não só podem conhecer cara a cara as informações relacionadas com a empresa TIMI, como também podem participar em atividades interativas ricas e variadas e receber presentes especiais.
+
+Convidem os amigos que vos rodeiam a vir também, para experimentarem pessoalmente, conhecerem em profundidade e sentirem o entusiasmo e a diversão do local!
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/9215248ca902bd3cd8e7ffae8759600032cd5bf5c831091e92e34c118ceef8c7.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+Bob, [2026.12.09 15:36]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/14d9a5c04b2dd761d21176dbbde2384bf5e9dc810c9699627cd0bda429f78aa8.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+Bob, [2026.12.09 15:36]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.09 15:42]
+[ Vídeo ]
+```
+
