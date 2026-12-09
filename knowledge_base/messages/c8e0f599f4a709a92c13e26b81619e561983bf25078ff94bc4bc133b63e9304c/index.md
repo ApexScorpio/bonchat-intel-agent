@@ -2444,3 +2444,93 @@ TIMI, [2026.12.08 20:40]
 [ Foto ]
 ```
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/6dca7232a90ca977941ea31c9f4af18caaba19f9bb4b31664ba9b8ff4e76e54a.png)
+
+```text
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Uellington Silvestre, [2026.12.08 20:32]
+Olá
+
+Geovanna, [2026.12.08 20:34]
+Olá
+
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/5739c8f88e43ecd2c1ab9249de4a8bd2c444eb489cd15d6670fcc9dd5fd50a16.png)
+
+```text
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/3f6f15b3ad2536b79940d0808e35efa8765c47564bdf55617ec88701f2c3cf5b.png)
+
+```text
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/90b82116a82abf867e1e2623518a4a183451808b7eda35b9db74c9aaf3fbf1b9.png)
+
+```text
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/a86a441e9167043f38c69bd1232a7fda9b2f68a00084af7643497a4481ada6fd.png)
+
+```text
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+```
+
