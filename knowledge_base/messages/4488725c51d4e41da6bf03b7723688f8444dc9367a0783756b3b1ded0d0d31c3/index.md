@@ -279,3 +279,83 @@ Iulian ghet, [2026.12.08 12:45]
 [ Foto ]
 ```
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/f80328295bd8e559d12567371607b8df60f770dbc51f028adb35623f45b3d9ae.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/f4109cc6cad31ceeffa11627d6e3049cadd1e3e3d24197d8d60c9b4375788855.png)
+
+```text
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/53b9b3f3475944d5b4bfc0799dc4da7b205912aa6d1598dd39b875a605fc547f.png)
+
+```text
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/ebba0f0e7435080b38b0882220eff10772d5ecd7a150b3b59bb96e5ab16206b5.png)
+
+```text
+Lisa, [2026.12.08 11:58]
+[ Foto ]
+
+Graciano, [2026.12.08 12:38]
+Um ótimo dia pessoal
+
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/3a8c399f636512e614aa7454803accdf4c25793eb0cee707640424f3c526e1d3.png)
+
+```text
+Lisa, [2026.12.08 11:58]
+[ Foto ]
+
+Graciano, [2026.12.08 12:38]
+Um ótimo dia pessoal
+
+Iulian ghet, [2026.12.08 12:41]
+[ Foto ]
+```
+
