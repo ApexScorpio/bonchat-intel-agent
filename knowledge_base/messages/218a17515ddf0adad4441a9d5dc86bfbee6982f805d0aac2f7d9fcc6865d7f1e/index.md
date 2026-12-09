@@ -2558,3 +2558,99 @@ Ian, [2026.12.08 21:06]
 [ Foto ]
 ```
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/86bc66fd02233b644382ee4bc4b1b7a66569d2a0ec05c53caf92baaaa575bc70.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/4c35485226b3c3836bf479668d8cfdcf4a26cf9e31c2d7fcb4e856556634df2d.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/32b5a4a84f36df41bd14d6c3e809a822e6976f96a9b31f6ab07717d455f2358a.png)
+
+```text
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/22ba166c1b1e8c6db1b81fc386fb513178a424c22496c0c0d085e6e748a82de9.png)
+
+```text
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Fatima Carvalho, [2026.12.08 20:40]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:43]
+[ Vídeo ]
+```
+
