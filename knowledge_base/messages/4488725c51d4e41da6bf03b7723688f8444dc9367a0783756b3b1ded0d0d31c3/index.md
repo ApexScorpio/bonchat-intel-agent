@@ -187,3 +187,95 @@ Anabela, [2026.12.08 14:00]
 [ Foto ]
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/6d49430a2213825d2da6af10673baa699ae7c5001805fbcc11ece1762a2d8c32.png)
+
+```text
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+
+Repuche, [2026.12.08 12:50]
+fala com a Alice
+
+Jose Antonio, [2026.12.08 12:57]
+Está bem então
+
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/2ce3f01a888554f5d03d192d2ce4b7b28667df3d0b89b32d7808d7edebe4cd0d.png)
+
+```text
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+
+Repuche, [2026.12.08 12:50]
+fala com a Alice
+
+Jose Antonio, [2026.12.08 12:57]
+Está bem então
+
+Sirius, [2026.12.08 13:31]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/295bf4a5a1f9ea29b6a2bb259910d65c180e9f726c9f1e6974dd67a38460c1d5.png)
+
+```text
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+
+Repuche, [2026.12.08 12:50]
+fala com a Alice
+
+Jose Antonio, [2026.12.08 12:57]
+Está bem então
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/8a35093c5b321af1e9bd688c914b468cfd447ebd8b21f98ef9b87fb09b2c61ea.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/65a6d46d82579d24abe2194221668af23a278f8ce4e85be81dd9cecf815cef28.png)
+
+```text
+janpaz djalo, [2026.12.08 12:41]
+[ Foto ]
+
+janpaz djalo, [2026.12.08 12:43]
+Mandei este valor para timi mal
+Mas ainda não entrou
+
+janpaz djalo, [2026.12.08 12:43]
+Preciso de ajuda
+
+Iulian ghet, [2026.12.08 12:45]
+[ Foto ]
+```
+
