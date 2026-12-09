@@ -4775,3 +4775,127 @@ Edgar Afonso, [2026.12.08 21:31]
 ótimo
 ```
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/3e12e8992bc670b14c67180874c2389043da81e7bc5535c88773a1d7960df309.png)
+
+```text
+Ludovino, [2026.12.08 21:31]
+Excelente reunião
+
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.08 21:31]
+o meu plano para o natal e ter comida na mesa ver as minhas filhas felizes com o pouco que posso dar!
+porque só o pouco elas ficam muito felizes
+
+raphiki, [2026.12.08 21:31]
+Obrigado pela reunião
+
+isaias, [2026.12.08 21:31]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/2318e2a88d2ed767072b275cc23055169165e26376acc4d235be9b724eebaa1d.png)
+
+```text
+Ligia, [2026.12.08 21:31]
+Obrigado
+
+karen, [2026.12.08 21:31]
+Boa noite
+
+Marlon Domingues, [2026.12.08 21:31]
+mais na prática não é bem assim
+
+Ludovino, [2026.12.08 21:31]
+Excelente reunião
+
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/a655527678319126ba16f1d8d7622150b65e6f481af2ce3a536ff8df6e1a6897.png)
+
+```text
+ANGELINA GOMEZ, [2026.12.08 21:31]
+😎
+
+Alessandro, [2026.12.08 21:31]
+excelente
+
+Miguel, [2026.12.08 21:31]
+Excelente
+
+Ligia, [2026.12.08 21:31]
+Obrigado
+
+karen, [2026.12.08 21:31]
+Boa noite
+
+Marlon Domingues, [2026.12.08 21:31]
+mais na prática não é bem assim
+
+Ludovino, [2026.12.08 21:31]
+Excelente reunião
+
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/47c85d4b44bd0282e4dc7199451b423f2a4d484f3b8a492e4e0b287604783856.png)
+
+```text
+Ana Silva, [2026.12.08 21:31]
+o meu plano é estar em família
+
+Ester Nunes, [2026.12.08 21:31]
+Meu plano é colocar uma pessoa e formar minha primeira equipa
+
+mariana, [2026.12.08 21:31]
+obrigada pela reunião!
+
+ANGELINA GOMEZ, [2026.12.08 21:31]
+😎
+
+Alessandro, [2026.12.08 21:31]
+excelente
+
+Miguel, [2026.12.08 21:31]
+Excelente
+
+Ligia, [2026.12.08 21:31]
+Obrigado
+
+karen, [2026.12.08 21:31]
+Boa noite
+
+Marlon Domingues, [2026.12.08 21:31]
+mais na prática não é bem assim
+
+Ludovino, [2026.12.08 21:31]
+Excelente reunião
+
+Amaral, [2026.12.08 21:31]
+Excelente
+
+costa, [2026.12.08 21:31]
+[ Foto ]
+```
+
