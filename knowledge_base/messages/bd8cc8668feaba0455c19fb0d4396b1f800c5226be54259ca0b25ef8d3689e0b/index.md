@@ -1885,3 +1885,166 @@ Duarte, [2026.12.08 21:42]
 esgotado :(
 ```
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/fa89149bd68c0dee77701a0eec4f18ca995106da7af3487105c5e83b50572c0d.png)
+
+```text
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+
+Priscila, [2026.12.08 21:42]
+👏🏽👏🏽👏🏽👏🏽
+
+cala gamito, [2026.12.08 21:42]
+Obrigada  theodore
+
+santiago Lourenço, [2026.12.08 21:42]
+Obrigada Senhor Therodore pela reunião e pelos codigos. 🙏🏼
+
+Nezinho_fonseca, [2026.12.08 21:42]
+Obrigado Theodore pela reunião boa noite
+
+Gênero da Cruz, [2026.12.08 21:42]
+esgotado
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/7685bf8b3523b446cd4ff3359040c16009244aebf8943183d85bb8f257ec5913.png)
+
+```text
+carlos bastos, [2026.12.08 21:41]
+🙏🏼 agradeço pela reunião.
+
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+
+Priscila, [2026.12.08 21:42]
+👏🏽👏🏽👏🏽👏🏽
+
+cala gamito, [2026.12.08 21:42]
+Obrigada  theodore
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/54391f5b7c7b630ae7a6a4d00ad80be6ef7d56b78bb34ad6b10c0cb9a179c076.png)
+
+```text
+Natalya 🌺, [2026.12.08 21:41]
+Parabéns
+
+Arsénia Brandão, [2026.12.08 21:41]
+Parabéns
+
+carlos bastos, [2026.12.08 21:41]
+🙏🏼 agradeço pela reunião.
+
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/6b1420cd4db0654c69832a4805b2ac0d1695ea7611ad85cccb745a9ec1d45204.png)
+
+```text
+Brice Cunha, [2026.12.08 21:41]
+[ Foto ]
+
+Natalya 🌺, [2026.12.08 21:41]
+Parabéns
+
+Arsénia Brandão, [2026.12.08 21:41]
+Parabéns
+
+carlos bastos, [2026.12.08 21:41]
+🙏🏼 agradeço pela reunião.
+
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/d6ad50890b5373ff476b64b1ffafa2fb766e7e55738b2ce6871562a2b8d4f8c2.png)
+
+```text
+Brice Cunha, [2026.12.08 21:41]
+[ Foto ]
+
+Natalya 🌺, [2026.12.08 21:41]
+Parabéns
+
+Arsénia Brandão, [2026.12.08 21:41]
+Parabéns
+
+carlos bastos, [2026.12.08 21:41]
+🙏🏼 agradeço pela reunião.
+
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+```
+
