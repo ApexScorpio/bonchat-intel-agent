@@ -6659,3 +6659,118 @@ Amandinha, [2026.12.06 21:15]
 parabéns 👏🏼👏🏼👏🏼
 ```
 
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/32657a57821a320dbb40fc6876c621f4b38197e0c20fec952f1888c849cd7bc1.png)
+
+```text
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+
+Andre Oliveira, [2026.12.06 21:04]
+[ Vídeo ]
+
+Tay, [2026.12.06 21:14]
+Olá a todos! Sou a Taylza.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/87472e2513a0350d2a8f84741433a6268cb5dce073bce3c0361192094f62ae58.png)
+
+```text
+Costinha, [2026.12.06 21:01]
+Boa noite parceiros
+
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+
+Andre Oliveira, [2026.12.06 21:04]
+[ Vídeo ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/550242cf034a8cc7a2c7786ea1659a484d1986f6390cd5d22b45e506062013c3.png)
+
+```text
+Patricia, [2026.12.06 20:46]
+boa noite
+
+FabioPires, [2026.12.06 20:55]
+Boa noite
+
+lidia, [2026.12.06 20:55]
+Boa noite
+
+Costinha, [2026.12.06 21:01]
+Boa noite parceiros
+
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/ecb7ad7345a920385e67fdf84a002684b1273d872c6321703a5596f89b863559.png)
+
+```text
+Ana Paula, [2026.12.06 20:16]
+[ Foto ]
+
+jhordan, [2026.12.06 20:45]
+Boa noite
+
+Patricia, [2026.12.06 20:46]
+boa noite
+
+FabioPires, [2026.12.06 20:55]
+Boa noite
+
+lidia, [2026.12.06 20:55]
+Boa noite
+
+Costinha, [2026.12.06 21:01]
+Boa noite parceiros
+
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/0b883d150b96c464ad6425ca7e0648c5b0c88fdbf778f191d6fc9065118b7b68.png)
+
+```text
+Ana Paula, [2026.12.06 20:16]
+[ Foto ]
+
+jhordan, [2026.12.06 20:45]
+Boa noite
+
+Patricia, [2026.12.06 20:46]
+boa noite
+
+FabioPires, [2026.12.06 20:55]
+Boa noite
+
+lidia, [2026.12.06 20:55]
+Boa noite
+
+Costinha, [2026.12.06 21:01]
+Boa noite parceiros
+
+Jvieira Assistente, [2026.12.06 21:01]
+[ Foto ]
+```
+
