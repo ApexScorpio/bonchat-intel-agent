@@ -4308,3 +4308,87 @@ Arnaldo, [2026.12.08 15:24]
 [ Foto ]
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/69bb22acf09f13572d4dad6ecc653db2e7b84a550d6f085f66ea27307eb4969f.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/111f6e95afe8ac77ed88eb45655ee80a51d8be74edf9315114ad5264509ed8ac.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/a8240c67c3c8afd5f4471e3f0877fe1a9ccca9ce96b7b40c50d82b8e90dd29be.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/135b6b76ee9a660126a925a69dada9a1122ebfbe42ac6d3ae2b37d76d101870b.png)
+
+```text
+Duda, [2026.12.08 14:22]
+[ Foto ]
+
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/fe2a6ef9d9938535d08ed197b67e023216e67fbc275f7e48b2a0cbe029828a7e.png)
+
+```text
+Duda, [2026.12.08 14:22]
+Obrigada James pelo pagamento já em conta, Obrigada Timi💚
+
+Duda, [2026.12.08 14:22]
+[ Foto ]
+
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+```
+
