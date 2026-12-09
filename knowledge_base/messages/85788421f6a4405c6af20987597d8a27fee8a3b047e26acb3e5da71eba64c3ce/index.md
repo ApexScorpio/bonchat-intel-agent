@@ -599,3 +599,78 @@ Rendimento de hoje até agora 195 USDT.
 Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/104eaf9b6f606e0e056c4fa4c59e699d8418318122204d313159515eed1c6c15.png)
+
+```text
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:22]
+Daqui a 40 minutos sai o código e o meu amigo já pode ativar o equipamento para ganhar rendimento. Ele pagou sem problemas a diferença de 1110 USDT comprou o equipamento T4 e tornou-se parceiro está tudo tratado.
+
+Joana, [2026.12.09 18:23]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/c0e1c916639e145596823e48cfabe46c7b8ea78b0f461f44b0770b29c4a49f20.png)
+
+```text
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:20]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/c278326c00a36a0367dfeaac4a62591c512a3de79e59f409e0647cf76f18f928.png)
+
+```text
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:20]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/83a38557a1f139ec6f75250c21995d7807ea6b4644a7608f656ffeba2663409d.png)
+
+```text
+SiriusBar, [2026.12.09 18:10]
+a partir das 19h..
+
+Brunynho, [2026.12.09 18:10]
+🫡
+
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:20]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/83b3de3b2a6d4115b42cb268c0d265b8b1e2cff145b120f2ab54e3465acf3b17.png)
+
+```text
+Brunynho, [2026.12.09 18:10]
+🫡
+
+Joana, [2026.12.09 18:20]
+[ Foto ]
+
+Joana, [2026.12.09 18:20]
+[ Foto ]
+```
+

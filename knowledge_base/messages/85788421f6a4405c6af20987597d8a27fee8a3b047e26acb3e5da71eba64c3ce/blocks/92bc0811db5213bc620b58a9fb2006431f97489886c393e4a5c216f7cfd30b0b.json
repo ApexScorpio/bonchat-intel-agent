@@ -1,0 +1,48 @@
+{
+  "raw_text": "SiriusBar, [2026.12.09 18:10]\r\na partir das 19h..\r\n\r\nBrunynho, [2026.12.09 18:10]\r\n🫡\r\n\r\nJoana, [2026.12.09 18:20]\r\n[ Foto ]\r\n\r\nJoana, [2026.12.09 18:20]\r\n[ Foto ]",
+  "raw_sha256": "99c5d3b642d3407e668a0a1c2dde802c83e9367d5523175b4ed1e201a0ffd5a7",
+  "native_headers": [
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-09",
+      "time": "18:10",
+      "offset": 0
+    },
+    {
+      "author": "Brunynho",
+      "date": "2026-12-09",
+      "time": "18:10",
+      "offset": 53
+    },
+    {
+      "author": "Joana",
+      "date": "2026-12-09",
+      "time": "18:20",
+      "offset": 88
+    },
+    {
+      "author": "Joana",
+      "date": "2026-12-09",
+      "time": "18:20",
+      "offset": 127
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    545,
+    198
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-09T19:21:04.793078",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 15.264655099948868,
+  "clipboard_owner_pid": 47816,
+  "scan_key": "85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce",
+  "frame_hash": "93d2e870990e7dc00d543a3e691bbeb1b7a4c6a61fb1c8ef062894ff6b5377ab",
+  "block_id": "92bc0811db5213bc620b58a9fb2006431f97489886c393e4a5c216f7cfd30b0b",
+  "original_sha256": "83a38557a1f139ec6f75250c21995d7807ea6b4644a7608f656ffeba2663409d",
+  "context_image": "knowledge_base/assets/originals/83a38557a1f139ec6f75250c21995d7807ea6b4644a7608f656ffeba2663409d.png",
+  "context_image_kind": "conversation_screenshot"
+}
