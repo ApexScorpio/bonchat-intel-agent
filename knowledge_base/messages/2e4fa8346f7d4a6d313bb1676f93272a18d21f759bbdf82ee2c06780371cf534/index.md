@@ -10215,3 +10215,114 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promov
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/4c03557c4f268a86d4f814c180cdf0f755e37cac721792f4b4eb3ba8b9b37775.png)
+
+```text
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+
+Theodore, [2026.12.05 13:02]
+Todos os comprovativos de levantamento têm de ser enviados para o grupo 68, caros patrões.
+
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+
+Agnalda, [2026.12.05 14:02]
+Feito, chefe
+
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+
+Santiago, [2026.12.05 15:04]
+[ Foto ]
+```
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/17afebc7d45c3c48347470a77d31ff5e31581dff4d20585d41b5e696a90de645.png)
+
+```text
+Marco, [2026.12.05 12:04]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+
+Theodore, [2026.12.05 13:02]
+Todos os comprovativos de levantamento têm de ser enviados para o grupo 68, caros patrões.
+
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+
+Agnalda, [2026.12.05 14:02]
+Feito, chefe
+
+Agnalda, [2026.12.05 14:03]
+[ Foto ]
+```
+
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/424a35dad78e9672f2c86eef8ed46b264acc472fb278756919f36a55942a8dc9.png)
+
+```text
+Marco, [2026.12.05 12:04]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+
+Theodore, [2026.12.05 13:02]
+Todos os comprovativos de levantamento têm de ser enviados para o grupo 68, caros patrões.
+
+Pedro Valente, [2026.12.05 13:59]
+👍👍
+
+Agnalda, [2026.12.05 14:02]
+Feito, chefe
+```
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/fff9ade41257ed72cab560276bb9eda42ee7b2038ac2ff92bdc1b69ed2a39bb3.png)
+
+```text
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+Mais um levantamento com sucesso, obrigado Theodore, obrigado TIMI, obrigado Miguel🙏🙏🙏
+```
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/490a1c4fdc4938cb24430545f46ac3a7b7853a9fb79bd786b79d9cf3b1c0b1c8.png)
+
+```text
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+[ Foto ]
+```
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/56acdda87a27a8bb691a7ff657058042706fd729343364fd111c88ca22381cac.png)
+
+```text
+Moura, [2026.12.05 11:02]
+Levantamento bem sucedido
+
+Xinha, [2026.12.05 11:43]
+[ Foto ]
+
+Marco, [2026.12.05 12:04]
+[ Foto ]
+```
+
