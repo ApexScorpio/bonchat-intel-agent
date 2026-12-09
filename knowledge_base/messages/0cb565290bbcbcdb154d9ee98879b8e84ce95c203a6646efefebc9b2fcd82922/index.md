@@ -1108,3 +1108,125 @@ Bruno, [2026.12.08 21:43]
 [ Foto ]
 ```
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/7c3c4311323142c90325814e772505c1d3ce739233dd1656cf0e0d1538daa322.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/729de1068abc6ebfb98ba8e3f6436ecbd0692fd01e6ef0f2bc93dc7ebfaef598.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/3ff10dc7885e3e9579c0b78b45dc837d48c375aacc1c132bb590e1b5a38ed373.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Ferr.:, [2026.12.08 21:25]
+Show
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/05d53403bb35b40b145d5de3e8ff2179d7a00dd38bbe9f8c890a19f518241509.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/ee4296ea180c42b278ae5861164ea59f8c4547c3735d3dea4b955200b3b8f1db.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/2e6d610903f6d64ac2177da02f4f2646de4dd4d148d1cc7c10666256700bd99d.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+```
+
