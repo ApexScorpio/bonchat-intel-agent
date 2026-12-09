@@ -3437,3 +3437,90 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promo
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/785a230d01a79fd559ca480c89abc6f7a55b78e6723ab8e52f68c13be664c80e.png)
+
+```text
+André, [2026.12.09 13:42]
+Fico muito contente por o meu amigo ter comprado o equipamento T4 e se ter tornado parceiro não só ele pode ganhar rendimento na TIMI como eu também recebo o bónus de comissão de convite.
+
+André, [2026.12.09 13:43]
+[ Foto ]
+
+Lima, [2026.12.09 13:43]
+alguém me ajuda? por favor.
+
+coloquei o dinheiro na carteira digital e agora não sei passar pra plataforma para fazer o período de experiência dos 3 dias
+
+André, [2026.12.09 13:43]
+Olá a todos sou o André e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Rendimento de hoje até agora 195 USDT.
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+
+Gustavo, [2026.12.09 13:49]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/4b202bf5bafc2cc6dd75634b9238d61eabfce1150e1fd6109fdbce18bfc1fe40.png)
+
+```text
+André, [2026.12.09 13:41]
+[ Vídeo ]
+
+André, [2026.12.09 13:42]
+Fico muito contente por o meu amigo ter comprado o equipamento T4 e se ter tornado parceiro não só ele pode ganhar rendimento na TIMI como eu também recebo o bónus de comissão de convite.
+
+André, [2026.12.09 13:43]
+[ Foto ]
+
+Lima, [2026.12.09 13:43]
+alguém me ajuda? por favor.
+
+coloquei o dinheiro na carteira digital e agora não sei passar pra plataforma para fazer o período de experiência dos 3 dias
+
+André, [2026.12.09 13:43]
+Olá a todos sou o André e acabei de convidar um amigo que concluiu o período de experiência para se juntar à TIMI e fazer parte da minha equipa.
+
+Nível de entrada do novo membro 1300 USDT T4.
+Comissão de recrutamento obtida desta vez 195 USDT.
+
+Rendimento de hoje até agora 195 USDT.
+Obrigado ao meu gestor pela ajuda que me deu e obrigado à empresa TIMI.
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/c612b0b5f9b4cad2c7f33ed794040e6566077cc01f20f32c398ce51da204c281.png)
+
+```text
+João Batista, [2026.12.09 13:24]
+[ Foto ]
+
+André, [2026.12.09 13:41]
+[ Vídeo ]
+
+André, [2026.12.09 13:42]
+Fico muito contente por o meu amigo ter comprado o equipamento T4 e se ter tornado parceiro não só ele pode ganhar rendimento na TIMI como eu também recebo o bónus de comissão de convite.
+
+André, [2026.12.09 13:43]
+[ Foto ]
+
+Lima, [2026.12.09 13:43]
+alguém me ajuda? por favor.
+
+coloquei o dinheiro na carteira digital e agora não sei passar pra plataforma para fazer o período de experiência dos 3 dias
+```
+
