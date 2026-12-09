@@ -2077,3 +2077,171 @@ Carvalho etc, [2026.12.08 20:12]
 [ Foto ]
 ```
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/9ddbed613acca0e3ea3864f6e90e03cbd6db2d261c4d2a13665374d9b5edb4f5.png)
+
+```text
+Paula Ferreira, [2026.12.08 20:05]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+Já está partilhado
+
+Brenda Maciel, [2026.12.08 20:07]
+Olá a todos, sou a Brenda.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 862,5 USDT!
+
+Obrigado ao meu convidante Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Carolina, [2026.12.08 20:10]
+Olá a todos, sou a Maria.
+
+Antes, a minha equipa tinha 3 membros. Hoje consegui recrutar 2 membros e fui promovida a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 588 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/bb745cdb0dd38106903d6d3acec3475c8668e4b8ecff7b4224716c15bc0e2733.png)
+
+```text
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Paula Ferreira, [2026.12.08 20:05]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+Já está partilhado
+
+Brenda Maciel, [2026.12.08 20:07]
+Olá a todos, sou a Brenda.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 862,5 USDT!
+
+Obrigado ao meu convidante Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Carolina, [2026.12.08 20:10]
+Olá a todos, sou a Maria.
+
+Antes, a minha equipa tinha 3 membros. Hoje consegui recrutar 2 membros e fui promovida a elite S de nível 1.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa do plano de crescimento elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 588 USDT!
+
+Obrigada, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/69bde511dbccd1dc371d733d0b3c2cf872e9e0e1f80105e8095aeb1f25823406.png)
+
+```text
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Paula Ferreira, [2026.12.08 20:05]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+Já está partilhado
+
+Brenda Maciel, [2026.12.08 20:07]
+Olá a todos, sou a Brenda.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 862,5 USDT!
+
+Obrigado ao meu convidante Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/6698292637560dd19a6dd2ad76d28313e1d57f0a2a45eebd00332dea3ee1bf28.png)
+
+```text
+António Gomes, [2026.12.08 19:52]
+[ Foto ]
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Paula Ferreira, [2026.12.08 20:05]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+Já está partilhado
+
+Brenda Maciel, [2026.12.08 20:07]
+Olá a todos, sou a Brenda.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 862,5 USDT!
+
+Obrigado ao meu convidante Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/ea01ac8bbd3ce7631f415a675f6faebfe087165c70ab82ba74dbc7c2a858428f.png)
+
+```text
+António Gomes, [2026.12.08 19:52]
+[ Foto ]
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Paula Ferreira, [2026.12.08 20:05]
+[ Vídeo ]
+```
+
