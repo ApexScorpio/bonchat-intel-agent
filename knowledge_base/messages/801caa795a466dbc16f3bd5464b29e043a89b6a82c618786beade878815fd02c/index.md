@@ -2014,3 +2014,205 @@ Alessandro, [2026.12.08 21:42]
 Obrigado mas não fui a tempo
 ```
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/382634aa61e570dfbcd4df657a805030a85cf7791cda31086fc8b1b35613a50f.png)
+
+```text
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+
+Priscila, [2026.12.08 21:42]
+👏🏽👏🏽👏🏽👏🏽
+
+cala gamito, [2026.12.08 21:42]
+Obrigada  theodore
+
+santiago Lourenço, [2026.12.08 21:42]
+Obrigada Senhor Therodore pela reunião e pelos codigos. 🙏🏼
+
+Nezinho_fonseca, [2026.12.08 21:42]
+Obrigado Theodore pela reunião boa noite
+
+Gênero da Cruz, [2026.12.08 21:42]
+esgotado
+
+Claudilene, [2026.12.08 21:42]
+Obrigado pela reunião desta noite
+
+Cláudia, [2026.12.08 21:42]
+Eu tb cheguei atrasada Theodoro!
+
+Duarte, [2026.12.08 21:42]
+esgotado :(
+
+serrano, [2026.12.08 21:42]
+Obrigada theodoro
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/f7c91d44c62352bba3991b7f27671cd26abd0d9be61090cfcdda6f69d6a5c996.png)
+
+```text
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+
+Priscila, [2026.12.08 21:42]
+👏🏽👏🏽👏🏽👏🏽
+
+cala gamito, [2026.12.08 21:42]
+Obrigada  theodore
+
+santiago Lourenço, [2026.12.08 21:42]
+Obrigada Senhor Therodore pela reunião e pelos codigos. 🙏🏼
+
+Nezinho_fonseca, [2026.12.08 21:42]
+Obrigado Theodore pela reunião boa noite
+
+Gênero da Cruz, [2026.12.08 21:42]
+esgotado
+
+Claudilene, [2026.12.08 21:42]
+Obrigado pela reunião desta noite
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/09305dd254ac0e930990abf4ff4ab3f23644768d647724eb3023ddfa5a216dd4.png)
+
+```text
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+
+Priscila, [2026.12.08 21:42]
+👏🏽👏🏽👏🏽👏🏽
+
+cala gamito, [2026.12.08 21:42]
+Obrigada  theodore
+
+santiago Lourenço, [2026.12.08 21:42]
+Obrigada Senhor Therodore pela reunião e pelos codigos. 🙏🏼
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/9e4ff5d4fe9d7d8cad43575bce7c9df582dbc47f55d9c75894c03a1996af2366.png)
+
+```text
+Natalya 🌺, [2026.12.08 21:41]
+Parabéns
+
+Arsénia Brandão, [2026.12.08 21:41]
+Parabéns
+
+carlos bastos, [2026.12.08 21:41]
+🙏🏼 agradeço pela reunião.
+
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+
+carla, [2026.12.08 21:42]
+[ Vídeo ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/ffb85c6565c8a257b79a00b2e27d94b87fd76f1d537904075e204811e9b6db6c.png)
+
+```text
+Brice Cunha, [2026.12.08 21:41]
+[ Foto ]
+
+Natalya 🌺, [2026.12.08 21:41]
+Parabéns
+
+Arsénia Brandão, [2026.12.08 21:41]
+Parabéns
+
+carlos bastos, [2026.12.08 21:41]
+🙏🏼 agradeço pela reunião.
+
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+
+Jorgedias, [2026.12.08 21:41]
+parabéns a quem ganhou
+
+Xanda Moura, [2026.12.08 21:42]
+Theodore 
+desculpa mas hoje não consegui acompanhar a reunião!!
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/b6757e9a8eb6f4ef9c5cd22a4a5608ac8dd509b04374f7fe7485710acc63173b.png)
+
+```text
+Brice Cunha, [2026.12.08 21:41]
+[ Foto ]
+
+Natalya 🌺, [2026.12.08 21:41]
+Parabéns
+
+Arsénia Brandão, [2026.12.08 21:41]
+Parabéns
+
+carlos bastos, [2026.12.08 21:41]
+🙏🏼 agradeço pela reunião.
+
+Jacyra Sebastião, [2026.12.08 21:41]
+💪💪
+
+Marco, [2026.12.08 21:41]
+Obrigado Theodore
+
+Jorgedias, [2026.12.08 21:41]
+já não fui a tempo....
+```
+
