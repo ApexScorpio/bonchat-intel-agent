@@ -449,3 +449,114 @@ TIMI Mall — Administrador, [2026.12.08 11:46]
 [ Vídeo ]
 ```
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/65bdd2682b40a76e9622c5953f7873866db88e79dfbd19cd6051a3ef25f40d07.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+
+TIMI Mall — Administrador, [2026.12.08 11:00]
+Estás a fazer muito bem. Agora só precisas de esperar 5 dias e depois poderás levantar o capital de 100 USDT + 38 USDT de rendimento, num total de 138 USDT.
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/a50cc70e48556a49275881851e5a18781e45b37f90c0921b11d60e6dcfcb27f4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+Jose Antonio, [2026.12.08 10:57]
+Fiz o investimento com sucesso
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+🎉🎉Bem-vindos, parceiros, ao Centro de Experiência TIMI para conhecerem em profundidade o projeto das bicicletas partilhadas e as informações relacionadas com o capacete de segurança. No local, podem conhecer o design do capacete, a forma de o colocar e os conhecimentos de proteção e segurança, reforçando ainda mais a consciência de condução segura. Contamos com a vossa participação ativa para experimentar e trocar impressões!
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/25f81a2d9222a28a4775509efa437c7980c13b90f8531ae9c5b2d8bc493a3019.png)
+
+```text
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+Jose Antonio, [2026.12.08 10:57]
+Fiz o investimento com sucesso
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/68b539bcb2451f99c724d3f73e9ca9fb2d29c7db8a3f3acc58454239323f17e7.png)
+
+```text
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+
+Jose Antonio, [2026.12.08 10:57]
+Fiz o investimento com sucesso
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/13ebb4958717cccd8c018f14d8e537515476e8d1133734df5a4055ce3a7b2da3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.08 10:57]
+[ Vídeo ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/91230edf7300f54307c222d278fee8740e75896ec79640dbd9b0833f5a3e99de.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.08 10:43]
+Precisas de repor a palavra-passe de início de sessão na loja TIMI ou a palavra-passe de transação?
+
+Diana Pereira, [2026.12.08 10:51]
+Início da sessão
+
+TIMI Mall — Administrador, [2026.12.08 10:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Jose Antonio, [2026.12.08 10:57]
+[ Foto ]
+```
+
