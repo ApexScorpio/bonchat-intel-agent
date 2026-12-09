@@ -250,3 +250,162 @@ hoje foi um grande dia para mim, consegui ajudar um membro a chegar a agente nv1
 Assim consegui alcançar o estatuto de agente nv2
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/11981485c591aab586cbfed4739ec2909ed986afbca3ab873434c25a908ac125.png)
+
+```text
+Tania Martins, [2026.12.08 19:27]
+obrigada
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Juliana, [2026.12.08 20:01]
+👍
+
+D. Reis, [2026.12.08 20:16]
+Sucesso a formação e entrada de um membro a t4 👍
+
+Morais.H, [2026.12.08 20:28]
+ok patrão
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3066ee212fbb8fd10e1728d92d7ba4c20463658a44309b6c790b25e363cabc84.png)
+
+```text
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+
+Paula Duarte, [2026.12.08 19:26]
+Está bem
+
+Tania Martins, [2026.12.08 19:27]
+obrigada
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Juliana, [2026.12.08 20:01]
+👍
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/3f66905f7fe3ca07ac06f28163a91638751d2f9edae07283549cc42998f16d46.png)
+
+```text
+Noleto, [2026.12.08 18:00]
+Tabom
+
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+
+Paula Duarte, [2026.12.08 19:26]
+Está bem
+
+Tania Martins, [2026.12.08 19:27]
+obrigada
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7a07d25169adff03ca84b5df93323c16468b7182bbd446a47ed3b824d7cf5097.png)
+
+```text
+Esteves, [2026.12.08 17:39]
+parabéns a todos pelo esforço
+
+JE Castanheira, [2026.12.08 17:58]
+Ok Theodore 👍👍
+
+Noleto, [2026.12.08 18:00]
+Tabom
+
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+
+Paula Duarte, [2026.12.08 19:26]
+Está bem
+
+Tania Martins, [2026.12.08 19:27]
+obrigada
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/d5e0ac8d9b1cd2ca19cb78b2605388f0a5b9fb630662a37765bb1877d2973f67.png)
+
+```text
+Theodore, [2026.12.08 16:52]
+Olá a todos, eu sou ( )
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( ) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( ).
+
+💰 Total desta recompensa: ( ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.08 16:52]
+Este é um modelo de mensagem de parabéns. Se alguém da sua equipa for promovido, é necessário preenchê-lo e enviá-lo para todos os grupos.
+
+Jhonatan, [2026.12.08 17:22]
+top muito bom
+
+Esteves, [2026.12.08 17:39]
+parabéns a todos pelo esforço
+
+JE Castanheira, [2026.12.08 17:58]
+Ok Theodore 👍👍
+
+Noleto, [2026.12.08 18:00]
+Tabom
+
+Inês Duarte, [2026.12.08 19:26]
+Está bem
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/03f35241d69caa3bf3736a013449bc94a9287217a308f35eeb7927ad6bd9b852.png)
+
+```text
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
