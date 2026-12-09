@@ -7584,3 +7584,75 @@ Theodore, [2026.12.06 20:12]
 Em terceiro lugar, fazer um bom acompanhamento da equipa. Tomar a iniciativa de compreender o progresso e as dificuldades dos membros, prestar ajuda atempadamente e, se necessário, comunicar aos superiores.
 ```
 
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/42043eac4575397386fb390dcf476b06603c7742b554b6eb0dec99a187e0978e.png)
+
+```text
+cruz, [2026.12.06 20:09]
+equipa
+
+Preciosa Correia, [2026.12.06 20:09]
+ajudar no desenvolvimento da equipa e apoiar
+
+D. Reis, [2026.12.06 20:09]
+Apoiar a equipa, estar sempre presente para ajudar e esclarecer dúvidas e ajudar a evoluir
+
+Cristiana Calixto, [2026.12.06 20:09]
+equipa
+
+Gil, [2026.12.06 20:09]
+fazer crescer a equipa
+
+eunice, [2026.12.06 20:09]
+Ajudar a  sua équipa
+
+Theodore, [2026.12.06 20:10]
+Como agente, formar novos membros é apenas o começo; o que é realmente importante é fazer um bom trabalho de gestão e acompanhamento contínuo.
+
+Theodore, [2026.12.06 20:10]
+O objetivo principal de um agente júnior é ser promovido a agente de nível 1. O principal objetivo de um agente de nível 1 é ser promovido a agente de nível 2. O principal objetivo de um agente de nível 3 é ser promovido a agente de nível 4. Estas são verdades muito simples; acredito que todos sabem.
+
+Theodore, [2026.12.06 20:11]
+Então, o que é que um agente qualificado deve fazer?
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/4c62dd97194af66ac5ff8376ec62cf4c39e5309aa0e6a9fd35d7f31e677225b2.png)
+
+```text
+Aliona, [2026.12.06 20:09]
+Á equipa ajudar á subir
+
+Paulo Ramalho, [2026.12.06 20:09]
+a equipa e fazer crescer
+
+Bruno, [2026.12.06 20:09]
+desenvolvimento da minha equipa
+
+Osvaldo Neto, [2026.12.06 20:09]
+equipe
+
+Rhayssa, [2026.12.06 20:09]
+Saber gerir e ajudar a sua equipa
+
+heliodoro, [2026.12.06 20:09]
+ajudar a subir
+
+cruz, [2026.12.06 20:09]
+equipa
+
+Preciosa Correia, [2026.12.06 20:09]
+ajudar no desenvolvimento da equipa e apoiar
+
+D. Reis, [2026.12.06 20:09]
+Apoiar a equipa, estar sempre presente para ajudar e esclarecer dúvidas e ajudar a evoluir
+
+Cristiana Calixto, [2026.12.06 20:09]
+equipa
+
+Gil, [2026.12.06 20:09]
+fazer crescer a equipa
+```
+
