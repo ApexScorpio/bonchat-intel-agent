@@ -771,3 +771,140 @@ Nuno Rebelo, [2026.12.08 13:38]
 [ Foto ]
 ```
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/aff97846cab5557cefc69c67a521325baed213270e39dd6f698ddc0f466d847a.png)
+
+```text
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/66b95ea64a543bca5e588a2a098c4ca23e546d49ab1ebb785752e2a869431a2b.png)
+
+```text
+adalberto, [2026.12.08 13:27]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.08 13:38]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/1d082341bb026800ff56f332d69f26e86016988f6485bc575300fc8fe21db486.png)
+
+```text
+adalberto, [2026.12.08 13:27]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/44e0ae4d20e014463a46499e6a17a24dca4e6d481cd3872f669bcecc62f5d38b.png)
+
+```text
+Juliana, [2026.12.08 13:27]
+[ Foto ]
+
+adalberto, [2026.12.08 13:27]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+adalberto, [2026.12.08 13:27]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/e83102caf73719bf1265e4f51da6623c7021d06b0ca57e562c9c93eef601b3dc.png)
+
+```text
+Juliana, [2026.12.08 13:27]
+[ Foto ]
+
+adalberto, [2026.12.08 13:27]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/bfbd83b3c83bc8d812c155d3f59f16d7999d867d14a33eef30192c554f5781d4.png)
+
+```text
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Juliana, [2026.12.08 13:27]
+[ Foto ]
+
+adalberto, [2026.12.08 13:27]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
