@@ -443,3 +443,141 @@ Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
 Região: Brasil
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/52b434c8bf0cc393d75a9638ed269554e43d41c82e764cd2ca6150110e2db8a9.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/ed9824906e0a576431b802925732f865e4de150fd17e35f89dd7f27d607af858.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/247691fd74d890dad0f51361b3280beb77501d7fd8c0688932aef60ebac7370e.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/d3fe14fd7afffbfe3ee5f294e0aa72de60b0f2eb80aa39d02030863450370117.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/378bd2e1f0decefddebef23fc14f0f4a331e437520d3a6cc63cdc02b15e490b1.png)
+
+```text
+TIMI, [2026.12.08 15:47]
+Loja de telemóveis NO.1109
+
+Nome: TIMI-NO.1109 WCELULARES ASSISTENCIA
+
+Endereço no Google: https://maps.app.goo.gl/qj8cS5qqgvrKXAMK8
+
+Região: Brasil
+
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/94c86a95e53a245643cad0bf846bedb29f10a9e27d634ffc12883167084442c8.png)
+
+```text
+TIMI, [2026.12.08 15:47]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:47]
+Loja de telemóveis NO.1109
+
+Nome: TIMI-NO.1109 WCELULARES ASSISTENCIA
+
+Endereço no Google: https://maps.app.goo.gl/qj8cS5qqgvrKXAMK8
+
+Região: Brasil
+
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+```
+
