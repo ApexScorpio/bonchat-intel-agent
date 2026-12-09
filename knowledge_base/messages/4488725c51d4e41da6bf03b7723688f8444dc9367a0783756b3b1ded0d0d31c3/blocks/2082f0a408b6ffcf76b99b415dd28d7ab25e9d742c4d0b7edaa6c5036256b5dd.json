@@ -1,0 +1,42 @@
+{
+  "raw_text": "Jessica, [2026.12.07 22:11]\r\nnoite feliz pra todos família\r\n\r\nAlzira, [2026.12.07 22:17]\r\n[ Foto ]\r\n\r\nSERGIOSILVA, [2026.12.07 22:18]\r\n[ Foto ]",
+  "raw_sha256": "a0e6885138d50d6c28a5bff17cd3ac9a43e08223d72db0063d10adcdc81cd9d3",
+  "native_headers": [
+    {
+      "author": "Jessica",
+      "date": "2026-12-07",
+      "time": "22:11",
+      "offset": 0
+    },
+    {
+      "author": "Alzira",
+      "date": "2026-12-07",
+      "time": "22:17",
+      "offset": 62
+    },
+    {
+      "author": "SERGIOSILVA",
+      "date": "2026-12-07",
+      "time": "22:18",
+      "offset": 102
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    216
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-09T03:09:54.137847",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9031268999679014,
+  "clipboard_owner_pid": 19012,
+  "scan_key": "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
+  "frame_hash": "363d8e5d1230380242c46b1556c2d6ab1e407259b83aa9932bb4a926efc89146",
+  "block_id": "2082f0a408b6ffcf76b99b415dd28d7ab25e9d742c4d0b7edaa6c5036256b5dd",
+  "original_sha256": "9bbefb42c9395ecacc135f782a19d4726b1ed2ed62d78910babb01b67b36a0d4",
+  "context_image": "knowledge_base/assets/originals/9bbefb42c9395ecacc135f782a19d4726b1ed2ed62d78910babb01b67b36a0d4.png",
+  "context_image_kind": "conversation_screenshot"
+}
