@@ -7685,3 +7685,168 @@ TIMI Administrator, [2026.12.07 19:40]
 365 dias úteis equivalem a 511 dias de calendário.
 ```
 
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/11f2bed894f980401a03f99fdc7d2201550c9dec002764adb6c94fba0103dbe0.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/cd8a3b55d1323d0062cce5f0dd6c8e240473a37055e4e24048d110f527bd3bce.png)
+
+```text
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/1b7049b671022c6fbb2209ad0622196e573a1296b9fe48f4d86308ab7b1830be.png)
+
+```text
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/fb9089a7aaee2efae58cb150cc8641bd6947b8a24c606d94c038dc1e2b1de78b.png)
+
+```text
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/36201b98e09ec0da4e87b57306be786301c50d38740ff656f996d4293f31a53c.png)
+
+```text
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/86eb774c653bb98008d4658755b2a0a8901c9c2807fdf72f3133b3ea93b45c47.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/91444a8820fcf60645238bc87c9dff6584afa23513c33ef5dd1d0ebfda50faf5.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
