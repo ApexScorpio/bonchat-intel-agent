@@ -636,3 +636,123 @@ Reis, [2026.12.09 10:39]
 [ Foto ]
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/2fede98f521b2b9bbb9d0d60f8c182bc73c7765f8c1375828c031228c88ce837.png)
+
+```text
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:22]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/21bd2b5ffeb42b614cbbc5778856a28eff0f821f12b49c20302b8472f5a44806.png)
+
+```text
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:22]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/c9c11c036f7252dbe27c3465534c373f9abc1a574b711b878a7aa5b3684d8599.png)
+
+```text
+Theodore, [2026.12.09 01:07]
+https://academia-timi.netlify.app/
+
+Theodore, [2026.12.09 01:07]
+[ Arquivo : TIMI 9.pdf ]
+
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:22]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/e75f051d5b98a34867ee7a7fba2305bc09e95248a8a0c0c580a2274e296e532b.png)
+
+```text
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 01:07]
+https://academia-timi.netlify.app/
+
+Theodore, [2026.12.09 01:07]
+[ Arquivo : TIMI 9.pdf ]
+
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/cc4571b021a9170bafd9b3ca21d281e276a66c45b7db8431698e88c6a948a53a.png)
+
+```text
+Theodore, [2026.12.09 00:39]
+Incentivo extra: por cada novo membro cuja formação seja concluída com sucesso e de quem se garanta que compreendeu o conteúdo, podem contactar-me para receber 10 dólares de bónus de formação.
+
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 01:07]
+https://academia-timi.netlify.app/
+
+Theodore, [2026.12.09 01:07]
+[ Arquivo : TIMI 9.pdf ]
+
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
