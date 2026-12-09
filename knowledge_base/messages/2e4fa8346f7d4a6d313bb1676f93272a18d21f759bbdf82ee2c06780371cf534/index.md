@@ -5039,3 +5039,174 @@ Patricia, [2026.12.06 20:47]
 Sim é
 ```
 
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/3c4239e1bb59ed670a75eae16c20f2d9ccd80e38bee5834fba169a7632d2912c.png)
+
+```text
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+
+Marco, [2026.12.06 20:47]
+sim
+
+Diamantino, [2026.12.06 20:47]
+sim
+
+Alis, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/1be1c91d2f2fc9840fc08d8b49a0fd3a290a3bea643999d56c4f0ed84020fc74.png)
+
+```text
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+
+Aline, [2026.12.06 20:47]
+Sim, é.
+
+Mónica Pinheiro, [2026.12.06 20:47]
+[ Foto ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/e3a2a940af75337b25a14f9f4adabb2b8455c4538c614d17bbaaa5d5abd8fe98.png)
+
+```text
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+
+Santiago, [2026.12.06 20:47]
+Sem dúvida
+
+Micaela, [2026.12.06 20:47]
+sim é
+
+Marcia, [2026.12.06 20:47]
+sim
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/2d32950052bd87428c8bf630fdd1d91d60a84533b709c1b193957e66a0b60497.png)
+
+```text
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+
+Nuno Rebelo, [2026.12.06 20:47]
+sim
+
+Anaisa Clementina, [2026.12.06 20:47]
+com certeza
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/5caa6923676a5069c576cb06cf568272b20dad899fad3c31d5f07d3413fc8921.png)
+
+```text
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+
+Theodore, [2026.12.06 20:46]
+Por exemplo, se a equipa se deparar com uma situação destas, basta desenvolver uma pessoa para ganhar facilmente os elevados bónus de promoção e de apoio. Há muitas equipas assim, mas se não fizerem o mapa mental, não ficam a saber destas situações.
+
+Theodore, [2026.12.06 20:47]
+Então, não significa que o dinheiro que vos pertencia vos está a escapar por entre os dedos? Digam-me, não é uma grande perda?
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/01f631dae817b37ec7fad0b3a241d70a83a95ca7c181fe21a0ec2f121f9fc378.png)
+
+```text
+Theodore, [2026.12.06 20:42]
+Se todos souberem fazer mapas mentais, então uma equipa assim, consegue-se ver logo à primeira vista: este membro só precisa de mais uma pessoa para poder ganhar 500 dólares, e se fores tu a apoiá-lo, podes ganhar 250 dólares.
+
+Theodore, [2026.12.06 20:42]
+Não se torna muito mais simples?
+
+Theodore, [2026.12.06 20:43]
+Mas antes disso, todos precisam de saber bem o plano de promoção do plano de crescimento de elite e quantas recompensas se podem receber.
+
+Theodore, [2026.12.06 20:44]
+Assim, os membros da equipa podem ganhar dinheiro, e tu, como apoiante, também podes ganhar dinheiro. A equipa consegue ser facilmente dinamizada.
+
+Theodore, [2026.12.06 20:44]
+E a empresa também vai reembolsar as despesas dos vossos jantares de grupo, das reuniões e de várias atividades. O que têm de fazer é dominar bem e utilizar as várias campanhas de benefícios da empresa para ganhar dinheiro.
+
+Theodore, [2026.12.06 20:45]
+[ Foto ]
+```
+
