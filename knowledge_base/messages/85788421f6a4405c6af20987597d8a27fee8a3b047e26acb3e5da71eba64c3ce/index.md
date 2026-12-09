@@ -2100,3 +2100,145 @@ TIMI, [2026.12.09 15:42]
 [ Vídeo ]
 ```
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/52989899e30ccbc63a747466052e817e633e026a5371d310f3c4209e9f6b1a67.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+Bob, [2026.12.09 15:36]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/fcba3ef8fe1bb5d8e22b86a5dea9178bc6b51282c944fbca7bda36d4e0a3b523.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/1dfebc266dbae9737408ba655140e40dedea622bbfc6f9ae13dd99e9b167c05c.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/1fa45ce2aacbb624654da2aee2fe7bff4895cfa1be12daef51f12d4d248b2732.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/61beaf5a4744880655f5eba1f6e989878342fc49592ef1172e287de4eed96a0f.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/ff2d32eb22be7dda0645b744ad7e42d3152c9d64f58b36f0f55740cb40f44e09.png)
+
+```text
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+ana martins, [2026.12.09 15:10]
+[ Vídeo ]
+
+ana martins, [2026.12.09 15:10]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
