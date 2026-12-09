@@ -633,3 +633,124 @@ Já recebi (300) USDT do prémio do plano de crescimento de Elite.
 Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/637c315fa81605e7e92aa1defd82c0dbddb0b10349a1201cfb381526c4d7de98.png)
+
+```text
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+
+Santiago, [2026.12.09 00:20]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+J.Victor, [2026.12.09 00:21]
+Olá a todos, eu sou João Victor
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 780 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Cleitin e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/4ccd4dbf0acfee36c8d19485303a8797304b529b6f3d6230ec0d066d7ab0fc00.png)
+
+```text
+Abreu, [2026.12.09 00:06]
+👏👏👏👏
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+
+Santiago, [2026.12.09 00:20]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/f2d7afc977bf7ccf28ea57fd55d9113d349f7463cee968da5fa37ffbc7b5f031.png)
+
+```text
+Rui Santos, [2026.12.08 23:38]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+
+Abreu, [2026.12.09 00:06]
+👏👏👏👏
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+
+Santiago, [2026.12.09 00:20]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/8b054d31fdfaabbe541ddd47be5f6ee8b818e4e109aa4b42986bd47a4177ad5a.png)
+
+```text
+Rui Santos, [2026.12.08 23:38]
+[ Foto ]
+
+Rui Santos, [2026.12.08 23:38]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+
+Abreu, [2026.12.09 00:06]
+👏👏👏👏
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/dc9ef11ce360c1cbd6cd3fddc6a669d52d238a65a3ad9f707246ef5341fe6e94.png)
+
+```text
+Rui Santos, [2026.12.08 23:38]
+[ Foto ]
+
+Rui Santos, [2026.12.08 23:38]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+
+Abreu, [2026.12.09 00:06]
+👏👏👏👏
+
+Lopes, [2026.12.09 00:18]
+[ Foto ]
+```
+
