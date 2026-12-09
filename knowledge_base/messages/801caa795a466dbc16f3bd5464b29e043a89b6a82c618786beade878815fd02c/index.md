@@ -4265,3 +4265,80 @@ Ligia, [2026.12.08 21:33]
 reunir com a família
 ```
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/80cf9edbfb0229503d962baa367f69db8e6a529a2d6ae867df818c8da307d318.png)
+
+```text
+ana martins, [2026.12.08 21:33]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa.
+
+kaue, [2026.12.08 21:33]
+Vamos fazer planos e alcançar as metas
+
+Ivanete, [2026.12.08 21:33]
+otima reunião
+
+Ludmila, [2026.12.08 21:33]
+Adorei a reunião, bastante explicita. 
+Não basta sermos lideres, temos que ajudar e acompanhar a nossa equipa para crescer juntos. 👍
+
+Edgar, [2026.12.08 21:33]
+estar em familia
+
+Pedro Azevedo, [2026.12.08 21:33]
+obrigado pela reuniao
+
+Fatima Carvalho, [2026.12.08 21:33]
+Natal com familia mas antes jantar de natal com a nossa equipa 🙃🙃🙃
+
+Ketiene, [2026.12.08 21:33]
+Obrigado pela reunião
+
+Everton, [2026.12.08 21:33]
+Bora!
+
+Theodore, [2026.12.08 21:33]
+[ Vídeo ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/7c229ce703275926d10356eca8f658b5e72339b75fed6847630604dd08cd5618.png)
+
+```text
+Neuza Alexandra, [2026.12.08 21:33]
+objetivo é ensinar, acompanhar e garantir que cada novo membro ganha conhecimento, confiança
+
+Amaral, [2026.12.08 21:33]
+O plano para este natal, estar  com a minha família  e amigos
+
+Sónia Santos, [2026.12.08 21:33]
+obrigada
+
+ana martins, [2026.12.08 21:33]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa.
+
+kaue, [2026.12.08 21:33]
+Vamos fazer planos e alcançar as metas
+
+Ivanete, [2026.12.08 21:33]
+otima reunião
+
+Ludmila, [2026.12.08 21:33]
+Adorei a reunião, bastante explicita. 
+Não basta sermos lideres, temos que ajudar e acompanhar a nossa equipa para crescer juntos. 👍
+
+Edgar, [2026.12.08 21:33]
+estar em familia
+
+Pedro Azevedo, [2026.12.08 21:33]
+obrigado pela reuniao
+
+Fatima Carvalho, [2026.12.08 21:33]
+Natal com familia mas antes jantar de natal com a nossa equipa 🙃🙃🙃
+
+Ketiene, [2026.12.08 21:33]
+Obrigado pela reunião
+```
+
