@@ -1079,3 +1079,102 @@ Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunid
 Não deixes passar a oportunidade de hoje! 💚
 ```
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/b4566421fb61d0118612a6ea14c9b469a20931dac2704a0f9e895059b217771a.png)
+
+```text
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/a350eda64fde4111f1c877480a1ea30a3f880222cfab1d57b82e8938867f85da.png)
+
+```text
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/456f77e60ae9b500a1efa5028b5146b40b0db065d83603829a819a832b54f2e3.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/9a727cb9209ca3fd8424e427ff792147206381a64ccaee896649f0bb6d8ad3b1.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+```
+
