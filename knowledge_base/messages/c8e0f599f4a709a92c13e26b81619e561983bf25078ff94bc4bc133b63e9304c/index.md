@@ -951,3 +951,155 @@ cardoso, [2026.12.09 08:45]
 [ Foto ]
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/6a760f24304e2a196916736f478ed4e0672e35f2c660240f4fbcd203fc5bd513.png)
+
+```text
+João Dias, [2026.12.09 07:29]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Davi, [2026.12.09 07:56]
+Olá a todos, sou o Davi.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Antonio, obrigado ao agente da equipa Sanley, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+cardoso, [2026.12.09 08:45]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/e56acbc0fe2ea2875359a45adf7a9a7779da646308c8f46ab8962680cbdcff4a.png)
+
+```text
+Aline, [2026.12.09 06:47]
+👏👏👏👏👏👏👏 🏆✨✨✨✨ Parabéns 🥳
+
+João Dias, [2026.12.09 07:29]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Davi, [2026.12.09 07:56]
+Olá a todos, sou o Davi.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Antonio, obrigado ao agente da equipa Sanley, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+cardoso, [2026.12.09 08:45]
+Olá a todos, sou Jheimilly Eduarda 
+
+Hoje ajudei com sucesso o meu L1 a promover-se a agente de nível 1 e a equipa SS, e também me promovi com sucesso a agente de nível 2.
+
+Prémio de promoção: 200 dólares
+
+Prémio por ajudar o L1 a promover-se à equipa SS: 500 dólares
+
+Agradeço ao meu convidador Félix Cardoso ao meu gestor Alexey  e à empresa TIMI.
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/8fd9496d860cc706e2000ad9c811c625f6406d42034ee24781bf076ebfd716ea.png)
+
+```text
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Aline, [2026.12.09 06:47]
+👏👏👏👏👏👏👏 🏆✨✨✨✨ Parabéns 🥳
+
+João Dias, [2026.12.09 07:29]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/36a01543aa968403cf1b99ab4216c86e4d69671edb1099ad71d453bf655459ee.png)
+
+```text
+Santiago, [2026.12.09 00:21]
+Olá a todos, eu sou Santiago 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Elizeu a ser promovido a Agente Nível 1 Elite S !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+u
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+CordeiroElizeu, [2026.12.09 00:27]
+Olá a todos, eu sou o Elizeu Cordeiro
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite (S)!
+
+Já recebi (300) USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (480).
+
+💰 Total desta recompensa: (780) USDT!
+
+Agradeço ao meu convidante Kadu e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Aline, [2026.12.09 06:47]
+👏👏👏👏👏👏👏 🏆✨✨✨✨ Parabéns 🥳
+
+João Dias, [2026.12.09 07:29]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+```
+
