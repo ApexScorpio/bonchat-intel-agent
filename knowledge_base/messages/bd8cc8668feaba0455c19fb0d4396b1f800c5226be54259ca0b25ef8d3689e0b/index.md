@@ -4265,3 +4265,156 @@ Fatima Carvalho, [2026.12.08 21:33]
 Natal com familia mas antes jantar de natal com a nossa equipa 🙃🙃🙃
 ```
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/2256b9cd963d7f82022304c19bf6b0d28f7add70143d6b20a980e1dd7400d415.png)
+
+```text
+Daisy, [2026.12.08 21:33]
+O meu plano é fazer com que os meus L1 também se tornem agentes para também receberem o prémio de Natal da TIMI
+
+Pedro Tomas, [2026.12.08 21:33]
+a reunião muito importante
+
+Svetlana Percic, [2026.12.08 21:33]
+Ganhar um iPhone 🤩
+
+Jorgedias, [2026.12.08 21:33]
+estar com a família e tentar ter alguém na minha equipa
+
+Maria, [2026.12.08 21:33]
+obrigada pelaa reunião
+
+Edgar Afonso, [2026.12.08 21:33]
+reunir com a família
+
+Neuza Alexandra, [2026.12.08 21:33]
+objetivo é ensinar, acompanhar e garantir que cada novo membro ganha conhecimento, confiança
+
+Amaral, [2026.12.08 21:33]
+O plano para este natal, estar  com a minha família  e amigos
+
+Sónia Santos, [2026.12.08 21:33]
+obrigada
+
+ana martins, [2026.12.08 21:33]
+Meu plano de Natal é conseguir adquirir o equipamento superior ao que tenho. Dar a conhecer a empresa aos familiares e amigos e evoluir enquanto equipa.
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/25e41615994876ddecdd294bc91c6092393746e4104e69d0dae29d635a32f88d.png)
+
+```text
+Suely Domingues, [2026.12.08 21:32]
+Confraternizar com a equipe
+
+Frank, [2026.12.08 21:32]
+como sempre a reunião foi maravilhosa meus parabéns meu querido gestor
+
+Leni, [2026.12.08 21:33]
+Ano novo iremos em equipe para a praia!
+
+bicicleta, [2026.12.08 21:33]
+Obrigado Theodore pela reunião merciii
+
+Geovanna, [2026.12.08 21:33]
+Toda reunião nos impulsiona a evoluir mais
+
+MurilloCosta, [2026.12.08 21:33]
+Obrigado
+
+Daisy, [2026.12.08 21:33]
+O meu plano é fazer com que os meus L1 também se tornem agentes para também receberem o prémio de Natal da TIMI
+
+Pedro Tomas, [2026.12.08 21:33]
+a reunião muito importante
+
+Svetlana Percic, [2026.12.08 21:33]
+Ganhar um iPhone 🤩
+
+Jorgedias, [2026.12.08 21:33]
+estar com a família e tentar ter alguém na minha equipa
+
+Maria, [2026.12.08 21:33]
+obrigada pelaa reunião
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/2cdbb7a8f2dcb8a96c25f147b60ee4e96196d78da6e6df85ce7ebe0fb622d870.png)
+
+```text
+Nezinho_fonseca, [2026.12.08 21:32]
+Meus plano é ter um jantar de Natal familiar e estar na paz e com a benção de Deus
+
+Geovanna, [2026.12.08 21:32]
+Vamos crescer mais ano que vem 🔥🔥🔥
+
+Olga, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Maria, [2026.12.08 21:32]
+excelente
+
+carla, [2026.12.08 21:32]
+O meu plano de natal é estar reunida em família, com saúde, segurança e sem me preocupar com falta de dinheiro para pagar minhas contas
+
+Suely Domingues, [2026.12.08 21:32]
+Confraternizar com a equipe
+
+Frank, [2026.12.08 21:32]
+como sempre a reunião foi maravilhosa meus parabéns meu querido gestor
+
+Leni, [2026.12.08 21:33]
+Ano novo iremos em equipe para a praia!
+
+bicicleta, [2026.12.08 21:33]
+Obrigado Theodore pela reunião merciii
+
+Geovanna, [2026.12.08 21:33]
+Toda reunião nos impulsiona a evoluir mais
+
+MurilloCosta, [2026.12.08 21:33]
+Obrigado
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/2da894419c5b5edc9d500caa33af7289f5d03cfaefbbae7bb943c94ffaa04d2b.png)
+
+```text
+Filipe, [2026.12.08 21:32]
+excelente
+
+nuñez, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Edineia, [2026.12.08 21:32]
+Excelente reunião
+
+Leni, [2026.12.08 21:32]
+Passar o Natal com a família e, se meu superior na equipe organizar uma confraternização de Natal com a equipe seria muito legal!
+
+Aliona, [2026.12.08 21:32]
+Obrigada Theodore pêlo reunião foi muito claro
+
+Queieoz, [2026.12.08 21:32]
+Olá boa noite a todos
+
+Nezinho_fonseca, [2026.12.08 21:32]
+Meus plano é ter um jantar de Natal familiar e estar na paz e com a benção de Deus
+
+Geovanna, [2026.12.08 21:32]
+Vamos crescer mais ano que vem 🔥🔥🔥
+
+Olga, [2026.12.08 21:32]
+Obrigada pela reunião
+
+Maria, [2026.12.08 21:32]
+excelente
+
+carla, [2026.12.08 21:32]
+O meu plano de natal é estar reunida em família, com saúde, segurança e sem me preocupar com falta de dinheiro para pagar minhas contas
+```
+
