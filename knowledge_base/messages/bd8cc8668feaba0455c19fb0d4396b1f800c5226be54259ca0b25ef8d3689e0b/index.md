@@ -3040,3 +3040,204 @@ Ligia, [2026.12.08 21:39]
 0.97
 ```
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/cca58fa20f780d98d03c0f894ee24ea1f884f81aebcc99b7f89c845ec5af0b73.png)
+
+```text
+bi, [2026.12.08 21:39]
+0.96
+
+Lim10H, [2026.12.08 21:39]
+Ajudar è acompanhar
+
+Sílvia Diogo, [2026.12.08 21:39]
+[ Foto ]
+
+David, [2026.12.08 21:39]
+1,43
+
+cintia cortes, [2026.12.08 21:39]
+0,20
+
+Fábio, [2026.12.08 21:39]
+1.67🙏
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/5beb847e0bcbb340ffff47a365c91e07b25959fc044f14d08e67baf44a0c37fb.png)
+
+```text
+Mariana, [2026.12.08 21:39]
+obrigada Theodore pela reunião
+
+Jacyra Sebastião, [2026.12.08 21:39]
+0.61 obrigado
+
+Pedro Azevedo, [2026.12.08 21:39]
+obrigado
+
+bi, [2026.12.08 21:39]
+0.96
+
+Lim10H, [2026.12.08 21:39]
+Ajudar è acompanhar
+
+Sílvia Diogo, [2026.12.08 21:39]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/5417121db800dce92d7430260e370cdeaf5f411e81f67fbbf075aaf302a00cb0.png)
+
+```text
+Marcia, [2026.12.08 21:39]
+esgotado ja
+
+Pedro Azevedo, [2026.12.08 21:39]
+.69
+
+MurilloCosta, [2026.12.08 21:39]
+0.82
+
+Mariana, [2026.12.08 21:39]
+obrigada Theodore pela reunião
+
+Jacyra Sebastião, [2026.12.08 21:39]
+0.61 obrigado
+
+Pedro Azevedo, [2026.12.08 21:39]
+obrigado
+
+bi, [2026.12.08 21:39]
+0.96
+
+Lim10H, [2026.12.08 21:39]
+Ajudar è acompanhar
+
+Sílvia Diogo, [2026.12.08 21:39]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/e492f3e4fca56a761f611260ad03ab764c776ad8178c46de6b21f3e400e3f78c.png)
+
+```text
+António Matias, [2026.12.08 21:39]
+0,53
+
+Marlon Domingues, [2026.12.08 21:39]
+obrigado
+
+sandro, [2026.12.08 21:39]
+1.41
+
+Marcia, [2026.12.08 21:39]
+esgotado ja
+
+Pedro Azevedo, [2026.12.08 21:39]
+.69
+
+MurilloCosta, [2026.12.08 21:39]
+0.82
+
+Mariana, [2026.12.08 21:39]
+obrigada Theodore pela reunião
+
+Jacyra Sebastião, [2026.12.08 21:39]
+0.61 obrigado
+
+Pedro Azevedo, [2026.12.08 21:39]
+obrigado
+
+bi, [2026.12.08 21:39]
+0.96
+
+Lim10H, [2026.12.08 21:39]
+Ajudar è acompanhar
+
+Sílvia Diogo, [2026.12.08 21:39]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/d6dcab83bf5edc658db01e36ca6f5cb59dc1efddcc71bae5201e84d1e0409396.png)
+
+```text
+Jacyra Sebastião, [2026.12.08 21:39]
+🥰
+
+Everton, [2026.12.08 21:39]
+Top!
+
+António Matias, [2026.12.08 21:39]
+0,53
+
+Marlon Domingues, [2026.12.08 21:39]
+obrigado
+
+sandro, [2026.12.08 21:39]
+1.41
+
+Marcia, [2026.12.08 21:39]
+esgotado ja
+
+Pedro Azevedo, [2026.12.08 21:39]
+.69
+
+MurilloCosta, [2026.12.08 21:39]
+0.82
+
+Mariana, [2026.12.08 21:39]
+obrigada Theodore pela reunião
+
+Jacyra Sebastião, [2026.12.08 21:39]
+0.61 obrigado
+
+Pedro Azevedo, [2026.12.08 21:39]
+obrigado
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/08d3ce86cfcdd2791f49efea066240ef6078e212e6fc71b3b081eee1900b8894.png)
+
+```text
+Ilto, [2026.12.08 21:39]
+obrigado Theodore
+
+Marlon Domingues, [2026.12.08 21:39]
+0,06
+
+Lana, [2026.12.08 21:39]
+0.88
+
+Marlon Domingues, [2026.12.08 21:39]
+obr
+
+Costa, [2026.12.08 21:39]
+0.55
+
+Nadisonc7, [2026.12.08 21:39]
+1. 44
+
+Jacyra Sebastião, [2026.12.08 21:39]
+🥰
+
+Everton, [2026.12.08 21:39]
+Top!
+
+António Matias, [2026.12.08 21:39]
+0,53
+
+Marlon Domingues, [2026.12.08 21:39]
+obrigado
+
+sandro, [2026.12.08 21:39]
+1.41
+```
+
