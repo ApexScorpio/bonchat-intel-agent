@@ -35,3 +35,161 @@ Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
 Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/5013ca57302ca53c7032fa0550a93c83b54cb0a58b2e1e3d37065078f94933fa.png)
+
+```text
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/1406dab6660cd506f3e2c46d7a66bd973a78a3449b8a4f4632b1c1c112d7de70.png)
+
+```text
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/6b26a361dee5ab4b71572d3e8c874bbf28a8f95ccb24d176a3ecaf037d44a7f6.png)
+
+```text
+Marcio Souza, [2026.12.09 11:38]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/5e0afaf9189a34dde5aa323a0b9bf5de4383c0ed543b97b916d3d98d1d240d81.png)
+
+```text
+Marcio Souza, [2026.12.09 11:38]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/64cfce4224e71da856b25446a76c5ea7fca5e2f7f873a636e975ac4b5767acf0.png)
+
+```text
+TIMI, [2026.12.09 11:27]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Marcio Souza, [2026.12.09 11:38]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/1036d37e7287d0fa36507738225662bc365b1449be4e44ab9f55c0bf0eb92af2.png)
+
+```text
+TIMI, [2026.12.09 11:27]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Marcio Souza, [2026.12.09 11:38]
+[ Foto ]
+```
+
