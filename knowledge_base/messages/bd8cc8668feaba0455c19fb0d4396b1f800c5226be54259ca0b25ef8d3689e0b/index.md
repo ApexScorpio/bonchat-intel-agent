@@ -775,3 +775,132 @@ Abreu, [2026.12.09 00:06]
 👏👏👏👏
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/cdafb9060fb8ed6f98024bf78375ee42ab630844ca547d2720b40f5502b8f216.png)
+
+```text
+SiriusBar, [2026.12.08 23:20]
+Mais um investimento.
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Rui Santos, [2026.12.08 23:38]
+[ Foto ]
+
+Rui Santos, [2026.12.08 23:38]
+Pois é meus amigos um Absoluto recorde HOJE 41 NOVAS PESSOAS T4 E T5 UMA ENCHENTE,  ONTEM ERAMOS 859, HOJE BATEMOS MAIS UMA META.
+🚴‍♂️🔥900 PARCEIROS 🔥🚴‍♂️
+Objetivo 1100 até 31 de Dezembro de 2026.
+Obrigado a quem também esteve na nossa festa e MUITO obrigado a quem contribuiu também para o CABAZ DE NATAL , um abraço a todos
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/26a4ec0b18256698c074d11ff2176133975e76eb9c971ddcc89666285bfa66e5.png)
+
+```text
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+
+SiriusBar, [2026.12.08 23:20]
+Mais um investimento.
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Rui Santos, [2026.12.08 23:38]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/e9759b1f7525b6db3b68f6deaa69e0f84faeec5f915cc082be1e9bb3505490ba.png)
+
+```text
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+
+SiriusBar, [2026.12.08 23:20]
+Mais um investimento.
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+
+Rui Santos, [2026.12.08 23:38]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/01fb90b4d861c44df75834db8de90d73736b47e8adf5dfe1ddeece6831b1777a.png)
+
+```text
+TIMI, [2026.12.08 23:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+
+SiriusBar, [2026.12.08 23:20]
+Mais um investimento.
+
+D. Reis, [2026.12.08 23:28]
+[ Vídeo ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/3cd5d7513f9824121db788e273c4a8d83bab6c94e7ece73e6396e29a3a7c5c93.png)
+
+```text
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:08]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.08 23:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/b01b2847fb2de998482eacd54d2188f1155ccd56569414eda16109078eb66cde.png)
+
+```text
+carla, [2026.12.08 22:06]
+Olá a todos! Sou a Carla e hoje consegui o meu primeiro L1, aproveitei a campanha relâmpago de hoje na TIMI dá 50% de bônus exclusivo para quem trouxer novos parceiros:
+Consegui um parceiro com T3
+
+Parceiro com T3: bônus de 84 USDT
+
+Ainda ganhei um bônus de 50 USDT 
+
+Agradeço a minha amiga Paula Ferreira que me ajudou e claro ao meu gestor Theodore por me apoiar!
+
+TIMI, [2026.12.08 22:08]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:08]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.08 23:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+SiriusBar, [2026.12.08 23:19]
+[ Foto ]
+```
+
