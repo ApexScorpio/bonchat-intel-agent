@@ -9898,3 +9898,140 @@ Aline, [2026.12.05 19:43]
 [ Foto ]
 ```
 
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/b7a1e6554e5954e062f1c4bfb111d4ef39fa4a2421dbcb2af489d9ce7d9c84b8.png)
+
+```text
+Ramos, [2026.12.05 19:05]
+ok ok
+
+Inês Duarte, [2026.12.05 19:10]
+Ok
+
+Paula Duarte, [2026.12.05 19:10]
+Ok
+
+Paula Silva, [2026.12.05 19:12]
+ok
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/03b7f14ae418551c737260be94ea09c1333f10dc57e5e9ef405b9a84a477639a.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 18:24]
+Todos precisam de partilhar esta imagem com os vossos membros L1.
+
+Ramos, [2026.12.05 19:05]
+ok ok
+
+Inês Duarte, [2026.12.05 19:10]
+Ok
+
+Paula Duarte, [2026.12.05 19:10]
+Ok
+
+Paula Silva, [2026.12.05 19:12]
+ok
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/73e115808c321529962b1e12708ea92c8b24f830c76d38046fd6ee957b812229.png)
+
+```text
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 18:24]
+Todos precisam de partilhar esta imagem com os vossos membros L1.
+
+Ramos, [2026.12.05 19:05]
+ok ok
+
+Inês Duarte, [2026.12.05 19:10]
+Ok
+
+Paula Duarte, [2026.12.05 19:10]
+Ok
+
+Paula Silva, [2026.12.05 19:12]
+ok
+
+Aline, [2026.12.05 19:43]
+[ Vídeo ]
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/28c6ebfd7195cd733a67af77e5185e3a6a0cbcf9a657049c472b119cfcc745e7.png)
+
+```text
+maria, [2026.12.05 17:36]
+Olá a todos, eu sou a Maria João 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Rosário e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+
+Theodore, [2026.12.05 18:24]
+Todos precisam de partilhar esta imagem com os vossos membros L1.
+
+Ramos, [2026.12.05 19:05]
+ok ok
+
+Inês Duarte, [2026.12.05 19:10]
+Ok
+```
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/e863b53aef1f982835670c55cfc15a25a55049d994eb1f987db1ac501491d575.png)
+
+```text
+maria, [2026.12.05 17:36]
+Olá a todos, eu sou a Maria João 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Rosário e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.05 18:24]
+[ Foto ]
+```
+
