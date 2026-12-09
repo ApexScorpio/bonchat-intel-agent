@@ -9658,3 +9658,144 @@ Theodore, [2026.12.05 21:58]
 Amanhã à noite, às 20h00, teremos aqui a reunião de agentes pontualmente. Todos precisam de trazer os seus mapas mentais para a reunião. Vou ajudar-vos a analisar a situação da equipa em conjunto.
 ```
 
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/b39eb8c4bbb40ab3f4a4812156a8a2cb4a16feb22d8dd66d4b946ad49622bbe8.png)
+
+```text
+Liliana, [2026.12.05 21:03]
+Obrigada Aline por ajudares a nossa equipa, obrigada por teres recebido muito bem as nossas parceiras👌🏻se fossem todos assim como a Aline fazia mais sentido o "Juntos somos mais fortes".
+
+Aline, [2026.12.05 21:04]
+Obrigada Duarte, foi um gosto estar com vocês. 🤝🙏✨
+
+Rhayssa, [2026.12.05 21:45]
+[ Foto ]
+```
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/41ce51dfcf0abd03463301fae5a93ecba5049366cc58d3d03872a413bd4d3269.png)
+
+```text
+Anaisa Clementina, [2026.12.05 21:03]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 500 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Liliana, [2026.12.05 21:03]
+Obrigada Aline por ajudares a nossa equipa, obrigada por teres recebido muito bem as nossas parceiras👌🏻se fossem todos assim como a Aline fazia mais sentido o "Juntos somos mais fortes".
+
+Aline, [2026.12.05 21:04]
+Obrigada Duarte, foi um gosto estar com vocês. 🤝🙏✨
+
+Rhayssa, [2026.12.05 21:45]
+[ Foto ]
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/73cbfc5f79ae694c35217835f7749d80b18f4e17aa8016909e2146d8ae976f5f.png)
+
+```text
+Aline, [2026.12.05 21:03]
+Obrigada Anaisa, foi um gosto ajudar o teu pessoal. Todos 5✨
+
+Anaisa Clementina, [2026.12.05 21:03]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 500 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Liliana, [2026.12.05 21:03]
+Obrigada Aline por ajudares a nossa equipa, obrigada por teres recebido muito bem as nossas parceiras👌🏻se fossem todos assim como a Aline fazia mais sentido o "Juntos somos mais fortes".
+
+Aline, [2026.12.05 21:04]
+Obrigada Duarte, foi um gosto estar com vocês. 🤝🙏✨
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/f07f4c9c942d9d83e07d1939030b488b9deb47202462170ae534b3b35c724d6e.png)
+
+```text
+Daisy, [2026.12.05 19:58]
+Ok, patrão 🫡
+
+Alis, [2026.12.05 20:20]
+Obrigada
+
+Anaisa Clementina, [2026.12.05 20:53]
+Obrigado Aline por ajudares es impecável
+
+Patricia, [2026.12.05 20:59]
+👍🏼
+
+Aline, [2026.12.05 21:03]
+Obrigada Anaisa, foi um gosto ajudar o teu pessoal. Todos 5✨
+
+Anaisa Clementina, [2026.12.05 21:03]
+Olá a todos, eu sou Anaisa 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Sandra a ser promovido a Elite SS !
+
+💰 Recebi com sucesso 500 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/5b007f5c41548197280503d1d6b966db23f47ed9b47679738e58eee60a511e6f.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Daisy, [2026.12.05 19:58]
+Ok, patrão 🫡
+
+Alis, [2026.12.05 20:20]
+Obrigada
+
+Anaisa Clementina, [2026.12.05 20:53]
+Obrigado Aline por ajudares es impecável
+
+Patricia, [2026.12.05 20:59]
+👍🏼
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/43d95f4eb6bc6aa623680624f1d93edd5655a193d4a2ab7afbb8638cb323d56a.png)
+
+```text
+Aline, [2026.12.05 19:43]
+[ Foto ]
+
+Theodore, [2026.12.05 19:57]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.05 19:57]
+Esta é a tabela de recompensas. Podem guardá-la e enviá-la aos membros das vossas equipas.
+
+Daisy, [2026.12.05 19:58]
+Ok, patrão 🫡
+
+Alis, [2026.12.05 20:20]
+Obrigada
+```
+
