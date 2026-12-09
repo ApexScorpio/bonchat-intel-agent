@@ -460,3 +460,90 @@ Bica, [2026.12.07 23:52]
 [ Foto ]
 ```
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/e41251c62479ca7c097a2d91de82f383eb670eee50691295a4d7c176256588a6.png)
+
+```text
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/5ed7851b4216551d004d4c874a0329b8bbee172d8a55fbf9b6bac3f97d1bc658.png)
+
+```text
+Bica, [2026.12.07 23:52]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/29fe8a5d3d8f4be02994876013f9814b1c29d2bfa5e4b3cf4a063ec408be6d74.png)
+
+```text
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/ede11e3d05a95a298f1980a1c9ecfbf6595312bf2119f922e8be2ee6dc51cdeb.png)
+
+```text
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/5da10a0afa6eace294af6c3a46f6bde4af099da2584417909e792ccdf10639f8.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/464c00b619e5eb8e2042ed18dbaf9d7e81e138f42771420b9adfd3b960b8d926.png)
+
+```text
+Lopes, [2026.12.07 23:50]
+[ Foto ]
+
+Lopes, [2026.12.07 23:51]
+[ Foto ]
+
+Bica, [2026.12.07 23:52]
+[ Foto ]
+```
+

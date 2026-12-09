@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T14:44:18.473392",
+  "at": "2026-12-09T14:45:27.272870",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -53,10 +53,10 @@
       "reason": "leitura em curso",
       "group_header_verified": true,
       "scan_key": "91cc494dd16478f8d130c64dbe58eb187646d2f699e3a784fc9ff478676dfc32",
-      "frames": 20,
+      "frames": 26,
       "draft_exported": false,
       "boundary_review_required": false,
-      "native_blocks": 20,
+      "native_blocks": 26,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -514,7 +514,7 @@
     {
       "scan_key": "91cc494dd16478f8d130c64dbe58eb187646d2f699e3a784fc9ff478676dfc32",
       "channel": "Parceiro sénior.",
-      "frames": 20,
+      "frames": 26,
       "captured_at": "2026-12-09T12:08:57.381909"
     },
     {
@@ -535,5 +535,6 @@
       "frames": 263,
       "captured_at": "2026-12-09T13:41:01.372331"
     }
-  ]
+  ],
+  "latest_native_commit": "e5d75efbcbf670e4906eb2af921e766bba1dc343"
 }
