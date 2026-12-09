@@ -127,3 +127,132 @@ Amandinha, [2026.12.09 13:07]
 👏🏼👏🏼
 ```
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/ccee7ba5b35cc32ad6ece9aa3f702dd943531c3410be89830a05605a5b9a96f6.png)
+
+```text
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+
+maria quintinhas, [2026.12.09 12:50]
+.
+
+Sousa, [2026.12.09 12:51]
+Olá a todos! Sou a Nik.
+
+Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.09 12:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 12:57]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/f29f0126835a69c6dc5cefc67ba9343284ba9d5a94e97854d4e70574457ac22a.png)
+
+```text
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+
+maria quintinhas, [2026.12.09 12:50]
+.
+
+Sousa, [2026.12.09 12:51]
+Olá a todos! Sou a Nik.
+
+Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.09 12:57]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9c304404ef492cbb575df0fb3cdecddcd616905f925af97cb1b1989445edf83a.png)
+
+```text
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+
+maria quintinhas, [2026.12.09 12:50]
+.
+
+Sousa, [2026.12.09 12:51]
+Olá a todos! Sou a Nik.
+
+Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/e8d4d4d9f8499f2be6a1411b0f2d55d1119365c637711ec273331ed25b16536a.png)
+
+```text
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+
+Márcio, [2026.12.09 12:46]
+🤝🤝🤝👍👍💰💰💰
+
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+
+maria quintinhas, [2026.12.09 12:50]
+.
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/b9557302330cfde3e5ae804cb69fde6b8bed6675449c68c05f7629e4bf1c2ec5.png)
+
+```text
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+
+Márcio, [2026.12.09 12:46]
+🤝🤝🤝👍👍💰💰💰
+
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+```
+
