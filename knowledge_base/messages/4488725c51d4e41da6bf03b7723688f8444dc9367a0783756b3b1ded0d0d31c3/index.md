@@ -1561,3 +1561,117 @@ TIMI Mall — Administrador, [2026.12.07 23:07]
 [ Foto ]
 ```
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/943df3822360bf3acb0e0d75d2da19d2f3ab97c9fd5910079cd2e5ce9b42b254.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:06]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor copia este link e abreo no navegador do teu telemóvel não cliques diretamente para entrar
+
+Emilia Verão, [2026.12.07 23:06]
+Estou tentando tirar o dinheiro da TIMI Mall porém me diz sempre que a senha está inválida, alguém pode me ajudar  a entender ?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.07 23:06]
+estas a usar a mesma senha com qual te inscreveste?
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/3a8a770cc8ab1d3034f821c3371d76414dd1b3ddc4cc386e6b90ba1ceacbe3d6.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:06]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor copia este link e abreo no navegador do teu telemóvel não cliques diretamente para entrar
+
+Emilia Verão, [2026.12.07 23:06]
+Estou tentando tirar o dinheiro da TIMI Mall porém me diz sempre que a senha está inválida, alguém pode me ajudar  a entender ?
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/23fd78fa119d905f3981e269322e9c8c0dbd30ad02a847b7798b82577af17fa0.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.07 23:06]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor copia este link e abreo no navegador do teu telemóvel não cliques diretamente para entrar
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/6230165a8159349e2ade4fb824aa1543e3e6837c08fa492f6729591255cd72c5.png)
+
+```text
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/a9e8612c8a42a59e83009218e2a4f27bcce7fb2a7e3a5956d75092aaa6d080a0.png)
+
+```text
+Edson oliveira, [2026.12.07 23:03]
+Teu telemóvel veio a baixo e perdi tudo 😔
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/d173f2f98c3e313583b41e9d8fd0497eb7a509898d3f51e201f7a50343fe0bc1.png)
+
+```text
+Maria, [2026.12.07 22:53]
+[ Foto ]
+
+maria quintinhas, [2026.12.07 22:54]
+.
+
+Edson oliveira, [2026.12.07 23:02]
+Alguém pode me mandar o link da TIMI Mall ?
+
+Edson oliveira, [2026.12.07 23:03]
+Teu telemóvel veio a baixo e perdi tudo 😔
+
+Emilia Verão, [2026.12.07 23:05]
+[ Foto ]
+```
+
