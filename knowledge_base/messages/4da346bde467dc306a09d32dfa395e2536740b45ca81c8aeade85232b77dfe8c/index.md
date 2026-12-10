@@ -1495,3 +1495,135 @@ Catarina, [2026.12.10 14:04]
 [ Foto ]
 ```
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/a5eec8ebf2af0511a41c9756e3b9da73abc9864555d1d93cdfee91a2ac2bce31.png)
+
+```text
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/8dd021a8d51d0743c215d762938bbb4c9ac10e514210cfd2607bc24ae4c787e9.png)
+
+```text
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/73befae621c71c1c16ba40fb8dc399e5e80e4bf3778c941a3c5b53c50b788672.png)
+
+```text
+TIMI--NO.08, [2026.12.10 13:57]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.10 13:57]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/cd8ef59d6390ffcc7a3e3f48343d418bc3cae52ad3b437058992349e02310875.png)
+
+```text
+Leo Olive, [2026.12.10 13:56]
+parabéns p cima
+
+TIMI--NO.08, [2026.12.10 13:57]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.10 13:57]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/1e0539b84d0998f4056d98613ea54a6a618c7884196ce774bc74e9b77fe2594c.png)
+
+```text
+iris, [2026.12.10 13:53]
+muito Obrigada
+
+Francisco, [2026.12.10 13:55]
+De nada ficamos muito felizes por poder ajudar todos vocês
+
+Leo Olive, [2026.12.10 13:56]
+parabéns p cima
+
+TIMI--NO.08, [2026.12.10 13:57]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.10 13:57]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/701f9068b9bfd545e24d01e3f58fce814494d6143d6661d3494e3917ef036cfa.png)
+
+```text
+Francisco, [2026.12.10 13:52]
+O equipamento T6 permite ganhar 121 USDT por dia e o equipamento S permite ganhar mais 29 USDT totalizando 150 USDT por dia
+
+iris, [2026.12.10 13:53]
+Obrigada.
+
+iris, [2026.12.10 13:53]
+muito Obrigada
+
+Francisco, [2026.12.10 13:55]
+De nada ficamos muito felizes por poder ajudar todos vocês
+
+Leo Olive, [2026.12.10 13:56]
+parabéns p cima
+
+TIMI--NO.08, [2026.12.10 13:57]
+[ Vídeo ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/60d279f9594a80593de11d275db6eacb3f565e8e70eed7de24469e778d0cdeb4.png)
+
+```text
+Francisco, [2026.12.10 13:51]
+[ Foto ]
+
+Francisco, [2026.12.10 13:52]
+O equipamento T6 permite ganhar 121 USDT por dia e o equipamento S permite ganhar mais 29 USDT totalizando 150 USDT por dia
+
+iris, [2026.12.10 13:53]
+Obrigada.
+
+iris, [2026.12.10 13:53]
+muito Obrigada
+
+Francisco, [2026.12.10 13:55]
+De nada ficamos muito felizes por poder ajudar todos vocês
+
+Leo Olive, [2026.12.10 13:56]
+parabéns p cima
+```
+
