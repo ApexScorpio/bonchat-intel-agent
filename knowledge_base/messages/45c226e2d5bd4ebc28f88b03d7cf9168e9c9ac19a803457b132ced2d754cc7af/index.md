@@ -570,3 +570,102 @@ TIMI, [2026.12.10 11:14]
 [ Vídeo ]
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/aff0c71581968b55048b10b8060fe9fae03c1fd1882cfb09781729c91e69d8a1.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/33d265d22db79ff87f600658cb9403cf83023de4439c3b9e5bb41cf9f542f59b.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/f3df8b5cb27fa31c3fc765d0114f74edb85384d91fc0f54f441cc36ee8f36192.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Espero que todos definam bem os objetivos, ajam ativamente, ajudem os parceiros a crescer juntos, melhorem-se passo a passo e lutem por níveis de agente mais elevados, criando também mais oportunidades de desenvolvimento para vocês próprios!
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/1a5558dfe2d1b8783f0ee6e37d4ecb21226c66f5ca67bf689bc29537cdc21400.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Não se limitem a invejar as promoções dos outros; façam com que vocês sejam também a próxima pessoa a alcançar progressos!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Espero que todos definam bem os objetivos, ajam ativamente, ajudem os parceiros a crescer juntos, melhorem-se passo a passo e lutem por níveis de agente mais elevados, criando também mais oportunidades de desenvolvimento para vocês próprios!
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/1f07541ad6e2f1e0c1a2a65bb647956070e80cbf32d53924b6f227920868778b.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Mas o valor do cargo de agente não se resume a estas recompensas; mais importante ainda é poder desenvolver a própria equipa! Quando ajudas os parceiros a familiarizar-se com o trabalho e a melhorar as suas capacidades, estás também a acumular a tua própria experiência de gestão de equipa, criando bases para objetivos de promoção mais elevados.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Por isso, não pensem que o cargo de agente está muito longe de vocês. Sem experiência, comecem por aprender; se a equipa ainda é pequena, comecem por ajudar um parceiro; também podem convidar primeiro os amigos próximos a conhecer a TIMI.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Não se limitem a invejar as promoções dos outros; façam com que vocês sejam também a próxima pessoa a alcançar progressos!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Espero que todos definam bem os objetivos, ajam ativamente, ajudem os parceiros a crescer juntos, melhorem-se passo a passo e lutem por níveis de agente mais elevados, criando também mais oportunidades de desenvolvimento para vocês próprios!
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
