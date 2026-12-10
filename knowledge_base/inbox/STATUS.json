@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T12:29:21.118874",
+  "at": "2026-12-10T12:29:35.989300",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -20,14 +20,18 @@
       "remote_commit": "8ddc3a37a831497df0ec58d2137d941ffa8b6602"
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "duas mensagens completas da fronteira nativa confirmadas",
+      "group_header_verified": true,
       "scan_key": "405b61816e3e86371feaa6145236115a070bd59df20816b50b2641334caf9438",
       "frames": 8,
-      "native_blocks": 8,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/405b61816e3e86371feaa6145236115a070bd59df20816b50b2641334caf9438/index.md",
+      "remote_commit": "f22b1114163960286c4ab4d1f9ac6a48793262d2"
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -66,7 +70,8 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "917d1642b356f6c0db708152b30bcfc86b876d37f5d229f9f97025004f80c000"
+    "917d1642b356f6c0db708152b30bcfc86b876d37f5d229f9f97025004f80c000",
+    "405b61816e3e86371feaa6145236115a070bd59df20816b50b2641334caf9438"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -513,13 +518,7 @@
       "channel": "TIMI--NO.08",
       "frames": 41,
       "captured_at": "2026-12-10T00:24:27.443551"
-    },
-    {
-      "scan_key": "405b61816e3e86371feaa6145236115a070bd59df20816b50b2641334caf9438",
-      "channel": "TIMI PORTUGAL DREAM TEAM",
-      "frames": 8,
-      "captured_at": "2026-12-10T12:28:11.162364"
     }
   ],
-  "latest_native_commit": "1d9c542ee91c25e9ea8370f4155cafe20437d66f"
+  "latest_native_commit": "f22b1114163960286c4ab4d1f9ac6a48793262d2"
 }
