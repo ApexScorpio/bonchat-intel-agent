@@ -755,3 +755,75 @@ evaserro, [2026.12.09 20:16]
 2
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/b5af3104a0e97bdcafddd5d460a582cd3bfed4bdb0e54be8308f8ca0639cd6ac.png)
+
+```text
+Márcio, [2026.12.09 20:16]
+02h na timi
+
+Machado, [2026.12.09 20:16]
+2
+
+Ana, [2026.12.09 20:16]
+2
+
+Roberto, [2026.12.09 20:16]
+2
+
+MG, [2026.12.09 20:16]
+2
+
+Sandra sousa, [2026.12.09 20:16]
+número 2
+
+Jose, [2026.12.09 20:16]
+2
+
+Santos, [2026.12.09 20:16]
+2
+
+Bernardo, [2026.12.09 20:16]
+2
+
+Zuleica, [2026.12.09 20:16]
+2
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/95b7aa783a0ab24a3a81d6339589e80d0b4a13fb07b3aef1344c7b020203e080.png)
+
+```text
+PADRINHO, [2026.12.09 20:16]
+A 1.e2
+
+daniela, [2026.12.09 20:16]
+2
+
+Lucia, [2026.12.09 20:16]
+2
+
+fahig, [2026.12.09 20:16]
+2
+
+Rodolfo, [2026.12.09 20:16]
+2
+
+Gabriele, [2026.12.09 20:16]
+2
+
+Márcio, [2026.12.09 20:16]
+02h na timi
+
+Machado, [2026.12.09 20:16]
+2
+
+Ana, [2026.12.09 20:16]
+2
+
+Roberto, [2026.12.09 20:16]
+2
+```
+
