@@ -144,3 +144,141 @@ TIMI, [2026.12.10 12:11]
 [ Foto ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/a0129f0dfb34c006e2e66372d2041ded921110f0cae4a065cbbd039df2889c38.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+TIMI, [2026.12.10 12:11]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/63eb307e4a924ebd41b220a3bbb0f5ce52772c2a6d7988a19f21d1b0ad2aa1eb.png)
+
+```text
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b7d60f6ebcf8c3a8d40ff1c89b21ad415275023dedf20d48eb148c69ce08ae15.png)
+
+```text
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/962b542a79cd55d11aa0222dcef1cca132d65caae89cd337d514c435410ad283.png)
+
+```text
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/9a1c3f04f862866e0cdb3c4e62816a1d9c9863deecc8273022ec7775f78984ef.png)
+
+```text
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/42040aaf714a757079ea2550d5cf1c4bb9ae3f1670d4bc439daddcb7e8a9fdda.png)
+
+```text
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/d1a632fb6572d5f181a49a83e0295fc88af9cf218538b52d5ca0543d41335243.png)
+
+```text
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+```
+
