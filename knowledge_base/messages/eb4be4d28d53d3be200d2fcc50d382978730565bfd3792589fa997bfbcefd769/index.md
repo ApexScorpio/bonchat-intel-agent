@@ -4067,3 +4067,145 @@ Fernando, [2026.12.09 18:01]
 Espero que a TIMI possa prestar mais atenção às necessidades de compra dos membros. Reparei que ainda há muitas pessoas que não compraram o pacote de boas-vindas para principiantes. Se fosse possível abrir mais vagas para o pacote de boas-vindas para principiantes, não seria melhor?
 ```
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/7a5eda5232a0c2b7b1a81a66d5e35df8cf73ca15ebb1f17631f38977cf4fd1f7.png)
+
+```text
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+Mariana, [2026.12.09 17:34]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+Leonor, [2026.12.09 17:35]
+Também estou à espera de novos produtos com benefícios da loja TIMI.
+
+Leonor, [2026.12.09 17:36]
+A vantagem da loja TIMI é que não é preciso esperar pelo dispositivo; depois de concluir o investimento, basta esperar que chegue o prazo para solicitar o levantamento dos fundos. Por isso, gosto muito.
+
+Sandra, [2026.12.09 17:41]
+Também espero que a loja TIMI possa lançar alguns pacotes exclusivos, porque ainda há muitos parceiros que não compraram; assim também se pode ajudar mais pessoas a ganhar benefícios.
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/1ff19e01e4a3ab56381eeb7bc49dad0b6bd45a9ce796226e7fcde8aa369ac1db.png)
+
+```text
+Leandro, [2026.12.09 17:31]
+alguém tem a lista de número para o sorteio desse mês
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+Mariana, [2026.12.09 17:34]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+Leonor, [2026.12.09 17:35]
+Também estou à espera de novos produtos com benefícios da loja TIMI.
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/85eb383ca645d7bb4bec7983b17903f45584bbceee89b74701e419ecd0bf312a.png)
+
+```text
+Renata, [2026.12.09 17:30]
+Olá a todos, sou a Renata.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Pamela, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! ✨✨🙏🏼
+
+Leandro, [2026.12.09 17:31]
+alguém tem a lista de número para o sorteio desse mês
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+Mariana, [2026.12.09 17:34]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/b0880dd97912e5fe69a4df822259643e13b9f5410fb2fea3504cb4d51e424b0b.png)
+
+```text
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Renata, [2026.12.09 17:30]
+Olá a todos, sou a Renata.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Pamela, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! ✨✨🙏🏼
+
+Leandro, [2026.12.09 17:31]
+alguém tem a lista de número para o sorteio desse mês
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/d94b88b84620566aab5a228feb6cda96b78620e64170708fd74f0a01ad40f08c.png)
+
+```text
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Renata, [2026.12.09 17:30]
+Olá a todos, sou a Renata.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Pamela, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! ✨✨🙏🏼
+
+Leandro, [2026.12.09 17:31]
+alguém tem a lista de número para o sorteio desse mês
+```
+
