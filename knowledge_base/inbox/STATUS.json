@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T12:44:36.267829",
+  "at": "2026-12-10T13:38:31.417322",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -64,12 +64,15 @@
     "TIMI-NeWs": {
       "complete": false,
       "read_complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "reason": "leitura em curso",
       "group_header_verified": true,
       "scan_key": "1a72f706b2ef141d663155f78007dcfcbaf2aaa34bbd1d01f468a809bcd4acf5",
-      "frames": 6,
+      "frames": 7,
       "draft_exported": false,
-      "boundary_review_required": false
+      "boundary_review_required": false,
+      "native_blocks": 7,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -562,7 +565,7 @@
     {
       "scan_key": "1a72f706b2ef141d663155f78007dcfcbaf2aaa34bbd1d01f468a809bcd4acf5",
       "channel": "TIMI-NeWs",
-      "frames": 6,
+      "frames": 7,
       "captured_at": "2026-12-10T12:34:00.625050"
     },
     {
@@ -574,9 +577,8 @@
     {
       "scan_key": "706104737571fc80441a0584f756d27cdb1ff0be999a30ab20f96e3c1ca2dbad",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 55,
+      "frames": 58,
       "captured_at": "2026-12-10T12:36:01.077255"
     }
-  ],
-  "latest_native_commit": "dd48a29e8567da31ef5ee6b12b39d33ff1f3db1e"
+  ]
 }
