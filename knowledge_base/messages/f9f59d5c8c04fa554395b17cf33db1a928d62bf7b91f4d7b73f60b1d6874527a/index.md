@@ -1004,3 +1004,75 @@ TIMI, [2026.12.09 22:45]
 🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/b2d85aa08e322cd9a77bf668330a8bbf20d99ea6430d5511850628ba34c7c04e.png)
+
+```text
+Tamires Lorrany, [2026.12.09 22:35]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 22:35]
+Avante Timi Brasil 💚🚲
+
+Almeida, [2026.12.09 22:38]
+💚💚
+
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/86c3170f890f4207a41b0bcace088ac5bbe1eb97f9d5ac216a3a7729ec969ddb.png)
+
+```text
+TIMI, [2026.12.09 22:17]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+Tamires Lorrany, [2026.12.09 22:35]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/8233d2217a47bd44f80969995e736a6804560aea0c790e625bd34c7e51a404eb.png)
+
+```text
+Diana Pereira, [2026.12.09 22:15]
+[ Foto ]
+
+TIMI, [2026.12.09 22:17]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI, [2026.12.09 22:17]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+Tamires Lorrany, [2026.12.09 22:35]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/896a4053aa6acc781a28f204e77a6ccc6bd2787ef9a4da709e22cdf06ebf55a4.png)
+
+```text
+Diana Pereira, [2026.12.09 22:15]
+[ Foto ]
+
+TIMI, [2026.12.09 22:17]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI, [2026.12.09 22:17]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+Tamires Lorrany, [2026.12.09 22:35]
+[ Foto ]
+```
+
