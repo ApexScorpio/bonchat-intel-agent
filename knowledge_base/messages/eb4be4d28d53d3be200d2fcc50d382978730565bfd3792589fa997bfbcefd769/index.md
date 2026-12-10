@@ -1691,3 +1691,180 @@ debora, [2026.12.10 09:42]
 [ Foto ]
 ```
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/f075e562e9af1473b4768360e00e0bb6f2e3f6b0572eff056c53aa9aa2f3198d.png)
+
+```text
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/4eb174fbf7b5ee5ebd5941d788cf22ec2c8adb792820b8d3941c391685d5e611.png)
+
+```text
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/209da3533a8eeda41a16354d1e422c150fb67324681988227e2fc69e5432cbdc.png)
+
+```text
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/850f1a0c0641cc7cb9889de247a788a604049797a7cc7a3946423b1b06976cf2.png)
+
+```text
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/23ef7dbafae618667ef14da0ace9819ee20e7721c7443309a64c496fa5aa2317.png)
+
+```text
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/0fff7a3a7bfd48653759f546920f67a69640f2513521b8d59bc572ad3fbf2d2e.png)
+
+```text
+Tamires Lorrany, [2026.12.09 22:35]
+Avante Timi Brasil 💚🚲
+
+Almeida, [2026.12.09 22:38]
+💚💚
+
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+```
+
