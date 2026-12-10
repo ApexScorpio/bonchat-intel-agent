@@ -578,3 +578,102 @@ TIMI-Jonathan, [2026.12.09 20:19]
 [ Vídeo ]
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/91b802ec90e6b2af9ba1a5225b760b4e7a710e9d6525825efe0cde8bbc20b392.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:17]
+Sim, a maioria das pessoas escolhe a opção 2, porque é a que exige menos tempo e permite ganhar muito mais do que trabalhando 8 horas por dia.
+
+TIMI-Jonathan, [2026.12.09 20:17]
+Pelo que sei, em Portugal, muitos trabalhadores têm de acumular dois empregos para conseguirem atingir um rendimento mensal de 2.500 euros.
+
+TIMI-Jonathan, [2026.12.09 20:17]
+Já no Brasil, um rendimento mensal de 2.500 euros representa um valor bastante elevado para a maioria dos trabalhadores. Há pessoas que precisam de trabalhar durante 3, 5 ou até mais meses para conseguirem ganhar essa quantia.
+
+TIMI-Jonathan, [2026.12.09 20:18]
+Assim, todos podem partilhar a TIMI com amigos que tenham interesse em experimentar. Podem começar por participar com 100 dólares para conhecer e testar a experiência e, depois, decidir se querem tornar-se parceiros oficiais.
+
+TIMI-Jonathan, [2026.12.09 20:18]
+Espero também que todos possam partilhar a TIMI com mais amigos que precisam de alcançar um rendimento mensal de 2.500 euros, ajudando-os a reduzir a pressão financeira do dia a dia e a compreender como podem trabalhar para atingir esse objetivo de rendimento mensal.
+
+TIMI-Jonathan, [2026.12.09 20:19]
+O verdadeiro valor de partilhar não está apenas em criar oportunidades para nós próprios, mas também em proporcionar aos amigos à nossa volta mais uma opção.
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/9d24eeea62c2f25b528ad9ffd610d2b8d0968f162de638f722a102545f9b25f1.png)
+
+```text
+quaresma, [2026.12.09 20:16]
+2
+
+Hudsonrf, [2026.12.09 20:16]
+2
+
+Pinto, [2026.12.09 20:16]
+2
+
+José, [2026.12.09 20:16]
+2
+
+Daniela, [2026.12.09 20:16]
+2
+
+camila, [2026.12.09 20:16]
+2
+
+Maria, [2026.12.09 20:16]
+2
+
+TIMI-Jonathan, [2026.12.09 20:17]
+Sim, a maioria das pessoas escolhe a opção 2, porque é a que exige menos tempo e permite ganhar muito mais do que trabalhando 8 horas por dia.
+
+TIMI-Jonathan, [2026.12.09 20:17]
+Pelo que sei, em Portugal, muitos trabalhadores têm de acumular dois empregos para conseguirem atingir um rendimento mensal de 2.500 euros.
+
+TIMI-Jonathan, [2026.12.09 20:17]
+Já no Brasil, um rendimento mensal de 2.500 euros representa um valor bastante elevado para a maioria dos trabalhadores. Há pessoas que precisam de trabalhar durante 3, 5 ou até mais meses para conseguirem ganhar essa quantia.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/a445f6bfaa092daf6eb4a371afff421c62b2992332df3b0b62181fc453d907c1.png)
+
+```text
+Leticia, [2026.12.09 20:16]
+2
+
+João Dias, [2026.12.09 20:16]
+2
+
+Vaneide, [2026.12.09 20:16]
+2
+
+LenaMoreira, [2026.12.09 20:16]
+2
+
+Poppie, [2026.12.09 20:16]
+2
+
+Sergiu, [2026.12.09 20:16]
+2
+
+quaresma, [2026.12.09 20:16]
+2
+
+Hudsonrf, [2026.12.09 20:16]
+2
+
+Pinto, [2026.12.09 20:16]
+2
+
+José, [2026.12.09 20:16]
+2
+
+Daniela, [2026.12.09 20:16]
+2
+```
+
