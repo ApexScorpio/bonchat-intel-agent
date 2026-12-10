@@ -282,3 +282,161 @@ TIMI, [2026.12.10 11:38]
 [ Foto ]
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/56e8718ab545a1594581fdf426caec6ea8ade0578847088aaef0a8859a2fcb8d.png)
+
+```text
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/1d244bb7767a380300ac96e5c0a4c4dacd001d3026d44bd1066835670ff0e976.png)
+
+```text
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/2fa588065f6da83e9efeeba5971d1964be710109a9bbcceddbdf842f181799db.png)
+
+```text
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/5105f86c709383f20658b4ae0d37e7e707e78e459997b9c87c8105a45dd14a5f.png)
+
+```text
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/688890175342fb564372ae9b70e120829d9b4b73daff1c3833413368378feaf7.png)
+
+```text
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/0013e4f8e9d481f795b8d251e84dd1188bc107d0a53e731d82db020689d956de.png)
+
+```text
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/6b758b0b851df9f60d26de72341ac635b8fdcc0ae5b5f9714ac3300e96aa3307.png)
+
+```text
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:34]
+Sorvetelândia
+
+Nome: Sorvetelândia TIMI - 1056
+
+Endereço Google: https://maps.app.goo.gl/bH5XYyBk5u7bPoKL8
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+```
+
