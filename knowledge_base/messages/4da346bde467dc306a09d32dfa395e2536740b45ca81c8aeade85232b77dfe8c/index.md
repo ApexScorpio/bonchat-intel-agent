@@ -805,3 +805,87 @@ Bermudo, [2026.12.10 14:13]
 Excelente cada vez mais colegas estão a ser promovidos a Agentes Sénior 👏🏻👏🏻
 ```
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/fb817d5289383f2291f214906ce31f31904b13bafd1f8d99c92a6b96b2bf42de.png)
+
+```text
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Carla, [2026.12.10 14:11]
+Depois de o meu amigo terminar o período de experiência de 3 dias com o equipamento T4, emprestei-lhe 1000 USDT para comprar um equipamento T5, juntar-se oficialmente à TIMI como parceiro e começar a obter rendimentos através da plataforma.
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/c04410fba42140a151ce1adf820aff48861cdb0184a893119ea25f9c265214fa.png)
+
+```text
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Carla, [2026.12.10 14:11]
+Depois de o meu amigo terminar o período de experiência de 3 dias com o equipamento T4, emprestei-lhe 1000 USDT para comprar um equipamento T5, juntar-se oficialmente à TIMI como parceiro e começar a obter rendimentos através da plataforma.
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/9cc536c93bc3dab37305d9e0c097771c68cd09caaaa8eef18777fa7fec59a59e.png)
+
+```text
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Carla, [2026.12.10 14:11]
+Depois de o meu amigo terminar o período de experiência de 3 dias com o equipamento T4, emprestei-lhe 1000 USDT para comprar um equipamento T5, juntar-se oficialmente à TIMI como parceiro e começar a obter rendimentos através da plataforma.
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/d74e86dfed031c5ab5317932de2b21b8a47bec3ca61364d56da715f0e0692434.png)
+
+```text
+Carla, [2026.12.10 14:10]
+[ Foto ]
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/f5165b96ae053eb8d5eab17e3f177ac30c03093fafe04b8268e7e28683970299.png)
+
+```text
+Carla, [2026.12.10 14:10]
+[ Foto ]
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/6e39453a2a810e54853aef27873487a34e86a88c985f65371e8f92d6bb74cb4d.png)
+
+```text
+Francisco, [2026.12.10 14:10]
+👏🏻👏🏻
+
+Carla, [2026.12.10 14:10]
+[ Foto ]
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+

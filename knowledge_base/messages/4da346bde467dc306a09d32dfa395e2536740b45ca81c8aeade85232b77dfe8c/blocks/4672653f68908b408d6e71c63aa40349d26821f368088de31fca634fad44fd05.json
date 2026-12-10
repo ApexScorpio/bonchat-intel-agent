@@ -1,0 +1,36 @@
+{
+  "raw_text": "Carla, [2026.12.10 14:10]\r\n[ Foto ]\r\n\r\nArlete, [2026.12.10 14:11]\r\n[ Foto ]",
+  "raw_sha256": "fd6f4616fc322c61b34966c13d8993adb62e73a68204fe3e856a8ea71f703607",
+  "native_headers": [
+    {
+      "author": "Carla",
+      "date": "2026-12-10",
+      "time": "14:10",
+      "offset": 0
+    },
+    {
+      "author": "Arlete",
+      "date": "2026-12-10",
+      "time": "14:11",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    624,
+    544
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-10T19:29:59.097949",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6917761999648064,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c",
+  "frame_hash": "f925c59abea122b12246a9b772e52813dd802085ee29e10a61ad4ea264ef2034",
+  "block_id": "4672653f68908b408d6e71c63aa40349d26821f368088de31fca634fad44fd05",
+  "original_sha256": "f5165b96ae053eb8d5eab17e3f177ac30c03093fafe04b8268e7e28683970299",
+  "context_image": "knowledge_base/assets/originals/f5165b96ae053eb8d5eab17e3f177ac30c03093fafe04b8268e7e28683970299.png",
+  "context_image_kind": "conversation_screenshot"
+}
