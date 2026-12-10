@@ -777,3 +777,63 @@ TIMI, [2026.12.09 14:44]
 [ Foto ]
 ```
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/259175dc278d449a60a8754270a972d99e4c9a2c9b386b9ea39e03ee0f378619.png)
+
+```text
+TIMI, [2026.12.09 11:35]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:35]
+Loja NO.1002
+
+Nome: TIMI-1002 - LOJA MULTIUSOS - FUNCHAL
+
+Endereço no Google: https://maps.app.goo.gl/xGnAQu7AsQZ6HmDG8
+
+Região: Madeira
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/f02c2f0b8925857dce78f24b81193c5c41746f2f271bba30b44c31202a706243.png)
+
+```text
+TIMI, [2026.12.09 11:35]
+Loja de mobiliário NO.998
+
+Nome: TIMI (No 998) - Cristina Vieira - Mobiliário e Decoração
+
+Endereço no Google: https://maps.app.goo.gl/MdCARvM3HRKNh4579?g_st=atm
+
+Região: Braga
+
+TIMI, [2026.12.09 11:35]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:35]
+Loja NO.1002
+
+Nome: TIMI-1002 - LOJA MULTIUSOS - FUNCHAL
+
+Endereço no Google: https://maps.app.goo.gl/xGnAQu7AsQZ6HmDG8
+
+Região: Madeira
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+```
+
