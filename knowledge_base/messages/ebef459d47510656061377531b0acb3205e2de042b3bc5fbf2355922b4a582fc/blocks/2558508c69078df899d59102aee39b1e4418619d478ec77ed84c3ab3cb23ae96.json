@@ -1,0 +1,48 @@
+{
+  "raw_text": "Bruno, [2026.12.10 10:47]\r\n[ Foto ]\r\n\r\nBruno, [2026.12.10 10:47]\r\n[ Foto ]\r\n\r\nBruno, [2026.12.10 10:48]\r\nInvestimento realizado com sucesso novamente. Esperamos que a TIMI Mall nos possa trazer melhores produtos com benefícios.\r\n\r\nMihaela ghet, [2026.12.10 11:10]\r\n[ Foto ]",
+  "raw_sha256": "c7b62604b1b45b6af7ca0b6efa3fdf37ba6ff6e94165550dae975f1d4bb8340f",
+  "native_headers": [
+    {
+      "author": "Bruno",
+      "date": "2026-12-10",
+      "time": "10:47",
+      "offset": 0
+    },
+    {
+      "author": "Bruno",
+      "date": "2026-12-10",
+      "time": "10:47",
+      "offset": 39
+    },
+    {
+      "author": "Bruno",
+      "date": "2026-12-10",
+      "time": "10:48",
+      "offset": 78
+    },
+    {
+      "author": "Mihaela ghet",
+      "date": "2026-12-10",
+      "time": "11:10",
+      "offset": 231
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    582,
+    226
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-10T14:32:14.568862",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.05986290005967,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "ebef459d47510656061377531b0acb3205e2de042b3bc5fbf2355922b4a582fc",
+  "frame_hash": "d8614646df2a21ca6b82702d2b9d7e3cab32882fb5d4c088a8996bd60710eb23",
+  "block_id": "2558508c69078df899d59102aee39b1e4418619d478ec77ed84c3ab3cb23ae96",
+  "original_sha256": "e4d3abe93b46916762a91ad0e33c79c2883840f7c4716938c1d08c3f13a945ee",
+  "context_image": "knowledge_base/assets/originals/e4d3abe93b46916762a91ad0e33c79c2883840f7c4716938c1d08c3f13a945ee.png",
+  "context_image_kind": "conversation_screenshot"
+}
