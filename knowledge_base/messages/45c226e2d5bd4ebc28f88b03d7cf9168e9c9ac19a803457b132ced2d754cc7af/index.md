@@ -206,3 +206,163 @@ Muitos parceiros relataram que o grupo está cheio de simples mensagens de sauda
 Agradecemos a colaboração de todos.
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/7cec307a77486f4b156dacd954f3050f8a5d6cd5666a87b582f8031274c91aeb.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:19]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+alicealvescosta1010@gmail.com, [2026.12.10 11:19]
+Bom dia
+
+Lucaspedro, [2026.12.10 11:19]
+bom dia
+
+Sílvia Diogo, [2026.12.10 11:19]
+[ Foto ]
+
+MNEVES, [2026.12.10 11:19]
+Bom dia parceiros
+
+Andrea Bispo, [2026.12.10 11:19]
+Bom dia TIMI TIMI!🌻 
+Obrigada linda. 🙏
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/5533e7f1930673e29b02c4e00047ae8d5e2d2efe9349b1ef594a6bf7bf57fc0c.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:19]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+alicealvescosta1010@gmail.com, [2026.12.10 11:19]
+Bom dia
+
+Lucaspedro, [2026.12.10 11:19]
+bom dia
+
+Sílvia Diogo, [2026.12.10 11:19]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/96b3305a5c4f3062c451fb231f18b450f05436cf6d40e2c5dee66ed24e25f7ce.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:19]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+alicealvescosta1010@gmail.com, [2026.12.10 11:19]
+Bom dia
+
+Lucaspedro, [2026.12.10 11:19]
+bom dia
+
+Sílvia Diogo, [2026.12.10 11:19]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d2106ddd2a5a6e9c11447ecb020e8edfb4a7dc1b6b5fc502ec408e06b021e881.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:19]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+alicealvescosta1010@gmail.com, [2026.12.10 11:19]
+Bom dia
+
+Lucaspedro, [2026.12.10 11:19]
+bom dia
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/9a9c48a2db0bb891313918bf9f4d0a52d2d6a88cd4c836a890b46698fcc597da.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:19]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7d91487fa363b573fb7ca8054abf2afef396f1c5268ef415536dae9718969fc9.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:19]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
