@@ -677,3 +677,81 @@ Daniela, [2026.12.09 20:16]
 2
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/241af422ae5abc8e4f6ae8f1bee5cd13f293f53c0fcead87e2e7e4379572a970.png)
+
+```text
+Ediney007, [2026.12.09 20:16]
+2
+
+Ana Clara, [2026.12.09 20:16]
+2
+
+Marcelino, [2026.12.09 20:16]
+2
+
+MORETTO, [2026.12.09 20:16]
+2
+
+evaserro, [2026.12.09 20:16]
+2
+
+Paula Nunes, [2026.12.09 20:16]
+2
+
+Leticia, [2026.12.09 20:16]
+2
+
+João Dias, [2026.12.09 20:16]
+2
+
+Vaneide, [2026.12.09 20:16]
+2
+
+LenaMoreira, [2026.12.09 20:16]
+2
+
+Poppie, [2026.12.09 20:16]
+2
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/54048e582c8dcf1b6f33707b622c5883dc5c330cbe81f713f4454b3438661a05.png)
+
+```text
+Jose, [2026.12.09 20:16]
+2
+
+Santos, [2026.12.09 20:16]
+2
+
+Bernardo, [2026.12.09 20:16]
+2
+
+Zuleica, [2026.12.09 20:16]
+2
+
+Fabiana, [2026.12.09 20:16]
+2
+
+Joaquim Marcelino, [2026.12.09 20:16]
+2
+
+Ediney007, [2026.12.09 20:16]
+2
+
+Ana Clara, [2026.12.09 20:16]
+2
+
+Marcelino, [2026.12.09 20:16]
+2
+
+MORETTO, [2026.12.09 20:16]
+2
+
+evaserro, [2026.12.09 20:16]
+2
+```
+
