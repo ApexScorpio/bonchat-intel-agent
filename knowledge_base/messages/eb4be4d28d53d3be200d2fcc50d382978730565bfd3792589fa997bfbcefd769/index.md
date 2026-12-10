@@ -2154,3 +2154,163 @@ João Dias, [2026.12.09 22:11]
 [ Foto ]
 ```
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/5dd09c2a60fb8ef3338032e8510eb25480d6f9938af65d9c840857c1c3bc99e1.png)
+
+```text
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+Fernando, [2026.12.09 22:03]
+Parabéns meu amigo, É merecedor de muito mais 😎👏👏👏👏👏👏👏👏👏
+
+Moura, [2026.12.09 22:06]
+Muito parabéns pelo esforço! 👏👏👏
+
+TIMI, [2026.12.09 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:06]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+João Dias, [2026.12.09 22:11]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/efe7ada70296d9b8fc259bc671f8b437992826ca59da963bcdda2e531a9c16d2.png)
+
+```text
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+Fernando, [2026.12.09 22:03]
+Parabéns meu amigo, É merecedor de muito mais 😎👏👏👏👏👏👏👏👏👏
+
+Moura, [2026.12.09 22:06]
+Muito parabéns pelo esforço! 👏👏👏
+
+TIMI, [2026.12.09 22:06]
+[ Vídeo ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/254f9334fe91add774bfc639ab9a7ddd92e9744262f6206a75c37a4c0827d9b5.png)
+
+```text
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+Fernando, [2026.12.09 22:03]
+Parabéns meu amigo, É merecedor de muito mais 😎👏👏👏👏👏👏👏👏👏
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/90817665e0377956836e5380cbb3c488c11a8be2b040a696f8c17a3fd5da02a9.png)
+
+```text
+Ruan, [2026.12.09 21:23]
+👏👏👏👏👏👏
+
+Amandinha, [2026.12.09 21:44]
+Parabéns 👏🏼👏🏼👏🏼
+
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/d210f28bc2b789556bce3de46f45bdfa52475b03606eaa3cd5fd6ec0a7e63100.png)
+
+```text
+Nelson Sousa, [2026.12.09 21:20]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Markinho, [2026.12.09 21:22]
+👏🏾👏🏾👏🏾
+
+Ruan, [2026.12.09 21:23]
+👏👏👏👏👏👏
+
+Amandinha, [2026.12.09 21:44]
+Parabéns 👏🏼👏🏼👏🏼
+
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/21e1fd32373b37120b72cea8b8473d9442b76f1f9a8b1d7f125692255c7c7733.png)
+
+```text
+Martins, [2026.12.09 21:16]
+[ Foto ]
+
+Nelson Sousa, [2026.12.09 21:20]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Markinho, [2026.12.09 21:22]
+👏🏾👏🏾👏🏾
+
+Ruan, [2026.12.09 21:23]
+👏👏👏👏👏👏
+
+Amandinha, [2026.12.09 21:44]
+Parabéns 👏🏼👏🏼👏🏼
+
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/ba666fcad22a3962d974552c9133392356c6dd36bed349cc6497c9aefb804fc9.png)
+
+```text
+Martins, [2026.12.09 21:16]
+[ Foto ]
+
+Nelson Sousa, [2026.12.09 21:20]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Markinho, [2026.12.09 21:22]
+👏🏾👏🏾👏🏾
+
+Ruan, [2026.12.09 21:23]
+👏👏👏👏👏👏
+```
+
