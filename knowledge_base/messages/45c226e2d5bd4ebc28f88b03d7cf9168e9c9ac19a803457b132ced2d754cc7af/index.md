@@ -903,3 +903,209 @@ Sílvia Diogo, [2026.12.10 11:14]
 Todos sabemos uma coisa: qual é o primeiro passo mais importante na construção de uma equipa? Na verdade, é dar o primeiro passo por iniciativa própria!
 ```
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/f84f1266b5533ac89c7fd6b1a2274f11747a595da5fd7d1d30986338c052cbc2.png)
+
+```text
+TIMI, [2026.12.10 11:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Sílvia Diogo, [2026.12.10 11:14]
+Bom dia a todos os parceiros,
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Já passou uma semana desde que o diretor-geral Jonathan anunciou a prorrogação da campanha de experiência de 100. Esta campanha decorre de 3 a 12 de dezembro, e o tempo restante já é pouco.
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/0fa9c299a681524ae86f77f9a4733a3afff466268c8f7075248fe71838cd546a.png)
+
+```text
+TIMI, [2026.12.10 11:14]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Sílvia Diogo, [2026.12.10 11:14]
+Bom dia a todos os parceiros,
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/79fd0bc2d6e81cfb8573758ee4cf981e4fa49aede6d8ae5350e0638d324e5037.png)
+
+```text
+sandro, [2026.12.10 11:13]
+Bom dia amigo
+
+TIMI, [2026.12.10 11:14]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Sílvia Diogo, [2026.12.10 11:14]
+Bom dia a todos os parceiros,
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/e0b3db03d097d759b8c08da3838b5ce6acd2ec4232e9535258c1c09c3abe8e30.png)
+
+```text
+Carlos H Seixas, [2026.12.10 11:12]
+Bom dia
+
+Esteves, [2026.12.10 11:12]
+bom dia
+
+Mário Santos, [2026.12.10 11:12]
+Bom dia a todos
+
+sandro, [2026.12.10 11:13]
+Bom dia amigo
+
+TIMI, [2026.12.10 11:14]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Sílvia Diogo, [2026.12.10 11:14]
+Bom dia a todos os parceiros,
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/6a152e34e10ca345c76d58a4ecfb42ee68833fe8f21a22eec7867f9b5d4c765d.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Nilza Batista, [2026.12.10 11:12]
+bom dia timi
+
+Carlos H Seixas, [2026.12.10 11:12]
+Bom dia
+
+Esteves, [2026.12.10 11:12]
+bom dia
+
+Mário Santos, [2026.12.10 11:12]
+Bom dia a todos
+
+sandro, [2026.12.10 11:13]
+Bom dia amigo
+
+TIMI, [2026.12.10 11:14]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:14]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/787ee1ce1a23bc789359a78f16a0f9806405abb4742e9fb62577027bf07af79b.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Nilza Batista, [2026.12.10 11:12]
+bom dia timi
+
+Carlos H Seixas, [2026.12.10 11:12]
+Bom dia
+
+Esteves, [2026.12.10 11:12]
+bom dia
+
+Mário Santos, [2026.12.10 11:12]
+Bom dia a todos
+
+sandro, [2026.12.10 11:13]
+Bom dia amigo
+
+TIMI, [2026.12.10 11:14]
+[ Vídeo ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/19ec1b06c602f32a9ef62d298bd7cdb6620d9e63e299e21e1552106a1f65550a.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Nilza Batista, [2026.12.10 11:12]
+bom dia timi
+
+Carlos H Seixas, [2026.12.10 11:12]
+Bom dia
+
+Esteves, [2026.12.10 11:12]
+bom dia
+
+Mário Santos, [2026.12.10 11:12]
+Bom dia a todos
+```
+
