@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T13:48:32.582255",
+  "at": "2026-12-10T13:50:10.639796",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -78,15 +78,16 @@
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "read_complete": false,
-      "reason": "leitura em curso",
+      "reason": "erro RuntimeError",
       "group_header_verified": true,
       "scan_key": "f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a",
-      "frames": 36,
+      "frames": 41,
       "draft_exported": false,
       "boundary_review_required": false,
-      "native_blocks": 36,
+      "native_blocks": 40,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -570,7 +571,7 @@
     {
       "scan_key": "f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 36,
+      "frames": 41,
       "captured_at": "2026-12-10T12:35:03.005570"
     },
     {
@@ -580,5 +581,5 @@
       "captured_at": "2026-12-10T12:36:01.077255"
     }
   ],
-  "latest_native_commit": "2f8935e94f3cc67cedacc63ba32ac373534fdf2c"
+  "latest_native_commit": "a8e895a535f5d59dce0dd3c02765a3d5d1df4b93"
 }
