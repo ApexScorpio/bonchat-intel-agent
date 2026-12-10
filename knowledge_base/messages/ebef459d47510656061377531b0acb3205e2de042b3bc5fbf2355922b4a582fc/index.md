@@ -2927,3 +2927,123 @@ I Guerra, [2026.12.09 22:38]
 [ Foto ]
 ```
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/aedbe0b178b9db4e9debf1666104c4e3f33788f419db6b65177e93d29e827060.png)
+
+```text
+Ana, [2026.12.09 22:15]
+[ Foto ]
+
+Ana, [2026.12.09 22:15]
+Investimento concluído
+
+K Ferreira, [2026.12.09 22:19]
+A minha conta TIMI mall continua bloqueada, preciso de ajuda por favor
+
+Susana, [2026.12.09 22:21]
+muito boa
+
+TIMI Mall — Administrador, [2026.12.09 22:23]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/2bc7392cdf4676a2b1e43ca2ec75ff03527d1a6400c6eeba478ff1d177095618.png)
+
+```text
+Vailavai, [2026.12.09 22:08]
+👍👍👍
+
+Ana, [2026.12.09 22:15]
+[ Foto ]
+
+Ana, [2026.12.09 22:15]
+Investimento concluído
+
+K Ferreira, [2026.12.09 22:19]
+A minha conta TIMI mall continua bloqueada, preciso de ajuda por favor
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/99264a629c8166dd98e6d533ecdeb32eed6bad0fb52ce8c7bc4c230845ab981a.png)
+
+```text
+Andrade, [2026.12.09 22:01]
+Concordo plenamente. Assim haveriam mais oportunidades da pessoa investir.
+
+Andrade, [2026.12.09 22:05]
+Muito boa a reunião com o Jonathan! 👌🏻
+
+Vailavai, [2026.12.09 22:08]
+👍👍👍
+
+Ana, [2026.12.09 22:15]
+[ Foto ]
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/bf204975029b6f4465e0ce5d11d597076d4dfda5f524c3e50f4d4217e04224be.png)
+
+```text
+Vailavai, [2026.12.09 21:50]
+Para timi mall nak seria vantajoso terem o equipamento: luvas capacetes e material  suporte a ciclismo sem restricoes , uma vez que pode haver pessoas que esperam por juntar mais algum para subir no equipamento e enquanto esperam sempre compravam as luvas ou outro , assim seria mais vantajoso para ambas as partes
+
+Andrade, [2026.12.09 22:01]
+Concordo plenamente. Assim haveriam mais oportunidades da pessoa investir.
+
+Andrade, [2026.12.09 22:05]
+Muito boa a reunião com o Jonathan! 👌🏻
+
+Vailavai, [2026.12.09 22:08]
+👍👍👍
+
+Ana, [2026.12.09 22:15]
+[ Foto ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/24f963e8bfc32c0dc2a01b2e72975c8b59233841527ab36612e386c27f77d91b.png)
+
+```text
+Boy on Fleek, [2026.12.09 21:28]
+Lêem as mensagens antes de enviarem "Bom dia, Boa tarde, Boa noite"..
+
+Anjos, [2026.12.09 21:44]
+Ainda a pouco enviaram essa mensagem a falar sobre isso
+
+Vailavai, [2026.12.09 21:50]
+Para timi mall nak seria vantajoso terem o equipamento: luvas capacetes e material  suporte a ciclismo sem restricoes , uma vez que pode haver pessoas que esperam por juntar mais algum para subir no equipamento e enquanto esperam sempre compravam as luvas ou outro , assim seria mais vantajoso para ambas as partes
+
+Andrade, [2026.12.09 22:01]
+Concordo plenamente. Assim haveriam mais oportunidades da pessoa investir.
+
+Andrade, [2026.12.09 22:05]
+Muito boa a reunião com o Jonathan! 👌🏻
+
+Vailavai, [2026.12.09 22:08]
+👍👍👍
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/ce3205c53cddbd59ed6eb5059a9a769b344e43f545d2f2f133634e5041059da1.png)
+
+```text
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+
+Boy on Fleek, [2026.12.09 21:28]
+Lêem as mensagens antes de enviarem "Bom dia, Boa tarde, Boa noite"..
+
+Anjos, [2026.12.09 21:44]
+Ainda a pouco enviaram essa mensagem a falar sobre isso
+
+Vailavai, [2026.12.09 21:50]
+Para timi mall nak seria vantajoso terem o equipamento: luvas capacetes e material  suporte a ciclismo sem restricoes , uma vez que pode haver pessoas que esperam por juntar mais algum para subir no equipamento e enquanto esperam sempre compravam as luvas ou outro , assim seria mais vantajoso para ambas as partes
+```
+
