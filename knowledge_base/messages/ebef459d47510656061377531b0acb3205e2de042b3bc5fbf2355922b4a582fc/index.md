@@ -1302,3 +1302,197 @@ TIMI Mall — Administrador, [2026.12.10 11:47]
 [ Vídeo ]
 ```
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/c16c6f2a92aba6cd9873656bb5145668b120b3280ad7fd11f9952048dbe35147.png)
+
+```text
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/f268844ca184720b2ca31390b477f56fd5546f681ec44a1722910659138be3e1.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/6ac5cbc6df39f29e365eeb1fc9c03ffd3e72ab91122bb264b6fb53ebf198020b.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+
+Bob, [2026.12.10 11:48]
+Olá a todos, eu sou Eduardo Silva
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite (S)!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite de 80 USDT.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante (Silva) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/c9c20b27316d986307c738050f4bb33f45911973584038d4e91dac78f385ae66.png)
+
+```text
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+
+Bob, [2026.12.10 11:48]
+Olá a todos, eu sou Eduardo Silva
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite (S)!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite de 80 USDT.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante (Silva) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/71ce57d140e3e300afc8b3dce66b68918293b5a1c6355be31f6fbab1a6b65064.png)
+
+```text
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+
+Bob, [2026.12.10 11:48]
+Olá a todos, eu sou Eduardo Silva
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite (S)!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite de 80 USDT.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante (Silva) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/bd9600ecaba77f8bbcff8a3d9b285928844b1f9c4c1bb7d47ce9e91749ede302.png)
+
+```text
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+
+Bob, [2026.12.10 11:48]
+Olá a todos, eu sou Eduardo Silva
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite (S)!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite de 80 USDT.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante (Silva) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/0d9e441fde31cdd744089131dae54efe244ce3ed526f6f96a78da174f231056e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+
+Bob, [2026.12.10 11:48]
+Olá a todos, eu sou Eduardo Silva
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite (S)!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite de 80 USDT.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante (Silva) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
