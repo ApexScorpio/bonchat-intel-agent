@@ -3047,3 +3047,102 @@ Vailavai, [2026.12.09 21:50]
 Para timi mall nak seria vantajoso terem o equipamento: luvas capacetes e material  suporte a ciclismo sem restricoes , uma vez que pode haver pessoas que esperam por juntar mais algum para subir no equipamento e enquanto esperam sempre compravam as luvas ou outro , assim seria mais vantajoso para ambas as partes
 ```
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/ea441ca1304e60b6cc9939e234f8160db53e39407608bab13e6f4cb6eef62156.png)
+
+```text
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+
+Boy on Fleek, [2026.12.09 21:28]
+Lêem as mensagens antes de enviarem "Bom dia, Boa tarde, Boa noite"..
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/321f3b39ed4ca3c89491317040ec7be0e3bd52a93b688722ed19aad82f1be06f.png)
+
+```text
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/ee61fca871301464251666f1d44d4810e2aff33b75b260dc71e177bf905c0782.png)
+
+```text
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/07137e3c670d9473d348336a5ee5a48e099ee6ee0f2d4a28149afad8dd273b14.png)
+
+```text
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/daabd0fac857461e2d0581ea4b97b28ea82d7b74cdb48688d7be9ec638d5cc48.png)
+
+```text
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/60512180427693d243107dfc36393b5726453b53ce8738ac7944b64ff76a54db.png)
+
+```text
+Morais.H, [2026.12.09 21:04]
+💪🏻💪🏻💪🏻
+
+Vaneide, [2026.12.09 21:04]
+verdade
+
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/9b021333da5b1c20688da8af65d973eac4a9e84516a9c8cc061d7e2c4114e559.png)
+
+```text
+iris, [2026.12.09 20:56]
+[ Foto ]
+
+iris, [2026.12.09 20:57]
+segue exemplo para colocar foto no perfil, pois faz parte de uma das regras da timi
+
+Morais.H, [2026.12.09 21:04]
+💪🏻💪🏻💪🏻
+
+Vaneide, [2026.12.09 21:04]
+verdade
+
+Tania Martins, [2026.12.09 21:24]
+[ Foto ]
+```
+
