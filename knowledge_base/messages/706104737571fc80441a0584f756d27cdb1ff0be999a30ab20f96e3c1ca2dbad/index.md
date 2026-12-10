@@ -800,3 +800,117 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/2d675419072678c49e8f1a481212a93365dc30e0425382fdc0295bd6ae25304e.png)
+
+```text
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:50]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/31cf8a53bfc7d4c785d06ebf24829dc839f294d9c68bf397f7139ac8a981f9be.png)
+
+```text
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:50]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/3c1d62f34c430f1a6dccab5828043941d9aae02b64b16c4b26d8ff0b2de9d8bd.png)
+
+```text
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/74e373c28ccfdf14205bf98cd357a5cd466246b1de50043b74c218ffd8f5139f.png)
+
+```text
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/ac3e905348f7917ee316cf79f9b2671291e78da97ac906d99abc87b778a03760.png)
+
+```text
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/aaf9d9d6ad275414a95cdfaee3916056ccee18b3cd9df5390d66fc9186903846.png)
+
+```text
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+```
+
