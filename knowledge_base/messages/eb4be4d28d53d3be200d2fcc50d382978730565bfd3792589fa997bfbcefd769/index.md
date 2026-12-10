@@ -4209,3 +4209,115 @@ Leandro, [2026.12.09 17:31]
 alguém tem a lista de número para o sorteio desse mês
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/0b7a40a5c99c02d79b511cf7a0fce65510e4961ee6defa662568ea56595ec3cd.png)
+
+```text
+Francisco, [2026.12.09 17:27]
+Espero que na reunião de hoje à noite o Jonathan nos traga uma boa notícia sobre a TIMI MALL porque também tenho muitos membros na minha equipa que não conseguiram comprar o pacote de boas-vindas para iniciantes
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Renata, [2026.12.09 17:30]
+Olá a todos, sou a Renata.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Pamela, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! ✨✨🙏🏼
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/0720c0bf35363c8360d2c5539f71850c5220b5046c7a8dcf90ec968e2a5f6de3.png)
+
+```text
+Pedro, [2026.12.09 17:26]
+Acredito que todos estão à espera de novos produtos com benefícios; pelo menos eu também quero ganhar dinheiro. Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos.
+
+Francisco, [2026.12.09 17:27]
+Espero que na reunião de hoje à noite o Jonathan nos traga uma boa notícia sobre a TIMI MALL porque também tenho muitos membros na minha equipa que não conseguiram comprar o pacote de boas-vindas para iniciantes
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Renata, [2026.12.09 17:30]
+Olá a todos, sou a Renata.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Pamela, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! ✨✨🙏🏼
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/bd4270213db8ad1f47ae24e2332b9773fdac12cdc11a2c25a8038355ef394540.png)
+
+```text
+Ana, [2026.12.09 17:23]
+Esta manhã alguns membros da minha equipa vieram falar comigo e disseram que queriam comprar o pacote de boas-vindas para iniciantes mas eu disse-lhes que a atividade já tinha terminado eles ficaram visivelmente um pouco desanimados e perguntaram-me quando é que haveria novamente uma atividade de pacote de boas-vindas para iniciantes eu disse que só podíamos esperar pela organização da empresa
+
+Fernando, [2026.12.09 17:24]
+Também estou muito ansioso por novos produtos com benefícios.
+
+Pedro, [2026.12.09 17:26]
+Acredito que todos estão à espera de novos produtos com benefícios; pelo menos eu também quero ganhar dinheiro. Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos.
+
+Francisco, [2026.12.09 17:27]
+Espero que na reunião de hoje à noite o Jonathan nos traga uma boa notícia sobre a TIMI MALL porque também tenho muitos membros na minha equipa que não conseguiram comprar o pacote de boas-vindas para iniciantes
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/3439aa25b22ca6e78bd94af06c7e2b265cc4ea14efd7867e9493ef085caf200b.png)
+
+```text
+Daiana, [2026.12.09 17:23]
+@TIMI--NO.08
+ @TIMI-Jonathan
+Caros responsáveis da empresa TIMI, preciso da vossa ajuda. Espero que a empresa TIMI nos possa disponibilizar alguns pacotes de benefícios da loja TIMI; ainda há muitos membros que não compraram, e todos estão à espera.
+
+Ana, [2026.12.09 17:23]
+Esta manhã alguns membros da minha equipa vieram falar comigo e disseram que queriam comprar o pacote de boas-vindas para iniciantes mas eu disse-lhes que a atividade já tinha terminado eles ficaram visivelmente um pouco desanimados e perguntaram-me quando é que haveria novamente uma atividade de pacote de boas-vindas para iniciantes eu disse que só podíamos esperar pela organização da empresa
+
+Fernando, [2026.12.09 17:24]
+Também estou muito ansioso por novos produtos com benefícios.
+
+Pedro, [2026.12.09 17:26]
+Acredito que todos estão à espera de novos produtos com benefícios; pelo menos eu também quero ganhar dinheiro. Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos.
+
+Francisco, [2026.12.09 17:27]
+Espero que na reunião de hoje à noite o Jonathan nos traga uma boa notícia sobre a TIMI MALL porque também tenho muitos membros na minha equipa que não conseguiram comprar o pacote de boas-vindas para iniciantes
+```
+
