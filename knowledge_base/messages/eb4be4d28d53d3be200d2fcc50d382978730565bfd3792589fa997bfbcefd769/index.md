@@ -4488,3 +4488,138 @@ Daiana, [2026.12.09 17:11]
 Senhor diretor-geral, ontem à noite reuni com os membros da minha equipa. Todos estão agora muito interessados neste pacote de boas-vindas para principiantes, mas já não têm oportunidade de o comprar. Gostaria de saber quando é que voltará a haver vagas para o pacote de boas-vindas para principiantes.
 ```
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/b7f4d468ea4230ec0178d366dbda477f8281c140c838f56195818b8c1c246f4c.png)
+
+```text
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/f132e51543a4d9f1c487127a01658e742e68d1c53288d4aa0c7a80221b7666fe.png)
+
+```text
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/bb775ebb5c9a2ab31ef27b8dee8edbdcddb68d5e07cc169629653e2badb34e80.png)
+
+```text
+Thiago, [2026.12.09 16:29]
+Olá a todos, sou o Thiago.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Raylla, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/a9e5fa3d57286b364c1f13ea22f2f1707c6b768164cc756a97d15a3cfd2bc6d8.png)
+
+```text
+raylla, [2026.12.09 16:27]
+Olá a todos, sou a Raylla. Hoje consegui subir a agente de nível 3.
+
+Desta vez recebi a recompensa de promoção a agente de nível 3: 400 dólares.
+Recebo um salário de agente estável de 360 USDT por mês, 120 USDT pagos nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Felipe, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Thiago, [2026.12.09 16:29]
+Olá a todos, sou o Thiago.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Raylla, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/480159654b41724e477e0d147f5cf4fb466f24d46deb9ebc713e2ec7ce9f5696.png)
+
+```text
+raylla, [2026.12.09 16:27]
+Olá a todos, sou a Raylla. Hoje consegui subir a agente de nível 3.
+
+Desta vez recebi a recompensa de promoção a agente de nível 3: 400 dólares.
+Recebo um salário de agente estável de 360 USDT por mês, 120 USDT pagos nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Felipe, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Thiago, [2026.12.09 16:29]
+Olá a todos, sou o Thiago.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Raylla, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+```
+
