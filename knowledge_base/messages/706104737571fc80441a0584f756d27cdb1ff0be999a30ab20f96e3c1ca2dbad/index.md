@@ -2790,3 +2790,108 @@ Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunid
 Não deixes passar a oportunidade de hoje! 💚
 ```
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/5e5cfaee8158253bb1d2524b8a2c8b3e7b98e6189ae735f51a6ed2e7f84577ca.png)
+
+```text
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/e5bb65973395ab07e448797260a42f05ede7a9d454edd6b1ca7028ba4220f758.png)
+
+```text
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+
+Aline, [2026.12.08 10:59]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/7000ec653ca25bc25151013c328c04e5dd91f2300f3e508665c0f04644966f52.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+
+Silvia Marjineanu, [2026.12.08 10:23]
+Bom dia Theodore,bom dia equipa
+
+Alis, [2026.12.08 10:23]
+Bom dia
+
+Andrei Marjineanu, [2026.12.08 10:25]
+Bom dia Theodore,bom dia grupo 
+Bom feriado 😃
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/f5c66071f7fb4cf0510e8de8538d2b753031c83df80a61bca03d28a35481429e.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+
+Theodore, [2026.12.08 10:08]
+Bom dia a todos.
+
+RBP, [2026.12.08 10:08]
+Bom dia Timianos 😄😄
+
+Ilto, [2026.12.08 10:22]
+Bom dia Boss, bom feriado
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/dd82d65b234044678afe40b894ad31a61188294932a43b27f39fb13b361d4da3.png)
+
+```text
+Ferr.:, [2026.12.07 22:58]
+Forte
+
+Nuno Ferreira TIMI, [2026.12.08 09:19]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.08 09:20]
+Bom dia parceiros vamos aproveitar este dia para ganhar dinheiro
+```
+
