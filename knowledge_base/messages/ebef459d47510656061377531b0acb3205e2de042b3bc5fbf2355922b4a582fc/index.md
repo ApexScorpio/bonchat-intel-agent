@@ -1854,3 +1854,153 @@ António Gomes, [2026.12.10 10:44]
 [ Foto ]
 ```
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/5f245695548359a5152ebaa19623cb2ea888950c9a53e409c0cf1b25c1a662ab.png)
+
+```text
+Bob, [2026.12.10 10:27]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Bob, [2026.12.10 10:27]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/6e32912dff04c0b9a2bf8bcb44ecd049061f4f4d78fdd1a10c0c94f35d207686.png)
+
+```text
+Bob, [2026.12.10 10:27]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Bob, [2026.12.10 10:27]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/47ed6c3dd2a7375aea8a1c40d8e8af6f8e0324e0d1a94fd713979f58139ceff5.png)
+
+```text
+Bob, [2026.12.10 10:26]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel, [2026.12.10 10:26]
+Espero que a TIMI Mall nos possa voltar a oferecer alguns produtos com benefícios. Gosto de investir na TIMI Mall porque não é preciso introduzir códigos de verificação nem ativar dispositivos.
+
+Bob, [2026.12.10 10:27]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Bob, [2026.12.10 10:27]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/cb52bc83902613dc086045a68e7a10bb265c3da46c2ec464ce68fd2b1cd233e1.png)
+
+```text
+Bob, [2026.12.10 10:26]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel, [2026.12.10 10:26]
+Espero que a TIMI Mall nos possa voltar a oferecer alguns produtos com benefícios. Gosto de investir na TIMI Mall porque não é preciso introduzir códigos de verificação nem ativar dispositivos.
+
+Bob, [2026.12.10 10:27]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/d385cbf23f540f8c7f3216f85fe07846e88e099151bf575d6dd9204a6d91ff50.png)
+
+```text
+Cardoso, [2026.12.09 20:27]
+[ Foto ]
+
+Cardoso, [2026.12.09 20:27]
+[ Foto ]
+
+Cardoso, [2026.12.09 20:28]
+Viva TIMI!!!
+
+Anabela, [2026.12.09 20:28]
+👍
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/c3c1b6b7cc6ec3a95c97fbccc1a68cc46f31e6562462c315610c66068c508850.png)
+
+```text
+Cardoso, [2026.12.09 20:27]
+[ Foto ]
+
+Cardoso, [2026.12.09 20:27]
+[ Foto ]
+```
+
