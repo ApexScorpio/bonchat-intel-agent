@@ -641,3 +641,139 @@ TIMI, [2026.12.09 16:46]
 [ Vídeo ]
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/52eac6d18f2d7c24bdb16a6bcbf5d10b4d8676b3cdc6b078a4488c88ab5a8324.png)
+
+```text
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/85bff7deaa89e48cc5eacf6c9ff72280264930ec9aa039bf2039bf6c3969de26.png)
+
+```text
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/388f44962cf9542c9e84441453e7f446dbf7874adabfeca8532e0af4d4aaa4dc.png)
+
+```text
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/0cf014af3c585702aa4c7919471c755d82473e5e22f9e83ce403ebc792d81373.png)
+
+```text
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/0015faf7af6e7658db2ac1d75e2330319af6de83801db80f603a9ac608d9a793.png)
+
+```text
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/85d61b5314769ec27a2354f7956ea6bab6720720236c98e4c4308b570ca274a1.png)
+
+```text
+TIMI, [2026.12.09 11:35]
+Loja NO.1002
+
+Nome: TIMI-1002 - LOJA MULTIUSOS - FUNCHAL
+
+Endereço no Google: https://maps.app.goo.gl/xGnAQu7AsQZ6HmDG8
+
+Região: Madeira
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+```
+
