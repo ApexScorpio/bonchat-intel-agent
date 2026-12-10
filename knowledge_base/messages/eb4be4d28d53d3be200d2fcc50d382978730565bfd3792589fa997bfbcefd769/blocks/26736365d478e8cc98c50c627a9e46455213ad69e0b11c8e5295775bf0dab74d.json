@@ -1,0 +1,48 @@
+{
+  "raw_text": "Leandro, [2026.12.09 19:07]\r\nobrigado irei verificar\r\n\r\nLeandro, [2026.12.09 19:15]\r\nacabei de verificar e meu número não consta\r\n\r\nJoyce, [2026.12.09 19:23]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.09 19:36]\r\nPodes contactar o teu gestor; ele ajudar-te-á a resolver o problema.",
+  "raw_sha256": "4699610ead43a0f4a79911330eca8ab069bfb53a6efa824464245c285d3c3e6b",
+  "native_headers": [
+    {
+      "author": "Leandro",
+      "date": "2026-12-09",
+      "time": "19:07",
+      "offset": 0
+    },
+    {
+      "author": "Leandro",
+      "date": "2026-12-09",
+      "time": "19:15",
+      "offset": 56
+    },
+    {
+      "author": "Joyce",
+      "date": "2026-12-09",
+      "time": "19:23",
+      "offset": 132
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-09",
+      "time": "19:36",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    538,
+    218
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-10T15:15:00.284761",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.114936699974351,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "eb4be4d28d53d3be200d2fcc50d382978730565bfd3792589fa997bfbcefd769",
+  "frame_hash": "be942a0c6c3868259613725db027d139207a0fb8144555e227a68934aaebf5dc",
+  "block_id": "26736365d478e8cc98c50c627a9e46455213ad69e0b11c8e5295775bf0dab74d",
+  "original_sha256": "e324f9a45e03a37ac5d39b6e6d36b599c1baea632f345aa3d37bbba2560a7f27",
+  "context_image": "knowledge_base/assets/originals/e324f9a45e03a37ac5d39b6e6d36b599c1baea632f345aa3d37bbba2560a7f27.png",
+  "context_image_kind": "conversation_screenshot"
+}
