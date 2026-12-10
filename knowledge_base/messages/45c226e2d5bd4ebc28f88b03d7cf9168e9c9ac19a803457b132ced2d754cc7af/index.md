@@ -669,3 +669,105 @@ Sílvia Diogo, [2026.12.10 11:14]
 [ Foto ]
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/c0417213bbbe5751fdde912648050d913f42e400fa424c5e9d5afbdcdcb7ed42.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Acredito que todos se juntaram à TIMI com a esperança de alcançar um melhor desenvolvimento através do seu próprio esforço. Podem consultar a política de benefícios para agentes da empresa: à medida que o nível sobe, além dos prémios de promoção e das recompensas de diferentes ciclos, há também salários mensais, benefícios médicos e benefícios exclusivos de diferentes níveis, como tablets, computadores portáteis e telemóveis Apple.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Mas o valor do cargo de agente não se resume a estas recompensas; mais importante ainda é poder desenvolver a própria equipa! Quando ajudas os parceiros a familiarizar-se com o trabalho e a melhorar as suas capacidades, estás também a acumular a tua própria experiência de gestão de equipa, criando bases para objetivos de promoção mais elevados.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Por isso, não pensem que o cargo de agente está muito longe de vocês. Sem experiência, comecem por aprender; se a equipa ainda é pequena, comecem por ajudar um parceiro; também podem convidar primeiro os amigos próximos a conhecer a TIMI.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Não se limitem a invejar as promoções dos outros; façam com que vocês sejam também a próxima pessoa a alcançar progressos!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Espero que todos definam bem os objetivos, ajam ativamente, ajudem os parceiros a crescer juntos, melhorem-se passo a passo e lutem por níveis de agente mais elevados, criando também mais oportunidades de desenvolvimento para vocês próprios!
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/28043f45452d2583e61d4522929faf956fd422679837617edce2cb71c306e27b.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Acredito que todos se juntaram à TIMI com a esperança de alcançar um melhor desenvolvimento através do seu próprio esforço. Podem consultar a política de benefícios para agentes da empresa: à medida que o nível sobe, além dos prémios de promoção e das recompensas de diferentes ciclos, há também salários mensais, benefícios médicos e benefícios exclusivos de diferentes níveis, como tablets, computadores portáteis e telemóveis Apple.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Mas o valor do cargo de agente não se resume a estas recompensas; mais importante ainda é poder desenvolver a própria equipa! Quando ajudas os parceiros a familiarizar-se com o trabalho e a melhorar as suas capacidades, estás também a acumular a tua própria experiência de gestão de equipa, criando bases para objetivos de promoção mais elevados.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Por isso, não pensem que o cargo de agente está muito longe de vocês. Sem experiência, comecem por aprender; se a equipa ainda é pequena, comecem por ajudar um parceiro; também podem convidar primeiro os amigos próximos a conhecer a TIMI.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Não se limitem a invejar as promoções dos outros; façam com que vocês sejam também a próxima pessoa a alcançar progressos!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Espero que todos definam bem os objetivos, ajam ativamente, ajudem os parceiros a crescer juntos, melhorem-se passo a passo e lutem por níveis de agente mais elevados, criando também mais oportunidades de desenvolvimento para vocês próprios!
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/f898c22ef83d61ace7ddf496d414ca562bf1f0a6b72effe7ea5875355b15b6d9.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Acredito que todos se juntaram à TIMI com a esperança de alcançar um melhor desenvolvimento através do seu próprio esforço. Podem consultar a política de benefícios para agentes da empresa: à medida que o nível sobe, além dos prémios de promoção e das recompensas de diferentes ciclos, há também salários mensais, benefícios médicos e benefícios exclusivos de diferentes níveis, como tablets, computadores portáteis e telemóveis Apple.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Mas o valor do cargo de agente não se resume a estas recompensas; mais importante ainda é poder desenvolver a própria equipa! Quando ajudas os parceiros a familiarizar-se com o trabalho e a melhorar as suas capacidades, estás também a acumular a tua própria experiência de gestão de equipa, criando bases para objetivos de promoção mais elevados.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Por isso, não pensem que o cargo de agente está muito longe de vocês. Sem experiência, comecem por aprender; se a equipa ainda é pequena, comecem por ajudar um parceiro; também podem convidar primeiro os amigos próximos a conhecer a TIMI.
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/d92e071c2d8f56db415ee2be49cb3749e29851e54f37a91a0efc82090c20e54f.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Então, porque devemos esforçar-nos por nos tornar agentes oficiais da TIMI? E o que podemos obter ao ser agente?
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Acredito que todos se juntaram à TIMI com a esperança de alcançar um melhor desenvolvimento através do seu próprio esforço. Podem consultar a política de benefícios para agentes da empresa: à medida que o nível sobe, além dos prémios de promoção e das recompensas de diferentes ciclos, há também salários mensais, benefícios médicos e benefícios exclusivos de diferentes níveis, como tablets, computadores portáteis e telemóveis Apple.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Mas o valor do cargo de agente não se resume a estas recompensas; mais importante ainda é poder desenvolver a própria equipa! Quando ajudas os parceiros a familiarizar-se com o trabalho e a melhorar as suas capacidades, estás também a acumular a tua própria experiência de gestão de equipa, criando bases para objetivos de promoção mais elevados.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/ceee029ef7024f0976a65ef34843018c387a6a6cb03364a5eb231490443e94fa.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Além disso, falta apenas um dia para a data de pagamento dos salários de agente deste mês! Embora este mês só tenham passado 9 dias, todos os dias vemos no grupo muitas boas notícias de parceiros promovidos a agente, realmente incontáveis. Isto não só reflete a iniciativa e o esforço de todos, como também nos mostra que a TIMI está constantemente a expandir o mercado e a chegar a mais lugares!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Então, porque devemos esforçar-nos por nos tornar agentes oficiais da TIMI? E o que podemos obter ao ser agente?
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Acredito que todos se juntaram à TIMI com a esperança de alcançar um melhor desenvolvimento através do seu próprio esforço. Podem consultar a política de benefícios para agentes da empresa: à medida que o nível sobe, além dos prémios de promoção e das recompensas de diferentes ciclos, há também salários mensais, benefícios médicos e benefícios exclusivos de diferentes níveis, como tablets, computadores portáteis e telemóveis Apple.
+```
+
