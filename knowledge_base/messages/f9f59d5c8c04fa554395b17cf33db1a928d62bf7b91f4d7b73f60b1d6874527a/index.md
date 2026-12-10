@@ -791,3 +791,216 @@ Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos traba
 Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/31f123044d3cd5e0756fa198ec9d2154294cd61a6621916bea8c0e1878023d45.png)
+
+```text
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/51e7daecae635e73963a518a2053738b4d1946144bd606b42912ef7068ef7e5e.png)
+
+```text
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/1ac284b2b4f4e2cdacd04b0b35b771068f511eefb9e1a61ea9d0d4276583ee3f.png)
+
+```text
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/0d53bd15e5efb9ba31abb95809a38d6dda66bd2723929d3c065d7851432ae132.png)
+
+```text
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/99a4a62a4442a5d9933e870d5183b57958a8c438f587c1bdc53f7a22f29fa558.png)
+
+```text
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/6f6dbfd5e6442ac35af87f7eb9a7d68f6fa2bdb7777e19c99d54131c0c542fc7.png)
+
+```text
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:57]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/ca53c138259e54b2d3eda779eb73bd917613cc0e6b438618140c8a853592c262.png)
+
+```text
+Tamires Lorrany, [2026.12.09 22:35]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 22:35]
+Avante Timi Brasil 💚🚲
+
+Almeida, [2026.12.09 22:38]
+💚💚
+
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.09 22:57]
+[ Vídeo ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/2917f3f370b8d6221a1162b8312071c253af1cad29c6b247d7eca8ff45ee4097.png)
+
+```text
+Tamires Lorrany, [2026.12.09 22:35]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 22:35]
+Avante Timi Brasil 💚🚲
+
+Almeida, [2026.12.09 22:38]
+💚💚
+
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+```
+
