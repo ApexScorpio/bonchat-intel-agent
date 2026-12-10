@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T12:33:45.287552",
+  "at": "2026-12-10T12:34:09.937492",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -63,7 +63,13 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "1a72f706b2ef141d663155f78007dcfcbaf2aaa34bbd1d01f468a809bcd4acf5",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -540,6 +546,12 @@
       "channel": "TIMI--NO.08",
       "frames": 41,
       "captured_at": "2026-12-10T00:24:27.443551"
+    },
+    {
+      "scan_key": "1a72f706b2ef141d663155f78007dcfcbaf2aaa34bbd1d01f468a809bcd4acf5",
+      "channel": "TIMI-NeWs",
+      "frames": 1,
+      "captured_at": "2026-12-10T12:34:00.625050"
     }
   ],
   "latest_native_commit": "62b07c78ac7343bae1bce655043b2a109421efd4"
