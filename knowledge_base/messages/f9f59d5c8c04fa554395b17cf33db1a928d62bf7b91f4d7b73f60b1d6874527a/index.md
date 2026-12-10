@@ -188,3 +188,115 @@ Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
 Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/26074f6c4a6deafbc3d5df091e67a358f936c91e08affc652456f5d5e00b351e.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+TIMI, [2026.12.10 12:11]
+[ Foto ]
+
+TIMI, [2026.12.10 12:11]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/cd68ace85056e30ac8cdcde89d0c95d28c969f9f88ee6d64e36b920d5e45118a.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+TIMI, [2026.12.10 12:11]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/1bae12406827d7bc2741a9fa975eccd417312f7e41f09cbace370494ba74aac6.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+TIMI, [2026.12.10 12:11]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/9bdc12598700e5582e0b51e38a83749297f8b4c17d37b8ded6431aa6e5c4081d.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/679066c705026dc7e286efcf8fd7004d39d9e635f7c4b0976154d52880d02ece.png)
+
+```text
+Alice, [2026.12.10 11:36]
+Olá a todos, sou a Alice.
+
+Ontem recrutei com sucesso 5 membros para a equipa e fui promovida a Elite S.
+Comissão de recrutamento: 280 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa de crescimento Elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 780 USDT!
+
+Obrigada ao gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/85c524f088369e03a808195ef3f58c6e721e819c2ac1dc70b7738edd23dcd70b.png)
+
+```text
+TIMI, [2026.12.10 11:24]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+Alice, [2026.12.10 11:36]
+Olá a todos, sou a Alice.
+
+Ontem recrutei com sucesso 5 membros para a equipa e fui promovida a Elite S.
+Comissão de recrutamento: 280 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de promoção a agente de nível 1: 120 USDT
+Recompensa de crescimento Elite S: 300 USDT
+
+💰 Total de recompensas desta vez: 780 USDT!
+
+Obrigada ao gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+```
+
