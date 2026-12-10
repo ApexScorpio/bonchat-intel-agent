@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T00:15:30.275596",
+  "at": "2026-12-10T00:24:40.488185",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-08",
@@ -118,7 +118,7 @@
       "native_text_complete": true,
       "archive": "knowledge_base/messages/cf34c19b3786e2aa7dd196ae5f14b7c49663bf82d1e246b98bd4b1a362ed6e60/index.md",
       "remote_commit": "43628c92965ef1f45fd2ccf43470100f578fb5ca",
-      "error_code": "BONCHAT_GROUP_CHANGED_DURING_NATIVE_COPY"
+      "error_code": "BONCHAT_NATIVE_SELECTION_NOT_VISIBLE"
     },
     "TIMI-68": {
       "complete": false,
@@ -129,7 +129,7 @@
       "frames": 136,
       "draft_exported": true,
       "boundary_review_required": false,
-      "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED",
+      "error_code": "BONCHAT_NATIVE_SEARCH_WINDOW_NOT_CONFIRMED",
       "native_published": true,
       "native_text_complete": true,
       "archive": "knowledge_base/messages/85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce/index.md",
@@ -138,19 +138,14 @@
     "TIMI--NO.08": {
       "complete": false,
       "read_complete": false,
-      "reason": "grupo/conta não confirmado",
+      "reason": "leitura em curso",
       "group_header_verified": true,
-      "scan_key": "b7561e0bfe9eb3e4c84ecf5a858b107ed5ab7873d90afb19e644cbb03ebc9c11",
-      "frames": 11,
-      "draft_exported": false,
+      "scan_key": "5ff80f647f81add7eefaa6fb13e8e6a4d3a0a6a773fc532c4e2923c08ddeff9a",
+      "frames": 1,
       "boundary_review_required": false,
-      "native_published": true,
       "native_text_complete": false,
-      "archive": "knowledge_base/messages/b7561e0bfe9eb3e4c84ecf5a858b107ed5ab7873d90afb19e644cbb03ebc9c11/index.md",
-      "remote_commit": "3d828309f5245d564db5b929a52f49ea5f364ca9",
-      "native_blocks": 10,
-      "native_error_count": 0,
-      "error_code": "BONCHAT_GROUP_CHANGED_DURING_NATIVE_COPY"
+      "native_blocks": 1,
+      "native_error_count": 0
     }
   },
   "complete": false,
@@ -602,6 +597,12 @@
       "channel": "TIMI--NO.08",
       "frames": 11,
       "captured_at": "2026-12-09T23:18:22.404281"
+    },
+    {
+      "scan_key": "5ff80f647f81add7eefaa6fb13e8e6a4d3a0a6a773fc532c4e2923c08ddeff9a",
+      "channel": "TIMI--NO.08",
+      "frames": 1,
+      "captured_at": "2026-12-10T00:24:27.443551"
     }
   ]
 }
