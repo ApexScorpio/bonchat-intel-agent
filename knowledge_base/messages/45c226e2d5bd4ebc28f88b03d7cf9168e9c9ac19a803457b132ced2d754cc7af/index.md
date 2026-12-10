@@ -771,3 +771,135 @@ Sílvia Diogo, [2026.12.10 11:14]
 Acredito que todos se juntaram à TIMI com a esperança de alcançar um melhor desenvolvimento através do seu próprio esforço. Podem consultar a política de benefícios para agentes da empresa: à medida que o nível sobe, além dos prémios de promoção e das recompensas de diferentes ciclos, há também salários mensais, benefícios médicos e benefícios exclusivos de diferentes níveis, como tablets, computadores portáteis e telemóveis Apple.
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/04839fd079b7dd925f6911d24a0533a796f92e869e31c0585466752bf74721da.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Para os parceiros que já têm equipa, também não devem parar. Podem preocupar-se mais com os membros da equipa, ajudá-los a compreender as regras da campanha, incentivar todos a comunicar ativamente, para que a equipa crie um ambiente de aprendizagem mútua e progresso conjunto.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Claro que, no que diz respeito a carregamentos, compra de dispositivos, rendimentos e condições de levantamento, todos devem verificar bem com antecedência, não investir às cegas e não pressionar os amigos.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Além disso, falta apenas um dia para a data de pagamento dos salários de agente deste mês! Embora este mês só tenham passado 9 dias, todos os dias vemos no grupo muitas boas notícias de parceiros promovidos a agente, realmente incontáveis. Isto não só reflete a iniciativa e o esforço de todos, como também nos mostra que a TIMI está constantemente a expandir o mercado e a chegar a mais lugares!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Então, porque devemos esforçar-nos por nos tornar agentes oficiais da TIMI? E o que podemos obter ao ser agente?
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/b956952c088875b2a6e70641d0a4842218e6688383c087091fde437aa31da6fb.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Quando estás disposto a comunicar por iniciativa própria, tens a oportunidade de conhecer mais pessoas com os mesmos objetivos; quando começas a acumular experiência, também ficas mais claro sobre como desenvolver o trabalho de equipa.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Para os parceiros que já têm equipa, também não devem parar. Podem preocupar-se mais com os membros da equipa, ajudá-los a compreender as regras da campanha, incentivar todos a comunicar ativamente, para que a equipa crie um ambiente de aprendizagem mútua e progresso conjunto.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Claro que, no que diz respeito a carregamentos, compra de dispositivos, rendimentos e condições de levantamento, todos devem verificar bem com antecedência, não investir às cegas e não pressionar os amigos.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Além disso, falta apenas um dia para a data de pagamento dos salários de agente deste mês! Embora este mês só tenham passado 9 dias, todos os dias vemos no grupo muitas boas notícias de parceiros promovidos a agente, realmente incontáveis. Isto não só reflete a iniciativa e o esforço de todos, como também nos mostra que a TIMI está constantemente a expandir o mercado e a chegar a mais lugares!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Então, porque devemos esforçar-nos por nos tornar agentes oficiais da TIMI? E o que podemos obter ao ser agente?
+
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/e3385be02e2b5ea3443f72118fde4d78845e83ac45146f8d11bb94808b3ad176.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+Muitos parceiros podem sentir que não têm experiência, que não sabem por onde começar, nem como convidar amigos. Na verdade, não é preciso pensar de forma demasiado complicada: podem começar pelos amigos mais próximos, partilhar com eles as informações da campanha e convidá-los a conhecer juntos as condições de participação, os custos e as regras.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Quando estás disposto a comunicar por iniciativa própria, tens a oportunidade de conhecer mais pessoas com os mesmos objetivos; quando começas a acumular experiência, também ficas mais claro sobre como desenvolver o trabalho de equipa.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Para os parceiros que já têm equipa, também não devem parar. Podem preocupar-se mais com os membros da equipa, ajudá-los a compreender as regras da campanha, incentivar todos a comunicar ativamente, para que a equipa crie um ambiente de aprendizagem mútua e progresso conjunto.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Claro que, no que diz respeito a carregamentos, compra de dispositivos, rendimentos e condições de levantamento, todos devem verificar bem com antecedência, não investir às cegas e não pressionar os amigos.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Além disso, falta apenas um dia para a data de pagamento dos salários de agente deste mês! Embora este mês só tenham passado 9 dias, todos os dias vemos no grupo muitas boas notícias de parceiros promovidos a agente, realmente incontáveis. Isto não só reflete a iniciativa e o esforço de todos, como também nos mostra que a TIMI está constantemente a expandir o mercado e a chegar a mais lugares!
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/bbe54a9a4eab8536cb47733b85491018c7e829383f804c6ef4d864c6f11ab6d3.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Já passou uma semana desde que o diretor-geral Jonathan anunciou a prorrogação da campanha de experiência de 100. Esta campanha decorre de 3 a 12 de dezembro, e o tempo restante já é pouco.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Os gestores e parceiros que ainda não usufruíram dos benefícios desta campanha podem agora aproveitar para conhecer bem as regras específicas, para não acontecer lembrarem-se só depois do fim da campanha de que ainda não as tinham compreendido claramente.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Todos sabemos uma coisa: qual é o primeiro passo mais importante na construção de uma equipa? Na verdade, é dar o primeiro passo por iniciativa própria!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Muitos parceiros podem sentir que não têm experiência, que não sabem por onde começar, nem como convidar amigos. Na verdade, não é preciso pensar de forma demasiado complicada: podem começar pelos amigos mais próximos, partilhar com eles as informações da campanha e convidá-los a conhecer juntos as condições de participação, os custos e as regras.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Quando estás disposto a comunicar por iniciativa própria, tens a oportunidade de conhecer mais pessoas com os mesmos objetivos; quando começas a acumular experiência, também ficas mais claro sobre como desenvolver o trabalho de equipa.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Para os parceiros que já têm equipa, também não devem parar. Podem preocupar-se mais com os membros da equipa, ajudá-los a compreender as regras da campanha, incentivar todos a comunicar ativamente, para que a equipa crie um ambiente de aprendizagem mútua e progresso conjunto.
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/d6ad730891e7fc600b6d0fdca257be0da34e992a083d923910eb068d55e199a1.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Já passou uma semana desde que o diretor-geral Jonathan anunciou a prorrogação da campanha de experiência de 100. Esta campanha decorre de 3 a 12 de dezembro, e o tempo restante já é pouco.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Os gestores e parceiros que ainda não usufruíram dos benefícios desta campanha podem agora aproveitar para conhecer bem as regras específicas, para não acontecer lembrarem-se só depois do fim da campanha de que ainda não as tinham compreendido claramente.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Todos sabemos uma coisa: qual é o primeiro passo mais importante na construção de uma equipa? Na verdade, é dar o primeiro passo por iniciativa própria!
+
+Sílvia Diogo, [2026.12.10 11:14]
+Muitos parceiros podem sentir que não têm experiência, que não sabem por onde começar, nem como convidar amigos. Na verdade, não é preciso pensar de forma demasiado complicada: podem começar pelos amigos mais próximos, partilhar com eles as informações da campanha e convidá-los a conhecer juntos as condições de participação, os custos e as regras.
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/3e6539c453e7f15d672c895e598f622ffd3a50e960e66a2119f655edfd4cd70c.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:14]
+Já passou uma semana desde que o diretor-geral Jonathan anunciou a prorrogação da campanha de experiência de 100. Esta campanha decorre de 3 a 12 de dezembro, e o tempo restante já é pouco.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Os gestores e parceiros que ainda não usufruíram dos benefícios desta campanha podem agora aproveitar para conhecer bem as regras específicas, para não acontecer lembrarem-se só depois do fim da campanha de que ainda não as tinham compreendido claramente.
+
+Sílvia Diogo, [2026.12.10 11:14]
+Todos sabemos uma coisa: qual é o primeiro passo mais importante na construção de uma equipa? Na verdade, é dar o primeiro passo por iniciativa própria!
+```
+
