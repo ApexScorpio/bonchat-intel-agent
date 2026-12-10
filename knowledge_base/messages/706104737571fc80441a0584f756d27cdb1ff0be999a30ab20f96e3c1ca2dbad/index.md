@@ -1688,3 +1688,123 @@ Já recebi 438USDT do prémio do plano de crescimento de Elite s.
 Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/4823882d9ab8870cc797dd434e81418f2c3e5d07d910818bc1d6ff4a1011504a.png)
+
+```text
+Moura, [2026.12.09 10:22]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/d819466c0ced81d6460a000844a1d413a0c3689a45f625ab590a900291ca54b8.png)
+
+```text
+Moura, [2026.12.09 10:22]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/1b7797f37921486b901e22471e5cb95652d7da9338efb928d24592bb4d914894.png)
+
+```text
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:22]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/2114df8dd25a30e5c00bb1e8123725f552b93f8ff0974a33736b3c070845e31b.png)
+
+```text
+Theodore, [2026.12.09 01:07]
+[ Arquivo : TIMI 9.pdf ]
+
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:22]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/75ff8fdf932db9d50f02d87548009484f970cf06819478de63f78c184b40d36b.png)
+
+```text
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 01:07]
+https://academia-timi.netlify.app/
+
+Theodore, [2026.12.09 01:07]
+[ Arquivo : TIMI 9.pdf ]
+
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:22]
+[ Foto ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/599849e5c5c9ee1b837f505f93af3b1dc741d204d42d58038222e2fce7504c85.png)
+
+```text
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 01:07]
+https://academia-timi.netlify.app/
+
+Theodore, [2026.12.09 01:07]
+[ Arquivo : TIMI 9.pdf ]
+
+Moura, [2026.12.09 10:22]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
