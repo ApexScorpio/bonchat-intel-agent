@@ -310,3 +310,93 @@ Bruno, [2026.12.10 10:47]
 [ Foto ]
 ```
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/2f3c2f575570dd9892ba798083da71956ef70c794460bdc255f1cb85266b44e8.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/7de2e6ee29245319408bd55ec7610c01b69b8bf93ddc4b07f857af488387c535.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/4cc95bf101b3806aa7d97b12d6a90f8fd3c13e73b2239ff1ac45afa629a53444.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/3ad38d5a5439ef1e73e702e6ac35667ef9b5c566b253ec3390cf44b8fa9bd253.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/b38753bd00ffdf652c53146a33758eb1494166c149a01dcce5894d48ebc13467.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7b2207c56415ab716d4e77772651ce690affb56c6a867299a72d2452984e02c3.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/a85c376101bb01e3eaab1497c0fc9de1f2efba692f75e51bda56578a0db7ab8b.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
