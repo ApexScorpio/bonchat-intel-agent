@@ -3651,3 +3651,181 @@ Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora tam
 Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
 ```
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/7ac82fd73020b5d70e0e4e9c7c4792a87d6109ae2b87dd4b4f604ca7a1ca94dd.png)
+
+```text
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Marcio Souza, [2026.12.09 18:49]
+Olá a todos, sou o Márcio
+
+Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora também tenho 2 agentes de nível 2, e eu próprio subi a agente de nível 3!
+
+💰 Por isso recebi um prémio de promoção de 400 USDT e um tablet no valor de 300 USDT! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/9328bbff7d10e69992165d536f34a4163316fa504ca8c747ada5490217d939e7.png)
+
+```text
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/46c8b5571fa2fb2315837bf8e702fe8e2cbc7d355df75c75f36e987340ec0f64.png)
+
+```text
+Mathew, [2026.12.09 18:42]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/b17b4375858aedd25ad2aec76d42750f6bd91aeaca2dd969173daccef66a3eea.png)
+
+```text
+Mariana, [2026.12.09 18:39]
+Acredito que muitos parceiros, tal como eu, estão à espera de que a loja TIMI lance mais produtos com benefícios. A loja é muito prática de utilizar; espero que a empresa possa lançar no futuro alguns pacotes de benefícios exclusivos!
+
+Mathew, [2026.12.09 18:42]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/705c124fb3b8ee9f2b5d11bc59744fbf6d1453ed8b9a6e093f8479565321d52c.png)
+
+```text
+Filomena, [2026.12.09 18:32]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos, o que é muito prático para mim, que trabalho. Espero que a empresa nos possa trazer mais benefícios e promoções da loja.
+
+Rafael Reis, [2026.12.09 18:33]
+Parabéns, Felipe! 👏👏
+
+Mariana, [2026.12.09 18:39]
+Acredito que muitos parceiros, tal como eu, estão à espera de que a loja TIMI lance mais produtos com benefícios. A loja é muito prática de utilizar; espero que a empresa possa lançar no futuro alguns pacotes de benefícios exclusivos!
+
+Mathew, [2026.12.09 18:42]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
