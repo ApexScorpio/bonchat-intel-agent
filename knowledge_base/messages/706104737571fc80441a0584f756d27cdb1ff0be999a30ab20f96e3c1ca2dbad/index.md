@@ -2162,3 +2162,142 @@ Ferr.:, [2026.12.08 21:25]
 Show
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/44209691b62d5110e97257be3bbc1a073e255094897df37390395c72980ee3a5.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/eb4491e93f37d2ffe34636853a6e76a5b5905b830251b14379b76b9f87d06448.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/af5d6313ec5cf5396d11cc5b08ba2bbf50af5c5cef082864c48d96b3c714bb5b.png)
+
+```text
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.08 20:46]
+❤️
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/cd2c877bba0a0149967e3ee8845a9086db4fad52dfea60e513928866778e3abc.png)
+
+```text
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/d3312355a7c072c6944ea9cc99f6b1589593f6d8dc20c07d14661ce9a66aa919.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+
+Fatima Carvalho, [2026.12.08 20:41]
+[ Vídeo ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/e67b8b9d4e88fca63878c4f227009a9b3c323802a78f93ebd1133f93f9806859.png)
+
+```text
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.08 20:38]
+Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que o esforço compensa😊🙃 e quando temos uma equipa unida e com foco nos mesmos objetivos conseguimos concretizar o que por vezes achamos impossível!!!! Todo o meu trabalho tem o apoio e ajuda domei agente Nuno Ferreira, da esposa Paula Ferreira e do gestor Theodore sem eles tudo era maisdificel!!
+Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/7995b5d39f3a0e22a305edcab5d9854a0707041946b94b6d60f4afff33aab232.png)
+
+```text
+Paula Duarte, [2026.12.08 19:27]
+Compreendido
+
+Theodore, [2026.12.08 19:38]
+Recentemente, muitos parceiros já receberam com sucesso a recompensa de crescimento de elite! A seguir, esperamos que todos gravem e partilhem ativamente os vossos vídeos de apoio e de promoção. Por cada vídeo gravado, podem receber 5 pontos.
+
+Ao mesmo tempo, os responsáveis também devem ajudar ativamente os parceiros que apoiam a gravar vídeos, registando o seu processo de crescimento e os resultados da promoção. Deixem mais pessoas ver o esforço e o progresso da equipa!
+
+Nuno Ferreira TIMI, [2026.12.08 19:50]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.08 20:06]
+[ Vídeo ]
+```
+
