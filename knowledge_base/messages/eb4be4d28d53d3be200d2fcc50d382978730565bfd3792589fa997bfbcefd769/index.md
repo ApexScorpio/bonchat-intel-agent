@@ -2791,3 +2791,152 @@ António Gomes, [2026.12.09 20:45]
 [ Foto ]
 ```
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/030806846f1031e4804df39c55a88b4796a8ec5a0e5cf017ec1bb949b86ba7d6.png)
+
+```text
+Rafael Reis, [2026.12.09 20:32]
+https://academia-timi.netlify.app/
+
+Valentina, [2026.12.09 20:42]
+Boa tarde
+
+Mary B., [2026.12.09 20:42]
+Obrigada
+
+Alessandro, [2026.12.09 20:43]
+boas
+
+Infante, [2026.12.09 20:44]
+Boas noites,  excelente reunião
+
+Ferr.:, [2026.12.09 20:44]
+Boa noite
+
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/15feaf2f74cf3c32b65152161e6ca04afdba7b5e585003a700383406294656ac.png)
+
+```text
+negreiros, [2026.12.09 20:08]
+ganhei uma recompensa  de 50 USDT pelo desenvolvimento de um membro da minha equipe. avante
+
+pauloeduardo, [2026.12.09 20:26]
+A TIMI tem algum site onde tem todo material de divulgação da TIMI ?
+
+pauloeduardo, [2026.12.09 20:26]
+Pra passar pra equipe estudar
+
+Pedro Santos, [2026.12.09 20:27]
+Boa noite
+
+valderi, [2026.12.09 20:31]
+Boa tarde
+
+Rafael Reis, [2026.12.09 20:32]
+https://academia-timi.netlify.app/
+
+Valentina, [2026.12.09 20:42]
+Boa tarde
+
+Mary B., [2026.12.09 20:42]
+Obrigada
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/408a96d954fd3bda63c6086897a9a67273b86602987de34070e5596287ec7717.png)
+
+```text
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+
+negreiros, [2026.12.09 20:08]
+ganhei uma recompensa  de 50 USDT pelo desenvolvimento de um membro da minha equipe. avante
+
+pauloeduardo, [2026.12.09 20:26]
+A TIMI tem algum site onde tem todo material de divulgação da TIMI ?
+
+pauloeduardo, [2026.12.09 20:26]
+Pra passar pra equipe estudar
+
+Pedro Santos, [2026.12.09 20:27]
+Boa noite
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/3cdd5522306a038008d2c42cd1c93db5e64674f64da6a244d18d1a54d1cf9d87.png)
+
+```text
+madalena rocha, [2026.12.09 19:50]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+
+negreiros, [2026.12.09 20:08]
+ganhei uma recompensa  de 50 USDT pelo desenvolvimento de um membro da minha equipe. avante
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/20e3352b857cbc8b0f87fc3263055d8e4f33f223eaad51accd46693bd331332f.png)
+
+```text
+Leandro, [2026.12.09 19:49]
+obrigado
+
+madalena rocha, [2026.12.09 19:50]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/9be522a4f72e09b1d829726091c6f6fd30bffcd4aac4a7a26a5be7a661d965b1.png)
+
+```text
+Esteves, [2026.12.09 19:48]
+eu espero também receber hoje o meu bônus de agente nv2
+
+Joyce, [2026.12.09 19:49]
+Vc vai receber sim
+
+Leandro, [2026.12.09 19:49]
+obrigado
+
+madalena rocha, [2026.12.09 19:50]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+```
+
