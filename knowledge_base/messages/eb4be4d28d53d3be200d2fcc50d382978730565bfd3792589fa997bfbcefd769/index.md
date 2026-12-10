@@ -3517,3 +3517,137 @@ Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
 Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/5d0d81aac9dee486c376249ea9a64748b0ec5d38ee683e07b1e98c65661e1916.png)
+
+```text
+Marcio Souza, [2026.12.09 18:49]
+[ Foto ]
+
+TIMI, [2026.12.09 18:49]
+@Leandro Podes verificar se o teu número da sorte está correto; se tiveres dúvidas, podes contactar o teu gestor.
+
+Carlos, [2026.12.09 18:50]
+Normalmente tenho o trabalho bastante ocupado e não tenho muito tempo para estar sempre a acompanhar o dispositivo. A forma de funcionamento da loja TIMI parece-me muito prática; espero que no futuro haja mais produtos com benefícios.
+
+Tânia, [2026.12.09 18:58]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem estar sempre a ativar dispositivos, basta seguir as regras do produto. Espero que a empresa possa considerar lançar alguns pacotes de benefícios exclusivos!
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/8e68d4ef5a44bbb14f8cdef1ed728420cfce2505f92951358674e67eba92d52e.png)
+
+```text
+Marcio Souza, [2026.12.09 18:49]
+Olá a todos, sou o Márcio
+
+Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora também tenho 2 agentes de nível 2, e eu próprio subi a agente de nível 3!
+
+💰 Por isso recebi um prémio de promoção de 400 USDT e um tablet no valor de 300 USDT! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Marcio Souza, [2026.12.09 18:49]
+[ Foto ]
+
+TIMI, [2026.12.09 18:49]
+@Leandro Podes verificar se o teu número da sorte está correto; se tiveres dúvidas, podes contactar o teu gestor.
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/b4a5d0c6d68258250c8026ce01b262db89ef10468eb42594328151bfd3337307.png)
+
+```text
+Marcio Souza, [2026.12.09 18:49]
+Olá a todos, sou o Márcio
+
+Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora também tenho 2 agentes de nível 2, e eu próprio subi a agente de nível 3!
+
+💰 Por isso recebi um prémio de promoção de 400 USDT e um tablet no valor de 300 USDT! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Marcio Souza, [2026.12.09 18:49]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/cff27c2a52cc592f04dedf930975ef59245a202eec0f81fa439871e51b3bfb97.png)
+
+```text
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Marcio Souza, [2026.12.09 18:49]
+Olá a todos, sou o Márcio
+
+Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora também tenho 2 agentes de nível 2, e eu próprio subi a agente de nível 3!
+
+💰 Por isso recebi um prémio de promoção de 400 USDT e um tablet no valor de 300 USDT! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Marcio Souza, [2026.12.09 18:49]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/0dadf8f13ab6de5ee60fc2b49bb740a8d3a7c1c6231fd47e509aa4ad27ca9684.png)
+
+```text
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Marcio Souza, [2026.12.09 18:49]
+Olá a todos, sou o Márcio
+
+Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora também tenho 2 agentes de nível 2, e eu próprio subi a agente de nível 3!
+
+💰 Por isso recebi um prémio de promoção de 400 USDT e um tablet no valor de 300 USDT! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+```
+
