@@ -1877,3 +1877,119 @@ Olga, [2026.12.10 13:45]
 [ Foto ]
 ```
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/b59e13fa43569b29bc5b03f2c9edbcbe0a26aa03347deae0e2d5652c002d2b6f.png)
+
+```text
+María, [2026.12.10 13:28]
+[ Foto ]
+
+María, [2026.12.10 13:28]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Psilva, [2026.12.10 13:31]
+bom dia parceiros timi. 
+Eu estou aqui na luta para conseguir meu primeiro.
+
+M、aA, [2026.12.10 13:32]
+Força 💪
+
+Sol, [2026.12.10 13:32]
+Aqui sim ,mas pego sempre nas lives
+
+bicicleta, [2026.12.10 13:44]
+Sim
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/8e473d5d43c172ca1370cae8ee23304c8df499782e40b8ae5378c87442b39912.png)
+
+```text
+María, [2026.12.10 13:28]
+[ Foto ]
+
+María, [2026.12.10 13:28]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Psilva, [2026.12.10 13:31]
+bom dia parceiros timi. 
+Eu estou aqui na luta para conseguir meu primeiro.
+
+M、aA, [2026.12.10 13:32]
+Força 💪
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/0f22d3f33f4fdabec6bd83a732a7f11c8811cb410fcd7c6bfb573990df45d613.png)
+
+```text
+frances, [2026.12.10 13:27]
+👏👏👏👏
+
+María, [2026.12.10 13:28]
+[ Foto ]
+
+María, [2026.12.10 13:28]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/d1ffe28e1686246aa1aa060253aecba6e26b867a43137bc17b90b0d1ebbc0ce5.png)
+
+```text
+alexandre, [2026.12.10 13:25]
+Muito obrigado meu gestor James
+
+Sandra Pereira, [2026.12.10 13:26]
+0.08
+
+Dida, [2026.12.10 13:26]
+1.0
+
+frances, [2026.12.10 13:27]
+👏👏👏👏
+
+María, [2026.12.10 13:28]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/ab11caaad9a1a8c6b675cc89ef6a7495b83346a3a615cf6f4f7b60a01e4dd3a3.png)
+
+```text
+Dida, [2026.12.10 13:26]
+1.0
+
+frances, [2026.12.10 13:27]
+👏👏👏👏
+
+María, [2026.12.10 13:28]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/6738ff648fb9379b2d98fc1668b2abab9aac6fba7b47327d7801c80af95414b4.png)
+
+```text
+Sandra Pereira, [2026.12.10 13:26]
+0.08
+
+Dida, [2026.12.10 13:26]
+1.0
+
+frances, [2026.12.10 13:27]
+👏👏👏👏
+
+María, [2026.12.10 13:28]
+[ Foto ]
+```
+
