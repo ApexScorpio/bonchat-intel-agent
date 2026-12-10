@@ -1140,3 +1140,165 @@ Andrezza Hastenreiter, [2026.12.10 11:36]
 😍😍😍😍😍
 ```
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/fbf75c12823e509beae54ec05251dd35d7a2d03835967db7949432fa6f98803b.png)
+
+```text
+Pina, [2026.12.10 11:24]
+[ Foto ]
+
+Alessandra, [2026.12.10 11:29]
+ok
+
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/7b771b8804167489c390c9a47ea5f0ded8785133c278efb1bc22d6ba8b0043bc.png)
+
+```text
+Pina, [2026.12.10 11:24]
+[ Foto ]
+
+Alessandra, [2026.12.10 11:29]
+ok
+
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/4a4cec2a666c22fa6892cdd2384f60b9f390266d9c809ce654470d35a1a3c99a.png)
+
+```text
+Pina, [2026.12.10 11:24]
+[ Foto ]
+
+Alessandra, [2026.12.10 11:29]
+ok
+
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/95d79cdb133ef60dd688e09cb9a8de5bfe4fe2c5384b1efcb4ac61c7a64ce4b1.png)
+
+```text
+Pina, [2026.12.10 11:24]
+[ Foto ]
+
+Alessandra, [2026.12.10 11:29]
+ok
+
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/71b0e09267e868d6bad659c39a4de1da6726fc81afcf265598d15e6b185da5f2.png)
+
+```text
+Pina, [2026.12.10 11:24]
+[ Foto ]
+
+Alessandra, [2026.12.10 11:29]
+ok
+
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/b4b2b0cb07443b7ce8979e0efbb0e72d1c34a2bb2fb7ade4df7be5b3bae3e635.png)
+
+```text
+Alessandra, [2026.12.10 11:29]
+ok
+
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/fe7853e627ded28a06d67762d3504bb76e9ce56fb2649629f8fed140dd151ce1.png)
+
+```text
+Alessandra, [2026.12.10 11:29]
+ok
+
+Engracia, [2026.12.10 11:32]
+très bien
+
+Andrezza Hastenreiter, [2026.12.10 11:36]
+😍😍😍😍😍
+
+Rodrigues, [2026.12.10 11:39]
+Boas notícias
+
+Manuela, [2026.12.10 11:42]
+Boa tarde , gostaria de saber quantos dias faz do dinheiro sair da conta da timi mall para a okx?
+
+TIMI Mall — Administrador, [2026.12.10 11:45]
+O processo de levantamento de fundos na TIMI Mall é igual ao da TIMI Bicicletas. Todos precisam de esperar 72 horas; os fins de semana e feriados não são contados dentro dessas 72 horas.
+
+TIMI Mall — Administrador, [2026.12.10 11:47]
+[ Vídeo ]
+```
+
