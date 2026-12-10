@@ -2807,3 +2807,123 @@ TIMI Mall — Administrador, [2026.12.09 23:14]
 [ Foto ]
 ```
 
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/1d2d4deef80494507e79c9c7213e4a09cf7ce0926afafcb982eed845305e050f.png)
+
+```text
+I Guerra, [2026.12.09 22:38]
+mais um investimento feito 😃
+
+TIMI Mall — Administrador, [2026.12.09 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/cdf56814ce6ababd1718de8ded17d2f0421a820e60a02adbaa2010544502d96d.png)
+
+```text
+I Guerra, [2026.12.09 22:38]
+[ Foto ]
+
+I Guerra, [2026.12.09 22:38]
+mais um investimento feito 😃
+
+TIMI Mall — Administrador, [2026.12.09 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/d6914f4e37b5cebb3e67e0ba47df0a4bb8915afa35c88ae5d07673fa7d392568.png)
+
+```text
+I Guerra, [2026.12.09 22:38]
+[ Foto ]
+
+I Guerra, [2026.12.09 22:38]
+mais um investimento feito 😃
+
+TIMI Mall — Administrador, [2026.12.09 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/2b452d1b6258da5e425adc74e44ce6af5f8cca5f011d884a735fc9df56159c85.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 22:23]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+I Guerra, [2026.12.09 22:38]
+[ Foto ]
+
+I Guerra, [2026.12.09 22:38]
+mais um investimento feito 😃
+
+TIMI Mall — Administrador, [2026.12.09 23:08]
+[ Vídeo ]
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/f9cb0d823a46a2859748322fc33d1a33cada6c5ed1477d0bd907535e1b09c472.png)
+
+```text
+K Ferreira, [2026.12.09 22:19]
+A minha conta TIMI mall continua bloqueada, preciso de ajuda por favor
+
+Susana, [2026.12.09 22:21]
+muito boa
+
+TIMI Mall — Administrador, [2026.12.09 22:23]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+I Guerra, [2026.12.09 22:38]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/07462cc77ac6c0f6bbcc3ca4daf1613ac2c1b866c80a597870aad6fdf224aca7.png)
+
+```text
+Ana, [2026.12.09 22:15]
+[ Foto ]
+
+Ana, [2026.12.09 22:15]
+Investimento concluído
+
+K Ferreira, [2026.12.09 22:19]
+A minha conta TIMI mall continua bloqueada, preciso de ajuda por favor
+
+Susana, [2026.12.09 22:21]
+muito boa
+
+TIMI Mall — Administrador, [2026.12.09 22:23]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+I Guerra, [2026.12.09 22:38]
+[ Foto ]
+```
+
