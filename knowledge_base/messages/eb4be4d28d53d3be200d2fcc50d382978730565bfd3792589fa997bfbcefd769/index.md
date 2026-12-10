@@ -2613,3 +2613,181 @@ Nelson Sousa, [2026.12.09 20:53]
 [ Foto ]
 ```
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/f41685b505f76b2da91c346fe8ffeb115bd7543ed842a383b44bfc2a374b1124.png)
+
+```text
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+
+Joyce, [2026.12.09 20:47]
+Concordo!!
+
+Luís grade, [2026.12.09 20:49]
+Boa noite, apesar de todos os alertas para se deixar de dizer bom dia, boa tarde e boa noite, continuamos na mesma. Podias se criar um grupo só para as saudações, já que são tantos
+
+Nelson Sousa, [2026.12.09 20:50]
+focar no crescimento dos meus parceiros, ajudar a construir as suas equipas e se Deus quiser passar para agente LVL 2
+
+Manuel 👑, [2026.12.09 20:51]
+boa noite
+
+Andrade, [2026.12.09 20:52]
+Eu acho q continua na mesma por  falta de orientação, são tantas saudações que nem dá pra ver os alertas de não saudar, por isso acho importante e mais fácil nós falarmos diretamente com nossos parceiros sobre isso. Muita gente acha q precisa saudar ou dizer q está presente para não terem punições.
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/7e33ac43a333e938978851640858aeca42187ae28f19180ab6c1646a85c1e9f4.png)
+
+```text
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+
+nine33, [2026.12.09 20:46]
+concordo
+
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+
+Joyce, [2026.12.09 20:47]
+Concordo!!
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/541187f6e313df59a2d240f26e04a3faa95919ca478b1c49a7667cbc5f30956f.png)
+
+```text
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+
+nine33, [2026.12.09 20:46]
+concordo
+
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/c15687360300547ab0583f0a3b07c8651f7f8392d6db2d4432c3ccafac07aaea.png)
+
+```text
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+
+nine33, [2026.12.09 20:46]
+concordo
+
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/6ed2d1e787f1a6a664fb2acf1b09d9f495e52a8711409523adec240005b8e031.png)
+
+```text
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+
+Anubis, [2026.12.09 20:45]
+👏👏👏
+
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/6c249b00f7381d9d145aaa22062b6f70841fd1815394f94226fdb4beaa27fb14.png)
+
+```text
+Ferr.:, [2026.12.09 20:44]
+Boa noite
+
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+
+Anubis, [2026.12.09 20:45]
+👏👏👏
+
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/57c929c228d868f10ca86260f2aa6daacb3b948daac3fc78c6b3131b325bf303.png)
+
+```text
+Mary B., [2026.12.09 20:42]
+Obrigada
+
+Alessandro, [2026.12.09 20:43]
+boas
+
+Infante, [2026.12.09 20:44]
+Boas noites,  excelente reunião
+
+Ferr.:, [2026.12.09 20:44]
+Boa noite
+
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+
+Anubis, [2026.12.09 20:45]
+👏👏👏
+
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+```
+
