@@ -2702,3 +2702,108 @@ leandra, [2026.12.10 10:21]
 Bom dia alguém aqui que fez levantamento do dinheiro na sexta feira e já caio na conta pq o meu até hj nada
 ```
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/ac768988996d21b9ca316c344170fda7ee98f99a33a82c5e68d7fd6cb181c56d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.10 09:58]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/7eb83f29831c08bada9a367786c7154521d40cb7185162a5acab18720579cc6e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.10 09:58]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/634fcd51678db61a9ecfd5db6b4cbf1b5c7066ee8bf3977d6f6038118fc32984.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/4c8e536b4bfd9cf04e6f82eb64602c014d72c4632a59d91499fce71e7ab31921.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/4fbda5a93bd405228b82a5a88f58b493ce323544611e73434fe263abc0ea4450.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/a2af5dfce371d6266d3af725e107e4fdc7adf130aab80528802295a703464ba7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/cb9d16d11450a948eeb93f841209d27f51a5375de43c41d623f7c4f0575a9992.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.09 23:14]
+[ Foto ]
+```
+
