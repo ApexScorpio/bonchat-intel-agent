@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T18:14:50.777209",
+  "at": "2026-12-10T19:28:12.770357",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -119,27 +119,29 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "leitura em curso",
       "read_complete": false,
+      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "group_header_verified": true,
       "scan_key": "45c226e2d5bd4ebc28f88b03d7cf9168e9c9ac19a803457b132ced2d754cc7af",
-      "frames": 78,
-      "native_blocks": 78,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "frames": 80,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "TIMI--NO.08": {
       "complete": false,
       "read_complete": false,
-      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "reason": "leitura em curso",
       "group_header_verified": true,
       "scan_key": "4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c",
-      "frames": 40,
+      "frames": 41,
       "draft_exported": true,
       "boundary_review_required": false,
       "native_published": true,
-      "native_text_complete": true,
+      "native_text_complete": false,
       "archive": "knowledge_base/messages/4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c/index.md",
-      "remote_commit": "2638b1313ec44a3a1140870693371f11249602a0"
+      "remote_commit": "2638b1313ec44a3a1140870693371f11249602a0",
+      "native_blocks": 41,
+      "native_error_count": 0
     }
   },
   "complete": false,
@@ -625,7 +627,7 @@
     {
       "scan_key": "4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c",
       "channel": "TIMI--NO.08",
-      "frames": 40,
+      "frames": 41,
       "captured_at": "2026-12-10T14:40:03.417467"
     },
     {
@@ -637,9 +639,9 @@
     {
       "scan_key": "45c226e2d5bd4ebc28f88b03d7cf9168e9c9ac19a803457b132ced2d754cc7af",
       "channel": "TIMI-68",
-      "frames": 78,
+      "frames": 80,
       "captured_at": "2026-12-10T18:00:19.061212"
     }
   ],
-  "latest_native_commit": "b43e31a796a75155b035b9e9ab6f1934e85e7072"
+  "latest_native_commit": "e2efcf298f22bb79337243e7fc9e4e49b4586861"
 }
