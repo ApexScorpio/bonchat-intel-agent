@@ -3168,3 +3168,132 @@ FabioPires, [2026.12.07 19:17]
 Feito
 ```
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/18462ea6ac61f4e9ce97f2991b4aa563b5d1c3c89451114c29d61b2ef97658c1.png)
+
+```text
+Aline, [2026.12.07 16:54]
+[ Foto ]
+
+isaias, [2026.12.07 17:57]
+[ Foto ]
+
+Carlos Brandão, [2026.12.07 19:06]
+[ Foto ]
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/95c467e6bcfafcddb393b472ab7210ea9d092f6561c57080a054df95f853e04f.png)
+
+```text
+Rosamila, [2026.12.07 16:49]
+inflamação transmitida
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+
+isaias, [2026.12.07 17:57]
+[ Foto ]
+
+Carlos Brandão, [2026.12.07 19:06]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/d5110a155418ab1fd8600d8489ad314de2c8511d357b9e60aa586c0ebb519a00.png)
+
+```text
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rosamila, [2026.12.07 16:49]
+inflamação transmitida
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/4b8a8b56574b7160cc71c3d8ddccefbdb8aee667da876ce83d820d2f59deb122.png)
+
+```text
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rosamila, [2026.12.07 16:49]
+inflamação transmitida
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/12f1f3b8e5e8e4c94de414de9ccdd7bb18ee064b5f022dfa3ec06e5e665852e1.png)
+
+```text
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+
+Rosamila, [2026.12.07 16:49]
+inflamação transmitida
+
+Aline, [2026.12.07 16:54]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/4e225ea506e2dd8cfd8237186eee270945aea949a4d9c7e31709d8b0ccabc8bd.png)
+
+```text
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+
+Theodore, [2026.12.07 16:37]
+Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
+```
+
