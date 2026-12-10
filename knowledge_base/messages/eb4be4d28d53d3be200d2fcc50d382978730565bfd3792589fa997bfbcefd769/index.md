@@ -3393,3 +3393,127 @@ Já recebi 500 USDT do prémio do plano de crescimento de Elite S.
 Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/38377b064d885cc6cc957b8bc33b04b4548948b8a3d013f106033c0c607dbc37.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/43ba7d6fd6b4fd226be6a2fe708aea48a4806004c17985608353bea9480e267c.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/46408dc83a9307cbaf55372c7bca5c096f26a9b8273a2b2ef54d0a9cb57b0600.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:58]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/2e011663b729dfbc96dfe1607f62567f5bf6c4944e88cf52997b591f6c369527.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:58]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/ee983140bb50c9e23c0a00efea9dd0d2ed9913089ca6b48dbcb28f9edfa4a04c.png)
+
+```text
+Tânia, [2026.12.09 18:58]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem estar sempre a ativar dispositivos, basta seguir as regras do produto. Espero que a empresa possa considerar lançar alguns pacotes de benefícios exclusivos!
+
+Adelino Sousa, [2026.12.09 18:58]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/0c5f8aeb59a3816bb58c00b32db642305a21809e8fa6f56509cb807cdde71943.png)
+
+```text
+TIMI, [2026.12.09 18:49]
+@Leandro Podes verificar se o teu número da sorte está correto; se tiveres dúvidas, podes contactar o teu gestor.
+
+Carlos, [2026.12.09 18:50]
+Normalmente tenho o trabalho bastante ocupado e não tenho muito tempo para estar sempre a acompanhar o dispositivo. A forma de funcionamento da loja TIMI parece-me muito prática; espero que no futuro haja mais produtos com benefícios.
+
+Tânia, [2026.12.09 18:58]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem estar sempre a ativar dispositivos, basta seguir as regras do produto. Espero que a empresa possa considerar lançar alguns pacotes de benefícios exclusivos!
+
+Adelino Sousa, [2026.12.09 18:58]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
