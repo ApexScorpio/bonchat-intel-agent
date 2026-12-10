@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T14:46:46.093990",
+  "at": "2026-12-10T14:47:13.131979",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -87,7 +87,10 @@
       "native_blocks": 40,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR"
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR",
+      "native_published": true,
+      "archive": "knowledge_base/messages/f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a/index.md",
+      "remote_commit": "4423f4203d8ca999a219ef586a732fa70e2d46ca"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -122,13 +125,13 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "leitura em curso",
       "read_complete": false,
+      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "group_header_verified": true,
       "scan_key": "4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c",
       "frames": 40,
-      "native_blocks": 40,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": false,
+      "boundary_review_required": false
     }
   },
   "complete": false,
@@ -139,7 +142,8 @@
     "405b61816e3e86371feaa6145236115a070bd59df20816b50b2641334caf9438",
     "fbc277cbc3bb3cd01d15b948b7d61fd2a9532b671683ad2d3d722baac0bfd41b",
     "9445df8d7b9d6afbbddea20769dc1bccf2352ddcb952255966180c9e5f90fcbb",
-    "1a72f706b2ef141d663155f78007dcfcbaf2aaa34bbd1d01f468a809bcd4acf5"
+    "1a72f706b2ef141d663155f78007dcfcbaf2aaa34bbd1d01f468a809bcd4acf5",
+    "f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -588,12 +592,6 @@
       "captured_at": "2026-12-10T00:24:27.443551"
     },
     {
-      "scan_key": "f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a",
-      "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 41,
-      "captured_at": "2026-12-10T12:35:03.005570"
-    },
-    {
       "scan_key": "706104737571fc80441a0584f756d27cdb1ff0be999a30ab20f96e3c1ca2dbad",
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 163,
@@ -618,5 +616,5 @@
       "captured_at": "2026-12-10T14:40:03.417467"
     }
   ],
-  "latest_native_commit": "f2879451e30be6a413a1cb2d4fd9e1fe3d7ec73b"
+  "latest_native_commit": "4423f4203d8ca999a219ef586a732fa70e2d46ca"
 }
