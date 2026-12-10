@@ -2244,3 +2244,57 @@ Telmo, [2026.12.09 20:37]
 só chega na conta na quinta feira
 ```
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/835099b51c540c9e4b5a7230705bdb08f5f193e47ad4e771ab70333336f0dd4d.png)
+
+```text
+Anabela, [2026.12.09 20:28]
+👍
+
+joao antonio, [2026.12.09 20:34]
+boa noite eu tenho um problema na timi mallque na sexta feira retirei o dinheiro  mas ainda nao chegou para minha conta
+
+Vaneide, [2026.12.09 20:36]
+parabéns
+
+Alessandra, [2026.12.09 20:36]
+Conta somente dias úteis e teve o feriado ontem
+
+Queieoz, [2026.12.09 20:37]
+Olá a todos também vou fazer o saque do meu rendimento pela primeira vez !
+
+Ferr.:, [2026.12.09 20:37]
+Show
+
+Telmo, [2026.12.09 20:37]
+só chega na conta na quinta feira
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/015715dbe222bc40907cc18ac74b2f491ce7b006da6b937e2cd7e7acfe3146ab.png)
+
+```text
+joao antonio, [2026.12.09 20:34]
+boa noite eu tenho um problema na timi mallque na sexta feira retirei o dinheiro  mas ainda nao chegou para minha conta
+
+Vaneide, [2026.12.09 20:36]
+parabéns
+
+Alessandra, [2026.12.09 20:36]
+Conta somente dias úteis e teve o feriado ontem
+
+Queieoz, [2026.12.09 20:37]
+Olá a todos também vou fazer o saque do meu rendimento pela primeira vez !
+
+Ferr.:, [2026.12.09 20:37]
+Show
+
+Telmo, [2026.12.09 20:37]
+só chega na conta na quinta feira
+
+JCalor, [2026.12.09 20:38]
+@nunes olha ele 😅
+```
+
