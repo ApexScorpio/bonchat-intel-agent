@@ -509,3 +509,107 @@ Arlete, [2026.12.10 14:11]
 [ Foto ]
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/023612acde44dd23fefd8e989869ed9f071396beb945d8760b462eb9584a702a.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+
+Francisco, [2026.12.10 14:10]
+👏🏻👏🏻
+
+Carla, [2026.12.10 14:10]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/7693bde5d8f322c0f70dda53f57d561343f304a85f16f997b2541543735cb15f.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+
+Francisco, [2026.12.10 14:10]
+👏🏻👏🏻
+
+Carla, [2026.12.10 14:10]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/7e8e4a55c1c287c4e4b0c792c45ffe1e032b5f2f1394c76be02cd2aee7bbfa44.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+
+Francisco, [2026.12.10 14:10]
+👏🏻👏🏻
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/f3b5c6b0b033418987df9b96fd323d62abaaf150d7ddb5beb5f9672b0ace7649.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/a70de776d4ea740450e0efcf7d21c9690530f3f3068aeb4b1e54294bfb8d3120.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/0eb64e5347865b2c5c3d821487fbc81f3e37e8733e67feed0921fb1dbb59b0b3.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/a78dbc29be8a1ddd4c21c3a22ef11f79be89792b7d5ad032e56f0b550a918afe.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
