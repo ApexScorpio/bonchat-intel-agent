@@ -613,3 +613,63 @@ Gisele, [2026.12.10 14:09]
 [ Foto ]
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/961109aed33d1292155e8a6f2a8754e8dd0604e0f4ab242cff6010f3c2b232e4.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/183b33577484b867e8d02be9e4c0f8a878c9ea759bf9f29c5a9cc7ac66ce7729.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d93e38e163adaddf9df13817cde16d2cfacac8045d65a76507c61c9e62f7ac1a.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/107e35e3f1c54f52abd79b792637006a2a62bb8eddf997689d051d797d780ee3.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/fd6e47459a6dd780cfc8113c93f0c856b41ee8ab9dbdb5beb04b91b0ebe9a832.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
