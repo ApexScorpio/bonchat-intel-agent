@@ -1,0 +1,66 @@
+{
+  "raw_text": "celia, [2026.12.10 11:05]\r\nBom dia\r\n\r\nGilberto, [2026.12.10 11:05]\r\n[ Foto ]\r\n\r\nGilberto, [2026.12.10 11:05]\r\nRecompensa loja parceria, muito obrigado Theodore\r\n\r\nIwurgue, [2026.12.10 11:06]\r\nbom dia\r\n\r\nThiago Madeira, [2026.12.10 11:07]\r\nBom dia\r\n\r\nEmanuel Q, [2026.12.10 11:08]\r\nBom dia família TIMI\r\n\r\nAiline, [2026.12.10 11:08]\r\nbom dia",
+  "raw_sha256": "8403c9cfbc38ad14830990acf86bab311ab146497f010aca9a4e54959f99592c",
+  "native_headers": [
+    {
+      "author": "celia",
+      "date": "2026-12-10",
+      "time": "11:05",
+      "offset": 0
+    },
+    {
+      "author": "Gilberto",
+      "date": "2026-12-10",
+      "time": "11:05",
+      "offset": 38
+    },
+    {
+      "author": "Gilberto",
+      "date": "2026-12-10",
+      "time": "11:05",
+      "offset": 80
+    },
+    {
+      "author": "Iwurgue",
+      "date": "2026-12-10",
+      "time": "11:06",
+      "offset": 163
+    },
+    {
+      "author": "Thiago Madeira",
+      "date": "2026-12-10",
+      "time": "11:07",
+      "offset": 203
+    },
+    {
+      "author": "Emanuel Q",
+      "date": "2026-12-10",
+      "time": "11:08",
+      "offset": 250
+    },
+    {
+      "author": "Ailine",
+      "date": "2026-12-10",
+      "time": "11:08",
+      "offset": 305
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    148
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-10T18:10:17.648243",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6634798999875784,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "45c226e2d5bd4ebc28f88b03d7cf9168e9c9ac19a803457b132ced2d754cc7af",
+  "frame_hash": "3f1ec2a9fa7b19667bf27f380ce1ee8568a2ebcb4aac7d042f0f4284bf7c07fd",
+  "block_id": "5aa68c1dc45e66718ef91fe316f34fd123fd14f0d9d16bb74ef474ba396f65b0",
+  "original_sha256": "48e4d683df1e098f3947048d05c7b43b874766e3b17a759175477d3a06238f03",
+  "context_image": "knowledge_base/assets/originals/48e4d683df1e098f3947048d05c7b43b874766e3b17a759175477d3a06238f03.png",
+  "context_image_kind": "conversation_screenshot"
+}
