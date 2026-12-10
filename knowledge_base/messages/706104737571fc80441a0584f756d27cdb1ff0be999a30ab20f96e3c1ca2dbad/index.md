@@ -294,3 +294,132 @@ Andrei Marjineanu, [2026.12.09 20:11]
 👏👏👏👏👏👏👏
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/1d7d592343dfd14a5584b180da746664a12c83b7fd458ab445a4fbf7c8244a28.png)
+
+```text
+Rui Santos, [2026.12.09 19:55]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.09 20:02]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.09 20:11]
+👏👏👏👏👏👏👏
+
+Alis, [2026.12.09 20:45]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/2978b1e3c7c1bc1584ecf540cc63e422131058bdf0a9db95aaba33b7c321b70e.png)
+
+```text
+luciana, [2026.12.09 19:05]
+[ Foto ]
+
+Rui Santos, [2026.12.09 19:55]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.09 20:02]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/2a01f40770b817155558b134b56f42451461a701e912db400e4899b8a985526d.png)
+
+```text
+luciana, [2026.12.09 19:05]
+[ Foto ]
+
+Rui Santos, [2026.12.09 19:55]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/cdca3be75baadc361e7c06697447029a7f67967e7fd550a8ba7f64c671836091.png)
+
+```text
+luciana, [2026.12.09 19:05]
+[ Foto ]
+
+Rui Santos, [2026.12.09 19:55]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/940e2d102baa0ded5d5f2749a0e678e8d95591d67dd401c37ba698f4ccc69a97.png)
+
+```text
+luciana, [2026.12.09 19:05]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S! 
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S. 
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S. 
+
+💰 Total desta recompensa: 580 USDT! 
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+luciana, [2026.12.09 19:05]
+[ Foto ]
+
+Rui Santos, [2026.12.09 19:55]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/bade0b72e912dffd1d0a1d9afb48bfe30e1034ad63df2aef7ba0bf015cdeb06b.png)
+
+```text
+luciana, [2026.12.09 19:05]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S! 
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S. 
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S. 
+
+💰 Total desta recompensa: 580 USDT! 
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+luciana, [2026.12.09 19:05]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/7daf4f37566774ee4ae3ecb932022850e141d83daaf15db8774cf3c0748394a0.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:59]
+[ Foto ]
+
+luciana, [2026.12.09 19:05]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S! 
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S. 
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S. 
+
+💰 Total desta recompensa: 580 USDT! 
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+luciana, [2026.12.09 19:05]
+[ Foto ]
+```
+
