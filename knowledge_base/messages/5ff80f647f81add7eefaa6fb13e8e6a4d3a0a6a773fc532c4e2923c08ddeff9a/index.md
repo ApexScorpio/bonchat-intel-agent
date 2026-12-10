@@ -470,3 +470,111 @@ TIMI-Jonathan, [2026.12.09 20:26]
 É claro que muitas pessoas têm referido que os novos membros não têm capacidade financeira para adquirir equipamentos T4 ou T5. Relativamente a esta questão, os responsáveis da TIMI também estão a trabalhar para encontrar soluções e, atualmente, o problema já foi resolvido em muitas regiões.
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/5ed4e1d6363d2ec937ffe80e86a40aaca0e8cede2b4f8df1b7ffaafa0083858f.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:21]
+Trata-se de uma excelente parceira de Lisboa. Segundo a sua partilha, após aderir à TIMI, conseguiu um rendimento de 4700 dólares em apenas 13 dias, através de uma aprendizagem ativa e de ações concretas.
+
+TIMI-Jonathan, [2026.12.09 20:21]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:24]
+Este é um excelente parceiro do Porto. Ontem, num único dia, ganhou 2330 USDT.
+
+TIMI-Jonathan, [2026.12.09 20:25]
+Recentemente, tenho recebido gradualmente testemunhos de resultados de alguns parceiros. Ao aprenderem e colocarem em prática estes três passos, já conseguiram alcançar um rendimento mensal estável de 2.500 euros. Fico muito feliz por ver o progresso e as conquistas de todos!
+
+TIMI-Jonathan, [2026.12.09 20:25]
+Espero que, ao assistirem a estes vídeos, não se concentrem apenas em quanto dinheiro os outros ganharam, mas que procurem compreender melhor o que fizeram, o esforço que dedicaram e como conseguiram alcançar resultados, passo a passo.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/068442ef441ecd3b2813a7a09efaed3f886b152d45a5149d867b778d9ae661af.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:19]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:21]
+Trata-se de uma excelente parceira de Lisboa. Segundo a sua partilha, após aderir à TIMI, conseguiu um rendimento de 4700 dólares em apenas 13 dias, através de uma aprendizagem ativa e de ações concretas.
+
+TIMI-Jonathan, [2026.12.09 20:21]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:24]
+Este é um excelente parceiro do Porto. Ontem, num único dia, ganhou 2330 USDT.
+
+TIMI-Jonathan, [2026.12.09 20:25]
+Recentemente, tenho recebido gradualmente testemunhos de resultados de alguns parceiros. Ao aprenderem e colocarem em prática estes três passos, já conseguiram alcançar um rendimento mensal estável de 2.500 euros. Fico muito feliz por ver o progresso e as conquistas de todos!
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/550fb5cd8d672c0a33c44126f3f6954aa165a071abd3af597cea650a84be1952.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:18]
+Espero também que todos possam partilhar a TIMI com mais amigos que precisam de alcançar um rendimento mensal de 2.500 euros, ajudando-os a reduzir a pressão financeira do dia a dia e a compreender como podem trabalhar para atingir esse objetivo de rendimento mensal.
+
+TIMI-Jonathan, [2026.12.09 20:19]
+O verdadeiro valor de partilhar não está apenas em criar oportunidades para nós próprios, mas também em proporcionar aos amigos à nossa volta mais uma opção.
+
+TIMI-Jonathan, [2026.12.09 20:19]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:21]
+Trata-se de uma excelente parceira de Lisboa. Segundo a sua partilha, após aderir à TIMI, conseguiu um rendimento de 4700 dólares em apenas 13 dias, através de uma aprendizagem ativa e de ações concretas.
+
+TIMI-Jonathan, [2026.12.09 20:21]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/e88e941bd90f052bc8b8d87c401fdd6ace03abc72a27b4a52495c42fe55ef4f1.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:18]
+Assim, todos podem partilhar a TIMI com amigos que tenham interesse em experimentar. Podem começar por participar com 100 dólares para conhecer e testar a experiência e, depois, decidir se querem tornar-se parceiros oficiais.
+
+TIMI-Jonathan, [2026.12.09 20:18]
+Espero também que todos possam partilhar a TIMI com mais amigos que precisam de alcançar um rendimento mensal de 2.500 euros, ajudando-os a reduzir a pressão financeira do dia a dia e a compreender como podem trabalhar para atingir esse objetivo de rendimento mensal.
+
+TIMI-Jonathan, [2026.12.09 20:19]
+O verdadeiro valor de partilhar não está apenas em criar oportunidades para nós próprios, mas também em proporcionar aos amigos à nossa volta mais uma opção.
+
+TIMI-Jonathan, [2026.12.09 20:19]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:21]
+Trata-se de uma excelente parceira de Lisboa. Segundo a sua partilha, após aderir à TIMI, conseguiu um rendimento de 4700 dólares em apenas 13 dias, através de uma aprendizagem ativa e de ações concretas.
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/29354d68b2b2548dc038c8618eecb77dc64a7773492a47cb25943f13e557b235.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:17]
+Pelo que sei, em Portugal, muitos trabalhadores têm de acumular dois empregos para conseguirem atingir um rendimento mensal de 2.500 euros.
+
+TIMI-Jonathan, [2026.12.09 20:17]
+Já no Brasil, um rendimento mensal de 2.500 euros representa um valor bastante elevado para a maioria dos trabalhadores. Há pessoas que precisam de trabalhar durante 3, 5 ou até mais meses para conseguirem ganhar essa quantia.
+
+TIMI-Jonathan, [2026.12.09 20:18]
+Assim, todos podem partilhar a TIMI com amigos que tenham interesse em experimentar. Podem começar por participar com 100 dólares para conhecer e testar a experiência e, depois, decidir se querem tornar-se parceiros oficiais.
+
+TIMI-Jonathan, [2026.12.09 20:18]
+Espero também que todos possam partilhar a TIMI com mais amigos que precisam de alcançar um rendimento mensal de 2.500 euros, ajudando-os a reduzir a pressão financeira do dia a dia e a compreender como podem trabalhar para atingir esse objetivo de rendimento mensal.
+
+TIMI-Jonathan, [2026.12.09 20:19]
+O verdadeiro valor de partilhar não está apenas em criar oportunidades para nós próprios, mas também em proporcionar aos amigos à nossa volta mais uma opção.
+
+TIMI-Jonathan, [2026.12.09 20:19]
+[ Vídeo ]
+```
+
