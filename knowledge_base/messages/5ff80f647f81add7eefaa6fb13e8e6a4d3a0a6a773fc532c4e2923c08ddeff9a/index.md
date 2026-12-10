@@ -827,3 +827,147 @@ Roberto, [2026.12.09 20:16]
 2
 ```
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/2a1211eccc104ee794d0fdbb4bf0971a3084f8631bf8c4f2a974d80fbd590307.png)
+
+```text
+Carla Sabroso, [2026.12.09 20:16]
+2
+
+Cristina, [2026.12.09 20:16]
+2
+
+Fatima Vicente, [2026.12.09 20:16]
+2
+
+fernanda, [2026.12.09 20:16]
+2
+
+Cristina, [2026.12.09 20:16]
+2
+
+João Pereira, [2026.12.09 20:16]
+2
+
+PADRINHO, [2026.12.09 20:16]
+A 1.e2
+
+daniela, [2026.12.09 20:16]
+2
+
+Lucia, [2026.12.09 20:16]
+2
+
+fahig, [2026.12.09 20:16]
+2
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/803ecb85d8f7c792fd7dbd4f48785f189ef3e301f8d1bf684c60df832bf4f3e2.png)
+
+```text
+Mihaela ghet, [2026.12.09 20:16]
+2
+
+Daniele, [2026.12.09 20:16]
+2
+
+Mateus, [2026.12.09 20:16]
+2
+
+tiagoserro, [2026.12.09 20:16]
+2
+
+ramonsampaio, [2026.12.09 20:16]
+2
+
+susana, [2026.12.09 20:16]
+2
+
+Carla Sabroso, [2026.12.09 20:16]
+2
+
+Cristina, [2026.12.09 20:16]
+2
+
+Fatima Vicente, [2026.12.09 20:16]
+2
+
+fernanda, [2026.12.09 20:16]
+2
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/e713e43a973e8905ea83eb5c0ebe7b17963ae2b41bf33c4f60ba9fb3ca33c2d6.png)
+
+```text
+Cardoso, [2026.12.09 20:16]
+2
+
+Filipe duarte, [2026.12.09 20:16]
+2
+
+Silva, [2026.12.09 20:16]
+2
+
+valerio Rosario Vaz, [2026.12.09 20:16]
+2
+
+Santos, [2026.12.09 20:16]
+2
+
+YARA VARELA, [2026.12.09 20:16]
+opção  2
+
+Mihaela ghet, [2026.12.09 20:16]
+2
+
+Daniele, [2026.12.09 20:16]
+2
+
+Mateus, [2026.12.09 20:16]
+2
+
+tiagoserro, [2026.12.09 20:16]
+2
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/83795f7fe59f2a0f95f80c2ab32708f4e1913fc6c76544e864fbf9441dba3c41.png)
+
+```text
+Rosélia, [2026.12.09 20:16]
+2
+
+Margarida, [2026.12.09 20:16]
+2
+
+Maria Rego, [2026.12.09 20:16]
+2
+
+Rutinha, [2026.12.09 20:16]
+2
+
+nuñez, [2026.12.09 20:16]
+2
+
+Pedro Azevedo, [2026.12.09 20:16]
+2
+
+Cardoso, [2026.12.09 20:16]
+2
+
+Filipe duarte, [2026.12.09 20:16]
+2
+
+Silva, [2026.12.09 20:16]
+2
+
+valerio Rosario Vaz, [2026.12.09 20:16]
+2
+```
+
