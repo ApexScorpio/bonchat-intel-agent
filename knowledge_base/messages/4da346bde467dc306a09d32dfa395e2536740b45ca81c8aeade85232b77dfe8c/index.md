@@ -1373,3 +1373,125 @@ Infinity, [2026.12.10 14:07]
 [ Foto ]
 ```
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/7c5164650680e6cb3ed0e5c2c4d3a531ed029c3f3535b32ef12c139f4413ce8c.png)
+
+```text
+Catarina, [2026.12.10 14:07]
+Olá a todos, sou a Catarina!
+
+Acabei de convidar uma amiga que já concluiu o período de experiência para se juntar oficialmente à TIMI e fazer parte da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento recebida: 195 USDT
+Rendimento total de hoje até ao momento: 195 USDT
+
+Agradeço ao meu gerente por toda a ajuda e orientação, e também à empresa TIMI!
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/2058468a459860c8daccebcb4dee5b7b09142149d7ddfa019bcd09e20f821f28.png)
+
+```text
+Catarina, [2026.12.10 14:07]
+[ Foto ]
+
+Catarina, [2026.12.10 14:07]
+Olá a todos, sou a Catarina!
+
+Acabei de convidar uma amiga que já concluiu o período de experiência para se juntar oficialmente à TIMI e fazer parte da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento recebida: 195 USDT
+Rendimento total de hoje até ao momento: 195 USDT
+
+Agradeço ao meu gerente por toda a ajuda e orientação, e também à empresa TIMI!
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/ee5bc4acc9b2a96e902c3c187921a5fa22da746f111321b70e450777ff145bb7.png)
+
+```text
+Catarina, [2026.12.10 14:05]
+Emprestei 400 USDT a um amigo para comprar um equipamento T4. Depois de experimentar o equipamento durante 3 dias, completou o pagamento da diferença e tornou-se oficialmente parceiro da TIMI.
+
+Catarina, [2026.12.10 14:07]
+[ Foto ]
+
+Catarina, [2026.12.10 14:07]
+Olá a todos, sou a Catarina!
+
+Acabei de convidar uma amiga que já concluiu o período de experiência para se juntar oficialmente à TIMI e fazer parte da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento recebida: 195 USDT
+Rendimento total de hoje até ao momento: 195 USDT
+
+Agradeço ao meu gerente por toda a ajuda e orientação, e também à empresa TIMI!
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/63d480b6610026add928007d40c3f4438748ffa3eca8ee9188b95174c2d795c4.png)
+
+```text
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+
+Catarina, [2026.12.10 14:05]
+Emprestei 400 USDT a um amigo para comprar um equipamento T4. Depois de experimentar o equipamento durante 3 dias, completou o pagamento da diferença e tornou-se oficialmente parceiro da TIMI.
+
+Catarina, [2026.12.10 14:07]
+[ Foto ]
+
+Catarina, [2026.12.10 14:07]
+Olá a todos, sou a Catarina!
+
+Acabei de convidar uma amiga que já concluiu o período de experiência para se juntar oficialmente à TIMI e fazer parte da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento recebida: 195 USDT
+Rendimento total de hoje até ao momento: 195 USDT
+
+Agradeço ao meu gerente por toda a ajuda e orientação, e também à empresa TIMI!
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/6cd5de5eebd74904f4122cbbe2b8096d17513ead0ef61f7f2fbbfaa1a46f85cf.png)
+
+```text
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+
+Catarina, [2026.12.10 14:05]
+Emprestei 400 USDT a um amigo para comprar um equipamento T4. Depois de experimentar o equipamento durante 3 dias, completou o pagamento da diferença e tornou-se oficialmente parceiro da TIMI.
+
+Catarina, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/4a195e44820fe53cee2eb734a318b89a3c6ad110e6dc5ca48fee4a8714717545.png)
+
+```text
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+
+Catarina, [2026.12.10 14:04]
+[ Foto ]
+```
+
