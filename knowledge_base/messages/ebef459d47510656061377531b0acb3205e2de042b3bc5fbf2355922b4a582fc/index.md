@@ -217,3 +217,96 @@ Claret, [2026.12.10 10:46]
 [ Foto ]
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/dd90a43d9a79d89cfa4fd4c4b152ab9afaaf09fcbc9e3228e2738dc191d49ffa.png)
+
+```text
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b3f3818689347ea2fd0534110c1e1e1ef83b77bdb474c3e4f98f006a8c84060a.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/83e70d41406c0aa00461a87d6374430871e6fa68407bfdc8910cb469b6ada516.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/2a240324da87fab0f82218de4cda52d0a70cbe62c2569d249fb1b44ec910b6a2.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/20d37019e0bc53f246d07de9bcc664c95819e39cc89c25e10b54396e30242537.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/48dc972933878b776e04ed209d6dae7d7af9019d63879b012148da59c2997393.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/a26afdc196cc5f2774441401ac910a624dc0f913c3022833a0857c4a7fea0b34.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
