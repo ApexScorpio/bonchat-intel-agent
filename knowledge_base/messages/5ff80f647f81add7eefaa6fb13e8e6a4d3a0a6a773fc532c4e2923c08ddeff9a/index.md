@@ -227,3 +227,135 @@ TIMI-Jonathan, [2026.12.09 20:33]
 Hoje, o fotógrafo reuniu os melhores momentos do evento e editou-os num vídeo especial. Todos podem guardá-lo nos seus telemóveis como recordação ou partilhá-lo com familiares e amigos, para que mais pessoas possam testemunhar o crescimento e o desenvolvimento da TIMI.
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/e8b3d0aedf073920c91ff534cd5d2cc52ef7c1ffeae038731697db4cac00d847.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:32]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+
+TIMI-Jonathan, [2026.12.09 20:32]
+De seguida, gostaria de partilhar convosco um vídeo com os melhores momentos da terceira apresentação de lançamento de produtos da TIMI, realizada no dia 29 de novembro.
+
+TIMI-Jonathan, [2026.12.09 20:33]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:33]
+Desde a primeira até à terceira apresentação de lançamento de produtos, cada evento representa uma etapa do crescimento da TIMI no desenvolvimento do mercado, bem como o envolvimento, a dedicação e o contributo de cada um dos nossos parceiros.
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/228e248e85d17c958f547811f144d82d2237c31cb8beb063f0b38c8d6fc2dcfd.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:31]
+Não se limitem a trabalhar arduamente sem parar. Aprendam também a refletir sobre como podem aumentar o valor que criam a cada hora. Trabalhar com dedicação é importante, mas saber gerir e aproveitar bem o tempo é igualmente importante.
+
+TIMI-Jonathan, [2026.12.09 20:32]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+
+TIMI-Jonathan, [2026.12.09 20:32]
+De seguida, gostaria de partilhar convosco um vídeo com os melhores momentos da terceira apresentação de lançamento de produtos da TIMI, realizada no dia 29 de novembro.
+
+TIMI-Jonathan, [2026.12.09 20:33]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/6f7e3173d43828b3853fd6e8743a736bd689dad1da0900957a8251adfff5c771.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:30]
+A TIMI precisa de expandir a sua quota de mercado, enquanto os parceiros procuram aumentar os seus rendimentos.
+
+TIMI-Jonathan, [2026.12.09 20:31]
+Por isso, a empresa paga comissões aos parceiros para que, através da divulgação de pessoa para pessoa, possam expandir rapidamente a quota de mercado de forma real e eficaz.
+
+TIMI-Jonathan, [2026.12.09 20:31]
+Não se limitem a trabalhar arduamente sem parar. Aprendam também a refletir sobre como podem aumentar o valor que criam a cada hora. Trabalhar com dedicação é importante, mas saber gerir e aproveitar bem o tempo é igualmente importante.
+
+TIMI-Jonathan, [2026.12.09 20:32]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a81eac8fb9955fb6fbe978b0d5f74866c9ac20eebf002823121da6defae03488.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:29]
+A TIMI tem necessidade de desenvolver o mercado, enquanto os parceiros procuram aumentar os seus rendimentos. É nesta necessidade mútua que assenta a colaboração entre ambas as partes.
+
+TIMI-Jonathan, [2026.12.09 20:29]
+Não tenham medo por não conhecerem bem o projeto, nem deixem que a hesitação vos impeça de avançar. Devemos construir a nossa confiança com base nos produtos físicos, no desenvolvimento do mercado e nos resultados concretos da atividade operacional.
+
+TIMI-Jonathan, [2026.12.09 20:30]
+Com tantas figuras públicas, líderes empresariais e entidades governamentais a apoiar a TIMI e a dar voz à marca TIMI, do que é que ainda tens de ter medo?
+
+TIMI-Jonathan, [2026.12.09 20:30]
+Convidar amigos a conhecer a TIMI não só lhes proporciona uma oportunidade de conhecer uma nova fonte de rendimento, como também ajuda a expandir o vosso próprio mercado e a aumentar a quota de mercado da TIMI.
+
+TIMI-Jonathan, [2026.12.09 20:30]
+A TIMI precisa de expandir a sua quota de mercado, enquanto os parceiros procuram aumentar os seus rendimentos.
+
+TIMI-Jonathan, [2026.12.09 20:31]
+Por isso, a empresa paga comissões aos parceiros para que, através da divulgação de pessoa para pessoa, possam expandir rapidamente a quota de mercado de forma real e eficaz.
+
+TIMI-Jonathan, [2026.12.09 20:31]
+Não se limitem a trabalhar arduamente sem parar. Aprendam também a refletir sobre como podem aumentar o valor que criam a cada hora. Trabalhar com dedicação é importante, mas saber gerir e aproveitar bem o tempo é igualmente importante.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/84bc456d068a8133149ac0a0ff8d1a9e5e68fa17351aaed41fc59d1c4f443587.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:28]
+Espero que todos os parceiros que ainda não atingiram este nível de rendimento possam contactar os seus respetivos gestores, para que estes possam desenvolver um plano adequado à situação de cada um e ajudá-los a alcançar este objetivo de rendimento o mais rapidamente possível.
+
+TIMI-Jonathan, [2026.12.09 20:29]
+Não se esqueçam de que a TIMI é uma forma de obter rendimento extra sem interferir com o vosso trabalho atual. Podem aproveitar o vosso tempo livre para desenvolver o mercado, convidar amigos a participar no plano de mercado de 8%, ganhar comissões e aumentar os vossos rendimentos.
+
+TIMI-Jonathan, [2026.12.09 20:29]
+A TIMI tem necessidade de desenvolver o mercado, enquanto os parceiros procuram aumentar os seus rendimentos. É nesta necessidade mútua que assenta a colaboração entre ambas as partes.
+
+TIMI-Jonathan, [2026.12.09 20:29]
+Não tenham medo por não conhecerem bem o projeto, nem deixem que a hesitação vos impeça de avançar. Devemos construir a nossa confiança com base nos produtos físicos, no desenvolvimento do mercado e nos resultados concretos da atividade operacional.
+
+TIMI-Jonathan, [2026.12.09 20:30]
+Com tantas figuras públicas, líderes empresariais e entidades governamentais a apoiar a TIMI e a dar voz à marca TIMI, do que é que ainda tens de ter medo?
+```
+
