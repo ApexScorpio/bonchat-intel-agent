@@ -2156,3 +2156,129 @@ Rendimento total de hoje até ao momento: 195 USDT
 Agradeço ao meu gerente por toda a ajuda e orientação, e também à empresa TIMI!
 ```
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/753f24d8a337bde9872c409288f1a77dc23975f6161d32339a0f348eff729aea.png)
+
+```text
+Aan, [2026.12.10 13:21]
+O período de experiência de 3 dias do equipamento T4 do meu familiar também terminou. Por isso, comprei-lhe um equipamento T4 para que se pudesse juntar oficialmente à TIMI como parceiro.
+
+Rui Carapinha, [2026.12.10 13:21]
+esgotou
+
+Gilberto Rodrigues, [2026.12.10 13:21]
+obrigado timi
+
+tinoco, [2026.12.10 13:22]
+1,39 obrigado
+
+Aan, [2026.12.10 13:23]
+[ Foto ]
+
+MayaCesar, [2026.12.10 13:23]
+bem vc tem que ser ninja na hora do codigo ,olho na tela e segura a tela anota no papel e depois poe la no sitio certo ,muito rapido ...
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/5837a264564dfc1cd0a0d435c7e05a1e31cc81bc007b826d262379f601312193.png)
+
+```text
+gomes, [2026.12.10 13:21]
+[ Foto ]
+
+gigante, [2026.12.10 13:21]
+1,16🙌
+
+Gilberto Rodrigues, [2026.12.10 13:21]
+fui o sortudo da vez
+
+Aan, [2026.12.10 13:21]
+O período de experiência de 3 dias do equipamento T4 do meu familiar também terminou. Por isso, comprei-lhe um equipamento T4 para que se pudesse juntar oficialmente à TIMI como parceiro.
+
+Rui Carapinha, [2026.12.10 13:21]
+esgotou
+
+Gilberto Rodrigues, [2026.12.10 13:21]
+obrigado timi
+
+tinoco, [2026.12.10 13:22]
+1,39 obrigado
+
+Aan, [2026.12.10 13:23]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/73d62669561fdfb85124e5d88d2583807d8cf2117bddc11458b05e91fe7ec2c3.png)
+
+```text
+gomes, [2026.12.10 13:21]
+[ Foto ]
+
+gigante, [2026.12.10 13:21]
+1,16🙌
+
+Gilberto Rodrigues, [2026.12.10 13:21]
+fui o sortudo da vez
+
+Aan, [2026.12.10 13:21]
+O período de experiência de 3 dias do equipamento T4 do meu familiar também terminou. Por isso, comprei-lhe um equipamento T4 para que se pudesse juntar oficialmente à TIMI como parceiro.
+
+Rui Carapinha, [2026.12.10 13:21]
+esgotou
+
+Gilberto Rodrigues, [2026.12.10 13:21]
+obrigado timi
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/8b643cad4e3ddc75127925e24c3f88808429083ec79945a942873afaedfa8d50.png)
+
+```text
+gomes, [2026.12.10 13:21]
+[ Foto ]
+
+gigante, [2026.12.10 13:21]
+1,16🙌
+
+Gilberto Rodrigues, [2026.12.10 13:21]
+fui o sortudo da vez
+
+Aan, [2026.12.10 13:21]
+O período de experiência de 3 dias do equipamento T4 do meu familiar também terminou. Por isso, comprei-lhe um equipamento T4 para que se pudesse juntar oficialmente à TIMI como parceiro.
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/6be532efbb683f46120b5ef0d26a4854c6a0f271a19dab0bb686f5e8221b3a40.png)
+
+```text
+Infinity, [2026.12.10 13:20]
+[ Foto ]
+
+Fernando, [2026.12.10 13:21]
+Boa Tarde
+
+gomes, [2026.12.10 13:21]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/de50e77ea371607585614862e54f4369519c9823a9bc050008a4339bd2ce658a.png)
+
+```text
+Infinity, [2026.12.10 13:20]
+[ Foto ]
+
+Fernando, [2026.12.10 13:21]
+Boa Tarde
+
+gomes, [2026.12.10 13:21]
+[ Foto ]
+```
+
