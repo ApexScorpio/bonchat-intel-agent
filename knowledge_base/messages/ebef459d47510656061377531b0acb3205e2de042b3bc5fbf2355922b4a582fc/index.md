@@ -1776,3 +1776,81 @@ Claret, [2026.12.10 10:46]
 [ Foto ]
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/5af0c05511adffda91b108768dff23f6b7c0a166d0e40414f6ea7595097f747d.png)
+
+```text
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/8c232d911eb0db2900e7313efb0de1e745417845d37ac92c6a725e3729e9a1cb.png)
+
+```text
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/5c43c76a7ef0f1788a1b44299eeb4409d566f19044e44339d7b6bc900b71bb11.png)
+
+```text
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/53186962700c91593b165cdb36b9d7b5f5501753388e705a9711b5c65bc0d9f8.png)
+
+```text
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/f4158ad257ff4ea51a29db60d2187dbb78323f44b7811e32fc1744ae45fd3390.png)
+
+```text
+Bob, [2026.12.10 10:27]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/bc470210b982bfe8ab23dad70a078a1f2b33f369c549bc9af26b483007d233db.png)
+
+```text
+Bob, [2026.12.10 10:27]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+```
+

@@ -1,0 +1,36 @@
+{
+  "raw_text": "Bob, [2026.12.10 10:27]\r\n[ Foto ]\r\n\r\nAntónio Gomes, [2026.12.10 10:44]\r\n[ Foto ]",
+  "raw_sha256": "418b6ff2f19ab4c5c8b1746e4a3e5c5f8807b9be12dd9b7f769cc54a248ec86c",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-10",
+      "time": "10:27",
+      "offset": 0
+    },
+    {
+      "author": "António Gomes",
+      "date": "2026-12-10",
+      "time": "10:44",
+      "offset": 37
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    663,
+    426
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-10T14:34:25.838220",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.5753352999454364,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "ebef459d47510656061377531b0acb3205e2de042b3bc5fbf2355922b4a582fc",
+  "frame_hash": "5bac2d7522a7d5a22c58f8584a94763fd5cfa82752afc9eeb332c292844e0fd1",
+  "block_id": "e922f31554e14b7f670bec9bc40dcbe2f9713c661f7b1fe9bc3aee5d138963e7",
+  "original_sha256": "bc470210b982bfe8ab23dad70a078a1f2b33f369c549bc9af26b483007d233db",
+  "context_image": "knowledge_base/assets/originals/bc470210b982bfe8ab23dad70a078a1f2b33f369c549bc9af26b483007d233db.png",
+  "context_image_kind": "conversation_screenshot"
+}
