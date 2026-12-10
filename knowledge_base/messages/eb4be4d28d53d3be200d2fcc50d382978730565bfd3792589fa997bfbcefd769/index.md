@@ -4949,3 +4949,68 @@ TIMI, [2026.12.09 14:51]
 [ Vídeo ]
 ```
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/449444c1077749c0a59892370ccdf47bdee031dd6736ad0ad8d6f19126c92f26.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/6883927b30b94cb811f71cc4be3ebf78204864b5310e4317e1831c3b60705381.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/88660aa34a283a5f8ea3c11db5366a5631e6bc22bc41e115b0f6c77b5278faa7.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/18fc477e4288e17ccebfc690f9febdbc3e9fca7abc63e192f5145de2473bff67.png)
+
+```text
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/db1bc04e1f6f04e1a6be5329e7201b7eed28857366ea813b730fe0305e028783.png)
+
+```text
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+
+TIMI, [2026.12.09 14:51]
+[ Foto ]
+```
+
