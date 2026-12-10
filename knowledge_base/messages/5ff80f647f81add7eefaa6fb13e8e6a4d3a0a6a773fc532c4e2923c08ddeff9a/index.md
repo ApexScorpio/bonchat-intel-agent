@@ -1088,3 +1088,78 @@ Gouveia, [2026.12.09 20:16]
 2
 ```
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/fc0ce495ff661fe1d11cb97b1441659db561c4ac49b1f0f7021acdf22bdc95ae.png)
+
+```text
+nayanabarboza96, [2026.12.09 20:16]
+2
+
+Luana, [2026.12.09 20:16]
+2
+
+Rosimeire, [2026.12.09 20:16]
+2
+
+naira, [2026.12.09 20:16]
+2
+
+Nuno Cruz, [2026.12.09 20:16]
+3
+
+Angélica, [2026.12.09 20:16]
+2
+
+Geisa, [2026.12.09 20:16]
+2
+
+Sandra sousa, [2026.12.09 20:16]
+2
+
+Elaine, [2026.12.09 20:16]
+2
+
+RosaneCordeiro, [2026.12.09 20:16]
+2
+
+Neca, [2026.12.09 20:16]
+2
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/72ab9319784d204d09e362e976f30d27097fdc88b39d25839255e08e3a451ab5.png)
+
+```text
+RUSU V., [2026.12.09 20:16]
+2
+
+mpcassoni, [2026.12.09 20:16]
+2
+
+Maria, [2026.12.09 20:16]
+2
+
+keke, [2026.12.09 20:16]
+2
+
+Cristiana Coutinho, [2026.12.09 20:16]
+2
+
+Gil, [2026.12.09 20:16]
+2
+
+nayanabarboza96, [2026.12.09 20:16]
+2
+
+Luana, [2026.12.09 20:16]
+2
+
+Rosimeire, [2026.12.09 20:16]
+2
+
+naira, [2026.12.09 20:16]
+2
+```
+
