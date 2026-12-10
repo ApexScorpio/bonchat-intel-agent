@@ -1627,3 +1627,164 @@ Leo Olive, [2026.12.10 13:56]
 parabéns p cima
 ```
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/ce630995e9727e25c4b100f603d142b58094c4dded35431649780ef24930126c.png)
+
+```text
+Francisco, [2026.12.10 13:51]
+[ Foto ]
+
+Francisco, [2026.12.10 13:52]
+O equipamento T6 permite ganhar 121 USDT por dia e o equipamento S permite ganhar mais 29 USDT totalizando 150 USDT por dia
+
+iris, [2026.12.10 13:53]
+Obrigada.
+
+iris, [2026.12.10 13:53]
+muito Obrigada
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/840163f5d8d3c01497e74bbfb597fd4893c715ddf3086fa11912d705ee6159ba.png)
+
+```text
+Neca, [2026.12.10 13:51]
+t6 121 USD + s6 29 USD = 150 USD
+
+Francisco, [2026.12.10 13:51]
+[ Foto ]
+
+Francisco, [2026.12.10 13:52]
+O equipamento T6 permite ganhar 121 USDT por dia e o equipamento S permite ganhar mais 29 USDT totalizando 150 USDT por dia
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/3e55c49816b293a67ca5c26c21639e6e46450c72ff49fbb6aa982e4575fe5191.png)
+
+```text
+Erick, [2026.12.10 13:46]
+O crescimento começa quando é compartilhado.
+
+Empreender é entender que as melhores oportunidades não precisam ser construídas sozinhos.
+
+Quando você cresce e traz outras pessoas para crescer com você, cria um movimento de transformação.
+
+Uma pessoa encontra uma oportunidade, outra descobre seu potencial e juntas constroem possibilidades de renda e independência financeira.
+
+O verdadeiro crescimento acontece quando o sucesso deixa de ser individual e passa a ser compartilhado.
+
+Erick Ferreira - TIMI 🚲
+
+iris, [2026.12.10 13:48]
+bom dia, qual o valor diariio da bicicleta extra t6 pra quem é  agente ?
+
+Neca, [2026.12.10 13:51]
+t6 121 USD + s6 29 USD = 150 USD
+
+Francisco, [2026.12.10 13:51]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/29402397c88c959fad570b20ef67ec28555645ca1437e2bb3a77843ac629e383.png)
+
+```text
+Erick, [2026.12.10 13:46]
+O crescimento começa quando é compartilhado.
+
+Empreender é entender que as melhores oportunidades não precisam ser construídas sozinhos.
+
+Quando você cresce e traz outras pessoas para crescer com você, cria um movimento de transformação.
+
+Uma pessoa encontra uma oportunidade, outra descobre seu potencial e juntas constroem possibilidades de renda e independência financeira.
+
+O verdadeiro crescimento acontece quando o sucesso deixa de ser individual e passa a ser compartilhado.
+
+Erick Ferreira - TIMI 🚲
+
+iris, [2026.12.10 13:48]
+bom dia, qual o valor diariio da bicicleta extra t6 pra quem é  agente ?
+
+Neca, [2026.12.10 13:51]
+t6 121 USD + s6 29 USD = 150 USD
+
+Francisco, [2026.12.10 13:51]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/e5545469c7ddbd2c367cbe5aa4933ea7613aac6e29b8422816c9d1553cb2333e.png)
+
+```text
+Costa, [2026.12.10 13:46]
+[ Foto ]
+
+Erick, [2026.12.10 13:46]
+O crescimento começa quando é compartilhado.
+
+Empreender é entender que as melhores oportunidades não precisam ser construídas sozinhos.
+
+Quando você cresce e traz outras pessoas para crescer com você, cria um movimento de transformação.
+
+Uma pessoa encontra uma oportunidade, outra descobre seu potencial e juntas constroem possibilidades de renda e independência financeira.
+
+O verdadeiro crescimento acontece quando o sucesso deixa de ser individual e passa a ser compartilhado.
+
+Erick Ferreira - TIMI 🚲
+
+iris, [2026.12.10 13:48]
+bom dia, qual o valor diariio da bicicleta extra t6 pra quem é  agente ?
+
+Neca, [2026.12.10 13:51]
+t6 121 USD + s6 29 USD = 150 USD
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/931469629e3f94bcf9adf310ffa5230eb92d41884fc2bbdec5c73480d893f59a.png)
+
+```text
+Costa, [2026.12.10 13:46]
+[ Foto ]
+
+Erick, [2026.12.10 13:46]
+O crescimento começa quando é compartilhado.
+
+Empreender é entender que as melhores oportunidades não precisam ser construídas sozinhos.
+
+Quando você cresce e traz outras pessoas para crescer com você, cria um movimento de transformação.
+
+Uma pessoa encontra uma oportunidade, outra descobre seu potencial e juntas constroem possibilidades de renda e independência financeira.
+
+O verdadeiro crescimento acontece quando o sucesso deixa de ser individual e passa a ser compartilhado.
+
+Erick Ferreira - TIMI 🚲
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/bf2464be7b2d2f2de6b30bbe87ebeb30a0fdaad4e980f9158a5f7a9af297e507.png)
+
+```text
+Costa, [2026.12.10 13:46]
+[ Foto ]
+
+Erick, [2026.12.10 13:46]
+O crescimento começa quando é compartilhado.
+
+Empreender é entender que as melhores oportunidades não precisam ser construídas sozinhos.
+
+Quando você cresce e traz outras pessoas para crescer com você, cria um movimento de transformação.
+
+Uma pessoa encontra uma oportunidade, outra descobre seu potencial e juntas constroem possibilidades de renda e independência financeira.
+
+O verdadeiro crescimento acontece quando o sucesso deixa de ser individual e passa a ser compartilhado.
+
+Erick Ferreira - TIMI 🚲
+```
+
