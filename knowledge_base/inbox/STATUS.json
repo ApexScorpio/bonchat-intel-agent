@@ -1,19 +1,23 @@
 {
-  "at": "2026-12-10T12:27:27.954008",
+  "at": "2026-12-10T12:27:43.376122",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
   "collector_version": 4,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "duas mensagens completas da fronteira nativa confirmadas",
+      "group_header_verified": true,
       "scan_key": "917d1642b356f6c0db708152b30bcfc86b876d37f5d229f9f97025004f80c000",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/917d1642b356f6c0db708152b30bcfc86b876d37f5d229f9f97025004f80c000/index.md",
+      "remote_commit": "8ddc3a37a831497df0ec58d2137d941ffa8b6602"
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -55,7 +59,9 @@
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [],
+  "scans": [
+    "917d1642b356f6c0db708152b30bcfc86b876d37f5d229f9f97025004f80c000"
+  ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
     {
@@ -501,12 +507,7 @@
       "channel": "TIMI--NO.08",
       "frames": 41,
       "captured_at": "2026-12-10T00:24:27.443551"
-    },
-    {
-      "scan_key": "917d1642b356f6c0db708152b30bcfc86b876d37f5d229f9f97025004f80c000",
-      "channel": "Grupo de Recompensas por Objetivos 1",
-      "frames": 1,
-      "captured_at": "2026-12-10T12:27:19.023517"
     }
-  ]
+  ],
+  "latest_native_commit": "8ddc3a37a831497df0ec58d2137d941ffa8b6602"
 }
