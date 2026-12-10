@@ -359,3 +359,114 @@ TIMI-Jonathan, [2026.12.09 20:30]
 Com tantas figuras públicas, líderes empresariais e entidades governamentais a apoiar a TIMI e a dar voz à marca TIMI, do que é que ainda tens de ter medo?
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/c6d6f043d572453ba95e5c0f27ebd8dda4e2abb940be17e0392f2f6c24801fd1.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:26]
+Região: Portimão
+Responsável: Rui
+Link do Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra
+Responsável: Aline
+Link do Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Link do Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI-Jonathan, [2026.12.09 20:26]
+Se algum dos vossos amigos quiser aderir à TIMI, mas não tiver fundos disponíveis neste momento, poderá dirigir-se a um dos centros de experiência da TIMI. Atualmente, existem três centros que podem ajudar a encontrar uma solução para esta questão financeira. Todos podem visitar os centros para obter mais informações.
+
+TIMI-Jonathan, [2026.12.09 20:28]
+Neste momento, há ainda muitos centros de experiência a implementar este plano, e vários centros de experiência da TIMI no Brasil encontram-se em construção e remodelação. Após a conclusão, a região do Brasil também vos trará maior comodidade.
+
+TIMI-Jonathan, [2026.12.09 20:28]
+Espero que todos os parceiros que ainda não atingiram este nível de rendimento possam contactar os seus respetivos gestores, para que estes possam desenvolver um plano adequado à situação de cada um e ajudá-los a alcançar este objetivo de rendimento o mais rapidamente possível.
+
+TIMI-Jonathan, [2026.12.09 20:29]
+Não se esqueçam de que a TIMI é uma forma de obter rendimento extra sem interferir com o vosso trabalho atual. Podem aproveitar o vosso tempo livre para desenvolver o mercado, convidar amigos a participar no plano de mercado de 8%, ganhar comissões e aumentar os vossos rendimentos.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/46d51eb10772a67a38c9ba9a00330fc74b8926c4e45174f7dcb330c2ee1bdfca.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:26]
+É claro que muitas pessoas têm referido que os novos membros não têm capacidade financeira para adquirir equipamentos T4 ou T5. Relativamente a esta questão, os responsáveis da TIMI também estão a trabalhar para encontrar soluções e, atualmente, o problema já foi resolvido em muitas regiões.
+
+TIMI-Jonathan, [2026.12.09 20:26]
+Região: Portimão
+Responsável: Rui
+Link do Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra
+Responsável: Aline
+Link do Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Link do Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI-Jonathan, [2026.12.09 20:26]
+Se algum dos vossos amigos quiser aderir à TIMI, mas não tiver fundos disponíveis neste momento, poderá dirigir-se a um dos centros de experiência da TIMI. Atualmente, existem três centros que podem ajudar a encontrar uma solução para esta questão financeira. Todos podem visitar os centros para obter mais informações.
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/61e1dc76d1da08b604dc20ceb76af95972fe03efb530c00720bcd550cfae32eb.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:25]
+Espero que, ao assistirem a estes vídeos, não se concentrem apenas em quanto dinheiro os outros ganharam, mas que procurem compreender melhor o que fizeram, o esforço que dedicaram e como conseguiram alcançar resultados, passo a passo.
+
+TIMI-Jonathan, [2026.12.09 20:25]
+O objetivo de partilhar casos de sucesso não é apenas mostrar os resultados alcançados, mas, acima de tudo, permitir que todos aprendam com os métodos utilizados.
+
+TIMI-Jonathan, [2026.12.09 20:26]
+É claro que muitas pessoas têm referido que os novos membros não têm capacidade financeira para adquirir equipamentos T4 ou T5. Relativamente a esta questão, os responsáveis da TIMI também estão a trabalhar para encontrar soluções e, atualmente, o problema já foi resolvido em muitas regiões.
+
+TIMI-Jonathan, [2026.12.09 20:26]
+Região: Portimão
+Responsável: Rui
+Link do Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra
+Responsável: Aline
+Link do Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Link do Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f664c9e49019667d4903d4a3aa5bd171c15c5b0f148c2a31d7dde90bc8a8e169.png)
+
+```text
+TIMI-Jonathan, [2026.12.09 20:21]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.09 20:24]
+Este é um excelente parceiro do Porto. Ontem, num único dia, ganhou 2330 USDT.
+
+TIMI-Jonathan, [2026.12.09 20:25]
+Recentemente, tenho recebido gradualmente testemunhos de resultados de alguns parceiros. Ao aprenderem e colocarem em prática estes três passos, já conseguiram alcançar um rendimento mensal estável de 2.500 euros. Fico muito feliz por ver o progresso e as conquistas de todos!
+
+TIMI-Jonathan, [2026.12.09 20:25]
+Espero que, ao assistirem a estes vídeos, não se concentrem apenas em quanto dinheiro os outros ganharam, mas que procurem compreender melhor o que fizeram, o esforço que dedicaram e como conseguiram alcançar resultados, passo a passo.
+
+TIMI-Jonathan, [2026.12.09 20:25]
+O objetivo de partilhar casos de sucesso não é apenas mostrar os resultados alcançados, mas, acima de tudo, permitir que todos aprendam com os métodos utilizados.
+
+TIMI-Jonathan, [2026.12.09 20:26]
+É claro que muitas pessoas têm referido que os novos membros não têm capacidade financeira para adquirir equipamentos T4 ou T5. Relativamente a esta questão, os responsáveis da TIMI também estão a trabalhar para encontrar soluções e, atualmente, o problema já foi resolvido em muitas regiões.
+```
+
