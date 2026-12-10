@@ -1508,3 +1508,183 @@ isaias, [2026.12.09 11:44]
 [ Foto ]
 ```
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/18e74e1be1dc70f2f076b679cf2aa6683e8c8718ba03882ba2a636d2d1f339f1.png)
+
+```text
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/1c2287325b11d50f1846a87d69d67fb3756afffca7033ce209b9c073a790ae64.png)
+
+```text
+CordeiroElizeu, [2026.12.09 11:14]
+Bom dia a Todos
+
+Svitlana, [2026.12.09 11:16]
+Bom dia
+
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/edf0a20a8f9536a8ac47a6683d0220cc62e6dd4fd481beb3ee339f4080f979a9.png)
+
+```text
+Sónia Santos, [2026.12.09 11:12]
+bom dia a todos
+
+Inês Duarte, [2026.12.09 11:14]
+Bom dia
+
+Seyar, [2026.12.09 11:14]
+Bom dia
+
+CordeiroElizeu, [2026.12.09 11:14]
+Bom dia a Todos
+
+Svitlana, [2026.12.09 11:16]
+Bom dia
+
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/17812b6e736dd60fb1cf535699d5bd2872875131f10ca6ff9d48fde1557709bd.png)
+
+```text
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+
+Lilia, [2026.12.09 11:06]
+Bom dia
+
+Sónia Santos, [2026.12.09 11:12]
+bom dia a todos
+
+Inês Duarte, [2026.12.09 11:14]
+Bom dia
+
+Seyar, [2026.12.09 11:14]
+Bom dia
+
+CordeiroElizeu, [2026.12.09 11:14]
+Bom dia a Todos
+
+Svitlana, [2026.12.09 11:16]
+Bom dia
+
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/41c6f78856a8f96daaf75400637daf31cc661b3edcc81ed1ab837f2ceb864f3c.png)
+
+```text
+Reis, [2026.12.09 10:39]
+Olá a todos, eu sou Jorge
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite s!
+
+Já recebi 438USDT do prémio do plano de crescimento de Elite s.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite s.
+
+💰 Total desta recompensa: 438 USDT!
+
+Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+
+Lilia, [2026.12.09 11:06]
+Bom dia
+
+Sónia Santos, [2026.12.09 11:12]
+bom dia a todos
+
+Inês Duarte, [2026.12.09 11:14]
+Bom dia
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/dc64ce59d08579b27cef76c6800564887c3b80944613491c17c8466bbeabf72e.png)
+
+```text
+Reis, [2026.12.09 10:39]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+Olá a todos, eu sou Jorge
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite s!
+
+Já recebi 438USDT do prémio do plano de crescimento de Elite s.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite s.
+
+💰 Total desta recompensa: 438 USDT!
+
+Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/2474304824fa62a966dd5c8c201d788cbd7e977738a000f188385f4448543da9.png)
+
+```text
+Moura, [2026.12.09 10:22]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+[ Foto ]
+
+Reis, [2026.12.09 10:39]
+Olá a todos, eu sou Jorge
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite s!
+
+Já recebi 438USDT do prémio do plano de crescimento de Elite s.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite s.
+
+💰 Total desta recompensa: 438 USDT!
+
+Agradeço ao meu convidante Ricardo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
