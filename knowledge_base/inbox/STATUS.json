@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T13:43:18.820572",
+  "at": "2026-12-10T13:44:10.970409",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -78,12 +78,15 @@
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "read_complete": false,
-      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
+      "reason": "leitura em curso",
       "group_header_verified": true,
       "scan_key": "f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a",
-      "frames": 6,
+      "frames": 7,
       "draft_exported": false,
-      "boundary_review_required": false
+      "boundary_review_required": false,
+      "native_blocks": 7,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -567,7 +570,7 @@
     {
       "scan_key": "f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 6,
+      "frames": 7,
       "captured_at": "2026-12-10T12:35:03.005570"
     },
     {
