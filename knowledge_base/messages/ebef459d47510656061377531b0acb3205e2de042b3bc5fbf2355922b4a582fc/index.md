@@ -1686,3 +1686,93 @@ Mihaela ghet, [2026.12.10 11:10]
 [ Foto ]
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/bdbef6e87b71e0aa76bb9f7b50ce7593ddd5e9bda21e3ebd96bb7aae131efae4.png)
+
+```text
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/fcaee0a0ef863f4a6658542b659349848cbe226efe8e7b6eb73efa5ebf94c264.png)
+
+```text
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/d4933a4ab8101dd412b6b863c6d1d8b4218a9266fd9f4bba417005c13915af80.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/278135513e4298c0c37767c90defe69bf418530282355dee8c55d88c3f0acb2a.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/5b01440510170df094a98fde2230846daba488dc20b352252e195be842fb3b1a.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Bruno, [2026.12.10 10:47]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/bec98f307df73c24088b3f6d71869d7f5e469c7c26a0e9289b88fc4d83d751e9.png)
+
+```text
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/0b79adf9827163939c9c77a5e81300f86a8eb4d39b1973d1ce67363558f6d8fd.png)
+
+```text
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
