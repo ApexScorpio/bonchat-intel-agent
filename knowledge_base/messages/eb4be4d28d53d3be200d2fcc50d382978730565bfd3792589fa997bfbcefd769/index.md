@@ -2422,3 +2422,194 @@ Luís grade, [2026.12.09 21:10]
 [ Foto ]
 ```
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/5e0058188fc18dbd6f48cfd144b89a9534b8d7372c375bf0ee9d3c1e8c4fd104.png)
+
+```text
+Maria Vani, [2026.12.09 20:57]
+Olá a todos, sou a Maria.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Maria, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Nelson Sousa, [2026.12.09 20:58]
+parabéns 🫶
+
+Maria Vani, [2026.12.09 20:59]
+☺️
+
+Luís grade, [2026.12.09 21:10]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/480edacc9d04890b670dce2214a14c6e73d28fa152fdd5a18c81bb281c3ae5b6.png)
+
+```text
+Maria Vani, [2026.12.09 20:57]
+Olá a todos, sou a Maria.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Maria, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Nelson Sousa, [2026.12.09 20:58]
+parabéns 🫶
+
+Maria Vani, [2026.12.09 20:59]
+☺️
+
+Luís grade, [2026.12.09 21:10]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/cf33b54694644dc037f3126081c9f2c38abebfba7b1810579ead3b8d24123212.png)
+
+```text
+Rodrigo Carvalho, [2026.12.09 20:57]
+[ Foto ]
+
+Maria Vani, [2026.12.09 20:57]
+Olá a todos, sou a Maria.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Maria, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Nelson Sousa, [2026.12.09 20:58]
+parabéns 🫶
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/ef0095fa2e8de9d83f763e57739616ae1a21f29f52bd2542da2d6d4f4cfcea91.png)
+
+```text
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+
+Luís grade, [2026.12.09 20:56]
+Aqui se vê que ninguém lê as mensagens,
+Lá continuam as saudações. Será o português e as imagens com os alertas assim tão difíceis de perceber?
+
+Rodrigo Carvalho, [2026.12.09 20:57]
+[ Foto ]
+
+Maria Vani, [2026.12.09 20:57]
+Olá a todos, sou a Maria.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Maria, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/ad3baabccdf726fbdcbe306e6961b0c9ce44a910e02b534978508821dca83566.png)
+
+```text
+Andrade, [2026.12.09 20:52]
+Eu acho q continua na mesma por  falta de orientação, são tantas saudações que nem dá pra ver os alertas de não saudar, por isso acho importante e mais fácil nós falarmos diretamente com nossos parceiros sobre isso. Muita gente acha q precisa saudar ou dizer q está presente para não terem punições.
+
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+
+Luís grade, [2026.12.09 20:56]
+Aqui se vê que ninguém lê as mensagens,
+Lá continuam as saudações. Será o português e as imagens com os alertas assim tão difíceis de perceber?
+
+Rodrigo Carvalho, [2026.12.09 20:57]
+[ Foto ]
+
+Maria Vani, [2026.12.09 20:57]
+Olá a todos, sou a Maria.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Maria, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/add154ad973ee3eab0e785d2796d6414b69ca5a523cb3e00cac983dc469e107f.png)
+
+```text
+Nelson Sousa, [2026.12.09 20:50]
+focar no crescimento dos meus parceiros, ajudar a construir as suas equipas e se Deus quiser passar para agente LVL 2
+
+Manuel 👑, [2026.12.09 20:51]
+boa noite
+
+Andrade, [2026.12.09 20:52]
+Eu acho q continua na mesma por  falta de orientação, são tantas saudações que nem dá pra ver os alertas de não saudar, por isso acho importante e mais fácil nós falarmos diretamente com nossos parceiros sobre isso. Muita gente acha q precisa saudar ou dizer q está presente para não terem punições.
+
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+
+Luís grade, [2026.12.09 20:56]
+Aqui se vê que ninguém lê as mensagens,
+Lá continuam as saudações. Será o português e as imagens com os alertas assim tão difíceis de perceber?
+
+Rodrigo Carvalho, [2026.12.09 20:57]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/08382c5c1beaeceb31dc9dfaf39da9b02dd6cba39bd9eea80ea22d8c02261d82.png)
+
+```text
+Joyce, [2026.12.09 20:47]
+Concordo!!
+
+Luís grade, [2026.12.09 20:49]
+Boa noite, apesar de todos os alertas para se deixar de dizer bom dia, boa tarde e boa noite, continuamos na mesma. Podias se criar um grupo só para as saudações, já que são tantos
+
+Nelson Sousa, [2026.12.09 20:50]
+focar no crescimento dos meus parceiros, ajudar a construir as suas equipas e se Deus quiser passar para agente LVL 2
+
+Manuel 👑, [2026.12.09 20:51]
+boa noite
+
+Andrade, [2026.12.09 20:52]
+Eu acho q continua na mesma por  falta de orientação, são tantas saudações que nem dá pra ver os alertas de não saudar, por isso acho importante e mais fácil nós falarmos diretamente com nossos parceiros sobre isso. Muita gente acha q precisa saudar ou dizer q está presente para não terem punições.
+
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+```
+
