@@ -440,3 +440,204 @@ TIMI, [2026.12.09 22:57]
 [ Vídeo ]
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/6f722910add919da740abf93ef7cac1bc207eedd19312ceafec803ec4abaa10c.png)
+
+```text
+TIMI, [2026.12.09 22:33]
+Ludimila Cosmeticos e perfumaria
+
+Nome: Ludimila Cosmeticos e perfumaria TIMI-1092
+
+Endereço Google: https://maps.app.goo.gl/sKT7sU4WHULzUkxw6
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:34]
+Sorvetelândia
+
+Nome: Sorvetelândia TIMI - 1056
+
+Endereço Google: https://maps.app.goo.gl/bH5XYyBk5u7bPoKL8
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:45]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/70b6f2547a9a2d04ff70d39827579f3f1e3bfe327b3ab37d1d65e6b37f9fb4d6.png)
+
+```text
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:33]
+Ludimila Cosmeticos e perfumaria
+
+Nome: Ludimila Cosmeticos e perfumaria TIMI-1092
+
+Endereço Google: https://maps.app.goo.gl/sKT7sU4WHULzUkxw6
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:34]
+Sorvetelândia
+
+Nome: Sorvetelândia TIMI - 1056
+
+Endereço Google: https://maps.app.goo.gl/bH5XYyBk5u7bPoKL8
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:45]
+[ Vídeo ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/8fb21fa0852f37e309e9fc64cd0d764bcaa7722e7ee744c0939daafa3060e899.png)
+
+```text
+TIMI, [2026.12.09 22:33]
+Mercado Familia da Vila
+
+Nome: Mercado Familia da Vila/TIMI NO.1051
+
+Endereço Google: https://maps.app.goo.gl/ukWx6tEh2jnuq7nt9
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:33]
+Ludimila Cosmeticos e perfumaria
+
+Nome: Ludimila Cosmeticos e perfumaria TIMI-1092
+
+Endereço Google: https://maps.app.goo.gl/sKT7sU4WHULzUkxw6
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:34]
+Sorvetelândia
+
+Nome: Sorvetelândia TIMI - 1056
+
+Endereço Google: https://maps.app.goo.gl/bH5XYyBk5u7bPoKL8
+
+Região: Brasil
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/22acc742b13310b0b148e9921d4ef0f0d28bbb597f78e3038b3ad2171c1a6b42.png)
+
+```text
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+TIMI, [2026.12.09 22:33]
+Mercado Familia da Vila
+
+Nome: Mercado Familia da Vila/TIMI NO.1051
+
+Endereço Google: https://maps.app.goo.gl/ukWx6tEh2jnuq7nt9
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:33]
+Ludimila Cosmeticos e perfumaria
+
+Nome: Ludimila Cosmeticos e perfumaria TIMI-1092
+
+Endereço Google: https://maps.app.goo.gl/sKT7sU4WHULzUkxw6
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/f20b7cfda61ba6bdb9188341d9102d1744bc9159d1e9730e89aecec42db70fe9.png)
+
+```text
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+TIMI, [2026.12.09 22:33]
+Mercado Familia da Vila
+
+Nome: Mercado Familia da Vila/TIMI NO.1051
+
+Endereço Google: https://maps.app.goo.gl/ukWx6tEh2jnuq7nt9
+
+Região: Brasil
+
+TIMI, [2026.12.09 22:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:33]
+Ludimila Cosmeticos e perfumaria
+
+Nome: Ludimila Cosmeticos e perfumaria TIMI-1092
+
+Endereço Google: https://maps.app.goo.gl/sKT7sU4WHULzUkxw6
+
+Região: Brasil
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/50032f9cf57d85cef96b707306c13297263e632eccbfd7ff6d4ada36b6be601d.png)
+
+```text
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+TIMI, [2026.12.09 16:46]
+[ Vídeo ]
+```
+
