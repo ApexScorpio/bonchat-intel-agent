@@ -325,3 +325,115 @@ Podem realizar a formação de acordo com os vossos mapas mentais. Se encontrare
 A partir de hoje até antes da reunião de agentes no fim de semana, todos têm de concluir a tarefa de apoio aos novos membros e relatar o estado de conclusão na reunião do grupo de agentes ao fim de semana. Os agentes que se recusarem a executar a tarefa terão os equipamentos suspensos durante dois dias, com uma perda direta de 300 dólares.
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/4a885355a3c0a2f5c75547c651f399beac27327657224384c97b21c9b1aeb04a.png)
+
+```text
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 16:07]
+[ Foto ]
+
+Theodore, [2026.12.09 16:07]
+Boa tarde a todos os parceiros!
+
+Recentemente, a equipa ganhou muitos membros novos e quase todos os parceiros têm novos membros a entrar nas suas equipas. Hoje, vou oficialmente atribuir-vos a tarefa da equipa para esta semana.
+
+A tarefa central desta semana é: cada pessoa deve apoiar ativamente 3 novos membros, ajudando-os a compreender as informações básicas da empresa, a familiarizar-se com os produtos e com as várias regras de recompensa, e a darem o primeiro passo com sucesso; quando cumprirem as condições, recebem o bónus de progressão, e quem os apoia recebe a recompensa correspondente.
+
+Podem organizar o apoio de forma flexível, por exemplo, convidar os novos membros para um jantar, um café, ou irem à loja para uma experiência de test drive.
+
+Podem realizar a formação de acordo com os vossos mapas mentais. Se encontrarem dificuldades, venham falar comigo a qualquer momento; darei o meu apoio.
+
+A partir de hoje até antes da reunião de agentes no fim de semana, todos têm de concluir a tarefa de apoio aos novos membros e relatar o estado de conclusão na reunião do grupo de agentes ao fim de semana. Os agentes que se recusarem a executar a tarefa terão os equipamentos suspensos durante dois dias, com uma perda direta de 300 dólares.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/fe1f0a5277586434519103c4f0b629afb2d599b9f3f0ed0a590db2457534b896.png)
+
+```text
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 16:07]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/34130883473b1b9242a137b0f63f920e265a33c922db8a2fda095a061beaa492.png)
+
+```text
+Theodore, [2026.12.09 00:39]
+Espero que amanhã tomem a iniciativa de contactar os novos membros, organizem uma pequena formação para os ajudar a compreender as informações básicas da empresa, as regras de participação no desafio de progressão e os mecanismos de recompensa relevantes, para que os novos membros tenham claro como devem aprender e agir a seguir.
+
+Theodore, [2026.12.09 00:39]
+Incentivo extra: por cada novo membro cuja formação seja concluída com sucesso e de quem se garanta que compreendeu o conteúdo, podem contactar-me para receber 10 dólares de bónus de formação.
+
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 16:07]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3352b442745c87a7eefdaf9e616ae97553e18d04cf1f0c5cdda99d26f2816027.png)
+
+```text
+Theodore, [2026.12.09 00:39]
+Mas quero lembrar-vos que o desenvolvimento da equipa não pode focar-se apenas na promoção individual — a formação de novos membros é igualmente importante. Já receberam os respetivos bónus de promoção e bónus de apoio; a seguir, é preciso colocar a responsabilidade em ação.
+
+Theodore, [2026.12.09 00:39]
+Espero que amanhã tomem a iniciativa de contactar os novos membros, organizem uma pequena formação para os ajudar a compreender as informações básicas da empresa, as regras de participação no desafio de progressão e os mecanismos de recompensa relevantes, para que os novos membros tenham claro como devem aprender e agir a seguir.
+
+Theodore, [2026.12.09 00:39]
+Incentivo extra: por cada novo membro cuja formação seja concluída com sucesso e de quem se garanta que compreendeu o conteúdo, podem contactar-me para receber 10 dólares de bónus de formação.
+
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+
+Theodore, [2026.12.09 16:07]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/d885544959c900a89874bd27296e5c78144321b0aa12b640c2302c3ae29809ee.png)
+
+```text
+Esteves, [2026.12.09 00:38]
+eu também estou a espera de receber os 200$ por chegar a agente nv2
+
+Theodore, [2026.12.09 00:39]
+Boa noite a todos os patrões. Hoje, muitos membros da equipa conseguiram ser promovidos com sucesso a agentes júnior e agentes de nível um, e o desempenho de todos foi excelente! Parabéns a todos pelo novo progresso!
+
+Theodore, [2026.12.09 00:39]
+Mas quero lembrar-vos que o desenvolvimento da equipa não pode focar-se apenas na promoção individual — a formação de novos membros é igualmente importante. Já receberam os respetivos bónus de promoção e bónus de apoio; a seguir, é preciso colocar a responsabilidade em ação.
+
+Theodore, [2026.12.09 00:39]
+Espero que amanhã tomem a iniciativa de contactar os novos membros, organizem uma pequena formação para os ajudar a compreender as informações básicas da empresa, as regras de participação no desafio de progressão e os mecanismos de recompensa relevantes, para que os novos membros tenham claro como devem aprender e agir a seguir.
+
+Theodore, [2026.12.09 00:39]
+Incentivo extra: por cada novo membro cuja formação seja concluída com sucesso e de quem se garanta que compreendeu o conteúdo, podem contactar-me para receber 10 dólares de bónus de formação.
+
+Theodore, [2026.12.09 00:39]
+A promoção é crescimento individual; formar novos membros é responsabilidade de equipa. Espero que não só progridam por vós próprios, mas também que motivem os parceiros à vossa volta a crescerem juntos!
+
+Theodore, [2026.12.09 00:43]
+E hoje ainda há muitos membros cujos bónus não tiveram tempo de ser enviados; todos também precisam de fazer as contas da situação da equipa. Amanhã envio os bónus em atraso a todos — espero que todos colaborem ativamente para a equipa se tornar cada vez melhor.
+```
+
