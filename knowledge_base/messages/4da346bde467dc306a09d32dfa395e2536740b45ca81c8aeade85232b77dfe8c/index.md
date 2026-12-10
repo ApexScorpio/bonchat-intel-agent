@@ -425,3 +425,87 @@ Bermudo, [2026.12.10 14:13]
 Excelente cada vez mais colegas estão a ser promovidos a Agentes Sénior 👏🏻👏🏻
 ```
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/dab12aa4e84de98602dc1673204f727074282da64fbea42ff37d428670b2449f.png)
+
+```text
+Carla, [2026.12.10 14:11]
+Depois de o meu amigo terminar o período de experiência de 3 dias com o equipamento T4, emprestei-lhe 1000 USDT para comprar um equipamento T5, juntar-se oficialmente à TIMI como parceiro e começar a obter rendimentos através da plataforma.
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/cca726ea625239934c4a3397dbf2679fe95ab38f1c4caf9e17181151ab417e1e.png)
+
+```text
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Carla, [2026.12.10 14:11]
+Depois de o meu amigo terminar o período de experiência de 3 dias com o equipamento T4, emprestei-lhe 1000 USDT para comprar um equipamento T5, juntar-se oficialmente à TIMI como parceiro e começar a obter rendimentos através da plataforma.
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/54e67706138141d020fdfd4152dddfa228f3b07b018fc8babc2bdf50c5c2a3b9.png)
+
+```text
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Carla, [2026.12.10 14:11]
+Depois de o meu amigo terminar o período de experiência de 3 dias com o equipamento T4, emprestei-lhe 1000 USDT para comprar um equipamento T5, juntar-se oficialmente à TIMI como parceiro e começar a obter rendimentos através da plataforma.
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/940a3cd77ada356b5867dfe331c3a2397046a9ab31cf7c65abd54751e8b4908b.png)
+
+```text
+Carla, [2026.12.10 14:10]
+[ Foto ]
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Carla, [2026.12.10 14:11]
+Depois de o meu amigo terminar o período de experiência de 3 dias com o equipamento T4, emprestei-lhe 1000 USDT para comprar um equipamento T5, juntar-se oficialmente à TIMI como parceiro e começar a obter rendimentos através da plataforma.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/545f07f24a23f73638b3137014cd57fc49d0bf5a117db6f5c3e99ffe04beecd3.png)
+
+```text
+Carla, [2026.12.10 14:10]
+[ Foto ]
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/4f67ff33a77e838a7aa862230ec8a84ffd380ef37558d068f58adbf6b8d8028b.png)
+
+```text
+Francisco, [2026.12.10 14:10]
+👏🏻👏🏻
+
+Carla, [2026.12.10 14:10]
+[ Foto ]
+
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+```
+
