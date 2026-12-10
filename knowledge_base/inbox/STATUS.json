@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T12:31:48.617237",
+  "at": "2026-12-10T12:32:51.605735",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -52,8 +52,8 @@
       "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "9445df8d7b9d6afbbddea20769dc1bccf2352ddcb952255966180c9e5f90fcbb",
-      "frames": 7,
-      "native_blocks": 7,
+      "frames": 13,
+      "native_blocks": 13,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -539,9 +539,9 @@
     {
       "scan_key": "9445df8d7b9d6afbbddea20769dc1bccf2352ddcb952255966180c9e5f90fcbb",
       "channel": "Parceiro sénior.",
-      "frames": 7,
+      "frames": 13,
       "captured_at": "2026-12-10T12:30:33.091722"
     }
   ],
-  "latest_native_commit": "76d671acdec07e2c35d3c04aeec1267c5350ac00"
+  "latest_native_commit": "071485cd6ff15f3bb237d29336c4cd215d945804"
 }
