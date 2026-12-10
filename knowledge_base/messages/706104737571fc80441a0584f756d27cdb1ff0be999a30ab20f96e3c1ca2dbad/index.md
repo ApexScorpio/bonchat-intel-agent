@@ -1289,3 +1289,111 @@ Daisy, [2026.12.09 14:44]
 Boa tarde
 ```
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/87689e8185b1695d67c4ce0348262f0ac592a1447aa5f646ce0991d93640ff19.png)
+
+```text
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:50]
+[ Foto ]
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/464fa07000cc5a5a0dda94c9c4f1757b7df83c9a646b8177d203ffb8ec0a5dc7.png)
+
+```text
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:50]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/71b90526a27d02146bff5a53537e8751a159191615a2a353abfc14fe62cd213b.png)
+
+```text
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:50]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/9ee4f259f9a0bf80fddfa9c343f6933abbbf63310b22bed6f7a1e1c1c6002bca.png)
+
+```text
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/6ce8b298f0b569ed7594a96282185a25242fcd76ecac3410652633f7c764bd6c.png)
+
+```text
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+
+Gustavo, [2026.12.09 13:50]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
