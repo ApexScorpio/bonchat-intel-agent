@@ -366,3 +366,102 @@ Muitos parceiros relataram que o grupo está cheio de simples mensagens de sauda
 Agradecemos a colaboração de todos.
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/6c3e80def245d12151c25b894590fd39fe4261d33bb1feac416bf0930ee24f24.png)
+
+```text
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/20d5a4214ffca094f8118e68c9530bd303fadf46a00f1ac084d8251e9ead7196.png)
+
+```text
+Schulthza Gomes, [2026.12.10 11:16]
+Bom dia! Família TIMI 🚴‍♀️💪🚴‍♀️💪
+
+Mónica Pinheiro, [2026.12.10 11:18]
+bom dia
+
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3ed61ab7eb343669b4e457952fd90c9351a35023850fba7a17cef9ad1825d9d4.png)
+
+```text
+Ailine, [2026.12.10 11:16]
+codigo 637483
+
+Schulthza Gomes, [2026.12.10 11:16]
+Bom dia! Família TIMI 🚴‍♀️💪🚴‍♀️💪
+
+Mónica Pinheiro, [2026.12.10 11:18]
+bom dia
+
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/ae3bb7d63d992ffea8a357db4990927d38834ab2e4772a2dc7f7ce8fc0681b00.png)
+
+```text
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Ailine, [2026.12.10 11:16]
+codigo 637483
+
+Schulthza Gomes, [2026.12.10 11:16]
+Bom dia! Família TIMI 🚴‍♀️💪🚴‍♀️💪
+
+Mónica Pinheiro, [2026.12.10 11:18]
+bom dia
+
+Sílvia Diogo, [2026.12.10 11:18]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/1c33e3bc0092d4372c8d8230f04be0ee00dc9b74360ac1ef3d9cea18db9a6cae.png)
+
+```text
+TIMI, [2026.12.10 11:14]
+🌟🌟A agente Gisele partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Cátia, [2026.12.10 11:14]
+bom dia a todos
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Ailine, [2026.12.10 11:16]
+codigo 637483
+
+Schulthza Gomes, [2026.12.10 11:16]
+Bom dia! Família TIMI 🚴‍♀️💪🚴‍♀️💪
+
+Mónica Pinheiro, [2026.12.10 11:18]
+bom dia
+```
+
