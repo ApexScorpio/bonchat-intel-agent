@@ -423,3 +423,190 @@ luciana, [2026.12.09 19:05]
 [ Foto ]
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/813ded3bfe2d6372b8784bf2e89d1cd26e161931233ea63432edcc80cfd3450b.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:59]
+[ Foto ]
+
+luciana, [2026.12.09 19:05]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S! 
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S. 
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S. 
+
+💰 Total desta recompensa: 580 USDT! 
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/5d99c090ec796bca7c933b25502caca75d6907f8323c85fb39dc98e309940028.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:59]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:59]
+[ Foto ]
+
+luciana, [2026.12.09 19:05]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S! 
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S. 
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S. 
+
+💰 Total desta recompensa: 580 USDT! 
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/fec2b0654c90e16a30e166023c0344b36e401a29ebca19299d0b9b5be714c8b4.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:59]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:59]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/ff0c0e3270ac4ee1dd67af77515e712f2ff25b1dd6923545c2d42af210bb3792.png)
+
+```text
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:59]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:59]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/19be323c1145de7468d2b5828189a65ffb8e8b10bde4214d262eeada461d9934.png)
+
+```text
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:59]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/9894bf05c157d80e82a363eea930c1d40af5436892eec456c7c60f21b84e8464.png)
+
+```text
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:59]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/de91b42f757cc6e60d81d8ac82291b3f04411d7e61fadf09cdacd8a16a0f58a8.png)
+
+```text
+Ludovino, [2026.12.09 15:06]
+[ Foto ]
+
+Mathew, [2026.12.09 18:43]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
