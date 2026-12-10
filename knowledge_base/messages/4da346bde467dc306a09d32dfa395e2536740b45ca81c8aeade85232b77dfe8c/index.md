@@ -1302,3 +1302,74 @@ Infinity, [2026.12.10 14:07]
 [ Foto ]
 ```
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/fe3b0ede44faeefe9615bc18395ffe990d9e4dd4f43a06e0be1c1ac5d5039638.png)
+
+```text
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/258f4eac0f5e118a3285ac7077cd24743a58eab9035df236dfcca171222e56ac.png)
+
+```text
+Catarina, [2026.12.10 14:07]
+Olá a todos, sou a Catarina!
+
+Acabei de convidar uma amiga que já concluiu o período de experiência para se juntar oficialmente à TIMI e fazer parte da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento recebida: 195 USDT
+Rendimento total de hoje até ao momento: 195 USDT
+
+Agradeço ao meu gerente por toda a ajuda e orientação, e também à empresa TIMI!
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/2dd15098af1375c6402fcd75afcdb207f19aefa2d024b631186feeaad78e7169.png)
+
+```text
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/209e2a8016ad628fae41d3ae4e717e7f1ab2ec859788cdb1643612bc74f17428.png)
+
+```text
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/7e3a7320b61f388d1913fc41d965f5586c7b14a6856ed45297f7eb2ba2afc3a6.png)
+
+```text
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+
+Infinity, [2026.12.10 14:07]
+[ Foto ]
+```
+
