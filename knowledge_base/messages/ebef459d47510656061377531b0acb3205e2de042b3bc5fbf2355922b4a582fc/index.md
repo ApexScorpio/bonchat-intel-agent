@@ -2310,3 +2310,116 @@ Claret, [2026.12.10 10:46]
 [ Foto ]
 ```
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/2dc3e9a7d53e49ef5caf0e7650b48ed829a4f662535e42b2eefed5323962eb0d.png)
+
+```text
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/d691e42f2270fb81e242fe7cf1c8b1ce5bf864aca31c2ec53944e861fab3aad3.png)
+
+```text
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+
+Claret, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/46f8a24733974b50004a03d9a42e3dbf25d8544969ffd3349e4d154b95cad226.png)
+
+```text
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/3f93a4eba275941e44dcafeb14ba3f8cc9304bc220ccf5d759a775147f15adc7.png)
+
+```text
+Bob, [2026.12.10 10:27]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:46]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/a4376fd014a1d6474f800cf5d3c63412c83d26c04524bb32a2ab6245c303fd1f.png)
+
+```text
+Bob, [2026.12.10 10:27]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/c52b6bca184437bebc2bde0f8ed33e98266ff66694a55f6c3f91c646d1899d57.png)
+
+```text
+Bob, [2026.12.10 10:27]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Bob, [2026.12.10 10:27]
+[ Foto ]
+
+António Gomes, [2026.12.10 10:44]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/12fbf1d9ace19650e1745bec4d51598cdf90a0ded833f8941a7007cdb61798e8.png)
+
+```text
+Bob, [2026.12.10 10:27]
+Olá a todos, eu sou Eduardo Silva 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 80 USDT
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Bob, [2026.12.10 10:27]
+[ Foto ]
+```
+
