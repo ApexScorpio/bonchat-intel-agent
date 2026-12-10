@@ -302,3 +302,126 @@ Arlete, [2026.12.10 14:19]
 [ Foto ]
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/bc504db5ed8345a74c40c384e28c2c2fd32554d5f2c5056b80163360821016b6.png)
+
+```text
+Gisele, [2026.12.10 14:16]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+
+Arlete, [2026.12.10 14:19]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/94aebabc068b82603a05e60393fbbb71d0bbb69c1fb9de0e834b8743a2f1ef8e.png)
+
+```text
+Gisele, [2026.12.10 14:16]
+[ Foto ]
+
+Gisele, [2026.12.10 14:16]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+
+Arlete, [2026.12.10 14:19]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/116ef7c68fd8a920c6c7020e8d6100810effed135f385b2c6903107002cdeab1.png)
+
+```text
+Gisele, [2026.12.10 14:16]
+[ Foto ]
+
+Gisele, [2026.12.10 14:16]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/bea27884b93e1340322c5be426ed6c047707881671e2ebefb53db657beae9b50.png)
+
+```text
+Shima, [2026.12.10 14:13]
+Boa tarde
+
+igor nascimento, [2026.12.10 14:16]
+Boa tarde
+
+Gisele, [2026.12.10 14:16]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/4db26ea7fb4d23d9e6e284a0480fed8361997cda4bccdb2f691fe93c13f9ee6b.png)
+
+```text
+Luciana Rocha, [2026.12.10 14:12]
+Boa tarde
+
+Bermudo, [2026.12.10 14:13]
+Excelente cada vez mais colegas estão a ser promovidos a Agentes Sénior 👏🏻👏🏻
+
+Shima, [2026.12.10 14:13]
+Boa tarde
+
+igor nascimento, [2026.12.10 14:16]
+Boa tarde
+
+Gisele, [2026.12.10 14:16]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/52fbe4c35468194f2e0c73bb896dc0babe4296c063ed59cae08f2714283d3ae6.png)
+
+```text
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Luciana Rocha, [2026.12.10 14:12]
+Boa tarde
+
+Bermudo, [2026.12.10 14:13]
+Excelente cada vez mais colegas estão a ser promovidos a Agentes Sénior 👏🏻👏🏻
+
+Shima, [2026.12.10 14:13]
+Boa tarde
+
+igor nascimento, [2026.12.10 14:16]
+Boa tarde
+
+Gisele, [2026.12.10 14:16]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/801f9436287a8e6795c89c5e9f3b5d1d5f23cd92fc179d77e06dfa16b642506e.png)
+
+```text
+Arlete, [2026.12.10 14:11]
+[ Foto ]
+
+Luciana Rocha, [2026.12.10 14:12]
+Boa tarde
+
+Bermudo, [2026.12.10 14:13]
+Excelente cada vez mais colegas estão a ser promovidos a Agentes Sénior 👏🏻👏🏻
+```
+
