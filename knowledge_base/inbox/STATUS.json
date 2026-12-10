@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T15:30:44.266930",
+  "at": "2026-12-10T17:36:52.502391",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
@@ -78,19 +78,17 @@
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "read_complete": false,
-      "reason": "leitura em curso",
+      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
       "group_header_verified": true,
       "scan_key": "eb4be4d28d53d3be200d2fcc50d382978730565bfd3792589fa997bfbcefd769",
-      "frames": 202,
-      "boundary_review_required": false,
-      "native_blocks": 202,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "frames": 204,
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
       "read_complete": false,
-      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "reason": "erro RuntimeError",
       "group_header_verified": true,
       "scan_key": "706104737571fc80441a0584f756d27cdb1ff0be999a30ab20f96e3c1ca2dbad",
       "frames": 163,
@@ -99,7 +97,8 @@
       "native_published": true,
       "native_text_complete": true,
       "archive": "knowledge_base/messages/706104737571fc80441a0584f756d27cdb1ff0be999a30ab20f96e3c1ca2dbad/index.md",
-      "remote_commit": "1cb16f7d523bdfa4ecbf8507ce99857dc61e4ab1"
+      "remote_commit": "1cb16f7d523bdfa4ecbf8507ce99857dc61e4ab1",
+      "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED"
     },
     "TIMI Mall": {
       "complete": false,
@@ -634,9 +633,9 @@
     {
       "scan_key": "eb4be4d28d53d3be200d2fcc50d382978730565bfd3792589fa997bfbcefd769",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 202,
+      "frames": 204,
       "captured_at": "2026-12-10T12:35:03.005570"
     }
   ],
-  "latest_native_commit": "845a32946e286dc5b2f07e2512e295b862d4b178"
+  "latest_native_commit": "93ba8b3b13a9955a9545f6b08d9015b72f6c59d4"
 }
