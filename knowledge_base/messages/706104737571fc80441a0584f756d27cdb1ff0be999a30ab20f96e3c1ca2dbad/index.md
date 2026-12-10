@@ -1397,3 +1397,114 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promo
 Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/80ffca482aa6cb0f0b8e567ea2a85867cfc192c4303bf36b3630bd372e4e1713.png)
+
+```text
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/78b2a45142c416c413baba15fcf933d89ef7183f31714d18f0ff9d918a00b4bb.png)
+
+```text
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+
+isaias, [2026.12.09 12:24]
+pessoal esta td resolvido obrigado meu gerente  theodore respou e resoveu muita satisfação e obrigado
+
+Tania Martins, [2026.12.09 12:47]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/6b73aaa9f0789c1902a517d45310b9126da5893aa65351c60cae2fdeaff74142.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/56e68b4ca58c4e55bcf04cce4eccf9a2f67fee739ff55f0e11752479d13b383a.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/14c6431d49db2902c34c423389d228fe96dcf2f6763217441f81e1a99d42d7bb.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/c3cc6e01c84db09df59bd80857f7bc1d71510f9aee2a87bdcd4778771e6c57cc.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/895f93a093fc7bcae39c4b284659ba73277420c4673d7400397e3768ec1b95e8.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
