@@ -2614,3 +2614,91 @@ TIMI Mall — Administrador, [2026.12.10 10:25]
 [ Foto ]
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/9314865950e8c3efd64fbb4ec0a7fcfa0809068d3d415c068bc1dc348d1413b7.png)
+
+```text
+Vaneide, [2026.12.10 10:23]
+já finalizei o período de teste
+
+Ludovino, [2026.12.10 10:23]
+Terça-feira foi feriado por isso irá estar disponível só à noite
+
+TIMI Mall — Administrador, [2026.12.10 10:23]
+Por favor, aguarda com paciência. Em circunstâncias normais, os teus fundos deveriam ser recebidos na tarde ou à noite de quarta-feira, mas como terça-feira foi feriado, os teus fundos poderão ser recebidos hoje à noite. Por favor, aguarda com paciência.
+
+leandra, [2026.12.10 10:24]
+ok obrigada
+
+TIMI Mall — Administrador, [2026.12.10 10:25]
+Podes acompanhar as informações do grupo, ou também podes consultar os produtos permanentes atualmente disponíveis na TIMI Mall. Podes comprar livremente e também te podem render lucros.
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/24005951ee14e98a6ab7eac7f0d4cd7947e791ca1978c059ffa6892fe6421872.png)
+
+```text
+leandra, [2026.12.10 10:21]
+Bom dia alguém aqui que fez levantamento do dinheiro na sexta feira e já caio na conta pq o meu até hj nada
+
+Jorge Miguel TIMI 063 Barbearia, [2026.12.10 10:21]
+euu
+
+Mário, [2026.12.10 10:22]
+Haverá novamente produtos com benefícios em breve?
+
+Vaneide, [2026.12.10 10:22]
+Bom dia hoje eu vou fazer o pedido da retirada
+
+leandra, [2026.12.10 10:22]
+tô achando estranho pq já era para te  liberado
+
+Vaneide, [2026.12.10 10:23]
+já finalizei o período de teste
+
+Ludovino, [2026.12.10 10:23]
+Terça-feira foi feriado por isso irá estar disponível só à noite
+
+TIMI Mall — Administrador, [2026.12.10 10:23]
+Por favor, aguarda com paciência. Em circunstâncias normais, os teus fundos deveriam ser recebidos na tarde ou à noite de quarta-feira, mas como terça-feira foi feriado, os teus fundos poderão ser recebidos hoje à noite. Por favor, aguarda com paciência.
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/a7e4b7ae255e33e45a01055288dc996f1769569979d334d2a48242f2c74aba97.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 09:58]
+[ Foto ]
+
+leandra, [2026.12.10 10:21]
+Bom dia alguém aqui que fez levantamento do dinheiro na sexta feira e já caio na conta pq o meu até hj nada
+
+Jorge Miguel TIMI 063 Barbearia, [2026.12.10 10:21]
+euu
+
+Mário, [2026.12.10 10:22]
+Haverá novamente produtos com benefícios em breve?
+
+Vaneide, [2026.12.10 10:22]
+Bom dia hoje eu vou fazer o pedido da retirada
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/09ac0ac4758e42f3e6b3da875dfe149a2d9bee91f67ed683274726e1462f7b4f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.09 23:14]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.10 09:58]
+[ Foto ]
+
+leandra, [2026.12.10 10:21]
+Bom dia alguém aqui que fez levantamento do dinheiro na sexta feira e já caio na conta pq o meu até hj nada
+```
+
