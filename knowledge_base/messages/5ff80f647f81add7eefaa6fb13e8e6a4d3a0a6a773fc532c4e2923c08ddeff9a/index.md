@@ -971,3 +971,120 @@ valerio Rosario Vaz, [2026.12.09 20:16]
 2
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/d1f757dcfbf4d0ca63c58ab05f1e6a69c5202933f3226c01ebf2e63c5d0b5618.png)
+
+```text
+Adelino, [2026.12.09 20:16]
+2
+
+Davi, [2026.12.09 20:16]
+2
+
+Davi Souza, [2026.12.09 20:16]
+2
+
+Rodrigo, [2026.12.09 20:16]
+a timi sem dúvidas
+
+Linhares, [2026.12.09 20:16]
+2
+
+Ana, [2026.12.09 20:16]
+2
+
+layse Amanda, [2026.12.09 20:16]
+2
+
+Rosélia, [2026.12.09 20:16]
+2
+
+Margarida, [2026.12.09 20:16]
+2
+
+Maria Rego, [2026.12.09 20:16]
+2
+
+Rutinha, [2026.12.09 20:16]
+2
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/9bc751723e0099dffc47672498b2b9baef7409bbc113a939b648192e45d49b64.png)
+
+```text
+Nelo, [2026.12.09 20:16]
+2
+
+SiriusBar, [2026.12.09 20:16]
+as duas são compatíveis
+
+Ricardo, [2026.12.09 20:16]
+2
+
+Gonçalo, [2026.12.09 20:16]
+2
+
+Gouveia, [2026.12.09 20:16]
+2
+
+Mélanie, [2026.12.09 20:16]
+os dois
+
+Adelino, [2026.12.09 20:16]
+2
+
+Davi, [2026.12.09 20:16]
+2
+
+Davi Souza, [2026.12.09 20:16]
+2
+
+Rodrigo, [2026.12.09 20:16]
+a timi sem dúvidas
+
+Linhares, [2026.12.09 20:16]
+2
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/eca756411fa55f4628f5bbbbd4cfbc4c2defb40231d85fccced8b0cdb09b0463.png)
+
+```text
+Geisa, [2026.12.09 20:16]
+2
+
+Sandra sousa, [2026.12.09 20:16]
+2
+
+Elaine, [2026.12.09 20:16]
+2
+
+RosaneCordeiro, [2026.12.09 20:16]
+2
+
+Neca, [2026.12.09 20:16]
+2
+
+Suely Domingues, [2026.12.09 20:16]
+2
+
+Nelo, [2026.12.09 20:16]
+2
+
+SiriusBar, [2026.12.09 20:16]
+as duas são compatíveis
+
+Ricardo, [2026.12.09 20:16]
+2
+
+Gonçalo, [2026.12.09 20:16]
+2
+
+Gouveia, [2026.12.09 20:16]
+2
+```
+
