@@ -3297,3 +3297,120 @@ Theodore, [2026.12.07 16:37]
 Hoje à noite, às 21h00, estarei no grupo 68 para explicar em pormenor como podem aproveitar a promoção atual para expandir os vossos negócios. Peço a todos os agentes que transmitam esta informação aos vossos membros e participem ativamente na reunião do grupo desta noite.
 ```
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/2ecf8fa17740fee641e3261d1a07fdb143083dddcc19e1839df23f78083dac52.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Paulo, [2026.12.07 15:31]
+ok
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/07abd6218bf8cd48899337c4a791c4dcbf176100ba24bfd7b2d3b9324d6c16b1.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.07 15:24]
+Olá a todos, eu sou JE Castanheira 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Nayara a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/4db03f91a89e529edab57beb8cca99a2f516533edb6beb4c49e6faae55b30a50.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+R. dos Limites 237, São Félix da Marinha Espinho
+
+JE Castanheira, [2026.12.07 15:24]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/ff0edb6b68da74f3accdc8e3d50aa6541c40b5a8717daca8d3d6e797ee7a1ba4.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/f3d504bbf2660730831b977b703d8d65a8751344ca968e8007401eef5c987013.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/392319a8180099919745a81a616dbb73ca1e863d17fd7106fdb2a9675a2a76af.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/12eb3d815212eb1d9426a97067d9a04bf45de99340f0ec009c55436bf1ef7bce.png)
+
+```text
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.07 15:01]
+[ Foto ]
+```
+
