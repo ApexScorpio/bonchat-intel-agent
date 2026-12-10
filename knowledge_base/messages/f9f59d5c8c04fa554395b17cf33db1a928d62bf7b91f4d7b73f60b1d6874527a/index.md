@@ -584,3 +584,210 @@ Galyna, [2026.12.10 11:19]
 bom dia
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/3beca6e94c4f9e64e136dfce3a8e6358f63fef58a230ec8cf3896a77c5af26c0.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+PMoraes, [2026.12.10 11:10]
+Parabéns a todos os agentes pelas promoções!
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Arlete, [2026.12.10 11:13]
+Parabéns 👏👏👏👏 a todos os Agentes muito sucesso na empresa Timi.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/da96a7eef0009b68cda0bf23f8e98950087b2516ccdd2ef705a99cdbf86182c0.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+PMoraes, [2026.12.10 11:10]
+Parabéns a todos os agentes pelas promoções!
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Arlete, [2026.12.10 11:13]
+Parabéns 👏👏👏👏 a todos os Agentes muito sucesso na empresa Timi.
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/0f785d60385901e837455f3c3f7f57797449662eb559420afd43092c94084316.png)
+
+```text
+TIMI, [2026.12.10 10:56]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+PMoraes, [2026.12.10 11:10]
+Parabéns a todos os agentes pelas promoções!
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/bb110356a64943ba0432a4ab49c444aaf53101f3ec58d79e446016fcc56edbc1.png)
+
+```text
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+
+TIMI, [2026.12.10 10:56]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+PMoraes, [2026.12.10 11:10]
+Parabéns a todos os agentes pelas promoções!
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/792cf6e108efbd81ae9a6435a4e5ffb97b06fc76a5354cd48266bf6bab9817e8.png)
+
+```text
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+
+TIMI, [2026.12.10 10:56]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/672cc87dc5767d3df41d8f7881549f640758b639ce0f670d9acc8d325385a196.png)
+
+```text
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+
+debora, [2026.12.10 09:42]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/8d7bf90933a79884f7a55f4b3bfc87aef217b5ecf232df9ce6e56ab500123a38.png)
+
+```text
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+```
+
