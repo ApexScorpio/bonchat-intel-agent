@@ -133,3 +133,172 @@ María, [2026.12.10 14:25]
 Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/22ae5e9283132a57b858af488af7f244cb290668116fb3fdb462f12cdc443d5d.png)
+
+```text
+rosangela, [2026.12.10 14:24]
+Boa tarde a todos
+
+ci, [2026.12.10 14:24]
+Oi boa tarde, tudo bem com vcs?
+
+Borralho, [2026.12.10 14:25]
+Sim
+
+María, [2026.12.10 14:25]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/5e0ef7677584d366da62d74b32e8f06313f43e75316df406e9433790c704082b.png)
+
+```text
+Danila, [2026.12.10 14:21]
+Boa tarde timi
+
+Botequim, [2026.12.10 14:22]
+TIMI the best
+
+Rodrigo rodrigues, [2026.12.10 14:24]
+Olá a todos
+
+rosangela, [2026.12.10 14:24]
+Boa tarde a todos
+
+ci, [2026.12.10 14:24]
+Oi boa tarde, tudo bem com vcs?
+
+Borralho, [2026.12.10 14:25]
+Sim
+
+María, [2026.12.10 14:25]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/ec8adb721ee5e240249587a5646b73971ed8efc79976ab7c0f7684c5fd8e69c3.png)
+
+```text
+Carla, [2026.12.10 14:21]
+Olá a todos, sou a Carla!
+Acabei de convidar dois amigos que já concluíram o período de experiência para se juntarem oficialmente à TIMI e fazerem parte da minha equipa.
+
+Nível de adesão dos novos membros: 2700 USDT (T5)
+Comissão de recrutamento recebida: 405 USDT
+Rendimento total de hoje até ao momento: 405 USDT
+
+Agradeço ao meu gerente por todo o apoio e orientação, e também à empresa TIMI!
+
+Danila, [2026.12.10 14:21]
+Boa tarde timi
+
+Botequim, [2026.12.10 14:22]
+TIMI the best
+
+Rodrigo rodrigues, [2026.12.10 14:24]
+Olá a todos
+
+rosangela, [2026.12.10 14:24]
+Boa tarde a todos
+
+ci, [2026.12.10 14:24]
+Oi boa tarde, tudo bem com vcs?
+
+Borralho, [2026.12.10 14:25]
+Sim
+
+María, [2026.12.10 14:25]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/fce509c85145e0b94eefed0cc3ae059fa748ea5f704c584e2d208652a18608c3.png)
+
+```text
+Carla, [2026.12.10 14:20]
+[ Foto ]
+
+Carla, [2026.12.10 14:21]
+Olá a todos, sou a Carla!
+Acabei de convidar dois amigos que já concluíram o período de experiência para se juntarem oficialmente à TIMI e fazerem parte da minha equipa.
+
+Nível de adesão dos novos membros: 2700 USDT (T5)
+Comissão de recrutamento recebida: 405 USDT
+Rendimento total de hoje até ao momento: 405 USDT
+
+Agradeço ao meu gerente por todo o apoio e orientação, e também à empresa TIMI!
+
+Danila, [2026.12.10 14:21]
+Boa tarde timi
+
+Botequim, [2026.12.10 14:22]
+TIMI the best
+
+Rodrigo rodrigues, [2026.12.10 14:24]
+Olá a todos
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/0702a125294b39b4af8c0747a56b18bcfe7343cb1e218d9cf622fac1af68deb3.png)
+
+```text
+Arlete, [2026.12.10 14:19]
+[ Foto ]
+
+Carla, [2026.12.10 14:20]
+[ Foto ]
+
+Carla, [2026.12.10 14:21]
+Olá a todos, sou a Carla!
+Acabei de convidar dois amigos que já concluíram o período de experiência para se juntarem oficialmente à TIMI e fazerem parte da minha equipa.
+
+Nível de adesão dos novos membros: 2700 USDT (T5)
+Comissão de recrutamento recebida: 405 USDT
+Rendimento total de hoje até ao momento: 405 USDT
+
+Agradeço ao meu gerente por todo o apoio e orientação, e também à empresa TIMI!
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/93279e479ab7e14a842d03ca2a5a3a191b0c29e1fa4a9b9b7387584737744b3a.png)
+
+```text
+Arlete, [2026.12.10 14:19]
+[ Foto ]
+
+Carla, [2026.12.10 14:20]
+[ Foto ]
+
+Carla, [2026.12.10 14:21]
+Olá a todos, sou a Carla!
+Acabei de convidar dois amigos que já concluíram o período de experiência para se juntarem oficialmente à TIMI e fazerem parte da minha equipa.
+
+Nível de adesão dos novos membros: 2700 USDT (T5)
+Comissão de recrutamento recebida: 405 USDT
+Rendimento total de hoje até ao momento: 405 USDT
+
+Agradeço ao meu gerente por todo o apoio e orientação, e também à empresa TIMI!
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/200948367fe2eccfeae94ca6eb6815f0ad3b8b2fcba2df59d0c37dd88fe9dbfa.png)
+
+```text
+Gisele, [2026.12.10 14:16]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+
+Arlete, [2026.12.10 14:19]
+[ Foto ]
+```
+
