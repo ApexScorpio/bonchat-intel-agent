@@ -4321,3 +4321,170 @@ Francisco, [2026.12.09 17:27]
 Espero que na reunião de hoje à noite o Jonathan nos traga uma boa notícia sobre a TIMI MALL porque também tenho muitos membros na minha equipa que não conseguiram comprar o pacote de boas-vindas para iniciantes
 ```
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/7344e22fcb4c43bdd15f291d34efe0f6298dbace836dcb8bff9271ebff26a5e2.png)
+
+```text
+Mariana, [2026.12.09 17:21]
+Todos queremos ajudar os membros da nossa equipa a ganhar rendimento, por isso esperamos que o administrador possa ver a nossa mensagem e a transmita ao diretor-geral Jonathan, para que, se possível, nos sejam disponibilizadas algumas vagas para o pacote de boas-vindas para principiantes. Em nome dos membros da minha equipa, muito obrigado.
+
+Natalie, [2026.12.09 17:21]
+Exatamente depois de entrarem todos ficam com expectativa quando houver novidades também conseguimos acompanhar a tempo.
+
+Davi, [2026.12.09 17:22]
+Espero que haja boas notícias em breve ainda tenho vários novos parceiros na equipa à espera.
+
+Daiana, [2026.12.09 17:23]
+@TIMI--NO.08
+ @TIMI-Jonathan
+Caros responsáveis da empresa TIMI, preciso da vossa ajuda. Espero que a empresa TIMI nos possa disponibilizar alguns pacotes de benefícios da loja TIMI; ainda há muitos membros que não compraram, e todos estão à espera.
+
+Ana, [2026.12.09 17:23]
+Esta manhã alguns membros da minha equipa vieram falar comigo e disseram que queriam comprar o pacote de boas-vindas para iniciantes mas eu disse-lhes que a atividade já tinha terminado eles ficaram visivelmente um pouco desanimados e perguntaram-me quando é que haveria novamente uma atividade de pacote de boas-vindas para iniciantes eu disse que só podíamos esperar pela organização da empresa
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/d30463f5a48c587cc1a0cebf8e61301e318eec0f936c00c62fc6d5e40a11c8e1.png)
+
+```text
+doces, [2026.12.09 17:17]
+Pois é especialmente o pacote de boas-vindas de 100 USDT muitos amigos estavam atentos antes e agora ainda há novos parceiros à espera de novidades.
+
+Arsenio, [2026.12.09 17:17]
+Acho que o tempo desta atividade da TIMI MALL devia ser mais longo
+
+Lillian, [2026.12.09 17:19]
+Acho que se a TIMI MALL tiver novas campanhas com benefícios pode avisar com antecedência assim também conseguimos informar os novos parceiros da equipa.
+
+Pedro, [2026.12.09 17:19]
+Talvez eu tenha um pouco mais de sorte do que vocês: a minha equipa tem 27 pessoas, e emprestei 100 USDT a 7 parceiros para os ajudar a comprar o pacote de boas-vindas para principiantes. Assim que receberem os fundos, devolvem-me imediatamente os 100 USDT.
+
+Mariana, [2026.12.09 17:21]
+Todos queremos ajudar os membros da nossa equipa a ganhar rendimento, por isso esperamos que o administrador possa ver a nossa mensagem e a transmita ao diretor-geral Jonathan, para que, se possível, nos sejam disponibilizadas algumas vagas para o pacote de boas-vindas para principiantes. Em nome dos membros da minha equipa, muito obrigado.
+
+Natalie, [2026.12.09 17:21]
+Exatamente depois de entrarem todos ficam com expectativa quando houver novidades também conseguimos acompanhar a tempo.
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/573b03867982e177510ec1f9e4d09adf8b8eb54ae6a92262b007b0182f90f9a1.png)
+
+```text
+Natalie, [2026.12.09 17:15]
+Espero que a loja consiga arranjar depressa alguns produtos com benefícios os novos parceiros acabaram de entrar e também quero que sintam algum benefício real.
+
+Daiana, [2026.12.09 17:17]
+O que dizes está muito correto, por isso também quero ajudar os membros da minha equipa. Não sei se hoje o diretor-geral Jonathan conseguirá ver a minha mensagem. Se forem disponibilizadas mais algumas vagas para o pacote de boas-vindas para principiantes, também farei como tu: mesmo que tenha de emprestar dinheiro aos membros da minha equipa, vou ajudá-los a comprar o pacote de boas-vindas para principiantes, para evitar que, como agora, estejam sempre a perguntar-me como comprar o pacote de boas-vindas para principiantes.
+
+doces, [2026.12.09 17:17]
+Pois é especialmente o pacote de boas-vindas de 100 USDT muitos amigos estavam atentos antes e agora ainda há novos parceiros à espera de novidades.
+
+Arsenio, [2026.12.09 17:17]
+Acho que o tempo desta atividade da TIMI MALL devia ser mais longo
+
+Lillian, [2026.12.09 17:19]
+Acho que se a TIMI MALL tiver novas campanhas com benefícios pode avisar com antecedência assim também conseguimos informar os novos parceiros da equipa.
+
+Pedro, [2026.12.09 17:19]
+Talvez eu tenha um pouco mais de sorte do que vocês: a minha equipa tem 27 pessoas, e emprestei 100 USDT a 7 parceiros para os ajudar a comprar o pacote de boas-vindas para principiantes. Assim que receberem os fundos, devolvem-me imediatamente os 100 USDT.
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/bc59d349cc66ac498b27002c8b5336d302f47641948103b7d3a8055e8d3cc014.png)
+
+```text
+Lillian, [2026.12.09 17:14]
+Pois é tenho um amigo que acabou de entrar na TIMI e ainda não recebeu o pacote de boas-vindas e todos os dias me pergunta quando é que há.
+
+Narciso, [2026.12.09 17:15]
+Na minha equipa ainda há mais de 20 membros que ainda não compraram porque estão sempre ocupados com o trabalho
+
+Fernando, [2026.12.09 17:15]
+Acho que o pacote de boas-vindas para principiantes talvez já não volte a aparecer. A minha equipa não é muito grande, mas exijo que todos comprem o pacote de boas-vindas para principiantes; se não tiverem fundos, eu empresto-lhes.
+
+Natalie, [2026.12.09 17:15]
+Espero que a loja consiga arranjar depressa alguns produtos com benefícios os novos parceiros acabaram de entrar e também quero que sintam algum benefício real.
+
+Daiana, [2026.12.09 17:17]
+O que dizes está muito correto, por isso também quero ajudar os membros da minha equipa. Não sei se hoje o diretor-geral Jonathan conseguirá ver a minha mensagem. Se forem disponibilizadas mais algumas vagas para o pacote de boas-vindas para principiantes, também farei como tu: mesmo que tenha de emprestar dinheiro aos membros da minha equipa, vou ajudá-los a comprar o pacote de boas-vindas para principiantes, para evitar que, como agora, estejam sempre a perguntar-me como comprar o pacote de boas-vindas para principiantes.
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/4137a9f577ea7e052389b7116bd7ebd99de2ec0ef675caafce09464e59f9750e.png)
+
+```text
+Daiana, [2026.12.09 17:11]
+@TIMI-Jonathan
+
+Senhor diretor-geral, ontem à noite reuni com os membros da minha equipa. Todos estão agora muito interessados neste pacote de boas-vindas para principiantes, mas já não têm oportunidade de o comprar. Gostaria de saber quando é que voltará a haver vagas para o pacote de boas-vindas para principiantes.
+
+Davi, [2026.12.09 17:13]
+Também quero saber recentemente tenho alguns novos parceiros na equipa que estão sempre a perguntar sobre o pacote de boas-vindas.
+
+Mariana, [2026.12.09 17:14]
+A minha equipa tem 57 pessoas e ainda metade delas não comprou o pacote de boas-vindas para principiantes, porque ainda não compreendem bem as vantagens da loja TIMI. Hoje também lhes disse que já não há oportunidade de comprar o pacote de boas-vindas para principiantes.
+
+Lillian, [2026.12.09 17:14]
+Pois é tenho um amigo que acabou de entrar na TIMI e ainda não recebeu o pacote de boas-vindas e todos os dias me pergunta quando é que há.
+
+Narciso, [2026.12.09 17:15]
+Na minha equipa ainda há mais de 20 membros que ainda não compraram porque estão sempre ocupados com o trabalho
+
+Fernando, [2026.12.09 17:15]
+Acho que o pacote de boas-vindas para principiantes talvez já não volte a aparecer. A minha equipa não é muito grande, mas exijo que todos comprem o pacote de boas-vindas para principiantes; se não tiverem fundos, eu empresto-lhes.
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/1297177ba630f77bf25a6f67e44a41d3a6f20674ff1045ce0f037f466c431360.png)
+
+```text
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Daiana, [2026.12.09 17:11]
+@TIMI-Jonathan
+
+Senhor diretor-geral, ontem à noite reuni com os membros da minha equipa. Todos estão agora muito interessados neste pacote de boas-vindas para principiantes, mas já não têm oportunidade de o comprar. Gostaria de saber quando é que voltará a haver vagas para o pacote de boas-vindas para principiantes.
+
+Davi, [2026.12.09 17:13]
+Também quero saber recentemente tenho alguns novos parceiros na equipa que estão sempre a perguntar sobre o pacote de boas-vindas.
+
+Mariana, [2026.12.09 17:14]
+A minha equipa tem 57 pessoas e ainda metade delas não comprou o pacote de boas-vindas para principiantes, porque ainda não compreendem bem as vantagens da loja TIMI. Hoje também lhes disse que já não há oportunidade de comprar o pacote de boas-vindas para principiantes.
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/0a459c0c1fcb8ac75a800860d2d750d274fb2611d0028cd8c9815666c3495a7c.png)
+
+```text
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Daiana, [2026.12.09 17:11]
+@TIMI-Jonathan
+
+Senhor diretor-geral, ontem à noite reuni com os membros da minha equipa. Todos estão agora muito interessados neste pacote de boas-vindas para principiantes, mas já não têm oportunidade de o comprar. Gostaria de saber quando é que voltará a haver vagas para o pacote de boas-vindas para principiantes.
+```
+
