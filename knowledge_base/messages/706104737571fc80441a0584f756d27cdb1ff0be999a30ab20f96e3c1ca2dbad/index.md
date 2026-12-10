@@ -914,3 +914,111 @@ Tania Martins, [2026.12.09 12:47]
 [ Foto ]
 ```
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/1bfa7a95d9d70477a2e342f1b6cac9639be7eebf9e94f8078a7890a1e20fd92d.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+
+isaias, [2026.12.09 11:46]
+mas na conta dele so aparece 98.6
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/4b9e45958c35625603895ea61ef75bd1e999069b2167324b9d78687d8752ce08.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/6dc05a9a11ef905edfed4bfc5507250be0e8296f6c1fc8c3872dfa52d4904d9a.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+o rapaz quer participar e eu quero que ele entra na minha equipa
+
+isaias, [2026.12.09 11:46]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/6ecb2737eacd257085b6dce026463c4c543a6fa5e0980e7521eb285e2aaee44a.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/76e8d0a45720f3dfd8dc9be585e718e72d29683d828fc9731ef5ece9eb060ac6.png)
+
+```text
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/9849964ff031d61e5d53738084570667190e1c5d5fb1c1de2c5f5f786f58ecb8.png)
+
+```text
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/2e057494d6824419b9a4345dc73030728330f4010a4ff47650d64b8ad30eaa3b.png)
+
+```text
+Seyar, [2026.12.09 11:14]
+Bom dia
+
+CordeiroElizeu, [2026.12.09 11:14]
+Bom dia a Todos
+
+Svitlana, [2026.12.09 11:16]
+Bom dia
+
+isaias, [2026.12.09 11:44]
+bom dia pessoal alguém pode me ajudar com videi um amigo para participar no teste de 3 dias ele me deu o dinheiro como tinha ja na conta em usdc caregamos a conta dele 105 usdc mas  na conta de esta antes a dizer 100 em pagamento depos so apreceu 98,6 fui e garegei mas 6usdt e nen chegou ja fui. no nosso gerente e não resolve
+
+isaias, [2026.12.09 11:44]
+[ Foto ]
+```
+
