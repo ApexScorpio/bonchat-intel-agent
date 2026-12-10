@@ -3829,3 +3829,151 @@ Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a s
 Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
 ```
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/dd6ac363170a3cea7a156224d4d18d9fefcc38421e38f9886a17d74e47bfe8a2.png)
+
+```text
+Ana, [2026.12.09 18:26]
+Também espero que a empresa TIMI possa considerar lançar alguns pacotes de benefícios da loja, para que mais parceiros que ainda não compraram tenham a oportunidade de experimentar os benefícios da loja.
+
+Felipe TIMI 🇧🇷, [2026.12.09 18:29]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+
+Leandro, [2026.12.09 18:30]
+muito obrigado agradeço
+
+Filomena, [2026.12.09 18:32]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos, o que é muito prático para mim, que trabalho. Espero que a empresa nos possa trazer mais benefícios e promoções da loja.
+
+Rafael Reis, [2026.12.09 18:33]
+Parabéns, Felipe! 👏👏
+
+Mariana, [2026.12.09 18:39]
+Acredito que muitos parceiros, tal como eu, estão à espera de que a loja TIMI lance mais produtos com benefícios. A loja é muito prática de utilizar; espero que a empresa possa lançar no futuro alguns pacotes de benefícios exclusivos!
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/f5f70b0d336b7f9896b81f8a581ff431053813f69d6d91581be730572d50f987.png)
+
+```text
+Cintia, [2026.12.09 18:20]
+Olá a todos! Sou a Cintia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Diana, [2026.12.09 18:23]
+Se a loja TIMI puder lançar regularmente alguns pacotes com promoções, acredito que atrairá a atenção de mais parceiros, e todos também terão mais opções!
+
+Ana, [2026.12.09 18:26]
+Também espero que a empresa TIMI possa considerar lançar alguns pacotes de benefícios da loja, para que mais parceiros que ainda não compraram tenham a oportunidade de experimentar os benefícios da loja.
+
+Felipe TIMI 🇧🇷, [2026.12.09 18:29]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/70b15e500713a2ea0dc22eb126a668db0ea7f6d9ad1a79901a0e4496e1a7fa00.png)
+
+```text
+TIMI, [2026.12.09 18:14]
+Por favor, não te preocupes; daqui a pouco vou atualizar e publicar os números estatísticos mais recentes.
+
+Jaime, [2026.12.09 18:15]
+Considero que a loja TIMI realmente me trouxe bastantes comodidades. Espero que, no futuro, se possam acrescentar mais produtos com benefícios, para que todos tenham mais oportunidades de ganhar benefícios.
+
+Cintia, [2026.12.09 18:20]
+Olá a todos! Sou a Cintia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Diana, [2026.12.09 18:23]
+Se a loja TIMI puder lançar regularmente alguns pacotes com promoções, acredito que atrairá a atenção de mais parceiros, e todos também terão mais opções!
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/9b859b339417114107f948079bf0830c5a7994ddb573090d4bf5179a9e5cdc5c.png)
+
+```text
+Marcio Souza, [2026.12.09 18:04]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 18:05]
+hoje me tornei agente 3. obrigado Alexey , esse é o comprovante que a timi entrega tudo que promete
+
+Andréia, [2026.12.09 18:07]
+Não sei que benefícios da loja a empresa TIMI vai lançar da próxima vez. Já comecei a fazer expetativa; espero que haja algumas promoções especiais!
+
+Leandro, [2026.12.09 18:09]
+meu número não está na lista e tem alguns números repetidos poderia me ajudar ?
+
+TIMI, [2026.12.09 18:14]
+Por favor, não te preocupes; daqui a pouco vou atualizar e publicar os números estatísticos mais recentes.
+
+Jaime, [2026.12.09 18:15]
+Considero que a loja TIMI realmente me trouxe bastantes comodidades. Espero que, no futuro, se possam acrescentar mais produtos com benefícios, para que todos tenham mais oportunidades de ganhar benefícios.
+
+Cintia, [2026.12.09 18:20]
+Olá a todos! Sou a Cintia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/711441a4d5ac43c8988deab8d6e8e9e0866ba720831bf1fe3d1f90a57dbb79df.png)
+
+```text
+Marcio Souza, [2026.12.09 18:04]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 18:05]
+hoje me tornei agente 3. obrigado Alexey , esse é o comprovante que a timi entrega tudo que promete
+
+Andréia, [2026.12.09 18:07]
+Não sei que benefícios da loja a empresa TIMI vai lançar da próxima vez. Já comecei a fazer expetativa; espero que haja algumas promoções especiais!
+
+Leandro, [2026.12.09 18:09]
+meu número não está na lista e tem alguns números repetidos poderia me ajudar ?
+
+TIMI, [2026.12.09 18:14]
+Por favor, não te preocupes; daqui a pouco vou atualizar e publicar os números estatísticos mais recentes.
+```
+
