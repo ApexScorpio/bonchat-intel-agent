@@ -1026,3 +1026,198 @@ Nobre, [2026.12.11 21:36]
 [ Foto ]
 ```
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/6ef2f8e8d9135a4707bf068c6ef1a278f1c84baa413839a8fcedf889f246303a.png)
+
+```text
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/9457244c460fff0754c9eec3518bbe7cd9c7cc3ae41b15703b1f1f9684b6dcf8.png)
+
+```text
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/499ea6a298afb8f9365fe9f77cd7dcf9fdf2526834ebb9ea9f38f915b26154a8.png)
+
+```text
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+
+Andrade, [2026.12.11 21:31]
+Estou na região de Lisboa
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/9752475e8c57a8d359cb9cfd25e6a4f4cec46acf13ea1ba44e0e5d5c79adfbe4.png)
+
+```text
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+
+Andrade, [2026.12.11 21:31]
+Estou na região de Lisboa
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/735ee4d4118ad0e99b529111ceb891a1aeaa904de04fb6cfa5466abd2139f24b.png)
+
+```text
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+
+Andrade, [2026.12.11 21:31]
+Estou na região de Lisboa
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/5d234b0d9189989fd8fdd1e1b74d1f83356dab40c58355dee07caad18aad82c2.png)
+
+```text
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/77a2b52609b5b61e981fa3739d721658ef3faa87ff369a593ed2b6ddf0954c19.png)
+
+```text
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c993cd62e3d691d21295a5b89a2ef93b0ce426c2379b9cf4ac127caa25327dd6.png)
+
+```text
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/0a86cd0efe017c98b89237cea00c6442e1f04914144059a5fe1787c200f3107e.png)
+
+```text
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+```
+
