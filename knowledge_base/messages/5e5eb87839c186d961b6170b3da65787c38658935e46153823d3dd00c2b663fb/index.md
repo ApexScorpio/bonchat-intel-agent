@@ -2615,3 +2615,147 @@ Duarte, [2026.12.11 20:24]
 [ Foto ]
 ```
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/4bcc581c5ecde0e0bb22864547febdf0e41b13a125c6613e124ff55645d7d302.png)
+
+```text
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/378d5bafa0e09def8a0aac39b1c389b0aee28fc04f20721abe2f9dce1ef5ed6f.png)
+
+```text
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/4a1012274e45d9781b60c0a7b016d7c4ab40495d8bdd22c73007fec43b0b92ad.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/c1bfc52df9e2a27a750a3a6c5973ed7f241c7d654c7117631a07c3bee4b2ab57.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/501351e8a741a887ac66577a7eb6e937105ce9a27d152b1d2dd327f5aea3753c.png)
+
+```text
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/a8f129a15e77924fc9a5bddaae601c52d34a8fa3fe5d77b9407f59a3a2a02776.png)
+
+```text
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/d70614e7a87edd1e8e68e92d2a7d305bbc9a474073e1f8d93f797dd60e4dfaed.png)
+
+```text
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/5db87c8e95095c3feb89b7bb2ebf3abb710540ef469d80c31608a0e6e25dd3c3.png)
+
+```text
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/f2c0a066cbefcfbb302646ea756043d08b58a8ffe0b4abd390d62c4c016d673a.png)
+
+```text
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+```
+

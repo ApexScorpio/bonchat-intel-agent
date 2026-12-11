@@ -1,0 +1,42 @@
+{
+  "raw_text": "Duarte, [2026.12.11 20:17]\r\n[ Foto ]\r\n\r\nPADRINHO, [2026.12.11 20:18]\r\nAi o Pina Amores ta forte O padrinho esta fraco\r\n\r\nDiana, [2026.12.11 20:22]\r\n[ Foto ]",
+  "raw_sha256": "6d1ea8219670d0ccf91ba0133756775e3b6552076410e39e04d26c4548346649",
+  "native_headers": [
+    {
+      "author": "Duarte",
+      "date": "2026-12-11",
+      "time": "20:17",
+      "offset": 0
+    },
+    {
+      "author": "PADRINHO",
+      "date": "2026-12-11",
+      "time": "20:18",
+      "offset": 40
+    },
+    {
+      "author": "Diana",
+      "date": "2026-12-11",
+      "time": "20:22",
+      "offset": 121
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    564,
+    476
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:20:01.751832",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.614701999933459,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "1a10bed79377330b4146a9345f8348fc119382ecd5a82f71e6d436c415ed1c3f",
+  "block_id": "33396cd078f15665d7cc70d34d59ddd214d6a9af42877a176895d16f79b2d9aa",
+  "original_sha256": "c1bfc52df9e2a27a750a3a6c5973ed7f241c7d654c7117631a07c3bee4b2ab57",
+  "context_image": "knowledge_base/assets/originals/c1bfc52df9e2a27a750a3a6c5973ed7f241c7d654c7117631a07c3bee4b2ab57.png",
+  "context_image_kind": "conversation_screenshot"
+}
