@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T14:29:05.563685",
+  "at": "2026-12-11T14:30:54.435403",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -101,7 +101,8 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_SEARCH_CONTROL_NOT_CONFIRMED"
     },
     "TIMI-68": {
       "complete": false,
