@@ -1612,3 +1612,227 @@ Andreia, [2026.12.10 20:16]
 [ Foto ]
 ```
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/e4165a2892035328886a7f7d666a06205492815435a36ada86afc6d970b30c31.png)
+
+```text
+Selma Flor., [2026.12.10 20:12]
+[ Foto ]
+
+Antonio Luis, [2026.12.10 20:13]
+Presente
+
+Andreia, [2026.12.10 20:16]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/4c4e57308c266304308185a59ad9bed3f566f19ffd61d42cd6919e68a6e6ed10.png)
+
+```text
+Diogo, [2026.12.10 20:09]
+Olá a todos, eu sou o Diogo.
+
+A minha equipa contava anteriormente com 4 membros. Hoje, recrutei com sucesso um novo membro e fui promovido a "Junior S-Elite".
+Comissão por recrutamento: 56 USDT
+Bónus de promoção (Agente Nível 1): 120 USDT
+Bónus de crescimento S-Elite: 300 USDT
+
+💰 Recompensas totais: 476 USDT!
+
+Obrigado, Gerente Alexei! Continuarei a dedicar-me ao máximo e a liderar a minha equipa para crescermos juntos! 👏
+
+Selma Flor., [2026.12.10 20:12]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/22ae1a0abc5fa095332a0212ae0830b5d1653f3f81c335d06149503be2737ca1.png)
+
+```text
+Amandinha, [2026.12.10 20:06]
+[ Foto ]
+
+Diogo, [2026.12.10 20:09]
+Olá a todos, eu sou o Diogo.
+
+A minha equipa contava anteriormente com 4 membros. Hoje, recrutei com sucesso um novo membro e fui promovido a "Junior S-Elite".
+Comissão por recrutamento: 56 USDT
+Bónus de promoção (Agente Nível 1): 120 USDT
+Bónus de crescimento S-Elite: 300 USDT
+
+💰 Recompensas totais: 476 USDT!
+
+Obrigado, Gerente Alexei! Continuarei a dedicar-me ao máximo e a liderar a minha equipa para crescermos juntos! 👏
+
+Selma Flor., [2026.12.10 20:12]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/127ab1dc6382adc6d9ddd8bf7aef59697ab8b05f8127247c8064cf6ab66b3583.png)
+
+```text
+rselingardi, [2026.12.10 20:06]
+Olá a todos! Sou o Rafael
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 300 USDT de recompensa do "Programa de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 18,4+56+56+56+56+56+80+120+300=798,4 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a crescer junto com a equipa, sempre em frente! 👏
+
+Amandinha, [2026.12.10 20:06]
+[ Foto ]
+
+Diogo, [2026.12.10 20:09]
+Olá a todos, eu sou o Diogo.
+
+A minha equipa contava anteriormente com 4 membros. Hoje, recrutei com sucesso um novo membro e fui promovido a "Junior S-Elite".
+Comissão por recrutamento: 56 USDT
+Bónus de promoção (Agente Nível 1): 120 USDT
+Bónus de crescimento S-Elite: 300 USDT
+
+💰 Recompensas totais: 476 USDT!
+
+Obrigado, Gerente Alexei! Continuarei a dedicar-me ao máximo e a liderar a minha equipa para crescermos juntos! 👏
+
+Selma Flor., [2026.12.10 20:12]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/8fb08eb7ea3d2585c600053a21a9455800f11fa1f09e5682dc323e4cfb49d9cf.png)
+
+```text
+rselingardi, [2026.12.10 20:06]
+Olá a todos! Sou o Rafael
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 300 USDT de recompensa do "Programa de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 18,4+56+56+56+56+56+80+120+300=798,4 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a crescer junto com a equipa, sempre em frente! 👏
+
+Amandinha, [2026.12.10 20:06]
+[ Foto ]
+
+Diogo, [2026.12.10 20:09]
+Olá a todos, eu sou o Diogo.
+
+A minha equipa contava anteriormente com 4 membros. Hoje, recrutei com sucesso um novo membro e fui promovido a "Junior S-Elite".
+Comissão por recrutamento: 56 USDT
+Bónus de promoção (Agente Nível 1): 120 USDT
+Bónus de crescimento S-Elite: 300 USDT
+
+💰 Recompensas totais: 476 USDT!
+
+Obrigado, Gerente Alexei! Continuarei a dedicar-me ao máximo e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/7e08d6480cd27d844c35a59ea3c862e2faba9dcafeff73e3ebe88bd4944ad24b.png)
+
+```text
+Paulo Ramalho, [2026.12.10 20:00]
+presente
+
+Eduardo Pita, [2026.12.10 20:03]
+boa noite
+
+Maria Esteves, [2026.12.10 20:05]
+Boa noite, presente
+
+rselingardi, [2026.12.10 20:06]
+Olá a todos! Sou o Rafael
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 300 USDT de recompensa do "Programa de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 18,4+56+56+56+56+56+80+120+300=798,4 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a crescer junto com a equipa, sempre em frente! 👏
+
+Amandinha, [2026.12.10 20:06]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/718d0cac9367317fdb79397c21314ae471f0eaabe87a29c9cd109e999cecc466.png)
+
+```text
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+Marco Brandão, [2026.12.10 19:59]
+Olá boa noite
+
+Lilia, [2026.12.10 19:59]
+Boa noite
+
+Paulo Ramalho, [2026.12.10 20:00]
+presente
+
+Eduardo Pita, [2026.12.10 20:03]
+boa noite
+
+Maria Esteves, [2026.12.10 20:05]
+Boa noite, presente
+
+rselingardi, [2026.12.10 20:06]
+Olá a todos! Sou o Rafael
+
+Consegui recrutar o meu 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 300 USDT de recompensa do "Programa de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 18,4+56+56+56+56+56+80+120+300=798,4 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me e a crescer junto com a equipa, sempre em frente! 👏
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/af81ac70696132886ebe9796921911871c9f9f251ed8ae004135d527869a063e.png)
+
+```text
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+Marco Brandão, [2026.12.10 19:59]
+Olá boa noite
+
+Lilia, [2026.12.10 19:59]
+Boa noite
+
+Paulo Ramalho, [2026.12.10 20:00]
+presente
+```
+
