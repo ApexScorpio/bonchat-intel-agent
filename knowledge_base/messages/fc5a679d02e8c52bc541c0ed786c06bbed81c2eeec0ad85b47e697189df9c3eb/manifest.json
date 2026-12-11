@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "scan_key": "fc5a679d02e8c52bc541c0ed786c06bbed81c2eeec0ad85b47e697189df9c3eb",
+  "channel": "Parceiro sénior.",
+  "target_date": "2026-12-10",
+  "scan_since": "2026-12-09",
+  "collector_version": 4,
+  "purpose": null,
+  "captured_at": "2026-12-11T10:09:02.557563",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-10"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "b8295a4db9c0cffc51c0d0d0f25bea742d50ee6543d6ed6b72d81096f4f13591",
+      "file": "blocks/b8295a4db9c0cffc51c0d0d0f25bea742d50ee6543d6ed6b72d81096f4f13591.json",
+      "raw_sha256": "753434c45b7dfe3957d1ef83381641128af44b9c944658aa439dafadca23bdad",
+      "frame_hash": "b6c85540710badefc8a0864533413b9ee9c517ab1b0a9eff45a74426beb00b85"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "b6c85540710badefc8a0864533413b9ee9c517ab1b0a9eff45a74426beb00b85",
+      "original_sha256": "d54c7bdd59665c614bb9036dc932932b6fd5861c8681f59e05af737f4dc3587a",
+      "image": "knowledge_base/assets/originals/d54c7bdd59665c614bb9036dc932932b6fd5861c8681f59e05af737f4dc3587a.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": []
+}
