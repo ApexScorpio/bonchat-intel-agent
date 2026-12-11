@@ -2375,3 +2375,126 @@ Tomás, [2026.12.11 20:34]
 [ Foto ]
 ```
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/a1b0dc75d56a06e6f1253b8644d231bd6633192e65dec7708272e4b4dcfe54fc.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/a60d04e7db7ca7da60a8e69038a7c07a08583661e49dcf6df2ac2d498577ee58.png)
+
+```text
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/8fb0634e01a1b016d4bd9884e7f2529d3ae2f4414eff7b823643c06090006e32.png)
+
+```text
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/77e6738d1a36190b350f65a206353a22eba4adc1c2bd82797154779a44df573a.png)
+
+```text
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/94cd2348a1b26ddca75c7773f4d65b432b257ee4b81cc95ed3b228dc52587f8d.png)
+
+```text
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+Valter, [2026.12.11 20:29]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/b4c436a54ae56f527e19dc96fa56120c1b26b36d67c40be969b85aa645c41a1b.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+Valter, [2026.12.11 20:29]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/1ae2d5c8bffec2a751f5b46ab3e824defed2d3181795a0edc5297fe462292d6f.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/37c20e340cc915d69bfcb723f55c1942dc7a74ba65791c756fa4e789cc0e0ee2.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/5a56b743badd5dbf568b48e54da3d68f80cce5f7e6fa5c236cd263dc9d391b3e.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+```
+
