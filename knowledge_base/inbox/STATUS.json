@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T23:05:42.033877",
+  "at": "2026-12-11T23:07:08.951571",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (retoma por checkpoint)",
   "target_date": "2026-12-11",
@@ -8,16 +8,13 @@
     "Theodore.Grupo de Agentes20": {
       "complete": false,
       "read_complete": false,
-      "reason": "leitura em curso",
+      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
       "group_header_verified": true,
       "scan_key": "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
-      "frames": 69,
+      "frames": 71,
       "draft_exported": false,
       "boundary_review_required": false,
-      "elapsed_seconds": 181.047,
-      "native_blocks": 69,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "elapsed_seconds": 618.609
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
@@ -98,9 +95,9 @@
       "complete": false,
       "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
-      "frames": 106,
-      "native_blocks": 106,
+      "scan_key": "0883dcd17f22963fdd3f3016a54644481d4fbced51a8d57111ce29eea95581cd",
+      "frames": 111,
+      "native_blocks": 111,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -130,11 +127,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 59,
-    "native_copy_seconds": 381.312,
-    "reused_frames": 3,
+    "native_copy_calls": 62,
+    "native_copy_seconds": 395.546,
+    "reused_frames": 9,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 595.656
+    "elapsed_seconds": 682.562
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -774,7 +771,7 @@
     {
       "scan_key": "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 69,
+      "frames": 71,
       "captured_at": "2026-12-11T22:40:30.813269"
     },
     {
@@ -782,7 +779,13 @@
       "channel": "TIMI Mall",
       "frames": 111,
       "captured_at": "2026-12-11T22:42:02.315568"
+    },
+    {
+      "scan_key": "0883dcd17f22963fdd3f3016a54644481d4fbced51a8d57111ce29eea95581cd",
+      "channel": "TIMI Mall",
+      "frames": 111,
+      "captured_at": "2026-12-11T22:42:02.315568"
     }
   ],
-  "latest_native_commit": "4f1046706ecf1616f3c73e09b83bc4ca23c10d4a"
+  "latest_native_commit": "2d4736794ebd6cc31f1f8de3c5b2174537cb118d"
 }

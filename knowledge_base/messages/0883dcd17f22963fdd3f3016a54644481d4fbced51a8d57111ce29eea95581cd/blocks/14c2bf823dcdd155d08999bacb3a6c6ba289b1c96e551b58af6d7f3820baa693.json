@@ -1,0 +1,49 @@
+{
+  "raw_text": "Clara, [2026.12.11 21:00]\r\n[ Foto ]\r\n\r\nBenedita, [2026.12.11 21:01]\r\nFui lento/a a reagir. O tempo era demasiado pouco.\r\n\r\nSuzana Alcantara, [2026.12.11 21:01]\r\n📢 TIMI MALL | Aviso de compra por tempo limitado\r\n\r\nAtenção a todos os parceiros!\r\n\r\nEsta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):\r\n11 a 15 de dezembro\r\n☀️ Meio-dia: 12h00—13h00\r\n🌙 Noite: 20h00—21h00\r\n\r\nCada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!\r\nO período de compra da noite do dia 11 é das 20h00 às 21h00.\r\nPeço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!\r\n\r\nPedro, [2026.12.11 21:02]\r\nJá tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.",
+  "raw_sha256": "2667802997d401653558d252615e3c2b2f203873dfac35710696ef18c84a239a",
+  "native_headers": [
+    {
+      "author": "Clara",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 0
+    },
+    {
+      "author": "Benedita",
+      "date": "2026-12-11",
+      "time": "21:01",
+      "offset": 39
+    },
+    {
+      "author": "Suzana Alcantara",
+      "date": "2026-12-11",
+      "time": "21:01",
+      "offset": 123
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "21:02",
+      "offset": 710
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    550,
+    268
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:51:55.053563",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4028764000395313,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "0883dcd17f22963fdd3f3016a54644481d4fbced51a8d57111ce29eea95581cd",
+  "frame_hash": "6cb9086c45feef3baa278bc87416c4bbf9ec0416d954d4f5131710af84d4ad70",
+  "block_id": "14c2bf823dcdd155d08999bacb3a6c6ba289b1c96e551b58af6d7f3820baa693",
+  "original_sha256": "a1f0e6da589d3c7ca1ec1d8e3d846d525442603a7ab7d207b84fc6fb59f7bbef",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/a1f0e6da589d3c7ca1ec1d8e3d846d525442603a7ab7d207b84fc6fb59f7bbef.png",
+  "context_image_kind": "conversation_screenshot"
+}

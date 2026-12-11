@@ -1,0 +1,55 @@
+{
+  "raw_text": "Alice, [2026.12.11 21:03]\r\nA minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.\r\n\r\nTIMI-Jonathan, [2026.12.11 21:04]\r\nDado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.\r\n\r\nAmanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.\r\n\r\nCeleste, [2026.12.11 21:04]\r\nEntão agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.\r\n\r\nInês, [2026.12.11 21:06]\r\nParece que também perdi o horário de compra. Estou muito triste.\r\n\r\nTIMI-Jonathan, [2026.12.11 21:08]\r\nNão há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!\r\n\r\nSe já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!",
+  "raw_sha256": "c00a30c2a839c6b5db9eed0f2ec75e5f85ad201e252d85cab21560602c67c8f2",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:04",
+      "offset": 119
+    },
+    {
+      "author": "Celeste",
+      "date": "2026-12-11",
+      "time": "21:04",
+      "offset": 477
+    },
+    {
+      "author": "Inês",
+      "date": "2026-12-11",
+      "time": "21:06",
+      "offset": 678
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:08",
+      "offset": 772
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    538,
+    240
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:50:50.156344",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2714784999843687,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "0883dcd17f22963fdd3f3016a54644481d4fbced51a8d57111ce29eea95581cd",
+  "frame_hash": "d8031a6a37a5fda8cd0d3d29cbb42e738c6eb38fee951e95dbf43e6132bb0ff3",
+  "block_id": "f379716b691d238b2f6acab8ef39a9256b724d8447c7b23eaf2b2068aa552faf",
+  "original_sha256": "a84e10afbd9fbe121f68c242bf93bf8b85abb561776a797294d515335ddfabfb",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/a84e10afbd9fbe121f68c242bf93bf8b85abb561776a797294d515335ddfabfb.png",
+  "context_image_kind": "conversation_screenshot"
+}
