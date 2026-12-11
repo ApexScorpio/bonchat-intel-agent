@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T14:26:42.446575",
+  "at": "2026-12-11T14:29:05.563685",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -90,13 +90,14 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
       "frames": 182,
       "native_blocks": 182,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_SEARCH_CONTROL_NOT_CONFIRMED"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
