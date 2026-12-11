@@ -1,0 +1,48 @@
+{
+  "raw_text": "Manuel 👑, [2026.12.11 11:45]\r\nbom dia\r\n\r\nDenise, [2026.12.11 11:45]\r\nbom dia a todos\r\n\r\nMiguel Santos, [2026.12.11 11:46]\r\n[ Foto ]\r\n\r\nSuzana Alcantara, [2026.12.11 11:48]\r\n[ Foto ]",
+  "raw_sha256": "7a19f51bb9d30e96c91c11b98658c35e2004e84368b131170632d1715fd6aaaa",
+  "native_headers": [
+    {
+      "author": "Manuel 👑",
+      "date": "2026-12-11",
+      "time": "11:45",
+      "offset": 0
+    },
+    {
+      "author": "Denise",
+      "date": "2026-12-11",
+      "time": "11:45",
+      "offset": 41
+    },
+    {
+      "author": "Miguel Santos",
+      "date": "2026-12-11",
+      "time": "11:46",
+      "offset": 88
+    },
+    {
+      "author": "Suzana Alcantara",
+      "date": "2026-12-11",
+      "time": "11:48",
+      "offset": 135
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    575,
+    214
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T15:18:16.529550",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.77847850008402,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "5a17d7036ba8f7d2525396463987ffa14881d360e5726b5785189e9e69040e56",
+  "frame_hash": "0b5bb4e6559c96aaa6bfe16a3212ba01983688fff936ebc2924fab5962b0efec",
+  "block_id": "b40ff36b152e101b58714d8dc7415e334ab6d888b0070f038704d8ee654cd216",
+  "original_sha256": "f41f83d5f92a02c1ca7509c724577d6aa3814b0a1eb530bc8eaee492bb65bb40",
+  "context_image": "knowledge_base/assets/originals/f41f83d5f92a02c1ca7509c724577d6aa3814b0a1eb530bc8eaee492bb65bb40.png",
+  "context_image_kind": "conversation_screenshot"
+}
