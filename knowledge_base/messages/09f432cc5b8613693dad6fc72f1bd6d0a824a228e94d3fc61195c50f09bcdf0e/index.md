@@ -5095,3 +5095,191 @@ João Dias, [2026.12.09 22:11]
 [ Foto ]
 ```
 
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/17364f46d51dd7b84ddf49363c55d168fa6bd14fc9422a82fc3cf50b56c4bb52.png)
+
+```text
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+Fernando, [2026.12.09 22:03]
+Parabéns meu amigo, É merecedor de muito mais 😎👏👏👏👏👏👏👏👏👏
+
+Moura, [2026.12.09 22:06]
+Muito parabéns pelo esforço! 👏👏👏
+
+TIMI, [2026.12.09 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:06]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+João Dias, [2026.12.09 22:11]
+[ Foto ]
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/0c479f2505179ff9d6f16ec343ece5fd872721a012c9f4274014c97dad7fe0b7.png)
+
+```text
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+Fernando, [2026.12.09 22:03]
+Parabéns meu amigo, É merecedor de muito mais 😎👏👏👏👏👏👏👏👏👏
+
+Moura, [2026.12.09 22:06]
+Muito parabéns pelo esforço! 👏👏👏
+
+TIMI, [2026.12.09 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:06]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/4f4dd1f2ef465e9c95785174ff1056bc094b8139fb1496c1244359028ad82678.png)
+
+```text
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+Fernando, [2026.12.09 22:03]
+Parabéns meu amigo, É merecedor de muito mais 😎👏👏👏👏👏👏👏👏👏
+
+Moura, [2026.12.09 22:06]
+Muito parabéns pelo esforço! 👏👏👏
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/5427a003973a9f83f280d773f19826a07152b3ea26efbf6eee49db0188ea5238.png)
+
+```text
+Amandinha, [2026.12.09 21:44]
+Parabéns 👏🏼👏🏼👏🏼
+
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/60274f9990c7e1164eb78f325f40a1f5cac093d9ec59c4da94e7fdcb5144ccc9.png)
+
+```text
+Markinho, [2026.12.09 21:22]
+👏🏾👏🏾👏🏾
+
+Ruan, [2026.12.09 21:23]
+👏👏👏👏👏👏
+
+Amandinha, [2026.12.09 21:44]
+Parabéns 👏🏼👏🏼👏🏼
+
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/8946a95dc16cc4f286bc4ab2cdf65762b1ccab9b8639b93d35383176924cdf1c.png)
+
+```text
+Martins, [2026.12.09 21:16]
+[ Foto ]
+
+Nelson Sousa, [2026.12.09 21:20]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Markinho, [2026.12.09 21:22]
+👏🏾👏🏾👏🏾
+
+Ruan, [2026.12.09 21:23]
+👏👏👏👏👏👏
+
+Amandinha, [2026.12.09 21:44]
+Parabéns 👏🏼👏🏼👏🏼
+
+marcia almeida, [2026.12.09 21:49]
+Sucesso 🚀
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/e9ff7da21771d91d673ff9e8a6a1afe442181c283f90c961132cc60d8bd86c12.png)
+
+```text
+Martins, [2026.12.09 21:16]
+[ Foto ]
+
+Nelson Sousa, [2026.12.09 21:20]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Markinho, [2026.12.09 21:22]
+👏🏾👏🏾👏🏾
+
+Ruan, [2026.12.09 21:23]
+👏👏👏👏👏👏
+
+Amandinha, [2026.12.09 21:44]
+Parabéns 👏🏼👏🏼👏🏼
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/7303ff9087e3fea449e06df67f948ff84390e7468ab79d14d7a439be2dac43b9.png)
+
+```text
+Martins, [2026.12.09 21:16]
+[ Foto ]
+
+Nelson Sousa, [2026.12.09 21:20]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Markinho, [2026.12.09 21:22]
+👏🏾👏🏾👏🏾
+```
+
