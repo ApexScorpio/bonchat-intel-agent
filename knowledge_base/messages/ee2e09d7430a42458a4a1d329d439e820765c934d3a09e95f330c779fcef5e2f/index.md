@@ -3452,3 +3452,163 @@ TIMI Administrator, [2026.12.07 12:58]
 [ Foto ]
 ```
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/eeaa856a039e776417e0900395bb49c5b86c65c019682cad644e281c8e67e387.png)
+
+```text
+TIMI Administrator, [2026.12.07 10:27]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 12:00]
+[ Vídeo ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/fec90b0fcddb2e0cbf99d353cfbf48971b396d0bd41c865561709f5cb96cdd4a.png)
+
+```text
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+TIMI Administrator, [2026.12.07 10:27]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/58a57354b7ef0d326142d521227a0d6a6985804a8fdc22909aa26d1f65d54267.png)
+
+```text
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+TIMI Administrator, [2026.12.07 10:27]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/feab00b30538997c3178e828e316329e053b21011aeeec5c831dc7ff6f320629.png)
+
+```text
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+TIMI Administrator, [2026.12.07 10:27]
+[ Vídeo ]
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/306138849a6768b2b7e53afe3a8f56a295723e7bb45278b01420797888a10629.png)
+
+```text
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+
+TIMI, [2026.12.06 19:21]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/1d2f9ba55aba6a6ddb9b5d139310505cc2b749b9a7e4b1c6ad4ac9c82bd2d147.png)
+
+```text
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/9ba2352d606606db4e93bb89a3d1d0a1b721b7bd04105cc3e1896d281ae63707.png)
+
+```text
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/ff85402014655e5f7554bbb2dec31fe02967a6c49dd21620b6c7cbe1479e3c7e.png)
+
+```text
+TIMI, [2026.12.06 18:47]
+🔥🔥🔥Parabéns ao Carlos pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.06 18:50]
+[ Vídeo ]
+
+TIMI, [2026.12.06 18:50]
+A atividade de intercâmbio presencial da equipa TIMI no Brasil foi realizada com sucesso!
+
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+Parabéns pela iniciativa! Que a coesão da nossa equipa continue a crescer!
+
+Juntos somos mais fortes! 💪
+
+TIMI, [2026.12.06 19:21]
+[ Foto ]
+```
+
