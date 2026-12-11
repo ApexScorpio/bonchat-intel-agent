@@ -4074,3 +4074,105 @@ TIMI, [2026.12.10 10:51]
 [ Vídeo ]
 ```
 
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/3ee296490ddd125279a4788c1b18b43d0f5a1168f00e2af71103c6ae3fa669fc.png)
+
+```text
+debora, [2026.12.10 09:42]
+[ Foto ]
+
+debora, [2026.12.10 09:42]
+Mais um levantamento concluído
+
+Almeida, [2026.12.10 09:51]
+Excelentes resultados 👏👏👏
+
+TIMI, [2026.12.10 09:59]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI, [2026.12.10 09:59]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/91a4b46b5949658f178c5d15643943b71d3e6ef216003d915e1b1b3d1242b008.png)
+
+```text
+debora, [2026.12.10 09:42]
+[ Foto ]
+
+debora, [2026.12.10 09:42]
+Mais um levantamento concluído
+
+Almeida, [2026.12.10 09:51]
+Excelentes resultados 👏👏👏
+
+TIMI, [2026.12.10 09:59]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/25feedfe6e607aa8838a8c8aeb799b23caf8e985dac2f05988c1e5a37bc22af3.png)
+
+```text
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+
+debora, [2026.12.10 09:42]
+[ Foto ]
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/c3844e37bad2c68579c76f2bf1fa788aa0cbea70762f32487f1f8749c24c5d6f.png)
+
+```text
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Galyna, [2026.12.10 11:19]
+bom dia
+
+TIMI, [2026.12.10 11:23]
+[ Arquivo : Lista do sorteio da sorte-2.png ]
+
+TIMI, [2026.12.10 11:23]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
