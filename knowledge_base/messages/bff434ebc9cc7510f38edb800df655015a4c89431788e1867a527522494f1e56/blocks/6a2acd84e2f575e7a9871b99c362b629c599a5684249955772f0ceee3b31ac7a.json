@@ -1,0 +1,42 @@
+{
+  "raw_text": "JE Castanheira, [2026.12.11 10:15]\r\nLevantamento MALL com sucesso 👍\r\n\r\nSantiago, [2026.12.11 12:01]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.11 12:02]\r\n[ Foto ]",
+  "raw_sha256": "4cac16048affa73e0ca535c9bd59dc496d294a0959b369b89bf8749d0cf0c615",
+  "native_headers": [
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-11",
+      "time": "10:15",
+      "offset": 0
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "12:01",
+      "offset": 71
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "12:02",
+      "offset": 113
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    228
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-11T23:14:17.019450",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.3582094000885263,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
+  "frame_hash": "c2b7ae7b8eb36c4931f12fe56d999f9ac2a0274ce06c1f3ba3029a9ad59fe26a",
+  "block_id": "6a2acd84e2f575e7a9871b99c362b629c599a5684249955772f0ceee3b31ac7a",
+  "original_sha256": "4a9be8b464a848df9fb2cb2ecb2d8098c1bd5c319716e3950aadf6383b3e9344",
+  "context_image": "knowledge_base/assets/originals/4a9be8b464a848df9fb2cb2ecb2d8098c1bd5c319716e3950aadf6383b3e9344.png",
+  "context_image_kind": "conversation_screenshot"
+}

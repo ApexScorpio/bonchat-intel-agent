@@ -1,0 +1,42 @@
+{
+  "raw_text": "Santiago, [2026.12.11 12:01]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.11 12:02]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.11 12:02]\r\nBom dia , levantamento Timi Mall com sucesso.",
+  "raw_sha256": "1035aa5352f44ba743545c01e4a6d8bd85be2d0382c23e1c69128bce0b1fca56",
+  "native_headers": [
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "12:01",
+      "offset": 0
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "12:02",
+      "offset": 42
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "12:02",
+      "offset": 84
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    295
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-11T23:14:03.647703",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.838586200028658,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
+  "frame_hash": "d429e0346145bfb9eba1a7b82df1c447cf49a8e144dd486f39814d1a100f79a6",
+  "block_id": "c247c10f9958a06bc029356f160b8496eeabf40d799829f624595d27cb221cbf",
+  "original_sha256": "eb1b0e55af0c14e8640e0051b19289ff42c4af59f8571b9e3631435a6abde886",
+  "context_image": "knowledge_base/assets/originals/eb1b0e55af0c14e8640e0051b19289ff42c4af59f8571b9e3631435a6abde886.png",
+  "context_image_kind": "conversation_screenshot"
+}

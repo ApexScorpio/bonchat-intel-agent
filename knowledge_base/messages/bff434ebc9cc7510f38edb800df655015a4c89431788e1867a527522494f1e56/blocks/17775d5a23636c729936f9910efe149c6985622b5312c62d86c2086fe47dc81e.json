@@ -1,0 +1,36 @@
+{
+  "raw_text": "Santiago, [2026.12.11 12:01]\r\n[ Foto ]\r\n\r\nSantiago, [2026.12.11 12:02]\r\n[ Foto ]",
+  "raw_sha256": "3ba8a5ef64608769464aa334a66bc98bd3dbdcf09dd56977d0e7279af41fee17",
+  "native_headers": [
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "12:01",
+      "offset": 0
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "12:02",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    475
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-11T23:14:10.510201",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5901725000003353,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
+  "frame_hash": "9e675b71f7054c56b0ab0fd794517cf771f7008890b9215fd1d0e95caf153fc3",
+  "block_id": "17775d5a23636c729936f9910efe149c6985622b5312c62d86c2086fe47dc81e",
+  "original_sha256": "3473291dd6986790135adb23b2f9969fa3004b2055cbf672c8f5f42993869b80",
+  "context_image": "knowledge_base/assets/originals/3473291dd6986790135adb23b2f9969fa3004b2055cbf672c8f5f42993869b80.png",
+  "context_image_kind": "conversation_screenshot"
+}
