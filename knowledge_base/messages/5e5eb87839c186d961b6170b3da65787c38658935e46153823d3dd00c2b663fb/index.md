@@ -3624,3 +3624,153 @@ Teresa, [2026.12.11 19:49]
 [ Foto ]
 ```
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/d9c466721b563501bca1d76426a57e12e8b2d058121da607aaa98df41976a1b1.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/81856452f19651d966bfc40bafb27b357aa2781b2a824fef73f6cad7f440cc27.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/1b16394e5b7760d0d06603f816e341984ae37df17522606c5091bd5a4a477ea8.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/4df83e04e7c5b8c177aecfbefb263bbec9e0b074525b53e1d40c16653174b3f4.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/f3925bf14e66ebe9816e6409a39aa6c7748bd50fd31d33a23c28faa1e4ba8ae3.png)
+
+```text
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/a3da24db07d4e4773f9e519acfb9441c03d1bcfb6f9ff6fb34b0ce58e8fc6a74.png)
+
+```text
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/ed3046deb02ded828463cdbba71fd4710ed16c99bc57e7712fe4b14c48439507.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/9e5e074b6b649cbba30dcae9e4efd421e0b94d0606c01b455b209c6f14ab14c5.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/c41cad49687edec24b1954e2f8c20c3f887e2d8e455ae06609bf23c0f2eb7ce9.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
