@@ -458,3 +458,159 @@ TIMI, [2026.12.10 16:55]
 Recomendamos que todos assistam com atenção e conheçam bem cada etapa, especialmente como os dispositivos funcionam, como os rendimentos são calculados e as regras específicas de participação.
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/3858742d5f5b9808ac2803ee6739f8120237d57e15543ee4c3d21b9d9b61b281.png)
+
+```text
+TIMI, [2026.12.10 14:59]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+TIMI, [2026.12.10 16:40]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+TIMI, [2026.12.10 16:53]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/376df6bfb7eea2b70f8efe7236e15a4f379c5015f1c464a104771b27ebec6673.png)
+
+```text
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 14:59]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+TIMI, [2026.12.10 16:40]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/63db36f515d0a239fbdab309c9f43f66320e64947c6fc17944f5a67fc615fadd.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 14:59]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+TIMI, [2026.12.10 16:40]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/efcef7c6f33d9b801ca5355ff2a2c4d13323c371e7d96ed088abc2e30379f9b6.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 14:59]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/1096dcb563a2dbf49d18cfc95a31c502d9ca4b584945398c43a2bee496bf5323.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/5eed66826157384ffea280131fcd698623f76a20f7462e6c4b3e43db3b942869.png)
+
+```text
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+
+TIMI, [2026.12.10 12:05]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/c6275b9409c93e007dedee2da277c72be6e1a04839c452167d6c7aded7867a9f.png)
+
+```text
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+```
+
