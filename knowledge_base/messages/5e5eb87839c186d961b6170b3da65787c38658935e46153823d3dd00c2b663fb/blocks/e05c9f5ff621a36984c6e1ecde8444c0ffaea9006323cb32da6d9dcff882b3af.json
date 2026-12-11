@@ -1,0 +1,48 @@
+{
+  "raw_text": "Joaosousa, [2026.12.11 20:01]\r\n[ Foto ]\r\n\r\nAndré, [2026.12.11 20:01]\r\nEu recebi o saque de 140$.\r\n\r\niris, [2026.12.11 20:02]\r\n[ Foto ]\r\n\r\nMan, [2026.12.11 20:02]\r\nBoa noite",
+  "raw_sha256": "56a7676da711817fdb6ae39ad8deb20a4c85a2f6b1e81938f0b8a52ff7a86024",
+  "native_headers": [
+    {
+      "author": "Joaosousa",
+      "date": "2026-12-11",
+      "time": "20:01",
+      "offset": 0
+    },
+    {
+      "author": "André",
+      "date": "2026-12-11",
+      "time": "20:01",
+      "offset": 43
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "20:02",
+      "offset": 100
+    },
+    {
+      "author": "Man",
+      "date": "2026-12-11",
+      "time": "20:02",
+      "offset": 138
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    609,
+    328
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:25:02.687070",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.8364682000828907,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "5ec9eff678982e098bc3ca280cedc230db79d9d30bd11fb7140d6196e635e4b7",
+  "block_id": "e05c9f5ff621a36984c6e1ecde8444c0ffaea9006323cb32da6d9dcff882b3af",
+  "original_sha256": "7f3476012b3edecfd4114b68bdc5f7859886b418d4c525f23cfe5a216755fb3f",
+  "context_image": "knowledge_base/assets/originals/7f3476012b3edecfd4114b68bdc5f7859886b418d4c525f23cfe5a216755fb3f.png",
+  "context_image_kind": "conversation_screenshot"
+}

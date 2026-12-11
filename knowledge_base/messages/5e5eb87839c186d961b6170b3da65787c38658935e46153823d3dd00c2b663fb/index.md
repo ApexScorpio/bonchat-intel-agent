@@ -3333,3 +3333,147 @@ Gonçalo, [2026.12.11 20:02]
 [ Foto ]
 ```
 
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/35184fe66c86a08c90e3725665f7e0f086486edd39fc1553ad63c29869545492.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/7f3476012b3edecfd4114b68bdc5f7859886b418d4c525f23cfe5a216755fb3f.png)
+
+```text
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/c076e4d7a1587f3f504ee148b8f5ae4ce8a5f3112403627d694e54bfc257d353.png)
+
+```text
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/9e7b6f656e1c3cd8c60233e780c1532f422d3a771513dddaa51541a1a3993e44.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/2cbf585f9f982b16c3ba8fd666cc615edb3b18bb6cc910e4d31316fee78feeef.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/321a248795c21410483999859d53755228e3f7a8040fe0fe92c27fa3cbe98fb3.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/fc04af84fef3578ae3b272b92116f52bf09901351f9cce00afb1fbcaa5e4ed65.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/a341cce084c6259892aa1c2d8b05fc05ea69c850050ab5bd1fa6262f5ab41ec6.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/77ce6090fbb74d91cf93d1f23792215dc390248f3f987661d8b0bdf0e19d71c7.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
