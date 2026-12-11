@@ -597,3 +597,155 @@ TIMI, [2026.12.10 22:53]
 [ Vídeo ]
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/12ffb908346bac285e8e6f87fb4e6b29e064decc102e00ee920bf9f2bde00a18.png)
+
+```text
+TIMI, [2026.12.10 22:50]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+TIMI, [2026.12.10 22:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Caros parceiros, por favor acompanhem o sorteio do grupo de elite esta noite e vejam quem vai ganhar o grande prémio esta noite.
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/ee0f79ed9eef1582131d7dcc127f66b62aed50cfd0890cfe37b3d542759c2749.png)
+
+```text
+TIMI, [2026.12.10 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:50]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+TIMI, [2026.12.10 22:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Caros parceiros, por favor acompanhem o sorteio do grupo de elite esta noite e vejam quem vai ganhar o grande prémio esta noite.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/249ecfd855b8489d0c76b3b473daa7d27bfb1baab81d4e892e3c2cd6ce92d44c.png)
+
+```text
+TIMI, [2026.12.10 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:49]
+🎉🎉🎉Agente de nível 5: o Rui vai mostrar-vos quais são as vantagens e os benefícios que podemos obter ao alcançar o nível de agente 5.
+
+TIMI, [2026.12.10 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:50]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+TIMI, [2026.12.10 22:51]
+[ Vídeo ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/bbb3a5653f1f1a05b173d06ab908cf29842fd56b51b3ec1d6c9f69760a1ea628.png)
+
+```text
+M、aA, [2026.12.10 22:27]
+Já partilhei esta informação importante com os membros da minha equipa
+
+TIMI, [2026.12.10 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:49]
+🎉🎉🎉Agente de nível 5: o Rui vai mostrar-vos quais são as vantagens e os benefícios que podemos obter ao alcançar o nível de agente 5.
+
+TIMI, [2026.12.10 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:50]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/504ddd9f55a6c4ead31dee08935088ec368aa9be19fd7e5025a5f864962a7c08.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+M、aA, [2026.12.10 22:27]
+Já partilhei esta informação importante com os membros da minha equipa
+
+TIMI, [2026.12.10 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:49]
+🎉🎉🎉Agente de nível 5: o Rui vai mostrar-vos quais são as vantagens e os benefícios que podemos obter ao alcançar o nível de agente 5.
+
+TIMI, [2026.12.10 22:50]
+[ Vídeo ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/eb7f56159ffa5f4bead167d6587731f6022e7c29b4675ff11c5afab098570ee6.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+M、aA, [2026.12.10 22:27]
+Já partilhei esta informação importante com os membros da minha equipa
+
+TIMI, [2026.12.10 22:48]
+[ Vídeo ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a5ecca16b38b0011e68095e80819505430e8f89f5cc56ff01130e67df93c1cd0.png)
+
+```text
+TIMI--NO.08, [2026.12.10 22:24]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+M、aA, [2026.12.10 22:27]
+Já partilhei esta informação importante com os membros da minha equipa
+```
+
