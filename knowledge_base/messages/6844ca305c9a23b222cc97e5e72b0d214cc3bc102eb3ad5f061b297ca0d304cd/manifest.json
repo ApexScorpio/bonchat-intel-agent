@@ -8,9 +8,11 @@
   "purpose": null,
   "captured_at": "2026-12-11T10:13:48.724793",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+    "hashes": [
+      "fec549b86635796ca2515f934a51cb25e999d68d83f0217fddf2feb55cd4d6ff"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-05",
@@ -19,11 +21,12 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10"
-    ]
+    ],
+    "text_source": "bonchat_native_copy"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
+  "complete": true,
   "blocks": [
     {
       "block_id": "444d88d1750acb1d63860b1b93215deb78f2999fbdb939ded1dd564db242ce29",
