@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T11:56:51.541667",
+  "at": "2026-12-11T11:57:08.156990",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -88,13 +88,14 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "leitura em curso",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877",
-      "frames": 1,
+      "frames": 2,
       "native_blocks": 1,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_UNICODE_TEXT_MISSING"
     },
     "TIMI-68": {
       "complete": false,
@@ -629,9 +630,9 @@
     {
       "scan_key": "08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877",
       "channel": "TIMI Mall",
-      "frames": 1,
+      "frames": 2,
       "captured_at": "2026-12-11T11:56:43.869750"
     }
   ],
-  "latest_native_commit": "9e15b4f8415fe7b78ad5663974ea8292fca6a9a7"
+  "latest_native_commit": "f4a92465a2843623c9386df9b0f15624baa826c8"
 }
