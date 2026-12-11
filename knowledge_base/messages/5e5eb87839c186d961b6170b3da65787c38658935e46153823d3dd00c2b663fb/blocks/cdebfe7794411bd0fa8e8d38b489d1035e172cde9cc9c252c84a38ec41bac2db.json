@@ -1,0 +1,54 @@
+{
+  "raw_text": "iris, [2026.12.11 19:24]\r\n[ Foto ]\r\n\r\nMan, [2026.12.11 19:26]\r\nSim\r\n\r\nNelson, [2026.12.11 19:26]\r\npresente para reunião\r\n\r\nTIMI Mall — Administrador, [2026.12.11 19:32]\r\n[ Vídeo ]\r\n\r\nTIMI Mall — Administrador, [2026.12.11 19:32]\r\n[ Vídeo ]",
+  "raw_sha256": "623bded253fdf24201a8a2c5ba30b2f313ff49712c50ee111a9303b66a758ecd",
+  "native_headers": [
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "19:24",
+      "offset": 0
+    },
+    {
+      "author": "Man",
+      "date": "2026-12-11",
+      "time": "19:26",
+      "offset": 38
+    },
+    {
+      "author": "Nelson",
+      "date": "2026-12-11",
+      "time": "19:26",
+      "offset": 70
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "19:32",
+      "offset": 123
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "19:32",
+      "offset": 183
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    540,
+    462
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:29:44.680259",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4869747000047937,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "3083501c74fbb2e8e48eb93985c261674dbccfdc8054670bc75427694f431f72",
+  "block_id": "cdebfe7794411bd0fa8e8d38b489d1035e172cde9cc9c252c84a38ec41bac2db",
+  "original_sha256": "c9699d87a05974b2de12ff8b9d0836dea89452a90a9b3438ffc9993817e6a8fd",
+  "context_image": "knowledge_base/assets/originals/c9699d87a05974b2de12ff8b9d0836dea89452a90a9b3438ffc9993817e6a8fd.png",
+  "context_image_kind": "conversation_screenshot"
+}

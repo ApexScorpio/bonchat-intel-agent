@@ -3966,3 +3966,201 @@ Francisco, [2026.12.11 19:38]
 [ Foto ]
 ```
 
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/7f3e1430486307e89ef692885eddf82d4f50d1251202161dbc40d31e5440f03b.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/2232d9d97764d7e90b65846c50e695843f784ba0d88b5aa9327a40396c2614b3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/12489e84bb6c538cf08a9569da06c62159872ea7a3f939fa26f153cc15b00e99.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/c51bd57a4cd5b3fa627ca1538168469cc52be2227e0061271085565ce1dd7ee7.png)
+
+```text
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/24fd54bd9ae633d13099789b9b8d043bd92a3413763e7669381630b146f1aa75.png)
+
+```text
+iris, [2026.12.11 19:24]
+[ Foto ]
+
+Man, [2026.12.11 19:26]
+Sim
+
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/c9699d87a05974b2de12ff8b9d0836dea89452a90a9b3438ffc9993817e6a8fd.png)
+
+```text
+iris, [2026.12.11 19:24]
+[ Foto ]
+
+Man, [2026.12.11 19:26]
+Sim
+
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/c7a994ac76b463c74c6765b1310916391c67856f8d27dccd4f695428062b2bfc.png)
+
+```text
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+
+Man, [2026.12.11 19:26]
+Sim
+
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/97204e62a0d6530087e902f84aa70832e67e6ba517e9bb42507cb4b29dbf4847.png)
+
+```text
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/5b09a95b2f1c9b16cd73ac7a2ec917daa0a88606588e9f6166345485acacdb27.png)
+
+```text
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+```
+
