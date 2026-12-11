@@ -14815,3 +14815,186 @@ Rui Rodrigues, [2026.12.07 20:02]
 [ Foto ]
 ```
 
+## Bloco 616
+
+[Imagem de contexto](../../assets/originals/ee1309d3cdcfa249462dd8a0819be9e8aa04b1a5bcb369f59fda806beae76e6c.png)
+
+```text
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+
+Rui Rodrigues, [2026.12.07 20:02]
+[ Foto ]
+```
+
+## Bloco 617
+
+[Imagem de contexto](../../assets/originals/11f934ba4f6575172a2bb3fe61b3e1855727ad3f6e98d552e8cd1e8895c85695.png)
+
+```text
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+
+jorge Rodrigues, [2026.12.07 20:01]
+Boa noite equipa james Vick
+
+Fortunato, [2026.12.07 20:02]
+Boa noite a todos
+
+Irailde, [2026.12.07 20:02]
+Equipa Theodore
+
+Gui Costa, [2026.12.07 20:02]
+boa noite
+
+Neves, [2026.12.07 20:02]
+equipa alexey
+
+Rui Rodrigues, [2026.12.07 20:02]
+É para identificar que sou da equipa do james Vick ok não estou a dar boa noite a ninguém em concreto
+```
+
+## Bloco 618
+
+[Imagem de contexto](../../assets/originals/5d46db2d750c10595056bff7b3860980af69ea1fdb669b9afb2916ce48be2018.png)
+
+```text
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+
+Mansata, [2026.12.07 20:00]
+Boa noite
+
+Rui Rodrigues, [2026.12.07 20:00]
+Boa noite equipa james Vick
+
+diogo, [2026.12.07 20:01]
+Boa noite a todos
+
+Pedro Costa, [2026.12.07 20:01]
+boa noite
+
+debora almada, [2026.12.07 20:01]
+Boa noite
+
+Alis, [2026.12.07 20:01]
+Boa noite, 🌹
+
+Pedro Costa, [2026.12.07 20:01]
+Sr. Rui.... como estamos...ahahha
+```
+
+## Bloco 619
+
+[Imagem de contexto](../../assets/originals/9fa504e8cc3f08bee401d2910280f3933fe13facb6bc4e79324f69912f40da06.png)
+
+```text
+isac dantas, [2026.12.07 19:58]
+estou tentando falar com alexey ele deve estar muito ocupado acredito vou aguardar
+
+isac dantas, [2026.12.07 19:59]
+o pessoal da minha equipe não consegui ativar o equipamento
+
+maria quintinhas, [2026.12.07 19:59]
+.
+
+Alex Fernandes, [2026.12.07 19:59]
+Boa noite
+
+Irailde, [2026.12.07 19:59]
+boa noite.
+
+Ronaldo, [2026.12.07 20:00]
+Chama o Alexey no pv e ele ajuda
+
+Mansata, [2026.12.07 20:00]
+Boa noite
+
+Rui Rodrigues, [2026.12.07 20:00]
+Boa noite equipa james Vick
+```
+
+## Bloco 620
+
+[Imagem de contexto](../../assets/originals/6111213598f4c77ec4cb78d6aa84627a45b5d4723715f77105a677a6b370c9d2.png)
+
+```text
+Yuri Sá, [2026.12.07 19:44]
+Então o Alexey não deve estar bem
+
+Yuri Sá, [2026.12.07 19:44]
+Sim🙏🏽
+
+Yuri Sá, [2026.12.07 19:45]
+Obrigado, Solange
+
+Carlos, [2026.12.07 19:57]
+gostei aí porque si vc enserrar um equipamento já tendo 3 meses aí volta inicia de Cero Asim que vc compra outro equipo novo eita fica bom maravilhia
+
+Jerónimo, [2026.12.07 19:58]
+boa noite agentes
+
+isac dantas, [2026.12.07 19:58]
+estou tentando falar com alexey ele deve estar muito ocupado acredito vou aguardar
+
+isac dantas, [2026.12.07 19:59]
+o pessoal da minha equipe não consegui ativar o equipamento
+
+maria quintinhas, [2026.12.07 19:59]
+.
+```
+
+## Bloco 621
+
+[Imagem de contexto](../../assets/originals/42e06750b9c3b4760679de6b78156458f96fee9e8eb160efd0e588cbb4f9d091.png)
+
+```text
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+
+Solange, [2026.12.07 19:42]
+Ajudei ?
+
+Yuri Sá, [2026.12.07 19:44]
+Então o Alexey não deve estar bem
+
+Yuri Sá, [2026.12.07 19:44]
+Sim🙏🏽
+
+Yuri Sá, [2026.12.07 19:45]
+Obrigado, Solange
+```
+
