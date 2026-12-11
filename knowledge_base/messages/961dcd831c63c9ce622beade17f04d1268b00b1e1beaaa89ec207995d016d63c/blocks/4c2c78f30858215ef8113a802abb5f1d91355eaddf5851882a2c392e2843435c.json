@@ -1,0 +1,36 @@
+{
+  "raw_text": "escobar, [2026.12.11 11:35]\r\n[ Foto ]\r\n\r\nescobar, [2026.12.11 11:35]\r\n[ Foto ]",
+  "raw_sha256": "75cf6f315f4798db514d08fff05c06c0396a16e01b68a547fbd2eb8503771bc7",
+  "native_headers": [
+    {
+      "author": "escobar",
+      "date": "2026-12-11",
+      "time": "11:35",
+      "offset": 0
+    },
+    {
+      "author": "escobar",
+      "date": "2026-12-11",
+      "time": "11:35",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    739,
+    512
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:00:17.320697",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.498113099951297,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "7a7ac13e67838c3b4ad455828cdd45d7445002e99f449d2d263e6a0f39a1f018",
+  "block_id": "4c2c78f30858215ef8113a802abb5f1d91355eaddf5851882a2c392e2843435c",
+  "original_sha256": "06857321f237f56032d1e94717340338608d0594dabdcbc2ec8a4cad8c349b01",
+  "context_image": "knowledge_base/assets/originals/06857321f237f56032d1e94717340338608d0594dabdcbc2ec8a4cad8c349b01.png",
+  "context_image_kind": "conversation_screenshot"
+}

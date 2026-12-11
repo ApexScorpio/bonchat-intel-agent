@@ -1,0 +1,42 @@
+{
+  "raw_text": "escobar, [2026.12.11 11:34]\r\n[ Foto ]\r\n\r\nWalcenyr Trindade, [2026.12.11 11:34]\r\nBons dias !\r\n\r\nescobar, [2026.12.11 11:35]\r\n[ Foto ]",
+  "raw_sha256": "1dffdcff30fefc988e738e47bea8177089ca1ee3090cbb7131174033a218fb73",
+  "native_headers": [
+    {
+      "author": "escobar",
+      "date": "2026-12-11",
+      "time": "11:34",
+      "offset": 0
+    },
+    {
+      "author": "Walcenyr Trindade",
+      "date": "2026-12-11",
+      "time": "11:34",
+      "offset": 41
+    },
+    {
+      "author": "escobar",
+      "date": "2026-12-11",
+      "time": "11:35",
+      "offset": 95
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    356
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:00:45.249109",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.546706599998288,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "17e3f9aa94e822ec1cd2d8b2bc1bfe66be139669b0fae67003a939f4956374b3",
+  "block_id": "ff21d1e735d682d1548c4c28f5bfd3c3def715147a1110d59d65c6816bd949e4",
+  "original_sha256": "44cabf0a50ea7f053691192bf1b36fe201eccbeb08ebee37183796a0d9850ada",
+  "context_image": "knowledge_base/assets/originals/44cabf0a50ea7f053691192bf1b36fe201eccbeb08ebee37183796a0d9850ada.png",
+  "context_image_kind": "conversation_screenshot"
+}
