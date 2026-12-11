@@ -1,0 +1,42 @@
+{
+  "raw_text": "Theodore, [2026.12.10 21:15]\r\n[ Foto ]\r\n\r\nGuilherme silva, [2026.12.10 21:16]\r\nvamos  sim 🙏\r\n\r\nTheodore, [2026.12.10 21:16]\r\n[ Foto ]",
+  "raw_sha256": "c8809888ad67c7c14ba431ce480fa106b79a61a7f6635e1cd1693b40927ddf19",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-10",
+      "time": "21:15",
+      "offset": 0
+    },
+    {
+      "author": "Guilherme silva",
+      "date": "2026-12-10",
+      "time": "21:16",
+      "offset": 42
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-10",
+      "time": "21:16",
+      "offset": 95
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    562,
+    292
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:32:55.192942",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.883658800041303,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "3fc65b4ef3f38b274c285612cf30b756e8310b388503b3020141a957ae6c06e9",
+  "block_id": "e90d60e0133344b763853a38ebafde90be76cf92e696e1fc48e42aed2cd653a1",
+  "original_sha256": "93d197a43d9306b0c86474f663e0b4f27a560b68f69cced8abe259a368b868b3",
+  "context_image": "knowledge_base/assets/originals/93d197a43d9306b0c86474f663e0b4f27a560b68f69cced8abe259a368b868b3.png",
+  "context_image_kind": "conversation_screenshot"
+}

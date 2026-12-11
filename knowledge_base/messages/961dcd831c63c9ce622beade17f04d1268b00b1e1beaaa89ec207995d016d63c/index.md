@@ -5586,3 +5586,120 @@ catia maia, [2026.12.10 21:16]
 muito interessante
 ```
 
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/93d197a43d9306b0c86474f663e0b4f27a560b68f69cced8abe259a368b868b3.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Guilherme silva, [2026.12.10 21:16]
+vamos  sim 🙏
+
+Theodore, [2026.12.10 21:16]
+[ Foto ]
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/89966fe1c8bfe57ee28bcb0e2b832770d0a4314db2ae3b8cff013dd2d017df40.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Guilherme silva, [2026.12.10 21:16]
+vamos  sim 🙏
+
+Theodore, [2026.12.10 21:16]
+[ Foto ]
+```
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/391778e0a448f92768111f563930a641fc870a2ea950348f3a7e0cdace0f2a68.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Guilherme silva, [2026.12.10 21:16]
+vamos  sim 🙏
+
+Theodore, [2026.12.10 21:16]
+[ Foto ]
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/7d6d17e72b98224367131c4162c56b731a3f762ac654f724855b91397c7310a8.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Theodore, [2026.12.10 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/775b9c6cf4e5e7dc2bc145a19ad7566056399a70142aa8e2ea18661b77a0a2e8.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Theodore, [2026.12.10 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/b09ad6d2762248d870859010c5c8d0dc8f4962df69e59a5bf0e0cdfa971dc459.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Theodore, [2026.12.10 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/069875d8778a68b8001e45778375a5ed1451a464c3d0ef48ee7cf7100eaf70cc.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/480fea2868eb2d6af587ba5074ec1d6d1b7dddd7d9b0b18f32e8881e1a94a281.png)
+
+```text
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+
+Theodore, [2026.12.10 21:15]
+[ Foto ]
+```
+

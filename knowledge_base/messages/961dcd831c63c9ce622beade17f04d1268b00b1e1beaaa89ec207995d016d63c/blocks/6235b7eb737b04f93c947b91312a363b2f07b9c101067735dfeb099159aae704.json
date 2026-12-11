@@ -1,0 +1,42 @@
+{
+  "raw_text": "Theodore, [2026.12.10 21:15]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.10 21:15]\r\n[ Vídeo ]\r\n\r\nTheodore, [2026.12.10 21:15]\r\n[ Foto ]",
+  "raw_sha256": "6f2ce44ac8824a24070c22dcc401a3e82ffe87c77899c838db15f5bcc7e35d33",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-10",
+      "time": "21:15",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-10",
+      "time": "21:15",
+      "offset": 42
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-10",
+      "time": "21:15",
+      "offset": 85
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    236
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:33:17.552009",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6180586999980733,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "ebb7d84f92804c6806ca28b0c45d6fb818b976942d9344d4c402b760a37c1f23",
+  "block_id": "6235b7eb737b04f93c947b91312a363b2f07b9c101067735dfeb099159aae704",
+  "original_sha256": "7d6d17e72b98224367131c4162c56b731a3f762ac654f724855b91397c7310a8",
+  "context_image": "knowledge_base/assets/originals/7d6d17e72b98224367131c4162c56b731a3f762ac654f724855b91397c7310a8.png",
+  "context_image_kind": "conversation_screenshot"
+}
