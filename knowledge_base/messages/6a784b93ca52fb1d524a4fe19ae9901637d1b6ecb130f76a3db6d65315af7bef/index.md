@@ -328,3 +328,270 @@ Tarde:
 Por favor, aproveitem o tempo para comprar.
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/ac35a53c4632859c6427752cc8fe81579f3d435608eff14207fc69755cae014c.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/c782cab4d07db5b6587c277182b38bf9470c78a6c524d41a1c3996135db4a674.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/537f0c3bddc9feb842ff95dc9f63f1c43a0360bdcf7452eb7d2a05e7f27f6b95.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/18b3d4c1264e95fcd18c1bca5b513e1f0b0cc98813f5a680bc1125e4ea2b5af2.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/986e84ced075562da79ab3ee78128ad04b0b0645e614f06a0e75511e4aea7bf4.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/86c9684e802a0dc08c941294fba49563fbec34c666c4cca8009a32d2214899c3.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/bddcf40eb4fc5113a00ed050d3349094f6d0b6d0de03e026dc113d3476b7dcb7.png)
+
+```text
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/402a4a668a39723d110d4ec92ae199218695c1ddcbdf846b49394f178b6b4d92.png)
+
+```text
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/25032881f03132bd20a2cce379f34733c8abd055272cfd1b3cb26a79a46e32fc.png)
+
+```text
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
