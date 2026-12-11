@@ -2505,3 +2505,165 @@ TIMI, [2026.12.08 15:24]
 [ Vídeo ]
 ```
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/374250a827af0b9615bbcec4a3054bbf75524540369aab8c9a4d1f0e419cf434.png)
+
+```text
+TIMI, [2026.12.08 11:51]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/9926555174135f878bc4d633a4ecb514786a24d74d6e5bca743cf3bf581581d8.png)
+
+```text
+TIMI, [2026.12.08 11:50]
+[ Foto ]
+
+TIMI, [2026.12.08 11:51]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/56c1fa60e4019a953080e85ccdcf73b4995edb6c501a5af4635d0664ad123150.png)
+
+```text
+TIMI, [2026.12.08 11:50]
+[ Foto ]
+
+TIMI, [2026.12.08 11:51]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/7b8e19399ecfa21282c73e6c6954c722243ef594db13bacc527d593b10f2de47.png)
+
+```text
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+
+TIMI, [2026.12.08 11:50]
+[ Foto ]
+
+TIMI, [2026.12.08 11:51]
+📢 Aviso importante de reunião da TIMI
+Na quarta-feira, dia 9 de dezembro, às 20h00 (hora de Portugal), o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá recompensas de sorte em USDT durante a reunião.
+
+Todos os parceiros devem organizar o seu tempo com antecedência e informar os membros da equipa uns aos outros, para garantir que a informação importante seja transmitida atempadamente a cada parceiro.
+
+Os parceiros que não comparecerem à reunião sem justificação serão penalizados com a dedução de 10 a 20 pontos de reputação, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem comparecer por motivos de trabalho, família ou outros motivos importantes, devem informar o vosso gestor com antecedência.
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/257a2b4db7c04ffdd6fc4ad51096b0e6f1d0acd070d838164c3d50bacb45f43b.png)
+
+```text
+TIMI Administrator, [2026.12.08 11:00]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+
+TIMI, [2026.12.08 11:50]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/6e028b57bcce3ad727090d170ee857ca08a096aea13bea33febf98f9b6c4f6e8.png)
+
+```text
+TIMI Administrator, [2026.12.08 11:00]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+
+TIMI, [2026.12.08 11:50]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/679a8f8f6ffc8181ff90532d1904270da311fb724e7d22701216c3a67d5872e7.png)
+
+```text
+TIMI Administrator, [2026.12.08 11:00]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 11:00]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+
+TIMI Administrator, [2026.12.08 11:48]
+[ Vídeo ]
+```
+
