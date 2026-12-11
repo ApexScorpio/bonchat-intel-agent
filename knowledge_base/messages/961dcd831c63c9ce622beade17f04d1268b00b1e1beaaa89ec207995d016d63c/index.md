@@ -4892,3 +4892,156 @@ maria quintinhas, [2026.12.10 21:21]
 [ Foto ]
 ```
 
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/000c07af21f4053f6a780a8fd9f2cc62690878794b7ed14914845d44e10264ec.png)
+
+```text
+iara isidro, [2026.12.10 21:20]
+0.7 🤣
+
+Iuliana Sacara, [2026.12.10 21:20]
+0.04🤣
+
+catia maia, [2026.12.10 21:20]
+0.56
+
+Amaral, [2026.12.10 21:20]
+0.21
+
+Nàdiia Pinto 🦋, [2026.12.10 21:20]
+0.44
+
+Costa, [2026.12.10 21:20]
+0.13
+
+Rick, [2026.12.10 21:20]
+0.46
+
+Agnalda, [2026.12.10 21:20]
+0.08
+
+Alessandra, [2026.12.10 21:20]
+0.16
+
+Sara, [2026.12.10 21:20]
+0.41
+
+Bruno, [2026.12.10 21:20]
+0,43
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/f190fb688d0f4e1b145269ee8741b7a91195e31ec577801d48a9f07e4a7ecb73.png)
+
+```text
+Maceio, [2026.12.10 21:20]
+0.47
+
+Daisy, [2026.12.10 21:20]
+0,44
+
+Jhonatan, [2026.12.10 21:20]
+0.44
+
+Ketiene, [2026.12.10 21:20]
+0.8
+
+moreira, [2026.12.10 21:20]
+14 cêntimos 😂
+
+Daiana, [2026.12.10 21:20]
+29
+
+iara isidro, [2026.12.10 21:20]
+0.7 🤣
+
+Iuliana Sacara, [2026.12.10 21:20]
+0.04🤣
+
+catia maia, [2026.12.10 21:20]
+0.56
+
+Amaral, [2026.12.10 21:20]
+0.21
+
+Nàdiia Pinto 🦋, [2026.12.10 21:20]
+0.44
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/2d3c0e9f2667076dcd7fa9778ca46ff4ddabf687f137c6bb9f5f50f4922660d1.png)
+
+```text
+Denis Cabral, [2026.12.10 21:20]
+[ Foto ]
+
+Olga, [2026.12.10 21:20]
+0.2
+
+higor, [2026.12.10 21:20]
+Top
+
+deise, [2026.12.10 21:20]
+0.72
+
+Maceio, [2026.12.10 21:20]
+0.47
+
+Daisy, [2026.12.10 21:20]
+0,44
+
+Jhonatan, [2026.12.10 21:20]
+0.44
+
+Ketiene, [2026.12.10 21:20]
+0.8
+
+moreira, [2026.12.10 21:20]
+14 cêntimos 😂
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/119f9a893b3306673576f1bb267ee2bc80d96702d44e4dc4cd82c663312d2324.png)
+
+```text
+Denis Cabral, [2026.12.10 21:20]
+[ Foto ]
+
+Olga, [2026.12.10 21:20]
+0.2
+
+higor, [2026.12.10 21:20]
+Top
+
+deise, [2026.12.10 21:20]
+0.72
+
+Maceio, [2026.12.10 21:20]
+0.47
+
+Daisy, [2026.12.10 21:20]
+0,44
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/0d31d99b9743b60a0ceea66e55766f7bf8f5345c5a70824d1b950b8642f9ba9b.png)
+
+```text
+Sara, [2026.12.10 21:20]
+grande theadoro
+
+Mariana Ferreira, [2026.12.10 21:20]
+👏🏻👏🏻👏🏻
+
+Denis Cabral, [2026.12.10 21:20]
+[ Foto ]
+
+Olga, [2026.12.10 21:20]
+0.2
+```
+
