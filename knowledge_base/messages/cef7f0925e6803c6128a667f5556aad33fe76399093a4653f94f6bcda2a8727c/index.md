@@ -2798,3 +2798,163 @@ Bónus de progressão para S-Elite: 300 USDT
 Quero agradecer ao gerente Alexey! Vou continuar a dar o meu melhor e a liderar a minha equipa para crescermos juntos! 👏
 ```
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/332a27fd352c5e5f37fefc5217c675bef698f869453be92ebc019127224eb403.png)
+
+```text
+María, [2026.12.10 21:01]
+Verifica primeiro o horário da promoção e o estado da página Se o problema continuar contacta o administrador da loja para confirmar Não submetas várias encomendas por impulso
+
+Jessica, [2026.12.10 21:01]
+Pois é
+
+Fábio, [2026.12.10 21:01]
+Alguém pode ajudar como instalo ou atualizo as
+Novas app da Timi
+
+Gouveia, [2026.12.10 21:01]
+Boa noite
+
+Sónia Santos, [2026.12.10 21:01]
+boa noite
+
+Landim, [2026.12.10 21:01]
+boa noite
+
+Anibal, [2026.12.10 21:01]
+olâ pessoal
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/8fad5fb65ce76f740f11d3fe1a759b356f176ec36a830d56dc8942037327a40a.png)
+
+```text
+Dani, [2026.12.10 21:00]
+Boa noite
+
+Jorge Santos, [2026.12.10 21:00]
+boas
+
+michele, [2026.12.10 21:00]
+boa noite
+
+Jorge Santos, [2026.12.10 21:00]
+boas
+
+luis, [2026.12.10 21:00]
+boa noite
+
+Esteves, [2026.12.10 21:00]
+bom investimento para os que poderem
+
+Edmar, [2026.12.10 21:00]
+Boas
+
+María, [2026.12.10 21:01]
+Verifica primeiro o horário da promoção e o estado da página Se o problema continuar contacta o administrador da loja para confirmar Não submetas várias encomendas por impulso
+
+Jessica, [2026.12.10 21:01]
+Pois é
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/a77a30892a4fc98e4ff338272e5bea63c21763d6e463931c240a11913bbfdef1.png)
+
+```text
+Sonia, [2026.12.10 20:58]
+Boa noite.
+
+Jessica, [2026.12.10 20:59]
+sim, 🙏🏾🙏🏾
+
+Infinity, [2026.12.10 20:59]
+👍🏻😉😘
+
+Isa, [2026.12.10 20:59]
+Boa noite
+
+Dani, [2026.12.10 21:00]
+Boa noite
+
+Jorge Santos, [2026.12.10 21:00]
+boas
+
+michele, [2026.12.10 21:00]
+boa noite
+
+Jorge Santos, [2026.12.10 21:00]
+boas
+
+luis, [2026.12.10 21:00]
+boa noite
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/9a35c3a07e57dfa99cde1df8df2cb7f894174226a6f16bd6f173fcfc82771da0.png)
+
+```text
+Infinity, [2026.12.10 20:58]
+[ Foto ]
+
+Infinity, [2026.12.10 20:58]
+Viram o novo investimento na Timi Mall
+Muito top.
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+👍🏻😉
+
+Sonia, [2026.12.10 20:58]
+Boa noite.
+
+Jessica, [2026.12.10 20:59]
+sim, 🙏🏾🙏🏾
+
+Infinity, [2026.12.10 20:59]
+👍🏻😉😘
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/129dc8141aa848b1dfbc49a4e6e3c589b775ea41e912d6f72939cab21b4ef67b.png)
+
+```text
+Infinity, [2026.12.10 20:58]
+[ Foto ]
+
+Infinity, [2026.12.10 20:58]
+Viram o novo investimento na Timi Mall
+Muito top.
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+👍🏻😉
+
+Sonia, [2026.12.10 20:58]
+Boa noite.
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/9d4dc1453e567399166c732b76dc71d868dedccfd93cf0fda9db4e21c62e173b.png)
+
+```text
+Dolores, [2026.12.10 20:58]
+E se chegarmos às 12h e já estivermos na loja mas o produto não aparecer ou não for possível comprá-lo o que devemos fazer?
+
+Infinity, [2026.12.10 20:58]
+[ Foto ]
+
+Infinity, [2026.12.10 20:58]
+Viram o novo investimento na Timi Mall
+Muito top.
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+👍🏻😉
+```
+
