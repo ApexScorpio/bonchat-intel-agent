@@ -2858,3 +2858,126 @@ TIMI, [2026.12.08 00:00]
 [ Foto ]
 ```
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/2ca3303799243c9def2019c7d514c36dd089858c41319c4b27301e8a33e22cee.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/5a8f2bd7682540d40b3eeb19c53c0f0e4222a2e787c52d2c5c94091389f01d87.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/0041021770ba844c2aa3004b36a0e990073ed7e007127e42f3fadb225d531372.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/09c036c001115c149b0c3c1ab25c1544a4949db8f69395b8498d433b96ea1e70.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/e3bf307e440be888e4df852f83b9db51e18567c898929bb2e5994242c98969c6.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/c4949999ea57826a2001576e2f53d095339bbb689757bb5c16bfc3eed7ef8d6f.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/fcebd875e5e3cc49218fde7b5b6ca0b32323e451b61466b926bd0d4daaa1e758.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+
+TIMI, [2026.12.07 22:24]
+[ Foto ]
+```
+
