@@ -127,3 +127,15 @@ Andreia Marques, [2026.12.11 21:49]
 [ Foto ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/6777a02570077638a360614740820a6003ef61dd646e41e54ab6cde2466a0759.png)
+
+```text
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
