@@ -1221,3 +1221,208 @@ Constança, [2026.12.11 21:19]
 Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
 ```
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/acc254d960e252ac3e297b5d4b0b8e468ff5f90c8f08777e1d7b1078fa196284.png)
+
+```text
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/54036700ada19830fd785bbf936a9269a7a790274500a36ceece94539d866d03.png)
+
+```text
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/f21a3c422b6e9a1abe68c545ff3f476126ad3adc706e15aafb9dd465b5d3ac7d.png)
+
+```text
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/4dd1431b572935822855e488db9de3fb37fb7c2a715aa2a871c2a130fdb5067a.png)
+
+```text
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/e2b7fec43c4ff4f94a0ad338d35bc51d836b8a602baf9283f8e6033d7619110f.png)
+
+```text
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/d52b2f214ee10f95428b0c33a5b554309285fba3f00fd5fa4b17b2de82f09e7a.png)
+
+```text
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+
+Natalie, [2026.12.11 21:12]
+É mesmo assim. Hoje também ajudei os novos membros da equipa a carregar USDT na conta TIMI MALL.
+
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/75805cf791f929bf00552fe1c6b0cf1990031ecd976da39947b65575aa5dc2fb.png)
+
+```text
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+
+Natalie, [2026.12.11 21:12]
+É mesmo assim. Hoje também ajudei os novos membros da equipa a carregar USDT na conta TIMI MALL.
+
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/fe30624ca3db1c1ee4e80263e52515725c75c7bfff0a1cb9f0e53eedac22159d.png)
+
+```text
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/bacbb42cb489776f1fd8c78b8e516527a27dadd2482784a903d8bad8a8d4d157.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+```
+
