@@ -16032,3 +16032,238 @@ Samuel, [2026.12.07 13:30]
 [ Foto ]
 ```
 
+## Bloco 662
+
+[Imagem de contexto](../../assets/originals/240b1659796b6a32d4d61e67d52a2d00436885b4508f8a8e4a885ea2f5c8d943.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+
+Samuel, [2026.12.07 13:30]
+[ Foto ]
+```
+
+## Bloco 663
+
+[Imagem de contexto](../../assets/originals/4e4270e42c0507d02c45fb33606afef0953a93909272118ea2920006b83fdf99.png)
+
+```text
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+```
+
+## Bloco 664
+
+[Imagem de contexto](../../assets/originals/4cb7ee1e5b0458e9cd2b943f4c58ef46df5b43712153a292d5d7ea75f9791d32.png)
+
+```text
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+
+Fábio Dias, [2026.12.07 13:29]
+Olá a todos! Sou o Fabio. Hoje consegui recrutar com sucesso o meu terceiro novo parceiro, que também foi promovido a Agente Júnior!
+
+Nível de adesão do novo parceiro: 1.300 USDT (T4)
+Recompensas recebidas:
+Comissão de convite: 195 USDT
+Prémio de promoção: 80 USD
+Prémio de formação de equipa de elite de nível SS: 500 USD
+
+Total de hoje: 775 USD!
+
+Quero agradecer ao meu recomendador, Claudio, ao meu gestor, Theodore, e à empresa TIMI por todo o apoio e confiança!
+```
+
+## Bloco 665
+
+[Imagem de contexto](../../assets/originals/be7f1874391ac41c825769da8a7312312125867c25e146d3eece61d7866708e9.png)
+
+```text
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+```
+
+## Bloco 666
+
+[Imagem de contexto](../../assets/originals/925c5f3801718b1207663e6cc4f4605ece7e1bc323642b2b067498730129acd3.png)
+
+```text
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Fábio Dias, [2026.12.07 13:29]
+[ Foto ]
+```
+
+## Bloco 667
+
+[Imagem de contexto](../../assets/originals/d5ffc5534f224f3bcc841e10c7caad1799c6b5d4e3939f82b76e709a5159945c.png)
+
+```text
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Aline, [2026.12.07 13:26]
+Sim, claro
+
+Edson oliveira, [2026.12.07 13:28]
+Olá a todos! Sou o Edson.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Nuno, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 668
+
+[Imagem de contexto](../../assets/originals/5dbd01c0944c4d731ea0735bd3d6af373faf6c6733fa6bd8c267b113542ad425.png)
+
+```text
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 669
+
+[Imagem de contexto](../../assets/originals/d861f094c8fb016cf0fe55e4a21d34d9138d52e4c60605c7c59a03fcfb5dc6b9.png)
+
+```text
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:13]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 670
+
+[Imagem de contexto](../../assets/originals/9ad3540d9ddeeb9a5a5c7c2d5f6464213c23209992cf3b0500ae0dc08f892df9.png)
+
+```text
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:11]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.07 13:13]
+[ Vídeo ]
+```
+
