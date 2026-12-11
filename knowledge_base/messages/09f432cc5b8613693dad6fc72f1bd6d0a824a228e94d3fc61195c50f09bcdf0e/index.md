@@ -10386,3 +10386,226 @@ Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
 Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
 ```
 
+## Bloco 428
+
+[Imagem de contexto](../../assets/originals/818a818538b21b206c131713fe0b403351f32400f527318b93747fd68f3fbe7a.png)
+
+```text
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+
+Morais.H, [2026.12.08 21:48]
+👏🏻👏🏻👏🏻 grande Theodore 💪🏻
+
+TIMI, [2026.12.08 21:53]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+```
+
+## Bloco 429
+
+[Imagem de contexto](../../assets/originals/8344b2d6602f56453530f7130b3b1352bbd9d84c390bef10cf217934f6536819.png)
+
+```text
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+```
+
+## Bloco 430
+
+[Imagem de contexto](../../assets/originals/2ced758826aac92716490db5561a3331dc740fd0e0270e690f3aaf1557d7eb74.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+```
+
+## Bloco 431
+
+[Imagem de contexto](../../assets/originals/dfdbace250a4256c2aaea242b68e89cef43915b8c8a7df3270d41c5359d64582.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Bruno, [2026.12.08 21:42]
+[ Foto ]
+```
+
+## Bloco 432
+
+[Imagem de contexto](../../assets/originals/b698e7d2084aa1ea147041abb68cdb08c80bce5dc5605eebeb4515f059dbada3.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+
+Kelly Melo, [2026.12.08 21:32]
+Olá a todos, sou a Kelly.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite SS, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite SS.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado ao meu convidante Wesley, Lazara e Dwartty, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 433
+
+[Imagem de contexto](../../assets/originals/30a6a55d00854bddac4084ce601d5daf02a43339b64bcdf298265f6e734e3b25.png)
+
+```text
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+```
+
+## Bloco 434
+
+[Imagem de contexto](../../assets/originals/b2a9eee1f406d1cfcb783109720d96367d1a28a6dfa0a8d690e588bad984d1b4.png)
+
+```text
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+```
+
+## Bloco 435
+
+[Imagem de contexto](../../assets/originals/a6a39dfa662a371aef5a7bd2fa23fdabdc83bee132bf06d10c86743e654126af.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+
+Susana Cardoso, [2026.12.08 21:21]
+[ Foto ]
+```
+
+## Bloco 436
+
+[Imagem de contexto](../../assets/originals/d05d3c3040c2cf7481cdeb2de51249cdb57a8209a3d879b9fed98e9784ba3749.png)
+
+```text
+Ian, [2026.12.08 21:06]
+[ Foto ]
+
+Ian, [2026.12.08 21:06]
+meus levantamentos dessa semana, auxiliei uma parceira em sua empreitada de virar a gente 1 e me tornei agente 2
+
+Ian, [2026.12.08 21:07]
+só tenho a agradecer a Timi e ao nosso gestor James por todos os incentivos
+
+Susana Cardoso, [2026.12.08 21:21]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USD
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de promoção: 120
+Bónus de formação de grupo S: 300
+Um agradecimento especial ao meu superior Mário e ao meu gerente Theodore, bem como à empresa TIMI, pelo apoio e orientação 🙏❤️
+```
+
