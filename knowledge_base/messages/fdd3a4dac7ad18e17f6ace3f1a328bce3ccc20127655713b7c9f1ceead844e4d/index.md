@@ -533,3 +533,163 @@ comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 
 Aproveitem amigos!
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/f722f2c8bee5603dd469ccdd4fd5aae610aec90152d8fa968194aadc5238b7d2.png)
+
+```text
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+Marques, [2026.12.11 21:52]
+Fiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. 
+Alguém na mesma situação.
+
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/1bfbe313d72c1d9605d8c97c911583376b3795c1ed2385e65bd51300c12ffbb0.png)
+
+```text
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/cdaa9f3ef6798a68ba8199e1dbf3b77fc91d12c7808b481ada92f2f3e7fc369a.png)
+
+```text
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/0142cdd31fcc4f14164c96b829b589e122ea2c5efcedc55f3411320e88d98c02.png)
+
+```text
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/880035568c3a01fde8dc7fdbf9f79c67563668b9ff76d55786e04401f2628694.png)
+
+```text
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/2cf0573591ca564fba453af44253af7d51aa1c2ea886b3a292690ef4eb753ec1.png)
+
+```text
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/7327e04710f47861e91be290a6833620a1d49293ff51722d813f21358ec8ea5e.png)
+
+```text
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+```
+

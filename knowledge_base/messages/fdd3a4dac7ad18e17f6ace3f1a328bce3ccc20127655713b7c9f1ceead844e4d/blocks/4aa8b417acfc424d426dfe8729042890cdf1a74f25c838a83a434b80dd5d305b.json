@@ -1,0 +1,54 @@
+{
+  "raw_text": "Pedro, [2026.12.11 21:49]\r\nPrimeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.\r\n\r\nTIMI Mall — Administrador, [2026.12.11 21:50]\r\n[ Vídeo ]\r\n\r\nTIMI Mall — Administrador, [2026.12.11 21:50]\r\n[ Vídeo ]\r\n\r\nMarques, [2026.12.11 21:52]\r\nFiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. \r\nAlguém na mesma situação.\r\n\r\nCarlos, [2026.12.11 21:53]\r\ncae hoje a noite",
+  "raw_sha256": "7a1e6a0869a61b64515f052e4fb1ed47e274592a133d1e496d5c7aeafe72eaa9",
+  "native_headers": [
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "21:49",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "21:50",
+      "offset": 195
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "21:50",
+      "offset": 255
+    },
+    {
+      "author": "Marques",
+      "date": "2026-12-11",
+      "time": "21:52",
+      "offset": 315
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-11",
+      "time": "21:53",
+      "offset": 465
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    655,
+    321
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:45:35.037456",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.153107199934311,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "frame_hash": "7e737e667dbb3d2c4ebbe4416d1b8fbd705470a09e74b4aab6bde2101fc70d31",
+  "block_id": "4aa8b417acfc424d426dfe8729042890cdf1a74f25c838a83a434b80dd5d305b",
+  "original_sha256": "f722f2c8bee5603dd469ccdd4fd5aae610aec90152d8fa968194aadc5238b7d2",
+  "context_image": "knowledge_base/assets/originals/f722f2c8bee5603dd469ccdd4fd5aae610aec90152d8fa968194aadc5238b7d2.png",
+  "context_image_kind": "conversation_screenshot"
+}
