@@ -1940,3 +1940,132 @@ ARL &ALA&JP, [2026.12.10 21:38]
 [ Foto ]
 ```
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/7a1976ac70b9d7fe1129b19499a804400b041af90a83bdafa23f5624f7629c1c.png)
+
+```text
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Martim, [2026.12.10 21:37]
+Agora já conheço o horário e as regras da promoção Vou consultar antecipadamente a página da loja e confirmar as condições de compra e pagamento antes de decidir se participo Espero que todos também façam escolhas conscientes sem ignorar os detalhes importantes por causa da pressa
+
+Toni, [2026.12.10 21:37]
+Olá boa noite onde se vê o código de resgate?
+
+Luerne, [2026.12.10 21:38]
+Boa noite.
+
+gomes, [2026.12.10 21:38]
+timi 08
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/692aab14867b992ce8bdee947629f357b1890d00b53b76e154bba0ead9ee8fd8.png)
+
+```text
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Martim, [2026.12.10 21:37]
+Agora já conheço o horário e as regras da promoção Vou consultar antecipadamente a página da loja e confirmar as condições de compra e pagamento antes de decidir se participo Espero que todos também façam escolhas conscientes sem ignorar os detalhes importantes por causa da pressa
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/70723c4ac1e92bc7e35a1559b7ae61fca7180a7e817c98ec73acd01fc904c3ab.png)
+
+```text
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+
+María, [2026.12.10 21:34]
+Exatamente Mas não devemos tomar decisões precipitadas apenas porque as vagas são limitadas Primeiro devemos conhecer bem o produto e as condições de pagamento e depois decidir de acordo com a nossa situação financeira
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/d1be09ee33059dd0f6b9314e369fe370f88f346de1da492fda72bafc9b1b6155.png)
+
+```text
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+
+María, [2026.12.10 21:34]
+Exatamente Mas não devemos tomar decisões precipitadas apenas porque as vagas são limitadas Primeiro devemos conhecer bem o produto e as condições de pagamento e depois decidir de acordo com a nossa situação financeira
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/f34da791a74972428feb113630f02bd2405e3f830808649019e2081ec1d893f1.png)
+
+```text
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+
+María, [2026.12.10 21:34]
+Exatamente Mas não devemos tomar decisões precipitadas apenas porque as vagas são limitadas Primeiro devemos conhecer bem o produto e as condições de pagamento e depois decidir de acordo com a nossa situação financeira
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/8daafac3b6a71964029552f25975372dd469d3b73fd1951aa82db083bf34187e.png)
+
+```text
+M、aA, [2026.12.10 21:31]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+
+María, [2026.12.10 21:34]
+Exatamente Mas não devemos tomar decisões precipitadas apenas porque as vagas são limitadas Primeiro devemos conhecer bem o produto e as condições de pagamento e depois decidir de acordo com a nossa situação financeira
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/5accac66f8ec23a46ba72ce918394b210219eceb576cc2588902e40b0a16bd03.png)
+
+```text
+M、aA, [2026.12.10 21:31]
+[ Foto ]
+
+M、aA, [2026.12.10 21:31]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/75e0a13ffdd09782eae931456544474d05e4a2dfed3d92ab1139f450559ac473.png)
+
+```text
+M、aA, [2026.12.10 21:31]
+[ Foto ]
+
+M、aA, [2026.12.10 21:31]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+```
+
