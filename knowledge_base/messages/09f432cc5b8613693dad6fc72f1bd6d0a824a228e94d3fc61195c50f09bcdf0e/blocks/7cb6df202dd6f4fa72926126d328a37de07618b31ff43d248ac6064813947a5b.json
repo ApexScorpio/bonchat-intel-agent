@@ -1,0 +1,42 @@
+{
+  "raw_text": "Gisele, [2026.12.10 14:15]\r\n[ Foto ]\r\n\r\nArlete, [2026.12.10 14:16]\r\n[ Foto ]\r\n\r\nArlete, [2026.12.10 14:16]\r\n[ Foto ]",
+  "raw_sha256": "40deba597545b08b6c6d1db58ebd66bd858bdf5d0a3555596cffff8b65cf01ab",
+  "native_headers": [
+    {
+      "author": "Gisele",
+      "date": "2026-12-10",
+      "time": "14:15",
+      "offset": 0
+    },
+    {
+      "author": "Arlete",
+      "date": "2026-12-10",
+      "time": "14:16",
+      "offset": 40
+    },
+    {
+      "author": "Arlete",
+      "date": "2026-12-10",
+      "time": "14:16",
+      "offset": 80
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    694,
+    318
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-11T11:03:18.078846",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.015979400021024,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
+  "frame_hash": "fb37e6ae43aad7d56ea9be5f7b15c4df10f856db126326a316c921a58762f6f4",
+  "block_id": "7cb6df202dd6f4fa72926126d328a37de07618b31ff43d248ac6064813947a5b",
+  "original_sha256": "afb574c994493121b3eb1bf962edb4f26d9a20440f129621e30efed420fe82a4",
+  "context_image": "knowledge_base/assets/originals/afb574c994493121b3eb1bf962edb4f26d9a20440f129621e30efed420fe82a4.png",
+  "context_image_kind": "conversation_screenshot"
+}

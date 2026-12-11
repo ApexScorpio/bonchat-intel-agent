@@ -3134,3 +3134,126 @@ Arlete, [2026.12.10 14:16]
 [ Foto ]
 ```
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/afb574c994493121b3eb1bf962edb4f26d9a20440f129621e30efed420fe82a4.png)
+
+```text
+Gisele, [2026.12.10 14:15]
+[ Foto ]
+
+Arlete, [2026.12.10 14:16]
+[ Foto ]
+
+Arlete, [2026.12.10 14:16]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/916b7981c2d4ced066708a625b855116fef3da8f98be1806d54bb3d3beb7cafc.png)
+
+```text
+Gisele, [2026.12.10 14:15]
+[ Foto ]
+
+Arlete, [2026.12.10 14:16]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/707dfade4152b78647bebc879f9897525c96ace8fa229365cb6a473f822d202d.png)
+
+```text
+Gisele, [2026.12.10 14:15]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+
+Gisele, [2026.12.10 14:15]
+[ Foto ]
+
+Arlete, [2026.12.10 14:16]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/07437e152efe15a94ce32b58e7cc74a6071d9bbb1a0a37655a748439b5afc88f.png)
+
+```text
+Gisele, [2026.12.10 14:15]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+
+Gisele, [2026.12.10 14:15]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/8ecbfdd7497948a9ee832ecf513d1b126731826d61630376ab43116d00520cfa.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:15]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+
+Gisele, [2026.12.10 14:15]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/71cdff7de219aceebe780701e22ebdce37cd14871b84a5f327d6e0d387a18e8a.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:15]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/1eda9c506da8b85996b4b6a31bfb4e3b3ca4750373854abae100973b653d03f4.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:15]
+Parabéns, Nora, pela conquista extraordinária do Nível 2! 🌟✨
+Olhar para a sua trajetória é reconhecer o que significa ter disciplina, dedicação e coragem de verdade. Você assumiu a TIMI com ousadia e mostrou que quando existe propósito, nada é capaz de parar quem quer crescer.
+Sabemos o quanto exige conciliar tantos papéis com excelência: ser mãe, esposa e profissional da área da saúde — uma rotina intensa que muitas vezes cobra noites sem dormir e entregas silenciosas que poucos veem. Ainda assim, você uniu tudo isso com firmeza, construiu resultados de impacto e inspira toda a equipe.
+Essa conquista é sua por mérito próprio, Nora. Que o Nível 2 seja apenas mais um capítulo de orgulho, liberdade e grandes vitórias! 👏🏆💚
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/ac888dc5b4b9700ff0f085e13b606cb64f6f513f8ef13d6f85b2e674036f1fb1.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
