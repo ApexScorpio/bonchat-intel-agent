@@ -4243,3 +4243,153 @@ Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
 Região: Brasil
 ```
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/ffae5b49ee6e175e8052be3875ea2f13e35b70ab9b5672d67571b8c7917a756e.png)
+
+```text
+TIMI, [2026.12.05 20:29]
+Studio Maria Guimarães
+
+Nome: Studio Maria Guimarães/ TIMI NO.1087
+
+Endereço no Google: https://maps.app.goo.gl/TNB2upGWgoHd664y6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/726d1dad6e046ac6a9cc5822d0ca3eb90644f4484726a68e1220114457bbad8f.png)
+
+```text
+TIMI, [2026.12.05 20:29]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:29]
+Studio Maria Guimarães
+
+Nome: Studio Maria Guimarães/ TIMI NO.1087
+
+Endereço no Google: https://maps.app.goo.gl/TNB2upGWgoHd664y6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/d9b4af5454aca32ea09f7a065a137ec777095aa5e8e5d9ba97dd246fb7ac3951.png)
+
+```text
+TIMI, [2026.12.05 20:28]
+Fernanda hair
+
+Nome: Fernanda hair-TiMi NO.1084
+
+Endereço no Google: https://maps.app.goo.gl/vxhztfsjqKoDvG4o7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:29]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:29]
+Studio Maria Guimarães
+
+Nome: Studio Maria Guimarães/ TIMI NO.1087
+
+Endereço no Google: https://maps.app.goo.gl/TNB2upGWgoHd664y6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/6e7a457266183fe81f20ab01cb73ba967c02dfed032576557a4ca7ad76f01ea1.png)
+
+```text
+TIMI, [2026.12.05 20:28]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:28]
+Fernanda hair
+
+Nome: Fernanda hair-TiMi NO.1084
+
+Endereço no Google: https://maps.app.goo.gl/vxhztfsjqKoDvG4o7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:29]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:29]
+Studio Maria Guimarães
+
+Nome: Studio Maria Guimarães/ TIMI NO.1087
+
+Endereço no Google: https://maps.app.goo.gl/TNB2upGWgoHd664y6
+
+Região: Brasil
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/cd85d5e33cc35e94fde8abc9cb27839884a18567fdc0423d62825f07ccee4201.png)
+
+```text
+TIMI, [2026.12.05 20:27]
+Belmonte Distribuidora de Bebidas
+
+Nome: Belmonte Distribuidora de Bebidas / TIMI NO 1061
+
+Endereço no Google: https://maps.app.goo.gl/MQ59SBtT8ntysCMy8
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:28]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:28]
+Fernanda hair
+
+Nome: Fernanda hair-TiMi NO.1084
+
+Endereço no Google: https://maps.app.goo.gl/vxhztfsjqKoDvG4o7
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:29]
+[ Vídeo ]
+```
+
