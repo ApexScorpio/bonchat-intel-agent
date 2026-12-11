@@ -1,79 +1,35 @@
 {
-  "at": "2026-12-11T22:26:34.929434",
+  "at": "2026-12-11T22:31:21.012105",
   "mode": "text_only",
-  "shift": "TESTE REAL DIA 11 (antes da meia-noite)",
+  "shift": "TESTE REAL DIA 11 (retoma corrigida)",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
-    "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "read_complete": true,
-      "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
-      "group_header_verified": true,
-      "scan_key": "7bfc8c605a3c23a71aba0f5285a857bfdbb0f91a91a7bba5109e9ec3d8b717ac",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 166.766,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/7bfc8c605a3c23a71aba0f5285a857bfdbb0f91a91a7bba5109e9ec3d8b717ac/index.md",
-      "remote_commit": "d21aecfc320a74bf2aabc12ee04ef6d9613b0ea3"
-    },
-    "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "read_complete": true,
-      "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
-      "group_header_verified": true,
-      "scan_key": "059c0bfa4fde5b2b4ee581f7fe5598469517ebd515a09f26d49e630cb31d5a83",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 16.047,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/059c0bfa4fde5b2b4ee581f7fe5598469517ebd515a09f26d49e630cb31d5a83/index.md",
-      "remote_commit": "ec64b10e6b89d51e92a00a45e260b52ca7ac5309"
-    },
-    "Grupo de reuniões": {
-      "complete": false,
-      "read_complete": true,
-      "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
-      "group_header_verified": true,
-      "scan_key": "0a055428179c6fcfd6d0b6bfd2507c540e9c4d814a7afdb0723ecc424e0fa08a",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 14.187,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/0a055428179c6fcfd6d0b6bfd2507c540e9c4d814a7afdb0723ecc424e0fa08a/index.md",
-      "remote_commit": "53928139c57945969166de44d4318800a9ffe159"
-    },
-    "Parceiro sénior.": {
-      "complete": false,
-      "read_complete": true,
-      "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
-      "group_header_verified": true,
-      "scan_key": "ce90a7431617280faee53151f847f7252860ed21c364c28875cce13f6412445b",
-      "frames": 12,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 196.782,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/ce90a7431617280faee53151f847f7252860ed21c364c28875cce13f6412445b/index.md",
-      "remote_commit": "a5627ba2d25f2215aa54752c320137620ad1e073"
-    },
     "TIMI-NeWs": {
       "complete": false,
       "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "5166f4cec885565659ff7031ae58afe4b7d802e770c7ca7de06ea3576ab39bd7",
-      "frames": 36,
-      "native_blocks": 36,
+      "scan_key": "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77",
+      "frames": 1,
+      "native_blocks": 1,
       "native_error_count": 0,
       "native_text_complete": false
+    },
+    "Grupo de Recompensas por Objetivos 1": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "TIMI PORTUGAL DREAM TEAM": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "Grupo de reuniões": {
+      "complete": false,
+      "reason": "por ler"
+    },
+    "Parceiro sénior.": {
+      "complete": false,
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -99,23 +55,18 @@
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [
-    "7bfc8c605a3c23a71aba0f5285a857bfdbb0f91a91a7bba5109e9ec3d8b717ac",
-    "059c0bfa4fde5b2b4ee581f7fe5598469517ebd515a09f26d49e630cb31d5a83",
-    "0a055428179c6fcfd6d0b6bfd2507c540e9c4d814a7afdb0723ecc424e0fa08a",
-    "ce90a7431617280faee53151f847f7252860ed21c364c28875cce13f6412445b"
-  ],
+  "scans": [],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 51,
-    "native_copy_seconds": 332.419,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 5.234,
     "reused_frames": 0,
-    "guardian_wait_seconds": 150.781,
-    "elapsed_seconds": 757.266
+    "guardian_wait_seconds": 10.672,
+    "elapsed_seconds": 22.063
   },
   "purpose": "open_calendar_day_test",
-  "scope_id": "2026-12-11T22:13:57.807936",
+  "scope_id": "2026-12-11T22:30:58.989159",
   "full_calendar_day_complete": false,
   "test_complete": false,
   "pending_original_scans": [
@@ -720,11 +671,40 @@
       "captured_at": "2026-12-11T12:35:02.380862"
     },
     {
+      "scan_key": "7bfc8c605a3c23a71aba0f5285a857bfdbb0f91a91a7bba5109e9ec3d8b717ac",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:16:38.072737"
+    },
+    {
+      "scan_key": "059c0bfa4fde5b2b4ee581f7fe5598469517ebd515a09f26d49e630cb31d5a83",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:17:20.291831"
+    },
+    {
+      "scan_key": "0a055428179c6fcfd6d0b6bfd2507c540e9c4d814a7afdb0723ecc424e0fa08a",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:17:58.544523"
+    },
+    {
+      "scan_key": "ce90a7431617280faee53151f847f7252860ed21c364c28875cce13f6412445b",
+      "channel": "Parceiro sénior.",
+      "frames": 12,
+      "captured_at": "2026-12-11T22:19:18.214522"
+    },
+    {
       "scan_key": "5166f4cec885565659ff7031ae58afe4b7d802e770c7ca7de06ea3576ab39bd7",
       "channel": "TIMI-NeWs",
-      "frames": 36,
+      "frames": 43,
       "captured_at": "2026-12-11T22:22:19.352154"
+    },
+    {
+      "scan_key": "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77",
+      "channel": "TIMI-NeWs",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:31:14.775465"
     }
-  ],
-  "latest_native_commit": "fb04c8de3a5a1b05ef1c5792402e213863edcf00"
+  ]
 }
