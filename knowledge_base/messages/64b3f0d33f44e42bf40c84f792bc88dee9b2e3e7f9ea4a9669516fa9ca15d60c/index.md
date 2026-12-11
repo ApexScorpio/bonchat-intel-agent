@@ -222,3 +222,168 @@ Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
 Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/abec5624055dc21a8d0074000cd937a672f0bd3280b503a0466f03455f45a9bf.png)
+
+```text
+Andreia, [2026.12.11 16:09]
+Olá a todos, sou a Andreia.
+
+Hoje consegui recrutar o meu 5.º membro e fui promovida a Elite SS!
+
+Já recebi o prémio de 1000 USDT do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui: 195 USDT de comissão de recrutamento, 120 USDT de prémio de promoção a Agente de Nível 1 e ainda a recompensa de equipa Elite SS.
+
+💰 **Valor total desta recompensa: 2175 USDT!**
+
+Agradeço ao meu convidante Tiago e ao meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ferr.:, [2026.12.11 16:34]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/35bc8132bc12084510908461ba0c83dc1010d34cc6c98e34e32d85a941c69fa2.png)
+
+```text
+Andreia, [2026.12.11 16:09]
+Olá a todos, sou a Andreia.
+
+Hoje consegui recrutar o meu 5.º membro e fui promovida a Elite SS!
+
+Já recebi o prémio de 1000 USDT do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui: 195 USDT de comissão de recrutamento, 120 USDT de prémio de promoção a Agente de Nível 1 e ainda a recompensa de equipa Elite SS.
+
+💰 **Valor total desta recompensa: 2175 USDT!**
+
+Agradeço ao meu convidante Tiago e ao meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ferr.:, [2026.12.11 16:34]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3e6f2a8e466d5789f06de5a866d0cca04e0af85c20629101e941fafa8a013349.png)
+
+```text
+Andreia, [2026.12.11 16:09]
+[ Foto ]
+
+Andreia, [2026.12.11 16:09]
+Olá a todos, sou a Andreia.
+
+Hoje consegui recrutar o meu 5.º membro e fui promovida a Elite SS!
+
+Já recebi o prémio de 1000 USDT do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui: 195 USDT de comissão de recrutamento, 120 USDT de prémio de promoção a Agente de Nível 1 e ainda a recompensa de equipa Elite SS.
+
+💰 **Valor total desta recompensa: 2175 USDT!**
+
+Agradeço ao meu convidante Tiago e ao meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ferr.:, [2026.12.11 16:34]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/344440acdff6a403518b4e4d00e129d0565f6eaf0835fc29284d5d26c54739c0.png)
+
+```text
+Andreia, [2026.12.11 16:09]
+[ Foto ]
+
+Andreia, [2026.12.11 16:09]
+Olá a todos, sou a Andreia.
+
+Hoje consegui recrutar o meu 5.º membro e fui promovida a Elite SS!
+
+Já recebi o prémio de 1000 USDT do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui: 195 USDT de comissão de recrutamento, 120 USDT de prémio de promoção a Agente de Nível 1 e ainda a recompensa de equipa Elite SS.
+
+💰 **Valor total desta recompensa: 2175 USDT!**
+
+Agradeço ao meu convidante Tiago e ao meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/6c80a8d56a941b9fb6cc87df39e250f4180e1eebe6fa716fac8aff59ed651f18.png)
+
+```text
+Alessandro, [2026.12.11 16:09]
+[ Foto ]
+
+Andreia, [2026.12.11 16:09]
+[ Foto ]
+
+Andreia, [2026.12.11 16:09]
+Olá a todos, sou a Andreia.
+
+Hoje consegui recrutar o meu 5.º membro e fui promovida a Elite SS!
+
+Já recebi o prémio de 1000 USDT do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui: 195 USDT de comissão de recrutamento, 120 USDT de prémio de promoção a Agente de Nível 1 e ainda a recompensa de equipa Elite SS.
+
+💰 **Valor total desta recompensa: 2175 USDT!**
+
+Agradeço ao meu convidante Tiago e ao meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/69741096b1ecad7f8cc6c9c097cd6e1e32bceb6c97e3582ba723d2c9aeaea9c0.png)
+
+```text
+Alessandro, [2026.12.11 16:09]
+[ Foto ]
+
+Andreia, [2026.12.11 16:09]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/9e1a16658a489b1f39cb803d1479daa08a43ae86b5fdc7470faf626de75bd50d.png)
+
+```text
+Alessandro, [2026.12.11 16:09]
+[ Foto ]
+
+Andreia, [2026.12.11 16:09]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/459741a4b8618d448b051cb50c0884611253b7cda424dc2102a609ae797fb006.png)
+
+```text
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+
+Alessandro, [2026.12.11 16:09]
+[ Foto ]
+```
+
