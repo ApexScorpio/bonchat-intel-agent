@@ -4948,3 +4948,171 @@ nanda, [2026.12.11 18:35]
 [ Foto ]
 ```
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/68501480bc0a681a74012e79ab1e32f32d5b9376b172abe12bbe10ac3843caad.png)
+
+```text
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+
+Martim, [2026.12.11 18:28]
+O carregamento das contas dos membros da equipa foi concluído. Comprar produtos do TIMI MALL 2 vezes.
+
+Rodrigo, [2026.12.11 18:29]
+Top
+
+Anjos, [2026.12.11 18:35]
+Alguém sabe como se troca a senha da Tra sanção da TIMI mall
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/16ff3d0b57cc92d75bc9b3d03c687763e6993987682a886c1978b3f512994ecd.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/095f5b72c99ce9752fed1d186be1bf9dbdf5589642f83aba7878f3aa99f08f16.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/9106e8cf31a13cf02b599a439857b50edc2d9d33c4ca3a7d2087600668d5371b.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/7f22c6e235428e690de3e651780e3defbd91438b6cdb714078b0f50fcce84948.png)
+
+```text
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+
+Ricardo, [2026.12.11 18:04]
+timi wall...
+
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/18e690ff5630260a6327da406fa5df4fb6f3a3d4b1f4a570c824f873035240b0.png)
+
+```text
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+
+Ricardo, [2026.12.11 18:04]
+timi wall...
+
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/7e34d50ee05aa49923b23d983f3877aef9b1dea4e9cf61494f2d9cea4c6867fe.png)
+
+```text
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+
+Ricardo, [2026.12.11 18:04]
+timi wall...
+
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/eb717c24730be6dd11fd03824599d4be290862ab5904c5b6ac98e35e0828ded3.png)
+
+```text
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/e512de8b00c33f12314996d2ca6f211d926babbe91b79bf3891923e0d2714714.png)
+
+```text
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+```
+
