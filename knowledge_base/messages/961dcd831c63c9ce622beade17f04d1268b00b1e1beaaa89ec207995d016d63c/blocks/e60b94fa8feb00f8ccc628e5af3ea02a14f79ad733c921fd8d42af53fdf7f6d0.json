@@ -1,0 +1,36 @@
+{
+  "raw_text": "Marta, [2026.12.10 21:50]\r\n[ Foto ]\r\n\r\nSílvia Diogo, [2026.12.10 21:50]\r\n[ Foto ]",
+  "raw_sha256": "96762b0479d53bfef3ad576155befb2200c9fbcba669e7540eb321469c8b3574",
+  "native_headers": [
+    {
+      "author": "Marta",
+      "date": "2026-12-10",
+      "time": "21:50",
+      "offset": 0
+    },
+    {
+      "author": "Sílvia Diogo",
+      "date": "2026-12-10",
+      "time": "21:50",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    372
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:15:29.285763",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.338025400065817,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "35d5260bbd73ae34d76128b305f65ab4fb1f10537dc76915e266942b05415cc8",
+  "block_id": "e60b94fa8feb00f8ccc628e5af3ea02a14f79ad733c921fd8d42af53fdf7f6d0",
+  "original_sha256": "3ca3ee91bc4074b1a44e58409e78778859c29bfdfccdc02224b62f78ba14dd1b",
+  "context_image": "knowledge_base/assets/originals/3ca3ee91bc4074b1a44e58409e78778859c29bfdfccdc02224b62f78ba14dd1b.png",
+  "context_image_kind": "conversation_screenshot"
+}

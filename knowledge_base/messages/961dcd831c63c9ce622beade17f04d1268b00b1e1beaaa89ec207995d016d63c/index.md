@@ -2678,3 +2678,106 @@ Horário da promoção especial deste produto (hora de Portugal continental):
 🌙 Noite: 20h00 – 21h00
 ```
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/05d1c9e33d460d87a337d97f4e3d169c345357140a2455932b094a37544a45ea.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:50]
+A MALL lançou uma campanha de produtos com benefícios por tempo limitado! Cada parceiro pode comprar no máximo 3 vezes, independentemente de já ter comprado ou não o pacote de boas-vindas para novos utilizadores.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Por cada compra que faças, podes receber um bónus de compra de 20 dólares.
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/815c0b8ad035db43a02e71a1a36651367d20587490c5a353379726c1e2e96a4d.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:50]
+A MALL lançou uma campanha de produtos com benefícios por tempo limitado! Cada parceiro pode comprar no máximo 3 vezes, independentemente de já ter comprado ou não o pacote de boas-vindas para novos utilizadores.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/3ca3ee91bc4074b1a44e58409e78778859c29bfdfccdc02224b62f78ba14dd1b.png)
+
+```text
+Marta, [2026.12.10 21:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:50]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/40f92218eedde7d3d4055c5a6625d1c9c748e97190e1eb0c7ca22b0953f489e7.png)
+
+```text
+Marta, [2026.12.10 21:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:50]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/79e058dbede13075cf321477ba0369fa09b73df60cba2b63e68b7a97f513ed5f.png)
+
+```text
+nunes, [2026.12.10 21:49]
+Acho que não
+
+Guilherme silva, [2026.12.10 21:50]
+1.2
+
+Marta, [2026.12.10 21:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:50]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/75aaca2d2c3af9ca8f2dedd69599a4163168fccaa9eee049a5dd35dd47d80c91.png)
+
+```text
+Gouveia, [2026.12.10 21:46]
+[ Foto ]
+
+Gouveia, [2026.12.10 21:46]
+0.77
+
+Sara, [2026.12.10 21:49]
+será que já acabou..
+
+nunes, [2026.12.10 21:49]
+Acho que não
+
+Guilherme silva, [2026.12.10 21:50]
+1.2
+
+Marta, [2026.12.10 21:50]
+[ Foto ]
+```
+
