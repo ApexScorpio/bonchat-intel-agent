@@ -1692,3 +1692,138 @@ TIMI Mall — Administrador, [2026.12.10 23:06]
 [ Vídeo ]
 ```
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/5dd94c6a661e3d0fb09c999d2ae0a0c3a812c817ffd2fa98edcc26bdf101cfd9.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/31c6a714943662fff0976fd3a96cbe5191ca1df2ff8009cac1e8e8f2d20ccb8d.png)
+
+```text
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/37830abbaed296fa8831b88e17e7438943f732c5a450f2f4709687dc3d95e2b6.png)
+
+```text
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/92ab8b8a0cdc9f2123602d90b6240e369244fcf291769db566a50c75a5bbd4e6.png)
+
+```text
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/33e3f2f51687a4c415c610b6c139926214d70ea19e4937ab415d44ea5399cbb8.png)
+
+```text
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/c93ec1627ff384fd33b3e1543f9470ad5d1523f8a79a71f37bcb277fe483097d.png)
+
+```text
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/f6dcdaccab6b845ee1de9427b86bb7033d3818d9c51ee59162eaa94ba7f049ec.png)
+
+```text
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/31bea82e6952a86ce30f5e71521140619917375eb43918e9d6e1de6c7628139b.png)
+
+```text
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+```
+
