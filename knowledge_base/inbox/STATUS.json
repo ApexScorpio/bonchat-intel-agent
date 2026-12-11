@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T14:19:51.452868",
+  "at": "2026-12-11T14:21:05.076210",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -96,9 +96,9 @@
       "reason": "leitura em curso",
       "group_header_verified": true,
       "scan_key": "e7dc325241a42fe39e22a96d1b739ce0776f771f5ab102d936351493c8ea2379",
-      "frames": 42,
+      "frames": 50,
       "boundary_review_required": false,
-      "native_blocks": 42,
+      "native_blocks": 50,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -693,9 +693,9 @@
     {
       "scan_key": "e7dc325241a42fe39e22a96d1b739ce0776f771f5ab102d936351493c8ea2379",
       "channel": "TIMI Mall",
-      "frames": 42,
+      "frames": 50,
       "captured_at": "2026-12-11T11:56:43.869750"
     }
   ],
-  "latest_native_commit": "68381b78c88a5b0a2189cf06a342a2ef94e124ad"
+  "latest_native_commit": "4a7334b4ce61204133b98d623fd08d5db4b91903"
 }
