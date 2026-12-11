@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T22:33:51.249057",
+  "at": "2026-12-11T22:34:16.009991",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (retoma corrigida)",
   "target_date": "2026-12-11",
@@ -22,7 +22,13 @@
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -66,11 +72,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 21,
-    "native_copy_seconds": 100.784,
+    "native_copy_calls": 22,
+    "native_copy_seconds": 106.362,
     "reused_frames": 0,
     "guardian_wait_seconds": 10.672,
-    "elapsed_seconds": 172.297
+    "elapsed_seconds": 197.063
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -706,6 +712,12 @@
       "channel": "TIMI-NeWs",
       "frames": 43,
       "captured_at": "2026-12-11T22:22:19.352154"
+    },
+    {
+      "scan_key": "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:34:08.736499"
     }
   ],
   "latest_native_commit": "9b71761d7e784ca16d2ae4f01999536884205a49"
