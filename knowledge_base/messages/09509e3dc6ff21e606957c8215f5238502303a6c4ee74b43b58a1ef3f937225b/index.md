@@ -1654,3 +1654,123 @@ TIMI Mall — Administrador, [2026.12.10 23:03]
 [ Foto ]
 ```
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/de62350b40e46d76406ed76f217f0951030bb4ab4e7f1f5f00976495cc6329a4.png)
+
+```text
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/308d5fce7f94f13fe9cf19efb995fb79aa4d4bfae51d85d6a71c48c76386e8da.png)
+
+```text
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/b42ccb2dbcc0ac5c87ea1d6e8a3e2aa99c612f64c92ca84f5f22bcc306ea0e4f.png)
+
+```text
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/1d7dbf054b6362140440ef7b73126f6af39969e83d07607e419e760b71fb5e8e.png)
+
+```text
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/ee0198516b8b7f5acae50306d61212d97285845a591cdf1d1121e7d51ca12845.png)
+
+```text
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/cf0751509ac7339b3220f8c6345fc8b42e3364c3497ad1407ee33a4b6b8076ce.png)
+
+```text
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/bcf5a6392f8cd777bb3c96c8634cfe24917445bb1b6a31d189ba11a2b5c87a66.png)
+
+```text
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+```
+
