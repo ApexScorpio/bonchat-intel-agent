@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T22:35:33.893609",
+  "at": "2026-12-11T22:35:47.609551",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (retoma corrigida)",
   "target_date": "2026-12-11",
@@ -52,13 +52,18 @@
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "read_complete": true,
+      "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
+      "group_header_verified": true,
       "scan_key": "4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 12.578,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4/index.md",
+      "remote_commit": "778c9ed477f4c838df2b236263d989abc2fd7563"
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -91,7 +96,8 @@
   "scans": [
     "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77",
     "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c",
-    "e6ad56aa77bb843829a2ae61cddc87aca28b8a6384fe611fda9a01955dc6d3e8"
+    "e6ad56aa77bb843829a2ae61cddc87aca28b8a6384fe611fda9a01955dc6d3e8",
+    "4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -100,7 +106,7 @@
     "native_copy_seconds": 115.533,
     "reused_frames": 0,
     "guardian_wait_seconds": 10.672,
-    "elapsed_seconds": 274.954
+    "elapsed_seconds": 288.657
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -736,13 +742,7 @@
       "channel": "TIMI-NeWs",
       "frames": 43,
       "captured_at": "2026-12-11T22:22:19.352154"
-    },
-    {
-      "scan_key": "4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4",
-      "channel": "Grupo de reuniões",
-      "frames": 1,
-      "captured_at": "2026-12-11T22:35:28.326732"
     }
   ],
-  "latest_native_commit": "f8ece9e83215f593dc0dcdbd1fd5c0fbbc06232f"
+  "latest_native_commit": "778c9ed477f4c838df2b236263d989abc2fd7563"
 }
