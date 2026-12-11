@@ -3237,3 +3237,171 @@ Nilton, [2026.12.10 20:49]
 [ Foto ]
 ```
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/dc63ac42649ce89a863a920d1ef1abf48358e2fb4a96952c40f44b1c8fc03055.png)
+
+```text
+carla, [2026.12.10 20:48]
+[ Foto ]
+
+Magda, [2026.12.10 20:48]
+boa noite equipa
+
+Martim, [2026.12.10 20:49]
+Vi que o produto desta promoção tem um valor de 600 uma taxa de juro de 2 09% e um bónus de compra de 20 Estes detalhes devem ser bem compreendidos com antecedência
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/79f4962f6e25078d166da4029c6b3ca4736c9b13923c48adae46eb81b437fac9.png)
+
+```text
+Sara Santos, [2026.12.10 20:46]
+boa noite a todos
+
+Guilherme, [2026.12.10 20:48]
+boa noite
+
+mariocosta, [2026.12.10 20:48]
+Boa noite a todos
+
+carla, [2026.12.10 20:48]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/cb2c01201dd6bf344477a4af84e7d5ed67e4de5ec7bb40571ebe8e9fb580a911.png)
+
+```text
+María, [2026.12.10 20:46]
+Além disso a imagem indica um máximo de 400 encomendas por dia e 2000 durante toda a promoção No entanto estes são apenas os limites máximos e a possibilidade de compra depende das vagas ainda disponíveis na página do produto
+
+Sara Santos, [2026.12.10 20:46]
+boa noite a todos
+
+Guilherme, [2026.12.10 20:48]
+boa noite
+
+mariocosta, [2026.12.10 20:48]
+Boa noite a todos
+
+carla, [2026.12.10 20:48]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/2c330de7ea3acbb2304cf14557883923ef0e4195c3e2ebfce6477524ffd5d884.png)
+
+```text
+Catarina, [2026.12.10 20:46]
+[ Foto ]
+
+María, [2026.12.10 20:46]
+Além disso a imagem indica um máximo de 400 encomendas por dia e 2000 durante toda a promoção No entanto estes são apenas os limites máximos e a possibilidade de compra depende das vagas ainda disponíveis na página do produto
+
+Sara Santos, [2026.12.10 20:46]
+boa noite a todos
+
+Guilherme, [2026.12.10 20:48]
+boa noite
+
+mariocosta, [2026.12.10 20:48]
+Boa noite a todos
+
+carla, [2026.12.10 20:48]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/fe05b7eabd5d5084f3c9f517027ad7b8cb91eb461ae92f22314b85da16e07b79.png)
+
+```text
+Catarina, [2026.12.10 20:46]
+[ Foto ]
+
+María, [2026.12.10 20:46]
+Além disso a imagem indica um máximo de 400 encomendas por dia e 2000 durante toda a promoção No entanto estes são apenas os limites máximos e a possibilidade de compra depende das vagas ainda disponíveis na página do produto
+
+Sara Santos, [2026.12.10 20:46]
+boa noite a todos
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/dda2b7fdb7fe6d17cff0972752a34f73cd364037066463bfd1bbe1122555f70b.png)
+
+```text
+edmar, [2026.12.10 20:45]
+boa noite
+
+Catarina, [2026.12.10 20:46]
+[ Foto ]
+
+María, [2026.12.10 20:46]
+Além disso a imagem indica um máximo de 400 encomendas por dia e 2000 durante toda a promoção No entanto estes são apenas os limites máximos e a possibilidade de compra depende das vagas ainda disponíveis na página do produto
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/196b6579d65748023e48535d24498d62f836ede07cb99c4ad5ccf30f9cc33dfc.png)
+
+```text
+Bernardes, [2026.12.10 20:45]
+boa noite
+
+edmar, [2026.12.10 20:45]
+boa noite
+
+Catarina, [2026.12.10 20:46]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/98df1ad8f3452951c20e9bdb60a4837877b79e50164ba2310f25d62865612394.png)
+
+```text
+Davi, [2026.12.10 20:44]
+presente
+
+Davi, [2026.12.10 20:44]
+boa noite a todos
+
+Bernardes, [2026.12.10 20:45]
+boa noite
+
+edmar, [2026.12.10 20:45]
+boa noite
+
+Catarina, [2026.12.10 20:46]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/138c04a0d23c8154eccdcdf0fdf6b1a1966e8dcc62e393abad5c9d22489156cf.png)
+
+```text
+Dolores, [2026.12.10 20:44]
+Podes entrar antecipadamente na TIMI MALL para consultar os produtos da promoção e conhecer os detalhes e as condições de participação Se tiveres alguma dúvida consulta primeiro o administrador da loja
+
+Carlos Leituga, [2026.12.10 20:44]
+Boa noite
+
+Davi, [2026.12.10 20:44]
+presente
+
+Davi, [2026.12.10 20:44]
+boa noite a todos
+
+Bernardes, [2026.12.10 20:45]
+boa noite
+
+edmar, [2026.12.10 20:45]
+boa noite
+```
+
