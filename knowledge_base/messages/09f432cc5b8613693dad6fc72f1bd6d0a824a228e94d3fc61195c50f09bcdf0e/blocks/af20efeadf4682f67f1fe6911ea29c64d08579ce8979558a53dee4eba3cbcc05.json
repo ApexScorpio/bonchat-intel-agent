@@ -1,0 +1,42 @@
+{
+  "raw_text": "João Dias, [2026.12.10 20:32]\r\n[ Foto ]\r\n\r\nIA, [2026.12.10 20:41]\r\nA primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná\r\n\r\nIA, [2026.12.10 20:41]\r\n[ Vídeo ]",
+  "raw_sha256": "64e28bb26adad273899f4d7e4b4e0f51388186d426665e92775ae3b4223e566e",
+  "native_headers": [
+    {
+      "author": "João Dias",
+      "date": "2026-12-10",
+      "time": "20:32",
+      "offset": 0
+    },
+    {
+      "author": "IA",
+      "date": "2026-12-10",
+      "time": "20:41",
+      "offset": 43
+    },
+    {
+      "author": "IA",
+      "date": "2026-12-10",
+      "time": "20:41",
+      "offset": 170
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    702,
+    566
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-11T10:52:50.111608",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.635195599985309,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
+  "frame_hash": "0f261009093df235fe453465b607490fb8bffe36399c010fb9fd37fe2d82a45d",
+  "block_id": "af20efeadf4682f67f1fe6911ea29c64d08579ce8979558a53dee4eba3cbcc05",
+  "original_sha256": "85eb62865e3cbdf6d7226356dbce066d0e392cf61893f1354565a5204f6cda29",
+  "context_image": "knowledge_base/assets/originals/85eb62865e3cbdf6d7226356dbce066d0e392cf61893f1354565a5204f6cda29.png",
+  "context_image_kind": "conversation_screenshot"
+}

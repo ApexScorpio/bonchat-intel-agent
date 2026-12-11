@@ -1308,3 +1308,169 @@ O objetivo deste questionário é perceber quais são os principais desafios que
 Agradeço desde já a vossa colaboração e sinceridade! ❤️"
 ```
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/4658784bf6c21aa75395c959ee70000c7a85604b4964afe74e32871a4f25fc84.png)
+
+```text
+João Dias, [2026.12.10 20:32]
+[ Foto ]
+
+IA, [2026.12.10 20:41]
+A primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná
+
+IA, [2026.12.10 20:41]
+[ Vídeo ]
+
+Svetlana Percic, [2026.12.10 20:48]
+Muito boa tarde. Conforme combinado com Theodore envio a seguinte mensagem para que os Agentes fizerem o mesmo para os seus grupos e equipa . Depois dizem o que acham da ideia.👇👇👇👇
+
+Svetlana Percic, [2026.12.10 20:48]
+"Boa tarde a todos! 
+Para quem não me conhece, o meu nome é Svetlana, sou Agente Nível 1.
+
+Á medida que avançamos percebo que ainda muitos parceiros, assim como eu, têm dificuldades em apresentar Timi aos quem ainda não conhece. 
+Por isso estou a pensar em preparar as informações essenciais para apresentar a Timi de forma correta e discreta nas reuniões e jantares para pessoas que não fazem ideia do projeto.
+
+Preciso de uns minutinhos do vosso precioso tempo. Gostaria que respondessem, por favor, a este pequeno questionário, com base na vossa experiência:
+
+1. Quais foram as perguntas mais frequentes que vos fizeram quando apresentaram a Timi?
+2. Quais foram os principais motivos, objeções ou desculpas que as pessoas apresentaram para não aderir?
+3. Ao falar sobre a Timi, em que momentos sentiram mais dificuldades? O que tiveram mais dificuldade em explicar?
+
+O objetivo deste questionário é perceber quais são os principais desafios que encontramos, para que, juntos, possamos melhorar a nossa comunicação e a forma como apresentamos a Timi.
+
+Agradeço desde já a vossa colaboração e sinceridade! ❤️"
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/85eb62865e3cbdf6d7226356dbce066d0e392cf61893f1354565a5204f6cda29.png)
+
+```text
+João Dias, [2026.12.10 20:32]
+[ Foto ]
+
+IA, [2026.12.10 20:41]
+A primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná
+
+IA, [2026.12.10 20:41]
+[ Vídeo ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/2be623b6798de38ddb97febafaed625a26c666a45a7b486d117cfc68da00cccd.png)
+
+```text
+Ferr.:, [2026.12.10 20:26]
+Show
+
+João Dias, [2026.12.10 20:32]
+[ Foto ]
+
+IA, [2026.12.10 20:41]
+A primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/bc8b19e696256485c2856a61fd6efc0e58ca75fad3e2c738c61acad1e370fb1f.png)
+
+```text
+TIMI Administrator, [2026.12.10 20:22]
+As compras só estão abertas 2 vezes por dia, cada vez durante 1 hora. Quando as vagas de cada período se esgotarem, o produto será retirado antecipadamente. Pedimos a todos que estejam atentos ao horário de compra e preparem com antecedência os fundos necessários, para não perderem a oportunidade de comprar.
+
+Antonio Luis, [2026.12.10 20:25]
+Ok
+
+Ferr.:, [2026.12.10 20:26]
+Show
+
+João Dias, [2026.12.10 20:32]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/d0b879e4f220b6217d56de119602b4ad6c1b9035c6938416f10c4ec51a1dc049.png)
+
+```text
+TIMI Administrator, [2026.12.10 20:22]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+
+TIMI Administrator, [2026.12.10 20:22]
+As compras só estão abertas 2 vezes por dia, cada vez durante 1 hora. Quando as vagas de cada período se esgotarem, o produto será retirado antecipadamente. Pedimos a todos que estejam atentos ao horário de compra e preparem com antecedência os fundos necessários, para não perderem a oportunidade de comprar.
+
+Antonio Luis, [2026.12.10 20:25]
+Ok
+
+Ferr.:, [2026.12.10 20:26]
+Show
+
+João Dias, [2026.12.10 20:32]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/8fe2f23f4f797393a2f9bef5043d9b0c5182bae349125635bc74faf64f500aa1.png)
+
+```text
+TIMI Administrator, [2026.12.10 20:22]
+Além disso, por cada compra feita pelo teu subordinado, recebes 30 dólares de comissão; por duas compras, recebes 60 dólares de comissão; por três compras, recebes 90 dólares de comissão.
+
+TIMI Administrator, [2026.12.10 20:22]
+Este produto está disponível apenas durante 5 dias, com um total de 2000 encomendas, sendo 400 encomendas abertas por dia.
+
+TIMI Administrator, [2026.12.10 20:22]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+
+TIMI Administrator, [2026.12.10 20:22]
+As compras só estão abertas 2 vezes por dia, cada vez durante 1 hora. Quando as vagas de cada período se esgotarem, o produto será retirado antecipadamente. Pedimos a todos que estejam atentos ao horário de compra e preparem com antecedência os fundos necessários, para não perderem a oportunidade de comprar.
+
+Antonio Luis, [2026.12.10 20:25]
+Ok
+
+Ferr.:, [2026.12.10 20:26]
+Show
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/704945d773cf2e8cc3bf515da7c0702b86a6cd667be559279a36cd56a3c63828.png)
+
+```text
+TIMI Administrator, [2026.12.10 20:22]
+A MALL lançou uma campanha de produtos com benefícios por tempo limitado! Cada parceiro pode comprar no máximo 3 vezes, independentemente de já ter comprado ou não o pacote de boas-vindas para novos utilizadores.
+
+TIMI Administrator, [2026.12.10 20:22]
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+
+TIMI Administrator, [2026.12.10 20:22]
+Por cada compra que faças, podes receber um bónus de compra de 20 dólares.
+
+TIMI Administrator, [2026.12.10 20:22]
+Além disso, por cada compra feita pelo teu subordinado, recebes 30 dólares de comissão; por duas compras, recebes 60 dólares de comissão; por três compras, recebes 90 dólares de comissão.
+
+TIMI Administrator, [2026.12.10 20:22]
+Este produto está disponível apenas durante 5 dias, com um total de 2000 encomendas, sendo 400 encomendas abertas por dia.
+
+TIMI Administrator, [2026.12.10 20:22]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+```
+
