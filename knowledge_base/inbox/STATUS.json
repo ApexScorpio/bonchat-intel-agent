@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T14:30:54.435403",
+  "at": "2026-12-11T14:31:31.059241",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -107,16 +107,17 @@
     "TIMI-68": {
       "complete": false,
       "read_complete": false,
-      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
+      "reason": "erro RuntimeError",
       "group_header_verified": true,
-      "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
-      "frames": 258,
+      "scan_key": "849bb49063d905d0eb5b833d2050120acb501583472593c3b92e090383b70411",
+      "frames": 1,
       "draft_exported": false,
       "boundary_review_required": false,
       "native_published": true,
       "native_text_complete": false,
       "archive": "knowledge_base/messages/961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c/index.md",
-      "remote_commit": "56fce6f1732b1f704210f29c253b9cf8bad4e940"
+      "remote_commit": "56fce6f1732b1f704210f29c253b9cf8bad4e940",
+      "error_code": "BONCHAT_NATIVE_SELECTION_NOT_CONFIRMED"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -697,6 +698,12 @@
       "channel": "TIMI Mall",
       "frames": 55,
       "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "849bb49063d905d0eb5b833d2050120acb501583472593c3b92e090383b70411",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-11T14:31:20.192803"
     }
   ]
 }
