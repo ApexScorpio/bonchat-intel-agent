@@ -4500,3 +4500,176 @@ Tavares Lourenço, [2026.12.10 21:21]
 0,4 obrigada
 ```
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/2be265d94d532e755b149d7d74b7651344e8a035450f91c76db0681b342993c9.png)
+
+```text
+Alis, [2026.12.10 21:21]
+👌👌👌
+
+Sara, [2026.12.10 21:21]
+obg
+
+carla, [2026.12.10 21:21]
+0,32 ☺️
+
+Fábio, [2026.12.10 21:21]
+🙏
+
+Lucília, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/ccb77304a334740717f6cdac3c4840510de2811f72f40f0eb48c57838f69022f.png)
+
+```text
+nicole, [2026.12.10 21:21]
+0.07🥲
+
+Vanessa Cardoso, [2026.12.10 21:21]
+12
+
+Albertino Costa, [2026.12.10 21:21]
+0,55 Obrigado Theodore
+
+Amaral, [2026.12.10 21:21]
+obrigado
+
+Alis, [2026.12.10 21:21]
+👌👌👌
+
+Sara, [2026.12.10 21:21]
+obg
+
+carla, [2026.12.10 21:21]
+0,32 ☺️
+
+Fábio, [2026.12.10 21:21]
+🙏
+
+Lucília, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/9f9d304c6a898b49cfe04787b2b48fe6642030ee514dc6896b141fb882b63966.png)
+
+```text
+Fábio, [2026.12.10 21:21]
+0.14
+
+nunes, [2026.12.10 21:21]
+0.4
+
+António Matias, [2026.12.10 21:21]
+0.36
+
+nicole, [2026.12.10 21:21]
+0.07🥲
+
+Vanessa Cardoso, [2026.12.10 21:21]
+12
+
+Albertino Costa, [2026.12.10 21:21]
+0,55 Obrigado Theodore
+
+Amaral, [2026.12.10 21:21]
+obrigado
+
+Alis, [2026.12.10 21:21]
+👌👌👌
+
+Sara, [2026.12.10 21:21]
+obg
+
+carla, [2026.12.10 21:21]
+0,32 ☺️
+
+Fábio, [2026.12.10 21:21]
+🙏
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/732cf4544373fe53e5bc94702498ae1dae1a282746beb2fcd5950602d516971f.png)
+
+```text
+Borralho, [2026.12.10 21:21]
+0,62
+
+M. Fernanda Fernandes, [2026.12.10 21:21]
+0.17🙏🏽
+
+Tatarovska, [2026.12.10 21:21]
+0,51 
+muito obrigada
+
+Sílvia Diogo, [2026.12.10 21:21]
+0,35
+
+Said Ali, [2026.12.10 21:21]
+0.38👏😊
+
+Fábio, [2026.12.10 21:21]
+0.14
+
+nunes, [2026.12.10 21:21]
+0.4
+
+António Matias, [2026.12.10 21:21]
+0.36
+
+nicole, [2026.12.10 21:21]
+0.07🥲
+
+Vanessa Cardoso, [2026.12.10 21:21]
+12
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/290adbaf4f88cffcf94caea42a88f13c44d5bd0f759d102e8e57e90f9fed1296.png)
+
+```text
+Brice Cunha, [2026.12.10 21:21]
+[ Foto ]
+
+cris, [2026.12.10 21:21]
+0,33
+
+Borralho, [2026.12.10 21:21]
+0,62
+
+M. Fernanda Fernandes, [2026.12.10 21:21]
+0.17🙏🏽
+
+Tatarovska, [2026.12.10 21:21]
+0,51 
+muito obrigada
+
+Sílvia Diogo, [2026.12.10 21:21]
+0,35
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/28dee6a97047e353ff138ac16a9519b8a168973bda6e0eb3af7b62d572e026c0.png)
+
+```text
+Ilto, [2026.12.10 21:21]
+75 nao conta 😂
+
+Brice Cunha, [2026.12.10 21:21]
+[ Foto ]
+
+cris, [2026.12.10 21:21]
+0,33
+
+Borralho, [2026.12.10 21:21]
+0,62
+```
+
