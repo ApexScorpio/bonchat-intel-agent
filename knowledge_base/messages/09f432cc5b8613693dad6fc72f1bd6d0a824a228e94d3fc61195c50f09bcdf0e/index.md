@@ -1836,3 +1836,201 @@ Paulo Ramalho, [2026.12.10 20:00]
 presente
 ```
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/bb28835641e01fde02aa890c84e3b27f333bb26451934007cfbc8c75fdff3618.png)
+
+```text
+Emanoelle, [2026.12.10 19:39]
+[ Vídeo ]
+
+Sonia, [2026.12.10 19:48]
+boa noite
+
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/20d6c470aa5006a01b5fb177bdf8a70e8976f2d914053068b65881a479faad25.png)
+
+```text
+Raquel Raimundo, [2026.12.10 19:37]
+Não Beth, não mudou nada não 🙂‍↔️ 
+Já sou agente nível 3 alguns meses, mas a Arlete precisava da Gisele, Gisele virando agente nível 3 também, fez com que a Arlete se tornasse agente nível 4, entendeu ?
+Quanto a conquista da Arlete fico feliz, pois ela é esforçada e é merecido, e sim tem um braço meu nessa escada 🤭
+
+Emanoelle, [2026.12.10 19:39]
+[ Vídeo ]
+
+Sonia, [2026.12.10 19:48]
+boa noite
+
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/db4c2c62fe62a214e20c90002d888cdfbc6f636faeab3205a4dd2f45e9874a58.png)
+
+```text
+Sharon, [2026.12.10 19:32]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.10 19:37]
+Não Beth, não mudou nada não 🙂‍↔️ 
+Já sou agente nível 3 alguns meses, mas a Arlete precisava da Gisele, Gisele virando agente nível 3 também, fez com que a Arlete se tornasse agente nível 4, entendeu ?
+Quanto a conquista da Arlete fico feliz, pois ela é esforçada e é merecido, e sim tem um braço meu nessa escada 🤭
+
+Emanoelle, [2026.12.10 19:39]
+[ Vídeo ]
+
+Sonia, [2026.12.10 19:48]
+boa noite
+
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/665119067d98311d431d5b4a0b69737ca691991d70e61c0939e41133539d0c7b.png)
+
+```text
+Bethy Rika, [2026.12.10 19:01]
+Uai, líder master, achei q vc nem tinha feito parte dessa conquista, pq seu nome não tá na homenagem da Arlete, achei q as regras tinham mudado
+
+Sharon, [2026.12.10 19:32]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.10 19:37]
+Não Beth, não mudou nada não 🙂‍↔️ 
+Já sou agente nível 3 alguns meses, mas a Arlete precisava da Gisele, Gisele virando agente nível 3 também, fez com que a Arlete se tornasse agente nível 4, entendeu ?
+Quanto a conquista da Arlete fico feliz, pois ela é esforçada e é merecido, e sim tem um braço meu nessa escada 🤭
+
+Emanoelle, [2026.12.10 19:39]
+[ Vídeo ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/c1c9729c4f7b9450646bfadf57d93fc76361860d66e021d04e1f62809de0794c.png)
+
+```text
+Bethy Rika, [2026.12.10 18:59]
+Ah, bacana!
+Parabéns Arlete!
+Mas estou feliz mesmo, pq parece q mudaram as regras, né?
+Já vou comunicar à minha equipa, que para subirmos de nível, só precisamos de um nível próximo ao nosso, vc foi para o quatro com um dois e uma 3, pelo que entendi, a Raquel não fez parte da sua conquista…
+
+Bethy Rika, [2026.12.10 19:01]
+Uai, líder master, achei q vc nem tinha feito parte dessa conquista, pq seu nome não tá na homenagem da Arlete, achei q as regras tinham mudado
+
+Sharon, [2026.12.10 19:32]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.10 19:37]
+Não Beth, não mudou nada não 🙂‍↔️ 
+Já sou agente nível 3 alguns meses, mas a Arlete precisava da Gisele, Gisele virando agente nível 3 também, fez com que a Arlete se tornasse agente nível 4, entendeu ?
+Quanto a conquista da Arlete fico feliz, pois ela é esforçada e é merecido, e sim tem um braço meu nessa escada 🤭
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/f032ee0824c705889ed69cb61104c575bdb09a98d3b0deff43b6a3c58079b833.png)
+
+```text
+Adinilson Oliveira, [2026.12.10 18:16]
+Olá a todos! Sou a Adinilson.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior SS Elite! 🎉
+
+Já recebi a recompensa de 1000 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1315 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Bethy Rika, [2026.12.10 18:59]
+Ah, bacana!
+Parabéns Arlete!
+Mas estou feliz mesmo, pq parece q mudaram as regras, né?
+Já vou comunicar à minha equipa, que para subirmos de nível, só precisamos de um nível próximo ao nosso, vc foi para o quatro com um dois e uma 3, pelo que entendi, a Raquel não fez parte da sua conquista…
+
+Bethy Rika, [2026.12.10 19:01]
+Uai, líder master, achei q vc nem tinha feito parte dessa conquista, pq seu nome não tá na homenagem da Arlete, achei q as regras tinham mudado
+
+Sharon, [2026.12.10 19:32]
+[ Vídeo ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/3c4455bfda5b827db0faff775cb0242655176c8df6a333f9b074d0c5ffbd21f3.png)
+
+```text
+Adinilson Oliveira, [2026.12.10 18:16]
+Olá a todos! Sou a Adinilson.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior SS Elite! 🎉
+
+Já recebi a recompensa de 1000 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1315 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Bethy Rika, [2026.12.10 18:59]
+Ah, bacana!
+Parabéns Arlete!
+Mas estou feliz mesmo, pq parece q mudaram as regras, né?
+Já vou comunicar à minha equipa, que para subirmos de nível, só precisamos de um nível próximo ao nosso, vc foi para o quatro com um dois e uma 3, pelo que entendi, a Raquel não fez parte da sua conquista…
+
+Bethy Rika, [2026.12.10 19:01]
+Uai, líder master, achei q vc nem tinha feito parte dessa conquista, pq seu nome não tá na homenagem da Arlete, achei q as regras tinham mudado
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/b904e4ab55719777f7ef628a8b06ce173e76701cb726b8be5758ebddf564eb9b.png)
+
+```text
+Raquel Raimundo, [2026.12.10 18:07]
+Parabéns minha líder, fico feliz de também  ter contribuído pela sua subida para o nível 4, já alguns meses com a minha subida para o nível 3 👏🏽👏🏽👏🏽
+
+Adinilson Oliveira, [2026.12.10 18:16]
+Olá a todos! Sou a Adinilson.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior SS Elite! 🎉
+
+Já recebi a recompensa de 1000 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1315 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Bethy Rika, [2026.12.10 18:59]
+Ah, bacana!
+Parabéns Arlete!
+Mas estou feliz mesmo, pq parece q mudaram as regras, né?
+Já vou comunicar à minha equipa, que para subirmos de nível, só precisamos de um nível próximo ao nosso, vc foi para o quatro com um dois e uma 3, pelo que entendi, a Raquel não fez parte da sua conquista…
+```
+
