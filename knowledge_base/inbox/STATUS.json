@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T22:35:14.121496",
+  "at": "2026-12-11T22:35:33.893609",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (retoma corrigida)",
   "target_date": "2026-12-11",
@@ -52,7 +52,13 @@
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -90,11 +96,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 23,
-    "native_copy_seconds": 111.065,
+    "native_copy_calls": 24,
+    "native_copy_seconds": 115.533,
     "reused_frames": 0,
     "guardian_wait_seconds": 10.672,
-    "elapsed_seconds": 255.172
+    "elapsed_seconds": 274.954
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -730,6 +736,12 @@
       "channel": "TIMI-NeWs",
       "frames": 43,
       "captured_at": "2026-12-11T22:22:19.352154"
+    },
+    {
+      "scan_key": "4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:35:28.326732"
     }
   ],
   "latest_native_commit": "f8ece9e83215f593dc0dcdbd1fd5c0fbbc06232f"
