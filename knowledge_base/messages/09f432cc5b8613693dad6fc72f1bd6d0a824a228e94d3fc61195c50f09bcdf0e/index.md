@@ -12662,3 +12662,167 @@ Nuno Rebelo, [2026.12.08 13:39]
 [ Foto ]
 ```
 
+## Bloco 516
+
+[Imagem de contexto](../../assets/originals/4703d0ea29d80e6f555a6cab95bfcfb58a9c0011bdcc0f99960dff7d7d82c2f4.png)
+
+```text
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Nuno Rebelo, [2026.12.08 13:39]
+[ Foto ]
+```
+
+## Bloco 517
+
+[Imagem de contexto](../../assets/originals/e77887d0a1291341bdfb2643c0052d3c00e02e532f12f5c6125bfff74c9e5b3e.png)
+
+```text
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+Olá a todos, eu sou Beto
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 476 USDT!
+
+Agradeço ao meu convidante Juliana ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 518
+
+[Imagem de contexto](../../assets/originals/b92a104e1d0ba4e4efa9f1d896600f07f451bf7b8b4616a80810495c98d07475.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
+## Bloco 519
+
+[Imagem de contexto](../../assets/originals/493a328e13c8408e4180175063c01b4e262f3754f1c4243d7b7d64aaa701bb16.png)
+
+```text
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
+## Bloco 520
+
+[Imagem de contexto](../../assets/originals/7b7ef355e5c5ebb8deca7e7610a268d24f459b63b0c7f754264a69738f8e99ee.png)
+
+```text
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+
+adalberto, [2026.12.08 13:26]
+[ Foto ]
+```
+
+## Bloco 521
+
+[Imagem de contexto](../../assets/originals/4a4ea87a3aa3ceee6c1e277c2c862012a9ec8cda19b9abc421c2a2c1516b19d0.png)
+
+```text
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 522
+
+[Imagem de contexto](../../assets/originals/d471e4d59be29dd72f96658c2e6a15c1cd14cef976651d335707402fa2b3a54e.png)
+
+```text
+Ana Carolina, [2026.12.08 12:53]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:53]
+obrigado ao meu gestor James e a Timi pela comissão
+
+REMO, [2026.12.08 12:57]
+bom dia
+
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+```
+
+## Bloco 523
+
+[Imagem de contexto](../../assets/originals/364c5cfc5ed06b78884af140feaea472cf3351bc16caefc8696f58e34063e329.png)
+
+```text
+Ana Carolina, [2026.12.08 12:53]
+[ Foto ]
+
+Ana Carolina, [2026.12.08 12:53]
+obrigado ao meu gestor James e a Timi pela comissão
+
+REMO, [2026.12.08 12:57]
+bom dia
+
+Juliana, [2026.12.08 13:17]
+Olá a todos, eu sou Juliana, agente de nível 1
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada L1 a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Juliana, [2026.12.08 13:19]
+[ Foto ]
+```
+
