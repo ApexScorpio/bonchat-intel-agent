@@ -8,18 +8,29 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
-  "read_complete": false,
+  "read_complete": true,
   "full_calendar_day_complete": false,
   "captured_at": "2026-12-11T22:34:08.736499",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
+    "hashes": [
+      "c7c818a12ad4f416016668acd2a0b971514e7376698b6eb59d1307a8d063a222"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-10-08",
       "2026-10-20"
-    ]
+    ],
+    "text_source": "bonchat_native_copy",
+    "daily_boundary": {
+      "target_date": "2026-12-11",
+      "boundary_date": "2026-10-08",
+      "boundary_time": "11:24",
+      "boundary_author": "Vanessa Samartinho",
+      "raw_sha256": "01ab458f4bb3156fc222d73c2fec9949dcdf7cbbf57aeffd6d77a225d164c331",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
