@@ -5216,3 +5216,154 @@ Anibal, [2026.12.10 21:19]
 espetacular
 ```
 
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/964e0c7e2495f2f822056ff85e5415d1f716c8ee93960e51521ea4861f2c1daf.png)
+
+```text
+Albertino Costa, [2026.12.10 21:18]
+Muito bom
+
+Cunha, [2026.12.10 21:18]
+pra frente é o caminho
+
+Adaisa, [2026.12.10 21:18]
+top
+
+Ligia, [2026.12.10 21:18]
+muito bom
+
+Borralho, [2026.12.10 21:18]
+👍
+
+Edgar Afonso, [2026.12.10 21:18]
+top
+
+Said Ali, [2026.12.10 21:18]
+Muito bom 😊
+
+Valeria, [2026.12.10 21:18]
+Muito bom
+
+Jesselainy Quaresma, [2026.12.10 21:19]
+Muito bom
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/aff05fbf7aa3aa66271412ec07f53461bd5f7f622f0021be4f727df396d5231e.png)
+
+```text
+Denis Cabral, [2026.12.10 21:18]
+somos muitos e de muitos lugares diferentes
+🤷‍♂️
+
+Theodore, [2026.12.10 21:18]
+Qualquer equipa, qualquer pessoa — desde que tenhas ideias e capacidade de organização, vem falar comigo. Sejam 1000 euros, 3000 euros ou 5000 euros, eu apoio-te.
+
+Ferr.:, [2026.12.10 21:18]
+Top 🌿
+
+Olga, [2026.12.10 21:18]
+👍👍👍
+
+Albertino Costa, [2026.12.10 21:18]
+Muito bom
+
+Cunha, [2026.12.10 21:18]
+pra frente é o caminho
+
+Adaisa, [2026.12.10 21:18]
+top
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/9a723311c96cf48bf5f099c29ab72d7935e8c3ccb13fb473b70d889607a187e2.png)
+
+```text
+borges, [2026.12.10 21:18]
+Sensacional
+
+YARA VARELA, [2026.12.10 21:18]
+👍
+
+Agnalda, [2026.12.10 21:18]
+muito bom
+
+Dora, [2026.12.10 21:18]
+olá boa noite
+
+Gustavo Gomes, [2026.12.10 21:18]
+opa
+
+Denis Cabral, [2026.12.10 21:18]
+somos muitos e de muitos lugares diferentes
+🤷‍♂️
+
+Theodore, [2026.12.10 21:18]
+Qualquer equipa, qualquer pessoa — desde que tenhas ideias e capacidade de organização, vem falar comigo. Sejam 1000 euros, 3000 euros ou 5000 euros, eu apoio-te.
+
+Ferr.:, [2026.12.10 21:18]
+Top 🌿
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/033e70d8e9e224ec8e8bf482437d0ea00f1329d562b8bf3b80a2816cf26af591.png)
+
+```text
+Afonso, [2026.12.10 21:18]
+boa noite
+
+Nini, [2026.12.10 21:18]
+top
+
+Ferr.:, [2026.12.10 21:18]
+👏👏👏👏👏👏
+
+Junior Almeida, [2026.12.10 21:18]
+🙏🙏🙏
+
+borges, [2026.12.10 21:18]
+Sensacional
+
+YARA VARELA, [2026.12.10 21:18]
+👍
+
+Agnalda, [2026.12.10 21:18]
+muito bom
+
+Dora, [2026.12.10 21:18]
+olá boa noite
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/993094c6f821ec51b7dd480df43d303549349c2930805c2d33ac48d5533a7587.png)
+
+```text
+Gabriel, [2026.12.10 21:17]
+Evento magnifico
+
+Sandra sousa, [2026.12.10 21:17]
+muito bom
+
+Daisy, [2026.12.10 21:18]
+Ok
+
+Ferr.:, [2026.12.10 21:18]
+Top
+
+Show
+
+Afonso, [2026.12.10 21:18]
+boa noite
+
+Nini, [2026.12.10 21:18]
+top
+
+Ferr.:, [2026.12.10 21:18]
+👏👏👏👏👏👏
+```
+
