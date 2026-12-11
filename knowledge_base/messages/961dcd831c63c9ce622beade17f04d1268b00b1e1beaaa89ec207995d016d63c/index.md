@@ -2145,3 +2145,225 @@ Bob, [2026.12.10 22:24]
 [ Foto ]
 ```
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/8a925f998ae73baacdf3e4249aa194013fea6e9a9e0fad4e0a2471b85d0ba5cd.png)
+
+```text
+Andrea Bispo, [2026.12.10 22:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 22:18]
+É melhor enviares mensagem ao Theodore e perguntar pois não temos indicação de nada nesse sentido.
+
+Denis Cabral, [2026.12.10 22:21]
+Perfil dele no Instagram ou Tiktok? 🙄
+
+Bob, [2026.12.10 22:23]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/58c1421a90e4fed42aeb7f230585ba19dc7209b10a6843e12defce7c5f22d76a.png)
+
+```text
+Andrea Bispo, [2026.12.10 22:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 22:18]
+É melhor enviares mensagem ao Theodore e perguntar pois não temos indicação de nada nesse sentido.
+
+Denis Cabral, [2026.12.10 22:21]
+Perfil dele no Instagram ou Tiktok? 🙄
+
+Bob, [2026.12.10 22:23]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/fb7a32ebc2fa5a113b3e9ff2cfb68817cf03d647f505256e9b50a5a2b417ad2e.png)
+
+```text
+Andrea Bispo, [2026.12.10 22:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 22:18]
+É melhor enviares mensagem ao Theodore e perguntar pois não temos indicação de nada nesse sentido.
+
+Denis Cabral, [2026.12.10 22:21]
+Perfil dele no Instagram ou Tiktok? 🙄
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/f5c4014281a8f0200f2d9a83f10b500b3c343186350e2eabde6832c30904c211.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Dora, [2026.12.10 22:17]
+Compreendo linda.
+
+Andrea Bispo, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/0bc33b8af742b69c00bee5f01bfb6111d867942f3e3361f4e7f538ecc8281ffd.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Dora, [2026.12.10 22:17]
+Compreendo linda.
+
+Andrea Bispo, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/37b63d28c121c179df7896739173da4dc2194230f0e691db72a902f1a6446b40.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Dora, [2026.12.10 22:17]
+Compreendo linda.
+
+Andrea Bispo, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/3305c9bf0e18bb1ace00eb144411bba6fef80a36d30ba07588463822d632726f.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/db098c6bc412068cbc2706cd285c86af6490e4ba6d550327e93b1fa1c3ff6f2a.png)
+
+```text
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/b964f25beb76e4ef64aafef49d20416d29b7dbe19c6bf16492a28c08d22d4466.png)
+
+```text
+Andrea Bispo, [2026.12.10 22:12]
+🫣🤣
+
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+```
+
