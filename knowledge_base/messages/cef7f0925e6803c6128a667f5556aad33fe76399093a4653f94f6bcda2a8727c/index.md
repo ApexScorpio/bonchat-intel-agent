@@ -2509,3 +2509,135 @@ Martim, [2026.12.10 21:08]
 É importante esclarecer esta questão Não devemos assumir que vamos receber exatamente o valor apresentado apenas por vermos os números indicados no produto
 ```
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/045d21d2fc611e60529942dce016d1770224e9d3dded429947457dd1416f4103.png)
+
+```text
+Dolores, [2026.12.10 21:05]
+Também quero lembrar a todos que a imagem indica um rendimento de 808 1 para o produto e uma comissão de 30 para o superior mas os cálculos exatos e as condições de pagamento devem ser confirmados com o administrador
+
+Victor De Avila, [2026.12.10 21:07]
+[ Foto ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/ec2108791b746cd454f1517bca98ec49e82650cbb4e1b21c524c50231c237fc3.png)
+
+```text
+Francisco, [2026.12.10 21:05]
+[ Foto ]
+
+Loukuras, [2026.12.10 21:05]
+boa promoção
+
+Dolores, [2026.12.10 21:05]
+Também quero lembrar a todos que a imagem indica um rendimento de 808 1 para o produto e uma comissão de 30 para o superior mas os cálculos exatos e as condições de pagamento devem ser confirmados com o administrador
+
+Victor De Avila, [2026.12.10 21:07]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/dcdf552d5de9b66081a0240877416fd89b56235ead8bd803ce73853b5788c1aa.png)
+
+```text
+Francisco, [2026.12.10 21:05]
+[ Foto ]
+
+Loukuras, [2026.12.10 21:05]
+boa promoção
+
+Dolores, [2026.12.10 21:05]
+Também quero lembrar a todos que a imagem indica um rendimento de 808 1 para o produto e uma comissão de 30 para o superior mas os cálculos exatos e as condições de pagamento devem ser confirmados com o administrador
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/0d3b59700717a805b32de4f69ad51c6697d68d0d0648f39a7effb2f161c7813e.png)
+
+```text
+Francisco, [2026.12.10 21:05]
+[ Foto ]
+
+Loukuras, [2026.12.10 21:05]
+boa promoção
+
+Dolores, [2026.12.10 21:05]
+Também quero lembrar a todos que a imagem indica um rendimento de 808 1 para o produto e uma comissão de 30 para o superior mas os cálculos exatos e as condições de pagamento devem ser confirmados com o administrador
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/78ddbe68ca63a0bf2ceeaa15b2f7c3d769fb8f2bba3417c2c98c6f1856e080fc.png)
+
+```text
+Madalena, [2026.12.10 21:04]
+[ Foto ]
+
+Sara Santos, [2026.12.10 21:04]
+boa noite
+
+Amado, [2026.12.10 21:04]
+boa noite
+
+Francisco, [2026.12.10 21:05]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/37a749457f35065235525ec60f5d13306f930f4f667b5c6e120153958f5d2c23.png)
+
+```text
+Madalena, [2026.12.10 21:04]
+[ Foto ]
+
+Sara Santos, [2026.12.10 21:04]
+boa noite
+
+Amado, [2026.12.10 21:04]
+boa noite
+
+Francisco, [2026.12.10 21:05]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/36a8a961fc881fc9d5dcc319a83ddad83da76d2c53c77c226c2ff860972c26cb.png)
+
+```text
+Madalena, [2026.12.10 21:04]
+[ Foto ]
+
+Sara Santos, [2026.12.10 21:04]
+boa noite
+
+Amado, [2026.12.10 21:04]
+boa noite
+
+Francisco, [2026.12.10 21:05]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/bf685494393815e71e4a7e784e8699e5a538037ecd97a795458d78481de2b94b.png)
+
+```text
+Victor De Avila, [2026.12.10 21:03]
+[ Foto ]
+
+Fernando Domingos, [2026.12.10 21:03]
+boas
+
+Madalena, [2026.12.10 21:04]
+[ Foto ]
+
+Sara Santos, [2026.12.10 21:04]
+boa noite
+```
+

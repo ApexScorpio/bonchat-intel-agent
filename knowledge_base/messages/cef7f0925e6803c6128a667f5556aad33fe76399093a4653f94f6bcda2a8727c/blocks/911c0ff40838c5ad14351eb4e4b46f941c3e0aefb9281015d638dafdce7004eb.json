@@ -1,0 +1,48 @@
+{
+  "raw_text": "Madalena, [2026.12.10 21:04]\r\n[ Foto ]\r\n\r\nSara Santos, [2026.12.10 21:04]\r\nboa noite\r\n\r\nAmado, [2026.12.10 21:04]\r\nboa noite\r\n\r\nFrancisco, [2026.12.10 21:05]\r\n[ Foto ]",
+  "raw_sha256": "8e0a6a7edf839da712404c88398d199a6f69a4fa8288ce642354f5c333ac19aa",
+  "native_headers": [
+    {
+      "author": "Madalena",
+      "date": "2026-12-10",
+      "time": "21:04",
+      "offset": 0
+    },
+    {
+      "author": "Sara Santos",
+      "date": "2026-12-10",
+      "time": "21:04",
+      "offset": 42
+    },
+    {
+      "author": "Amado",
+      "date": "2026-12-10",
+      "time": "21:04",
+      "offset": 88
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-10",
+      "time": "21:05",
+      "offset": 128
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    559,
+    458
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T09:56:49.216775",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.109177300008014,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "cef7f0925e6803c6128a667f5556aad33fe76399093a4653f94f6bcda2a8727c",
+  "frame_hash": "a73d2b026b6a701ce1384e46db708f832253d9dc4fb4c327946192e4d1cd5a09",
+  "block_id": "911c0ff40838c5ad14351eb4e4b46f941c3e0aefb9281015d638dafdce7004eb",
+  "original_sha256": "37a749457f35065235525ec60f5d13306f930f4f667b5c6e120153958f5d2c23",
+  "context_image": "knowledge_base/assets/originals/37a749457f35065235525ec60f5d13306f930f4f667b5c6e120153958f5d2c23.png",
+  "context_image_kind": "conversation_screenshot"
+}
