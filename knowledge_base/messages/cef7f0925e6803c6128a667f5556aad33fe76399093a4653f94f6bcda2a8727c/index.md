@@ -2069,3 +2069,173 @@ Moon Anika, [2026.12.10 21:32]
 [ Foto ]
 ```
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/0df0a42108abb1191f1ac49564113381a8b5e3a05522d15b9aefa4d9fe6175d4.png)
+
+```text
+M、aA, [2026.12.10 21:31]
+[ Foto ]
+
+M、aA, [2026.12.10 21:31]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/3c9985013172923461732a2c503f36fdeb73804fac236e6cf905fc3e8101fdf5.png)
+
+```text
+Ines Rangel, [2026.12.10 21:29]
+Bia noite
+
+Dolores, [2026.12.10 21:29]
+Já guardei a imagem da promoção para poder consultar os horários e lembrar-me da compra Também vou estar atento às próximas notificações do administrador
+
+M、aA, [2026.12.10 21:31]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/4a337084d3bce144f4699670f83193522f653e22b8f1d46d9b6be075da1873fb.png)
+
+```text
+Ana Leticia, [2026.12.10 21:28]
+0.79
+
+Ana Rita, [2026.12.10 21:29]
+Boa noite
+
+Yanca Miguel, [2026.12.10 21:29]
+Boa noite
+
+Ines Rangel, [2026.12.10 21:29]
+Bia noite
+
+Dolores, [2026.12.10 21:29]
+Já guardei a imagem da promoção para poder consultar os horários e lembrar-me da compra Também vou estar atento às próximas notificações do administrador
+
+M、aA, [2026.12.10 21:31]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/edaa2637bae11c548c8a6b889eb8817adfd06f07a1cbfb6794ed2552fa41f47b.png)
+
+```text
+María, [2026.12.10 21:26]
+Também existe um limite de compras A imagem indica um máximo de 3 compras mas as condições de participação e a forma de contabilizar as compras devem seguir as regras oficiais da TIMI MALL
+
+Francisco, [2026.12.10 21:28]
+Podes contactar o teu gestor ou o assistente do gestor Eles irão ajudar-te a participar
+
+Ana Leticia, [2026.12.10 21:28]
+0.79
+
+Ana Rita, [2026.12.10 21:29]
+Boa noite
+
+Yanca Miguel, [2026.12.10 21:29]
+Boa noite
+
+Ines Rangel, [2026.12.10 21:29]
+Bia noite
+
+Dolores, [2026.12.10 21:29]
+Já guardei a imagem da promoção para poder consultar os horários e lembrar-me da compra Também vou estar atento às próximas notificações do administrador
+
+M、aA, [2026.12.10 21:31]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/8726bae3d8a3a5c39661abe34aa896f3edcd1cac2efa8e14b78a6c084d22f67f.png)
+
+```text
+silva, [2026.12.10 21:26]
+como faço para investir no desafio dos 600 dolares?
+
+María, [2026.12.10 21:26]
+Também existe um limite de compras A imagem indica um máximo de 3 compras mas as condições de participação e a forma de contabilizar as compras devem seguir as regras oficiais da TIMI MALL
+
+Francisco, [2026.12.10 21:28]
+Podes contactar o teu gestor ou o assistente do gestor Eles irão ajudar-te a participar
+
+Ana Leticia, [2026.12.10 21:28]
+0.79
+
+Ana Rita, [2026.12.10 21:29]
+Boa noite
+
+Yanca Miguel, [2026.12.10 21:29]
+Boa noite
+
+Ines Rangel, [2026.12.10 21:29]
+Bia noite
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/adddf3d1ed3e473119f7e3c573094d0e247b909006d7aa74992b7114a4201ccf.png)
+
+```text
+Gouveia, [2026.12.10 21:25]
+[ Foto ]
+
+silva, [2026.12.10 21:25]
+Olá
+
+Gouveia, [2026.12.10 21:25]
+0;77
+
+junior, [2026.12.10 21:25]
+Boa noite
+
+silva, [2026.12.10 21:26]
+como faço para investir no desafio dos 600 dolares?
+
+María, [2026.12.10 21:26]
+Também existe um limite de compras A imagem indica um máximo de 3 compras mas as condições de participação e a forma de contabilizar as compras devem seguir as regras oficiais da TIMI MALL
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/45547b35f273cb82b57a6bcaaf66fdf092f7202e344eb1b5eeaa5eb8f14aaad2.png)
+
+```text
+Gouveia, [2026.12.10 21:25]
+[ Foto ]
+
+silva, [2026.12.10 21:25]
+Olá
+
+Gouveia, [2026.12.10 21:25]
+0;77
+
+junior, [2026.12.10 21:25]
+Boa noite
+
+silva, [2026.12.10 21:26]
+como faço para investir no desafio dos 600 dolares?
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/b7e6d79dd57660eb3b7ab3f783b0fd31676bd2843df7336f4e6f6a67aa02446e.png)
+
+```text
+Martim, [2026.12.10 21:24]
+É verdade e cada pessoa tem uma situação financeira diferente Não vale a pena pedir dinheiro emprestado ou comprometer as despesas do dia a dia apenas para participar numa promoção limitada
+
+Gouveia, [2026.12.10 21:25]
+[ Foto ]
+
+silva, [2026.12.10 21:25]
+Olá
+```
+
