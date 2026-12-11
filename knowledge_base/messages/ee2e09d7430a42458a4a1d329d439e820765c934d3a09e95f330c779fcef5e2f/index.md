@@ -145,3 +145,170 @@ TIMI, [2026.12.10 22:16]
 [ Vídeo ]
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/dd1b4b2d77deeb02c44ea013bf6969613782dbccddf0388e40385a8b5b4e6fd3.png)
+
+```text
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+TIMI, [2026.12.10 20:06]
+[ Foto ]
+
+TIMI, [2026.12.10 22:15]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/49135703965a4b614821510d907ad28b37147e2fba452e3a100dbdcb64e86f27.png)
+
+```text
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+TIMI, [2026.12.10 20:06]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/17eabc8ac794a33812c1b2e6dfad0e7ea79a6211e52d906daf01a0ed2c5c1933.png)
+
+```text
+TIMI, [2026.12.10 19:21]
+Loja especializada em produtos lácteos
+
+Nome: Mais Sabor - Chás e Temperos - TIMI-NO.1143
+
+Endereço Google: https://maps.app.goo.gl/FQEhQAfnBz7U5xqX9
+
+Região: Brasil
+
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+TIMI, [2026.12.10 20:06]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/dd6c2da1424ad37f618d2763a109c23a63b1936aff10dcf3eceb37b081d0928c.png)
+
+```text
+TIMI, [2026.12.10 19:20]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:21]
+Loja especializada em produtos lácteos
+
+Nome: Mais Sabor - Chás e Temperos - TIMI-NO.1143
+
+Endereço Google: https://maps.app.goo.gl/FQEhQAfnBz7U5xqX9
+
+Região: Brasil
+
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:51]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/31135ed46c9896103b4f694142b553ad449b754cb7841021fa3c91a2115f2581.png)
+
+```text
+TIMI, [2026.12.10 18:38]
+Salão de beleza N.º 1115
+
+Nome: Raquel Cabelos TIMI NO.1115
+
+Endereço Google: https://maps.app.goo.gl/inso5iV62SmvG6gF9
+
+Região: Brasil
+
+TIMI, [2026.12.10 19:20]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:21]
+Loja especializada em produtos lácteos
+
+Nome: Mais Sabor - Chás e Temperos - TIMI-NO.1143
+
+Endereço Google: https://maps.app.goo.gl/FQEhQAfnBz7U5xqX9
+
+Região: Brasil
+
+TIMI, [2026.12.10 19:51]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/00ea699a76d585fad8109dfd756671350aa38bd23523161950fbb8ede8fd276b.png)
+
+```text
+TIMI, [2026.12.10 18:37]
+[ Foto ]
+
+TIMI, [2026.12.10 18:38]
+Salão de beleza N.º 1115
+
+Nome: Raquel Cabelos TIMI NO.1115
+
+Endereço Google: https://maps.app.goo.gl/inso5iV62SmvG6gF9
+
+Região: Brasil
+
+TIMI, [2026.12.10 19:20]
+[ Vídeo ]
+
+TIMI, [2026.12.10 19:21]
+Loja especializada em produtos lácteos
+
+Nome: Mais Sabor - Chás e Temperos - TIMI-NO.1143
+
+Endereço Google: https://maps.app.goo.gl/FQEhQAfnBz7U5xqX9
+
+Região: Brasil
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/c06d11b5af2685110d8c8b80147a9dc499e55479d94fa0a35d4d5a7cb6c606c7.png)
+
+```text
+TIMI, [2026.12.10 18:37]
+[ Foto ]
+
+TIMI, [2026.12.10 18:38]
+Salão de beleza N.º 1115
+
+Nome: Raquel Cabelos TIMI NO.1115
+
+Endereço Google: https://maps.app.goo.gl/inso5iV62SmvG6gF9
+
+Região: Brasil
+
+TIMI, [2026.12.10 19:20]
+[ Vídeo ]
+```
+
