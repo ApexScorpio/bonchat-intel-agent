@@ -1738,3 +1738,129 @@ TIMI Mall — Administrador, [2026.12.10 23:03]
 [ Foto ]
 ```
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/bf702926d201d317efca0971f2a7362096d5f8066d565c046f18678e5e41dfd0.png)
+
+```text
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/2613bef15bb02d9a1509850cc8ef38736f30240fc8fd92b8230c589f4a35479e.png)
+
+```text
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+
+Dany, [2026.12.10 23:00]
+.alguem poderia me ajudar. eu cheguei ate aqui mas nso sei mais como fazer
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/99c4e438c3e0f90ec50431ff5ce50a99687490aaa4c6151d7bac1b7f498dd499.png)
+
+```text
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/03adef1b96f9f8c73f1935b03e7153087637defba3ae24639b579214c2930a35.png)
+
+```text
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+
+Dany, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/1c201a95f3f15c26ac1f3b972f71cd6be9670e0d303a5d2cd8f0438794aa8e84.png)
+
+```text
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+Está tudo pronto
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/c0e99ffbca84582ffc25b9deb40b41063a46e90c24a512b2f82b29df399da035.png)
+
+```text
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/4f9fb9e00177fae6c4a615d00f534edfbadeac48afd605f887fa58df455ae104.png)
+
+```text
+RICKI PIRI, [2026.12.10 22:37]
+TUDO PREPARADO PARA AMANHÃ!!!
+
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/bfea27d12651d5c245ba954d8dbd65ebab23e828f0c50c6b314dac9b70a665bd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 22:36]
+[ Vídeo ]
+
+RICKI PIRI, [2026.12.10 22:36]
+[ Arquivo : AISelect_20261210_204508_TIMI Mall.jpg ]
+
+RICKI PIRI, [2026.12.10 22:37]
+TUDO PREPARADO PARA AMANHÃ!!!
+
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+```
+
