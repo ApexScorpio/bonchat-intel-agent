@@ -1,0 +1,42 @@
+{
+  "raw_text": "Violeta, [2026.12.11 11:42]\r\nestá bem, obrigada pela atenção\r\n\r\nPaulo formiga, [2026.12.11 11:43]\r\ncomo entro pa timi mall\r\n\r\nNatalie, [2026.12.11 11:43]\r\n[ Foto ]",
+  "raw_sha256": "edad02d3a741dd46e99ee534746305481533d22b8400e41071b8594507aab918",
+  "native_headers": [
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "11:42",
+      "offset": 0
+    },
+    {
+      "author": "Paulo formiga",
+      "date": "2026-12-11",
+      "time": "11:43",
+      "offset": 64
+    },
+    {
+      "author": "Natalie",
+      "date": "2026-12-11",
+      "time": "11:43",
+      "offset": 126
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    557,
+    184
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:37:41.464748",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.7191651000175625,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "ae05590a101fa4c96dab1b91cc3ff11a85ec940e568dc81710534df3438251fc",
+  "block_id": "0207f9e080b366e790e1c28c88138812da28692e8b970bdab806db74aadc2e88",
+  "original_sha256": "963a3474b21d7ee1a2e80f756c4106655808b4d6a691788719415bbc9dee2bfc",
+  "context_image": "knowledge_base/assets/originals/963a3474b21d7ee1a2e80f756c4106655808b4d6a691788719415bbc9dee2bfc.png",
+  "context_image_kind": "conversation_screenshot"
+}
