@@ -27,3 +27,221 @@ Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
 Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/f1cbe55ffb4f3c5da606553a629b933f1a908e53ee4ba21d940301ba658211ad.png)
+
+```text
+TIMI, [2026.12.10 23:00]
+[ Foto ]
+
+TIMI, [2026.12.10 23:00]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/511cc6bf3da262d3d0364819793dcdf71e8211ba198267519d430ed16d5120a3.png)
+
+```text
+TIMI, [2026.12.10 22:59]
+📢 Atenção a todos!
+
+Faltam apenas 2 dias para terminar a oportunidade de convidar novos amigos a experimentar o equipamento T4!
+
+💰 Com um pagamento de 100 USDT, poderá experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT de rendimento.
+
+Após o período de experiência, poderá escolher livremente uma das seguintes opções:
+
+1⃣ Solicitar o levantamento do saldo total de 190 USDT da sua conta.
+
+2⃣ Utilizar o saldo da conta para pagar a diferença e adquirir um equipamento de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+🤝 Esperamos que todos ajudem os seus amigos a encontrar oportunidades de rendimento e, ao mesmo tempo, aproveitem esta iniciativa para ganhar recompensas para si próprios!
+
+TIMI, [2026.12.10 23:00]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/7ca820a5d11151a92e6d10330dea038bf208ff312509dfa0f962fd04edc52f37.png)
+
+```text
+TIMI, [2026.12.10 22:59]
+📢 Atenção a todos!
+
+Faltam apenas 2 dias para terminar a oportunidade de convidar novos amigos a experimentar o equipamento T4!
+
+💰 Com um pagamento de 100 USDT, poderá experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT de rendimento.
+
+Após o período de experiência, poderá escolher livremente uma das seguintes opções:
+
+1⃣ Solicitar o levantamento do saldo total de 190 USDT da sua conta.
+
+2⃣ Utilizar o saldo da conta para pagar a diferença e adquirir um equipamento de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+🤝 Esperamos que todos ajudem os seus amigos a encontrar oportunidades de rendimento e, ao mesmo tempo, aproveitem esta iniciativa para ganhar recompensas para si próprios!
+
+TIMI, [2026.12.10 23:00]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/ce3bdcc7d20f3ef8d744b7022ac280b39f6db30f158e07976649cfeddff6ff4b.png)
+
+```text
+TIMI, [2026.12.10 22:59]
+[ Foto ]
+
+TIMI, [2026.12.10 22:59]
+📢 Atenção a todos!
+
+Faltam apenas 2 dias para terminar a oportunidade de convidar novos amigos a experimentar o equipamento T4!
+
+💰 Com um pagamento de 100 USDT, poderá experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT de rendimento.
+
+Após o período de experiência, poderá escolher livremente uma das seguintes opções:
+
+1⃣ Solicitar o levantamento do saldo total de 190 USDT da sua conta.
+
+2⃣ Utilizar o saldo da conta para pagar a diferença e adquirir um equipamento de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+🤝 Esperamos que todos ajudem os seus amigos a encontrar oportunidades de rendimento e, ao mesmo tempo, aproveitem esta iniciativa para ganhar recompensas para si próprios!
+
+TIMI, [2026.12.10 23:00]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/89eaeb34b5cd91380b5316c593cf47281e9ec5ab0bb4a30f2da4c6caf6701697.png)
+
+```text
+TIMI, [2026.12.10 22:59]
+[ Foto ]
+
+TIMI, [2026.12.10 22:59]
+📢 Atenção a todos!
+
+Faltam apenas 2 dias para terminar a oportunidade de convidar novos amigos a experimentar o equipamento T4!
+
+💰 Com um pagamento de 100 USDT, poderá experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT de rendimento.
+
+Após o período de experiência, poderá escolher livremente uma das seguintes opções:
+
+1⃣ Solicitar o levantamento do saldo total de 190 USDT da sua conta.
+
+2⃣ Utilizar o saldo da conta para pagar a diferença e adquirir um equipamento de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+🤝 Esperamos que todos ajudem os seus amigos a encontrar oportunidades de rendimento e, ao mesmo tempo, aproveitem esta iniciativa para ganhar recompensas para si próprios!
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/7e18501a4c58353e4ac5f9024b42346a4469005e9bea16157796ad1677c80bd8.png)
+
+```text
+TIMI, [2026.12.10 22:59]
+📌📌📌Se algum dos vossos amigos estiver interessado em juntar-se à TIMI, mas não tiver fundos disponíveis neste momento, podem dirigir-se a um dos centros de experiência da TIMI.
+
+Atualmente, existem 3 centros de experiência que podem ajudar a encontrar uma solução para a questão financeira. Todos podem visitar os centros para obter mais informações.
+
+📍 Região: Portimão
+Responsável: Rui
+Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+📍 Região: Sintra
+Responsável: Aline
+Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+📍 Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.10 22:59]
+[ Foto ]
+
+TIMI, [2026.12.10 22:59]
+📢 Atenção a todos!
+
+Faltam apenas 2 dias para terminar a oportunidade de convidar novos amigos a experimentar o equipamento T4!
+
+💰 Com um pagamento de 100 USDT, poderá experimentar o equipamento T4 durante 3 dias e ganhar 90 USDT de rendimento.
+
+Após o período de experiência, poderá escolher livremente uma das seguintes opções:
+
+1⃣ Solicitar o levantamento do saldo total de 190 USDT da sua conta.
+
+2⃣ Utilizar o saldo da conta para pagar a diferença e adquirir um equipamento de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+🤝 Esperamos que todos ajudem os seus amigos a encontrar oportunidades de rendimento e, ao mesmo tempo, aproveitem esta iniciativa para ganhar recompensas para si próprios!
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/461f4b19ca813c6ed6b196696d4339f9d34d9e7000456d2a27d745cadd420311.png)
+
+```text
+TIMI, [2026.12.10 22:59]
+📌📌📌Se algum dos vossos amigos estiver interessado em juntar-se à TIMI, mas não tiver fundos disponíveis neste momento, podem dirigir-se a um dos centros de experiência da TIMI.
+
+Atualmente, existem 3 centros de experiência que podem ajudar a encontrar uma solução para a questão financeira. Todos podem visitar os centros para obter mais informações.
+
+📍 Região: Portimão
+Responsável: Rui
+Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+📍 Região: Sintra
+Responsável: Aline
+Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+📍 Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/23417d4d087ae925b4323057e7afca172233a76766e293fc21dec197663f1b79.png)
+
+```text
+TIMI, [2026.12.10 22:59]
+📌📌📌Se algum dos vossos amigos estiver interessado em juntar-se à TIMI, mas não tiver fundos disponíveis neste momento, podem dirigir-se a um dos centros de experiência da TIMI.
+
+Atualmente, existem 3 centros de experiência que podem ajudar a encontrar uma solução para a questão financeira. Todos podem visitar os centros para obter mais informações.
+
+📍 Região: Portimão
+Responsável: Rui
+Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+📍 Região: Sintra
+Responsável: Aline
+Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+📍 Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.10 22:59]
+[ Foto ]
+```
+
