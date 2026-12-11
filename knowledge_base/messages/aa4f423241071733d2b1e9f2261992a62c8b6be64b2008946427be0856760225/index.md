@@ -245,3 +245,185 @@ TIMI, [2026.12.10 22:59]
 [ Foto ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/69ca51d85a038d972c38c50012960abc8b20acbd31ab0fbf0ebe8f5ece47de52.png)
+
+```text
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:59]
+📌📌📌Se algum dos vossos amigos estiver interessado em juntar-se à TIMI, mas não tiver fundos disponíveis neste momento, podem dirigir-se a um dos centros de experiência da TIMI.
+
+Atualmente, existem 3 centros de experiência que podem ajudar a encontrar uma solução para a questão financeira. Todos podem visitar os centros para obter mais informações.
+
+📍 Região: Portimão
+Responsável: Rui
+Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+📍 Região: Sintra
+Responsável: Aline
+Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+📍 Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+
+TIMI, [2026.12.10 22:59]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/210325dfa04a57090028cbce46e565c822c0952f3de527a61ff4d754d92c8713.png)
+
+```text
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:59]
+📌📌📌Se algum dos vossos amigos estiver interessado em juntar-se à TIMI, mas não tiver fundos disponíveis neste momento, podem dirigir-se a um dos centros de experiência da TIMI.
+
+Atualmente, existem 3 centros de experiência que podem ajudar a encontrar uma solução para a questão financeira. Todos podem visitar os centros para obter mais informações.
+
+📍 Região: Portimão
+Responsável: Rui
+Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+📍 Região: Sintra
+Responsável: Aline
+Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+📍 Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/b383e7d79218562ded302d5aef1a5f99e8cf2e0ccec1d21366fdaf642bc03d85.png)
+
+```text
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:58]
+💰💰💰 Como alcançar um rendimento de 2.330 USDT num único dia ao juntar-se à empresa TIMI?
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:59]
+📌📌📌Se algum dos vossos amigos estiver interessado em juntar-se à TIMI, mas não tiver fundos disponíveis neste momento, podem dirigir-se a um dos centros de experiência da TIMI.
+
+Atualmente, existem 3 centros de experiência que podem ajudar a encontrar uma solução para a questão financeira. Todos podem visitar os centros para obter mais informações.
+
+📍 Região: Portimão
+Responsável: Rui
+Google Maps: https://share.google/Y0omrjO8O9a2Gn6VA
+
+📍 Região: Sintra
+Responsável: Aline
+Google Maps: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+📍 Região: Lisboa
+Responsável: Fernando
+Morada: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Google Maps: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/48e39f406f0975749654ca8f329c6697550aeac6da18228bb5ebbbfc7d84d3ce.png)
+
+```text
+TIMI, [2026.12.10 22:56]
+🔥🔥🔥 O excelente parceiro Miguel partilha a sua experiência: em apenas 33 dias desde que se juntou à TIMI, já acumulou ganhos de 5.028 USDT!
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:58]
+💰💰💰 Como alcançar um rendimento de 2.330 USDT num único dia ao juntar-se à empresa TIMI?
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/702255629348435da399bdc09e2be7b9fd444d10d3b915215196ff0f3dad8010.png)
+
+```text
+TIMI, [2026.12.10 22:56]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:56]
+🔥🔥🔥 O excelente parceiro Miguel partilha a sua experiência: em apenas 33 dias desde que se juntou à TIMI, já acumulou ganhos de 5.028 USDT!
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:58]
+💰💰💰 Como alcançar um rendimento de 2.330 USDT num único dia ao juntar-se à empresa TIMI?
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/ae041a41b125e1b21a218a65a2ad8d742ee1eaf3461914b87b25adcf4f657219.png)
+
+```text
+TIMI, [2026.12.10 22:55]
+🎉 Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso uma recompensa de 1.000 USDT pela formação da equipa Elite! 💰
+
+Num único dia, Samuel conseguiu ganhar 2.175 USDT em recompensas! Vamos todos aprender com a sua abordagem e conhecer melhor o seu método, para avaliar se também se adequa a nós!
+
+TIMI, [2026.12.10 22:56]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:56]
+🔥🔥🔥 O excelente parceiro Miguel partilha a sua experiência: em apenas 33 dias desde que se juntou à TIMI, já acumulou ganhos de 5.028 USDT!
+
+TIMI, [2026.12.10 22:58]
+[ Vídeo ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/d031d599ecb77c6afe8d2c4e3465df500d0519d381f24d0643ea8e35a3c1fe00.png)
+
+```text
+TIMI, [2026.12.10 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:55]
+🎉 Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso uma recompensa de 1.000 USDT pela formação da equipa Elite! 💰
+
+Num único dia, Samuel conseguiu ganhar 2.175 USDT em recompensas! Vamos todos aprender com a sua abordagem e conhecer melhor o seu método, para avaliar se também se adequa a nós!
+
+TIMI, [2026.12.10 22:56]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:56]
+🔥🔥🔥 O excelente parceiro Miguel partilha a sua experiência: em apenas 33 dias desde que se juntou à TIMI, já acumulou ganhos de 5.028 USDT!
+```
+
