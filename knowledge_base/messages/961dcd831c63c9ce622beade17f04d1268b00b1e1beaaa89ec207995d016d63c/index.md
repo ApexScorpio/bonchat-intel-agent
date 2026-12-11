@@ -2991,3 +2991,207 @@ Machado, [2026.12.10 21:42]
 boa noite a todos 🌻😘
 ```
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/9fa1cdfe9c0f54f13e08d836cecb01f5981f2ece00043337ea5c73c67da05aca.png)
+
+```text
+Denis Cabral, [2026.12.10 21:37]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:37]
+Deve estar a tratar de outros assuntos
+
+maria quintinhas, [2026.12.10 21:37]
+claro
+
+Sílvia Diogo, [2026.12.10 21:38]
+Ele anda sempre a nos ajudar no back Office 🙏🙏
+
+Denis Cabral, [2026.12.10 21:38]
+acho que tá respirando fundo. Recarregando o cérebro. 😜
+
+Sílvia Diogo, [2026.12.10 21:38]
+😅😅😅😂😂
+
+Machado, [2026.12.10 21:39]
+🎤🎤🎤🎤🎤
+
+Taylor, [2026.12.10 21:39]
+Ja terminou?
+
+Sandra sousa, [2026.12.10 21:41]
+boa noite a todos
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/6f33a996a7b32c3f95c0e5185e518432c3c0129a9c74f0d087068d60ee5db1f1.png)
+
+```text
+Denis Cabral, [2026.12.10 21:37]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:37]
+Deve estar a tratar de outros assuntos
+
+maria quintinhas, [2026.12.10 21:37]
+claro
+
+Sílvia Diogo, [2026.12.10 21:38]
+Ele anda sempre a nos ajudar no back Office 🙏🙏
+
+Denis Cabral, [2026.12.10 21:38]
+acho que tá respirando fundo. Recarregando o cérebro. 😜
+
+Sílvia Diogo, [2026.12.10 21:38]
+😅😅😅😂😂
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/e823948ebb7313f8dea3dfe618aa8335ff3082af1c1d92aad663d1dc47ce038d.png)
+
+```text
+Denis Cabral, [2026.12.10 21:37]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 21:37]
+Deve estar a tratar de outros assuntos
+
+maria quintinhas, [2026.12.10 21:37]
+claro
+
+Sílvia Diogo, [2026.12.10 21:38]
+Ele anda sempre a nos ajudar no back Office 🙏🙏
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/4eb0f9f32949cf40a31e852d3af14a8f51256f21c21559b1e22e41020c98e845.png)
+
+```text
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Sara, [2026.12.10 21:36]
+Theodore onde você está
+
+Amaral, [2026.12.10 21:37]
+Foi jantar
+
+Denis Cabral, [2026.12.10 21:37]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/eb79b3dc89d3f0d2679ff80fe28782ba961e3a73f7adcb1048276e391caf2404.png)
+
+```text
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Sara, [2026.12.10 21:36]
+Theodore onde você está
+
+Amaral, [2026.12.10 21:37]
+Foi jantar
+
+Denis Cabral, [2026.12.10 21:37]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/e46671aff0fb72ecfc7ef5364a63435ea2eedcf5d05bac94412aab18cc3481d5.png)
+
+```text
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Sara, [2026.12.10 21:36]
+Theodore onde você está
+
+Amaral, [2026.12.10 21:37]
+Foi jantar
+
+Denis Cabral, [2026.12.10 21:37]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/5363c93503165294efc7df652181e3fe839a23d1fd7d04bfd81a985aeec37509.png)
+
+```text
+deise, [2026.12.10 21:35]
+Theodore !!!!!
+
+maria quintinhas, [2026.12.10 21:36]
+onde foi o theodore
+
+catia maia, [2026.12.10 21:36]
+theodore....... cadê você
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/981b3c3e6ef67649ee4a1f19055761c502465fb85a748b965859f688e1cc8f4d.png)
+
+```text
+Andrea Bispo, [2026.12.10 21:34]
+Compreendo linda.
+
+Paulo Ramalho, [2026.12.10 21:35]
+vamos ter campanhas de natal ?
+
+deise, [2026.12.10 21:35]
+Theodore !!!!!
+
+maria quintinhas, [2026.12.10 21:36]
+onde foi o theodore
+
+catia maia, [2026.12.10 21:36]
+theodore....... cadê você
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/f2b8d433721a2dc92b0adec247cddabfd627d44a85317bf83563e12930274362.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:33]
+estamos a falar da dinâmica, e não do resto
+
+SERGIOSILVA, [2026.12.10 21:34]
+boa noite a todos 👏👏👏
+
+Marlon BRASIL, [2026.12.10 21:34]
+Uai cadê o chefe será que acabou a reunião?
+
+Andrea Bispo, [2026.12.10 21:34]
+Compreendo linda.
+
+Paulo Ramalho, [2026.12.10 21:35]
+vamos ter campanhas de natal ?
+
+deise, [2026.12.10 21:35]
+Theodore !!!!!
+
+maria quintinhas, [2026.12.10 21:36]
+onde foi o theodore
+
+catia maia, [2026.12.10 21:36]
+theodore....... cadê você
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+

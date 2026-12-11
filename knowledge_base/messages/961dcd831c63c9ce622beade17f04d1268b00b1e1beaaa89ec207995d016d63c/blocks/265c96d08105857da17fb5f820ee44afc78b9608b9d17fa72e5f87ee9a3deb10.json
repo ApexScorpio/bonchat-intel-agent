@@ -1,0 +1,48 @@
+{
+  "raw_text": "Margarida, [2026.12.10 21:36]\r\n[ Foto ]\r\n\r\nSara, [2026.12.10 21:36]\r\nTheodore onde você está\r\n\r\nAmaral, [2026.12.10 21:37]\r\nFoi jantar\r\n\r\nDenis Cabral, [2026.12.10 21:37]\r\n[ Foto ]",
+  "raw_sha256": "087c42fe0767eaa1c50ab99557b2677ab5c1c1bf4ced57507d6b75bc3ae61e03",
+  "native_headers": [
+    {
+      "author": "Margarida",
+      "date": "2026-12-10",
+      "time": "21:36",
+      "offset": 0
+    },
+    {
+      "author": "Sara",
+      "date": "2026-12-10",
+      "time": "21:36",
+      "offset": 43
+    },
+    {
+      "author": "Amaral",
+      "date": "2026-12-10",
+      "time": "21:37",
+      "offset": 96
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-10",
+      "time": "21:37",
+      "offset": 138
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    604,
+    598
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:17:50.046232",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5453577999724075,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "a27f32b0dcf1b97f6638c9d6273305dd2b9c8fc3faad04507ee2a7ce2013dd1b",
+  "block_id": "265c96d08105857da17fb5f820ee44afc78b9608b9d17fa72e5f87ee9a3deb10",
+  "original_sha256": "e46671aff0fb72ecfc7ef5364a63435ea2eedcf5d05bac94412aab18cc3481d5",
+  "context_image": "knowledge_base/assets/originals/e46671aff0fb72ecfc7ef5364a63435ea2eedcf5d05bac94412aab18cc3481d5.png",
+  "context_image_kind": "conversation_screenshot"
+}
