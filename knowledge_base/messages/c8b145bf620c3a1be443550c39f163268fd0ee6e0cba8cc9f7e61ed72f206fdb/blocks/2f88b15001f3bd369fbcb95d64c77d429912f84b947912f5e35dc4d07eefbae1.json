@@ -1,0 +1,42 @@
+{
+  "raw_text": "Ludmila, [2026.12.11 11:16]\r\n[ Foto ]\r\n\r\nRodrigues, [2026.12.11 11:19]\r\nSim é! Devido ao feriado do dia 8\r\n\r\nMiguel, [2026.12.11 11:20]\r\n[ Foto ]",
+  "raw_sha256": "8c5988be4b0e69cc6bae4208bded18843065cb8446756497839e4784442c32b0",
+  "native_headers": [
+    {
+      "author": "Ludmila",
+      "date": "2026-12-11",
+      "time": "11:16",
+      "offset": 0
+    },
+    {
+      "author": "Rodrigues",
+      "date": "2026-12-11",
+      "time": "11:19",
+      "offset": 41
+    },
+    {
+      "author": "Miguel",
+      "date": "2026-12-11",
+      "time": "11:20",
+      "offset": 109
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    544,
+    568
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:39:41.058840",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6896424998994917,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "04fe27289c130cf615bb73ec0149bea6c55552b972fef97353d648d086b74c83",
+  "block_id": "2f88b15001f3bd369fbcb95d64c77d429912f84b947912f5e35dc4d07eefbae1",
+  "original_sha256": "2ac643fb7c663fa55756503f7809f3f3930ccc2b23ee6bdbf6a233f946e289e8",
+  "context_image": "knowledge_base/assets/originals/2ac643fb7c663fa55756503f7809f3f3930ccc2b23ee6bdbf6a233f946e289e8.png",
+  "context_image_kind": "conversation_screenshot"
+}
