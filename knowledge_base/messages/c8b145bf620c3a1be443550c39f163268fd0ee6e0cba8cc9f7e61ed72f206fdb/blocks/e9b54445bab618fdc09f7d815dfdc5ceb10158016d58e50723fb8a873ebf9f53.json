@@ -1,0 +1,42 @@
+{
+  "raw_text": "Camila, [2026.12.10 21:49]\r\n[ Foto ]\r\n\r\nvania reis, [2026.12.10 21:50]\r\nBoa noite\r\n\r\nLeonor, [2026.12.10 21:51]\r\n[ Foto ]",
+  "raw_sha256": "5bc71fc1ddd2fc3a662e7dc2c84c9189c6c3c879cdeceb448b17af4c3abf7218",
+  "native_headers": [
+    {
+      "author": "Camila",
+      "date": "2026-12-10",
+      "time": "21:49",
+      "offset": 0
+    },
+    {
+      "author": "vania reis",
+      "date": "2026-12-10",
+      "time": "21:50",
+      "offset": 40
+    },
+    {
+      "author": "Leonor",
+      "date": "2026-12-10",
+      "time": "21:51",
+      "offset": 85
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    567,
+    283
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:54:17.902260",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.991153399925679,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "9218e1effa1ea251a2203371fca10b237fb9ee660cf1cb5bf4138ece004c6a7d",
+  "block_id": "e9b54445bab618fdc09f7d815dfdc5ceb10158016d58e50723fb8a873ebf9f53",
+  "original_sha256": "15b504a6e9ee4cabc2e263cbb980ae84083e657393414f29edae50566527fce6",
+  "context_image": "knowledge_base/assets/originals/15b504a6e9ee4cabc2e263cbb980ae84083e657393414f29edae50566527fce6.png",
+  "context_image_kind": "conversation_screenshot"
+}
