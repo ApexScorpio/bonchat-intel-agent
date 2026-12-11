@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T12:42:40.728418",
+  "at": "2026-12-11T12:43:07.993834",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -62,14 +62,18 @@
       "remote_commit": "1adfbb1f0158c457dabc20ab9ecf53eedcbc124f"
     },
     "TIMI-NeWs": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "fronteira temporal confirmada pelas datas nativas das mensagens",
+      "group_header_verified": true,
       "scan_key": "6844ca305c9a23b222cc97e5e72b0d214cc3bc102eb3ad5f061b297ca0d304cd",
       "frames": 195,
-      "native_blocks": 195,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/6844ca305c9a23b222cc97e5e72b0d214cc3bc102eb3ad5f061b297ca0d304cd/index.md",
+      "remote_commit": "09e66e477455a7c816590eeeabb7bea43c84bf48"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -137,7 +141,8 @@
     "8590409086e17e568c7a0911d98863d2227c5746b2c8c5882ce0a2fde6fe4fac",
     "5cd25c0ca24534a55f8cd8c2ce1e560907fbfda7ebd18a3709209400bddf8ef1",
     "5c9685ff5bd5bb4dc9d7a41b3e2075de561559f8227eb00ee782f34732cb6f34",
-    "fc5a679d02e8c52bc541c0ed786c06bbed81c2eeec0ad85b47e697189df9c3eb"
+    "fc5a679d02e8c52bc541c0ed786c06bbed81c2eeec0ad85b47e697189df9c3eb",
+    "6844ca305c9a23b222cc97e5e72b0d214cc3bc102eb3ad5f061b297ca0d304cd"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -668,12 +673,7 @@
       "channel": "TIMI--NO.08",
       "frames": 3,
       "captured_at": "2026-12-11T12:35:02.380862"
-    },
-    {
-      "scan_key": "6844ca305c9a23b222cc97e5e72b0d214cc3bc102eb3ad5f061b297ca0d304cd",
-      "channel": "TIMI-NeWs",
-      "frames": 195,
-      "captured_at": "2026-12-11T10:13:48.724793"
     }
-  ]
+  ],
+  "latest_native_commit": "09e66e477455a7c816590eeeabb7bea43c84bf48"
 }
