@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T13:24:50.224279",
+  "at": "2026-12-11T13:29:00.695806",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -92,17 +92,15 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877",
-      "frames": 3,
+      "reason": "leitura em curso",
+      "group_header_verified": true,
+      "scan_key": "ce0362af270251be869d0992ef45e7140fe6687561a4de1a3f3a58c8bf9845a6",
+      "frames": 2,
+      "boundary_review_required": false,
       "native_blocks": 2,
-      "native_error_count": 1,
-      "native_text_complete": false,
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877/index.md",
-      "remote_commit": "08dac53f2a8f860f5ec401f4b70d863834e90e83"
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI-68": {
       "complete": false,
@@ -659,7 +657,7 @@
     {
       "scan_key": "08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877",
       "channel": "TIMI Mall",
-      "frames": 3,
+      "frames": 4,
       "captured_at": "2026-12-11T11:56:43.869750"
     },
     {
@@ -673,7 +671,13 @@
       "channel": "TIMI--NO.08",
       "frames": 3,
       "captured_at": "2026-12-11T12:35:02.380862"
+    },
+    {
+      "scan_key": "ce0362af270251be869d0992ef45e7140fe6687561a4de1a3f3a58c8bf9845a6",
+      "channel": "TIMI Mall",
+      "frames": 2,
+      "captured_at": "2026-12-11T11:56:43.869750"
     }
   ],
-  "latest_native_commit": "09e66e477455a7c816590eeeabb7bea43c84bf48"
+  "latest_native_commit": "1b0d598144c0c41889bf90a78d20f357bd0f53c2"
 }
