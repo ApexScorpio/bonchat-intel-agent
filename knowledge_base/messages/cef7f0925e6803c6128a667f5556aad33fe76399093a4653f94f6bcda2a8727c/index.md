@@ -2958,3 +2958,171 @@ Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 
 👍🏻😉
 ```
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/e23b939a399d1459cd6c6c672a3583e07c6f64bd163e03c982b4da9460ea2e82.png)
+
+```text
+Brito, [2026.12.10 20:58]
+[ Foto ]
+
+Dolores, [2026.12.10 20:58]
+E se chegarmos às 12h e já estivermos na loja mas o produto não aparecer ou não for possível comprá-lo o que devemos fazer?
+
+Infinity, [2026.12.10 20:58]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/80fa26dcafd62d1b40cc5ed97856de80da8a8df14aed72b26df322253bdc4e48.png)
+
+```text
+costa, [2026.12.10 20:57]
+Olá boa noite.
+
+Victor De Avila, [2026.12.10 20:57]
+Excelente! Muito bom testar tudo
+
+Brito, [2026.12.10 20:58]
+[ Foto ]
+
+Dolores, [2026.12.10 20:58]
+E se chegarmos às 12h e já estivermos na loja mas o produto não aparecer ou não for possível comprá-lo o que devemos fazer?
+
+Infinity, [2026.12.10 20:58]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/04d28e5f48e29797e1587a3d31093aa34023293b954228ba112778594c906e07.png)
+
+```text
+Infinity, [2026.12.10 20:57]
+Viram o novo investimento na Timi Mall
+Muito top.
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+👍🏻😉
+
+costa, [2026.12.10 20:57]
+Olá boa noite.
+
+Victor De Avila, [2026.12.10 20:57]
+Excelente! Muito bom testar tudo
+
+Brito, [2026.12.10 20:58]
+[ Foto ]
+
+Dolores, [2026.12.10 20:58]
+E se chegarmos às 12h e já estivermos na loja mas o produto não aparecer ou não for possível comprá-lo o que devemos fazer?
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/636f3294ac466c849150fc4b2fc7fd8b17ca90614cb9276140f5d459e53f5d50.png)
+
+```text
+Martim, [2026.12.10 20:57]
+Devemos seguir os passos apresentados na página da promoção Podemos consultar antecipadamente os detalhes do produto e confirmar as condições de compra e o saldo necessário sem fazer operações precipitadas
+
+Infinity, [2026.12.10 20:57]
+Viram o novo investimento na Timi Mall
+Muito top.
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+👍🏻😉
+
+costa, [2026.12.10 20:57]
+Olá boa noite.
+
+Victor De Avila, [2026.12.10 20:57]
+Excelente! Muito bom testar tudo
+
+Brito, [2026.12.10 20:58]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/1b822d270ec47d17b1e2789441806894f18ee4608753ae8c51c95fbaf06b6287.png)
+
+```text
+silva, [2026.12.10 20:56]
+Boa noite! Presente.
+
+Samuel, [2026.12.10 20:56]
+presente
+
+João, [2026.12.10 20:57]
+presente
+
+Martim, [2026.12.10 20:57]
+Devemos seguir os passos apresentados na página da promoção Podemos consultar antecipadamente os detalhes do produto e confirmar as condições de compra e o saldo necessário sem fazer operações precipitadas
+
+Infinity, [2026.12.10 20:57]
+Viram o novo investimento na Timi Mall
+Muito top.
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+👍🏻😉
+
+costa, [2026.12.10 20:57]
+Olá boa noite.
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/b150063596c4e41a867e93c29c3c47cae19ee9407143c122c3b2e235c49cbd6d.png)
+
+```text
+María, [2026.12.10 20:53]
+Estou mais interessado no processo de compra Em princípio basta entrar na loja encontrar estas sapatilhas de ciclismo e confirmar a compra seguindo as instruções apresentadas na página?
+
+Nilton, [2026.12.10 20:53]
+Já recebi meu levantamento o  meu investimento da TIMI
+
+Rick, [2026.12.10 20:55]
+boa noite a todos
+
+alan, [2026.12.10 20:55]
+boa noite pessoal
+
+silva, [2026.12.10 20:56]
+Boa noite! Presente.
+
+Samuel, [2026.12.10 20:56]
+presente
+
+João, [2026.12.10 20:57]
+presente
+
+Martim, [2026.12.10 20:57]
+Devemos seguir os passos apresentados na página da promoção Podemos consultar antecipadamente os detalhes do produto e confirmar as condições de compra e o saldo necessário sem fazer operações precipitadas
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/e0413b5051cd8736da6aacdcfac2521266260480618b762072a1fff4366c8396.png)
+
+```text
+Francisco, [2026.12.10 20:52]
+[ Foto ]
+
+Jorgedias, [2026.12.10 20:52]
+boa noite
+
+María, [2026.12.10 20:53]
+Estou mais interessado no processo de compra Em princípio basta entrar na loja encontrar estas sapatilhas de ciclismo e confirmar a compra seguindo as instruções apresentadas na página?
+
+Nilton, [2026.12.10 20:53]
+Já recebi meu levantamento o  meu investimento da TIMI
+
+Rick, [2026.12.10 20:55]
+boa noite a todos
+```
+
