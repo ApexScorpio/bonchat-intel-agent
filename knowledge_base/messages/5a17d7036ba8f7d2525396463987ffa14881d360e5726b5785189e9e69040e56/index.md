@@ -670,3 +670,116 @@ Ludmila, [2026.12.11 11:16]
 [ Foto ]
 ```
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/07bf534edab1535403f528818671665db3d84d5d6e2dc8114975fb78b7e38f97.png)
+
+```text
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/93b67c6488fc365a1e9839e190ee29a5f7ffb02a0a1af9e007ad86e9a5922f72.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/a532f193ae7de62bafd7a451e9d65c9e0268c634a34f9a528a487dc5b648427b.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/a7f9b7590b508e33242df6b8db0d9fb73c0577c4d2207c79d677f74c6ed4729e.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/9de6bd967bae7d6870e8504169c0c9eb93d96c73e3c5bc29aa5b5520f62f6eeb.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/f9961c50fb3d9ba95dbdd6fc1a90a1fe54f6da18b89450b25da8ee5bcc9f2345.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/4e1048041856d9ea295e6f468c013c949236bca58af4e8a15d0259eceea38e52.png)
+
+```text
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/d242934a18a2fb7523a25eb8e971628bf7ba2bed8cdf5d8464bdcfd8046980e5.png)
+
+```text
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+```
+
