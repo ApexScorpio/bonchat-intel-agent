@@ -1136,3 +1136,175 @@ Recebi 300 USDT de recompensa do "Plano de Crescimento Elite S".
 Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir sempre em frente! 👏
 ```
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/598c19bf07ab94348b76af01b996a726fe5ef0569fa2897a17798f2d3555a27c.png)
+
+```text
+Tkapa, [2026.12.10 21:01]
+[ Foto ]
+
+Tkapa, [2026.12.10 21:02]
+@Svetlana Percic Se amanhã não entrasse mais nenhum parceiro na TIMI, os equipamentos, os serviços e o TIMI Mall continuariam a gerar receitas suficientes para sustentar o negócio e remunerar os parceiros existentes?
+
+Selma Flor., [2026.12.10 21:28]
+1- Os valores correspondentes para se tornarem parceiros 
+
+2- São variadas, mas em geral é: não estou preparada financeiramente neste momento para tomar uma decisão de imediato.
+
+3- Não encontrei dificuldade.
+
+Obrigada pelo inquerito.
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/8a975f8f78b9d9ab068c37e038384383ede0cfe8cc9706ce2100e206244d6686.png)
+
+```text
+Tkapa, [2026.12.10 21:01]
+[ Foto ]
+
+Tkapa, [2026.12.10 21:02]
+@Svetlana Percic Se amanhã não entrasse mais nenhum parceiro na TIMI, os equipamentos, os serviços e o TIMI Mall continuariam a gerar receitas suficientes para sustentar o negócio e remunerar os parceiros existentes?
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/04adde59d36688eb1c076e7d5baf540d1de7d36329790509f91b65b7e931f68f.png)
+
+```text
+Svetlana Percic, [2026.12.10 20:48]
+"Boa tarde a todos! 
+Para quem não me conhece, o meu nome é Svetlana, sou Agente Nível 1.
+
+Á medida que avançamos percebo que ainda muitos parceiros, assim como eu, têm dificuldades em apresentar Timi aos quem ainda não conhece. 
+Por isso estou a pensar em preparar as informações essenciais para apresentar a Timi de forma correta e discreta nas reuniões e jantares para pessoas que não fazem ideia do projeto.
+
+Preciso de uns minutinhos do vosso precioso tempo. Gostaria que respondessem, por favor, a este pequeno questionário, com base na vossa experiência:
+
+1. Quais foram as perguntas mais frequentes que vos fizeram quando apresentaram a Timi?
+2. Quais foram os principais motivos, objeções ou desculpas que as pessoas apresentaram para não aderir?
+3. Ao falar sobre a Timi, em que momentos sentiram mais dificuldades? O que tiveram mais dificuldade em explicar?
+
+O objetivo deste questionário é perceber quais são os principais desafios que encontramos, para que, juntos, possamos melhorar a nossa comunicação e a forma como apresentamos a Timi.
+
+Agradeço desde já a vossa colaboração e sinceridade! ❤️"
+
+Tkapa, [2026.12.10 21:01]
+[ Foto ]
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/f20f1d8817eda16bdc1fa4ba2a038e1efc4b9292bf9f343d51af1576fc0dae48.png)
+
+```text
+Svetlana Percic, [2026.12.10 20:48]
+"Boa tarde a todos! 
+Para quem não me conhece, o meu nome é Svetlana, sou Agente Nível 1.
+
+Á medida que avançamos percebo que ainda muitos parceiros, assim como eu, têm dificuldades em apresentar Timi aos quem ainda não conhece. 
+Por isso estou a pensar em preparar as informações essenciais para apresentar a Timi de forma correta e discreta nas reuniões e jantares para pessoas que não fazem ideia do projeto.
+
+Preciso de uns minutinhos do vosso precioso tempo. Gostaria que respondessem, por favor, a este pequeno questionário, com base na vossa experiência:
+
+1. Quais foram as perguntas mais frequentes que vos fizeram quando apresentaram a Timi?
+2. Quais foram os principais motivos, objeções ou desculpas que as pessoas apresentaram para não aderir?
+3. Ao falar sobre a Timi, em que momentos sentiram mais dificuldades? O que tiveram mais dificuldade em explicar?
+
+O objetivo deste questionário é perceber quais são os principais desafios que encontramos, para que, juntos, possamos melhorar a nossa comunicação e a forma como apresentamos a Timi.
+
+Agradeço desde já a vossa colaboração e sinceridade! ❤️"
+
+Tkapa, [2026.12.10 21:01]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/250cd3ce0ef2019c35c93e820892bf5b29214999f26e4ab0aca6ebd6e71704b4.png)
+
+```text
+Svetlana Percic, [2026.12.10 20:48]
+"Boa tarde a todos! 
+Para quem não me conhece, o meu nome é Svetlana, sou Agente Nível 1.
+
+Á medida que avançamos percebo que ainda muitos parceiros, assim como eu, têm dificuldades em apresentar Timi aos quem ainda não conhece. 
+Por isso estou a pensar em preparar as informações essenciais para apresentar a Timi de forma correta e discreta nas reuniões e jantares para pessoas que não fazem ideia do projeto.
+
+Preciso de uns minutinhos do vosso precioso tempo. Gostaria que respondessem, por favor, a este pequeno questionário, com base na vossa experiência:
+
+1. Quais foram as perguntas mais frequentes que vos fizeram quando apresentaram a Timi?
+2. Quais foram os principais motivos, objeções ou desculpas que as pessoas apresentaram para não aderir?
+3. Ao falar sobre a Timi, em que momentos sentiram mais dificuldades? O que tiveram mais dificuldade em explicar?
+
+O objetivo deste questionário é perceber quais são os principais desafios que encontramos, para que, juntos, possamos melhorar a nossa comunicação e a forma como apresentamos a Timi.
+
+Agradeço desde já a vossa colaboração e sinceridade! ❤️"
+
+Tkapa, [2026.12.10 21:01]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/fbc7b8c64a0d0c2e02032408e457a4811bbe97b05a37c91038f8fcfba9728a8d.png)
+
+```text
+IA, [2026.12.10 20:41]
+[ Vídeo ]
+
+Svetlana Percic, [2026.12.10 20:48]
+Muito boa tarde. Conforme combinado com Theodore envio a seguinte mensagem para que os Agentes fizerem o mesmo para os seus grupos e equipa . Depois dizem o que acham da ideia.👇👇👇👇
+
+Svetlana Percic, [2026.12.10 20:48]
+"Boa tarde a todos! 
+Para quem não me conhece, o meu nome é Svetlana, sou Agente Nível 1.
+
+Á medida que avançamos percebo que ainda muitos parceiros, assim como eu, têm dificuldades em apresentar Timi aos quem ainda não conhece. 
+Por isso estou a pensar em preparar as informações essenciais para apresentar a Timi de forma correta e discreta nas reuniões e jantares para pessoas que não fazem ideia do projeto.
+
+Preciso de uns minutinhos do vosso precioso tempo. Gostaria que respondessem, por favor, a este pequeno questionário, com base na vossa experiência:
+
+1. Quais foram as perguntas mais frequentes que vos fizeram quando apresentaram a Timi?
+2. Quais foram os principais motivos, objeções ou desculpas que as pessoas apresentaram para não aderir?
+3. Ao falar sobre a Timi, em que momentos sentiram mais dificuldades? O que tiveram mais dificuldade em explicar?
+
+O objetivo deste questionário é perceber quais são os principais desafios que encontramos, para que, juntos, possamos melhorar a nossa comunicação e a forma como apresentamos a Timi.
+
+Agradeço desde já a vossa colaboração e sinceridade! ❤️"
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/499ea06d087b069fc0b2464633dd8c9d4cfd210c412bb6fc4d1fe1015e976738.png)
+
+```text
+IA, [2026.12.10 20:41]
+A primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná
+
+IA, [2026.12.10 20:41]
+[ Vídeo ]
+
+Svetlana Percic, [2026.12.10 20:48]
+Muito boa tarde. Conforme combinado com Theodore envio a seguinte mensagem para que os Agentes fizerem o mesmo para os seus grupos e equipa . Depois dizem o que acham da ideia.👇👇👇👇
+
+Svetlana Percic, [2026.12.10 20:48]
+"Boa tarde a todos! 
+Para quem não me conhece, o meu nome é Svetlana, sou Agente Nível 1.
+
+Á medida que avançamos percebo que ainda muitos parceiros, assim como eu, têm dificuldades em apresentar Timi aos quem ainda não conhece. 
+Por isso estou a pensar em preparar as informações essenciais para apresentar a Timi de forma correta e discreta nas reuniões e jantares para pessoas que não fazem ideia do projeto.
+
+Preciso de uns minutinhos do vosso precioso tempo. Gostaria que respondessem, por favor, a este pequeno questionário, com base na vossa experiência:
+
+1. Quais foram as perguntas mais frequentes que vos fizeram quando apresentaram a Timi?
+2. Quais foram os principais motivos, objeções ou desculpas que as pessoas apresentaram para não aderir?
+3. Ao falar sobre a Timi, em que momentos sentiram mais dificuldades? O que tiveram mais dificuldade em explicar?
+
+O objetivo deste questionário é perceber quais são os principais desafios que encontramos, para que, juntos, possamos melhorar a nossa comunicação e a forma como apresentamos a Timi.
+
+Agradeço desde já a vossa colaboração e sinceridade! ❤️"
+```
+
