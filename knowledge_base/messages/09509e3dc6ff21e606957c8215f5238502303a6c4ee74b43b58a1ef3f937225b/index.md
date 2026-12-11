@@ -1897,3 +1897,111 @@ Alda, [2026.12.10 22:33]
 [ Foto ]
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/04f5aa030929a05a51837c951afa19587a9fdfcddaf829943babf2f498eeccc9.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Marta, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/ede437cd9d65caa96f2b7bffa66d10e283b4d03427a5157679a37b45114ff79d.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Marta, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/76fc12de5dd0bb04e41fc552e69f40f8b3e21cc4e39dcb81b36f1c419f7456c7.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Marta, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/eece3818baa52e8e97cbbba1fd3f8c37a8538698df27354529e3ce14a6e4bc20.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/eff30cb04d417403767839d89147219e592ecad32da9451fe9a21f78fbea736a.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/415e2da8ab41cd16a5cc9f87f282778f4cf6e7364d7f68931246d25fedc3c10b.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/7fa0f5ea61c61cdcc2092a06af2a79925e188c13dd29048c8020d178fcec075a.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/c71e90c8aa46e90263ed24a2c97790ceed17ec64b6fea54df9d9df1193683993.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+```
+
