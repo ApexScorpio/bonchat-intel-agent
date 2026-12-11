@@ -2408,3 +2408,258 @@ Rosi Bolinos, [2026.12.10 16:15]
 [ Foto ]
 ```
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/b92fd71a8a948098bd99a9cf2b1c39e80d2e40c84eb051d5ff28380776622312.png)
+
+```text
+Rosi Bolinos, [2026.12.10 16:15]
+Olá a todos! Sou a Rosi.
+
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 668 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Também quero agradecer imenso as minhas líderes, pelo apoio e força sempre ! 
+Muitíssimo obrigada Nora, Gisele , Arlete .
+👏👏 
+Juntos somos mais fortes
+
+Rosi Bolinos, [2026.12.10 16:15]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/ad91ecefa4aab5098f1a67abed29fa7e1fc5fd9761c0fed77416e5ef681c634e.png)
+
+```text
+Alex, [2026.12.10 16:11]
+Olá a todos, sou o Alex
+
+Hoje consegui recrutar o terceiro membro e fui promovido a agente júnior
+
+ Recebi 50% do prémio do Programa de Crescimento de Elite SS, no valor de 500 USDT.
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio da equipa de Elite SS.
+
+💰 Total do prémio: 475 USDT!
+
+Obrigado à minha convidada, Ana, e ao gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescermos juntos! 👏
+
+Rosi Bolinos, [2026.12.10 16:15]
+Olá a todos! Sou a Rosi.
+
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 668 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Também quero agradecer imenso as minhas líderes, pelo apoio e força sempre ! 
+Muitíssimo obrigada Nora, Gisele , Arlete .
+👏👏 
+Juntos somos mais fortes
+
+Rosi Bolinos, [2026.12.10 16:15]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/e3984a98ce05f18495108d9d9ec73571de7bf98ff6a10bd22a2aa77d268e9292.png)
+
+```text
+Alex, [2026.12.10 16:11]
+Olá a todos, sou o Alex
+
+Hoje consegui recrutar o terceiro membro e fui promovido a agente júnior
+
+ Recebi 50% do prémio do Programa de Crescimento de Elite SS, no valor de 500 USDT.
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio da equipa de Elite SS.
+
+💰 Total do prémio: 475 USDT!
+
+Obrigado à minha convidada, Ana, e ao gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescermos juntos! 👏
+
+Rosi Bolinos, [2026.12.10 16:15]
+Olá a todos! Sou a Rosi.
+
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 668 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Também quero agradecer imenso as minhas líderes, pelo apoio e força sempre ! 
+Muitíssimo obrigada Nora, Gisele , Arlete .
+👏👏 
+Juntos somos mais fortes
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/a6a6baf7ccbedde57edb3ba7a7f2038f7861a2db97b2260016ac5c5a9db7f61b.png)
+
+```text
+TIMI, [2026.12.10 16:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Alex, [2026.12.10 16:11]
+Olá a todos, sou o Alex
+
+Hoje consegui recrutar o terceiro membro e fui promovido a agente júnior
+
+ Recebi 50% do prémio do Programa de Crescimento de Elite SS, no valor de 500 USDT.
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio da equipa de Elite SS.
+
+💰 Total do prémio: 475 USDT!
+
+Obrigado à minha convidada, Ana, e ao gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescermos juntos! 👏
+
+Rosi Bolinos, [2026.12.10 16:15]
+Olá a todos! Sou a Rosi.
+
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 668 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Também quero agradecer imenso as minhas líderes, pelo apoio e força sempre ! 
+Muitíssimo obrigada Nora, Gisele , Arlete .
+👏👏 
+Juntos somos mais fortes
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/27579cebdb9378e7d546840cac8f1dc1f14188eb86014ed3a61f368dbb067d5d.png)
+
+```text
+TIMI, [2026.12.10 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Alex, [2026.12.10 16:11]
+Olá a todos, sou o Alex
+
+Hoje consegui recrutar o terceiro membro e fui promovido a agente júnior
+
+ Recebi 50% do prémio do Programa de Crescimento de Elite SS, no valor de 500 USDT.
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio da equipa de Elite SS.
+
+💰 Total do prémio: 475 USDT!
+
+Obrigado à minha convidada, Ana, e ao gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescermos juntos! 👏
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/0779fc7a8028ea94b2490dc2cc9c300d1fedd2a3f5d321e75524459476aec59b.png)
+
+```text
+TIMI, [2026.12.10 16:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.10 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Alex, [2026.12.10 16:11]
+Olá a todos, sou o Alex
+
+Hoje consegui recrutar o terceiro membro e fui promovido a agente júnior
+
+ Recebi 50% do prémio do Programa de Crescimento de Elite SS, no valor de 500 USDT.
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio da equipa de Elite SS.
+
+💰 Total do prémio: 475 USDT!
+
+Obrigado à minha convidada, Ana, e ao gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescermos juntos! 👏
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/f3682d479fd6cab416966e0b7e822a90c08cd4bcb37fb4291f4e8fc67027decc.png)
+
+```text
+Lucas Reis, [2026.12.10 16:02]
+Além disso me torne agente nível 2 ! 
+
+Agradeço ao Alexey e ao Márcio, por todo auxílio 🙏🏽👊🏽
+
+TIMI, [2026.12.10 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.10 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/68c06716a1199e614f03e3f23ad614deb4820d4bf8eb99ba11d597dec3928d2c.png)
+
+```text
+Lucas Reis, [2026.12.10 16:02]
+[ Foto ]
+
+Lucas Reis, [2026.12.10 16:02]
+Além disso me torne agente nível 2 ! 
+
+Agradeço ao Alexey e ao Márcio, por todo auxílio 🙏🏽👊🏽
+
+TIMI, [2026.12.10 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+TIMI, [2026.12.10 16:10]
+[ Vídeo ]
+```
+
