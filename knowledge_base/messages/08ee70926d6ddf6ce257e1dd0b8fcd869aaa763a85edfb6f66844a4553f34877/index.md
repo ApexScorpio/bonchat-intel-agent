@@ -35,3 +35,21 @@ Tarde:
  17h até as 18h
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/1ccc09c9ed19d3bb168b92f69042dab84f820cbb457d63a9edd71ddd29cbb271.png)
+
+```text
+Othão, [2026.12.11 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+```
+
