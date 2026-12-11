@@ -1126,3 +1126,220 @@ Moon Anika, [2026.12.10 22:13]
 [ Foto ]
 ```
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/48b4f001f08007a422c59268ec14a465e1fa8333058aff2cb7147ac5d570aee8.png)
+
+```text
+Infinity, [2026.12.10 22:11]
+Não tem que agradecer Paula.
+É uma prazer ajudar 👍🏻😉😘
+Temos muitas pessoas do Brasil e é importante eles estarem informados.
+bjs
+
+Dolores, [2026.12.10 22:12]
+Sim desta forma fica muito mais fácil e prático para eles visualizarem
+
+marcelo vieira, [2026.12.10 22:13]
+Olá a todos! Sou o Marcelo.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Recebi 300 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir sempre em frente! 👏
+
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/3205669724f3388894a47c3b45304d6d584d8dd4b94e8bac5773647cac5aa343.png)
+
+```text
+Paula Nunes, [2026.12.10 22:09]
+Obrigada por completar a informação e partilhar. Já guardei
+
+Infinity, [2026.12.10 22:11]
+Não tem que agradecer Paula.
+É uma prazer ajudar 👍🏻😉😘
+Temos muitas pessoas do Brasil e é importante eles estarem informados.
+bjs
+
+Dolores, [2026.12.10 22:12]
+Sim desta forma fica muito mais fácil e prático para eles visualizarem
+
+marcelo vieira, [2026.12.10 22:13]
+Olá a todos! Sou o Marcelo.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Recebi 300 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir sempre em frente! 👏
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/eee574d56a304dbf0d29fb9f86fbcc3a92f97ae61b4b8f7745eaf08001d2670b.png)
+
+```text
+Infinity, [2026.12.10 22:08]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Paula Nunes, [2026.12.10 22:09]
+Obrigada por completar a informação e partilhar. Já guardei
+
+Infinity, [2026.12.10 22:11]
+Não tem que agradecer Paula.
+É uma prazer ajudar 👍🏻😉😘
+Temos muitas pessoas do Brasil e é importante eles estarem informados.
+bjs
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/2852424362e47c16efc8f4a6821dfb50d9307186b50db1576874140cece52476.png)
+
+```text
+Flor, [2026.12.10 22:07]
+[ Foto ]
+
+Infinity, [2026.12.10 22:08]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Paula Nunes, [2026.12.10 22:09]
+Obrigada por completar a informação e partilhar. Já guardei
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/f9e2692c9274b67ba9e2c481f933f0987f0372023ff65721fdb1de7f203116a6.png)
+
+```text
+Flor, [2026.12.10 22:07]
+[ Foto ]
+
+Infinity, [2026.12.10 22:08]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/53489c59264e378e74181cfdc407299212444e1fccbe9e08c7e0bba455e3e288.png)
+
+```text
+Dolores, [2026.12.10 22:06]
+Claro A decisão é tua Apenas não te esqueças dos horários de abertura dos produtos
+
+Flor, [2026.12.10 22:07]
+[ Foto ]
+
+Infinity, [2026.12.10 22:08]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/125287a7eb0fc414ce87cd94e363d907fd86b48b49591ce774f92e9d76acaf18.png)
+
+```text
+vanderley, [2026.12.10 22:02]
+👍👍👍👍
+
+Martim, [2026.12.10 22:03]
+@Paula Nunes Obrigado pela tua ajuda Quero depositar o dinheiro antecipadamente 😁
+
+Dolores, [2026.12.10 22:06]
+Claro A decisão é tua Apenas não te esqueças dos horários de abertura dos produtos
+
+Flor, [2026.12.10 22:07]
+[ Foto ]
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/99449e2163af27d65f0154746cc5553de6ec281fb6553513b0e2700280acb983.png)
+
+```text
+Paula Nunes, [2026.12.10 22:02]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+
+vanderley, [2026.12.10 22:02]
+👍👍👍👍
+
+Martim, [2026.12.10 22:03]
+@Paula Nunes Obrigado pela tua ajuda Quero depositar o dinheiro antecipadamente 😁
+
+Dolores, [2026.12.10 22:06]
+Claro A decisão é tua Apenas não te esqueças dos horários de abertura dos produtos
+
+Flor, [2026.12.10 22:07]
+[ Foto ]
+```
+
