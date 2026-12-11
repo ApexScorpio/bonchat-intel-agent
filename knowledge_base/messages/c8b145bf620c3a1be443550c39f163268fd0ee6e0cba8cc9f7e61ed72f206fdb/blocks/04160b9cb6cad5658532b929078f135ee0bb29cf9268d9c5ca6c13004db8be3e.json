@@ -1,0 +1,42 @@
+{
+  "raw_text": "Torcato, [2026.12.11 11:01]\r\n[ Foto ]\r\n\r\njoao Dakosta, [2026.12.11 11:02]\r\n[ Foto ]\r\n\r\nJvieira - Assistente, [2026.12.11 11:04]\r\n[ Foto ]",
+  "raw_sha256": "44622136e8dd36c5706c82639dff343a6a4c7ba86c838b572097e649d9224a86",
+  "native_headers": [
+    {
+      "author": "Torcato",
+      "date": "2026-12-11",
+      "time": "11:01",
+      "offset": 0
+    },
+    {
+      "author": "joao Dakosta",
+      "date": "2026-12-11",
+      "time": "11:02",
+      "offset": 41
+    },
+    {
+      "author": "Jvieira - Assistente",
+      "date": "2026-12-11",
+      "time": "11:04",
+      "offset": 87
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    308
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:40:54.512558",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.1039859999436885,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "630fc4f1caae266b34aa1a1ad53acf050c5c5e7f727b1969f3e4244cfe023cab",
+  "block_id": "04160b9cb6cad5658532b929078f135ee0bb29cf9268d9c5ca6c13004db8be3e",
+  "original_sha256": "ab5fe5fde4973f1ee04e33a6dc84941898a88ce36f853c1b277b0db18adc107d",
+  "context_image": "knowledge_base/assets/originals/ab5fe5fde4973f1ee04e33a6dc84941898a88ce36f853c1b277b0db18adc107d.png",
+  "context_image_kind": "conversation_screenshot"
+}
