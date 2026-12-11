@@ -1269,3 +1269,96 @@ Tarde:
  17h até as 18h
 ```
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/0b72e68d7969b3dd3094f3693ea067fd7ce1a3253b15d71fba9615d05808bbb6.png)
+
+```text
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+
+José André, [2026.12.11 10:24]
+Quando abre?
+
+Claudio, [2026.12.11 10:24]
+Após escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/cd0d10f8ef681758c248a86e7b3cc5475f66ad8a730e4d30e21cb702c6bc53f5.png)
+
+```text
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/3ac38b1fe72da2fd81c88051f870f4f7b3e2f21aaf7192ee6ac53ec8d05a8e0d.png)
+
+```text
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/60c025930d27cc71bb6b5e1336dc161d1d18c0329ea3e4ce4544db105297f573.png)
+
+```text
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/32e60feeaf73bf33f67ff9505e88423f876b6435bc69d8494ade8a8fda08b23f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/b1465e14d08efb965b3577d4b6c1c1f9f8de60fcf5bacab23ea1534a8c15ecd3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+```
+
