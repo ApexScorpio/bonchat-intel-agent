@@ -614,3 +614,156 @@ TIMI, [2026.12.10 12:05]
 [ Foto ]
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/575d4be33190d5c10813442d67b66e41dc36248ed83b03c75161a88e6bf4236d.png)
+
+```text
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/5387931982297ef9a828484586c09ccff8919d7018e2f68070f80b305c2264e4.png)
+
+```text
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+TIMI, [2026.12.10 12:05]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/2713ede357b9f9b510f2e0f46b2c029e3a981f696c296beab1ae9085fff502b6.png)
+
+```text
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+
+TIMI, [2026.12.10 11:38]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/93634f73d175b01e5f597eaef36ca7267c72b6d56a61f3c21f90e6701457747d.png)
+
+```text
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/5777079cfd2474e0dc054141df719a6c711dc2bbeaff428620bec0fcdaf91923.png)
+
+```text
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+
+TIMI, [2026.12.10 11:38]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/d0cb01086a91f5d9677e481089b22a02ea3379bd757777584ecef38b6fbbf73b.png)
+
+```text
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:31]
+Supermercado NO.1135
+
+Nome: TIMI.NO.1135 SUPERMERCADO UNIDADE 1
+
+Endereço Google: https://maps.app.goo.gl/AMJYuze9FWpUvb1Z6
+
+Região: Brasil
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/80544ae7fc6234adb509c64fbe2ce7d97cf5f111a2546fc0a5f2791b25cd1676.png)
+
+```text
+TIMI, [2026.12.09 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.09 23:03]
+🎉🎉🎉A parceira de destaque Branca partilha contigo: como encontrar melhores e mais rapidamente lojas parceiras.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.10 11:30]
+[ Vídeo ]
+```
+
