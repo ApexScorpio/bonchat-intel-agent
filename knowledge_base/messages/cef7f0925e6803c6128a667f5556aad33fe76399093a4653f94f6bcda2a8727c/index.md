@@ -3126,3 +3126,114 @@ Rick, [2026.12.10 20:55]
 boa noite a todos
 ```
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/5640079f598de28ce6e6b6a96b7ae08f7c9eccafb6e2220c80455c2dd4e9c688.png)
+
+```text
+Francisco, [2026.12.10 20:52]
+[ Foto ]
+
+Jorgedias, [2026.12.10 20:52]
+boa noite
+
+María, [2026.12.10 20:53]
+Estou mais interessado no processo de compra Em princípio basta entrar na loja encontrar estas sapatilhas de ciclismo e confirmar a compra seguindo as instruções apresentadas na página?
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/ac2ccfac81462cdc65d3b099beb4582478c595931a55f686fd7f3d8230dd57e8.png)
+
+```text
+Dolores, [2026.12.10 20:51]
+Sim A imagem também indica um máximo de 3 compras um período de 15 dias para o produto e uma duração de 5 dias para a promoção São conceitos diferentes que não devemos confundir
+
+Francisco, [2026.12.10 20:52]
+[ Foto ]
+
+Jorgedias, [2026.12.10 20:52]
+boa noite
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/3c498680155e4f402c7c2c593c119ca050605789cd0c3f32e5bda6be5ac5aff6.png)
+
+```text
+Nilton, [2026.12.10 20:49]
+[ Foto ]
+
+Dolores, [2026.12.10 20:51]
+Sim A imagem também indica um máximo de 3 compras um período de 15 dias para o produto e uma duração de 5 dias para a promoção São conceitos diferentes que não devemos confundir
+
+Francisco, [2026.12.10 20:52]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/233c766f9e16663bce783fedb82600fb2abbe09bb0f97b7c1bb85a1c574c1d35.png)
+
+```text
+Nilton, [2026.12.10 20:49]
+[ Foto ]
+
+Dolores, [2026.12.10 20:51]
+Sim A imagem também indica um máximo de 3 compras um período de 15 dias para o produto e uma duração de 5 dias para a promoção São conceitos diferentes que não devemos confundir
+
+Francisco, [2026.12.10 20:52]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/feeffe009d0ffb0a4bcda5068474508c81377117e6cf86cc62ad658e86c59b19.png)
+
+```text
+Martim, [2026.12.10 20:49]
+Vi que o produto desta promoção tem um valor de 600 uma taxa de juro de 2 09% e um bónus de compra de 20 Estes detalhes devem ser bem compreendidos com antecedência
+
+Nilton, [2026.12.10 20:49]
+[ Foto ]
+
+Dolores, [2026.12.10 20:51]
+Sim A imagem também indica um máximo de 3 compras um período de 15 dias para o produto e uma duração de 5 dias para a promoção São conceitos diferentes que não devemos confundir
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/445f0ab5c521ff9098ed761e37a6d840099f1696f1cafad61b90477782a46a87.png)
+
+```text
+carla, [2026.12.10 20:48]
+[ Foto ]
+
+Magda, [2026.12.10 20:48]
+boa noite equipa
+
+Martim, [2026.12.10 20:49]
+Vi que o produto desta promoção tem um valor de 600 uma taxa de juro de 2 09% e um bónus de compra de 20 Estes detalhes devem ser bem compreendidos com antecedência
+
+Nilton, [2026.12.10 20:49]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/ba1e24db9f48a6aaf30cc8c584c5b294a2321a43358405495b3cb26d3b0edf4e.png)
+
+```text
+carla, [2026.12.10 20:48]
+[ Foto ]
+
+Magda, [2026.12.10 20:48]
+boa noite equipa
+
+Martim, [2026.12.10 20:49]
+Vi que o produto desta promoção tem um valor de 600 uma taxa de juro de 2 09% e um bónus de compra de 20 Estes detalhes devem ser bem compreendidos com antecedência
+
+Nilton, [2026.12.10 20:49]
+[ Foto ]
+```
+
