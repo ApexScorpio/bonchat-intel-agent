@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "scan_key": "5a17d7036ba8f7d2525396463987ffa14881d360e5726b5785189e9e69040e56",
+  "channel": "TIMI Mall",
+  "target_date": "2026-12-10",
+  "scan_since": "2026-12-02",
+  "collector_version": 4,
+  "purpose": null,
+  "captured_at": "2026-12-11T11:56:43.869750",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-11"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "bf21aadcc37e4b61ceda878eeba383e34eeb61ab058163e393e219a79808c4d0",
+      "file": "blocks/bf21aadcc37e4b61ceda878eeba383e34eeb61ab058163e393e219a79808c4d0.json",
+      "raw_sha256": "60d854e1fc8c54e72ad53e4ebeac16a8e677c59cd61307b899a1d8b767458b24",
+      "frame_hash": "70930cd3a85b967a848e77f51dad27f7678dd17798c8ca6cbc8a691c68287432"
+    },
+    {
+      "block_id": "146064e2a2dfc20922143da76d67b8ceb976bc5c186c4bd11a187fa0ebe0d13d",
+      "file": "blocks/146064e2a2dfc20922143da76d67b8ceb976bc5c186c4bd11a187fa0ebe0d13d.json",
+      "raw_sha256": "60d854e1fc8c54e72ad53e4ebeac16a8e677c59cd61307b899a1d8b767458b24",
+      "frame_hash": "0f985721ef3b839e0080f3f12eaf868d341d1b996c9d9139892edc25831d81c4"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "70930cd3a85b967a848e77f51dad27f7678dd17798c8ca6cbc8a691c68287432",
+      "original_sha256": "75b7ef919af66731bc73ad7260a54d35cb66122ebd91cbb86712e1526a679598",
+      "image": "knowledge_base/assets/originals/75b7ef919af66731bc73ad7260a54d35cb66122ebd91cbb86712e1526a679598.png"
+    },
+    {
+      "frame_hash": "0f985721ef3b839e0080f3f12eaf868d341d1b996c9d9139892edc25831d81c4",
+      "original_sha256": "1ccfd19ba2b97447901a0017ffc86c977e18429828fd2bca985a13229f8a56a9",
+      "image": "knowledge_base/assets/originals/1ccfd19ba2b97447901a0017ffc86c977e18429828fd2bca985a13229f8a56a9.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "inherited_verified_prefix": {
+    "scan_key": "08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877",
+    "frames": 1,
+    "resume_proof": {
+      "dy": 138,
+      "overlap_rows": 357,
+      "equal_fraction": 1.0,
+      "reference_from_y": 161,
+      "current_from_y": 389,
+      "kind": "exact_native_pixel_strip",
+      "native_text_verified": true,
+      "pixel_overlap_verified": true,
+      "frame_hash": "70930cd3a85b967a848e77f51dad27f7678dd17798c8ca6cbc8a691c68287432"
+    }
+  }
+}
