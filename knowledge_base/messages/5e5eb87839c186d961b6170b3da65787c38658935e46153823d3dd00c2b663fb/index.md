@@ -2759,3 +2759,129 @@ Afelhado, [2026.12.11 20:13]
 [ Foto ]
 ```
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/a2a7aca4953209290c36733e27d3fccf30ef6ce35675ae914408dbb8e85e32db.png)
+
+```text
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/d9193ae2b08cff898556843f15a157d7f897e10809047726b820b973dcd78cd7.png)
+
+```text
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/15e199e8dea1854f128d30885dbc7df71e8febe93ce410b661463a36219b2349.png)
+
+```text
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/a6ef241850220cc90f1b8bab7590a517c149edde69dea6c2270d8ed93d2aac66.png)
+
+```text
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/96201fc23c9e3ec10d955f88287c109c4a35132356cecc6f626e0709513902dd.png)
+
+```text
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/65cfb9ae89ffac09dc8832c540acc39b497c8c0d5cada30c21e23f5780a69bc9.png)
+
+```text
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/574a6d5873ffc4dee61e650e30a2d5beb6cfd0251ee49d510cb697403b6a7227.png)
+
+```text
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/fa1d517762bb17a71254e91b49fdbfe948002bd7327c1d2f8d59ee0db35c96c4.png)
+
+```text
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+```
+
