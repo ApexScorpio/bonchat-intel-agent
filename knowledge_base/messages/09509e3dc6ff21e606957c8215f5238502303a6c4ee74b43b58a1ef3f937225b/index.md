@@ -689,3 +689,134 @@ Hugo T., [2026.12.11 11:09]
 preparado
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/da3b3143d8eff942be5ce61f0a51c25c4aaba5543ab5b0e2560367375ebaf856.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/99bf2885ff1cd32748f44c170e1a357051d920ceced0962eef740edebafa6f5b.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/18e0cc609bfb03026827e0eb216e53193079d51580d3442f9cf4434f7b1ed131.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/1a4ad85369c7c7163e8e0b8b873c9159e763f022a85d5697022f7313e21d133b.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/52afb6970c6997a982d9998bff8c3feabceaa9f27d047b30177013bf74763bb7.png)
+
+```text
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/b07f730db37bc7ea77f5ffcd283387572e7d9ffd89e193a7250f197e85cd52d3.png)
+
+```text
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/8d1f7a531992a80e60b0cb039db3b6482c4e3c2f4855f79dd96498949b01d7ea.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/de140567d23744faca25ae1dad16409a3f0860ac521db71ba9741a7de5a785b7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+```
+
