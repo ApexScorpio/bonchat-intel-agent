@@ -2367,3 +2367,165 @@ TIMI Administrator, [2026.12.10 22:17]
 [ Foto ]
 ```
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/490e226687570b7cc941c59dcc8a29687b3f1913f06ab8d865c3dfdb4e5db073.png)
+
+```text
+Sílvia Diogo, [2026.12.10 22:12]
+aguardemos pela resposta para conseguirmos tirar a dúvida á Andrea 😅☺️
+
+Andrea Bispo, [2026.12.10 22:12]
+🫣🤣
+
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/b627a591535276575804f974a50476948aea5b82ebe08b0662b49d9362ec59e2.png)
+
+```text
+Denis Cabral, [2026.12.10 22:10]
+mesmo sendo brasileiro e me lembrando do "Show do Milhão do Luciano Huck" não captei a metáfora... 🤔🤪
+
+Andrea Bispo, [2026.12.10 22:12]
+No perfil do sr. Theodore,  aparece ajudar universitarios. 
+Perguntar:
+Como fazer?
+
+Sílvia Diogo, [2026.12.10 22:12]
+aguardemos pela resposta para conseguirmos tirar a dúvida á Andrea 😅☺️
+
+Andrea Bispo, [2026.12.10 22:12]
+🫣🤣
+
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/13fb73410d12c3ab556529d436f9eb4d99b65e8feca4b866491d9f27af59fcd5.png)
+
+```text
+Flor, [2026.12.10 22:08]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:10]
+mesmo sendo brasileiro e me lembrando do "Show do Milhão do Luciano Huck" não captei a metáfora... 🤔🤪
+
+Andrea Bispo, [2026.12.10 22:12]
+No perfil do sr. Theodore,  aparece ajudar universitarios. 
+Perguntar:
+Como fazer?
+
+Sílvia Diogo, [2026.12.10 22:12]
+aguardemos pela resposta para conseguirmos tirar a dúvida á Andrea 😅☺️
+
+Andrea Bispo, [2026.12.10 22:12]
+🫣🤣
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/499690d2c447b775948ebea7d549cb4115e6fbff1844208fa2ee723890ab7724.png)
+
+```text
+Flor, [2026.12.10 22:08]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:10]
+mesmo sendo brasileiro e me lembrando do "Show do Milhão do Luciano Huck" não captei a metáfora... 🤔🤪
+
+Andrea Bispo, [2026.12.10 22:12]
+No perfil do sr. Theodore,  aparece ajudar universitarios. 
+Perguntar:
+Como fazer?
+
+Sílvia Diogo, [2026.12.10 22:12]
+aguardemos pela resposta para conseguirmos tirar a dúvida á Andrea 😅☺️
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/cdb47f260d69d18d1030834fe8468ba4bd1609e2b1d609f26f3d5c900ab894cc.png)
+
+```text
+Denis Cabral, [2026.12.10 22:07]
+Acho que a Andreia é brasileira, Diogo 🙄🤔🤭
+
+Flor, [2026.12.10 22:08]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:10]
+mesmo sendo brasileiro e me lembrando do "Show do Milhão do Luciano Huck" não captei a metáfora... 🤔🤪
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/3b04920873fae154490658479a5d8e4744a10a53a9a65fc2687f5fc8aefec22b.png)
+
+```text
+Sílvia Diogo, [2026.12.10 22:00]
+Não percebi Andrea.
+Viste isso onde?
+
+Queieoz, [2026.12.10 22:02]
+Olá 😘😘😘
+
+Denis Cabral, [2026.12.10 22:07]
+Acho que a Andreia é brasileira, Diogo 🙄🤔🤭
+
+Flor, [2026.12.10 22:08]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/e371adfc34e54a4130937ea9c56d758b3081bf5fe53250677b348ff93078b49c.png)
+
+```text
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 22:00]
+Não percebi Andrea.
+Viste isso onde?
+
+Queieoz, [2026.12.10 22:02]
+Olá 😘😘😘
+
+Denis Cabral, [2026.12.10 22:07]
+Acho que a Andreia é brasileira, Diogo 🙄🤔🤭
+
+Flor, [2026.12.10 22:08]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/389b28409c2169915178c7f46ad35eca4f12c8208b10941f86b025dd8f0df67e.png)
+
+```text
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 22:00]
+Não percebi Andrea.
+Viste isso onde?
+
+Queieoz, [2026.12.10 22:02]
+Olá 😘😘😘
+
+Denis Cabral, [2026.12.10 22:07]
+Acho que a Andreia é brasileira, Diogo 🙄🤔🤭
+
+Flor, [2026.12.10 22:08]
+[ Foto ]
+```
+
