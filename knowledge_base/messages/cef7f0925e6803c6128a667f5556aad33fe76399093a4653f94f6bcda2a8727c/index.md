@@ -1775,3 +1775,168 @@ gomes, [2026.12.10 21:45]
 13 e16
 ```
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/599090980150403a059794bec15211454a92e53721c10c1779f13a88c0e46951.png)
+
+```text
+barata, [2026.12.10 21:41]
+Excelente
+
+Toni, [2026.12.10 21:41]
+@Elly obrigado
+
+Gelson, [2026.12.10 21:41]
+….
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/5a2d768fb9e64821af48499982c2426529209ba736fe549cae16d169e3a35c28.png)
+
+```text
+Elly, [2026.12.10 21:39]
+olá
+
+Toni, [2026.12.10 21:39]
+@gomes obrigado e é a partir de que horário?
+
+barata, [2026.12.10 21:41]
+Excelente
+
+Toni, [2026.12.10 21:41]
+@Elly obrigado
+
+Gelson, [2026.12.10 21:41]
+….
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/59f0db0e67f2a64090fa6eb1dbc0f423d08a13107315ae75c2ee017ee646986e.png)
+
+```text
+Cão, [2026.12.10 21:38]
+Boa noite
+
+Neves, [2026.12.10 21:39]
+boa noite
+
+ARL &ALA&JP, [2026.12.10 21:39]
+está escrito código de resgate
+
+Elly, [2026.12.10 21:39]
+olá
+
+Toni, [2026.12.10 21:39]
+@gomes obrigado e é a partir de que horário?
+
+barata, [2026.12.10 21:41]
+Excelente
+
+Toni, [2026.12.10 21:41]
+@Elly obrigado
+
+Gelson, [2026.12.10 21:41]
+….
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/9d6c368b5802d10d86679fc46fe519f3e7a1398b57ad0314931e7dd9aa2e7c2b.png)
+
+```text
+ARL &ALA&JP, [2026.12.10 21:38]
+[ Foto ]
+
+gomes, [2026.12.10 21:38]
+todos os dias às 13 e 16 horas
+
+Cão, [2026.12.10 21:38]
+Boa noite
+
+Neves, [2026.12.10 21:39]
+boa noite
+
+ARL &ALA&JP, [2026.12.10 21:39]
+está escrito código de resgate
+
+Elly, [2026.12.10 21:39]
+olá
+
+Toni, [2026.12.10 21:39]
+@gomes obrigado e é a partir de que horário?
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/aa15d9e6d31366c89b49557d0e0c366bc63fea5f57af23da2286af15774b2fcf.png)
+
+```text
+Luerne, [2026.12.10 21:38]
+Boa noite.
+
+gomes, [2026.12.10 21:38]
+timi 08
+
+ARL &ALA&JP, [2026.12.10 21:38]
+[ Foto ]
+
+gomes, [2026.12.10 21:38]
+todos os dias às 13 e 16 horas
+
+Cão, [2026.12.10 21:38]
+Boa noite
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/69f8c8356f2652c023ff1e29b7c65c8c9f37ce49da71e91491bbcfb915a1360a.png)
+
+```text
+Martim, [2026.12.10 21:37]
+Agora já conheço o horário e as regras da promoção Vou consultar antecipadamente a página da loja e confirmar as condições de compra e pagamento antes de decidir se participo Espero que todos também façam escolhas conscientes sem ignorar os detalhes importantes por causa da pressa
+
+Toni, [2026.12.10 21:37]
+Olá boa noite onde se vê o código de resgate?
+
+Luerne, [2026.12.10 21:38]
+Boa noite.
+
+gomes, [2026.12.10 21:38]
+timi 08
+
+ARL &ALA&JP, [2026.12.10 21:38]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/51abdfbcc36ee7ae72ac50dd7cb012d2ef6e063209092fd09d571d9b464aa335.png)
+
+```text
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Martim, [2026.12.10 21:37]
+Agora já conheço o horário e as regras da promoção Vou consultar antecipadamente a página da loja e confirmar as condições de compra e pagamento antes de decidir se participo Espero que todos também façam escolhas conscientes sem ignorar os detalhes importantes por causa da pressa
+
+Toni, [2026.12.10 21:37]
+Olá boa noite onde se vê o código de resgate?
+
+Luerne, [2026.12.10 21:38]
+Boa noite.
+
+gomes, [2026.12.10 21:38]
+timi 08
+
+ARL &ALA&JP, [2026.12.10 21:38]
+[ Foto ]
+```
+

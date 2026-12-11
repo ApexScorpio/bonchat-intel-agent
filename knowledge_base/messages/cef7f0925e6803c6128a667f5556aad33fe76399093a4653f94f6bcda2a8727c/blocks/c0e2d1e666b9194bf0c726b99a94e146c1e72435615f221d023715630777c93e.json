@@ -1,0 +1,48 @@
+{
+  "raw_text": "barata, [2026.12.10 21:41]\r\nExcelente\r\n\r\nToni, [2026.12.10 21:41]\r\n@Elly obrigado\r\n\r\nGelson, [2026.12.10 21:41]\r\n….\r\n\r\nCarolina, [2026.12.10 21:43]\r\n[ Foto ]",
+  "raw_sha256": "0af977085707bbf16bcb597006b76c185fda7bd16bf3043fdfbad5139cb460f5",
+  "native_headers": [
+    {
+      "author": "barata",
+      "date": "2026-12-10",
+      "time": "21:41",
+      "offset": 0
+    },
+    {
+      "author": "Toni",
+      "date": "2026-12-10",
+      "time": "21:41",
+      "offset": 41
+    },
+    {
+      "author": "Gelson",
+      "date": "2026-12-10",
+      "time": "21:41",
+      "offset": 85
+    },
+    {
+      "author": "Carolina",
+      "date": "2026-12-10",
+      "time": "21:43",
+      "offset": 119
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    258
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T09:50:32.769915",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4785070000216365,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "cef7f0925e6803c6128a667f5556aad33fe76399093a4653f94f6bcda2a8727c",
+  "frame_hash": "c911299ed5bf23c83546db3f1374216a7c6f16bf90e609cababf7fc83bbc5834",
+  "block_id": "c0e2d1e666b9194bf0c726b99a94e146c1e72435615f221d023715630777c93e",
+  "original_sha256": "599090980150403a059794bec15211454a92e53721c10c1779f13a88c0e46951",
+  "context_image": "knowledge_base/assets/originals/599090980150403a059794bec15211454a92e53721c10c1779f13a88c0e46951.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,60 @@
+{
+  "raw_text": "Elly, [2026.12.10 21:39]\r\nolá\r\n\r\nToni, [2026.12.10 21:39]\r\n@gomes obrigado e é a partir de que horário?\r\n\r\nbarata, [2026.12.10 21:41]\r\nExcelente\r\n\r\nToni, [2026.12.10 21:41]\r\n@Elly obrigado\r\n\r\nGelson, [2026.12.10 21:41]\r\n….\r\n\r\nCarolina, [2026.12.10 21:43]\r\n[ Foto ]",
+  "raw_sha256": "e0dd65f8c764efeadd01c34173f7c8263d8ca740e46fe2ab7a7d5815347ce21f",
+  "native_headers": [
+    {
+      "author": "Elly",
+      "date": "2026-12-10",
+      "time": "21:39",
+      "offset": 0
+    },
+    {
+      "author": "Toni",
+      "date": "2026-12-10",
+      "time": "21:39",
+      "offset": 33
+    },
+    {
+      "author": "barata",
+      "date": "2026-12-10",
+      "time": "21:41",
+      "offset": 107
+    },
+    {
+      "author": "Toni",
+      "date": "2026-12-10",
+      "time": "21:41",
+      "offset": 148
+    },
+    {
+      "author": "Gelson",
+      "date": "2026-12-10",
+      "time": "21:41",
+      "offset": 192
+    },
+    {
+      "author": "Carolina",
+      "date": "2026-12-10",
+      "time": "21:43",
+      "offset": 226
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    274
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T09:50:41.454159",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.2855792000191286,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "cef7f0925e6803c6128a667f5556aad33fe76399093a4653f94f6bcda2a8727c",
+  "frame_hash": "104ca312105d3c37f2c9d45e249bf1798a9bf71b624639d1eabb4af554f1c6e5",
+  "block_id": "4f21cd04169d8eefe8b92412dc793e477596df36ac1574490a021c0ac8e0ad2c",
+  "original_sha256": "5a2d768fb9e64821af48499982c2426529209ba736fe549cae16d169e3a35c28",
+  "context_image": "knowledge_base/assets/originals/5a2d768fb9e64821af48499982c2426529209ba736fe549cae16d169e3a35c28.png",
+  "context_image_kind": "conversation_screenshot"
+}
