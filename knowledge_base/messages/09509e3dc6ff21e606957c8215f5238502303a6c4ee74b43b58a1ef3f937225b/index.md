@@ -1522,3 +1522,135 @@ TIMI Mall — Administrador, [2026.12.10 23:08]
 [ Foto ]
 ```
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/67893fb26544d5ca8af0f53a5dcab6f23e183be34484a496eb0e90ce0212a003.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:07]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:08]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/bd9167b0362a13166d198f2d578429bdd8e422095cc886cd494e5e57c59daf37.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:05]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:07]
+[ Vídeo ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/3d62e521d96c576b4da93ae98eb9bfdaf5135e5515efca241a1162583ea385e4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:05]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/be77c198f3c7178bca2ccc4a197630fa9158f6f551b6731033245de0e79d31e1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:05]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/6570f1ae3917687183c6286336a518f13f980bec5b2d544b3a5b6d86f2ac36dd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:05]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/5e8a3e6d3c724087c9a6619b0588496a98a7d3d44060e3f635d14a3862f53544.png)
+
+```text
+Erica e Ralf, [2026.12.10 23:01]
+Pra entrar pede um codigo de convite ???
+
+TIMI Mall — Administrador, [2026.12.10 23:01]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+```
+
