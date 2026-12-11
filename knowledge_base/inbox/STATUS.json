@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T12:36:33.794409",
+  "at": "2026-12-11T12:36:50.001901",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -128,7 +128,11 @@
       "native_blocks": 2,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SELECTION_CHANGED_BEFORE_COPY"
+      "error_code": "BONCHAT_NATIVE_SELECTION_CHANGED_BEFORE_COPY",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/8ce2b8124a7b97b8c876378c52974df97a7a9162fa139d7a36e577550f6fcbe2/index.md",
+      "remote_commit": "7ade5cfcbf5808a507d67f79c6d64b08f95b04c4"
     }
   },
   "complete": false,
@@ -141,7 +145,8 @@
     "fc5a679d02e8c52bc541c0ed786c06bbed81c2eeec0ad85b47e697189df9c3eb",
     "ee2e09d7430a42458a4a1d329d439e820765c934d3a09e95f330c779fcef5e2f",
     "08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877",
-    "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c"
+    "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+    "8ce2b8124a7b97b8c876378c52974df97a7a9162fa139d7a36e577550f6fcbe2"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -648,13 +653,7 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 182,
       "captured_at": "2026-12-11T10:44:06.693519"
-    },
-    {
-      "scan_key": "8ce2b8124a7b97b8c876378c52974df97a7a9162fa139d7a36e577550f6fcbe2",
-      "channel": "TIMI--NO.08",
-      "frames": 3,
-      "captured_at": "2026-12-11T12:35:02.380862"
     }
   ],
-  "latest_native_commit": "56fce6f1732b1f704210f29c253b9cf8bad4e940"
+  "latest_native_commit": "7ade5cfcbf5808a507d67f79c6d64b08f95b04c4"
 }
