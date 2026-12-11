@@ -379,3 +379,192 @@ Paulo formiga, [2026.12.11 11:43]
 como entro pa timi mall
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/c72b0cd28ad37b59998450e7c8d6d5e5761917ec6d490fb180b3603af6210bd9.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/105c4692283295d52d35e03a86fa39a895d96fe2746b34e29de8bbbe5955c83e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/2a3d86388e08f26c2a42956fa9f5b4aac8b0e34fee34c652d9af1baccc5065c0.png)
+
+```text
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/5345d96778e0813bdff260f079f6f2b4f673e9c32c931bb630919ce836573995.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/3dfa715517f281924322723f6ddcf4b73e17ab9a3e059830172f798e585d309e.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1f3822e92e4f86b023961084cf25f2ac33cb98df9e55bffc553ce1654734f4e7.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/c7dc9ac36c311875b635b7ed2b99155a946673ec0f866487c4f1623bd928b828.png)
+
+```text
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/20e23eefd5091d225c9872425e43e7c9faac63fc319f39edd62a098273423dff.png)
+
+```text
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+```
+

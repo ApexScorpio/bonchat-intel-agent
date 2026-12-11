@@ -1,0 +1,42 @@
+{
+  "raw_text": "Miguel, [2026.12.11 11:20]\r\n[ Foto ]\r\n\r\nAntónio Gomes, [2026.12.11 11:22]\r\n[ Foto ]\r\n\r\nVioleta, [2026.12.11 11:24]\r\nMesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?",
+  "raw_sha256": "3b45a980c5e9b9f737cbb8c0fbb8db1de8a0ac25f56041c8c4304f09f983bca4",
+  "native_headers": [
+    {
+      "author": "Miguel",
+      "date": "2026-12-11",
+      "time": "11:20",
+      "offset": 0
+    },
+    {
+      "author": "António Gomes",
+      "date": "2026-12-11",
+      "time": "11:22",
+      "offset": 40
+    },
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "11:24",
+      "offset": 87
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    731,
+    322
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:17:34.732328",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.234651900012977,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "e7dc325241a42fe39e22a96d1b739ce0776f771f5ab102d936351493c8ea2379",
+  "frame_hash": "263cd3f592f0f485ed18fc7bd9c9f76a995fa812fa3cc78622bb708770c5d817",
+  "block_id": "812e51962c4c22d9dda960a6d52e67e5bc5f3438524e793b8fa78ce77405c401",
+  "original_sha256": "c7dc9ac36c311875b635b7ed2b99155a946673ec0f866487c4f1623bd928b828",
+  "context_image": "knowledge_base/assets/originals/c7dc9ac36c311875b635b7ed2b99155a946673ec0f866487c4f1623bd928b828.png",
+  "context_image_kind": "conversation_screenshot"
+}
