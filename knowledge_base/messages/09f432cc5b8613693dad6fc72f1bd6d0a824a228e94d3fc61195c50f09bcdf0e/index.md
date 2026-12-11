@@ -6130,3 +6130,243 @@ Joyce, [2026.12.09 19:23]
 [ Foto ]
 ```
 
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/7602be3fdff9d6a2ddddb6cb9030905cd499dd95dbc5c1d5f3fe9458acefaadd.png)
+
+```text
+luciana, [2026.12.09 19:04]
+[ Foto ]
+
+Cindy, [2026.12.09 19:06]
+Olá a todos! Sou a Cindy.
+
+Já consegui recrutar o 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 150 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigada ao meu gerente Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir em frente! 👏
+
+Leandro, [2026.12.09 19:07]
+obrigado irei verificar
+
+Leandro, [2026.12.09 19:15]
+acabei de verificar e meu número não consta
+```
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/1744aa3e391e40b3662554bc9a618f5372df3923759f0aa097c0c8d269ef4864.png)
+
+```text
+luciana, [2026.12.09 19:04]
+[ Foto ]
+
+Cindy, [2026.12.09 19:06]
+Olá a todos! Sou a Cindy.
+
+Já consegui recrutar o 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 150 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigada ao meu gerente Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir em frente! 👏
+```
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/0fc2674b2b103480f6ae306541e20f12d75037037ee70586b23dd00a3ac38b8b.png)
+
+```text
+luciana, [2026.12.09 19:04]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+luciana, [2026.12.09 19:04]
+[ Foto ]
+
+Cindy, [2026.12.09 19:06]
+Olá a todos! Sou a Cindy.
+
+Já consegui recrutar o 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 150 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigada ao meu gerente Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir em frente! 👏
+```
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/2e2cfa6baae262b2c32c90eb8394f21cbdff30bffeb1e4cf4160a0b0fb0ac7d9.png)
+
+```text
+luciana, [2026.12.09 19:04]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+luciana, [2026.12.09 19:04]
+[ Foto ]
+```
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/0d02e28a6e7720410d55165df3c3cc4b1f661897a0c5e8f6e4e212d639d232c1.png)
+
+```text
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 19:00]
+Vamos TIMI Brasil 💚🚲
+
+luciana, [2026.12.09 19:04]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+luciana, [2026.12.09 19:04]
+[ Foto ]
+```
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/073cb3d3834d503054979030b2ed5a16a742fb1f59616e3f7a9ce2f566342689.png)
+
+```text
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 19:00]
+Vamos TIMI Brasil 💚🚲
+
+luciana, [2026.12.09 19:04]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+luciana, [2026.12.09 19:04]
+[ Foto ]
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/6f633f84e82680cd23cfc48c24d641efaf4836324b46e8cc381c32ac582c85e2.png)
+
+```text
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 19:00]
+Vamos TIMI Brasil 💚🚲
+
+luciana, [2026.12.09 19:04]
+Olá a todos, eu sou a Luciana 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite S!
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 580 USDT!
+
+Agradeço ao meu convidante Gustavo e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/0776a816003e9e57f4c9a0381f80fefbe3573fdb4ffa7b4810c5c39bd05be0f2.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 19:00]
+Vamos TIMI Brasil 💚🚲
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/a211b2f0a094618baca7b43863a3695c113e4437a8616a4f2599983cb3c9fe1d.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/ae91c3daeb50e948deed7b76bdbdf33c70e413fc931088352e448ba4c91883b9.png)
+
+```text
+Adelino Sousa, [2026.12.09 18:58]
+Olá a todos, eu sou o Adelino
+
+Ontem, dia 08 de dezembro recrutei com sucesso os 4° e 5.º membros e fui promovido a Elite SS !
+
+Já recebi 1205 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 1205 USDT!
+
+Agradeço ao meu convidante José Moura e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Adelino Sousa, [2026.12.09 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.09 18:59]
+[ Foto ]
+```
+
