@@ -2713,3 +2713,182 @@ Joana, [2026.12.10 21:48]
 [ Foto ]
 ```
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/1570cded37633d2434e03ec10c78bdf76d61424544e35fa8a07ab1b57f09a70b.png)
+
+```text
+nei, [2026.12.10 21:47]
+[ Foto ]
+
+nei, [2026.12.10 21:47]
+Meu primeiro pagamento timi mall recebido
+
+Lu, [2026.12.10 21:48]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/9ce3663d136d95dafb69ee5c4ae6cbd52063439dc685cf2681809b118bda85c2.png)
+
+```text
+nei, [2026.12.10 21:47]
+[ Foto ]
+
+nei, [2026.12.10 21:47]
+Meu primeiro pagamento timi mall recebido
+
+Lu, [2026.12.10 21:48]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/9aef2fec51fe3b1e4b8af3c84f0242a288eb79cce0150f29b159cc2690988327.png)
+
+```text
+Fénix Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+nei, [2026.12.10 21:47]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/5275627b1975a43da6382437aded3b24f3aa3e44014a7117f5ba7fe4d3642219.png)
+
+```text
+Fénix Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+nei, [2026.12.10 21:47]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/230f9b188169db758c24716bcd7a8195aff6c20d0f5bd51ffa9aede5ccdbdd50.png)
+
+```text
+Branca Correia, [2026.12.10 21:45]
+[ Foto ]
+
+Fortunato, [2026.12.10 21:46]
+Obrigado pela informação. Boa noite a todos
+
+Fénix Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+nei, [2026.12.10 21:47]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/38979ef9e8b3a855136ebf39833b130d909279026082ca15911b7e6f973a20f0.png)
+
+```text
+Branca Correia, [2026.12.10 21:45]
+[ Foto ]
+
+Fortunato, [2026.12.10 21:46]
+Obrigado pela informação. Boa noite a todos
+
+Fénix Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/3709f6ba6e20cf20d1cba4b6d31f9057ac7d7629488b4bd75efc79a4c074c44b.png)
+
+```text
+Branca Correia, [2026.12.10 21:45]
+[ Foto ]
+
+Fortunato, [2026.12.10 21:46]
+Obrigado pela informação. Boa noite a todos
+
+Fénix Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/8f1dce280c70a64ff502e3364a2e073133d4dc7174d49f95b77034afce9a12bc.png)
+
+```text
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+Branca Correia, [2026.12.10 21:45]
+[ Foto ]
+```
+
