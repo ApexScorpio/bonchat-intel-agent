@@ -2845,3 +2845,123 @@ Branca Correia, [2026.12.10 21:45]
 [ Foto ]
 ```
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/4ff93e41d234588b2e81121bb21e3bb997db738553ff9d9564c668a2f6fec2ec.png)
+
+```text
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+Branca Correia, [2026.12.10 21:45]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/e59ebe640cea2b26a5d9740aee3a06539f584698044659f61dab301f02221e80.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 21:39]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Oliver, [2026.12.10 21:39]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+Branca Correia, [2026.12.10 21:45]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/166b7d75ba75c7e79b189acaf3e57128ea0408f033499c672aceceb4281b50c9.png)
+
+```text
+Dany, [2026.12.10 21:37]
+é a padrão ou a particular ?
+
+TIMI Mall — Administrador, [2026.12.10 21:39]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Oliver, [2026.12.10 21:39]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/fd9aa27b506e705f0459652ceacc2893217b5f449ac03ba551268a00f44174e3.png)
+
+```text
+Marta, [2026.12.10 21:37]
+[ Foto ]
+
+Dany, [2026.12.10 21:37]
+é a padrão ou a particular ?
+
+TIMI Mall — Administrador, [2026.12.10 21:39]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Oliver, [2026.12.10 21:39]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/7877db670d2db5b392ddc59ccf92719f3edc7d51b064a972dbb33420d466ea85.png)
+
+```text
+Marta, [2026.12.10 21:37]
+[ Foto ]
+
+Dany, [2026.12.10 21:37]
+é a padrão ou a particular ?
+
+TIMI Mall — Administrador, [2026.12.10 21:39]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Oliver, [2026.12.10 21:39]
+Link para download da aplicação TIMI MALL: timiaab.com
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/8f32fe5598ee749030cd3c77783a6bb12b6838df20ca2a94e51425b1652a8bbc.png)
+
+```text
+Jhonatan, [2026.12.10 21:37]
+está colocando a senha padrão,?
+
+Marta, [2026.12.10 21:37]
+[ Foto ]
+
+Dany, [2026.12.10 21:37]
+é a padrão ou a particular ?
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/fdeb0985aa3392101f9d463fc25820cee7340c192f8ce6cbaab4ffd5c57de7c1.png)
+
+```text
+Dany, [2026.12.10 21:36]
+boa noite, estou tentado fazer um.saque na timi mall mas a senha esta dando erro. como devo proceder?
+
+Marthania, [2026.12.10 21:36]
+sempre no grupo 08 sai todos os dias apartir das 11h e a noite apartir das 19h
+
+Jhonatan, [2026.12.10 21:37]
+está colocando a senha padrão,?
+
+Marta, [2026.12.10 21:37]
+[ Foto ]
+```
+
