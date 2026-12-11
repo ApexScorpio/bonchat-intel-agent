@@ -250,3 +250,130 @@ TIMI, [2026.12.08 17:18]
 [ Foto ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/774ce963cfc8f2970607257f8ca9dabb6269d0cbe9ef5c7eaf49fa8dfe523eb1.png)
+
+```text
+TIMI, [2026.12.07 12:00]
+🎊🎊🎊Parabéns ao Quaresma por ter ajudado o seu subordinado Milton a ser promovido a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/2e482645a1bca09f58befce215849f47afef6762ac423e0a91be7b1ee5985200.png)
+
+```text
+TIMI, [2026.12.07 12:00]
+🎊🎊🎊Parabéns ao Quaresma por ter ajudado o seu subordinado Milton a ser promovido a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/47c1b3371b4f82d68e16d4f3ad06f4bb432123ac2944a08031f0b2187d95f8ce.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/ca4d661a38a4676111d7c7a8981523e5260234282d81a21f6566c185f655f605.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/f76506f49d5fb178a930b2579c430f1b963fd1f4de41b1d3a24a5aa2ac882e70.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/0cf0f98193babbd8c0c19d79bafcbb8c22f07bb8569cf81c4aeda93ae445c24b.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/f8de82b11e733d3ced34d50da0a6bf1142da5e1e294247cd2d675c564eddd92c.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/93e8633c02745587cc69f8419b48328e56ba510dfb226a9886e7114929020ba3.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/2b79cf318c1f158998dea051492d4639d5ff87533b3b5c517602b3b92796deec.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
