@@ -4673,3 +4673,222 @@ Borralho, [2026.12.10 21:21]
 0,62
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/47fe754576963969b31cb082998e1cfcd347c1e1bd4586986c13ee7462052282.png)
+
+```text
+Sandra, [2026.12.10 21:21]
+0.36
+
+alan, [2026.12.10 21:21]
+0.33
+
+Ligia, [2026.12.10 21:21]
+0.41
+
+Ilto, [2026.12.10 21:21]
+75 nao conta 😂
+
+Brice Cunha, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/e506b69408f98e3a1c66df6c8f7a4e8bf855b861b464289e336082e3eb622af4.png)
+
+```text
+Paulo Ramalho, [2026.12.10 21:21]
+0.19
+
+Gênero da Cruz, [2026.12.10 21:21]
+0.47
+
+mariana, [2026.12.10 21:21]
+muito bom
+
+Sandra, [2026.12.10 21:21]
+0.36
+
+alan, [2026.12.10 21:21]
+0.33
+
+Ligia, [2026.12.10 21:21]
+0.41
+
+Ilto, [2026.12.10 21:21]
+75 nao conta 😂
+
+Brice Cunha, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/748b6822c2cc33299f36713faebd8ab0343f6f74d607380bf75cc4940c008fb5.png)
+
+```text
+maria quintinhas, [2026.12.10 21:21]
+[ Foto ]
+
+Edgar Afonso, [2026.12.10 21:21]
+0,74
+
+Paulo Ramalho, [2026.12.10 21:21]
+0.19
+
+Gênero da Cruz, [2026.12.10 21:21]
+0.47
+
+mariana, [2026.12.10 21:21]
+muito bom
+
+Sandra, [2026.12.10 21:21]
+0.36
+
+alan, [2026.12.10 21:21]
+0.33
+
+Ligia, [2026.12.10 21:21]
+0.41
+
+Ilto, [2026.12.10 21:21]
+75 nao conta 😂
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/6c0e3d37d3a8c5920a24c4e6d521ccdcb62fe79be906fa1815c022d2cd019787.png)
+
+```text
+maria quintinhas, [2026.12.10 21:21]
+[ Foto ]
+
+Edgar Afonso, [2026.12.10 21:21]
+0,74
+
+Paulo Ramalho, [2026.12.10 21:21]
+0.19
+
+Gênero da Cruz, [2026.12.10 21:21]
+0.47
+
+mariana, [2026.12.10 21:21]
+muito bom
+
+Sandra, [2026.12.10 21:21]
+0.36
+
+alan, [2026.12.10 21:21]
+0.33
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/f1ab5c105e0c81619ecf2a194befd6a5b64d47ffc972210e484d0f76daf6f4fd.png)
+
+```text
+maria quintinhas, [2026.12.10 21:21]
+[ Foto ]
+
+Edgar Afonso, [2026.12.10 21:21]
+0,74
+
+Paulo Ramalho, [2026.12.10 21:21]
+0.19
+
+Gênero da Cruz, [2026.12.10 21:21]
+0.47
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/011a65a8972a52e097d45df3ff16391b445f94655430e0eb7465001053f13e80.png)
+
+```text
+Sara, [2026.12.10 21:20]
+0.41
+
+Bruno, [2026.12.10 21:20]
+0,43
+
+Afonso, [2026.12.10 21:21]
+0.74
+
+Suely Domingues, [2026.12.10 21:21]
+0,78
+
+maria quintinhas, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/e802d3017c6613b58ebdb6e86b09c87081b5dabcfbf9a7bbfc3c9ac443b0accf.png)
+
+```text
+Rick, [2026.12.10 21:20]
+0.46
+
+Agnalda, [2026.12.10 21:20]
+0.08
+
+Alessandra, [2026.12.10 21:20]
+0.16
+
+Sara, [2026.12.10 21:20]
+0.41
+
+Bruno, [2026.12.10 21:20]
+0,43
+
+Afonso, [2026.12.10 21:21]
+0.74
+
+Suely Domingues, [2026.12.10 21:21]
+0,78
+
+maria quintinhas, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/3304e8bb1cdf831c10000db0b14a4af2c9bc8363f33d74e96b2e3c1f98d5062d.png)
+
+```text
+Amaral, [2026.12.10 21:20]
+0.21
+
+Nàdiia Pinto 🦋, [2026.12.10 21:20]
+0.44
+
+Costa, [2026.12.10 21:20]
+0.13
+
+Rick, [2026.12.10 21:20]
+0.46
+
+Agnalda, [2026.12.10 21:20]
+0.08
+
+Alessandra, [2026.12.10 21:20]
+0.16
+
+Sara, [2026.12.10 21:20]
+0.41
+
+Bruno, [2026.12.10 21:20]
+0,43
+
+Afonso, [2026.12.10 21:21]
+0.74
+
+Suely Domingues, [2026.12.10 21:21]
+0,78
+
+maria quintinhas, [2026.12.10 21:21]
+[ Foto ]
+```
+

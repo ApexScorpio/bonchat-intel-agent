@@ -1,0 +1,54 @@
+{
+  "raw_text": "Sandra, [2026.12.10 21:21]\r\n0.36\r\n\r\nalan, [2026.12.10 21:21]\r\n0.33\r\n\r\nLigia, [2026.12.10 21:21]\r\n0.41\r\n\r\nIlto, [2026.12.10 21:21]\r\n75 nao conta 😂\r\n\r\nBrice Cunha, [2026.12.10 21:21]\r\n[ Foto ]",
+  "raw_sha256": "8207ada74a5b320c9c5f18b1ff1a0f24d63f10d594aa402e694cb5b00982ec2d",
+  "native_headers": [
+    {
+      "author": "Sandra",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 0
+    },
+    {
+      "author": "alan",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 36
+    },
+    {
+      "author": "Ligia",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 70
+    },
+    {
+      "author": "Ilto",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 105
+    },
+    {
+      "author": "Brice Cunha",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 149
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    541,
+    210
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:27:14.576351",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.836576000088826,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "39ab9bd9fbaa7e00864e3283711ea5ff05a83e185cc7593451ac819ffc7b0906",
+  "block_id": "3a6aac7feb8cf61ba6584c4fd3047f5ba2adaf0e779a1f57912ea88e0a7db6db",
+  "original_sha256": "47fe754576963969b31cb082998e1cfcd347c1e1bd4586986c13ee7462052282",
+  "context_image": "knowledge_base/assets/originals/47fe754576963969b31cb082998e1cfcd347c1e1bd4586986c13ee7462052282.png",
+  "context_image_kind": "conversation_screenshot"
+}

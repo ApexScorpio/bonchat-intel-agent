@@ -1,0 +1,72 @@
+{
+  "raw_text": "Rick, [2026.12.10 21:20]\r\n0.46\r\n\r\nAgnalda, [2026.12.10 21:20]\r\n0.08\r\n\r\nAlessandra, [2026.12.10 21:20]\r\n0.16\r\n\r\nSara, [2026.12.10 21:20]\r\n0.41\r\n\r\nBruno, [2026.12.10 21:20]\r\n0,43\r\n\r\nAfonso, [2026.12.10 21:21]\r\n0.74\r\n\r\nSuely Domingues, [2026.12.10 21:21]\r\n0,78\r\n\r\nmaria quintinhas, [2026.12.10 21:21]\r\n[ Foto ]",
+  "raw_sha256": "b67b2406bc6714285cdba2141d83ca190ec552d679620bc88c5d515fb97f4ebe",
+  "native_headers": [
+    {
+      "author": "Rick",
+      "date": "2026-12-10",
+      "time": "21:20",
+      "offset": 0
+    },
+    {
+      "author": "Agnalda",
+      "date": "2026-12-10",
+      "time": "21:20",
+      "offset": 34
+    },
+    {
+      "author": "Alessandra",
+      "date": "2026-12-10",
+      "time": "21:20",
+      "offset": 71
+    },
+    {
+      "author": "Sara",
+      "date": "2026-12-10",
+      "time": "21:20",
+      "offset": 111
+    },
+    {
+      "author": "Bruno",
+      "date": "2026-12-10",
+      "time": "21:20",
+      "offset": 145
+    },
+    {
+      "author": "Afonso",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 180
+    },
+    {
+      "author": "Suely Domingues",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 216
+    },
+    {
+      "author": "maria quintinhas",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 261
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    534,
+    212
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:28:06.007744",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.551264900015667,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "05dc97480d4c54ba1b1811e37bfcc18aa062dd8c0798f72e2b257c8845e1b836",
+  "block_id": "0d0b1c6b034f5e1e2a1e6f96d1cce0ca591316afe05bcaf4d3e56d19ebee1078",
+  "original_sha256": "e802d3017c6613b58ebdb6e86b09c87081b5dabcfbf9a7bbfc3c9ac443b0accf",
+  "context_image": "knowledge_base/assets/originals/e802d3017c6613b58ebdb6e86b09c87081b5dabcfbf9a7bbfc3c9ac443b0accf.png",
+  "context_image_kind": "conversation_screenshot"
+}
