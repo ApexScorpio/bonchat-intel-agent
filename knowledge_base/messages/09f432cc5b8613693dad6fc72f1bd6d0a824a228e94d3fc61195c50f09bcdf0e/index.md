@@ -6610,3 +6610,298 @@ Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora tam
 Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
 ```
 
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/bc5732321a240250eec4171e7fc36a792bdd1ef416e95f9e8fcb777e3da9830e.png)
+
+```text
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Marcio Souza, [2026.12.09 18:49]
+Olá a todos, sou o Márcio
+
+Hoje ajudei o Lucas, membro da equipa, a subir a agente de nível 2, e agora também tenho 2 agentes de nível 2, e eu próprio subi a agente de nível 3!
+
+💰 Por isso recebi um prémio de promoção de 400 USDT e um tablet no valor de 300 USDT! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/444da5099f017e81d2c0d147dde76cff31c35261b826a0dcb18b1f72886ee0a0.png)
+
+```text
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/078626c0ee5a5fc982874060e417898a0b09c01dc3c16fd1acfa0c37105d2a70.png)
+
+```text
+Mathew, [2026.12.09 18:42]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/b7adaaa050f66ecbed200add9746a18bda592d396ac91764b98b08e2905dab00.png)
+
+```text
+Mariana, [2026.12.09 18:39]
+Acredito que muitos parceiros, tal como eu, estão à espera de que a loja TIMI lance mais produtos com benefícios. A loja é muito prática de utilizar; espero que a empresa possa lançar no futuro alguns pacotes de benefícios exclusivos!
+
+Mathew, [2026.12.09 18:42]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+
+TIMI, [2026.12.09 18:48]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/7aa77107a699e40f74ca19e2baecaca0f8bb7fe2f37b3942f02772dffcba28fc.png)
+
+```text
+Filomena, [2026.12.09 18:32]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos, o que é muito prático para mim, que trabalho. Espero que a empresa nos possa trazer mais benefícios e promoções da loja.
+
+Rafael Reis, [2026.12.09 18:33]
+Parabéns, Felipe! 👏👏
+
+Mariana, [2026.12.09 18:39]
+Acredito que muitos parceiros, tal como eu, estão à espera de que a loja TIMI lance mais produtos com benefícios. A loja é muito prática de utilizar; espero que a empresa possa lançar no futuro alguns pacotes de benefícios exclusivos!
+
+Mathew, [2026.12.09 18:42]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 18:48]
+[ Arquivo : Lista do sorteio da sorte-1.png ]
+```
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/ee00320ebbe1c7bb1bd597af1295952f6581fe2cecfaf8d25490b31aee53b384.png)
+
+```text
+Leandro, [2026.12.09 18:30]
+muito obrigado agradeço
+
+Filomena, [2026.12.09 18:32]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos, o que é muito prático para mim, que trabalho. Espero que a empresa nos possa trazer mais benefícios e promoções da loja.
+
+Rafael Reis, [2026.12.09 18:33]
+Parabéns, Felipe! 👏👏
+
+Mariana, [2026.12.09 18:39]
+Acredito que muitos parceiros, tal como eu, estão à espera de que a loja TIMI lance mais produtos com benefícios. A loja é muito prática de utilizar; espero que a empresa possa lançar no futuro alguns pacotes de benefícios exclusivos!
+
+Mathew, [2026.12.09 18:42]
+Olá a todos, eu sou Mathew McAleer
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Ricardo Martins a ser promovido a Elite SS!
+
+💰 Recebi com sucesso 400USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor Theodore e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/37219845a90a52770e8ac198cf81714b98495db94409fe337ee9e3e08f87a29d.png)
+
+```text
+Diana, [2026.12.09 18:23]
+Se a loja TIMI puder lançar regularmente alguns pacotes com promoções, acredito que atrairá a atenção de mais parceiros, e todos também terão mais opções!
+
+Ana, [2026.12.09 18:26]
+Também espero que a empresa TIMI possa considerar lançar alguns pacotes de benefícios da loja, para que mais parceiros que ainda não compraram tenham a oportunidade de experimentar os benefícios da loja.
+
+Felipe TIMI 🇧🇷, [2026.12.09 18:29]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+
+Leandro, [2026.12.09 18:30]
+muito obrigado agradeço
+
+Filomena, [2026.12.09 18:32]
+Gosto muito da loja TIMI: não é preciso introduzir código de verificação nem ativar dispositivos, o que é muito prático para mim, que trabalho. Espero que a empresa nos possa trazer mais benefícios e promoções da loja.
+
+Rafael Reis, [2026.12.09 18:33]
+Parabéns, Felipe! 👏👏
+```
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/9926fac047e8f355583bfe49baf84889c61102b153373a5e74592cb1d3613c0b.png)
+
+```text
+Cintia, [2026.12.09 18:20]
+Olá a todos! Sou a Cintia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Diana, [2026.12.09 18:23]
+Se a loja TIMI puder lançar regularmente alguns pacotes com promoções, acredito que atrairá a atenção de mais parceiros, e todos também terão mais opções!
+
+Ana, [2026.12.09 18:26]
+Também espero que a empresa TIMI possa considerar lançar alguns pacotes de benefícios da loja, para que mais parceiros que ainda não compraram tenham a oportunidade de experimentar os benefícios da loja.
+
+Felipe TIMI 🇧🇷, [2026.12.09 18:29]
+Olá a todos, sou o Felipe. Hoje consegui subir a agente de nível 4.
+
+Desta vez recebi a recompensa de promoção a agente de nível 4: 800 dólares.
+Recebo um salário de agente estável de 750 USDT por mês, pago em 250 USDT nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Diego, obrigado ao meu gestor Theodore, obrigado à empresa TIMI
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/078f93eb11c15e187f8995dad1afa46b2570f5ec2eb24aaa5f1c42fd588049b2.png)
+
+```text
+Leandro, [2026.12.09 18:09]
+meu número não está na lista e tem alguns números repetidos poderia me ajudar ?
+
+TIMI, [2026.12.09 18:14]
+Por favor, não te preocupes; daqui a pouco vou atualizar e publicar os números estatísticos mais recentes.
+
+Jaime, [2026.12.09 18:15]
+Considero que a loja TIMI realmente me trouxe bastantes comodidades. Espero que, no futuro, se possam acrescentar mais produtos com benefícios, para que todos tenham mais oportunidades de ganhar benefícios.
+
+Cintia, [2026.12.09 18:20]
+Olá a todos! Sou a Cintia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 476 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
