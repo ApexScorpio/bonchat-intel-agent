@@ -3405,3 +3405,105 @@ edmar, [2026.12.10 20:45]
 boa noite
 ```
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/6cd8435cf548ed2d62f026621c2e6eccd1324b853d322b0c6aa4a4b3c1ae175b.png)
+
+```text
+Emanoelle, [2026.12.10 20:41]
+[ Foto ]
+
+Mungongo, [2026.12.10 20:43]
+Ok
+
+Dolores, [2026.12.10 20:44]
+Podes entrar antecipadamente na TIMI MALL para consultar os produtos da promoção e conhecer os detalhes e as condições de participação Se tiveres alguma dúvida consulta primeiro o administrador da loja
+
+Carlos Leituga, [2026.12.10 20:44]
+Boa noite
+
+Davi, [2026.12.10 20:44]
+presente
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/b1ebf65a1e12918e630c3390fb0cbd33768c3df796dd9d11f431b794cd72ef78.png)
+
+```text
+Emanoelle, [2026.12.10 20:41]
+[ Foto ]
+
+Mungongo, [2026.12.10 20:43]
+Ok
+
+Dolores, [2026.12.10 20:44]
+Podes entrar antecipadamente na TIMI MALL para consultar os produtos da promoção e conhecer os detalhes e as condições de participação Se tiveres alguma dúvida consulta primeiro o administrador da loja
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/0c61131567e5b71ce3e5cdbaa4dbb67019b27f72cd557e3037e6a8e8e58b3f10.png)
+
+```text
+Francisco, [2026.12.10 20:41]
+Cada gestor tem os seus próprios grupos Por isso presta atenção aos grupos em que as outras pessoas publicam e não perguntes porque não estás incluído neles
+
+Martim, [2026.12.10 20:41]
+Nas promoções anteriores da loja costumava procurar os produtos apenas quando o período de compras começava Desta vez acho melhor familiarizar-me com a página com antecedência
+
+Emanoelle, [2026.12.10 20:41]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/8a3038e3230df4208a799262d51924d17b463a9d9d4e826c3138c2a616ac73c2.png)
+
+```text
+Francisco, [2026.12.10 20:41]
+Cada gestor tem os seus próprios grupos Por isso presta atenção aos grupos em que as outras pessoas publicam e não perguntes porque não estás incluído neles
+
+Martim, [2026.12.10 20:41]
+Nas promoções anteriores da loja costumava procurar os produtos apenas quando o período de compras começava Desta vez acho melhor familiarizar-me com a página com antecedência
+
+Emanoelle, [2026.12.10 20:41]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/cd69f30ba83715964957a3b968d76ec3f860d27a2df0a0e2aeeee269a27af322.png)
+
+```text
+IA, [2026.12.10 20:41]
+[ Vídeo ]
+
+Francisco, [2026.12.10 20:41]
+Cada gestor tem os seus próprios grupos Por isso presta atenção aos grupos em que as outras pessoas publicam e não perguntes porque não estás incluído neles
+
+Martim, [2026.12.10 20:41]
+Nas promoções anteriores da loja costumava procurar os produtos apenas quando o período de compras começava Desta vez acho melhor familiarizar-me com a página com antecedência
+
+Emanoelle, [2026.12.10 20:41]
+[ Foto ]
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/ce87c11f7a2a21a70380be660e26adee3b5385b078cb0446be0fd47702980fb3.png)
+
+```text
+Aida Bras, [2026.12.10 20:40]
+Hoje é o meu segundo dia
+
+IA, [2026.12.10 20:41]
+A primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná
+
+IA, [2026.12.10 20:41]
+[ Vídeo ]
+
+Francisco, [2026.12.10 20:41]
+Cada gestor tem os seus próprios grupos Por isso presta atenção aos grupos em que as outras pessoas publicam e não perguntes porque não estás incluído neles
+```
+
