@@ -4088,3 +4088,158 @@ TIMI, [2026.12.05 21:52]
 [ Vídeo ]
 ```
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/bffd14df0954d073ae763023229216381c379cebcd2611cbb48ea8b9216aac0b.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/aa9a4eb985500e04594cb5af5124b6d850ee61fa706cdb7ae2db5f7dbc507e64.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/373b9918189d8478818fc5124f576a0c7fc537401ba5a548b3f4c9b1dcfd543e.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/880f77d8e7504fb2c1f25cad883f1e5c430ba2e5b5364ebb8ae7f0c2081aa665.png)
+
+```text
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/7e44fcadb143f954fc014bc5b1c95b8efc4600604579a8968e2f27b97365d461.png)
+
+```text
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/d50ceb79ea7fb9e24f95363ea8fbf9f88805a836e492f3894b231917f6a90702.png)
+
+```text
+TIMI, [2026.12.05 20:31]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:31]
+LEOMAX ARENA
+
+Nome: LEOMAX ARENA 965
+
+Endereço no Google: https://maps.app.goo.gl/xSBM7SsBCYTt6R1M6
+
+Região: Brasil
+
+TIMI, [2026.12.05 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 20:35]
+Ótica Avenida dos Olhos
+
+Nome: Ótica Avenida dos Olhos/TIMI NO.988
+
+Endereço no Google: https://maps.app.goo.gl/yxPfDuns6YPoqYDu9
+
+Região: Brasil
+```
+
