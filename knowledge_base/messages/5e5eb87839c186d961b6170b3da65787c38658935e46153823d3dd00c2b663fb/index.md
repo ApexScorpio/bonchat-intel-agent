@@ -2207,3 +2207,171 @@ Fatima Vicente, [2026.12.11 20:43]
 [ Foto ]
 ```
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/2ccb1be9bd6dc26196ac67d145a0cd1534a5ac4136cd295fdbb0d0302a38a3cf.png)
+
+```text
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/e98160a144b7c830f5109e2536ab2b6bc2ba1c326b3301a1b52a1848b637fad5.png)
+
+```text
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/b9e7a77737087c5f76847db88095f5df2045c351d291b272d81bcb551cbe899f.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/da1e63bd2779e52635b8bc335a099bffa6c7194ba8857e6dad5dc17647211d85.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/70deccb5baca7ce910115ef78ce79fb0b5bdca5c99c177505f54e9010b8ca5ff.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/ec65bd7b3a7674cc99b56234598d53c7ff1be0d1a7c7c3d55e16f00574e48e40.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/44979a1b72d8b0892b00a98ecbd6ec153d898b638f985e4bf1ba28b833306aad.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/cb5413d0189a7b53098f0924d19c03daee18a88449459da2a9d0c1acaf89d631.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/e83420545557ab64d4b328938bde15e031c241e67b7d8512a856db51219e2274.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
