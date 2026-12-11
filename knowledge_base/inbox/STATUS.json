@@ -1,10 +1,22 @@
 {
-  "at": "2026-12-10T19:45:39.504923",
+  "at": "2026-12-11T09:38:58.494736",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-09",
   "collector_version": 4,
   "channels": {
+    "TIMI--NO.08": {
+      "complete": false,
+      "read_complete": false,
+      "reason": "leitura em curso",
+      "group_header_verified": true,
+      "scan_key": "aa4f423241071733d2b1e9f2261992a62c8b6be64b2008946427be0856760225",
+      "frames": 1,
+      "boundary_review_required": false,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
+    },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
       "read_complete": true,
@@ -126,19 +138,6 @@
       "frames": 80,
       "draft_exported": false,
       "boundary_review_required": false
-    },
-    "TIMI--NO.08": {
-      "complete": false,
-      "read_complete": false,
-      "reason": "leitura em curso",
-      "group_header_verified": true,
-      "scan_key": "4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c",
-      "frames": 141,
-      "draft_exported": false,
-      "boundary_review_required": false,
-      "native_blocks": 140,
-      "native_error_count": 0,
-      "native_text_complete": false
     }
   },
   "complete": false,
@@ -624,7 +623,7 @@
     {
       "scan_key": "4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c",
       "channel": "TIMI--NO.08",
-      "frames": 141,
+      "frames": 143,
       "captured_at": "2026-12-10T14:40:03.417467"
     },
     {
@@ -638,7 +637,12 @@
       "channel": "TIMI-68",
       "frames": 80,
       "captured_at": "2026-12-10T18:00:19.061212"
+    },
+    {
+      "scan_key": "aa4f423241071733d2b1e9f2261992a62c8b6be64b2008946427be0856760225",
+      "channel": "TIMI--NO.08",
+      "frames": 1,
+      "captured_at": "2026-12-11T09:38:52.776771"
     }
-  ],
-  "latest_native_commit": "5af430231e135dc692efa679d7f612f590e15d4c"
+  ]
 }
