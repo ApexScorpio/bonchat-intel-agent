@@ -27,3 +27,226 @@ TIMI, [2026.12.11 22:22]
 [ Vídeo ]
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/e568a13c6ae7eb2d2f142b9f8c85fdee41a1c97944310f03359e072f89f3e1f7.png)
+
+```text
+TIMI, [2026.12.11 19:19]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:19]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.11 22:09]
+[ Vídeo ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/267e30924aeb0f99b20811b53b6642f698fceb4f1f933325b46d2ea742d40216.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:19]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:19]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/8530f7a1910a3ee559af33e97fab0bd04f3213fa0ba66de6371c6f9364a6be81.png)
+
+```text
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+
+TIMI, [2026.12.11 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:34]
+🎉 Parabéns à parceira Paula por ter usado 150 pontos para trocar com sucesso o presente que desejava! 🎁
+
+Esperamos que mais parceiros participem ativamente na interação do grupo, nas reuniões e nas diversas atividades de pontos, aproveitem bem os pontos para trocar benefícios e acrescentem mais surpresas à vossa vida!
+
+TIMI, [2026.12.11 17:44]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:44]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/38458dc5fef8f3e64a5c4461f98cbbfd97a38d0627e392f9d886e52f3ab298cd.png)
+
+```text
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+
+TIMI, [2026.12.11 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:34]
+🎉 Parabéns à parceira Paula por ter usado 150 pontos para trocar com sucesso o presente que desejava! 🎁
+
+Esperamos que mais parceiros participem ativamente na interação do grupo, nas reuniões e nas diversas atividades de pontos, aproveitem bem os pontos para trocar benefícios e acrescentem mais surpresas à vossa vida!
+
+TIMI, [2026.12.11 17:44]
+[ Vídeo ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/b5fb6e0e4b29808c79c307eeed7780a9cc1f1c6452fa53a7e8aee306de878953.png)
+
+```text
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+
+TIMI, [2026.12.11 17:33]
+[ Vídeo ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/e67a8051dc1c5cfc9aecca7d037e1cfa3488de188e187d868faed800e1f41821.png)
+
+```text
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/b048efafdf76930e7e12bce3abe25540a7c5ed558174f0395f5b956d55ca4447.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:13]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/2614cd3ec3acb73234322a11b86eca04f16f911117f5768a50bb584d626e52e9.png)
+
+```text
+TIMI, [2026.12.08 15:47]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:47]
+Loja de telemóveis NO.1109
+
+Nome: TIMI-NO.1109 WCELULARES ASSISTENCIA
+
+Endereço no Google: https://maps.app.goo.gl/qj8cS5qqgvrKXAMK8
+
+Região: Brasil
+
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+```
+
