@@ -3168,3 +3168,138 @@ Diana, [2026.12.10 21:30]
 Fico a aguardar que os fundos sejam recebidos. Agradeço ao Theodore por toda a ajuda!
 ```
 
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/f7fb9252b28bcabd9405ffb3b62c35ccd33f35a6fe1cc7f0b0aed7453afde7ff.png)
+
+```text
+María, [2026.12.10 21:22]
+[ Foto ]
+
+María, [2026.12.10 21:24]
+O montante já está preparado e só estou à espera do início da promoção para poder efetuar a compra
+
+Marques, [2026.12.10 21:25]
+Peça a pessoa que a convidou para a Timi
+
+bia, [2026.12.10 21:30]
+boa noite
+
+Diana, [2026.12.10 21:30]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/6ff5370a03024c75eb8750962bf333f0ddfa362035c1b8b4f069285fa210f4af.png)
+
+```text
+María, [2026.12.10 21:22]
+[ Foto ]
+
+María, [2026.12.10 21:24]
+O montante já está preparado e só estou à espera do início da promoção para poder efetuar a compra
+
+Marques, [2026.12.10 21:25]
+Peça a pessoa que a convidou para a Timi
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/caa2072eeb8cd69b6a3a356d745af18b5e96ae616653cc00ad908646064692be.png)
+
+```text
+July, [2026.12.10 21:22]
+Boa noite! Vocês têm o link para baixar o app do Timi Mall?
+
+María, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/7f6d4722d7303207df2e54588e2be68dec558ef38da58e36954641e0ef5382a4.png)
+
+```text
+Esteves, [2026.12.10 21:02]
+[ Foto ]
+
+July, [2026.12.10 21:22]
+Boa noite! Vocês têm o link para baixar o app do Timi Mall?
+
+María, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/c80c09701fb273ed3fb519ace6375eeee5ffb1f8f862aabecba190ad389f16df.png)
+
+```text
+Esteves, [2026.12.10 21:02]
+[ Foto ]
+
+July, [2026.12.10 21:22]
+Boa noite! Vocês têm o link para baixar o app do Timi Mall?
+
+María, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/857e774ba77b664e3d25b6d172e3af08b889aeae6e0e115ac5d1d93f5176f78e.png)
+
+```text
+Arminda, [2026.12.10 21:01]
+Retirada efetuada com sucesso da Timi Mall, a primeira de muitas concerteza 🤗, muito obrigada ao Alexey pelo acompanhamento sempre e obrigada a Timi 🤗🤗
+
+Esteves, [2026.12.10 21:02]
+[ Foto ]
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/448166bf22ea62d96898a221d0f8f4ff590020d40293ea91c395f50c15ade388.png)
+
+```text
+Arminda, [2026.12.10 21:00]
+[ Foto ]
+
+Arminda, [2026.12.10 21:01]
+Retirada efetuada com sucesso da Timi Mall, a primeira de muitas concerteza 🤗, muito obrigada ao Alexey pelo acompanhamento sempre e obrigada a Timi 🤗🤗
+
+Esteves, [2026.12.10 21:02]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/14f37feeb3c8484db6f8d330c312ae07f66582e97aae92b61ca3d3cbd27e9aa3.png)
+
+```text
+Arminda, [2026.12.10 21:00]
+[ Foto ]
+
+Arminda, [2026.12.10 21:01]
+Retirada efetuada com sucesso da Timi Mall, a primeira de muitas concerteza 🤗, muito obrigada ao Alexey pelo acompanhamento sempre e obrigada a Timi 🤗🤗
+
+Esteves, [2026.12.10 21:02]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/91927b38d3069144bbf75db1de1d1cd8547ee4390a383a62413418262d511a79.png)
+
+```text
+Arminda, [2026.12.10 21:00]
+[ Foto ]
+
+Arminda, [2026.12.10 21:00]
+[ Foto ]
+
+Arminda, [2026.12.10 21:01]
+Retirada efetuada com sucesso da Timi Mall, a primeira de muitas concerteza 🤗, muito obrigada ao Alexey pelo acompanhamento sempre e obrigada a Timi 🤗🤗
+```
+
