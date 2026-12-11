@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T12:43:07.993834",
+  "at": "2026-12-11T13:02:28.192426",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -87,7 +87,8 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_SEARCH_CONTROL_NOT_CONFIRMED"
     },
     "TIMI Mall": {
       "complete": false,
