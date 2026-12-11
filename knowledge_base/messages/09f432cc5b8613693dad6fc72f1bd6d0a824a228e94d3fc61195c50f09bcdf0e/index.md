@@ -8434,3 +8434,242 @@ Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S
 💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
 ```
 
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/6b91aca649d85cf055d6d39305ac1ef81f9cd25ff5e1fd3c579f76524e99512e.png)
+
+```text
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+
+Márcio, [2026.12.09 12:46]
+🤝🤝🤝👍👍💰💰💰
+
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/3d6a2407f8aaaef78008277b58222ace30bce268542bf2882812e6dd0737af28.png)
+
+```text
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+
+Márcio, [2026.12.09 12:46]
+🤝🤝🤝👍👍💰💰💰
+
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/8e9d04e94e6825e3d8833728090b587fb7b721b63c45ca993df223ea370916ee.png)
+
+```text
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+
+Márcio, [2026.12.09 12:46]
+🤝🤝🤝👍👍💰💰💰
+
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/7999d608e10cb1650eadcbc38fa3da1503c72426c51c6a0ac03e80ab29d9535f.png)
+
+```text
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.09 12:23]
+Olá a todos, sou a Branca.
+
+Hoje consegui ajudar o membro da minha equipa, a Dan, a subir a agente júnior.
+💰 Recebi com sucesso 100 USDT de recompensa por formar a equipa de elite! 💰
+```
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/cc054232fe0960f2d6135c1f7cb5b2cbc9bfd353b9959032ac3280e812e9eeb8.png)
+
+```text
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/3633d24bef1c82609df43298b08c7e90d5465f0a032268869916b8f9affc1a60.png)
+
+```text
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+志丹, [2026.12.09 12:12]
+Olá a todos, sou o Dan.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado à minha convidante Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/f8f87e5fafc489d543bba141b09a0a2d52df7b99d0f7e762cac3e17d61127c49.png)
+
+```text
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+gelcripto, [2026.12.09 12:05]
+Olá a todos! Sou o Gelson.
+
+Hoje consegui ajudar com sucesso o membro da minha equipa, Patrick, a ser promovido a Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/cd8c22f0f5a5003625b923f25ec99590ec903d78fc24a71898a3a81b56ff2468.png)
+
+```text
+Marcio Souza, [2026.12.09 11:38]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/f53fe24e541dc2977e4039cb1509daf6e24265dcfc3ca7aba113b46d65f33854.png)
+
+```text
+Marcio Souza, [2026.12.09 11:38]
+[ Foto ]
+
+Marcio Souza, [2026.12.09 11:39]
+bom dia, esses são meus rendimentos, o último foi a nossa tão esperada reunião com os agentes e amigos da Timi em Sorocaba
+
+TIMI, [2026.12.09 11:52]
+[ Vídeo ]
+```
+
