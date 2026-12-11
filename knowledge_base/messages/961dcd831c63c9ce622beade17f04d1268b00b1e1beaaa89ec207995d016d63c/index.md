@@ -3195,3 +3195,240 @@ Margarida, [2026.12.10 21:36]
 [ Foto ]
 ```
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/d5642deb65208f11ff31272ac4ee4d805f1795764c1afa8037f8868b653989ae.png)
+
+```text
+Thiago Madeira, [2026.12.10 21:32]
+Boa noite
+
+Andrea Bispo, [2026.12.10 21:33]
+PARTICIPAÇÃO ,COMUNICAÇÃO PARTILHA....
+
+Sílvia Diogo, [2026.12.10 21:33]
+estamos a falar da dinâmica, e não do resto
+
+SERGIOSILVA, [2026.12.10 21:34]
+boa noite a todos 👏👏👏
+
+Marlon BRASIL, [2026.12.10 21:34]
+Uai cadê o chefe será que acabou a reunião?
+
+Andrea Bispo, [2026.12.10 21:34]
+Compreendo linda.
+
+Paulo Ramalho, [2026.12.10 21:35]
+vamos ter campanhas de natal ?
+
+deise, [2026.12.10 21:35]
+Theodore !!!!!
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/0c2382605568a4f820d06fa1ca2044886bd60287f5cd23cba93d333f74dd2b18.png)
+
+```text
+Agnalda, [2026.12.10 21:31]
+Também já É resposta ou pergunta ❓
+
+maria quintinhas, [2026.12.10 21:31]
+ja a cabou a reunião
+
+Marlon BRASIL, [2026.12.10 21:31]
+tbm acho mais tem que variar igual era antes
+
+maria quintinhas, [2026.12.10 21:31]
+ok
+
+Thiago Madeira, [2026.12.10 21:32]
+Boa noite
+
+Andrea Bispo, [2026.12.10 21:33]
+PARTICIPAÇÃO ,COMUNICAÇÃO PARTILHA....
+
+Sílvia Diogo, [2026.12.10 21:33]
+estamos a falar da dinâmica, e não do resto
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/2233599aee11d42bc621c14a5a2e0929b3b7ceb30f3ffc57f772c5de03d6d1d8.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:30]
+Só há pontos quando o Theodore diz. Por exemplo hoje foi o código de resgate
+
+maria quintinhas, [2026.12.10 21:30]
+os pontos e melhor que o resgate
+
+Marlon BRASIL, [2026.12.10 21:30]
+acabou agora é só códigos
+
+Nilza Batista, [2026.12.10 21:30]
+Não fui a tempo esgotado
+
+Luiz, [2026.12.10 21:31]
+Boa noite
+
+Agnalda, [2026.12.10 21:31]
+Também já É resposta ou pergunta ❓
+
+maria quintinhas, [2026.12.10 21:31]
+ja a cabou a reunião
+
+Marlon BRASIL, [2026.12.10 21:31]
+tbm acho mais tem que variar igual era antes
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/b1c9113edbeb9162ff3d1484906fc3a00e84b76e305cef61c4dd287ac41468b8.png)
+
+```text
+Agnalda, [2026.12.10 21:29]
+👍🏾
+
+Sílvia Diogo, [2026.12.10 21:29]
+🏆🏆🏆
+
+Luiz, [2026.12.10 21:29]
+Boa noite
+
+Daisy, [2026.12.10 21:29]
+Tenho uma dúvida. Nos dias das dinâmicas costumamos receber os pontos. Já não recebemos pontos?
+
+Sílvia Diogo, [2026.12.10 21:30]
+Só há pontos quando o Theodore diz. Por exemplo hoje foi o código de resgate
+
+maria quintinhas, [2026.12.10 21:30]
+os pontos e melhor que o resgate
+
+Marlon BRASIL, [2026.12.10 21:30]
+acabou agora é só códigos
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/534679200c9d05651e0e216c97d55e90496db1304895f987e36ba98de9626c09.png)
+
+```text
+Denis Cabral, [2026.12.10 21:27]
+eu fiz isso hoje às 16hs. e em menos de 5minutos entrou na minha conta Timi
+
+Xiomara, [2026.12.10 21:27]
+👌👌😀
+
+Sílvia Diogo, [2026.12.10 21:28]
+envie mensagem ao Theodore e tem de enviar juntamente o print
+
+Anibal, [2026.12.10 21:28]
+ok, já mandei para o theodore agora mesmo juntamente com o printe
+
+Agnalda, [2026.12.10 21:29]
+👍🏾
+
+Sílvia Diogo, [2026.12.10 21:29]
+🏆🏆🏆
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/90a9359498168862d9759546750d61da07b410df23a251464013f7587459de1e.png)
+
+```text
+Joana, [2026.12.10 21:25]
+esgotou
+
+Agnalda, [2026.12.10 21:26]
+contacta ele no privado
+
+Denis Cabral, [2026.12.10 21:26]
+joga o print da tela pra ele 🙌
+
+Dália Da Silva, [2026.12.10 21:26]
+0,95 obrigada Theodore
+
+Tiago, [2026.12.10 21:26]
+cheguei atrasado esgotado
+
+Denis Cabral, [2026.12.10 21:27]
+eu fiz isso hoje às 16hs. e em menos de 5minutos entrou na minha conta Timi
+
+Xiomara, [2026.12.10 21:27]
+👌👌😀
+
+Sílvia Diogo, [2026.12.10 21:28]
+envie mensagem ao Theodore e tem de enviar juntamente o print
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/52c7ea2a2c4602114967809ffec7dbaa4b3f50df0745f1d34b048d7acc6b3515.png)
+
+```text
+Denis Cabral, [2026.12.10 21:24]
+😮😳😲🤦‍♂️ quaaaase‼️
+
+Gabriel, [2026.12.10 21:24]
+Muito Obrigado
+
+Anibal, [2026.12.10 21:25]
+tjeodore como faço? 0,77
+
+Sandra sousa, [2026.12.10 21:25]
+obrigado
+
+joao pedro, [2026.12.10 21:25]
+obrigado
+
+cabeça, [2026.12.10 21:25]
+já esgotou
+
+Joana, [2026.12.10 21:25]
+esgotou
+
+Agnalda, [2026.12.10 21:26]
+contacta ele no privado
+
+Denis Cabral, [2026.12.10 21:26]
+joga o print da tela pra ele 🙌
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/d1a6b4f2b1a09c47844795e9492ccb5792f56d395192fb4533bcb183f1e8cc5f.png)
+
+```text
+Laura, [2026.12.10 21:24]
+0,04
+
+Mikail, [2026.12.10 21:24]
+Obrigado
+
+keily, [2026.12.10 21:24]
+0,42 obrigada
+
+Suely Domingues, [2026.12.10 21:24]
+Obrigado Theodore
+
+Lopes, [2026.12.10 21:24]
+0.56
+
+Esthefany, [2026.12.10 21:24]
+Obrigada Theodore!!
+
+Denis Cabral, [2026.12.10 21:24]
+😮😳😲🤦‍♂️ quaaaase‼️
+
+Gabriel, [2026.12.10 21:24]
+Muito Obrigado
+
+Anibal, [2026.12.10 21:25]
+tjeodore como faço? 0,77
+
+Sandra sousa, [2026.12.10 21:25]
+obrigado
+```
+
