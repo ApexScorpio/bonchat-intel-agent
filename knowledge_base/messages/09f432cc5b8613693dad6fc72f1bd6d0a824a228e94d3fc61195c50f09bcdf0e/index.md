@@ -2866,3 +2866,158 @@ Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
 Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
 ```
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/14e636e6b321df12b5d23bc95916918e7a6351c0b392e62378db70e1775e7e47.png)
+
+```text
+Gisele, [2026.12.10 14:27]
+Arlete, esta dedicatória é uma forma sincera de agradecer por tudo o que você representa para a nossa equipe. 🌟💚
+Você é aquela líder que sempre segurou a mão de todos, oferecendo apoio, direcionamento e presença nos momentos em que mais precisamos. Sua crença verdadeira na TIMI e a firmeza em não negociar seus valores são bússolas que guiam o nosso caminhar e trazem segurança para quem está crescendo ao seu lado.
+Com seu ritmo acelerado no trabalho e a postura de quem sempre entra para somar, você transforma desafios em movimento e inspira cada pessoa a dar o seu melhor.
+Obrigada pela sua liderança exemplar, pela paciência, pela força e por cada incentivo diário. Ter você à frente faz toda a diferença! 👏🙌✨
+
+Nora Teixeira, [2026.12.10 14:35]
+Olá a todos! Sou a Nora.
+
+Hoje, consegui ajudar 2 parceiras L1 de equipa Rozelia e Rosi alcançarem a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 400 USDT pela formação de duas equipa Elite! 💰
+
+Obrigada meu Gestor Alexey 🍀 
+Obrigada minha grande líder Gisele e querida Arlete. 
+Sou uma sortuda por fazer parte desta graciosa equipa 🤝🍀
+
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/ecca9a7e070f09d57280f708e24acef96a254f76c3cc4c9ec84c2a91ff34cee6.png)
+
+```text
+Arlete, [2026.12.10 14:22]
+Atenção estou no trabalho agora não consigo fazer um vídeo, mas vou fazer mais tarde ok Equipa Vip.
+
+Gisele, [2026.12.10 14:27]
+Arlete, esta dedicatória é uma forma sincera de agradecer por tudo o que você representa para a nossa equipe. 🌟💚
+Você é aquela líder que sempre segurou a mão de todos, oferecendo apoio, direcionamento e presença nos momentos em que mais precisamos. Sua crença verdadeira na TIMI e a firmeza em não negociar seus valores são bússolas que guiam o nosso caminhar e trazem segurança para quem está crescendo ao seu lado.
+Com seu ritmo acelerado no trabalho e a postura de quem sempre entra para somar, você transforma desafios em movimento e inspira cada pessoa a dar o seu melhor.
+Obrigada pela sua liderança exemplar, pela paciência, pela força e por cada incentivo diário. Ter você à frente faz toda a diferença! 👏🙌✨
+
+Nora Teixeira, [2026.12.10 14:35]
+Olá a todos! Sou a Nora.
+
+Hoje, consegui ajudar 2 parceiras L1 de equipa Rozelia e Rosi alcançarem a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 400 USDT pela formação de duas equipa Elite! 💰
+
+Obrigada meu Gestor Alexey 🍀 
+Obrigada minha grande líder Gisele e querida Arlete. 
+Sou uma sortuda por fazer parte desta graciosa equipa 🤝🍀
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/2b60870c0b6d37e3936844ce7d0626ec72e291f7f1d9843db9bb3ad6873bff58.png)
+
+```text
+Nora Teixeira, [2026.12.10 14:19]
+Obrigada 🥰
+A minha rotina por vezes nem me permite chorar... mas neste momento estou🥹 só gratidão 🙏🏻
+
+Arlete, [2026.12.10 14:22]
+Parabéns Nora, Parabens Gisela, parabéns 👏👏👏👏👏 a todas que participaram do desafio, todas estão de parabéns 👏😍😃😃😄🙏 orgulhosa de todas vocês Garotas.
+
+Arlete, [2026.12.10 14:22]
+Atenção estou no trabalho agora não consigo fazer um vídeo, mas vou fazer mais tarde ok Equipa Vip.
+
+Gisele, [2026.12.10 14:27]
+Arlete, esta dedicatória é uma forma sincera de agradecer por tudo o que você representa para a nossa equipe. 🌟💚
+Você é aquela líder que sempre segurou a mão de todos, oferecendo apoio, direcionamento e presença nos momentos em que mais precisamos. Sua crença verdadeira na TIMI e a firmeza em não negociar seus valores são bússolas que guiam o nosso caminhar e trazem segurança para quem está crescendo ao seu lado.
+Com seu ritmo acelerado no trabalho e a postura de quem sempre entra para somar, você transforma desafios em movimento e inspira cada pessoa a dar o seu melhor.
+Obrigada pela sua liderança exemplar, pela paciência, pela força e por cada incentivo diário. Ter você à frente faz toda a diferença! 👏🙌✨
+
+Nora Teixeira, [2026.12.10 14:35]
+Olá a todos! Sou a Nora.
+
+Hoje, consegui ajudar 2 parceiras L1 de equipa Rozelia e Rosi alcançarem a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 400 USDT pela formação de duas equipa Elite! 💰
+
+Obrigada meu Gestor Alexey 🍀 
+Obrigada minha grande líder Gisele e querida Arlete. 
+Sou uma sortuda por fazer parte desta graciosa equipa 🤝🍀
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/b1f5df084f871f96aae001d5660e7dbcdaf04c60deb3264826a7cd86a341f522.png)
+
+```text
+Arlete, [2026.12.10 14:18]
+[ Foto ]
+
+Nora Teixeira, [2026.12.10 14:19]
+Obrigada 🥰
+A minha rotina por vezes nem me permite chorar... mas neste momento estou🥹 só gratidão 🙏🏻
+
+Arlete, [2026.12.10 14:22]
+Parabéns Nora, Parabens Gisela, parabéns 👏👏👏👏👏 a todas que participaram do desafio, todas estão de parabéns 👏😍😃😃😄🙏 orgulhosa de todas vocês Garotas.
+
+Arlete, [2026.12.10 14:22]
+Atenção estou no trabalho agora não consigo fazer um vídeo, mas vou fazer mais tarde ok Equipa Vip.
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/8873e8e7e4e5cd6342d719279d338613bbee62999463dcdfd4f0f18c7c3df1d5.png)
+
+```text
+Arlete, [2026.12.10 14:18]
+[ Foto ]
+
+Nora Teixeira, [2026.12.10 14:19]
+Obrigada 🥰
+A minha rotina por vezes nem me permite chorar... mas neste momento estou🥹 só gratidão 🙏🏻
+
+Arlete, [2026.12.10 14:22]
+Parabéns Nora, Parabens Gisela, parabéns 👏👏👏👏👏 a todas que participaram do desafio, todas estão de parabéns 👏😍😃😃😄🙏 orgulhosa de todas vocês Garotas.
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/e5ae8cf386bbffa43dcc5af29c1cd47b0f07abf043de541d69a78d5aa23a6d4b.png)
+
+```text
+Nora Teixeira, [2026.12.10 14:16]
+Parabéns minhas queridas Elite👏🏻👏🏻👏🏻 
+Estou de coração cheio por vcs terem se dedicado e aqui está o vosso resultado, fácil não foi, valeu apena valeu 👏🏻👏🏻👏🏻🍀
+Equipa, Obrigada pela parceria 🍀💚
+Arlete, Gisele obrigada pelo vosso apoio incondicional 🍀💚
+Alexey o teu incentivo é a base para esse acontecimento, Gratidão 🍀💚
+
+Arlete, [2026.12.10 14:18]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/9791c7b466e1289666085cbeb8dde2b423c9956e6fa2a59a3a8d6890cd266086.png)
+
+```text
+Arlete, [2026.12.10 14:16]
+[ Foto ]
+
+Nora Teixeira, [2026.12.10 14:16]
+Parabéns minhas queridas Elite👏🏻👏🏻👏🏻 
+Estou de coração cheio por vcs terem se dedicado e aqui está o vosso resultado, fácil não foi, valeu apena valeu 👏🏻👏🏻👏🏻🍀
+Equipa, Obrigada pela parceria 🍀💚
+Arlete, Gisele obrigada pelo vosso apoio incondicional 🍀💚
+Alexey o teu incentivo é a base para esse acontecimento, Gratidão 🍀💚
+
+Arlete, [2026.12.10 14:18]
+[ Foto ]
+```
+
