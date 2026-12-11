@@ -7337,3 +7337,233 @@ Mariana, [2026.12.09 17:21]
 Todos queremos ajudar os membros da nossa equipa a ganhar rendimento, por isso esperamos que o administrador possa ver a nossa mensagem e a transmita ao diretor-geral Jonathan, para que, se possível, nos sejam disponibilizadas algumas vagas para o pacote de boas-vindas para principiantes. Em nome dos membros da minha equipa, muito obrigado.
 ```
 
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/5d06a8c9dc8328f17381195766fa114569f4c638b29abbe2d4e50e6cbab1bc40.png)
+
+```text
+Fernando, [2026.12.09 17:15]
+Acho que o pacote de boas-vindas para principiantes talvez já não volte a aparecer. A minha equipa não é muito grande, mas exijo que todos comprem o pacote de boas-vindas para principiantes; se não tiverem fundos, eu empresto-lhes.
+
+Natalie, [2026.12.09 17:15]
+Espero que a loja consiga arranjar depressa alguns produtos com benefícios os novos parceiros acabaram de entrar e também quero que sintam algum benefício real.
+
+Daiana, [2026.12.09 17:17]
+O que dizes está muito correto, por isso também quero ajudar os membros da minha equipa. Não sei se hoje o diretor-geral Jonathan conseguirá ver a minha mensagem. Se forem disponibilizadas mais algumas vagas para o pacote de boas-vindas para principiantes, também farei como tu: mesmo que tenha de emprestar dinheiro aos membros da minha equipa, vou ajudá-los a comprar o pacote de boas-vindas para principiantes, para evitar que, como agora, estejam sempre a perguntar-me como comprar o pacote de boas-vindas para principiantes.
+
+doces, [2026.12.09 17:17]
+Pois é especialmente o pacote de boas-vindas de 100 USDT muitos amigos estavam atentos antes e agora ainda há novos parceiros à espera de novidades.
+
+Arsenio, [2026.12.09 17:17]
+Acho que o tempo desta atividade da TIMI MALL devia ser mais longo
+
+Lillian, [2026.12.09 17:19]
+Acho que se a TIMI MALL tiver novas campanhas com benefícios pode avisar com antecedência assim também conseguimos informar os novos parceiros da equipa.
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/2f8cc6dce04334faf9b88c6feed02964e914831b30531235098f12599c8823d6.png)
+
+```text
+Mariana, [2026.12.09 17:14]
+A minha equipa tem 57 pessoas e ainda metade delas não comprou o pacote de boas-vindas para principiantes, porque ainda não compreendem bem as vantagens da loja TIMI. Hoje também lhes disse que já não há oportunidade de comprar o pacote de boas-vindas para principiantes.
+
+Lillian, [2026.12.09 17:14]
+Pois é tenho um amigo que acabou de entrar na TIMI e ainda não recebeu o pacote de boas-vindas e todos os dias me pergunta quando é que há.
+
+Narciso, [2026.12.09 17:15]
+Na minha equipa ainda há mais de 20 membros que ainda não compraram porque estão sempre ocupados com o trabalho
+
+Fernando, [2026.12.09 17:15]
+Acho que o pacote de boas-vindas para principiantes talvez já não volte a aparecer. A minha equipa não é muito grande, mas exijo que todos comprem o pacote de boas-vindas para principiantes; se não tiverem fundos, eu empresto-lhes.
+
+Natalie, [2026.12.09 17:15]
+Espero que a loja consiga arranjar depressa alguns produtos com benefícios os novos parceiros acabaram de entrar e também quero que sintam algum benefício real.
+
+Daiana, [2026.12.09 17:17]
+O que dizes está muito correto, por isso também quero ajudar os membros da minha equipa. Não sei se hoje o diretor-geral Jonathan conseguirá ver a minha mensagem. Se forem disponibilizadas mais algumas vagas para o pacote de boas-vindas para principiantes, também farei como tu: mesmo que tenha de emprestar dinheiro aos membros da minha equipa, vou ajudá-los a comprar o pacote de boas-vindas para principiantes, para evitar que, como agora, estejam sempre a perguntar-me como comprar o pacote de boas-vindas para principiantes.
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/431095004b68a4b646819d99037451f4db41f52f98d8b3f26ccdf1dc66f7115f.png)
+
+```text
+Daiana, [2026.12.09 17:11]
+@TIMI-Jonathan
+
+Senhor diretor-geral, ontem à noite reuni com os membros da minha equipa. Todos estão agora muito interessados neste pacote de boas-vindas para principiantes, mas já não têm oportunidade de o comprar. Gostaria de saber quando é que voltará a haver vagas para o pacote de boas-vindas para principiantes.
+
+Davi, [2026.12.09 17:13]
+Também quero saber recentemente tenho alguns novos parceiros na equipa que estão sempre a perguntar sobre o pacote de boas-vindas.
+
+Mariana, [2026.12.09 17:14]
+A minha equipa tem 57 pessoas e ainda metade delas não comprou o pacote de boas-vindas para principiantes, porque ainda não compreendem bem as vantagens da loja TIMI. Hoje também lhes disse que já não há oportunidade de comprar o pacote de boas-vindas para principiantes.
+
+Lillian, [2026.12.09 17:14]
+Pois é tenho um amigo que acabou de entrar na TIMI e ainda não recebeu o pacote de boas-vindas e todos os dias me pergunta quando é que há.
+
+Narciso, [2026.12.09 17:15]
+Na minha equipa ainda há mais de 20 membros que ainda não compraram porque estão sempre ocupados com o trabalho
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/eb1f87dacb17fc23c42cbfce5572c8b73c03d7c35fb551a01e7462d45defb36a.png)
+
+```text
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Daiana, [2026.12.09 17:11]
+@TIMI-Jonathan
+
+Senhor diretor-geral, ontem à noite reuni com os membros da minha equipa. Todos estão agora muito interessados neste pacote de boas-vindas para principiantes, mas já não têm oportunidade de o comprar. Gostaria de saber quando é que voltará a haver vagas para o pacote de boas-vindas para principiantes.
+
+Davi, [2026.12.09 17:13]
+Também quero saber recentemente tenho alguns novos parceiros na equipa que estão sempre a perguntar sobre o pacote de boas-vindas.
+```
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/b8a20772596cf53c906e720be968d3c4c2a41629a369ec0ed24432550fb27d29.png)
+
+```text
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Daiana, [2026.12.09 17:11]
+@TIMI-Jonathan
+
+Senhor diretor-geral, ontem à noite reuni com os membros da minha equipa. Todos estão agora muito interessados neste pacote de boas-vindas para principiantes, mas já não têm oportunidade de o comprar. Gostaria de saber quando é que voltará a haver vagas para o pacote de boas-vindas para principiantes.
+```
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/fb21244f640e168fbb2ad24df230a8c7f33e1de4fdb429e66758c278adcb4fe8.png)
+
+```text
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 16:54]
+[ Vídeo ]
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/f0ef9d8511a0f28051f79226c37a6cf90762d4338cb21f1392e22fec9008b548.png)
+
+```text
+Thiago, [2026.12.09 16:29]
+Olá a todos, sou o Thiago.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Raylla, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:48]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/936c20b840245da190442f9fc12005427357f090c6be7a1083027ab9685e6a71.png)
+
+```text
+Thiago, [2026.12.09 16:29]
+Olá a todos, sou o Thiago.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Raylla, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+
+TIMI, [2026.12.09 16:48]
+[ Vídeo ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/11180356a389f7a0a4bffdadf09c812e502c92b3aecad624f202b373bb8b38f5.png)
+
+```text
+raylla, [2026.12.09 16:27]
+Olá a todos, sou a Raylla. Hoje consegui subir a agente de nível 3.
+
+Desta vez recebi a recompensa de promoção a agente de nível 3: 400 dólares.
+Recebo um salário de agente estável de 360 USDT por mês, 120 USDT pagos nos dias 1, 11 e 21.
+
+Obrigado ao meu convidante Felipe, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Thiago, [2026.12.09 16:29]
+Olá a todos, sou o Thiago.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidante Raylla, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Infante, [2026.12.09 16:31]
+👏👏👏👏Parabéns
+```
+
