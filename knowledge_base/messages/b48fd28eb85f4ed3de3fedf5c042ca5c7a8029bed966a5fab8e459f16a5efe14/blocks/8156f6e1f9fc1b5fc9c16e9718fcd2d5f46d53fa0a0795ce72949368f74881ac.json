@@ -1,0 +1,36 @@
+{
+  "raw_text": "Sara, [2026.12.11 12:11]\r\n[ Foto ]\r\n\r\nBermudo, [2026.12.11 12:11]\r\n[ Foto ]",
+  "raw_sha256": "080053bc75158378765c9a6eb28e1106bf65aafa76db80e598768390d69dd3bd",
+  "native_headers": [
+    {
+      "author": "Sara",
+      "date": "2026-12-11",
+      "time": "12:11",
+      "offset": 0
+    },
+    {
+      "author": "Bermudo",
+      "date": "2026-12-11",
+      "time": "12:11",
+      "offset": 38
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    606,
+    240
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:34:31.258326",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 13.220173400011845,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "20d0218b1ec5c348cccac1f8cbf379a2c9acc13d7c30d4f3293a76e26e9d0a8f",
+  "block_id": "8156f6e1f9fc1b5fc9c16e9718fcd2d5f46d53fa0a0795ce72949368f74881ac",
+  "original_sha256": "10ab1de0150253b62c86876b13a07c5028cf90a5a10bd9fdfb0105da3a50ffa6",
+  "context_image": "knowledge_base/assets/originals/10ab1de0150253b62c86876b13a07c5028cf90a5a10bd9fdfb0105da3a50ffa6.png",
+  "context_image_kind": "conversation_screenshot"
+}

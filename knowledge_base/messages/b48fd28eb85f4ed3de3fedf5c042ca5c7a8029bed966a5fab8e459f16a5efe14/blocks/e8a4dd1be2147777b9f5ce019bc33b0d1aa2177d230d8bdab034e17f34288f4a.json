@@ -1,0 +1,36 @@
+{
+  "raw_text": "vidoi, [2026.12.11 12:10]\r\nBoa tarde\r\n\r\nSara, [2026.12.11 12:11]\r\n[ Foto ]",
+  "raw_sha256": "37b6139af24bf8b7117f4222291bbdee89942234e82ff37852e2b6f4b5b45811",
+  "native_headers": [
+    {
+      "author": "vidoi",
+      "date": "2026-12-11",
+      "time": "12:10",
+      "offset": 0
+    },
+    {
+      "author": "Sara",
+      "date": "2026-12-11",
+      "time": "12:11",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    606,
+    270
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:34:04.753325",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.020371799939312,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "5c7ee9434b409c9453e432ccd8cc61a7a0dacd7a7d1f9d8601aa3fd12475a7b6",
+  "block_id": "e8a4dd1be2147777b9f5ce019bc33b0d1aa2177d230d8bdab034e17f34288f4a",
+  "original_sha256": "2c53e57a5feef7ee23fc4bf9fe693e9b9f5ea01951ad056a56fbc4cb9cc73d14",
+  "context_image": "knowledge_base/assets/originals/2c53e57a5feef7ee23fc4bf9fe693e9b9f5ea01951ad056a56fbc4cb9cc73d14.png",
+  "context_image_kind": "conversation_screenshot"
+}

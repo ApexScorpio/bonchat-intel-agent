@@ -576,3 +576,230 @@ Lucas Passos, [2026.12.11 12:15]
 [ Foto ]
 ```
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/3ffd772ac5701591d56c662f51f2e36aa35a88c5cb54d9c7271d0210a53410b6.png)
+
+```text
+Gama, [2026.12.11 12:13]
+[ Foto ]
+
+Pereira, [2026.12.11 12:15]
+536467
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/1814531ec0deac9b944c2678af1079de95f06c72789302873294e7c48f3ee866.png)
+
+```text
+Hugo T., [2026.12.11 12:13]
+[ Foto ]
+
+Gama, [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/4531cd1a7af1a25bb7c358c4e9af72e48b6ddce35a5d7c98c67925f631ddfc20.png)
+
+```text
+Hugo T., [2026.12.11 12:13]
+[ Foto ]
+
+Gama, [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/7b399a47276ded1fe9c8d8714620de2f44023f20343924c943015668b3a2f3e9.png)
+
+```text
+Victória Alves ✨, [2026.12.11 12:12]
+[ Foto ]
+
+Hugo T., [2026.12.11 12:13]
+[ Foto ]
+
+Gama, [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/665f5e7e974490bcf96a853a8275834a751254da471ef9ce9212e545b692da6f.png)
+
+```text
+Victória Alves ✨, [2026.12.11 12:12]
+[ Foto ]
+
+Hugo T., [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/5a646e6f9c9733f0689cbb8356b368df37208479c0a14125ff0ccb99155e130b.png)
+
+```text
+Victória Alves ✨, [2026.12.11 12:12]
+[ Foto ]
+
+Hugo T., [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/017c7e267d40064f41e1df3ac81f8f7a9484591daafc8a08e051cad251b3bee4.png)
+
+```text
+TIMI--NO.08, [2026.12.11 12:12]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+Victória Alves ✨, [2026.12.11 12:12]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/d97ec34f65d00e031817a161f2ce4b62a645ac24eb94d972724c3203b50389fd.png)
+
+```text
+TIMI--NO.08, [2026.12.11 12:11]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 12:12]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+Victória Alves ✨, [2026.12.11 12:12]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/f944a068136dab435eab0571ab182bae155d3829f44202e0ca12c78b357d7681.png)
+
+```text
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+
+Drica, [2026.12.11 12:11]
+Bom dia a todos
+
+TIMI--NO.08, [2026.12.11 12:11]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 12:12]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+Victória Alves ✨, [2026.12.11 12:12]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/000f50bb385b7afa44ec7c5f95eff6bdec02b11c50150719777b65ff39db66d6.png)
+
+```text
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+
+Drica, [2026.12.11 12:11]
+Bom dia a todos
+
+TIMI--NO.08, [2026.12.11 12:11]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 12:12]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/7fd7e5fce6ee436d243b7a3ca11e522e2665c719bf6b99cdecd32422dc0bbf29.png)
+
+```text
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+
+Drica, [2026.12.11 12:11]
+Bom dia a todos
+
+TIMI--NO.08, [2026.12.11 12:11]
+[ Vídeo ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/8772f5d73b08af30f8d6a363af4b8a0b3dcac7622724cbdd648ac80fb0a6875e.png)
+
+```text
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/f7e650875a52ec4eaf1319006ee30ba4cbfe6fbd4ea91cea5c6293408ba80a8e.png)
+
+```text
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/2c53e57a5feef7ee23fc4bf9fe693e9b9f5ea01951ad056a56fbc4cb9cc73d14.png)
+
+```text
+vidoi, [2026.12.11 12:10]
+Boa tarde
+
+Sara, [2026.12.11 12:11]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/fb198fa7b495d732b1b256910451d329526c363da0e0917bf870bccef9ab0443.png)
+
+```text
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/10ab1de0150253b62c86876b13a07c5028cf90a5a10bd9fdfb0105da3a50ffa6.png)
+
+```text
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+```
+

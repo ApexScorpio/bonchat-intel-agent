@@ -1,0 +1,42 @@
+{
+  "raw_text": "Bermudo, [2026.12.11 12:11]\r\n[ Foto ]\r\n\r\nDrica, [2026.12.11 12:11]\r\nBom dia a todos\r\n\r\nTIMI--NO.08, [2026.12.11 12:11]\r\n[ Vídeo ]",
+  "raw_sha256": "14de7750a0689da57de470adffedb39f4f70ce1c375a70393d2a1317d1663d76",
+  "native_headers": [
+    {
+      "author": "Bermudo",
+      "date": "2026-12-11",
+      "time": "12:11",
+      "offset": 0
+    },
+    {
+      "author": "Drica",
+      "date": "2026-12-11",
+      "time": "12:11",
+      "offset": 41
+    },
+    {
+      "author": "TIMI--NO.08",
+      "date": "2026-12-11",
+      "time": "12:11",
+      "offset": 87
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    494,
+    236
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:33:43.111985",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8220239999936894,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "9c963415ba711e6a03fd1b0f8e3510f1438ed0a22560fa18b7d2f9f88e422fb5",
+  "block_id": "25aa29e6fa713af9d46889b472941f25ddda21868325960720d39a6577f8427e",
+  "original_sha256": "7fd7e5fce6ee436d243b7a3ca11e522e2665c719bf6b99cdecd32422dc0bbf29",
+  "context_image": "knowledge_base/assets/originals/7fd7e5fce6ee436d243b7a3ca11e522e2665c719bf6b99cdecd32422dc0bbf29.png",
+  "context_image_kind": "conversation_screenshot"
+}

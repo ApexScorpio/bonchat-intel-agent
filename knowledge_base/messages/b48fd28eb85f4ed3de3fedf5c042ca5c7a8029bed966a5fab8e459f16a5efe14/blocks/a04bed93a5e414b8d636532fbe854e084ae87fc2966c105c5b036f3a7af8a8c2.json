@@ -1,0 +1,36 @@
+{
+  "raw_text": "Hugo T., [2026.12.11 12:13]\r\n[ Foto ]\r\n\r\nGama, [2026.12.11 12:13]\r\n[ Foto ]",
+  "raw_sha256": "9610435fdd29645297abf347d3ac51f859c9a624415b76115a29f9de1ed3827f",
+  "native_headers": [
+    {
+      "author": "Hugo T.",
+      "date": "2026-12-11",
+      "time": "12:13",
+      "offset": 0
+    },
+    {
+      "author": "Gama",
+      "date": "2026-12-11",
+      "time": "12:13",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    648,
+    348
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:32:38.772524",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5576545000076294,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "7cfa7f055e4dc88fb2ff43b1f687c71e72a842c24c254320a9d362d4731afe44",
+  "block_id": "a04bed93a5e414b8d636532fbe854e084ae87fc2966c105c5b036f3a7af8a8c2",
+  "original_sha256": "1814531ec0deac9b944c2678af1079de95f06c72789302873294e7c48f3ee866",
+  "context_image": "knowledge_base/assets/originals/1814531ec0deac9b944c2678af1079de95f06c72789302873294e7c48f3ee866.png",
+  "context_image_kind": "conversation_screenshot"
+}
