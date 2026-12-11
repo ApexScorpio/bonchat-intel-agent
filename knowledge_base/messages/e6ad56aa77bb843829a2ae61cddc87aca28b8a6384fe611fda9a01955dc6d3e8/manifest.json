@@ -8,17 +8,28 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
-  "read_complete": false,
+  "read_complete": true,
   "full_calendar_day_complete": false,
   "captured_at": "2026-12-11T22:34:52.835692",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
+    "hashes": [
+      "3ef94364d45e614e09cb3349a7ef2bfbfa7103dc6856a8c2f7a7e10b52c198d2"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-08"
-    ]
+    ],
+    "text_source": "bonchat_native_copy",
+    "daily_boundary": {
+      "target_date": "2026-12-11",
+      "boundary_date": "2026-12-08",
+      "boundary_time": "01:44",
+      "boundary_author": "Rui Santos",
+      "raw_sha256": "360e5df6fcf840d73ad070b55e748776ebadad5fea3b9f1e2ab105e2ccb46afe",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
