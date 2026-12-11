@@ -2663,3 +2663,206 @@ TIMI, [2026.12.10 16:10]
 [ Vídeo ]
 ```
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/3d9e37d25227e99dc0b21e71a643a3f32daef5bc9768448eece27d8c081bd83c.png)
+
+```text
+Lucas Reis, [2026.12.10 16:02]
+[ Foto ]
+
+Lucas Reis, [2026.12.10 16:02]
+Além disso me torne agente nível 2 ! 
+
+Agradeço ao Alexey e ao Márcio, por todo auxílio 🙏🏽👊🏽
+
+TIMI, [2026.12.10 16:10]
+[ Vídeo ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/ce22b11180e4fa12620aecee3bdbba023200599b59bffb08da0bc77f3aaa46fe.png)
+
+```text
+Lucas Reis, [2026.12.10 16:02]
+Olá a todos, sou o Lucas
+
+Hoje consegui ajudar o Rafael, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso recebi um bónus de 200 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Lucas Reis, [2026.12.10 16:02]
+[ Foto ]
+
+Lucas Reis, [2026.12.10 16:02]
+Além disso me torne agente nível 2 ! 
+
+Agradeço ao Alexey e ao Márcio, por todo auxílio 🙏🏽👊🏽
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/58e877be34645b95a22916edfb3c0d4c2a80839bbdb96491c066ef267bdfe7ac.png)
+
+```text
+Lucas Reis, [2026.12.10 16:02]
+Olá a todos, sou o Lucas
+
+Hoje consegui ajudar o Rafael, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso recebi um bónus de 200 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Lucas Reis, [2026.12.10 16:02]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/8cc5a53dda6117f100fea1a71c8c61aeb33a338cf1e9d944e894de84e0905e1a.png)
+
+```text
+Goncalves, [2026.12.10 15:49]
+[ Vídeo ]
+
+Lucas Reis, [2026.12.10 16:02]
+Olá a todos, sou o Lucas
+
+Hoje consegui ajudar o Rafael, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso recebi um bónus de 200 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Lucas Reis, [2026.12.10 16:02]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/f49983baa311b1e0028b788dea11c3a24dc8d100369a411611269abb251a0f2d.png)
+
+```text
+TIMI, [2026.12.10 14:58]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Goncalves, [2026.12.10 15:49]
+[ Vídeo ]
+
+Lucas Reis, [2026.12.10 16:02]
+Olá a todos, sou o Lucas
+
+Hoje consegui ajudar o Rafael, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso recebi um bónus de 200 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/24b811184419d8fb4856cc54f1118866835302c78654ffdd9a8e4abd38d2b2df.png)
+
+```text
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 14:58]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Goncalves, [2026.12.10 15:49]
+[ Vídeo ]
+
+Lucas Reis, [2026.12.10 16:02]
+Olá a todos, sou o Lucas
+
+Hoje consegui ajudar o Rafael, membro da equipa, a alcançar o nível "Elite S"!
+
+💰 Por isso recebi um bónus de 200 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/8ff01d0d0013dfeade6cdd9734363e67e416549ccb3bcb9d43fa43f790cc12c9.png)
+
+```text
+Nora Teixeira, [2026.12.10 14:35]
+Olá a todos! Sou a Nora.
+
+Hoje, consegui ajudar 2 parceiras L1 de equipa Rozelia e Rosi alcançarem a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 400 USDT pela formação de duas equipa Elite! 💰
+
+Obrigada meu Gestor Alexey 🍀 
+Obrigada minha grande líder Gisele e querida Arlete. 
+Sou uma sortuda por fazer parte desta graciosa equipa 🤝🍀
+
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 14:58]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Goncalves, [2026.12.10 15:49]
+[ Vídeo ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/2cf87dfb47f3020302e78e283b530919a55dec41fdf0bce133f91427c4258332.png)
+
+```text
+Gisele, [2026.12.10 14:27]
+Arlete, esta dedicatória é uma forma sincera de agradecer por tudo o que você representa para a nossa equipe. 🌟💚
+Você é aquela líder que sempre segurou a mão de todos, oferecendo apoio, direcionamento e presença nos momentos em que mais precisamos. Sua crença verdadeira na TIMI e a firmeza em não negociar seus valores são bússolas que guiam o nosso caminhar e trazem segurança para quem está crescendo ao seu lado.
+Com seu ritmo acelerado no trabalho e a postura de quem sempre entra para somar, você transforma desafios em movimento e inspira cada pessoa a dar o seu melhor.
+Obrigada pela sua liderança exemplar, pela paciência, pela força e por cada incentivo diário. Ter você à frente faz toda a diferença! 👏🙌✨
+
+Nora Teixeira, [2026.12.10 14:35]
+Olá a todos! Sou a Nora.
+
+Hoje, consegui ajudar 2 parceiras L1 de equipa Rozelia e Rosi alcançarem a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 400 USDT pela formação de duas equipa Elite! 💰
+
+Obrigada meu Gestor Alexey 🍀 
+Obrigada minha grande líder Gisele e querida Arlete. 
+Sou uma sortuda por fazer parte desta graciosa equipa 🤝🍀
+
+TIMI, [2026.12.10 14:58]
+[ Vídeo ]
+
+TIMI, [2026.12.10 14:58]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
