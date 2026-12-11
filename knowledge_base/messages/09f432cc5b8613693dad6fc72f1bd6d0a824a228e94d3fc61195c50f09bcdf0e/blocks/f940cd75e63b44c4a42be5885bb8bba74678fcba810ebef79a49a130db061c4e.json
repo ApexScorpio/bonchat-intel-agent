@@ -1,0 +1,42 @@
+{
+  "raw_text": "Costinha, [2026.12.06 21:01]\r\nBoa noite parceiros\r\n\r\nJvieira Assistente, [2026.12.06 21:01]\r\n[ Foto ]\r\n\r\nAndre Oliveira, [2026.12.06 21:04]\r\n[ Vídeo ]",
+  "raw_sha256": "627bf9628c6996bcb6c9652981136d517344ede3588994c8d033ed135fc1d4d6",
+  "native_headers": [
+    {
+      "author": "Costinha",
+      "date": "2026-12-06",
+      "time": "21:01",
+      "offset": 0
+    },
+    {
+      "author": "Jvieira Assistente",
+      "date": "2026-12-06",
+      "time": "21:01",
+      "offset": 53
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-06",
+      "time": "21:04",
+      "offset": 105
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    664,
+    222
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-11T18:47:44.388281",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.7600499000400305,
+  "clipboard_owner_pid": 46528,
+  "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
+  "frame_hash": "fbf8a87c151b0a0b1fdb4eafcf58d48cf10f5ffde59c661046d7f375773cc90e",
+  "block_id": "f940cd75e63b44c4a42be5885bb8bba74678fcba810ebef79a49a130db061c4e",
+  "original_sha256": "4ae4f215690d5e493b8904d69f6ad01a01f7212a68a5617d7ab765b6ef37ae12",
+  "context_image": "knowledge_base/assets/originals/4ae4f215690d5e493b8904d69f6ad01a01f7212a68a5617d7ab765b6ef37ae12.png",
+  "context_image_kind": "conversation_screenshot"
+}

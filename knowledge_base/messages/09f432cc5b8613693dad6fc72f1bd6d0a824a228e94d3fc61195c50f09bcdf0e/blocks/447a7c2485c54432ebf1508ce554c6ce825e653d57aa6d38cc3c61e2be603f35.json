@@ -1,0 +1,54 @@
+{
+  "raw_text": "Ana Paula, [2026.12.06 20:16]\r\n[ Foto ]\r\n\r\nAna Paula, [2026.12.06 20:16]\r\n[ Foto ]\r\n\r\njhordan, [2026.12.06 20:45]\r\nBoa noite\r\n\r\nPatricia, [2026.12.06 20:46]\r\nboa noite\r\n\r\nFabioPires, [2026.12.06 20:55]\r\nBoa noite",
+  "raw_sha256": "0cb9a8c655eb25862d503fdc6d6fd22660d4a166a82fa114608152de874b859e",
+  "native_headers": [
+    {
+      "author": "Ana Paula",
+      "date": "2026-12-06",
+      "time": "20:16",
+      "offset": 0
+    },
+    {
+      "author": "Ana Paula",
+      "date": "2026-12-06",
+      "time": "20:16",
+      "offset": 43
+    },
+    {
+      "author": "jhordan",
+      "date": "2026-12-06",
+      "time": "20:45",
+      "offset": 86
+    },
+    {
+      "author": "Patricia",
+      "date": "2026-12-06",
+      "time": "20:46",
+      "offset": 128
+    },
+    {
+      "author": "FabioPires",
+      "date": "2026-12-06",
+      "time": "20:55",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    696,
+    220
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-11T18:48:14.893143",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.897534399991855,
+  "clipboard_owner_pid": 46528,
+  "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
+  "frame_hash": "c9c8956938a0b42ad2e50d73fa02ee2a79a225e6c8252664cab14dba7e5e5087",
+  "block_id": "447a7c2485c54432ebf1508ce554c6ce825e653d57aa6d38cc3c61e2be603f35",
+  "original_sha256": "a0776639d290918018602170e4e213ffd26ea6856d7f75ef1258b15fc281827e",
+  "context_image": "knowledge_base/assets/originals/a0776639d290918018602170e4e213ffd26ea6856d7f75ef1258b15fc281827e.png",
+  "context_image_kind": "conversation_screenshot"
+}
