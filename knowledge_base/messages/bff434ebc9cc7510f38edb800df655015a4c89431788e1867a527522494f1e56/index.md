@@ -671,3 +671,222 @@ Vou dar-vos um exemplo simples:
 Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
 ```
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/bf321c6556cc8856a7a839b233e1d36bae86cb834608db18cf73062f743c57c3.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+Theodore, [2026.12.11 21:04]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+Theodore, [2026.12.11 21:04]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+
+Theodore, [2026.12.11 21:04]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+Theodore, [2026.12.11 21:04]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+Theodore, [2026.12.11 21:04]
+Considero que uma das razões mais importantes é a proatividade.
+
+Theodore, [2026.12.11 21:04]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/cfb5eb98a14a6d8f1702e4761f25aa950ae8d8d7a43e8a13a2ec8828696de1f8.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Então, hoje quero perguntar a todos:
+Nos últimos 10 dias, a quantos membros L1 ajudaste?
+Quantos novos agentes entraram na tua equipa?
+Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+Depois da última reunião, o que fizeste pela tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Cada um de vós deve falar sobre o que fez nestes 10 dias enquanto líder de equipa.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+
+Theodore, [2026.12.11 21:04]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+Theodore, [2026.12.11 21:04]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+Theodore, [2026.12.11 21:04]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/2da70e69fb93a9e5be41ecba3d404a9ef78e7875f3c7d82d0c17b3b725e9ef90.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+
+Theodore, [2026.12.11 21:04]
+Cada agente deve verificar: nos últimos 10 dias, o que mudou na tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
+
+Theodore, [2026.12.11 21:04]
+Então, hoje quero perguntar a todos:
+Nos últimos 10 dias, a quantos membros L1 ajudaste?
+Quantos novos agentes entraram na tua equipa?
+Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+Depois da última reunião, o que fizeste pela tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Cada um de vós deve falar sobre o que fez nestes 10 dias enquanto líder de equipa.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/12fa8f6ca8df74e92701be737de351ec5bf979e9407838b10ecf76efcbb2db5b.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+Theodore, [2026.12.11 21:04]
+Código de resgate da sorte: 394996
+
+Theodore, [2026.12.11 21:04]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+
+Theodore, [2026.12.11 21:04]
+Cada agente deve verificar: nos últimos 10 dias, o que mudou na tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/d6aa5f7867e1c482b0b9a102a0910a07ae8f20e7e7ccf5053c6a5c7493272185.png)
+
+```text
+JE Castanheira, [2026.12.11 21:00]
+👍👍
+
+Theodore, [2026.12.11 21:04]
+Boa noite a todos os gestores e agentes!
+
+Theodore, [2026.12.11 21:04]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+
+Theodore, [2026.12.11 21:04]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+
+Theodore, [2026.12.11 21:04]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+Theodore, [2026.12.11 21:04]
+Código de resgate da sorte: 394996
+
+Theodore, [2026.12.11 21:04]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/ed508690de73cbdb31af1744933daa57a7ddda5b05316af3b2c1295f2c68ad53.png)
+
+```text
+Neuza Alexandra, [2026.12.11 20:42]
+também a assisti á reunião do Jonathan
+
+maria quintinhas, [2026.12.11 20:51]
+eu tambem  a ssisti a reunião
+
+Diogo maia, [2026.12.11 20:57]
+Ja recebi obrigado
+
+Theodore, [2026.12.11 20:58]
+Agora vamos começar a reunião no grupo 68.
+
+Theodore, [2026.12.11 20:58]
+Verifiquem cada um por si se há membros da equipa que não estão a participar, e avisem-se uns aos outros.
+
+JE Castanheira, [2026.12.11 21:00]
+👍👍
+
+Theodore, [2026.12.11 21:04]
+Boa noite a todos os gestores e agentes!
+
+Theodore, [2026.12.11 21:04]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/ffdd96e9ac4c1c69aab7f403757370d994577083fa039618df7902bfdf0ca36b.png)
+
+```text
+Maria Esteves, [2026.12.11 20:15]
+Boa noite. Estou também a assistir á reunião do Jonathan
+
+calais, [2026.12.11 20:39]
+Já recebi meu primeiro salário de agente
+
+Ferr.:, [2026.12.11 20:40]
+Bh
+
+Ferr.:, [2026.12.11 20:40]
+Sim eu também
+
+Ferr.:, [2026.12.11 20:40]
+Top
+
+Ferr.:, [2026.12.11 20:41]
+Empresa séria e honesta TIMI uma evolução total
+
+Neuza Alexandra, [2026.12.11 20:42]
+também a assisti á reunião do Jonathan
+
+maria quintinhas, [2026.12.11 20:51]
+eu tambem  a ssisti a reunião
+
+Diogo maia, [2026.12.11 20:57]
+Ja recebi obrigado
+
+Theodore, [2026.12.11 20:58]
+Agora vamos começar a reunião no grupo 68.
+```
+
