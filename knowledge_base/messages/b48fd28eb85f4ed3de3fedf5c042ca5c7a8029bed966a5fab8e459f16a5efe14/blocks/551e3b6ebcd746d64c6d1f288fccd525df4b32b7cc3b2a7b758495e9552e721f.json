@@ -1,0 +1,42 @@
+{
+  "raw_text": "marie pierre, [2026.12.11 12:30]\r\nBonjour 👋\r\n\r\ncosta ferreira marques, [2026.12.11 12:31]\r\nOlá bom dia a todos\r\n\r\nJvieira - Assistente, [2026.12.11 12:31]\r\n[ Foto ]",
+  "raw_sha256": "92381aaed71cf1391d4ff4fcb320c15629ed4fc74b12baf8801fd9c92f5f99b1",
+  "native_headers": [
+    {
+      "author": "marie pierre",
+      "date": "2026-12-11",
+      "time": "12:30",
+      "offset": 0
+    },
+    {
+      "author": "costa ferreira marques",
+      "date": "2026-12-11",
+      "time": "12:31",
+      "offset": 47
+    },
+    {
+      "author": "Jvieira - Assistente",
+      "date": "2026-12-11",
+      "time": "12:31",
+      "offset": 114
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    238
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:28:52.714887",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4715112999547273,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "0df4183e90bf837159d3e0b7a4af41ba566e765e3b896486d973c3683ffebba7",
+  "block_id": "551e3b6ebcd746d64c6d1f288fccd525df4b32b7cc3b2a7b758495e9552e721f",
+  "original_sha256": "35bd1404485c9b67a16faeef3e4bd4496ea2aaba6d7704bceedf3f2bbb91afe9",
+  "context_image": "knowledge_base/assets/originals/35bd1404485c9b67a16faeef3e4bd4496ea2aaba6d7704bceedf3f2bbb91afe9.png",
+  "context_image_kind": "conversation_screenshot"
+}

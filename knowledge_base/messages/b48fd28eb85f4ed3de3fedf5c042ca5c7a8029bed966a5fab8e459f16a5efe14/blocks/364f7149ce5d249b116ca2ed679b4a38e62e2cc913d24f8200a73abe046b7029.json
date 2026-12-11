@@ -1,0 +1,42 @@
+{
+  "raw_text": "Eliete, [2026.12.11 12:19]\r\nverdade\r\n\r\nVicente, [2026.12.11 12:20]\r\n[ Foto ]\r\n\r\nRosi Soares, [2026.12.11 12:21]\r\n[ Foto ]",
+  "raw_sha256": "118729ad6cf8fc965e71708be8e2bfe522bc947f44e0ffc2391a71757a1a14df",
+  "native_headers": [
+    {
+      "author": "Eliete",
+      "date": "2026-12-11",
+      "time": "12:19",
+      "offset": 0
+    },
+    {
+      "author": "Vicente",
+      "date": "2026-12-11",
+      "time": "12:20",
+      "offset": 39
+    },
+    {
+      "author": "Rosi Soares",
+      "date": "2026-12-11",
+      "time": "12:21",
+      "offset": 80
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    546,
+    230
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:30:09.116339",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.167919499916025,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "e64faa26bdfffb25a07899f29b1a11efeb35f820486256be4d17b45bdaabd318",
+  "block_id": "364f7149ce5d249b116ca2ed679b4a38e62e2cc913d24f8200a73abe046b7029",
+  "original_sha256": "d22e368bf6d208d082e219c3084f4527fa9f0fb7f4b789540097ffff3796daf1",
+  "context_image": "knowledge_base/assets/originals/d22e368bf6d208d082e219c3084f4527fa9f0fb7f4b789540097ffff3796daf1.png",
+  "context_image_kind": "conversation_screenshot"
+}
