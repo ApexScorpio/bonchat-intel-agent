@@ -3190,3 +3190,131 @@ Cada etapa de crescimento não dispensa a perseverança e o apoio da equipa. De 
 Agradecemos a confiança e o empenho de cada parceiro, bem como o acompanhamento, a orientação e o apoio constantes da equipa do James Vick. A verdadeira força de uma equipa não se reflete apenas no progresso individual, mas também na ajuda mútua e no crescimento conjunto.
 ```
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/46c11a103054ce5ee18f1bc1f7cde94f5b9207bd07515dc0fecccd04c75433f2.png)
+
+```text
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+TIMI, [2026.12.07 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 16:57]
+🎉🎉🎉Parabéns à parceira Mónica por ter trocado 200 pontos por um purificador de ar! Este não é apenas um presente prático, mas também um reconhecimento da participação ativa.
+
+A TIMI oferece a todos uma grande variedade de presentes para troca por pontos. Esperamos que todos participem ativamente, persistam na acumulação e aproveitem ao máximo cada ponto, transformando a acumulação diária em conquistas concretas!
+
+TIMI, [2026.12.07 19:42]
+[ Vídeo ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/43bc789cd3938ec9d7be3e53765c6f6cc14203bfbce71588e8dc7330659b554d.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+TIMI, [2026.12.07 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.07 16:57]
+🎉🎉🎉Parabéns à parceira Mónica por ter trocado 200 pontos por um purificador de ar! Este não é apenas um presente prático, mas também um reconhecimento da participação ativa.
+
+A TIMI oferece a todos uma grande variedade de presentes para troca por pontos. Esperamos que todos participem ativamente, persistam na acumulação e aproveitem ao máximo cada ponto, transformando a acumulação diária em conquistas concretas!
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/25753e4257f89eaec8a697fa9ec2f717230dcf0c9e6e071d662658ec07dabcd2.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+
+TIMI, [2026.12.07 16:56]
+[ Vídeo ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/da6231c397b08cf93621323d1c9852196912c840f48898aa0c23f7b04f343b70.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+TIMI, [2026.12.07 14:43]
+[ Vídeo ]
+
+TIMI, [2026.12.07 14:43]
+🎉🎉🎉Da participação ativa à organização de atividades com centenas de pessoas, acompanha o Diogo e testemunha o crescimento, rumo a objetivos mais elevados!
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/38dc7fc5bfdce1eeea5e4f2841faa99c1be8550c6a2aae68cb4512fa9e3f8215.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/08617c7360ba206de0c4534b05e322593e9ba27524ccdf80fa5918749ae56b9e.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/6beabea2bcf007d6f8686f5e0f74d7843078320e1ee824e80a4dcd48a0cdf9e6.png)
+
+```text
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+
+TIMI Administrator, [2026.12.07 12:58]
+[ Foto ]
+```
+
