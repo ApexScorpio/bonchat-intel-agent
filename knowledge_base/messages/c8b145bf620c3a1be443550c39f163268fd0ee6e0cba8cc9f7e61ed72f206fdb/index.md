@@ -1385,3 +1385,169 @@ Claudio, [2026.12.11 10:23]
 [ Foto ]
 ```
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/738175ba9386ed87b93083c4adff0a4186cd98b107442e037410371240c9b4db.png)
+
+```text
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/7e98e348f49767968ab67a2447176d921cde00fc551f64fc6d08add01660a3ec.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/a556341d17823f3bf4886cbf9301c7cd77cbd836f906a248452637143d24097d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/daafea625a9e0be897386e1581c773a6e6257c8d0140672ee87ac6eec3348a26.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:08]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/8db3ab84e3c1363afe41b43ea0fc7f1685eb7571c8ade8b2db7fb5bee9728b50.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:08]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/ca2aa71caa0918d9f670af2fce39999594738eb67c03254b6dfc2a0d0983d60a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:08]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/e6aa570aa7513d567fe45c7e6e5eff1bf1bd8bdabf1f26f9b383e4fbf67d5bb6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:08]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/199dce0092ba6acf496aa115b7278b25aa1b6a63a1c2ebfe3e85ca4c2bc72050.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:08]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
