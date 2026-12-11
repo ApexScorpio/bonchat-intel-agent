@@ -2330,3 +2330,114 @@ OLIM, [2026.12.10 22:12]
 [ Foto ]
 ```
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/0e8125d3bf7fd5e9fa9815b412d762072346689026b3c1be7c4abeec2c051cec.png)
+
+```text
+Jvieira - Assistente, [2026.12.10 22:00]
+[ Foto ]
+
+Anjos, [2026.12.10 22:04]
+Alguém sabe como fazer a recarregar sem ser com o polygon?
+
+Flor, [2026.12.10 22:07]
+[ Foto ]
+
+OLIM, [2026.12.10 22:12]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/d23f6c75e8cbdffa5ddcf1e0d42d02aa78010e964b570ed66a42d1854745576e.png)
+
+```text
+Jvieira - Assistente, [2026.12.10 22:00]
+[ Foto ]
+
+Anjos, [2026.12.10 22:04]
+Alguém sabe como fazer a recarregar sem ser com o polygon?
+
+Flor, [2026.12.10 22:07]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/ea2659a68db94e707a5c128c3d48efa1328ef097ab5561b487fd2618b25ae991.png)
+
+```text
+Jvieira - Assistente, [2026.12.10 22:00]
+[ Foto ]
+
+Anjos, [2026.12.10 22:04]
+Alguém sabe como fazer a recarregar sem ser com o polygon?
+
+Flor, [2026.12.10 22:07]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/7b7b22a538caecede4e801b05d07a720d071fb406eb6d9dbc722f12cb8cd6208.png)
+
+```text
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.10 22:00]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/73867f940c19051cadacbd1eaf7ea21d60569195310f5ae621d62926a8adfa39.png)
+
+```text
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.10 22:00]
+[ Foto ]
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/5ab79da01bfd41b1a0c307eaca893f2787353d6f9da6e8fbb62eec5b09994049.png)
+
+```text
+Cardoso, [2026.12.10 21:56]
+[ Foto ]
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.10 22:00]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/9eedb327b7e8136e119deecd75db1cfd70563a2766a46cb035496369e1845e96.png)
+
+```text
+Cardoso, [2026.12.10 21:56]
+[ Foto ]
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/53eb139e4b989b1d20809ecccd6776ed8b71e68be932f73855843be9e1e220bd.png)
+
+```text
+Cardoso, [2026.12.10 21:56]
+[ Foto ]
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+```
+
