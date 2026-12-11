@@ -984,3 +984,126 @@ Telmó, [2026.12.11 10:50]
 O meu levantamento na TIMI MALL 👍
 ```
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/bc683d2cc4f9b294374b6f49ae46179af679f117a433348247526c9a094da1fc.png)
+
+```text
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/0644b2ec4483225aa942321b9c3f19be3559d2c4afe0e949e0fd1904b50c53fa.png)
+
+```text
+Bernardo, [2026.12.11 10:45]
+Boa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?
+
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/cc7c9d18fec0ee8849880a9be0e163b06b0b8b43794071bc02dec2493b333374.png)
+
+```text
+Inês, [2026.12.11 10:43]
+[ Foto ]
+
+Bernardo, [2026.12.11 10:45]
+Boa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?
+
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/b27bd6beb013b2234e50444fbf3f56a76a143c3eb29fd058e89b4463e994519c.png)
+
+```text
+Inês, [2026.12.11 10:43]
+[ Foto ]
+
+Bernardo, [2026.12.11 10:45]
+Boa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?
+
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/248e8baab24238d94117a6929b6cff364f1c7a1bae41d3a9296a4ff6c8df2756.png)
+
+```text
+Nadisonc7, [2026.12.11 10:42]
+bom dia
+
+José André, [2026.12.11 10:42]
+Preciso depositar?
+
+Inês, [2026.12.11 10:43]
+[ Foto ]
+
+Bernardo, [2026.12.11 10:45]
+Boa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/1376c2db216d130fcfb8db3946b75eebc7754095cd3b86604707d54675e19ab2.png)
+
+```text
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+
+Manuella Pollo, [2026.12.11 10:40]
+bom dia
+
+Victor De Avila, [2026.12.11 10:40]
+Bonjour! Ainda não entendi direito como funciona para participar… Fiz a aquisição da minha bike há 10 dias, então não sei se já estou apto a participar
+
+Nadisonc7, [2026.12.11 10:42]
+bom dia
+
+José André, [2026.12.11 10:42]
+Preciso depositar?
+
+Inês, [2026.12.11 10:43]
+[ Foto ]
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/4b2b105708f05cb8ca99308c2234a5dcd146d92fe08fdca27c88b045cefbf08e.png)
+
+```text
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+
+Manuella Pollo, [2026.12.11 10:40]
+bom dia
+
+Victor De Avila, [2026.12.11 10:40]
+Bonjour! Ainda não entendi direito como funciona para participar… Fiz a aquisição da minha bike há 10 dias, então não sei se já estou apto a participar
+
+Nadisonc7, [2026.12.11 10:42]
+bom dia
+
+José André, [2026.12.11 10:42]
+Preciso depositar?
+
+Inês, [2026.12.11 10:43]
+[ Foto ]
+```
+
