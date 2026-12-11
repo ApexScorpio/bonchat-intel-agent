@@ -620,3 +620,186 @@ Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
 Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
 ```
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/bd6363ea131278993d8ec0c4ecea6f00e415e08f18435046418eade94a5d9ff3.png)
+
+```text
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+
+Mário Santos, [2026.12.11 11:21]
+Bom dia
+
+Nataliya, [2026.12.11 11:21]
+Bom dia!
+
+MNEVES, [2026.12.11 11:22]
+Bom dia parceiros
+
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/44d9e7526d9fa928bc0d26c616e84c48637fb692348286f8cb07a3ff65ec46f9.png)
+
+```text
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+
+Mário Santos, [2026.12.11 11:21]
+Bom dia
+
+Nataliya, [2026.12.11 11:21]
+Bom dia!
+
+MNEVES, [2026.12.11 11:22]
+Bom dia parceiros
+
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/cbef0e20e7b39e678c7c1e5bfbbaa85fc6794c0198f90d05b1f3688ef5cb091e.png)
+
+```text
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+
+Mário Santos, [2026.12.11 11:21]
+Bom dia
+
+Nataliya, [2026.12.11 11:21]
+Bom dia!
+
+MNEVES, [2026.12.11 11:22]
+Bom dia parceiros
+
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/15bef579787c72901a9d1e336116a78cf4b04c5b528a069cb6a48fba1b22d914.png)
+
+```text
+Marlon BRASIL, [2026.12.11 11:19]
+👍
+
+Marlon BRASIL, [2026.12.11 11:19]
+por nada
+
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+
+Mário Santos, [2026.12.11 11:21]
+Bom dia
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/1d6d39cde840ae50cb3bd9d8a3c68ae51cc728cd1ff6949b9c456161974fbae5.png)
+
+```text
+Nanda Barroso, [2026.12.11 11:18]
+Bom dia já temos o código de hoje para pedalar?
+
+Marlon BRASIL, [2026.12.11 11:19]
+536467]
+
+Nanda Barroso, [2026.12.11 11:19]
+Obrigada
+
+Marlon BRASIL, [2026.12.11 11:19]
+👍
+
+Marlon BRASIL, [2026.12.11 11:19]
+por nada
+
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/aacc2533c3efeac3a4b24c8a516a9c44b282099e46392398939898a1aaf718a4.png)
+
+```text
+Angela Sousa, [2026.12.11 11:17]
+[ Foto ]
+
+Emanuel Q, [2026.12.11 11:18]
+bom dia família TIMI
+
+Oliveira, [2026.12.11 11:18]
+Bom dia
+
+Nanda Barroso, [2026.12.11 11:18]
+Bom dia já temos o código de hoje para pedalar?
+
+Marlon BRASIL, [2026.12.11 11:19]
+536467]
+
+Nanda Barroso, [2026.12.11 11:19]
+Obrigada
+
+Marlon BRASIL, [2026.12.11 11:19]
+👍
+
+Marlon BRASIL, [2026.12.11 11:19]
+por nada
+
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/79ee85f2a839242d6970128b68d96349d56bd1589ee4c1233e5d8ded7084472c.png)
+
+```text
+Angela Sousa, [2026.12.11 11:17]
+[ Foto ]
+
+Emanuel Q, [2026.12.11 11:18]
+bom dia família TIMI
+
+Oliveira, [2026.12.11 11:18]
+Bom dia
+
+Nanda Barroso, [2026.12.11 11:18]
+Bom dia já temos o código de hoje para pedalar?
+
+Marlon BRASIL, [2026.12.11 11:19]
+536467]
+
+Nanda Barroso, [2026.12.11 11:19]
+Obrigada
+
+Marlon BRASIL, [2026.12.11 11:19]
+👍
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/2e75b0d550a844254548abd5f7ce8d4e8a17ace101deda5d21ae6f5955cba72a.png)
+
+```text
+Angela Sousa, [2026.12.11 11:17]
+[ Foto ]
+
+Emanuel Q, [2026.12.11 11:18]
+bom dia família TIMI
+
+Oliveira, [2026.12.11 11:18]
+Bom dia
+
+Nanda Barroso, [2026.12.11 11:18]
+Bom dia já temos o código de hoje para pedalar?
+```
+
