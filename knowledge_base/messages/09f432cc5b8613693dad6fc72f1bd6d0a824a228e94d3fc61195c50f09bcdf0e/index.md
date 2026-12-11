@@ -14998,3 +14998,238 @@ Yuri Sá, [2026.12.07 19:45]
 Obrigado, Solange
 ```
 
+## Bloco 622
+
+[Imagem de contexto](../../assets/originals/3fbb1738bf4090269d6fc1c5c49fd28af68b81aedbe72e3d85d7b8d5fd8f18f9.png)
+
+```text
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+
+TIMI Administrator, [2026.12.07 19:40]
+365 dias úteis equivalem a 511 dias de calendário.
+
+Solange, [2026.12.07 19:41]
+Inicialmente era de 365 dias úteis . Foi alterado para dias corridos mas em tese seria isso . Todas as vezes que efetuas upgrade de equipamento o contrato zera e volta para os 365 dias úteis .
+```
+
+## Bloco 623
+
+[Imagem de contexto](../../assets/originals/465bdfc9fd85cae8c51cd5548ef56ff2ba889589ac7e918a10cc4f097b3192c8.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+
+Yuri Sá, [2026.12.07 19:37]
+Alguém tem como explicar quanto tempo de duração tem esse contrato?
+```
+
+## Bloco 624
+
+[Imagem de contexto](../../assets/originals/5c8d8e92ed2f9fe525140b33ec5d8a53940f5195038d07e9916bca3da98de0ae.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+```
+
+## Bloco 625
+
+[Imagem de contexto](../../assets/originals/72b36f20caeb8735d9a63f67a12b6ce7ca536e3d70a21deaef1e1038d8f5c501.png)
+
+```text
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+
+Yuri Sá, [2026.12.07 19:37]
+[ Foto ]
+```
+
+## Bloco 626
+
+[Imagem de contexto](../../assets/originals/a1d99b55da707f57bda3389c78fa71a52c8f36bc85429be9e2842e148b424070.png)
+
+```text
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+
+Natasha, [2026.12.07 19:28]
+Acho que deves contactar o teu gestor sobre este problema.
+
+TIMI Administrator, [2026.12.07 19:29]
+Precisas de lhes pedir que contactem os respetivos gestores para verificar o motivo da suspensão do equipamento e que solicitem ao departamento administrativo o levantamento da suspensão.
+
+Esta situação pode dever-se ao facto de não terem acedido ao BonChat durante muito tempo, não tendo consultado atempadamente as informações do grupo nem respondido às mensagens do gestor.
+
+Lembra-te: cada parceiro deve reservar diariamente 30 a 60 minutos para acompanhar as novidades dos grupos do BonChat e as mensagens enviadas pelo gestor, de modo a conhecer atempadamente as políticas mais recentes da empresa, os progressos do mercado e as atividades de benefícios.
+
+Esta é uma responsabilidade e obrigação básica de cada parceiro.
+```
+
+## Bloco 627
+
+[Imagem de contexto](../../assets/originals/a5d4e27556fc213a60f8536451f39c30f7663a088341149e0d9cb94966f07be9.png)
+
+```text
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+
+isac dantas, [2026.12.07 19:25]
+não estão conseguindo ativar
+
+isac dantas, [2026.12.07 19:25]
+o equipamento Hoje
+```
+
+## Bloco 628
+
+[Imagem de contexto](../../assets/originals/53ecbcb17341142897f60c594b944feec244d87dafccef18db3d535bb38fbcac.png)
+
+```text
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+
+isac dantas, [2026.12.07 19:25]
+tem 4 membros da minha  equipe que não estão conseguindo entrar
+```
+
+## Bloco 629
+
+[Imagem de contexto](../../assets/originals/4f9ed44635401fb7ede59298c27b71579e904c5b648ae4605fa2466bcadb6787.png)
+
+```text
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
+## Bloco 630
+
+[Imagem de contexto](../../assets/originals/576c6df16545e5577ea465f19ae14201f67b2046e68dd3b960b3ab4fad6aafaf.png)
+
+```text
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+
+isac dantas, [2026.12.07 19:24]
+[ Foto ]
+```
+
+## Bloco 631
+
+[Imagem de contexto](../../assets/originals/203bd6c279578aaefc1e94284d503c2e146763aa865381fb5e88dfeb7e3f9abf.png)
+
+```text
+Neves, [2026.12.07 18:22]
+timikeb.com
+
+timihqs.com
+
+timiwvy.com
+
+timivht.com
+
+timikfu.com
+
+timilqe.com
+
+timifyp.com
+timidmp.com
+timieqa.com
+
+Se tiveres problemas de início de sessão, clica no link, copia-o para o navegador e abre-o; assim poderás iniciar sessão normalmente.
+
+Johnny, [2026.12.07 19:01]
+boa noite
+
+FabioPires, [2026.12.07 19:08]
+Boa noite
+
+isac dantas, [2026.12.07 19:17]
+boa tarde a todos eu estou com a minha equipa do mesmo jeito, não ativaram na parte da manhã tô tentando conseguir agora a tarde pra não perderem o rendimento do Dia.
+
+Markinho, [2026.12.07 19:21]
+Já tentou usar outro link ??
+
+isac dantas, [2026.12.07 19:21]
+já tentaram de todas as formas e nada
+
+TIMI Administrator, [2026.12.07 19:23]
+Por favor, tire um print para que eu possa dar uma vista de olhos para si.
+
+TIMI Administrator, [2026.12.07 19:23]
+Alguns problemas estão relacionados com a região, enquanto outros estão relacionados com a rede; deixe-me dar uma vista de olhos para ver que tipo de problema está a ter.
+```
+
