@@ -14431,3 +14431,177 @@ luis, [2026.12.07 20:26]
 equipa James Vick
 ```
 
+## Bloco 597
+
+[Imagem de contexto](../../assets/originals/091ccbdb2d04425286f6b93bf1dc9ada80f228902479cec6b6e90f76ee922ff1.png)
+
+```text
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+```
+
+## Bloco 598
+
+[Imagem de contexto](../../assets/originals/aac9b3424cd143bd79bbe9c3ad3f9346cdbba1c2319370d2f50b86c033b05597.png)
+
+```text
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+```
+
+## Bloco 599
+
+[Imagem de contexto](../../assets/originals/0e360075579327290415c8ef503317c38bd61651f2d04bcff7a6c03f33d33a5c.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+
+santos, [2026.12.07 20:22]
+nada né?
+```
+
+## Bloco 600
+
+[Imagem de contexto](../../assets/originals/a3ee82b132f44ce46bf20209aaef83f63c2b64f4476c4be0825fbdc4567f0577.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+```
+
+## Bloco 601
+
+[Imagem de contexto](../../assets/originals/c747e2198bf7bb9ba9e517bc21b9b3e4126f9fd73fc05fc32388a46dc98478ab.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+```
+
+## Bloco 602
+
+[Imagem de contexto](../../assets/originals/8c6ca7a22972db221d7740d8439b743985b0e6ade8ec6a7bdf0bfdb52569f5a9.png)
+
+```text
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+
+Selma Flor., [2026.12.07 20:13]
+Pois!!!!
+
+Ronaldo, [2026.12.07 20:19]
+[ Foto ]
+```
+
+## Bloco 603
+
+[Imagem de contexto](../../assets/originals/75d1e0635e612ad8878adfa8652160d13431b0da7990c23def4d166853e91340.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+
+santos, [2026.12.07 20:12]
+será que há?
+
+Rafael Reis, [2026.12.07 20:13]
+[ Foto ]
+```
+
+## Bloco 604
+
+[Imagem de contexto](../../assets/originals/a1eeb70b2c109e2e71d3ff7132f12d685e84a724cde0444301604020de43ca7b.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
+## Bloco 605
+
+[Imagem de contexto](../../assets/originals/95894cc0a1db6ef71ddb11f5f0d200d47fe8360e64abe2601238d9fc030ae30b.png)
+
+```text
+debora almada, [2026.12.07 20:08]
+[ Foto ]
+
+Pedro Costa, [2026.12.07 20:09]
+[ Foto ]
+```
+
