@@ -1,0 +1,36 @@
+{
+  "raw_text": "escobar, [2026.12.11 11:35]\r\n[ Foto ]\r\n\r\nLuís, [2026.12.11 11:36]\r\n[ Foto ]",
+  "raw_sha256": "99914b525c5fe229946d5e15e269228d6e254d256a5cd1922746767c901c6e05",
+  "native_headers": [
+    {
+      "author": "escobar",
+      "date": "2026-12-11",
+      "time": "11:35",
+      "offset": 0
+    },
+    {
+      "author": "Luís",
+      "date": "2026-12-11",
+      "time": "11:36",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    669,
+    546
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T11:59:28.964080",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.433161099907011,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "f1e2a6c01be89cde35cc5a9d59bd858156d8e83158c9bff40f100ffb2bb4e4c6",
+  "block_id": "35ffe0696c555d703f9a1035ec9c9019187822754ab28d365d2c06d649e709b8",
+  "original_sha256": "7f1a3f3d3144fe198fbb0d8f7a9e105671b8a9c88a723d8ba2072237f5f2ace0",
+  "context_image": "knowledge_base/assets/originals/7f1a3f3d3144fe198fbb0d8f7a9e105671b8a9c88a723d8ba2072237f5f2ace0.png",
+  "context_image_kind": "conversation_screenshot"
+}

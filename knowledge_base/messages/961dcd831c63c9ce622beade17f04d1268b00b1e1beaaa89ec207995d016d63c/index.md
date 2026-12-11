@@ -160,3 +160,172 @@ Vanessa Samartinho, [2026.12.11 11:45]
 [ Foto ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/07d87e414a007aa21c9a00a7adf4d65cf47bf09e27f0c7d5e8e4b9b6b35f96b5.png)
+
+```text
+Luís, [2026.12.11 11:40]
+Olá a todos, sou o Luís. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Kelly Borges, [2026.12.11 11:41]
+bom dia a todos
+
+Alex Arrais, [2026.12.11 11:42]
+Bom dia TIMI
+
+Vanessa Samartinho, [2026.12.11 11:44]
+Boa tarde, mais um levantamento com sucesso! Gratidão Timi, Theodore e Jonathan por permitirem pertencer a esta família e ao Miguel pela orientação desde início 🙏🏻
+
+Neves, [2026.12.11 11:44]
+Bom dia
+
+Vanessa Samartinho, [2026.12.11 11:45]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/0b97930617a686148de7ed2af8d2a647cee27dc739a965637df811e21cd26416.png)
+
+```text
+Luís, [2026.12.11 11:38]
+[ Foto ]
+
+Luís, [2026.12.11 11:40]
+Olá a todos, sou o Luís. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Kelly Borges, [2026.12.11 11:41]
+bom dia a todos
+
+Alex Arrais, [2026.12.11 11:42]
+Bom dia TIMI
+
+Vanessa Samartinho, [2026.12.11 11:44]
+Boa tarde, mais um levantamento com sucesso! Gratidão Timi, Theodore e Jonathan por permitirem pertencer a esta família e ao Miguel pela orientação desde início 🙏🏻
+
+Neves, [2026.12.11 11:44]
+Bom dia
+
+Vanessa Samartinho, [2026.12.11 11:45]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/87684c60c1627d16ba11d154a4ba5373ecaed4dd82be605367c9be222be52c3a.png)
+
+```text
+Luís, [2026.12.11 11:36]
+[ Foto ]
+
+Luís, [2026.12.11 11:38]
+[ Foto ]
+
+Luís, [2026.12.11 11:40]
+Olá a todos, sou o Luís. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Kelly Borges, [2026.12.11 11:41]
+bom dia a todos
+
+Alex Arrais, [2026.12.11 11:42]
+Bom dia TIMI
+
+Vanessa Samartinho, [2026.12.11 11:44]
+Boa tarde, mais um levantamento com sucesso! Gratidão Timi, Theodore e Jonathan por permitirem pertencer a esta família e ao Miguel pela orientação desde início 🙏🏻
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/e317bc8eb26111109888f181184e67375c899e3f68344a89c71aed22b7641dab.png)
+
+```text
+Luís, [2026.12.11 11:36]
+[ Foto ]
+
+Luís, [2026.12.11 11:38]
+[ Foto ]
+
+Luís, [2026.12.11 11:40]
+Olá a todos, sou o Luís. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/d489fa49deb3fd5024898da1e89fe930b239f495e3f3b93049e12f77eaa802a7.png)
+
+```text
+Luís, [2026.12.11 11:36]
+[ Foto ]
+
+Luís, [2026.12.11 11:38]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/a9fe017ddd676de209c35819643b0e865c28976aa703b975c8f0dde2604f9a7d.png)
+
+```text
+escobar, [2026.12.11 11:35]
+[ Foto ]
+
+Luís, [2026.12.11 11:36]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/7f1a3f3d3144fe198fbb0d8f7a9e105671b8a9c88a723d8ba2072237f5f2ace0.png)
+
+```text
+escobar, [2026.12.11 11:35]
+[ Foto ]
+
+Luís, [2026.12.11 11:36]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3706394971aa1abc30ac2cb943bedc6a941b48467ec506891a803592fca335ec.png)
+
+```text
+escobar, [2026.12.11 11:35]
+[ Foto ]
+
+escobar, [2026.12.11 11:35]
+[ Foto ]
+
+Luís, [2026.12.11 11:36]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/c385f3f44ecb99e361639748dcade6293c9e80643fcffc47198dfccc0bc35083.png)
+
+```text
+escobar, [2026.12.11 11:35]
+[ Foto ]
+
+escobar, [2026.12.11 11:35]
+[ Foto ]
+```
+
