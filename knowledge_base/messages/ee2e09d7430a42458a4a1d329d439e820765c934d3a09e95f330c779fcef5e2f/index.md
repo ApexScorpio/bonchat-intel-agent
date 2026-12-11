@@ -3813,3 +3813,136 @@ TIMI--NO.08, [2026.12.06 16:42]
 [ Vídeo ]
 ```
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/09ce2a029e8a76d4ade36a798b4fbd16f181a30ab942816797e6d08d7f566836.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/14cbb7f2667e85bca7b7778d99e3f9b6484a37486cb7d633167ec47670d7f9c2.png)
+
+```text
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+
+TIMI, [2026.12.06 12:13]
+[ Vídeo ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/c08bca5ada3e2b9230eebe99a9abc7717ff6983ebfb0bb7362fdc6145c5b7cec.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/932842eb5353ad751e1441fe66ce554fb92cf66fb6cf1aa833c497e1e90aeb63.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/90e6944b89896126cf84ee0e0c6b0e2cc5a234c30804ad3b7aacebc8130ddd21.png)
+
+```text
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+
+TIMI, [2026.12.06 11:20]
+🚀 🚀 🚀 Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.06 12:13]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/9889dc633203a7f7d0131ccb7d5e6c1b79a93c2cd781acfd1fbf9a8d5a5277b3.png)
+
+```text
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/52c04b8c3264d4669dcf27d9bd5611ff753dfc9cf61ca9f71f3bf947c25c7e90.png)
+
+```text
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/be277ac1b3c42bda3210b6c4d3fd94114aed9b812fe5eb6bb920520362b55a1b.png)
+
+```text
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.06 10:56]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.06 11:20]
+[ Foto ]
+```
+
