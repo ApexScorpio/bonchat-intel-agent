@@ -1160,3 +1160,195 @@ TIMI, [2026.12.09 22:33]
 [ Vídeo ]
 ```
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/3062d72ef4dce09a6f5f784156dd0c9b60a00441a463997d750aef51ee2f51fe.png)
+
+```text
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+TIMI, [2026.12.09 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:06]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+TIMI, [2026.12.09 22:15]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI, [2026.12.09 22:17]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/352cf8a27a65907223d8254282e047680d507a028caa228caf93c2bb5b8d8046.png)
+
+```text
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+TIMI, [2026.12.09 22:06]
+[ Vídeo ]
+
+TIMI, [2026.12.09 22:06]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+TIMI, [2026.12.09 22:15]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/9f461f8fb941688c6d2ac75051ce2769d3b172c373a968c802d3bbe3bad37a26.png)
+
+```text
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+TIMI, [2026.12.09 22:06]
+[ Vídeo ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/794f9ab8e397a0f5bd1dee770d3f0007c8d2105abb1eda31345dab1bb0716f6d.png)
+
+```text
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+
+TIMI, [2026.12.09 21:53]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/a76bab629ce1291718c6526ae96694e5b0e3fe858eb8ca5d1055516f52fe4429.png)
+
+```text
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.09 21:53]
+[ Vídeo ]
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/7dad0d134f06574289fde0b998a45ae2c223f918a3fda7f32c69af061d07302f.png)
+
+```text
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:33]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/fe7ce60a9ffc4e43c8b9f314609e77e0b9fa69fadea2d7e86dd9793e135145a3.png)
+
+```text
+TIMI, [2026.12.09 16:47]
+Barbearia NO.1134
+
+Nome: TIMI-NO.1134 Xelipe Barbershop
+
+Endereço no Google: https://maps.app.goo.gl/CAc3k6zvvQ72a2cKA?g_st=ic
+
+Região: Braga
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.09 17:33]
+[ Vídeo ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/ad27ccc1130fa140529fe73ad15f6b93fbb7538ccfb2acee876644ace0a6388f.png)
+
+```text
+TIMI, [2026.12.09 16:46]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:47]
+Barbearia NO.1134
+
+Nome: TIMI-NO.1134 Xelipe Barbershop
+
+Endereço no Google: https://maps.app.goo.gl/CAc3k6zvvQ72a2cKA?g_st=ic
+
+Região: Braga
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+
+TIMI, [2026.12.09 17:28]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
