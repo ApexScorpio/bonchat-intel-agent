@@ -1,0 +1,48 @@
+{
+  "raw_text": "nadia, [2026.12.11 10:25]\r\nbom dia\r\n\r\nClaudio, [2026.12.11 10:25]\r\nAparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall\r\n\r\nTIMI Mall — Administrador, [2026.12.11 10:25]\r\nHorário de Portugal:\r\nTarde:\r\n 12:h até as 13h\r\nNoite: \r\n 20:h até as 21h\r\nTendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:\r\n Horário Brasil \r\nManhã:\r\n 9h até as 10h \r\nTarde:\r\n 17h até as 18h\r\n\r\nAndré, [2026.12.11 10:26]\r\n[ Foto ]",
+  "raw_sha256": "582e1ed12b0e7ec861039390db60f0c91059231bddb20d4fbef54d838ea07778",
+  "native_headers": [
+    {
+      "author": "nadia",
+      "date": "2026-12-11",
+      "time": "10:25",
+      "offset": 0
+    },
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "10:25",
+      "offset": 38
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "10:25",
+      "offset": 186
+    },
+    {
+      "author": "André",
+      "date": "2026-12-11",
+      "time": "10:26",
+      "offset": 482
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    198
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:44:21.309752",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.0366265999618918,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "4bef5d559afc926b72b7de823d38080ef0488580a350e8a65737a44a4b0c57e0",
+  "block_id": "58a5aa95e1789dc212f6c9b71c056a990358eab69fc4203a8f6ba20c7e9b326b",
+  "original_sha256": "2b72231091510b0e32896ad314638a81390b3fc6956b8e0bd21bcb3e244e49eb",
+  "context_image": "knowledge_base/assets/originals/2b72231091510b0e32896ad314638a81390b3fc6956b8e0bd21bcb3e244e49eb.png",
+  "context_image_kind": "conversation_screenshot"
+}
