@@ -427,3 +427,173 @@ TIMI, [2026.12.10 22:56]
 🔥🔥🔥 O excelente parceiro Miguel partilha a sua experiência: em apenas 33 dias desde que se juntou à TIMI, já acumulou ganhos de 5.028 USDT!
 ```
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/40bdbbd104432b475ddf482a32ff9c7dd8a6a517d5679d8651350f6ebabb7a93.png)
+
+```text
+TIMI, [2026.12.10 22:54]
+[ Foto ]
+
+TIMI, [2026.12.10 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:55]
+🎉 Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso uma recompensa de 1.000 USDT pela formação da equipa Elite! 💰
+
+Num único dia, Samuel conseguiu ganhar 2.175 USDT em recompensas! Vamos todos aprender com a sua abordagem e conhecer melhor o seu método, para avaliar se também se adequa a nós!
+
+TIMI, [2026.12.10 22:56]
+[ Vídeo ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/bc7e544b196e62269a1deb54c3d71cc97b9afd8b98b7aaae07cb3815e999f612.png)
+
+```text
+TIMI, [2026.12.10 22:54]
+[ Foto ]
+
+TIMI, [2026.12.10 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:55]
+🎉 Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso uma recompensa de 1.000 USDT pela formação da equipa Elite! 💰
+
+Num único dia, Samuel conseguiu ganhar 2.175 USDT em recompensas! Vamos todos aprender com a sua abordagem e conhecer melhor o seu método, para avaliar se também se adequa a nós!
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/28e35b29a628c30a641be16e7a9e71ef391d1e68c1f1bdcda0fe0dcf9b0f9a03.png)
+
+```text
+TIMI, [2026.12.10 22:54]
+📌📌📌Wando, membro da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, partilhou com todos que o seu objetivo ao juntar-se à TIMI era ganhar dinheiro e melhorar a sua qualidade de vida.
+
+TIMI, [2026.12.10 22:54]
+[ Foto ]
+
+TIMI, [2026.12.10 22:55]
+[ Vídeo ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/bd0c6e27d18f52d20cfeb92630c89e0a10bece15a0f2529a46cb6db59905f70c.png)
+
+```text
+TIMI, [2026.12.10 22:54]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:54]
+📌📌📌Wando, membro da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, partilhou com todos que o seu objetivo ao juntar-se à TIMI era ganhar dinheiro e melhorar a sua qualidade de vida.
+
+TIMI, [2026.12.10 22:54]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/297902375a9a0b061e747996f7d4682e40c22ced97fc0f0c0926bde3f040893f.png)
+
+```text
+TIMI, [2026.12.10 22:53]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:53]
+🎉🎉🎉Vamos aprender juntos com a partilha de um dos nossos parceiros: que tipo de garantias podemos obter ao aderir à TIMI?
+
+TIMI, [2026.12.10 22:54]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:54]
+📌📌📌Wando, membro da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, partilhou com todos que o seu objetivo ao juntar-se à TIMI era ganhar dinheiro e melhorar a sua qualidade de vida.
+
+TIMI, [2026.12.10 22:54]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/78368f7880ddd10ada456a3950a749854e65f18020cbb96d9fdb250e8d92fe07.png)
+
+```text
+TIMI, [2026.12.10 22:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Caros parceiros, por favor acompanhem o sorteio do grupo de elite esta noite e vejam quem vai ganhar o grande prémio esta noite.
+
+TIMI, [2026.12.10 22:53]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:53]
+🎉🎉🎉Vamos aprender juntos com a partilha de um dos nossos parceiros: que tipo de garantias podemos obter ao aderir à TIMI?
+
+TIMI, [2026.12.10 22:54]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:54]
+📌📌📌Wando, membro da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, partilhou com todos que o seu objetivo ao juntar-se à TIMI era ganhar dinheiro e melhorar a sua qualidade de vida.
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/c55add86e7071810fcfc3a944a5ee16f24abdd08ea5d9a51d654e1161b4a52de.png)
+
+```text
+TIMI, [2026.12.10 22:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Caros parceiros, por favor acompanhem o sorteio do grupo de elite esta noite e vejam quem vai ganhar o grande prémio esta noite.
+
+TIMI, [2026.12.10 22:53]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:53]
+🎉🎉🎉Vamos aprender juntos com a partilha de um dos nossos parceiros: que tipo de garantias podemos obter ao aderir à TIMI?
+
+TIMI, [2026.12.10 22:54]
+[ Vídeo ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/fcbf6f9173a51fd64ded1b74d42f782934692bccbac87238898da05770180180.png)
+
+```text
+TIMI, [2026.12.10 22:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 22:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Caros parceiros, por favor acompanhem o sorteio do grupo de elite esta noite e vejam quem vai ganhar o grande prémio esta noite.
+
+TIMI, [2026.12.10 22:53]
+[ Vídeo ]
+```
+
