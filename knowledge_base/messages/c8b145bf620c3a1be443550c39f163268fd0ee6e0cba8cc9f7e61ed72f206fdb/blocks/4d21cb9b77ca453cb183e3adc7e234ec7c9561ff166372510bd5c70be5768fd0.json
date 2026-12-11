@@ -1,0 +1,60 @@
+{
+  "raw_text": "Duarte, [2026.12.11 11:35]\r\n[ Foto ]\r\n\r\nAline, [2026.12.11 11:37]\r\nBom dia\r\n\r\njoao Dakosta, [2026.12.11 11:40]\r\nOs fundos chegam sempre por volta das 23 horas até meia noite\r\n\r\nVioleta, [2026.12.11 11:42]\r\nestá bem, obrigada pela atenção\r\n\r\nPaulo formiga, [2026.12.11 11:43]\r\ncomo entro pa timi mall\r\n\r\nNatalie, [2026.12.11 11:43]\r\n[ Foto ]",
+  "raw_sha256": "247f18f8adcf67f29576c192b2a817ad363bbbc46c3a10e06dbc1bb76ff3906b",
+  "native_headers": [
+    {
+      "author": "Duarte",
+      "date": "2026-12-11",
+      "time": "11:35",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-11",
+      "time": "11:37",
+      "offset": 40
+    },
+    {
+      "author": "joao Dakosta",
+      "date": "2026-12-11",
+      "time": "11:40",
+      "offset": 78
+    },
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "11:42",
+      "offset": 177
+    },
+    {
+      "author": "Paulo formiga",
+      "date": "2026-12-11",
+      "time": "11:43",
+      "offset": 241
+    },
+    {
+      "author": "Natalie",
+      "date": "2026-12-11",
+      "time": "11:43",
+      "offset": 303
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    562,
+    362
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:37:57.481641",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8481863999040797,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "d9bad4b12113dd2fe06f8cea069b6a7a7540dedb94072819f60824c826cd5bd5",
+  "block_id": "4d21cb9b77ca453cb183e3adc7e234ec7c9561ff166372510bd5c70be5768fd0",
+  "original_sha256": "53255f075cd63b880f81b2b3693b45a16529929ead75074583bb74f0fddb3a55",
+  "context_image": "knowledge_base/assets/originals/53255f075cd63b880f81b2b3693b45a16529929ead75074583bb74f0fddb3a55.png",
+  "context_image_kind": "conversation_screenshot"
+}
