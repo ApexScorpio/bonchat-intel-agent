@@ -1,0 +1,42 @@
+{
+  "raw_text": "Carlos, [2026.12.11 20:07]\r\n[ Foto ]\r\n\r\nJorginho, [2026.12.11 20:08]\r\nFeito\r\n\r\nJorginho, [2026.12.11 20:08]\r\n[ Foto ]",
+  "raw_sha256": "c1fd509cd542a474b6c74bc441b1b0f318742f6e365125d929fe0f9ebbd03fc9",
+  "native_headers": [
+    {
+      "author": "Carlos",
+      "date": "2026-12-11",
+      "time": "20:07",
+      "offset": 0
+    },
+    {
+      "author": "Jorginho",
+      "date": "2026-12-11",
+      "time": "20:08",
+      "offset": 40
+    },
+    {
+      "author": "Jorginho",
+      "date": "2026-12-11",
+      "time": "20:08",
+      "offset": 79
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    546,
+    434
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:22:06.253734",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.445174500113353,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "98c93ef3e5e6e465188eb812882764ed0b7d54682e822dca37d43a168e8f17ae",
+  "block_id": "15bcde6a52533a1df5ba9765d803ffef8981e81fbcbc34b918f23de624a1c449",
+  "original_sha256": "c6c51f77ccfa8b7d0d15cfaac151e5a18ed1856c31351fee247310681e4c9b1e",
+  "context_image": "knowledge_base/assets/originals/c6c51f77ccfa8b7d0d15cfaac151e5a18ed1856c31351fee247310681e4c9b1e.png",
+  "context_image_kind": "conversation_screenshot"
+}
