@@ -1989,3 +1989,159 @@ Marta, [2026.12.10 22:34]
 [ Foto ]
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/b8e0999827e65b6174d5e7590c5f1a4ed8f26e50676ce1f49fd8a21d5eb34c73.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:28]
+Tarde pra mim... acordarei amanhã, de novo, 05:15hs. 🫤😖 Boa noite família TIMI‼️
+
+Denis Cabral, [2026.12.10 22:28]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:28]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/f2bb4712427acfec1462e21ae0cbd10bd8021443e02953039719e64bc2d3b180.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:28]
+Tarde pra mim... acordarei amanhã, de novo, 05:15hs. 🫤😖 Boa noite família TIMI‼️
+
+Denis Cabral, [2026.12.10 22:28]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/c0d2055aea7fd6d998a2c81346baf072af95e2986a7bc384594e1736383cffa1.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:28]
+Tarde pra mim... acordarei amanhã, de novo, 05:15hs. 🫤😖 Boa noite família TIMI‼️
+
+Denis Cabral, [2026.12.10 22:28]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/3e534e1379e05c9df266f50447f5fdbab39b065b8366de0dc8a5721522251135.png)
+
+```text
+Bob, [2026.12.10 22:24]
+[ Foto ]
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.10 22:28]
+Tarde pra mim... acordarei amanhã, de novo, 05:15hs. 🫤😖 Boa noite família TIMI‼️
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/346f8d81742a497c15755a96aa922d5abc4aba7cfff069bf5ba6d18be7c23621.png)
+
+```text
+Bob, [2026.12.10 22:24]
+[ Foto ]
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/edc37e2d620ac601054d29ca62cd7ba2a8c8c772c33ab9ee24e4e7becf986652.png)
+
+```text
+Bob, [2026.12.10 22:23]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Bob, [2026.12.10 22:24]
+[ Foto ]
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/925eba531ae05ec3d21e5fcae66fd9685737fe34d53257c985cd1938668cccaf.png)
+
+```text
+Bob, [2026.12.10 22:23]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Bob, [2026.12.10 22:24]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/921641a6244ee4f5637e8c580d1a2e54fddebfdd6b8b7032c5f912b9b6b54923.png)
+
+```text
+Denis Cabral, [2026.12.10 22:21]
+Perfil dele no Instagram ou Tiktok? 🙄
+
+Bob, [2026.12.10 22:23]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Bob, [2026.12.10 22:24]
+[ Foto ]
+```
+

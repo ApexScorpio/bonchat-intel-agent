@@ -1,0 +1,42 @@
+{
+  "raw_text": "Bob, [2026.12.10 22:24]\r\n[ Foto ]\r\n\r\nAlyssa, [2026.12.10 22:27]\r\n[ Foto ]\r\n\r\nDenis Cabral, [2026.12.10 22:28]\r\nTarde pra mim... acordarei amanhã, de novo, 05:15hs. 🫤😖 Boa noite família TIMI‼️",
+  "raw_sha256": "0627c65f63698db58914a29089f71fb26a834ccb14aa5f4d2b434e925f39b025",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-10",
+      "time": "22:24",
+      "offset": 0
+    },
+    {
+      "author": "Alyssa",
+      "date": "2026-12-10",
+      "time": "22:27",
+      "offset": 37
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-10",
+      "time": "22:28",
+      "offset": 77
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    578,
+    318
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:11:21.048012",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.169383600004949,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "97d69729c8d25c0d7910461d475067df15682874e0d122d9b8b71647bdf0cc55",
+  "block_id": "d60476dfee61c44e8d06b6d91f0b130ced1128a705cfba23f15b72f1d57dc0e7",
+  "original_sha256": "3e534e1379e05c9df266f50447f5fdbab39b065b8366de0dc8a5721522251135",
+  "context_image": "knowledge_base/assets/originals/3e534e1379e05c9df266f50447f5fdbab39b065b8366de0dc8a5721522251135.png",
+  "context_image_kind": "conversation_screenshot"
+}
