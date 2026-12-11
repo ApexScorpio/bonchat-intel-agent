@@ -1942,3 +1942,203 @@ TIMI, [2026.12.08 20:52]
 Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
 ```
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/b28010bd267bbf0aa158dcbb0079cd1d6300c38f2e49bd912764159a1f87b1f5.png)
+
+```text
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/c2d1b055c04a77de4dc021c4ea9175012aa4d657fa09491cff447a78329cb6c5.png)
+
+```text
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/14b157fe0342dfca28bc389fee5079aeaad87ac06ba6868cc5b2b988843de69d.png)
+
+```text
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/1d5b2aba7e88b952115250b888528869905d96d1ead9d479e44b160d3c243ce8.png)
+
+```text
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:14]
+Salão de cabeleireiro
+
+Nome: Elshaday Beleza Estilo Autoestima -TIMI-NO.1128
+
+Endereço no Google: https://maps.app.goo.gl/39AoFxWSbxNjaoTAA
+
+Região: Brasil
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/6e0edb5bb9c332e06ee73f0b200cea2a4cbf4f56ac1be0fa924e5b0bf41d9fe5.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.08 20:14]
+[ Vídeo ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/174efb40ff3ef77dbafd257aa1692a921261f924940c7a754177b1a000baa9ce.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:05]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/85d7f96dd065e0c4371d4462b0a29a4540178ff3ab0f4df04785eec8a79e2bfd.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI, [2026.12.08 20:05]
+[ Vídeo ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/9f4c5f469cbca49c75a7abc7dd71d3a741d0d4757f5eb4228b3cd02ae7171bc8.png)
+
+```text
+TIMI, [2026.12.08 17:18]
+[ Foto ]
+
+TIMI, [2026.12.08 17:18]
+📌📌📌 Recompensa de recrutamento por tempo limitado: restam 7 horas
+
+T3: 56 USDT → 84 USDT
+
+T4: 195 USDT → 292,5 USDT
+
+T5: 405 USDT → 607,5 USDT
+
+Pedimos a todos os parceiros que informem os membros da equipa uns aos outros, para conhecerem atempadamente as regras da atividade e aproveitarem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
