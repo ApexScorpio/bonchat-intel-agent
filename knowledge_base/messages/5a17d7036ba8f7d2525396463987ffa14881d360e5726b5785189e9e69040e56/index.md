@@ -1238,3 +1238,139 @@ Tarde:
  17h até as 18h
 ```
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/9382e20510815e47611ce7d7efeb1bcdde5d6e451ad72bac79195c08d5d7b626.png)
+
+```text
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+
+José André, [2026.12.11 10:24]
+Quando abre?
+
+Claudio, [2026.12.11 10:24]
+Após escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.
+
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/63ea8128bbbeb0d5c00baa51fcf1f32089aeda529413ab4da974bafb40169ee0.png)
+
+```text
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+
+José André, [2026.12.11 10:24]
+Quando abre?
+
+Claudio, [2026.12.11 10:24]
+Após escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.
+
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/6cda15b24f76b6f388ee020836f4640a2d0dfb023da3aab3097d7f7471bf7cc0.png)
+
+```text
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+
+José André, [2026.12.11 10:24]
+Quando abre?
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/835e0540000f03b3a6a701d04bb1558b92b4f45ff6a28034f88b0e656434f160.png)
+
+```text
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/770074aa3140867b6a7c335bffdfc36eac0b7dd5ca36dc3c0b87765d3d46e674.png)
+
+```text
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/80bb0aa8898c53cf9319752bc92090291858baeafa2d86ee2f636186c7caa47d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/6669c9554e86c4c7bb63b74d9c169433f0155b9d158739ab207ad04a611e1fcc.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+```
+

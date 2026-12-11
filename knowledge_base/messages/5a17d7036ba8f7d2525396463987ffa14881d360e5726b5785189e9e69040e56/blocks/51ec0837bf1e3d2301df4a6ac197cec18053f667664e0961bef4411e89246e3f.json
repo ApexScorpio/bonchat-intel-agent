@@ -1,0 +1,48 @@
+{
+  "raw_text": "Helena, [2026.12.11 10:23]\r\nDepósito concluído Agora é só aguardar a abertura da promoção\r\n\r\nClaudio, [2026.12.11 10:23]\r\nBom dia, preciso de ajuda ao carregar para TIMI mall\r\n\r\nClaudio, [2026.12.11 10:23]\r\n[ Foto ]\r\n\r\nJosé André, [2026.12.11 10:24]\r\nQuando abre?",
+  "raw_sha256": "7d13170db52d7768e32fa8ec265e091d80dd2ec0b19b93e11f673799554cb7a2",
+  "native_headers": [
+    {
+      "author": "Helena",
+      "date": "2026-12-11",
+      "time": "10:23",
+      "offset": 0
+    },
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "10:23",
+      "offset": 93
+    },
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "10:23",
+      "offset": 178
+    },
+    {
+      "author": "José André",
+      "date": "2026-12-11",
+      "time": "10:24",
+      "offset": 219
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    679,
+    252
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T15:26:13.479947",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 10.421779400086962,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "5a17d7036ba8f7d2525396463987ffa14881d360e5726b5785189e9e69040e56",
+  "frame_hash": "2dc55a3f1a4c82e7b93b1ca5027fbc1bb59795851bac6c027d138be4cf386f86",
+  "block_id": "51ec0837bf1e3d2301df4a6ac197cec18053f667664e0961bef4411e89246e3f",
+  "original_sha256": "6cda15b24f76b6f388ee020836f4640a2d0dfb023da3aab3097d7f7471bf7cc0",
+  "context_image": "knowledge_base/assets/originals/6cda15b24f76b6f388ee020836f4640a2d0dfb023da3aab3097d7f7471bf7cc0.png",
+  "context_image_kind": "conversation_screenshot"
+}
