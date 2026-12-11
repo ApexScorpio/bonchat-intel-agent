@@ -881,3 +881,173 @@ Dolores, [2026.12.10 22:21]
 [ Foto ]
 ```
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/4a04047751c80b285ac118754dbb5249f0ed05661bd00369ca2f4c542d361b30.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Martim, [2026.12.10 22:18]
+@Infinity Fizeste um excelente trabalho
+
+María, [2026.12.10 22:19]
+Obrigado por nos informares Já compreendemos e também já avisei os membros da minha equipa 👏🏻👏🏻
+
+Wesley, [2026.12.10 22:19]
+🙏
+
+Vieira, [2026.12.10 22:20]
+boa noite
+
+maria Lourenço, [2026.12.10 22:21]
+presente
+
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/0d6e159afd36d0b411934a6513f09ace32bf83c015ab9f5e4c50e02492d84d4f.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Martim, [2026.12.10 22:18]
+@Infinity Fizeste um excelente trabalho
+
+María, [2026.12.10 22:19]
+Obrigado por nos informares Já compreendemos e também já avisei os membros da minha equipa 👏🏻👏🏻
+
+Wesley, [2026.12.10 22:19]
+🙏
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/a3c92a33ef060e877c308391a9637af45862c904444f9c19a3e19ececd789d50.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/5c2345ad8019e531ca8f3600b465904530103cf43d8ba2353e89252dc1d48479.png)
+
+```text
+TIMI, [2026.12.10 22:17]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/d03d0b90e559514c8ea28f5d6970082ac864dc8012899818e151d2d88d4f0634.png)
+
+```text
+Paula Nunes, [2026.12.10 22:14]
+❤️
+
+TIMI, [2026.12.10 22:17]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/008722b0d272fef502726e3c4b581898a5c25d26241e5383eb4e9ef32bfb2ee5.png)
+
+```text
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+
+Moon Anika, [2026.12.10 22:13]
+Ajudei o novo membro da minha equipa a fazer o carregamento da conta e já está tudo preparado para efetuar a compra.
+
+Paula Nunes, [2026.12.10 22:14]
+❤️
+
+TIMI, [2026.12.10 22:17]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/2c5a771a93901a1fbb11f46c9486cc84bfe6119c69564f8c3e8aa92107a796b9.png)
+
+```text
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+
+Moon Anika, [2026.12.10 22:13]
+Ajudei o novo membro da minha equipa a fazer o carregamento da conta e já está tudo preparado para efetuar a compra.
+
+Paula Nunes, [2026.12.10 22:14]
+❤️
+
+TIMI, [2026.12.10 22:17]
+[ Vídeo ]
+```
+
