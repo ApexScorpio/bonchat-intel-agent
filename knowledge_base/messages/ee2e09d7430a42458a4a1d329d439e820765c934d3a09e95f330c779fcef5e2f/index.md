@@ -312,3 +312,149 @@ TIMI, [2026.12.10 19:20]
 [ Vídeo ]
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/28fe2322eb128363f5e3d6e1db8164ba56c857fa01e6ed287eb4af67d2eebd1d.png)
+
+```text
+TIMI, [2026.12.10 17:43]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+
+TIMI, [2026.12.10 18:37]
+[ Foto ]
+
+TIMI, [2026.12.10 18:38]
+Salão de beleza N.º 1115
+
+Nome: Raquel Cabelos TIMI NO.1115
+
+Endereço Google: https://maps.app.goo.gl/inso5iV62SmvG6gF9
+
+Região: Brasil
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/39813e5749628bcb05f58f998adc1ecbb4fdd51327a5cac70aa5609d90842c05.png)
+
+```text
+TIMI, [2026.12.10 17:43]
+[ Foto ]
+
+TIMI, [2026.12.10 17:43]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+
+TIMI, [2026.12.10 18:37]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e613513c8dabee794e558be6662e8792b2395a22e7d3c6ae3c867fdc89c4c2e8.png)
+
+```text
+TIMI, [2026.12.10 17:43]
+[ Foto ]
+
+TIMI, [2026.12.10 17:43]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+
+TIMI, [2026.12.10 18:37]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/12fdcc460472cd876ee871ce4f13989aa52450cf2d3f5bdeeaeee5b42ce1b58f.png)
+
+```text
+TIMI, [2026.12.10 16:55]
+📌📌📌Através deste vídeo, podes conhecer de forma abrangente os antecedentes de desenvolvimento da TIMI, o modelo de operação dos dispositivos partilhados, os tipos de dispositivos, o mecanismo de rendimentos e as oportunidades de desenvolvimento para os parceiros.
+
+Recomendamos que todos assistam com atenção e conheçam bem cada etapa, especialmente como os dispositivos funcionam, como os rendimentos são calculados e as regras específicas de participação.
+
+TIMI, [2026.12.10 17:43]
+[ Foto ]
+
+TIMI, [2026.12.10 17:43]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/258d722e8a7576b5096cf0ffe8453a579bcb89d4071efe2b58a7bb2728df3e47.png)
+
+```text
+TIMI, [2026.12.10 16:53]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:55]
+📌📌📌Através deste vídeo, podes conhecer de forma abrangente os antecedentes de desenvolvimento da TIMI, o modelo de operação dos dispositivos partilhados, os tipos de dispositivos, o mecanismo de rendimentos e as oportunidades de desenvolvimento para os parceiros.
+
+Recomendamos que todos assistam com atenção e conheçam bem cada etapa, especialmente como os dispositivos funcionam, como os rendimentos são calculados e as regras específicas de participação.
+
+TIMI, [2026.12.10 17:43]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/54935e552b5cf52813c5a821e1525ce8945553fa149d124994336a506187f28f.png)
+
+```text
+TIMI, [2026.12.10 16:40]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+TIMI, [2026.12.10 16:53]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:55]
+📌📌📌Através deste vídeo, podes conhecer de forma abrangente os antecedentes de desenvolvimento da TIMI, o modelo de operação dos dispositivos partilhados, os tipos de dispositivos, o mecanismo de rendimentos e as oportunidades de desenvolvimento para os parceiros.
+
+Recomendamos que todos assistam com atenção e conheçam bem cada etapa, especialmente como os dispositivos funcionam, como os rendimentos são calculados e as regras específicas de participação.
+
+TIMI, [2026.12.10 17:43]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/6026ad3fb7960da0a94b13f1fb34214656b3df52efd741ca070b91fe23440243.png)
+
+```text
+TIMI, [2026.12.10 16:40]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+TIMI, [2026.12.10 16:53]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:55]
+📌📌📌Através deste vídeo, podes conhecer de forma abrangente os antecedentes de desenvolvimento da TIMI, o modelo de operação dos dispositivos partilhados, os tipos de dispositivos, o mecanismo de rendimentos e as oportunidades de desenvolvimento para os parceiros.
+
+Recomendamos que todos assistam com atenção e conheçam bem cada etapa, especialmente como os dispositivos funcionam, como os rendimentos são calculados e as regras específicas de participação.
+```
+
