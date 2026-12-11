@@ -297,3 +297,179 @@ Tania Martins, [2026.12.10 17:12]
 🫡
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/cec5d86f6fdadca325de5eb91d3e7bc9ca2056b798434dd0c32a915f60445bcd.png)
+
+```text
+Juliana, [2026.12.10 15:57]
+sim, muito 😊
+
+Juliana, [2026.12.10 16:00]
+[ Foto ]
+
+Juliana, [2026.12.10 16:00]
+hoje tive um almoço com algumas amigas para apresentar a Timi 😊
+
+Bica, [2026.12.10 16:58]
+Estes últimos dias têm sido muito trabalhosos mas com muitas entradas e muitas subidas também. 
+A Alina Grigoras, o João  Miguel, e o Diego Pedrini tudo subidas a agentes juniores e o Manuel Marreiro, a Irina Grigoras, o Jorge Gonçalves e o Igor Costa  subiram todos a agentes de nivel 1.
+O  Mathew McAleer subiu a agente de nivel 2
+E nos próximos dias temos mais novidades.
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/de719f419ca0f28fee842920bb7fa134e316ba2f387e95b665d3f049cac2e6df.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.10 14:23]
+recolhida a informção e analisada
+
+Esteves, [2026.12.10 15:24]
+eu tenho uma vista a loja marcada para amanhã
+
+Juliana, [2026.12.10 15:57]
+sim, muito 😊
+
+Juliana, [2026.12.10 16:00]
+[ Foto ]
+
+Juliana, [2026.12.10 16:00]
+hoje tive um almoço com algumas amigas para apresentar a Timi 😊
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/44e10715108b3cc7b7fcd1cf3f0a0499b34e2b9cb7da8d73d7be1d8fc91ca773.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.10 14:22]
+entendido e como sabe a trabalhar todos os dias para melhorar
+
+Nuno Ferreira TIMI, [2026.12.10 14:23]
+recolhida a informção e analisada
+
+Esteves, [2026.12.10 15:24]
+eu tenho uma vista a loja marcada para amanhã
+
+Juliana, [2026.12.10 15:57]
+sim, muito 😊
+
+Juliana, [2026.12.10 16:00]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/ef1bdedbbd188d41b1e61f8d653459502a545406b953e2cb42324d05b22a935c.png)
+
+```text
+Jhonatan, [2026.12.10 13:53]
+esse fim de semana irei ajudar um parceiro a se tornar agente junior .
+
+Rhayssa, [2026.12.10 14:04]
+A trabalhar para isso 💪🏽💪🏽💪🏽💪🏽
+
+Nuno Ferreira TIMI, [2026.12.10 14:22]
+entendido e como sabe a trabalhar todos os dias para melhorar
+
+Nuno Ferreira TIMI, [2026.12.10 14:23]
+recolhida a informção e analisada
+
+Esteves, [2026.12.10 15:24]
+eu tenho uma vista a loja marcada para amanhã
+
+Juliana, [2026.12.10 15:57]
+sim, muito 😊
+
+Juliana, [2026.12.10 16:00]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/2946612b7554c127066aacd61b65b93b0e5f63dc5040247df111690ba3c4048f.png)
+
+```text
+Theodore, [2026.12.10 13:46]
+Não estou a brincar com ninguém; espero que levem a sério as tarefas que publico. Quem não concluir a tarefa terá o equipamento suspenso durante dois dias. Se tiverem dificuldades, podem dizer-me com antecedência, em vez de nem sequer saberem onde está o grupo ou nem sequer estarem a par das informações.
+
+Jhonatan, [2026.12.10 13:53]
+sem brincadeiras .. estou nisso com a mais sincera seriedade .
+
+Jhonatan, [2026.12.10 13:53]
+esse fim de semana irei ajudar um parceiro a se tornar agente junior .
+
+Rhayssa, [2026.12.10 14:04]
+A trabalhar para isso 💪🏽💪🏽💪🏽💪🏽
+
+Nuno Ferreira TIMI, [2026.12.10 14:22]
+entendido e como sabe a trabalhar todos os dias para melhorar
+
+Nuno Ferreira TIMI, [2026.12.10 14:23]
+recolhida a informção e analisada
+
+Esteves, [2026.12.10 15:24]
+eu tenho uma vista a loja marcada para amanhã
+
+Juliana, [2026.12.10 15:57]
+sim, muito 😊
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/8bc70cb771bbde6a3330fb4d0f32f9ca303080cd78e4ce3c4d97bb8a63f90c14.png)
+
+```text
+Theodore, [2026.12.10 13:45]
+Boa tarde a todos os parceiros!
+
+Recentemente, a equipa ganhou muitos membros novos e quase todos os parceiros têm novos membros a entrar nas suas equipas. Hoje, vou oficialmente atribuir-vos a tarefa da equipa para esta semana.
+
+A tarefa central desta semana é: cada pessoa deve apoiar ativamente 3 novos membros, ajudando-os a compreender as informações básicas da empresa, a familiarizar-se com os produtos e com as várias regras de recompensa, e a darem o primeiro passo com sucesso; quando cumprirem as condições, recebem o bónus de progressão, e quem os apoia recebe a recompensa correspondente.
+
+Podem organizar o apoio de forma flexível, por exemplo, convidar os novos membros para um jantar, um café, ou irem à loja para uma experiência de test drive.
+
+Podem realizar a formação de acordo com os vossos mapas mentais. Se encontrarem dificuldades, venham falar comigo a qualquer momento; darei o meu apoio.
+
+A partir de hoje até antes da reunião de agentes no fim de semana, todos têm de concluir a tarefa de apoio aos novos membros e relatar o estado de conclusão na reunião do grupo de agentes ao fim de semana. Os agentes que se recusarem a executar a tarefa terão os equipamentos suspensos durante dois dias, com uma perda direta de 300 dólares.
+
+Theodore, [2026.12.10 13:46]
+Não estou a brincar com ninguém; espero que levem a sério as tarefas que publico. Quem não concluir a tarefa terá o equipamento suspenso durante dois dias. Se tiverem dificuldades, podem dizer-me com antecedência, em vez de nem sequer saberem onde está o grupo ou nem sequer estarem a par das informações.
+
+Jhonatan, [2026.12.10 13:53]
+sem brincadeiras .. estou nisso com a mais sincera seriedade .
+
+Jhonatan, [2026.12.10 13:53]
+esse fim de semana irei ajudar um parceiro a se tornar agente junior .
+
+Rhayssa, [2026.12.10 14:04]
+A trabalhar para isso 💪🏽💪🏽💪🏽💪🏽
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/244e0f5beaac15b40cc1346cbc57ab4e9c5429280e5a497ecbacc99795545314.png)
+
+```text
+Eduardo Viegas, [2026.12.10 12:46]
+🙏
+
+Theodore, [2026.12.10 13:45]
+Boa tarde a todos os parceiros!
+
+Recentemente, a equipa ganhou muitos membros novos e quase todos os parceiros têm novos membros a entrar nas suas equipas. Hoje, vou oficialmente atribuir-vos a tarefa da equipa para esta semana.
+
+A tarefa central desta semana é: cada pessoa deve apoiar ativamente 3 novos membros, ajudando-os a compreender as informações básicas da empresa, a familiarizar-se com os produtos e com as várias regras de recompensa, e a darem o primeiro passo com sucesso; quando cumprirem as condições, recebem o bónus de progressão, e quem os apoia recebe a recompensa correspondente.
+
+Podem organizar o apoio de forma flexível, por exemplo, convidar os novos membros para um jantar, um café, ou irem à loja para uma experiência de test drive.
+
+Podem realizar a formação de acordo com os vossos mapas mentais. Se encontrarem dificuldades, venham falar comigo a qualquer momento; darei o meu apoio.
+
+A partir de hoje até antes da reunião de agentes no fim de semana, todos têm de concluir a tarefa de apoio aos novos membros e relatar o estado de conclusão na reunião do grupo de agentes ao fim de semana. Os agentes que se recusarem a executar a tarefa terão os equipamentos suspensos durante dois dias, com uma perda direta de 300 dólares.
+
+Theodore, [2026.12.10 13:46]
+Não estou a brincar com ninguém; espero que levem a sério as tarefas que publico. Quem não concluir a tarefa terá o equipamento suspenso durante dois dias. Se tiverem dificuldades, podem dizer-me com antecedência, em vez de nem sequer saberem onde está o grupo ou nem sequer estarem a par das informações.
+```
+
