@@ -1472,3 +1472,211 @@ Theodore, [2026.12.11 00:28]
 Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/0ed01c598db001e6d39f8dc92d0db3a1ab6a1a276ba3f657167248bfb7de1083.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/a83c96f378f636e18c8ef119328e1b812ad3921fb5dc5fcea95b2c98610307a0.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/ba3280839eba87a7c838557277450c9f5a5321b0dc4cfe5f1cf28c81eeab945c.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/d8d09d540ea24ce134e4c8e95e12071c607b00811d33fc0716190e507edaa4fe.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/0576098fb3ebee5e7ccce6047bc24d93c5fe21db872c5e2de8bc3f1eaa8897a4.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/bc35ba4582d6733c54ae76582ff7ce4a8c5ac17fc1e2a2b309593bb0ab4528ea.png)
+
+```text
+Andrea Bispo, [2026.12.10 23:03]
+👍
+
+Andrea Bispo, [2026.12.10 23:04]
+🤣Não sei desculpem,  vou pesquisar. 🤗
+
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/764f886ad126baef07dbb6e6030e67540f3584065d392b29ff83423b094fc86f.png)
+
+```text
+Bob, [2026.12.10 22:58]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Andrea Bispo, [2026.12.10 23:03]
+👍
+
+Andrea Bispo, [2026.12.10 23:04]
+🤣Não sei desculpem,  vou pesquisar. 🤗
+
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/b2005d79736027b25bfaabb647b1f454bef693eb18877903cf41de8d53fa5419.png)
+
+```text
+Bob, [2026.12.10 22:58]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Andrea Bispo, [2026.12.10 23:03]
+👍
+
+Andrea Bispo, [2026.12.10 23:04]
+🤣Não sei desculpem,  vou pesquisar. 🤗
+
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+```
+
