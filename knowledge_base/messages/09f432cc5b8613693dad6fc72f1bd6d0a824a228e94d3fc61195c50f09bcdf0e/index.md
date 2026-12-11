@@ -905,3 +905,234 @@ Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
 Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/7dbce542fbd487fc0f067cf3d87675e4e725c62a510308fb492c56aebd9b9bff.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+madalena rocha, [2026.12.10 22:35]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei com sucesso o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, também recebi um bónus de 200 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/8a25e97167bd6f2ed19fee92adabe03db5ec35c69f4c0e9ff0d82a7b4c8242f2.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+madalena rocha, [2026.12.10 22:35]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei com sucesso o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, também recebi um bónus de 200 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/682079199176850009ecc358269135989933f4bc55359b76b0ce2b00d6e7ce5c.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/a1107c0100be01bb27a16e39780db0f1e810d0d967c91e3a7dcced4c0dcfdcf7.png)
+
+```text
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/ff26215a405266deef7104c5a3f3cbd16bd2c8326c46da96106e6d2236c48d9d.png)
+
+```text
+marcelo vieira, [2026.12.10 22:13]
+Olá a todos! Sou o Marcelo.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Recebi 300 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir sempre em frente! 👏
+
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/fd7ff1cdc443d602f2d665598d7030dde547d0f4d675801d3927b9e0030e08a6.png)
+
+```text
+marcelo vieira, [2026.12.10 22:13]
+Olá a todos! Sou o Marcelo.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Recebi 300 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir sempre em frente! 👏
+
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.10 22:17]
+[ Foto ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/09b574603ebab3cb6007446ceafd64a1f57cc0e295f2c1b42246d23ee7193ca9.png)
+
+```text
+Selma Flor., [2026.12.10 21:28]
+1- Os valores correspondentes para se tornarem parceiros 
+
+2- São variadas, mas em geral é: não estou preparada financeiramente neste momento para tomar uma decisão de imediato.
+
+3- Não encontrei dificuldade.
+
+Obrigada pelo inquerito.
+
+Svetlana Percic, [2026.12.10 22:10]
+Muito obrigado pelas respostas 🙏
+
+marcelo vieira, [2026.12.10 22:13]
+Olá a todos! Sou o Marcelo.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Recebi 300 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir sempre em frente! 👏
+
+TIMI, [2026.12.10 22:16]
+[ Vídeo ]
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/8437418c6d3f4ac9134a4be2fc34379315686a9f70b67072d6e06ead68b1dab4.png)
+
+```text
+Tkapa, [2026.12.10 21:02]
+@Svetlana Percic Se amanhã não entrasse mais nenhum parceiro na TIMI, os equipamentos, os serviços e o TIMI Mall continuariam a gerar receitas suficientes para sustentar o negócio e remunerar os parceiros existentes?
+
+Selma Flor., [2026.12.10 21:28]
+1- Os valores correspondentes para se tornarem parceiros 
+
+2- São variadas, mas em geral é: não estou preparada financeiramente neste momento para tomar uma decisão de imediato.
+
+3- Não encontrei dificuldade.
+
+Obrigada pelo inquerito.
+
+Svetlana Percic, [2026.12.10 22:10]
+Muito obrigado pelas respostas 🙏
+
+marcelo vieira, [2026.12.10 22:13]
+Olá a todos! Sou o Marcelo.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Recebi 300 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56+56+56+56+56+80+120+300=780 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer junto com a equipa e a seguir sempre em frente! 👏
+```
+
