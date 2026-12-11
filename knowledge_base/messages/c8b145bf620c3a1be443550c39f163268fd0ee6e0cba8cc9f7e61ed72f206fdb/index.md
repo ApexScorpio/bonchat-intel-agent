@@ -1551,3 +1551,144 @@ Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
 Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
 ```
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/5bc221acf1187db4a1f2225c05d449d396e68de97b6fdc802aebfc00ea8575c1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:07]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:08]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/b58046370bca3ac00d441085666c68158f29e01d6d2dc4d2daa8a2ea5a76d43a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:07]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:08]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/dcc413cb9408804913f8a46757276a682b49ce65780f353dbb67c985e5393f87.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:07]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:08]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/cbb3ce45dca1f35e7b3432a8e5e6afa1a33ae9b98eb685a39f4866b1d41c0f14.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:07]
+[ Vídeo ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/d1d4152c1b3d253b89ba012cd4976bf65eafe23f647da497f70023f9a1471381.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:05]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/60236a8590161010a3aec6fa36228d59147b3fc0954ea255a14d482653759604.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:05]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/bd6d05e6d2d1814fe07b9b370ff7a22ba2c959536a34fff342d0cbebba69a3ce.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 23:05]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.10 23:06]
+[ Vídeo ]
+```
+
