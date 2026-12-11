@@ -706,3 +706,202 @@ Infante, [2026.12.10 23:06]
 [ Foto ]
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/474a61650e00b7084884933c08e9fa9845257fe59ac1c4e153536df32b8d1786.png)
+
+```text
+Amandinha, [2026.12.10 22:56]
+[ Foto ]
+
+Amandinha, [2026.12.10 22:56]
+Novo levantamento recebido, obrigada Timi!
+
+Infante, [2026.12.10 23:06]
+Olá parceiros!
+
+Meu nome é Luís Miguel, sou agente junior e quero partilha com vocês mais um levantamento que já está disponível na minha carteira digital, agradeço ao meu Gestor Alexey ao meu recrutador e à Grande empresa, a nossa TIMI.
+
+Continuem a investir e a acreditar na empresa e em vós próprios
+
+Infante, [2026.12.10 23:06]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/59c99a5342aed79f06bedbbed8b8415b0f348963cb6c920d89c45283f00a41f7.png)
+
+```text
+Amandinha, [2026.12.10 22:56]
+[ Foto ]
+
+Amandinha, [2026.12.10 22:56]
+Novo levantamento recebido, obrigada Timi!
+
+Infante, [2026.12.10 23:06]
+Olá parceiros!
+
+Meu nome é Luís Miguel, sou agente junior e quero partilha com vocês mais um levantamento que já está disponível na minha carteira digital, agradeço ao meu Gestor Alexey ao meu recrutador e à Grande empresa, a nossa TIMI.
+
+Continuem a investir e a acreditar na empresa e em vós próprios
+
+Infante, [2026.12.10 23:06]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/81e62c8d4937c09b7af0d55d0f154efa13debe6e227c06ce823161a803577768.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.10 22:48]
+Olá a todos! Sou a Suzana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Amandinha, [2026.12.10 22:56]
+[ Foto ]
+
+Amandinha, [2026.12.10 22:56]
+Novo levantamento recebido, obrigada Timi!
+
+Infante, [2026.12.10 23:06]
+Olá parceiros!
+
+Meu nome é Luís Miguel, sou agente junior e quero partilha com vocês mais um levantamento que já está disponível na minha carteira digital, agradeço ao meu Gestor Alexey ao meu recrutador e à Grande empresa, a nossa TIMI.
+
+Continuem a investir e a acreditar na empresa e em vós próprios
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/b69e76b3ba988f632383e219dc075e86d996eea7e1b54d82b17df2f096a0a94f.png)
+
+```text
+Suzana Dos Anjos Rodrigues, [2026.12.10 22:48]
+Olá a todos! Sou a Suzana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Amandinha, [2026.12.10 22:56]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/7a500ce9ed5a4089ed01e78fbeb81d8c5b1dab9d142673517d0cc988375177d3.png)
+
+```text
+madalena rocha, [2026.12.10 22:35]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei com sucesso o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, também recebi um bónus de 200 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+
+Suzana Dos Anjos Rodrigues, [2026.12.10 22:48]
+Olá a todos! Sou a Suzana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Amandinha, [2026.12.10 22:56]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/5ed8aff3a5dcc96ae9368464038de17f3ef4c959632c0fc46edd57d7935a6f25.png)
+
+```text
+madalena rocha, [2026.12.10 22:35]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei com sucesso o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, também recebi um bónus de 200 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+
+Suzana Dos Anjos Rodrigues, [2026.12.10 22:48]
+Olá a todos! Sou a Suzana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/08775166ea548110a41f0ced37c0026e2e66bc8f1798b63a05734dad7358602c.png)
+
+```text
+TIMI Administrator, [2026.12.10 22:17]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+madalena rocha, [2026.12.10 22:35]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei com sucesso o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, também recebi um bónus de 200 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada pelo apoio do meu supervisor e dos meus colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir! 👏
+
+Suzana Dos Anjos Rodrigues, [2026.12.10 22:48]
+Olá a todos! Sou a Suzana.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
