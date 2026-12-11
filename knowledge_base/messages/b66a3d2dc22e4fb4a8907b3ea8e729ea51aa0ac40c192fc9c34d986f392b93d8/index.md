@@ -2468,3 +2468,141 @@ Cintia, [2026.12.11 20:25]
 [ Foto ]
 ```
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/ea3d54f9c034e4647cbc384a2b5e4e010a5ba47944cce11337df5e6d1fbe6616.png)
+
+```text
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/0592e04e6d6d5f6384b2c8d506765e703a043ba52eb4eef82b4782b477e104ed.png)
+
+```text
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/06865e7f6cd28784ffd166caa3cd6659e5df30c94cdfa586364fbc74d019c8be.png)
+
+```text
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/41a85c5e0e4f0a22a9136ac9868c91bf774ec69d9cfdf51569bfd9e77f3c78bf.png)
+
+```text
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/38e53259a98e7c13c4af741fbb0e06b189173c6612ed8ec7eadb3fd11b98b464.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/926e87fe4e957aeb2c2887d90abeb3c5b735d3007148b06428ad4717129f1c05.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/19320346371558283404297db1b6351c65bb69fa10947f4f0ba936aee80c19bd.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/3b20e9be14c51cc7dc502259e736f3f0babe2dab0d5d6a271befa902bd5387ac.png)
+
+```text
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/e0c690dd9d030e712c008e8f5c4bfc9ac8b233c9c9e5bd8125b9663b20cde741.png)
+
+```text
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+```
+
