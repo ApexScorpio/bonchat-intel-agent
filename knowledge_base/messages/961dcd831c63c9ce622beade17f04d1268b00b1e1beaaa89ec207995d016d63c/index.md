@@ -2529,3 +2529,152 @@ Flor, [2026.12.10 22:08]
 [ Foto ]
 ```
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/711131edf348b9b324c0ba5be308f78d425a9b2eec31f67adbaf063d9ba3b6fe.png)
+
+```text
+Andrea Bispo, [2026.12.10 21:55]
+Sabes o que quer dizer Sr. Theodore,  quando no perfil têm; Ajudar Universitarios?
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.10 22:00]
+Não percebi Andrea.
+Viste isso onde?
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/cb873af15f2c09dc5d0d47ff61315f1ed9798548e24cdbc7624c8d21eaa85ee0.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:52]
+Campanha em vigor até dia 12 de Dezembro 
+Aproveitem 👆👆👆👆
+
+Fonseca, [2026.12.10 21:54]
+boa noite a todos
+
+Andrea Bispo, [2026.12.10 21:55]
+Sabes o que quer dizer Sr. Theodore,  quando no perfil têm; Ajudar Universitarios?
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/076204e513fa4f26a9e3a32ad00fc1cbae858e5bb724a598f5bf18380ae851b2.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:51]
+⚠️⚠️⚠️Atenção, parceiros: restam 3 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Sílvia Diogo, [2026.12.10 21:52]
+Campanha em vigor até dia 12 de Dezembro 
+Aproveitem 👆👆👆👆
+
+Fonseca, [2026.12.10 21:54]
+boa noite a todos
+
+Andrea Bispo, [2026.12.10 21:55]
+Sabes o que quer dizer Sr. Theodore,  quando no perfil têm; Ajudar Universitarios?
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/104116730355a36c28f334c833964e7610247219e0ead4649bfa57a8c6da70c9.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:51]
+⚠️⚠️⚠️Atenção, parceiros: restam 3 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Sílvia Diogo, [2026.12.10 21:52]
+Campanha em vigor até dia 12 de Dezembro 
+Aproveitem 👆👆👆👆
+
+Fonseca, [2026.12.10 21:54]
+boa noite a todos
+
+Andrea Bispo, [2026.12.10 21:55]
+Sabes o que quer dizer Sr. Theodore,  quando no perfil têm; Ajudar Universitarios?
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/c4e909080c54e1b70797b739dba1b0591a8d12d8ab3fb0f476a0fcf1f2f91b2f.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:50]
+Este produto está disponível apenas durante 5 dias, com um total de 2000 encomendas, sendo 400 encomendas abertas por dia.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+
+Sílvia Diogo, [2026.12.10 21:50]
+As compras só estão abertas 2 vezes por dia, cada vez durante 1 hora. Quando as vagas de cada período se esgotarem, o produto será retirado antecipadamente. Pedimos a todos que estejam atentos ao horário de compra e preparem com antecedência os fundos necessários, para não perderem a oportunidade de comprar.
+
+Sílvia Diogo, [2026.12.10 21:51]
+⚠️⚠️⚠️Atenção, parceiros: restam 3 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/5083c9aabceefe988e6ca615a9920e80aca184a2706a59d28fab10f45d025211.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:50]
+Cada investimento de 600 dólares permite levantar 808,1 dólares após o vencimento de 15 dias;
+Comprar 2 vezes, num total de 1200 dólares investidos, permite levantar 1616,2 dólares no vencimento.
+Comprar 3 vezes, num total de 1800 dólares investidos, permite levantar 2424,3 dólares no vencimento.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Por cada compra que faças, podes receber um bónus de compra de 20 dólares.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Além disso, por cada compra feita pelo teu subordinado, recebes 30 dólares de comissão; por duas compras, recebes 60 dólares de comissão; por três compras, recebes 90 dólares de comissão.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Este produto está disponível apenas durante 5 dias, com um total de 2000 encomendas, sendo 400 encomendas abertas por dia.
+
+Sílvia Diogo, [2026.12.10 21:50]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+```
+
