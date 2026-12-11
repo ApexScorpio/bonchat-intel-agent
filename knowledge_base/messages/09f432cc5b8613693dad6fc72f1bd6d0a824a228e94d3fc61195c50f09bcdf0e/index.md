@@ -16806,3 +16806,160 @@ TIMI, [2026.12.07 11:10]
 Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
 ```
 
+## Bloco 697
+
+[Imagem de contexto](../../assets/originals/1727a18595f684b48242ca21ef445af3bff786bf1ced7761984ebaeacdd8755d.png)
+
+```text
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+
+TIMI, [2026.12.07 11:07]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 13 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+
+TIMI, [2026.12.07 11:10]
+[ Vídeo ]
+```
+
+## Bloco 698
+
+[Imagem de contexto](../../assets/originals/e960fd5e3c2074017c50e7d509fb0d5f7f9ea00a175758da2dba7b20a6149d1e.png)
+
+```text
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+
+TIMI, [2026.12.07 11:07]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI terminam dentro de 13 horas. Os parceiros que ainda não compraram devem aproveitar o tempo para concluir a compra.
+
+🌟 🌟 Os líderes de equipa que já compraram devem partilhar ativamente estas informações com os membros da sua equipa; ao ajudar todos a ganhar rendimento, também podem receber uma recompensa de 10% de comissão.
+```
+
+## Bloco 699
+
+[Imagem de contexto](../../assets/originals/f5cc27e74fc56b0793769b0563f9513c0b717b8a5570a17d22b139b262369349.png)
+
+```text
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+```
+
+## Bloco 700
+
+[Imagem de contexto](../../assets/originals/7e71fa1ec182117503e3abe371ef8cd7a44454ac2d0a1f835afd2d3195338079.png)
+
+```text
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+
+TIMI, [2026.12.07 11:07]
+[ Foto ]
+```
+
+## Bloco 701
+
+[Imagem de contexto](../../assets/originals/a320b95384f22f3efb5223810e905534c676ff8de1909519bcc0b0698925d069.png)
+
+```text
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+🎉🎉🎉Partilhar é um valor, ajudar é um gesto de carinho. Através do meu tempo livre e do meu esforço, dou a conhecer a TIMI a mais amigos e ajudo quem precisa a encontrar o equipamento adequado.
+```
+
+## Bloco 702
+
+[Imagem de contexto](../../assets/originals/2d5b061c4dc1602d295b293f11f863912fa57ee2e0e7705df7d799097ac25d79.png)
+
+```text
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+```
+
+## Bloco 703
+
+[Imagem de contexto](../../assets/originals/31999a44117fdf05142cd083676326d2d3b10b848a9844480fe0940a75620356.png)
+
+```text
+Branca Correia, [2026.12.07 10:42]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI, [2026.12.07 10:51]
+[ Vídeo ]
+```
+
+## Bloco 704
+
+[Imagem de contexto](../../assets/originals/72b929c4fae65a993291b76b432f2c42a4e9f120fe13248c9cbd66a78d27a24c.png)
+
+```text
+Branca Correia, [2026.12.07 10:42]
+[ Vídeo ]
+
+Branca Correia, [2026.12.07 10:42]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+
+TIMI Administrator, [2026.12.07 10:45]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.07 10:45]
+O nosso encontro presencial resumido em 60 segundos! 🎥✨
+Energia lá em cima, ideias alinhadas, dúvidas esclarecidas e um ambiente incrível. É nestes momentos que sentimos a força da nossa equipa e percebemos como o convívio impulsiona o nosso crescimento.
+Obrigado a todos pela entrega e pela boa disposição! Que venham os próximos! 🚀
+Boa semana de trabalho! 💪
+```
+
