@@ -22,3 +22,18 @@ Cardoso, [2026.12.11 12:33]
 e empreendedores também
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/ba7657d86e181fdf56a46d3e3422e4773e3f919dda5cef393e67b5f1977408e0.png)
+
+```text
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+```
+
