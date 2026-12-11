@@ -478,3 +478,196 @@ Theodore, [2026.12.11 21:04]
 Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/2730d311fa57d9af04e598dbb52353d71da5ee5884b1d5bfa45fd755c54b4669.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+Theodore, [2026.12.11 21:04]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+
+Theodore, [2026.12.11 21:04]
+Quando os teus 5 membros L1 forem adquirindo gradualmente a capacidade de gerir uma equipa de forma independente, a tua equipa deixará de depender apenas de ti para se desenvolver. É esta a base para que a equipa possa crescer de forma contínua.
+
+Theodore, [2026.12.11 21:04]
+Espero que, no futuro, cada agente sénior consiga formar um conjunto de líderes verdadeiramente capazes, responsáveis e aptos a trabalhar de forma independente.
+
+Theodore, [2026.12.11 21:04]
+Ser excelente por si próprio é uma capacidade; conseguir formar mais pessoas excelentes é o verdadeiro valor de um líder.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/07322a1bd35e6ee418c6cbd9c577d7539b5c3b114873d67cbfb8ff78bcce1a2e.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+Theodore, [2026.12.11 21:04]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+Theodore, [2026.12.11 21:04]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+
+Theodore, [2026.12.11 21:04]
+O quarto ainda não conhece suficientemente bem o negócio e as regras da empresa; então, ajudas-lo a reaprender os conhecimentos básicos.
+
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+Theodore, [2026.12.11 21:04]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/b2049f26c6e53fa9048645acff4c62f708703f999549dbaa2782054811328df3.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+Theodore, [2026.12.11 21:04]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+
+Theodore, [2026.12.11 21:04]
+Não esperes até o gestor te perguntar para só então ires conhecer a tua equipa.
+
+Theodore, [2026.12.11 21:04]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+Theodore, [2026.12.11 21:04]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+Theodore, [2026.12.11 21:04]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/0fe22ed448be91fb0654c49eabc86cdc82920221a71c49f6d58da7b0b8e58702.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+Theodore, [2026.12.11 21:04]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+
+Theodore, [2026.12.11 21:04]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+Theodore, [2026.12.11 21:04]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/ad1dd86d8577725daeceba32767db09320c25f598158841c54eaea32c0e5db51.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+
+Theodore, [2026.12.11 21:04]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+Theodore, [2026.12.11 21:04]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+
+Theodore, [2026.12.11 21:04]
+Já és um líder, por isso deves ter a proatividade de um líder. Este é um ponto importante que hoje quero transmitir a cada agente: proatividade e capacidade de execução.
+
+Theodore, [2026.12.11 21:04]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+Theodore, [2026.12.11 21:04]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/be3857b63e2303c43283e70a585b9c9cde64a41f9b2554ca1adf7d62c8ad3f6a.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+Theodore, [2026.12.11 21:04]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Theodore, [2026.12.11 21:04]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+
+Theodore, [2026.12.11 21:04]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+
+Theodore, [2026.12.11 21:04]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+Theodore, [2026.12.11 21:04]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/6da1ef238620fddcf2b4a729d9af2a57f59ee60b9379b022e7a0ebe24e6b0106.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+Theodore, [2026.12.11 21:04]
+Considero que uma das razões mais importantes é a proatividade.
+
+Theodore, [2026.12.11 21:04]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+
+Theodore, [2026.12.11 21:04]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+Theodore, [2026.12.11 21:04]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Theodore, [2026.12.11 21:04]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+```
+
