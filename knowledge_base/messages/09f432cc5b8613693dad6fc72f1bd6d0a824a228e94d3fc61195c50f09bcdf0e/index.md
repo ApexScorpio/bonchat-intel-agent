@@ -4434,3 +4434,243 @@ TIMI, [2026.12.10 10:56]
 [ Vídeo ]
 ```
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/8b1d48bf1e39627f5a799a0a644e4e966f35d57f14358f9516771c2e1f655153.png)
+
+```text
+TIMI, [2026.12.10 09:59]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+REMO, [2026.12.10 10:22]
+bom dia
+
+TIMI, [2026.12.10 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:51]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+TIMI, [2026.12.10 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:55]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/60d86835796a678295d7ff0ab7e2f996aa9d64a55128aec06ac75d84fd95e05a.png)
+
+```text
+TIMI, [2026.12.10 09:59]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI, [2026.12.10 09:59]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+REMO, [2026.12.10 10:22]
+bom dia
+
+TIMI, [2026.12.10 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:51]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+TIMI, [2026.12.10 10:55]
+[ Vídeo ]
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/ee0c95af86d74be8600b22ac702ad4a7090138dccbe286f7cb100fa58660c136.png)
+
+```text
+debora, [2026.12.10 09:42]
+Mais um levantamento concluído
+
+Almeida, [2026.12.10 09:51]
+Excelentes resultados 👏👏👏
+
+TIMI, [2026.12.10 09:59]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI, [2026.12.10 09:59]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+REMO, [2026.12.10 10:22]
+bom dia
+
+TIMI, [2026.12.10 10:51]
+[ Vídeo ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/7c66f5d0e78eb0fb282762e792262eefad36a4ffb8eeb6a7b2608775e1f6d8e1.png)
+
+```text
+debora, [2026.12.10 09:42]
+[ Foto ]
+
+debora, [2026.12.10 09:42]
+Mais um levantamento concluído
+
+Almeida, [2026.12.10 09:51]
+Excelentes resultados 👏👏👏
+
+TIMI, [2026.12.10 09:59]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI, [2026.12.10 09:59]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/9dd531e8ffe5464783d91b9710c97e83a1d83950dc785730976e28f0391d962d.png)
+
+```text
+debora, [2026.12.10 09:42]
+[ Foto ]
+
+debora, [2026.12.10 09:42]
+Mais um levantamento concluído
+
+Almeida, [2026.12.10 09:51]
+Excelentes resultados 👏👏👏
+
+TIMI, [2026.12.10 09:59]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/44907ecdd7122a02a9f5c1871e579a7d7e7d216c16a4eee2b38ed2a0aaaf6846.png)
+
+```text
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+
+debora, [2026.12.10 09:42]
+[ Foto ]
+
+debora, [2026.12.10 09:42]
+Mais um levantamento concluído
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/6ed52103c9d6c0ec728ed56401b2ddf7ccb28d41afd3ba261b808c68738748e0.png)
+
+```text
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+
+debora, [2026.12.10 09:42]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/5e1475af03cc85423ccfe30795ede49931a0985e6d88632609892acc2f38a827.png)
+
+```text
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+
+debora, [2026.12.10 09:42]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/fda2739fcf24c206478b448bd68553a207672380f3fbfb631b43dc417d509c77.png)
+
+```text
+Rozelia, [2026.12.09 23:36]
+Olá a todos! Sou a Rozelia.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 326 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Oliveira, [2026.12.10 00:11]
+Boa-noite a todos
+
+jeff, [2026.12.10 01:29]
+Eu sou o Jeferson e hoje apresentei ao meu gerente o desafio do iPhone 18.
+
+Acredito que, quando temos um objetivo e estamos dispostos a agir, podemos trabalhar para o alcançar.
+
+**Situação atual da equipa:** Agente de nível 1 (7 pessoas)
+
+**Objetivo do desafio:** Fazer crescer a equipa até às 35 pessoas.
+
+**Prazo:** 20 dias.
+
+**Recompensa:** iPhone 18.
+
+Quero alcançar este objetivo através das minhas próprias ações e conquistar esta recompensa. Espero também motivar toda a equipa a progredir, aprender e crescer em conjunto!
+```
+
