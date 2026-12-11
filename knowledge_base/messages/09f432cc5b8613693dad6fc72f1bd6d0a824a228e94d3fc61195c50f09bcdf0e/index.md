@@ -8963,3 +8963,213 @@ TIMI, [2026.12.09 10:51]
 Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
 ```
 
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/16980ba2aa947c3d43608d106f47d3421570ade99c7e514983b204c873a2895d.png)
+
+```text
+TIMI, [2026.12.09 10:43]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 200 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Ricardo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+
+TIMI, [2026.12.09 10:51]
+[ Vídeo ]
+```
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/c1986fb9125e96eed29d28e04300dbedadbef3cf1dbc52e3388201591e9b981b.png)
+
+```text
+TIMI, [2026.12.09 10:43]
+[ Foto ]
+
+TIMI, [2026.12.09 10:43]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 200 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Ricardo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Cleitin, [2026.12.09 10:48]
+Olá a todos, eu sou Cleitin
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João Victor a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos!
+```
+
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/e1b1ad61ff5538d72e5922c2c85d661df7ca7ff8e5cbb9546a51ab2ac47789cc.png)
+
+```text
+TIMI, [2026.12.09 10:43]
+[ Foto ]
+
+TIMI, [2026.12.09 10:43]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 200 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Ricardo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/78fba62ad8120d08d256289d1ec444a6912b10003a3b4b3fcb834c16d8350284.png)
+
+```text
+Moura, [2026.12.09 10:21]
+[ Foto ]
+
+TIMI, [2026.12.09 10:43]
+[ Foto ]
+
+TIMI, [2026.12.09 10:43]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 200 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Ricardo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/161516f847d00eefb5bad66e02257a84c080440da25c517817fe7309ab716914.png)
+
+```text
+Moura, [2026.12.09 10:21]
+[ Foto ]
+
+TIMI, [2026.12.09 10:43]
+[ Foto ]
+```
+
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/a107e90141e8058cf6c8c74e216f5de875bf6fa5aeb5aea0998bd9d6d7f508a2.png)
+
+```text
+Moura, [2026.12.09 10:21]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:21]
+[ Foto ]
+
+TIMI, [2026.12.09 10:43]
+[ Foto ]
+```
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/1f76f98e1620bee4e301caca75fb9d16e1aed8ac5d18981e3240f40541bad7a7.png)
+
+```text
+Moura, [2026.12.09 10:21]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:21]
+[ Foto ]
+```
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/f4686275230362a88045263a9071ace97981c6fe0cb7e6f41442dd69df87bdef.png)
+
+```text
+João Dias, [2026.12.09 10:21]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Moura, [2026.12.09 10:21]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Moura, [2026.12.09 10:21]
+[ Foto ]
+```
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/cd73cfe128e65c314e653f8766a0cee05569023aeaa85b0f85844a881fc42a9e.png)
+
+```text
+Wellington, [2026.12.09 10:14]
+[ Foto ]
+
+João Dias, [2026.12.09 10:21]
+Olá a todos, sou o João.
+
+Hoje ajudei a membro da equipa Olga a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigado ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Moura, [2026.12.09 10:21]
+Olá a todos, eu sou José Manuel Moura
+
+Hoje ajudei com sucesso os membros da minha equipa subordinada Adelino a ser promovido a Elite SS e o Nuno e o Jorge a serem promovidos a Elite S!
+
+💰 Recebi com sucesso 450 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
