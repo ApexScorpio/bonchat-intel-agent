@@ -556,3 +556,153 @@ Karen, [2026.12.10 23:59]
 [ Foto ]
 ```
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/f2ac4503f2c6d947a9b90937ecb4ed230d395f379ef2c682d16e4ae5e491205b.png)
+
+```text
+Andre Oliveira, [2026.12.10 23:31]
+[ Foto ]
+
+Andre Oliveira, [2026.12.10 23:31]
+mais um saque.
+
+dinho, [2026.12.10 23:42]
+Olá a todos, sou o Liandir
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Recebi um prémio de 300 USDT do Programa de Crescimento Elite S.
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio da equipa de Elite S.
+
+💰 Total deste prémio: 780 USDT!
+
+Obrigado à minha convidada, Roberta, e ao gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescermos juntos! 👏
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/6809a514f25e1762bb067ad33f43f85397efd02a392a6d6ceb9d38ace7dbf088.png)
+
+```text
+Pires Dos Santos, [2026.12.10 23:16]
+Olá a todos! Sou a Engracio.
+
+Hoje, consegui ajudar o meu colega de equipa Suzana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Andre Oliveira, [2026.12.10 23:31]
+[ Foto ]
+
+Andre Oliveira, [2026.12.10 23:31]
+mais um saque.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/9924382a7cb4d65e9aeba9fff6616942f3c7ab5c004b0928ca44e5f3ae5d458d.png)
+
+```text
+Rui Rodrigues, [2026.12.10 23:13]
+[ Foto ]
+
+Rui Rodrigues, [2026.12.10 23:14]
+Saque recebido obrigado James obrigado Timi
+
+Pires Dos Santos, [2026.12.10 23:16]
+Olá a todos! Sou a Engracio.
+
+Hoje, consegui ajudar o meu colega de equipa Suzana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Andre Oliveira, [2026.12.10 23:31]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/4127c3e114968822d0b9d67e1f6ca5e33ac9d8bba3d592ec070b586135e1af91.png)
+
+```text
+Rui Rodrigues, [2026.12.10 23:13]
+[ Foto ]
+
+Rui Rodrigues, [2026.12.10 23:14]
+Saque recebido obrigado James obrigado Timi
+
+Pires Dos Santos, [2026.12.10 23:16]
+Olá a todos! Sou a Engracio.
+
+Hoje, consegui ajudar o meu colega de equipa Suzana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Andre Oliveira, [2026.12.10 23:31]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/0e28c12c5a98e029bfaa10930a9ea0a4db301b83f9b1b2f92016ab372f899558.png)
+
+```text
+Infante, [2026.12.10 23:06]
+[ Foto ]
+
+Rui Rodrigues, [2026.12.10 23:13]
+[ Foto ]
+
+Rui Rodrigues, [2026.12.10 23:14]
+Saque recebido obrigado James obrigado Timi
+
+Pires Dos Santos, [2026.12.10 23:16]
+Olá a todos! Sou a Engracio.
+
+Hoje, consegui ajudar o meu colega de equipa Suzana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/a358a0d5ccd6b1ed507a0998118e66ebeaafce4a1429a4293732fe2c7e52c5dd.png)
+
+```text
+Infante, [2026.12.10 23:06]
+[ Foto ]
+
+Rui Rodrigues, [2026.12.10 23:13]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d295ea23f11a4c4011a58f1375d3ba72abbabe79103858fc8b91f09c7da16a15.png)
+
+```text
+Infante, [2026.12.10 23:06]
+[ Foto ]
+
+Rui Rodrigues, [2026.12.10 23:13]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/f1c12a86e6f1b3e9518237ecfea6514743e224b07ff51acc236219cd5a64b6b9.png)
+
+```text
+Infante, [2026.12.10 23:06]
+Olá parceiros!
+
+Meu nome é Luís Miguel, sou agente junior e quero partilha com vocês mais um levantamento que já está disponível na minha carteira digital, agradeço ao meu Gestor Alexey ao meu recrutador e à Grande empresa, a nossa TIMI.
+
+Continuem a investir e a acreditar na empresa e em vós próprios
+
+Infante, [2026.12.10 23:06]
+[ Foto ]
+```
+
