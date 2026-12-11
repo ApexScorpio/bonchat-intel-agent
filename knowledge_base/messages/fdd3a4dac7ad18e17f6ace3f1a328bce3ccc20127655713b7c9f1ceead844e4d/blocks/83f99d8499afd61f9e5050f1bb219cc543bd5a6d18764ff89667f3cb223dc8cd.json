@@ -1,0 +1,48 @@
+{
+  "raw_text": "Beatriz, [2026.12.11 20:55]\r\n[ Foto ]\r\n\r\nWilson, [2026.12.11 20:55]\r\nMeus agradecimentos ao gestor André. Ele é o cara!\r\n\r\nGaspar, [2026.12.11 20:59]\r\nPorque é que agora não posso comprar os produtos com benefícios?\r\n\r\nClara, [2026.12.11 21:00]\r\n[ Foto ]",
+  "raw_sha256": "432b1e4b2a971a95b4b4bbb17dad6ea0d7f9a8143de0b90f54833fb20b1d029c",
+  "native_headers": [
+    {
+      "author": "Beatriz",
+      "date": "2026-12-11",
+      "time": "20:55",
+      "offset": 0
+    },
+    {
+      "author": "Wilson",
+      "date": "2026-12-11",
+      "time": "20:55",
+      "offset": 41
+    },
+    {
+      "author": "Gaspar",
+      "date": "2026-12-11",
+      "time": "20:59",
+      "offset": 123
+    },
+    {
+      "author": "Clara",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 219
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    685,
+    440
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:53:05.237869",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.0072153999935836,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "frame_hash": "21e952a5ab28cd795d9af4e557f946ff168bfc4081c8471ee5369f8b2b7a11d0",
+  "block_id": "83f99d8499afd61f9e5050f1bb219cc543bd5a6d18764ff89667f3cb223dc8cd",
+  "original_sha256": "34a64233169f5ce858e83fdf939399106af0ed64730602d5c047ba5f68cd0ae3",
+  "context_image": "knowledge_base/assets/originals/34a64233169f5ce858e83fdf939399106af0ed64730602d5c047ba5f68cd0ae3.png",
+  "context_image_kind": "conversation_screenshot"
+}

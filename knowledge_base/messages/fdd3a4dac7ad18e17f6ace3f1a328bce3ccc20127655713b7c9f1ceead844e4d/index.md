@@ -1844,3 +1844,144 @@ Natalie, [2026.12.11 21:00]
 As vagas esgotaram, já não é possível comprar o produto.
 ```
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/34ccc5a4e0cb2b4b39670e152fa32d1cfb94e49522c0cc46bbd727515133f3e3.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/9edf7940f0c527a7e3f9394402d9d9b8072644485c1aa113d67bdf1d6ac81a9b.png)
+
+```text
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/7451bcd5926f8f483686f2185ddfca64bfb389657678d1c067ec7ad1977d5923.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/34a64233169f5ce858e83fdf939399106af0ed64730602d5c047ba5f68cd0ae3.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/92b2808d2ad3104f9ac013da79adbaad817e973c1023ed0b15bcb21152d12b66.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/dae6ffa4161ad5749fe84e449a608dfb80a27391d3a8518b674a882d3b8bc51a.png)
+
+```text
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/a0ffa54722cbb88f1c6ff0e4e74bb97db6d1954f62d8818607d27cbe3dfe6e92.png)
+
+```text
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/b561bd007e36aeacb9ea0c01ebdb648934b50404be2460b5eba029944880442e.png)
+
+```text
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/c99c90103344a2e960a40b61b769fb4e17f1aff9eaf7e66b8833569f58d35dfc.png)
+
+```text
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+```
+
