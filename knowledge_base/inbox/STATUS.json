@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T10:06:31.059023",
+  "at": "2026-12-11T10:07:34.984738",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -24,8 +24,8 @@
       "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "5cd25c0ca24534a55f8cd8c2ce1e560907fbfda7ebd18a3709209400bddf8ef1",
-      "frames": 1,
-      "native_blocks": 1,
+      "frames": 7,
+      "native_blocks": 7,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -571,9 +571,9 @@
     {
       "scan_key": "5cd25c0ca24534a55f8cd8c2ce1e560907fbfda7ebd18a3709209400bddf8ef1",
       "channel": "TIMI PORTUGAL DREAM TEAM",
-      "frames": 1,
+      "frames": 7,
       "captured_at": "2026-12-11T10:06:21.745529"
     }
   ],
-  "latest_native_commit": "13cdacab9fb62502bc2588f01d9473a92f66c003"
+  "latest_native_commit": "11f21524c7e2f08f68e799d4777f2baecc0669f1"
 }
