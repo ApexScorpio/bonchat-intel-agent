@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "scan_key": "5cd25c0ca24534a55f8cd8c2ce1e560907fbfda7ebd18a3709209400bddf8ef1",
+  "channel": "TIMI PORTUGAL DREAM TEAM",
+  "target_date": "2026-12-10",
+  "scan_since": "2026-12-09",
+  "collector_version": 4,
+  "purpose": null,
+  "captured_at": "2026-12-11T10:06:21.745529",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-08"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "blocks": [
+    {
+      "block_id": "925ac22592409f12bc9524960b45d6f2ae8297a616e432851690cc262f7d2113",
+      "file": "blocks/925ac22592409f12bc9524960b45d6f2ae8297a616e432851690cc262f7d2113.json",
+      "raw_sha256": "360e5df6fcf840d73ad070b55e748776ebadad5fea3b9f1e2ab105e2ccb46afe",
+      "frame_hash": "8f661d697a9e996bc18add32e28923b909d1f35018ba9eb3c8c5c40bb7beabfc"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "8f661d697a9e996bc18add32e28923b909d1f35018ba9eb3c8c5c40bb7beabfc",
+      "original_sha256": "452a9517b450098f8d5a7a4425067263cff02f550fe0ca9dfb96f38b60842952",
+      "image": "knowledge_base/assets/originals/452a9517b450098f8d5a7a4425067263cff02f550fe0ca9dfb96f38b60842952.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": []
+}
