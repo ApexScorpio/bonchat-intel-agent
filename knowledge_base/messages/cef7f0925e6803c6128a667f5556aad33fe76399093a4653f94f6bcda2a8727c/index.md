@@ -1343,3 +1343,134 @@ Flor, [2026.12.10 22:07]
 [ Foto ]
 ```
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/118bf3065b5c2a81931b7918972a51abb3fc9db8e37d28da8ed2c370527298a0.png)
+
+```text
+Martim, [2026.12.10 22:01]
+Estou a pensar começar a investir à meianoite
+
+laura, [2026.12.10 22:01]
+👏👏👏
+
+Paula Nunes, [2026.12.10 22:02]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+
+vanderley, [2026.12.10 22:02]
+👍👍👍👍
+
+Martim, [2026.12.10 22:03]
+@Paula Nunes Obrigado pela tua ajuda Quero depositar o dinheiro antecipadamente 😁
+
+Dolores, [2026.12.10 22:06]
+Claro A decisão é tua Apenas não te esqueças dos horários de abertura dos produtos
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/f6c3c365cb1a50e219d26ddc81d83af7c7c7c59ad348cfbcd0a4955165734fa2.png)
+
+```text
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Martim, [2026.12.10 22:01]
+Estou a pensar começar a investir à meianoite
+
+laura, [2026.12.10 22:01]
+👏👏👏
+
+Paula Nunes, [2026.12.10 22:02]
+Horário da promoção especial deste produto (hora de Portugal continental):
+
+☀️ Meio-dia: 12h00 – 13h00
+
+🌙 Noite: 20h00 – 21h00
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/de20fa0e0aa7973456f3d61ce0c6de1d096ebc7953d0eb2d79dd407453f55197.png)
+
+```text
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+
+Martim, [2026.12.10 22:01]
+Estou a pensar começar a investir à meianoite
+
+laura, [2026.12.10 22:01]
+👏👏👏
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/d90ff53bb70c8ed521211e175a315c7a6722d4485dbef9a2ea44e75d0495a9e5.png)
+
+```text
+María, [2026.12.10 21:56]
+[ Foto ]
+
+María, [2026.12.10 21:56]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/ecabec4c8f9dca96517cfb38ae5f818a316fe8b8f381a670ff93c7838dcc597b.png)
+
+```text
+María, [2026.12.10 21:56]
+[ Foto ]
+
+María, [2026.12.10 21:56]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/b8aaf775a3070166a7e613571b57b4f80274fe43d1a1c752429a7d59bd08332f.png)
+
+```text
+María, [2026.12.10 21:56]
+[ Foto ]
+
+María, [2026.12.10 21:56]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Susanna, [2026.12.10 21:57]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/eb6ef81fc7594358e1bfd50d64b722dd2917c000fb6cbb64da360eea09ba7099.png)
+
+```text
+miss, [2026.12.10 21:53]
+[ Foto ]
+
+miss, [2026.12.10 21:53]
+🥳🥳
+
+Baptista, [2026.12.10 21:56]
+Boa noite
+
+María, [2026.12.10 21:56]
+[ Foto ]
+```
+
