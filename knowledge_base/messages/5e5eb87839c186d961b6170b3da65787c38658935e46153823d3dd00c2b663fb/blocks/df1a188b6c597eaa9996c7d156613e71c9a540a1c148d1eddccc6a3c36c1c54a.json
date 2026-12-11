@@ -1,0 +1,54 @@
+{
+  "raw_text": "Tiago, [2026.12.11 19:40]\r\n[ Foto ]\r\n\r\nTiago, [2026.12.11 19:40]\r\nA contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.\r\n\r\niris, [2026.12.11 19:41]\r\n[ Foto ]\r\n\r\niris, [2026.12.11 19:41]\r\nEstou esperar .\r\n\r\nPedro, [2026.12.11 19:42]\r\n[ Foto ]",
+  "raw_sha256": "e23c40ab64c5d6b7b4ef8a2d158bb4fce1ee6f4baf2f6150cb23e396363b7d4c",
+  "native_headers": [
+    {
+      "author": "Tiago",
+      "date": "2026-12-11",
+      "time": "19:40",
+      "offset": 0
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-11",
+      "time": "19:40",
+      "offset": 39
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "19:41",
+      "offset": 173
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "19:41",
+      "offset": 211
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 256
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    254
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:28:08.102275",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9841922000050545,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "02758ea9a29d16b9591670c98314c7bbc127004ef3e29222f26352f18e39249e",
+  "block_id": "df1a188b6c597eaa9996c7d156613e71c9a540a1c148d1eddccc6a3c36c1c54a",
+  "original_sha256": "9ff6fa330e6389e04d3d9eb783d5b72086676ce269a55944a98c8c2b1c157bd2",
+  "context_image": "knowledge_base/assets/originals/9ff6fa330e6389e04d3d9eb783d5b72086676ce269a55944a98c8c2b1c157bd2.png",
+  "context_image_kind": "conversation_screenshot"
+}

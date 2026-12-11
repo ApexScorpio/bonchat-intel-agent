@@ -3774,3 +3774,195 @@ Pedro, [2026.12.11 19:42]
 [ Foto ]
 ```
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/9ff6fa330e6389e04d3d9eb783d5b72086676ce269a55944a98c8c2b1c157bd2.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/b9bdf9eb5412c6d077b068264aa4c57eee3f87aafa2b754d81fc3acd0a498581.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/d5f63a1add21d64ce91b31668160b339a8bda66f286cfd9b23d133335daea870.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/62003a76217c81bae47739dae38096ca3f6def670591b9b0eb0b7fb34a53ac0c.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+Basta esperar que chegue a hora para começar a comprar.
+
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/234353bd9780d15c75620e63b4b235cb1f4c7d807333a3dc40d0dc39906aab88.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+Basta esperar que chegue a hora para começar a comprar.
+
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/3fe98b7fa5ee2e2da468369bb242d2747e7e27e008ecc4d3f90242c98894e1f3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+Basta esperar que chegue a hora para começar a comprar.
+
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/040872fe6041e8f5eea2d3fb89e6aa96ade92d4ddaabd4b6ea9136e600843659.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/956b12a19b118686f1d2e4e7f41cc8148f505ae3b6903f72d4ecca9a6c116bc3.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/c49b2d24eee787e29ab636481c8af6f1f93a26e4da697acdbb494d80d08ebdce.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
