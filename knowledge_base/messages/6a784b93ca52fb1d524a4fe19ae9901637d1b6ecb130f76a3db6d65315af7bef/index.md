@@ -772,3 +772,129 @@ Anikk, [2026.12.11 13:08]
 [ Foto ]
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/e955e4e89dacfac3a5419ecbf41cf4ac6bed365c3a9a0a508ad9d4fad64a8b49.png)
+
+```text
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/af6696c3b243da17571b4f0b3bf4416aef740f6a08678038d99bde7071888704.png)
+
+```text
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/09938daaf9b6f121542703040a95a4b7613e933617a2ef4d3e8aa90d08ca31b5.png)
+
+```text
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c7e60953f6b9b41de9f9aee44a807416bf3bde7768a55005411a4161ba82afc3.png)
+
+```text
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/ba6d78d1732a2132f3535dfbb81367bbd196209f5b62cbfb94b26de19c345058.png)
+
+```text
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/81590e208b8b9a5b5e9bf509883865e3b6b90bcd4b4c6dc289b30c26bd0f2416.png)
+
+```text
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/5bb260fa0db1d40e123d6e5d6e8cfe765ae3ec6f377e361d3325be6f7bc4f9b3.png)
+
+```text
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+
+Anikk, [2026.12.11 13:09]
+O meu colega, após concluir a experiência de 3 dias com o dispositivo T4, estava a preparar-se para comprar o dispositivo T5. Emprestei 1.000 USDT ao amigo para ele comprar o dispositivo T5 e tornar-se parceiro TIMI. O dispositivo T5 gera 63 USDT de rendimento por dia. O amigo está feliz e eu também fico contente, porque posso receber 405 USDT de recompensa de comissão de convite. 😊😊😊
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/749f6cd02682307dd0c7762177cf195f5d91f0a358bc2a82e7d62ce5cd8f851f.png)
+
+```text
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+
+Anikk, [2026.12.11 13:09]
+O meu colega, após concluir a experiência de 3 dias com o dispositivo T4, estava a preparar-se para comprar o dispositivo T5. Emprestei 1.000 USDT ao amigo para ele comprar o dispositivo T5 e tornar-se parceiro TIMI. O dispositivo T5 gera 63 USDT de rendimento por dia. O amigo está feliz e eu também fico contente, porque posso receber 405 USDT de recompensa de comissão de convite. 😊😊😊
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/5dd4e1873d8b134f3fbfdb06db99bc1349aaa02fd1f46e0e612a8434fd5aac5a.png)
+
+```text
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+
+Anikk, [2026.12.11 13:09]
+O meu colega, após concluir a experiência de 3 dias com o dispositivo T4, estava a preparar-se para comprar o dispositivo T5. Emprestei 1.000 USDT ao amigo para ele comprar o dispositivo T5 e tornar-se parceiro TIMI. O dispositivo T5 gera 63 USDT de rendimento por dia. O amigo está feliz e eu também fico contente, porque posso receber 405 USDT de recompensa de comissão de convite. 😊😊😊
+```
+
