@@ -1,0 +1,54 @@
+{
+  "raw_text": "Sousa, [2026.12.10 21:21]\r\n0,02\r\n\r\nDaisy, [2026.12.10 21:21]\r\nObrigada Theodore\r\n\r\nSERGIOSILVA, [2026.12.10 21:21]\r\n[ Foto ]\r\n\r\nSara, [2026.12.10 21:21]\r\nobg\r\n\r\nMarlon BRASIL, [2026.12.10 21:21]\r\nobrigado",
+  "raw_sha256": "d44008488c1635e474ad38752db11526d0eaef14279a1d5f2390586fd07b4f25",
+  "native_headers": [
+    {
+      "author": "Sousa",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 0
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 35
+    },
+    {
+      "author": "SERGIOSILVA",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 83
+    },
+    {
+      "author": "Sara",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 128
+    },
+    {
+      "author": "Marlon BRASIL",
+      "date": "2026-12-10",
+      "time": "21:21",
+      "offset": 161
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    590,
+    210
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:24:53.628745",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.842508599977009,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "ddda4678453be93cbf00d2ecee1f6081bd84b85d554af2fddd77f1042ffe873a",
+  "block_id": "cbfb20bf887f778444decee792b81276b646145409f007f285bb793fc715a07a",
+  "original_sha256": "b10a4a8f9a65d1548840f6eac6b1e9b20642efaf5959f2455cff4f82e2e39ea5",
+  "context_image": "knowledge_base/assets/originals/b10a4a8f9a65d1548840f6eac6b1e9b20642efaf5959f2455cff4f82e2e39ea5.png",
+  "context_image_kind": "conversation_screenshot"
+}

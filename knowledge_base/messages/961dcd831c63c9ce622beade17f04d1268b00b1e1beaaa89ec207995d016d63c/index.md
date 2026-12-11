@@ -4152,3 +4152,186 @@ Valentyna, [2026.12.10 21:21]
 [ Foto ]
 ```
 
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/a7c8fafc4e0437fc9f67bab956bae63c43a78b3a5a82a70274b38a4a12ca013c.png)
+
+```text
+Gouveia, [2026.12.10 21:21]
+0,77
+
+Freitas, [2026.12.10 21:21]
+0.47
+
+Said Ali, [2026.12.10 21:21]
+Obrigada Theodore 😊
+
+Guilherme silva, [2026.12.10 21:21]
+0,5
+
+Agnalda, [2026.12.10 21:21]
+obrigada chefe
+
+cris, [2026.12.10 21:21]
+👏👏👏👏
+
+Valentyna, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/a34231600eedcf18393909a972e8326a2e1965ecece022c4b49466eebb2c5d45.png)
+
+```text
+Anna Sofia, [2026.12.10 21:21]
+[ Foto ]
+
+Gouveia, [2026.12.10 21:21]
+0,77
+
+Freitas, [2026.12.10 21:21]
+0.47
+
+Said Ali, [2026.12.10 21:21]
+Obrigada Theodore 😊
+
+Guilherme silva, [2026.12.10 21:21]
+0,5
+
+Agnalda, [2026.12.10 21:21]
+obrigada chefe
+
+cris, [2026.12.10 21:21]
+👏👏👏👏
+
+Valentyna, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/cdeeecc4900ceca83010dd73c244f87cd58b3b4a3bb4540d2c3aebe2d5b38463.png)
+
+```text
+Anna Sofia, [2026.12.10 21:21]
+[ Foto ]
+
+Gouveia, [2026.12.10 21:21]
+0,77
+
+Freitas, [2026.12.10 21:21]
+0.47
+
+Said Ali, [2026.12.10 21:21]
+Obrigada Theodore 😊
+
+Guilherme silva, [2026.12.10 21:21]
+0,5
+
+Agnalda, [2026.12.10 21:21]
+obrigada chefe
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/92bc6182583d15e8ccbe1e3fefb69783c547af06204709c03838b72e7d89d514.png)
+
+```text
+Sara, [2026.12.10 21:21]
+obg
+
+Marlon BRASIL, [2026.12.10 21:21]
+obrigado
+
+Anna Sofia, [2026.12.10 21:21]
+[ Foto ]
+
+Gouveia, [2026.12.10 21:21]
+0,77
+
+Freitas, [2026.12.10 21:21]
+0.47
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/306f83d8fa8634507497aa0f1a6c7e63d79379f59b158d3facb044d98560df5f.png)
+
+```text
+SERGIOSILVA, [2026.12.10 21:21]
+[ Foto ]
+
+Sara, [2026.12.10 21:21]
+obg
+
+Marlon BRASIL, [2026.12.10 21:21]
+obrigado
+
+Anna Sofia, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/fe0f0acc3265216e8ffea584c279d87d1b6a291cbdafe2e47f3df5aedcc4c805.png)
+
+```text
+SERGIOSILVA, [2026.12.10 21:21]
+[ Foto ]
+
+Sara, [2026.12.10 21:21]
+obg
+
+Marlon BRASIL, [2026.12.10 21:21]
+obrigado
+
+Anna Sofia, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/b10a4a8f9a65d1548840f6eac6b1e9b20642efaf5959f2455cff4f82e2e39ea5.png)
+
+```text
+Sousa, [2026.12.10 21:21]
+0,02
+
+Daisy, [2026.12.10 21:21]
+Obrigada Theodore
+
+SERGIOSILVA, [2026.12.10 21:21]
+[ Foto ]
+
+Sara, [2026.12.10 21:21]
+obg
+
+Marlon BRASIL, [2026.12.10 21:21]
+obrigado
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/02913cea3b09ad31f7fac49a4111432308f2dec2b92efe4cc4140557e15e44cf.png)
+
+```text
+Machado, [2026.12.10 21:21]
+.9
+
+Irailde, [2026.12.10 21:21]
+0.2
+
+Adaisa, [2026.12.10 21:21]
+0.72 obrigado
+
+Sousa, [2026.12.10 21:21]
+0,02
+
+Daisy, [2026.12.10 21:21]
+Obrigada Theodore
+
+SERGIOSILVA, [2026.12.10 21:21]
+[ Foto ]
+```
+
