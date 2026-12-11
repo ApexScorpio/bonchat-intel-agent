@@ -1,0 +1,48 @@
+{
+  "raw_text": "JE Castanheira, [2026.12.11 10:14]\r\n[ Foto ]\r\n\r\nJE Castanheira, [2026.12.11 10:14]\r\nlevantamento Mall com sucesso\r\n\r\nAmadeu, [2026.12.11 10:15]\r\nbom dia\r\n\r\nCosta, [2026.12.11 10:20]\r\n[ Foto ]",
+  "raw_sha256": "cdf1f71daa30534af6ab617893c21c7d3463395b0e2bf1f830938a161e70bc8f",
+  "native_headers": [
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-11",
+      "time": "10:14",
+      "offset": 0
+    },
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-11",
+      "time": "10:14",
+      "offset": 48
+    },
+    {
+      "author": "Amadeu",
+      "date": "2026-12-11",
+      "time": "10:15",
+      "offset": 117
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-11",
+      "time": "10:20",
+      "offset": 156
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    621,
+    532
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:06:40.760173",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.285694600082934,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "d6f8da27f3c2078ac527e4018f0ea52c2c4b36ab5260df82d6ac91c03355593a",
+  "block_id": "4ab388623c001d312caf25d7feb83b79a4354c713e4e49baade81d84b9dda3a1",
+  "original_sha256": "8d02d4c4c1db4acf1c9469e28524b4d6f81fd199239e32ff3619a7a76cc10597",
+  "context_image": "knowledge_base/assets/originals/8d02d4c4c1db4acf1c9469e28524b4d6f81fd199239e32ff3619a7a76cc10597.png",
+  "context_image_kind": "conversation_screenshot"
+}

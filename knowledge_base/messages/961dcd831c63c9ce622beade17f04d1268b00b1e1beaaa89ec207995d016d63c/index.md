@@ -1300,3 +1300,175 @@ Costa, [2026.12.11 10:20]
 Mais um levantamento bem sucedido 😊
 ```
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/e81842e68d0411bf2be719b5c6a1fe20694a9091405d05c12af52cf0f29d3f54.png)
+
+```text
+JE Castanheira, [2026.12.11 10:14]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:14]
+levantamento Mall com sucesso
+
+Amadeu, [2026.12.11 10:15]
+bom dia
+
+Costa, [2026.12.11 10:20]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/8d02d4c4c1db4acf1c9469e28524b4d6f81fd199239e32ff3619a7a76cc10597.png)
+
+```text
+JE Castanheira, [2026.12.11 10:14]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:14]
+levantamento Mall com sucesso
+
+Amadeu, [2026.12.11 10:15]
+bom dia
+
+Costa, [2026.12.11 10:20]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/7da57b08062e5be01476da52c887c97bccc8cef12455a37e087d555fa1da39d0.png)
+
+```text
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:14]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:14]
+levantamento Mall com sucesso
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/309027a0bb2e0112ebcc41727a7e0289c04bfa641bbb90a70530b854dcbd8aee.png)
+
+```text
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:14]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/73c17b573e1d1e175883671828faa5111282f95858b5495b3827a6cb5421218e.png)
+
+```text
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:14]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/a7775301005e87942b142e2da2ef7bde67c7d447c6d31d8f9951e37d1e048965.png)
+
+```text
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/fa4c67ed69820633ddb3cb0955a57e98ae58821eb0f808181383d48972119b5f.png)
+
+```text
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/7b4059130ab3871fccf3eef7a1bce58d8ea7f06ddae51396b40dd0e64d466e50.png)
+
+```text
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/9741d99646f87c360dca325bcf98986f93e5b0274264312ec4f226f7c336ef21.png)
+
+```text
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+```
+
