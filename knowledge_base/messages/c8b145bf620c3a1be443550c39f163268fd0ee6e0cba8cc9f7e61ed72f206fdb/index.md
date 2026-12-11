@@ -1956,3 +1956,105 @@ TIMI Mall — Administrador, [2026.12.10 22:36]
 [ Vídeo ]
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/74bff45a71058396589f6c929200bae00ff90dc0adf140e686bc2e8b0ceb2172.png)
+
+```text
+Marta, [2026.12.10 22:33]
+[ Foto ]
+
+Alda, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/657da30fffd9efdc0323f884dfa3a7b062f5c5868bac86a20c7e73fad85c12c0.png)
+
+```text
+Marta, [2026.12.10 22:33]
+[ Foto ]
+
+Alda, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/11727aa6eb1d49f9e3816b488ed9bc726b78bd02ba72f55c14b4a181434be7d3.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Marta, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/96bc2af32a3c9be0c4a928f7428b72d548437b7baee841265dd565195f91c657.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Marta, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/aa6e25bd73345241baf087d3555c49f6a51631882132d5d51ee2e102fc39e59d.png)
+
+```text
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+
+Marta, [2026.12.10 22:33]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/1e2724c9e6b69fbf1e85a8f2bb3c87d15e0d1f023c4c11c3cd2222240df7a07c.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/7781e9cdeb89991f7aaa1893cc4657bff52733a85d81b09ca2ebd680d4d06671.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+
+Alyssa, [2026.12.10 22:27]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/71faae7e499a98697d13c0b835e69fd668acfb1bedb4440e0279e3150a58ab94.png)
+
+```text
+Dolores, [2026.12.10 22:21]
+[ Foto ]
+
+Dolores, [2026.12.10 22:21]
+Os fundos já estão preparados
+```
+

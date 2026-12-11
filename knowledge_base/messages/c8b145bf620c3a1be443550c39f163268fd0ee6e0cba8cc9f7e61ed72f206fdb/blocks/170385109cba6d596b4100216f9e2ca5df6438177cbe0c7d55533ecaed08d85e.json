@@ -1,0 +1,42 @@
+{
+  "raw_text": "Dolores, [2026.12.10 22:21]\r\n[ Foto ]\r\n\r\nDolores, [2026.12.10 22:21]\r\nOs fundos já estão preparados\r\n\r\nAlyssa, [2026.12.10 22:27]\r\n[ Foto ]",
+  "raw_sha256": "5ad15d384bc6f2e51cd520357b054b226aa1db744e627dea82844785c4eb6fce",
+  "native_headers": [
+    {
+      "author": "Dolores",
+      "date": "2026-12-10",
+      "time": "22:21",
+      "offset": 0
+    },
+    {
+      "author": "Dolores",
+      "date": "2026-12-10",
+      "time": "22:21",
+      "offset": 41
+    },
+    {
+      "author": "Alyssa",
+      "date": "2026-12-10",
+      "time": "22:27",
+      "offset": 103
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    628,
+    242
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:50:07.424550",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.564567800029181,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "c3cedaec915fde4bb97b0c4d794de5ef75e21f16a627d4d6ef5230051332a672",
+  "block_id": "170385109cba6d596b4100216f9e2ca5df6438177cbe0c7d55533ecaed08d85e",
+  "original_sha256": "1e2724c9e6b69fbf1e85a8f2bb3c87d15e0d1f023c4c11c3cd2222240df7a07c",
+  "context_image": "knowledge_base/assets/originals/1e2724c9e6b69fbf1e85a8f2bb3c87d15e0d1f023c4c11c3cd2222240df7a07c.png",
+  "context_image_kind": "conversation_screenshot"
+}
