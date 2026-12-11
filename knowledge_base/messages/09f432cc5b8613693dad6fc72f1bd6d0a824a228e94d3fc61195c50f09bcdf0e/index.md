@@ -12250,3 +12250,190 @@ António Vicente, [2026.12.08 16:17]
 [ Foto ]
 ```
 
+## Bloco 498
+
+[Imagem de contexto](../../assets/originals/210c585aba9463601fda7c5a62ea7091af4eb4bebc4536fd85061c8a25399c02.png)
+
+```text
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
+## Bloco 499
+
+[Imagem de contexto](../../assets/originals/e753f6e798c99fc423279e390dc67f0269c95c851ab03b503891ed9975beaee8.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Arnaldo, [2026.12.08 15:24]
+[ Foto ]
+```
+
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/89f25ab84d26ed8dbe5766f513e39f751a8a5ebc56625b192d1516079d6ac5de.png)
+
+```text
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.08 15:14]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+```
+
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/e2b16bf615fd9361b961e1730d79e3628fbd1ef2ba27281533b231910fce6a99.png)
+
+```text
+Duda, [2026.12.08 14:22]
+[ Foto ]
+
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+
+TIMI, [2026.12.08 15:14]
+[ Vídeo ]
+```
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/21f6af6771ce9c482900763513ba1a2af3940dacc99dd4a2da48065f83fa9849.png)
+
+```text
+Duda, [2026.12.08 14:22]
+[ Foto ]
+
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+```
+
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/df61e01636a02de8d3eaafb36cb4b8d2b72d5769ddd4a37439a816f1eeaabcd9.png)
+
+```text
+Duda, [2026.12.08 14:22]
+[ Foto ]
+
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+```
+
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/bd9dc98ba36f6b48bb51f2628f1291acd25f1582d1d53f635871f6f3b41f80f9.png)
+
+```text
+Silva, [2026.12.08 13:58]
+Olá a todos! Sou o Silva.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Costinha, [2026.12.08 14:18]
+Alexey responde no privado
+
+Duda, [2026.12.08 14:22]
+Obrigada James pelo pagamento já em conta, Obrigada Timi💚
+
+Duda, [2026.12.08 14:22]
+[ Foto ]
+
+sayuri, [2026.12.08 15:06]
+[ Foto ]
+```
+
+## Bloco 505
+
+[Imagem de contexto](../../assets/originals/b114a7f01e663cdc11dafa906adc91e01232ae010685389a34140fbc0e5a0d27.png)
+
+```text
+Silva, [2026.12.08 13:58]
+Olá a todos! Sou o Silva.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Costinha, [2026.12.08 14:18]
+Alexey responde no privado
+
+Duda, [2026.12.08 14:22]
+Obrigada James pelo pagamento já em conta, Obrigada Timi💚
+
+Duda, [2026.12.08 14:22]
+[ Foto ]
+```
+
+## Bloco 506
+
+[Imagem de contexto](../../assets/originals/712bdee4e69c927076a9b0034503b68f8866a3e226be2772311a2cbbe1d3adef.png)
+
+```text
+Darcylene, [2026.12.08 13:56]
+Olá a todos! Sou a Darcylene.
+
+Hoje, consegui ajudar o meu colega de equipa Zito a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Silva, [2026.12.08 13:58]
+Olá a todos! Sou o Silva.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Costinha, [2026.12.08 14:18]
+Alexey responde no privado
+
+Duda, [2026.12.08 14:22]
+Obrigada James pelo pagamento já em conta, Obrigada Timi💚
+
+Duda, [2026.12.08 14:22]
+[ Foto ]
+```
+
