@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T18:20:51.061213",
+  "at": "2026-12-11T18:21:51.048290",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -93,8 +93,8 @@
       "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
-      "frames": 506,
-      "native_blocks": 506,
+      "frames": 515,
+      "native_blocks": 515,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -652,7 +652,7 @@
     {
       "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 506,
+      "frames": 515,
       "captured_at": "2026-12-11T10:44:06.693519"
     },
     {
@@ -722,5 +722,5 @@
       "captured_at": "2026-12-11T11:56:43.869750"
     }
   ],
-  "latest_native_commit": "074438874f11b08c48e31d50c455d64ca2b0ca8c"
+  "latest_native_commit": "d6b574c914199a9b93a926fa5ceaa055f8408105"
 }
