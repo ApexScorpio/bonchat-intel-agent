@@ -473,3 +473,140 @@ Theodore, [2026.12.10 13:46]
 Não estou a brincar com ninguém; espero que levem a sério as tarefas que publico. Quem não concluir a tarefa terá o equipamento suspenso durante dois dias. Se tiverem dificuldades, podem dizer-me com antecedência, em vez de nem sequer saberem onde está o grupo ou nem sequer estarem a par das informações.
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/9f47d241ea1e84d82e86569a21917bfc532612664ae3fcead9efaccc6e7544a7.png)
+
+```text
+Rhayssa, [2026.12.10 11:34]
+Também quero um 😭😭😭
+
+Frank, [2026.12.10 11:42]
+Olá bom dia
+
+Ferr.:, [2026.12.10 12:46]
+Bom dia
+
+Eduardo Viegas, [2026.12.10 12:46]
+🙏
+
+Theodore, [2026.12.10 13:45]
+Boa tarde a todos os parceiros!
+
+Recentemente, a equipa ganhou muitos membros novos e quase todos os parceiros têm novos membros a entrar nas suas equipas. Hoje, vou oficialmente atribuir-vos a tarefa da equipa para esta semana.
+
+A tarefa central desta semana é: cada pessoa deve apoiar ativamente 3 novos membros, ajudando-os a compreender as informações básicas da empresa, a familiarizar-se com os produtos e com as várias regras de recompensa, e a darem o primeiro passo com sucesso; quando cumprirem as condições, recebem o bónus de progressão, e quem os apoia recebe a recompensa correspondente.
+
+Podem organizar o apoio de forma flexível, por exemplo, convidar os novos membros para um jantar, um café, ou irem à loja para uma experiência de test drive.
+
+Podem realizar a formação de acordo com os vossos mapas mentais. Se encontrarem dificuldades, venham falar comigo a qualquer momento; darei o meu apoio.
+
+A partir de hoje até antes da reunião de agentes no fim de semana, todos têm de concluir a tarefa de apoio aos novos membros e relatar o estado de conclusão na reunião do grupo de agentes ao fim de semana. Os agentes que se recusarem a executar a tarefa terão os equipamentos suspensos durante dois dias, com uma perda direta de 300 dólares.
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/7b6f9555fc89454cf66c7390ced734a5077143c673d1490ce9490ffded1268c3.png)
+
+```text
+Juliana, [2026.12.10 09:04]
+[ Foto ]
+
+Juliana, [2026.12.10 09:04]
+presente de natal 2025 da Timi me aquecendo hj 😄
+
+Tania Martins, [2026.12.10 11:22]
+É tão quentinho não é? tbm adoro o meu 😀
+
+Rhayssa, [2026.12.10 11:34]
+Também quero um 😭😭😭
+
+Frank, [2026.12.10 11:42]
+Olá bom dia
+
+Ferr.:, [2026.12.10 12:46]
+Bom dia
+
+Eduardo Viegas, [2026.12.10 12:46]
+🙏
+
+Theodore, [2026.12.10 13:45]
+Boa tarde a todos os parceiros!
+
+Recentemente, a equipa ganhou muitos membros novos e quase todos os parceiros têm novos membros a entrar nas suas equipas. Hoje, vou oficialmente atribuir-vos a tarefa da equipa para esta semana.
+
+A tarefa central desta semana é: cada pessoa deve apoiar ativamente 3 novos membros, ajudando-os a compreender as informações básicas da empresa, a familiarizar-se com os produtos e com as várias regras de recompensa, e a darem o primeiro passo com sucesso; quando cumprirem as condições, recebem o bónus de progressão, e quem os apoia recebe a recompensa correspondente.
+
+Podem organizar o apoio de forma flexível, por exemplo, convidar os novos membros para um jantar, um café, ou irem à loja para uma experiência de test drive.
+
+Podem realizar a formação de acordo com os vossos mapas mentais. Se encontrarem dificuldades, venham falar comigo a qualquer momento; darei o meu apoio.
+
+A partir de hoje até antes da reunião de agentes no fim de semana, todos têm de concluir a tarefa de apoio aos novos membros e relatar o estado de conclusão na reunião do grupo de agentes ao fim de semana. Os agentes que se recusarem a executar a tarefa terão os equipamentos suspensos durante dois dias, com uma perda direta de 300 dólares.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/f6da242aaddcc75b78aaeb6c6b28c9d33d293cc9b49355e5308728cdc10220c5.png)
+
+```text
+Juliana, [2026.12.10 09:04]
+[ Foto ]
+
+Juliana, [2026.12.10 09:04]
+presente de natal 2025 da Timi me aquecendo hj 😄
+
+Tania Martins, [2026.12.10 11:22]
+É tão quentinho não é? tbm adoro o meu 😀
+
+Rhayssa, [2026.12.10 11:34]
+Também quero um 😭😭😭
+
+Frank, [2026.12.10 11:42]
+Olá bom dia
+
+Ferr.:, [2026.12.10 12:46]
+Bom dia
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/022d6d431a296419b0ce9d8860ede145889c7fd026d01643a1f4319c8308ee38.png)
+
+```text
+Bica, [2026.12.09 21:54]
+Vamos a isso.
+
+Esteves, [2026.12.09 22:16]
+todos a trabalhar para sermos mais fortes
+
+Juliana, [2026.12.10 09:04]
+[ Foto ]
+
+Juliana, [2026.12.10 09:04]
+presente de natal 2025 da Timi me aquecendo hj 😄
+
+Tania Martins, [2026.12.10 11:22]
+É tão quentinho não é? tbm adoro o meu 😀
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/4504ecb55e0d7d5a42e4a365f2555e029021a2813917fd0f9f80680fed746757.png)
+
+```text
+Santiago, [2026.12.09 21:42]
+Boa noite, ontem ajudei 1 membro a recrutar 2 membros para a sua equipa e foi promovido a Agente de Nível 1.
+
+Santiago, [2026.12.09 21:44]
+Hoje financiei 2 L1  da minha equipa para  darem a conhecer a Timi com a experiência de 3 dias  da T4 .
+
+Bica, [2026.12.09 21:54]
+Vamos a isso.
+
+Esteves, [2026.12.09 22:16]
+todos a trabalhar para sermos mais fortes
+
+Juliana, [2026.12.10 09:04]
+[ Foto ]
+```
+
