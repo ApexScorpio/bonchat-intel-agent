@@ -1,0 +1,36 @@
+{
+  "raw_text": "André, [2026.12.11 10:26]\r\n[ Foto ]\r\n\r\nMadalena, [2026.12.11 10:39]\r\n[ Foto ]",
+  "raw_sha256": "b20509c7e97b7af689f881ad52f23e1af2f6ca33195ebd8e51c5bc09af22340b",
+  "native_headers": [
+    {
+      "author": "André",
+      "date": "2026-12-11",
+      "time": "10:26",
+      "offset": 0
+    },
+    {
+      "author": "Madalena",
+      "date": "2026-12-11",
+      "time": "10:39",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    549,
+    188
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:43:51.646989",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8019775999709964,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "10ea388ec8208855922d83d2f73c52443e923b850b44d3cc3a7d28d415546a56",
+  "block_id": "0ae7a5f642c70288712abc01628c95c35997a4a00d8fa6d370974434bd36f12e",
+  "original_sha256": "2d7d7e0f18198f84b30d770f546552e5241102a352056d644821b00cc2d73a45",
+  "context_image": "knowledge_base/assets/originals/2d7d7e0f18198f84b30d770f546552e5241102a352056d644821b00cc2d73a45.png",
+  "context_image_kind": "conversation_screenshot"
+}

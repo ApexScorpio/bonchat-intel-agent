@@ -1107,3 +1107,109 @@ Inês, [2026.12.11 10:43]
 [ Foto ]
 ```
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/fdfbb95296ec77ae3816c189a73d68a3d48be672ba29a8fd80ab42b33d50a96a.png)
+
+```text
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+
+Manuella Pollo, [2026.12.11 10:40]
+bom dia
+
+Victor De Avila, [2026.12.11 10:40]
+Bonjour! Ainda não entendi direito como funciona para participar… Fiz a aquisição da minha bike há 10 dias, então não sei se já estou apto a participar
+
+Nadisonc7, [2026.12.11 10:42]
+bom dia
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/ee77648c2b09776f9255bdde18ed669507b4c34ba30e34d7560470d87c2b2f3d.png)
+
+```text
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+
+Manuella Pollo, [2026.12.11 10:40]
+bom dia
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/bc08ecabd265e7f760f6b23bdb8715e826b68aa6b33cb35a813c7b312362494b.png)
+
+```text
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/fbc090e2fb93032a6b9261a5ffad0f8413c2af9fadc069e30de0420de1c70cd2.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/54413397e52c422e5b6375a0eb0b90b5ff77e977e8dae498d5d462336a08eb65.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/2d7d7e0f18198f84b30d770f546552e5241102a352056d644821b00cc2d73a45.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/f4dabe799371639d812f9681bc4e0e8ec796e7b13fe1fcf900e1f5882ddb454d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+```
+
