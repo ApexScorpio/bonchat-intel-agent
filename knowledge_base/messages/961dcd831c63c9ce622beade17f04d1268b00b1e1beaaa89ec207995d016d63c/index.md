@@ -3786,3 +3786,207 @@ Alexandre Souza - Brasil, [2026.12.10 21:23]
 Obrigado
 ```
 
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/4854175f356b39f7008eb5a2666a82ac806ccbb3015f656c710580a066425eed.png)
+
+```text
+Jorgedias, [2026.12.10 21:22]
+já não fui a tempo
+
+Agnalda, [2026.12.10 21:22]
+Parabéns
+
+Sónia, [2026.12.10 21:22]
+Obrigada, boa noite
+
+Irailde, [2026.12.10 21:22]
+👏👏
+
+Agnalda, [2026.12.10 21:22]
+Parabéns
+
+Olga, [2026.12.10 21:22]
+parabéns
+
+luana, [2026.12.10 21:22]
+0.6
+
+luana, [2026.12.10 21:22]
+Obrigada
+
+Rodrigo Carvalho, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/a797a3a77bb8416c33298b71f3caed64122b634c1e1ef74861331ff528ec41bc.png)
+
+```text
+joao pedro, [2026.12.10 21:22]
+ja esta exgotado
+
+Anibal, [2026.12.10 21:22]
+0,77
+
+Maria Anjos, [2026.12.10 21:22]
+obrigada chefe
+
+Jorgedias, [2026.12.10 21:22]
+já não fui a tempo
+
+Agnalda, [2026.12.10 21:22]
+Parabéns
+
+Sónia, [2026.12.10 21:22]
+Obrigada, boa noite
+
+Irailde, [2026.12.10 21:22]
+👏👏
+
+Agnalda, [2026.12.10 21:22]
+Parabéns
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/099246d0a11d0ec044b7b9bd0e669b7d2ab6072bc6d6abe975d0974f0581c6f5.png)
+
+```text
+Mikail, [2026.12.10 21:22]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.10 21:22]
+obrigada
+
+Anna Sofia, [2026.12.10 21:22]
+obrigada Theodore
+
+Cláudia, [2026.12.10 21:22]
+0,42 Obrigada Theodoro
+
+joao pedro, [2026.12.10 21:22]
+ja esta exgotado
+
+Anibal, [2026.12.10 21:22]
+0,77
+
+Maria Anjos, [2026.12.10 21:22]
+obrigada chefe
+
+Jorgedias, [2026.12.10 21:22]
+já não fui a tempo
+
+Agnalda, [2026.12.10 21:22]
+Parabéns
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/b66c8d766b0a63bb0bfbe70bc5b17c719e780700fd76daad7670d0eec0c0911a.png)
+
+```text
+Mikail, [2026.12.10 21:22]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.10 21:22]
+obrigada
+
+Anna Sofia, [2026.12.10 21:22]
+obrigada Theodore
+
+Cláudia, [2026.12.10 21:22]
+0,42 Obrigada Theodoro
+
+joao pedro, [2026.12.10 21:22]
+ja esta exgotado
+
+Anibal, [2026.12.10 21:22]
+0,77
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/a49c0c3af77178c1f6b6132778362723f8c5f6c706c5e6bb9f1f12abb1c7bf21.png)
+
+```text
+Braz, [2026.12.10 21:22]
+0.07
+
+Machado, [2026.12.10 21:22]
+obrigada
+
+Mikail, [2026.12.10 21:22]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.10 21:22]
+obrigada
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/e5edc9085ddd724acabb2ac299efc34e8aab2a2576d2dc00c951424d2763a740.png)
+
+```text
+Daisy, [2026.12.10 21:22]
+Sortudo
+
+Anizalda Pires, [2026.12.10 21:22]
+0,72
+
+Braz, [2026.12.10 21:22]
+0.07
+
+Machado, [2026.12.10 21:22]
+obrigada
+
+Mikail, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/9b01e73ff890ec4fbef0f90c8198cf4ff2ac3bb9d03f616237673640b03af243.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.10 21:22]
+[ Foto ]
+
+Daisy, [2026.12.10 21:22]
+Sortudo
+
+Anizalda Pires, [2026.12.10 21:22]
+0,72
+
+Braz, [2026.12.10 21:22]
+0.07
+
+Machado, [2026.12.10 21:22]
+obrigada
+
+Mikail, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/2e390b1688d616daf706761d8031f89668e37159a44972bb0f9aa298fd00ff58.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.10 21:22]
+[ Foto ]
+
+Daisy, [2026.12.10 21:22]
+Sortudo
+
+Anizalda Pires, [2026.12.10 21:22]
+0,72
+
+Braz, [2026.12.10 21:22]
+0.07
+
+Machado, [2026.12.10 21:22]
+obrigada
+```
+
