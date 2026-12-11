@@ -2034,3 +2034,210 @@ Mas estou feliz mesmo, pq parece q mudaram as regras, né?
 Já vou comunicar à minha equipa, que para subirmos de nível, só precisamos de um nível próximo ao nosso, vc foi para o quatro com um dois e uma 3, pelo que entendi, a Raquel não fez parte da sua conquista…
 ```
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/bd2f8bf70810bb64fa2699f31748b4d30cf52935029f37a4b17feb81501992b6.png)
+
+```text
+TIMI, [2026.12.10 17:44]
+[ Foto ]
+
+TIMI, [2026.12.10 17:44]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+
+Raquel Raimundo, [2026.12.10 18:07]
+Parabéns minha líder, fico feliz de também  ter contribuído pela sua subida para o nível 4, já alguns meses com a minha subida para o nível 3 👏🏽👏🏽👏🏽
+
+Adinilson Oliveira, [2026.12.10 18:16]
+Olá a todos! Sou a Adinilson.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior SS Elite! 🎉
+
+Já recebi a recompensa de 1000 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1315 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/e88be4973e3ea49d51ba7e785bcbaf91f75c7a82351538a0339373b9ef889de9.png)
+
+```text
+TIMI, [2026.12.10 17:44]
+[ Foto ]
+
+TIMI, [2026.12.10 17:44]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+
+Raquel Raimundo, [2026.12.10 18:07]
+Parabéns minha líder, fico feliz de também  ter contribuído pela sua subida para o nível 4, já alguns meses com a minha subida para o nível 3 👏🏽👏🏽👏🏽
+
+Adinilson Oliveira, [2026.12.10 18:16]
+Olá a todos! Sou a Adinilson.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior SS Elite! 🎉
+
+Já recebi a recompensa de 1000 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1315 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/8ae2be54c32819e93eba55836403a7234c2f15319dca7f8ea2ca3ee1e9f0ca54.png)
+
+```text
+Iris, [2026.12.10 17:39]
+https://www.youtube.com/live/OsM3H0VMq7s?si=ol_aK1Tjm-fw49_g
+
+TIMI, [2026.12.10 17:44]
+[ Foto ]
+
+TIMI, [2026.12.10 17:44]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+
+Raquel Raimundo, [2026.12.10 18:07]
+Parabéns minha líder, fico feliz de também  ter contribuído pela sua subida para o nível 4, já alguns meses com a minha subida para o nível 3 👏🏽👏🏽👏🏽
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/9923adea0cc4892d739caa4008ae0fd6993b4a9dbee55b012c349e93f16facbb.png)
+
+```text
+Quibela, [2026.12.10 17:11]
+Parabéns Arlete,
+Forte inspiração 
+Que possamos ter a graça de alcançar também estes níveis com dedicação, força e trabalho 🙏🏿🙏🏿🙏🏿👏🏿👏🏿👏🏿👏🏿👌🏿👌🏿👌🏿😘😘😘
+
+Iris, [2026.12.10 17:39]
+https://www.youtube.com/live/OsM3H0VMq7s?si=ol_aK1Tjm-fw49_g
+
+TIMI, [2026.12.10 17:44]
+[ Foto ]
+
+TIMI, [2026.12.10 17:44]
+📌📌📌 Peço a todos os parceiros que verifiquem a vossa conta de criptomoedas. Se já receberam os fundos de levantamento da TIMI Mall, podem partilhar uma captura de ecrã no grupo.
+
+Convidamos todos a trocar experiências e a desfrutar juntos dos benefícios da TIMI MALL!
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/88e891035912a64337cd26abda75cd2a579f7868479b87d828d6c4dad4c67734.png)
+
+```text
+TIMI, [2026.12.10 17:09]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Quibela, [2026.12.10 17:11]
+Parabéns Arlete,
+Forte inspiração 
+Que possamos ter a graça de alcançar também estes níveis com dedicação, força e trabalho 🙏🏿🙏🏿🙏🏿👏🏿👏🏿👏🏿👏🏿👌🏿👌🏿👌🏿😘😘😘
+
+Iris, [2026.12.10 17:39]
+https://www.youtube.com/live/OsM3H0VMq7s?si=ol_aK1Tjm-fw49_g
+
+TIMI, [2026.12.10 17:44]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/5cc754a649c9f8722486d2334d7532029a84808eda5519e03ffb8b39376e76b0.png)
+
+```text
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.10 17:09]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Quibela, [2026.12.10 17:11]
+Parabéns Arlete,
+Forte inspiração 
+Que possamos ter a graça de alcançar também estes níveis com dedicação, força e trabalho 🙏🏿🙏🏿🙏🏿👏🏿👏🏿👏🏿👏🏿👌🏿👌🏿👌🏿😘😘😘
+
+Iris, [2026.12.10 17:39]
+https://www.youtube.com/live/OsM3H0VMq7s?si=ol_aK1Tjm-fw49_g
+
+TIMI, [2026.12.10 17:44]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/f38ab8b1a532d3f8e3a33a09ff1ba7be471c7b4ccbce7cdacdb2a09137565ec6.png)
+
+```text
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.10 17:09]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Quibela, [2026.12.10 17:11]
+Parabéns Arlete,
+Forte inspiração 
+Que possamos ter a graça de alcançar também estes níveis com dedicação, força e trabalho 🙏🏿🙏🏿🙏🏿👏🏿👏🏿👏🏿👏🏿👌🏿👌🏿👌🏿😘😘😘
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/ac2e1684cf5664ab072af080058e2c396ba150068dfeaebaa4f585457f777863.png)
+
+```text
+Arlete, [2026.12.10 16:52]
+[ Foto ]
+
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.10 17:09]
+🎉🎉Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao 6.º Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, Fernando, para te ajudar a resolver o problema.
+
+Região: Lisboa
+
+Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+```
+
