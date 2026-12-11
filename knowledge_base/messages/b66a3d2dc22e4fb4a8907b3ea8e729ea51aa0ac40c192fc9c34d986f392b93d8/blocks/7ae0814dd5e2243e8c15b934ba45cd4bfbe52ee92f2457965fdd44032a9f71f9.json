@@ -1,0 +1,43 @@
+{
+  "raw_text": "Natasha, [2026.12.11 21:34]\r\nHoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.\r\n\r\nPedro, [2026.12.11 21:34]\r\nEstava à procura deste vídeo e, por acaso, foste tu que o encontraste.\r\n\r\nNobre, [2026.12.11 21:36]\r\n[ Foto ]",
+  "raw_sha256": "25c695e1f64889750de064234b9759aa0a33e5ce60e61bf41dcb9ca59200a69b",
+  "native_headers": [
+    {
+      "author": "Natasha",
+      "date": "2026-12-11",
+      "time": "21:34",
+      "offset": 0
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "21:34",
+      "offset": 314
+    },
+    {
+      "author": "Nobre",
+      "date": "2026-12-11",
+      "time": "21:36",
+      "offset": 415
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    547,
+    264
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:48:29.765247",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2029656000668183,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "b66a3d2dc22e4fb4a8907b3ea8e729ea51aa0ac40c192fc9c34d986f392b93d8",
+  "frame_hash": "3a5c0ef031eaa0267d7b2dd882b946d1008792289048dfdb894ccd69c2fd790b",
+  "block_id": "7ae0814dd5e2243e8c15b934ba45cd4bfbe52ee92f2457965fdd44032a9f71f9",
+  "original_sha256": "36bd805388dbbb9f28c73e9c3fd252445bcb3068ee1d2c8c32c25d55248d5f93",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/36bd805388dbbb9f28c73e9c3fd252445bcb3068ee1d2c8c32c25d55248d5f93.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,43 @@
+{
+  "raw_text": "Alice, [2026.12.11 21:03]\r\n[ Foto ]\r\n\r\nAlice, [2026.12.11 21:03]\r\nA minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.\r\n\r\nTIMI-Jonathan, [2026.12.11 21:04]\r\nDado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.\r\n\r\nAmanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.",
+  "raw_sha256": "f4b9d9e98c6330b38e0b3bbeb1ded7ebabb71a84172fa71272e39a0b992a6e9d",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 39
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:04",
+      "offset": 158
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    725,
+    524
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:50:56.641960",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.274687400087714,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "b66a3d2dc22e4fb4a8907b3ea8e729ea51aa0ac40c192fc9c34d986f392b93d8",
+  "frame_hash": "a02fe34d4e613c5d8673ab350440b01c5faf814decedb449d31a21970bb611f4",
+  "block_id": "826fabafdc25c7086a92e02ce218c3965ef7417ad9bf4e82077978110ac9f5b6",
+  "original_sha256": "ecfcba212333c428c7976d94e3816ddb8ab25d7b5bf6fbfdeef57f4047f33953",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/ecfcba212333c428c7976d94e3816ddb8ab25d7b5bf6fbfdeef57f4047f33953.png",
+  "context_image_kind": "conversation_screenshot"
+}
