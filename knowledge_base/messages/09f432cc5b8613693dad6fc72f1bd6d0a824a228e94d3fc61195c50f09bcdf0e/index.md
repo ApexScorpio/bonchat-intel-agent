@@ -3257,3 +3257,143 @@ Gisele, [2026.12.10 14:09]
 [ Foto ]
 ```
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/a74f28a9da5e28e5a0c19974b04225a80e349e8ef34ca8e1015243d5b83a016b.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/5e1c8f0b390fadd260ca26b148ec684593755a12b7881dcf89d30df2d609e1d9.png)
+
+```text
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/428af4d0ac7c61379332efde786deea8525cd566a53d0cb0a2cd45e8a72b0794.png)
+
+```text
+Martins, [2026.12.10 12:50]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/8fd12b16ee350a96d82497e94ca6779078bc1511bdc0a249949cfddd86a5227c.png)
+
+```text
+Martins, [2026.12.10 12:50]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+
+Gisele, [2026.12.10 14:09]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/c741c25d0f57dd77c2e23bc84877d6fd39e71a5405393bff7a7d70adc7cf43dc.png)
+
+```text
+TIMI, [2026.12.10 12:11]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Martins, [2026.12.10 12:50]
+[ Foto ]
+
+Gisele, [2026.12.10 14:09]
+Parabéns, Rosi e Rozélia, pela merecida promoção a Agente Nível 1! 🚀✨
+Essa conquista é o reflexo direto da dedicação, do foco e do compromisso inabalável de vocês em fazer acontecer todos os dias. Vocês são a prova de que o esforço constante traz resultados reais!
+E para os novos parceiros que estão chegando agora: inspirem-se nesse exemplo! O mês ainda não acabou e dá tempo de acelerar o ritmo para bater a sua meta e conquistar o seu próximo nível. Vamos pra cima! 💪🔥
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/7d6d0231a33ba7bba3dd1cd68afbb764049631d7aca2d2d0a3d313a9bd3f6af9.png)
+
+```text
+TIMI, [2026.12.10 12:11]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Martins, [2026.12.10 12:50]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/272c27c6049eabcb76049c7e4b08b7f3c1a313da30a2bbf909241a8676fa4fb6.png)
+
+```text
+TIMI, [2026.12.10 12:11]
+[ Foto ]
+
+TIMI, [2026.12.10 12:11]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Martins, [2026.12.10 12:50]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/29a7d77981d30573d49477ea87992377ddd698c49ccd9c2992679aeced445e27.png)
+
+```text
+TIMI, [2026.12.10 12:11]
+[ Foto ]
+
+TIMI, [2026.12.10 12:11]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
