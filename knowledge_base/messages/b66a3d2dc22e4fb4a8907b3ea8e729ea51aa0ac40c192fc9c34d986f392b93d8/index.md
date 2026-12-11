@@ -2219,3 +2219,132 @@ Jerónimo, [2026.12.11 20:41]
 funciona igual a timi
 ```
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/574e93f3c0832a4e99864380941d0b16bdd304240937b50760f6ce296eebc9c5.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/6991f417f81b19435fc0416de22ae4b4b4707301ba32411c6cf564a3520f022c.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/681a5f809c150a510b65b57fc6b3d13225ee889fbf395499d495630b054e19f1.png)
+
+```text
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/651cfb180d4a581572ff06cf2db22743fc31cb125b43da7dbc0261e39e0b7562.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/550c8b5a920652c9100336d477830043cbbbfcd183432b831b3692a7b7c418e5.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/2ac345bd33d4604270d35f2e5647bb8bc59bbeee2793686229ffeb16a26f0ddb.png)
+
+```text
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/5967b2d85fd49e3df65fa641c21f926f911c5f96cfec3850e8470eb0f8ee8ff9.png)
+
+```text
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/41cdd81f496cb958fb62d7218e3c2766cffc7565d29deb4622445baac53217b0.png)
+
+```text
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/ba56e8de27679fde3bb049751e616974632f7d43cce5442b97e8eeea4931a2bc.png)
+
+```text
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+Valter, [2026.12.11 20:29]
+[ Foto ]
+```
+

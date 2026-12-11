@@ -1,0 +1,48 @@
+{
+  "raw_text": "Valter, [2026.12.11 20:29]\r\n[ Foto ]\r\n\r\nGalvão, [2026.12.11 20:30]\r\n[ Foto ]\r\n\r\nHermes, [2026.12.11 20:34]\r\nInvestimento feito ✔️\r\n\r\nTomás, [2026.12.11 20:34]\r\n[ Foto ]",
+  "raw_sha256": "9105f713e1eb89c1c95966abbef23a953009520e9d2df4bdcfe6d82ad9cf0bd0",
+  "native_headers": [
+    {
+      "author": "Valter",
+      "date": "2026-12-11",
+      "time": "20:29",
+      "offset": 0
+    },
+    {
+      "author": "Galvão",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "offset": 40
+    },
+    {
+      "author": "Hermes",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 80
+    },
+    {
+      "author": "Tomás",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 133
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    277
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:43:25.834093",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4321395000442863,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "b66a3d2dc22e4fb4a8907b3ea8e729ea51aa0ac40c192fc9c34d986f392b93d8",
+  "frame_hash": "a6d8bddc6621739860df7bc9a94808dd436f6bf72dd4d2e8a2044ceb15ef3a7d",
+  "block_id": "7e2616a39f9d573d1a4cf168d02472c7f813e240a7926a59ba5de449cd3e0881",
+  "original_sha256": "2ac345bd33d4604270d35f2e5647bb8bc59bbeee2793686229ffeb16a26f0ddb",
+  "context_image": "knowledge_base/assets/originals/2ac345bd33d4604270d35f2e5647bb8bc59bbeee2793686229ffeb16a26f0ddb.png",
+  "context_image_kind": "conversation_screenshot"
+}
