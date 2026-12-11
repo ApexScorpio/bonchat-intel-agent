@@ -1636,3 +1636,211 @@ Celeste, [2026.12.11 21:02]
 Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
 ```
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/1854d85298947a96af53fcdc8990ec25f56c2ef2e9a98fb002bf426b8ec98079.png)
+
+```text
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/a81396fd753f3f20bf549c06d16d1aaeb52991a3da5d7d01d00e4374d28d7608.png)
+
+```text
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a1f0e6da589d3c7ca1ec1d8e3d846d525442603a7ab7d207b84fc6fb59f7bbef.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Benedita, [2026.12.11 21:01]
+Fui lento/a a reagir. O tempo era demasiado pouco.
+
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/fd30a3aae0d790d511aa90d54810cfa5d1b8080ff30f5fe359c5caa8d5d0e82c.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Benedita, [2026.12.11 21:01]
+Fui lento/a a reagir. O tempo era demasiado pouco.
+
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/9bd7fda8721f3d74c6edd75ae073bbe63348f2bf8d0f76553e04f2f0812eb54b.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Benedita, [2026.12.11 21:01]
+Fui lento/a a reagir. O tempo era demasiado pouco.
+
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/86718d3d1dc3431c6621a97c762fedb025017366d789da9ec6e961a9a7feb1ee.png)
+
+```text
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+Clara, [2026.12.11 21:00]
+Porque é que já não consigo fazer a compra se já tenho o dinheiro preparado
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/a51c86eaf708698bf26796a0bf97dff706aeef628494a4e3b7067fec90c1b6f0.png)
+
+```text
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+Clara, [2026.12.11 21:00]
+Porque é que já não consigo fazer a compra se já tenho o dinheiro preparado
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/e25c6e821732cd134f9964f7f4c7ae32ba90686ae32f726cec6157cf2ffc891e.png)
+
+```text
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+Clara, [2026.12.11 21:00]
+Porque é que já não consigo fazer a compra se já tenho o dinheiro preparado
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/87c92f1a7d642154afb3163f304d0ec25bd01b7e94aeec2ea9542bfdb941ea3c.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+```
+

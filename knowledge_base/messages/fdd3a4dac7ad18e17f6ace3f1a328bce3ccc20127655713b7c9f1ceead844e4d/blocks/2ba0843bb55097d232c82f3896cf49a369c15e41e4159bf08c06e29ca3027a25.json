@@ -1,0 +1,48 @@
+{
+  "raw_text": "Natalie, [2026.12.11 21:00]\r\nAs vagas esgotaram, já não é possível comprar o produto.\r\n\r\niris, [2026.12.11 21:00]\r\nBoa noite\r\n\r\nClara, [2026.12.11 21:00]\r\nPorque é que já não consigo fazer a compra se já tenho o dinheiro preparado\r\n\r\nClara, [2026.12.11 21:00]\r\n[ Foto ]",
+  "raw_sha256": "36cac9b896665ee42d23ee220c7392a0cf268fc1f3355c09944b0cde60c712ce",
+  "native_headers": [
+    {
+      "author": "Natalie",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 0
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 89
+    },
+    {
+      "author": "Clara",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 128
+    },
+    {
+      "author": "Clara",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 234
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    244
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:52:20.337298",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.343934200005606,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "frame_hash": "2fd25ed3e3655349ecfb017b65ad714fc18303b02e0ea8da0bff1c8888444f8c",
+  "block_id": "2ba0843bb55097d232c82f3896cf49a369c15e41e4159bf08c06e29ca3027a25",
+  "original_sha256": "86718d3d1dc3431c6621a97c762fedb025017366d789da9ec6e961a9a7feb1ee",
+  "context_image": "knowledge_base/assets/originals/86718d3d1dc3431c6621a97c762fedb025017366d789da9ec6e961a9a7feb1ee.png",
+  "context_image_kind": "conversation_screenshot"
+}
