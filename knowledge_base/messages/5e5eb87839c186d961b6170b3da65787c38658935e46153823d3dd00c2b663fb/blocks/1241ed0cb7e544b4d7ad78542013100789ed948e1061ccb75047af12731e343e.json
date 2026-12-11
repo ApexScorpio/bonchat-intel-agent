@@ -1,0 +1,43 @@
+{
+  "raw_text": "Rivane, [2026.12.11 22:03]\r\n[ Foto ]\r\n\r\nLurdes, [2026.12.11 22:04]\r\nCorreto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários\r\n\r\nMárcio, [2026.12.11 22:06]\r\n[ Foto ]",
+  "raw_sha256": "2a0e0ee796b1a683bd341dad28979f86ea913858b538a4cfdbf9d3ebd28b0cda",
+  "native_headers": [
+    {
+      "author": "Rivane",
+      "date": "2026-12-11",
+      "time": "22:03",
+      "offset": 0
+    },
+    {
+      "author": "Lurdes",
+      "date": "2026-12-11",
+      "time": "22:04",
+      "offset": 40
+    },
+    {
+      "author": "Márcio",
+      "date": "2026-12-11",
+      "time": "22:06",
+      "offset": 231
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    548,
+    316
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:43:51.098711",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2822773999068886,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "8be23e1de9d45be9ade0f3c465573edee22c9a485ef32d13e22ea1f57b6005db",
+  "block_id": "1241ed0cb7e544b4d7ad78542013100789ed948e1061ccb75047af12731e343e",
+  "original_sha256": "c70569c9f65479cf9269d44641786fadf19a86397b8f0c796f98e9edf513c47e",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/c70569c9f65479cf9269d44641786fadf19a86397b8f0c796f98e9edf513c47e.png",
+  "context_image_kind": "conversation_screenshot"
+}

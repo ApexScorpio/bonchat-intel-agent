@@ -1,0 +1,43 @@
+{
+  "raw_text": "Inês, [2026.12.11 21:06]\r\nParece que também perdi o horário de compra. Estou muito triste.\r\n\r\nTIMI-Jonathan, [2026.12.11 21:08]\r\nNão há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!\r\n\r\nSe já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!\r\n\r\nAires, [2026.12.11 21:08]\r\n[ Foto ]",
+  "raw_sha256": "660937ac892fc923c7dcc4322329145706dd8b2fb39e55818c513dccf98f289f",
+  "native_headers": [
+    {
+      "author": "Inês",
+      "date": "2026-12-11",
+      "time": "21:06",
+      "offset": 0
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:08",
+      "offset": 94
+    },
+    {
+      "author": "Aires",
+      "date": "2026-12-11",
+      "time": "21:08",
+      "offset": 358
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    703,
+    190
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:50:37.432150",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.358591299969703,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "b46a2fec96e5808573d625910000ffee4bd1ba98e7da465f6da1f2b8519d458b",
+  "block_id": "ebc1b8d46c1c800abfc3e40f73138bba76223dc57ae630b76784e05551ee0a49",
+  "original_sha256": "642ea1251fd55e8276b1149cf8a224c23d2d7fb9434a80405a477690fc50c026",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/642ea1251fd55e8276b1149cf8a224c23d2d7fb9434a80405a477690fc50c026.png",
+  "context_image_kind": "conversation_screenshot"
+}

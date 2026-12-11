@@ -1,0 +1,49 @@
+{
+  "raw_text": "Aires, [2026.12.11 21:08]\r\n[ Foto ]\r\n\r\nTanabe, [2026.12.11 21:09]\r\nVou lá fazer mais uma compra\r\n\r\ndoces, [2026.12.11 21:10]\r\nNa minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.\r\n\r\ndoces, [2026.12.11 21:11]\r\nJá disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊",
+  "raw_sha256": "43c0a4c56194acfdad6124a7d9d73b61e3f07bcfa769f61778edf613c3a7d286",
+  "native_headers": [
+    {
+      "author": "Aires",
+      "date": "2026-12-11",
+      "time": "21:08",
+      "offset": 0
+    },
+    {
+      "author": "Tanabe",
+      "date": "2026-12-11",
+      "time": "21:09",
+      "offset": 39
+    },
+    {
+      "author": "doces",
+      "date": "2026-12-11",
+      "time": "21:10",
+      "offset": 99
+    },
+    {
+      "author": "doces",
+      "date": "2026-12-11",
+      "time": "21:11",
+      "offset": 386
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    617,
+    530
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:50:24.487600",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2851655998965725,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "c27fae623e49d54085568a0739cbe07c3493f5bf9132a1f7ffb1d636a4805f77",
+  "block_id": "e28d17cfc261b5fcd8489de6e811af2d8d9d321fd0d6ee969acbaf469d19bbb9",
+  "original_sha256": "fe30624ca3db1c1ee4e80263e52515725c75c7bfff0a1cb9f0e53eedac22159d",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/fe30624ca3db1c1ee4e80263e52515725c75c7bfff0a1cb9f0e53eedac22159d.png",
+  "context_image_kind": "conversation_screenshot"
+}

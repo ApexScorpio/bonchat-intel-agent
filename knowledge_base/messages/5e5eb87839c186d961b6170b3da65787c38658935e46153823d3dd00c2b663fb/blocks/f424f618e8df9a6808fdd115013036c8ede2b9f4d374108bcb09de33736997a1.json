@@ -1,0 +1,49 @@
+{
+  "raw_text": "jociano lopes, [2026.12.11 22:00]\r\n[ Foto ]\r\n\r\njociano lopes, [2026.12.11 22:00]\r\ninvestimento feito com susseco\r\n\r\nNatasha, [2026.12.11 22:02]\r\nAcho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.\r\n\r\nRivane, [2026.12.11 22:03]\r\n[ Foto ]",
+  "raw_sha256": "b5297a012134cdffff2d477efbea5766312c222fc8e91c6e7cec1c4f4a17667e",
+  "native_headers": [
+    {
+      "author": "jociano lopes",
+      "date": "2026-12-11",
+      "time": "22:00",
+      "offset": 0
+    },
+    {
+      "author": "jociano lopes",
+      "date": "2026-12-11",
+      "time": "22:00",
+      "offset": 47
+    },
+    {
+      "author": "Natasha",
+      "date": "2026-12-11",
+      "time": "22:02",
+      "offset": 116
+    },
+    {
+      "author": "Rivane",
+      "date": "2026-12-11",
+      "time": "22:03",
+      "offset": 257
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    622,
+    246
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:44:14.334493",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.2914418999571353,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "e85a022d028a57e1eedfafd82102677b429519c4ec584db123c6b558f19b7ed4",
+  "block_id": "f424f618e8df9a6808fdd115013036c8ede2b9f4d374108bcb09de33736997a1",
+  "original_sha256": "42867a214e9bb77e71ccc84d4959bb8d1cd7297679557dd9b45b65ce12ddad6d",
+  "inherited_from_scan": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "context_image": "knowledge_base/assets/originals/42867a214e9bb77e71ccc84d4959bb8d1cd7297679557dd9b45b65ce12ddad6d.png",
+  "context_image_kind": "conversation_screenshot"
+}

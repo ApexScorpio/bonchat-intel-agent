@@ -1,0 +1,36 @@
+{
+  "raw_text": "Martim, [2026.12.11 20:42]\r\n[ Foto ]\r\n\r\nFatima Vicente, [2026.12.11 20:43]\r\n[ Foto ]",
+  "raw_sha256": "5c2672e23a899a5966f0a02028d334d41a7d452ed161514c863bcd30bc9e85fb",
+  "native_headers": [
+    {
+      "author": "Martim",
+      "date": "2026-12-11",
+      "time": "20:42",
+      "offset": 0
+    },
+    {
+      "author": "Fatima Vicente",
+      "date": "2026-12-11",
+      "time": "20:43",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    500
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:16:23.903189",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2888216000283137,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "d4bd0702e7cc4aa084b6b7467eac84305a226f79ecf1a9c97812fbfe09832d5a",
+  "block_id": "c948a781280b580a016c37651f2ff65d8bce8fb21e0cab7c094aa6be148b76bf",
+  "original_sha256": "333be3cdd4ceee7e5ddebb1fb7f9a502de5b1835f11767156cabdcf6d00aa0a7",
+  "context_image": "knowledge_base/assets/originals/333be3cdd4ceee7e5ddebb1fb7f9a502de5b1835f11767156cabdcf6d00aa0a7.png",
+  "context_image_kind": "conversation_screenshot"
+}
