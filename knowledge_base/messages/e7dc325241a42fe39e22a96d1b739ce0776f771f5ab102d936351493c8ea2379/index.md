@@ -568,3 +568,133 @@ António Gomes, [2026.12.11 11:22]
 [ Foto ]
 ```
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/0d7146a7d451da69a0c0efc0b34baf4f87b26a0435884b7ef476002f1f533c1f.png)
+
+```text
+Rodrigues, [2026.12.11 11:19]
+Sim é! Devido ao feriado do dia 8
+
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/a4f241026455324ec3766bba6c0b276db2a0678bfc87586851929d0da96f25dc.png)
+
+```text
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+
+Rodrigues, [2026.12.11 11:19]
+Sim é! Devido ao feriado do dia 8
+
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/eda5063fcf9ce343091e2b0cca8a435c62e5530e93da97f363cbd9efc9450eab.png)
+
+```text
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+
+Rodrigues, [2026.12.11 11:19]
+Sim é! Devido ao feriado do dia 8
+
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/0a969c03e309f031eb573e5a11488c2108969f14c1a560abf561d97fa29ddf51.png)
+
+```text
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+
+Rodrigues, [2026.12.11 11:19]
+Sim é! Devido ao feriado do dia 8
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/c3dc89c3438b23cd58e6382e81e5c9264c8d138fdc8a3935cdd1789ac5c56c54.png)
+
+```text
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/78fa93bd47be7dc2d3cff578bebbcc901ed792a11cd3a59a28a1ea8420638d51.png)
+
+```text
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/8cd93a06392277e753f2a9150e84072837be8fd2a050829433959ed749fcf581.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/70f322d805f17f930d5277059a6c1e33253d4ce7884c92d72dcdaaf580fbfa40.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+```
+
