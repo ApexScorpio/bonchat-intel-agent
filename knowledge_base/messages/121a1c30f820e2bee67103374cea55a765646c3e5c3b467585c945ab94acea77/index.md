@@ -225,3 +225,216 @@ TIMI--NO.08, [2026.12.11 19:04]
 Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/0981c8fc03b7769f177b95bc073629d50066c40981cc9354054df38468f5a148.png)
+
+```text
+TIMI, [2026.12.11 18:48]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+TIMI, [2026.12.11 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:51]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI--NO.08, [2026.12.11 19:04]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/7a5979c145864059cd3b3c74a0846848dfbae4d7a847dd0e1f793ccc5c98be0a.png)
+
+```text
+TIMI, [2026.12.11 18:42]
+[ Foto ]
+
+TIMI, [2026.12.11 18:48]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+TIMI, [2026.12.11 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:51]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/58b135f51c1bffc1da4d71723c7dd11da5b27edd0473bea19391113246fa112b.png)
+
+```text
+TIMI, [2026.12.11 18:42]
+[ Foto ]
+
+TIMI, [2026.12.11 18:48]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+TIMI, [2026.12.11 18:49]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/5c22f03b556d8035d22695d94145d3047f4ae2ffd1bb649e0315a48618b66aca.png)
+
+```text
+TIMI, [2026.12.11 18:38]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+TIMI, [2026.12.11 18:42]
+[ Foto ]
+
+TIMI, [2026.12.11 18:48]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/33f97206b1565b0a64e0f6c3d15458af80d18ddbe580bf0742caff9c1ec2f351.png)
+
+```text
+TIMI, [2026.12.11 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:38]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+TIMI, [2026.12.11 18:42]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/bd0ca6e915af2dfea9852135e52754f66e8468c9a0e166b4ef11b0528657ef46.png)
+
+```text
+TIMI, [2026.12.11 18:27]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.11 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:38]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+TIMI, [2026.12.11 18:42]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/457be8c8f981149943034784c98d5de6bd333f541a217a136f3d5d5e67e782bf.png)
+
+```text
+TIMI, [2026.12.11 18:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:27]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.11 18:38]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:38]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+TIMI, [2026.12.11 18:42]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/f1201b1f121d5cf7d62ae9d32b0b0a712dd9d2d492dfb842ae2aee147b2a70be.png)
+
+```text
+TIMI, [2026.12.11 18:17]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:17]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.11 18:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:27]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.11 18:38]
+[ Vídeo ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/b1ef15cdcda4f69d3ee03ee0dd18cc50f81a1ddd753358a4f1e9d996d79ffae5.png)
+
+```text
+TIMI, [2026.12.11 18:05]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+
+TIMI, [2026.12.11 18:17]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:17]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.11 18:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:27]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/5d013ad7170e65485e4d0998fd73cbde797402859a7433a99f5a419a435995d2.png)
+
+```text
+TIMI, [2026.12.11 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:05]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+
+TIMI, [2026.12.11 18:17]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:17]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.11 18:27]
+[ Vídeo ]
+```
+
