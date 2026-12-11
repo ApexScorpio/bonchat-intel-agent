@@ -1474,3 +1474,164 @@ María, [2026.12.10 21:56]
 [ Foto ]
 ```
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/8d15895add1fa4e3f48fd8f671b9c7598d2fe8e0ccba4945bc1b34c87322ebb0.png)
+
+```text
+miss, [2026.12.10 21:53]
+[ Foto ]
+
+miss, [2026.12.10 21:53]
+🥳🥳
+
+Baptista, [2026.12.10 21:56]
+Boa noite
+
+María, [2026.12.10 21:56]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/a4f4f593255bfc1679a0ec6965521a9e9b9e26dadddc3e468617d263dc0ffbc5.png)
+
+```text
+miss, [2026.12.10 21:53]
+[ Foto ]
+
+miss, [2026.12.10 21:53]
+🥳🥳
+
+Baptista, [2026.12.10 21:56]
+Boa noite
+
+María, [2026.12.10 21:56]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/6662d65644b409ee90ce33806fffd78dd57477f38d7aefd8cf45f89c1c5ef988.png)
+
+```text
+Marta, [2026.12.10 21:50]
+[ Foto ]
+
+miss, [2026.12.10 21:53]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/a8d39844b9ab03076fd6530ef776d41119ecb0239fda79c157ed67545f74a91c.png)
+
+```text
+Marta, [2026.12.10 21:50]
+[ Foto ]
+
+miss, [2026.12.10 21:53]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/9189353d56e4a4a423be31b6726e28aaa9e9f28f77134ba57d26f5fc123e314b.png)
+
+```text
+Martim, [2026.12.10 21:49]
+👏🏻👏🏻
+
+Marta, [2026.12.10 21:50]
+[ Foto ]
+
+miss, [2026.12.10 21:53]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/74fa2d786c0fa86ed7dfed1009de8241519d7959b6b6463b71e3bcee3c80afd5.png)
+
+```text
+TIMI--NO.08, [2026.12.10 21:49]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Martim, [2026.12.10 21:49]
+👏🏻👏🏻
+
+Marta, [2026.12.10 21:50]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/c06133f974f9ab594c0ac16f63c13cff8d25d2d507699e9130427031f8cd8072.png)
+
+```text
+Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI--NO.08, [2026.12.10 21:49]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.10 21:49]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Martim, [2026.12.10 21:49]
+👏🏻👏🏻
+
+Marta, [2026.12.10 21:50]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/74db5e23796275dc0b742513b3c64113aa63bb769c6ecc96dad9a55e81817182.png)
+
+```text
+Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI--NO.08, [2026.12.10 21:49]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.10 21:49]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Martim, [2026.12.10 21:49]
+👏🏻👏🏻
+```
+

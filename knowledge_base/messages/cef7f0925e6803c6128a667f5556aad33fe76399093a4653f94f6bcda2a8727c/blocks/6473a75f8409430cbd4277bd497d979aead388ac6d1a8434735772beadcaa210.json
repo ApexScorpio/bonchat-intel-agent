@@ -1,0 +1,36 @@
+{
+  "raw_text": "Marta, [2026.12.10 21:50]\r\n[ Foto ]\r\n\r\nmiss, [2026.12.10 21:53]\r\n[ Foto ]",
+  "raw_sha256": "e7ed1257c5a5eef465fdc855e98d36f85d40dc3f440e06afe1c7c6b01d7f5548",
+  "native_headers": [
+    {
+      "author": "Marta",
+      "date": "2026-12-10",
+      "time": "21:50",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-10",
+      "time": "21:53",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    656,
+    582
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T09:48:53.891097",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8852312000235543,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "cef7f0925e6803c6128a667f5556aad33fe76399093a4653f94f6bcda2a8727c",
+  "frame_hash": "6fe01465a887e1c891f5542da0f3a582e005046b5eb0b1bf320a2f8a87648e22",
+  "block_id": "6473a75f8409430cbd4277bd497d979aead388ac6d1a8434735772beadcaa210",
+  "original_sha256": "a8d39844b9ab03076fd6530ef776d41119ecb0239fda79c157ed67545f74a91c",
+  "context_image": "knowledge_base/assets/originals/a8d39844b9ab03076fd6530ef776d41119ecb0239fda79c157ed67545f74a91c.png",
+  "context_image_kind": "conversation_screenshot"
+}
