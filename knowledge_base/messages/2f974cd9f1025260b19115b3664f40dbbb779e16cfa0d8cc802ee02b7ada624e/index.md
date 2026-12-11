@@ -363,3 +363,177 @@ Violeta, [2026.12.11 11:42]
 está bem, obrigada pela atenção
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/147c56a87d4fb90e5f5320b580fa95cc895b2d00fecda2c9e30d6b3d74dd2d50.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/8a048bfeadefbdebd6984e591e09e6b03184b0bbb85b1a91b0de2365e68ab6d7.png)
+
+```text
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/240cfcd2cdc44eca726d8e9b445c864ab6a67b3a9272fcc0e57f1df4197b443b.png)
+
+```text
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/c11fc9e350d8c698d1c07c30659ebc7170610894eefc99dd8d4a45c76bd3b248.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/9762493412264917a682f89ec6fc3f86bec4fc15aa031bccea8d71adb285970e.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/2e99d8c9136eda8bfe7624146115e746ea8ef01688267600adaa0efd0589f92a.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/eddf57b68c9b6859702175e4f67648e1497e87b7a7acb5a8e204e61f6a9489d5.png)
+
+```text
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+```
+
