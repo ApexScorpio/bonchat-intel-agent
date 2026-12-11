@@ -10793,3 +10793,170 @@ Boa noite a todos venho partilhar estes meus dois dias ontem e hoje e provar que
 Ontem recrutei o meu terceiro L1 sendo assim promovida a agente junior🙏🙏💪💪 entretanto ao final do dia vim para a Melhada ajudar um amigo a juntar se a equipa! E temos mais um parceiro💪💪💪 agora tenho quatro L1🙏 O caminho e o qunto para poder serAgente nivel um e continuar o meu caminho a crecer ajudando outros a crescer! Agora de regresso a Lisboa de coração ♥️ cheio! Obrigada TIMI
 ```
 
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/4b8820946b29b60256089782294314768fe3e6aa5d6ae316cc93b41202aebb39.png)
+
+```text
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/00c6dd650802c51a4ec5f16cd6d30deffb5aadfe0d59cff7acc1b574a71f7dd1.png)
+
+```text
+Geovanna, [2026.12.08 20:34]
+Olá
+
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+
+TIMI, [2026.12.08 20:40]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 350 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT + 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1165 USDT
+
+Agradeço à minha amiga Carla por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Alexey pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/2a9733d9de53dd1c77bbd7baf22e3e486c47255ca952bf293f539e7ab1434a5c.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Uellington Silvestre, [2026.12.08 20:32]
+Olá
+
+Geovanna, [2026.12.08 20:34]
+Olá
+
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+```
+
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/14b554094103e237d91c5690794df12cc32bb1569355838e1f8b5ea617e6ff38.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Uellington Silvestre, [2026.12.08 20:32]
+Olá
+
+Geovanna, [2026.12.08 20:34]
+Olá
+
+TIMI, [2026.12.08 20:40]
+[ Foto ]
+```
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/52afa0c652b03bc5359519e110efbe058eb754bcc2f5fbbcd2deffe27a3201b1.png)
+
+```text
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Uellington Silvestre, [2026.12.08 20:32]
+Olá
+
+Geovanna, [2026.12.08 20:34]
+Olá
+```
+
+## Bloco 451
+
+[Imagem de contexto](../../assets/originals/e010d971da991eb9d7985962e7168918e35e6ca5f9ca78b5c4aac05d5f39724c.png)
+
+```text
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 452
+
+[Imagem de contexto](../../assets/originals/969fdbb130002146956c8113732f26ba0b4c399d1bddd7a8b47fb0b9456c6c13.png)
+
+```text
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+```
+
+## Bloco 453
+
+[Imagem de contexto](../../assets/originals/b9b174fba9f65ee1222afbfcbddb2e69bf6ebaaf529376f4e019138fec733950.png)
+
+```text
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+```
+
+## Bloco 454
+
+[Imagem de contexto](../../assets/originals/11245280406052cfb760c414183c92661aacba9b924a0738a5f21b4dc8eb4a36.png)
+
+```text
+Carvalho etc, [2026.12.08 20:12]
+[ Foto ]
+
+Rosi Soares, [2026.12.08 20:13]
+[ Foto ]
+```
+
