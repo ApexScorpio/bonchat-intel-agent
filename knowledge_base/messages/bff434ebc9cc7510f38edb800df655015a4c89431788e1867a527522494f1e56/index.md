@@ -139,3 +139,132 @@ Andreia Marques, [2026.12.11 21:49]
 [ Foto ]
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/936b72e6873be7743d40ba57d4f885c428f75ebe3321a02f80d86422a7d39181.png)
+
+```text
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d1be9f959c8785dd411245d0add532e67c24f65151c32add1bfb1908f06b644f.png)
+
+```text
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/d2268d4765df8945cb8485df88a426d5a9b5deed930223491e8dcecdb2c20416.png)
+
+```text
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/b2a3319d740dbd7f42baad9f348dbba415b79cd5d44472a7831ed10884af1506.png)
+
+```text
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/8d670e3bfa15decd0f51c5613ea0d9a7d7e698f83e97d48d83e0d12e0da0b8b4.png)
+
+```text
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/28022c613414a7e07a7f0ecfe59e5fe0aa7d968d7705eeb256797cb31f5d50f7.png)
+
+```text
+Solange, [2026.12.11 21:30]
+Boa noite caro Theodore , respondendo aos seus questionamentos, tenho procurado ser presente na caminhada dos membros da minha equipe e te garanto que não é um trabalho de meia hora por dia mas sim de disponibilidade administrada alguns dias várias vezes por dia e outras vezes menos mas com certeza tenho buscado resolver as dificuldades e dúvidas e qdo não as tenho busco informação com os demais agentes, líderes e consigo próprio como meu gestor . 
+ Acredito que os demais agentes tb tem procurado dar o seu melhor .
+
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b5d6307108c97cf83bc3ed64ad8311cea59e40f972dea4caf92c2f1c67752078.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+Theodore, [2026.12.11 21:04]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Solange, [2026.12.11 21:30]
+Boa noite caro Theodore , respondendo aos seus questionamentos, tenho procurado ser presente na caminhada dos membros da minha equipe e te garanto que não é um trabalho de meia hora por dia mas sim de disponibilidade administrada alguns dias várias vezes por dia e outras vezes menos mas com certeza tenho buscado resolver as dificuldades e dúvidas e qdo não as tenho busco informação com os demais agentes, líderes e consigo próprio como meu gestor . 
+ Acredito que os demais agentes tb tem procurado dar o seu melhor .
+
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/d121cbc7b90cd3cadad75b8f897dd29237ca9180ef061490d68f027ed56c3e8d.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Depois de comprarem para vocês próprios, também podem ajudar os membros da equipa a comprar. Enquanto líder, ajudares os membros da equipa a ganhar dinheiro também é um motivo de orgulho e sucesso!
+
+Theodore, [2026.12.11 21:04]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+Theodore, [2026.12.11 21:04]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+Theodore, [2026.12.11 21:04]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Solange, [2026.12.11 21:30]
+Boa noite caro Theodore , respondendo aos seus questionamentos, tenho procurado ser presente na caminhada dos membros da minha equipe e te garanto que não é um trabalho de meia hora por dia mas sim de disponibilidade administrada alguns dias várias vezes por dia e outras vezes menos mas com certeza tenho buscado resolver as dificuldades e dúvidas e qdo não as tenho busco informação com os demais agentes, líderes e consigo próprio como meu gestor . 
+ Acredito que os demais agentes tb tem procurado dar o seu melhor .
+
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+```
+
