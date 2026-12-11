@@ -1827,3 +1827,132 @@ Beatriz, [2026.12.10 22:54]
 [ Foto ]
 ```
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/7342b5a82c7c41f3493ec422986b4ea3ed97411bf4ba2c45ae7f19ba3016bd60.png)
+
+```text
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/6c25be4988dbc104ea208551e9290024b5d9f396ab95791f9e5cb79a6006ac03.png)
+
+```text
+RICKI PIRI, [2026.12.10 22:36]
+[ Arquivo : AISelect_20261210_204508_TIMI Mall.jpg ]
+
+RICKI PIRI, [2026.12.10 22:37]
+TUDO PREPARADO PARA AMANHÃ!!!
+
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+
+Beatriz, [2026.12.10 22:54]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/d9560e0011597d49a71b66162f2d9fd626a038d6eb66b7dd8eab582d2e27c99c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 22:36]
+[ Vídeo ]
+
+RICKI PIRI, [2026.12.10 22:36]
+[ Arquivo : AISelect_20261210_204508_TIMI Mall.jpg ]
+
+RICKI PIRI, [2026.12.10 22:37]
+TUDO PREPARADO PARA AMANHÃ!!!
+
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/2f48b959c7f4509e82a46bdf2269552511824b56f1e010c1dcadbfd0a32987a9.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 22:36]
+[ Vídeo ]
+
+RICKI PIRI, [2026.12.10 22:36]
+[ Arquivo : AISelect_20261210_204508_TIMI Mall.jpg ]
+
+RICKI PIRI, [2026.12.10 22:37]
+TUDO PREPARADO PARA AMANHÃ!!!
+
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/db60d0e0d7db4b0f11519b725c9e5666e2a0ef858c0b73fc7c8d833515ad5e2b.png)
+
+```text
+Alda, [2026.12.10 22:33]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 22:36]
+[ Vídeo ]
+
+RICKI PIRI, [2026.12.10 22:36]
+[ Arquivo : AISelect_20261210_204508_TIMI Mall.jpg ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/8609c69d871b361b89d416788ecd10aa1fd4036cbc899075d63fec353450f09b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 22:36]
+[ Vídeo ]
+
+RICKI PIRI, [2026.12.10 22:36]
+[ Arquivo : AISelect_20261210_204508_TIMI Mall.jpg ]
+
+RICKI PIRI, [2026.12.10 22:37]
+TUDO PREPARADO PARA AMANHÃ!!!
+
+Margarida, [2026.12.10 22:43]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/c220d619c3564730a82a27f982370ab3e286a4f8cec48a8b36dbdb31de42987f.png)
+
+```text
+Alda, [2026.12.10 22:33]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 22:36]
+[ Vídeo ]
+
+RICKI PIRI, [2026.12.10 22:36]
+[ Arquivo : AISelect_20261210_204508_TIMI Mall.jpg ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/2f7ca8f0d03a690cfae566beb9e3484bcdd249b61f998465ea90f2d4073881d6.png)
+
+```text
+Marta, [2026.12.10 22:33]
+[ Foto ]
+
+Alda, [2026.12.10 22:33]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 22:36]
+[ Vídeo ]
+```
+
