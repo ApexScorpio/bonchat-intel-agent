@@ -8059,3 +8059,210 @@ TIMI, [2026.12.09 14:49]
 [ Vídeo ]
 ```
 
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/a9d5981cf8a057d49509b5c89eb385234d368f69648cb2c23ff4c283125bbb1e.png)
+
+```text
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:38]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:38]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+```
+
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/804b118d660f397a6813a0667601cc3da49e45380c807c0e9cebd7182a40221c.png)
+
+```text
+Gustavo, [2026.12.09 13:49]
+[ Foto ]
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:38]
+[ Vídeo ]
+```
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/8d0cc89c77050186502cf720baa92c321dcf638a577a932b4c91d3c7da571378.png)
+
+```text
+Gustavo, [2026.12.09 13:49]
+[ Foto ]
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+```
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/90f5e37f23e82e28cbc45b5924a454975f1c41483946ff2be13dfebe5371f0b4.png)
+
+```text
+Gustavo, [2026.12.09 13:49]
+[ Foto ]
+
+Rhayssa, [2026.12.09 14:17]
+Olá a todos, eu sou Rhayssa
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Rui a ser promovido a Elite S!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/3fd20e16c3923f54541b40b2ce29eaa3320cddc4d5aa03879de07d40f80ca5f6.png)
+
+```text
+Gustavo, [2026.12.09 13:49]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:49]
+[ Foto ]
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/8f4504e39b9ee8ebef4963c4d0895b248475ba1cb38c799a2f23486396b12142.png)
+
+```text
+Juh, [2026.12.09 13:24]
+[ Vídeo ]
+
+Gustavo, [2026.12.09 13:49]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:49]
+[ Foto ]
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/579edefb63f72ba87155db9f2ca2a1d0ef9d27c4ae6394fc5c1032c1584d7bf2.png)
+
+```text
+Joyce, [2026.12.09 13:16]
+Parabéns Thaís, você é mais que merecedora, estou aqui torcendo cada vez mais pelo seu crescimento. Você é gigante!!🚀🚀🚀
+
+António Gomes, [2026.12.09 13:18]
+Parabéns, Thaís! ✨️
+
+Juh, [2026.12.09 13:24]
+[ Vídeo ]
+
+Gustavo, [2026.12.09 13:49]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Gustavo, [2026.12.09 13:49]
+[ Foto ]
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/a44275d84a2f555003076345fdd3dd3fd91e991789f9681e15b4e9709995e09a.png)
+
+```text
+sid, [2026.12.09 13:11]
+Recompensa a apoio a equipe
+
+Joyce, [2026.12.09 13:16]
+Parabéns Thaís, você é mais que merecedora, estou aqui torcendo cada vez mais pelo seu crescimento. Você é gigante!!🚀🚀🚀
+
+António Gomes, [2026.12.09 13:18]
+Parabéns, Thaís! ✨️
+
+Juh, [2026.12.09 13:24]
+[ Vídeo ]
+
+Gustavo, [2026.12.09 13:49]
+Olá a todos, eu sou o Gustavo 
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada Luciana a ser promovido a Elite S!
+
+💰 Recebi com sucesso 250 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/fd2174136e01ea08ab925ffd6393791471afad7dcb9e623977a3a1b36aee6fb2.png)
+
+```text
+sid, [2026.12.09 13:11]
+[ Foto ]
+
+sid, [2026.12.09 13:11]
+Recompensa a apoio a equipe
+
+Joyce, [2026.12.09 13:16]
+Parabéns Thaís, você é mais que merecedora, estou aqui torcendo cada vez mais pelo seu crescimento. Você é gigante!!🚀🚀🚀
+
+António Gomes, [2026.12.09 13:18]
+Parabéns, Thaís! ✨️
+
+Juh, [2026.12.09 13:24]
+[ Vídeo ]
+```
+
