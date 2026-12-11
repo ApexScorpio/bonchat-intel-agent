@@ -4176,3 +4176,261 @@ Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
 Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
 ```
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/e86545a9c62acaf456f0d99c62c62615fc9e2ade0522d51ebb440adc6ece9a17.png)
+
+```text
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Galyna, [2026.12.10 11:19]
+bom dia
+
+TIMI, [2026.12.10 11:23]
+[ Arquivo : Lista do sorteio da sorte-2.png ]
+
+TIMI, [2026.12.10 11:23]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 70 prémios de sorte!
+
+📅 Duração da atividade: de 1 de dezembro até às 23h59 do dia 10 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/7bca22ae9079d8df26c09a6901a88730e3093e849ae38a44b20354634150b4da.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Arlete, [2026.12.10 11:13]
+Parabéns 👏👏👏👏 a todos os Agentes muito sucesso na empresa Timi.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Galyna, [2026.12.10 11:19]
+bom dia
+
+TIMI, [2026.12.10 11:23]
+[ Arquivo : Lista do sorteio da sorte-2.png ]
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/1aa812db72689d0c0923600f66a898d3eec5df0268d89daeb036127579f68716.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Arlete, [2026.12.10 11:13]
+Parabéns 👏👏👏👏 a todos os Agentes muito sucesso na empresa Timi.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:15]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/6a258481f22b004af55ed9d77661a23d942ae9d0495a6946b249997df73f4deb.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+PMoraes, [2026.12.10 11:10]
+Parabéns a todos os agentes pelas promoções!
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+
+Arlete, [2026.12.10 11:13]
+Parabéns 👏👏👏👏 a todos os Agentes muito sucesso na empresa Timi.
+
+TIMI, [2026.12.10 11:15]
+[ Vídeo ]
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/4b4d33ab58e8419742a27bb1543a0a2ec7bc03f4aba0fbc031370e42b63fd597.png)
+
+```text
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+PMoraes, [2026.12.10 11:10]
+Parabéns a todos os agentes pelas promoções!
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Durante a reunião, Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a própria vida.
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/cfaf6940a58a30156eeda18e15d46adeef2e42561d60c7e80c08c552d3f02edf.png)
+
+```text
+TIMI, [2026.12.10 10:56]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+PMoraes, [2026.12.10 11:10]
+Parabéns a todos os agentes pelas promoções!
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/e3568d80b5664d60cb404abc11c0ad3f76cab2560a288d11dfba590355023ad8.png)
+
+```text
+TIMI, [2026.12.10 10:56]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:56]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.10 11:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/c2476deae463caca3d3dfa8a6a64ed2b26c39d9008db4d5ff2511f095dbeff9e.png)
+
+```text
+TIMI, [2026.12.10 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:55]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.10 10:56]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:56]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.10 11:10]
+[ Vídeo ]
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/e1fcdd598b153b3c5b2365f9a131b109ca69d01e98c92f21746b8f5588aa70f7.png)
+
+```text
+TIMI, [2026.12.10 10:51]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+TIMI, [2026.12.10 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:55]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.10 10:56]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:56]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/488534722015b81f83690c3970accf4c9cbcf3aa4c0042c6cb842eac5894a2cc.png)
+
+```text
+TIMI, [2026.12.10 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:51]
+🎊 Parabéns à Susana pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação de equipa de elite! 💰
+
+TIMI, [2026.12.10 10:55]
+[ Vídeo ]
+
+TIMI, [2026.12.10 10:55]
+🎉🎉🎉Parabéns ao Mário por ter ajudado a sua subordinada Susana a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.10 10:56]
+[ Vídeo ]
+```
+
