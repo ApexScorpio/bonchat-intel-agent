@@ -2241,3 +2241,170 @@ Endereço detalhado: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
 Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
 ```
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/99a79a0bdc4b6ca0587d8510db156359b510c1bed2c6b48bec795b6487391072.png)
+
+```text
+Arlete, [2026.12.10 16:52]
+[ Foto ]
+
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/8087997ce4d81316bd0bfb7310d546c8ad56ec5f2b37601ce4bff27abeac3912.png)
+
+```text
+TIMI, [2026.12.10 16:37]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Arlete, [2026.12.10 16:52]
+[ Foto ]
+
+TIMI, [2026.12.10 17:09]
+[ Vídeo ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/01cd4699a93b2ee782d52f1629ed25e7a3bc072305d76d5b42c4d7c3e1709f51.png)
+
+```text
+TIMI, [2026.12.10 16:37]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Arlete, [2026.12.10 16:52]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/c87ae126fee4d8b6519ce32126c052caa17678a55bd737228a58c1a8456d2b20.png)
+
+```text
+TIMI, [2026.12.10 16:37]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Arlete, [2026.12.10 16:52]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/73a2bdc81dec0e377fe81ae34b320e95b60a39d6c009eaaa68484b698a7c8f7f.png)
+
+```text
+Rosi Bolinos, [2026.12.10 16:15]
+[ Foto ]
+
+Carvalho etc, [2026.12.10 16:23]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:37]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Arlete, [2026.12.10 16:52]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/eaef893a439ae1eef064663084818deb3b033d76db647c3cdd0e5841912a6c18.png)
+
+```text
+Rosi Bolinos, [2026.12.10 16:15]
+[ Foto ]
+
+Carvalho etc, [2026.12.10 16:23]
+[ Vídeo ]
+
+TIMI, [2026.12.10 16:37]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/ed134be2b23928160cf0c0f68f2f8231fab1b24189cada6a832ce8507e69d05b.png)
+
+```text
+Rosi Bolinos, [2026.12.10 16:15]
+[ Foto ]
+
+Carvalho etc, [2026.12.10 16:23]
+[ Vídeo ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/3f2de8a927fbb7121768cbad62323b3349247db828dc929f067ceaa5245abacc.png)
+
+```text
+Rosi Bolinos, [2026.12.10 16:15]
+Olá a todos! Sou a Rosi.
+
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 668 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Também quero agradecer imenso as minhas líderes, pelo apoio e força sempre ! 
+Muitíssimo obrigada Nora, Gisele , Arlete .
+👏👏 
+Juntos somos mais fortes
+
+Rosi Bolinos, [2026.12.10 16:15]
+[ Foto ]
+```
+
