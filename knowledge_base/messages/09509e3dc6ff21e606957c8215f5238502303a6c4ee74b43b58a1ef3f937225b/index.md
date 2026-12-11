@@ -2204,3 +2204,129 @@ TIMI Administrator, [2026.12.10 22:17]
 [ Foto ]
 ```
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/2444dd0e2c7d2d1930fbbe5413f2179d230dd91b6c3cde96880707db93792308.png)
+
+```text
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+
+Moon Anika, [2026.12.10 22:13]
+Ajudei o novo membro da minha equipa a fazer o carregamento da conta e já está tudo preparado para efetuar a compra.
+
+TIMI Mall — Administrador, [2026.12.10 22:15]
+[ Vídeo ]
+
+Erica e Ralf, [2026.12.10 22:16]
+qual o link da TIMI MALL
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/c0c6cf4b5e645bf4867aba59f1a9dc173b00a7d5a2259e139d3cf4028c27e80f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 22:13]
+Boa noite, pode optar por utilizar a rede Ethereum para efetuar o depósito.
+
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+
+Moon Anika, [2026.12.10 22:13]
+Ajudei o novo membro da minha equipa a fazer o carregamento da conta e já está tudo preparado para efetuar a compra.
+
+TIMI Mall — Administrador, [2026.12.10 22:15]
+[ Vídeo ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/2afdc2eade3bb0fc7b3e87cc2a4803a91c06eca04d81e770d901d762918acac6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 22:12]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 22:13]
+Boa noite, pode optar por utilizar a rede Ethereum para efetuar o depósito.
+
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/a1976ecbef81fc663b0bf590d484dfee1f47574bfcdacb207076544f58bf5dc3.png)
+
+```text
+OLIM, [2026.12.10 22:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 22:12]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 22:13]
+Boa noite, pode optar por utilizar a rede Ethereum para efetuar o depósito.
+
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/4962c9bf9a6c845d4fa2072623cb45182bb2b4db3572b0a9b561f443b4648b20.png)
+
+```text
+OLIM, [2026.12.10 22:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 22:12]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.10 22:13]
+Boa noite, pode optar por utilizar a rede Ethereum para efetuar o depósito.
+
+Moon Anika, [2026.12.10 22:13]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/9b08106a4b79faa534a4f9350364e32233a57348d49fa03e177087dd4c0bf171.png)
+
+```text
+Flor, [2026.12.10 22:07]
+[ Foto ]
+
+OLIM, [2026.12.10 22:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.10 22:12]
+[ Vídeo ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/08c74293aec15ceae4524921a69ee6e83e938e17e5d0bf1108f11cba55fd53f1.png)
+
+```text
+Flor, [2026.12.10 22:07]
+[ Foto ]
+
+OLIM, [2026.12.10 22:12]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/9bf25f367df2a6853e1eb883a8b25755db2905508a713165c2f1152ac4de6e71.png)
+
+```text
+Flor, [2026.12.10 22:07]
+[ Foto ]
+
+OLIM, [2026.12.10 22:12]
+[ Foto ]
+```
+
