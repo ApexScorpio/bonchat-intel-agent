@@ -1,0 +1,42 @@
+{
+  "raw_text": "Denis Cabral, [2026.12.10 22:28]\r\n[ Foto ]\r\n\r\nMarta, [2026.12.10 22:34]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.10 22:37]\r\n[ Vídeo ]",
+  "raw_sha256": "ec1c3599b307a0b6dbb795a00d9d9f4b4923a7979bf52477e7ef87244508f1b1",
+  "native_headers": [
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-10",
+      "time": "22:28",
+      "offset": 0
+    },
+    {
+      "author": "Marta",
+      "date": "2026-12-10",
+      "time": "22:34",
+      "offset": 46
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-10",
+      "time": "22:37",
+      "offset": 85
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    596,
+    308
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:09:35.390067",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.8676958999130875,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "0ceeaf786f63bdc8a37859b80e045d11275a9f3dbd1af934dc34477679ec0d43",
+  "block_id": "6d62bdb483c8f4d8d3be53ca0ffba18cada9f78f621086895de3095cb7b108bc",
+  "original_sha256": "90d2495e207eb6d44ac78f6078d8a11275f4e4958afc3d6050d22b7a2c488889",
+  "context_image": "knowledge_base/assets/originals/90d2495e207eb6d44ac78f6078d8a11275f4e4958afc3d6050d22b7a2c488889.png",
+  "context_image_kind": "conversation_screenshot"
+}

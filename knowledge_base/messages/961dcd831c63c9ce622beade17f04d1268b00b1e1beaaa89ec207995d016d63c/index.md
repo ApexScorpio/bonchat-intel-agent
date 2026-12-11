@@ -1680,3 +1680,186 @@ Theodore, [2026.12.11 00:25]
 [ Foto ]
 ```
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/449c090bbb7240a17db276fdf790161bceab97a6fc99506bfc32298591d55aaf.png)
+
+```text
+Bob, [2026.12.10 22:57]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Bob, [2026.12.10 22:58]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Andrea Bispo, [2026.12.10 23:03]
+👍
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/be8943a80bbe46bbde8e6a94c6005a3a9185fb7b2fa368f231977973d0b0a3ca.png)
+
+```text
+Margarida, [2026.12.10 22:44]
+[ Foto ]
+
+Bob, [2026.12.10 22:57]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Bob, [2026.12.10 22:58]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/43fecc6bb5a434fd194a92da189a77bdad9528d204feae6f737f473c99648eec.png)
+
+```text
+Margarida, [2026.12.10 22:44]
+[ Foto ]
+
+Bob, [2026.12.10 22:57]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Bob, [2026.12.10 22:58]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/4b58422e33d90b33c4bce8e9dcf97b7bc6e5bafab97f765f5441865cf10a42a3.png)
+
+```text
+Margarida, [2026.12.10 22:44]
+[ Foto ]
+
+Bob, [2026.12.10 22:57]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/e61ebffa3a085da4ecbfb6e5ccd17c5a769b4a6adf738df41e1ecf0c32543f60.png)
+
+```text
+TIMI, [2026.12.10 22:37]
+[ Vídeo ]
+
+Margarida, [2026.12.10 22:44]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/d43e495b15c339d4d01e0f30f73ac8ab13e8f43c3e3dafc9a63d393948b50ada.png)
+
+```text
+Marta, [2026.12.10 22:34]
+[ Foto ]
+
+TIMI, [2026.12.10 22:37]
+[ Vídeo ]
+
+Margarida, [2026.12.10 22:44]
+[ Foto ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/7c8731d7a1a510e21d9fc84e9bd16cb683841b2afba3acbdeedd85cf9e445c74.png)
+
+```text
+Marta, [2026.12.10 22:34]
+[ Foto ]
+
+TIMI, [2026.12.10 22:37]
+[ Vídeo ]
+
+Margarida, [2026.12.10 22:44]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/90d2495e207eb6d44ac78f6078d8a11275f4e4958afc3d6050d22b7a2c488889.png)
+
+```text
+Denis Cabral, [2026.12.10 22:28]
+[ Foto ]
+
+Marta, [2026.12.10 22:34]
+[ Foto ]
+
+TIMI, [2026.12.10 22:37]
+[ Vídeo ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/7e3feee2b5431ca062edb2f106d939fdf3588bbe35756a1c895759e1866ff2a4.png)
+
+```text
+Denis Cabral, [2026.12.10 22:28]
+[ Foto ]
+
+Marta, [2026.12.10 22:34]
+[ Foto ]
+```
+
