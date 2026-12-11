@@ -1501,3 +1501,150 @@ Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
 Região: Brasil
 ```
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/03cc7e3f0249cdc05b1fc16e8fa060357edff2426501513224abd76c73df67ff.png)
+
+```text
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/304a5c1249bdeb54f7202d8ab5592f227a3b16a88b837a34d9f8a36e6a8606a8.png)
+
+```text
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/d197e24fe80a983796d2a0e0ee41f1d3f30a5d02594ac2140809a54c59766c7f.png)
+
+```text
+TIMI, [2026.12.09 11:35]
+Loja NO.1002
+
+Nome: TIMI-1002 - LOJA MULTIUSOS - FUNCHAL
+
+Endereço no Google: https://maps.app.goo.gl/xGnAQu7AsQZ6HmDG8
+
+Região: Madeira
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/3d01e83b77de045342e2e5ad6db91119b701a1c6fe801746f4c6d7b6b5172336.png)
+
+```text
+TIMI, [2026.12.09 11:35]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:35]
+Loja NO.1002
+
+Nome: TIMI-1002 - LOJA MULTIUSOS - FUNCHAL
+
+Endereço no Google: https://maps.app.goo.gl/xGnAQu7AsQZ6HmDG8
+
+Região: Madeira
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:18]
+📌📌📌Que tipo de oportunidades é que juntar-se à TIMI pode trazer a todos?
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/cb0d0cdf0eb2a0d0f2d56089551c1423cd853bb084eb06783088a0a621300ebb.png)
+
+```text
+TIMI, [2026.12.09 11:35]
+Loja de mobiliário NO.998
+
+Nome: TIMI (No 998) - Cristina Vieira - Mobiliário e Decoração
+
+Endereço no Google: https://maps.app.goo.gl/MdCARvM3HRKNh4579?g_st=atm
+
+Região: Braga
+
+TIMI, [2026.12.09 11:35]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:35]
+Loja NO.1002
+
+Nome: TIMI-1002 - LOJA MULTIUSOS - FUNCHAL
+
+Endereço no Google: https://maps.app.goo.gl/xGnAQu7AsQZ6HmDG8
+
+Região: Madeira
+
+TIMI, [2026.12.09 14:18]
+[ Vídeo ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/81b1637126448aefe74bbb4fe720ff3670e0a24b0d9fefb5bc95d31cdd34adc4.png)
+
+```text
+TIMI, [2026.12.09 11:35]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:35]
+Loja de mobiliário NO.998
+
+Nome: TIMI (No 998) - Cristina Vieira - Mobiliário e Decoração
+
+Endereço no Google: https://maps.app.goo.gl/MdCARvM3HRKNh4579?g_st=atm
+
+Região: Braga
+
+TIMI, [2026.12.09 11:35]
+[ Vídeo ]
+
+TIMI, [2026.12.09 11:35]
+Loja NO.1002
+
+Nome: TIMI-1002 - LOJA MULTIUSOS - FUNCHAL
+
+Endereço no Google: https://maps.app.goo.gl/xGnAQu7AsQZ6HmDG8
+
+Região: Madeira
+```
+
