@@ -8266,3 +8266,171 @@ Juh, [2026.12.09 13:24]
 [ Vídeo ]
 ```
 
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/a18e4fff97dd0280a4f41a95c90449b14e44033f3dd64e2da83306b073f717ac.png)
+
+```text
+sid, [2026.12.09 13:11]
+[ Foto ]
+
+sid, [2026.12.09 13:11]
+Recompensa a apoio a equipe
+
+Joyce, [2026.12.09 13:16]
+Parabéns Thaís, você é mais que merecedora, estou aqui torcendo cada vez mais pelo seu crescimento. Você é gigante!!🚀🚀🚀
+
+António Gomes, [2026.12.09 13:18]
+Parabéns, Thaís! ✨️
+```
+
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/f305bcd2f6e96d56d943778a668df6b9abae51d61fbd4b6159871c564ca54ac4.png)
+
+```text
+Amandinha, [2026.12.09 13:07]
+👏🏼👏🏼
+
+sid, [2026.12.09 13:11]
+[ Foto ]
+
+sid, [2026.12.09 13:11]
+Recompensa a apoio a equipe
+```
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/c5cb04470c1e5f1531e2cf8d3c830a0881c6fcd2863cd8d7098762689eea2bfa.png)
+
+```text
+TIMI, [2026.12.09 12:57]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Amandinha, [2026.12.09 13:07]
+👏🏼👏🏼
+
+sid, [2026.12.09 13:11]
+[ Foto ]
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/89dad034d446b507f372900b9aa1f74eb039f1112a8521401ea1ed8aa5285eef.png)
+
+```text
+TIMI, [2026.12.09 12:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 12:57]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Amandinha, [2026.12.09 13:07]
+👏🏼👏🏼
+
+sid, [2026.12.09 13:11]
+[ Foto ]
+```
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/11441e4405e3c21c0f2384c4e2fc65006890ed868e78cbc91112255c096916d5.png)
+
+```text
+Sousa, [2026.12.09 12:51]
+Olá a todos! Sou a Nik.
+
+Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.09 12:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 12:57]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Amandinha, [2026.12.09 13:07]
+👏🏼👏🏼
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/92dce8e8e28587f5a28ac6f6967730c03980121531314ed582a6bad0f651e2f9.png)
+
+```text
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+
+maria quintinhas, [2026.12.09 12:50]
+.
+
+Sousa, [2026.12.09 12:51]
+Olá a todos! Sou a Nik.
+
+Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.09 12:57]
+[ Vídeo ]
+
+TIMI, [2026.12.09 12:57]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/a48320ed9f065d7eeadcc5fdca98b058c3c47f0caec50d37e95aa6d408c13214.png)
+
+```text
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+
+maria quintinhas, [2026.12.09 12:50]
+.
+
+Sousa, [2026.12.09 12:51]
+Olá a todos! Sou a Nik.
+
+Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.09 12:57]
+[ Vídeo ]
+```
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/6b63680907ee8ea527dfad164b62389e07f73b6c8847d3c3be562007f0c75d24.png)
+
+```text
+Tania Martins, [2026.12.09 12:46]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.09 12:49]
+👏👏
+
+maria quintinhas, [2026.12.09 12:50]
+.
+
+Sousa, [2026.12.09 12:51]
+Olá a todos! Sou a Nik.
+
+Hoje, consegui ajudar o meu colega de equipa Ibrain a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
