@@ -428,3 +428,195 @@ escobar, [2026.12.11 11:35]
 [ Foto ]
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/7a31a425d9b1945f7f5a59532de242edaefc6b72fdb851181fe86a01c698ed9d.png)
+
+```text
+escobar, [2026.12.11 11:34]
+[ Foto ]
+
+Walcenyr Trindade, [2026.12.11 11:34]
+Bons dias !
+
+escobar, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/8f4647bf162395de2b6aff820c245f8a2644f1d796cc0ae694e62de2170cac40.png)
+
+```text
+Fonseca, [2026.12.11 11:30]
+bom dia amigos alguém já tem o código de hoje?
+
+Ailine, [2026.12.11 11:32]
+bom dia
+
+escobar, [2026.12.11 11:34]
+[ Foto ]
+
+Walcenyr Trindade, [2026.12.11 11:34]
+Bons dias !
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/d934bdc3ba730a2187fba20ff91416f787bfb75c0ee1688deb7345cb656b5fee.png)
+
+```text
+Bob, [2026.12.11 11:29]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+Fonseca, [2026.12.11 11:30]
+nivea tem o código de hoje?
+
+Fonseca, [2026.12.11 11:30]
+bom dia amigos alguém já tem o código de hoje?
+
+Ailine, [2026.12.11 11:32]
+bom dia
+
+escobar, [2026.12.11 11:34]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/02b95b2bfac45ea7e2027eb9c8aac87017c04653e59b2c073ae3f7719f0a6888.png)
+
+```text
+Bob, [2026.12.11 11:28]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+Bob, [2026.12.11 11:29]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+Fonseca, [2026.12.11 11:30]
+nivea tem o código de hoje?
+
+Fonseca, [2026.12.11 11:30]
+bom dia amigos alguém já tem o código de hoje?
+
+Ailine, [2026.12.11 11:32]
+bom dia
+
+escobar, [2026.12.11 11:34]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/336607cf9e13cda87abf7154f019a8c014729843314e3b0b1b5e9b7f10257c28.png)
+
+```text
+Bob, [2026.12.11 11:28]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Bob, [2026.12.11 11:28]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+
+Bob, [2026.12.11 11:29]
+📢 TIMI MALL｜Aviso de benefício por tempo limitado
+
+Caros parceiros, hoje às 20:00, o grupo TIMI MALL irá anunciar produtos com benefícios por tempo limitado!
+Pedimos a todos que acompanhem atempadamente o grupo exclusivo TIMI MALL, conheçam a relação qualidade-preço dos produtos e não percam as informações mais recentes sobre os benefícios!
+
+Fonseca, [2026.12.11 11:30]
+nivea tem o código de hoje?
+
+Fonseca, [2026.12.11 11:30]
+bom dia amigos alguém já tem o código de hoje?
+
+Ailine, [2026.12.11 11:32]
+bom dia
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/ac32b070a262d3733ef36bb7c8cbce7a89b1b7832add08b3f177572ad9b7e84e.png)
+
+```text
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+
+Fonseca, [2026.12.11 11:25]
+bom dia amigos já tem o código de hoje
+
+Edgar montes, [2026.12.11 11:27]
+536467
+
+Bob, [2026.12.11 11:28]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+Bob, [2026.12.11 11:28]
+📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/bdc05c02869cf3ca2564bd4e12886c5a8a7dee44d5ed84f7baae57fabe86e745.png)
+
+```text
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+
+Fonseca, [2026.12.11 11:25]
+bom dia amigos já tem o código de hoje
+
+Edgar montes, [2026.12.11 11:27]
+536467
+
+Bob, [2026.12.11 11:28]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/8a0be2a0119d9ea6e64bc2a19e8fe3a65e30b6cec7b9b6bc05ee35c4d031be95.png)
+
+```text
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+
+Fonseca, [2026.12.11 11:25]
+bom dia amigos já tem o código de hoje
+
+Edgar montes, [2026.12.11 11:27]
+536467
+
+Bob, [2026.12.11 11:28]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
