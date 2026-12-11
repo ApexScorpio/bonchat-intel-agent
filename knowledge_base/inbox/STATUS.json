@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T10:08:25.086417",
+  "at": "2026-12-11T10:08:43.990332",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -34,14 +34,18 @@
       "remote_commit": "39d580aeb36b99b254a6b4db7ef592fef42bdff7"
     },
     "Grupo de reuniões": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "duas mensagens completas da fronteira nativa confirmadas",
+      "group_header_verified": true,
       "scan_key": "5c9685ff5bd5bb4dc9d7a41b3e2075de561559f8227eb00ee782f34732cb6f34",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/5c9685ff5bd5bb4dc9d7a41b3e2075de561559f8227eb00ee782f34732cb6f34/index.md",
+      "remote_commit": "3e017759253a8c80fb701bcb100029c9cc32800d"
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -77,7 +81,8 @@
   "native_message_copy_complete": false,
   "scans": [
     "8590409086e17e568c7a0911d98863d2227c5746b2c8c5882ce0a2fde6fe4fac",
-    "5cd25c0ca24534a55f8cd8c2ce1e560907fbfda7ebd18a3709209400bddf8ef1"
+    "5cd25c0ca24534a55f8cd8c2ce1e560907fbfda7ebd18a3709209400bddf8ef1",
+    "5c9685ff5bd5bb4dc9d7a41b3e2075de561559f8227eb00ee782f34732cb6f34"
   ],
   "text_source": "bonchat_native_copy",
   "pending_original_scans": [
@@ -578,13 +583,7 @@
       "channel": "TIMI--NO.08",
       "frames": 172,
       "captured_at": "2026-12-11T09:38:52.776771"
-    },
-    {
-      "scan_key": "5c9685ff5bd5bb4dc9d7a41b3e2075de561559f8227eb00ee782f34732cb6f34",
-      "channel": "Grupo de reuniões",
-      "frames": 1,
-      "captured_at": "2026-12-11T10:08:17.077219"
     }
   ],
-  "latest_native_commit": "39d580aeb36b99b254a6b4db7ef592fef42bdff7"
+  "latest_native_commit": "3e017759253a8c80fb701bcb100029c9cc32800d"
 }
