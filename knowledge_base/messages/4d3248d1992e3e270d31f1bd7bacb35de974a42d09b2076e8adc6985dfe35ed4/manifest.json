@@ -8,17 +8,28 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
-  "read_complete": false,
+  "read_complete": true,
   "full_calendar_day_complete": false,
   "captured_at": "2026-12-11T22:35:28.326732",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
+    "hashes": [
+      "62674be36f0a00069ca8c22ea5d46aa1a51963f02c1da2df0e93251d292ffd64"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-09-16"
-    ]
+    ],
+    "text_source": "bonchat_native_copy",
+    "daily_boundary": {
+      "target_date": "2026-12-11",
+      "boundary_date": "2026-09-16",
+      "boundary_time": "23:39",
+      "boundary_author": "Theodore",
+      "raw_sha256": "31a1365d7be7f9ae445c62e72d2978cd11ec1001116b2462575a452b54ac3aa4",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
