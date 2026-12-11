@@ -2398,3 +2398,114 @@ vanderley, [2026.12.10 21:21]
 Boa noite
 ```
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/728171e71782c040500181570e1f2c6ccfebf78388982c9a13ed19a936d15f73.png)
+
+```text
+Boy on Fleek, [2026.12.10 21:11]
+[ Foto ]
+
+miranda, [2026.12.10 21:11]
+boa noite
+
+Nini, [2026.12.10 21:13]
+.
+
+Dolores, [2026.12.10 21:14]
+Acho que estar preparado não significa apenas ter saldo disponível O mais importante é compreender bem as regras avaliar a utilização dos fundos e os riscos antes de decidir participar
+
+Simone, [2026.12.10 21:17]
+Boa noitr
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/fb9a6cd18a7e899c55e2b4ad79978fb4b8770496064985870dbce55e5362cf5e.png)
+
+```text
+Boy on Fleek, [2026.12.10 21:11]
+[ Foto ]
+
+miranda, [2026.12.10 21:11]
+boa noite
+
+Nini, [2026.12.10 21:13]
+.
+
+Dolores, [2026.12.10 21:14]
+Acho que estar preparado não significa apenas ter saldo disponível O mais importante é compreender bem as regras avaliar a utilização dos fundos e os riscos antes de decidir participar
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/0e7e8aa900e4f1baab6905c3bce91e287a7c62a3f9003d4f8d52493e049b7fce.png)
+
+```text
+María, [2026.12.10 21:11]
+Antes de comprar também devemos conhecer o período do produto o prazo de devolução do capital as condições de levantamento e se existem taxas adicionais pois tudo isso afeta a nossa gestão financeira
+
+Boy on Fleek, [2026.12.10 21:11]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/69e11863d2caa9d2e26026080535ac84fe3936634e83a90bda4e125de152aad8.png)
+
+```text
+Martim, [2026.12.10 21:08]
+É importante esclarecer esta questão Não devemos assumir que vamos receber exatamente o valor apresentado apenas por vermos os números indicados no produto
+
+María, [2026.12.10 21:11]
+Antes de comprar também devemos conhecer o período do produto o prazo de devolução do capital as condições de levantamento e se existem taxas adicionais pois tudo isso afeta a nossa gestão financeira
+
+Boy on Fleek, [2026.12.10 21:11]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/1bf761c50bf02374d416a4425c6d59cb23a20c6606b72dfbce6f286b9adb3680.png)
+
+```text
+Victor De Avila, [2026.12.10 21:07]
+[ Foto ]
+
+Martim, [2026.12.10 21:08]
+É importante esclarecer esta questão Não devemos assumir que vamos receber exatamente o valor apresentado apenas por vermos os números indicados no produto
+
+María, [2026.12.10 21:11]
+Antes de comprar também devemos conhecer o período do produto o prazo de devolução do capital as condições de levantamento e se existem taxas adicionais pois tudo isso afeta a nossa gestão financeira
+
+Boy on Fleek, [2026.12.10 21:11]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/90032c67d602d9e4c32e41b2dcdfe7abace269b34fdcc4e091420dd74481cc44.png)
+
+```text
+Victor De Avila, [2026.12.10 21:07]
+[ Foto ]
+
+Martim, [2026.12.10 21:08]
+É importante esclarecer esta questão Não devemos assumir que vamos receber exatamente o valor apresentado apenas por vermos os números indicados no produto
+
+María, [2026.12.10 21:11]
+Antes de comprar também devemos conhecer o período do produto o prazo de devolução do capital as condições de levantamento e se existem taxas adicionais pois tudo isso afeta a nossa gestão financeira
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/df49adb54f7c8e9ada120843c3ce0629f5882b5b5da8a118adc3e7803f364e4d.png)
+
+```text
+Victor De Avila, [2026.12.10 21:07]
+[ Foto ]
+
+Martim, [2026.12.10 21:08]
+É importante esclarecer esta questão Não devemos assumir que vamos receber exatamente o valor apresentado apenas por vermos os números indicados no produto
+```
+
