@@ -1,0 +1,48 @@
+{
+  "raw_text": "santos, [2026.12.07 20:22]\r\nnada né?\r\n\r\nAfonso, [2026.12.07 20:23]\r\nboa noite\r\n\r\nJvieira Assistente, [2026.12.07 20:23]\r\n[ Foto ]\r\n\r\nluis, [2026.12.07 20:26]\r\nequipa James Vick",
+  "raw_sha256": "d0b70b19811bc05db0ec0a5f1d7f1214df0de13d53e687f827f6afc97ef3d93f",
+  "native_headers": [
+    {
+      "author": "santos",
+      "date": "2026-12-07",
+      "time": "20:22",
+      "offset": 0
+    },
+    {
+      "author": "Afonso",
+      "date": "2026-12-07",
+      "time": "20:23",
+      "offset": 40
+    },
+    {
+      "author": "Jvieira Assistente",
+      "date": "2026-12-07",
+      "time": "20:23",
+      "offset": 81
+    },
+    {
+      "author": "luis",
+      "date": "2026-12-07",
+      "time": "20:26",
+      "offset": 133
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    198
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-11T18:31:34.034826",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.450560699915513,
+  "clipboard_owner_pid": 46528,
+  "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
+  "frame_hash": "4c7e7c087a3b10f282757366a5276f8bde01dd59b9f931f98d7248affccf4866",
+  "block_id": "b866090f3dfa31082a4c0b26d1b320c6c3ea171dee3065f86f98773f3c3fd48e",
+  "original_sha256": "87369c4031e08572dc79b9ed0adfb80b8eb9452a785fabbb36259bbcd0b9ae0c",
+  "context_image": "knowledge_base/assets/originals/87369c4031e08572dc79b9ed0adfb80b8eb9452a785fabbb36259bbcd0b9ae0c.png",
+  "context_image_kind": "conversation_screenshot"
+}

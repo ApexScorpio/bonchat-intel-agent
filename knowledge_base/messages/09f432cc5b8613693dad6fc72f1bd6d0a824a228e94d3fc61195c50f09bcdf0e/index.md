@@ -14248,3 +14248,186 @@ Neves, [2026.12.07 20:32]
 [ Foto ]
 ```
 
+## Bloco 589
+
+[Imagem de contexto](../../assets/originals/f4b58feeef5112dbbad19e8c7d2dee44aea8e2c63f1a71663d3a2385fffe52e2.png)
+
+```text
+gomes, [2026.12.07 20:31]
+[ Foto ]
+
+Neves, [2026.12.07 20:32]
+[ Foto ]
+```
+
+## Bloco 590
+
+[Imagem de contexto](../../assets/originals/27074268b1bf013e2d0d3e5cebe9b115377549daef3ca8789d81f63c0b024c96.png)
+
+```text
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+
+Rosangela, [2026.12.07 20:31]
+Equipe alexey
+
+gomes, [2026.12.07 20:31]
+[ Foto ]
+```
+
+## Bloco 591
+
+[Imagem de contexto](../../assets/originals/3f0e647a7316fa3bf052e17d3ab5ce1a4f0a057163559d4710b5aa881af1b83c.png)
+
+```text
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+
+Rosangela, [2026.12.07 20:31]
+Equipe alexey
+
+gomes, [2026.12.07 20:31]
+[ Foto ]
+```
+
+## Bloco 592
+
+[Imagem de contexto](../../assets/originals/6719f11e80d5aacce06ebb6b594ac98f71f88df373a22e23d27810d02ffd5a8b.png)
+
+```text
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+
+Rosangela, [2026.12.07 20:31]
+Equipe alexey
+
+gomes, [2026.12.07 20:31]
+[ Foto ]
+```
+
+## Bloco 593
+
+[Imagem de contexto](../../assets/originals/792d76d678b5e934dffca286a3ab5e1a7c2073305943e7676ac62348372cebcc.png)
+
+```text
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+
+Nhaka, [2026.12.07 20:30]
+James
+
+RM, [2026.12.07 20:31]
+James Vick
+
+Rosangela, [2026.12.07 20:31]
+Boa noite
+```
+
+## Bloco 594
+
+[Imagem de contexto](../../assets/originals/1d3c521bfeb711c9a3028e7875a21b31125cab372eec07bcdd1040346d842401.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+
+Neves, [2026.12.07 20:30]
+há reunião?
+
+Raquel Raimundo, [2026.12.07 20:30]
+[ Foto ]
+```
+
+## Bloco 595
+
+[Imagem de contexto](../../assets/originals/d15e458feecd7ab316bb2735502e5cfb1005cd1ab74710d7ebc68485446285b3.png)
+
+```text
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+
+azarela, [2026.12.07 20:27]
+James Vick
+
+RRego, [2026.12.07 20:27]
+equipa James
+
+Rafael Reis, [2026.12.07 20:29]
+Equipe Alexey 💪
+```
+
+## Bloco 596
+
+[Imagem de contexto](../../assets/originals/87369c4031e08572dc79b9ed0adfb80b8eb9452a785fabbb36259bbcd0b9ae0c.png)
+
+```text
+santos, [2026.12.07 20:22]
+nada né?
+
+Afonso, [2026.12.07 20:23]
+boa noite
+
+Jvieira Assistente, [2026.12.07 20:23]
+[ Foto ]
+
+luis, [2026.12.07 20:26]
+equipa James Vick
+```
+
