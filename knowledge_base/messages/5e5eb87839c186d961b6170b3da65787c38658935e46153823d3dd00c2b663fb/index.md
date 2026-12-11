@@ -3170,3 +3170,166 @@ Alice, [2026.12.11 20:04]
 [ Foto ]
 ```
 
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/2fdddf6c1a81a2f3aa8106afa8ceb9f72b2a80c47b69e6fcaad794c4f13f076c.png)
+
+```text
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+
+Wilson, [2026.12.11 20:03]
+Consegui realizar o investimento
+
+Patrício, [2026.12.11 20:03]
+Eu não recebi salario
+
+Kelly Borges, [2026.12.11 20:03]
+boa noite
+
+Alice, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/32578c8dc95d83994f881754a0e45b0bfbc7ee568891d53228e9529948ec1a0e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+
+Wilson, [2026.12.11 20:03]
+Consegui realizar o investimento
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/9e64b756a3d106914ab9f11d78aec4764b6537a9c0b757b5e05a25174d136421.png)
+
+```text
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/cd65b83fd0810dc57eb28b42b7d703bf27330720600770bf983b4bb519e5ace8.png)
+
+```text
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/4a90e371360d84b48bd101c74a9df60d670de03d0ee1df28fb963542103fb4d2.png)
+
+```text
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/4399513f07eed69daa9492d2703d1e8253e5e510368492078a681cacdc31b01b.png)
+
+```text
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/296401f9b85588524a937ed981ed0ed3e7219b33a66d49c6fac217a31bb38759.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/adf94ef215ffbc40fb89b0ce373bba163b4fbbf50af8b8ee0e1a5d7ed4e1ae5b.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+```
+
