@@ -140,3 +140,191 @@ Maria, [2026.12.11 12:42]
 [ Foto ]
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/5f38b5e16a070842677ea016fa4b4006b0d26676835c313b88d42fbc10601faa.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/c8611a630981ce57ac9dd9245e0398b2773ce1896c20100abd137fbb086b32f8.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/0c7fde32e02c506fdccbd17e73c5cb2f3a7e823d206265b50d2bbc6f4e58aaf7.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/51670177ce6dd8d27cb4b966f245f8ce187aa4d5ca35631749f2c14ecd73928f.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c727f8533a692f08d0480491d765d93a2ecbdce6d9d1a0e0f7a461a088bc8ab3.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/cf60c982533bed4459e9704090a1df313b89b32799b7b8694252160d700356f0.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/6e655dd483eefbf043315d94899d2a57d73c8e827df48323d272294cf7772535.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/d6b596eba8ec3f256f4e7bee8819887a3d7225d54cf36d6f641d0fefcc3c6eb5.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/18fed9d582400ce0e7ae5a4f70a421dae1476dd2775874feeff8e392cb05428e.png)
+
+```text
+Maria, [2026.12.11 12:42]
+[ Foto ]
+
+Maria, [2026.12.11 12:42]
+Levantamento com sucesso
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
