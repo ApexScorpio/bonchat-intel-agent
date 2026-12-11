@@ -595,3 +595,180 @@ Luís, [2026.12.11 12:48]
 [ Foto ]
 ```
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/81498c5a753e16f768f5d2661838986734df121b19e5f2f02e5192b4e78e4bc0.png)
+
+```text
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/89220ded9a925063d3b035b48b95ae886f63944c50a5892b145f1db85413ef71.png)
+
+```text
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/defedfdaae43c359d8586933d8142c57329714212ab3d009e883bd16a3fe53bc.png)
+
+```text
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/31a35efeaf1cae82bc7e27e10c57e008359a8e6e6f78eeebca10b834d1e547d0.png)
+
+```text
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/f218c4adb849395565e25afed6e974b68e667a1528cd7c5d817b489d5bbeb91e.png)
+
+```text
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/a9cbaa89e8da9aecfdcb0d9b5f4770e80edde418b4ef98200536fbd61ac99297.png)
+
+```text
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/95509f0358cdcf69e6a9da8efa9c89caef98c5fbeb2358bca3b4aa30e89c77bf.png)
+
+```text
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/b8e9d244b48cdd175629fefae6635bebc8de2e348500decbb416df1fa0961000.png)
+
+```text
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/7bc63047bc94d5d604f3800353b32b50735c23ea1156d002f31feb190ebf1c99.png)
+
+```text
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Anikk, [2026.12.11 13:07]
+[ Foto ]
+
+Anikk, [2026.12.11 13:08]
+[ Foto ]
+```
+
