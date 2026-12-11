@@ -1,0 +1,48 @@
+{
+  "raw_text": "Landim, [2026.12.10 21:03]\r\nboa noite\r\n\r\nVictor De Avila, [2026.12.10 21:03]\r\n[ Foto ]\r\n\r\nFernando Domingos, [2026.12.10 21:03]\r\nboas\r\n\r\nMadalena, [2026.12.10 21:04]\r\n[ Foto ]",
+  "raw_sha256": "077c388df7d8a290070dc344ac0797cea69aa07da280280784a20530f39bc172",
+  "native_headers": [
+    {
+      "author": "Landim",
+      "date": "2026-12-10",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "Victor De Avila",
+      "date": "2026-12-10",
+      "time": "21:03",
+      "offset": 41
+    },
+    {
+      "author": "Fernando Domingos",
+      "date": "2026-12-10",
+      "time": "21:03",
+      "offset": 90
+    },
+    {
+      "author": "Madalena",
+      "date": "2026-12-10",
+      "time": "21:04",
+      "offset": 137
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    262
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T09:57:21.015553",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.03350949997548,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "cef7f0925e6803c6128a667f5556aad33fe76399093a4653f94f6bcda2a8727c",
+  "frame_hash": "0b8aa4687a7ff1386c49860a485e5b80da028b32614183620b7ef3a1eb93ad6c",
+  "block_id": "80f2221438cfef9cefc04d2e6be2afd31e84343bfa788076912397e2425083cf",
+  "original_sha256": "89c3abbe5ef4d4789be11014690d17de2cadd4b06c6f96657957976ac5f6b57c",
+  "context_image": "knowledge_base/assets/originals/89c3abbe5ef4d4789be11014690d17de2cadd4b06c6f96657957976ac5f6b57c.png",
+  "context_image_kind": "conversation_screenshot"
+}
