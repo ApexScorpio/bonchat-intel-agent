@@ -5697,3 +5697,195 @@ Niine, [2026.12.09 20:46]
 concordo
 ```
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/390dc8c7b517ba4c9abec1cc71b274034da82a5aa385a497c6de2ad4826300cf.png)
+
+```text
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+
+Anubis, [2026.12.09 20:45]
+👏👏👏
+
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/1f92d83fabb751ccad656226d45cb340c9e5e4e458554f8cf558cff81099f40e.png)
+
+```text
+Alessandro, [2026.12.09 20:43]
+boas
+
+Infante, [2026.12.09 20:44]
+Boas noites,  excelente reunião
+
+Ferr.:, [2026.12.09 20:44]
+Boa noite
+
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+
+Anubis, [2026.12.09 20:45]
+👏👏👏
+
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/e11f55b9eee810a76d39b866217ccd214bdbe36626dbfde66d4c8847f6e4f966.png)
+
+```text
+Valentina, [2026.12.09 20:42]
+Boa tarde
+
+Mary B., [2026.12.09 20:42]
+Obrigada
+
+Alessandro, [2026.12.09 20:43]
+boas
+
+Infante, [2026.12.09 20:44]
+Boas noites,  excelente reunião
+
+Ferr.:, [2026.12.09 20:44]
+Boa noite
+
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+
+Anubis, [2026.12.09 20:45]
+👏👏👏
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/d092a992b4831da09ea7cd8dfc908d40f28e2e2218041c455adb319eec0a6f41.png)
+
+```text
+pauloeduardo, [2026.12.09 20:26]
+A TIMI tem algum site onde tem todo material de divulgação da TIMI ?
+
+pauloeduardo, [2026.12.09 20:26]
+Pra passar pra equipe estudar
+
+Pedro Santos, [2026.12.09 20:27]
+Boa noite
+
+valderi, [2026.12.09 20:31]
+Boa tarde
+
+Rafael Reis, [2026.12.09 20:32]
+https://academia-timi.netlify.app/
+
+Valentina, [2026.12.09 20:42]
+Boa tarde
+
+Mary B., [2026.12.09 20:42]
+Obrigada
+
+Alessandro, [2026.12.09 20:43]
+boas
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/b36a7f840b12490fa4e407bb24da6cae5374b4806e15937a3e70483c7e29e65b.png)
+
+```text
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+
+negreiros, [2026.12.09 20:08]
+ganhei uma recompensa  de 50 USDT pelo desenvolvimento de um membro da minha equipe. avante
+
+pauloeduardo, [2026.12.09 20:26]
+A TIMI tem algum site onde tem todo material de divulgação da TIMI ?
+
+pauloeduardo, [2026.12.09 20:26]
+Pra passar pra equipe estudar
+
+Pedro Santos, [2026.12.09 20:27]
+Boa noite
+
+valderi, [2026.12.09 20:31]
+Boa tarde
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/33719f28a9e6f869a9670d8f33efec40b3464b8f0820ec109466042d505630c8.png)
+
+```text
+madalena rocha, [2026.12.09 19:50]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+
+negreiros, [2026.12.09 20:08]
+ganhei uma recompensa  de 50 USDT pelo desenvolvimento de um membro da minha equipe. avante
+
+pauloeduardo, [2026.12.09 20:26]
+A TIMI tem algum site onde tem todo material de divulgação da TIMI ?
+```
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/d02a01f88f4001151a8645be015faaaf72446149a4cf9a5f9baa69850854b72d.png)
+
+```text
+madalena rocha, [2026.12.09 19:50]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/816af2577caf60b761a2dde82c5b1e0d069b3076576daa94835f43224fcc0357.png)
+
+```text
+Joyce, [2026.12.09 19:49]
+Vc vai receber sim
+
+Leandro, [2026.12.09 19:49]
+obrigado
+
+madalena rocha, [2026.12.09 19:50]
+Olá a todos, sou a Madalena.
+
+Hoje ajudei o membro da equipa Marcelo a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "Construção de Equipa Elite"! 💰
+
+Muito obrigada ao meu supervisor e aos colegas de equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a evoluir! 👏
+
+Rui Santos, [2026.12.09 19:54]
+[ Foto ]
+```
+
