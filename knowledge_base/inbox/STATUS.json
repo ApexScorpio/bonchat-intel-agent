@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T19:01:20.019474",
+  "at": "2026-12-11T19:28:13.899491",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-10",
@@ -111,29 +111,22 @@
     "TIMI-68": {
       "complete": false,
       "read_complete": false,
-      "reason": "leitura em curso",
+      "reason": "scroll imóvel sem fronteira/data inicial confirmada; leitura parcial",
       "group_header_verified": true,
       "scan_key": "9c6da712127b0a6cf75a3758d8f32f7402caa82853bf16ccdc32b6a5c7c9171e",
       "frames": 55,
-      "boundary_review_required": false,
-      "native_text_complete": false,
-      "native_blocks": 55,
-      "native_error_count": 0
+      "draft_exported": false,
+      "boundary_review_required": false
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "8ce2b8124a7b97b8c876378c52974df97a7a9162fa139d7a36e577550f6fcbe2",
+      "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
       "frames": 3,
-      "native_blocks": 2,
+      "native_blocks": 3,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SELECTION_CHANGED_BEFORE_COPY",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/8ce2b8124a7b97b8c876378c52974df97a7a9162fa139d7a36e577550f6fcbe2/index.md",
-      "remote_commit": "7ade5cfcbf5808a507d67f79c6d64b08f95b04c4"
+      "native_text_complete": false
     }
   },
   "complete": false,
@@ -741,7 +734,13 @@
       "channel": "TIMI-68",
       "frames": 55,
       "captured_at": "2026-12-11T18:53:46.644795"
+    },
+    {
+      "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+      "channel": "TIMI--NO.08",
+      "frames": 3,
+      "captured_at": "2026-12-11T12:35:02.380862"
     }
   ],
-  "latest_native_commit": "5be72460a324134580b1a644fa118db52a24d809"
+  "latest_native_commit": "1a90dd1ee042f1b483a54e42bcad48f3e6fd839e"
 }
