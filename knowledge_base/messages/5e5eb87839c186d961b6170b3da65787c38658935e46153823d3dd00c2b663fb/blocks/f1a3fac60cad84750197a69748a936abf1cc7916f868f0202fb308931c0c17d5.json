@@ -1,0 +1,42 @@
+{
+  "raw_text": "Benedita, [2026.12.11 19:53]\r\n[ Foto ]\r\n\r\nBenedita, [2026.12.11 19:54]\r\nAs 20h00 estão quase a chegar.\r\n\r\nGonçalo, [2026.12.11 19:56]\r\n[ Foto ]",
+  "raw_sha256": "e2a1cfb5621e78a5edab69dd982a487604e1afa929854a4dadf5f0219fc1c331",
+  "native_headers": [
+    {
+      "author": "Benedita",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 0
+    },
+    {
+      "author": "Benedita",
+      "date": "2026-12-11",
+      "time": "19:54",
+      "offset": 42
+    },
+    {
+      "author": "Gonçalo",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 106
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    625,
+    422
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:26:15.570756",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.603792699985206,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "frame_hash": "20ebd80422c8a2054aa29bf4ddd6113442d7d5dff7c09854d003684d4a0791f7",
+  "block_id": "f1a3fac60cad84750197a69748a936abf1cc7916f868f0202fb308931c0c17d5",
+  "original_sha256": "552f00806e171e4140240893017e59b2500e620d791d623568cc05fd6a6ef904",
+  "context_image": "knowledge_base/assets/originals/552f00806e171e4140240893017e59b2500e620d791d623568cc05fd6a6ef904.png",
+  "context_image_kind": "conversation_screenshot"
+}

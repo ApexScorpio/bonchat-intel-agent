@@ -3477,3 +3477,150 @@ Liliana_Leal 🥰❤️, [2026.12.11 20:00]
 [ Foto ]
 ```
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/b9caf7ef901705921b3de4b7981631d1254c2cd3ec0a2e6f20d660313091ad9f.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/9dc9b1fbbdace5aa06c7f43fbcad6bdbd1ff9ff30fbc59d7b7094d5d47d5b231.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/552f00806e171e4140240893017e59b2500e620d791d623568cc05fd6a6ef904.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/55d1664018169b82a38a443eb0ed1dd7862a2a0ca933999f3f6744f3b3fe0c19.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/318602092e8d5da1dfab571b04f9ec75d94a350828ed96cb573c089858a21730.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/8f083f1a32c5c842a00ffb546889e4378c830f5f58bef0c19097e03694864180.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/e2201e46cdca9c90668cdf465eb51601c03a4e8f2509501b419fc64d3a659cd9.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/02af461141752b51a1dd08cd96b700dadce66c4dc6c326693222791971b02aa1.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/6ce8bc8648732e11ac5374cd575aa73a04ce8ab63e8ce8350b90a4610d0b43fb.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
