@@ -1772,3 +1772,173 @@ TIMI, [2026.12.08 23:23]
 💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
 ```
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/6f254654c6409318f529674ab1326cdd71945eceb224f72f586b5ff2509d314f.png)
+
+```text
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:04]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:05]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:23]
+[ Vídeo ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/51a5da5c561e8c2a24be69206a4eee249e2f89643f2b440ba69297b86f33a176.png)
+
+```text
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:04]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:05]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:05]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/145c87d29702420553aa419bbee7f570e3bbe9cc07a7984309ab5f5596295834.png)
+
+```text
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:04]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:05]
+[ Vídeo ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/9129525b44be61012b27cef2531f61011b23c48bd995d9ba84fbf18e85858d18.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.08 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.08 23:04]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/606be16117de7cdd471f72b3f8bfd0a6337f1530c0387fbdf49e594342e5751b.png)
+
+```text
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.08 22:42]
+👏👏👏Parabéns à Darcylene por ter ajudado a sua subordinada Abicinia a ser promovida a Elite S!
+
+💰 Recebeu com sucesso 200 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/58313aa8dc2023202866387c5d191cf70fda829dba34f0c294ba5297691b13d6.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+
+TIMI, [2026.12.08 22:42]
+[ Vídeo ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/83d29653fb04e46d418b12d3afb7e7ce43123db6718049fcdc5d6ba347d27fc8.png)
+
+```text
+TIMI, [2026.12.08 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:15]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.08 20:52]
+[ Vídeo ]
+
+TIMI, [2026.12.08 20:52]
+🎉🎉🎉O excelente parceiro André, da equipa do gestor James Vick, juntou-se à TIMI e hoje foi promovido a agente de nível 2.
+
+Esperamos que todos mantenham uma atitude proativa e que, ao mesmo tempo que se melhoram continuamente, ajudem ativamente os parceiros da equipa a crescer e levem mais parceiros a participar na construção da equipa, para que todos alcancem em conjunto um melhor desenvolvimento!
+```
+
