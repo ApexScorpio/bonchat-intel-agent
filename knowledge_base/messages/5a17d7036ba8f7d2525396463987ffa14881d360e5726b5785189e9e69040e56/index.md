@@ -365,3 +365,188 @@ Natalie, [2026.12.11 11:43]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/46ffaa45217cd2caea4d97f960f2dbdad92208bac9e777db1297ae6eeb8ecdbd.png)
+
+```text
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+
+Violeta, [2026.12.11 11:42]
+está bem, obrigada pela atenção
+
+Paulo formiga, [2026.12.11 11:43]
+como entro pa timi mall
+
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/31db292ce8c2901a74f986116111fac94137e19369e1588b13058b0929745567.png)
+
+```text
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+
+Violeta, [2026.12.11 11:42]
+está bem, obrigada pela atenção
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/43d570bb145863b6d01e4934dd2f8a5655711f8da9ee3f0ab855ffb520df03a7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/ada3fd5c84cfe27dfb68f0becb8d9b9520b5a54d0ffa5f211843a3606f47d81b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/d701a2a4bd9cdc9f45d24d7d94e0ed014182b88d84a0a21fd5dc36f8d7b66354.png)
+
+```text
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/e7e5559eb25bff4b501a06ded97e5657c654a622135c092f007f3c2dbbd55f33.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/6de3ae72056752a6915b39fe4ee26ec7264467afcca3713fdb7702f88aa22a89.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
