@@ -4335,3 +4335,168 @@ SERGIOSILVA, [2026.12.10 21:21]
 [ Foto ]
 ```
 
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/6d0725cebad6409fd905f2a583e2ba314095849730c00e1b1ac4e2c5bb2676f7.png)
+
+```text
+mariana, [2026.12.10 21:21]
+0.65😊
+
+Borralho, [2026.12.10 21:21]
+Obr.
+
+MORETTO, [2026.12.10 21:21]
+Valeu Theodore
+
+Machado, [2026.12.10 21:21]
+.9
+
+Irailde, [2026.12.10 21:21]
+0.2
+
+Adaisa, [2026.12.10 21:21]
+0.72 obrigado
+
+Sousa, [2026.12.10 21:21]
+0,02
+
+Daisy, [2026.12.10 21:21]
+Obrigada Theodore
+
+SERGIOSILVA, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/c906ec7a149ead1d25d2bd005e3a059361a43ad6334bfeba099554ab8523026c.png)
+
+```text
+Svitlana, [2026.12.10 21:21]
+[ Foto ]
+
+mariana, [2026.12.10 21:21]
+0.65😊
+
+Borralho, [2026.12.10 21:21]
+Obr.
+
+MORETTO, [2026.12.10 21:21]
+Valeu Theodore
+
+Machado, [2026.12.10 21:21]
+.9
+
+Irailde, [2026.12.10 21:21]
+0.2
+
+Adaisa, [2026.12.10 21:21]
+0.72 obrigado
+
+Sousa, [2026.12.10 21:21]
+0,02
+
+Daisy, [2026.12.10 21:21]
+Obrigada Theodore
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/f13b8b4caf304314dc68effc140482ef1b1b71f46e10a374176a346a15291590.png)
+
+```text
+Svitlana, [2026.12.10 21:21]
+[ Foto ]
+
+mariana, [2026.12.10 21:21]
+0.65😊
+
+Borralho, [2026.12.10 21:21]
+Obr.
+
+MORETTO, [2026.12.10 21:21]
+Valeu Theodore
+
+Machado, [2026.12.10 21:21]
+.9
+
+Irailde, [2026.12.10 21:21]
+0.2
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/8ca898596c3c541fc2fd4f03595af0cc8490761934e4678585a23798ae2859e1.png)
+
+```text
+Marlon BRASIL, [2026.12.10 21:21]
+0,04 kkkkkk
+
+Tavares Lourenço, [2026.12.10 21:21]
+0,4 obrigada
+
+Svitlana, [2026.12.10 21:21]
+[ Foto ]
+
+mariana, [2026.12.10 21:21]
+0.65😊
+
+Borralho, [2026.12.10 21:21]
+Obr.
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/3610260d3a0d17ede174029bd2d1c83e0fc160e2b0d16da866bf88247dcbec42.png)
+
+```text
+Lucília, [2026.12.10 21:21]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.10 21:21]
+0,04 kkkkkk
+
+Tavares Lourenço, [2026.12.10 21:21]
+0,4 obrigada
+
+Svitlana, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/96a385ff01b9f9895286354fea6d1948c4143c607ff84a844ca5afbe10663d7e.png)
+
+```text
+Lucília, [2026.12.10 21:21]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.10 21:21]
+0,04 kkkkkk
+
+Tavares Lourenço, [2026.12.10 21:21]
+0,4 obrigada
+
+Svitlana, [2026.12.10 21:21]
+[ Foto ]
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/6726b3011200a3b2fc70e8e68f7876d2a03c6a1ac9bccac0766d363430bda281.png)
+
+```text
+Fábio, [2026.12.10 21:21]
+🙏
+
+Lucília, [2026.12.10 21:21]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.10 21:21]
+0,04 kkkkkk
+
+Tavares Lourenço, [2026.12.10 21:21]
+0,4 obrigada
+```
+
