@@ -2667,3 +2667,194 @@ TIMI Administrator, [2026.12.08 11:48]
 [ Vídeo ]
 ```
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/5aa45cb4e1f2e8ac639a8d775d40112e5865617969ea0873a5479e8530925e9b.png)
+
+```text
+TIMI Administrator, [2026.12.08 11:00]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 11:00]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/6e41303573869bf5527ff9d834c22b02e7fea19ba4d69dc7ffcd45cf3178c4c6.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI Administrator, [2026.12.08 11:00]
+[ Foto ]
+
+TIMI Administrator, [2026.12.08 11:00]
+💚 HOJE É DIA DE APROVEITAR!
+
+Aproveita a campanha especial de hoje e as facilidades de pagamento disponíveis através dos nossos terminais POS na loja TIMI de Sintra!
+
+Se tens interesse em adquirir o teu dispositivo, esta é uma excelente oportunidade para dar o primeiro passo.
+
+📍 Estou no Centro de Formação de Sintra e estarei disponível até à noite, até à hora que precisarem de mim!
+
+📞 939 206 830
+
+Não deixes passar a oportunidade de hoje! 💚
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/f39e7e3d3f93ef67d08944b56b03e6e0835c054a9cba6f64a4e9f3c985d27305.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI Administrator, [2026.12.08 11:00]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/6ce42ef8bd7cf750af5f6a0c0e164e4fe6e3429fe49586b2c36114b1c5eacbd1.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+
+TIMI Administrator, [2026.12.08 11:00]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/5a2f559dc17ee2633ef858e73f1d0d7f431de7b590799107b20566d94e1a2358.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/4af7b2497706e8ee747e78b3e0c48df7b5e03ca54879a0675692d060c615c108.png)
+
+```text
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+
+TIMI, [2026.12.08 00:00]
+Esta atividade de recompensa por recrutamento é válida apenas por 1 dia.
+
+Por exemplo:
+
+Recrutar T3 — recompensa original de 56 USDT — recompensa atual de 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — recompensa atual de 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — recompensa atual de 607,5 USDT
+
+Pedimos a todos os parceiros que se informem mutuamente e esperamos que todos aproveitem ao máximo este benefício festivo, procurando obter mais recompensas de recrutamento!
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/e656dc72637a4d7396f722ed7df4d7165fb6035dc1bdb4bd57924e1f4b26032f.png)
+
+```text
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/11a5577b876a33b0405c9bef903d3b2ffc9794331119a3e54d5c206031aa2b21.png)
+
+```text
+TIMI, [2026.12.07 22:24]
+🎉🎉🎉A parceira Ana, da região de Braga, organizou um jantar e, através da comunicação cara a cara, partilhou informações sobre a TIMI. A Ana emprestou proativamente 100 USDT a todos, e todos os presentes participaram no período de experiência.
+
+TIMI, [2026.12.07 23:37]
+📢Aviso:
+
+Tendo em conta que o dia 8 de dezembro é a Solenidade da Imaculada Conceição. Neste dia santo e belo, vamos sentir juntos a proteção e as bênçãos de Nossa Senhora.
+
+A TIMI mantém sempre o seu propósito original, dedicando-se a criar em conjunto com todos um futuro ainda melhor.
+
+No dia 8 de dezembro, os equipamentos estarão parados durante um dia e o departamento financeiro estará encerrado.
+
+Que as bênçãos e a proteção de Nossa Senhora acompanhem cada parceiro e as suas famílias, e que todos tenham paz, saúde e felicidade! ❤️
+
+TIMI, [2026.12.08 00:00]
+[ Foto ]
+```
+
