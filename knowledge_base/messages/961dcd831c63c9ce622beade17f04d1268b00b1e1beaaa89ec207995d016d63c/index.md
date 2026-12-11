@@ -1160,3 +1160,143 @@ kadu, [2026.12.11 10:49]
 Bom dia
 ```
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/1dc35f9ff270a2a426c07b401ea6e66447f6394513acc8739e8c84c9322768f9.png)
+
+```text
+Dayana, [2026.12.11 10:25]
+[ Foto ]
+
+Dayana, [2026.12.11 10:25]
+Mais um levantamento concluído com sucesso. Obrigada Timi!
+
+Alice, [2026.12.11 10:25]
+Olá a todos, sou a Alice. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/5ccc0baab7d940e024b0276d6a7efba9ee71a526a467ca9b7dd3e52b52cb1f91.png)
+
+```text
+Alice, [2026.12.11 10:24]
+Você pagou a diferença de 1.110 USDT para adquirir o dispositivo T4 para o seu familiar, e assim o seu familiar passa a ter o dispositivo T4 para gerar rendimentos no TIMI.
+
+Alice, [2026.12.11 10:24]
+[ Foto ]
+
+Dayana, [2026.12.11 10:25]
+[ Foto ]
+
+Dayana, [2026.12.11 10:25]
+Mais um levantamento concluído com sucesso. Obrigada Timi!
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/348575b0a5417d6e68e05a4f130db26db343d36605b95985af39751db5546e93.png)
+
+```text
+Alice, [2026.12.11 10:22]
+[ Foto ]
+
+Alice, [2026.12.11 10:24]
+Você pagou a diferença de 1.110 USDT para adquirir o dispositivo T4 para o seu familiar, e assim o seu familiar passa a ter o dispositivo T4 para gerar rendimentos no TIMI.
+
+Alice, [2026.12.11 10:24]
+[ Foto ]
+
+Dayana, [2026.12.11 10:25]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/eeb914aff73b95b150c3d5d90dd0f1c3ef6e46ccdddc91c408e84c982faee3ba.png)
+
+```text
+Alice, [2026.12.11 10:22]
+[ Foto ]
+
+Alice, [2026.12.11 10:24]
+Você pagou a diferença de 1.110 USDT para adquirir o dispositivo T4 para o seu familiar, e assim o seu familiar passa a ter o dispositivo T4 para gerar rendimentos no TIMI.
+
+Alice, [2026.12.11 10:24]
+[ Foto ]
+
+Dayana, [2026.12.11 10:25]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/9a6ebe9652080d4840612d2c5673f011c6ed0954fee27bf3b03071c8c517e7bb.png)
+
+```text
+Costa, [2026.12.11 10:20]
+Mais um levantamento bem sucedido 😊
+
+Alice, [2026.12.11 10:22]
+[ Foto ]
+
+Alice, [2026.12.11 10:24]
+Você pagou a diferença de 1.110 USDT para adquirir o dispositivo T4 para o seu familiar, e assim o seu familiar passa a ter o dispositivo T4 para gerar rendimentos no TIMI.
+
+Alice, [2026.12.11 10:24]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/60bfbc65715bb6daf04acaa39f1b7b2ac92002e9a03e536c415166202d154490.png)
+
+```text
+Costa, [2026.12.11 10:20]
+[ Foto ]
+
+Costa, [2026.12.11 10:20]
+Mais um levantamento bem sucedido 😊
+
+Alice, [2026.12.11 10:22]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/94cc30e6e2738208af106e1b1794436f0d6c2bae8417f38ba82805488a8f7348.png)
+
+```text
+Costa, [2026.12.11 10:20]
+[ Foto ]
+
+Costa, [2026.12.11 10:20]
+Mais um levantamento bem sucedido 😊
+
+Alice, [2026.12.11 10:22]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/cc0203bc5994f2bbc144199b2f58a582e3051f79d79b68cee6d7a7f3082dd3c7.png)
+
+```text
+JE Castanheira, [2026.12.11 10:14]
+levantamento Mall com sucesso
+
+Amadeu, [2026.12.11 10:15]
+bom dia
+
+Costa, [2026.12.11 10:20]
+[ Foto ]
+
+Costa, [2026.12.11 10:20]
+Mais um levantamento bem sucedido 😊
+```
+

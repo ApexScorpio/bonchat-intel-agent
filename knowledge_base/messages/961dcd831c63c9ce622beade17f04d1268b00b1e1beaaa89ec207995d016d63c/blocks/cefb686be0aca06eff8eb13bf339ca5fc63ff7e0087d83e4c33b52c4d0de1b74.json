@@ -1,0 +1,48 @@
+{
+  "raw_text": "Alice, [2026.12.11 10:22]\r\n[ Foto ]\r\n\r\nAlice, [2026.12.11 10:24]\r\nVocê pagou a diferença de 1.110 USDT para adquirir o dispositivo T4 para o seu familiar, e assim o seu familiar passa a ter o dispositivo T4 para gerar rendimentos no TIMI.\r\n\r\nAlice, [2026.12.11 10:24]\r\n[ Foto ]\r\n\r\nDayana, [2026.12.11 10:25]\r\n[ Foto ]",
+  "raw_sha256": "93e5bf374d0925d77020b8c5bac41fba4f29b3f738ea537dc5c80396aba55efa",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "10:22",
+      "offset": 0
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "10:24",
+      "offset": 39
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "10:24",
+      "offset": 242
+    },
+    {
+      "author": "Dayana",
+      "date": "2026-12-11",
+      "time": "10:25",
+      "offset": 281
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    734,
+    484
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:05:51.609454",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4557857000036165,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "1ed3fc893336f4ee8e99656269e5cbf354e80b5b4340a6239045c2c27f1f77ce",
+  "block_id": "cefb686be0aca06eff8eb13bf339ca5fc63ff7e0087d83e4c33b52c4d0de1b74",
+  "original_sha256": "eeb914aff73b95b150c3d5d90dd0f1c3ef6e46ccdddc91c408e84c982faee3ba",
+  "context_image": "knowledge_base/assets/originals/eeb914aff73b95b150c3d5d90dd0f1c3ef6e46ccdddc91c408e84c982faee3ba.png",
+  "context_image_kind": "conversation_screenshot"
+}

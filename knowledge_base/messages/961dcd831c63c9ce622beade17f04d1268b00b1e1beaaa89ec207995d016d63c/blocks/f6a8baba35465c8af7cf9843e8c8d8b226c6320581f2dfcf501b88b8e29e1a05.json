@@ -1,0 +1,42 @@
+{
+  "raw_text": "Costa, [2026.12.11 10:20]\r\n[ Foto ]\r\n\r\nCosta, [2026.12.11 10:20]\r\nMais um levantamento bem sucedido 😊\r\n\r\nAlice, [2026.12.11 10:22]\r\n[ Foto ]",
+  "raw_sha256": "f4c658c049a182ed59213ae3d9e908cedbaf6b8aa435fd20de24f7eb1c6392b3",
+  "native_headers": [
+    {
+      "author": "Costa",
+      "date": "2026-12-11",
+      "time": "10:20",
+      "offset": 0
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-11",
+      "time": "10:20",
+      "offset": 39
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "10:22",
+      "offset": 105
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    654,
+    358
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:06:13.036924",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.454564500018023,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "4ea6ed1de0bbf03b3fd07b87a4f2fba901ad87000815f3e80e3ece61c589cc25",
+  "block_id": "f6a8baba35465c8af7cf9843e8c8d8b226c6320581f2dfcf501b88b8e29e1a05",
+  "original_sha256": "60bfbc65715bb6daf04acaa39f1b7b2ac92002e9a03e536c415166202d154490",
+  "context_image": "knowledge_base/assets/originals/60bfbc65715bb6daf04acaa39f1b7b2ac92002e9a03e536c415166202d154490.png",
+  "context_image_kind": "conversation_screenshot"
+}
