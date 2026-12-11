@@ -3946,3 +3946,145 @@ TIMI, [2026.12.06 11:20]
 [ Foto ]
 ```
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/fbb18de1393d641d18cb08790858697343816d65834e173bdf0b561f85f4f041.png)
+
+```text
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+
+TIMI, [2026.12.06 10:55]
+[ Vídeo ]
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/1a394d7bff73a4d3f6c97ad2fa0ec35aecc04e460662cdb775ee77590c2a88f7.png)
+
+```text
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/22c998f2b9d31becdf7d188515bc1129640015aeefa68d04e566f6e0d0543c2d.png)
+
+```text
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+
+TIMI, [2026.12.05 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.05 23:02]
+🎉 O excelente parceiro Miguel, da região de Lisboa, organizou com sucesso uma reunião de intercâmbio presencial com mais de 20 pessoas!
+
+Uma reunião presencial bem-sucedida não só permite a todos comunicarem cara a cara e partilharem experiências, como também ajuda os novos membros a conhecerem a TIMI de forma mais intuitiva, a aprenderem em conjunto, a esclarecerem dúvidas e a criarem confiança, reforçando também a coesão da equipa.
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/620304922b82738527d2879c30858c31190780a0c7a6685cf3141780e0552e09.png)
+
+```text
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/cc7c940e1c66e3eb4128c198c16d063d3bd638022d9f102b7e5e753d5faaff14.png)
+
+```text
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:54]
+🌟🌟🌟Ao vir ao Centro de Experiência TIMI, não só podes comunicar cara a cara, aprender conhecimentos relacionados e experimentar pessoalmente as bicicletas partilhadas para conhecer melhor a TIMI, como também podes participar em atividades divertidas no local!
+
+Ao participares no local na atividade de abrir envelopes, tens a oportunidade de ganhar recompensas em dinheiro de 5 a 200 EUR! Para que cada parceiro presente possa sentir a diversão e a surpresa da atividade.
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/8d491604ef84cc4b957c7dc941fa253d65614e3336bdeb6bb792ed3591347606.png)
+
+```text
+TIMI, [2026.12.05 20:35]
+[ Foto ]
+
+TIMI, [2026.12.05 20:36]
+Academia Proquality
+
+Nome: Academia Proquality TIMI-1062
+
+Endereço no Google: https://maps.app.goo.gl/duLT4EMMymRQhxNi6
+
+Região: Brasil
+
+TIMI, [2026.12.05 21:34]
+[ Vídeo ]
+
+TIMI, [2026.12.05 21:35]
+🌟🌟🌟O Nuno demonstrou, com ações concretas, a capacidade de organização e a liderança de equipa de um excelente agente!
+
+A sessão de intercâmbio presencial não é apenas um simples encontro, mas sim uma boa oportunidade para todos comunicarem cara a cara, partilharem experiências e aprenderem uns com os outros.
+
+TIMI, [2026.12.05 21:52]
+[ Vídeo ]
+```
+
