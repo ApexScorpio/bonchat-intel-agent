@@ -1,0 +1,36 @@
+{
+  "raw_text": "Bernardo, [2026.12.11 12:18]\r\n[ Foto ]\r\n\r\nJoao Ursu, [2026.12.11 12:18]\r\n[ Foto ]",
+  "raw_sha256": "53c5b8c8b24fabc26f597e5c9c71c23bcdd9acdddeb4e4722b72621486e3ba89",
+  "native_headers": [
+    {
+      "author": "Bernardo",
+      "date": "2026-12-11",
+      "time": "12:18",
+      "offset": 0
+    },
+    {
+      "author": "Joao Ursu",
+      "date": "2026-12-11",
+      "time": "12:18",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    600,
+    342
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:30:30.373138",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.499124599969946,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "cc6b8feb118fec3a781bacd735ea195ee6f21461b4d219e067558f68db6bf2f9",
+  "block_id": "aeed23bd601142fde8030de7975380ccae284fb40dd3a11eaa40719160feba5a",
+  "original_sha256": "4f7612731fea01cb6329db49ae3ce097734b4e9b7e680a4db196229d6ccbdc82",
+  "context_image": "knowledge_base/assets/originals/4f7612731fea01cb6329db49ae3ce097734b4e9b7e680a4db196229d6ccbdc82.png",
+  "context_image_kind": "conversation_screenshot"
+}

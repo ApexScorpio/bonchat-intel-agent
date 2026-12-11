@@ -357,3 +357,222 @@ Vicente, [2026.12.11 12:20]
 [ Foto ]
 ```
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b591734128dfd54de9afa4894ba497b04c93079046c2827cc9b851963d4a567f.png)
+
+```text
+Joao Ursu, [2026.12.11 12:18]
+[ Foto ]
+
+Eliete, [2026.12.11 12:19]
+verdade
+
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/4f7612731fea01cb6329db49ae3ce097734b4e9b7e680a4db196229d6ccbdc82.png)
+
+```text
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+
+Joao Ursu, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/16cbb2ecbae29588675cf4be7e4ed1c6a38af45aec4b0799265c1394b147daf4.png)
+
+```text
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+
+Joao Ursu, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/34ea4240109e5ead792f09327fa8c731eaacda3e97d7f0471a5642fe04a3d628.png)
+
+```text
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+
+Joao Ursu, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/1c8c5182fd1930262aeef19abf60d97726338eab19cf2e019eca53df97ee173a.png)
+
+```text
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/97eb5741a9e0e68f8f594c0ed19eeedaf89a30e28e75a98ffa03ce3a24968fc5.png)
+
+```text
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/b0a04b326a17e183db9a4ea2624cc7cc04d1abb091ebfdfa8adc037030e3d88e.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/2fac027e64617f001fbd51e97bdc9f1588d29d56233f5e7bb55a50c781b0c283.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/acce0e24afb57cdf4d63638374986938bfb6c634aece2d98d7abbbcbbc7464ed.png)
+
+```text
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/7cbde0c50072904d4c3a3fd71cacfc75e1132995ed10a70b56daf04e542ae3aa.png)
+
+```text
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/6b8398dbde063a8d2a0e2701cc5901124d30f40b3356e56e5ada685d396f2895.png)
+
+```text
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/d37db0e05090fa8d44a8f209df1624d6cf30fbb3086372eef5378433f60920af.png)
+
+```text
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/a070aaf9d28a1ed788fb10df5c8bca7c0b2bbc60b6c2c5292f90f4d0c50a8cfc.png)
+
+```text
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/5937df1352e1270ebfba9ba373d84b68a03bae2655c25022a7e6e8b8338f6e81.png)
+
+```text
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c0854d8658f4d050f82600e9eef26898fd8ab6c4ef8fe254a8dba117a8455df7.png)
+
+```text
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/71b52b185334c587bf25e56edaca85807fecf016fa652cbadb5454c4abaaa617.png)
+
+```text
+Pereira, [2026.12.11 12:15]
+536467
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/14be595db51fd1e3ba99bb408da6f3174d16bcba04fd335ef95c8d5ce8b2f635.png)
+
+```text
+Gama, [2026.12.11 12:13]
+[ Foto ]
+
+Pereira, [2026.12.11 12:15]
+536467
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+```
+

@@ -1,0 +1,42 @@
+{
+  "raw_text": "Gama, [2026.12.11 12:13]\r\n[ Foto ]\r\n\r\nPereira, [2026.12.11 12:15]\r\n536467\r\n\r\nLucas Passos, [2026.12.11 12:15]\r\n[ Foto ]",
+  "raw_sha256": "02d68d897d58607e305525ff64a1bfb663ee2e078dfe8f71f0e29499a55ad267",
+  "native_headers": [
+    {
+      "author": "Gama",
+      "date": "2026-12-11",
+      "time": "12:13",
+      "offset": 0
+    },
+    {
+      "author": "Pereira",
+      "date": "2026-12-11",
+      "time": "12:15",
+      "offset": 38
+    },
+    {
+      "author": "Lucas Passos",
+      "date": "2026-12-11",
+      "time": "12:15",
+      "offset": 77
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    550,
+    416
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-11T19:32:24.142957",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6540322999935597,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+  "frame_hash": "d21b6c96c275f5a0cc26ccaf31e732d727c5589f65fb4693309a3c919fe43d0e",
+  "block_id": "70625062940ef8fcc116b98f95146d4ec64e064df2e7b19b0b4077eb97a02238",
+  "original_sha256": "14be595db51fd1e3ba99bb408da6f3174d16bcba04fd335ef95c8d5ce8b2f635",
+  "context_image": "knowledge_base/assets/originals/14be595db51fd1e3ba99bb408da6f3174d16bcba04fd335ef95c8d5ce8b2f635.png",
+  "context_image_kind": "conversation_screenshot"
+}
