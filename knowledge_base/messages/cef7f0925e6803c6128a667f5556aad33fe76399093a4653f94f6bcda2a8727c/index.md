@@ -1635,3 +1635,143 @@ Martim, [2026.12.10 21:49]
 👏🏻👏🏻
 ```
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/d628f325e6c5e5bdff4642044e601694b095e31acb9c0f37eac66220334be016.png)
+
+```text
+Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI--NO.08, [2026.12.10 21:49]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.10 21:49]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/8d9f77fb7cd77f7021155473a4413420c56e29ea1557a4d803ad575dbc836335.png)
+
+```text
+María, [2026.12.10 21:45]
+[ Foto ]
+
+Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI--NO.08, [2026.12.10 21:49]
+[ Vídeo ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/74c87058df584b6cb380fac92ef402013fe65759c2059d3353c8f7016d218e8e.png)
+
+```text
+María, [2026.12.10 21:45]
+[ Foto ]
+
+Infinity, [2026.12.10 21:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são: 
+
+🇵🇹 Horário de Portugal:
+Tarde:
+🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/76f2a2645c7bd14341b1f99ccf7ca751103bff2dc0bd41fd157afea05d621b8e.png)
+
+```text
+gomes, [2026.12.10 21:45]
+13 e16
+
+María, [2026.12.10 21:45]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/215c5d066b6600d28ed167bc6181e1242b4de8f4913bb0ad573e49c5c967ceed.png)
+
+```text
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+gomes, [2026.12.10 21:45]
+13 e16
+
+María, [2026.12.10 21:45]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/a71c9fd67d25648cc109fe86b5d80bdac6fc1f2c3cc0b685dc25677b122184b3.png)
+
+```text
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+gomes, [2026.12.10 21:45]
+13 e16
+
+María, [2026.12.10 21:45]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/599f5548f3cff8005338fd2d582b6d3ec90223e41b61c89988bff16a4b7b2bdd.png)
+
+```text
+Gelson, [2026.12.10 21:41]
+….
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+gomes, [2026.12.10 21:45]
+13 e16
+```
+
