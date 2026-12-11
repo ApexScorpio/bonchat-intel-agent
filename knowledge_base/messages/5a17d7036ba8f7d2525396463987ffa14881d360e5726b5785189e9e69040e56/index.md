@@ -1078,3 +1078,163 @@ Manuella Pollo, [2026.12.11 10:40]
 bom dia
 ```
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/3120861f67959a1f1cf6cd128a3a37141ad767aa9c16d173ca09600b27ad72b7.png)
+
+```text
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/a03506c34d6976a9dfa57cb108e3d9071b5ecb560d21b97a7c8cb9352cc1a100.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/a4db3d45cb542aa99cd22ba7341e3a55e4a1fd17e1c407421c65073e9a88e0c6.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/a772a06f7a25ccc361a2ab18841c6097ecb5a8a79907059a4bc4e1887b779573.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/b329e50f42b02c6aa3df43a4fbf74fc9ddc5ef6f1662bcc68e399fbf31661c1c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/02855ec88aafe6a856a866e29a8a9461909abc55e7f2a306f0191d67eeeedb1e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/18d13d023bc76fecb43594a83a713c6ff6e9b7cce4e497ba0a28c862a4ab01fc.png)
+
+```text
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/fc1766c30d35f6c6e059c2d345104f66807dc18145a29eb5eb2c8d3025adce22.png)
+
+```text
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+
+José André, [2026.12.11 10:24]
+Quando abre?
+
+Claudio, [2026.12.11 10:24]
+Após escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.
+
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
