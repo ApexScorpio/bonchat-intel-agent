@@ -4698,3 +4698,109 @@ Tarde:
 🇧🇷 17h até as 18h
 ```
 
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/4b43e324be1d5b0aee3e438a760358b4b49912fb13f9203131de42743771a015.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/f5a930b158228ac4020fca22aa76bc0359678861fcb03f1b94404a6559cd1e09.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/2c9776fdb5ba74297bd5561d706201a1f4cb14c9c0709b0bd0d58023220ddd70.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/150ea693f512c4fe099dad3f2e359a9ba95268e9ac62ce9884b0f9b38f71fa62.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/a67707761c5b5b8e648994e15abe387b1222b8298929c3996bd2505e8a4d6208.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/9b9cdeface2d6d08f158ce66b5f27201dbe33647c1c931894a87bee99ac63d38.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/9929acbd2dea43a60fbcd2bd998a03e036aadb64be0f46a8115c63a08da358ad.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
