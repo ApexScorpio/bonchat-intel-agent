@@ -11485,3 +11485,317 @@ TIMI, [2026.12.08 19:15]
 [ Foto ]
 ```
 
+## Bloco 474
+
+[Imagem de contexto](../../assets/originals/0d1e23411e8a96aa26e2618896316f5ea80fe98cf5b70c8d57b7824baec5c90a.png)
+
+```text
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+
+TIMI, [2026.12.08 19:15]
+[ Foto ]
+```
+
+## Bloco 475
+
+[Imagem de contexto](../../assets/originals/66b8fb6c85450e535a15aed79b7227a14f82d930e86627c602e99e71369ed1cb.png)
+
+```text
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Branca Correia, [2026.12.08 19:03]
+👏👏👏
+```
+
+## Bloco 476
+
+[Imagem de contexto](../../assets/originals/108e3044c15e4bc1104cd5ae12fcff2a6e744fbf566da280b7af66a8205a5d78.png)
+
+```text
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 477
+
+[Imagem de contexto](../../assets/originals/57512c547cc728bd77d3925e8b39a9f8eac471b6ca0f610ce0df24545477692f.png)
+
+```text
+João, [2026.12.08 18:42]
+Olá a todos, sou o João.
+
+A minha equipa tinha antes 1 membro. Hoje consegui recrutar 2 membros e fui promovido a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de crescimento de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Almeida, [2026.12.08 18:48]
+Boaaaa
+
+Celia, [2026.12.08 19:01]
+Olá
+
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Elsa, [2026.12.08 19:02]
+Olá a todos! Sou a Elsa.
+
+Consegui recrutar com sucesso o meu 5.º membro e fui promovida a Elite S Júnior!
+
+Recompensas recebidas:
+- Prémio de recrutamento: 56 USDT
+- Prémio de promoção: 120 USDT
+- Bónus adicional: 28 USDT
+- Prémio do Plano de Crescimento Elite S: 300 USDT
+💰 Total de recompensas desta vez: 504 USDT!
+
+Agradeço ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/5a96e622380faeccd1172133070c842a4e70157e801b908b74ca7865a0b127a9.png)
+
+```text
+Rick, [2026.12.08 18:41]
+[ Foto ]
+
+João, [2026.12.08 18:42]
+Olá a todos, sou o João.
+
+A minha equipa tinha antes 1 membro. Hoje consegui recrutar 2 membros e fui promovido a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de crescimento de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Almeida, [2026.12.08 18:48]
+Boaaaa
+
+Celia, [2026.12.08 19:01]
+Olá
+
+Celia, [2026.12.08 19:01]
+Olá a todos, sou a Célia.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 398 USDT!
+
+Obrigado à minha convidante Patrícia, obrigado ao agente da equipa Branca, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/5c67c2c2d793297791b620952bb7f6d12a1552fab4c048fb07e17f18a674aed0.png)
+
+```text
+Rick, [2026.12.08 18:41]
+Olá a todos, eu sou Rick
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João a ser promovido a agente inicial !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Rick, [2026.12.08 18:41]
+[ Foto ]
+
+João, [2026.12.08 18:42]
+Olá a todos, sou o João.
+
+A minha equipa tinha antes 1 membro. Hoje consegui recrutar 2 membros e fui promovido a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de crescimento de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/ab3d9b915f93459a49a3dd7bab54fd06abba2706511da3198746d768341e3b3d.png)
+
+```text
+Svetlana Percic, [2026.12.08 17:41]
+👏👏👏
+
+Rick, [2026.12.08 18:41]
+Olá a todos, eu sou Rick
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João a ser promovido a agente inicial !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Rick, [2026.12.08 18:41]
+[ Foto ]
+
+João, [2026.12.08 18:42]
+Olá a todos, sou o João.
+
+A minha equipa tinha antes 1 membro. Hoje consegui recrutar 2 membros e fui promovido a elite S júnior.
+Comissão de recrutamento: 168 USDT
+Recompensa de promoção a agente júnior: 80 USDT
+Recompensa de crescimento de elite S: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Obrigado, gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/fb5ef7bd3d34fbdfb6c512dc537d063193238669ffe1e5368ca30bcb21203ddd.png)
+
+```text
+Almeida, [2026.12.08 17:38]
+Olá a todos! Sou a Bruno.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Svetlana Percic, [2026.12.08 17:41]
+👏👏👏
+
+Rick, [2026.12.08 18:41]
+Olá a todos, eu sou Rick
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João a ser promovido a agente inicial !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Rick, [2026.12.08 18:41]
+[ Foto ]
+```
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/225fadcc5db3f003fb0d32485cad90a966340abf964269458bc5944fe0bbcfd9.png)
+
+```text
+Almeida, [2026.12.08 17:38]
+Olá a todos! Sou a Bruno.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Svetlana Percic, [2026.12.08 17:41]
+👏👏👏
+
+Rick, [2026.12.08 18:41]
+Olá a todos, eu sou Rick
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada João a ser promovido a agente inicial !
+
+💰 Recebi com sucesso 100 USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
