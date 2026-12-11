@@ -8,18 +8,51 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
-  "read_complete": false,
+  "read_complete": true,
   "full_calendar_day_complete": false,
   "captured_at": "2026-12-11T22:40:30.813269",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
-    "continuity_confirmed_pairs": 20,
+    "complete": true,
+    "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
+    "hashes": [
+      "6d55143da4e45cda76690b7f10f0b6a3f9ac99d05a8033da125d79c8313eb07b",
+      "0ef2646718e48ef53dfac67d1a21dc723d9b658fb1fad7af24d7ec3de668839b",
+      "b05f1dedcf509d0cfe723cac32bcc75f6a8124474092ab09657e88e4af776d0e",
+      "eae3ef569365adce3c0c7a2a47b69f4b7cab02c8fd136b8572ad5884ae65330c",
+      "2176e47dd17e4a9febf29c15f7c45bebfe285129fd4bd97f2076c7630288a807",
+      "bbc3ccfb83bf78d2daa386bfd6d19209b5f549b55b1e4ae2248f27ec1264fd76",
+      "389942e174417f0836e28a0f6a260a95c6c12e345856591ea385efc20c309d3e",
+      "dc2e5d36fd9f15a88ded94c3f1e327c85a5bc33c93c23c8e27175d1b588640d0",
+      "23dfc35b1d6989d088515b84c4bd62ae6a1d6dad274193826fea215049fb00a9",
+      "337ee5041631c292249bd64a9d71bb6d352cd2630210b20a3f16564797315635",
+      "b6868dd514855771472821d0e719653d81c4402aadfc4c532baa073864403633",
+      "fef9952512832f7f01dccf5cc76500a928597aca4d981bc77b68bdda20bee450",
+      "e76eff8d93b0a1ce159841ccf822de6654d9cc7a379b23f09b919139dd742f4d",
+      "11355e9587da7d8ae8267e18d1530fdb8431a0fff711cc3b6105d6f0980050f1",
+      "253898eaf7f457f369f249df9155d7bc56c528c5a2bc3b81a7e552eaddd6677d",
+      "7fb77c2590631ded181c8e5808db1ca6e72646175072a7742cc490f1909ced5d",
+      "343be756e06b39c8853f0132d79c543118b12870956e81e14111d27241f9ecc8",
+      "13f0695f1a207bf4349bbbfa877f8be23e46d7ef47252f5e7b58afe2c34c1df8",
+      "501ebe2e5708e4b848ca801044839f58b5b2dfe49b70cde917bf4697003e707f",
+      "912a4c229490652ba5762f6fb4d8a0abb7aa3ee54d5c61cfd46c01867a22f72e",
+      "51a57394d8f5353b77b2f973fbe2fabcca3795bbba8b0fb7d79bcb87c1924935",
+      "fda90388f5dc344ad38440d396adcddc28664eddc446908c7bd895b4bd669f7a",
+      "3576631e168186e2ab0f469374053b3fd6042d139ee14858ecb0c8a73a1cb1ec"
+    ],
+    "continuity_confirmed_pairs": 22,
     "native_dates": [
+      "2026-12-10",
       "2026-12-11"
     ],
-    "text_source": "bonchat_native_copy"
+    "text_source": "bonchat_native_copy",
+    "daily_boundary": {
+      "target_date": "2026-12-11",
+      "boundary_date": "2026-12-10",
+      "boundary_time": "23:33",
+      "boundary_author": "pedrini",
+      "raw_sha256": "49ee75f9ae1df75710251d86596404b86638fe6f95eed77a8e81f4519162236b",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
@@ -625,6 +658,12 @@
       "file": "blocks/94515929419d835f5738ea1034abe7cf177c38fc51a27bda3717ab58983cfa95.json",
       "raw_sha256": "7d9980ae24a193aa68aa65b5fecd7c63ee32d24d08fd144db5f9773f969d9b40",
       "frame_hash": "c129d1dee171f9e6442dcef2a97b2d69b06497871f48201a82728226d381f2ad"
+    },
+    {
+      "block_id": "fc1608249fa36ba026d4705e384f18cb11c5301ad7ff4bde1d812ccc3c678b16",
+      "file": "blocks/fc1608249fa36ba026d4705e384f18cb11c5301ad7ff4bde1d812ccc3c678b16.json",
+      "raw_sha256": "49ee75f9ae1df75710251d86596404b86638fe6f95eed77a8e81f4519162236b",
+      "frame_hash": "8117c5fe27d752f0235506433d20d224b930fc2e0cf011daec8a241af1a8763d"
     }
   ],
   "images": [
@@ -1127,6 +1166,11 @@
       "frame_hash": "c129d1dee171f9e6442dcef2a97b2d69b06497871f48201a82728226d381f2ad",
       "original_sha256": "3e2527e8ab4f7beedc5f9d980c9012100b36fd20e6c90e5e489d96ab22ce57f3",
       "image": "knowledge_base/assets/originals/3e2527e8ab4f7beedc5f9d980c9012100b36fd20e6c90e5e489d96ab22ce57f3.png"
+    },
+    {
+      "frame_hash": "8117c5fe27d752f0235506433d20d224b930fc2e0cf011daec8a241af1a8763d",
+      "original_sha256": "5bfde93ca9d4393b82f4ae29c9d754b15b7a78b674bc1489fb346dee696ee5f6",
+      "image": "knowledge_base/assets/originals/5bfde93ca9d4393b82f4ae29c9d754b15b7a78b674bc1489fb346dee696ee5f6.png"
     }
   ],
   "missing_native_frames": [],
