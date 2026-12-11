@@ -1352,3 +1352,152 @@ TIMI, [2026.12.09 17:28]
 A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
 ```
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/df53e0ce678a5049190f73116fadba6268f7eb257e82c07045d4ca38d1447130.png)
+
+```text
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+TIMI, [2026.12.09 16:46]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:47]
+Barbearia NO.1134
+
+Nome: TIMI-NO.1134 Xelipe Barbershop
+
+Endereço no Google: https://maps.app.goo.gl/CAc3k6zvvQ72a2cKA?g_st=ic
+
+Região: Braga
+
+TIMI, [2026.12.09 17:28]
+[ Vídeo ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/dc677f2b18da46fd86c571598af73afbb4a5b12cf6e21cc08f2e7e6acc55e86d.png)
+
+```text
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+TIMI, [2026.12.09 16:46]
+[ Vídeo ]
+
+TIMI, [2026.12.09 16:47]
+Barbearia NO.1134
+
+Nome: TIMI-NO.1134 Xelipe Barbershop
+
+Endereço no Google: https://maps.app.goo.gl/CAc3k6zvvQ72a2cKA?g_st=ic
+
+Região: Braga
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/c9e72ad460b33aa973590c0d1b8c9a7a36a31ec9213e01192363f3862079a716.png)
+
+```text
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+
+TIMI, [2026.12.09 16:46]
+[ Vídeo ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/4da39de5aebed16b07d6d8f9b99c4bfd6618465e3cd628c2461a551835c5f1f7.png)
+
+```text
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:49]
+🎉🎉🎉O Fenix, da equipa do gestor James Vick, convidou o Diogo, agente de nível 2 da região de Aveiro, e organizou com sucesso uma formação presencial com mais de 30 pessoas!
+
+Isto não só demonstra o bom dinamismo de desenvolvimento ativo da equipa, como também reflete o importante valor da cooperação entre regiões e da partilha de experiências. Esperamos que mais parceiros ajam proativamente e levem mais membros a crescer em conjunto.
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/5675295fed30a6f1cf65e5c509ec18d81d29b5bcae036421a67db1a09950d29b.png)
+
+```text
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+
+TIMI, [2026.12.09 14:49]
+[ Vídeo ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/4736d8d64ddeaee2101c11cd77ecb9a013015e91450468ce1dc9a353b3d39654.png)
+
+```text
+TIMI, [2026.12.09 14:39]
+[ Vídeo ]
+
+TIMI, [2026.12.09 14:39]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.09 14:44]
+[ Foto ]
+
+TIMI, [2026.12.09 14:44]
+Oficina de reparação automóvel NO.1082
+
+Nome: PKFUNILARIA TIMI- NO. 1082
+
+Endereço no Google: https://share.google/CrAY1Zmy26tK52SSD
+
+Região: Brasil
+```
+
