@@ -891,3 +891,138 @@ Tarde:
  17h até as 18h
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/1fd0714a1d4eb044d0b7d59bc5ddaf5ea14f489d1cb4da3a1f15c67cfeda84f6.png)
+
+```text
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/062b6ab81949c4b3185370c5e96f427cb826aac50f77042fe7fb2d67c07e26fa.png)
+
+```text
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/45fb1859dc1ab28962ebb76b7ffc53a13b91d59691e33251671d1e9ad5e2dc52.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/3b6c3abfaaac5a09c4081ce28cebdaf62a4c009e38ad0251beba45a569bbcee5.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/5f2332bbbfaea9acff2b95202f5b151edd83ff286e3c6d330aca3485d9806fd8.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/67573b23b37380a9c6dbc31c31971da034e43f7aab947f116c7f11f687cda620.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/7209488cbe57ba0a4523adc076273ee830f9f9bb8484349bd70bc5b7a65ae634.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/63c5e7970bc93978959541f0aa3a75a27965ea907c9b433458d32656a43f6925.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/36bd805388dbbb9f28c73e9c3fd252445bcb3068ee1d2c8c32c25d55248d5f93.png)
+
+```text
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
