@@ -1,0 +1,42 @@
+{
+  "raw_text": "Fernando, [2026.12.11 11:52]\r\n[ Foto ]\r\n\r\nJoão silva, [2026.12.11 11:52]\r\nbom dia\r\n\r\nRui, [2026.12.11 11:55]\r\nBom dia a todos, vamos lá !!",
+  "raw_sha256": "6b4930cb104d7e5705830446cd11036c913a08cf1956360c77c41e9853f317ef",
+  "native_headers": [
+    {
+      "author": "Fernando",
+      "date": "2026-12-11",
+      "time": "11:52",
+      "offset": 0
+    },
+    {
+      "author": "João silva",
+      "date": "2026-12-11",
+      "time": "11:52",
+      "offset": 42
+    },
+    {
+      "author": "Rui",
+      "date": "2026-12-11",
+      "time": "11:55",
+      "offset": 85
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    206
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T11:57:34.763927",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4380217000143602,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "8d648c031ed0930d359c95f032fe7e5381f05e412b818ed098553cd48957a41e",
+  "block_id": "4ca0012ebf9108abf56424391fc6327e930b4b4dabe84c61638e552363700d69",
+  "original_sha256": "e5fe0c3f6b95902d360ec4ed7dbae41374beb345e50a26c262289f047010d478",
+  "context_image": "knowledge_base/assets/originals/e5fe0c3f6b95902d360ec4ed7dbae41374beb345e50a26c262289f047010d478.png",
+  "context_image_kind": "conversation_screenshot"
+}
