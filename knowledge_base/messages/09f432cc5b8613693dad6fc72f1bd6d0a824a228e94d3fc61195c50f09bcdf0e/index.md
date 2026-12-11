@@ -5457,3 +5457,243 @@ Maria Vani, [2026.12.09 20:59]
 ☺️
 ```
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/44b2140e0ab8b82b60f9ef592bf7f4d90aca5aaa255e51451094b21acc6e4be1.png)
+
+```text
+Luís grade, [2026.12.09 20:56]
+Aqui se vê que ninguém lê as mensagens,
+Lá continuam as saudações. Será o português e as imagens com os alertas assim tão difíceis de perceber?
+
+Rodrigo Carvalho, [2026.12.09 20:57]
+[ Foto ]
+
+Maria Vani, [2026.12.09 20:57]
+Olá a todos, sou a Maria.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Maria, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/7311f58c3adc0960ba5fe5a477206a8daabd185f44f114e7f5a1cf3d0fe07c12.png)
+
+```text
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+
+Luís grade, [2026.12.09 20:56]
+Aqui se vê que ninguém lê as mensagens,
+Lá continuam as saudações. Será o português e as imagens com os alertas assim tão difíceis de perceber?
+
+Rodrigo Carvalho, [2026.12.09 20:57]
+[ Foto ]
+
+Maria Vani, [2026.12.09 20:57]
+Olá a todos, sou a Maria.
+
+Hoje consegui recrutar o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento de elite S, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidante Maria, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/0cc783a2772ef5a064adac4a14bfa495cdbbe587977fc2655b3cdec8aea89daa.png)
+
+```text
+Manuel 👑, [2026.12.09 20:51]
+boa noite
+
+Andrade, [2026.12.09 20:52]
+Eu acho q continua na mesma por  falta de orientação, são tantas saudações que nem dá pra ver os alertas de não saudar, por isso acho importante e mais fácil nós falarmos diretamente com nossos parceiros sobre isso. Muita gente acha q precisa saudar ou dizer q está presente para não terem punições.
+
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+
+Luís grade, [2026.12.09 20:56]
+Aqui se vê que ninguém lê as mensagens,
+Lá continuam as saudações. Será o português e as imagens com os alertas assim tão difíceis de perceber?
+
+Rodrigo Carvalho, [2026.12.09 20:57]
+[ Foto ]
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/87fe0176e05bf5f143f5cb8db3b841d3f232cffb9b0b2370f006086953a9593c.png)
+
+```text
+Luís grade, [2026.12.09 20:49]
+Boa noite, apesar de todos os alertas para se deixar de dizer bom dia, boa tarde e boa noite, continuamos na mesma. Podias se criar um grupo só para as saudações, já que são tantos
+
+Nelson Sousa, [2026.12.09 20:50]
+focar no crescimento dos meus parceiros, ajudar a construir as suas equipas e se Deus quiser passar para agente LVL 2
+
+Manuel 👑, [2026.12.09 20:51]
+boa noite
+
+Andrade, [2026.12.09 20:52]
+Eu acho q continua na mesma por  falta de orientação, são tantas saudações que nem dá pra ver os alertas de não saudar, por isso acho importante e mais fácil nós falarmos diretamente com nossos parceiros sobre isso. Muita gente acha q precisa saudar ou dizer q está presente para não terem punições.
+
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+
+Luís grade, [2026.12.09 20:56]
+Aqui se vê que ninguém lê as mensagens,
+Lá continuam as saudações. Será o português e as imagens com os alertas assim tão difíceis de perceber?
+```
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/294881389e267fe0786c290c052f93078d7e19d6a2aa8e84a8abf2f9bdf0805b.png)
+
+```text
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+
+Joyce, [2026.12.09 20:47]
+Concordo!!
+
+Luís grade, [2026.12.09 20:49]
+Boa noite, apesar de todos os alertas para se deixar de dizer bom dia, boa tarde e boa noite, continuamos na mesma. Podias se criar um grupo só para as saudações, já que são tantos
+
+Nelson Sousa, [2026.12.09 20:50]
+focar no crescimento dos meus parceiros, ajudar a construir as suas equipas e se Deus quiser passar para agente LVL 2
+
+Manuel 👑, [2026.12.09 20:51]
+boa noite
+
+Andrade, [2026.12.09 20:52]
+Eu acho q continua na mesma por  falta de orientação, são tantas saudações que nem dá pra ver os alertas de não saudar, por isso acho importante e mais fácil nós falarmos diretamente com nossos parceiros sobre isso. Muita gente acha q precisa saudar ou dizer q está presente para não terem punições.
+
+Nelson Sousa, [2026.12.09 20:53]
+[ Foto ]
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/17228528171354cc1b02601cd75765223a72ca9e60170cbe5c27757ab2b4f1f2.png)
+
+```text
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+
+Joyce, [2026.12.09 20:47]
+Concordo!!
+
+Luís grade, [2026.12.09 20:49]
+Boa noite, apesar de todos os alertas para se deixar de dizer bom dia, boa tarde e boa noite, continuamos na mesma. Podias se criar um grupo só para as saudações, já que são tantos
+
+Nelson Sousa, [2026.12.09 20:50]
+focar no crescimento dos meus parceiros, ajudar a construir as suas equipas e se Deus quiser passar para agente LVL 2
+
+Manuel 👑, [2026.12.09 20:51]
+boa noite
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/6baeb278d3f1a5cbd4b89c7326e5bc6bbc04d44b7c7db34b50cebc738868b0b1.png)
+
+```text
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+
+Niine, [2026.12.09 20:46]
+concordo
+
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/da73b1d5fb59210a158503f6ef83da04e387c171e7f183ebbceb16aa94fca463.png)
+
+```text
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+
+Niine, [2026.12.09 20:46]
+concordo
+
+Fernando, [2026.12.09 20:46]
+Lema para o Desenvolvimento do Mercado da TIMI
+
+1. Ganhar dinheiro não deve ser algo que se espera para o futuro; deve estar já no teu bolso hoje.
+
+2. Não fazemos promessas para amanhã; a TIMI apresenta resultados hoje.
+
+3. Não te deixes prender pelos números; com a TIMI, podes contar dinheiro a sério.
+
+4. Não criamos riscos; a TIMI oferece apenas benefícios.
+
+5. Não fazemos promessas vazias: a TIMI está empenhada em ajudar-te a ganhar pelo menos 2.500 euros por mês.
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/e7247cedcf749531beb650e7bc483e5d1f13a08b61ed61de561da7120b3eed9c.png)
+
+```text
+Andrade, [2026.12.09 20:44]
+Parceiros, boa noite!
+Acho que seria importante nós, como agentes, orientarmos as nossas equipas que não fiquem dando saudações nos grupos, principalmente antes das reuniões. Às vezes entramos nos grupos achando q tem msgs importantes e são só bom dia, boa tarde e boa noite, ou equipamentos a rodar. Sem contar, que enche a memória do cel que até trava 😐
+Não precisamos mostrar que estamos online nas reuniões, os nossos gestores sabem quem sim e quem não…
+
+Anubis, [2026.12.09 20:45]
+👏👏👏
+
+António Gomes, [2026.12.09 20:45]
+[ Foto ]
+
+Niine, [2026.12.09 20:46]
+concordo
+```
+
