@@ -3507,3 +3507,102 @@ Francisco, [2026.12.10 20:41]
 Cada gestor tem os seus próprios grupos Por isso presta atenção aos grupos em que as outras pessoas publicam e não perguntes porque não estás incluído neles
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/c786f69b39cbc71171697a8717fec38101d4ae8d3266fc17f87ea416e98715c1.png)
+
+```text
+lopes, [2026.12.10 20:40]
+ja terminou era no grupo da TIMI MALL
+
+Rick, [2026.12.10 20:40]
+qual o código da noite??
+
+Aida Bras, [2026.12.10 20:40]
+Hoje é o meu segundo dia
+
+IA, [2026.12.10 20:41]
+A primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná
+
+IA, [2026.12.10 20:41]
+[ Vídeo ]
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/e025b918e4778f6e70f47b3f2848c89933b184c9f16cf06d904408625ac7c77b.png)
+
+```text
+Esteves, [2026.12.10 20:39]
+Alguém que me ajude
+
+Isabel, [2026.12.10 20:40]
+Eu não sabia desse grupo 19
+
+lopes, [2026.12.10 20:40]
+ja terminou era no grupo da TIMI MALL
+
+Rick, [2026.12.10 20:40]
+qual o código da noite??
+
+Aida Bras, [2026.12.10 20:40]
+Hoje é o meu segundo dia
+
+IA, [2026.12.10 20:41]
+A primeira equipe de James Vick no Brasil esta começando a montar um escritório em Londrina ,Paraná
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/0154b8fd0d1106a68185a265d29e4c07d738cbe7934d04e9c887624e619a357a.png)
+
+```text
+Micaela Meireles, [2026.12.10 20:38]
+aqui é o grupo principal da empresa
+
+Esteves, [2026.12.10 20:39]
+Eu não estou no grupo 19
+
+Esteves, [2026.12.10 20:39]
+3 já estou na timi a 15 dias
+
+Esteves, [2026.12.10 20:39]
+Nunca ouvi falar
+
+Esteves, [2026.12.10 20:39]
+Alguém que me ajude
+
+Isabel, [2026.12.10 20:40]
+Eu não sabia desse grupo 19
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/06d10ed4ac6625b5219f9c5a5b854245672b0687d969342835bc7edf073aa086.png)
+
+```text
+Catarina, [2026.12.10 20:38]
+[ Foto ]
+
+Micaela Meireles, [2026.12.10 20:38]
+aqui é o grupo principal da empresa
+
+Esteves, [2026.12.10 20:39]
+Eu não estou no grupo 19
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/49db1d08cbcf52e6ec15d27784ce5a92ad1d4002fbdada9e2f5c1c3f0a526bcf.png)
+
+```text
+Vailavai, [2026.12.10 20:38]
+Estas mesmo deslocado o grupo 19 existe desde principio
+
+Catarina, [2026.12.10 20:38]
+[ Foto ]
+
+Micaela Meireles, [2026.12.10 20:38]
+aqui é o grupo principal da empresa
+```
+
