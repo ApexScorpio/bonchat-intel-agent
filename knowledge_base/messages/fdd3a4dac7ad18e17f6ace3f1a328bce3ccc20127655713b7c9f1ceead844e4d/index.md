@@ -693,3 +693,201 @@ Yolanda, [2026.12.11 21:46]
 procura a Liliana do centro de formação de São João da madeira ela te ajuda
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/0a52e400c2e79148e4d8cc3f23033c2e059ebb2180fcd88884c71f3e49750fe0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/49fc5ae26ebb4608d8d149b05ecb6cad1badb08994a68dbbf6a89c262f47bae3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/897ead36191506e546bbf7ccfc6fbea37c82bdbb27a48c3c071c9252ce46aa46.png)
+
+```text
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/6a7b3d4cb9d445c1a3559d0e16d4814f6e323cc44cb008658dd1831391074161.png)
+
+```text
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/d08c6c2e99d1a21dcd33dc0df92fd8bcc421d82b44fcb58f72f7d2726d9743db.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/8cf31813f21d42ca73eaffae849345a122cf01a0dea8a9b59b048336487baf0c.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/8ff1d60f33ad842af8524801431b13c47aaebe9bdefb8da80e24ad9726f12549.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/9167d4e81a7c69d396a9b76f1685b2ea3a3e93e8be49d01ec7a6aa6edb800965.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
