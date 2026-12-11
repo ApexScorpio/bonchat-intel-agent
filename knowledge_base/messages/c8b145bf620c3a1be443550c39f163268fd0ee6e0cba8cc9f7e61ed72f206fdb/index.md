@@ -3030,3 +3030,141 @@ Marta, [2026.12.10 21:37]
 [ Foto ]
 ```
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/3d7b6f38442f1eaef9b501ef74b7a1019ce64d399a7649f2b5127a9c72de3c20.png)
+
+```text
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Dany, [2026.12.10 21:36]
+boa noite, estou tentado fazer um.saque na timi mall mas a senha esta dando erro. como devo proceder?
+
+Marthania, [2026.12.10 21:36]
+sempre no grupo 08 sai todos os dias apartir das 11h e a noite apartir das 19h
+
+Jhonatan, [2026.12.10 21:37]
+está colocando a senha padrão,?
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/3903b2b11f42f31bedd890afb3cc5de3e093e9a05d8d25e519c3ef475ce16114.png)
+
+```text
+Toni, [2026.12.10 21:35]
+Olá boa noite sou novo aqui como onde se vê o código de resgate?
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+
+Dany, [2026.12.10 21:36]
+boa noite, estou tentado fazer um.saque na timi mall mas a senha esta dando erro. como devo proceder?
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/05342e22bc39afa221c35ebc565f5667564bd4ac3e29ea3a3948feebd8c37aad.png)
+
+```text
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+
+Toni, [2026.12.10 21:35]
+Olá boa noite sou novo aqui como onde se vê o código de resgate?
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/3ee40ea90203547906048e941630dd603a5e5b52cad0f5db5ff2c67d6b81e937.png)
+
+```text
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+
+Toni, [2026.12.10 21:35]
+Olá boa noite sou novo aqui como onde se vê o código de resgate?
+
+Margarida, [2026.12.10 21:36]
+[ Foto ]
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/ccf839d0856d0653fcbe8fa6b55092ce4175ae9ec6eff8dcdd516b96cac017dd.png)
+
+```text
+Diana, [2026.12.10 21:30]
+Fico a aguardar que os fundos sejam recebidos. Agradeço ao Theodore por toda a ajuda!
+
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+
+Toni, [2026.12.10 21:35]
+Olá boa noite sou novo aqui como onde se vê o código de resgate?
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/dbf04062b2650a8a2f3bb8e7db177eebb67e6202bae79d4b281774c4615de02c.png)
+
+```text
+Diana, [2026.12.10 21:30]
+[ Foto ]
+
+Diana, [2026.12.10 21:30]
+Fico a aguardar que os fundos sejam recebidos. Agradeço ao Theodore por toda a ajuda!
+
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/6fdc51ed248c13d8593dfabe1c8ae13a1c4df0452322218a6e1198512c8f6d4b.png)
+
+```text
+Marques, [2026.12.10 21:25]
+Peça a pessoa que a convidou para a Timi
+
+bia, [2026.12.10 21:30]
+boa noite
+
+Diana, [2026.12.10 21:30]
+[ Foto ]
+
+Diana, [2026.12.10 21:30]
+Fico a aguardar que os fundos sejam recebidos. Agradeço ao Theodore por toda a ajuda!
+
+Moon Anika, [2026.12.10 21:32]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/66de3cb66d4be70fc05a38ea394521c479f051f850821c215e687685692ffcca.png)
+
+```text
+María, [2026.12.10 21:22]
+[ Foto ]
+
+María, [2026.12.10 21:24]
+O montante já está preparado e só estou à espera do início da promoção para poder efetuar a compra
+
+Marques, [2026.12.10 21:25]
+Peça a pessoa que a convidou para a Timi
+
+bia, [2026.12.10 21:30]
+boa noite
+
+Diana, [2026.12.10 21:30]
+[ Foto ]
+
+Diana, [2026.12.10 21:30]
+Fico a aguardar que os fundos sejam recebidos. Agradeço ao Theodore por toda a ajuda!
+```
+

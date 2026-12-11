@@ -1,0 +1,42 @@
+{
+  "raw_text": "Diana, [2026.12.10 21:30]\r\nFico a aguardar que os fundos sejam recebidos. Agradeço ao Theodore por toda a ajuda!\r\n\r\nMoon Anika, [2026.12.10 21:32]\r\n[ Foto ]\r\n\r\nToni, [2026.12.10 21:35]\r\nOlá boa noite sou novo aqui como onde se vê o código de resgate?",
+  "raw_sha256": "d8bebeafe56036f7a649e39103b12614e0bae00b2a5a20c274ee49f90d1d05b6",
+  "native_headers": [
+    {
+      "author": "Diana",
+      "date": "2026-12-10",
+      "time": "21:30",
+      "offset": 0
+    },
+    {
+      "author": "Moon Anika",
+      "date": "2026-12-10",
+      "time": "21:32",
+      "offset": 116
+    },
+    {
+      "author": "Toni",
+      "date": "2026-12-10",
+      "time": "21:35",
+      "offset": 160
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    717,
+    218
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:58:27.063461",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5494802000466734,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "48c0af2d304e263d605a28bb140a9f9da08ac98829e2495a12df42b15e30849d",
+  "block_id": "0473508271fbc2145ed2618724fd5ad079a966ed963729a0d2cc791c0f304206",
+  "original_sha256": "ccf839d0856d0653fcbe8fa6b55092ce4175ae9ec6eff8dcdd516b96cac017dd",
+  "context_image": "knowledge_base/assets/originals/ccf839d0856d0653fcbe8fa6b55092ce4175ae9ec6eff8dcdd516b96cac017dd.png",
+  "context_image_kind": "conversation_screenshot"
+}

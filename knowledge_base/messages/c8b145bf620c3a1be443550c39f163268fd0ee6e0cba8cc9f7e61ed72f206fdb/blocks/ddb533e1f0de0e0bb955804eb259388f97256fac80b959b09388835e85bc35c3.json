@@ -1,0 +1,42 @@
+{
+  "raw_text": "Toni, [2026.12.10 21:35]\r\nOlá boa noite sou novo aqui como onde se vê o código de resgate?\r\n\r\nMargarida, [2026.12.10 21:36]\r\n[ Foto ]\r\n\r\nDany, [2026.12.10 21:36]\r\nboa noite, estou tentado fazer um.saque na timi mall mas a senha esta dando erro. como devo proceder?",
+  "raw_sha256": "4b8dca05406dd571931e8a902edece1033f237f00ee99ef7ae44ce62b0a97d17",
+  "native_headers": [
+    {
+      "author": "Toni",
+      "date": "2026-12-10",
+      "time": "21:35",
+      "offset": 0
+    },
+    {
+      "author": "Margarida",
+      "date": "2026-12-10",
+      "time": "21:36",
+      "offset": 94
+    },
+    {
+      "author": "Dany",
+      "date": "2026-12-10",
+      "time": "21:36",
+      "offset": 137
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    707,
+    182
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:58:05.469398",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.963298800052144,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "edcc11c01212b766d6d4e4b1a9c3c80e87932043eb54c7dc2d460fa96d1d41eb",
+  "block_id": "ddb533e1f0de0e0bb955804eb259388f97256fac80b959b09388835e85bc35c3",
+  "original_sha256": "3903b2b11f42f31bedd890afb3cc5de3e093e9a05d8d25e519c3ef475ce16114",
+  "context_image": "knowledge_base/assets/originals/3903b2b11f42f31bedd890afb3cc5de3e093e9a05d8d25e519c3ef475ce16114.png",
+  "context_image_kind": "conversation_screenshot"
+}
