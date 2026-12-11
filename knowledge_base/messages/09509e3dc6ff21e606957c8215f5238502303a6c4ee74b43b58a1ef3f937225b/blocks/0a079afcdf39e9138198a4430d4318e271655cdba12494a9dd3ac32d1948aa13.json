@@ -1,0 +1,42 @@
+{
+  "raw_text": "nei, [2026.12.10 21:47]\r\n[ Foto ]\r\n\r\nnei, [2026.12.10 21:47]\r\nMeu primeiro pagamento timi mall recebido\r\n\r\nLu, [2026.12.10 21:48]\r\n[ Foto ]",
+  "raw_sha256": "35c3169aef1725266abf305e24a5c752f0e822ddb7d6a37d9cefb74c1578b25e",
+  "native_headers": [
+    {
+      "author": "nei",
+      "date": "2026-12-10",
+      "time": "21:47",
+      "offset": 0
+    },
+    {
+      "author": "nei",
+      "date": "2026-12-10",
+      "time": "21:47",
+      "offset": 37
+    },
+    {
+      "author": "Lu",
+      "date": "2026-12-10",
+      "time": "21:48",
+      "offset": 107
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    499,
+    214
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T13:58:01.608747",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.78995250002481,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "09509e3dc6ff21e606957c8215f5238502303a6c4ee74b43b58a1ef3f937225b",
+  "frame_hash": "db26df5d08f596a3296c14d0d4863efaf8ee74d2b994fe148f64fcdc1defdc01",
+  "block_id": "0a079afcdf39e9138198a4430d4318e271655cdba12494a9dd3ac32d1948aa13",
+  "original_sha256": "ebe666d7e3d3d5fb5a3da2755246c3e04de5306d4e2f1eae7c27b624fe7e8353",
+  "context_image": "knowledge_base/assets/originals/ebe666d7e3d3d5fb5a3da2755246c3e04de5306d4e2f1eae7c27b624fe7e8353.png",
+  "context_image_kind": "conversation_screenshot"
+}
