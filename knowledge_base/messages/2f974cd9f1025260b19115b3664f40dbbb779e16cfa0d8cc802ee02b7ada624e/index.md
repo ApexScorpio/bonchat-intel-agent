@@ -788,3 +788,144 @@ Torcato, [2026.12.11 11:01]
 [ Foto ]
 ```
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/6ae1e2e2626d51bf025e3eb43fcf545a8b1e09f9353eed6b0cce69f05612fd7b.png)
+
+```text
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/0ec940da6f6ca40955df5e65656cf84bba3e51c4b7825a64bbd601df0066d548.png)
+
+```text
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/f9caa273f6687075f65b6784eac4e79aab6dfc69c9c93f42fdae185d048d096e.png)
+
+```text
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/a53a31cba58c52bda2ea3cd812eedfb815f39e0cf83c6e3e42185cbddb2c3d5c.png)
+
+```text
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/36962cde67dc53cbd5939899c4d91374aa9b81073195add631b1379460605806.png)
+
+```text
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/d7fd3339e399e1db22ac6c1bbf0b3414451be84d6b0cfaacd4292a4987e04408.png)
+
+```text
+Bernardo, [2026.12.11 10:45]
+Boa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?
+
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/b957c45aa36f3da4adf9949aacd54ad9c856a43536b757ad78f9a9ee25a0253f.png)
+
+```text
+Inês, [2026.12.11 10:43]
+[ Foto ]
+
+Bernardo, [2026.12.11 10:45]
+Boa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?
+
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+```
+

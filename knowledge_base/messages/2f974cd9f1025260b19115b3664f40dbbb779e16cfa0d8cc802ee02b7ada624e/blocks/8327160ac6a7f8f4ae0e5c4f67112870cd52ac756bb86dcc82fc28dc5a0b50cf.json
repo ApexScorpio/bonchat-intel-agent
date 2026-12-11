@@ -1,0 +1,42 @@
+{
+  "raw_text": "Bernardo, [2026.12.11 10:45]\r\nBoa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?\r\n\r\nAnikk, [2026.12.11 10:49]\r\n[ Foto ]\r\n\r\nTelmó, [2026.12.11 10:50]\r\n[ Foto ]",
+  "raw_sha256": "5c3110e42d3b743e99befd751da593e5f678f74e53d8b80e9d1df77610451e3e",
+  "native_headers": [
+    {
+      "author": "Bernardo",
+      "date": "2026-12-11",
+      "time": "10:45",
+      "offset": 0
+    },
+    {
+      "author": "Anikk",
+      "date": "2026-12-11",
+      "time": "10:49",
+      "offset": 126
+    },
+    {
+      "author": "Telmó",
+      "date": "2026-12-11",
+      "time": "10:50",
+      "offset": 165
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    711,
+    192
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T15:44:33.493276",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.5522329000523314,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "2f974cd9f1025260b19115b3664f40dbbb779e16cfa0d8cc802ee02b7ada624e",
+  "frame_hash": "38459e16b8499be132e1fd0525b406422686a5b7f283d762e0538f9102974660",
+  "block_id": "8327160ac6a7f8f4ae0e5c4f67112870cd52ac756bb86dcc82fc28dc5a0b50cf",
+  "original_sha256": "d7fd3339e399e1db22ac6c1bbf0b3414451be84d6b0cfaacd4292a4987e04408",
+  "context_image": "knowledge_base/assets/originals/d7fd3339e399e1db22ac6c1bbf0b3414451be84d6b0cfaacd4292a4987e04408.png",
+  "context_image_kind": "conversation_screenshot"
+}
