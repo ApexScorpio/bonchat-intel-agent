@@ -2781,3 +2781,213 @@ Marta, [2026.12.10 21:50]
 [ Foto ]
 ```
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/a5ed167ab5a650042bdbabca2c0a495f875f645983d917874adfd4283611359a.png)
+
+```text
+Gouveia, [2026.12.10 21:46]
+[ Foto ]
+
+Gouveia, [2026.12.10 21:46]
+0.77
+
+Sara, [2026.12.10 21:49]
+será que já acabou..
+
+nunes, [2026.12.10 21:49]
+Acho que não
+
+Guilherme silva, [2026.12.10 21:50]
+1.2
+
+Marta, [2026.12.10 21:50]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/344e864350b819c6d65e9013a3b718c6f239e1f3b13752be46a573495c3b9b48.png)
+
+```text
+Gouveia, [2026.12.10 21:46]
+[ Foto ]
+
+Gouveia, [2026.12.10 21:46]
+0.77
+
+Sara, [2026.12.10 21:49]
+será que já acabou..
+
+nunes, [2026.12.10 21:49]
+Acho que não
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/41c1e5c871b012b880393b14dcf484716bb5f56a00fee85cd60b091f634259de.png)
+
+```text
+Carlos Sousa, [2026.12.10 21:43]
+boa noite
+
+AntonioBarreto, [2026.12.10 21:44]
+Boa noite
+
+Papi, [2026.12.10 21:44]
+Boa noite
+
+Gouveia, [2026.12.10 21:46]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/1a67ddbf68d7dfe2f10ea4759f363391d80ec5bb698ff5f7b67ea54452b7430c.png)
+
+```text
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+Carlos Sousa, [2026.12.10 21:43]
+boa noite
+
+AntonioBarreto, [2026.12.10 21:44]
+Boa noite
+
+Papi, [2026.12.10 21:44]
+Boa noite
+
+Gouveia, [2026.12.10 21:46]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/95cfa514976e64bc92f60d080658416d868b66c014d5a0c5f442fe3ac54d20fb.png)
+
+```text
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+Carlos Sousa, [2026.12.10 21:43]
+boa noite
+
+AntonioBarreto, [2026.12.10 21:44]
+Boa noite
+
+Papi, [2026.12.10 21:44]
+Boa noite
+
+Gouveia, [2026.12.10 21:46]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/e2c60b4786460e9305289af6a8db74e1e7ff3540ef4c57aba756bb30be2bee7c.png)
+
+```text
+Machado, [2026.12.10 21:42]
+boa noite a todos 🌻😘
+
+Elizângela 0linda, [2026.12.10 21:42]
+boa noite 🌃
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+
+Carlos Sousa, [2026.12.10 21:43]
+boa noite
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/c74e95cc1bcafac7267a88bd3132647d3226b0b6729f912cdf60076fd974896f.png)
+
+```text
+Denis Cabral, [2026.12.10 21:41]
+Ele aproveita essdme tempinho para elaborar algo parecido como a campanha do Natal passado. 🙄🤔
+
+catia maia, [2026.12.10 21:41]
+bos noite
+
+Tatyna, [2026.12.10 21:41]
+boa noite
+
+Machado, [2026.12.10 21:42]
+boa noite a todos 🌻😘
+
+Elizângela 0linda, [2026.12.10 21:42]
+boa noite 🌃
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/f33f7a23c2dceb8122373e1c0d75fd011dac52448cd1974f6c9d44111cdf4993.png)
+
+```text
+Taylor, [2026.12.10 21:39]
+Ja terminou?
+
+Sandra sousa, [2026.12.10 21:41]
+boa noite a todos
+
+monteiro dos reis, [2026.12.10 21:41]
+boa noite
+
+Denis Cabral, [2026.12.10 21:41]
+Ele aproveita essdme tempinho para elaborar algo parecido como a campanha do Natal passado. 🙄🤔
+
+catia maia, [2026.12.10 21:41]
+bos noite
+
+Tatyna, [2026.12.10 21:41]
+boa noite
+
+Machado, [2026.12.10 21:42]
+boa noite a todos 🌻😘
+
+Elizângela 0linda, [2026.12.10 21:42]
+boa noite 🌃
+
+Carolina, [2026.12.10 21:43]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/9542f2176e091d12a1a273f9d2793577f0e1ff9710493ba925a3f96e02a16d30.png)
+
+```text
+Sílvia Diogo, [2026.12.10 21:38]
+😅😅😅😂😂
+
+Machado, [2026.12.10 21:39]
+🎤🎤🎤🎤🎤
+
+Taylor, [2026.12.10 21:39]
+Ja terminou?
+
+Sandra sousa, [2026.12.10 21:41]
+boa noite a todos
+
+monteiro dos reis, [2026.12.10 21:41]
+boa noite
+
+Denis Cabral, [2026.12.10 21:41]
+Ele aproveita essdme tempinho para elaborar algo parecido como a campanha do Natal passado. 🙄🤔
+
+catia maia, [2026.12.10 21:41]
+bos noite
+
+Tatyna, [2026.12.10 21:41]
+boa noite
+
+Machado, [2026.12.10 21:42]
+boa noite a todos 🌻😘
+```
+

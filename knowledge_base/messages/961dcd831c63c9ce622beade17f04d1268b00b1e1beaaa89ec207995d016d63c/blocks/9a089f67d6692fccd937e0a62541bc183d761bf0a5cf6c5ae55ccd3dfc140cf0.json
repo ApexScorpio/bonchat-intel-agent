@@ -1,0 +1,54 @@
+{
+  "raw_text": "Carolina, [2026.12.10 21:43]\r\n[ Foto ]\r\n\r\nCarlos Sousa, [2026.12.10 21:43]\r\nboa noite\r\n\r\nAntonioBarreto, [2026.12.10 21:44]\r\nBoa noite\r\n\r\nPapi, [2026.12.10 21:44]\r\nBoa noite\r\n\r\nGouveia, [2026.12.10 21:46]\r\n[ Foto ]",
+  "raw_sha256": "8fc5b1171d249d6154e3f1fa30eb0e2455fc275d6d44773348a80e80050fe42b",
+  "native_headers": [
+    {
+      "author": "Carolina",
+      "date": "2026-12-10",
+      "time": "21:43",
+      "offset": 0
+    },
+    {
+      "author": "Carlos Sousa",
+      "date": "2026-12-10",
+      "time": "21:43",
+      "offset": 42
+    },
+    {
+      "author": "AntonioBarreto",
+      "date": "2026-12-10",
+      "time": "21:44",
+      "offset": 89
+    },
+    {
+      "author": "Papi",
+      "date": "2026-12-10",
+      "time": "21:44",
+      "offset": 138
+    },
+    {
+      "author": "Gouveia",
+      "date": "2026-12-10",
+      "time": "21:46",
+      "offset": 177
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    560,
+    542
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-11T12:16:35.936829",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.704914000001736,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+  "frame_hash": "e1c765c466ecc2fb78678d528a3ac929f356ba849ee1664a0cc1245f76e230cf",
+  "block_id": "9a089f67d6692fccd937e0a62541bc183d761bf0a5cf6c5ae55ccd3dfc140cf0",
+  "original_sha256": "95cfa514976e64bc92f60d080658416d868b66c014d5a0c5f442fe3ac54d20fb",
+  "context_image": "knowledge_base/assets/originals/95cfa514976e64bc92f60d080658416d868b66c014d5a0c5f442fe3ac54d20fb.png",
+  "context_image_kind": "conversation_screenshot"
+}
