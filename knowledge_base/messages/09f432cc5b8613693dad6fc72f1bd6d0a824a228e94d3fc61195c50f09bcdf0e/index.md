@@ -16267,3 +16267,207 @@ TIMI, [2026.12.07 13:13]
 [ Vídeo ]
 ```
 
+## Bloco 671
+
+[Imagem de contexto](../../assets/originals/f7181b75abf64db2fba3443212f37d374889de35b81d359cf75815d84e02c25d.png)
+
+```text
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.07 13:11]
+[ Vídeo ]
+```
+
+## Bloco 672
+
+[Imagem de contexto](../../assets/originals/ffa70006b51af9a3adefc01890c0acc8469670d73babec45c13a3b9f292c64bf.png)
+
+```text
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.07 13:08]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+```
+
+## Bloco 673
+
+[Imagem de contexto](../../assets/originals/3b088356dd44f77319ae82aae34a80739eed9193e3502f9b1e56681d9c87c317.png)
+
+```text
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+
+mucaji, [2026.12.07 12:58]
+posso lhe mandar mensagem por whatsap para me poder explicar melhor ?
+
+TIMI, [2026.12.07 13:08]
+[ Vídeo ]
+```
+
+## Bloco 674
+
+[Imagem de contexto](../../assets/originals/5cf4c6b5c2493ea6126e5d6d19e47e4c9d4e2deffd0c285e6258def1277ea710.png)
+
+```text
+Aline, [2026.12.07 12:22]
+A compra pode ser feita por link
+
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Iris, [2026.12.07 12:41]
+Muito bem
+
+RICKI PIRI, [2026.12.07 12:55]
+Olá a todos! Sou o Ricardo.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de SS Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 250 USDT pela formação de uma equipa Elite! 💰
+
+Use natural European Portuguese wording
+```
+
+## Bloco 675
+
+[Imagem de contexto](../../assets/originals/9ec7918c01390db06354244664e77686b55904b7aea991220ff920f10e5b726f.png)
+
+```text
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+
+Aline, [2026.12.07 12:21]
+💪🫶👏👏👏👏👏👏👏✨
+
+Aline, [2026.12.07 12:21]
+939 206 830
+
+Aline, [2026.12.07 12:22]
+A compra pode ser feita por link
+
+Andre Oliveira, [2026.12.07 12:24]
+Olá a todos! Sou o André.
+
+Hoje consegui ajudar a membro da minha equipa de nível inferior, Celina, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 676
+
+[Imagem de contexto](../../assets/originals/fe8d32756e7de7867e6e959b2b51bdeb98879bfc5bb0b24318168d19dcf8cf82.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+
+QUIMBERTO, [2026.12.07 12:20]
+Pode entrar em contacto 933334580
+
+Aline, [2026.12.07 12:21]
+💪🫶👏👏👏👏👏👏👏✨
+```
+
+## Bloco 677
+
+[Imagem de contexto](../../assets/originals/65db13c16476b3b894b7c4bada0deab219cdcab1ea74b4d93efc972aaf0019aa.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+
+mucaji, [2026.12.07 12:19]
+eu tenho amigos meus que querem fazer parte mas eles sao da zona do porto como faço ?
+```
+
+## Bloco 678
+
+[Imagem de contexto](../../assets/originals/b842b071002101b1a94a0dfb2a4a7706ad19403a6069dcf764a64cde0988da4c.png)
+
+```text
+Aline, [2026.12.07 12:09]
+[ Foto ]
+
+Aline, [2026.12.07 12:09]
+Mais um equipamento vendido às prestações! Tem sido um grande sucesso!
+Parabéns Rhayssa, por ter indicado o nosso projeto ao seu irmão, que imediatamente fez o empréstimo no Klarna e pôde adiquirir  dispositivo T3 para a sua esposa, aumentado assim a sua equipa! 💪
+
+QUIMBERTO, [2026.12.07 12:18]
+Pode me mandar seu numero tenho algumas pessoas 
+Interessadas
+```
+
