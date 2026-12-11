@@ -2239,3 +2239,162 @@ silva, [2026.12.10 21:25]
 Olá
 ```
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/dfeab809a656cd4f07acb5d61d395a20b99f29d7a69842f882fbcb670e48c97c.png)
+
+```text
+Tkapa, [2026.12.10 21:22]
+[ Foto ]
+
+Bruno Ribeiro, [2026.12.10 21:22]
+💪
+
+vanderley, [2026.12.10 21:23]
+🦾
+
+Martim, [2026.12.10 21:24]
+É verdade e cada pessoa tem uma situação financeira diferente Não vale a pena pedir dinheiro emprestado ou comprometer as despesas do dia a dia apenas para participar numa promoção limitada
+
+Gouveia, [2026.12.10 21:25]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/7e8d455b0d1969b01612decb0ba4f84435e3e5f010bc6cedc8a2ab6cf028cd64.png)
+
+```text
+Tkapa, [2026.12.10 21:22]
+[ Foto ]
+
+Bruno Ribeiro, [2026.12.10 21:22]
+💪
+
+vanderley, [2026.12.10 21:23]
+🦾
+
+Martim, [2026.12.10 21:24]
+É verdade e cada pessoa tem uma situação financeira diferente Não vale a pena pedir dinheiro emprestado ou comprometer as despesas do dia a dia apenas para participar numa promoção limitada
+
+Gouveia, [2026.12.10 21:25]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/770c7d49c7c9e7d19806abc0bb607f129e5c4ba98212d2509c1251b0a4eead46.png)
+
+```text
+Tkapa, [2026.12.10 21:22]
+[ Foto ]
+
+Bruno Ribeiro, [2026.12.10 21:22]
+💪
+
+vanderley, [2026.12.10 21:23]
+🦾
+
+Martim, [2026.12.10 21:24]
+É verdade e cada pessoa tem uma situação financeira diferente Não vale a pena pedir dinheiro emprestado ou comprometer as despesas do dia a dia apenas para participar numa promoção limitada
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/c8cac912b4ceb53e9cac693ad8908a47ce7dc7c2661fdcdc4e3d990c52839562.png)
+
+```text
+Cida, [2026.12.10 21:20]
+Boa noite
+
+vanderley, [2026.12.10 21:21]
+Boa noite
+
+arvela, [2026.12.10 21:21]
+Boa noite!
+
+Tkapa, [2026.12.10 21:22]
+[ Foto ]
+
+Bruno Ribeiro, [2026.12.10 21:22]
+💪
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/b94beb08f0579469228c37c915d73747e916931a911284c9b8d3c18ee32f8abd.png)
+
+```text
+Nataliya, [2026.12.10 21:20]
+Boa noite!
+
+Cida, [2026.12.10 21:20]
+Boa noite
+
+vanderley, [2026.12.10 21:21]
+Boa noite
+
+arvela, [2026.12.10 21:21]
+Boa noite!
+
+Tkapa, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/8aaff580475a4b4ad5df8216c8861d9ee496c64289e11254de95ab095d6ba295.png)
+
+```text
+Dolores, [2026.12.10 21:14]
+Acho que estar preparado não significa apenas ter saldo disponível O mais importante é compreender bem as regras avaliar a utilização dos fundos e os riscos antes de decidir participar
+
+Simone, [2026.12.10 21:17]
+Boa noitr
+
+Nataliya, [2026.12.10 21:20]
+Boa noite!
+
+Cida, [2026.12.10 21:20]
+Boa noite
+
+vanderley, [2026.12.10 21:21]
+Boa noite
+
+arvela, [2026.12.10 21:21]
+Boa noite!
+
+Tkapa, [2026.12.10 21:22]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/34d0bfa4c3869bf94b02bea25acf8cc5c40fd83913f7a67faa162801927b97fe.png)
+
+```text
+Boy on Fleek, [2026.12.10 21:11]
+[ Foto ]
+
+miranda, [2026.12.10 21:11]
+boa noite
+
+Nini, [2026.12.10 21:13]
+.
+
+Dolores, [2026.12.10 21:14]
+Acho que estar preparado não significa apenas ter saldo disponível O mais importante é compreender bem as regras avaliar a utilização dos fundos e os riscos antes de decidir participar
+
+Simone, [2026.12.10 21:17]
+Boa noitr
+
+Nataliya, [2026.12.10 21:20]
+Boa noite!
+
+Cida, [2026.12.10 21:20]
+Boa noite
+
+vanderley, [2026.12.10 21:21]
+Boa noite
+```
+
