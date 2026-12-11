@@ -1426,3 +1426,213 @@ Tanabe, [2026.12.11 21:09]
 Vou lá fazer mais uma compra
 ```
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/642ea1251fd55e8276b1149cf8a224c23d2d7fb9434a80405a477690fc50c026.png)
+
+```text
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/d97d9b47f9fb6bfa6e79f0341e5ff4d607822508990bb9adeec8a2c58c426fe6.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/a84e10afbd9fbe121f68c242bf93bf8b85abb561776a797294d515335ddfabfb.png)
+
+```text
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/ecfcba212333c428c7976d94e3816ddb8ab25d7b5bf6fbfdeef57f4047f33953.png)
+
+```text
+Alice, [2026.12.11 21:03]
+[ Foto ]
+
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/ea390c0b278d91f3178cca43650611df5036c0897152ec8185b21c58216942c9.png)
+
+```text
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+
+Alice, [2026.12.11 21:03]
+[ Foto ]
+
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/95f54758b50a9b3ad01265ba29c153e7467381e1ade917280dae93f7d5caa5f9.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+
+Alice, [2026.12.11 21:03]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/ef70bf53d430a575ddcfa66ff2550ebab2d4fcf1d38dfcfa0392f0576ceb56bd.png)
+
+```text
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+
+Alice, [2026.12.11 21:03]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/f8093d60a12f84642c1469f975a01419d336db6b34f690144859cb6715341f0b.png)
+
+```text
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/87e3d18f90a6c0989e3d6ee22abfb907e24490e02784a5c4d7636bb8ab8a8078.png)
+
+```text
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/bbee569ee9272831daf783bf15708e03ee0dc484c6febed152d37be19dce5528.png)
+
+```text
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+```
+

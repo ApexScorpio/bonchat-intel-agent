@@ -1,0 +1,42 @@
+{
+  "raw_text": "Celeste, [2026.12.11 21:02]\r\n[ Foto ]\r\n\r\nCeleste, [2026.12.11 21:02]\r\nPreciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?\r\n\r\nTIMI-Jonathan, [2026.12.11 21:03]\r\nAs vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.\r\n\r\nAmanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.\r\n\r\nDado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.",
+  "raw_sha256": "4ebbaf7cc24e6183e12e5cf96856eb6572b41fd7d0ad41983e8b1b29db49b44d",
+  "native_headers": [
+    {
+      "author": "Celeste",
+      "date": "2026-12-11",
+      "time": "21:02",
+      "offset": 0
+    },
+    {
+      "author": "Celeste",
+      "date": "2026-12-11",
+      "time": "21:02",
+      "offset": 41
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 161
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    714,
+    560
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:51:27.657708",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.253351000021212,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "frame_hash": "2422c83b57774b16fa3c66bb870e2bac51f0aa51c7cdbb118bb6e688ece7a50f",
+  "block_id": "bb8e9dcba6ec7b589779eb2a85c214aca8762c30db72a277210a42a7ab07cd00",
+  "original_sha256": "87e3d18f90a6c0989e3d6ee22abfb907e24490e02784a5c4d7636bb8ab8a8078",
+  "context_image": "knowledge_base/assets/originals/87e3d18f90a6c0989e3d6ee22abfb907e24490e02784a5c4d7636bb8ab8a8078.png",
+  "context_image_kind": "conversation_screenshot"
+}
