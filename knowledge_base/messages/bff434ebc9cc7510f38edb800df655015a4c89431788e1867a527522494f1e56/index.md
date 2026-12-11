@@ -890,3 +890,173 @@ Theodore, [2026.12.11 20:58]
 Agora vamos começar a reunião no grupo 68.
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/6ac85ae9b9c2c3bc8773378def32f9a109620dc62093b1c18e41f3146e256b05.png)
+
+```text
+Filipa pires, [2026.12.11 20:04]
+boa noite
+
+Dinis, [2026.12.11 20:08]
+boa noite
+
+Paulo, [2026.12.11 20:08]
+Salário recebido
+
+FabioPires, [2026.12.11 20:11]
+Boa noite
+
+pedrini, [2026.12.11 20:12]
+boa noite
+
+maria quintinhas, [2026.12.11 20:14]
+boa noite
+
+Maria Esteves, [2026.12.11 20:15]
+Boa noite. Estou também a assistir á reunião do Jonathan
+
+calais, [2026.12.11 20:39]
+Já recebi meu primeiro salário de agente
+
+Ferr.:, [2026.12.11 20:40]
+Bh
+
+Ferr.:, [2026.12.11 20:40]
+Sim eu também
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/59e0807d319988d8bf901afdc81fe5fe48982d01b2202b430b1bb0c8e770cfef.png)
+
+```text
+Svitlana, [2026.12.11 19:45]
+Recebido salário, obrigado.
+
+Alis, [2026.12.11 19:47]
+Não recebi ainda
+
+Cristiana Calixto, [2026.12.11 19:48]
+já recebi o meu
+
+Marcia, [2026.12.11 19:52]
+recebi
+
+Brice Cunha, [2026.12.11 20:00]
+Sou ainda Agente Júnior, ainda não tenho salário.
+
+Fernanda, [2026.12.11 20:02]
+Recebido.
+
+Filipa pires, [2026.12.11 20:04]
+boa noite
+
+Dinis, [2026.12.11 20:08]
+boa noite
+
+Paulo, [2026.12.11 20:08]
+Salário recebido
+
+FabioPires, [2026.12.11 20:11]
+Boa noite
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/7504b54bc657d88104da917250f6995bc5eabdaba09dede26a406026b53e24b8.png)
+
+```text
+Daisy, [2026.12.11 19:27]
+Salário recebido. Obrigada 🙏
+
+Bob, [2026.12.11 19:31]
+Eu ainda nao recebi nada 😭😭😭
+
+Bob, [2026.12.11 19:32]
+Quero o meu salario kkk 😭😭😭
+
+Alicia, [2026.12.11 19:38]
+Recebi obrigada
+
+stanley alberto, [2026.12.11 19:40]
+Salario recibido
+
+Svitlana, [2026.12.11 19:45]
+Recebido salário, obrigado.
+
+Alis, [2026.12.11 19:47]
+Não recebi ainda
+
+Cristiana Calixto, [2026.12.11 19:48]
+já recebi o meu
+
+Marcia, [2026.12.11 19:52]
+recebi
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/eb0513eef56fe3958e4482b4a97823d5c036283a04c8acba70bce7028a73be4a.png)
+
+```text
+Theodore, [2026.12.11 18:54]
+Chefes, já todos receberam o salário? Se não receberam, avisem-me para tratar disso.
+
+Além disso, hoje há reunião de agentes no grupo de elite, não faltem! Também podem participar no sorteio e ganhar um iPhone 18.
+
+Avisem uns aos outros! A reunião é às 20:00 (hora de Portugal).
+
+Nuno Rebelo, [2026.12.11 18:59]
+recebi obrigado theodore
+
+Paula Ferreira, [2026.12.11 19:15]
+Recebi hoje o meu primeiro salário. Obrigado
+
+Freitas, [2026.12.11 19:20]
+boa noite . meu salário já entrou, obrigado
+
+Svetlana Percic, [2026.12.11 19:26]
+Já recebi o meu salário, obrigada 🙏
+
+Daisy, [2026.12.11 19:27]
+Boa noite
+
+Daisy, [2026.12.11 19:27]
+Salário recebido. Obrigada 🙏
+
+Bob, [2026.12.11 19:31]
+Eu ainda nao recebi nada 😭😭😭
+
+Bob, [2026.12.11 19:32]
+Quero o meu salario kkk 😭😭😭
+
+Alicia, [2026.12.11 19:38]
+Recebi obrigada
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/a773b2d287f003494364e86e579c2c7c86889a19461c0e81c24d69d0097a7241.png)
+
+```text
+Eduardo Pita, [2026.12.11 18:16]
+[ Foto ]
+
+Theodore, [2026.12.11 18:54]
+Chefes, já todos receberam o salário? Se não receberam, avisem-me para tratar disso.
+
+Além disso, hoje há reunião de agentes no grupo de elite, não faltem! Também podem participar no sorteio e ganhar um iPhone 18.
+
+Avisem uns aos outros! A reunião é às 20:00 (hora de Portugal).
+
+Nuno Rebelo, [2026.12.11 18:59]
+recebi obrigado theodore
+
+Paula Ferreira, [2026.12.11 19:15]
+Recebi hoje o meu primeiro salário. Obrigado
+
+Freitas, [2026.12.11 19:20]
+boa noite . meu salário já entrou, obrigado
+```
+
