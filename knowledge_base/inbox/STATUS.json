@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T22:34:16.009991",
+  "at": "2026-12-11T22:34:31.357174",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (retoma corrigida)",
   "target_date": "2026-12-11",
@@ -22,13 +22,18 @@
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "read_complete": true,
+      "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
+      "group_header_verified": true,
       "scan_key": "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 16.656,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c/index.md",
+      "remote_commit": "658d56c27a40f36dac38676539e1b5db49290505"
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -67,7 +72,8 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77"
+    "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77",
+    "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -76,7 +82,7 @@
     "native_copy_seconds": 106.362,
     "reused_frames": 0,
     "guardian_wait_seconds": 10.672,
-    "elapsed_seconds": 197.063
+    "elapsed_seconds": 212.407
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -712,13 +718,7 @@
       "channel": "TIMI-NeWs",
       "frames": 43,
       "captured_at": "2026-12-11T22:22:19.352154"
-    },
-    {
-      "scan_key": "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c",
-      "channel": "Grupo de Recompensas por Objetivos 1",
-      "frames": 1,
-      "captured_at": "2026-12-11T22:34:08.736499"
     }
   ],
-  "latest_native_commit": "9b71761d7e784ca16d2ae4f01999536884205a49"
+  "latest_native_commit": "658d56c27a40f36dac38676539e1b5db49290505"
 }
