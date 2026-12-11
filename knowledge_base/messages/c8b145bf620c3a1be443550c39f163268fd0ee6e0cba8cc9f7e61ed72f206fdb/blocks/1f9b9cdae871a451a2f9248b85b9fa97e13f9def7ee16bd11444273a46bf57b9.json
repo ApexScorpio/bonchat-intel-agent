@@ -1,0 +1,48 @@
+{
+  "raw_text": "Joana, [2026.12.10 21:48]\r\n[ Foto ]\r\n\r\nLu, [2026.12.10 21:48]\r\nBoa noite ! meu primeiro saque do Tim Mall\r\n\r\nMarta, [2026.12.10 21:49]\r\n[ Foto ]\r\n\r\nCamila, [2026.12.10 21:49]\r\n[ Foto ]",
+  "raw_sha256": "85015a39ca4a33f79548518abb3e822ef741b00feae635c287a0ab3d8da18616",
+  "native_headers": [
+    {
+      "author": "Joana",
+      "date": "2026-12-10",
+      "time": "21:48",
+      "offset": 0
+    },
+    {
+      "author": "Lu",
+      "date": "2026-12-10",
+      "time": "21:48",
+      "offset": 39
+    },
+    {
+      "author": "Marta",
+      "date": "2026-12-10",
+      "time": "21:49",
+      "offset": 109
+    },
+    {
+      "author": "Camila",
+      "date": "2026-12-10",
+      "time": "21:49",
+      "offset": 148
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    666,
+    268
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:54:58.179498",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.015921599930152,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "60c2e00eca5488641a2edbff4642e62899dcb71b073dcf2658162540ca70988c",
+  "block_id": "1f9b9cdae871a451a2f9248b85b9fa97e13f9def7ee16bd11444273a46bf57b9",
+  "original_sha256": "475d01d5e699f536d33433783b484688db077bd04ba9977280455845f82684e9",
+  "context_image": "knowledge_base/assets/originals/475d01d5e699f536d33433783b484688db077bd04ba9977280455845f82684e9.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,36 @@
+{
+  "raw_text": "Marta, [2026.12.10 21:49]\r\n[ Foto ]\r\n\r\nCamila, [2026.12.10 21:49]\r\n[ Foto ]",
+  "raw_sha256": "960bfac633028bed37fabe09343114c12356b8decd9c5bc2513fd4f31e21e3e5",
+  "native_headers": [
+    {
+      "author": "Marta",
+      "date": "2026-12-10",
+      "time": "21:49",
+      "offset": 0
+    },
+    {
+      "author": "Camila",
+      "date": "2026-12-10",
+      "time": "21:49",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    574
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T14:54:49.635203",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.827662799973041,
+  "clipboard_owner_pid": 23352,
+  "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+  "frame_hash": "b9fcd80922a11e44560deddb15688da2c4c3ca81a6a7f22385e0e7978c088ffd",
+  "block_id": "a78bff9934664bc9d2e8a6981f7c0411a22788aa616235a9459babc3344654a2",
+  "original_sha256": "9816c085abc3b926bbbc9bdd61b14e55522ec54d67af3014f09e51b1521cd25f",
+  "context_image": "knowledge_base/assets/originals/9816c085abc3b926bbbc9bdd61b14e55522ec54d67af3014f09e51b1521cd25f.png",
+  "context_image_kind": "conversation_screenshot"
+}
