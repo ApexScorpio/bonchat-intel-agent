@@ -1,0 +1,48 @@
+{
+  "raw_text": "RBP, [2026.12.11 08:26]\r\n[ Foto ]\r\n\r\nRBP, [2026.12.11 08:27]\r\nObrigada mais um pagamento bem sucedido\r\n\r\nleo, [2026.12.11 09:06]\r\n[ Foto ]\r\n\r\nleo, [2026.12.11 09:06]\r\nobrigado James",
+  "raw_sha256": "667f85e21b092a2dc385e98f0187729efc4cf975c70fa51aa619c8e2b8e085f1",
+  "native_headers": [
+    {
+      "author": "RBP",
+      "date": "2026-12-11",
+      "time": "08:26",
+      "offset": 0
+    },
+    {
+      "author": "RBP",
+      "date": "2026-12-11",
+      "time": "08:27",
+      "offset": 37
+    },
+    {
+      "author": "leo",
+      "date": "2026-12-11",
+      "time": "09:06",
+      "offset": 105
+    },
+    {
+      "author": "leo",
+      "date": "2026-12-11",
+      "time": "09:06",
+      "offset": 142
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    664,
+    226
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-11T10:44:51.573407",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.609459599945694,
+  "clipboard_owner_pid": 14748,
+  "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
+  "frame_hash": "1e28cdada73a8c5feb471e684918c41721de6787d9f78d14e9c095d72879f665",
+  "block_id": "bf559ad53553de8738fae97479cfa9959d698f16546020b8c8e69ff09f280ca6",
+  "original_sha256": "6095a8735bfcea33a56260cab0c7b893e1dcc13f10db91ea0984d32d4acd9b5f",
+  "context_image": "knowledge_base/assets/originals/6095a8735bfcea33a56260cab0c7b893e1dcc13f10db91ea0984d32d4acd9b5f.png",
+  "context_image_kind": "conversation_screenshot"
+}
