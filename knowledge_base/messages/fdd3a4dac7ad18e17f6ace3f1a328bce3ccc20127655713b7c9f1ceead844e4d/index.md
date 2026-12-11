@@ -1985,3 +1985,153 @@ António Vicente, [2026.12.11 20:52]
 [ Foto ]
 ```
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/034e9af2c32ca303d829c78c1564a3ffc1912d67932f17ea26088629a83954f6.png)
+
+```text
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/ebd16a90e647d82ed58556a8964faa76a310821518dc7afc62c0c897db5ac044.png)
+
+```text
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:52]
+.
+
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/b77e2e85302ec06147b4ec6f9149be66982835627b1150d110a849f092e7931f.png)
+
+```text
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:52]
+.
+
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/f49d4385bb1aae2edd6f4a30d88a01ba9149a755e0fb7e51d08069e231bb7560.png)
+
+```text
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:52]
+.
+
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/c1d87f054f01b54a7aa3ef871cdaef293e3c2c606230d7bb1a338b14caf71fa0.png)
+
+```text
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/3744599a43e7f27df503fa8f6393a5d29666814e1c3c145ae8785c29836ab780.png)
+
+```text
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/27f709d7a77fa919bcbcfb9c5e64427536ab9d5d536b38c87e95aff9051370c4.png)
+
+```text
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+
+william santos, [2026.12.11 20:45]
+🙏🏾
+
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/3a2936cd9dcdcedaa00f3242361d0fe05f80fe41b7deddce111dd59f5462fa80.png)
+
+```text
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+
+william santos, [2026.12.11 20:45]
+🙏🏾
+
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/c22d333f2ede061d4a7a0828ba7efaa269246f64e325f5eb89d2cc91d31fc989.png)
+
+```text
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+
+william santos, [2026.12.11 20:45]
+🙏🏾
+
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+```
+

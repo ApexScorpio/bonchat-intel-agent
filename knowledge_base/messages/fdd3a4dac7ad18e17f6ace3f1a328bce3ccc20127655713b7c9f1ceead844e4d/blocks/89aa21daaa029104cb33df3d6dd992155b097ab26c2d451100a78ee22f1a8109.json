@@ -1,0 +1,48 @@
+{
+  "raw_text": "luis dias, [2026.12.11 20:51]\r\n[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]\r\n\r\nVitor, [2026.12.11 20:52]\r\n[ Foto ]\r\n\r\nMF5472, [2026.12.11 20:52]\r\nhoje recebi mais um saque! obrigado\r\n\r\nMF5472, [2026.12.11 20:52]\r\n[ Foto ]",
+  "raw_sha256": "ed98b85ae1d7b03d489b2de10ec2bc4e1d767c383754f21fab8449499b31003f",
+  "native_headers": [
+    {
+      "author": "luis dias",
+      "date": "2026-12-11",
+      "time": "20:51",
+      "offset": 0
+    },
+    {
+      "author": "Vitor",
+      "date": "2026-12-11",
+      "time": "20:52",
+      "offset": 89
+    },
+    {
+      "author": "MF5472",
+      "date": "2026-12-11",
+      "time": "20:52",
+      "offset": 128
+    },
+    {
+      "author": "MF5472",
+      "date": "2026-12-11",
+      "time": "20:52",
+      "offset": 195
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    264
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:54:23.995012",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.3835130999796093,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+  "frame_hash": "0e80576604ef338bbc2c675331536017012c0f4bd0f9b153a3041f9d09fa91de",
+  "block_id": "89aa21daaa029104cb33df3d6dd992155b097ab26c2d451100a78ee22f1a8109",
+  "original_sha256": "3744599a43e7f27df503fa8f6393a5d29666814e1c3c145ae8785c29836ab780",
+  "context_image": "knowledge_base/assets/originals/3744599a43e7f27df503fa8f6393a5d29666814e1c3c145ae8785c29836ab780.png",
+  "context_image_kind": "conversation_screenshot"
+}
