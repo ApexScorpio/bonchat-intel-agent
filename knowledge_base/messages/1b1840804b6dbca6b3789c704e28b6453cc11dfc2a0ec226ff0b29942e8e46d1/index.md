@@ -3488,3 +3488,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5be92b7598cc775c578f18767b25e01b1e79363ab59d7cc4256356e412ff8abb.png)
 [Contexto 8](../../assets/originals/eb77c80703c6313676732413ba0f8cc18c627d7da84bb5ba5f00201c1828733d.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/9c41fd0d6e070a37edb1ca93033b303cd27f47d6c7a737f1be89bf068a9df98a.png)
+
+```text
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+
+Manuella Pollo, [2026.12.11 10:40]
+bom dia
+
+Victor De Avila, [2026.12.11 10:40]
+Bonjour! Ainda não entendi direito como funciona para participar… Fiz a aquisição da minha bike há 10 dias, então não sei se já estou apto a participar
+
+Nadisonc7, [2026.12.11 10:42]
+bom dia
+
+José André, [2026.12.11 10:42]
+Preciso depositar?
+
+Inês, [2026.12.11 10:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb77c80703c6313676732413ba0f8cc18c627d7da84bb5ba5f00201c1828733d.png)
+[Contexto 2](../../assets/originals/4d203f207b8724d420ab78cb87a23738ac775010c5d1a3762f8f5f92b657d4e7.png)
+[Contexto 3](../../assets/originals/e8e112d14354edf3eb4568e45530d264c81d929203cfc732aa4a266ec4a9a0ff.png)
+[Contexto 4](../../assets/originals/caa0414bcb150abf66d4af165d02b39d77a2b652fcf7c6e403d9e744e54fdcd1.png)
+[Contexto 5](../../assets/originals/a5584b11ce87e64509dcb5e61db7f64f5d296021f73eff965225926c8c539275.png)
+[Contexto 6](../../assets/originals/9b2a9be7830bf01556924317d85ca53ed9957eeadfb4aeed4f00f7295d860223.png)
+[Contexto 7](../../assets/originals/7ac18ee4de5152d02fe3b976334ab183c19ebdf139f3edf104c51f27d9c81c2d.png)
+[Contexto 8](../../assets/originals/9c41fd0d6e070a37edb1ca93033b303cd27f47d6c7a737f1be89bf068a9df98a.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/a386a64c2edb4edb7b94e95a410750fd416544ce36f6ddcaf60467f1f00c8a13.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.10 23:08]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI Mall — Administrador, [2026.12.11 10:12]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+[ Foto ]
+
+Helena, [2026.12.11 10:23]
+Depósito concluído Agora é só aguardar a abertura da promoção
+
+Claudio, [2026.12.11 10:23]
+Bom dia, preciso de ajuda ao carregar para TIMI mall
+
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+
+José André, [2026.12.11 10:24]
+Quando abre?
+
+Claudio, [2026.12.11 10:24]
+Após escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.
+
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c41fd0d6e070a37edb1ca93033b303cd27f47d6c7a737f1be89bf068a9df98a.png)
+[Contexto 2](../../assets/originals/d9250667eb8246427c804db48120bf6daadaa3a535126c47703d6ce401ff55cf.png)
+[Contexto 3](../../assets/originals/193f6eafaa07443f47e054d473fbb1e946ee1abed49385b125057765f4c2688f.png)
+[Contexto 4](../../assets/originals/11b36b61e9d41954718e90a64d41266a78c542f9344f55a3c9a33bd9e957a259.png)
+[Contexto 5](../../assets/originals/0bac1ae2aa541121dd195f61309f7076fb9ca2aa346c667ac44044940ed3601f.png)
+[Contexto 6](../../assets/originals/700d80dd7dcaaee8f545ad19f4384ab495393cca786da30c8c15a41965258a41.png)
+[Contexto 7](../../assets/originals/eb262b8702d3a8826cffe3a1eaf70cf109ec9d17bb2b06b93e4ca9af161ad11f.png)
+[Contexto 8](../../assets/originals/a386a64c2edb4edb7b94e95a410750fd416544ce36f6ddcaf60467f1f00c8a13.png)
+
