@@ -2773,3 +2773,182 @@ maria quintinhas, [2026.12.11 20:38]
 não  tive numero
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/76087e3f56d704f0f62e6745672a92df508f840f0d9953489afb5796f4fe862c.png)
+
+```text
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+
+Da Silva, [2026.12.11 20:38]
+[ Foto ]
+
+Marco, [2026.12.11 20:38]
+Parabéns aos vencedores
+
+Fernanda, [2026.12.11 20:38]
+obrigada
+
+Aliona, [2026.12.11 20:38]
+480 é meu número
+
+ekira, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+Andreia Christiane, [2026.12.11 20:38]
+presente
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/3a32400916e6d9144c1c6b25e48f8f2a6efcab86f1ae1c7e31905f247e50a57e.png)
+
+```text
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+
+Da Silva, [2026.12.11 20:38]
+[ Foto ]
+
+Marco, [2026.12.11 20:38]
+Parabéns aos vencedores
+
+Fernanda, [2026.12.11 20:38]
+obrigada
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/26a25f5f757dc0ba2ad0101efe0ab5fb88a65b3962568835b1b878589584829d.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+
+Da Silva, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/1f9c3c203152ad6187be9658058f4d599bd82c3d12f8c89a08ff1173c2acd71c.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/705c16e1f02767cf2ce9949579132dd299429845b355bba6a81590acc81fa83b.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/7b6dc2a4d7592d2967c96cdc08b5ec2257a123cc1494f73b1890d1a8829c8664.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/e455a62a94d8783a6caea7bd267e867cd94f66aa970c7030771af6245df42e92.png)
+
+```text
+VerAntunes, [2026.12.11 20:37]
+reunião top
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/d2cbb628b4a1712bcdce0d6830377ccf0d12f08c0baab6de50654397ee4b8019.png)
+
+```text
+Brice Cunha, [2026.12.11 20:37]
+Como funciona este sorteio?
+Não estou a entender nada.
+
+ekira, [2026.12.11 20:37]
+Eu também
+
+VerAntunes, [2026.12.11 20:37]
+reunião top
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/98f9febdebf9ac6161e4f873ba6ffba2963f3d52359d1f1fe0929095dcddbf76.png)
+
+```text
+Duarte, [2026.12.11 20:37]
+reunião top
+
+isac dantas, [2026.12.11 20:37]
+muito bom
+
+Demetrius, [2026.12.11 20:37]
+parabénss
+
+Brice Cunha, [2026.12.11 20:37]
+Como funciona este sorteio?
+Não estou a entender nada.
+
+ekira, [2026.12.11 20:37]
+Eu também
+
+VerAntunes, [2026.12.11 20:37]
+reunião top
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
