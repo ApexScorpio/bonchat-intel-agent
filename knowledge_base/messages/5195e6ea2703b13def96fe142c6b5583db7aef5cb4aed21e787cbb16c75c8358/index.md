@@ -6817,3 +6817,159 @@ TIMI Mall — Administrador, [2026.12.11 13:22]
 Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
 ```
 
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/82a02ff3dfb4003f4eb93233f1bd681447541d6a4c336a34e753a48c6be459ce.png)
+
+```text
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+
+Natalie, [2026.12.11 13:17]
+Já carreguei as contas dos novos membros da equipa. As compras começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 13:21]
+Por favor, não te preocupes. Agora podes preparar fundos suficientes, 600 USDT, e esperar pelas 20h00 para voltares a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+```
+
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/d282e4d62c718b69bf58be20d081cc2effe57a91bc94fb06b59f13eb3cf50140.png)
+
+```text
+Marisa, [2026.12.11 13:16]
+O meu recomendante disse-me que agora já é possível comprar os novos produtos com benefícios. Porque é que eu não os posso comprar?
+
+Mr.Cavalcante, [2026.12.11 13:16]
+Copiado!
+
+ingred, [2026.12.11 13:17]
+O meu não caiu ainda to no aguardo
+
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+```
+
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/949f07f67b35060123798675df9ddc0e9545a1830e19b2a436d3bdb084077a0d.png)
+
+```text
+doces, [2026.12.11 13:13]
+Não precisa de se preocupar, à noite já poderá comprar novamente, porque quando a barra de progresso em baixo fica cheia, já não é possível comprar produtos no TIMI MALL — é uma compra por tempo limitado.
+
+Lillian, [2026.12.11 13:14]
+Hora de Portugal: à noite, das 20h00 às 21h00, é possível comprar produtos no TIMI MALL.
+
+Maria, [2026.12.11 13:16]
+obrigada
+
+Marisa, [2026.12.11 13:16]
+O meu recomendante disse-me que agora já é possível comprar os novos produtos com benefícios. Porque é que eu não os posso comprar?
+
+Mr.Cavalcante, [2026.12.11 13:16]
+Copiado!
+
+ingred, [2026.12.11 13:17]
+O meu não caiu ainda to no aguardo
+
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+```
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/450311b1d1f06cf923f84b4c0570f8e74a4b2ce7982197a91bc4d730c7747f78.png)
+
+```text
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+doces, [2026.12.11 13:13]
+Não precisa de se preocupar, à noite já poderá comprar novamente, porque quando a barra de progresso em baixo fica cheia, já não é possível comprar produtos no TIMI MALL — é uma compra por tempo limitado.
+
+Lillian, [2026.12.11 13:14]
+Hora de Portugal: à noite, das 20h00 às 21h00, é possível comprar produtos no TIMI MALL.
+
+Maria, [2026.12.11 13:16]
+obrigada
+```
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/060a7e479f60e2488a487bae7daf91eb49f629b2b571898946a235470013cc0c.png)
+
+```text
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/151b3701ff2b8723448f5282c9be6968b58570ddbcbc9410900cfbccd571d987.png)
+
+```text
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/c14b156d89740b2e3c401afb9c816bd0cfdae19f31e432cf30b8962f29ea609b.png)
+
+```text
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/4910a607a979c057227cccf2c53e954695b36b863dd66ff58211a13b52ecc865.png)
+
+```text
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/1cf19466fb8a8c6e108df015d644727b40dd0623799b407c828704f42bc74b20.png)
+
+```text
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+mazoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
