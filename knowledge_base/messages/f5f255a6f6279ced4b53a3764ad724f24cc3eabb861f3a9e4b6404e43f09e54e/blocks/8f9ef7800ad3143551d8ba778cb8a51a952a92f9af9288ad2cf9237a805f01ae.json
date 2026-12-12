@@ -1,0 +1,60 @@
+{
+  "raw_text": "Santos, [2026.12.11 21:40]\r\nBoa noite 0,54 obrigado\r\n\r\nZuleica, [2026.12.11 21:40]\r\n0.29\r\n\r\nAndreia Lima, [2026.12.11 21:40]\r\n0.1\r\n\r\nalan, [2026.12.11 21:40]\r\n[ Foto ]\r\n\r\nEdgar, [2026.12.11 21:40]\r\nobrigado\r\n\r\nAntónio Matias, [2026.12.11 21:40]\r\nobrigado e mais uma vez excelente reunião",
+  "raw_sha256": "611b076f5d0f1d99161c3ae6019e0adcea10cf6ca41c51f616ef687dc3567075",
+  "native_headers": [
+    {
+      "author": "Santos",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 0
+    },
+    {
+      "author": "Zuleica",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 55
+    },
+    {
+      "author": "Andreia Lima",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 92
+    },
+    {
+      "author": "alan",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 133
+    },
+    {
+      "author": "Edgar",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 171
+    },
+    {
+      "author": "António Matias",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 210
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    542,
+    210
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:13:45.774812",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9422363999765366,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "ea307f559fb2fddd49b0994b357b74375fb23cc1f3e029d43a54e9bfc6799a0a",
+  "block_id": "8f9ef7800ad3143551d8ba778cb8a51a952a92f9af9288ad2cf9237a805f01ae",
+  "original_sha256": "c9c72fc034f1c31078324122cd40e33e305dce3b98ee6b8e34d9065d8ae6c1e6",
+  "context_image": "knowledge_base/assets/originals/c9c72fc034f1c31078324122cd40e33e305dce3b98ee6b8e34d9065d8ae6c1e6.png",
+  "context_image_kind": "conversation_screenshot"
+}
