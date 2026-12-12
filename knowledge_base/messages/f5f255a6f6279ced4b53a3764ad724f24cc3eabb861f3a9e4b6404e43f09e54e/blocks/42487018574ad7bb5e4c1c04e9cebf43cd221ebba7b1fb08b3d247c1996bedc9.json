@@ -1,0 +1,42 @@
+{
+  "raw_text": "Martim, [2026.12.11 15:26]\r\n[ Foto ]\r\n\r\nMartim, [2026.12.11 15:26]\r\nAs contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.\r\n\r\nvera, [2026.12.11 15:30]\r\n[ Foto ]",
+  "raw_sha256": "a16711a8a41e0b5df28700b5763f0f146f4963bf457bf139293ab4e9048d711b",
+  "native_headers": [
+    {
+      "author": "Martim",
+      "date": "2026-12-11",
+      "time": "15:26",
+      "offset": 0
+    },
+    {
+      "author": "Martim",
+      "date": "2026-12-11",
+      "time": "15:26",
+      "offset": 40
+    },
+    {
+      "author": "vera",
+      "date": "2026-12-11",
+      "time": "15:30",
+      "offset": 188
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    723,
+    598
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:13:20.064633",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.7952528999885544,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "232b2dac6242a13c26b23405bc8cfa737d9bb7f9f6cd5eca4d67d421db90b269",
+  "block_id": "42487018574ad7bb5e4c1c04e9cebf43cd221ebba7b1fb08b3d247c1996bedc9",
+  "original_sha256": "97b2ab149334155d9d71b1021b3495d3fdd01c50428b4c0babf5ee3090fa344b",
+  "context_image": "knowledge_base/assets/originals/97b2ab149334155d9d71b1021b3495d3fdd01c50428b4c0babf5ee3090fa344b.png",
+  "context_image_kind": "conversation_screenshot"
+}

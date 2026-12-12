@@ -12659,3 +12659,195 @@ vera, [2026.12.11 15:30]
 [ Foto ]
 ```
 
+## Bloco 536
+
+[Imagem de contexto](../../assets/originals/97b2ab149334155d9d71b1021b3495d3fdd01c50428b4c0babf5ee3090fa344b.png)
+
+```text
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+
+vera, [2026.12.11 15:30]
+[ Foto ]
+```
+
+## Bloco 537
+
+[Imagem de contexto](../../assets/originals/953f8201a538ac21cdcfcfe4f9e5c96b4d4cfd0ade61856d8a804c4ae48b26da.png)
+
+```text
+TIMI, [2026.12.11 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:14]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+```
+
+## Bloco 538
+
+[Imagem de contexto](../../assets/originals/3cf4600b99f3e6bae8e813984da6465142871d14b525e7de6eb492266529e7c8.png)
+
+```text
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+TIMI, [2026.12.11 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:14]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+```
+
+## Bloco 539
+
+[Imagem de contexto](../../assets/originals/dbcec80923fe38fe7a082d8088b96897bd586746fad5df7857bfe336857ed80b.png)
+
+```text
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+TIMI, [2026.12.11 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:14]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+```
+
+## Bloco 540
+
+[Imagem de contexto](../../assets/originals/8d3ce33285867be819473865ec7b0b728fb0e50761f5e391f0078c60a3b7e71c.png)
+
+```text
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+TIMI, [2026.12.11 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:14]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+```
+
+## Bloco 541
+
+[Imagem de contexto](../../assets/originals/4e94afbcfcc1c4b717f021a18d8acea98350547985d80dda45bab82b008ddf80.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+TIMI, [2026.12.11 15:14]
+[ Vídeo ]
+```
+
+## Bloco 542
+
+[Imagem de contexto](../../assets/originals/36cfc2f9c1bdc7bf5537d388ddb69027a071b7a033220d466c2f58369d085189.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+```
+
+## Bloco 543
+
+[Imagem de contexto](../../assets/originals/3dab8fdad349722f2fcce72c6f8560a6cdac57393d8253132f59393f17ea394f.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+```
+
+## Bloco 544
+
+[Imagem de contexto](../../assets/originals/948977c7b87645344bb1a42976f1e86faa29385f04f68e43331db92ba059c149.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+```
+
