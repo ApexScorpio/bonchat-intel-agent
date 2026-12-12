@@ -6336,3 +6336,147 @@ Selma Paz, [2026.12.11 19:55]
 Reunião Jajá
 ```
 
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/f9bc1d16523c3f183412770426377df35d2851fe93e1e732126c0cad6d40c631.png)
+
+```text
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+```
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/72b053b36fa2a0821e5e29d356d8417715fff4cef6ffc7a81ac227573dfe20be.png)
+
+```text
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+
+Filipa pires, [2026.12.11 19:55]
+boa noite
+```
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/3c03efb78eaf89429e9252fdc64fee1c5cb909671f3df96e8e6975af16dc442b.png)
+
+```text
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+
+Filipa pires, [2026.12.11 19:55]
+boa noite
+
+Elaine, [2026.12.11 19:55]
+Presente
+```
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/5fc33d96cf766d054e37409e999fa5347d6981240fa23df87868453ce45a7969.png)
+
+```text
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+
+Filipa pires, [2026.12.11 19:55]
+boa noite
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Baptista, [2026.12.11 19:55]
+Presente
+```
+
