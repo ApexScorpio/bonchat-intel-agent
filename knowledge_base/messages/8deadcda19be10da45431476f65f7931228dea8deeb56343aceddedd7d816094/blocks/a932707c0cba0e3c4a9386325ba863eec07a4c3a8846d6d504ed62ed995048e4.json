@@ -1,0 +1,67 @@
+{
+  "raw_text": "sid, [2026.12.11 00:15]\r\n[ Foto ]\r\n\r\nsid, [2026.12.11 00:16]\r\nMais saque obrigado james\r\n\r\nIon Ursu, [2026.12.11 00:24]\r\n[ Foto ]",
+  "raw_sha256": "77ace642b7382b49dcee17773ab26473200e7aba2d5f694ba0e2fa47cca24d83",
+  "native_headers": [
+    {
+      "author": "sid",
+      "date": "2026-12-11",
+      "time": "00:15",
+      "offset": 0
+    },
+    {
+      "author": "sid",
+      "date": "2026-12-11",
+      "time": "00:16",
+      "offset": 37
+    },
+    {
+      "author": "Ion Ursu",
+      "date": "2026-12-11",
+      "time": "00:24",
+      "offset": 91
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    751,
+    358
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T17:55:17.567993",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "frame_hash": "b600befef4082986636344d71e9cc14e71b47065dd0687fcd6034bf012ba4899"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.3051976000424474,
+  "elapsed_seconds": 7.599549200036563,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "b600befef4082986636344d71e9cc14e71b47065dd0687fcd6034bf012ba4899",
+      "original_sha256": "cea03436be98c82edec9706e7761fbafaef54d1c4903ed9a4692baffa81adcfa"
+    }
+  ],
+  "frame_hash": "b600befef4082986636344d71e9cc14e71b47065dd0687fcd6034bf012ba4899",
+  "original_sha256": "cea03436be98c82edec9706e7761fbafaef54d1c4903ed9a4692baffa81adcfa",
+  "scan_key": "8deadcda19be10da45431476f65f7931228dea8deeb56343aceddedd7d816094",
+  "block_id": "a932707c0cba0e3c4a9386325ba863eec07a4c3a8846d6d504ed62ed995048e4",
+  "context_images": [
+    {
+      "frame_hash": "b600befef4082986636344d71e9cc14e71b47065dd0687fcd6034bf012ba4899",
+      "original_sha256": "cea03436be98c82edec9706e7761fbafaef54d1c4903ed9a4692baffa81adcfa",
+      "image": "knowledge_base/assets/originals/cea03436be98c82edec9706e7761fbafaef54d1c4903ed9a4692baffa81adcfa.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/cea03436be98c82edec9706e7761fbafaef54d1c4903ed9a4692baffa81adcfa.png",
+  "context_image_kind": "conversation_screenshot"
+}
