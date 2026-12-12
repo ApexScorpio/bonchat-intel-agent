@@ -6904,3 +6904,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3eb08c59f753f465b1c37521fdbd7bda2e607240f21b2878ec5c68c69b45633.png)
 [Contexto 8](../../assets/originals/88cdc5c9b6ef5f7817f7194863439571677b30fe8ab6e89c8b94357bafe33f55.png)
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/306553f12edc144ef359a515e624827a20a6038e29be3eca4fef93094a232540.png)
+
+```text
+TIMI, [2026.12.11 13:44]
+[ Vídeo ]
+
+TIMI, [2026.12.11 14:04]
+[ Vídeo ]
+
+Abreu, [2026.12.11 14:15]
+[ Foto ]
+
+Abreu, [2026.12.11 14:15]
+mais um levantamento com sucesso
+
+TIMI, [2026.12.11 14:17]
+[ Vídeo ]
+
+TIMI, [2026.12.11 14:17]
+💰💰💰 Como alcançar um rendimento de 2.330 USDT num único dia ao juntar-se à empresa TIMI?
+
+Márcio, [2026.12.11 14:22]
+[ Foto ]
+
+Márcio, [2026.12.11 14:22]
+Meu amigo convidou outro amigo para comprar um dispositivo T3, e a minha comissão de 11,2 USDT foi depositada na  conta TIMI
+Obrigado ao meu Gestor James 🤝💚
+obrigado a equipe e toda a Timi💚🛵🎉
+
+TIMI, [2026.12.11 14:42]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+pedrini, [2026.12.11 14:46]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Elaine, [2026.12.11 15:11]
+Ontem, fizemos uma vídeo conferência para 15 pessoas ( Brasil ), para apresentação da TIMI.
+Estivemos no Centro de formação  em Carnaxide  até  as 22 Horas.
+Agradeço imenso ao Staff do Centro de Formação,sempre  prontos para dar apoio . A minha incansável patrocinadora Joana Victoria e ao Alexey, que  está sempre por perto, para nós conduzir ao sucesso.🌹
+
+Elaine, [2026.12.11 15:11]
+[ Vídeo ]
+
+Elaine, [2026.12.11 15:12]
+[ Vídeo ]
+
+Elaine, [2026.12.11 15:12]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88cdc5c9b6ef5f7817f7194863439571677b30fe8ab6e89c8b94357bafe33f55.png)
+[Contexto 2](../../assets/originals/a52f7a35f4ce8e9b9d14962dce04f646be8dfae9244134751c52171e256f8a0c.png)
+[Contexto 3](../../assets/originals/ed55fe85e27229b3b07d80c7ab320154dbce1ae57eebab8260dfb728739bf2be.png)
+[Contexto 4](../../assets/originals/a05a4fbe047eb84cc4b799a5881f6719188abd76471eb37d051035c186b10709.png)
+[Contexto 5](../../assets/originals/fafd2da383e48570e58c1c80d0ef7afaae317e3d31753f7118b0cef4a670d42d.png)
+[Contexto 6](../../assets/originals/ac55f706ed95c5878a6f8df6ed6e03caa17ed756188f1e0492f415c1b68843fb.png)
+[Contexto 7](../../assets/originals/0ac8de9e65619293d32209325d1cf871fbaf0cd52c81eba2e2ba07e4bde538ce.png)
+[Contexto 8](../../assets/originals/306553f12edc144ef359a515e624827a20a6038e29be3eca4fef93094a232540.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/6655d8589ff455b73aef2f3da26597045f6961f0b7b42468e3af4503cbc66b08.png)
+
+```text
+duartejm@sapo.pt, [2026.12.11 13:17]
+Olá a todos, eu sou o João.
+
+Ontem, recrutei com sucesso 5 membros para a equipa e fui promovido ao estatuto "S-Elite".
+Comissões por recrutamento: 56 USDT
+Bónus de promoção (Agente Nível 1): 120 USDT
+Bónus de crescimento S-Elite: 300 USDT
+
+💰 Recompensas totais: 476 USDT!
+
+Muito obrigado ao gerente Alexei! Continuarei a dedicar-me ao máximo e a conduzir a minha equipa rumo a um crescimento ainda maior! 👏
+
+Fortunato, [2026.12.11 13:29]
+[ Foto ]
+
+Fortunato, [2026.12.11 13:29]
+Obrigado TIMI/James!
+
+Levantamento recebido!
+
+Grato 🙏
+
+Reginaldo Junior, [2026.12.11 13:44]
+[ Foto ]
+
+Reginaldo Junior, [2026.12.11 13:44]
+[ Foto ]
+
+Reginaldo Junior, [2026.12.11 13:44]
+Saques realizados com sucesso
+
+Reginaldo Junior, [2026.12.11 13:44]
+Tenho menos de 2 meses na TIMI
+
+Reginaldo Junior, [2026.12.11 13:44]
+vamos pra cima
+
+Reginaldo Junior, [2026.12.11 13:44]
+[ Vídeo ]
+
+TIMI, [2026.12.11 13:44]
+[ Vídeo ]
+
+TIMI, [2026.12.11 14:04]
+[ Vídeo ]
+
+Abreu, [2026.12.11 14:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a5a41a9dc2eb8e5731b21b5089ea457e468b6f5d06048ba713f358194053d55.png)
+[Contexto 2](../../assets/originals/9efe75dd1e5e67f79769ccd031f12f01fb5644264b63b953e62f6da5a9486bc0.png)
+[Contexto 3](../../assets/originals/b6090d16bb95d914e6a0ca9119f7a640064e926607614f4bc5934143fe990bc6.png)
+[Contexto 4](../../assets/originals/2ca8b58682716fff1eb733510ceeaa02b59fb3f529e1aac6bced4b135d3563da.png)
+[Contexto 5](../../assets/originals/d921ef9f3a6d33ed6597d59dea2403e8084478df2297d71f87cd8072dce4231e.png)
+[Contexto 6](../../assets/originals/a8a26395d6e7b5e3d9c0bf79ff0ebed3079c3d0fd6c866f7750de203719e7c08.png)
+[Contexto 7](../../assets/originals/202af3cf5387783a754cb561f0da5dcebe94aec842ba7465ba46eb3127352c64.png)
+[Contexto 8](../../assets/originals/6655d8589ff455b73aef2f3da26597045f6961f0b7b42468e3af4503cbc66b08.png)
+
