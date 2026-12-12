@@ -1599,3 +1599,123 @@ Sinal que devemos ser persistentes!
 Os resultados aparece.!
 ```
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/b6790fd82006155c6906bc76832af70babd0f1b720447b7fbb2125eb569866b3.png)
+
+```text
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Moura, [2026.12.11 20:52]
+Só com trabalho e dedicação é possível termos estes números que trazem prémios fabulosos!!!
+
+Diogo maia, [2026.12.11 20:52]
+Parabens
+
+vasco, [2026.12.11 20:52]
+👏👏👏👏👏💪💪
+
+Vanessa, [2026.12.11 20:52]
+Dei formação para comprar equipamentos e o meu L1 tornou se agente nível 1
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/dedc54b5d09ee8547a2d81f9d6416a4ad90848124052bcee418b6f65b607b134.png)
+
+```text
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/0a0ec668e3773c207aeb4757674247099d3729acc3a407fba70069bbaa1d3cba.png)
+
+```text
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/9e0368c805cbdc7b227ee4b599e071b7a8889d4136425cdbcb423ae21d579c15.png)
+
+```text
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/7c4024dadba0cf59d672d47bb4840763a63c673c29c109c5ff2dfb83804cfd2e.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+
+JE Castanheira, [2026.12.11 20:50]
+Parabéns aos vencedores!  Temos um vencedor na nossa equipa! Obrigado Theodore! Obrigado Jonathan! Obrigado TIMI
+
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+```
+
