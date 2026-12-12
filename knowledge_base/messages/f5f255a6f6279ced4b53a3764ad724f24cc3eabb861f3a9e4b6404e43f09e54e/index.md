@@ -10116,3 +10116,201 @@ Sílvia Diogo, [2026.12.11 19:14]
 [ Vídeo ]
 ```
 
+## Bloco 417
+
+[Imagem de contexto](../../assets/originals/dc954f2e4422ebe8b6411dd9f7d28d07367b041b3ba66607de1fc7026b67919d.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+Devemos compreender que fazer parte da TIMI não significa apenas conhecer os produtos e participar na promoção do mercado mas também aprender continuamente desenvolver as nossas capacidades e construir uma equipa sólida
+
+Sílvia Diogo, [2026.12.11 19:14]
+Com a experiência que vamos adquirindo devemos aprender a apresentar os produtos aos amigos a ajudar os novos membros a compreender as regras da parceria e a ganhar experiência no mercado através de ações concretas
+
+Sílvia Diogo, [2026.12.11 19:14]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 19:14]
+Aos parceiros que já se tornaram agentes esperamos que não se concentrem apenas nos seus próprios resultados mas que acompanhem também o progresso dos membros da equipa e os ajudem a resolver dificuldades partilhando os seus conhecimentos e experiência e apoiando o seu crescimento contínuo
+
+Sílvia Diogo, [2026.12.11 19:14]
+Os parceiros que ainda não foram promovidos podem começar por aprender mais sobre os produtos acompanhar os amigos interessados e ganhar experiência na comunicação avançando passo a passo em direção aos seus objetivos
+
+Sílvia Diogo, [2026.12.11 19:14]
+O desenvolvimento da equipa depende do esforço de todos e o crescimento individual exige dedicação contínua Espero que todos definam objetivos claros de promoção e sigam cada etapa do seu plano com empenho e determinação
+```
+
+## Bloco 418
+
+[Imagem de contexto](../../assets/originals/1af334da4c760a14470d03259f6b751552d427e5c7ffcf0767d2369ae562240c.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+Sílvia Diogo, [2026.12.11 19:14]
+Devemos compreender que fazer parte da TIMI não significa apenas conhecer os produtos e participar na promoção do mercado mas também aprender continuamente desenvolver as nossas capacidades e construir uma equipa sólida
+
+Sílvia Diogo, [2026.12.11 19:14]
+Com a experiência que vamos adquirindo devemos aprender a apresentar os produtos aos amigos a ajudar os novos membros a compreender as regras da parceria e a ganhar experiência no mercado através de ações concretas
+
+Sílvia Diogo, [2026.12.11 19:14]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 19:14]
+Aos parceiros que já se tornaram agentes esperamos que não se concentrem apenas nos seus próprios resultados mas que acompanhem também o progresso dos membros da equipa e os ajudem a resolver dificuldades partilhando os seus conhecimentos e experiência e apoiando o seu crescimento contínuo
+```
+
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/0dd6a57e2a55879c321ca2b3800c4de21a4173c8473a2cc757f19e0101cead58.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+Isto não representa apenas um aumento dos rendimentos mas também o reconhecimento por parte da empresa do esforço dos agentes e do seu contributo para a equipa
+
+Sílvia Diogo, [2026.12.11 19:14]
+Esperamos que todos continuem a desenvolver as suas equipas enquanto melhoram os seus próprios rendimentos e que alcancem resultados ainda melhores
+
+Sílvia Diogo, [2026.12.11 19:14]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+Sílvia Diogo, [2026.12.11 19:14]
+Devemos compreender que fazer parte da TIMI não significa apenas conhecer os produtos e participar na promoção do mercado mas também aprender continuamente desenvolver as nossas capacidades e construir uma equipa sólida
+
+Sílvia Diogo, [2026.12.11 19:14]
+Com a experiência que vamos adquirindo devemos aprender a apresentar os produtos aos amigos a ajudar os novos membros a compreender as regras da parceria e a ganhar experiência no mercado através de ações concretas
+
+Sílvia Diogo, [2026.12.11 19:14]
+[ Vídeo ]
+```
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/35ca8bf8b5d36127772cc6b41e1052d814e256732f06bf40d48d07eee9ae69e8.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+Além disso depois de seres promovido a agente de nível 1 o rendimento diário dos equipamentos que possuis também aumentará proporcionalmente
+
+Sílvia Diogo, [2026.12.11 19:14]
+Por exemplo se tiveres um equipamento T4 depois de seres promovido a agente de nível 1 o rendimento diário do equipamento aumentará de 30 USDT para 38 USDT
+
+Sílvia Diogo, [2026.12.11 19:14]
+Isto não representa apenas um aumento dos rendimentos mas também o reconhecimento por parte da empresa do esforço dos agentes e do seu contributo para a equipa
+
+Sílvia Diogo, [2026.12.11 19:14]
+Esperamos que todos continuem a desenvolver as suas equipas enquanto melhoram os seus próprios rendimentos e que alcancem resultados ainda melhores
+
+Sílvia Diogo, [2026.12.11 19:14]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+Sílvia Diogo, [2026.12.11 19:14]
+Devemos compreender que fazer parte da TIMI não significa apenas conhecer os produtos e participar na promoção do mercado mas também aprender continuamente desenvolver as nossas capacidades e construir uma equipa sólida
+
+Sílvia Diogo, [2026.12.11 19:14]
+Com a experiência que vamos adquirindo devemos aprender a apresentar os produtos aos amigos a ajudar os novos membros a compreender as regras da parceria e a ganhar experiência no mercado através de ações concretas
+```
+
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/843406ef5f84eaaab94d0095878fb373a44772f36fb2e63876fa19fb9fabd8b6.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+Hoje é dia 11 de dezembro e também é o dia do pagamento das remunerações dos agentes! Todos os agentes devem verificar as suas contas e confirmar se já receberam o pagamento Caso ainda não tenham recebido devem contactar o respetivo gestor para resolver a situação
+
+Sílvia Diogo, [2026.12.11 19:14]
+Esperamos que os parceiros que já cumpriram os requisitos para a promoção mantenham o empenho e continuem a progredir Para aqueles que ainda estão a trabalhar para alcançar esse objetivo não tenham pressa Planeiem bem os próximos passos e avancem gradualmente em direção à vossa meta
+
+Sílvia Diogo, [2026.12.11 19:14]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 19:14]
+Além disso depois de seres promovido a agente de nível 1 o rendimento diário dos equipamentos que possuis também aumentará proporcionalmente
+
+Sílvia Diogo, [2026.12.11 19:14]
+Por exemplo se tiveres um equipamento T4 depois de seres promovido a agente de nível 1 o rendimento diário do equipamento aumentará de 30 USDT para 38 USDT
+
+Sílvia Diogo, [2026.12.11 19:14]
+Isto não representa apenas um aumento dos rendimentos mas também o reconhecimento por parte da empresa do esforço dos agentes e do seu contributo para a equipa
+
+Sílvia Diogo, [2026.12.11 19:14]
+Esperamos que todos continuem a desenvolver as suas equipas enquanto melhoram os seus próprios rendimentos e que alcancem resultados ainda melhores
+```
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/f2a627bc16a209dfb372d5d76dbb0d084c49a4ba6e4d24c321990c6e4750c942.png)
+
+```text
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Sílvia Diogo, [2026.12.11 19:14]
+Boa noite a todos os parceiros da TIMI
+
+Sílvia Diogo, [2026.12.11 19:14]
+Hoje é dia 11 de dezembro e também é o dia do pagamento das remunerações dos agentes! Todos os agentes devem verificar as suas contas e confirmar se já receberam o pagamento Caso ainda não tenham recebido devem contactar o respetivo gestor para resolver a situação
+
+Sílvia Diogo, [2026.12.11 19:14]
+Esperamos que os parceiros que já cumpriram os requisitos para a promoção mantenham o empenho e continuem a progredir Para aqueles que ainda estão a trabalhar para alcançar esse objetivo não tenham pressa Planeiem bem os próximos passos e avancem gradualmente em direção à vossa meta
+
+Sílvia Diogo, [2026.12.11 19:14]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 19:14]
+Além disso depois de seres promovido a agente de nível 1 o rendimento diário dos equipamentos que possuis também aumentará proporcionalmente
+
+Sílvia Diogo, [2026.12.11 19:14]
+Por exemplo se tiveres um equipamento T4 depois de seres promovido a agente de nível 1 o rendimento diário do equipamento aumentará de 30 USDT para 38 USDT
+```
+
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/8e85489479c9d48c576eb86688597ba103de868038344b03b0d19341123206c6.png)
+
+```text
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Sílvia Diogo, [2026.12.11 19:14]
+Boa noite a todos os parceiros da TIMI
+
+Sílvia Diogo, [2026.12.11 19:14]
+Hoje é dia 11 de dezembro e também é o dia do pagamento das remunerações dos agentes! Todos os agentes devem verificar as suas contas e confirmar se já receberam o pagamento Caso ainda não tenham recebido devem contactar o respetivo gestor para resolver a situação
+
+Sílvia Diogo, [2026.12.11 19:14]
+Esperamos que os parceiros que já cumpriram os requisitos para a promoção mantenham o empenho e continuem a progredir Para aqueles que ainda estão a trabalhar para alcançar esse objetivo não tenham pressa Planeiem bem os próximos passos e avancem gradualmente em direção à vossa meta
+
+Sílvia Diogo, [2026.12.11 19:14]
+[ Vídeo ]
+```
+
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/3075bed8ae595a7124037e809cd54444a4556a3eb0a0d7e9991f6f2ce5c5484d.png)
+
+```text
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Sílvia Diogo, [2026.12.11 19:14]
+Boa noite a todos os parceiros da TIMI
+
+Sílvia Diogo, [2026.12.11 19:14]
+Hoje é dia 11 de dezembro e também é o dia do pagamento das remunerações dos agentes! Todos os agentes devem verificar as suas contas e confirmar se já receberam o pagamento Caso ainda não tenham recebido devem contactar o respetivo gestor para resolver a situação
+
+Sílvia Diogo, [2026.12.11 19:14]
+Esperamos que os parceiros que já cumpriram os requisitos para a promoção mantenham o empenho e continuem a progredir Para aqueles que ainda estão a trabalhar para alcançar esse objetivo não tenham pressa Planeiem bem os próximos passos e avancem gradualmente em direção à vossa meta
+```
+
