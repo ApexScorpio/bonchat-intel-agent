@@ -1,0 +1,60 @@
+{
+  "raw_text": "Sandra, [2026.12.11 20:58]\r\nboa noite\r\n\r\nGuilherme silva, [2026.12.11 20:58]\r\nBoa noite\r\n\r\nGicu, [2026.12.11 20:58]\r\n[ Foto ]\r\n\r\nAlmas, [2026.12.11 20:58]\r\n[ Foto ]\r\n\r\nPaula Ferreira, [2026.12.11 20:58]\r\n[ Foto ]\r\n\r\nluiza, [2026.12.11 20:58]\r\nboa noite",
+  "raw_sha256": "9360db62fd571d96d27073f96e7e4cf9006d3a6430e0b1c64446459e5e84db2c",
+  "native_headers": [
+    {
+      "author": "Sandra",
+      "date": "2026-12-11",
+      "time": "20:58",
+      "offset": 0
+    },
+    {
+      "author": "Guilherme silva",
+      "date": "2026-12-11",
+      "time": "20:58",
+      "offset": 41
+    },
+    {
+      "author": "Gicu",
+      "date": "2026-12-11",
+      "time": "20:58",
+      "offset": 91
+    },
+    {
+      "author": "Almas",
+      "date": "2026-12-11",
+      "time": "20:58",
+      "offset": 129
+    },
+    {
+      "author": "Paula Ferreira",
+      "date": "2026-12-11",
+      "time": "20:58",
+      "offset": 168
+    },
+    {
+      "author": "luiza",
+      "date": "2026-12-11",
+      "time": "20:58",
+      "offset": 216
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    562,
+    198
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:43:08.361762",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.382418700028211,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "2d7493ca7e794d1c768a84e6a88abd41b6a36e5cc54704fe837cfdb8d460b148",
+  "block_id": "738b6c7174e6bc0f0b82e9aab28b9947a2d08c0cfbf61fb2d8b7ace09494dc5b",
+  "original_sha256": "2a17cc3b0e4d487bf39f89ea5498f27fea1c5f01b67c2d03ae7fee56082bf9e1",
+  "context_image": "knowledge_base/assets/originals/2a17cc3b0e4d487bf39f89ea5498f27fea1c5f01b67c2d03ae7fee56082bf9e1.png",
+  "context_image_kind": "conversation_screenshot"
+}

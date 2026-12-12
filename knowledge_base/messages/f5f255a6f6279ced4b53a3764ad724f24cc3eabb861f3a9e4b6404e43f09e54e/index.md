@@ -7305,3 +7305,180 @@ Salomé, [2026.12.11 20:58]
 normalmente no final
 ```
 
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/2635cd1f0f35f73ef55b03e36e95ec9a7c0762da05269655032cd40f326b2658.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Bom dia
+
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/b2b72ff5879ebf0ced0ed7559ae76b60b669f0f15cd8ae681920e4ca3146c0b9.png)
+
+```text
+Sonia, [2026.12.11 20:57]
+Sim
+
+matheus, [2026.12.11 20:58]
+Quando ele manda o codigo pra resgatar ? Nao estou muito por dentro ainda
+
+Guilherme silva, [2026.12.11 20:58]
+Bom dia
+
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/2ba70f53705b3b875fdaf5c6d769de2f84fa77020859fc8681c98d9677188ca8.png)
+
+```text
+matheus, [2026.12.11 20:58]
+Quando ele manda o codigo pra resgatar ? Nao estou muito por dentro ainda
+
+Guilherme silva, [2026.12.11 20:58]
+Bom dia
+
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/8850c8576d7064b0d86eec3437dc0bd0736f49386f937136b3324a8e0fbf9677.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Bom dia
+
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+```
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/e3021129e6be6766cf47a84bc628134f45e380715da871e5a19fff2e8cdf3e9d.png)
+
+```text
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/4eaaa9db86eacf743b000509d7770cb2bbf733b764246f28d83a1337462a7e4c.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/2a17cc3b0e4d487bf39f89ea5498f27fea1c5f01b67c2d03ae7fee56082bf9e1.png)
+
+```text
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+```
+
