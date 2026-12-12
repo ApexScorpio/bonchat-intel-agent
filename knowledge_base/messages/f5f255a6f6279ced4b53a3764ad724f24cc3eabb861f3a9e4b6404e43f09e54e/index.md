@@ -2313,3 +2313,207 @@ Almas, [2026.12.11 21:41]
 [ Foto ]
 ```
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/cc818ec5bfe3a747a03dd2b5694ac4be3411052f0e629ca2a0aae4eb096642ad.png)
+
+```text
+Sandra, [2026.12.11 21:41]
+[ Foto ]
+
+Nezinho_fonseca, [2026.12.11 21:41]
+Obrigado Theodore
+
+Ligia, [2026.12.11 21:41]
+0.25
+
+Fernanda, [2026.12.11 21:41]
+obg
+
+maria quintinhas, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/cb3a2935997009eb16ae7accdb3cfce6ff3bc02edabedf377a8fd46365922bd6.png)
+
+```text
+Sandra, [2026.12.11 21:41]
+[ Foto ]
+
+Nezinho_fonseca, [2026.12.11 21:41]
+Obrigado Theodore
+
+Ligia, [2026.12.11 21:41]
+0.25
+
+Fernanda, [2026.12.11 21:41]
+obg
+
+maria quintinhas, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/b4bf800a0cea51c37bf42afce9872697613f6faebe63137bf1fde0c87070eb31.png)
+
+```text
+Sandra, [2026.12.11 21:41]
+[ Foto ]
+
+Nezinho_fonseca, [2026.12.11 21:41]
+Obrigado Theodore
+
+Ligia, [2026.12.11 21:41]
+0.25
+
+Fernanda, [2026.12.11 21:41]
+obg
+
+maria quintinhas, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/16c872a79ccfec5ccee5ed9b0a5a52f0b8228b1a4a8a0622a82a4177e8a97d4c.png)
+
+```text
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 21:41]
+excelente reunião Theodore
+
+Sandra, [2026.12.11 21:41]
+[ Foto ]
+
+Nezinho_fonseca, [2026.12.11 21:41]
+Obrigado Theodore
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/95c3d946d2fdc6c1559092f0480c72de07104b4ec2ec5c46ecd75534003a363e.png)
+
+```text
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 21:41]
+excelente reunião Theodore
+
+Sandra, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/6296c4af086926b08136fd1700bf444546594350bfffc3b24f5613a6b475b63e.png)
+
+```text
+Tiago, [2026.12.11 21:41]
+obrigado
+
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 21:41]
+excelente reunião Theodore
+
+Sandra, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/b819b25c2d4f2cc37cbfe813bd2673ba4c54ba447b3aaf6cca7dbf78372beffe.png)
+
+```text
+Carlos Sousa, [2026.12.11 21:41]
+o.35
+
+Suely Domingues, [2026.12.11 21:41]
+Muito obrigado Theodore, reunião ótima
+
+Sandra, [2026.12.11 21:41]
+ganhei
+
+Tiago, [2026.12.11 21:41]
+obrigado
+
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/5b28d54efbe0ccbdbbebeacb986c853a7aa4f7b923ad5542773d750d2724d3ad.png)
+
+```text
+YARA VARELA, [2026.12.11 21:41]
+Boa noite, obrigada pela reunião
+
+FabioPires, [2026.12.11 21:41]
+0.03 kkkkk
+
+Santos, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Carlos Sousa, [2026.12.11 21:41]
+o.35
+
+Suely Domingues, [2026.12.11 21:41]
+Muito obrigado Theodore, reunião ótima
+
+Sandra, [2026.12.11 21:41]
+ganhei
+
+Tiago, [2026.12.11 21:41]
+obrigado
+
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/3305c8eafa6c03a7bf6a153335a4947240e9d568c436a25fb76eae24898c1f50.png)
+
+```text
+Roque, [2026.12.11 21:41]
+0.07
+
+joao pedro, [2026.12.11 21:41]
+obrigado pela reunião
+
+Nezinho_fonseca, [2026.12.11 21:41]
+0.44
+
+YARA VARELA, [2026.12.11 21:41]
+Boa noite, obrigada pela reunião
+
+FabioPires, [2026.12.11 21:41]
+0.03 kkkkk
+
+Santos, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Carlos Sousa, [2026.12.11 21:41]
+o.35
+
+Suely Domingues, [2026.12.11 21:41]
+Muito obrigado Theodore, reunião ótima
+
+Sandra, [2026.12.11 21:41]
+ganhei
+
+Tiago, [2026.12.11 21:41]
+obrigado
+
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+```
+
