@@ -1,0 +1,50 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:33]\r\nnoite\r\n\r\nfrances, [2026.12.11 19:33]\r\nonde o link\r\n\r\nConstança, [2026.12.11 19:33]\r\n[ Foto ]\r\n\r\nBob, [2026.12.11 19:33]\r\nqual é o link da transmissão em direto",
+  "raw_sha256": "a3b00c9e1abc4005e53d864bab0c03942fc7adbba1958a207417296b1bf4ef7b",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:33",
+      "offset": 0
+    },
+    {
+      "author": "frances",
+      "date": "2026-12-11",
+      "time": "19:33",
+      "offset": 34
+    },
+    {
+      "author": "Constança",
+      "date": "2026-12-11",
+      "time": "19:33",
+      "offset": 78
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:33",
+      "offset": 121
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    546,
+    232
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:19:12.924766",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2516529000131413,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "c0a79e9657ade3ae6d4e830c7cfc29ad94141fdadaecb33646065cf54d94f77a",
+  "block_id": "77af9abad6feec62955610c54b8d6b94b3e698f1b07c37421b7e1ac42a2a5326",
+  "original_sha256": "30feae538f4b0f27160c3e16cfdb756ad9b1997a6d59050f7e2c0130a504349f",
+  "context_image": "knowledge_base/assets/originals/30feae538f4b0f27160c3e16cfdb756ad9b1997a6d59050f7e2c0130a504349f.png",
+  "context_image_kind": "conversation_screenshot"
+}
