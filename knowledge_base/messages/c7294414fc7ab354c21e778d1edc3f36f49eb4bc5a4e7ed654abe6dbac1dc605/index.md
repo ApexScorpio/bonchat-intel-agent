@@ -6292,3 +6292,153 @@ obrigado TIMI
 levantamento feito com sucesso
 ```
 
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/71784eb9fd3afe7c096100c7b83e888f7df9089c67d0e42a1b0dd282985c125c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:27]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+```
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/2bd8fa6cf132126af57d25666a335a627121d1a8843248186d16184cd35ce75f.png)
+
+```text
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 15:27]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+```
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/50482929116ce357e93a4882ed82865a25b4ba5b55b8adc06e1b037dcb7bc070.png)
+
+```text
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 15:27]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+```
+
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/223d390d79cf23110a10ee2ab904169c9832cbc66e7ad829ff54a380744e7672.png)
+
+```text
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 15:27]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+```
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/98ed7a45e55dcf1af95877c8f7cd48f82bbd92bb4ee182d51c8866801c2e3cae.png)
+
+```text
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+```
+
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/93a781f87ea635496e5e4144b9c491167462e19009f618d334b3bfb0b8128a85.png)
+
+```text
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+```
+
+## Bloco 338
+
+[Imagem de contexto](../../assets/originals/78c302955c63594e5d0641604e292533adcb5d554a9238678731b30f4855ba3c.png)
+
+```text
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+```
+
+## Bloco 339
+
+[Imagem de contexto](../../assets/originals/decb3e35fa45d6fb2935c4fe8cb0ef71e90600d316030f44dd5ddfd83385bdb1.png)
+
+```text
+ramonsampaio, [2026.12.11 15:21]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:21]
+ontem caiu o investimento feito na promoção de novo cliente timi mall, vamos pra cima timi.😎😎
+
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+```
+
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/d4e80644139682bcc22a756ddd79ce86c8601bb46061dda9295841327cd1c459.png)
+
+```text
+ramonsampaio, [2026.12.11 15:21]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:21]
+ontem caiu o investimento feito na promoção de novo cliente timi mall, vamos pra cima timi.😎😎
+
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+```
+
