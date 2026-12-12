@@ -884,3 +884,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7867815f73850e9484e7f7a38b59d95ab52b0d9ae19e9ca48e35dcfe93735cfb.png)
 [Contexto 8](../../assets/originals/047ccc2d9127d88409d70e65739f08ccbf6a86fa73d5e4db0371f5a7f555ae0e.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/931f2ee07051fc8fe8733ae7d23a837b9a59d5023e99b84edd4bff5caf624aee.png)
+
+```text
+TIMI--NO.08, [2026.12.11 21:18]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Mango, [2026.12.11 21:19]
+Boa noite
+
+Freitas, [2026.12.11 21:20]
+boa noite
+
+António Gomes, [2026.12.11 21:20]
+[ Foto ]
+
+Ferr.:, [2026.12.11 21:20]
+Boa noite
+
+𝓐𝓷𝓭𝓻𝓮𝓪, [2026.12.11 21:23]
+boa noite
+
+Branca Correia, [2026.12.11 21:24]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:24]
+Muito bom! 👍
+
+Natalie, [2026.12.11 21:24]
+[ Foto ]
+
+Natalie, [2026.12.11 21:24]
+[ Foto ]
+
+Natalie, [2026.12.11 21:24]
+Ajudei o meu amigo a juntar-se ao TIMI, dei-lhe a possibilidade de ter o dispositivo T5, tornar-se parceiro TIMI e conseguir gerar rendimentos no TIMI. Para isso, emprestei 800 USDT a este amigo.
+
+Ferr.:, [2026.12.11 21:25]
+[ Foto ]
+
+Carlos Brandão, [2026.12.11 21:26]
+Perfeito. Obrigado 💪💪
+
+RPM, [2026.12.11 21:26]
+Tudo a prestar atenção à reunião
+
+Pedrosa, [2026.12.11 21:26]
+Meu número não está na lista
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/047ccc2d9127d88409d70e65739f08ccbf6a86fa73d5e4db0371f5a7f555ae0e.png)
+[Contexto 2](../../assets/originals/4b981a784a2c43d987e5680259b59dc9ef484f82a4e74807618abd1ad6efc286.png)
+[Contexto 3](../../assets/originals/c03cc6f334b6b505da8ec1017d0f89b835b76af2e62383848336a8cc14d08a23.png)
+[Contexto 4](../../assets/originals/42584ea22b9b509fac602ba704898460a3977a9b20422b4d5a0790e449cb8328.png)
+[Contexto 5](../../assets/originals/e30284c78561cf7781b78dacfcba6398fb5001f180bdd63bf276c688e4b7c205.png)
+[Contexto 6](../../assets/originals/4dd31c871fa7d675a03fc8b18ada628c817fa3bafdce15a2f5ed11d1da90b5cf.png)
+[Contexto 7](../../assets/originals/4f6ff0332f10eed825846ee40d49dea376030524866c6106734f52ac716f74b8.png)
+[Contexto 8](../../assets/originals/931f2ee07051fc8fe8733ae7d23a837b9a59d5023e99b84edd4bff5caf624aee.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/65e79863681a564766f7609da25adaed679a354dfd1885988a31947ae4ac72e0.png)
+
+```text
+TIMI, [2026.12.11 21:12]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+Jeca, [2026.12.11 21:13]
+boa noite
+
+vargas, [2026.12.11 21:13]
+boa noite
+
+Silva, [2026.12.11 21:13]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+baltazar, [2026.12.11 21:13]
+Boa noite
+
+Miguel Santos, [2026.12.11 21:13]
+Não é assim três sorteios são realizados por mês e quando o sorteio termina os números deixam de ser válidos
+
+vargas, [2026.12.11 21:14]
+ok
+
+Junior, [2026.12.11 21:14]
+Boa noite a todos cheguei agora
+
+carlos, [2026.12.11 21:14]
+ok. Obrigado
+
+marisa, [2026.12.11 21:14]
+Boa noite
+
+Rui Lopes, [2026.12.11 21:15]
+[ Foto ]
+
+Rui Lopes, [2026.12.11 21:15]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Alda, [2026.12.11 21:15]
+Excelente
+
+Marcelo Santos, [2026.12.11 21:17]
+boa noite malta
+
+TIMI--NO.08, [2026.12.11 21:18]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 21:18]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Mango, [2026.12.11 21:19]
+Boa noite
+
+Freitas, [2026.12.11 21:20]
+boa noite
+
+António Gomes, [2026.12.11 21:20]
+[ Foto ]
+
+Ferr.:, [2026.12.11 21:20]
+Boa noite
+
+𝓐𝓷𝓭𝓻𝓮𝓪, [2026.12.11 21:23]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/931f2ee07051fc8fe8733ae7d23a837b9a59d5023e99b84edd4bff5caf624aee.png)
+[Contexto 2](../../assets/originals/d35e47668e1bdb4fe395b091d84bf37d5c55aa2e2e25c8990991675b273b432f.png)
+[Contexto 3](../../assets/originals/7455a2042322bdfc546ba06a8f2a04e15e5d7152a90953e8c632a8c1c36bab38.png)
+[Contexto 4](../../assets/originals/c2f90737f9e61c67d22f9909e682d27cdbb283b8caaddea438eaacb21cd5fe0f.png)
+[Contexto 5](../../assets/originals/8a43a1841f604f2a55ecb636a02b6541f9e5bb53d7c4dddf83ef7796ce319732.png)
+[Contexto 6](../../assets/originals/46e8300485da00e000a1a8e196742858f652a4291ad5d18818806df14a5113f3.png)
+[Contexto 7](../../assets/originals/8506d2fdeccc1752387a4663629e194bc4784cdc78c7af180bb46e437a96b7f2.png)
+[Contexto 8](../../assets/originals/65e79863681a564766f7609da25adaed679a354dfd1885988a31947ae4ac72e0.png)
+
