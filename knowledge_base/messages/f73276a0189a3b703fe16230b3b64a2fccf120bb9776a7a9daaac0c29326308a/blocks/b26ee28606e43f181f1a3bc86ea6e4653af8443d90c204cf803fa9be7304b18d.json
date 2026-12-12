@@ -1,0 +1,56 @@
+{
+  "raw_text": "Castro, [2026.12.11 19:48]\r\nboa noite\r\n\r\nAna Cunha, [2026.12.11 19:48]\r\nBoa noite equipa TIMI e James\r\n\r\nARL &ALA&JP, [2026.12.11 19:48]\r\npresente\r\n\r\nAna Cunha, [2026.12.11 19:49]\r\nBoa noite equipa TIMI e James\r\n\r\nTeresa, [2026.12.11 19:49]\r\n[ Foto ]",
+  "raw_sha256": "40d30cfa819d9b27c232f3959911d02dc03ca984d8572510447db694f7b48dab",
+  "native_headers": [
+    {
+      "author": "Castro",
+      "date": "2026-12-11",
+      "time": "19:48",
+      "offset": 0
+    },
+    {
+      "author": "Ana Cunha",
+      "date": "2026-12-11",
+      "time": "19:48",
+      "offset": 41
+    },
+    {
+      "author": "ARL &ALA&JP",
+      "date": "2026-12-11",
+      "time": "19:48",
+      "offset": 105
+    },
+    {
+      "author": "Ana Cunha",
+      "date": "2026-12-11",
+      "time": "19:49",
+      "offset": 150
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-11",
+      "time": "19:49",
+      "offset": 214
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    625,
+    272
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:40:16.588681",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.259509399998933,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "46cca907a97cf9c9e6d0627dffbcdcc4c2baa6b4137663765023e313309bbb1c",
+  "block_id": "b26ee28606e43f181f1a3bc86ea6e4653af8443d90c204cf803fa9be7304b18d",
+  "original_sha256": "3fd29002c2af86cffc2e39351b4b7d708dafb110a3ce5393260c093940a64be9",
+  "context_image": "knowledge_base/assets/originals/3fd29002c2af86cffc2e39351b4b7d708dafb110a3ce5393260c093940a64be9.png",
+  "context_image_kind": "conversation_screenshot"
+}
