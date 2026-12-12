@@ -3144,3 +3144,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/220cdb3b1f50836a01dd1d0545bdc770f91ff58ea3ce4e3bd222bb65ab54a0fa.png)
 [Contexto 8](../../assets/originals/4cb2a31cad84a39561ede739c63c2b8c8848a31178e37ded60ffeca070803317.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/e496aedf2ed4791d8472ba9bafa33fc0a32344aaf5e402de25b52ff95ca3bb58.png)
+
+```text
+Marco, [2026.12.11 20:32]
+Obrigado
+
+Adinilson Oliveira, [2026.12.11 20:32]
+ok
+
+Patrício, [2026.12.11 20:32]
+Ok
+
+joao Dakosta, [2026.12.11 20:32]
+Vamos lá
+
+luciana, [2026.12.11 20:32]
+obrigada
+
+Lima, [2026.12.11 20:32]
+ok
+
+Mary B., [2026.12.11 20:32]
+obrigado
+
+Costalonga, [2026.12.11 20:32]
+hoje eu ganho
+
+Lucena, [2026.12.11 20:32]
+obrigado
+
+Nora Teixeira, [2026.12.11 20:32]
+Boa😀
+
+Marco, [2026.12.11 20:32]
+Ok
+
+Andrei Marjineanu, [2026.12.11 20:32]
+ainda naºook
+
+maria quintinhas, [2026.12.11 20:32]
+obrigada
+
+vasco, [2026.12.11 20:32]
+ok,muito obrigado
+
+Joyce, [2026.12.11 20:32]
+Ok
+
+Carlos Henrique, [2026.12.11 20:32]
+Ok
+
+heliodoro, [2026.12.11 20:32]
+Obrigado
+
+Svitlana, [2026.12.11 20:32]
+obrigado
+
+Carlos, [2026.12.11 20:32]
+gostei demais
+
+Manuel Amândio, [2026.12.11 20:32]
+Obrigado
+
+Deus e fiel, [2026.12.11 20:32]
+ok
+
+António Gomes, [2026.12.11 20:32]
+Obrigado
+
+Ricardo, [2026.12.11 20:32]
+ok
+
+Fábio, [2026.12.11 20:32]
+obrigado
+
+Alex, [2026.12.11 20:32]
+Sim
+
+Manuel, [2026.12.11 20:32]
+ok
+
+Carlos, [2026.12.11 20:32]
+ob Sr
+
+Pedro, [2026.12.11 20:32]
+obrigado
+
+olga pitel, [2026.12.11 20:32]
+ok
+
+Filipa pires, [2026.12.11 20:32]
+boa sorte
+
+Bruna de Lima, [2026.12.11 20:32]
+Boa
+
+D. Reis, [2026.12.11 20:32]
+👍
+
+yvann, [2026.12.11 20:32]
+ok
+
+keliane, [2026.12.11 20:32]
+Ok
+
+fernando, [2026.12.11 20:32]
+Muito obrigado
+
+Rosi Bolinos, [2026.12.11 20:32]
+Obrigada
+
+Elsa, [2026.12.11 20:32]
+BoaOk
+
+Fatima Carvalho, [2026.12.11 20:32]
+😎
+
+Ramos, [2026.12.11 20:32]
+ver se tenho sorte no 1 sorteio
+
+OtaciliaSilva, [2026.12.11 20:32]
+Infelizmente n entro dessa vez
+
+Reis, [2026.12.11 20:32]
+ok
+
+Gabi, [2026.12.11 20:32]
+Obrigada
+
+Susana leal Assistente, [2026.12.11 20:32]
+Obrigada Jonathan
+
+Diogo, [2026.12.11 20:32]
+obrigada
+
+Eduardo Pita, [2026.12.11 20:32]
+Obrigado
+
+paty, [2026.12.11 20:32]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e0a7bdbaaccb9578bd9c00498abcd9c76bebd884f3e6090f921866f6c3d1799.png)
+[Contexto 2](../../assets/originals/f5eb9e9acf07b9f0db151bf5130154a8574fd278dbaa5999a797c962e01bbdb6.png)
+[Contexto 3](../../assets/originals/2149d9ca9c0b2196fa14b3c47748ce994bf09fb79fe16f95e68d77956df204c1.png)
+[Contexto 4](../../assets/originals/d173b9f127cd979728751f746536e4bf2bd37ad1f0d0977d14b4c5cd86ae04bb.png)
+[Contexto 5](../../assets/originals/1c006716ac4aa371fac47e0f5568ebb151bb16e42f465298c4266609363a40fb.png)
+[Contexto 6](../../assets/originals/a6f1e61d210dacd5da0e6c7a0b6a8065600dca9e084ab8055c3cf8ce4e7ef0d1.png)
+[Contexto 7](../../assets/originals/d9a859167cdaceebb156439868f1c40ba77e0cb4f041748e09859d649f020101.png)
+[Contexto 8](../../assets/originals/e496aedf2ed4791d8472ba9bafa33fc0a32344aaf5e402de25b52ff95ca3bb58.png)
+
