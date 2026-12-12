@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-12T13:59:43.083430",
+  "at": "2026-12-12T14:13:46.584460",
   "mode": "text_only",
-  "shift": "RECUPERACAO_SUPERVISIONADA_PROBE_11",
+  "shift": "RECUPERACAO_SUPERVISIONADA_COORDENACAO_11",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
@@ -10,7 +10,7 @@
       "read_complete": false,
       "reason": "leitura nativa por lotes",
       "group_header_verified": true,
-      "scan_key": "958a166a3db2aa0d63ef9046b8f18d1a3e86187ca559311062e89d4b9b2e09f1",
+      "scan_key": "4aba73b611f52625872de092bf02a18543f809f11da63f79480d7fc912fae0b8",
       "frames": 6,
       "boundary_review_required": false,
       "elapsed_seconds": 833.547,
@@ -168,11 +168,11 @@
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
     "native_copy_calls": 1,
-    "native_copy_seconds": 9.711,
+    "native_copy_seconds": 10.663,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 253.985,
-    "native_batch_elapsed_seconds": 14.473,
+    "elapsed_seconds": 235.172,
+    "native_batch_elapsed_seconds": 13.99,
     "native_batch_views": 1,
     "native_batch_messages": 3
   },
@@ -998,6 +998,12 @@
     },
     {
       "scan_key": "958a166a3db2aa0d63ef9046b8f18d1a3e86187ca559311062e89d4b9b2e09f1",
+      "channel": "TIMI Mall",
+      "frames": 7,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "4aba73b611f52625872de092bf02a18543f809f11da63f79480d7fc912fae0b8",
       "channel": "TIMI Mall",
       "frames": 6,
       "captured_at": "2026-12-12T04:26:33.136612"
