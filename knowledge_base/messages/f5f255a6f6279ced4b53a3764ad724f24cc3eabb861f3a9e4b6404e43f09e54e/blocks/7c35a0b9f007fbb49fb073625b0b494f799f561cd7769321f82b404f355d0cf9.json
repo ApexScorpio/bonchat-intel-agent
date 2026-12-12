@@ -1,0 +1,48 @@
+{
+  "raw_text": "Ailine, [2026.12.11 11:32]\r\nbom dia\r\n\r\nescobar, [2026.12.11 11:34]\r\n[ Foto ]\r\n\r\nWalcenyr Trindade, [2026.12.11 11:34]\r\nBons dias !\r\n\r\nescobar, [2026.12.11 11:35]\r\n[ Foto ]",
+  "raw_sha256": "3ef213743e7a01ed02519805d802885731b448f284316106ff0ed422c44d0bb4",
+  "native_headers": [
+    {
+      "author": "Ailine",
+      "date": "2026-12-11",
+      "time": "11:32",
+      "offset": 0
+    },
+    {
+      "author": "escobar",
+      "date": "2026-12-11",
+      "time": "11:34",
+      "offset": 39
+    },
+    {
+      "author": "Walcenyr Trindade",
+      "date": "2026-12-11",
+      "time": "11:34",
+      "offset": 80
+    },
+    {
+      "author": "escobar",
+      "date": "2026-12-11",
+      "time": "11:35",
+      "offset": 134
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    713,
+    218
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:26:39.422471",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6107966999989003,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "b9d2cbce3449fe25543049324b80afd244199005c87955eb2332c98fd5ef502b",
+  "block_id": "7c35a0b9f007fbb49fb073625b0b494f799f561cd7769321f82b404f355d0cf9",
+  "original_sha256": "21a1f9306829274085c73311b5c8d546e50efbc0c6d0450bb42a3171d2e20fd7",
+  "context_image": "knowledge_base/assets/originals/21a1f9306829274085c73311b5c8d546e50efbc0c6d0450bb42a3171d2e20fd7.png",
+  "context_image_kind": "conversation_screenshot"
+}
