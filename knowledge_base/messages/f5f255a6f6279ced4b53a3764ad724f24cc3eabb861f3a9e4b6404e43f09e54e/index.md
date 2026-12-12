@@ -426,3 +426,229 @@ Ferr.:, [2026.12.11 23:41]
 [ Foto ]
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/953103afba4b2c95bdc21a73b97ebac81db92eb0b261f4d61db90de4030a1952.png)
+
+```text
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+
+Tiago, [2026.12.11 23:23]
+primeiro levantamento
+
+Denis Cabral, [2026.12.11 23:24]
+[ Foto ]
+
+Ferr.:, [2026.12.11 23:41]
+Quero agradece ao meu gestor Theodore pelo o número da sorte de hoje , já está na minha conta TIMI os 50 USDT isto é seriedade comprometimento  … empresa TIMI maravilhosa gestor nota 10000””% 
+
+
+
+Obs: O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+21:32
+
+Nota 10000”% parabéns mesmo
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/6fe049d3b26ecd8290ced9c8f679598d0b969ddde29c9bbd8cb7636ef425e10c.png)
+
+```text
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+
+Tiago, [2026.12.11 23:23]
+primeiro levantamento
+
+Denis Cabral, [2026.12.11 23:24]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/dfe957bb0539e2643a9fd84cd95b17203ceb98f8e57c1fd2ed0d16c7141eb64d.png)
+
+```text
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+
+Ernesto Nunes, [2026.12.11 23:11]
+Levantamento feito obrigado Timi
+
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+
+Tiago, [2026.12.11 23:23]
+primeiro levantamento
+
+Denis Cabral, [2026.12.11 23:24]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/5644e614d282946546f51c56d1f510795b3a22c00a5a37e483064d7ac7e9d378.png)
+
+```text
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+
+Ernesto Nunes, [2026.12.11 23:11]
+Levantamento feito obrigado Timi
+
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1b58187b189be4f0ec09102115f6e1efa78a4fe6c05972284703799e83aefb8a.png)
+
+```text
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+
+Ernesto Nunes, [2026.12.11 23:11]
+Levantamento feito obrigado Timi
+
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/15987c389b08867cc0386e4d6ac3635a5ba4eeead4cfae6fdf73654447f21b10.png)
+
+```text
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+
+Ernesto Nunes, [2026.12.11 23:11]
+Levantamento feito obrigado Timi
+
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/ae394aa7afb5006d67af71f24e578d05e9bb9d7cfd8d3c368bcca1a758ee8647.png)
+
+```text
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/6f5bff2ebc7e462493b37446e9ceb83ea9f66f0f46f4c52dc28539e0ad6c1aec.png)
+
+```text
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e0a47b51307807fd71cd751aecc5826842fe2bbb3d1e1c30aa52a79166623d3c.png)
+
+```text
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
