@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T00:03:50.098277",
+  "at": "2026-12-12T00:03:58.313711",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (sobreposicao corrigida)",
   "target_date": "2026-12-11",
@@ -146,7 +146,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c",
@@ -165,7 +165,7 @@
     "native_copy_seconds": 251.624,
     "reused_frames": 1,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 610.469
+    "elapsed_seconds": 618.687
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
