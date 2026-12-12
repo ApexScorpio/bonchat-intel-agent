@@ -3981,3 +3981,144 @@ Gonçalo, [2026.12.11 19:56]
 [ Foto ]
 ```
 
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/09698af1e3a254f4beb3cf6302b186a6cd886a148e370353c8331fdf418576dc.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/b2f9b15303aa2c64a92343cecec2d91720f5e98a9e197469564539840dea3b30.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/2d76aebc7d48dbe317628730d372fe58bf99d045c6ec2eeb3e20517ba3b95805.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/69b073fbd5ccc8473a571e0f11c5e728d06c52f3452130548457458dc41e6776.png)
+
+```text
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/522b1f343cf9168f03f1547a91c41ad2cbc199d62e0f762398b613a5366589a9.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/080585bee330358275768fa056492918705b7c2bc0a40b7046010ac676ff9272.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/7d301e6f849432cce03c9bee0ef73132eb54c23e378b91da445ae3a0a283bd3f.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/f194abbbf97a4479db809168034dd7a7e38d5548938e699b058a362c97fdbae1.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+```
+
