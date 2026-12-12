@@ -1,0 +1,36 @@
+{
+  "raw_text": "SiriusBar, [2026.12.11 19:18]\r\n[ Foto ]\r\n\r\nGênero da Cruz, [2026.12.11 19:20]\r\n[ Foto ]",
+  "raw_sha256": "408b53ca8527cd7136de81735d2bf8c55eff97fe1439b6df68c165cffa0a17bd",
+  "native_headers": [
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-11",
+      "time": "19:18",
+      "offset": 0
+    },
+    {
+      "author": "Gênero da Cruz",
+      "date": "2026-12-11",
+      "time": "19:20",
+      "offset": 43
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    700,
+    196
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:57:04.690765",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.47391260007862,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "35d1830685c6cb33091604b55b9dfa62c61ba5dd1ad28661b1ba7d7d85bd7885",
+  "block_id": "e23d109adb227cac48b048eb90816368e74cca68e00414d809b09b5a3f00ce86",
+  "original_sha256": "22d09e8e167886f258d8039707db85d9da23afb85e16af0ebcbb1c91c7532192",
+  "context_image": "knowledge_base/assets/originals/22d09e8e167886f258d8039707db85d9da23afb85e16af0ebcbb1c91c7532192.png",
+  "context_image_kind": "conversation_screenshot"
+}

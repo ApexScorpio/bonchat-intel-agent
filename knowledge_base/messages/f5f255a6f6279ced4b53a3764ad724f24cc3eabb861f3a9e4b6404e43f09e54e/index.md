@@ -9797,3 +9797,128 @@ Constança, [2026.12.11 19:34]
 [ Foto ]
 ```
 
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/ea36639d83eb2ef2c5a86b93e5a8b5f5eed2d7f1275756644569b7e7324f8f2f.png)
+
+```text
+Gênero da Cruz, [2026.12.11 19:21]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/f5ff50e283ad79e2e1543e0327f2f85aa52346a6b8bcb06a8badf2082a301d7c.png)
+
+```text
+Gênero da Cruz, [2026.12.11 19:20]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/4a0c7c71480152f127f6ec73280daccd1890aa2ed96a65c3821bea1d9313046c.png)
+
+```text
+Gênero da Cruz, [2026.12.11 19:20]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/54cc46abb0022e2afd91954fa085d7263a587832e6b7612c739986a8459136d2.png)
+
+```text
+SiriusBar, [2026.12.11 19:18]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 19:20]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/9a70ff88d02faeeec5b55769b2bc6752a34946895710f40f76e4adc763e79458.png)
+
+```text
+SiriusBar, [2026.12.11 19:18]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 19:20]
+[ Foto ]
+```
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/22d09e8e167886f258d8039707db85d9da23afb85e16af0ebcbb1c91c7532192.png)
+
+```text
+SiriusBar, [2026.12.11 19:18]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 19:20]
+[ Foto ]
+```
+
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/547531b60c37f5a2ec6d6ea3990fd3a18ed1649f333bfa4b8b41b85006cb48d0.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+[ Foto ]
+
+SiriusBar, [2026.12.11 19:18]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 19:20]
+[ Foto ]
+```
+
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/8fa8f3989b516d9ec2e0d874533c7d8bc5c2a731259b169362a920e5c29f29fb.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+[ Foto ]
+
+SiriusBar, [2026.12.11 19:18]
+[ Foto ]
+```
+
+## Bloco 407
+
+[Imagem de contexto](../../assets/originals/9046117398ff022890ab0f7518c0a3f3546ba0a827d87f28e5ae798e5a5d1339.png)
+
+```text
+Sílvia Diogo, [2026.12.11 19:14]
+unte-se a nós todas as noites às 19h30 para descobrir mais novidades sobre a TIMI Na minha transmissão em direto poderá aprender estratégias para aumentar os seus rendimentos e ficar a par de todas as últimas novidades da TIMI
+
+📌 Horário da transmissão: 11 de dezembro de 2026 sexta-feira das 19h30 às 20h30
+
+Link da transmissão:
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal:
+https://www.youtube.com/@timisharinginstrucoes
+
+Sílvia Diogo, [2026.12.11 19:14]
+[ Foto ]
+
+SiriusBar, [2026.12.11 19:18]
+[ Foto ]
+```
+
