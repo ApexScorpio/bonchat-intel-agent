@@ -2908,3 +2908,191 @@ TIMI-Jonathan, [2026.12.11 20:40]
 [ Foto ]
 ```
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/0155c890315cf005d5673e3d390fdaf9373d737b2cb5efe46419391069057992.png)
+
+```text
+Manuel, [2026.12.11 20:40]
+parabéns aos parceiros vencedores
+
+paloma, [2026.12.11 20:40]
+obrigada
+
+joaquim, [2026.12.11 20:40]
+Não consigo ver
+
+Fabiano, [2026.12.11 20:40]
+parabéns aos vencedores
+
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/796a781ee3582b23a34e03477eba3fb78804eee3ea95a62692f1f63a506d86d2.png)
+
+```text
+maria quintinhas, [2026.12.11 20:40]
+Parabéns  aus vencedores  mas eu n tive direito
+
+jak, [2026.12.11 20:40]
+Parabéns ao vendedor
+
+maria quintinhas, [2026.12.11 20:40]
+au numero
+
+Manuel, [2026.12.11 20:40]
+parabéns aos parceiros vencedores
+
+paloma, [2026.12.11 20:40]
+obrigada
+
+joaquim, [2026.12.11 20:40]
+Não consigo ver
+
+Fabiano, [2026.12.11 20:40]
+parabéns aos vencedores
+
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/31c832d40440f20c519c88d7808fe42f9a0aa62afedb780425de5f71c7da076a.png)
+
+```text
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+
+Mary B., [2026.12.11 20:39]
+Parabéns para os vencedores
+
+cynthia, [2026.12.11 20:39]
+Parabéns aos vencedores ❤️❤️
+
+Sâmara, [2026.12.11 20:39]
+meu salário ainda não caiu.
+
+Costalonga, [2026.12.11 20:39]
+não dá pra ver direito 😢
+
+maria quintinhas, [2026.12.11 20:40]
+Parabéns  aus vencedores  mas eu n tive direito
+
+jak, [2026.12.11 20:40]
+Parabéns ao vendedor
+
+maria quintinhas, [2026.12.11 20:40]
+au numero
+
+Manuel, [2026.12.11 20:40]
+parabéns aos parceiros vencedores
+
+paloma, [2026.12.11 20:40]
+obrigada
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/2a9cb47b8e96d249bc0fabd9888945ecdce2441f01300bf318099622671f7127.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+
+Mary B., [2026.12.11 20:39]
+Parabéns para os vencedores
+
+cynthia, [2026.12.11 20:39]
+Parabéns aos vencedores ❤️❤️
+
+Sâmara, [2026.12.11 20:39]
+meu salário ainda não caiu.
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/4cb3b76d262e040cea964c0b6456d092ad8be8cb94af80d698b3382ad7e71ee2.png)
+
+```text
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/bc6e8b02d4193b5e3506e988487ff39a3f0c85c9a306e00a239b83d7ac10c300.png)
+
+```text
+António Freitas, [2026.12.11 20:39]
+obrigado
+
+André, [2026.12.11 20:39]
+obrigado
+
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+```
+
