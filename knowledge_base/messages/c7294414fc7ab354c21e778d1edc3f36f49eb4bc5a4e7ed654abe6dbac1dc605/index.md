@@ -8614,3 +8614,230 @@ Katty, [2026.12.11 12:25]
 [ Foto ]
 ```
 
+## Bloco 460
+
+[Imagem de contexto](../../assets/originals/ebd838441476e3f836c22214966d551892854f56e240b2550170ebf1ac6e7990.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Katty, [2026.12.11 12:25]
+[ Foto ]
+```
+
+## Bloco 461
+
+[Imagem de contexto](../../assets/originals/37fc002b136dc8e1fbf84df65117bdd48598419796575bb0068fdf56a095ccda.png)
+
+```text
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+😎
+
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 462
+
+[Imagem de contexto](../../assets/originals/2df908421af3bd54fbb224300aac96c01a35a8ea721c20c0c727ab5264fb1271.png)
+
+```text
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+😎
+
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 463
+
+[Imagem de contexto](../../assets/originals/4a5f22b5cb7283eb0738fc844244fade4b67d4ec06dfa5157faee11b390b3b9c.png)
+
+```text
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+😎
+
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 464
+
+[Imagem de contexto](../../assets/originals/cfc75528092d063ed006d83fe59efd9941db125725fcffaac7242f140269f318.png)
+
+```text
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+😎
+
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 465
+
+[Imagem de contexto](../../assets/originals/9804be95c87b9388429c04a42875d31b4e431f6fe52de993638003ea6f4f6da6.png)
+
+```text
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+```
+
+## Bloco 466
+
+[Imagem de contexto](../../assets/originals/04bfe5b0cd5864a98431290f92a922baac2536b21c458b30c5475266ebbfae1a.png)
+
+```text
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+```
+
+## Bloco 467
+
+[Imagem de contexto](../../assets/originals/871cb0a7a5109fcef43e58b8a2f7551fc5fdcf207ad4a00531d2a8610794e5c1.png)
+
+```text
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+```
+
+## Bloco 468
+
+[Imagem de contexto](../../assets/originals/736d60aa4dbb195d563166c8b4bec30954752c9c0fca1f8c528b40391ad8cbfd.png)
+
+```text
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+```
+

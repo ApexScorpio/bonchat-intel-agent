@@ -1,0 +1,36 @@
+{
+  "raw_text": "Mónica, [2026.12.11 12:20]\r\n[ Foto ]\r\n\r\nRosi Soares, [2026.12.11 12:21]\r\n[ Foto ]",
+  "raw_sha256": "8185df6773b57d49f3aada0764f1909739f9a03f9b6901d33f6addf99d94d56b",
+  "native_headers": [
+    {
+      "author": "Mónica",
+      "date": "2026-12-11",
+      "time": "12:20",
+      "offset": 0
+    },
+    {
+      "author": "Rosi Soares",
+      "date": "2026-12-11",
+      "time": "12:21",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    602,
+    446
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:26:37.495645",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4441945999860764,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "28fb3fdd22484e15bc45ec90fd6c098546b9357dbe5e6e16d471b09dcdafa25d",
+  "block_id": "76532d9e9c35c6bf8fcc7f69a1dbfd1fdc19cae1ff65676486520e4c93bfe056",
+  "original_sha256": "871cb0a7a5109fcef43e58b8a2f7551fc5fdcf207ad4a00531d2a8610794e5c1",
+  "context_image": "knowledge_base/assets/originals/871cb0a7a5109fcef43e58b8a2f7551fc5fdcf207ad4a00531d2a8610794e5c1.png",
+  "context_image_kind": "conversation_screenshot"
+}
