@@ -1,0 +1,50 @@
+{
+  "raw_text": "Tiago Jorge, [2026.12.11 19:57]\r\nboa noite\r\n\r\nXinha, [2026.12.11 19:57]\r\nboa noite\r\n\r\nSr Sousa, [2026.12.11 19:57]\r\n[ Foto ]\r\n\r\nPlacido, [2026.12.11 19:57]\r\nPresente e boa noite",
+  "raw_sha256": "93762786af8eec373ac4253158ed1ac722208c9c6652b383ac2c853a57976efe",
+  "native_headers": [
+    {
+      "author": "Tiago Jorge",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 0
+    },
+    {
+      "author": "Xinha",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 46
+    },
+    {
+      "author": "Sr Sousa",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 86
+    },
+    {
+      "author": "Placido",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 128
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    226
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:55:36.549375",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.0197055001044646,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "5e8e9c7b809d21fa11254a577a110b0318c54f85f3a84e1ea6cc791d8d7fc608",
+  "block_id": "e68cd19ec7c40ee5a7d382c7c0f01ba5aa583a205b892177ed9af716e636dfa5",
+  "original_sha256": "4c969d241f8cd938c14dce3b9217a019aa5e7b1c26060a9213ef3429484432ea",
+  "context_image": "knowledge_base/assets/originals/4c969d241f8cd938c14dce3b9217a019aa5e7b1c26060a9213ef3429484432ea.png",
+  "context_image_kind": "conversation_screenshot"
+}
