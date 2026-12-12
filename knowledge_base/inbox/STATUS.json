@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-12T15:26:44.681390",
+  "at": "2026-12-12T15:33:22.615783",
   "mode": "text_only",
-  "shift": "RECUPERACAO_SUPERVISIONADA_SELECAO_11",
+  "shift": "RECUPERACAO_SUPERVISIONADA_SELECAO_INFERIOR_11",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
@@ -17,7 +17,7 @@
       "native_blocks": 107,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE"
+      "error_code": "BONCHAT_NATIVE_BOTTOM_MESSAGE_NOT_CONFIRMED"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -168,14 +168,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 52,
-    "native_copy_seconds": 449.091,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 3016.297,
-    "native_batch_elapsed_seconds": 2624.107,
-    "native_batch_views": 409,
-    "native_batch_messages": 1177
+    "elapsed_seconds": 214.25
   },
   "purpose": null,
   "scope_id": null,
@@ -1021,6 +1018,5 @@
       "frames": 501,
       "captured_at": "2026-12-12T05:10:24.129650"
     }
-  ],
-  "latest_native_commit": "b8129b1835f3ee00e16f34679355d64a545cab00"
+  ]
 }
