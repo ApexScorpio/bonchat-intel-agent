@@ -2343,3 +2343,135 @@ Clara, [2026.12.11 21:00]
 [ Foto ]
 ```
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/a873941ce1437d4c37ce072d514bbb85fce0ecd55b607ef4b123d6ae56bc7ca4.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/6ba583dbeb0f368ffc9305e5295dd6e48743a16a715f7c079136875097b1bb61.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/29a49d88c5d96487c58eb22d8a343eed3763d933624796b3ee8238e4167ebdbe.png)
+
+```text
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/1b48b2aeab0de3ea13e9f8e107197f5cceb73bd6f009ccefc2869431aaf9961f.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/86bef72b24320183e22296b0d9b5b7d00efe9662d7b3b97dc119fbb55252f2a5.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/b0c663fdea5cf2d20d9a3aa3545d4bf575df1f9e2a84b0a05e7a59a621283d97.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/5ec1379e878275dd1d9d03eae82c98eeec20a808d1b0529dd69e1d39a8881eb7.png)
+
+```text
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/c93563e780eaba96300a93067699c238a8efa2f94d3d41e00900bf2fe03a7826.png)
+
+```text
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+```
+
