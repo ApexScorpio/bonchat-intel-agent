@@ -5118,3 +5118,184 @@ iris, [2026.12.11 19:52]
 [ Foto ]
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/eab7951977d3f806343da1ed61a001b2386c8ab774e5fb557155e92c308ff926.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:51]
+👏🏻👏🏻
+
+Manuel, [2026.12.11 19:51]
+Boa noite 🌙 Equipa do Gestor Alexey
+
+Isabel Nobre, [2026.12.11 19:51]
+Boa noite
+
+Fabíola Mourão, [2026.12.11 19:51]
+Boa noite
+
+Anderson Felipe, [2026.12.11 19:52]
+Qual código bike ?
+
+iris, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/b192142dcc3fdd54837fafc3d4046297452037b20127328390b5e134d04a7746.png)
+
+```text
+Manuel, [2026.12.11 19:51]
+Boa noite 🌙 Equipa do Gestor Alexey
+
+Isabel Nobre, [2026.12.11 19:51]
+Boa noite
+
+Fabíola Mourão, [2026.12.11 19:51]
+Boa noite
+
+Anderson Felipe, [2026.12.11 19:52]
+Qual código bike ?
+
+iris, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/ffa8b16a49ecae4e1afd4fa9b7f8ab825f361edc2f194174ec3f114706ef5822.png)
+
+```text
+Isabel Nobre, [2026.12.11 19:51]
+Boa noite
+
+Fabíola Mourão, [2026.12.11 19:51]
+Boa noite
+
+Anderson Felipe, [2026.12.11 19:52]
+Qual código bike ?
+
+iris, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/3a9e965ee42cbc3aa30c5ea9eca10bc654adeeb2aafd3067e00635955c401d52.png)
+
+```text
+Fabíola Mourão, [2026.12.11 19:51]
+Boa noite
+
+Anderson Felipe, [2026.12.11 19:52]
+Qual código bike ?
+
+iris, [2026.12.11 19:52]
+[ Foto ]
+
+Infinity, [2026.12.11 19:52]
+684565
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/93708da6e0b532de233ab38029eb8e686b0c01ca1c2c856b2411e55b4b7eb2c4.png)
+
+```text
+Anderson Felipe, [2026.12.11 19:52]
+Qual código bike ?
+
+iris, [2026.12.11 19:52]
+[ Foto ]
+
+Infinity, [2026.12.11 19:52]
+684565
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/78e626c618b4ff24f6f1491cb23ff49b7c9ab58118f376c7501e34fd23222ec9.png)
+
+```text
+iris, [2026.12.11 19:52]
+[ Foto ]
+
+Infinity, [2026.12.11 19:52]
+684565
+
+TIMI--NO.08, [2026.12.11 19:52]
+[ Vídeo ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/f9bf73cd05fb298d7de19ad3806baa98269e57b60cef369de3ab4f73d86f5661.png)
+
+```text
+iris, [2026.12.11 19:52]
+[ Foto ]
+
+Infinity, [2026.12.11 19:52]
+684565
+
+TIMI--NO.08, [2026.12.11 19:52]
+[ Vídeo ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/a4cda11062bd50b9543e55cbf7824fa243773f38b70e69d1d242489fe7f2cd3e.png)
+
+```text
+iris, [2026.12.11 19:52]
+[ Foto ]
+
+Infinity, [2026.12.11 19:52]
+684565
+
+TIMI--NO.08, [2026.12.11 19:52]
+[ Vídeo ]
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/6f81c39919570f88fd5b395abddeba6127bbfd94a2b5fc3d8a871a04c677ea84.png)
+
+```text
+iris, [2026.12.11 19:52]
+[ Foto ]
+
+Infinity, [2026.12.11 19:52]
+684565
+
+TIMI--NO.08, [2026.12.11 19:52]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:52]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/66909554f9a7b34c301b0b37d0def3d0fc487ce74577e246414e7431de82ad95.png)
+
+```text
+iris, [2026.12.11 19:52]
+[ Foto ]
+
+Infinity, [2026.12.11 19:52]
+684565
+
+TIMI--NO.08, [2026.12.11 19:52]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:52]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+```
+
