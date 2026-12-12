@@ -1,0 +1,42 @@
+{
+  "raw_text": "Iza, [2026.12.11 21:16]\r\n[ Foto ]\r\n\r\nMárcia Oliveira, [2026.12.11 21:19]\r\nExecelente reunião\r\n\r\nFerr.:, [2026.12.11 21:27]\r\n[ Foto ]",
+  "raw_sha256": "6aeb461e88ebc43f3b47b6b72911d7074410fdb22f4cc3139b0f22aaccc0b859",
+  "native_headers": [
+    {
+      "author": "Iza",
+      "date": "2026-12-11",
+      "time": "21:16",
+      "offset": 0
+    },
+    {
+      "author": "Márcia Oliveira",
+      "date": "2026-12-11",
+      "time": "21:19",
+      "offset": 37
+    },
+    {
+      "author": "Ferr.:",
+      "date": "2026-12-11",
+      "time": "21:27",
+      "offset": 96
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    582,
+    364
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T00:46:15.949485",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2534412998938933,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "4bd98e665d47d4803ba3f4be723719e2d8d66fb43f16e1565598f61380e828a9",
+  "frame_hash": "954e50fe264b472a0c0e64485dd5c74cb2c8d0cb8f43b985920588752608955a",
+  "block_id": "42dab87e82f803d7c12d7b12651f2983cb15f4eec5114eb6db7bac54e486dba1",
+  "original_sha256": "7bf45e6cf0ae318db201dc09cf1ff4a359a0fd25c586382effaf40a2b8a10ccb",
+  "context_image": "knowledge_base/assets/originals/7bf45e6cf0ae318db201dc09cf1ff4a359a0fd25c586382effaf40a2b8a10ccb.png",
+  "context_image_kind": "conversation_screenshot"
+}

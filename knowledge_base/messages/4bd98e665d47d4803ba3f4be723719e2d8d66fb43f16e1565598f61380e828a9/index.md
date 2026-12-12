@@ -506,3 +506,225 @@ Arnaldo, [2026.12.11 22:14]
 boa noite
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/631d6d0568b765fd5e46a47ac5c23c4d3e1c3970585625157a35195f7cac8ae7.png)
+
+```text
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/9e9ed38aca4ded85de17d8363f2e6619f837200f6f3a6e846eb85015a3ccb12c.png)
+
+```text
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+
+Nhaka, [2026.12.11 22:04]
+💪
+
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/55c4322488f31cd350b249191e4929d07c7abe70faf095760a3cc9814f9230cd.png)
+
+```text
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+
+Nhaka, [2026.12.11 22:04]
+💪
+
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/009441435bdf907f2d43bbecc37469214a45bfd28fc61d7421018a09d1d25948.png)
+
+```text
+Sónia Leal, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+
+Ana Silva, [2026.12.11 21:56]
+👏👏🩷💪
+
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1fa8f2383475b2b4d83a488fce07d605bbc8d3bd218d4991971ee37e1d64de72.png)
+
+```text
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Sónia Leal, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/aea106ad9abee36acd0e47def5d03a21929d873aba8bab9c27b9dc803e135ca5.png)
+
+```text
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Sónia Leal, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/4654aa38dba52e5810406bdea69f4cedf00bd91423d10134182a0596559868c7.png)
+
+```text
+Márcia Oliveira, [2026.12.11 21:19]
+Execelente reunião
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Sónia Leal, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/7bf45e6cf0ae318db201dc09cf1ff4a359a0fd25c586382effaf40a2b8a10ccb.png)
+
+```text
+Iza, [2026.12.11 21:16]
+[ Foto ]
+
+Márcia Oliveira, [2026.12.11 21:19]
+Execelente reunião
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/8d920cdd9867e09bd7db732a1a8c74fa022d9e716e0eb5edb6009a1befea972a.png)
+
+```text
+Moura, [2026.12.11 20:56]
+É um excelente  prémio!
+Qualquer dia, podes ser tu! 👍
+
+JE Castanheira, [2026.12.11 20:57]
+😀😀😀 Espero que sim! Vamos trabalhar para isso 👍👍👍
+
+RRego, [2026.12.11 20:58]
+boa noite
+
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+```
+
