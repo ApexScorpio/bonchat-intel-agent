@@ -5211,3 +5211,126 @@ Theodore, [2026.12.11 21:15]
 [ Vídeo ]
 ```
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/b40da1cb03e36a4e99622e3c3dff1898ff5fc5563ce18eff762b3d70aa243bb8.png)
+
+```text
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+Este passo não é apenas a transição da participação individual para o desenvolvimento de uma equipa, mas também um processo de treinar a capacidade de comunicação, a capacidade de organização e o sentido de responsabilidade.
+
+Theodore, [2026.12.11 21:14]
+Terceiro passo: aproveitar o plano de realização de elite para lutar pela recompensa de promoção.
+
+Theodore, [2026.12.11 21:14]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/753005b582f9d50d105b9f357eb06b9a2c3db6dd378456057ba33004ce9590cf.png)
+
+```text
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+Este passo não é apenas a transição da participação individual para o desenvolvimento de uma equipa, mas também um processo de treinar a capacidade de comunicação, a capacidade de organização e o sentido de responsabilidade.
+
+Theodore, [2026.12.11 21:14]
+Terceiro passo: aproveitar o plano de realização de elite para lutar pela recompensa de promoção.
+
+Theodore, [2026.12.11 21:14]
+[ Vídeo ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/25eb1789386a7017f3a02df716d325cbadb401e117f9c6df78853ae0a3325169.png)
+
+```text
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+Este passo não é apenas a transição da participação individual para o desenvolvimento de uma equipa, mas também um processo de treinar a capacidade de comunicação, a capacidade de organização e o sentido de responsabilidade.
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/1174a724abe03b75eb5c4855788788117b0cc9e62d1f7bf0042dcd87f8c379f4.png)
+
+```text
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/6578cbe515148f17fb6940d36fb4b9e36765c47a9be4a89ac5940b2d4523c365.png)
+
+```text
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/3b523969a2950e1b78018dfb6860c9cc2c621d5b346a430ad78e43987ed740fc.png)
+
+```text
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/e53fe5078f718b11143a17ebfcbabbd73e49d7d1f0a396d837bbbf2e0cba26e8.png)
+
+```text
+Theodore, [2026.12.11 21:12]
+Quando o membro cumprir as condições correspondentes de acordo com os requisitos formais do desafio de progressão, podes solicitar a recompensa por progressão segundo as regras.
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/77b598ba6f9c8efe6345853c21aff06f4f6ad7b1f33c00e337c8a57ecd767452.png)
+
+```text
+Theodore, [2026.12.11 21:11]
+Todos devem ter bem claro: a recompensa por progressão começa a contar a partir da data de adesão oficial do novo membro, e é obrigatório desenvolver com sucesso o primeiro membro no prazo de 15 dias para cumprir as condições da recompensa.
+
+Theodore, [2026.12.11 21:12]
+Através de jantares, encontros de amigos ou pequenas reuniões de formação, partilhar as informações relevantes, para que a outra pessoa compreenda bem o projeto e as condições de participação, e depois decida por si própria se participa ou não.
+
+Theodore, [2026.12.11 21:12]
+Quando o membro cumprir as condições correspondentes de acordo com os requisitos formais do desafio de progressão, podes solicitar a recompensa por progressão segundo as regras.
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
