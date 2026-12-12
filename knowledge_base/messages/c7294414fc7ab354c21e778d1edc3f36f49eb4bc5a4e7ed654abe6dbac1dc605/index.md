@@ -9969,3 +9969,187 @@ timiltz.com
 Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
 ```
 
+## Bloco 541
+
+[Imagem de contexto](../../assets/originals/a47017010d66a7b2777f3274f16251c9cf06db4ebb5c1cb7d84d53233114cc46.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:48]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Paulo formiga, [2026.12.11 11:50]
+alguem me pode esclarecer
+
+Othão, [2026.12.11 11:51]
+[ Foto ]
+```
+
+## Bloco 542
+
+[Imagem de contexto](../../assets/originals/92eccf1df6b27ca850f57abea07ec013cf367efc085cc2d9d8e7e9fc88275cb8.png)
+
+```text
+Suzana Alcantara, [2026.12.11 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:48]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Paulo formiga, [2026.12.11 11:50]
+alguem me pode esclarecer
+
+Othão, [2026.12.11 11:51]
+[ Foto ]
+```
+
+## Bloco 543
+
+[Imagem de contexto](../../assets/originals/9221a55cfab6151ec5233fbfe7910b06c2b777182841c40b3978a621f50b5f67.png)
+
+```text
+Suzana Alcantara, [2026.12.11 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:48]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Paulo formiga, [2026.12.11 11:50]
+alguem me pode esclarecer
+```
+
+## Bloco 544
+
+[Imagem de contexto](../../assets/originals/41b51216f6dbd5533c2cdf30b79a1e05d40e48d6ebfc8f29b3ccca007a29272d.png)
+
+```text
+Miguel Santos, [2026.12.11 11:46]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.11 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:48]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 545
+
+[Imagem de contexto](../../assets/originals/7990de6ff2b2e4ffea7475943e119d7dcf718e24cb95556921eebe7d1bb0c7ef.png)
+
+```text
+Miguel Santos, [2026.12.11 11:46]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.11 11:48]
+[ Foto ]
+```
+
+## Bloco 546
+
+[Imagem de contexto](../../assets/originals/37b7a04ad430dc04ca0fabecac235c103d857fbb73ea39ceca7df0692fedf2ec.png)
+
+```text
+Miguel Santos, [2026.12.11 11:46]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.11 11:48]
+[ Foto ]
+```
+
+## Bloco 547
+
+[Imagem de contexto](../../assets/originals/994a0c0d21b13d661104c5b8900068792a49ca99fa0b334d2c2af0d66a0192ce.png)
+
+```text
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 11:45]
+bom dia
+
+Denise, [2026.12.11 11:45]
+bom dia a todos
+
+Miguel Santos, [2026.12.11 11:46]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.11 11:48]
+[ Foto ]
+```
+
+## Bloco 548
+
+[Imagem de contexto](../../assets/originals/90324dc26356fcaec641800d704f3ab7b7d9c6e631cb1f2bcf9c1306f3d5eb20.png)
+
+```text
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 11:45]
+bom dia
+
+Denise, [2026.12.11 11:45]
+bom dia a todos
+
+Miguel Santos, [2026.12.11 11:46]
+[ Foto ]
+```
+
+## Bloco 549
+
+[Imagem de contexto](../../assets/originals/6ea3528b20899fc28abecd52148c865826917a49ba6bf86d4c00f5b3070d191d.png)
+
+```text
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 11:45]
+bom dia
+
+Denise, [2026.12.11 11:45]
+bom dia a todos
+
+Miguel Santos, [2026.12.11 11:46]
+[ Foto ]
+```
+
