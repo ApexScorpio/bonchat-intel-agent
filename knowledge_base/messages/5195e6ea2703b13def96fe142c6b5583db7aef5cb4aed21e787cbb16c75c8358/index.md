@@ -5831,3 +5831,214 @@ Victor De Avila, [2026.12.11 16:05]
 Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
 ```
 
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/5d17964d66f993fd02c7d99d31b0eaf2e301e05a57e6fdb00017742296882637.png)
+
+```text
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+Vailavai, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/42e27e6b83f401917ef7a3a3850bce1aa80aa173e43601eb6adeeab0ba5602ff.png)
+
+```text
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+Vailavai, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/df3377890331e7017bb8179d532d92a8b534d7fbf20d1cb5e44ea860c0ecdba2.png)
+
+```text
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/54e2ca84ac91f0de62ade592d49eeb7a050ece6ee9d4594edb7635f4bc951c62.png)
+
+```text
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+Vailavai, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/a2df8e42379c478dacd371395fd0d067140a145d304ce54e00a4a1aa514b0ec1.png)
+
+```text
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+Vailavai, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/333405be1021a3284913fdd4ee1428bfa1664d341df1d415e365a6bff0ff3856.png)
+
+```text
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/13d085e0c78cf444fb0a88a2bbcda3f57e96561693b71957d7d27c04ec10d30c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/26932d39a904b1ea82eed09155445ed6300b2fb87da9b52c285ed8f252a05e75.png)
+
+```text
+Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+ARL &ALA&JP, [2026.12.11 15:47]
+meus parabéns.
+
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+```
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/39a3ee3ccb799eb653b12df1f55975e63b2e0dcf798a09fba1ea47ac9a5804c0.png)
+
+```text
+Infinity, [2026.12.11 15:46]
+[ Foto ]
+
+Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+ARL &ALA&JP, [2026.12.11 15:47]
+meus parabéns.
+
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+```
+
