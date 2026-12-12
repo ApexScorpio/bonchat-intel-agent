@@ -6550,3 +6550,193 @@ Júlio, [2026.12.11 20:10]
 2
 ```
 
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/8c0ff68bdae597d72d4673c90cf08efd292394bf3a43f221e857fac15bb295b4.png)
+
+```text
+FabioPires, [2026.12.11 20:10]
+Boa noite
+
+Joana Sofia, [2026.12.11 20:10]
+2
+
+stanley alberto, [2026.12.11 20:10]
+1
+
+Nuno Afilhado, [2026.12.11 20:10]
+2
+
+lucy, [2026.12.11 20:10]
+2
+
+Ion Ursu, [2026.12.11 20:10]
+6
+
+Svetlana Percic, [2026.12.11 20:10]
+3
+
+alexandre, [2026.12.11 20:10]
+Formei minha equipe, fiz o upgrade
+
+Adinilson Oliveira, [2026.12.11 20:10]
+1
+
+Carlos Henrique, [2026.12.11 20:10]
+2
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/1add5fcfa3973485e22c7875881f7578dde4f520258268421c5093efd15a7200.png)
+
+```text
+RICKI PIRI, [2026.12.11 20:10]
+5
+
+Santiago, [2026.12.11 20:10]
+10
+
+Abreu, [2026.12.11 20:10]
+4
+
+João Dias, [2026.12.11 20:10]
+sim 
+estou motivado 
+passei a Agente Nivel 2
+
+Andreia Marques, [2026.12.11 20:10]
+1
+
+joao Dakosta, [2026.12.11 20:10]
+Vários parceiros
+
+FabioPires, [2026.12.11 20:10]
+Boa noite
+
+Joana Sofia, [2026.12.11 20:10]
+2
+
+stanley alberto, [2026.12.11 20:10]
+1
+
+Nuno Afilhado, [2026.12.11 20:10]
+2
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/86859cc6fd3abcad388a3f322d3826afc5eccfee707caab873bfb4df8e1ed162.png)
+
+```text
+Samuel, [2026.12.11 20:10]
+ajudei a formar um agente junior
+
+Victor Bruno, [2026.12.11 20:10]
+Vendi uma T3 e me tornei agente nível 1
+
+Valdemar Baptista, [2026.12.11 20:10]
+2
+
+Irailde, [2026.12.11 20:10]
+5
+
+Coelho, [2026.12.11 20:10]
+4
+
+sampaio, [2026.12.11 20:10]
+2
+
+RICKI PIRI, [2026.12.11 20:10]
+5
+
+Santiago, [2026.12.11 20:10]
+10
+
+Abreu, [2026.12.11 20:10]
+4
+
+João Dias, [2026.12.11 20:10]
+sim 
+estou motivado 
+passei a Agente Nivel 2
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/e92046da9850e47f5223d91d9632bf8117db0f0883b9ec9dd070869572465f00.png)
+
+```text
+Marcos Souza, [2026.12.11 20:10]
+2
+
+Andrei Marjineanu, [2026.12.11 20:10]
+2
+
+Tkapa, [2026.12.11 20:10]
+algumas coisas
+
+edouard, [2026.12.11 20:10]
+1
+
+Manuel, [2026.12.11 20:10]
+Bia noite
+
+Danny, [2026.12.11 20:10]
+2 membros
+
+Samuel, [2026.12.11 20:10]
+ajudei a formar um agente junior
+
+Victor Bruno, [2026.12.11 20:10]
+Vendi uma T3 e me tornei agente nível 1
+
+Valdemar Baptista, [2026.12.11 20:10]
+2
+
+Irailde, [2026.12.11 20:10]
+5
+
+Coelho, [2026.12.11 20:10]
+4
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/286e86602a48bbd82712c67765de8ac40912136f3086bef93a0a26ca0063cd1a.png)
+
+```text
+pedro sousa, [2026.12.11 20:10]
+1
+
+fahig, [2026.12.11 20:10]
+1
+
+CostaIvo, [2026.12.11 20:10]
+1
+
+Marta, [2026.12.11 20:10]
+Ajudei 1
+
+C. Ferreira, [2026.12.11 20:10]
+2
+
+Íris Fernandes, [2026.12.11 20:10]
+7
+
+Marcos Souza, [2026.12.11 20:10]
+2
+
+Andrei Marjineanu, [2026.12.11 20:10]
+2
+
+Tkapa, [2026.12.11 20:10]
+algumas coisas
+
+edouard, [2026.12.11 20:10]
+1
+
+Manuel, [2026.12.11 20:10]
+Bia noite
+```
+
