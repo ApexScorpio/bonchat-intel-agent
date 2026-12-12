@@ -4083,3 +4083,268 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1cdc22ef3d8848fd5413a094f21cfa2226e20173ca2f9058d2432b2353afcdb5.png)
 [Contexto 8](../../assets/originals/f0d9d0056f25b4a779d33848a4827e6a424056abcb97dd0627d37b875241131c.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/abb0bdc6d813ba3470551defdb1f3319a6f828734c90c3d49e54bd9e57d74982.png)
+
+```text
+castanheira, [2026.12.11 20:14]
+não
+
+Markinho, [2026.12.11 20:14]
+Não
+
+Pedro Soares, [2026.12.11 20:14]
+Não
+
+Alessandro, [2026.12.11 20:14]
+não
+
+dasilva, [2026.12.11 20:14]
+não
+
+Leituga, [2026.12.11 20:14]
+não
+
+Neuza Alexandra, [2026.12.11 20:14]
+não
+
+Paula Silva, [2026.12.11 20:14]
+não
+
+Ramos, [2026.12.11 20:14]
+tem que ter iniciativa
+
+Niine, [2026.12.11 20:14]
+não
+
+Eduardo Pita, [2026.12.11 20:14]
+não
+
+Hugo Valério Assistente, [2026.12.11 20:14]
+não
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Já és um líder, por isso deves ter a proatividade de um líder. Este é um ponto importante que hoje quero transmitir a cada agente: proatividade e capacidade de execução.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Não esperes até o gestor te perguntar para só então ires conhecer a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O quarto ainda não conhece suficientemente bem o negócio e as regras da empresa; então, ajudas-lo a reaprender os conhecimentos básicos.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Quando os teus 5 membros L1 forem adquirindo gradualmente a capacidade de gerir uma equipa de forma independente, a tua equipa deixará de depender apenas de ti para se desenvolver. É esta a base para que a equipa possa crescer de forma contínua.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0d9d0056f25b4a779d33848a4827e6a424056abcb97dd0627d37b875241131c.png)
+[Contexto 2](../../assets/originals/89595c5c5a73c739325e03f89d1f205c4c3a7736ff4656b9901a0cdf3ef60813.png)
+[Contexto 3](../../assets/originals/049831463cddb8864c8d6959f572eedab1b84d8570876652fa3c899ad2f52fee.png)
+[Contexto 4](../../assets/originals/0e59e80c3d05b34a50137b633146bb0a517df67ca9670ffe72733329accf9cd2.png)
+[Contexto 5](../../assets/originals/e7b18784ecfcc80fdd5648d6ac902ce028d6048b28ef5bc91414a819f4fc588c.png)
+[Contexto 6](../../assets/originals/0490a8cb46babb8c2116f6b1856747a0eab21ebbe0a9bd9fb03ba04e8115ff02.png)
+[Contexto 7](../../assets/originals/8d15603b2e126a7bbf5b24d26e2a8c09f6c718f9a4508a64ecaa7765b673855b.png)
+[Contexto 8](../../assets/originals/abb0bdc6d813ba3470551defdb1f3319a6f828734c90c3d49e54bd9e57d74982.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/1a4bf47b62f8693977c83a2dfb20629e9999d5ddf591b7693221144414386587.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:12]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Considero que uma das razões mais importantes é a proatividade.
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Herson Loth, [2026.12.11 20:14]
+Não
+
+Ramos, [2026.12.11 20:14]
+não
+
+Sónia Leal assistente, [2026.12.11 20:14]
+Não
+
+Daisy, [2026.12.11 20:14]
+Não
+
+Irlla Magalhães, [2026.12.11 20:14]
+não
+
+Alicia, [2026.12.11 20:14]
+Impossível
+
+Susana leal Assistente, [2026.12.11 20:14]
+não
+
+ritha, [2026.12.11 20:14]
+não
+
+Débora, [2026.12.11 20:14]
+nao
+
+odete fugareu, [2026.12.11 20:14]
+nao
+
+Marco, [2026.12.11 20:14]
+não
+
+Cristiana Calixto, [2026.12.11 20:14]
+nao
+
+Fabinhosp, [2026.12.11 20:14]
+Não
+
+António, [2026.12.11 20:14]
+nao
+
+Costinha, [2026.12.11 20:14]
+não
+
+Alexandre Souza - Brasil, [2026.12.11 20:14]
+nao
+
+Simão, [2026.12.11 20:14]
+não
+
+mucaji, [2026.12.11 20:14]
+não
+
+Andréia Sousa, [2026.12.11 20:14]
+Não
+
+Sousa, [2026.12.11 20:14]
+não
+
+keliane, [2026.12.11 20:14]
+Não
+
+Fábio, [2026.12.11 20:14]
+não
+
+Santiago, [2026.12.11 20:14]
+Nao
+
+Carvalho etc, [2026.12.11 20:14]
+Não
+
+lidia, [2026.12.11 20:14]
+não
+
+Filipa pires, [2026.12.11 20:14]
+nao
+
+Danny, [2026.12.11 20:14]
+não
+
+Sally, [2026.12.11 20:14]
+não
+
+castanheira, [2026.12.11 20:14]
+não
+
+Markinho, [2026.12.11 20:14]
+Não
+
+Pedro Soares, [2026.12.11 20:14]
+Não
+
+Alessandro, [2026.12.11 20:14]
+não
+
+dasilva, [2026.12.11 20:14]
+não
+
+Leituga, [2026.12.11 20:14]
+não
+
+Neuza Alexandra, [2026.12.11 20:14]
+não
+
+Paula Silva, [2026.12.11 20:14]
+não
+
+Ramos, [2026.12.11 20:14]
+tem que ter iniciativa
+
+Niine, [2026.12.11 20:14]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1389a0f5f1ff91d9696e36d83cbdcc41b3ec62f3477d5728f97dea7b38cc0a1f.png)
+[Contexto 2](../../assets/originals/fc0803ae8d7316fcb7bf214e2e2ee356589c87fd119618832d9383ad20bea25d.png)
+[Contexto 3](../../assets/originals/694779fadb4119421fbf63334218957b12ea6362e28efbc1c69f67e51e6312fb.png)
+[Contexto 4](../../assets/originals/d9570233f0cb40bcee76937c8c5116dfc7c87a2143dc906596ed9e1c0c15e1d4.png)
+[Contexto 5](../../assets/originals/8705e4b663c7a476bee3ed1e1058f667045c9fa3c326077ff4dd84f18a193359.png)
+[Contexto 6](../../assets/originals/3fe31f2a47b7548671ac0b5f8f25c9556acc806b0b9f4e9b9740a3bc72b5267f.png)
+[Contexto 7](../../assets/originals/80a53ffdfe3447be127273f887e74a263da997113c68895d8577e86f6c3ed716.png)
+[Contexto 8](../../assets/originals/1a4bf47b62f8693977c83a2dfb20629e9999d5ddf591b7693221144414386587.png)
+
