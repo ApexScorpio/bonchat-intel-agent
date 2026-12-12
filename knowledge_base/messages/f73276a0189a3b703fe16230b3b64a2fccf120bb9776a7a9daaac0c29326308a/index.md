@@ -6777,3 +6777,231 @@ Bruno Ribeiro, [2026.12.11 19:55]
 presente
 ```
 
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/d80f8b31bc58cf99e860d8578e6fae5fc083927b355396148e684a934b4e2451.png)
+
+```text
+Baptista, [2026.12.11 19:55]
+Presente
+
+diego, [2026.12.11 19:55]
+presente
+
+Andre Matias, [2026.12.11 19:55]
+Boa noite
+
+arvela, [2026.12.11 19:55]
+Presente
+
+Tiago Vila Nova, [2026.12.11 19:55]
+boa noite Timi
+
+Brazuna, [2026.12.11 19:55]
+Boa noite
+
+Baptista, [2026.12.11 19:55]
+Boa tarde
+
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/902488253dda697ed77d026dbb4581811a479124a60a3b9ae4c2d69cc5857c3c.png)
+
+```text
+diego, [2026.12.11 19:55]
+presente
+
+Andre Matias, [2026.12.11 19:55]
+Boa noite
+
+arvela, [2026.12.11 19:55]
+Presente
+
+Tiago Vila Nova, [2026.12.11 19:55]
+boa noite Timi
+
+Brazuna, [2026.12.11 19:55]
+Boa noite
+
+Baptista, [2026.12.11 19:55]
+Boa tarde
+
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/299e2251b8aac89aee6a147db65daf4f3b5e6529770fd7aa1c3c2bfc362c0cde.png)
+
+```text
+Andre Matias, [2026.12.11 19:55]
+Boa noite
+
+arvela, [2026.12.11 19:55]
+Presente
+
+Tiago Vila Nova, [2026.12.11 19:55]
+boa noite Timi
+
+Brazuna, [2026.12.11 19:55]
+Boa noite
+
+Baptista, [2026.12.11 19:55]
+Boa tarde
+
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/3bdc77ffed3d9a5faed8d4b02a9807da398b000eb855292595a18de55f7df4e3.png)
+
+```text
+arvela, [2026.12.11 19:55]
+Presente
+
+Tiago Vila Nova, [2026.12.11 19:55]
+boa noite Timi
+
+Brazuna, [2026.12.11 19:55]
+Boa noite
+
+Baptista, [2026.12.11 19:55]
+Boa tarde
+
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/f6ae976a7b902e84eff03740fea0a157a9303ba54a4a023259e928b4afb8d8e4.png)
+
+```text
+Tiago Vila Nova, [2026.12.11 19:55]
+boa noite Timi
+
+Brazuna, [2026.12.11 19:55]
+Boa noite
+
+Baptista, [2026.12.11 19:55]
+Boa tarde
+
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/f423e5db84e93b5efcd19d57356c478e3f393179f28c51f0b385e6ca936d12c0.png)
+
+```text
+Brazuna, [2026.12.11 19:55]
+Boa noite
+
+Baptista, [2026.12.11 19:55]
+Boa tarde
+
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/c9521b15ab56c240e02e0675189ebb6261935815d63d6408fc1cbe8b329aa946.png)
+
+```text
+Baptista, [2026.12.11 19:55]
+Boa tarde
+
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/b4c12a91cc7e3b8fad4f5dcc0b56ff6660f8b530fb78ca42fe99a5b1f8029dde.png)
+
+```text
+daniela, [2026.12.11 19:55]
+presente
+
+Cunha, [2026.12.11 19:55]
+Bora lá
+
+Bruno Ribeiro, [2026.12.11 19:55]
+presente
+
+Infinity, [2026.12.11 19:55]
+[ Foto ]
+```
+

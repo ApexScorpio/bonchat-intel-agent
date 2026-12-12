@@ -1,0 +1,50 @@
+{
+  "raw_text": "daniela, [2026.12.11 19:55]\r\npresente\r\n\r\nCunha, [2026.12.11 19:55]\r\nBora lá\r\n\r\nBruno Ribeiro, [2026.12.11 19:55]\r\npresente\r\n\r\nInfinity, [2026.12.11 19:55]\r\n[ Foto ]",
+  "raw_sha256": "db7ae33165c44cc1411ee8c1f430f3d82bc1a2e9a185c341a5b2f4d44d52d19a",
+  "native_headers": [
+    {
+      "author": "daniela",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 0
+    },
+    {
+      "author": "Cunha",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 41
+    },
+    {
+      "author": "Bruno Ribeiro",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 79
+    },
+    {
+      "author": "Infinity",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 126
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    545,
+    270
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:52:53.948865",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.633088400005363,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "cf4eb05e5aafa86b94a195511001b82766deec2169b96abf183d6b13405be8f3",
+  "block_id": "05303a3c84a8e52c8a18b64adffb76568819f4b95226a22f70b228bfef85316c",
+  "original_sha256": "b4c12a91cc7e3b8fad4f5dcc0b56ff6660f8b530fb78ca42fe99a5b1f8029dde",
+  "context_image": "knowledge_base/assets/originals/b4c12a91cc7e3b8fad4f5dcc0b56ff6660f8b530fb78ca42fe99a5b1f8029dde.png",
+  "context_image_kind": "conversation_screenshot"
+}
