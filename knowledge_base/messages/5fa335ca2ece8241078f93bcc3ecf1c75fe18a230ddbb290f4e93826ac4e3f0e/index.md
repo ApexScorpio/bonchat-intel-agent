@@ -3452,3 +3452,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/82845ae704e416299f9a26b462f19da3cea89f17a882d047d00344851efac471.png)
 [Contexto 8](../../assets/originals/cbaba92467dd5a8c8e72b22b3bbdd13c2c62078a1f6ef96f1ee705126653eb9d.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/fd4a049286c4b3a04021f62cea87c59b5647227c5c2c91f65a6cb4e329cb0233.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+
+Pires Dos Santos, [2026.12.11 20:28]
+Ainda não!
+
+sampaio, [2026.12.11 20:28]
+ja
+
+luis dias, [2026.12.11 20:28]
+ja
+
+CostaIvo, [2026.12.11 20:28]
+Ainda não
+
+Márcio Santos, [2026.12.11 20:28]
+já
+
+Pedro, [2026.12.11 20:28]
+já
+
+Arlete, [2026.12.11 20:28]
+sim
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Investe 600 USDT e, ao fim de 15 dias, podes levantar 808,1 USDT.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Este produto com benefícios, eu pessoalmente apoio fortemente que todos o comprem.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Depois de comprarem para vocês próprios, também podem ajudar os membros da equipa a comprar. Enquanto líder, ajudares os membros da equipa a ganhar dinheiro também é um motivo de orgulho e sucesso!
+
+TIMI-Jonathan, [2026.12.11 20:30]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+TIMI-Jonathan, [2026.12.11 20:30]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+TIMI-Jonathan, [2026.12.11 20:31]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Costalonga, [2026.12.11 20:31]
+oba
+
+Costinha, [2026.12.11 20:31]
+ok
+
+Sâmara, [2026.12.11 20:31]
+oba
+
+paty, [2026.12.11 20:31]
+oba
+
+Inês Duarte, [2026.12.11 20:31]
+Obrigada
+
+Patricia, [2026.12.11 20:32]
+ok
+
+heliodoro, [2026.12.11 20:32]
+ok
+
+maria quintinhas, [2026.12.11 20:32]
+ok
+
+Paulo, [2026.12.11 20:32]
+obrigado
+
+Lopes, [2026.12.11 20:32]
+siga
+
+Marcia, [2026.12.11 20:32]
+obrigada
+
+Abdulay90, [2026.12.11 20:32]
+Ok
+
+Demetrius, [2026.12.11 20:32]
+🙌
+
+Dany, [2026.12.11 20:32]
+top
+
+Quibela, [2026.12.11 20:32]
+Obrigado
+
+Patricia, [2026.12.11 20:32]
+obrigada
+
+Ilto, [2026.12.11 20:32]
+obrigado
+
+Alis, [2026.12.11 20:32]
+ok
+
+Hugo Valério Assistente, [2026.12.11 20:32]
+Vamos a isso
+
+Sâmara, [2026.12.11 20:32]
+obrigada
+
+Paula Duarte, [2026.12.11 20:32]
+Obrigada
+
+Silva, [2026.12.11 20:32]
+ok
+
+lucy, [2026.12.11 20:32]
+ok
+
+Hernâni, [2026.12.11 20:32]
+Boa
+
+jociel soares, [2026.12.11 20:32]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ddae6f83044420b5547e7279b4f2e81fc4b919e0dccb6a99b503bd75b576847d.png)
+[Contexto 2](../../assets/originals/dc0bb6119bd59dbdf64c035e1270ce591769b8436600322fd309f0015587fbfd.png)
+[Contexto 3](../../assets/originals/0fa9cba245bfc3814c63d1e152e42b16f4000137ee08f5640b6d4f96ed526f8a.png)
+[Contexto 4](../../assets/originals/8d5c595653dc44b5b17da58ae6fd813e4dc52a60cacfcac792aec3c00910d09e.png)
+[Contexto 5](../../assets/originals/5e6cf7376b0bf39a133af7737734dbb5eca9cb2d9d8ec1642e1cc72123dafa6b.png)
+[Contexto 6](../../assets/originals/578f9e509a2cd511f61a3034898995388e2d26a08f149fc78bd7439c1c2e1d32.png)
+[Contexto 7](../../assets/originals/77a5368d1e5a833914f4f85289aacee8e34ebc3a517c3864c7ce5abff18ad2a9.png)
+[Contexto 8](../../assets/originals/fd4a049286c4b3a04021f62cea87c59b5647227c5c2c91f65a6cb4e329cb0233.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/bbcf0a9f9ea915b1e02432be48981425f6807e8a561157a9f91c8fe04e3a226c.png)
+
+```text
+Fabinhosp, [2026.12.11 20:28]
+não
+
+jorge, [2026.12.11 20:28]
+Ja
+
+António, [2026.12.11 20:28]
+vou comprar
+
+Ion Ursu, [2026.12.11 20:28]
+não
+
+Lopes, [2026.12.11 20:28]
+não
+
+Hernâni, [2026.12.11 20:28]
+Sim
+
+Alessandro, [2026.12.11 20:28]
+sim
+
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+
+Vicente, [2026.12.11 20:28]
+Ainda não
+
+iris, [2026.12.11 20:28]
+[ Foto ]
+
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+
+Sirlei Aparecida Silva, [2026.12.11 20:28]
+eu vi mas não comprei , não tenho dinheiro
+
+Jose, [2026.12.11 20:28]
+ainda não
+
+susana, [2026.12.11 20:28]
+Compro terca
+
+Mendes, [2026.12.11 20:28]
+não
+
+RRego, [2026.12.11 20:28]
+sim
+
+Sacramento, [2026.12.11 20:28]
+não
+
+Hernani, [2026.12.11 20:28]
+ainda não
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+
+Pires Dos Santos, [2026.12.11 20:28]
+Ainda não!
+
+sampaio, [2026.12.11 20:28]
+ja
+
+luis dias, [2026.12.11 20:28]
+ja
+
+CostaIvo, [2026.12.11 20:28]
+Ainda não
+
+Márcio Santos, [2026.12.11 20:28]
+já
+
+Pedro, [2026.12.11 20:28]
+já
+
+Arlete, [2026.12.11 20:28]
+sim
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Investe 600 USDT e, ao fim de 15 dias, podes levantar 808,1 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd4a049286c4b3a04021f62cea87c59b5647227c5c2c91f65a6cb4e329cb0233.png)
+[Contexto 2](../../assets/originals/47786ad0055a4f922a4ff60a831e6d0d1cb60af23999b5125eeee19b9a41a614.png)
+[Contexto 3](../../assets/originals/d5de41a365101e80506b4cc9c87f97854bfc76a5e479b22a6c1329e326fed0bb.png)
+[Contexto 4](../../assets/originals/64e982fd08d1c065b52e193b51e1e38048603f58590ef02aa3f8845439110d0c.png)
+[Contexto 5](../../assets/originals/e2ac334c07eaf4bd28e32a7d4f10ebab2994dfa17c6fca1d5f24da9493178c8c.png)
+[Contexto 6](../../assets/originals/ce70c494a6545fd6e53f6a0bee3e1d0c54605580149859251dcc9b35269af0b4.png)
+[Contexto 7](../../assets/originals/fb7e7117bd8dc69c551a69f1d5930db25dac5cb6240558a3dde824f8e9c440cd.png)
+[Contexto 8](../../assets/originals/bbcf0a9f9ea915b1e02432be48981425f6807e8a561157a9f91c8fe04e3a226c.png)
+
