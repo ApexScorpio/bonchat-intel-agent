@@ -2138,3 +2138,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/abd797689a395e29b31ff12709e0d6a7963a7f08e9faf962fbd4bbee74414f0c.png)
 [Contexto 8](../../assets/originals/c079c228638445ed89c3a73584eac26b554ce1b1338fa547009b7c065ffe69db.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/a7391b01019aac08bc14a838d78e66659f3afc6cf7ac97c0f285e8ab11624da9.png)
+
+```text
+Nanda, [2026.12.11 14:15]
+obrigada, mas onde consigo acompanhar isso?
+
+carlos, [2026.12.11 14:15]
+nada tu consegues adicionar outro endereço de saque
+
+carlos, [2026.12.11 14:16]
+tens é de falar com o teu gestor, ou com a alice do mall
+
+Manela, [2026.12.11 14:19]
+Boa tarde a todos.
+Fiz pedido de levantamento na 2f de manhã e ainda não recebi.
+Alguém com o mesmo problema?
+
+carlos, [2026.12.11 14:20]
+não te esqueças que terça foi feriado
+
+carlos, [2026.12.11 14:20]
+pode ser que caia hoje durante o dia ou à noite. ou então segunda
+
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+
+carlos, [2026.12.11 14:24]
+os saques dizem no mínimo 72h não que é feito em 72h
+
+Micaela Meireles, [2026.12.11 14:25]
+não se conta com o feriado
+
+Patrocínio, [2026.12.11 14:27]
+Olá ,eu esqueci a pass de transação por favor ajudem-me
+
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+
+nuno, [2026.12.11 14:29]
+como se manda o link para os nossos L1
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nuno, [2026.12.11 14:30]
+🙏
+
+TIMI Mall — Administrador, [2026.12.11 14:31]
+Podes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.
+
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c079c228638445ed89c3a73584eac26b554ce1b1338fa547009b7c065ffe69db.png)
+[Contexto 2](../../assets/originals/b2669d0412f898c9d530c35c66835c97939b24a2bd4a30cbcdd4d6e12338e91e.png)
+[Contexto 3](../../assets/originals/b1449e8208f2a28230bd4601c58c323489297efb1169c500f842bd2409c49b9e.png)
+[Contexto 4](../../assets/originals/c62ee8ad3ce4d56d953f8d44cfc228e0fdce54a3ff473fb55921cab9fce0ec52.png)
+[Contexto 5](../../assets/originals/df4118a61a6b228221f9251d515c7a236357f6440eb0b929f23189d5c13413a4.png)
+[Contexto 6](../../assets/originals/5aa33ee25404e882ac2fc977a28ffb9f3a50832cf8db293a552ac32a1beabb11.png)
+[Contexto 7](../../assets/originals/eab609c80f8c7082e10ad8b04bb7fc0d4e0641bbbf58d7650f0c67620f097af8.png)
+[Contexto 8](../../assets/originals/a7391b01019aac08bc14a838d78e66659f3afc6cf7ac97c0f285e8ab11624da9.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/065b485742fd7712f89a54c0dc389850517355aca36fcfe86b26ba4e9fcd59b8.png)
+
+```text
+Gaspar, [2026.12.11 13:27]
+Já preparei 1200 USDT e quero comprar duas vezes os produtos com benefícios, mas quando introduzo a palavra-passe de transação aparece uma mensagem a dizer que a palavra-passe está errada. Podes ajudar-me?
+
+Graciano, [2026.12.11 13:28]
+Wau que boa escolha
+
+Lurdes, [2026.12.11 13:32]
+123456
+
+ARL &ALA&JP, [2026.12.11 13:40]
+muito bem 👏👏
+
+doces, [2026.12.11 13:41]
+[ Foto ]
+
+doces, [2026.12.11 13:41]
+O carregamento das contas dos membros da equipa foi concluído. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 13:43]
+Por favor, não se preocupem. Se se esquecerem da vossa palavra-passe de transação, agora só precisam de contactar o assistente da loja do vosso gestor; ele ajudar-vos-á a resolver este problema.
+
+Edmundo, [2026.12.11 13:57]
+Ouvi dizer que agora já é possível comprar produtos com benefícios na loja TIMI, é verdade?
+
+TIMI Mall — Administrador, [2026.12.11 14:02]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+TIMI Mall — Administrador, [2026.12.11 14:03]
+[ Vídeo ]
+
+Luciana Rocha, [2026.12.11 14:09]
+Boa tarde a todos
+
+Edmundo, [2026.12.11 14:11]
+Está bem, o meu recomendante já me ajudou a depositar 600 USDT na conta da loja TIMI. Hoje às 20h00, ele vai ajudar-me a fazer a compra.
+
+Nanda, [2026.12.11 14:13]
+Boa tarde, preciso de ajuda lara fazer a retirada do valor do TMI MALL, mas eu cadastrei o  endereço da carteira de forma errada e não consigo editar, por favor, alguém sabe me orientar para corrigir?
+
+TIMI Mall — Administrador, [2026.12.11 14:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Nanda, [2026.12.11 14:15]
+obrigada, mas onde consigo acompanhar isso?
+
+carlos, [2026.12.11 14:15]
+nada tu consegues adicionar outro endereço de saque
+
+carlos, [2026.12.11 14:16]
+tens é de falar com o teu gestor, ou com a alice do mall
+
+Manela, [2026.12.11 14:19]
+Boa tarde a todos.
+Fiz pedido de levantamento na 2f de manhã e ainda não recebi.
+Alguém com o mesmo problema?
+
+carlos, [2026.12.11 14:20]
+não te esqueças que terça foi feriado
+
+carlos, [2026.12.11 14:20]
+pode ser que caia hoje durante o dia ou à noite. ou então segunda
+
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+
+carlos, [2026.12.11 14:24]
+os saques dizem no mínimo 72h não que é feito em 72h
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7391b01019aac08bc14a838d78e66659f3afc6cf7ac97c0f285e8ab11624da9.png)
+[Contexto 2](../../assets/originals/736f133d48be5b70f82f0560953c5041d675dad815f538c957cee1bd854089a8.png)
+[Contexto 3](../../assets/originals/61df3d6d5e3dabb1a69620cebac2012b018636b0781d9bb412cbc18e5ec6a3b9.png)
+[Contexto 4](../../assets/originals/2f89538d47acb116c795832121ec06934f0974efc7234540632f06475cd0d3dd.png)
+[Contexto 5](../../assets/originals/2e9fa8e5f42099e76ced0551afbf9eb2d605dbd512f36639159ec2e65019576a.png)
+[Contexto 6](../../assets/originals/9cab6501dc1674f7fa19e2f325c583dfa67a5b2fab5cc8a2b8f28cc248523c89.png)
+[Contexto 7](../../assets/originals/63b1ceb54569e101d91b7a8df8f4d55a79bcae5e30641d5eda750d340489ac02.png)
+[Contexto 8](../../assets/originals/065b485742fd7712f89a54c0dc389850517355aca36fcfe86b26ba4e9fcd59b8.png)
+
