@@ -3867,3 +3867,117 @@ André, [2026.12.11 20:01]
 Eu recebi o saque de 140$.
 ```
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/8b2c0692164291ec3d0d0f8655eee46955f0a9fbad2b1566dbe21b0e15f909c3.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/41c089c4024b90259926087d394a523f68f79678261d9eeb594f5f45961fdc9c.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/0ab30ebabdc3e4728bd561694b0f7c85edf30958ecf01d389b19a44fb51225c3.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/f8b03b32855689707e8b7e882fb5be1148c98ed846502b87700fc0f298781172.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/b86b03d89712451140402ba2620d7354c7c1bd24887655e43b7a0d2ccac44b31.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/0023edb751ac7bbcfe37faaf0fcec4d7f91417deb52e0fd5a99f14bd83a78941.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/914f04ff4983d52c1f8c5ae8aa8e225fa05b0d3424d3aee6772a81b44b38236d.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/60403538faf0e58266b8dc98849dcda8212f2af4c60c460b9ad85424423c6fa8.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
