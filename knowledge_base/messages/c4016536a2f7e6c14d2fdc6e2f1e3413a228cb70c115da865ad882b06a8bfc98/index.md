@@ -703,3 +703,221 @@ Quem tem capacidade para gerir uma equipa?
 Quem ainda precisa da tua ajuda prioritária neste momento?
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/37c385586f06988e9e86cb9cfd03db068fb801a3ad5c35c0b7ad3d20b23ca4a3.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+Theodore, [2026.12.11 21:04]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Theodore, [2026.12.11 21:04]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+
+Theodore, [2026.12.11 21:04]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+
+Theodore, [2026.12.11 21:04]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+Theodore, [2026.12.11 21:04]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/5fcfe1dcbc41259ec442a156d4ba900e79d6f8cd3d0121e3d1ccb71a24695ba9.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+Theodore, [2026.12.11 21:04]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+Theodore, [2026.12.11 21:04]
+Considero que uma das razões mais importantes é a proatividade.
+
+Theodore, [2026.12.11 21:04]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+
+Theodore, [2026.12.11 21:04]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+Theodore, [2026.12.11 21:04]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Theodore, [2026.12.11 21:04]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/8770117e7591604682453a48f8d8ba8f27b8ef9d9bc946d8291c7ad69c809bd4.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+Theodore, [2026.12.11 21:04]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+Theodore, [2026.12.11 21:04]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+
+Theodore, [2026.12.11 21:04]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+Theodore, [2026.12.11 21:04]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+Theodore, [2026.12.11 21:04]
+Considero que uma das razões mais importantes é a proatividade.
+
+Theodore, [2026.12.11 21:04]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/5db4d64fe3a4f7f314de3d127adf8db3b01a03dd3227201c930f15243f8060c5.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Então, hoje quero perguntar a todos:
+Nos últimos 10 dias, a quantos membros L1 ajudaste?
+Quantos novos agentes entraram na tua equipa?
+Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+Depois da última reunião, o que fizeste pela tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Cada um de vós deve falar sobre o que fez nestes 10 dias enquanto líder de equipa.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+
+Theodore, [2026.12.11 21:04]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+Theodore, [2026.12.11 21:04]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+Theodore, [2026.12.11 21:04]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/7c72bad6c1f01070a9aa7639302dfacba7ca2495abf972bcd3fc2e15ec4bcaad.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+
+Theodore, [2026.12.11 21:04]
+Cada agente deve verificar: nos últimos 10 dias, o que mudou na tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
+
+Theodore, [2026.12.11 21:04]
+Então, hoje quero perguntar a todos:
+Nos últimos 10 dias, a quantos membros L1 ajudaste?
+Quantos novos agentes entraram na tua equipa?
+Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+Depois da última reunião, o que fizeste pela tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Cada um de vós deve falar sobre o que fez nestes 10 dias enquanto líder de equipa.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/52ffc4e2f9efbbaeb273fb6b3023098d27ca79bb11d7ab88fa175baea7e793b8.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+
+Theodore, [2026.12.11 21:04]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+Theodore, [2026.12.11 21:04]
+Código de resgate da sorte: 394996
+
+Theodore, [2026.12.11 21:04]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+
+Theodore, [2026.12.11 21:04]
+Cada agente deve verificar: nos últimos 10 dias, o que mudou na tua equipa?
+
+Theodore, [2026.12.11 21:04]
+Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/d75dc240d11c57d9af7eb8a8a39ff79a97f286a9fc3f79bcade1b095ca575b3d.png)
+
+```text
+Theodore, [2026.12.11 20:58]
+Verifiquem cada um por si se há membros da equipa que não estão a participar, e avisem-se uns aos outros.
+
+JE Castanheira, [2026.12.11 21:00]
+👍👍
+
+Theodore, [2026.12.11 21:04]
+Boa noite a todos os gestores e agentes!
+
+Theodore, [2026.12.11 21:04]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+
+Theodore, [2026.12.11 21:04]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+
+Theodore, [2026.12.11 21:04]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+Theodore, [2026.12.11 21:04]
+Código de resgate da sorte: 394996
+
+Theodore, [2026.12.11 21:04]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+```
+
