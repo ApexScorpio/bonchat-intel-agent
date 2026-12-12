@@ -1,0 +1,44 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:50]\r\n[ Foto ]\r\n\r\nSilvia Marjineanu, [2026.12.11 19:51]\r\n[ Foto ]\r\n\r\nSusana leal Assistente, [2026.12.11 19:51]\r\n[ Foto ]",
+  "raw_sha256": "cfbe47992edc8dacf0e10b35f8089cf167143f7e02e5521d80af4e18f2ec71bb",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:50",
+      "offset": 0
+    },
+    {
+      "author": "Silvia Marjineanu",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 37
+    },
+    {
+      "author": "Susana leal Assistente",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 88
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    581,
+    202
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T09:17:01.594742",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.064886700012721,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "05388b10073d716766112d2cbd9844cefe7dc73b8bcaa50cb53b9146f2cbc638",
+  "block_id": "1f09d0e2474cef7b00a67f6ced4d5cc22707c2914dbedfeba015e5c86d795efd",
+  "original_sha256": "6cca58f374f9bc509d1ce04d7ddc1a85e12ccba4997d9b028b666b635dd54b68",
+  "context_image": "knowledge_base/assets/originals/6cca58f374f9bc509d1ce04d7ddc1a85e12ccba4997d9b028b666b635dd54b68.png",
+  "context_image_kind": "conversation_screenshot"
+}
