@@ -6628,3 +6628,192 @@ Nanda, [2026.12.11 14:13]
 Boa tarde, preciso de ajuda lara fazer a retirada do valor do TMI MALL, mas eu cadastrei o  endereço da carteira de forma errada e não consigo editar, por favor, alguém sabe me orientar para corrigir?
 ```
 
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/5542ad6892ef92f2b6979016744e987eaa4bc058ceaef5c8d8e17689376b5184.png)
+
+```text
+doces, [2026.12.11 13:41]
+[ Foto ]
+
+doces, [2026.12.11 13:41]
+O carregamento das contas dos membros da equipa foi concluído. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 13:43]
+Por favor, não se preocupem. Se se esquecerem da vossa palavra-passe de transação, agora só precisam de contactar o assistente da loja do vosso gestor; ele ajudar-vos-á a resolver este problema.
+
+Edmundo, [2026.12.11 13:57]
+Ouvi dizer que agora já é possível comprar produtos com benefícios na loja TIMI, é verdade?
+
+TIMI Mall — Administrador, [2026.12.11 14:02]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+TIMI Mall — Administrador, [2026.12.11 14:03]
+[ Vídeo ]
+```
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/372dd34fc6f4ad4b5ab86cd979fd46684d701b8132d6ff4a459a116163e608a8.png)
+
+```text
+doces, [2026.12.11 13:41]
+[ Foto ]
+
+doces, [2026.12.11 13:41]
+O carregamento das contas dos membros da equipa foi concluído. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 13:43]
+Por favor, não se preocupem. Se se esquecerem da vossa palavra-passe de transação, agora só precisam de contactar o assistente da loja do vosso gestor; ele ajudar-vos-á a resolver este problema.
+
+Edmundo, [2026.12.11 13:57]
+Ouvi dizer que agora já é possível comprar produtos com benefícios na loja TIMI, é verdade?
+```
+
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/745d328e36a46b1af26f4a8708782166ed88db3af36d986c6ddb85e624941fc2.png)
+
+```text
+Lurdes, [2026.12.11 13:32]
+123456
+
+ARL &ALA&JP, [2026.12.11 13:40]
+muito bem 👏👏
+
+doces, [2026.12.11 13:41]
+[ Foto ]
+
+doces, [2026.12.11 13:41]
+O carregamento das contas dos membros da equipa foi concluído. As compras de produtos no TIMI MALL começam às 20h00.
+```
+
+## Bloco 338
+
+[Imagem de contexto](../../assets/originals/5f3d2a0e10d438244f5660b7f3f6b299364474aea4e23ad2936755842900dcd7.png)
+
+```text
+Lillian, [2026.12.11 13:27]
+Os novos membros que acabaram de se juntar à equipa também já têm a conta carregada. Estamos a aguardar as 20h00 para fazer as compras. 👏👏👏
+
+Gaspar, [2026.12.11 13:27]
+Já preparei 1200 USDT e quero comprar duas vezes os produtos com benefícios, mas quando introduzo a palavra-passe de transação aparece uma mensagem a dizer que a palavra-passe está errada. Podes ajudar-me?
+
+Graciano, [2026.12.11 13:28]
+Wau que boa escolha
+
+Lurdes, [2026.12.11 13:32]
+123456
+
+ARL &ALA&JP, [2026.12.11 13:40]
+muito bem 👏👏
+
+doces, [2026.12.11 13:41]
+[ Foto ]
+```
+
+## Bloco 339
+
+[Imagem de contexto](../../assets/originals/7f26a882f26c9640a130485b38a22036f9d91eaebef1a490f275be918c431d4b.png)
+
+```text
+Lillian, [2026.12.11 13:26]
+[ Foto ]
+
+Lillian, [2026.12.11 13:27]
+Os novos membros que acabaram de se juntar à equipa também já têm a conta carregada. Estamos a aguardar as 20h00 para fazer as compras. 👏👏👏
+
+Gaspar, [2026.12.11 13:27]
+Já preparei 1200 USDT e quero comprar duas vezes os produtos com benefícios, mas quando introduzo a palavra-passe de transação aparece uma mensagem a dizer que a palavra-passe está errada. Podes ajudar-me?
+
+Graciano, [2026.12.11 13:28]
+Wau que boa escolha
+
+Lurdes, [2026.12.11 13:32]
+123456
+```
+
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/f91f92bdbaf75555869d7d2d3200b330bc20e3438246a69e4f45efe327e2e784.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 13:26]
+Por favor, não te preocupes. Agora já podes contactar o assistente da loja do teu gestor; eu já o ajudei a notificar.
+
+Lillian, [2026.12.11 13:26]
+[ Foto ]
+
+Lillian, [2026.12.11 13:27]
+Os novos membros que acabaram de se juntar à equipa também já têm a conta carregada. Estamos a aguardar as 20h00 para fazer as compras. 👏👏👏
+```
+
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/b722b6f973937bb2b46e3f07a0f265e3f7364b3eec2d73fb66a16070f3bbc3e0.png)
+
+```text
+Rodrigues, [2026.12.11 13:23]
+De nada!
+
+Marisa, [2026.12.11 13:23]
+O meu superior está a ajudar-me a depositar 600 USDT; esta noite tenho mesmo de comprar os produtos com benefícios.
+
+Mary B., [2026.12.11 13:23]
+Boa tarde Millie. tenho um problema. Le escribi ao privado. Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 13:26]
+Por favor, não te preocupes. Agora já podes contactar o assistente da loja do teu gestor; eu já o ajudei a notificar.
+
+Lillian, [2026.12.11 13:26]
+[ Foto ]
+```
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/58564d571bb1f51a5fcf86f650185aec7ac41032dd8194d92c4a75d1fad41eab.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 13:21]
+Por favor, não te preocupes. Agora podes preparar fundos suficientes, 600 USDT, e esperar pelas 20h00 para voltares a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+Man, [2026.12.11 13:22]
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 13:22]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+Rodrigues, [2026.12.11 13:23]
+De nada!
+
+Marisa, [2026.12.11 13:23]
+O meu superior está a ajudar-me a depositar 600 USDT; esta noite tenho mesmo de comprar os produtos com benefícios.
+
+Mary B., [2026.12.11 13:23]
+Boa tarde Millie. tenho um problema. Le escribi ao privado. Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 13:26]
+Por favor, não te preocupes. Agora já podes contactar o assistente da loja do teu gestor; eu já o ajudei a notificar.
+```
+
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/4cc6508d5dbf6b781f79010a910e1ba35ee66ff24a0ddcad383783fa38826f0a.png)
+
+```text
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+
+Natalie, [2026.12.11 13:17]
+Já carreguei as contas dos novos membros da equipa. As compras começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 13:21]
+Por favor, não te preocupes. Agora podes preparar fundos suficientes, 600 USDT, e esperar pelas 20h00 para voltares a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+Man, [2026.12.11 13:22]
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 13:22]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+```
+
