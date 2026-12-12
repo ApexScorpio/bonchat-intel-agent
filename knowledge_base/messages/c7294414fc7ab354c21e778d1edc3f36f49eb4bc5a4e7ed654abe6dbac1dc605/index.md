@@ -8967,3 +8967,129 @@ Diana, [2026.12.11 12:18]
 [ Foto ]
 ```
 
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/9d469a746d0d13d56953a9c89822df3bc3157705cbf4b6e8358e44318db76da5.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:17]
+Diga lá a que horas fez a compra
+
+Diana, [2026.12.11 12:18]
+[ Foto ]
+```
+
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/c6ace7ce30e5211901a6fedd7a612b02ba65ed4a5d5f314c78321410ecdaf842.png)
+
+```text
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:17]
+Diga lá a que horas fez a compra
+```
+
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/7546a5d9154370e7a5d324309894249c615a8fbe362a0a8650565059f2b881df.png)
+
+```text
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/614ee019929fc790087f9b08bc9eccfd4f8ce9d2e6d55c4b123184b38b837529.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/8bb124f8091260d183e359c6a78749380a5b16cc23d0848e0ade51cbf7391773.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/8e090edac1c815fcd55516088e8dd19268eeafe54d6c74270bed71c76b8476db.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/d4a1d938979fe27940f5f71f851b6702cad8922631c31c79cb9129f46751bc9f.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/66bd6182cc5f70f25a313de50f77a72ea4a5d1b60b70abd3e352d18eda87991b.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+## Bloco 486
+
+[Imagem de contexto](../../assets/originals/2bd04377726c0ce264dfac751e7dd76d519fbc9dc44fb786cc768fb76ba2a176.png)
+
+```text
+Violeta, [2026.12.11 12:16]
+segunda feira tem 24h, não?
+
+Rodrigues, [2026.12.11 12:16]
+O seu superior deve indicar lhe o endereço de convite para poder baixar a aplicação
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
