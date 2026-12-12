@@ -1,0 +1,36 @@
+{
+  "raw_text": "Any_123, [2026.12.11 19:51]\r\n[ Foto ]\r\n\r\nAny_123, [2026.12.11 19:51]\r\n[ Foto ]",
+  "raw_sha256": "14ce03ba67b89c040e288bebcb0e93825ef6caa723b09ccccc5f84fdd47062b9",
+  "native_headers": [
+    {
+      "author": "Any_123",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 0
+    },
+    {
+      "author": "Any_123",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    544
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:45:49.091720",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4862049999646842,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "e6b62b81b5c19236dfdbdb6f96bf06300e92b11c81225363960951f2ba3533e7",
+  "block_id": "a49d3f7f303499ac65104ae4df6ed886567d43e854fcf29facc49bdb59b00c53",
+  "original_sha256": "bb56eece5c8cdff22f8708122075be42eecf880ccecc9d3c06c48372dc595c8d",
+  "context_image": "knowledge_base/assets/originals/bb56eece5c8cdff22f8708122075be42eecf880ccecc9d3c06c48372dc595c8d.png",
+  "context_image_kind": "conversation_screenshot"
+}
