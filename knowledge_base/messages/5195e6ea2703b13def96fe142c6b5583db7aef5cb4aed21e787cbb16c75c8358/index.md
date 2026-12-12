@@ -7461,3 +7461,132 @@ Justino, [2026.12.11 12:42]
 [ Foto ]
 ```
 
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/164434b6d537caf96ffee29876eecc4feeefe5072b9e47a6caadc03f4a404651.png)
+
+```text
+Rafael Reis, [2026.12.11 12:42]
+[ Foto ]
+
+Justino, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/ddb2ed8892118b96c8211b8359de548fa9749b87f68ef4aefeea8bf0bfe45daa.png)
+
+```text
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+
+Rafael Reis, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/b8d4adaa9c69c3c49a2eaa48708f60d9bb48583d16f58297849e13153cf56472.png)
+
+```text
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+
+Rafael Reis, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/5c53121ca3b391c8c33b9d7517d1e4896ff48631e0616e498cef5326700a55e0.png)
+
+```text
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+
+Rafael Reis, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/2ec0a54412e0702748a334269082ec66901d9300e8b82fb62a71ef28a38898bd.png)
+
+```text
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/a1fa394fe029db75ad1b08bfa1d111969dc89a037523d3296d7135f4ba2a0a89.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/0c99d6a169fe40b1af113e1c915978ffc007f03adc0ad4f4e882fa1b7c6cfef2.png)
+
+```text
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/47383a2c2aff8711dc194f0287121f0bd50e554ed93fc5247be4d8b5ebf0aa40.png)
+
+```text
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/a13e3624b066119194531720233dc38ccee778a96f85bfd6e00b9e4db6b1d380.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+```
+
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/a4443b41b4cedd49e5b40ee88421c2152a76c85234d2849e05e0a157903be3c8.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+```
+
