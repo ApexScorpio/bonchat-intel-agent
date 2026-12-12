@@ -1,0 +1,50 @@
+{
+  "raw_text": "mariocosta, [2026.12.11 19:58]\r\nBoa noite a todos\r\n\r\nBob, [2026.12.11 19:58]\r\n[ Foto ]\r\n\r\nFSousa, [2026.12.11 19:58]\r\npresente\r\n\r\nCZ, [2026.12.11 19:58]\r\nPresente",
+  "raw_sha256": "b69b36c221a9e485be5afda8b2fb3f0fa9e560c237eb6a0e1f996e453718e9c4",
+  "native_headers": [
+    {
+      "author": "mariocosta",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 0
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 53
+    },
+    {
+      "author": "FSousa",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 90
+    },
+    {
+      "author": "CZ",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 130
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    274
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:02:27.694985",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.486242300015874,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "c061fafbe9aeb9ae4f0f840ddbe67f74ab26b468b79dbe52c13a8da368ee838e",
+  "block_id": "fcf0fb54437195e061f679b1b498ee70626fc5e20f84fc846514ef3bde16c161",
+  "original_sha256": "7e121ae54da0dda2b2261d60f8994e004e1a690a80e44784484e12635db15c12",
+  "context_image": "knowledge_base/assets/originals/7e121ae54da0dda2b2261d60f8994e004e1a690a80e44784484e12635db15c12.png",
+  "context_image_kind": "conversation_screenshot"
+}

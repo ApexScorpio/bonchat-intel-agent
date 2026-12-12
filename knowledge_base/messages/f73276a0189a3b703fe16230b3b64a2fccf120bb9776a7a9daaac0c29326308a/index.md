@@ -8560,3 +8560,144 @@ Bob, [2026.12.11 19:58]
 [ Foto ]
 ```
 
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/3b1ebbdf23ca4b2686c88d11622d476bdd445f2f148fe03f1e04de08d7ea1020.png)
+
+```text
+Souza, [2026.12.11 19:58]
+Presente
+
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/dce902cb554445599550ef0eb84baf14c022e65d4f54c5717e5ff3c7fa8452c2.png)
+
+```text
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/0e9090e97a553afcc9cfc8459ef7916c9b8fadc41727ac73571e938faa68773a.png)
+
+```text
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/ceac92290702e9450871e40aab159a8e12f414f5b7c6dac0467a7ee5f1034c6c.png)
+
+```text
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/7e121ae54da0dda2b2261d60f8994e004e1a690a80e44784484e12635db15c12.png)
+
+```text
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/8a0cd6367a94549098c74b8b249f17108d3a07cf8a4e3919e086b17c6265a2c8.png)
+
+```text
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/151d5946ae068715cdffb5a99b86f48a931ebd96719ffcccbc544bc4ea78643f.png)
+
+```text
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+
+Freitas, [2026.12.11 19:58]
+Boa noite
+
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+```
+

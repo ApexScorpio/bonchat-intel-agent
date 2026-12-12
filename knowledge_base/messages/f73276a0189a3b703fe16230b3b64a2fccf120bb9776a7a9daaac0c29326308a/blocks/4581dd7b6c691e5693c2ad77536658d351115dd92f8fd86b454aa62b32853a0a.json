@@ -1,0 +1,62 @@
+{
+  "raw_text": "Souza, [2026.12.11 19:58]\r\nPresente\r\n\r\nSilva, [2026.12.11 19:58]\r\nBoa noite\r\n\r\nedouard, [2026.12.11 19:58]\r\nPrésente\r\n\r\nFreitas, [2026.12.11 19:58]\r\nBoa noite presente\r\n\r\nmariocosta, [2026.12.11 19:58]\r\nBoa noite a todos\r\n\r\nBob, [2026.12.11 19:58]\r\n[ Foto ]",
+  "raw_sha256": "c1f6be6cd8686c02adbb22ef4a4fe39b8b33b41e995ca6f652f579afda47f750",
+  "native_headers": [
+    {
+      "author": "Souza",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 0
+    },
+    {
+      "author": "Silva",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 39
+    },
+    {
+      "author": "edouard",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 79
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 120
+    },
+    {
+      "author": "mariocosta",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 171
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 224
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    278
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:01:53.052336",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.914760999963619,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "6524191d591d4e38e56b11de860fcfe5364573bd724a155bc93a8278c1f78ef8",
+  "block_id": "4581dd7b6c691e5693c2ad77536658d351115dd92f8fd86b454aa62b32853a0a",
+  "original_sha256": "3b1ebbdf23ca4b2686c88d11622d476bdd445f2f148fe03f1e04de08d7ea1020",
+  "context_image": "knowledge_base/assets/originals/3b1ebbdf23ca4b2686c88d11622d476bdd445f2f148fe03f1e04de08d7ea1020.png",
+  "context_image_kind": "conversation_screenshot"
+}
