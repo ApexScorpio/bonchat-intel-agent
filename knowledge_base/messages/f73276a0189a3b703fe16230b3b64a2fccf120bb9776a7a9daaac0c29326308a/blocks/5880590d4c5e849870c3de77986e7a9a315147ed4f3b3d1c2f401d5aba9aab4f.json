@@ -1,0 +1,50 @@
+{
+  "raw_text": "Nadisonc7, [2026.12.11 19:35]\r\nboa tarde\r\n\r\nGalvão, [2026.12.11 19:35]\r\n[ Foto ]\r\n\r\nPaulo, [2026.12.11 19:35]\r\npresente\r\n\r\nSaraiva, [2026.12.11 19:35]\r\nboa tarde",
+  "raw_sha256": "3b25766abb4be2737f919def24da9d8ee46b7d5ef29798f2ce110835e156a134",
+  "native_headers": [
+    {
+      "author": "Nadisonc7",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 0
+    },
+    {
+      "author": "Galvão",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 44
+    },
+    {
+      "author": "Paulo",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 84
+    },
+    {
+      "author": "Saraiva",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 123
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    553,
+    250
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:22:34.742728",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.41483119991608,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "dcec36cd01d88c58a0cd03e1f99e8cbad65e454b808863ce33e1f0f1f21556bf",
+  "block_id": "5880590d4c5e849870c3de77986e7a9a315147ed4f3b3d1c2f401d5aba9aab4f",
+  "original_sha256": "dfa5e6d33b9f3979aa2190df471fc19f494c925d00da9f56b5b7f6c1e36e4a10",
+  "context_image": "knowledge_base/assets/originals/dfa5e6d33b9f3979aa2190df471fc19f494c925d00da9f56b5b7f6c1e36e4a10.png",
+  "context_image_kind": "conversation_screenshot"
+}
