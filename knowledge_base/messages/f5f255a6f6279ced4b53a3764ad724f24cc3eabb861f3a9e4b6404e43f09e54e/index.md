@@ -13134,3 +13134,283 @@ Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
 Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
 ```
 
+## Bloco 553
+
+[Imagem de contexto](../../assets/originals/e5403c5241fbda2ac4734f4b5a1488558aa35858c2124a616c54ff24d428a77e.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:49]
+⚠️⚠️⚠️Atenção, parceiros: restam 2 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Foto ]
+```
+
+## Bloco 554
+
+[Imagem de contexto](../../assets/originals/b5ea7e54af035d1c684d033996816ff957271cee7180f78cbf49286bdd807364.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:49]
+⚠️⚠️⚠️Atenção, parceiros: restam 2 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Foto ]
+```
+
+## Bloco 555
+
+[Imagem de contexto](../../assets/originals/b281c8f3928caea5cdff54d4763ea4f710ae7b985d1a762d4fc94e756e474300.png)
+
+```text
+Vicente, [2026.12.11 14:48]
+Olá a todos, sou o Vicente. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.11 14:49]
+⚠️⚠️⚠️Atenção, parceiros: restam 2 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+```
+
+## Bloco 556
+
+[Imagem de contexto](../../assets/originals/ea9f6c522c6ab5fd9c53ae0a1c17628ef44551b5ac2654c5eb33e028103d933b.png)
+
+```text
+Vicente, [2026.12.11 14:47]
+[ Foto ]
+
+Vicente, [2026.12.11 14:48]
+Olá a todos, sou o Vicente. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.11 14:49]
+⚠️⚠️⚠️Atenção, parceiros: restam 2 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+```
+
+## Bloco 557
+
+[Imagem de contexto](../../assets/originals/fc842f53a09c6a6154c096c994ece65785a4b80ac9bff07ecb2ca13e968d7b43.png)
+
+```text
+pedrini, [2026.12.11 14:45]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Vicente, [2026.12.11 14:46]
+O amigo concluiu a experiência de 3 dias e completou a diferença de 1.110 USDT para comprar o dispositivo T4, tornando-se parceiro TIMI.
+
+Vicente, [2026.12.11 14:47]
+[ Foto ]
+
+Vicente, [2026.12.11 14:48]
+Olá a todos, sou o Vicente. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.11 14:49]
+⚠️⚠️⚠️Atenção, parceiros: restam 2 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+```
+
+## Bloco 558
+
+[Imagem de contexto](../../assets/originals/2bdb60edeec52d6c9aecf0ff5bba85ba7133e866c98d8c7267d78dae708282e3.png)
+
+```text
+pedrini, [2026.12.11 14:45]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Vicente, [2026.12.11 14:46]
+O amigo concluiu a experiência de 3 dias e completou a diferença de 1.110 USDT para comprar o dispositivo T4, tornando-se parceiro TIMI.
+
+Vicente, [2026.12.11 14:47]
+[ Foto ]
+
+Vicente, [2026.12.11 14:48]
+Olá a todos, sou o Vicente. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.11 14:49]
+⚠️⚠️⚠️Atenção, parceiros: restam 2 dias para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+```
+
+## Bloco 559
+
+[Imagem de contexto](../../assets/originals/58fe7f0d795683fce4eb61ec8bdc461025a5492e4430b172b9ef83d19b144b2a.png)
+
+```text
+Vicente, [2026.12.11 14:45]
+[ Foto ]
+
+pedrini, [2026.12.11 14:45]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Vicente, [2026.12.11 14:46]
+O amigo concluiu a experiência de 3 dias e completou a diferença de 1.110 USDT para comprar o dispositivo T4, tornando-se parceiro TIMI.
+
+Vicente, [2026.12.11 14:47]
+[ Foto ]
+
+Vicente, [2026.12.11 14:48]
+Olá a todos, sou o Vicente. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 560
+
+[Imagem de contexto](../../assets/originals/d3b68ab36c1713b1572945cf59d0521451c03262b02b8a4f5889173a3d7dd8e0.png)
+
+```text
+Vicente, [2026.12.11 14:45]
+[ Foto ]
+
+pedrini, [2026.12.11 14:45]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Vicente, [2026.12.11 14:46]
+O amigo concluiu a experiência de 3 dias e completou a diferença de 1.110 USDT para comprar o dispositivo T4, tornando-se parceiro TIMI.
+```
+
+## Bloco 561
+
+[Imagem de contexto](../../assets/originals/18b326c9ca0cb30d4c59dadfac1221ef913a9a6fdb5728001ee60dddc3d2e509.png)
+
+```text
+Vicente, [2026.12.11 14:45]
+[ Foto ]
+
+pedrini, [2026.12.11 14:45]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
