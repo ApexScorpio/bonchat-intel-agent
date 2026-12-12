@@ -5655,3 +5655,253 @@ Neves, [2026.12.11 20:28]
 não
 ```
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/1f5ad47ad49601cdb18d322efd0f2bc1ed5b4d837709b552c2a5d68188926f96.png)
+
+```text
+ritha, [2026.12.11 20:28]
+ainda não
+
+Doris, [2026.12.11 20:28]
+sim
+
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+
+gilliardsoares, [2026.12.11 20:28]
+sim
+
+Jsilva, [2026.12.11 20:28]
+ja
+
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/291e5004d372017f120ef019d3ff0020c209021c3d88670f564d5415554b038a.png)
+
+```text
+Lucena, [2026.12.11 20:28]
+sim
+
+CelinaG, [2026.12.11 20:28]
+sim
+
+Nelson Sousa, [2026.12.11 20:28]
+já
+
+ritha, [2026.12.11 20:28]
+ainda não
+
+Doris, [2026.12.11 20:28]
+sim
+
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+
+gilliardsoares, [2026.12.11 20:28]
+sim
+
+Jsilva, [2026.12.11 20:28]
+ja
+
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/df08ed54a3bafd9f9cda9c523a53fe2d33d2c173b08d3b668e4186f9c8261d87.png)
+
+```text
+Ana Paula, [2026.12.11 20:28]
+Ainda não
+
+Irlla Magalhães, [2026.12.11 20:28]
+Não
+
+Pedro Barbosa, [2026.12.11 20:28]
+Ainda não
+
+Lucena, [2026.12.11 20:28]
+sim
+
+CelinaG, [2026.12.11 20:28]
+sim
+
+Nelson Sousa, [2026.12.11 20:28]
+já
+
+ritha, [2026.12.11 20:28]
+ainda não
+
+Doris, [2026.12.11 20:28]
+sim
+
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+
+gilliardsoares, [2026.12.11 20:28]
+sim
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/e21aa3d454bed3c8a94b946f36e9d3ce200739c589f94590576862ed01473ec0.png)
+
+```text
+Leituga, [2026.12.11 20:28]
+amanhã
+
+Paula Silva, [2026.12.11 20:28]
+não
+
+Inês Duarte, [2026.12.11 20:28]
+Vou comprar hoje
+
+iris, [2026.12.11 20:28]
+ja
+
+monica abreu, [2026.12.11 20:28]
+Nao
+
+Dylan M70🇪🇬, [2026.12.11 20:28]
+não
+
+Ana Paula, [2026.12.11 20:28]
+Ainda não
+
+Irlla Magalhães, [2026.12.11 20:28]
+Não
+
+Pedro Barbosa, [2026.12.11 20:28]
+Ainda não
+
+Lucena, [2026.12.11 20:28]
+sim
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/ead9f5ff4b9585b314372b3079ad90bbcacee6382200c7affd570c0367037f0b.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:24]
+2026 está quase a terminar e 2027 está quase a chegar. Espero que todos entrem em 2027 com uma equipa mais madura, com mais capacidade de execução e mais coesa.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:25]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:28]
+A propósito, a MALL lançou um produto com benefícios. Todos já viram este produto?
+
+Já compraste ou ainda não compraste?
+
+Kabi Isabel, [2026.12.11 20:28]
+Já
+
+Leituga, [2026.12.11 20:28]
+amanhã
+
+Paula Silva, [2026.12.11 20:28]
+não
+
+Inês Duarte, [2026.12.11 20:28]
+Vou comprar hoje
+
+iris, [2026.12.11 20:28]
+ja
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/5e6c76b24935d19dc099e37f0851e9eb3f49d35e70f702c027e5fe952cca23f4.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:23]
+Espero que não sejais apenas agentes da TIMI, mas também exemplos em quem os membros da equipa possam confiar e que possam seguir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+2026 está quase a terminar e 2027 está quase a chegar. Espero que todos entrem em 2027 com uma equipa mais madura, com mais capacidade de execução e mais coesa.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:25]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:28]
+A propósito, a MALL lançou um produto com benefícios. Todos já viram este produto?
+
+Já compraste ou ainda não compraste?
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/2b499cce93c039e9cead01464dc570cc4817b5e378f0638ca9c1a491e911aa95.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:23]
+Não digas todos os dias a ti próprio: quero ser promovido, quero desenvolver a equipa, quero aumentar o rendimento.
+
+Deverias antes perguntar-te: para alcançar estes objetivos, o que fiz hoje concretamente?
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Os objetivos determinam a tua direção, as ações determinam o teu progresso e a capacidade de execução determina os teus resultados.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Espero que não sejais apenas agentes da TIMI, mas também exemplos em quem os membros da equipa possam confiar e que possam seguir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/8da26dd43bf762e9f90d6811827e5355685e88eaffe79b11b430e55c79f85e5d.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:21]
+Terceiro, definir para cada membro em formação prioritária um plano concreto de aprendizagem e ação.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Quarto, transmitir atempadamente aos membros da equipa as políticas mais recentes da empresa, a dinâmica do mercado e as informações sobre as atividades de produtos da MALL, ajudando-os a compreender bem o negócio relacionado.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Quinto, no próximo recebimento do salário, reportar ao gestor os resultados efetivamente alcançados.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Espero que os objetivos que todos definirem deixem de ser apenas um número e passem a ter métodos de execução claros, ações concretas e resultados que possam ser verificados.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Não digas todos os dias a ti próprio: quero ser promovido, quero desenvolver a equipa, quero aumentar o rendimento.
+
+Deverias antes perguntar-te: para alcançar estes objetivos, o que fiz hoje concretamente?
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Os objetivos determinam a tua direção, as ações determinam o teu progresso e a capacidade de execução determina os teus resultados.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
+```
+
