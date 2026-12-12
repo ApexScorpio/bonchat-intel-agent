@@ -9018,3 +9018,243 @@ Patrícia, [2026.12.11 20:35]
 [ Foto ]
 ```
 
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/719b3daab4e04d24079bde6f21bdae761f0ede13c60accc23af1a3badcedd9ab.png)
+
+```text
+Lucília, [2026.12.11 20:21]
+[ Foto ]
+
+Eliete, [2026.12.11 20:25]
+boa noite
+
+Carla, [2026.12.11 20:31]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+Carla, [2026.12.11 20:31]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+sandro, [2026.12.11 20:31]
+boa noite amigos
+
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/ad4db5d4c64f3e4b377b926c68f8d9bed969a314f916dfae8c7c0e2bc0e4a291.png)
+
+```text
+Lucília, [2026.12.11 20:21]
+[ Foto ]
+
+Eliete, [2026.12.11 20:25]
+boa noite
+
+Carla, [2026.12.11 20:31]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+Carla, [2026.12.11 20:31]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/e040b414b1c26da0e789d693227a8cfaff96a111d7dfc3e9edbd8a252a33ad69.png)
+
+```text
+Michele, [2026.12.11 20:17]
+as 20 no grupo de agentes, aqui será as 21h
+
+Jorgedias, [2026.12.11 20:18]
+ahhh
+
+Luciana Monteiro, [2026.12.11 20:19]
+boa noite
+
+Lucília, [2026.12.11 20:21]
+[ Foto ]
+
+Eliete, [2026.12.11 20:25]
+boa noite
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/4556eab3bda32718bfe931bf50aa7e3d24e9e4b394b72fda165294e1a4eec221.png)
+
+```text
+Santos, [2026.12.11 20:15]
+boa noite
+
+Pedro Valente, [2026.12.11 20:16]
+oi
+
+Michele, [2026.12.11 20:17]
+as 20 no grupo de agentes, aqui será as 21h
+
+Jorgedias, [2026.12.11 20:18]
+ahhh
+
+Luciana Monteiro, [2026.12.11 20:19]
+boa noite
+
+Lucília, [2026.12.11 20:21]
+[ Foto ]
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/5d236f70b79bd619a7316ff22d80b8055ab56b90d87dd8a008b73f0a5d47c029.png)
+
+```text
+PC Cosmetics - Paula Cristina, [2026.12.11 20:12]
+A reunião não era às 20h
+
+nunes, [2026.12.11 20:14]
+A reunião é que horas
+
+Jorgedias, [2026.12.11 20:15]
+boa noite
+
+Santos, [2026.12.11 20:15]
+boa noite
+
+Pedro Valente, [2026.12.11 20:16]
+oi
+
+Michele, [2026.12.11 20:17]
+as 20 no grupo de agentes, aqui será as 21h
+
+Jorgedias, [2026.12.11 20:18]
+ahhh
+
+Luciana Monteiro, [2026.12.11 20:19]
+boa noite
+
+Lucília, [2026.12.11 20:21]
+[ Foto ]
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/c79e536c3f9e92a4a33649d4ff2c0b2c4f27eb520bbf0f13aa261a4b8d04da85.png)
+
+```text
+Martfil, [2026.12.11 20:11]
+sou novo e sou de Angola 🇦🇴
+
+Lim10H, [2026.12.11 20:11]
+Boa noite
+
+iara isidro, [2026.12.11 20:11]
+boa noite a reuniao e aqui neste?
+
+PC Cosmetics - Paula Cristina, [2026.12.11 20:12]
+A reunião não era às 20h
+
+nunes, [2026.12.11 20:14]
+A reunião é que horas
+
+Jorgedias, [2026.12.11 20:15]
+boa noite
+
+Santos, [2026.12.11 20:15]
+boa noite
+
+Pedro Valente, [2026.12.11 20:16]
+oi
+
+Michele, [2026.12.11 20:17]
+as 20 no grupo de agentes, aqui será as 21h
+
+Jorgedias, [2026.12.11 20:18]
+ahhh
+```
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/d5cda7f895f95c6c2d3a56588da09cc31cedc46ef3726f2620545bcd20f178cf.png)
+
+```text
+Joana, [2026.12.11 20:08]
+oi
+
+maria quintinhas, [2026.12.11 20:09]
+boa noite
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Maria Anjos, [2026.12.11 20:10]
+boa noite
+
+Martfil, [2026.12.11 20:10]
+Boa noite
+
+FabioPires, [2026.12.11 20:11]
+Boa noite
+
+Maria Rapouso, [2026.12.11 20:11]
+Boa noite,presente
+
+Martfil, [2026.12.11 20:11]
+sou novo e sou de Angola 🇦🇴
+
+Lim10H, [2026.12.11 20:11]
+Boa noite
+
+iara isidro, [2026.12.11 20:11]
+boa noite a reuniao e aqui neste?
+
+PC Cosmetics - Paula Cristina, [2026.12.11 20:12]
+A reunião não era às 20h
+
+nunes, [2026.12.11 20:14]
+A reunião é que horas
+```
+
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/35fd000963b23b7670aad1bebc3f85e27f24d87c10cdb148a1b65ef5a338c281.png)
+
+```text
+Jorge, [2026.12.11 20:05]
+presente
+
+Miguel, [2026.12.11 20:07]
+Boa  noite
+
+Ciso, [2026.12.11 20:07]
+boa noite
+
+diego, [2026.12.11 20:08]
+boa noite
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Anibal, [2026.12.11 20:08]
+pronto
+
+Joana, [2026.12.11 20:08]
+oi
+
+maria quintinhas, [2026.12.11 20:09]
+boa noite
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Maria Anjos, [2026.12.11 20:10]
+boa noite
+
+Martfil, [2026.12.11 20:10]
+Boa noite
+
+FabioPires, [2026.12.11 20:11]
+Boa noite
+```
+

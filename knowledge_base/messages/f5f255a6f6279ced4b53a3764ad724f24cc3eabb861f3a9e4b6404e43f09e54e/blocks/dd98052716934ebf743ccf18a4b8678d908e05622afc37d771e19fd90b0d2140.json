@@ -1,0 +1,54 @@
+{
+  "raw_text": "Michele, [2026.12.11 20:17]\r\nas 20 no grupo de agentes, aqui será as 21h\r\n\r\nJorgedias, [2026.12.11 20:18]\r\nahhh\r\n\r\nLuciana Monteiro, [2026.12.11 20:19]\r\nboa noite\r\n\r\nLucília, [2026.12.11 20:21]\r\n[ Foto ]\r\n\r\nEliete, [2026.12.11 20:25]\r\nboa noite",
+  "raw_sha256": "239d49fb39acb0c4f47ebb3b9ab84d298bbce84157eab5319f8bee47020f2115",
+  "native_headers": [
+    {
+      "author": "Michele",
+      "date": "2026-12-11",
+      "time": "20:17",
+      "offset": 0
+    },
+    {
+      "author": "Jorgedias",
+      "date": "2026-12-11",
+      "time": "20:18",
+      "offset": 76
+    },
+    {
+      "author": "Luciana Monteiro",
+      "date": "2026-12-11",
+      "time": "20:19",
+      "offset": 115
+    },
+    {
+      "author": "Lucília",
+      "date": "2026-12-11",
+      "time": "20:21",
+      "offset": 166
+    },
+    {
+      "author": "Eliete",
+      "date": "2026-12-11",
+      "time": "20:25",
+      "offset": 207
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    545,
+    242
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:52:35.853633",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.6694502999307588,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "e9c7794ce2f065855c9259093559c68bf3197a8a7644b50d32a24465d01d2d20",
+  "block_id": "dd98052716934ebf743ccf18a4b8678d908e05622afc37d771e19fd90b0d2140",
+  "original_sha256": "e040b414b1c26da0e789d693227a8cfaff96a111d7dfc3e9edbd8a252a33ad69",
+  "context_image": "knowledge_base/assets/originals/e040b414b1c26da0e789d693227a8cfaff96a111d7dfc3e9edbd8a252a33ad69.png",
+  "context_image_kind": "conversation_screenshot"
+}
