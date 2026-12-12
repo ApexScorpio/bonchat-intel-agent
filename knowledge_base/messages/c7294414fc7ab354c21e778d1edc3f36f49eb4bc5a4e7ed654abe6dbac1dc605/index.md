@@ -9228,3 +9228,135 @@ Lucas Passos, [2026.12.11 12:15]
 [ Foto ]
 ```
 
+## Bloco 496
+
+[Imagem de contexto](../../assets/originals/de133c51bb61d8ec84d8c29d99559f355ba78474d519d088e36ef8f7c8889489.png)
+
+```text
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+
+Violeta, [2026.12.11 12:15]
+porque não conta?
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+```
+
+## Bloco 497
+
+[Imagem de contexto](../../assets/originals/6a875ecbf71e4931c2ccf2dae0d176f6a3fb906ea0493a794ca9969fb72519ef.png)
+
+```text
+Rodrigues, [2026.12.11 12:13]
+Logo segunda não conta certo? São 72 horas de dias úteis
+
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+
+Violeta, [2026.12.11 12:15]
+porque não conta?
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+```
+
+## Bloco 498
+
+[Imagem de contexto](../../assets/originals/7a498a3384f1f106d697c254a3a5b1ae3d4ace0df5b641ac50994dc1750beced.png)
+
+```text
+MI, [2026.12.11 12:12]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:13]
+Logo segunda não conta certo? São 72 horas de dias úteis
+
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 499
+
+[Imagem de contexto](../../assets/originals/4154c87597200f3616e93cc9c2237fc01e96fb8dff752a5bc48711e39c2f188d.png)
+
+```text
+MI, [2026.12.11 12:12]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:13]
+Logo segunda não conta certo? São 72 horas de dias úteis
+
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/f515dee15b415a80e333a959f002362d65a528005d9c46d106a747e1c91bb5ad.png)
+
+```text
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+
+MI, [2026.12.11 12:12]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:13]
+Logo segunda não conta certo? São 72 horas de dias úteis
+
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+```
+
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/530aaf0ee9c4545dbaedfb398e45ca74e496cfe241c8b99c52aca7c2cf1a18ea.png)
+
+```text
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+
+MI, [2026.12.11 12:12]
+[ Foto ]
+```
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/8db737d86c44029873fecb6500b75110cde7e476a389b6ccefe874d36b1d51f0.png)
+
+```text
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+
+MI, [2026.12.11 12:12]
+[ Foto ]
+```
+
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/27094232f726b1ce01df371f9352ab19f7e568713aff45125b00d5ea570416db.png)
+
+```text
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+
+MI, [2026.12.11 12:12]
+[ Foto ]
+```
+
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/5046153d3ecd43941e189f188c5d28dbd60313f89a12be70e4674c5965c8ab72.png)
+
+```text
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+```
+

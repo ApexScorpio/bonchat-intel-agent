@@ -1,0 +1,48 @@
+{
+  "raw_text": "Bruno, [2026.12.11 12:12]\r\n[ Foto ]\r\n\r\nMI, [2026.12.11 12:12]\r\n[ Foto ]\r\n\r\nRodrigues, [2026.12.11 12:13]\r\nLogo segunda não conta certo? São 72 horas de dias úteis\r\n\r\nCátia, [2026.12.11 12:13]\r\n[ Foto ]",
+  "raw_sha256": "34db52d1e933081096d9378682b3c62a8d89f616ba47659c6ffb8d2ccef4dc49",
+  "native_headers": [
+    {
+      "author": "Bruno",
+      "date": "2026-12-11",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "MI",
+      "date": "2026-12-11",
+      "time": "12:12",
+      "offset": 39
+    },
+    {
+      "author": "Rodrigues",
+      "date": "2026-12-11",
+      "time": "12:13",
+      "offset": 75
+    },
+    {
+      "author": "Cátia",
+      "date": "2026-12-11",
+      "time": "12:13",
+      "offset": 166
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    262
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:30:28.544621",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.677139400038868,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "359037b317607007d5a0404011d2729cdbe610c7ecc2181200a6c421a010230d",
+  "block_id": "ac40ffc6bd5bf3bcae59d7aaf0bbf0a54d6670df30d3500844fa09406cda2f05",
+  "original_sha256": "f515dee15b415a80e333a959f002362d65a528005d9c46d106a747e1c91bb5ad",
+  "context_image": "knowledge_base/assets/originals/f515dee15b415a80e333a959f002362d65a528005d9c46d106a747e1c91bb5ad.png",
+  "context_image_kind": "conversation_screenshot"
+}
