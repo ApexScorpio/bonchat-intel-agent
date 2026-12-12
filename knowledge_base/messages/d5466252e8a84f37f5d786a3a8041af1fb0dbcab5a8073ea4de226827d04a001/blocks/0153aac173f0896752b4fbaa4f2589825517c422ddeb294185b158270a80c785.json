@@ -1,0 +1,50 @@
+{
+  "raw_text": "Gonçalo, [2026.12.11 19:52]\r\no sorteio vai dar aqui\r\n\r\nGonçalo, [2026.12.11 19:52]\r\n?\r\n\r\nPereira, [2026.12.11 19:52]\r\n[ Foto ]\r\n\r\nCelinaG, [2026.12.11 19:52]\r\n[ Foto ]",
+  "raw_sha256": "6aa11555e8c43124f99415238c0b56310cbac273df3b86e8cc0522d5462621ab",
+  "native_headers": [
+    {
+      "author": "Gonçalo",
+      "date": "2026-12-11",
+      "time": "19:52",
+      "offset": 0
+    },
+    {
+      "author": "Gonçalo",
+      "date": "2026-12-11",
+      "time": "19:52",
+      "offset": 55
+    },
+    {
+      "author": "Pereira",
+      "date": "2026-12-11",
+      "time": "19:52",
+      "offset": 89
+    },
+    {
+      "author": "CelinaG",
+      "date": "2026-12-11",
+      "time": "19:52",
+      "offset": 130
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    504,
+    236
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T09:02:28.895143",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.256245799944736,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "6fe7bff9e949a99fca682d6de4fb014e99b98b2c03e91e36d2dd502ba34733e1",
+  "block_id": "0153aac173f0896752b4fbaa4f2589825517c422ddeb294185b158270a80c785",
+  "original_sha256": "cdeb4a9f9bd71f307fcb0adf3c7481c30e4415b0ba99f4ecbe0e82442b17c85b",
+  "context_image": "knowledge_base/assets/originals/cdeb4a9f9bd71f307fcb0adf3c7481c30e4415b0ba99f4ecbe0e82442b17c85b.png",
+  "context_image_kind": "conversation_screenshot"
+}
