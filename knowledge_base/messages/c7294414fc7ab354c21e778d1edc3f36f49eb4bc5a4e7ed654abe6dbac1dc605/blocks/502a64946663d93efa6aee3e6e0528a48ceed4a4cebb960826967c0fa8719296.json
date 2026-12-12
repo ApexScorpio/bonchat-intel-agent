@@ -1,0 +1,48 @@
+{
+  "raw_text": "Claudio, [2026.12.11 10:23]\r\nBom dia, preciso de ajuda ao carregar para TIMI mall\r\n\r\nClaudio, [2026.12.11 10:23]\r\n[ Foto ]\r\n\r\nJosé André, [2026.12.11 10:24]\r\nQuando abre?\r\n\r\nClaudio, [2026.12.11 10:24]\r\nApós escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.",
+  "raw_sha256": "1aed80dd5640415319a77e607819251836157cd0b59df666e5364b0785583201",
+  "native_headers": [
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "10:23",
+      "offset": 0
+    },
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "10:23",
+      "offset": 85
+    },
+    {
+      "author": "José André",
+      "date": "2026-12-11",
+      "time": "10:24",
+      "offset": 126
+    },
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "10:24",
+      "offset": 174
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    634,
+    250
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:42:51.799568",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.538805899908766,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "5e799caf8a68df7e2e2dc7486a1f1310863c732483aa94a00b993b2403ba7bdc",
+  "block_id": "502a64946663d93efa6aee3e6e0528a48ceed4a4cebb960826967c0fa8719296",
+  "original_sha256": "9d92bbc6775972ca75718d454ef9fa0cab558b93a64d30a025254933b17f13de",
+  "context_image": "knowledge_base/assets/originals/9d92bbc6775972ca75718d454ef9fa0cab558b93a64d30a025254933b17f13de.png",
+  "context_image_kind": "conversation_screenshot"
+}
