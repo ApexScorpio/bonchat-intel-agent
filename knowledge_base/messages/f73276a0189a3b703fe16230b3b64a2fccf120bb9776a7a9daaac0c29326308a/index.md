@@ -1768,3 +1768,209 @@ Rui Lopes, [2026.12.11 19:39]
 [ Foto ]
 ```
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/afedb1f6f09af91d0070a6936fdc130e03cdf9b90dd88b2e4e27687b9c07e53b.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/87b8af2f56cfaabddae973d98851978d47a2db22adc670507022112ba2a8a09b.png)
+
+```text
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/d06509f0e46b26229ffa9a2a7d65013cbbc69f05a732ff4480d19ca513c86c9b.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/c797162b69fe5cfe2539ba5d65de0482a4306d1f2b194c107a3bc832e3f97d14.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/8f4a61a12dcb8a17bc001395f4bbeb781bfb157b6df8d14219053204ac5a46f8.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/00b12496586b8b241d3f86532e0f4c858cee6e540894acd4c92a961c32f18617.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/fda8cdd44abab8eaa911d4e1da7641f2d7dadb31b1ad742548181fcad2a7f212.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/262a82ecee86b8539d71e2038f285b03b86e7cc41e9feefa064e59906732bbe2.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
