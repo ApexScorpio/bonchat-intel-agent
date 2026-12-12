@@ -555,3 +555,151 @@ Theodore, [2026.12.11 21:04]
 Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
 ```
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/614750ffea5378bfb77d39019dce5b1e54ecc10f24f42a616bce24aa0223127d.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+O quarto ainda não conhece suficientemente bem o negócio e as regras da empresa; então, ajudas-lo a reaprender os conhecimentos básicos.
+
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+Theodore, [2026.12.11 21:04]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+
+Theodore, [2026.12.11 21:04]
+Quando os teus 5 membros L1 forem adquirindo gradualmente a capacidade de gerir uma equipa de forma independente, a tua equipa deixará de depender apenas de ti para se desenvolver. É esta a base para que a equipa possa crescer de forma contínua.
+
+Theodore, [2026.12.11 21:04]
+Espero que, no futuro, cada agente sénior consiga formar um conjunto de líderes verdadeiramente capazes, responsáveis e aptos a trabalhar de forma independente.
+
+Theodore, [2026.12.11 21:04]
+Ser excelente por si próprio é uma capacidade; conseguir formar mais pessoas excelentes é o verdadeiro valor de um líder.
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/061450bd520732d54cef3d4f5957ff92b33351edb220d96690d7bbae38fbb2b5.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+Theodore, [2026.12.11 21:04]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+Theodore, [2026.12.11 21:04]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+
+Theodore, [2026.12.11 21:04]
+O quarto ainda não conhece suficientemente bem o negócio e as regras da empresa; então, ajudas-lo a reaprender os conhecimentos básicos.
+
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+Theodore, [2026.12.11 21:04]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/6b7fa468d5a3afe2aff0e60c73caceac539bc791fdbcbd0e6fe189d3ae4ec12e.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+
+Theodore, [2026.12.11 21:04]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+Theodore, [2026.12.11 21:04]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+
+Theodore, [2026.12.11 21:04]
+Não esperes até o gestor te perguntar para só então ires conhecer a tua equipa.
+
+Theodore, [2026.12.11 21:04]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+Theodore, [2026.12.11 21:04]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+Theodore, [2026.12.11 21:04]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/5fe0de814fa90881a58fadbbadd316ec5c532506441c512d1959a620cfb5a68b.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Já és um líder, por isso deves ter a proatividade de um líder. Este é um ponto importante que hoje quero transmitir a cada agente: proatividade e capacidade de execução.
+
+Theodore, [2026.12.11 21:04]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+Theodore, [2026.12.11 21:04]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+
+Theodore, [2026.12.11 21:04]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+Theodore, [2026.12.11 21:04]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/d76db8b6a8f46bde8ce91f3edad850440cd4560ebc8fcc872d7982a23c0e866a.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+
+Theodore, [2026.12.11 21:04]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+Theodore, [2026.12.11 21:04]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+
+Theodore, [2026.12.11 21:04]
+Já és um líder, por isso deves ter a proatividade de um líder. Este é um ponto importante que hoje quero transmitir a cada agente: proatividade e capacidade de execução.
+
+Theodore, [2026.12.11 21:04]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+Theodore, [2026.12.11 21:04]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+Theodore, [2026.12.11 21:04]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+```
+
