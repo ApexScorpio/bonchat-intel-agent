@@ -1134,3 +1134,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2d57ffedd6e9dd4df9388136e5df241ea4734fb213b3b8e019ef640d0ad5380.png)
 [Contexto 8](../../assets/originals/9c32a02b710c2bd119bc6a92c20af4fcdcc7cafb45431f5e695d54ec91e3cb1c.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b9e0a4e31cced745062dfb40d091c944681e4f1ea76a53b455dd763798bf6b21.png)
+
+```text
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Neves, [2026.12.11 21:09]
+[ Foto ]
+
+Bruna Mendes, [2026.12.11 21:09]
+Boa noite
+
+Jorge Sousa, [2026.12.11 21:09]
+Boa noite
+
+Carlos Brandão, [2026.12.11 21:09]
+Infelizmente está desfocada
+
+Neves, [2026.12.11 21:09]
+boa noite
+
+Gelson santos, [2026.12.11 21:09]
+boa noite
+
+Snejana, [2026.12.11 21:10]
+Boa noite
+
+Filipe Mealha, [2026.12.11 21:10]
+684565
+
+Luerne, [2026.12.11 21:10]
+Boa noite.
+
+cristiana mochila, [2026.12.11 21:10]
+Boa noite
+
+Polly, [2026.12.11 21:10]
+boa noite
+
+Fernanda Kiala, [2026.12.11 21:10]
+Presente
+
+Neves, [2026.12.11 21:10]
+sim mas quem tem número 
+sabe qual é o seu .
+por isso o mais importante é as imagens do sorteio
+
+Pedrosa, [2026.12.11 21:10]
+Ilegível
+
+Filipe Mealha, [2026.12.11 21:10]
+já foi falado para não dizermos boa noite! 😉
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Filipe Mealha, [2026.12.11 21:10]
+torna difícil a comunicação
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c32a02b710c2bd119bc6a92c20af4fcdcc7cafb45431f5e695d54ec91e3cb1c.png)
+[Contexto 2](../../assets/originals/3c5d096da0a508fe13581e0fcb6008fb698c5d7d03c99bc6c419d58ca96774e3.png)
+[Contexto 3](../../assets/originals/8797bef72b05328a013cb269292bf5e69d17cc6d33cbb8b66fddca446647a647.png)
+[Contexto 4](../../assets/originals/df87ddf7dfab271cfb00729b9b9267914b71c3bfb778c8612a1af8aaca37b7dc.png)
+[Contexto 5](../../assets/originals/785ccee4f87baf793744fbcec61fdeab2c60fb67f43255494d6b58fa7f154444.png)
+[Contexto 6](../../assets/originals/89940441a43397d6463c1573333a1fb22750dc6a1bf95b92f905de483c7e1f5d.png)
+[Contexto 7](../../assets/originals/ad2f47cc88d8be46d97c4661f6c5116e4268a921e531863d92c6297848becd25.png)
+[Contexto 8](../../assets/originals/b9e0a4e31cced745062dfb40d091c944681e4f1ea76a53b455dd763798bf6b21.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/bb8785677c7d0e16e6d446d2f076cd1923565aa427c4052a2944e028174b15fa.png)
+
+```text
+TIMI--NO.08, [2026.12.11 21:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 21:04]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+ganga, [2026.12.11 21:04]
+Presente
+
+Lima, [2026.12.11 21:04]
+💪🏽
+
+Michelli Oliveira, [2026.12.11 21:04]
+Presente
+
+Lara Carmo, [2026.12.11 21:04]
+Presente
+
+saulo, [2026.12.11 21:04]
+presente
+
+Afonso Menezes, [2026.12.11 21:05]
+Presente
+
+Mel07, [2026.12.11 21:05]
+presente novamente
+
+Rui Lopes, [2026.12.11 21:06]
+[ Foto ]
+
+Rui Lopes, [2026.12.11 21:06]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Carlos Brandão, [2026.12.11 21:07]
+Boa noite a todos
+
+Carlos Brandão, [2026.12.11 21:07]
+Alguém tem a listagem dos números de sorteio?
+A que tive acesso está desfocada
+
+Alcilene Pinho, [2026.12.11 21:07]
+Boa noite
+
+igor, [2026.12.11 21:07]
+presente
+
+Pedrosa, [2026.12.11 21:08]
+Também preciso da lista com os números sorteados que esteja legível.
+
+Monica, [2026.12.11 21:08]
+Presente
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Neves, [2026.12.11 21:09]
+[ Foto ]
+
+Bruna Mendes, [2026.12.11 21:09]
+Boa noite
+
+Jorge Sousa, [2026.12.11 21:09]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9e0a4e31cced745062dfb40d091c944681e4f1ea76a53b455dd763798bf6b21.png)
+[Contexto 2](../../assets/originals/540d076443a3d73d88d2266df72deba5481518992af9285ed8cc5656b50a0c17.png)
+[Contexto 3](../../assets/originals/8aa987ef83e8567b9a17e005b95f9b624e4a5c89258e51b9b456edda70275160.png)
+[Contexto 4](../../assets/originals/a2dae4ad5268d4696e46808122525f631f40b9a8a4d119ad5b9ee711c1331522.png)
+[Contexto 5](../../assets/originals/8681e10158394c47afdf1f2a9f8d22f510539a9cd8b74a072154d0cb045d70e2.png)
+[Contexto 6](../../assets/originals/3fff54b58c549bd71eeb0a344fd6db9c2850f7ae74cdd119a3059ba944d04f3e.png)
+[Contexto 7](../../assets/originals/ecf15d836ac1a93fd15b167e57115cdad4e0447a23dd9c198a9e332752279c69.png)
+[Contexto 8](../../assets/originals/bb8785677c7d0e16e6d446d2f076cd1923565aa427c4052a2944e028174b15fa.png)
+
