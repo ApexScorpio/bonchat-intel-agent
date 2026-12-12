@@ -1,0 +1,61 @@
+{
+  "raw_text": "Marreiro, [2026.12.12 12:08]\r\n[ Foto ]\r\n\r\nLudovino, [2026.12.12 12:13]\r\n[ Foto ]",
+  "raw_sha256": "387eaf1ad6d9dad6d5590f0684d875bd7b0dcc22e252fcb2c979c5cf49d188e4",
+  "native_headers": [
+    {
+      "author": "Marreiro",
+      "date": "2026-12-12",
+      "time": "12:08",
+      "offset": 0
+    },
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:13",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 2,
+  "copy_menu_point": [
+    597,
+    356
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T12:14:11.108763",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "frame_hash": "551e3e8c569f655c1e41cd7ff2b712a7dfa302571d99db9f97d78aa99ea38506"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 5.82419369998388,
+  "elapsed_seconds": 9.489400199963711,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "551e3e8c569f655c1e41cd7ff2b712a7dfa302571d99db9f97d78aa99ea38506",
+      "original_sha256": "98c81f12b3e74d46dee1ff47e8ffe4449e28e956237860e3db34915d35c3dda5"
+    }
+  ],
+  "frame_hash": "551e3e8c569f655c1e41cd7ff2b712a7dfa302571d99db9f97d78aa99ea38506",
+  "original_sha256": "98c81f12b3e74d46dee1ff47e8ffe4449e28e956237860e3db34915d35c3dda5",
+  "scan_key": "cc0f9f9d853a4cbe03b59048fb532a92c27f3c2d32cf135080ac969e3978ff2b",
+  "block_id": "5845e6c6bcced63ea3b9db46dd5025bb7b607a8208b1974fd12d8208bf819cd8",
+  "context_images": [
+    {
+      "frame_hash": "551e3e8c569f655c1e41cd7ff2b712a7dfa302571d99db9f97d78aa99ea38506",
+      "original_sha256": "98c81f12b3e74d46dee1ff47e8ffe4449e28e956237860e3db34915d35c3dda5",
+      "image": "knowledge_base/assets/originals/98c81f12b3e74d46dee1ff47e8ffe4449e28e956237860e3db34915d35c3dda5.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/98c81f12b3e74d46dee1ff47e8ffe4449e28e956237860e3db34915d35c3dda5.png",
+  "context_image_kind": "conversation_screenshot"
+}
