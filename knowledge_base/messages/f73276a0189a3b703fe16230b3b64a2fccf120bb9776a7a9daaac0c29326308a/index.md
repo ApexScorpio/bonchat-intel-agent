@@ -10374,3 +10374,323 @@ Amaral, [2026.12.11 19:59]
 boa noite
 ```
 
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/f3c098878165f20209b32e2d1934cf81d226f1e22b67bd907cd36105ae4d5907.png)
+
+```text
+Infinity, [2026.12.11 19:59]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+barros, [2026.12.11 19:59]
+boa noite
+
+Santos, [2026.12.11 19:59]
+lBoa noite a todos
+
+Marilia, [2026.12.11 19:59]
+Boa noite para todos
+
+Martins, [2026.12.11 19:59]
+boa noite
+
+Anabela Dias, [2026.12.11 19:59]
+boa noite
+
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+```
+
+## Bloco 416
+
+[Imagem de contexto](../../assets/originals/c54a3939926667b91f1a52795d61729e10ddc43734efa356dfc801edf8dd6e09.png)
+
+```text
+Infinity, [2026.12.11 19:59]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+barros, [2026.12.11 19:59]
+boa noite
+
+Santos, [2026.12.11 19:59]
+lBoa noite a todos
+
+Marilia, [2026.12.11 19:59]
+Boa noite para todos
+
+Martins, [2026.12.11 19:59]
+boa noite
+
+Anabela Dias, [2026.12.11 19:59]
+boa noite
+
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+```
+
+## Bloco 417
+
+[Imagem de contexto](../../assets/originals/5078adb82ea38934e1add401754c6f01d396508ade83d9a10061b7a53ae459c8.png)
+
+```text
+barros, [2026.12.11 19:59]
+boa noite
+
+Santos, [2026.12.11 19:59]
+lBoa noite a todos
+
+Marilia, [2026.12.11 19:59]
+Boa noite para todos
+
+Martins, [2026.12.11 19:59]
+boa noite
+
+Anabela Dias, [2026.12.11 19:59]
+boa noite
+
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+
+edouard, [2026.12.11 19:59]
+Présente
+```
+
+## Bloco 418
+
+[Imagem de contexto](../../assets/originals/05f767921a143e4e5f9453d579dd00255adff708d24b632df5185151d757cc6a.png)
+
+```text
+Santos, [2026.12.11 19:59]
+lBoa noite a todos
+
+Marilia, [2026.12.11 19:59]
+Boa noite para todos
+
+Martins, [2026.12.11 19:59]
+boa noite
+
+Anabela Dias, [2026.12.11 19:59]
+boa noite
+
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+
+edouard, [2026.12.11 19:59]
+Présente
+
+Hingridy, [2026.12.11 19:59]
+ola
+```
+
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/96913186e2cb22a2d6c6ac3ed41ebad13a604b84eb055057f1247ac3e34436e8.png)
+
+```text
+Marilia, [2026.12.11 19:59]
+Boa noite para todos
+
+Martins, [2026.12.11 19:59]
+boa noite
+
+Anabela Dias, [2026.12.11 19:59]
+boa noite
+
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+
+edouard, [2026.12.11 19:59]
+Présente
+
+Hingridy, [2026.12.11 19:59]
+ola
+
+TayePaulo, [2026.12.11 19:59]
+Presente
+```
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/077afb910d789d25b9e95b2f4d1a835daa158c8048ab4e971388b85aedf1ebe8.png)
+
+```text
+Martins, [2026.12.11 19:59]
+boa noite
+
+Anabela Dias, [2026.12.11 19:59]
+boa noite
+
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+
+edouard, [2026.12.11 19:59]
+Présente
+
+Hingridy, [2026.12.11 19:59]
+ola
+
+TayePaulo, [2026.12.11 19:59]
+Presente
+
+Nelson Figueiras, [2026.12.11 19:59]
+boa noite
+```
+
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/760119b96615e5a1b6af2a3e65409ccc921faf7efad3cefa1715369f95865068.png)
+
+```text
+Anabela Dias, [2026.12.11 19:59]
+boa noite
+
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+
+edouard, [2026.12.11 19:59]
+Présente
+
+Hingridy, [2026.12.11 19:59]
+ola
+
+TayePaulo, [2026.12.11 19:59]
+Presente
+
+Nelson Figueiras, [2026.12.11 19:59]
+boa noite
+
+Jeis, [2026.12.11 19:59]
+Boa noite
+```
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/1e41c33dfe3646b1559469f0cf0b23076677e64d8690e4c9f245b5bb4f07e7df.png)
+
+```text
+Amaral, [2026.12.11 19:59]
+boa noite
+
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+
+edouard, [2026.12.11 19:59]
+Présente
+
+Hingridy, [2026.12.11 19:59]
+ola
+
+TayePaulo, [2026.12.11 19:59]
+Presente
+
+Nelson Figueiras, [2026.12.11 19:59]
+boa noite
+
+Jeis, [2026.12.11 19:59]
+Boa noite
+
+marilene, [2026.12.11 19:59]
+presente
+```
+
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/c1765d4a2cf47a360fa763b85e98e5d6b9e43726e88cd9c5903df6e0e423ddbd.png)
+
+```text
+Jessica, [2026.12.11 19:59]
+Boa noite
+
+genisvaldo_mdl💪, [2026.12.11 19:59]
+Boa noite
+
+edouard, [2026.12.11 19:59]
+Présente
+
+Hingridy, [2026.12.11 19:59]
+ola
+
+TayePaulo, [2026.12.11 19:59]
+Presente
+
+Nelson Figueiras, [2026.12.11 19:59]
+boa noite
+
+Jeis, [2026.12.11 19:59]
+Boa noite
+
+marilene, [2026.12.11 19:59]
+presente
+
+Vítor, [2026.12.11 19:59]
+Presente
+```
+
