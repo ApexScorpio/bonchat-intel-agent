@@ -7575,3 +7575,66 @@ Ion Ursu, [2026.12.11 00:24]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/cea03436be98c82edec9706e7761fbafaef54d1c4903ed9a4692baffa81adcfa.png)
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/75f3b7d7360b8e735ff8a909e041ff78043b9a498207e89cc706c1c39b472d11.png)
+
+```text
+dinho, [2026.12.10 23:42]
+Olá a todos, sou o Liandir
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Recebi um prémio de 300 USDT do Programa de Crescimento Elite S.
+
+🎁 Este prémio inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio da equipa de Elite S.
+
+💰 Total deste prémio: 780 USDT!
+
+Obrigado à minha convidada, Roberta, e ao gestor, Theodore! Vou continuar a dar o meu melhor para liderar a equipa e crescermos juntos! 👏
+
+Karen, [2026.12.10 23:59]
+[ Foto ]
+
+Karen, [2026.12.10 23:59]
+Obrigada James pelo saque.
+
+Pri, [2026.12.11 00:02]
+Olá a todos! Sou o Priscila.
+
+Hoje consegui ajudar o Leandro, um membro da minha equipa de nível inferior, a alcançar a promoção a S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa Elite! 💰
+
+ritha, [2026.12.11 00:09]
+[ Foto ]
+
+ritha, [2026.12.11 00:09]
+mais um saque concluído, obrigada James , obrigada Timi 💚
+
+Diogo maia, [2026.12.11 00:14]
+[ Foto ]
+
+Diogo maia, [2026.12.11 00:15]
+Obrigado Theodore mais um alevantamento
+
+sid, [2026.12.11 00:15]
+[ Foto ]
+
+sid, [2026.12.11 00:16]
+Mais saque obrigado james
+
+Ion Ursu, [2026.12.11 00:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cea03436be98c82edec9706e7761fbafaef54d1c4903ed9a4692baffa81adcfa.png)
+[Contexto 2](../../assets/originals/8631d6de9b596aad98f78caa21ecf69f74113d6bf544e440db33f8fbe28a8aa0.png)
+[Contexto 3](../../assets/originals/d77d1d20833a2c54c3b8d293765b447d8907e2cdef05ec38f3474a51508b917e.png)
+[Contexto 4](../../assets/originals/201ed8e800507492fea29160a6e6ee471df55a70dfb01bb31a7ca4e4b555a6eb.png)
+[Contexto 5](../../assets/originals/7de39bb0a5c4722df7e77402de6b49dc70c8ccb707d5b0574ff00c99f9cbdb41.png)
+[Contexto 6](../../assets/originals/18b4cd54ac43a06fae275b2e8556df8785edb5ac84e15920ae2c3be1516d5846.png)
+[Contexto 7](../../assets/originals/a794874e87004a7b1edfe743dd48bf76015bb152d40d0a66409f941e8c40fb9f.png)
+[Contexto 8](../../assets/originals/75f3b7d7360b8e735ff8a909e041ff78043b9a498207e89cc706c1c39b472d11.png)
+
