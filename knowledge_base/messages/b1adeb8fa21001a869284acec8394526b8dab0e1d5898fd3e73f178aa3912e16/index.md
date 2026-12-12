@@ -346,3 +346,129 @@ TIMI Mall — Administrador, [2026.12.11 23:14]
 Podes ver as informações do grupo TIMI008 e depois contactar o teu gestor; receberás uma boa ajuda.
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/131b13cc03bc9c9e06e2bb32aa2493e1dadaf2ddd3ab159b4f93b1734f17caf0.png)
+
+```text
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+Já comprei o meu com sucesso.
+
+Maria Santos, [2026.12.11 22:42]
+Amigos vamos aproveitar a oportunidade. Apenas 5 dias. Não percam essa chance. Obrigada ☺️!
+
+TIMI Mall — Administrador, [2026.12.11 22:56]
+[ Vídeo ]
+
+Andrade, [2026.12.11 23:01]
+Obrigado mas sou de Lisboa.
+
+Andrade, [2026.12.11 23:04]
+Para ver se percebi bem. Eu tenho um T2 e gostaria de ter a máquina mais acima para ter melhores rendimentos. Se chegar a um centro de experiência TIMI e expuser a situação vão-me ajudar?
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/fca0fec661da5f25b593766de1a68173d1bc0fd3e938cdaf71053917d0fd52f2.png)
+
+```text
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+Já comprei o meu com sucesso.
+
+Maria Santos, [2026.12.11 22:42]
+Amigos vamos aproveitar a oportunidade. Apenas 5 dias. Não percam essa chance. Obrigada ☺️!
+
+TIMI Mall — Administrador, [2026.12.11 22:56]
+[ Vídeo ]
+
+Andrade, [2026.12.11 23:01]
+Obrigado mas sou de Lisboa.
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/f2fd8a22ee21e7a6e6e7f062c397cedfbdefee3da17254470f27fd11dbdd0b01.png)
+
+```text
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+Já comprei o meu com sucesso.
+
+Maria Santos, [2026.12.11 22:42]
+Amigos vamos aproveitar a oportunidade. Apenas 5 dias. Não percam essa chance. Obrigada ☺️!
+
+TIMI Mall — Administrador, [2026.12.11 22:56]
+[ Vídeo ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/4dbab85a9f503ca34aa14987c04d9b4aa5e08e88605230e48bab0ded39bc4551.png)
+
+```text
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/b4a6072b1f76864efc3556068bb8c6b6e212d1cf444df2718093e0832f8f6dfc.png)
+
+```text
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/0bba9a0e6ca79fd66c25b69b56a401362a92230b9e20002ad58bd7cc112201b8.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 22:31]
+[ Vídeo ]
+
+Marques, [2026.12.11 22:32]
+Obrigado.
+
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/c7bcebfa2870c89b4e4a3cd24b6acd0208c24520948392c0c52c88be193c2b4c.png)
+
+```text
+taci, [2026.12.11 22:30]
+Boa noite pessoal
+
+TIMI Mall — Administrador, [2026.12.11 22:31]
+[ Vídeo ]
+
+Marques, [2026.12.11 22:32]
+Obrigado.
+
+Clara, [2026.12.11 22:35]
+[ Foto ]
+```
+
