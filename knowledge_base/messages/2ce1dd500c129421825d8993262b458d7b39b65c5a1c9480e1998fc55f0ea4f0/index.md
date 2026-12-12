@@ -582,3 +582,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/43796edb360d412828d694c4260137ca68d1ea52a4049aa537c14457445a63a3.png)
 [Contexto 8](../../assets/originals/1f0827c5c9b5b39f8b396d780f581f1fb8f698b820c16339ad7e4ea9e099111f.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/0831c9ec7fba2af5a3085730f7802967c64dac528b95c0caffdcebe29a6dfb0a.png)
+
+```text
+Cardoso, [2026.12.11 21:42]
+[ Foto ]
+
+Gonçalo, [2026.12.11 21:43]
+Ainda existem recompensas da sorte neste momento
+
+IA, [2026.12.11 21:44]
+Gratidão sempre meu querido gestor James Vick
+
+IA, [2026.12.11 21:44]
+[ Vídeo ]
+
+Yolanda, [2026.12.11 21:44]
+o gestor pediu para não publicar estas fotos
+
+Rui Lopes, [2026.12.11 21:44]
+Esta é uma recompensa da sorte oferecida no grupo privado do gerente
+
+Silva, [2026.12.11 21:44]
+boa noite pessoa
+
+Miguel Santos, [2026.12.11 21:45]
+Que fantástico 👏🏻👏🏻
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Peixoto, [2026.12.11 21:46]
+boa noite
+
+Roger, [2026.12.11 21:47]
+Boa noite a todos
+
+Yolanda, [2026.12.11 21:48]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.11 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 21:48]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Lucas Passos, [2026.12.11 21:52]
+[ Foto ]
+
+Lucas Passos, [2026.12.11 21:52]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Suzana Alcantara, [2026.12.11 21:57]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac24d8ddb715e87aa4ae31dfff09599777c6342dbf6c193ef240618961efb64d.png)
+[Contexto 2](../../assets/originals/90205ceab032fa9f37daf65eca1d91be0cc016d4132b3da30ec44748b25ed6b0.png)
+[Contexto 3](../../assets/originals/848dd4c7cdb90efda7172c2abe3efbb1d7bf6f83bc92e887cf79d04c83c603b8.png)
+[Contexto 4](../../assets/originals/51246685db8398531f2923e15b058aba72375765727b5d6a84de08a5968066d5.png)
+[Contexto 5](../../assets/originals/973437c2f8ea658292ce01ef0b2a351024eb70de39eb2b732454b1e6c8769b24.png)
+[Contexto 6](../../assets/originals/f630e99dd62d448548b5e03d0bc017b5045d00db6c5c733f1ffcb38209f28c13.png)
+[Contexto 7](../../assets/originals/86b45a049d94ad7402e40f1aea9d213cd99de1ea96bf8a041ebf79e2b1cc699d.png)
+[Contexto 8](../../assets/originals/0831c9ec7fba2af5a3085730f7802967c64dac528b95c0caffdcebe29a6dfb0a.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/7e733554c1203bd46cb486c1684248c598b95d43ba2a1bcc772c89eb4f490a88.png)
+
+```text
+Victor De Avila, [2026.12.11 21:37]
+[ Foto ]
+
+Amélia, [2026.12.11 21:37]
+Obrigado à TIMI por garantir que recebo sempre os pagamentos a tempo
+
+ss, [2026.12.11 21:38]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Cardoso, [2026.12.11 21:41]
+HoHoHo
+
+Cardoso, [2026.12.11 21:41]
+muito boa noite gente interessante
+
+Anna Patterson, [2026.12.11 21:42]
+[ Foto ]
+
+Almeida, [2026.12.11 21:42]
+Boa
+
+Gustavo henrique, [2026.12.11 21:42]
+Obrigado pela reunião Theodore
+
+Cardoso, [2026.12.11 21:42]
+[ Foto ]
+
+Gonçalo, [2026.12.11 21:43]
+Ainda existem recompensas da sorte neste momento
+
+IA, [2026.12.11 21:44]
+Gratidão sempre meu querido gestor James Vick
+
+IA, [2026.12.11 21:44]
+[ Vídeo ]
+
+Yolanda, [2026.12.11 21:44]
+o gestor pediu para não publicar estas fotos
+
+Rui Lopes, [2026.12.11 21:44]
+Esta é uma recompensa da sorte oferecida no grupo privado do gerente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0831c9ec7fba2af5a3085730f7802967c64dac528b95c0caffdcebe29a6dfb0a.png)
+[Contexto 2](../../assets/originals/477272457c3cc2c82b816426198663a803d85d70d47428a165ef6706dc6fe01b.png)
+[Contexto 3](../../assets/originals/634f8dd11082564a765ede426d74c0c7b5e8692c399f1660f63628f5e0da502b.png)
+[Contexto 4](../../assets/originals/e2481e1e12a3b5be86dc550c1974a901950e2bff5ea6f943e39309a2dede063d.png)
+[Contexto 5](../../assets/originals/c2eed0db8bf6213d98ebfd8d6eff1419302ff4ecb13aa3fc07ebb810fbcbccc5.png)
+[Contexto 6](../../assets/originals/cdfbd7b5b157a7705cdc8682fd3a313b857276a81a7bfe38f676c1bf216c9958.png)
+[Contexto 7](../../assets/originals/c9b281fad0d3ce94ac8a93cdd27aad1bef243fec0b8676fd637063fc3af8f534.png)
+[Contexto 8](../../assets/originals/7e733554c1203bd46cb486c1684248c598b95d43ba2a1bcc772c89eb4f490a88.png)
+
