@@ -11178,3 +11178,250 @@ TIMI, [2026.12.11 17:34]
 [ Vídeo ]
 ```
 
+## Bloco 467
+
+[Imagem de contexto](../../assets/originals/d270df0c416dfb15cfa9e715e3c4e7a2be8d42515bf80414a541497fc59af05f.png)
+
+```text
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+
+Luís, [2026.12.11 17:30]
+[ Foto ]
+```
+
+## Bloco 468
+
+[Imagem de contexto](../../assets/originals/97130ded1b0214ad0676733ae410358f7b61b313c67ebda66b9247cce8f46191.png)
+
+```text
+AmáliA, [2026.12.11 17:24]
+Olá a todos, sou a Amália. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+
+Luís, [2026.12.11 17:30]
+[ Foto ]
+```
+
+## Bloco 469
+
+[Imagem de contexto](../../assets/originals/5c189b2a59f28c95d4e694129cc50e2f90ac9b6d585f5fffb7f4227b53bdf78d.png)
+
+```text
+AmáliA, [2026.12.11 17:24]
+[ Foto ]
+
+AmáliA, [2026.12.11 17:24]
+Olá a todos, sou a Amália. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+```
+
+## Bloco 470
+
+[Imagem de contexto](../../assets/originals/f075982dbd91e70135443504cb9a489aa6bd53558ae15a3aabd7c9fd96533459.png)
+
+```text
+AmáliA, [2026.12.11 17:19]
+[ Vídeo ]
+
+AmáliA, [2026.12.11 17:22]
+Convidei um amigo para experimentar o dispositivo T4 durante 3 dias, com um rendimento de 90 USDT. O amigo queria comprar o dispositivo T5, mas não tinha USDT suficiente, por isso emprestei 1.300 USDT ao amigo para o ajudar a comprar primeiro o dispositivo T5 e gerar rendimentos no TIMI.
+
+AmáliA, [2026.12.11 17:24]
+[ Foto ]
+
+AmáliA, [2026.12.11 17:24]
+Olá a todos, sou a Amália. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+```
+
+## Bloco 471
+
+[Imagem de contexto](../../assets/originals/ee38ab0716d3798395cbe313a11cd11470a742b293b7b64a76dbd5fac31325df.png)
+
+```text
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+AmáliA, [2026.12.11 17:19]
+[ Vídeo ]
+
+AmáliA, [2026.12.11 17:22]
+Convidei um amigo para experimentar o dispositivo T4 durante 3 dias, com um rendimento de 90 USDT. O amigo queria comprar o dispositivo T5, mas não tinha USDT suficiente, por isso emprestei 1.300 USDT ao amigo para o ajudar a comprar primeiro o dispositivo T5 e gerar rendimentos no TIMI.
+
+AmáliA, [2026.12.11 17:24]
+[ Foto ]
+
+AmáliA, [2026.12.11 17:24]
+Olá a todos, sou a Amália. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+```
+
+## Bloco 472
+
+[Imagem de contexto](../../assets/originals/011f2382a2db2b1b6b3727ec5da5d3eea687c85c214ef8ddfca51e2e0d75bcff.png)
+
+```text
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+AmáliA, [2026.12.11 17:19]
+[ Vídeo ]
+
+AmáliA, [2026.12.11 17:22]
+Convidei um amigo para experimentar o dispositivo T4 durante 3 dias, com um rendimento de 90 USDT. O amigo queria comprar o dispositivo T5, mas não tinha USDT suficiente, por isso emprestei 1.300 USDT ao amigo para o ajudar a comprar primeiro o dispositivo T5 e gerar rendimentos no TIMI.
+
+AmáliA, [2026.12.11 17:24]
+[ Foto ]
+```
+
+## Bloco 473
+
+[Imagem de contexto](../../assets/originals/889c363ad72973b9f7718e5c4356c7e9eb2812469d16059dd26b2a7f08615d8f.png)
+
+```text
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+AmáliA, [2026.12.11 17:19]
+[ Vídeo ]
+
+AmáliA, [2026.12.11 17:22]
+Convidei um amigo para experimentar o dispositivo T4 durante 3 dias, com um rendimento de 90 USDT. O amigo queria comprar o dispositivo T5, mas não tinha USDT suficiente, por isso emprestei 1.300 USDT ao amigo para o ajudar a comprar primeiro o dispositivo T5 e gerar rendimentos no TIMI.
+```
+
+## Bloco 474
+
+[Imagem de contexto](../../assets/originals/a26f388051ae1945a473945f4dc94a4d014caabce96ce622a10380a884e4b2e7.png)
+
+```text
+MNEVES, [2026.12.11 17:04]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+AmáliA, [2026.12.11 17:19]
+[ Vídeo ]
+```
+
+## Bloco 475
+
+[Imagem de contexto](../../assets/originals/3419a710ea8f6bdeb7aac728a8f0bfeeb11e185b4fae3da10b4d352da779a37d.png)
+
+```text
+Placido, [2026.12.11 16:49]
+É isso aí 👏👏👏👏
+
+MNEVES, [2026.12.11 17:04]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+```
+
