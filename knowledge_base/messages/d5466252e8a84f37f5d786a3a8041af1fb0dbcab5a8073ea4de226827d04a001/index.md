@@ -5663,3 +5663,216 @@ Paula Duarte, [2026.12.11 20:32]
 Obrigada
 ```
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/5499fcc55e36c29b06a9dcda6e31caf411d205fd9f64f1843b845761c3b6a1c4.png)
+
+```text
+Patricia, [2026.12.11 20:32]
+ok
+
+heliodoro, [2026.12.11 20:32]
+ok
+
+maria quintinhas, [2026.12.11 20:32]
+ok
+
+Paulo, [2026.12.11 20:32]
+obrigado
+
+Lopes, [2026.12.11 20:32]
+siga
+
+Marcia, [2026.12.11 20:32]
+obrigada
+
+Abdulay90, [2026.12.11 20:32]
+Ok
+
+Demetrius, [2026.12.11 20:32]
+🙌
+
+Dany, [2026.12.11 20:32]
+top
+
+Quibela, [2026.12.11 20:32]
+Obrigado
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/8a719c26e805d1f25c2d93ac0dcfc809a848947d66e82210fe21f116de048335.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:31]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Costalonga, [2026.12.11 20:31]
+oba
+
+Costinha, [2026.12.11 20:31]
+ok
+
+Sâmara, [2026.12.11 20:31]
+oba
+
+paty, [2026.12.11 20:31]
+oba
+
+Inês Duarte, [2026.12.11 20:31]
+Obrigada
+
+Patricia, [2026.12.11 20:32]
+ok
+
+heliodoro, [2026.12.11 20:32]
+ok
+
+maria quintinhas, [2026.12.11 20:32]
+ok
+
+Paulo, [2026.12.11 20:32]
+obrigado
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/6805ac778d2d9828fafeb6741016a972c65d0c58496f587936d417aa46a44139.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:29]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Depois de comprarem para vocês próprios, também podem ajudar os membros da equipa a comprar. Enquanto líder, ajudares os membros da equipa a ganhar dinheiro também é um motivo de orgulho e sucesso!
+
+TIMI-Jonathan, [2026.12.11 20:30]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+TIMI-Jonathan, [2026.12.11 20:30]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+TIMI-Jonathan, [2026.12.11 20:31]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Costalonga, [2026.12.11 20:31]
+oba
+
+Costinha, [2026.12.11 20:31]
+ok
+
+Sâmara, [2026.12.11 20:31]
+oba
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/3d1b338679ad4d792ac899bb73436864bc46c0de8474efe079e85e5957bb91a0.png)
+
+```text
+Pedro, [2026.12.11 20:28]
+já
+
+Arlete, [2026.12.11 20:28]
+sim
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Investe 600 USDT e, ao fim de 15 dias, podes levantar 808,1 USDT.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Este produto com benefícios, eu pessoalmente apoio fortemente que todos o comprem.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Depois de comprarem para vocês próprios, também podem ajudar os membros da equipa a comprar. Enquanto líder, ajudares os membros da equipa a ganhar dinheiro também é um motivo de orgulho e sucesso!
+
+TIMI-Jonathan, [2026.12.11 20:30]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/f838bc8fa9fe2a3061295012b27d95b47b73159db1a14a4544e129d2fbba21f3.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+
+Pires Dos Santos, [2026.12.11 20:28]
+Ainda não!
+
+sampaio, [2026.12.11 20:28]
+ja
+
+luis dias, [2026.12.11 20:28]
+ja
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/c891ad4c7d50981fbafb4e322905e1fc62d37f4d1a56ee48ba46d80025cdc709.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+
+Pires Dos Santos, [2026.12.11 20:28]
+Ainda não!
+
+sampaio, [2026.12.11 20:28]
+ja
+
+luis dias, [2026.12.11 20:28]
+ja
+
+CostaIvo, [2026.12.11 20:28]
+Ainda não
+
+Márcio Santos, [2026.12.11 20:28]
+já
+
+Pedro, [2026.12.11 20:28]
+já
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/251b94b76fe9e5e99811481af3c293b453cb3f5c82e76d2355061d712c36b5f6.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+
+Pires Dos Santos, [2026.12.11 20:28]
+Ainda não!
+
+sampaio, [2026.12.11 20:28]
+ja
+
+luis dias, [2026.12.11 20:28]
+ja
+
+CostaIvo, [2026.12.11 20:28]
+Ainda não
+
+Márcio Santos, [2026.12.11 20:28]
+já
+
+Pedro, [2026.12.11 20:28]
+já
+
+Arlete, [2026.12.11 20:28]
+sim
+```
+
