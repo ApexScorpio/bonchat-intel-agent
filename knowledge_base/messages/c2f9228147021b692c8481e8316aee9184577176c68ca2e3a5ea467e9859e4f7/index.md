@@ -12046,3 +12046,106 @@ TIMI, [2026.12.11 19:08]
 [ Vídeo ]
 ```
 
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/dfd14e8333a18d276498fbadf1cee4e0cdbdfa11f9d89435bf0f8bfc5fc1f931.png)
+
+```text
+Leandro, [2026.12.11 18:31]
+A que horas é a reunião? As 20h?
+
+Nuno Ferreira TIMI, [2026.12.11 18:37]
+Equipa theodore sempre
+
+Oliver, [2026.12.11 18:51]
+sim
+
+TIMI, [2026.12.11 18:52]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:52]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 486
+
+[Imagem de contexto](../../assets/originals/1163dfd4edada7a4c80bff138fcb54c29cddea075de62b8e5247a071851135bf.png)
+
+```text
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:29]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+Leandro, [2026.12.11 18:31]
+A que horas é a reunião? As 20h?
+
+Nuno Ferreira TIMI, [2026.12.11 18:37]
+Equipa theodore sempre
+
+Oliver, [2026.12.11 18:51]
+sim
+
+TIMI, [2026.12.11 18:52]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:52]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 487
+
+[Imagem de contexto](../../assets/originals/c8d13d33438efd6f869236d9a5496d1c8d53d0e5fef1800f9ef6ccdb906375d3.png)
+
+```text
+Júlio, [2026.12.11 18:19]
+[ Foto ]
+
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:29]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+Leandro, [2026.12.11 18:31]
+A que horas é a reunião? As 20h?
+
+Nuno Ferreira TIMI, [2026.12.11 18:37]
+Equipa theodore sempre
+
+Oliver, [2026.12.11 18:51]
+sim
+
+TIMI, [2026.12.11 18:52]
+[ Vídeo ]
+```
+
+## Bloco 488
+
+[Imagem de contexto](../../assets/originals/77f8053e2d2df0f73fe876e3a4dc1d03c11c6477b2c00f76abfd86bb75f30b82.png)
+
+```text
+genisvaldo_mdl💪, [2026.12.11 18:17]
+[ Foto ]
+
+Júlio, [2026.12.11 18:19]
+[ Foto ]
+
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:29]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+Leandro, [2026.12.11 18:31]
+A que horas é a reunião? As 20h?
+
+Nuno Ferreira TIMI, [2026.12.11 18:37]
+Equipa theodore sempre
+```
+
