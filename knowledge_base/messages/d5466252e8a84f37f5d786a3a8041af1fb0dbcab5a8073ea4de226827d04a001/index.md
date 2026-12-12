@@ -3988,3 +3988,147 @@ Danny, [2026.12.11 20:34]
 vamos pra cima
 ```
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/ccdeb773cd058ec8d1cf73f70ce9906ddba2d21e44b6f481b024f553312199e4.png)
+
+```text
+Ludmila, [2026.12.11 20:34]
+Obrigada 🙏
+
+Tatiana, [2026.12.11 20:34]
+Obrigada
+
+luis dias, [2026.12.11 20:34]
+obrigado
+
+Danny, [2026.12.11 20:34]
+reunião muito produtiva
+
+Cristovão, [2026.12.11 20:34]
+Obrigada
+
+Gabriel Freitas, [2026.12.11 20:34]
+🙏
+
+Danny, [2026.12.11 20:34]
+muito obrigado
+
+Felix De Jesus Cardoso, [2026.12.11 20:34]
+Boa noite
+
+Manuel, [2026.12.11 20:34]
+Eu consegui ajuda 2 membros da minha Equipa entraram 3 parceiros
+
+Joelma, [2026.12.11 20:34]
+Obrigada
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/93b55eb43202723e41d28d8711180aee74c97905e8892df62b55bedcc79f9a21.png)
+
+```text
+Renata, [2026.12.11 20:34]
+Obrigada!
+
+jeff, [2026.12.11 20:34]
+Obrigado
+
+Mariana Santos, [2026.12.11 20:34]
+Obrigada!
+
+Quintino Merik, [2026.12.11 20:34]
+Boa noite a todos e obrigado pela reunião
+
+Marcos Souza, [2026.12.11 20:34]
+ótima reuniao
+
+Leonor, [2026.12.11 20:34]
+Obrigada
+
+Ludmila, [2026.12.11 20:34]
+Obrigada 🙏
+
+Tatiana, [2026.12.11 20:34]
+Obrigada
+
+luis dias, [2026.12.11 20:34]
+obrigado
+
+Danny, [2026.12.11 20:34]
+reunião muito produtiva
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/86751cb60b7b5999bc6f78ea8fe1dd45d28aa07875c7cda3fa3f6b9d65a7898c.png)
+
+```text
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Rui Santos, [2026.12.11 20:34]
+muito bom, ver se os agentes assumem as suas funções
+
+Fabinhosp, [2026.12.11 20:34]
+Obrigado
+
+susana, [2026.12.11 20:34]
+Obrigado pela reunioa e boa noite
+
+Moises Luz, [2026.12.11 20:34]
+boa reunião
+
+Clarice Correia, [2026.12.11 20:34]
+Obrigada
+
+Mendes, [2026.12.11 20:34]
+obrigado
+
+Santiago, [2026.12.11 20:34]
+Obrigado pela reunião.
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/2539204fcdbb61be3ebc563c4982510fcf8c19e9397554adfcc121969f249dd3.png)
+
+```text
+RICKI PIRI, [2026.12.11 20:33]
+Obrigado Grande Jonathan!!!
+
+Quibela, [2026.12.11 20:33]
+Obrigada
+
+Pedro Azevedo, [2026.12.11 20:33]
+obrigado
+
+Sr Sousa, [2026.12.11 20:33]
+Obrigado Sr Jonathan
+
+Sally, [2026.12.11 20:33]
+obrigada
+
+Eliana, [2026.12.11 20:33]
+excelente reunião obrigada
+
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Rui Santos, [2026.12.11 20:34]
+muito bom, ver se os agentes assumem as suas funções
+```
+
