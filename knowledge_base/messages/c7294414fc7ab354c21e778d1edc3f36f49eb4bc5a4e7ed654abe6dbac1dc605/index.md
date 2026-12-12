@@ -10983,3 +10983,166 @@ Callifo, [2026.12.11 10:39]
 [ Foto ]
 ```
 
+## Bloco 593
+
+[Imagem de contexto](../../assets/originals/ff99ae0f8dd28fb90702c9d382c4c2969a91c2e0279965a0746df6da27c6ef17.png)
+
+```text
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 594
+
+[Imagem de contexto](../../assets/originals/333936c2d8c7cb63bcfb00720169b1beed47eaf574a1b635143498a7aace351a.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 595
+
+[Imagem de contexto](../../assets/originals/57bc4ce6358856281551d422e68ef22fa0a744818d7fc7e57f38ac280cd8c2de.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 596
+
+[Imagem de contexto](../../assets/originals/4ce22c225288467fe0b87c5d4665a9d81419cded4b0d962349dbc8fba5a30de5.png)
+
+```text
+André, [2026.12.11 10:26]
+[ Foto ]
+
+Madalena, [2026.12.11 10:39]
+[ Foto ]
+```
+
+## Bloco 597
+
+[Imagem de contexto](../../assets/originals/53de7a5ecfca45570114ed7bb5fd971b2335a1b359cb38c3bee8ba4f02dddab7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+```
+
+## Bloco 598
+
+[Imagem de contexto](../../assets/originals/66a9990ad20fbacad376230184ea3e5cb2b75c39e5d3068e6b270b070193ea69.png)
+
+```text
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+```
+
+## Bloco 599
+
+[Imagem de contexto](../../assets/originals/702ef1bbe3e5397acdedf2e281a25cae0a2bc061b40824d7ac61715afd59294e.png)
+
+```text
+Claudio, [2026.12.11 10:24]
+Após escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.
+
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+André, [2026.12.11 10:26]
+[ Foto ]
+```
+
+## Bloco 600
+
+[Imagem de contexto](../../assets/originals/a8f6e929b68c972e2d11cdb934b3f00dfde5e8c1fc487432965af8703b882ebb.png)
+
+```text
+Claudio, [2026.12.11 10:23]
+[ Foto ]
+
+José André, [2026.12.11 10:24]
+Quando abre?
+
+Claudio, [2026.12.11 10:24]
+Após escolher o montante, a rede a enviar ( ERC20) a app OKX obriga a verificar a carteira.
+
+nadia, [2026.12.11 10:25]
+bom dia
+
+Claudio, [2026.12.11 10:25]
+Aparece uma lista de carteiras para ver qual delas é que vou enviar, mas não sei qual delas corresponde a TIMI mall
+
+TIMI Mall — Administrador, [2026.12.11 10:25]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
