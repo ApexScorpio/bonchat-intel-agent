@@ -2964,3 +2964,111 @@ Lopo, [2026.12.11 20:27]
 [ Foto ]
 ```
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/4a1a1d4bc179e11964604049b944574775f5651d8da8f0d988a8617fe7b58a58.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/7ce1a49802c15d2a1f9842c4bd38557274fda94e51dbeb47a9baceb8990fed00.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/8aad002461607b25380f5ef3d3fa0204c3d495171bb176ec58fca39199f28fbb.png)
+
+```text
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/1a134aa65d3daa21cf5de1f1d2ee4f29e48f5eadc22070605ce1485548239411.png)
+
+```text
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/115fcfa6d5dc6a687bb918df80469f9fd73ff505810e3f4b3b9d379dc079aee9.png)
+
+```text
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/323f24f93055999198f158cb2e7ab78685a721baf42344f251b79bd2a7a3f240.png)
+
+```text
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/1ebb521f1e07d4a818f4698204f7d4563f8cbe30120d4a6ffa7044b556f9f228.png)
+
+```text
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/6f00906c91cf1ca28745cd3fa74bfdaa40b49999315f50c85a682002af75cc99.png)
+
+```text
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
