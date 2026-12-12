@@ -1,0 +1,44 @@
+{
+  "raw_text": "Pereira, [2026.12.11 19:50]\r\n[ Foto ]\r\n\r\nSandra Ferreira, [2026.12.11 19:50]\r\n[ Foto ]\r\n\r\nTkapa, [2026.12.11 19:50]\r\n[ Foto ]",
+  "raw_sha256": "28cdbacb0b9ce24dbc0345636de2420997239fca10cb06ef1420c710de6deec8",
+  "native_headers": [
+    {
+      "author": "Pereira",
+      "date": "2026-12-11",
+      "time": "19:50",
+      "offset": 0
+    },
+    {
+      "author": "Sandra Ferreira",
+      "date": "2026-12-11",
+      "time": "19:50",
+      "offset": 41
+    },
+    {
+      "author": "Tkapa",
+      "date": "2026-12-11",
+      "time": "19:50",
+      "offset": 90
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    320
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T09:12:02.885415",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.429913999978453,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "5c253f4f10530d1232c0d1810c61a0dd2cda3638107112cd21f9b0279c0c1f36",
+  "block_id": "091530567bd395dc14cb049b89bc42b82a92f9c3422e439ec487d9f79c3f0eb2",
+  "original_sha256": "5266f872ffe9f0743b7cea29b87ab559f0a06cc907c02c23ca83af1693b85c67",
+  "context_image": "knowledge_base/assets/originals/5266f872ffe9f0743b7cea29b87ab559f0a06cc907c02c23ca83af1693b85c67.png",
+  "context_image_kind": "conversation_screenshot"
+}
