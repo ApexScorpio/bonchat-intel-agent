@@ -6109,3 +6109,172 @@ Quem tem capacidade para gerir uma equipa?
 Quem ainda precisa da tua ajuda prioritária neste momento?
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/249b861aa13b70795b2ec415c53ee3a482923ceb833c8ba687ce7f009307f4d2.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 20:14]
+não
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Já és um líder, por isso deves ter a proatividade de um líder. Este é um ponto importante que hoje quero transmitir a cada agente: proatividade e capacidade de execução.
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/2d5e9e9daee360380045b1d95dfc6d1dfdaa9cf103bdbd22c5c4184fb256e969.png)
+
+```text
+Leituga, [2026.12.11 20:14]
+não
+
+Neuza Alexandra, [2026.12.11 20:14]
+não
+
+Paula Silva, [2026.12.11 20:14]
+não
+
+Ramos, [2026.12.11 20:14]
+tem que ter iniciativa
+
+Niine, [2026.12.11 20:14]
+não
+
+Eduardo Pita, [2026.12.11 20:14]
+não
+
+Hugo Valério Assistente, [2026.12.11 20:14]
+não
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/0fd52f61057fe8b40ebad21f1393f655d2f2246e5796b777e22182068cacc455.png)
+
+```text
+Sally, [2026.12.11 20:14]
+não
+
+castanheira, [2026.12.11 20:14]
+não
+
+Markinho, [2026.12.11 20:14]
+Não
+
+Pedro Soares, [2026.12.11 20:14]
+Não
+
+Alessandro, [2026.12.11 20:14]
+não
+
+dasilva, [2026.12.11 20:14]
+não
+
+Leituga, [2026.12.11 20:14]
+não
+
+Neuza Alexandra, [2026.12.11 20:14]
+não
+
+Paula Silva, [2026.12.11 20:14]
+não
+
+Ramos, [2026.12.11 20:14]
+tem que ter iniciativa
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/8099b92d91e18bddeb0f04da7c4df9b32545f3a378c9e1c1c56130f64ca3b020.png)
+
+```text
+Fábio, [2026.12.11 20:14]
+não
+
+Santiago, [2026.12.11 20:14]
+Nao
+
+Carvalho etc, [2026.12.11 20:14]
+Não
+
+lidia, [2026.12.11 20:14]
+não
+
+Filipa pires, [2026.12.11 20:14]
+nao
+
+Danny, [2026.12.11 20:14]
+não
+
+Sally, [2026.12.11 20:14]
+não
+
+castanheira, [2026.12.11 20:14]
+não
+
+Markinho, [2026.12.11 20:14]
+Não
+
+Pedro Soares, [2026.12.11 20:14]
+Não
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/a3a5e2c84e9108e76844e3eedd83debc1a24c52c50ef063ebade8eaffd06de19.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.11 20:14]
+nao
+
+Simão, [2026.12.11 20:14]
+não
+
+mucaji, [2026.12.11 20:14]
+não
+
+Andréia Sousa, [2026.12.11 20:14]
+Não
+
+Sousa, [2026.12.11 20:14]
+não
+
+keliane, [2026.12.11 20:14]
+Não
+
+Fábio, [2026.12.11 20:14]
+não
+
+Santiago, [2026.12.11 20:14]
+Nao
+
+Carvalho etc, [2026.12.11 20:14]
+Não
+
+lidia, [2026.12.11 20:14]
+não
+```
+
