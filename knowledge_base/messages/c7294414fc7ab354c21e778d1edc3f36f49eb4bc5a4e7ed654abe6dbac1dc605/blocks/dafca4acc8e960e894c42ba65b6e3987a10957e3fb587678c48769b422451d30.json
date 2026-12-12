@@ -1,0 +1,36 @@
+{
+  "raw_text": "Rodrigo, [2026.12.11 12:30]\r\n[ Foto ]\r\n\r\nJvieira - Assistente, [2026.12.11 12:31]\r\n[ Foto ]",
+  "raw_sha256": "948f88f6bab8c3c4be96e49a257c1a33b6204b408dac5c9d309bdcbdccde51c5",
+  "native_headers": [
+    {
+      "author": "Rodrigo",
+      "date": "2026-12-11",
+      "time": "12:30",
+      "offset": 0
+    },
+    {
+      "author": "Jvieira - Assistente",
+      "date": "2026-12-11",
+      "time": "12:31",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    502
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:24:56.777893",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.314877700060606,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "131e1e60fa3b36350722e1ca8d88b010306e644f3615f8f247b4634706ccd448",
+  "block_id": "dafca4acc8e960e894c42ba65b6e3987a10957e3fb587678c48769b422451d30",
+  "original_sha256": "2ffbf76a1c72774ecb0dea59c317776622cd4ad02a5e13e1a69dea23a9f0b7c8",
+  "context_image": "knowledge_base/assets/originals/2ffbf76a1c72774ecb0dea59c317776622cd4ad02a5e13e1a69dea23a9f0b7c8.png",
+  "context_image_kind": "conversation_screenshot"
+}

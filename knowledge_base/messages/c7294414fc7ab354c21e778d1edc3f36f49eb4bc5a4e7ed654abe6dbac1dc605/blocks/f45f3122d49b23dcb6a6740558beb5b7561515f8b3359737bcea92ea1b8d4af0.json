@@ -1,0 +1,42 @@
+{
+  "raw_text": "Violeta, [2026.12.11 12:29]\r\nDigo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?\r\n\r\nRodrigo, [2026.12.11 12:30]\r\n[ Foto ]\r\n\r\nJvieira - Assistente, [2026.12.11 12:31]\r\n[ Foto ]",
+  "raw_sha256": "8306c02fbdcdd68c0396b2d30ef25176ba631f5d7336f8ad034f8e951b41aca3",
+  "native_headers": [
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "12:29",
+      "offset": 0
+    },
+    {
+      "author": "Rodrigo",
+      "date": "2026-12-11",
+      "time": "12:30",
+      "offset": 198
+    },
+    {
+      "author": "Jvieira - Assistente",
+      "date": "2026-12-11",
+      "time": "12:31",
+      "offset": 239
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    254
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:25:03.444411",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4350397000089288,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "d9afc4e47a4eb7b1a6f870c3cf931c39639360a24dadfaf0d60a1686e01274d8",
+  "block_id": "f45f3122d49b23dcb6a6740558beb5b7561515f8b3359737bcea92ea1b8d4af0",
+  "original_sha256": "10baa028a2a7bb5c638540e0e86268867223f3ef1941e6265b4e1c5d012460a7",
+  "context_image": "knowledge_base/assets/originals/10baa028a2a7bb5c638540e0e86268867223f3ef1941e6265b4e1c5d012460a7.png",
+  "context_image_kind": "conversation_screenshot"
+}

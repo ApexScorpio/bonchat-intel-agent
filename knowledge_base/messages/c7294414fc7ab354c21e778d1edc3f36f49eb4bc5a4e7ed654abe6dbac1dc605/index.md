@@ -8463,3 +8463,154 @@ Jvieira - Assistente, [2026.12.11 12:31]
 [ Foto ]
 ```
 
+## Bloco 452
+
+[Imagem de contexto](../../assets/originals/ae18927f27300105ff3afe82bb066328316ad1a4a1ca6f0a65782ba8e9efdd58.png)
+
+```text
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 453
+
+[Imagem de contexto](../../assets/originals/2ffbf76a1c72774ecb0dea59c317776622cd4ad02a5e13e1a69dea23a9f0b7c8.png)
+
+```text
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 454
+
+[Imagem de contexto](../../assets/originals/10baa028a2a7bb5c638540e0e86268867223f3ef1941e6265b4e1c5d012460a7.png)
+
+```text
+Violeta, [2026.12.11 12:29]
+Digo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?
+
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 455
+
+[Imagem de contexto](../../assets/originals/b4675e8b6003df23323c9ccf7da4302a0b95e2891ded3d95796a04992668ac24.png)
+
+```text
+Katty, [2026.12.11 12:25]
+[ Foto ]
+
+Katty, [2026.12.11 12:25]
+😍😍
+
+Violeta, [2026.12.11 12:29]
+Digo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?
+
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+```
+
+## Bloco 456
+
+[Imagem de contexto](../../assets/originals/fd6304e77382fb382e121d8e00e4a1ef46e9e92c84fe455ff706f7c0784275a9.png)
+
+```text
+Katty, [2026.12.11 12:25]
+[ Foto ]
+
+Katty, [2026.12.11 12:25]
+😍😍
+
+Violeta, [2026.12.11 12:29]
+Digo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?
+
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+```
+
+## Bloco 457
+
+[Imagem de contexto](../../assets/originals/4782d9709dde450ca11c2cbf5033f247c3f76e00eef93a7ae1b7581513bd900d.png)
+
+```text
+Katty, [2026.12.11 12:25]
+[ Foto ]
+
+Katty, [2026.12.11 12:25]
+😍😍
+
+Violeta, [2026.12.11 12:29]
+Digo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?
+
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+```
+
+## Bloco 458
+
+[Imagem de contexto](../../assets/originals/8546cc688f4957ab83f3404a49bc37b2c606897820588d4137b743bc276cef1b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Katty, [2026.12.11 12:25]
+[ Foto ]
+
+Katty, [2026.12.11 12:25]
+😍😍
+```
+
+## Bloco 459
+
+[Imagem de contexto](../../assets/originals/273f3f02cde21042c7f7f4e5767115891fd4584033bf160abb7c914b7b7f0807.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Katty, [2026.12.11 12:25]
+[ Foto ]
+```
+
