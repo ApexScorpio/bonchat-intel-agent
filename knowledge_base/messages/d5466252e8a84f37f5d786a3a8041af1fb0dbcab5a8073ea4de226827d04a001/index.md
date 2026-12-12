@@ -6200,3 +6200,156 @@ iris, [2026.12.11 20:28]
 [ Foto ]
 ```
 
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/8c1b0f9c9c21794568bd54c2d7c48b44e8440b45994938842fc57c7fa15eef09.png)
+
+```text
+Ion Ursu, [2026.12.11 20:28]
+não
+
+Lopes, [2026.12.11 20:28]
+não
+
+Hernâni, [2026.12.11 20:28]
+Sim
+
+Alessandro, [2026.12.11 20:28]
+sim
+
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+
+Vicente, [2026.12.11 20:28]
+Ainda não
+
+iris, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/790518501de661afcea7d03cac6a5cb6df0f24c78e8f69e2c536deaeda54982b.png)
+
+```text
+Paula Duarte, [2026.12.11 20:28]
+vou conprat hoje
+
+Fabinhosp, [2026.12.11 20:28]
+não
+
+jorge, [2026.12.11 20:28]
+Ja
+
+António, [2026.12.11 20:28]
+vou comprar
+
+Ion Ursu, [2026.12.11 20:28]
+não
+
+Lopes, [2026.12.11 20:28]
+não
+
+Hernâni, [2026.12.11 20:28]
+Sim
+
+Alessandro, [2026.12.11 20:28]
+sim
+
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/b17aa7b8224f174adde03e618186bfe9d0aa6ea281f41148aad87d5b72a0eea8.png)
+
+```text
+Monica ld, [2026.12.11 20:28]
+Vou comprar
+
+CristiaCarvalho, [2026.12.11 20:28]
+agora
+
+Sr Sousa, [2026.12.11 20:28]
+Sim já
+
+Jhonatan, [2026.12.11 20:28]
+irei comprar
+
+Boni, [2026.12.11 20:28]
+não
+
+Karen Merik, [2026.12.11 20:28]
+Ja
+
+Paula Duarte, [2026.12.11 20:28]
+vou conprat hoje
+
+Fabinhosp, [2026.12.11 20:28]
+não
+
+jorge, [2026.12.11 20:28]
+Ja
+
+António, [2026.12.11 20:28]
+vou comprar
+
+Ion Ursu, [2026.12.11 20:28]
+não
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/5c0917289feab8e0cd376f076a13d4df24609af1c490c32c1cb52909e8551f9b.png)
+
+```text
+Tatiana, [2026.12.11 20:28]
+amanhã
+
+wuilson Mejia, [2026.12.11 20:28]
+nao
+
+Fábio, [2026.12.11 20:28]
+já
+
+joao Dakosta, [2026.12.11 20:28]
+Sim já
+
+Lanoria, [2026.12.11 20:28]
+ja
+
+Brice Cunha, [2026.12.11 20:28]
+Ainda não
+
+Monica ld, [2026.12.11 20:28]
+Vou comprar
+
+CristiaCarvalho, [2026.12.11 20:28]
+agora
+
+Sr Sousa, [2026.12.11 20:28]
+Sim já
+
+Jhonatan, [2026.12.11 20:28]
+irei comprar
+
+Boni, [2026.12.11 20:28]
+não
+```
+
