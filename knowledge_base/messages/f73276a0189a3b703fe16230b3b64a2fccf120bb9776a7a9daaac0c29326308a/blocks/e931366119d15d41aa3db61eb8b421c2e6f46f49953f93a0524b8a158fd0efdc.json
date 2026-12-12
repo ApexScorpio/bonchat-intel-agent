@@ -1,0 +1,50 @@
+{
+  "raw_text": "ekira, [2026.12.11 19:43]\r\nPresente\r\n\r\nadelina, [2026.12.11 19:43]\r\nPresente\r\n\r\nPedro, [2026.12.11 19:43]\r\n[ Foto ]\r\n\r\nPedro, [2026.12.11 19:43]\r\nJá está tudo pronto para comprar às 20h00 em ponto. 😊",
+  "raw_sha256": "eacbcb4665e4943ae9cb62bb90c7447ab9f3db32f4b0392818fce33d85c67dd6",
+  "native_headers": [
+    {
+      "author": "ekira",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 0
+    },
+    {
+      "author": "adelina",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 39
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 80
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 119
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    274
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:31:30.548470",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2191030000103638,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "2b4e58ce468e5efdda76e753bd6f458ed0b02a296a2cc0154e789eefe76e6c60",
+  "block_id": "e931366119d15d41aa3db61eb8b421c2e6f46f49953f93a0524b8a158fd0efdc",
+  "original_sha256": "17af55efa8f64261d578ca5812358081cc3fb9cab81b94965c7a8b461cb945c7",
+  "context_image": "knowledge_base/assets/originals/17af55efa8f64261d578ca5812358081cc3fb9cab81b94965c7a8b461cb945c7.png",
+  "context_image_kind": "conversation_screenshot"
+}

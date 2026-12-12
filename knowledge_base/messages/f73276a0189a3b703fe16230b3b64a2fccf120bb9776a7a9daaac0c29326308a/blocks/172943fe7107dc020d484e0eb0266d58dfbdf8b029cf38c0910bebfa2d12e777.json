@@ -1,0 +1,56 @@
+{
+  "raw_text": "Joana, [2026.12.11 19:43]\r\nboa noite\r\n\r\nBob, [2026.12.11 19:43]\r\nonde posso ver o.sorteio em.direto. Obrigado\r\n\r\nekira, [2026.12.11 19:43]\r\nPresente\r\n\r\nadelina, [2026.12.11 19:43]\r\nPresente\r\n\r\nPedro, [2026.12.11 19:43]\r\n[ Foto ]",
+  "raw_sha256": "dcd9e9fde5ea696ec21c0b5c2134f1c7e57d92b7f3d9ad3e3efb91e8135f6d9a",
+  "native_headers": [
+    {
+      "author": "Joana",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 0
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 40
+    },
+    {
+      "author": "ekira",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 113
+    },
+    {
+      "author": "adelina",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 152
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 193
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    661,
+    276
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:31:18.867073",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.377012199955061,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "67e870b3291df1a81a5a0485318d170bd766ca29f9e1d2bc85224ce0018811fe",
+  "block_id": "172943fe7107dc020d484e0eb0266d58dfbdf8b029cf38c0910bebfa2d12e777",
+  "original_sha256": "a92dfdc7309bc9902a4f471187eea586485a1deef5103a445ed10dae0f989391",
+  "context_image": "knowledge_base/assets/originals/a92dfdc7309bc9902a4f471187eea586485a1deef5103a445ed10dae0f989391.png",
+  "context_image_kind": "conversation_screenshot"
+}

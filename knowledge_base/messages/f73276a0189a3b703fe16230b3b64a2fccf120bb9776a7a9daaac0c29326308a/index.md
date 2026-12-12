@@ -2809,3 +2809,261 @@ Pedro, [2026.12.11 19:43]
 [ Foto ]
 ```
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/a92dfdc7309bc9902a4f471187eea586485a1deef5103a445ed10dae0f989391.png)
+
+```text
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/cd8ff3d37fd636a0d7941893ade412449c33d3ca02c8e4ed9103f3581efeb299.png)
+
+```text
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/17af55efa8f64261d578ca5812358081cc3fb9cab81b94965c7a8b461cb945c7.png)
+
+```text
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/eaa837e7f7353ace7d8d07aa023415eb87a329933836bd2c9d94fe32d39145fe.png)
+
+```text
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/09fe820d206f0ac73e25ed2cfd6cf06848f3f3012875de308ae4fc37642b325b.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+
+Leonardo, [2026.12.11 19:43]
+presente
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/b57df4e8134b619f17700bed9ab4fff5dd724e883c184c7485d642ba59aa733a.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+
+Leonardo, [2026.12.11 19:43]
+presente
+
+Anderson Felipe, [2026.12.11 19:43]
+Qual o código da bike?
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/374983dbaa6f5022f50277ae2317be911280706655a43207afd9ad7e8992c7e3.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+
+Leonardo, [2026.12.11 19:43]
+presente
+
+Anderson Felipe, [2026.12.11 19:43]
+Qual o código da bike?
+
+Man, [2026.12.11 19:43]
+Presente
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/8ccd0ca2c4aad9c66e7bcf2356ba2c961a3bbbd5d14db9098e6bc270252aa344.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+
+Leonardo, [2026.12.11 19:43]
+presente
+
+Anderson Felipe, [2026.12.11 19:43]
+Qual o código da bike?
+
+Man, [2026.12.11 19:43]
+Presente
+
+Hele, [2026.12.11 19:44]
+Presente 🥰
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/8c37f875a929002522285a34f3fb2525b6627f32f54edd33bd500e14761f7866.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+
+Leonardo, [2026.12.11 19:43]
+presente
+
+Anderson Felipe, [2026.12.11 19:43]
+Qual o código da bike?
+
+Man, [2026.12.11 19:43]
+Presente
+
+Hele, [2026.12.11 19:44]
+Presente 🥰
+
+Bob, [2026.12.11 19:44]
+presente
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/8087bdb695a6f86ee2df6d273f2982a8c34ff42e5ca1c2940b34b50a1b27c33b.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+
+Leonardo, [2026.12.11 19:43]
+presente
+
+Anderson Felipe, [2026.12.11 19:43]
+Qual o código da bike?
+
+Man, [2026.12.11 19:43]
+Presente
+
+Hele, [2026.12.11 19:44]
+Presente 🥰
+
+Bob, [2026.12.11 19:44]
+presente
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/7a6cfc115819a0e43c86069116146ff4fca02762b452d51f3931986cef2e7baf.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Hugo, [2026.12.11 19:43]
+Presente boa noite
+
+Leonardo, [2026.12.11 19:43]
+presente
+
+Anderson Felipe, [2026.12.11 19:43]
+Qual o código da bike?
+
+Man, [2026.12.11 19:43]
+Presente
+
+Hele, [2026.12.11 19:44]
+Presente 🥰
+
+Bob, [2026.12.11 19:44]
+presente
+
+maria, [2026.12.11 19:44]
+Presente
+```
+

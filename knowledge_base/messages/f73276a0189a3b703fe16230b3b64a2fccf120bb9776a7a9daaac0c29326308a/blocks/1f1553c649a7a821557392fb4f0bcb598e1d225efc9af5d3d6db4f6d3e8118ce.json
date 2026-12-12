@@ -1,0 +1,50 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:43]\r\nonde posso ver o.sorteio em.direto. Obrigado\r\n\r\nekira, [2026.12.11 19:43]\r\nPresente\r\n\r\nadelina, [2026.12.11 19:43]\r\nPresente\r\n\r\nPedro, [2026.12.11 19:43]\r\n[ Foto ]",
+  "raw_sha256": "4d59c95a6460693c30a4d1c726b58bca4f4e341ecb05e3425a793223d7cd2fd8",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 0
+    },
+    {
+      "author": "ekira",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 73
+    },
+    {
+      "author": "adelina",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 112
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 153
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    276
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:31:24.852964",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2711063999449834,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "35b9d2c25f5e5729340fc20a435a374f1f4ff9ca9a754c1588970ea8b6e6c222",
+  "block_id": "1f1553c649a7a821557392fb4f0bcb598e1d225efc9af5d3d6db4f6d3e8118ce",
+  "original_sha256": "cd8ff3d37fd636a0d7941893ade412449c33d3ca02c8e4ed9103f3581efeb299",
+  "context_image": "knowledge_base/assets/originals/cd8ff3d37fd636a0d7941893ade412449c33d3ca02c8e4ed9103f3581efeb299.png",
+  "context_image_kind": "conversation_screenshot"
+}
