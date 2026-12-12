@@ -4293,3 +4293,138 @@ carolina, [2026.12.11 21:39]
 0.56
 ```
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/e09cbf5f6accfae5cb95c2af0b4006a242ad5c2cf80c06e9661af5debbe6496f.png)
+
+```text
+Braz, [2026.12.11 21:39]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 21:39]
+0.82
+
+maria, [2026.12.11 21:39]
+obrigada
+
+Vady, [2026.12.11 21:39]
+0,27
+
+Agnalda, [2026.12.11 21:39]
+0,26 obrigada
+
+Joel ferros, [2026.12.11 21:39]
+obrigado boa reunião
+
+iara isidro, [2026.12.11 21:39]
+0.75
+
+Gabriel Lucas, [2026.12.11 21:39]
+0.12
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/5e08a0ff6f2499453366cbb1c1a0dc16affde6141a7fde2f2c2aeac63410141f.png)
+
+```text
+Braz, [2026.12.11 21:39]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 21:39]
+0.82
+
+maria, [2026.12.11 21:39]
+obrigada
+
+Vady, [2026.12.11 21:39]
+0,27
+
+Agnalda, [2026.12.11 21:39]
+0,26 obrigada
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/5f43a00479eea28f79f6bdfe95eae7a584b4e16e0b5f63794556d02ed2b18601.png)
+
+```text
+Paulo Ramalho, [2026.12.11 21:39]
+0.3
+
+Maria, [2026.12.11 21:39]
+0.2
+
+deise, [2026.12.11 21:39]
+Quase
+
+Braz, [2026.12.11 21:39]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 21:39]
+0.82
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/85762ad4a1b337fff52fb308c954e6bb2bd823351fd43f03cb4fe4a2f7e8191d.png)
+
+```text
+maria quintinhas, [2026.12.11 21:39]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.11 21:39]
+0.3
+
+Maria, [2026.12.11 21:39]
+0.2
+
+deise, [2026.12.11 21:39]
+Quase
+
+Braz, [2026.12.11 21:39]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/aaba09f1d185199d7a016b396d3e259b161492aafa1ad1f8441d242c0b75b46e.png)
+
+```text
+maria quintinhas, [2026.12.11 21:39]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.11 21:39]
+0.3
+
+Maria, [2026.12.11 21:39]
+0.2
+
+deise, [2026.12.11 21:39]
+Quase
+
+Braz, [2026.12.11 21:39]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/e68111101dad8005c1c93a7a17693b424691bf03a05655abe594ee807891200c.png)
+
+```text
+Gustavo Gomes, [2026.12.11 21:39]
+obrigado
+
+Tiago, [2026.12.11 21:39]
+1.2
+
+maria quintinhas, [2026.12.11 21:39]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.11 21:39]
+0.3
+
+Maria, [2026.12.11 21:39]
+0.2
+```
+
