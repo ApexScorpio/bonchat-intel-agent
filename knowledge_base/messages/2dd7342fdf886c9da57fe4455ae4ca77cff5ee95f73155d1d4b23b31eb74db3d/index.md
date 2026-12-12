@@ -201,3 +201,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3f0c560d3ce223d2b5851889029787a3ba84fa05d16968c15ff531557890e2e4.png)
 [Contexto 8](../../assets/originals/29a3e9ebce804c05b67fc0fd3618e6edd0c2a25d6b607cc78c2771040190de57.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/3c2f3049ef3db37edacc9e96b7697815ddb9465872060664018c32b0e13acfdb.png)
+
+```text
+Maria, [2026.12.12 11:12]
+[ Foto ]
+
+Nadisonc7, [2026.12.12 11:13]
+bom dia
+
+renato, [2026.12.12 11:15]
+[ Foto ]
+
+renato, [2026.12.12 11:15]
+Obrigado theodoro
+
+cintia cortes, [2026.12.12 11:15]
+É o Theodore ?
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+As contas TIMI MALL dos membros da equipa já estão prontas e os USDT também já foram carregados. Assim que der 12h00, começamos a comprar os produtos do TIMI MALL. ☺️☺️👏👏👏
+
+Nanda Barroso, [2026.12.12 11:17]
+Bom dia grupo já saiu o código para pedalar
+
+Claudinho, [2026.12.12 11:20]
+Finais de semana e feriados não tem.
+
+TIMI Administrator, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+Daniel, [2026.12.12 11:20]
+Olá a todos TIMI! Meu nome é Daniel.
+Estou a poucos dias e fui indicado por Paulo Bica e Helio Placido. Gestor Theodore. Tenho estado a observar e aprender como funciona, Bonchat/ TIMI. Tem sido uma experiência agradável e agradeço às informações, para trabalhar com mais conhecimento. 
+Saúde física e financeira, é o caminho para o sucesso. Boas 🎉🎉  💶 💰
+
+Daniel, [2026.12.12 11:25]
+Sem pressa e aprender rápido🙂
+
+Pedro Esteves, [2026.12.12 11:28]
+Bom fim de semana
+
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29a3e9ebce804c05b67fc0fd3618e6edd0c2a25d6b607cc78c2771040190de57.png)
+[Contexto 2](../../assets/originals/68cd2be4d10ce5b3de96a6ac59df9c9d532fba402ac2f141a1812e9253431606.png)
+[Contexto 3](../../assets/originals/26d5df43c0d39b1f8b7bd6a2b6c1862c3ef98442106d03cb8c8b0f49b86ce813.png)
+[Contexto 4](../../assets/originals/09d0ea493d9f48efdf6d64416b450f0c9705467fd332d337ff627202b9132484.png)
+[Contexto 5](../../assets/originals/21ffef61ffe41dd16ff25e381d599757c5e143bbf5e04e32d9619cd68389f6c8.png)
+[Contexto 6](../../assets/originals/3be620e19d7c6d79f3ed6acf63c38e72a2d00a99132c756f40e05dd5b8424557.png)
+[Contexto 7](../../assets/originals/aa6aa8340dfa6c69968e89514a56505ed6b5241981bfa3f2c18afd0b0bcf27b9.png)
+[Contexto 8](../../assets/originals/3c2f3049ef3db37edacc9e96b7697815ddb9465872060664018c32b0e13acfdb.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/50830a47debd0edd5e26b4ada0e1ce3b52b039f02d257c87b45d73bcf305853c.png)
+
+```text
+Maria, [2026.12.12 11:12]
+[ Foto ]
+
+Nadisonc7, [2026.12.12 11:13]
+bom dia
+
+renato, [2026.12.12 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50830a47debd0edd5e26b4ada0e1ce3b52b039f02d257c87b45d73bcf305853c.png)
+
