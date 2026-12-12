@@ -6691,3 +6691,204 @@ Inês Duarte, [2026.12.11 20:28]
 Vou comprar hoje
 ```
 
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/13724e557c1ef2f092dae9b9138b6b2bdf0badfbef504b9376a97bdf004db7d6.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:23]
+Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Espero que não sejais apenas agentes da TIMI, mas também exemplos em quem os membros da equipa possam confiar e que possam seguir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+2026 está quase a terminar e 2027 está quase a chegar. Espero que todos entrem em 2027 com uma equipa mais madura, com mais capacidade de execução e mais coesa.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:25]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/70d43bcfbedd3e4dd48492720a474976f7aa4e941615a4d7b67d287522cdb61b.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:22]
+Espero que os objetivos que todos definirem deixem de ser apenas um número e passem a ter métodos de execução claros, ações concretas e resultados que possam ser verificados.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Não digas todos os dias a ti próprio: quero ser promovido, quero desenvolver a equipa, quero aumentar o rendimento.
+
+Deverias antes perguntar-te: para alcançar estes objetivos, o que fiz hoje concretamente?
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Os objetivos determinam a tua direção, as ações determinam o teu progresso e a capacidade de execução determina os teus resultados.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Espero que não sejais apenas agentes da TIMI, mas também exemplos em quem os membros da equipa possam confiar e que possam seguir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+```
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/3fa1f7b8245e7300ca3accf80b7dd1065d0861911134eda487bcbecee28a41e9.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:21]
+Segundo, definir os membros da equipa que precisam de formação prioritária nos próximos 10 dias.
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Terceiro, definir para cada membro em formação prioritária um plano concreto de aprendizagem e ação.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Quarto, transmitir atempadamente aos membros da equipa as políticas mais recentes da empresa, a dinâmica do mercado e as informações sobre as atividades de produtos da MALL, ajudando-os a compreender bem o negócio relacionado.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Quinto, no próximo recebimento do salário, reportar ao gestor os resultados efetivamente alcançados.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Espero que os objetivos que todos definirem deixem de ser apenas um número e passem a ter métodos de execução claros, ações concretas e resultados que possam ser verificados.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Não digas todos os dias a ti próprio: quero ser promovido, quero desenvolver a equipa, quero aumentar o rendimento.
+
+Deverias antes perguntar-te: para alcançar estes objetivos, o que fiz hoje concretamente?
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Os objetivos determinam a tua direção, as ações determinam o teu progresso e a capacidade de execução determina os teus resultados.
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/29fc00ee289432782b30430856ebae4dbc6de496ee7f1148e71ab20337f7b915.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:21]
+Agora, já passou um terço do mês de dezembro.
+
+Quanto do teu objetivo já foi cumprido?
+Quão longe estás da próxima promoção a agente?
+Que progressos alcançaram os agentes que planeaste formar?
+Se o teu objetivo ainda não foi cumprido, o que planeias fazer nos próximos 20 dias?
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Primeiro, verificar o progresso da concretização da meta-desafio de dezembro.
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Segundo, definir os membros da equipa que precisam de formação prioritária nos próximos 10 dias.
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Terceiro, definir para cada membro em formação prioritária um plano concreto de aprendizagem e ação.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Quarto, transmitir atempadamente aos membros da equipa as políticas mais recentes da empresa, a dinâmica do mercado e as informações sobre as atividades de produtos da MALL, ajudando-os a compreender bem o negócio relacionado.
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/6abc5e4e2be4cd5df8b11694d9ee5985303a269520751b367b6499a1797da9fb.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:19]
+Espero que, no futuro, cada agente sénior consiga formar um conjunto de líderes verdadeiramente capazes, responsáveis e aptos a trabalhar de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Ser excelente por si próprio é uma capacidade; conseguir formar mais pessoas excelentes é o verdadeiro valor de um líder.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Hoje já é 11 de dezembro; faltam apenas 20 dias para o fim de 2026.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Na última reunião, pedi a cada agente que definisse para si próprio uma meta-desafio para dezembro.
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Agora, já passou um terço do mês de dezembro.
+
+Quanto do teu objetivo já foi cumprido?
+Quão longe estás da próxima promoção a agente?
+Que progressos alcançaram os agentes que planeaste formar?
+Se o teu objetivo ainda não foi cumprido, o que planeias fazer nos próximos 20 dias?
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/cb9ce45cb6fa73f0fb418a01d1a25d23a37ac21b0ad193a3581301ed2fa78679.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Quando os teus 5 membros L1 forem adquirindo gradualmente a capacidade de gerir uma equipa de forma independente, a tua equipa deixará de depender apenas de ti para se desenvolver. É esta a base para que a equipa possa crescer de forma contínua.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Espero que, no futuro, cada agente sénior consiga formar um conjunto de líderes verdadeiramente capazes, responsáveis e aptos a trabalhar de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Ser excelente por si próprio é uma capacidade; conseguir formar mais pessoas excelentes é o verdadeiro valor de um líder.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Hoje já é 11 de dezembro; faltam apenas 20 dias para o fim de 2026.
+```
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/c55ecd1a591e47bfb72e995a18b6f05c81116be30bfc18fd0d1e47547dbfa211.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:18]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O quarto ainda não conhece suficientemente bem o negócio e as regras da empresa; então, ajudas-lo a reaprender os conhecimentos básicos.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+```
+
