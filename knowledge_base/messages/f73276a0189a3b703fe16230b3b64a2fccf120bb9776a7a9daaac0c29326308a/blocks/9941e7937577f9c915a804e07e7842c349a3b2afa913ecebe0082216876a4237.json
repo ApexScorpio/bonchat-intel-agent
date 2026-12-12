@@ -1,0 +1,62 @@
+{
+  "raw_text": "Galvão, [2026.12.11 19:35]\r\n[ Foto ]\r\n\r\nPaulo, [2026.12.11 19:35]\r\npresente\r\n\r\nSaraiva, [2026.12.11 19:35]\r\nboa tarde\r\n\r\nSilva, [2026.12.11 19:36]\r\npresente\r\n\r\nRaquel, [2026.12.11 19:36]\r\nboas\r\n\r\nAlice, [2026.12.11 19:36]\r\n[ Foto ]",
+  "raw_sha256": "2f6d22b7f59f6f1fc434254e424793bddd2a7baf9a2eeb94c34bc2edc46707ee",
+  "native_headers": [
+    {
+      "author": "Galvão",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 0
+    },
+    {
+      "author": "Paulo",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 40
+    },
+    {
+      "author": "Saraiva",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 79
+    },
+    {
+      "author": "Silva",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "offset": 121
+    },
+    {
+      "author": "Raquel",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "offset": 160
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "offset": 196
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    318
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:23:21.097135",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2112083999672905,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "63bcf91a8934e41fe1abccdfe4ba8ed999312045cdd5f31d1c85a30af5f7fb79",
+  "block_id": "9941e7937577f9c915a804e07e7842c349a3b2afa913ecebe0082216876a4237",
+  "original_sha256": "785c333441e0de0ee3b33d1bdacd609ec09e4a7f88197c9963eeda1bdc31d667",
+  "context_image": "knowledge_base/assets/originals/785c333441e0de0ee3b33d1bdacd609ec09e4a7f88197c9963eeda1bdc31d667.png",
+  "context_image_kind": "conversation_screenshot"
+}

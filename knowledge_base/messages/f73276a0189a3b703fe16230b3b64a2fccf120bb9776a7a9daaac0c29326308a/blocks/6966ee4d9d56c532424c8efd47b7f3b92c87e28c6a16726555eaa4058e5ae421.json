@@ -1,0 +1,44 @@
+{
+  "raw_text": "Silva, [2026.12.11 19:36]\r\npresente\r\n\r\nRaquel, [2026.12.11 19:36]\r\nboas\r\n\r\nAlice, [2026.12.11 19:36]\r\n[ Foto ]",
+  "raw_sha256": "cedf41c94f4d61ccc8814ac1d46a13fea2ad8eb973820dcd1d40f427b3c7e50a",
+  "native_headers": [
+    {
+      "author": "Silva",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "offset": 0
+    },
+    {
+      "author": "Raquel",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "offset": 39
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "offset": 75
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    256
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:23:38.122386",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.298805100028403,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "9436d24bd05ffdc92ee2d2fea0fced98dc953133f0ec62152b634cbba1b3bc5f",
+  "block_id": "6966ee4d9d56c532424c8efd47b7f3b92c87e28c6a16726555eaa4058e5ae421",
+  "original_sha256": "db8e539eb44b52806c6703c3aa3d9de20bc84363b9de9c21cddb1aa5031f61cd",
+  "context_image": "knowledge_base/assets/originals/db8e539eb44b52806c6703c3aa3d9de20bc84363b9de9c21cddb1aa5031f61cd.png",
+  "context_image_kind": "conversation_screenshot"
+}
