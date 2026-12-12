@@ -1,0 +1,80 @@
+{
+  "raw_text": "Hugo, [2026.12.11 19:43]\r\nPresente boa noite\r\n\r\nLeonardo, [2026.12.11 19:43]\r\npresente\r\n\r\nAnderson Felipe, [2026.12.11 19:43]\r\nQual o código da bike?\r\n\r\nMan, [2026.12.11 19:43]\r\nPresente\r\n\r\nHele, [2026.12.11 19:44]\r\nPresente 🥰\r\n\r\nBob, [2026.12.11 19:44]\r\npresente\r\n\r\nmaria, [2026.12.11 19:44]\r\nPresente\r\n\r\nmimi, [2026.12.11 19:44]\r\nPresente\r\n\r\nnunes, [2026.12.11 19:44]\r\nPresente",
+  "raw_sha256": "a9edb436a2a3d388cdae3576bb6b390e452e589cd6c6bc55ec1825c9fc0cfb3d",
+  "native_headers": [
+    {
+      "author": "Hugo",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 0
+    },
+    {
+      "author": "Leonardo",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 48
+    },
+    {
+      "author": "Anderson Felipe",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 90
+    },
+    {
+      "author": "Man",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 153
+    },
+    {
+      "author": "Hele",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 190
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 230
+    },
+    {
+      "author": "maria",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 267
+    },
+    {
+      "author": "mimi",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 306
+    },
+    {
+      "author": "nunes",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 344
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    591,
+    234
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:32:47.692836",
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 12.355793799972162,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "1fbebe25797a9f73c9a6aa34b6a6e130f725bea106fdd4e2b8404868c3d98c7d",
+  "block_id": "c0efc1ca0dc6dcc5d252b39e34307707e3318678fa4ab3d71335911ea0590e30",
+  "original_sha256": "dd815c5d110e83b141f92cd13694a4e763b868754c255b4110dbe2dfeb60477a",
+  "context_image": "knowledge_base/assets/originals/dd815c5d110e83b141f92cd13694a4e763b868754c255b4110dbe2dfeb60477a.png",
+  "context_image_kind": "conversation_screenshot"
+}
