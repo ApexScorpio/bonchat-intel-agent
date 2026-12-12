@@ -1939,3 +1939,258 @@ Eliana, [2026.12.11 20:49]
 parabéns para todos vencedores
 ```
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/0b8553ed2f0b4b72acb864b8c1dfc898a56b75e90a03193087e5e1f7ec331223.png)
+
+```text
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/f46d4b6f9e5c3d848a8139fb1088b678d0318e805f89643c523f440d409661bb.png)
+
+```text
+domingos, [2026.12.11 20:48]
+não
+
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+
+Diego, [2026.12.11 20:48]
+acho q ja acabou
+
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/e4b813760eca0969a9440e1576b012eb4899f26b828de91e97054b88232fa330.png)
+
+```text
+ekira, [2026.12.11 20:47]
+💔💔
+
+jorge, [2026.12.11 20:47]
+👏👏
+
+sandra, [2026.12.11 20:48]
+👏🏼👏🏼👏🏼👏🏼
+
+Anaisa Clementina, [2026.12.11 20:48]
+boa noite nao estou conseguir ver ao vivo
+
+Anaisa Clementina, [2026.12.11 20:48]
+como faço
+
+Rui Santos, [2026.12.11 20:48]
+👏👏👏👏👏
+
+domingos, [2026.12.11 20:48]
+não
+
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+
+Diego, [2026.12.11 20:48]
+acho q ja acabou
+
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/0074389617df16bff7e8e0e9def4c275a53b7b48e2a08aec12bf1022708b7845.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:47]
+Espero que todos analisem com atenção o conteúdo da reunião desta noite e o concretizem verdadeiramente nas vossas ações.
+
+Espero que, nos próximos 10 dias, possa ver mudanças em cada agente — que vos veja a gerir proativamente as equipas, a formar os membros com dedicação e a ajudar mais parceiros a crescer até se tornarem agentes de excelência.
+
+Na próxima reunião, espero que me tragam não apenas promessas verbais, mas sim resultados concretos.
+
+Provem a vossa capacidade com ações e demonstrem o vosso valor com resultados!
+
+Paulo, [2026.12.11 20:47]
+Parabéns aos vencedores
+
+Moura, [2026.12.11 20:47]
+Boa noite, pessoal!
+
+ekira, [2026.12.11 20:47]
+Nem o meu
+
+ekira, [2026.12.11 20:47]
+💔💔
+
+jorge, [2026.12.11 20:47]
+👏👏
+
+sandra, [2026.12.11 20:48]
+👏🏼👏🏼👏🏼👏🏼
+
+Anaisa Clementina, [2026.12.11 20:48]
+boa noite nao estou conseguir ver ao vivo
+
+Anaisa Clementina, [2026.12.11 20:48]
+como faço
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/d37a45a1b38de2b13e5217a6282e0ecca39c69633ecc08c3c5c1f47c3be0edb3.png)
+
+```text
+Bernardino, [2026.12.11 20:47]
+obrigado pela reunião
+
+Carolina, [2026.12.11 20:47]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Elsa, [2026.12.11 20:47]
+Meu Não saiu
+
+TIMI-Jonathan, [2026.12.11 20:47]
+Espero que todos analisem com atenção o conteúdo da reunião desta noite e o concretizem verdadeiramente nas vossas ações.
+
+Espero que, nos próximos 10 dias, possa ver mudanças em cada agente — que vos veja a gerir proativamente as equipas, a formar os membros com dedicação e a ajudar mais parceiros a crescer até se tornarem agentes de excelência.
+
+Na próxima reunião, espero que me tragam não apenas promessas verbais, mas sim resultados concretos.
+
+Provem a vossa capacidade com ações e demonstrem o vosso valor com resultados!
+
+Paulo, [2026.12.11 20:47]
+Parabéns aos vencedores
+
+Moura, [2026.12.11 20:47]
+Boa noite, pessoal!
+
+ekira, [2026.12.11 20:47]
+Nem o meu
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/2fb4c3dfd48580d886f75c8e481d52028b4fa0e48d6847bc5d59a7a42cfaddc7.png)
+
+```text
+António Vicente, [2026.12.11 20:46]
+👏👏👏👏
+
+ekira, [2026.12.11 20:46]
+👏🏽👏🏽👏🏽
+
+João, [2026.12.11 20:46]
+parabéns a todos
+
+Hugo C., [2026.12.11 20:46]
+Parabéns a quem saiu os prémios
+
+Hugo C., [2026.12.11 20:47]
+Tudo de bom para todos
+
+Vitor, [2026.12.11 20:47]
+👏👏👏👏👏
+
+Bernardino, [2026.12.11 20:47]
+obrigado pela reunião
+
+Carolina, [2026.12.11 20:47]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Elsa, [2026.12.11 20:47]
+Meu Não saiu
+
+TIMI-Jonathan, [2026.12.11 20:47]
+Espero que todos analisem com atenção o conteúdo da reunião desta noite e o concretizem verdadeiramente nas vossas ações.
+
+Espero que, nos próximos 10 dias, possa ver mudanças em cada agente — que vos veja a gerir proativamente as equipas, a formar os membros com dedicação e a ajudar mais parceiros a crescer até se tornarem agentes de excelência.
+
+Na próxima reunião, espero que me tragam não apenas promessas verbais, mas sim resultados concretos.
+
+Provem a vossa capacidade com ações e demonstrem o vosso valor com resultados!
+```
+
