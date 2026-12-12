@@ -236,3 +236,69 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3bb6f713f025f7de9ba00007f78f43abcf6047bdf9376b2c03f4d7e074a4e80.png)
 [Contexto 8](../../assets/originals/f7acc74896b845324f01d864b6ddda6889540687a636bf9a2e9de585e20ba026.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/a3b593923d1d1b4130b3af3982fbb4f20c4d858ec330fc382d02a9252a7d320e.png)
+
+```text
+Mariama, [2026.12.12 11:17]
+Bom dia
+
+Arlete, [2026.12.12 11:20]
+[ Vídeo ]
+
+Arlete, [2026.12.12 11:20]
+Parabéns 👏👏👏👏 Gisele e muito sucesso na empresa Timi.
+Bora lá garota conquistar o Nivel 4.
+
+TIMI Administrator, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+Arlete, [2026.12.12 11:22]
+Parabéns 👏👏👏👏 amiga por partilhares a tua experiência na empresa Timi.
+muito sucesso.
+
+Junior, [2026.12.12 11:23]
+bom dia ontem consegui ajudar o meu líder a ajudar uma pessoa a fazer parte da nosa equipe 😎😎😎😎😎
+
+Pedro Esteves, [2026.12.12 11:27]
+Bom fim de semana
+
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+
+costa, [2026.12.12 11:28]
+🙏Parabéns, que belo testemunho 👏👏👏
+
+TIMI, [2026.12.12 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:30]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+Andrade, [2026.12.12 11:30]
+Muito obrigado pela informação. Seria possível enviar-me o folheto que apresentou?
+
+Carlos, [2026.12.12 11:31]
+[ Foto ]
+
+Carlos, [2026.12.12 11:32]
+Convidei um colega para experimentar o dispositivo T4 durante 3 dias. No fim, ele pediu-me para o ajudar a comprar o dispositivo T5, mas não tinha USDT suficiente. Emprestei-lhe 1.000 USDT para comprar o dispositivo T5 e, por isso, também recebi 405 USDT de recompensa pela comissão de convite.
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7acc74896b845324f01d864b6ddda6889540687a636bf9a2e9de585e20ba026.png)
+[Contexto 2](../../assets/originals/07a9fdc09802faeaf92c19be090c69064b4262cad48ee4695796476a5423cf1c.png)
+[Contexto 3](../../assets/originals/06585b009b03c201353f324cbd1130afc8e2ef2915ece06e4ec8b2a38af020c1.png)
+[Contexto 4](../../assets/originals/248994a2f7bb6ee43b339e95a6deca3e6e7737ccf2ef01eec68519a7fc80ff2e.png)
+[Contexto 5](../../assets/originals/1b971af2180b98e2ec920c84a596d56f92a45f1dab3db844005c6aaa8cb5b85d.png)
+[Contexto 6](../../assets/originals/cf3879fcea5c9bcdad96484605000dadccec491440c8255ac09a469facb43648.png)
+[Contexto 7](../../assets/originals/3011677333dfc7387f6acfc36ce84121c2effe9af8ce5e1af0d75f6c820669fe.png)
+[Contexto 8](../../assets/originals/a3b593923d1d1b4130b3af3982fbb4f20c4d858ec330fc382d02a9252a7d320e.png)
+
