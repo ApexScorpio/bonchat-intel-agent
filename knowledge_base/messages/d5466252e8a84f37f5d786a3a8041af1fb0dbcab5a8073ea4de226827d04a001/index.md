@@ -5366,3 +5366,189 @@ Manuel Amândio, [2026.12.11 20:32]
 Obrigado
 ```
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/bc60fa4469f377598914407a540d21519391ccb347daad977a3e4f71fe0b84b1.png)
+
+```text
+luciana, [2026.12.11 20:32]
+obrigada
+
+Lima, [2026.12.11 20:32]
+ok
+
+Mary B., [2026.12.11 20:32]
+obrigado
+
+Costalonga, [2026.12.11 20:32]
+hoje eu ganho
+
+Lucena, [2026.12.11 20:32]
+obrigado
+
+Nora Teixeira, [2026.12.11 20:32]
+Boa😀
+
+Marco, [2026.12.11 20:32]
+Ok
+
+Andrei Marjineanu, [2026.12.11 20:32]
+ainda naºook
+
+maria quintinhas, [2026.12.11 20:32]
+obrigada
+
+vasco, [2026.12.11 20:32]
+ok,muito obrigado
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/d6d068581e3171570060db5da9b84e4cbb3ef5dccba7606098d8b0d0e4454e66.png)
+
+```text
+larissa, [2026.12.11 20:32]
+obg
+
+Íris Fernandes, [2026.12.11 20:32]
+😍
+
+Marco, [2026.12.11 20:32]
+Obrigado
+
+Adinilson Oliveira, [2026.12.11 20:32]
+ok
+
+Patrício, [2026.12.11 20:32]
+Ok
+
+joao Dakosta, [2026.12.11 20:32]
+Vamos lá
+
+luciana, [2026.12.11 20:32]
+obrigada
+
+Lima, [2026.12.11 20:32]
+ok
+
+Mary B., [2026.12.11 20:32]
+obrigado
+
+Costalonga, [2026.12.11 20:32]
+hoje eu ganho
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/6abcd1951c753eed8745f8e0a8b2b5833e9245c2cfa06ca3fe7a0cae62d6ec04.png)
+
+```text
+Eliana, [2026.12.11 20:32]
+ok
+
+António Gomes, [2026.12.11 20:32]
+OK
+
+gomes, [2026.12.11 20:32]
+ok
+
+Beto, [2026.12.11 20:32]
+ok
+
+Suzana Dos Anjos Rodrigues, [2026.12.11 20:32]
+bom
+
+Jean Farias, [2026.12.11 20:32]
+ok
+
+larissa, [2026.12.11 20:32]
+obg
+
+Íris Fernandes, [2026.12.11 20:32]
+😍
+
+Marco, [2026.12.11 20:32]
+Obrigado
+
+Adinilson Oliveira, [2026.12.11 20:32]
+ok
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/022d09a9f58eb469ce5dba8e811fe0fc79f3c20a4ae8ff26957169b16e23ef96.png)
+
+```text
+Pamela, [2026.12.11 20:32]
+Ok
+
+Silvia Marjineanu, [2026.12.11 20:32]
+ok
+
+Mendes, [2026.12.11 20:32]
+obrigado
+
+Sónia Leal, [2026.12.11 20:32]
+Ok
+
+Rosi Soares, [2026.12.11 20:32]
+boa sorte
+
+Hernani, [2026.12.11 20:32]
+ok
+
+Edite, [2026.12.11 20:32]
+OK
+
+Eliana, [2026.12.11 20:32]
+ok
+
+António Gomes, [2026.12.11 20:32]
+OK
+
+gomes, [2026.12.11 20:32]
+ok
+
+Beto, [2026.12.11 20:32]
+ok
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/cf409eefa2dfa7da54b3256576623b5629317210969bc9222fff9a7b267045c8.png)
+
+```text
+Jerónimo, [2026.12.11 20:32]
+obrigado, vamos ver
+
+Fábio, [2026.12.11 20:32]
+obg
+
+ritha, [2026.12.11 20:32]
+boa sorte a todos!
+
+Cleitin, [2026.12.11 20:32]
+obrigado
+
+RRego, [2026.12.11 20:32]
+ok
+
+Carlos, [2026.12.11 20:32]
+otimo
+
+Pamela, [2026.12.11 20:32]
+Ok
+
+Silvia Marjineanu, [2026.12.11 20:32]
+ok
+
+Mendes, [2026.12.11 20:32]
+obrigado
+
+Sónia Leal, [2026.12.11 20:32]
+Ok
+
+Rosi Soares, [2026.12.11 20:32]
+boa sorte
+```
+
