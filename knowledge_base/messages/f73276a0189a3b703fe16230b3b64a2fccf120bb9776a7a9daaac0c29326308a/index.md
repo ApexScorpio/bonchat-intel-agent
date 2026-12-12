@@ -2297,3 +2297,293 @@ Ana Paula, [2026.12.11 19:41]
 [ Foto ]
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/b21712baef60f828970eee0b7fdcafe0988f2b8b7f39a66f6d9ee25f95879c2b.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/4d290a19128324af7b2c2351ffcbaac09d2bf6bc298c7dc48d33e0400bc013e4.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/8946a6a0cc4898ed7be26ba21f8c5423450f149121a4cc5a113a963480df7d88.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/f57956f144767b854ed65264eb21ff0859b70902fabe0f47568cce9726c86211.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/424a077c1bcd411065dfdaa945cf16b8323f1a8efa12541c69916e4eccf942ef.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/30191d682fdeeb84eeec33724e35027c270bfe434f074a9a39fe3dac65c4e0c3.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/3b9e6a05e914d8b01134b7363f67a8162d22a51d3ef57e896cc5d69b155918f8.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/fb0db863f1f83a34df5b24a34054c1e4eea3b4cd9cdfe411b7be7c21f0acb7bc.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/4ae48993a520bcc45d7e37da4b7423d6439b3cf03318c61ff8ba5756c085e3ac.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/a37c2a06e4e5196353b6a147a25beaa6b4f15c904c8e0bdad5c5cc03e85e959b.png)
+
+```text
+micaela jimenez, [2026.12.11 19:41]
+Boa noite
+
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+```
+

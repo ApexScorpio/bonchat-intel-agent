@@ -1,0 +1,56 @@
+{
+  "raw_text": "Ana Paula, [2026.12.11 19:41]\r\n[ Foto ]\r\n\r\nmicaela jimenez, [2026.12.11 19:41]\r\nBoa noite\r\n\r\nBob, [2026.12.11 19:42]\r\npresente\r\n\r\nBob, [2026.12.11 19:42]\r\nboa noite\r\n\r\nMax Tomio, [2026.12.11 19:42]\r\nBoa noite",
+  "raw_sha256": "2f8f7386666c23f40835a54fccd77baf1df98ff2b48c0b40de8c48b4b1597d9c",
+  "native_headers": [
+    {
+      "author": "Ana Paula",
+      "date": "2026-12-11",
+      "time": "19:41",
+      "offset": 0
+    },
+    {
+      "author": "micaela jimenez",
+      "date": "2026-12-11",
+      "time": "19:41",
+      "offset": 43
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 93
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 130
+    },
+    {
+      "author": "Max Tomio",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 168
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    558,
+    586
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:29:22.608476",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.1218172000953928,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "14cd878778477c9fdc29d3de61964698df5b660e2ea29c19be7b6c2b8379fa89",
+  "block_id": "3f685ac9e8dddf87f56db80596d320ea7feab8446ebf666aca9d17a45968dc6d",
+  "original_sha256": "f57956f144767b854ed65264eb21ff0859b70902fabe0f47568cce9726c86211",
+  "context_image": "knowledge_base/assets/originals/f57956f144767b854ed65264eb21ff0859b70902fabe0f47568cce9726c86211.png",
+  "context_image_kind": "conversation_screenshot"
+}
