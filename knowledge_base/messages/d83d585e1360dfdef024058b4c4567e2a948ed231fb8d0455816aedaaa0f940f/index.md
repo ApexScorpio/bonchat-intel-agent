@@ -1351,3 +1351,207 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/650ad6dbe38ce953af2ae5f046426dc9b1560d90e0e03a3c8a08f7c6aebb2193.png)
 [Contexto 8](../../assets/originals/4c9e93d9b18fd808142dc959dc08e674fd9a9000d10c1aab3f535ba05b0add7f.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/5dbf00979e6a67460b91d2fe481e6863416530c3deaf57396cfa35dd1c0cfc25.png)
+
+```text
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+
+Alessandro, [2026.12.11 20:49]
+Obrigado
+
+Isis, [2026.12.11 20:49]
+😭😭
+
+Rui Santos, [2026.12.11 20:49]
+👏👏👏👏👏👏👏👏👏
+
+Lucas Passos, [2026.12.11 20:49]
+Sou o número 118 😁
+
+Miguel, [2026.12.11 20:49]
+Obrigado
+
+Cleitin, [2026.12.11 20:50]
+obrigado otima reunião
+
+Sally, [2026.12.11 20:50]
+Comecei na TIMI há alguns meses, no nível T1, e não foi uma jornada fácil, já que muitas pessoas não estavam dispostas a entrar. 
+Mais tarde, avancei para o nível T3 e, no mês passado, consegui trazer mais 3 amigos para se tornarem parceiros (ainda no nível T3). Isso me tornou um agente júnior. 
+No dia 4 de dezembro, fiz um upgrade no meu equipamento para o nível T4.
+Não estou avançando tão rápido quanto outros, mas me orgulho do meu crescimento, especialmente considerando a barreira do idioma.
+Meu sonho é progredir até me tornar um "Elite SS" e liderar uma equipe maior.
+A pessoa que me apresentou à TIMI ainda está um pouco atrás de mim, mas sigo avançando, um passo de cada vez.
+
+Lisa, [2026.12.11 20:50]
+parabéns aos vencedores 👏🏽
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+
+JE Castanheira, [2026.12.11 20:50]
+Parabéns aos vencedores!  Temos um vencedor na nossa equipa! Obrigado Theodore! Obrigado Jonathan! Obrigado TIMI
+
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ce94f98bf28f2fb715e8768d5ac2a052300323132c85f9e922b93d00d0307e9.png)
+[Contexto 2](../../assets/originals/fadd6164001f46cb88b9e2cf0767f5acfdbaf316f17483f487de3a41c2c39663.png)
+[Contexto 3](../../assets/originals/f582b9c19a5c35a261c57b6e30e622d82d1f16500d4fab0fec1e88de1a124412.png)
+[Contexto 4](../../assets/originals/bf4c07512476383f8fee48a498f5b03d15017afdb00fc5795369f6892d96eeeb.png)
+[Contexto 5](../../assets/originals/67bff543721ab2456fb4b1f2f27833c7e5dcc2e524e2db9da700e75e94db3d34.png)
+[Contexto 6](../../assets/originals/ca657cee8ad45d61c6261c48ce30a4a5763bc03afa532569137075984c6b6bae.png)
+[Contexto 7](../../assets/originals/dcc2a1ad53e7afde1703feefeb667768c217797aa79de7827cb3591311126421.png)
+[Contexto 8](../../assets/originals/5dbf00979e6a67460b91d2fe481e6863416530c3deaf57396cfa35dd1c0cfc25.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/7cf725f12dcdd4f4dbdd52149ff7740820c18f3f6552e7a4267400c89faae237.png)
+
+```text
+ekira, [2026.12.11 20:47]
+Nem o meu
+
+ekira, [2026.12.11 20:47]
+💔💔
+
+jorge, [2026.12.11 20:47]
+👏👏
+
+sandra, [2026.12.11 20:48]
+👏🏼👏🏼👏🏼👏🏼
+
+Anaisa Clementina, [2026.12.11 20:48]
+boa noite nao estou conseguir ver ao vivo
+
+Anaisa Clementina, [2026.12.11 20:48]
+como faço
+
+Rui Santos, [2026.12.11 20:48]
+👏👏👏👏👏
+
+domingos, [2026.12.11 20:48]
+não
+
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+
+Diego, [2026.12.11 20:48]
+acho q ja acabou
+
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+
+Gaspar, [2026.12.11 20:48]
+👏👏👏👏👏
+
+Nuno Rebelo, [2026.12.11 20:48]
+muito obrigado pela reunião Jonathan 👏👏❤️
+
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+
+Alessandro, [2026.12.11 20:49]
+Obrigado
+
+Isis, [2026.12.11 20:49]
+😭😭
+
+Rui Santos, [2026.12.11 20:49]
+👏👏👏👏👏👏👏👏👏
+
+Lucas Passos, [2026.12.11 20:49]
+Sou o número 118 😁
+
+Miguel, [2026.12.11 20:49]
+Obrigado
+
+Cleitin, [2026.12.11 20:50]
+obrigado otima reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5dbf00979e6a67460b91d2fe481e6863416530c3deaf57396cfa35dd1c0cfc25.png)
+[Contexto 2](../../assets/originals/8a931c5763439c7562c48e7d948228dce52e5d9622beb1f3e17ff98825635f43.png)
+[Contexto 3](../../assets/originals/8f54aafd95cc253cdb441a46b31913b3cbef9abfa14cc8f6131664e5e1469454.png)
+[Contexto 4](../../assets/originals/f758044872728ff55dc4ecdca8a5a7a16e02afe9896836149f452cd0059c47d4.png)
+[Contexto 5](../../assets/originals/86cea6ace432627e17a8a124b4ff393aa42726e367138c66b88363d91ed122e7.png)
+[Contexto 6](../../assets/originals/833ed32ff7eab7854ff531df30eddcfb820d8c624e2f0dc2ebe1a3a0482a1799.png)
+[Contexto 7](../../assets/originals/1a6ecdebe38405ef445a3e3ee3f6733e4cdd2bee459e4d92fb47444d78b95937.png)
+[Contexto 8](../../assets/originals/7cf725f12dcdd4f4dbdd52149ff7740820c18f3f6552e7a4267400c89faae237.png)
+
