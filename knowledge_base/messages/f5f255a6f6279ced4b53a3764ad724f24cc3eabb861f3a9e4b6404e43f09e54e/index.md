@@ -9630,3 +9630,170 @@ Joana, [2026.12.11 19:42]
 boa noite
 ```
 
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/e23e2a9638bbc96719d2c1f00de178b3d435c179f5885c5a15f5f6aad0176fb1.png)
+
+```text
+Constança, [2026.12.11 19:35]
+Olá a todos, sou a Constança. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Elena, [2026.12.11 19:41]
+Boa noite
+```
+
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/3d7d98e05ced552e1477496060fd1044391426ec0d37d52d0d30e598aaa31735.png)
+
+```text
+Constança, [2026.12.11 19:35]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+Olá a todos, sou a Constança. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+```
+
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/37722307c8d01a371b87a3b4bc8a9bd3aadac89fb8f1d8ea1eef28f314e02093.png)
+
+```text
+Constança, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+Olá a todos, sou a Constança. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+```
+
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/0766acba340dc10b2a8595333ef951e3812e0cd0e5cb3493a779b302f0909825.png)
+
+```text
+Constança, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+Olá a todos, sou a Constança. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/629f4545932e8b66c79c1c20fe264d337d993201cc56466deae8b8d302d9ab16.png)
+
+```text
+Constança, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+```
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/520f9f0763bfa271d89791930f40cd3f5ea847c590c9292e7ebea4ef2dfb2694.png)
+
+```text
+Constança, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/c505f042ce88069d648cb57dd71ba9b2c58996e48b5e9bdd0ce1c09bb0980eec.png)
+
+```text
+Constança, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/cdd494ec38d7ced85c4f6300191a40a03ee641ebae07faa64c7f55108206ece3.png)
+
+```text
+Gênero da Cruz, [2026.12.11 19:21]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/e28cfc5c5aa4c184aa2ac556b3f15f0bd645725f4a983157c4eddaa49d4614c9.png)
+
+```text
+Gênero da Cruz, [2026.12.11 19:21]
+[ Foto ]
+
+Constança, [2026.12.11 19:34]
+[ Foto ]
+```
+
