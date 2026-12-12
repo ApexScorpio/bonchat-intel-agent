@@ -2544,3 +2544,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b610dcb04733ac4f85e8e21327860050125db0658d535e0099515cf4617d0036.png)
 [Contexto 8](../../assets/originals/4c1ab2afac974ee4007ddefd18f2d17fbd7ad9334c26e3b2385815e11151675e.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/1a4021bc7db56bc6284e12d2e0d3970fe3ab84c6f13fe6f7f1bc99566cf4c72a.png)
+
+```text
+Lanoria, [2026.12.11 12:46]
+[ Foto ]
+
+André, [2026.12.11 12:46]
+[ Foto ]
+
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Paula Nunes, [2026.12.11 12:50]
+Não se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.
+
+Karen, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+Feito
+
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c1ab2afac974ee4007ddefd18f2d17fbd7ad9334c26e3b2385815e11151675e.png)
+[Contexto 2](../../assets/originals/6152987a781596b4b8a6d03ad07400ba8a6753b9955e237175f576a2f8427cbd.png)
+[Contexto 3](../../assets/originals/18b0ce673953ca6051222bfe6ead8cc051f21324e74ca2ba151097c060787671.png)
+[Contexto 4](../../assets/originals/5fa7c4f1aca3238505d7c5cdaf76c3b2020c5fe4d93495a9450371f6a71328bc.png)
+[Contexto 5](../../assets/originals/d6a53819bf2b4e4d17aee2b4f9f15a5704e503592cacdfa5083616e92817c2af.png)
+[Contexto 6](../../assets/originals/7f75b27aee563a871c366b7b46f433213320443b63c171b9a4bb505519f1d6e3.png)
+[Contexto 7](../../assets/originals/d1f1c18c0eb4de57c489339ec525f45808f588686fec0a6feda7585cd2987faa.png)
+[Contexto 8](../../assets/originals/1a4021bc7db56bc6284e12d2e0d3970fe3ab84c6f13fe6f7f1bc99566cf4c72a.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/e49bdeb9a9fe18622587fc922606762cc80654749541f03c2af7bcb16e85a6f2.png)
+
+```text
+Justino, [2026.12.11 12:42]
+[ Foto ]
+
+Goncalves, [2026.12.11 12:43]
+[ Foto ]
+
+Justino, [2026.12.11 12:43]
+Investi em dois produtos
+
+Lanoria, [2026.12.11 12:45]
+[ Foto ]
+
+Lanoria, [2026.12.11 12:46]
+[ Foto ]
+
+André, [2026.12.11 12:46]
+[ Foto ]
+
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/496a12441e4ab7a6529a648928cdade1e385b95bd3af56da75838d59073e1b1c.png)
+[Contexto 2](../../assets/originals/94141120f1a4402794be18e897a3ab3c08e2a39de8b673fb75951b7ac5de248a.png)
+[Contexto 3](../../assets/originals/e201548e4b68d25bc01307bacd650b314061095686806e0b9e237a302f44b169.png)
+[Contexto 4](../../assets/originals/77d036eb5df7684884d79e1a1d5e170c189b35ef8ef9fabf791027c98d4d7b75.png)
+[Contexto 5](../../assets/originals/a156c703b1c35211062037f09112efcb31af97c10974d617ecf493f3a5a80ee0.png)
+[Contexto 6](../../assets/originals/86e2dfa44dee6a970e97524d8bbc00c7e5fdc8bda4150a4b3f9a913e443000d1.png)
+[Contexto 7](../../assets/originals/1207aa3264e7f736f43baecaaf351f8e78773d3c7cb11f24749f635266355a89.png)
+[Contexto 8](../../assets/originals/e49bdeb9a9fe18622587fc922606762cc80654749541f03c2af7bcb16e85a6f2.png)
+
