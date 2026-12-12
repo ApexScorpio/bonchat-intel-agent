@@ -1,23 +1,22 @@
 {
-  "at": "2026-12-12T20:32:22.006107",
+  "at": "2026-12-12T22:40:52.059530",
   "mode": "text_only",
-  "shift": "RECUPERACAO_SUPERVISIONADA_RETOMA_LOCAL_11",
+  "shift": "RECUPERACAO_COORDENADA_LIMITES_11",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
     "TIMI Mall": {
       "complete": false,
       "read_complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "group_header_verified": true,
-      "scan_key": "838d08416b9f824a5ac0a23615bafb4fb8183b48b530f03230b04a84767c7763",
-      "frames": 381,
+      "scan_key": "1b1840804b6dbca6b3789c704e28b6453cc11dfc2a0ec226ff0b29942e8e46d1",
+      "frames": 389,
       "boundary_review_required": false,
       "elapsed_seconds": 833.547,
-      "native_blocks": 58,
+      "native_blocks": 60,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED_AFTER_COPY"
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -166,11 +165,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.204,
     "reused_frames": 0,
-    "guardian_wait_seconds": 2471.187,
-    "elapsed_seconds": 2514.687
+    "guardian_wait_seconds": 1028.093,
+    "elapsed_seconds": 1517.047,
+    "native_batch_elapsed_seconds": 6.56,
+    "native_batch_views": 1,
+    "native_batch_messages": 2
   },
   "purpose": null,
   "scope_id": null,
@@ -1056,6 +1058,12 @@
       "scan_key": "838d08416b9f824a5ac0a23615bafb4fb8183b48b530f03230b04a84767c7763",
       "channel": "TIMI Mall",
       "frames": 390,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "1b1840804b6dbca6b3789c704e28b6453cc11dfc2a0ec226ff0b29942e8e46d1",
+      "channel": "TIMI Mall",
+      "frames": 389,
       "captured_at": "2026-12-12T04:26:33.136612"
     }
   ]
