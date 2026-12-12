@@ -2572,3 +2572,204 @@ Mary B., [2026.12.11 20:39]
 Parabéns para os vencedores
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/f1918a54552c988d287ce7d3dbb3f6cd40af85f470a75bc3fe3aa69219ecdab2.png)
+
+```text
+António Freitas, [2026.12.11 20:39]
+obrigado
+
+André, [2026.12.11 20:39]
+obrigado
+
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/cb1b8cdda3e3cf25a29994f47e1aa85c363034c516c2843940d0e6dc6679523e.png)
+
+```text
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+
+António Freitas, [2026.12.11 20:39]
+obrigado
+
+André, [2026.12.11 20:39]
+obrigado
+
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/74a492c7d6b65bd88f42a2477348943c27e70fb21693d0330044482d6605e6fa.png)
+
+```text
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+
+António Freitas, [2026.12.11 20:39]
+obrigado
+
+André, [2026.12.11 20:39]
+obrigado
+
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/1f34797bd6c86a732769a7f1f5eccb0a416952719c054196315f6c5497ebf421.png)
+
+```text
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+
+Costalonga, [2026.12.11 20:38]
+Paranbéns aos vencedores
+
+edouard, [2026.12.11 20:38]
+Obrigado
+
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+
+António Freitas, [2026.12.11 20:39]
+obrigado
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/cd5e77f6210f33f98b13ce36e2d7a810b4a9e206e456f981f582bfb117be8938.png)
+
+```text
+ekira, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+Andreia Christiane, [2026.12.11 20:38]
+presente
+
+Bica, [2026.12.11 20:38]
+obrigado
+
+ekira, [2026.12.11 20:38]
+👏🏽👏🏽👏🏽
+
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+
+Costalonga, [2026.12.11 20:38]
+Paranbéns aos vencedores
+
+edouard, [2026.12.11 20:38]
+Obrigado
+
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/dfe737585215acb6d8556bcb8233c48003b680c7a62d697ba6824333f9b5f431.png)
+
+```text
+Marco, [2026.12.11 20:38]
+Parabéns aos vencedores
+
+Fernanda, [2026.12.11 20:38]
+obrigada
+
+Aliona, [2026.12.11 20:38]
+480 é meu número
+
+ekira, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+Andreia Christiane, [2026.12.11 20:38]
+presente
+
+Bica, [2026.12.11 20:38]
+obrigado
+
+ekira, [2026.12.11 20:38]
+👏🏽👏🏽👏🏽
+
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+
+Costalonga, [2026.12.11 20:38]
+Paranbéns aos vencedores
+
+edouard, [2026.12.11 20:38]
+Obrigado
+
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/6adbbbb501fea0dcf0d10aa1bee08c82c60b1e075455af6ed744b3834e3d0fc6.png)
+
+```text
+Da Silva, [2026.12.11 20:38]
+[ Foto ]
+
+Marco, [2026.12.11 20:38]
+Parabéns aos vencedores
+
+Fernanda, [2026.12.11 20:38]
+obrigada
+
+Aliona, [2026.12.11 20:38]
+480 é meu número
+
+ekira, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+Andreia Christiane, [2026.12.11 20:38]
+presente
+
+Bica, [2026.12.11 20:38]
+obrigado
+
+ekira, [2026.12.11 20:38]
+👏🏽👏🏽👏🏽
+
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+```
+
