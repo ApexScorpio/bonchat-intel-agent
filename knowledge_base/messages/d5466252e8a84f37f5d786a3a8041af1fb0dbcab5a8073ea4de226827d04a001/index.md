@@ -9293,3 +9293,168 @@ Pedro Soares, [2026.12.11 19:59]
 [ Foto ]
 ```
 
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/2500da10fcb9445d8d1eb777e82585985327758b43c0ca011550f97d78189192.png)
+
+```text
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+```
+
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/83d39cc704ae898bc547a0f3587eda7fd503bf4b82b2c78e86bd34f3b4b817bd.png)
+
+```text
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 338
+
+[Imagem de contexto](../../assets/originals/2d234def764655f4b204d810748681d6fac09107174c2e6a012722e68a904b07.png)
+
+```text
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 339
+
+[Imagem de contexto](../../assets/originals/2e6b4a4b3fe6ef6947d9c367642c7eb9740eb39c34270658bd756205e0b1c330.png)
+
+```text
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+```
+
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/661e034847ecbc5064f0330000564cbd54018481f49b9dd5a37f959c598e366f.png)
+
+```text
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/be07db583ce38f3f29b9cc806533d9fbfe843c541a244a849aa1b7be2e1b3efe.png)
+
+```text
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/66ba7b4769b28ecb248f0047e03d52258d2dab8854f6642733725b860b395738.png)
+
+```text
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+
+Pereira, [2026.12.11 19:59]
+Presente
+
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/42fda891d2f082e0074e24cabee80b864cc9234bc7e0ff193daba5c91b3a238c.png)
+
+```text
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+
+Pereira, [2026.12.11 19:59]
+Presente
+
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/0c98f82b85c09160d280cee7dc0cfca025feb3a25cfa6d8f0957af891dff0ac6.png)
+
+```text
+nuno, [2026.12.11 19:58]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+
+Pereira, [2026.12.11 19:59]
+Presente
+
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/f68b82dd36b73d03a9d528402867178418ef809d94b764af2933bb41618e29d3.png)
+
+```text
+nuno, [2026.12.11 19:58]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+```
+

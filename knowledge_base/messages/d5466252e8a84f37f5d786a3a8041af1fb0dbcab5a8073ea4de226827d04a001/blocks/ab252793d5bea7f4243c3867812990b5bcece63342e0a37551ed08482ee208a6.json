@@ -1,0 +1,50 @@
+{
+  "raw_text": "Gil, [2026.12.11 19:59]\r\n[ Foto ]\r\n\r\nBytaciana, [2026.12.11 19:59]\r\npresente\r\n\r\nAna Silva, [2026.12.11 19:59]\r\nPresente... Equipa Theodore\r\n\r\nRafael Reis, [2026.12.11 19:59]\r\n[ Foto ]",
+  "raw_sha256": "7d1af949f3ed5b5a04f8ccb0682a7a14e2e2179ca6f8a591b19dca8b68a8ef1e",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 0
+    },
+    {
+      "author": "Bytaciana",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 37
+    },
+    {
+      "author": "Ana Silva",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 80
+    },
+    {
+      "author": "Rafael Reis",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 142
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    358
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:52:54.012135",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.0970810001017526,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "8c24ad97971a734ae208dfa6162408aa80635bf38f52818d582b8030143450a9",
+  "block_id": "ab252793d5bea7f4243c3867812990b5bcece63342e0a37551ed08482ee208a6",
+  "original_sha256": "83d39cc704ae898bc547a0f3587eda7fd503bf4b82b2c78e86bd34f3b4b817bd",
+  "context_image": "knowledge_base/assets/originals/83d39cc704ae898bc547a0f3587eda7fd503bf4b82b2c78e86bd34f3b4b817bd.png",
+  "context_image_kind": "conversation_screenshot"
+}
