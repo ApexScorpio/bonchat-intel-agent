@@ -1588,3 +1588,163 @@ Andreia, [2026.12.11 16:09]
 [ Foto ]
 ```
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/3a99afe7c71de310594d54528da6f9b75c4c2dc2cf6ced25da87f844dfec61aa.png)
+
+```text
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+
+Alessandro, [2026.12.11 16:09]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/9c41cc219b5695b3907cf4c9458c222748cfdef66e9d0451c58135168f6aa217.png)
+
+```text
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+
+Alessandro, [2026.12.11 16:09]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/957bc2e6b35411eb7e4e3e8f79de4cfaff20d8f669f05384c73935e2d67af5f4.png)
+
+```text
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/d8acebeead0b252af44d1b50e3a10b1c04ebf3d30af47c8b92e53d98d6f6594c.png)
+
+```text
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/0bff59d7f3e35e25287a577d11714ef77921c11cd92bf30e70010f777db99ac6.png)
+
+```text
+pedrini, [2026.12.11 14:46]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Claudilene, [2026.12.11 16:05]
+mais um salário recebido, obrigado Theodore
+
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/e1627629e991a06f6425947202391cdda88dadfe2c8000d68c9bb26e4a6d00bd.png)
+
+```text
+pedrini, [2026.12.11 14:46]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Claudilene, [2026.12.11 16:05]
+mais um salário recebido, obrigado Theodore
+
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/c91f7710487b0aaaf4e5768e427a4a44bfbe989b38ebc8d77741492f122a0202.png)
+
+```text
+Theodore, [2026.12.11 14:42]
+Há muitos novos membros que já estão na empresa há mais de uma semana, mas ainda não conhecem sequer as informações básicas sobre a empresa. Todos devem prestar atenção a este problema. É fundamental dar acompanhamento e formação aos novos membros; caso contrário, a equipa acabará por ficar estagnada.
+
+pedrini, [2026.12.11 14:46]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Claudilene, [2026.12.11 16:05]
+mais um salário recebido, obrigado Theodore
+
+Claudilene, [2026.12.11 16:05]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/da03dd4a811eaf93af4ffb770fd2ef8c86728c14dbfc01e3e84cdf8496bb43a1.png)
+
+```text
+Theodore, [2026.12.11 14:42]
+[ Foto ]
+
+Theodore, [2026.12.11 14:42]
+Há muitos novos membros que já estão na empresa há mais de uma semana, mas ainda não conhecem sequer as informações básicas sobre a empresa. Todos devem prestar atenção a este problema. É fundamental dar acompanhamento e formação aos novos membros; caso contrário, a equipa acabará por ficar estagnada.
+
+pedrini, [2026.12.11 14:46]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Claudilene, [2026.12.11 16:05]
+mais um salário recebido, obrigado Theodore
+```
+
