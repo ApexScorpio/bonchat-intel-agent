@@ -448,3 +448,195 @@ rosi, [2026.12.11 19:34]
 [ Foto ]
 ```
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/c47ad457cd31936dea3e8928b81bdb1d73caf6745e6d77fa6c16c57418a2b8b5.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/87ab4b02549f7767ab6e851ecc5653233a96ba6cbda0a4ea6f83faa17552d7ff.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/ca1f2095fe0f5bcd1c6e8a3087ac6226298907fa10c7b932c6b536b370edd5d8.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/d73b224a76ffdd380a1a78be4eaf055da7a1ee4edae2dbe5a3333243e755764e.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/5a749e7ca39b25162999b325a92ba646237b09b36ff58bc3570ab7f282998ee9.png)
+
+```text
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/62007f6f9020b267ee925ed11c6b8a91c933779d49e5a47c71a5247020de76be.png)
+
+```text
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/f579a1d03e27f6bd6a81572abe0a1e4dd15b8f19d6bca6d42387fccdd7a3dd9d.png)
+
+```text
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/714b246b1ab4fd0512615aa8786cdc0f88ae80b6d19358baf08334ac5f5805b5.png)
+
+```text
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/1a36e2ccad9bd1723786f81fccfcdd30617417f3d2186e673b9f8eaceabafa8d.png)
+
+```text
+rosi, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+Olá a todos, sou a Constança. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ccd8ab34a70378bcc5d11a611d16f4778a25613027cf75e2430045a7436d5ef6.png)
+
+```text
+rosi, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+Olá a todos, sou a Constança. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/2ba80f4cb63546c99a831d5745887657affadaf38da8ce26bc06737e797a78a5.png)
+
+```text
+rosi, [2026.12.11 19:34]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+[ Foto ]
+
+Constança, [2026.12.11 19:35]
+Olá a todos, sou a Constança. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
