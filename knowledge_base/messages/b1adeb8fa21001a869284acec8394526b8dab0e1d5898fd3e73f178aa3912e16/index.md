@@ -187,3 +187,162 @@ TIMI Mall — Administrador, [2026.12.11 23:37]
 [ Vídeo ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/1f75332198fb585484aeae8a6caf5bf59b036a94191cc3db061ee638f74c8a21.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 23:16]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:19]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:37]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:37]
+[ Vídeo ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/68f8654bfb55af4f978b7786e877006ecb868a7074a917e9342b932b8d6c35e1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:19]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:37]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d1a2eeb57753ca611a7c9c47c1a6157cdb32fdc19b2b563fa946a3d5424e8417.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 23:14]
+Podes ver as informações do grupo TIMI008 e depois contactar o teu gestor; receberás uma boa ajuda.
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:19]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/71810c3c66601ad26d1b2bfb73953afe092b7b83c23560e258e5a86f4b2dc080.png)
+
+```text
+Andrade, [2026.12.11 23:04]
+Para ver se percebi bem. Eu tenho um T2 e gostaria de ter a máquina mais acima para ter melhores rendimentos. Se chegar a um centro de experiência TIMI e expuser a situação vão-me ajudar?
+
+TIMI Mall — Administrador, [2026.12.11 23:14]
+Podes ver as informações do grupo TIMI008 e depois contactar o teu gestor; receberás uma boa ajuda.
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/ed3f8488a75e605678638f685ebffea2d54617be5a21599a67ff1484b53a961c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 22:56]
+[ Vídeo ]
+
+Andrade, [2026.12.11 23:01]
+Obrigado mas sou de Lisboa.
+
+Andrade, [2026.12.11 23:04]
+Para ver se percebi bem. Eu tenho um T2 e gostaria de ter a máquina mais acima para ter melhores rendimentos. Se chegar a um centro de experiência TIMI e expuser a situação vão-me ajudar?
+
+TIMI Mall — Administrador, [2026.12.11 23:14]
+Podes ver as informações do grupo TIMI008 e depois contactar o teu gestor; receberás uma boa ajuda.
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 23:16]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/759a7b275f9ae4a1437bfc8a2ce7ce74acb66e40fab2dc44e5ed38f87852f371.png)
+
+```text
+Maria Santos, [2026.12.11 22:42]
+Amigos vamos aproveitar a oportunidade. Apenas 5 dias. Não percam essa chance. Obrigada ☺️!
+
+TIMI Mall — Administrador, [2026.12.11 22:56]
+[ Vídeo ]
+
+Andrade, [2026.12.11 23:01]
+Obrigado mas sou de Lisboa.
+
+Andrade, [2026.12.11 23:04]
+Para ver se percebi bem. Eu tenho um T2 e gostaria de ter a máquina mais acima para ter melhores rendimentos. Se chegar a um centro de experiência TIMI e expuser a situação vão-me ajudar?
+
+TIMI Mall — Administrador, [2026.12.11 23:14]
+Podes ver as informações do grupo TIMI008 e depois contactar o teu gestor; receberás uma boa ajuda.
+```
+
