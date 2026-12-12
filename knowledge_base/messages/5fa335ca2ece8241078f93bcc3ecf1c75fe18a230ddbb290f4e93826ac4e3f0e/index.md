@@ -5834,3 +5834,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2dce6d839bfeca3123483c7fc15f38bb8c9a4e5fb1331e07d74a660680e63cce.png)
 [Contexto 8](../../assets/originals/034854f7904c16d65f09c0a5e9faf6c698a8416b511abce0201405325f061c6f.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/6ec9e674cd299bd47b35bb75da0d4b56f7c6ca38e9db34581899e10a20f3c155.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+Vanessa, [2026.12.11 19:44]
+Boa noite
+
+teresa, [2026.12.11 19:45]
+Boa noite
+
+TIMI, [2026.12.11 19:45]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.11 19:45]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+
+gomes, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+teresa, [2026.12.11 19:46]
+👍
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5d0f91d4d359ebc18e973e30fa151142541643c5f1450f5d59a2f9859a60c8c.png)
+[Contexto 2](../../assets/originals/03eb3c88ad4f71c6903536520fbd7960692d9f960c62eaf1e9042420d3038bee.png)
+[Contexto 3](../../assets/originals/3f57d83523443c0c28611f6f2a662ae22da972ca21aa47c32463b511211d8b8c.png)
+[Contexto 4](../../assets/originals/f8437de8abb6ef3335a975539cb05179fead4874bd5e4b217a23437b7e18db40.png)
+[Contexto 5](../../assets/originals/0009e0a318956f6913d3a362e6d584577a70e4d599b791abe35b0cc08a4391de.png)
+[Contexto 6](../../assets/originals/e715f98226c67e83390ac5a2bf8ed4c7ea5459b29ee6d59e13424a8ea0e180a8.png)
+[Contexto 7](../../assets/originals/8b58d2391320d14e002e055ed03cfa21f3d1ef19811945f2051aa7602398aeaf.png)
+[Contexto 8](../../assets/originals/6ec9e674cd299bd47b35bb75da0d4b56f7c6ca38e9db34581899e10a20f3c155.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/d1c8dec014e55f8ec4cd0bd7ffbe1cc0bf23d3781b088fbf8e570ef0bbe50089.png)
+
+```text
+Daisy, [2026.12.11 19:25]
+Salário recebido. Obrigada 🙏
+
+Nora Teixeira, [2026.12.11 19:30]
+[ Foto ]
+
+Nora Teixeira, [2026.12.11 19:31]
+Meu primeiro salário como Agente Nível 2 🍀 
+Obrigada meu Gestor Alexey 🍀 
+Gratidão pela parceria e apoio 💚
+
+iris, [2026.12.11 19:31]
+[ Foto ]
+
+iris, [2026.12.11 19:32]
+salário pago com sucesso, obrigada
+
+Gui Costa, [2026.12.11 19:35]
+boa noite
+
+Alicia, [2026.12.11 19:35]
+[ Foto ]
+
+Alicia, [2026.12.11 19:35]
+Salário recebido obrigada
+
+Márcio Santos, [2026.12.11 19:37]
+o meu número é o 173  más não está no meu número de celular
+
+Mansata, [2026.12.11 19:38]
+o meu é 475, também não está no meu contacto,e nunca é sorteado
+
+luff, [2026.12.11 19:39]
+essa lista e antiga do último sorteio
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+Vanessa, [2026.12.11 19:44]
+Boa noite
+
+teresa, [2026.12.11 19:45]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ec9e674cd299bd47b35bb75da0d4b56f7c6ca38e9db34581899e10a20f3c155.png)
+[Contexto 2](../../assets/originals/d58012c4de17198135a3ed33518a7a1109379143c076dcbf614dbf7defd4a87f.png)
+[Contexto 3](../../assets/originals/50a1dd3f5f935f36a5e6318b9280a1b992ac582ced4a45fcb63b36af5ffb245e.png)
+[Contexto 4](../../assets/originals/dc4b9f491f5676a6d068ac950a275964611c0cd073e1fc70cb76222f477eecad.png)
+[Contexto 5](../../assets/originals/65c69ba670bfe0f82ebc3db3534e736480fc55de9d81fbfc18edc350b61371aa.png)
+[Contexto 6](../../assets/originals/d60a3272fd6c9e3ae8848aa46efb57c4dad3c8fa1c7151118a6294334ca2b86b.png)
+[Contexto 7](../../assets/originals/4996b752d315b05447a673eb70164e0f605a4bae630b23b49a080b07d15452a9.png)
+[Contexto 8](../../assets/originals/d1c8dec014e55f8ec4cd0bd7ffbe1cc0bf23d3781b088fbf8e570ef0bbe50089.png)
+
