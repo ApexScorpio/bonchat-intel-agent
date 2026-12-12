@@ -1748,3 +1748,142 @@ Claudilene, [2026.12.11 16:05]
 mais um salário recebido, obrigado Theodore
 ```
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/fd505b2a29560bd3d6a5df3db48c4ef2ce6cf4cbcfaa4009e38ec8bc71e64e42.png)
+
+```text
+Abreu, [2026.12.11 14:12]
+[ Foto ]
+
+Abreu, [2026.12.11 14:12]
+mais um levantamento com sucesso
+
+Theodore, [2026.12.11 14:42]
+[ Foto ]
+
+Theodore, [2026.12.11 14:42]
+Há muitos novos membros que já estão na empresa há mais de uma semana, mas ainda não conhecem sequer as informações básicas sobre a empresa. Todos devem prestar atenção a este problema. É fundamental dar acompanhamento e formação aos novos membros; caso contrário, a equipa acabará por ficar estagnada.
+
+pedrini, [2026.12.11 14:46]
+Olá a todos, eu sou o Diego Pedrini.
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 382  USDT do prémio do plano  crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 538 USDT!
+
+Agradeço ao meu convidante e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/2ae4ad740b7085a319a2684a38175afb15dc0af2c598f06ebd0e88c14cd9b67e.png)
+
+```text
+Abreu, [2026.12.11 14:12]
+[ Foto ]
+
+Abreu, [2026.12.11 14:12]
+mais um levantamento com sucesso
+
+Theodore, [2026.12.11 14:42]
+[ Foto ]
+
+Theodore, [2026.12.11 14:42]
+Há muitos novos membros que já estão na empresa há mais de uma semana, mas ainda não conhecem sequer as informações básicas sobre a empresa. Todos devem prestar atenção a este problema. É fundamental dar acompanhamento e formação aos novos membros; caso contrário, a equipa acabará por ficar estagnada.
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/1b19d1ff5492b58c03b3cf11f501bd228bc6e4261704fad73a4b45a1f2c5db98.png)
+
+```text
+Santiago, [2026.12.11 12:02]
+Bom dia , levantamento Timi Mall com sucesso.
+
+Abreu, [2026.12.11 14:12]
+[ Foto ]
+
+Abreu, [2026.12.11 14:12]
+mais um levantamento com sucesso
+
+Theodore, [2026.12.11 14:42]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/ba899b51ab2f85ab0158761be779dd3a9a4ed88b7ea1474401ea893e308dd208.png)
+
+```text
+Santiago, [2026.12.11 12:02]
+[ Foto ]
+
+Santiago, [2026.12.11 12:02]
+Bom dia , levantamento Timi Mall com sucesso.
+
+Abreu, [2026.12.11 14:12]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/c93b2beb20453580bad87fe7b0e6764be897f66efe4e50dd4a49b22d6c809dd6.png)
+
+```text
+Santiago, [2026.12.11 12:02]
+[ Foto ]
+
+Santiago, [2026.12.11 12:02]
+Bom dia , levantamento Timi Mall com sucesso.
+
+Abreu, [2026.12.11 14:12]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/7d79d6f623ae1965da54a1410e1e954845f9b9bf2498a1496e338f8059b77cae.png)
+
+```text
+Santiago, [2026.12.11 12:01]
+[ Foto ]
+
+Santiago, [2026.12.11 12:02]
+[ Foto ]
+
+Santiago, [2026.12.11 12:02]
+Bom dia , levantamento Timi Mall com sucesso.
+
+Abreu, [2026.12.11 14:12]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/dceef367315eedc2fdac21bc754e32b9a71b3b61ce3cf876654300f9cd47b8ba.png)
+
+```text
+Santiago, [2026.12.11 12:01]
+[ Foto ]
+
+Santiago, [2026.12.11 12:02]
+[ Foto ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/85f09fdecbf1b1cf366adc5362720e986d7a597eb9ad79cbf72c68bb0f4df394.png)
+
+```text
+Santiago, [2026.12.11 12:01]
+[ Foto ]
+
+Santiago, [2026.12.11 12:02]
+[ Foto ]
+```
+
