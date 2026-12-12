@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T12:38:22.860175",
+  "at": "2026-12-12T12:38:50.533139",
   "mode": "text_only",
   "shift": "RECUPERACAO SUPERVISIONADA MENU 11-12",
   "target_date": "2026-12-11",
@@ -122,7 +122,7 @@
       "native_blocks": 420,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED",
+      "error_code": "BONCHAT_NATIVE_SEARCH_VALUE_NOT_CONFIRMED",
       "draft_exported": false,
       "native_published": true,
       "archive": "knowledge_base/messages/5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393/index.md",
@@ -176,7 +176,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 19.187
+    "elapsed_seconds": 46.875
   },
   "purpose": null,
   "scope_id": null,
