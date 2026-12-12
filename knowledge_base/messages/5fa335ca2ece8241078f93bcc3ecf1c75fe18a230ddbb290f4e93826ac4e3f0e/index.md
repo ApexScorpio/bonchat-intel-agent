@@ -5555,3 +5555,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8e7a40e5de484d618594b4af444433578bd09e99d785f606bc5a56f076a27b6c.png)
 [Contexto 8](../../assets/originals/921e3337b271452850d35bfe574ff2294564a451225adf5757677c07ca4ee838.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/42fae9a3c3941d85dbfd7a72d3df140549a9dbb27a48b964a03bef443f651657.png)
+
+```text
+gilliardsoares, [2026.12.11 19:51]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.11 19:51]
+[ Foto ]
+
+Tiago, [2026.12.11 19:51]
+Equipa James 💪🏽
+
+Maria Santos, [2026.12.11 19:52]
+Sempre TIMI
+
+lucy, [2026.12.11 19:52]
+Boa noite
+
+Jsilva, [2026.12.11 19:52]
+[ Foto ]
+
+Lopes, [2026.12.11 19:52]
+Boa noite
+
+Manuel Amândio, [2026.12.11 19:52]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:52]
+o sorteio vai dar aqui
+
+Gonçalo, [2026.12.11 19:52]
+?
+
+Pereira, [2026.12.11 19:52]
+[ Foto ]
+
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+
+Igor, [2026.12.11 19:52]
+Boa noite!
+
+nuno, [2026.12.11 19:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/921e3337b271452850d35bfe574ff2294564a451225adf5757677c07ca4ee838.png)
+[Contexto 2](../../assets/originals/53010a55b99bc2bbd9a8974e868a33e35d4e80d391b619fc87dd53dd2afefc54.png)
+[Contexto 3](../../assets/originals/c77523a63ff84f8c7fb5ef9cd4f6b65f39fdfc48aca2303adc0e974185caa0d5.png)
+[Contexto 4](../../assets/originals/9c89f25cf556cade05ed4675219667369ddfec068a99e9645acd3f22b6686469.png)
+[Contexto 5](../../assets/originals/7a5b91f4b934f99613a360551dc8b6c49e3a688a747759fe3eadc0daf0900bda.png)
+[Contexto 6](../../assets/originals/56eb5a73225493939e84ded92865ef7ad53c4f80077d57c654c461308571e8b8.png)
+[Contexto 7](../../assets/originals/338c13ed477565e4888a6d7d5c83ff3fc671b10e7469b037d651f4780ca47961.png)
+[Contexto 8](../../assets/originals/42fae9a3c3941d85dbfd7a72d3df140549a9dbb27a48b964a03bef443f651657.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/fdb3d4ba0cbdc133106e2dc61633e770ba43b9e6e878e1b9c31e2aa3f4c8e010.png)
+
+```text
+Sónia Leal assistente, [2026.12.11 19:51]
+[ Foto ]
+
+Any_123, [2026.12.11 19:51]
+[ Foto ]
+
+Any_123, [2026.12.11 19:51]
+[ Foto ]
+
+gilliardsoares, [2026.12.11 19:51]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.11 19:51]
+[ Foto ]
+
+Tiago, [2026.12.11 19:51]
+Equipa James 💪🏽
+
+Maria Santos, [2026.12.11 19:52]
+Sempre TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42fae9a3c3941d85dbfd7a72d3df140549a9dbb27a48b964a03bef443f651657.png)
+[Contexto 2](../../assets/originals/16f8657f10de3291a2e77443d6605e8be7f1f5737b3d375975c1e11708f8201a.png)
+[Contexto 3](../../assets/originals/e3751c190d007498db922475d536808efd16f104df6ed417b717375dca0482b9.png)
+[Contexto 4](../../assets/originals/4d840229802870b6b5fde799e365e7996abd6fe5366e16def619815eff7e3042.png)
+[Contexto 5](../../assets/originals/3a5b6ce78e49317773fcf3d2082067c966e1a8bb77d2fc1b2d18ee2cfc2e94ff.png)
+[Contexto 6](../../assets/originals/0fe36f128b7aaf8665803730a4e2e171551844d56a10339eb2efd5b01200a3cf.png)
+[Contexto 7](../../assets/originals/08441dc75edb6a513c267de331cf896fd5fe3010a964d4717e147ab8eabff2dc.png)
+[Contexto 8](../../assets/originals/fdb3d4ba0cbdc133106e2dc61633e770ba43b9e6e878e1b9c31e2aa3f4c8e010.png)
+
