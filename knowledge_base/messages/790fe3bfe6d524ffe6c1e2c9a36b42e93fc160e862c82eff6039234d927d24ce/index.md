@@ -6791,3 +6791,116 @@ Albertino Costa, [2026.12.11 15:53]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/92fcc521b8159729319dfac2d61ccb1c344eaba6bffaa2d8de7100c66b278066.png)
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/c6f5b28f4fbd3fb622f94d37250c8849d550b298f1704363d60aacb1fa6a42e0.png)
+
+```text
+TIMI, [2026.12.11 15:14]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+TIMI, [2026.12.11 15:37]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:37]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.11 15:45]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:45]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+TIMI, [2026.12.11 15:46]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:46]
+🎊 Parabéns à Mónica pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT!
+
+Sónia Leal assistente, [2026.12.11 15:51]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.11 15:52]
+Salário de agente recebido 👍
+Obrigado
+
+sid, [2026.12.11 15:52]
+[ Foto ]
+
+sid, [2026.12.11 15:53]
+Salário de agente na conta 💵 obrigado james
+
+Albertino Costa, [2026.12.11 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92fcc521b8159729319dfac2d61ccb1c344eaba6bffaa2d8de7100c66b278066.png)
+[Contexto 2](../../assets/originals/8c5adeed37c9daf502ef67e42b9a4c6525fd002f28f0ee2bd39fc5cef043a4f6.png)
+[Contexto 3](../../assets/originals/bd86370d048d9721625b1e55a1d5bda66fbf22d3d08af852309985295e6414e5.png)
+[Contexto 4](../../assets/originals/f73b998be2c763cbd05256b2c62a755e79b202334311fc0b4ed9a4c0fccceb2a.png)
+[Contexto 5](../../assets/originals/c81f0f001e708b524b7f4ad86ab7b336166b8b1752bcd802bf9abe12dc413b44.png)
+[Contexto 6](../../assets/originals/c20fdfcbf79d02f8c94eef7193ae17b05bf1ceb6d5004caf4dc2878c8616a987.png)
+[Contexto 7](../../assets/originals/e7c483e623fbbd0bb5948041be543e3a37ca0527d8d1b833446167769cc39522.png)
+[Contexto 8](../../assets/originals/c6f5b28f4fbd3fb622f94d37250c8849d550b298f1704363d60aacb1fa6a42e0.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/88cdc5c9b6ef5f7817f7194863439571677b30fe8ab6e89c8b94357bafe33f55.png)
+
+```text
+Elaine, [2026.12.11 15:11]
+Ontem, fizemos uma vídeo conferência para 15 pessoas ( Brasil ), para apresentação da TIMI.
+Estivemos no Centro de formação  em Carnaxide  até  as 22 Horas.
+Agradeço imenso ao Staff do Centro de Formação,sempre  prontos para dar apoio . A minha incansável patrocinadora Joana Victoria e ao Alexey, que  está sempre por perto, para nós conduzir ao sucesso.🌹
+
+Elaine, [2026.12.11 15:11]
+[ Vídeo ]
+
+Elaine, [2026.12.11 15:12]
+[ Vídeo ]
+
+Elaine, [2026.12.11 15:12]
+[ Vídeo ]
+
+Elaine, [2026.12.11 15:12]
+[ Foto ]
+
+Elaine, [2026.12.11 15:12]
+[ Foto ]
+
+Elaine, [2026.12.11 15:12]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:14]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+TIMI, [2026.12.11 15:37]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09c6771475dc0784c7dbed31d388ee99444b7e3b6d24be1aa94a785e462b712b.png)
+[Contexto 2](../../assets/originals/487aab7fa9f9f7ead421057e869f7adbdc4017a7e29a28e6f3abd1d443df1470.png)
+[Contexto 3](../../assets/originals/dd1c7ecd31b588e9601994a0d7726ee17cc955242d50e049056b6d16d4246706.png)
+[Contexto 4](../../assets/originals/e4a761a7a3082241483b193f743bb1cbec63b51c18cddb84b73e26fb09ba5543.png)
+[Contexto 5](../../assets/originals/d0632d4339704f4ba2e740dab6adeeee8cbe6aa14975236db151bef1c35b8a25.png)
+[Contexto 6](../../assets/originals/3ef0c40dcae33015843c8a330a506687d2e5d81ca9c7b70184e0b9b202a26e20.png)
+[Contexto 7](../../assets/originals/b3eb08c59f753f465b1c37521fdbd7bda2e607240f21b2878ec5c68c69b45633.png)
+[Contexto 8](../../assets/originals/88cdc5c9b6ef5f7817f7194863439571677b30fe8ab6e89c8b94357bafe33f55.png)
+
