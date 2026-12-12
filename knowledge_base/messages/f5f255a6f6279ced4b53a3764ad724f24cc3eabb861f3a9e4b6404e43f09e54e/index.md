@@ -4601,3 +4601,265 @@ deise, [2026.12.11 21:39]
 [ Foto ]
 ```
 
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/0d380eb4c27730c46a887be7fa91046c2ed4faf814b80e740f6a6fc02120df7b.png)
+
+```text
+oliveira, [2026.12.11 21:39]
+0.41
+
+Daisy, [2026.12.11 21:39]
+0,76
+
+António Matias, [2026.12.11 21:39]
+0.5
+
+Ana Paula, [2026.12.11 21:39]
+0.39
+
+Joana, [2026.12.11 21:39]
+0.1
+
+Furtado, [2026.12.11 21:39]
+0,14
+
+Jorge Santos, [2026.12.11 21:39]
+0,5
+
+Ester Nunes, [2026.12.11 21:39]
+0.6
+obrigada
+
+Joana, [2026.12.11 21:39]
+obrigada
+
+Rafaela, [2026.12.11 21:39]
+0.89
+
+Ediney007, [2026.12.11 21:39]
+obrigado
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/31879a0238893d9ba30857429a280dd102b0ea548bbdc429d6ac967b47baf422.png)
+
+```text
+Olga, [2026.12.11 21:39]
+0.54
+
+Carlos Sampaio, [2026.12.11 21:39]
+0.51
+
+Sandra sousa, [2026.12.11 21:39]
+obrigado
+
+Pedro Azevedo, [2026.12.11 21:39]
+obrigado Theodore
+
+lais, [2026.12.11 21:39]
+0,13
+
+Dangelo, [2026.12.11 21:39]
+0.59
+
+oliveira, [2026.12.11 21:39]
+0.41
+
+Daisy, [2026.12.11 21:39]
+0,76
+
+António Matias, [2026.12.11 21:39]
+0.5
+
+Ana Paula, [2026.12.11 21:39]
+0.39
+
+Joana, [2026.12.11 21:39]
+0.1
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/b57ed4e7118ceee8de5f7ce7098f2c46c34bff035459c24a07b06dbf93de2788.png)
+
+```text
+Theodore, [2026.12.11 21:32]
+Dentro de 5 minutos vou abrir o grupo e oferecer a todos uma recompensa da sorte.
+
+Theodore, [2026.12.11 21:32]
+O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+
+Theodore, [2026.12.11 21:33]
+Obrigado a todos.
+
+Theodore, [2026.12.11 21:39]
+Código de troca da sorte: 614114
+
+Pedro Azevedo, [2026.12.11 21:39]
+0.5
+
+Olga, [2026.12.11 21:39]
+0.54
+
+Carlos Sampaio, [2026.12.11 21:39]
+0.51
+
+Sandra sousa, [2026.12.11 21:39]
+obrigado
+
+Pedro Azevedo, [2026.12.11 21:39]
+obrigado Theodore
+
+lais, [2026.12.11 21:39]
+0,13
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/e704416defaabd3ba29439144a4c93cfba61f62bde529f5bcbc21d1d380f421e.png)
+
+```text
+Theodore, [2026.12.11 21:29]
+Como vosso gestor e líder de equipa, poder ajudar-vos a aumentar os rendimentos é a coisa que me deixa mais feliz e me dá mais sentido de realização. Cada cêntimo que vos ajudo a ganhar é o meu orgulho.
+
+Theodore, [2026.12.11 21:30]
+Compre 1 pedido e pode dar a si próprio um presente de Natal; compre 3 pedidos e pode preparar presentes de Natal para toda a família!
+
+Theodore, [2026.12.11 21:30]
+Por isso, desta vez incentivo todos os membros da minha equipa a comprarem na MALL este produto de benefício, de acordo com as suas capacidades!
+
+Theodore, [2026.12.11 21:31]
+Daqui a 15 dias, espero que todos partilhem comigo esta alegria, enviando capturas de ecrã dos vossos rendimentos e dos registos de levantamento! Ver os vossos rendimentos a aumentar e a vossa vida a melhorar é a maior realização para mim como líder de equipa!
+
+Theodore, [2026.12.11 21:32]
+Dentro de 5 minutos vou abrir o grupo e oferecer a todos uma recompensa da sorte.
+
+Theodore, [2026.12.11 21:32]
+O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+
+Theodore, [2026.12.11 21:33]
+Obrigado a todos.
+
+Theodore, [2026.12.11 21:39]
+Código de troca da sorte: 614114
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/326426d0e2dbf2eaf2cd3bc38497f7cd2a0b81955acbd1b9f8a9ad633a0f2aa2.png)
+
+```text
+Theodore, [2026.12.11 21:27]
+Vou falar mais uma vez sobre este produto de benefício por tempo limitado lançado pela MALL: o rendimento previsto para 15 dias é de 208,1 USDT, o equivalente ao rendimento de 2 T3.
+
+Theodore, [2026.12.11 21:27]
+Comprar 1 vez: investimento de 600 USDT, montante a levantar no vencimento: 808,1 USDT.
+Comprar 2 vezes: investimento de 1200 USDT, montante a levantar no vencimento: 1616,2 USDT.
+Comprar 3 vezes: investimento de 1800 USDT, montante a levantar no vencimento: 2424,3 USDT.
+
+Theodore, [2026.12.11 21:28]
+Todos devem prestar atenção a uma questão: no vencimento da MALL, o levantamento inclui o capital inicial juntamente com o rendimento.
+
+Theodore, [2026.12.11 21:29]
+Como vosso gestor e líder de equipa, poder ajudar-vos a aumentar os rendimentos é a coisa que me deixa mais feliz e me dá mais sentido de realização. Cada cêntimo que vos ajudo a ganhar é o meu orgulho.
+
+Theodore, [2026.12.11 21:30]
+Compre 1 pedido e pode dar a si próprio um presente de Natal; compre 3 pedidos e pode preparar presentes de Natal para toda a família!
+
+Theodore, [2026.12.11 21:30]
+Por isso, desta vez incentivo todos os membros da minha equipa a comprarem na MALL este produto de benefício, de acordo com as suas capacidades!
+
+Theodore, [2026.12.11 21:31]
+Daqui a 15 dias, espero que todos partilhem comigo esta alegria, enviando capturas de ecrã dos vossos rendimentos e dos registos de levantamento! Ver os vossos rendimentos a aumentar e a vossa vida a melhorar é a maior realização para mim como líder de equipa!
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/3ecdb41fd7d769293d5f77b57636abcb412112f79993b1874fa37ca3736ed1a1.png)
+
+```text
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+
+Theodore, [2026.12.11 21:25]
+A partir de hoje, define os objetivos com mais clareza e torna as ações mais firmes.
+
+Theodore, [2026.12.11 21:26]
+Acredita em ti, mantém os objetivos firmes e dá tudo por tudo. Não estamos aqui para esperar pela mudança — estamos aqui para criar a mudança.
+
+Theodore, [2026.12.11 21:27]
+Vou falar mais uma vez sobre este produto de benefício por tempo limitado lançado pela MALL: o rendimento previsto para 15 dias é de 208,1 USDT, o equivalente ao rendimento de 2 T3.
+
+Theodore, [2026.12.11 21:27]
+Comprar 1 vez: investimento de 600 USDT, montante a levantar no vencimento: 808,1 USDT.
+Comprar 2 vezes: investimento de 1200 USDT, montante a levantar no vencimento: 1616,2 USDT.
+Comprar 3 vezes: investimento de 1800 USDT, montante a levantar no vencimento: 2424,3 USDT.
+
+Theodore, [2026.12.11 21:28]
+Todos devem prestar atenção a uma questão: no vencimento da MALL, o levantamento inclui o capital inicial juntamente com o rendimento.
+
+Theodore, [2026.12.11 21:29]
+Como vosso gestor e líder de equipa, poder ajudar-vos a aumentar os rendimentos é a coisa que me deixa mais feliz e me dá mais sentido de realização. Cada cêntimo que vos ajudo a ganhar é o meu orgulho.
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/a34061862133e832af31cbf6112709242fe1c80429568f27b12edc1675afe198.png)
+
+```text
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+
+Theodore, [2026.12.11 21:25]
+A partir de hoje, define os objetivos com mais clareza e torna as ações mais firmes.
+
+Theodore, [2026.12.11 21:26]
+Acredita em ti, mantém os objetivos firmes e dá tudo por tudo. Não estamos aqui para esperar pela mudança — estamos aqui para criar a mudança.
+
+Theodore, [2026.12.11 21:27]
+Vou falar mais uma vez sobre este produto de benefício por tempo limitado lançado pela MALL: o rendimento previsto para 15 dias é de 208,1 USDT, o equivalente ao rendimento de 2 T3.
+
+Theodore, [2026.12.11 21:27]
+Comprar 1 vez: investimento de 600 USDT, montante a levantar no vencimento: 808,1 USDT.
+Comprar 2 vezes: investimento de 1200 USDT, montante a levantar no vencimento: 1616,2 USDT.
+Comprar 3 vezes: investimento de 1800 USDT, montante a levantar no vencimento: 2424,3 USDT.
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/2598f0fdbf1e6080fc359d7e94006e7793354817edbce01d82a7d7772c57ad36.png)
+
+```text
+Theodore, [2026.12.11 21:24]
+Quando ela acabou de entrar na empresa, comprou apenas um dispositivo T1; começou com um investimento de 60 dólares e, até agora, já ganhou mais de vinte mil dólares.
+
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+
+Theodore, [2026.12.11 21:25]
+A partir de hoje, define os objetivos com mais clareza e torna as ações mais firmes.
+
+Theodore, [2026.12.11 21:26]
+Acredita em ti, mantém os objetivos firmes e dá tudo por tudo. Não estamos aqui para esperar pela mudança — estamos aqui para criar a mudança.
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/c7de58975e14b0d433ce1a6ed429eceb23e642c14123d765dc11c901debbc170.png)
+
+```text
+Theodore, [2026.12.11 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:23]
+Podem ver este vídeo.
+
+Theodore, [2026.12.11 21:24]
+Quando ela acabou de entrar na empresa, comprou apenas um dispositivo T1; começou com um investimento de 60 dólares e, até agora, já ganhou mais de vinte mil dólares.
+
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+```
+
