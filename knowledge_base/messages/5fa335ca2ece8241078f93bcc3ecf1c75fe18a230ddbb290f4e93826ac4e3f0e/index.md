@@ -3700,3 +3700,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fb7e7117bd8dc69c551a69f1d5930db25dac5cb6240558a3dde824f8e9c440cd.png)
 [Contexto 8](../../assets/originals/bbcf0a9f9ea915b1e02432be48981425f6807e8a561157a9f91c8fe04e3a226c.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/fa1e77ed0c98b73f31bbab433f4caa67d5c5b5d529d1b68bf7bc8a08f44df6ee.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+
+Neves, [2026.12.11 20:28]
+não
+
+Sónia Leal assistente, [2026.12.11 20:28]
+Não
+
+Santiago, [2026.12.11 20:28]
+não
+
+Cátia, [2026.12.11 20:28]
+ainda não
+
+Alis, [2026.12.11 20:28]
+ainda não comprei
+
+santos, [2026.12.11 20:28]
+ja
+
+Lisa, [2026.12.11 20:28]
+já vi
+
+Afonso Sacramento, [2026.12.11 20:28]
+Ainda
+
+Ruan, [2026.12.11 20:28]
+sim
+
+Branca Correia, [2026.12.11 20:28]
+Já
+
+Diana, [2026.12.11 20:28]
+Já
+
+João Dias, [2026.12.11 20:28]
+sim
+
+Adolfo, [2026.12.11 20:28]
+vai ser hoje
+
+Joyce, [2026.12.11 20:28]
+Não
+
+Daisy, [2026.12.11 20:28]
+Ainda não
+
+susana, [2026.12.11 20:28]
+Nao
+
+Samuel, [2026.12.11 20:28]
+sim
+
+olga pitel, [2026.12.11 20:28]
+ja
+
+dasilva, [2026.12.11 20:28]
+sim
+
+Eva Horta, [2026.12.11 20:28]
+sim
+
+Tatiana, [2026.12.11 20:28]
+amanhã
+
+wuilson Mejia, [2026.12.11 20:28]
+nao
+
+Fábio, [2026.12.11 20:28]
+já
+
+joao Dakosta, [2026.12.11 20:28]
+Sim já
+
+Lanoria, [2026.12.11 20:28]
+ja
+
+Brice Cunha, [2026.12.11 20:28]
+Ainda não
+
+Monica ld, [2026.12.11 20:28]
+Vou comprar
+
+CristiaCarvalho, [2026.12.11 20:28]
+agora
+
+Sr Sousa, [2026.12.11 20:28]
+Sim já
+
+Jhonatan, [2026.12.11 20:28]
+irei comprar
+
+Boni, [2026.12.11 20:28]
+não
+
+Karen, [2026.12.11 20:28]
+Ja
+
+Paula Duarte, [2026.12.11 20:28]
+vou conprat hoje
+
+Fabinhosp, [2026.12.11 20:28]
+não
+
+jorge, [2026.12.11 20:28]
+Ja
+
+António, [2026.12.11 20:28]
+vou comprar
+
+Ion Ursu, [2026.12.11 20:28]
+não
+
+Lopes, [2026.12.11 20:28]
+não
+
+Hernâni, [2026.12.11 20:28]
+Sim
+
+Alessandro, [2026.12.11 20:28]
+sim
+
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbcf0a9f9ea915b1e02432be48981425f6807e8a561157a9f91c8fe04e3a226c.png)
+[Contexto 2](../../assets/originals/f8fc8356901ad1f02663427ab3bb2cf87b4c1f1d0e1006b886d52508f10953c2.png)
+[Contexto 3](../../assets/originals/5576ce877cd12d171fa68ddc4a83c12946fc3027dbc369d28517bbe1820895b9.png)
+[Contexto 4](../../assets/originals/5e368f4af33f8b234c2cda676b2ba360961f0a5ccd3d7c1910d0383cc5b0300a.png)
+[Contexto 5](../../assets/originals/27fb92dbd59696fb22e77f72161d2f5dceed11ce8bd9f0a7a892c3d5d52fd513.png)
+[Contexto 6](../../assets/originals/88f7bf86a27915bd2341b8a8bfed266b51ebe7c1a1df741e8918705a01bc59d5.png)
+[Contexto 7](../../assets/originals/ba97b5b6f05590801989d31a9c221bf45f673c5db230b84c35d2f85a0305404e.png)
+[Contexto 8](../../assets/originals/fa1e77ed0c98b73f31bbab433f4caa67d5c5b5d529d1b68bf7bc8a08f44df6ee.png)
+
