@@ -6480,3 +6480,147 @@ Baptista, [2026.12.11 19:55]
 Presente
 ```
 
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/4ce30556ddbf7ebb990c6e14ed195432893cdc99d7629924994a7cafb16d5988.png)
+
+```text
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+
+Filipa pires, [2026.12.11 19:55]
+boa noite
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Baptista, [2026.12.11 19:55]
+Presente
+
+diego, [2026.12.11 19:55]
+presente
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/d5f6e2077e860b0e01bbcce15456b306c483fea89f0f6e1063ef4bc80673d165.png)
+
+```text
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+
+Filipa pires, [2026.12.11 19:55]
+boa noite
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Baptista, [2026.12.11 19:55]
+Presente
+
+diego, [2026.12.11 19:55]
+presente
+
+Andre Matias, [2026.12.11 19:55]
+Boa noite
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/e2628a55827862f23b0750decc501e29abe2b3ec683c28532186f7fe47747d33.png)
+
+```text
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+
+Filipa pires, [2026.12.11 19:55]
+boa noite
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Baptista, [2026.12.11 19:55]
+Presente
+
+diego, [2026.12.11 19:55]
+presente
+
+Andre Matias, [2026.12.11 19:55]
+Boa noite
+
+arvela, [2026.12.11 19:55]
+Presente
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/2c4370753671c164da258c793068e6c38e34160eb16fd7b5f56187fe5b075c5c.png)
+
+```text
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+
+Rua Silva, [2026.12.11 19:55]
+Boa noite
+
+Filipa pires, [2026.12.11 19:55]
+boa noite
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Baptista, [2026.12.11 19:55]
+Presente
+
+diego, [2026.12.11 19:55]
+presente
+
+Andre Matias, [2026.12.11 19:55]
+Boa noite
+
+arvela, [2026.12.11 19:55]
+Presente
+
+Tiago Vila Nova, [2026.12.11 19:55]
+boa noite Timi
+```
+
