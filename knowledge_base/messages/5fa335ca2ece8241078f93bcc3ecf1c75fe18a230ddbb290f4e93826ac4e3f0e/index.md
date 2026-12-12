@@ -4484,3 +4484,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a72eca89f7aa1deff05fb015af3eb11c5ee37697f5601f74dcb06315a5ffe2f2.png)
 [Contexto 8](../../assets/originals/dd354b7672ab161071a6dc216f96ca1138dfe5cd52010c2957d69c6aa2397359.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/019894d8e4eda6b201f2d9e721c2c49cb68a2aa25bbd29706483179e2810285a.png)
+
+```text
+Brito, [2026.12.11 20:10]
+4
+
+pedro, [2026.12.11 20:10]
+3 novos l1
+
+Goncalves, [2026.12.11 20:10]
+22 dias tenho eu
+
+jak, [2026.12.11 20:10]
+3
+
+Ricardo, [2026.12.11 20:10]
+1
+
+Tatiana, [2026.12.11 20:10]
+1
+
+Dylan M70🇪🇬, [2026.12.11 20:10]
+2
+
+Darcylene, [2026.12.11 20:10]
+Ajudei a entrar 13 no
+
+António, [2026.12.11 20:10]
+4
+
+Paulo, [2026.12.11 20:10]
+2
+
+paty, [2026.12.11 20:10]
+2
+
+Neuza Alexandra, [2026.12.11 20:10]
+4
+
+Arlete, [2026.12.11 20:10]
+boa noite
+
+Pedro Costa, [2026.12.11 20:10]
+5
+
+pedro sousa, [2026.12.11 20:10]
+1
+
+fahig, [2026.12.11 20:10]
+1
+
+CostaIvo, [2026.12.11 20:10]
+1
+
+Marta, [2026.12.11 20:10]
+Ajudei 1
+
+C. Ferreira, [2026.12.11 20:10]
+2
+
+Íris Fernandes, [2026.12.11 20:10]
+7
+
+Marcos Souza, [2026.12.11 20:10]
+2
+
+Andrei Marjineanu, [2026.12.11 20:10]
+2
+
+Tkapa, [2026.12.11 20:10]
+algumas coisas
+
+edouard, [2026.12.11 20:10]
+1
+
+Manuel, [2026.12.11 20:10]
+Bia noite
+
+Danny, [2026.12.11 20:10]
+2 membros
+
+Samuel, [2026.12.11 20:10]
+ajudei a formar um agente junior
+
+Victor Bruno, [2026.12.11 20:10]
+Vendi uma T3 e me tornei agente nível 1
+
+Valdemar Baptista, [2026.12.11 20:10]
+2
+
+Irailde, [2026.12.11 20:10]
+5
+
+Coelho, [2026.12.11 20:10]
+4
+
+sampaio, [2026.12.11 20:10]
+2
+
+RICKI PIRI, [2026.12.11 20:10]
+5
+
+Santiago, [2026.12.11 20:10]
+10
+
+Abreu, [2026.12.11 20:10]
+4
+
+João Dias, [2026.12.11 20:10]
+sim 
+estou motivado 
+passei a Agente Nivel 2
+
+Andreia Marques, [2026.12.11 20:10]
+1
+
+joao Dakosta, [2026.12.11 20:10]
+Vários parceiros
+
+FabioPires, [2026.12.11 20:10]
+Boa noite
+
+Joana Sofia, [2026.12.11 20:10]
+2
+
+stanley alberto, [2026.12.11 20:10]
+1
+
+Nuno Afilhado, [2026.12.11 20:10]
+2
+
+lucy, [2026.12.11 20:10]
+2
+
+Ion Ursu, [2026.12.11 20:10]
+6
+
+Svetlana Percic, [2026.12.11 20:10]
+3
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd354b7672ab161071a6dc216f96ca1138dfe5cd52010c2957d69c6aa2397359.png)
+[Contexto 2](../../assets/originals/6e7ac32e6ec0bee16e5388302c5dea1b7de7d020989b4948b86f101776c9b9ac.png)
+[Contexto 3](../../assets/originals/d65c14b2f6724879a3d5c5016c2b398fca95d9747f0e30b4a04b0d28716944da.png)
+[Contexto 4](../../assets/originals/68e6f296c243050fc076a3f6ee778007371d8ceb0d0be92473b7553dd99413d5.png)
+[Contexto 5](../../assets/originals/80648aaad8bf82f1d8d84330c7c6dda5affb806b34c89c70b41d006b8cd2fbb9.png)
+[Contexto 6](../../assets/originals/035a5f4de41c740ac797442aec46f861eb81f60f23eae2fd4ee5f1191bf89ed5.png)
+[Contexto 7](../../assets/originals/917de9171b9ccc9442d47849c7fc1a3a1e57e8665a33a8ef6f70917902cfd228.png)
+[Contexto 8](../../assets/originals/019894d8e4eda6b201f2d9e721c2c49cb68a2aa25bbd29706483179e2810285a.png)
+
