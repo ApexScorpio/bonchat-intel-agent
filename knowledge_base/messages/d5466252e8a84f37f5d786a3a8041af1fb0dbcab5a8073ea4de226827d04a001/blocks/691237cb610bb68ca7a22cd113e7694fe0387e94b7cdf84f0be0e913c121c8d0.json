@@ -1,0 +1,68 @@
+{
+  "raw_text": "Gil, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\npedro sousa, [2026.12.11 20:00]\r\nPresente\r\n\r\nSousa, [2026.12.11 20:00]\r\npresente\r\n\r\nAndre, [2026.12.11 20:00]\r\nboa noite\r\n\r\nTania Martins, [2026.12.11 20:00]\r\nobrigada pelo salário\r\n\r\nTIMI-Jonathan, [2026.12.11 20:00]\r\nBoa noite a todos os gestores e agentes!\r\n\r\nTIMI-Jonathan, [2026.12.11 20:01]\r\nPassaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!",
+  "raw_sha256": "77013f04cc93293cc136af1effd510795e1ae49b51158b1c3fe50013363fc60a",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "pedro sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 37
+    },
+    {
+      "author": "Sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 82
+    },
+    {
+      "author": "Andre",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 121
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 161
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 221
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "20:01",
+      "offset": 300
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    430
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:48:06.671380",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.061207599937916,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "a83767fdaa1c43458d2eb96d0962094a829096ee30a438501b208d478df77db3",
+  "block_id": "691237cb610bb68ca7a22cd113e7694fe0387e94b7cdf84f0be0e913c121c8d0",
+  "original_sha256": "2fd14eb296407ab659ab0ec9538295aa58028c04e9ebe26bffca26eb2a6db45a",
+  "context_image": "knowledge_base/assets/originals/2fd14eb296407ab659ab0ec9538295aa58028c04e9ebe26bffca26eb2a6db45a.png",
+  "context_image_kind": "conversation_screenshot"
+}
