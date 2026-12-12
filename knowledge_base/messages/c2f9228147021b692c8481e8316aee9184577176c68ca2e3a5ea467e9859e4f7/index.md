@@ -818,3 +818,210 @@ Boa reunião, defenir objectivos é sempre importante para também nos desafiarm
 Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
 ```
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/d684eaa90f9c402a4acca616e7875ecc27bab55501407a3c80d54b797544fec0.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+A vitória vem ao os poucos
+
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/ec3520846c12ab9c7d6f7cb129544258bb3b14a6104cda53452d5b96eff90a50.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+A vitória vem ao os poucos
+
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/ff556e3109b19c1317acd1a1cea60080446c73ff1e3bf5344d58df73905f8370.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/ec0f3e7fd86be22de420b550aee14e07b0e5c61184bc5d8fbe72eee3d42be3c0.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/bce1e180d377ec70c8ad903d454ab2100a637ab955db99080a4b943292a6eca1.png)
+
+```text
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/3560a5c89ac9c0bd2ec3b5ed8e777217189a910422327b7a8f7ae496ce07a85c.png)
+
+```text
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/599631924e26869f87c672bd716d7653ca88094ba300c40819df8241229277c2.png)
+
+```text
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/26feed2b1169149e5ddfd8c588024b62f6f4c5a7557cc8af87cbe581e9309923.png)
+
+```text
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/f9d516fddb37a642b53c5802c451747434c405bc8d7f060e5448123eb0417355.png)
+
+```text
+Moura, [2026.12.11 20:56]
+É um excelente  prémio!
+Qualquer dia, podes ser tu! 👍
+
+JE Castanheira, [2026.12.11 20:57]
+😀😀😀 Espero que sim! Vamos trabalhar para isso 👍👍👍
+
+RRego, [2026.12.11 20:58]
+boa noite
+
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+```
+
