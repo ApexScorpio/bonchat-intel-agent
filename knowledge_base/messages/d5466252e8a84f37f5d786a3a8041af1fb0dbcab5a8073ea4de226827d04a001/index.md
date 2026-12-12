@@ -430,3 +430,179 @@ Fabinhosp, [2026.12.11 23:36]
 [ Foto ]
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/4738edd718a47dc9daa0332605aeae92d65e484c23771d5e37512a12bdc2eecb.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/1a5155b2d1b58cb2dfa2c0395aad4187555f2949be2ae40d582caa4a7977cc63.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/9612adc4249af74baf60e691a9eb76d8226e59e32b86e7a4ff2948f312a8a947.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/129deb4eb5e9a94b2e059c8416a695a439371d0e4cc4e337a2e02ce6311485c5.png)
+
+```text
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/8049a9160b1d43c3ba832827cd7013112f14ecc8b5324d99adc522ce61eb9501.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/dc594a512afef83556ee31bb000feee150a4a473e6226b6e599ea4a89260ab3b.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/a9e419fa8d490dbd979e6591aff7165f57d7b76f416c2398441389c5ae4e5e6b.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+```
+
