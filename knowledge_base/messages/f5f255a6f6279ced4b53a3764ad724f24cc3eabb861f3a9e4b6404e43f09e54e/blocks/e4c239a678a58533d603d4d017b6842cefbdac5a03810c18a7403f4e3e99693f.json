@@ -1,0 +1,36 @@
+{
+  "raw_text": "Daisy, [2026.12.11 10:12]\r\n[ Foto ]\r\n\r\nJE Castanheira, [2026.12.11 10:14]\r\n[ Foto ]",
+  "raw_sha256": "bb6910d9a2d378b6dfc381c0897661f0620ef537eb2ba356b5e735f79cbefd1b",
+  "native_headers": [
+    {
+      "author": "Daisy",
+      "date": "2026-12-11",
+      "time": "10:12",
+      "offset": 0
+    },
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-11",
+      "time": "10:14",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    620,
+    574
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:32:44.280483",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.1133981000166386,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "808400ff2f0423ff5c67c3dd3ff31ed2877111ba8533f89832bdab3001f61381",
+  "block_id": "e4c239a678a58533d603d4d017b6842cefbdac5a03810c18a7403f4e3e99693f",
+  "original_sha256": "a533cc48b0c56a35e03a6291c9b6bb9c0592a750f717246bd36678ce57beb4d8",
+  "context_image": "knowledge_base/assets/originals/a533cc48b0c56a35e03a6291c9b6bb9c0592a750f717246bd36678ce57beb4d8.png",
+  "context_image_kind": "conversation_screenshot"
+}
