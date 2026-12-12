@@ -1219,3 +1219,192 @@ TIMI Mall — Administrador, [2026.12.11 21:42]
 [ Foto ]
 ```
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/2e68db31a4d53328722d42ec7129363ce24fec68ed9e817d63bb1575c52231a1.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/f2532d59f7b2d622d15c35fef143bf5b4ac48c41051d61c73a0287934e729126.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/7be95a33def2d4530c59840d188829a6c433ac6ee94d858e1cc553c6b76a89b0.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/3709584a3678b1354bc2a162dbf465a818ab63827d4ea9680c782e5458150260.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/39de9f92476cc9d97fb92ad71967e997dc9a24bed3dd2112998459eb01c22f4f.png)
+
+```text
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/6937f135838b993127671aed2db6c7dc070da8bdda597c3bd7968e06ae06e907.png)
+
+```text
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/ce7ef2b8fbdd91f7260450bec21a1ab5c1ea339d2b6cab4d135b47a3a5831af3.png)
+
+```text
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/133911b6b084c99d14046bebf917ba3f660fdfcd5b31691a641a3c1f481c3a23.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+```
+
