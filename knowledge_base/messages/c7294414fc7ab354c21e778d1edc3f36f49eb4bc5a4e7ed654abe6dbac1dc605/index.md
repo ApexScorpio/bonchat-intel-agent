@@ -7545,3 +7545,145 @@ João Dias, [2026.12.11 13:11]
 [ Foto ]
 ```
 
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/c06e030114e7b7baaab02f8b556611f6c5c0a86b83a83ac6de847fb649756ddf.png)
+
+```text
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+Manzoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/d78d2e5be6be0ffd7738aa2acc972a3cfd5c426e78c4a0ff2c7cb30503349c7c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+Manzoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/291070ad526f7d235ec2565a9ec2dee8f0d43b4c80bf6abe5a85318669f91d8b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+Manzoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/935f0be2aa5e6ea7b732fb452d0adcb9a72799a0229762abdb02293a3333af3f.png)
+
+```text
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+Manzoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/220187e197959885770cc076ca151ba8e07def377e5bc50b9b364cea911c283e.png)
+
+```text
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/2036b2eeaa2fcb1876f0ec12e47a5c9382ec12f427b20c8d4b8043a424ea3322.png)
+
+```text
+doces, [2026.12.11 12:55]
+Compra concluída 2 vezes.
+
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/6f4ed3247e760c4c05ae6b0d4a6498057592b843ee5a36bbc46ea8c6197b7ada.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+Compra concluída 2 vezes.
+
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+```
+

@@ -1,0 +1,48 @@
+{
+  "raw_text": "Duarte, [2026.12.11 13:09]\r\nPorque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?\r\n\r\nManzoni, [2026.12.11 13:09]\r\nQual é o valor da comissão da Timi nessa sapatilha\r\n\r\nVioleta, [2026.12.11 13:10]\r\nJá sei o meu gestor já falou comigo, obrigada\r\n\r\nJoão Dias, [2026.12.11 13:11]\r\n[ Foto ]",
+  "raw_sha256": "7a469881a3020ea59860bda7f6169c891c10ee1a7889aae8fc30221c8b6d7410",
+  "native_headers": [
+    {
+      "author": "Duarte",
+      "date": "2026-12-11",
+      "time": "13:09",
+      "offset": 0
+    },
+    {
+      "author": "Manzoni",
+      "date": "2026-12-11",
+      "time": "13:09",
+      "offset": 117
+    },
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "13:10",
+      "offset": 200
+    },
+    {
+      "author": "João Dias",
+      "date": "2026-12-11",
+      "time": "13:11",
+      "offset": 278
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    711,
+    182
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:17:30.712967",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9266758000012487,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "6dab3801d5f513cc51bec1698aa57bc15772625e04201276dbc2b3da296f5b93",
+  "block_id": "af1d2b90f8ddf5a9f8376fb9b6388cbc994b6725ad805e294b3eeee94a09accb",
+  "original_sha256": "c06e030114e7b7baaab02f8b556611f6c5c0a86b83a83ac6de847fb649756ddf",
+  "context_image": "knowledge_base/assets/originals/c06e030114e7b7baaab02f8b556611f6c5c0a86b83a83ac6de847fb649756ddf.png",
+  "context_image_kind": "conversation_screenshot"
+}
