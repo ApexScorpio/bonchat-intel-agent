@@ -3105,3 +3105,143 @@ Maria Santos, [2026.12.11 20:36]
 Parabéns aos vendedores
 ```
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/1642d3ffc2cf4112f01c78600ad060507769b16ec0482500f2025c7368821491.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+
+Costalonga, [2026.12.11 20:35]
+parabéns aos vencedores
+
+bruh_08, [2026.12.11 20:35]
+Boa sorte a todos
+
+Rui Santos, [2026.12.11 20:35]
+esta semana tive 40 subidas e novos parceiros que subiram a agentes
+
+Joelma, [2026.12.11 20:36]
+Hoje minha L1 Maya se tornou agente Júnior parabéns o seu sucesso é o meu sucesso,continue nessa caminhada e o sucesso vira parabéns Maya César
+
+Xinha, [2026.12.11 20:36]
+obrigado
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/ab789c911bb9a328b93508c32b96a4050eea3d11e99f9fef7a22f31b1968397a.png)
+
+```text
+Daisy, [2026.12.11 20:35]
+Parabéns aos vencedores
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+
+Costalonga, [2026.12.11 20:35]
+parabéns aos vencedores
+
+bruh_08, [2026.12.11 20:35]
+Boa sorte a todos
+
+Rui Santos, [2026.12.11 20:35]
+esta semana tive 40 subidas e novos parceiros que subiram a agentes
+
+Joelma, [2026.12.11 20:36]
+Hoje minha L1 Maya se tornou agente Júnior parabéns o seu sucesso é o meu sucesso,continue nessa caminhada e o sucesso vira parabéns Maya César
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/3b3a28fc9d55eb8ba289f8fd108d1786b869cdba0c4de716ca342b2c8fb67cff.png)
+
+```text
+Agnalda, [2026.12.11 20:35]
+Vou fazer revisão 🫡
+
+Luciene, [2026.12.11 20:35]
+meu salário já está na conta 🤑
+
+sergio, [2026.12.11 20:35]
+Já vi, vou comprar
+
+Daisy, [2026.12.11 20:35]
+Parabéns aos vencedores
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+
+Costalonga, [2026.12.11 20:35]
+parabéns aos vencedores
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/afb19ad9e1fc2a3bb03cde3935b01e72f09007fd29dcd60e0289b79faef54aba.png)
+
+```text
+Luciene, [2026.12.11 20:35]
+obrigada pela reunião
+
+Karen Merik, [2026.12.11 20:35]
+Uma reunião produtiva. 
+Obrigada e boa noite a todos.
+
+Hernâni, [2026.12.11 20:35]
+Boa sorte a todos!!
+
+Agnalda, [2026.12.11 20:35]
+Vou fazer revisão 🫡
+
+Luciene, [2026.12.11 20:35]
+meu salário já está na conta 🤑
+
+sergio, [2026.12.11 20:35]
+Já vi, vou comprar
+
+Daisy, [2026.12.11 20:35]
+Parabéns aos vencedores
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/06e0e920ce19d2ea00bd8ba0ccb695fd25d015e6209c97826aa9013c702785aa.png)
+
+```text
+mneves, [2026.12.11 20:35]
+Obrigado !!
+
+Costalonga, [2026.12.11 20:35]
+parabens as vencedores
+
+Daisy, [2026.12.11 20:35]
+Obrigada pela reunião
+
+Luciene, [2026.12.11 20:35]
+obrigada pela reunião
+
+Karen Merik, [2026.12.11 20:35]
+Uma reunião produtiva. 
+Obrigada e boa noite a todos.
+
+Hernâni, [2026.12.11 20:35]
+Boa sorte a todos!!
+
+Agnalda, [2026.12.11 20:35]
+Vou fazer revisão 🫡
+
+Luciene, [2026.12.11 20:35]
+meu salário já está na conta 🤑
+
+sergio, [2026.12.11 20:35]
+Já vi, vou comprar
+
+Daisy, [2026.12.11 20:35]
+Parabéns aos vencedores
+```
+
