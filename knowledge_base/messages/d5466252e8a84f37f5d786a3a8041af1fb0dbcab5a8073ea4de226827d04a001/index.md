@@ -7812,3 +7812,174 @@ TIMI-Jonathan, [2026.12.11 20:08]
 Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
 ```
 
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/8db0d53816e0c17c772c46f5f0f618d1bc050e3254c3de21a6205d878e5f5152.png)
+
+```text
+Andre, [2026.12.11 20:00]
+boa noite
+
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:03]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+TIMI-Jonathan, [2026.12.11 20:05]
+Código de resgate da sorte: 394996
+
+TIMI-Jonathan, [2026.12.11 20:07]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/53b60329333b1492161fc4556e09946b935eecfe90b2993680496362f80690a7.png)
+
+```text
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+
+Sousa, [2026.12.11 20:00]
+presente
+
+Andre, [2026.12.11 20:00]
+boa noite
+
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/0fd3a90050d7b438300fe4391158b80d74e45a55fcd2bb64978c4c4956d8e2e3.png)
+
+```text
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+
+Sousa, [2026.12.11 20:00]
+presente
+
+Andre, [2026.12.11 20:00]
+boa noite
+
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/df407383d4e427554dab6a91ccabf80e64f0b8e75b491d1a64f3e31902cced88.png)
+
+```text
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/36341cdbf7d623910f194c10e8c0bdcfc9e9c0faab875033e24068fa137688c0.png)
+
+```text
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+
+Gil, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/30decf58c220a009a2f9914aa8e97dd77fa2a74252e3c495d23e3bb635e5044b.png)
+
+```text
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+
+Gil, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/0ce8f3c98d52cedb05c83ca036495ddb3670a4ffe5ccbb6cf9cd7d73d2df4df6.png)
+
+```text
+diogo, [2026.12.11 20:00]
+[ Foto ]
+
+Leituga, [2026.12.11 20:00]
+Boa noite
+
+pedro, [2026.12.11 20:00]
+Oi
+
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/686502e338bc70429356eec4b54e34189eb2b79cd729e266be23f11213589f05.png)
+
+```text
+natalia, [2026.12.11 20:00]
+Presente
+
+diogo, [2026.12.11 20:00]
+[ Foto ]
+
+Leituga, [2026.12.11 20:00]
+Boa noite
+
+pedro, [2026.12.11 20:00]
+Oi
+
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+```
+

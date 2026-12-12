@@ -1,0 +1,54 @@
+{
+  "raw_text": "natalia, [2026.12.11 20:00]\r\nPresente\r\n\r\ndiogo, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\nLeituga, [2026.12.11 20:00]\r\nBoa noite\r\n\r\npedro, [2026.12.11 20:00]\r\nOi\r\n\r\ngilliardsoares, [2026.12.11 20:00]\r\n[ Foto ]",
+  "raw_sha256": "5364e0a904504215d853fe52493e9d586e3c1a7377b2f6e40a4555b06b2e41a9",
+  "native_headers": [
+    {
+      "author": "natalia",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "diogo",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 41
+    },
+    {
+      "author": "Leituga",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 80
+    },
+    {
+      "author": "pedro",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 122
+    },
+    {
+      "author": "gilliardsoares",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 155
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    557,
+    196
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T05:58:15.599939",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.636808800045401,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "2b6be9172e1a23879d7488644dac90b2588e967992c5a29d0129f9ea55b4d037",
+  "block_id": "0812a5e8ce727502d823355d2e6da7f2a3ad1349af99c6e68e3fbcb5c3b2a2b0",
+  "original_sha256": "686502e338bc70429356eec4b54e34189eb2b79cd729e266be23f11213589f05",
+  "context_image": "knowledge_base/assets/originals/686502e338bc70429356eec4b54e34189eb2b79cd729e266be23f11213589f05.png",
+  "context_image_kind": "conversation_screenshot"
+}

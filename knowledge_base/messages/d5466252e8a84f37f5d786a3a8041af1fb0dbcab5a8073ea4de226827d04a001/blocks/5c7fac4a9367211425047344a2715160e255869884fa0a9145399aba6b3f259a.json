@@ -1,0 +1,54 @@
+{
+  "raw_text": "Gil, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\npedro sousa, [2026.12.11 20:00]\r\nPresente\r\n\r\nSousa, [2026.12.11 20:00]\r\npresente\r\n\r\nAndre, [2026.12.11 20:00]\r\nboa noite\r\n\r\nTania Martins, [2026.12.11 20:00]\r\nobrigada pelo salário",
+  "raw_sha256": "38c588dff0d1bf359ca20b8289b200dc5e48063baa2d24917b30d072379a0c8c",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "pedro sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 37
+    },
+    {
+      "author": "Sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 82
+    },
+    {
+      "author": "Andre",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 121
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 161
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    584
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T05:57:37.763788",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.885190499946475,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "e3e4a7bfd2d4bb6869860ba3c3015072b5176cc1b93a5b3da5724a311fd27109",
+  "block_id": "5c7fac4a9367211425047344a2715160e255869884fa0a9145399aba6b3f259a",
+  "original_sha256": "0fd3a90050d7b438300fe4391158b80d74e45a55fcd2bb64978c4c4956d8e2e3",
+  "context_image": "knowledge_base/assets/originals/0fd3a90050d7b438300fe4391158b80d74e45a55fcd2bb64978c4c4956d8e2e3.png",
+  "context_image_kind": "conversation_screenshot"
+}

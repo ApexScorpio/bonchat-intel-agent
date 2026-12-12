@@ -1,0 +1,66 @@
+{
+  "raw_text": "Gil, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\npedro sousa, [2026.12.11 20:00]\r\nPresente\r\n\r\nSousa, [2026.12.11 20:00]\r\npresente\r\n\r\nAndre, [2026.12.11 20:00]\r\nboa noite\r\n\r\nTania Martins, [2026.12.11 20:00]\r\nobrigada pelo salário\r\n\r\nTIMI-Jonathan, [2026.12.11 20:00]\r\nBoa noite a todos os gestores e agentes!\r\n\r\nTIMI-Jonathan, [2026.12.11 20:01]\r\nPassaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!",
+  "raw_sha256": "77013f04cc93293cc136af1effd510795e1ae49b51158b1c3fe50013363fc60a",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "pedro sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 37
+    },
+    {
+      "author": "Sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 82
+    },
+    {
+      "author": "Andre",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 121
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 161
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 221
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "20:01",
+      "offset": 300
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    404
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T05:57:29.246466",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6236625999445096,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "02336f4fe085bd6a9d778237f0580e178c8319e9766e1668c77e65869269df80",
+  "block_id": "b7425fd48d146de43a8c539e459c102d3ac3c49eb6ec6cb524f2ca4992d05d8f",
+  "original_sha256": "53b60329333b1492161fc4556e09946b935eecfe90b2993680496362f80690a7",
+  "context_image": "knowledge_base/assets/originals/53b60329333b1492161fc4556e09946b935eecfe90b2993680496362f80690a7.png",
+  "context_image_kind": "conversation_screenshot"
+}
