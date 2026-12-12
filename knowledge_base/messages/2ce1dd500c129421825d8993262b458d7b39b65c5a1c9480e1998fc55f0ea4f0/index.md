@@ -2261,3 +2261,239 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/45bf385c19b0cea444e684f3b4069b21b327bcc712d32393305f7c163c363420.png)
 [Contexto 8](../../assets/originals/f101826e61cf05514a3c56f2c4458ba4147468a1123f91c1bdbf9a393b444fab.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/3ae0e9d1521cede3335ce6530596bc6895614a4f4c6a96539dd85b054e6a5bbe.png)
+
+```text
+Andrea, [2026.12.11 20:14]
+Boa noite
+
+Arthur, [2026.12.11 20:14]
+Boa noite
+
+Nuno Miguel Ferreira Truta, [2026.12.11 20:14]
+Olá boa noite
+
+Gabriela, [2026.12.11 20:14]
+Boa noite
+
+PC Cosmetics - Paula Cristina, [2026.12.11 20:14]
+Afinal a reunião é onde
+
+Ricardo Fernandes, [2026.12.11 20:14]
+😃
+
+Helder paulino, [2026.12.11 20:14]
+Boa noite
+
+Reis, [2026.12.11 20:14]
+boa noite
+
+Mungongo, [2026.12.11 20:15]
+Minha rede está mal
+
+lucas henrique, [2026.12.11 20:15]
+Vamos pra mais uma
+
+Noah, [2026.12.11 20:15]
+boa noite
+
+Norberto, [2026.12.11 20:15]
+👏👏
+
+Samuel, [2026.12.11 20:15]
+boa noite
+
+Patrícia, [2026.12.11 20:15]
+saiu o código!!
+
+Genifer lopes, [2026.12.11 20:15]
+Boa noite
+
+Arliany, [2026.12.11 20:16]
+716659
+
+código da sorte da live
+
+Elisabete Dias, [2026.12.11 20:16]
+Boa noite
+
+Nana, [2026.12.11 20:16]
+boa noite
+
+KMBS, [2026.12.11 20:16]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu terceiro membro e fui promovido a agente júnior S Elite.
+
+Já recebi 150 USDT do plano de crescimento de agente júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total da recompensa: 286 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para fazer crescer a nossa equipa! 👏😊🚀🚀🇧🇷
+
+iara isidro, [2026.12.11 20:16]
+esgotado
+
+Lima, [2026.12.11 20:17]
+Esgotado
+
+amaralguiamaral@gmail.com, [2026.12.11 20:17]
+Esgotado
+
+Gênero da Cruz, [2026.12.11 20:17]
+esgota
+
+Manuel 👑, [2026.12.11 20:17]
+esgotado
+
+Genifer lopes, [2026.12.11 20:17]
+Esgotado
+
+Maria Esteves, [2026.12.11 20:17]
+Esgotado
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+Nataliya, [2026.12.11 20:17]
+esgotado
+
+Fabiano, [2026.12.11 20:17]
+foi nem 1 segundo esse código kkk
+
+Fabiano, [2026.12.11 20:17]
+é assim msm
+
+Fabiano, [2026.12.11 20:17]
+vamos pra cimaaa
+
+Milene, [2026.12.11 20:17]
+verdade
+
+Fabiano, [2026.12.11 20:17]
+🙏🏽
+
+Luciana Monteiro, [2026.12.11 20:17]
+esgotado
+
+Elsa, [2026.12.11 20:17]
+logo esgotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f101826e61cf05514a3c56f2c4458ba4147468a1123f91c1bdbf9a393b444fab.png)
+[Contexto 2](../../assets/originals/c1788fe670a9fff79a2dd2fb7511b458a59b9197b0d3e61d5e4057303fc77212.png)
+[Contexto 3](../../assets/originals/0f215bf663bc1c8b2dd7791bc09c5c0e382d806f9b282f56ff162031a8d5de1c.png)
+[Contexto 4](../../assets/originals/bd4c53ab99ee18a13fc7295cb6f779d0b20f957b49ab10836bf2908422f5723c.png)
+[Contexto 5](../../assets/originals/53892644caddc1f4a719999af5af8713b6ac6ad3ca7110efdec577e7b0f2cd7d.png)
+[Contexto 6](../../assets/originals/83d3e643febb26d8de91f2218905421377667c4554f0fc8e7d22e9fc5cb35a02.png)
+[Contexto 7](../../assets/originals/94749ad0044e7fec486f2677e0e896c71b9e7ec76df340321f7a1bd988dc1165.png)
+[Contexto 8](../../assets/originals/3ae0e9d1521cede3335ce6530596bc6895614a4f4c6a96539dd85b054e6a5bbe.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/3e2d4afc99fdd04bccfe6b0a85d6a82fc2f44c2107b6eecec842b399d53f3f7c.png)
+
+```text
+diego, [2026.12.11 20:11]
+[ Foto ]
+
+Saninho, [2026.12.11 20:11]
+[ Foto ]
+
+Eugeniu, [2026.12.11 20:12]
+Boa noite
+
+Saninho, [2026.12.11 20:12]
+[ Foto ]
+
+Beto, [2026.12.11 20:13]
+Presente
+
+lucas henrique, [2026.12.11 20:13]
+Começa agora né ?
+
+amaralguiamaral@gmail.com, [2026.12.11 20:13]
+Presente
+
+António, [2026.12.11 20:13]
+boa noite
+
+Armando, [2026.12.11 20:13]
+Boas
+
+Maria Rapouso, [2026.12.11 20:13]
+Presente, boa noite
+
+micaela jimenez, [2026.12.11 20:14]
+boa noite
+
+Nena, [2026.12.11 20:14]
+boa n oite
+
+Goncalves, [2026.12.11 20:14]
+Presente
+
+Jorgedias, [2026.12.11 20:14]
+boa noite. só consegui chegar agora
+
+Gustavo, [2026.12.11 20:14]
+presente
+
+Rodrigues, [2026.12.11 20:14]
+boa noite
+
+iara isidro, [2026.12.11 20:14]
+presente
+
+Andrea, [2026.12.11 20:14]
+Boa noite
+
+Arthur, [2026.12.11 20:14]
+Boa noite
+
+Nuno Miguel Ferreira Truta, [2026.12.11 20:14]
+Olá boa noite
+
+Gabriela, [2026.12.11 20:14]
+Boa noite
+
+PC Cosmetics - Paula Cristina, [2026.12.11 20:14]
+Afinal a reunião é onde
+
+Ricardo Fernandes, [2026.12.11 20:14]
+😃
+
+Helder paulino, [2026.12.11 20:14]
+Boa noite
+
+Reis, [2026.12.11 20:14]
+boa noite
+
+Mungongo, [2026.12.11 20:15]
+Minha rede está mal
+
+lucas henrique, [2026.12.11 20:15]
+Vamos pra mais uma
+
+Noah, [2026.12.11 20:15]
+boa noite
+
+Norberto, [2026.12.11 20:15]
+👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ae0e9d1521cede3335ce6530596bc6895614a4f4c6a96539dd85b054e6a5bbe.png)
+[Contexto 2](../../assets/originals/6ef9f93a6d5b94ae2367d8f8b09b8f34d0fe99a021ea8f704e745938fae9848d.png)
+[Contexto 3](../../assets/originals/037666ad749d8ffde64aebe866ba9e37f046c63f19a2a2917c1b9a29cca34237.png)
+[Contexto 4](../../assets/originals/0a1d1eab4603d7113f1e0888088e6fede17eba48c7f0330be530d64e1ff98f83.png)
+[Contexto 5](../../assets/originals/4757289e82e6b0f897dd6f57dfeaae9410800d14d34c1e3ca274dc66f0a45c9d.png)
+[Contexto 6](../../assets/originals/371f507c50ceb6726a89cdaaae802fff665a6adab090d32e04e3eb5cdc25a5ac.png)
+[Contexto 7](../../assets/originals/4d5e32c33aeaeee6fb87ce2514e79f9cc7dce6297b5007c982e6a54931581fa9.png)
+[Contexto 8](../../assets/originals/3e2d4afc99fdd04bccfe6b0a85d6a82fc2f44c2107b6eecec842b399d53f3f7c.png)
+
