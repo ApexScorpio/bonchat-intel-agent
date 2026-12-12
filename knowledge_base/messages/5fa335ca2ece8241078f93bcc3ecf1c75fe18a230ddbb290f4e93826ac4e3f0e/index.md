@@ -5973,3 +5973,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4996b752d315b05447a673eb70164e0f605a4bae630b23b49a080b07d15452a9.png)
 [Contexto 8](../../assets/originals/d1c8dec014e55f8ec4cd0bd7ffbe1cc0bf23d3781b088fbf8e570ef0bbe50089.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/07610c0dca5401e7de4971184a636e0e3d43036c58d7d593056716393cdf22ca.png)
+
+```text
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:29]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+Leandro, [2026.12.11 18:31]
+A que horas é a reunião? As 20h?
+
+Nuno Ferreira TIMI, [2026.12.11 18:37]
+Equipa theodore sempre
+
+Oliver, [2026.12.11 18:51]
+sim
+
+TIMI, [2026.12.11 18:52]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:52]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+173   Este é o teu número da sorte. Podes participar no sorteio do grupo de agentes elite.
+
+Márcio Santos, [2026.12.11 19:09]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Felipe TIMI 🇧🇷, [2026.12.11 19:21]
+A lista está errada. Existem números que estão errados.
+
+Felipe TIMI 🇧🇷, [2026.12.11 19:22]
+olha aí diretoria!
+
+Felipe TIMI 🇧🇷, [2026.12.11 19:22]
+Mostre qual é seu número Márcio
+
+Daisy, [2026.12.11 19:25]
+Salário recebido. Obrigada 🙏
+
+Nora Teixeira, [2026.12.11 19:30]
+[ Foto ]
+
+Nora Teixeira, [2026.12.11 19:31]
+Meu primeiro salário como Agente Nível 2 🍀 
+Obrigada meu Gestor Alexey 🍀 
+Gratidão pela parceria e apoio 💚
+
+iris, [2026.12.11 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1c8dec014e55f8ec4cd0bd7ffbe1cc0bf23d3781b088fbf8e570ef0bbe50089.png)
+[Contexto 2](../../assets/originals/bd771da97a25d755eaec3006261e51de9e204fef3f992161080ba54fb9f622c1.png)
+[Contexto 3](../../assets/originals/45954f6b65b393281dd0af85f79ad2a40b088ef470b729af0ba61be59dcdd5e8.png)
+[Contexto 4](../../assets/originals/1a61a39e5bcec9198a290c9446c2710ccd534d8291aa3622cbaf199654ed6338.png)
+[Contexto 5](../../assets/originals/1935448720a19e5b51702e21c1d81028d59a499a11d8241a54c17ff97ccaa956.png)
+[Contexto 6](../../assets/originals/1762815eec3c20d39f9bed67c6fc591ec2428e9e1871b307a316d94eb3e90daf.png)
+[Contexto 7](../../assets/originals/f330f1ecd7c295d71351ca88df91e30683ac0d30db46e760a34e592c207d482e.png)
+[Contexto 8](../../assets/originals/07610c0dca5401e7de4971184a636e0e3d43036c58d7d593056716393cdf22ca.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/39dcf7a3dcb9c4d7d6321947e8c612aa7ff7be65a79ecf458022887184abc545.png)
+
+```text
+Márcio Santos, [2026.12.11 18:12]
+[ Foto ]
+
+Márcio Santos, [2026.12.11 18:12]
+salário recebido , obrigado Theodore 👍
+
+Paulo Ramalho, [2026.12.11 18:14]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.11 18:14]
+salario recebido.  Obrigado Theodore
+
+Eduardo Pita, [2026.12.11 18:16]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:16]
+[ Foto ]
+
+genisvaldo_mdl💪, [2026.12.11 18:17]
+Ja recebi o meu salário  obrigado
+
+genisvaldo_mdl💪, [2026.12.11 18:17]
+[ Foto ]
+
+Júlio, [2026.12.11 18:19]
+[ Foto ]
+
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:29]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+Leandro, [2026.12.11 18:31]
+A que horas é a reunião? As 20h?
+
+Nuno Ferreira TIMI, [2026.12.11 18:37]
+Equipa theodore sempre
+
+Oliver, [2026.12.11 18:51]
+sim
+
+TIMI, [2026.12.11 18:52]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:52]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07610c0dca5401e7de4971184a636e0e3d43036c58d7d593056716393cdf22ca.png)
+[Contexto 2](../../assets/originals/d4d1e366005c4a4f671071b4753754606569da1d87e02d971853c5020b836986.png)
+[Contexto 3](../../assets/originals/af69ff430ec78aee1b6447a6cba3c6b41b495bd2996589393f0cd195806b6ad2.png)
+[Contexto 4](../../assets/originals/dd1fa3ed1156521c5561a5834c76e29eb29178b4b5aaa3b6fe8599337980b20b.png)
+[Contexto 5](../../assets/originals/479521566cbab0b051a67688b94f62610eb641b9aa8ed0f04a930c5ae9e3b03d.png)
+[Contexto 6](../../assets/originals/1849f6b4a153377efdda22e244e7c45f711778cb2003c65cdc3a9d4eee0ed49d.png)
+[Contexto 7](../../assets/originals/1a63c2d44f26a5b166b6557a11b033e683d619d82e92b67463899c92435f332e.png)
+[Contexto 8](../../assets/originals/39dcf7a3dcb9c4d7d6321947e8c612aa7ff7be65a79ecf458022887184abc545.png)
+
