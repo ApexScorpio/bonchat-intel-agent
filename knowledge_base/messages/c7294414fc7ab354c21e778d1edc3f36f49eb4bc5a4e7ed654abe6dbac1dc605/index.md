@@ -7687,3 +7687,148 @@ Francisco, [2026.12.11 12:57]
 [ Foto ]
 ```
 
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/6db4399aa8dbd5389504fcb46b5fb74c8054e1fec55ed44ef92b649b410cc68b.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+Compra concluída 2 vezes.
+
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+```
+
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/12de00a8ff5705c447a0ee9cb9cf32481ed1b0458454eb43139325fe4e83e798.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/6428b0783745ee6d344845b4e7166f4dc1a4dec9f9faf16a0c6d446e8852cd50.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/6b7b4bd435634dd4f173ab8c7246d762a1414d6ac3e722be234ea4b1fa9e0c88.png)
+
+```text
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/a1aa4e93a0f91546c1d5c596940b362cb4a5d7fa9e53157b3f2a44075257ee6e.png)
+
+```text
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/62f9a2b3db5f6430d94869dab126bc17c38acd88d2bbeee9b7914222f98d718b.png)
+
+```text
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/1b3ba09e01ac1d517fb9769b652873e6182947373c822658066655682517d295.png)
+
+```text
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+
+nadia, [2026.12.11 12:53]
+Bom dia
+
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+```
+
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/50e6fac33c1a72d451bfe5543ff79fcb45b94ef38fd6f9b2394c00c3e176dee7.png)
+
+```text
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+
+nadia, [2026.12.11 12:53]
+Bom dia
+
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+```
+
+## Bloco 407
+
+[Imagem de contexto](../../assets/originals/d5808fe28b38792825357ff86c26ec732f521830c771d5a51040f944ec5b92b0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+
+nadia, [2026.12.11 12:53]
+Bom dia
+
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+```
+
