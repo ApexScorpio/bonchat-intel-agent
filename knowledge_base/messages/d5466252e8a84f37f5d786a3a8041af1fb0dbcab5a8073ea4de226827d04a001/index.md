@@ -5108,3 +5108,114 @@ yvann, [2026.12.11 20:32]
 ok
 ```
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/e1b1013571f8b69cf465131b2302bd5cc0accc35983eb4255a0f762a64374b07.png)
+
+```text
+Carlos, [2026.12.11 20:32]
+ob Sr
+
+Pedro, [2026.12.11 20:32]
+obrigado
+
+olga pitel, [2026.12.11 20:32]
+ok
+
+Filipa pires, [2026.12.11 20:32]
+boa sorte
+
+bruh_08, [2026.12.11 20:32]
+Boa
+
+D. Reis, [2026.12.11 20:32]
+👍
+
+yvann, [2026.12.11 20:32]
+ok
+
+keliane, [2026.12.11 20:32]
+Ok
+
+fernando, [2026.12.11 20:32]
+Muito obrigado
+
+Rosi Bolinos, [2026.12.11 20:32]
+Obrigada
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/bee6f26c73093c5f58f85cc217a03d5f922d27929ec906abb77233dbfea08198.png)
+
+```text
+Pedro, [2026.12.11 20:32]
+obrigado
+
+olga pitel, [2026.12.11 20:32]
+ok
+
+Filipa pires, [2026.12.11 20:32]
+boa sorte
+
+bruh_08, [2026.12.11 20:32]
+Boa
+
+D. Reis, [2026.12.11 20:32]
+👍
+
+yvann, [2026.12.11 20:32]
+ok
+
+keliane, [2026.12.11 20:32]
+Ok
+
+fernando, [2026.12.11 20:32]
+Muito obrigado
+
+Rosi Bolinos, [2026.12.11 20:32]
+Obrigada
+
+Elsa, [2026.12.11 20:32]
+BoaOk
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/4a7567645765f7cd588e02b199415f73a5f28fff61a573ce065dc7301f37de41.png)
+
+```text
+olga pitel, [2026.12.11 20:32]
+ok
+
+Filipa pires, [2026.12.11 20:32]
+boa sorte
+
+bruh_08, [2026.12.11 20:32]
+Boa
+
+D. Reis, [2026.12.11 20:32]
+👍
+
+yvann, [2026.12.11 20:32]
+ok
+
+keliane, [2026.12.11 20:32]
+Ok
+
+fernando, [2026.12.11 20:32]
+Muito obrigado
+
+Rosi Bolinos, [2026.12.11 20:32]
+Obrigada
+
+Elsa, [2026.12.11 20:32]
+BoaOk
+
+Fatima Carvalho, [2026.12.11 20:32]
+😎
+
+Ramos, [2026.12.11 20:32]
+ver se tenho sorte no 1 sorteio
+```
+
