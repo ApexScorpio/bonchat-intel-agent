@@ -9810,3 +9810,266 @@ Igor, [2026.12.11 19:59]
 Presente boa noite
 ```
 
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/b6943be1608eb7e8d89e8e080e8e8c44fbfa447315f0c7d350204cad21534b2a.png)
+
+```text
+Bob, [2026.12.11 19:59]
+[ Foto ]
+
+costa, [2026.12.11 19:59]
+boa noite
+
+Aguiar, [2026.12.11 19:59]
+Boa noite
+
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+```
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/1dca63e6fc710fab595af8a4fdb800414b33c7f7f68a5cf49497e804b53462d1.png)
+
+```text
+Bob, [2026.12.11 19:59]
+[ Foto ]
+
+costa, [2026.12.11 19:59]
+boa noite
+
+Aguiar, [2026.12.11 19:59]
+Boa noite
+
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/9b0c12433826f7d24ae0af42d7c583501a1969050a0fa6b98bb7bd3624646529.png)
+
+```text
+Bob, [2026.12.11 19:59]
+[ Foto ]
+
+costa, [2026.12.11 19:59]
+boa noite
+
+Aguiar, [2026.12.11 19:59]
+Boa noite
+
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/750544d7555c407b81d268af8c99fb4466c5e372a5aa928d604db6e35bd68ba6.png)
+
+```text
+Bob, [2026.12.11 19:59]
+[ Foto ]
+
+costa, [2026.12.11 19:59]
+boa noite
+
+Aguiar, [2026.12.11 19:59]
+Boa noite
+
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/cc45a578dfb9e12f82b139f135f3060855b99c9032c19f05bc52b41f3629c954.png)
+
+```text
+Bob, [2026.12.11 19:59]
+[ Foto ]
+
+costa, [2026.12.11 19:59]
+boa noite
+
+Aguiar, [2026.12.11 19:59]
+Boa noite
+
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/630858dbf02bb6948353834c36aa0b27f54e9fdec5a31ca008aec78ca484de5d.png)
+
+```text
+costa, [2026.12.11 19:59]
+boa noite
+
+Aguiar, [2026.12.11 19:59]
+Boa noite
+
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/777e5e4a4af1cb31bc4b58b80c7e25a18afb7cfc8898d9d5fc5f567f14025622.png)
+
+```text
+Aguiar, [2026.12.11 19:59]
+Boa noite
+
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/80480b1611b3decce6ff5a2115ad461dbef9101af7779a48238f79bc8026d4a1.png)
+
+```text
+Victória Alves ✨, [2026.12.11 19:59]
+Boa noite
+
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/4e1c69a78e53964cb735c29334c125871e9ece2230892fa95b35e904d14eda30.png)
+
+```text
+Igor, [2026.12.11 19:59]
+Presente boa noite
+
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/5a2e632961f5d4263aed4a075064c370215de097922e4d43f0e8482507839387.png)
+
+```text
+Fatú Sanó, [2026.12.11 19:59]
+boa note
+
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+
+Infinity, [2026.12.11 19:59]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/cf0ba2a18a2f7965616630f0fa47d151e722725668acea43f1a4e2dff08a674e.png)
+
+```text
+Infinity, [2026.12.11 19:59]
+[ Foto ]
+
+Infinity, [2026.12.11 19:59]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
