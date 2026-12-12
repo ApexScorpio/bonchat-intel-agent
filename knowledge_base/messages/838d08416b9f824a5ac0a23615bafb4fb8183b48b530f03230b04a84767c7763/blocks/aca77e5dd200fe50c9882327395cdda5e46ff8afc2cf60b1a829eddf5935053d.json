@@ -1,0 +1,61 @@
+{
+  "raw_text": "Felipe, [2026.12.11 12:05]\r\n[ Foto ]\r\n\r\nDuarte, [2026.12.11 12:07]\r\n[ Foto ]",
+  "raw_sha256": "0149abf05b62b4623eb258e4067858e6079cd88ca9089fad545fd94b85674fc1",
+  "native_headers": [
+    {
+      "author": "Felipe",
+      "date": "2026-12-11",
+      "time": "12:05",
+      "offset": 0
+    },
+    {
+      "author": "Duarte",
+      "date": "2026-12-11",
+      "time": "12:07",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    625,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T19:44:13.456477",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "frame_hash": "e585f6a200befba0f812eef5ef1432705748484412cd830403c855ecdaf41d05"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.744185799965635,
+  "elapsed_seconds": 5.7737768000224605,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "e585f6a200befba0f812eef5ef1432705748484412cd830403c855ecdaf41d05",
+      "original_sha256": "7f2f240a7d3d2328f9b3c0073521bbaace9c4fadcff7ed64305412aa60428f62"
+    }
+  ],
+  "frame_hash": "e585f6a200befba0f812eef5ef1432705748484412cd830403c855ecdaf41d05",
+  "original_sha256": "7f2f240a7d3d2328f9b3c0073521bbaace9c4fadcff7ed64305412aa60428f62",
+  "scan_key": "838d08416b9f824a5ac0a23615bafb4fb8183b48b530f03230b04a84767c7763",
+  "block_id": "aca77e5dd200fe50c9882327395cdda5e46ff8afc2cf60b1a829eddf5935053d",
+  "context_images": [
+    {
+      "frame_hash": "e585f6a200befba0f812eef5ef1432705748484412cd830403c855ecdaf41d05",
+      "original_sha256": "7f2f240a7d3d2328f9b3c0073521bbaace9c4fadcff7ed64305412aa60428f62",
+      "image": "knowledge_base/assets/originals/7f2f240a7d3d2328f9b3c0073521bbaace9c4fadcff7ed64305412aa60428f62.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/7f2f240a7d3d2328f9b3c0073521bbaace9c4fadcff7ed64305412aa60428f62.png",
+  "context_image_kind": "conversation_screenshot"
+}
