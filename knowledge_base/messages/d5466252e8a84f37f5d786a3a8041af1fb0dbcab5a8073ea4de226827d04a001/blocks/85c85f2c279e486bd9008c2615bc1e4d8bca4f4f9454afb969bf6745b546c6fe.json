@@ -1,0 +1,54 @@
+{
+  "raw_text": "Leninha, [2026.12.11 20:32]\r\nVou comprar hoje\r\n\r\nAlicia, [2026.12.11 20:32]\r\nMuito obrigada Jonathan\r\n\r\nJéssica, [2026.12.11 20:32]\r\nmuito obrigado\r\n\r\njunior, [2026.12.11 20:32]\r\nsim\r\n\r\nRui Santos, [2026.12.11 20:32]\r\nObrigado",
+  "raw_sha256": "f9ecbdba2552780e133e067e6f7161805fc7874d4efd3ae01228a35590016d79",
+  "native_headers": [
+    {
+      "author": "Leninha",
+      "date": "2026-12-11",
+      "time": "20:32",
+      "offset": 0
+    },
+    {
+      "author": "Alicia",
+      "date": "2026-12-11",
+      "time": "20:32",
+      "offset": 49
+    },
+    {
+      "author": "Jéssica",
+      "date": "2026-12-11",
+      "time": "20:32",
+      "offset": 104
+    },
+    {
+      "author": "junior",
+      "date": "2026-12-11",
+      "time": "20:32",
+      "offset": 151
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-11",
+      "time": "20:32",
+      "offset": 186
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    581,
+    508
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T05:37:12.408472",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.42777319997549,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "cada5ff10a20c567ef6e73a5822f33d5e01c1e951e6a94617f3aa31408bd0d06",
+  "block_id": "85c85f2c279e486bd9008c2615bc1e4d8bca4f4f9454afb969bf6745b546c6fe",
+  "original_sha256": "775d299fcdef7ee0602d806e60d924509eb0aa8d2c0d3b742126a3db128bfb2c",
+  "context_image": "knowledge_base/assets/originals/775d299fcdef7ee0602d806e60d924509eb0aa8d2c0d3b742126a3db128bfb2c.png",
+  "context_image_kind": "conversation_screenshot"
+}

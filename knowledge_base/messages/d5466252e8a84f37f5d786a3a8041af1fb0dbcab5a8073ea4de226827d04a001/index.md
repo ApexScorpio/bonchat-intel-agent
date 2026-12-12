@@ -4619,3 +4619,123 @@ Isis, [2026.12.11 20:33]
 Obrigada Jonathan
 ```
 
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/78b337e06468600df260c34be70fbc70eedebfb82a78957e5d41bd505da4221f.png)
+
+```text
+Diana, [2026.12.11 20:32]
+Obrigada
+
+Costalonga, [2026.12.11 20:33]
+iphone18
+
+Ana Paula, [2026.12.11 20:33]
+Obrigada
+
+dasilva, [2026.12.11 20:33]
+obrigado
+
+Gustavo, [2026.12.11 20:33]
+Obrigado pela reunião
+
+Leituga, [2026.12.11 20:33]
+Muito top. Obrigado.
+
+António, [2026.12.11 20:33]
+ok
+
+maria quintinhas, [2026.12.11 20:33]
+muito obg
+
+TIMI-Jonathan, [2026.12.11 20:33]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+Amandinha, [2026.12.11 20:33]
+obrigada
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/5db38719dd29dbe9dfccc0c8e6d65c93ca72eccdb2a6a1a924b3d88327dfbe07.png)
+
+```text
+Alicia, [2026.12.11 20:32]
+Muito obrigada Jonathan
+
+Jéssica, [2026.12.11 20:32]
+muito obrigado
+
+junior, [2026.12.11 20:32]
+sim
+
+Rui Santos, [2026.12.11 20:32]
+Obrigado
+
+Wellington, [2026.12.11 20:32]
+ok
+
+Leandro, [2026.12.11 20:32]
+boa noite até a próxima
+
+Diana, [2026.12.11 20:32]
+Obrigada
+
+Costalonga, [2026.12.11 20:33]
+iphone18
+
+Ana Paula, [2026.12.11 20:33]
+Obrigada
+
+dasilva, [2026.12.11 20:33]
+obrigado
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/775d299fcdef7ee0602d806e60d924509eb0aa8d2c0d3b742126a3db128bfb2c.png)
+
+```text
+Leninha, [2026.12.11 20:32]
+Vou comprar hoje
+
+Alicia, [2026.12.11 20:32]
+Muito obrigada Jonathan
+
+Jéssica, [2026.12.11 20:32]
+muito obrigado
+
+junior, [2026.12.11 20:32]
+sim
+
+Rui Santos, [2026.12.11 20:32]
+Obrigado
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/c1942e050b06a58c5fafe5668b50ed7bbd5f3b81fa98cdd14980835af4b54b79.png)
+
+```text
+Demetrius, [2026.12.11 20:32]
+obg
+
+Rhayssa, [2026.12.11 20:32]
+Muito obrigada diretor pela excelente reunião!
+
+Telma, [2026.12.11 20:32]
+ok. Obrigada pelas palavras
+
+jhordan, [2026.12.11 20:32]
+Obrigado
+
+MJSilva, [2026.12.11 20:32]
+Obrigado 🙏🙏🙏
+
+Kelly Melo, [2026.12.11 20:32]
+Obrigada
+
+Rui Santos, [2026.12.11 20:32]
+[ Foto ]
+```
+
