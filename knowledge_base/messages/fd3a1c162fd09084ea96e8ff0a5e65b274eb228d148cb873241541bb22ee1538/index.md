@@ -1135,3 +1135,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/af4fad35cd1e9d3940c0c284c0b645d6bacc693539b1ccf21aadfe5b885bb758.png)
 [Contexto 8](../../assets/originals/df1c41437012204988539d31b9d57b63379e9bdb8a9a0ff640267c4994e42b6d.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/bd9a7e55937e0d544e19691a531244d82385517370f426373372970e7c588f92.png)
+
+```text
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89aa4df2172d5e70fc272c26bb5eef4f68cb3bdc7c53133dc6cbc4b854413ed8.png)
+[Contexto 2](../../assets/originals/d773a51330211a9d0a0e16b5e364aa7a81480fdd5b60fbe1cbd2c84581b1dd70.png)
+[Contexto 3](../../assets/originals/ea1353e4db686117f03878e90cd2efd75afdd3109ab9f2b57c4cf8027ce9a734.png)
+[Contexto 4](../../assets/originals/39126226a7bd191ac52da8815939f280f1fc2f4b984ffeea47fd7d999024a44e.png)
+[Contexto 5](../../assets/originals/44b05abe1f22249599770cc4d1f13d9d0de95cd7304a324521f3188d035c6a3a.png)
+[Contexto 6](../../assets/originals/efa9cc87ee6f983409daa0560d460feca161f084552a363cb5fb8f10f1b6e3fa.png)
+[Contexto 7](../../assets/originals/6cf22806abac8c96633fbe47a7fdfcb4b057102fb1d696939ce1c282d90fa6c9.png)
+[Contexto 8](../../assets/originals/bd9a7e55937e0d544e19691a531244d82385517370f426373372970e7c588f92.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/b6d5144c6345bd0cb0acbdd5d3cbbc55b4067a0483a262545e92bc566ba0c2e9.png)
+
+```text
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+
+Wilson, [2026.12.11 20:03]
+Consegui realizar o investimento
+
+Patrício, [2026.12.11 20:03]
+Eu não recebi salario
+
+Kelly Borges, [2026.12.11 20:03]
+boa noite
+
+Alice, [2026.12.11 20:04]
+[ Foto ]
+
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e1b0961367dddc6309bdaf1404d553536e92f198eacf2e0625925d58f336400.png)
+[Contexto 2](../../assets/originals/5c7c37ce6e64201469e469904113bd55b82191f74bbca993325ecadb731b93a2.png)
+[Contexto 3](../../assets/originals/b1c52fb426cbd9d5b99a9ef063072897a3e5e6b36a8d04803ee39c562b207c5c.png)
+[Contexto 4](../../assets/originals/d2cf26dc7c5f0f8d9ba646acd51e8c3b9c35a8591e6e29f43014160247cda808.png)
+[Contexto 5](../../assets/originals/8c235abd1a890f8f3c4397339521447e71cb9c2fcae529517e6f0582804f00b0.png)
+[Contexto 6](../../assets/originals/77c2bf374bcb51a5ff9f44f731dcb018071a6d975caa843b35d0b892d2bcf98e.png)
+[Contexto 7](../../assets/originals/4334b79b7894a6287ee2a861eb32682a637b62f96b86ba151ebd6383714c36a7.png)
+[Contexto 8](../../assets/originals/b6d5144c6345bd0cb0acbdd5d3cbbc55b4067a0483a262545e92bc566ba0c2e9.png)
+
