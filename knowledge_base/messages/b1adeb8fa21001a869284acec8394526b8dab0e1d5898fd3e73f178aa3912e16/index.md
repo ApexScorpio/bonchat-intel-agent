@@ -1408,3 +1408,117 @@ ss, [2026.12.11 21:38]
 A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
 ```
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/b5dc4a72c36231547e9bd7ffba2931351b9f95992784e5dfcb25ac5f0feb1e79.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/0882f37120f48512c9c8393720efb8c9622a4edee5344e90f6501d3693840acb.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/2cd1d1ef7acfe1b9d93df319077e4e377a01b93a334de0b21813bd25a01a48f2.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/3edcf87b55f828462c9b711569e6a3264b71cb43341d4b38a9f038ef523c7432.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/079e43a009a5b37a214e096d8a99e990e1ea99674bdfcd6a1f48510635b5685b.png)
+
+```text
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/8d20c910fddfd7e54feeb4071add065364586d714ce0732cc89b4f2041c396c8.png)
+
+```text
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/3c32e97a1cdd78deedce327f4520babff650d3c161f2b4bdef44dab4453776e7.png)
+
+```text
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
