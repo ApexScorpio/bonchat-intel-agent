@@ -1233,3 +1233,199 @@ Eduardo Pita, [2026.12.11 18:16]
 [ Foto ]
 ```
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/897fa92c7cfcab5654af6715ac99d8093cbb9d65d5a86258cc4e85b7734987b6.png)
+
+```text
+Rhayssa, [2026.12.11 18:13]
+Sim já
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Diana Pereira, [2026.12.11 18:15]
+Sim
+
+Eduardo Pita, [2026.12.11 18:16]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:16]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/2acf9601a0266c2b2fa276205f312c1359d7407d3428a4664668116f6b4c3340.png)
+
+```text
+Placido, [2026.12.11 18:01]
+Sim mister
+
+Paula Duarte, [2026.12.11 18:01]
+Sim já
+
+Rhayssa, [2026.12.11 18:13]
+Sim já
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Diana Pereira, [2026.12.11 18:15]
+Sim
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/af7adfb1d9010b6c10f9191cec4393aed2547d92e41bf476e213cf4268a7490f.png)
+
+```text
+Inês Duarte, [2026.12.11 18:00]
+Sim
+
+igor igor, [2026.12.11 18:01]
+Sim
+
+Placido, [2026.12.11 18:01]
+Sim mister
+
+Paula Duarte, [2026.12.11 18:01]
+Sim já
+
+Rhayssa, [2026.12.11 18:13]
+Sim já
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/c7b9a4ce36f0e003030f5648d43bc6199587bc89d62d731b2e9e4666ff99c071.png)
+
+```text
+Ferr.:, [2026.12.11 17:49]
+Sim
+Patrão estaremos na reunião firme e forte e muito atentos 👍
+
+Aliona, [2026.12.11 17:53]
+Boa tarde Theodore sim já avisei
+
+Inês Duarte, [2026.12.11 18:00]
+Sim
+
+igor igor, [2026.12.11 18:01]
+Sim
+
+Placido, [2026.12.11 18:01]
+Sim mister
+
+Paula Duarte, [2026.12.11 18:01]
+Sim já
+
+Rhayssa, [2026.12.11 18:13]
+Sim já
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/ca73c96dc2bf0c2af0a5e6c657077f41505229b94bf88ec0daa8bbf8a0583978.png)
+
+```text
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.11 17:42]
+Já avisaram todos os membros sobre a reunião de agentes desta noite? Por favor, certifiquem-se de que todos os agentes da equipa recebem a informação a tempo e participam pontualmente na reunião!
+
+Ferr.:, [2026.12.11 17:49]
+Sim
+Patrão estaremos na reunião firme e forte e muito atentos 👍
+
+Aliona, [2026.12.11 17:53]
+Boa tarde Theodore sim já avisei
+
+Inês Duarte, [2026.12.11 18:00]
+Sim
+
+igor igor, [2026.12.11 18:01]
+Sim
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/7bf8e7a5167fab7dca628f78bbeeab7f0b68bb8bd8b0eb95e6343a79fc31e5d5.png)
+
+```text
+Ferr.:, [2026.12.11 16:34]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Theodore, [2026.12.11 17:42]
+Já avisaram todos os membros sobre a reunião de agentes desta noite? Por favor, certifiquem-se de que todos os agentes da equipa recebem a informação a tempo e participam pontualmente na reunião!
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/f1639be4490a6937710a645fb95766c9c6696d0f7af8a57c399008b4b37c6ef7.png)
+
+```text
+Andreia, [2026.12.11 16:09]
+Olá a todos, sou a Andreia.
+
+Hoje consegui recrutar o meu 5.º membro e fui promovida a Elite SS!
+
+Já recebi o prémio de 1000 USDT do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui: 195 USDT de comissão de recrutamento, 120 USDT de prémio de promoção a Agente de Nível 1 e ainda a recompensa de equipa Elite SS.
+
+💰 **Valor total desta recompensa: 2175 USDT!**
+
+Agradeço ao meu convidante Tiago e ao meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ferr.:, [2026.12.11 16:34]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
