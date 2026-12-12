@@ -9765,3 +9765,150 @@ Sónia Leal, [2026.12.11 19:51]
 [ Foto ]
 ```
 
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/cbfef125d133754fc4d325dacd5a7c0cfdfcc58a6e2fdb306fc41b6cbb38f59b.png)
+
+```text
+Oliver, [2026.12.11 19:51]
+[ Foto ]
+
+Júlio, [2026.12.11 19:51]
+Boa noite
+
+Jsilva, [2026.12.11 19:51]
+boa noite
+
+Sónia Leal, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/7dd72b7e81fea289505cb3ebf2eb98cf212bc6ea4268bf900e3e1315cf85db30.png)
+
+```text
+Jose, [2026.12.11 19:51]
+[ Foto ]
+
+Oliver, [2026.12.11 19:51]
+[ Foto ]
+
+Júlio, [2026.12.11 19:51]
+Boa noite
+
+Jsilva, [2026.12.11 19:51]
+boa noite
+
+Sónia Leal, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/e2240458cb8b8cb12b9df75941bc0b3b998c3fcc2806f22f3335f03736b8b1de.png)
+
+```text
+Jose, [2026.12.11 19:51]
+[ Foto ]
+
+Oliver, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/332add5faaa7de8a04a3a0e65d38f094066512124d3c05feb3e6d91edd6a36e0.png)
+
+```text
+Jose, [2026.12.11 19:51]
+[ Foto ]
+
+Oliver, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/e0a6d8766258aca9fdd4e36842d738db7032c69f4ad4e8773b40e47abc91bb75.png)
+
+```text
+Susana leal Assistente, [2026.12.11 19:51]
+[ Foto ]
+
+cruz, [2026.12.11 19:51]
+boa noite
+
+Jose, [2026.12.11 19:51]
+[ Foto ]
+
+Oliver, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/6ef0a7c2ea1eb36a1724a252bdfb04d971a817aae1521b211716cc6e00bdb064.png)
+
+```text
+Susana leal Assistente, [2026.12.11 19:51]
+[ Foto ]
+
+cruz, [2026.12.11 19:51]
+boa noite
+
+Jose, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/3f8b668a812adf08e6889cee4adf4c10d97b04a0042e5d44562dc6ebe5ec32a6.png)
+
+```text
+Silvia Marjineanu, [2026.12.11 19:51]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.11 19:51]
+[ Foto ]
+
+cruz, [2026.12.11 19:51]
+boa noite
+
+Jose, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/c4e4af8eefead3909c27fb436063be4090765c6a1e8b3fe9be3f562fd70f683a.png)
+
+```text
+Bob, [2026.12.11 19:50]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.11 19:51]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.11 19:51]
+[ Foto ]
+```
+
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/16314fc2ff2b249efa981d977ecc91f99ae18ca7a412ea4371972afdf267fce3.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 19:50]
+[ Foto ]
+
+Bob, [2026.12.11 19:50]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.11 19:51]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.11 19:51]
+[ Foto ]
+```
+
