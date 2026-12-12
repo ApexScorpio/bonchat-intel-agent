@@ -1,0 +1,50 @@
+{
+  "raw_text": "RRego, [2026.12.11 19:53]\r\n[ Foto ]\r\n\r\nFrank, [2026.12.11 19:53]\r\nola boa noite\r\n\r\nRibeiro, [2026.12.11 19:53]\r\nOlá\r\n\r\nAlexandre Souza - Brasil, [2026.12.11 19:53]\r\n[ Foto ]",
+  "raw_sha256": "b58ba6eccd7e6b519a3ed956f53d4d2fd8b66b0ea8559f2c8152302be005dcc9",
+  "native_headers": [
+    {
+      "author": "RRego",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 0
+    },
+    {
+      "author": "Frank",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 39
+    },
+    {
+      "author": "Ribeiro",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 83
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 119
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    602,
+    204
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T09:00:46.227330",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.2259680000133812,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "7ecee4e7cc67fa65218fdc44b747b73c46d8e49a450481d34dda1f7fbd226209",
+  "block_id": "626388a25b6df4e4bcd6f353100f2c8e9ee206c4533869a4e1990f206e22fc9a",
+  "original_sha256": "7e29879d4a19d2cce19e0aad369318d15602a88e727c9710cb24792c4e0d476d",
+  "context_image": "knowledge_base/assets/originals/7e29879d4a19d2cce19e0aad369318d15602a88e727c9710cb24792c4e0d476d.png",
+  "context_image_kind": "conversation_screenshot"
+}
