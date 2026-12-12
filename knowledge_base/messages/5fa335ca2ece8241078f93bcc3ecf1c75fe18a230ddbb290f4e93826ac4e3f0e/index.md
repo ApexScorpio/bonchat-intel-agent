@@ -4929,3 +4929,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5487be32ce485ed963807b8e7204c7886aff20dd135fa5bf8f86d324ab406696.png)
 [Contexto 8](../../assets/originals/8a601b6653c286da6c6600d7faa8893bb0380afca469803291eecee9eb9ac431.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/db0df2ea582b712b732a8197b3c9c91e6f0aa5fc42078707716d3e5d71359051.png)
+
+```text
+nuno, [2026.12.11 19:59]
+[ Foto ]
+
+Celsius, [2026.12.11 19:59]
+[ Foto ]
+
+F.lopes, [2026.12.11 19:59]
+boa noite
+
+Andre Oliveira, [2026.12.11 19:59]
+Boa noite
+
+madalena rocha, [2026.12.11 19:59]
+[ Foto ]
+
+rselingardi, [2026.12.11 19:59]
+equipe alexey
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Silva, [2026.12.11 19:59]
+boa noite
+
+Wellington, [2026.12.11 19:59]
+Timi Alexey na área
+
+Boni, [2026.12.11 19:59]
+Boa noite
+
+Monica ld, [2026.12.11 19:59]
+[ Foto ]
+
+yvann, [2026.12.11 19:59]
+👋
+
+mucaji, [2026.12.11 19:59]
+boa noite
+
+Santos, [2026.12.11 19:59]
+alexey na area
+
+paty, [2026.12.11 19:59]
+presente
+
+Monica ld, [2026.12.11 19:59]
+[ Vídeo ]
+
+Marcia Ferreira, [2026.12.11 20:00]
+boa noite equipe do alexey
+
+Alicia, [2026.12.11 20:00]
+Presente para reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a601b6653c286da6c6600d7faa8893bb0380afca469803291eecee9eb9ac431.png)
+[Contexto 2](../../assets/originals/4c6217583f10f2107392613eda6ce6c71ff70b2e2e4f1296788790ab5301159a.png)
+[Contexto 3](../../assets/originals/9a5cb233f644d5d185a47be2e9131a3a6bc3d6683b18cb6836be84798b1af768.png)
+[Contexto 4](../../assets/originals/0600c6f6b3936571e2bd21bd9149407dd840132fb2bc98a891df466b8e7beacf.png)
+[Contexto 5](../../assets/originals/9d333cdb71ac6af102eab599311a7fa4b2e19030616e5aa0719d2c6b9e07450d.png)
+[Contexto 6](../../assets/originals/a10b15cbce17519c54c339332e45be11bb020e0916aee1bae000abdbd3279db7.png)
+[Contexto 7](../../assets/originals/0627abeedb460449ab92588f5cf0b8d869f4dc8b0cb6aaaf03c384da57d8e552.png)
+[Contexto 8](../../assets/originals/db0df2ea582b712b732a8197b3c9c91e6f0aa5fc42078707716d3e5d71359051.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/c69401bb59b215dc9021f117c64e9b4e9aaae940c2933bed835c1796632e4956.png)
+
+```text
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+
+Ana Silva, [2026.12.11 19:59]
+boa noite
+
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+
+Celsius, [2026.12.11 19:59]
+[ Foto ]
+
+F.lopes, [2026.12.11 19:59]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3338db0aef057f7d57182e535d87faa8a8c189dba3121495dad569a807038169.png)
+[Contexto 2](../../assets/originals/d4012c39a7014d9c6cdd2face8864dec7b21562de57f5b1dbae5c931a40afd56.png)
+[Contexto 3](../../assets/originals/7e549106fd9e2cc03f16a07b9b91cb986672461fa501087f74443bfd4b664685.png)
+[Contexto 4](../../assets/originals/e0b6ccc0aab3246697b68216a27257ae2e56dcfb3fce305e1f44c2e6dcc3050a.png)
+[Contexto 5](../../assets/originals/c6ce698f9cffdbbcada254d45567aefa60d7ae64592b0ac1d9f390070b59982f.png)
+[Contexto 6](../../assets/originals/b4e52ef4a88ee3892e415f8ad9da83ec64eeaa9f7ef341932cf4f3f4c1d08368.png)
+[Contexto 7](../../assets/originals/1c415d22e9a7c1830a2e4791b4e0c0364d185d68aaa08df1001cdac30604248b.png)
+[Contexto 8](../../assets/originals/c69401bb59b215dc9021f117c64e9b4e9aaae940c2933bed835c1796632e4956.png)
+
