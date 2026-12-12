@@ -1566,3 +1566,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e04fcec91bccba6c4bdbbd2f2ed63f302491bdfd93abc11bc59fb2a5eb45319c.png)
 [Contexto 8](../../assets/originals/366cdae4f0a7e6d36868b42b0c8087bef91a03d750b25795a593b7cc3293eee8.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/d96daa6d264fd99f2bb8885c3839edb6e4255a1d4686fcf5d81c41dcd38ad55e.png)
+
+```text
+Eduardo, [2026.12.11 20:55]
+boa noite
+
+Amadeu, [2026.12.11 20:55]
+boa noite
+
+Nascimento, [2026.12.11 20:55]
+[ Foto ]
+
+Marcelino, [2026.12.11 20:56]
+ola
+
+Nini, [2026.12.11 20:56]
+.
+
+Guilherme, [2026.12.11 20:56]
+boa noite
+
+Infinity, [2026.12.11 20:56]
+Gente linda quem for do agente james Vick, ir para a arca de sonhos, a reunião está a acontecer lá por favor, 
+Obrigada.
+👍🏻😉😘
+
+Jorge Santos, [2026.12.11 20:56]
+Boa noite
+
+Helena, [2026.12.11 20:57]
+boa noite
+
+DEISE, [2026.12.11 20:57]
+Boa noite
+
+Bruno, [2026.12.11 20:57]
+boa noitee
+
+Gelson, [2026.12.11 20:57]
+Boa noite!
+
+Jiordan, [2026.12.11 20:57]
+boa noite
+
+micaela jimenez, [2026.12.11 20:57]
+Boa noite
+
+Joaquim Marcelino, [2026.12.11 20:57]
+boa noite
+
+Eduardo, [2026.12.11 20:58]
+boa noite
+
+Victor De Avila, [2026.12.11 20:58]
+[ Foto ]
+
+Roger, [2026.12.11 20:58]
+boa noite
+
+Sandra, [2026.12.11 20:58]
+boa noite
+
+sofia, [2026.12.11 20:59]
+boas
+
+luis, [2026.12.11 20:59]
+presente
+
+Fabi123, [2026.12.11 20:59]
+boa noite
+
+Sérgio Manuel, [2026.12.11 20:59]
+boas
+
+William, [2026.12.11 20:59]
+Boa noite
+
+Roberto, [2026.12.11 20:59]
+Boa noite
+
+Dani, [2026.12.11 20:59]
+Boa noite
+
+Roque, [2026.12.11 20:59]
+boa noite
+
+Carolina, [2026.12.11 21:00]
+boa noite
+
+conceição Portugal, [2026.12.11 21:00]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc5fa37df7bb1229bed5ba5050abcdcd621569913840b5bac505d5ac0c63bf29.png)
+[Contexto 2](../../assets/originals/bdc4149377fe2be4d3c3bdd8c9a4813aa0802dd13e171f35e67213f7af3a7581.png)
+[Contexto 3](../../assets/originals/f9eba300c84cc13e92597b435d76f14d182b72e3fed5a3f25275b16ef29fd29a.png)
+[Contexto 4](../../assets/originals/90f80a34d70db74da5e7da7d1e7b8f8143bed5099aa93ddd411d78a7b9b16b10.png)
+[Contexto 5](../../assets/originals/2171651d7b7a05a6f93a944012b3dde66089da233070f70f3b48ff8390184c15.png)
+[Contexto 6](../../assets/originals/69c500a98127cec65025b89e9c94c31e66b63ac68971ae26f89afa02cc4777f3.png)
+[Contexto 7](../../assets/originals/0cb6e53a4e86d46f7293d3d1c3c7f9b4e63c444ef8dab7c0038f729032d55140.png)
+[Contexto 8](../../assets/originals/d96daa6d264fd99f2bb8885c3839edb6e4255a1d4686fcf5d81c41dcd38ad55e.png)
+
