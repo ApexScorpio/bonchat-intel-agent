@@ -6740,3 +6740,248 @@ Manuel, [2026.12.11 20:10]
 Bia noite
 ```
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/76cc6268c2c60db23ea8af5b54dec9cc0bdd4e032585ec6e7e2af5d37bd8690f.png)
+
+```text
+António, [2026.12.11 20:10]
+4
+
+Paulo, [2026.12.11 20:10]
+2
+
+paty, [2026.12.11 20:10]
+2
+
+Neuza Alexandra, [2026.12.11 20:10]
+4
+
+Arlete, [2026.12.11 20:10]
+boa noite
+
+Pedro Costa, [2026.12.11 20:10]
+5
+
+pedro sousa, [2026.12.11 20:10]
+1
+
+fahig, [2026.12.11 20:10]
+1
+
+CostaIvo, [2026.12.11 20:10]
+1
+
+Marta, [2026.12.11 20:10]
+Ajudei 1
+```
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/ee8a3d685335b4a3baa1f6eb18d9cd03fecece5ac9241a778e8a24d9d17ff2f0.png)
+
+```text
+Goncalves, [2026.12.11 20:10]
+22 dias tenho eu
+
+jak, [2026.12.11 20:10]
+3
+
+Ricardo, [2026.12.11 20:10]
+1
+
+Tatiana, [2026.12.11 20:10]
+1
+
+Dylan M70🇪🇬, [2026.12.11 20:10]
+2
+
+Darcylene, [2026.12.11 20:10]
+Ajudei a entrar 13 no
+
+António, [2026.12.11 20:10]
+4
+
+Paulo, [2026.12.11 20:10]
+2
+
+paty, [2026.12.11 20:10]
+2
+
+Neuza Alexandra, [2026.12.11 20:10]
+4
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/fe3fce1a897e6825c5de24eb36ea2924e21ad3df9d8bc79bbd84601b09cd80dd.png)
+
+```text
+Mónica Pinheiro, [2026.12.11 20:10]
+3
+
+Leituga, [2026.12.11 20:10]
+4
+
+Adolfo, [2026.12.11 20:10]
+1
+
+Pedro Soares, [2026.12.11 20:10]
+1
+
+Brito, [2026.12.11 20:10]
+4
+
+pedro, [2026.12.11 20:10]
+3 novos l1
+
+Goncalves, [2026.12.11 20:10]
+22 dias tenho eu
+
+jak, [2026.12.11 20:10]
+3
+
+Ricardo, [2026.12.11 20:10]
+1
+
+Tatiana, [2026.12.11 20:10]
+1
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/b36c69988705124b2ba5d9a84cab354070a6db2e397f021b8d8591c4b9b319e2.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:09]
+Então, hoje quero perguntar a todos:
+Nos últimos 10 dias, a quantos membros L1 ajudaste?
+Quantos novos agentes entraram na tua equipa?
+Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+Depois da última reunião, o que fizeste pela tua equipa?
+
+TIMI-Jonathan, [2026.12.11 20:10]
+Cada um de vós deve falar sobre o que fez nestes 10 dias enquanto líder de equipa.
+
+CZ, [2026.12.11 20:10]
+3
+
+Dany, [2026.12.11 20:10]
+2
+
+Farias, [2026.12.11 20:10]
+4
+
+junior, [2026.12.11 20:10]
+Boa noite
+
+Mónica Pinheiro, [2026.12.11 20:10]
+3
+
+Leituga, [2026.12.11 20:10]
+4
+
+Adolfo, [2026.12.11 20:10]
+1
+
+Pedro Soares, [2026.12.11 20:10]
+1
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/d46fad4bb10fa094e04cd322afbdf822f1573ba15243b4ef1bdc5def91e15ef1.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:07]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+
+TIMI-Jonathan, [2026.12.11 20:08]
+Cada agente deve verificar: nos últimos 10 dias, o que mudou na tua equipa?
+
+TIMI-Jonathan, [2026.12.11 20:08]
+Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
+
+TIMI-Jonathan, [2026.12.11 20:09]
+Então, hoje quero perguntar a todos:
+Nos últimos 10 dias, a quantos membros L1 ajudaste?
+Quantos novos agentes entraram na tua equipa?
+Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+Depois da última reunião, o que fizeste pela tua equipa?
+
+TIMI-Jonathan, [2026.12.11 20:10]
+Cada um de vós deve falar sobre o que fez nestes 10 dias enquanto líder de equipa.
+
+CZ, [2026.12.11 20:10]
+3
+
+Dany, [2026.12.11 20:10]
+2
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/4c7b766516204114dd752bc3a03bb3ace2e3813a72ce83fe62553fc0c64685ad.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:03]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+TIMI-Jonathan, [2026.12.11 20:05]
+Código de resgate da sorte: 394996
+
+TIMI-Jonathan, [2026.12.11 20:07]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+
+TIMI-Jonathan, [2026.12.11 20:08]
+Cada agente deve verificar: nos últimos 10 dias, o que mudou na tua equipa?
+
+TIMI-Jonathan, [2026.12.11 20:08]
+Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
+```
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/0809bf823084b5f04516abe04ca9eb4f72335a36933cf2373f354f21c0a47e29.png)
+
+```text
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:03]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+TIMI-Jonathan, [2026.12.11 20:05]
+Código de resgate da sorte: 394996
+
+TIMI-Jonathan, [2026.12.11 20:07]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+```
+

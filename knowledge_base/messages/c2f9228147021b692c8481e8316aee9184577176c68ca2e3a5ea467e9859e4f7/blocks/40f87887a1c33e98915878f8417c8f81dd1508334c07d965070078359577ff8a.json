@@ -1,0 +1,84 @@
+{
+  "raw_text": "António, [2026.12.11 20:10]\r\n4\r\n\r\nPaulo, [2026.12.11 20:10]\r\n2\r\n\r\npaty, [2026.12.11 20:10]\r\n2\r\n\r\nNeuza Alexandra, [2026.12.11 20:10]\r\n4\r\n\r\nArlete, [2026.12.11 20:10]\r\nboa noite\r\n\r\nPedro Costa, [2026.12.11 20:10]\r\n5\r\n\r\npedro sousa, [2026.12.11 20:10]\r\n1\r\n\r\nfahig, [2026.12.11 20:10]\r\n1\r\n\r\nCostaIvo, [2026.12.11 20:10]\r\n1\r\n\r\nMarta, [2026.12.11 20:10]\r\nAjudei 1",
+  "raw_sha256": "ad47448716d02fc0df350612a94a91763c3d2040373a2cff4ca558c924162140",
+  "native_headers": [
+    {
+      "author": "António",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 0
+    },
+    {
+      "author": "Paulo",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 34
+    },
+    {
+      "author": "paty",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 66
+    },
+    {
+      "author": "Neuza Alexandra",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 97
+    },
+    {
+      "author": "Arlete",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 139
+    },
+    {
+      "author": "Pedro Costa",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 180
+    },
+    {
+      "author": "pedro sousa",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 218
+    },
+    {
+      "author": "fahig",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 256
+    },
+    {
+      "author": "CostaIvo",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 288
+    },
+    {
+      "author": "Marta",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "offset": 323
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    532,
+    234
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:26:20.332756",
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 16.225068300031126,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "6d328110c01bb9084d81d2f9e47b07c0ebf134c29ffde9b5d533e6d88447ef3b",
+  "block_id": "40f87887a1c33e98915878f8417c8f81dd1508334c07d965070078359577ff8a",
+  "original_sha256": "76cc6268c2c60db23ea8af5b54dec9cc0bdd4e032585ec6e7e2af5d37bd8690f",
+  "context_image": "knowledge_base/assets/originals/76cc6268c2c60db23ea8af5b54dec9cc0bdd4e032585ec6e7e2af5d37bd8690f.png",
+  "context_image_kind": "conversation_screenshot"
+}
