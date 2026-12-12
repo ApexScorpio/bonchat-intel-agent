@@ -1081,3 +1081,302 @@ Alice, [2026.12.11 19:36]
 [ Foto ]
 ```
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/d79c8b06f879e961fb83824c215d64ed40f6f6de82195c1f37d7e4cadf7df051.png)
+
+```text
+Raquel, [2026.12.11 19:36]
+boas
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/ccd09992a49ede65d9f383a6b2a607987e3de6ee1a06497f8fe5066389d3f65c.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/741ee9bcba71efaf27dea19e91ac9b7d7e397691679eada1814dc91b9e37f714.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/eb48a113117543074d2e5d562c81f6b7c6a750862d7d9384dc6292c9652f1d0a.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/0ed41b5287e0963c02c71037a6ba168bb51b88629001afd472597a31c62b6908.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c9c7567742cc9325c0934e6870a0b763392b08c789416b17db47bd5900eafb60.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/348342bc79a449226ef6ea71a06033e23e0858d84ebb919807d7ec38852d4c8e.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/42b83668e3dc61c1fca589052230dc7a7256eeb4a70abe45361dbb37b02497e9.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/410d70195adfc08f243cdf9ce15a53386546429b5b25b2f238ec8d7a19a87727.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/0d52f7107ed063f69d15f8d5f2d1cb3f78d5504268186a90a7f8eb8220ee101e.png)
+
+```text
+Sally, [2026.12.11 19:36]
+present
+
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/4885f144962f2edad9bc6729818ccd869b405392899562bdf86f23d47a68453d.png)
+
+```text
+Lopez, [2026.12.11 19:36]
+Presente
+
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
