@@ -7962,3 +7962,120 @@ Jvieira Assistente, [2026.12.11 12:31]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7670731ff6abe13f3f391c58a2634bdf28af3a1801e7c8966395591c7da06040.png)
 
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/8db5e155b6630075b143a7f79aec41c4e91de8eb2cb58531bde97695ad14601b.png)
+
+```text
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+😎
+
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Katty, [2026.12.11 12:25]
+[ Foto ]
+
+Katty, [2026.12.11 12:25]
+😍😍
+
+Violeta, [2026.12.11 12:29]
+Digo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?
+
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7670731ff6abe13f3f391c58a2634bdf28af3a1801e7c8966395591c7da06040.png)
+[Contexto 2](../../assets/originals/b5b81120bdf90a2a5ac3770b1d2a39e0bfb127c171a7599d200319583b714a89.png)
+[Contexto 3](../../assets/originals/da7290d4a1a532b5b48abbabfc1941d9939b070bfae1ca22fb76b99f4e272e60.png)
+[Contexto 4](../../assets/originals/8ad6fdd45c3002690b63aef227dea7a55ebdb30f60a9eddf21c7bfeba65c1934.png)
+[Contexto 5](../../assets/originals/65704c6f0acd3a431781a6e119b7f90a93c8bdc987261be429599dcdeecc1af4.png)
+[Contexto 6](../../assets/originals/8ea2607b0bfae72665fdc1c126a80f6868cf2bdd0c5e8907ca7807f8148c079f.png)
+[Contexto 7](../../assets/originals/6038b6f5971b619398590d7f52d33f311cecd66725f55868ac6b5eff99fb4c54.png)
+[Contexto 8](../../assets/originals/8db5e155b6630075b143a7f79aec41c4e91de8eb2cb58531bde97695ad14601b.png)
+
+## Bloco 416
+
+[Imagem de contexto](../../assets/originals/780ba60fe2f0acfaf694400f21cb7af50a16b786b93daf04bdce009268cbdfd8.png)
+
+```text
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+luis Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+😎
+
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8db5e155b6630075b143a7f79aec41c4e91de8eb2cb58531bde97695ad14601b.png)
+[Contexto 2](../../assets/originals/b20d7e78b6a6ddbbd6330d422a5886bddf8dda0e5e7b688698a47fa74a09ae72.png)
+[Contexto 3](../../assets/originals/ae8373f7aa4ae29b61b8e8fda022bb52125735787110c00f980aca8744f1e4d1.png)
+[Contexto 4](../../assets/originals/8ded96662be6ea037cf9c3e786815c80a6bc675d7b1dfc436acdff51826f9600.png)
+[Contexto 5](../../assets/originals/34bf2edc04f99d43eb6f76526b40a0bcbffb7be947622d8e9e0eebee925dbe1f.png)
+[Contexto 6](../../assets/originals/42fd4163ee355eb2e3ce33c77cf071e784ffdb745f6124d972d6c91a66fd4fd7.png)
+[Contexto 7](../../assets/originals/6965be7e714c5bbe889b8e9e1f4a3cc09b27b6384d90a3cc7e88d527712050fe.png)
+[Contexto 8](../../assets/originals/780ba60fe2f0acfaf694400f21cb7af50a16b786b93daf04bdce009268cbdfd8.png)
+
