@@ -1,0 +1,48 @@
+{
+  "raw_text": "João, [2026.12.11 15:14]\r\nSó agora é que soube: já é possível comprar produtos de benefício no TIMI Mall, é verdade?\r\n\r\nramonsampaio, [2026.12.11 15:16]\r\n[ Foto ]\r\n\r\nramonsampaio, [2026.12.11 15:16]\r\nacabo de fazer o investimento no novo produto da timi mall, vamos pra cima\r\n\r\nTIMI Mall — Administrador, [2026.12.11 15:17]\r\nSe hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.",
+  "raw_sha256": "d8bc57496af8888614ecb06c3a879cd645c60547e18548a7e4798160594b1c57",
+  "native_headers": [
+    {
+      "author": "João",
+      "date": "2026-12-11",
+      "time": "15:14",
+      "offset": 0
+    },
+    {
+      "author": "ramonsampaio",
+      "date": "2026-12-11",
+      "time": "15:16",
+      "offset": 120
+    },
+    {
+      "author": "ramonsampaio",
+      "date": "2026-12-11",
+      "time": "15:16",
+      "offset": 166
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "15:17",
+      "offset": 278
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    709,
+    206
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:11:50.159786",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.466740800067782,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "4823986bfff0f3ab632a9ca2180e876e11f6bbd8846584302d9757ee90604eaf",
+  "block_id": "d44d6b3cf084f2660addfd308ca042318f02fc53404608d30bbcae081e4b6a8e",
+  "original_sha256": "69c92d9b7f295c50511c723f0721d6f4bde7f3cafcaa81686e50f41ff4196362",
+  "context_image": "knowledge_base/assets/originals/69c92d9b7f295c50511c723f0721d6f4bde7f3cafcaa81686e50f41ff4196362.png",
+  "context_image_kind": "conversation_screenshot"
+}
