@@ -403,3 +403,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e398d4fc6e6e38c2294e7d18b5d6910ad9368872010d7f09b9d0e4f21af3aaa7.png)
 [Contexto 8](../../assets/originals/75ae6df0a272ca19b4658a6ab2c88cb0e7ad5d3d771d3ff88b8b6147a63efdf1.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/f1bd805dd4a3cf6e1ffd50b56ba8aede4fecac3ab9e572ee1c150007c5d768c0.png)
+
+```text
+Belmiro, [2026.12.12 10:47]
+[ Foto ]
+
+Belmiro, [2026.12.12 10:47]
+Ontem à noite recebi 375 USDT. Hoje planeio usar estes fundos para ajudar vários colegas a participarem no período de experiência, para que sintam o rendimento diário de 30 USDT do dispositivo T4.
+
+Xinha, [2026.12.12 10:50]
+[ Foto ]
+
+Xinha, [2026.12.12 10:50]
+[ Foto ]
+
+TIMI, [2026.12.12 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:51]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+rosa, [2026.12.12 10:56]
+bom dia
+
+Carlos, [2026.12.12 10:57]
+[ Foto ]
+
+Carlos, [2026.12.12 10:57]
+O carregamento das contas TIMI MALL dos membros da equipa já foi concluído. Aguardamos as 12h00 para começar a comprar.
+
+JE Castanheira, [2026.12.12 10:57]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 10:57]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 10:57]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99a045ee1f078b4afc02ddefc541e2a3022746646210124cdac0d668c4f0d7ba.png)
+[Contexto 2](../../assets/originals/1a7be4f821f9e65b0c7335b725a71b18f1bd1223bb1791d1038e5e344e5b2e6c.png)
+[Contexto 3](../../assets/originals/ac3eee8c45776b67e8dd7b7be619582ba052594170c26eb121b57f26e12af9f0.png)
+[Contexto 4](../../assets/originals/fad15ed0e55170787fb450c5161ba7faced0137ddf88445e5ba1e0da852874a2.png)
+[Contexto 5](../../assets/originals/a967ce76a02b35aadb6745e2992aebfc346b270e82d48874b895bf19b0839158.png)
+[Contexto 6](../../assets/originals/03d7d6fb320454622dcd278c6214d99ed14d036cfb8e5ede65a80b8d7722acb3.png)
+[Contexto 7](../../assets/originals/f90442cc1cfdd4ea78ee9eef5329dafcf740220c57ae904615f2fadbfe7f611c.png)
+[Contexto 8](../../assets/originals/f1bd805dd4a3cf6e1ffd50b56ba8aede4fecac3ab9e572ee1c150007c5d768c0.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/a18b5a2250e97e12c9322a9aeb771eedc098cd2d499ecbbefcc062d0c301e156.png)
+
+```text
+António, [2026.12.12 10:34]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+[ Foto ]
+
+Marisa, [2026.12.12 10:34]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+O meu amigo, depois de ter concluído ontem a experiência com o dispositivo T4, pediu-me hoje para o ajudar a completar a diferença de 1.110 USDT para comprar o dispositivo T4, tornar-se parceiro TIMI e gerar rendimentos no TIMI. O meu amigo juntou-se ao TIMI sem problemas.
+
+Marisa, [2026.12.12 10:35]
+Obrigada Theodore
+
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+milenita Fernandes, [2026.12.12 10:36]
+Bom dia a todos nós
+
+António, [2026.12.12 10:37]
+[ Foto ]
+
+António, [2026.12.12 10:38]
+Olá a todos, sou o António. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Belmiro, [2026.12.12 10:47]
+[ Foto ]
+
+Belmiro, [2026.12.12 10:47]
+[ Foto ]
+
+Belmiro, [2026.12.12 10:47]
+Ontem à noite recebi 375 USDT. Hoje planeio usar estes fundos para ajudar vários colegas a participarem no período de experiência, para que sintam o rendimento diário de 30 USDT do dispositivo T4.
+
+Xinha, [2026.12.12 10:50]
+[ Foto ]
+
+Xinha, [2026.12.12 10:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1bd805dd4a3cf6e1ffd50b56ba8aede4fecac3ab9e572ee1c150007c5d768c0.png)
+[Contexto 2](../../assets/originals/b1c73486543f1c836094761dd90a8f8a4d4352c60675e415e7ea274170e1b17b.png)
+[Contexto 3](../../assets/originals/2cc28eb6f0f49643650ae9fb517ca669769d79ab54c74c7970443a4c57bc81bc.png)
+[Contexto 4](../../assets/originals/aae5520d765132b0e1546a46eb7261cb2adf9ef70da07e8d74a70c87b6ad830c.png)
+[Contexto 5](../../assets/originals/a1b257aad4c88f30fc8291a06b971eb2734896b997061b671ae2fe270618a975.png)
+[Contexto 6](../../assets/originals/807dca4324dd1ea98d9cd2550c296adefc037f3a762e0b9bb96c640c776ed3ce.png)
+[Contexto 7](../../assets/originals/ee6d6d37d40e53f54968a442e8c64657ba337819ff22b93ee94065fb3c72cf37.png)
+[Contexto 8](../../assets/originals/a18b5a2250e97e12c9322a9aeb771eedc098cd2d499ecbbefcc062d0c301e156.png)
+
