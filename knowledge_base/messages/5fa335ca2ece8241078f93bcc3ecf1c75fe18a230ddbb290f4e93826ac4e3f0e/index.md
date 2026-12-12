@@ -2229,3 +2229,105 @@ TIMI-Jonathan, [2026.12.11 20:38]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7e4d81352808a9f2bacd20ba2a2981f19c3d7350a8442094801ff0306428037a.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/1c0c17737dc1c7cfe752426dbacb0965d01a1e59f8895e73b7d4039d2137c6d5.png)
+
+```text
+Xinha, [2026.12.11 20:36]
+obrigado
+
+Rui Santos, [2026.12.11 20:36]
+total de 110 agentes
+
+Carlos Samuel de Sousa, [2026.12.11 20:36]
+nos últimos 10 dias andei um L1 a chegar a agente junior e, em breve, este mesmo parceiro, vai retribuir, fazendo de mim, um Agente nível 2.
+Por outro lado, tendo outro L1 que teve muitas dificuldades mas aguardo que chegue a Agente Junior antes do final do ano.
+
+Maria Santos, [2026.12.11 20:36]
+Parabéns aos vendedores
+
+Teixeira, [2026.12.11 20:36]
+Sim
+
+Afonso, [2026.12.11 20:36]
+boa noite
+
+Sirlei Aparecida Silva, [2026.12.11 20:36]
+excelente reunião
+
+Rosamila, [2026.12.11 20:36]
+parabéns aos vencedores
+
+Bytaciana, [2026.12.11 20:36]
+obrigado
+
+João Dias, [2026.12.11 20:36]
+👍
+
+perdomo, [2026.12.11 20:36]
+boa reunião,  obrigada
+
+Costalonga, [2026.12.11 20:36]
+68 ganhou mais uma vez parabéns
+
+calais, [2026.12.11 20:36]
+Ainda não
+
+Manuel, [2026.12.11 20:36]
+não 👎 consegui visualizar
+
+Iris, [2026.12.11 20:37]
+Recebi meu primeiro salário de agente hoje
+
+Placido, [2026.12.11 20:37]
+Excelente reunião🤝
+
+julio fonseca, [2026.12.11 20:37]
+muito obrigado
+
+Liliana, [2026.12.11 20:37]
+obrigado
+
+Duarte, [2026.12.11 20:37]
+reunião top
+
+isac dantas, [2026.12.11 20:37]
+muito bom
+
+Demetrius, [2026.12.11 20:37]
+parabénss
+
+Brice Cunha, [2026.12.11 20:37]
+Como funciona este sorteio?
+Não estou a entender nada.
+
+ekira, [2026.12.11 20:37]
+Eu também
+
+VerAntunes, [2026.12.11 20:37]
+reunião top
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e4d81352808a9f2bacd20ba2a2981f19c3d7350a8442094801ff0306428037a.png)
+[Contexto 2](../../assets/originals/2709a2f946ae7712f24e4f2ba116a69e581d0f5ddcdc5fde971607068c9d66aa.png)
+[Contexto 3](../../assets/originals/f7703c88996fc0fe9d54990a9387ea3c468f77fe522fba533ea6a5c92ff83970.png)
+[Contexto 4](../../assets/originals/e35b44e09ba6d8fe0032dcc7d6cc0eb021b882e13bb3d84f9936237e192ebf35.png)
+[Contexto 5](../../assets/originals/632e765a75754f65e435ffb0d65a70f5f82d2ef1690d2a9a675ad6b09dd37779.png)
+[Contexto 6](../../assets/originals/5190dd1fb075cd3092d94313e1b22c57ad587e7ad0bf479add186c9532524354.png)
+[Contexto 7](../../assets/originals/ca0fb781c4c8083761743982ea6a2e3d9e450727504524a2de302687c3b9122d.png)
+[Contexto 8](../../assets/originals/1c0c17737dc1c7cfe752426dbacb0965d01a1e59f8895e73b7d4039d2137c6d5.png)
+
