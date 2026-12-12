@@ -2098,3 +2098,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb19a777fae2d8a9431a8e43281cf1778883bce3c23e898ee23ce7c6ca25fb62.png)
 [Contexto 8](../../assets/originals/0350e685d7e385ad8a8946e5972bef0a0357529ca2e3425ca1aebefbb72390b3.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/b58c2f673adc9f3066b94786a72e725607664b747e95ae6b626f02e9bff619e5.png)
+
+```text
+ekira, [2026.12.11 20:38]
+👏🏽👏🏽👏🏽
+
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+
+Costalonga, [2026.12.11 20:38]
+Paranbéns aos vencedores
+
+edouard, [2026.12.11 20:38]
+Obrigado
+
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+
+António Freitas, [2026.12.11 20:39]
+obrigado
+
+André, [2026.12.11 20:39]
+obrigado
+
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+
+Mary B., [2026.12.11 20:39]
+Parabéns para os vencedores
+
+cynthia, [2026.12.11 20:39]
+Parabéns aos vencedores ❤️❤️
+
+Sâmara, [2026.12.11 20:39]
+meu salário ainda não caiu.
+
+Costalonga, [2026.12.11 20:39]
+não dá pra ver direito 😢
+
+maria quintinhas, [2026.12.11 20:40]
+Parabéns  aus vencedores  mas eu n tive direito
+
+jak, [2026.12.11 20:40]
+Parabéns ao vendedor
+
+maria quintinhas, [2026.12.11 20:40]
+au numero
+
+Manuel, [2026.12.11 20:40]
+parabéns aos parceiros vencedores
+
+paloma, [2026.12.11 20:40]
+obrigada
+
+joaquim, [2026.12.11 20:40]
+Não consigo ver
+
+Fabiano, [2026.12.11 20:40]
+parabéns aos vencedores
+
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0350e685d7e385ad8a8946e5972bef0a0357529ca2e3425ca1aebefbb72390b3.png)
+[Contexto 2](../../assets/originals/651815a6b5ec217e8a57e13daf65158bcb9c06069802e2250f7540dc0adf286e.png)
+[Contexto 3](../../assets/originals/41209df1382e3d29a6dd8c1318be1c5b76c0169ad80338d88f15cfe2cb7246a1.png)
+[Contexto 4](../../assets/originals/8c45de9d09c0beef94810a9620826db162f1a1aaff7510084745c4e5ad88a329.png)
+[Contexto 5](../../assets/originals/cc7ff2275d84aabd720c3309f62bc96e2c37b0a0f0593176e37814ed5bcec6bc.png)
+[Contexto 6](../../assets/originals/12fbf80a62cae31cfeb85e7c4467412410736b75a17a61f12b70ec4e13f20f61.png)
+[Contexto 7](../../assets/originals/06c19710534a8c4f01832603257e3ddc6ca5457103ea99c6b6a69251fa9f660b.png)
+[Contexto 8](../../assets/originals/b58c2f673adc9f3066b94786a72e725607664b747e95ae6b626f02e9bff619e5.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/8be384e19f83acef5dacf08634cec438a0d2b52a7688e65b41f03353ceb1ccb0.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+
+Da Silva, [2026.12.11 20:38]
+[ Foto ]
+
+Marco, [2026.12.11 20:38]
+Parabéns aos vencedores
+
+Fernanda, [2026.12.11 20:38]
+obrigada
+
+Aliona, [2026.12.11 20:38]
+480 é meu número
+
+ekira, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+Andreia Christiane, [2026.12.11 20:38]
+presente
+
+Bica, [2026.12.11 20:38]
+obrigado
+
+ekira, [2026.12.11 20:38]
+👏🏽👏🏽👏🏽
+
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+
+Costalonga, [2026.12.11 20:38]
+Paranbéns aos vencedores
+
+edouard, [2026.12.11 20:38]
+Obrigado
+
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+
+António Freitas, [2026.12.11 20:39]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/212d35256b58979a30a5221c49fb53f65ef56fafa9885874567631905ca22c48.png)
+[Contexto 2](../../assets/originals/76e46afe4548d0932f88c90f7031cf7b4ad5d4b8808e4d586aa28e7caa89f613.png)
+[Contexto 3](../../assets/originals/63ed902076a52bb93d7a5d3def2db24d80b6b7646b038954fdda86c9ab0f5dd7.png)
+[Contexto 4](../../assets/originals/586808d560f7a0c6de8dd1bcd10308bfc0cedd6b3048096201b8215cd304b847.png)
+[Contexto 5](../../assets/originals/ca7ed46f528f71ecec7a66f8ca9d8840c596fbbc2f33b315e3528eabfdca18b1.png)
+[Contexto 6](../../assets/originals/4822d23015636abaf7fc0fe84da83421d5ebf3b4fabf88d517c7f4f93aa5473c.png)
+[Contexto 7](../../assets/originals/ea9815458b5d8fa29f1498de15c28207b1cbe96c6e7afe544b983eb1bffce41e.png)
+[Contexto 8](../../assets/originals/8be384e19f83acef5dacf08634cec438a0d2b52a7688e65b41f03353ceb1ccb0.png)
+
