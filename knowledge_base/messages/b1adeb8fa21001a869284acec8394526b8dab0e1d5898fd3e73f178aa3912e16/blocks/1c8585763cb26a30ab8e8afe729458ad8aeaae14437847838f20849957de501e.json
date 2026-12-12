@@ -1,0 +1,48 @@
+{
+  "raw_text": "Inês, [2026.12.11 21:03]\r\nTambém estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.\r\n\r\nAlice, [2026.12.11 21:03]\r\n[ Foto ]\r\n\r\nAlice, [2026.12.11 21:03]\r\nA minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.\r\n\r\nTIMI-Jonathan, [2026.12.11 21:04]\r\nDado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.\r\n\r\nAmanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.",
+  "raw_sha256": "ec163fcd4ce98a973571a26a909a52196500a625accffe6957a0c9b8a45048a7",
+  "native_headers": [
+    {
+      "author": "Inês",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 156
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 195
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:04",
+      "offset": 314
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    713,
+    188
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T04:40:44.321527",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.52820249996148,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "b1adeb8fa21001a869284acec8394526b8dab0e1d5898fd3e73f178aa3912e16",
+  "frame_hash": "50ecb63bbbea46f98ae7c30267da58fbaec615c4c77a6a4fc2d73e8ce79f709d",
+  "block_id": "1c8585763cb26a30ab8e8afe729458ad8aeaae14437847838f20849957de501e",
+  "original_sha256": "8ea5786a10a2daf98a7d62b2ee1ebca5d6d450041f48084a181fdb1e2e55f4e0",
+  "context_image": "knowledge_base/assets/originals/8ea5786a10a2daf98a7d62b2ee1ebca5d6d450041f48084a181fdb1e2e55f4e0.png",
+  "context_image_kind": "conversation_screenshot"
+}

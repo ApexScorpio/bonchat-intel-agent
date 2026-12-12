@@ -1,0 +1,54 @@
+{
+  "raw_text": "Celeste, [2026.12.11 21:02]\r\n[ Foto ]\r\n\r\nCeleste, [2026.12.11 21:02]\r\nPreciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?\r\n\r\nTIMI-Jonathan, [2026.12.11 21:03]\r\nAs vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.\r\n\r\nAmanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.\r\n\r\nDado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.\r\n\r\nInês, [2026.12.11 21:03]\r\nTambém estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.\r\n\r\nAlice, [2026.12.11 21:03]\r\n[ Foto ]",
+  "raw_sha256": "3021c414401e4c8fa2033772393e8f6aeb073d82ffe3e0546ff1db004a585999",
+  "native_headers": [
+    {
+      "author": "Celeste",
+      "date": "2026-12-11",
+      "time": "21:02",
+      "offset": 0
+    },
+    {
+      "author": "Celeste",
+      "date": "2026-12-11",
+      "time": "21:02",
+      "offset": 41
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 161
+    },
+    {
+      "author": "Inês",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 618
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 774
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    713,
+    384
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T04:41:09.306332",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.163475399953313,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "b1adeb8fa21001a869284acec8394526b8dab0e1d5898fd3e73f178aa3912e16",
+  "frame_hash": "e49255e89d996cef8d2e9a8f7d90e4603d4d82b18035c6bfdc2d33ef85f2c7f3",
+  "block_id": "fe16abf5bca1e809accadc56898711f306d8a5b2bf1f2c1aec81a940aa83516c",
+  "original_sha256": "c70eda2b155258911c39d17152f2d8a35955da766cef07aadbc1027fe248c5b1",
+  "context_image": "knowledge_base/assets/originals/c70eda2b155258911c39d17152f2d8a35955da766cef07aadbc1027fe248c5b1.png",
+  "context_image_kind": "conversation_screenshot"
+}
