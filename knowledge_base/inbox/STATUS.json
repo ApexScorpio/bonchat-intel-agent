@@ -1,19 +1,24 @@
 {
-  "at": "2026-12-12T04:00:49.228134",
+  "at": "2026-12-12T04:01:14.447276",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; mensagem anterior ao dia pedido confirmada por copia nativa",
+      "group_header_verified": true,
       "scan_key": "0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 45.89,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3/index.md",
+      "remote_commit": "2c4ea0224857b134f2e54a45680189ba58ad90f1"
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -55,7 +60,9 @@
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [],
+  "scans": [
+    "0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3"
+  ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
@@ -63,7 +70,7 @@
     "native_copy_seconds": 6.953,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 46.016
+    "elapsed_seconds": 71.234
   },
   "purpose": null,
   "scope_id": null,
@@ -788,12 +795,7 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 488,
       "captured_at": "2026-12-12T02:46:08.641659"
-    },
-    {
-      "scan_key": "0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3",
-      "channel": "Grupo de Recompensas por Objetivos 1",
-      "frames": 1,
-      "captured_at": "2026-12-12T04:00:40.771280"
     }
-  ]
+  ],
+  "latest_native_commit": "2c4ea0224857b134f2e54a45680189ba58ad90f1"
 }
