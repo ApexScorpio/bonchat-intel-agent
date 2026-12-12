@@ -1447,3 +1447,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f9ef9c293d2046590c88eef0cb89ad9f43b3c4a88b59323ae5e8d52fd29fd1a9.png)
 [Contexto 8](../../assets/originals/b650d36304352fd7ff111d2569e9d54637293d10ff463eab99c156b7abf86f14.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/6fc84974c7150ad109bf2586704cb39968c6e9dccc9e8825afaa84d7659bcaf4.png)
+
+```text
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+
+Man, [2026.12.11 19:26]
+Sim
+
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b650d36304352fd7ff111d2569e9d54637293d10ff463eab99c156b7abf86f14.png)
+[Contexto 2](../../assets/originals/3dd73932876cd8c9dbf7a5b32d76cd3a1449bd47495aa5e39a11641e19f8c42d.png)
+[Contexto 3](../../assets/originals/8a2a52f1c1c6270d43d804772cc1643b817a3345d46fa8287d681f2115a5a1d0.png)
+[Contexto 4](../../assets/originals/1b20bbc3fb28793211ab63d52dd6a69361657b02b39eeae665b9d43cbdf74e03.png)
+[Contexto 5](../../assets/originals/fd8a7c873d26b09593073c134caab96066d0458b2fa1046d7a88370a56b29fa8.png)
+[Contexto 6](../../assets/originals/6de0029c455fd7b72e17eab05654d763811f1d26c96f534800545c9065310f90.png)
+[Contexto 7](../../assets/originals/44aef0be9136d8c4f17d433a9d94981934247e88da2417693eeed534b492d9a4.png)
+[Contexto 8](../../assets/originals/6fc84974c7150ad109bf2586704cb39968c6e9dccc9e8825afaa84d7659bcaf4.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/1870975496c9a0f803083442c7d6d4a9aa8f1f94956a6062a6e06ef34cd0affe.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6fc84974c7150ad109bf2586704cb39968c6e9dccc9e8825afaa84d7659bcaf4.png)
+[Contexto 2](../../assets/originals/6926f18bde7a5d1873111c24575d60cfcc2843f9802e769ab5462700984da23a.png)
+[Contexto 3](../../assets/originals/8da354774414cbbaf1d2d48ab90569ffb84e15bb8e53bf9fce38077b9b57891e.png)
+[Contexto 4](../../assets/originals/c81b4c9aa37bc925e4c18ac211f42b3d846a2d4332c2d05bcd97a477f9f51e31.png)
+[Contexto 5](../../assets/originals/4b2bf5c74314f722f5e357eb442adc13a3161bfbc5709ea331e03b64a102ca05.png)
+[Contexto 6](../../assets/originals/95235e6927f7969f79efd5736754c9695b2cd8e3056ea0367f6a82410aa43c42.png)
+[Contexto 7](../../assets/originals/fdd24d19484b0c03eef6573e572896d05e0460505ae177c64d51bec2518d1901.png)
+[Contexto 8](../../assets/originals/1870975496c9a0f803083442c7d6d4a9aa8f1f94956a6062a6e06ef34cd0affe.png)
+
