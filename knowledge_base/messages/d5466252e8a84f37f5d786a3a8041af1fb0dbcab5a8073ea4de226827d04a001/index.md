@@ -1230,3 +1230,151 @@ Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
 Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/3a988c512c7224f15a5d268da289e64776e9541e69b67a309a5f2be1601c4e6a.png)
+
+```text
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+
+ciri, [2026.12.11 21:12]
+obrigada excelente
+
+ricardo, [2026.12.11 21:13]
+obrigado Jhonatan
+
+Pedrosa, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/6d4471fecaf3d2ad39c36989653620e73d49f46a6f304a9e1e70976de2d8527c.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+
+ciri, [2026.12.11 21:12]
+obrigada excelente
+
+ricardo, [2026.12.11 21:13]
+obrigado Jhonatan
+
+Pedrosa, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/3f3f74fab9e0a2d78320bc1832f245dfb114053e2ebd629c93ce706868b21d80.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+A vitória vem ao os poucos
+
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+
+ciri, [2026.12.11 21:12]
+obrigada excelente
+
+ricardo, [2026.12.11 21:13]
+obrigado Jhonatan
+
+Pedrosa, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/9179f7ceba601eff42b874f5c1347548f94930b518c79e0308dfa5c416ff0860.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+A vitória vem ao os poucos
+
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/ebcc3c16d0fb73c823eafbd83b8a23846dc0b5317a5186584e38dfffebad2694.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+A vitória vem ao os poucos
+
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/3589b846db45375069df960416c784099b74a9c4f95bee2652861b253bd08690.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/3460ee8c18f7e9036e5965ce3d45aa58af120931567b3867ecd1d3476dacfe03.png)
+
+```text
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/d5e0048371149ef140dae7af2393edbd6f02c310812ebd8c577251bbacbba76d.png)
+
+```text
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
