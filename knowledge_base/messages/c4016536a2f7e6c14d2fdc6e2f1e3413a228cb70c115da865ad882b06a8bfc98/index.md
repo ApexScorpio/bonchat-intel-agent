@@ -1887,3 +1887,96 @@ Santiago, [2026.12.11 12:02]
 [ Foto ]
 ```
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/2fcb9b820d644402491b03c679f28f74e7ade1838c0b20ae5384ee3675d02054.png)
+
+```text
+JE Castanheira, [2026.12.11 10:15]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:15]
+Levantamento MALL com sucesso 👍
+
+Santiago, [2026.12.11 12:01]
+[ Foto ]
+
+Santiago, [2026.12.11 12:02]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/48bf173fc882556f0046ccb9153f6265d1073ec4e966d63883372f964baa2c74.png)
+
+```text
+JE Castanheira, [2026.12.11 10:15]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:15]
+Levantamento MALL com sucesso 👍
+
+Santiago, [2026.12.11 12:01]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/0e86cc6c3ca035cfe1dbacf07f5ba6e514f2b69f31d2009f5653dac783b4ccd9.png)
+
+```text
+Ion Ursu, [2026.12.11 00:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:15]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:15]
+Levantamento MALL com sucesso 👍
+
+Santiago, [2026.12.11 12:01]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/0a57f651a402e00fd6f814802b55c110342b59c633cf8a7e07be759503ee3d79.png)
+
+```text
+Ion Ursu, [2026.12.11 00:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:15]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/0af56278fb772cc7fee36690d695a9b17ef8c20bdae10fb339e247669fe91dba.png)
+
+```text
+Ion Ursu, [2026.12.11 00:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:15]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/a72cff1acdf3a0dab2d870ea0208a238b85d413c98d41e7470ef35830d135d36.png)
+
+```text
+pedrini, [2026.12.10 23:33]
+gratidão amigo
+
+JE Castanheira, [2026.12.10 23:44]
+👏👏👏
+
+Ion Ursu, [2026.12.11 00:24]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:15]
+[ Foto ]
+```
+
