@@ -292,3 +292,159 @@ Constança, [2026.12.11 19:33]
 [ Foto ]
 ```
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/6abf1492c9a44e5b370bbb995dbba4519e2ac2f46c7b750cbc4554afde452115.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Bob, [2026.12.11 19:33]
+qual é o link da transmissão em direto
+
+Constança, [2026.12.11 19:33]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/396db1fdf8d9b59f7e1baf001f2c4cc94a4269f6b789591a36b9b8932e8e64ba.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Bob, [2026.12.11 19:33]
+qual é o link da transmissão em direto
+
+Constança, [2026.12.11 19:33]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/5ab0485421cedfc1e3d9b8191f14a04cc8dc2625537244d566ae542ee202381f.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Bob, [2026.12.11 19:33]
+qual é o link da transmissão em direto
+
+Constança, [2026.12.11 19:33]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/01598bccb1bdcf9a183307995ef47e26b8e78b2289b6ddfb85d2c52e27bce7bf.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Bob, [2026.12.11 19:33]
+qual é o link da transmissão em direto
+
+Constança, [2026.12.11 19:33]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/caf6daa52f7ffbcfc8cf6ac73a4e756420cb06353f708ff382aaf0ddd09d5ba1.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Bob, [2026.12.11 19:33]
+qual é o link da transmissão em direto
+
+Constança, [2026.12.11 19:33]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a3ea4b513a0ec4303a7164fd7f95b0745b404961554578e12ea482280e815a94.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Bob, [2026.12.11 19:33]
+qual é o link da transmissão em direto
+
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/199acbabce16eb8d78858bb21ea4771d453545f9c6a054d23df473a94e8f4f41.png)
+
+```text
+Bob, [2026.12.11 19:33]
+qual é o link da transmissão em direto
+
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/f32a6de4367d8e8ccb37db264f3d73a55d9440d0bb39f2b07568606a6f7f700f.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/14bb4daceb0b1c0d4556b951a1e166e0d799b184003ed5e33f0880461e78d799.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/74d53dfcd22d9ccd3ab15c7b5de7da5a979d8da3e7e6496ac9a03e61b1f64edb.png)
+
+```text
+Constança, [2026.12.11 19:33]
+[ Foto ]
+
+Constança, [2026.12.11 19:33]
+Ajudei o amigo que convidei a experimentar o dispositivo T4 durante 3 dias a comprar o dispositivo T4: completou a diferença e conseguiu comprar o dispositivo T4 com sucesso, tornando-se parceiro TIMI. 😊😊👏
+
+iris, [2026.12.11 19:34]
+👏👏👏👏👏
+
+rosi, [2026.12.11 19:34]
+[ Foto ]
+```
+
