@@ -2856,3 +2856,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7cf69b5c589a4093960c3bdd0f600d5193ee2f723ee431aa23c806a73b100ef.png)
 [Contexto 8](../../assets/originals/3a6ebd49c02c02714ab353c0174973ea223c67fac01f0e15e731032181bf3798.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/283e5cceaca70103312ab8aab9db2ffb30f64d5e622e7486d5133a2d30e59c39.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Gervásio, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:17]
+Diga lá a que horas fez a compra
+
+Diana, [2026.12.11 12:18]
+[ Foto ]
+
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a6ebd49c02c02714ab353c0174973ea223c67fac01f0e15e731032181bf3798.png)
+[Contexto 2](../../assets/originals/7d85bb23ed7864b29eea1ddce246d221cc6cdc07a8f1bf223edab964e4bbdf22.png)
+[Contexto 3](../../assets/originals/2cc5e9f7264fbfbd8830866a1752b0b519ea3cbfb32573aad95890754d64f034.png)
+[Contexto 4](../../assets/originals/fba9f694112091f26087e15a4e05c33bcd23a29d1e23582123cfd3b2152ce912.png)
+[Contexto 5](../../assets/originals/028eef69b316fa44b724c81a12532efb51981cea8909e760c29811ed939c3bfa.png)
+[Contexto 6](../../assets/originals/6c71921487adf65c7257c8c7b958205f8112132f646f9b3c212785aa56606808.png)
+[Contexto 7](../../assets/originals/2af72b592e9635a52fb74a2e983f9b9068a78c70ad1796c8bfd3efcadb074101.png)
+[Contexto 8](../../assets/originals/283e5cceaca70103312ab8aab9db2ffb30f64d5e622e7486d5133a2d30e59c39.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/ec9729a20d68c636ab14654fc533e0276eae0cae287264dcd418e6cb721ab7d8.png)
+
+```text
+Violeta, [2026.12.11 12:15]
+porque não conta?
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+
+Amílcar, [2026.12.11 12:15]
+[ Foto ]
+
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+
+Violeta, [2026.12.11 12:16]
+segunda feira tem 24h, não?
+
+Rodrigues, [2026.12.11 12:16]
+O seu superior deve indicar lhe o endereço de convite para poder baixar a aplicação
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f909739121846e17a8ee35a22455f84e3d3f925bb7d828827c29d584ffd905ea.png)
+[Contexto 2](../../assets/originals/3b98cbb4c26171146f85f9bef346bc8357c585b86dea06c494bbc55e3add8cd9.png)
+[Contexto 3](../../assets/originals/a8e51d19cd8c555d51d7efa18ac3cb0ea6ce1028538a4393cf60b7cf573f9593.png)
+[Contexto 4](../../assets/originals/b47da52669aa570e00eb7cbaae30772057f7843d0395580c905fbc3fa299d905.png)
+[Contexto 5](../../assets/originals/6ae3dfcd8b3bbb85bea093877ea4a1564a76d739da8dece26d95e413762f3843.png)
+[Contexto 6](../../assets/originals/0fe0c1c98c732d5c703364a2144721645ba02b6c076a7587a19af313f8e3e04b.png)
+[Contexto 7](../../assets/originals/cd57acbfe7d47409e6bb369824a40d9c2d545fd99d022c1049a5927783e533ea.png)
+[Contexto 8](../../assets/originals/ec9729a20d68c636ab14654fc533e0276eae0cae287264dcd418e6cb721ab7d8.png)
+
