@@ -2420,3 +2420,246 @@ machado, [2026.12.11 20:45]
 Parabéns aos vencedores 👏👏👏
 ```
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/e4787fcf27f30d946e19481013e0e84385014924699cb54a23f31a542965064d.png)
+
+```text
+Telmo, [2026.12.11 20:44]
+👏👏👏
+
+Alis, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Paulo, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Júlio, [2026.12.11 20:44]
+👏
+
+Gonçalo, [2026.12.11 20:44]
+👏👏👏👏
+
+Neuza Alexandra, [2026.12.11 20:44]
+👏👏
+
+Pedrosa, [2026.12.11 20:44]
+Parabéns 🎉
+
+Castro, [2026.12.11 20:44]
+👏👏👏👏
+
+Nora Teixeira, [2026.12.11 20:44]
+Parabéns aos ganhadores 👏🏻👏🏻👏🏻👏🏻🎉🎉👏🏻🍀
+
+doces, [2026.12.11 20:44]
+Parabéns aos parceiros excelentes que receberam a recompensa. 👏👏👏👏👏👏
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/bdbcc37bc0bd39d019fcc4f9211d1f9173691ecdc037eed53ba52e98e03612f4.png)
+
+```text
+Jhonatan, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Tiago Jorge, [2026.12.11 20:44]
+👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:44]
+🫶 parabéns aos vencedores 🫶🏻
+
+Suzana Alcantara, [2026.12.11 20:44]
+Parabéns a todos os colegas que foram premiados
+
+Carvalho etc, [2026.12.11 20:44]
+👏🏿👏🏿👏🏿
+
+Gisele, [2026.12.11 20:44]
+Parabéns aos ganhadores!!! 👏👏👏
+
+Telmo, [2026.12.11 20:44]
+👏👏👏
+
+Alis, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Paulo, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Júlio, [2026.12.11 20:44]
+👏
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/16c30fee564ff1fcfea476f42ca079ed65853d24a390bcd900b6023d269da6c6.png)
+
+```text
+Alicia, [2026.12.11 20:44]
+👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾
+
+Alessandro, [2026.12.11 20:44]
+👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Costa, [2026.12.11 20:44]
+👏👏
+
+Hernâni, [2026.12.11 20:44]
+👏
+
+Tavares, [2026.12.11 20:44]
+👏👏👏👏
+
+Ju Oliveira, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Jhonatan, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Tiago Jorge, [2026.12.11 20:44]
+👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:44]
+🫶 parabéns aos vencedores 🫶🏻
+
+Suzana Alcantara, [2026.12.11 20:44]
+Parabéns a todos os colegas que foram premiados
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/9a71e3676e6e81a9d297ec553bb8de450b0c4f4c4f1a2d62d70b79c5116d7631.png)
+
+```text
+Silva, [2026.12.11 20:44]
+🙏👏
+
+Simão, [2026.12.11 20:44]
+👏👏👏👏
+
+calais, [2026.12.11 20:44]
+🥳🥳🥳
+
+Jhonatan, [2026.12.11 20:44]
+parabéns aos sortudos
+
+Alex, [2026.12.11 20:44]
+👏👏👏👏👏👏
+
+Suzana Dos Anjos Rodrigues, [2026.12.11 20:44]
+👏👏👏👏
+
+Alicia, [2026.12.11 20:44]
+👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾
+
+Alessandro, [2026.12.11 20:44]
+👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Costa, [2026.12.11 20:44]
+👏👏
+
+Hernâni, [2026.12.11 20:44]
+👏
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/a003f0de939e79a34a5dc8b87c12dada1b821d106a230fab629185ebbdeaf17f.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:43]
+Vamos todos dar uma salva de palmas calorosa para felicitar todos os sortudos premiados desta noite! 👏🎉
+
+Fatima Carvalho, [2026.12.11 20:43]
+E mesmo assim roda da sorte😊
+
+CelinaG, [2026.12.11 20:44]
+👏👏👏👏
+
+Teixeira, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Ruan, [2026.12.11 20:44]
+👏👏👏👏👏👏👏
+
+Silva, [2026.12.11 20:44]
+🙏👏
+
+Simão, [2026.12.11 20:44]
+👏👏👏👏
+
+calais, [2026.12.11 20:44]
+🥳🥳🥳
+
+Jhonatan, [2026.12.11 20:44]
+parabéns aos sortudos
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/55c9960e55b81f66d161512a0e4e1a469952b94c1ad87aa87fdffa6db189d761.png)
+
+```text
+Heverton, [2026.12.11 20:43]
+poxa vida
+
+Esteves, [2026.12.11 20:43]
+Parabéns aos vencedores
+
+dudu, [2026.12.11 20:43]
+parabens aos vencedores
+
+Reginaldo Junior, [2026.12.11 20:43]
+também não vejo direito, mesmo baixando
+
+Alessandro, [2026.12.11 20:43]
+parabéns
+
+TIMI-Jonathan, [2026.12.11 20:43]
+Vamos todos dar uma salva de palmas calorosa para felicitar todos os sortudos premiados desta noite! 👏🎉
+
+Fatima Carvalho, [2026.12.11 20:43]
+E mesmo assim roda da sorte😊
+
+CelinaG, [2026.12.11 20:44]
+👏👏👏👏
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/0f71a7534444d37cfa56b049d9ef08da776d2add25154ed79bf5fa01b2a3ae0f.png)
+
+```text
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+
+Heverton, [2026.12.11 20:43]
+156*
+
+Ana Silva, [2026.12.11 20:43]
+nada... Parabéns aos que foram sorteados!
+
+Heverton, [2026.12.11 20:43]
+kkkk
+
+marcelo vieira, [2026.12.11 20:43]
+Com 2 números e não calhou nada
+
+Heverton, [2026.12.11 20:43]
+poxa vida
+
+Esteves, [2026.12.11 20:43]
+Parabéns aos vencedores
+
+dudu, [2026.12.11 20:43]
+parabens aos vencedores
+
+Reginaldo Junior, [2026.12.11 20:43]
+também não vejo direito, mesmo baixando
+```
+
