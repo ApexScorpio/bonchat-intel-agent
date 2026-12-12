@@ -1,0 +1,48 @@
+{
+  "raw_text": "Alice, [2026.12.11 10:24]\r\n[ Foto ]\r\n\r\nDayana, [2026.12.11 10:25]\r\n[ Foto ]\r\n\r\nDayana, [2026.12.11 10:25]\r\nMais um levantamento concluído com sucesso. Obrigada Timi!\r\n\r\nAlice, [2026.12.11 10:25]\r\nOlá a todos, sou a Alice. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.\r\n\r\nNível de adesão do novo membro: 1300 USDT (T4)\r\nComissão de recrutamento obtida desta vez: 195 USDT\r\nRendimento de hoje até agora: 195 USDT\r\nAgradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.",
+  "raw_sha256": "d2ada04ba8b30efaaf8f1ed7117f4464f96ba60dac6e8f24fac3f092a1db872e",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "10:24",
+      "offset": 0
+    },
+    {
+      "author": "Dayana",
+      "date": "2026-12-11",
+      "time": "10:25",
+      "offset": 39
+    },
+    {
+      "author": "Dayana",
+      "date": "2026-12-11",
+      "time": "10:25",
+      "offset": 79
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "10:25",
+      "offset": 169
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    612,
+    260
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:31:14.993434",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.7199935000389814,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "466c268c5c9a5b9708a0cbd349e29b50c752f96c6cc247e3eaf5a3093fefdbba",
+  "block_id": "29f9ce1101cd4a90acd6bbc398b28b0fa277e7fbae94ba333582706279f74410",
+  "original_sha256": "f31aeba63a206f66b2b74e01232114fbb9ee18b99a9bb2f2e4ae34e3177ff91e",
+  "context_image": "knowledge_base/assets/originals/f31aeba63a206f66b2b74e01232114fbb9ee18b99a9bb2f2e4ae34e3177ff91e.png",
+  "context_image_kind": "conversation_screenshot"
+}
