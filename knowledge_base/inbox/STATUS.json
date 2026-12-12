@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T00:03:33.517253",
+  "at": "2026-12-12T00:03:50.098277",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (sobreposicao corrigida)",
   "target_date": "2026-12-11",
@@ -138,7 +138,11 @@
       "native_blocks": 1,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_MESSAGE_HEADERS_MISSING"
+      "error_code": "BONCHAT_NATIVE_MESSAGE_HEADERS_MISSING",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/79bf43abdc7c96509d7ec51c89ffe357f825c766b8508fe923809d2c12b83998/index.md",
+      "remote_commit": "8b26774e0921f7704717dd1389e7a03b9391c3a1"
     }
   },
   "complete": false,
@@ -151,7 +155,8 @@
     "dd3a0e09f6cdf7868b101950f2cdcfe3916c4c0a4b0d8105c47a549be56a0496",
     "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77",
     "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
-    "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb"
+    "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+    "79bf43abdc7c96509d7ec51c89ffe357f825c766b8508fe923809d2c12b83998"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -160,7 +165,7 @@
     "native_copy_seconds": 251.624,
     "reused_frames": 1,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 593.891
+    "elapsed_seconds": 610.469
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -820,13 +825,7 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 18,
       "captured_at": "2026-12-11T23:51:38.663869"
-    },
-    {
-      "scan_key": "79bf43abdc7c96509d7ec51c89ffe357f825c766b8508fe923809d2c12b83998",
-      "channel": "TIMI--NO.08",
-      "frames": 2,
-      "captured_at": "2026-12-12T00:02:47.618135"
     }
   ],
-  "latest_native_commit": "ca6ecf6b764f1ae8fdf968aed09f05d301031a14"
+  "latest_native_commit": "8b26774e0921f7704717dd1389e7a03b9391c3a1"
 }
