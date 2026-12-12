@@ -16009,3 +16009,162 @@ JE Castanheira, [2026.12.11 10:14]
 [ Foto ]
 ```
 
+## Bloco 689
+
+[Imagem de contexto](../../assets/originals/db0ae657dfa9c13951e05b50ee54c2c41366d465dcd9ea6ba3545ae5b4d25ea0.png)
+
+```text
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+
+JE Castanheira, [2026.12.11 10:14]
+[ Foto ]
+```
+
+## Bloco 690
+
+[Imagem de contexto](../../assets/originals/226d10520b0414866442f43f840cf1443560b5c7cadc1fa9fa37b1176a8bc7af.png)
+
+```text
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 691
+
+[Imagem de contexto](../../assets/originals/3fa4f792099cdf9db8fd9241fa874d65bc5400e79d662697c09d38f02a7629f1.png)
+
+```text
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 692
+
+[Imagem de contexto](../../assets/originals/ade5eb143fb79c0ce8d18b070083ef9b3eb34192058abd11aaebdf20c2050951.png)
+
+```text
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 693
+
+[Imagem de contexto](../../assets/originals/81f5bc8b8cc4a54ca9bf880e70c3de4eb94268003d322964984ab27c99e58e0f.png)
+
+```text
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+
+Daisy, [2026.12.11 10:12]
+[ Foto ]
+```
+
+## Bloco 694
+
+[Imagem de contexto](../../assets/originals/f6003cc74be48f55e0fab344b359a1a99e24e5011dccfa874bfc7daae6abb974.png)
+
+```text
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Daisy, [2026.12.11 10:11]
+Bom dia
+
+Daisy, [2026.12.11 10:12]
+Mais um levantamento efetuado com sucesso
+```
+
+## Bloco 695
+
+[Imagem de contexto](../../assets/originals/3ae79b0725bbfe5adc8c5985b23947f5564489d8f60fd7275a2c3170fbb491ea.png)
+
+```text
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Theodore, [2026.12.11 00:28]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+```
+

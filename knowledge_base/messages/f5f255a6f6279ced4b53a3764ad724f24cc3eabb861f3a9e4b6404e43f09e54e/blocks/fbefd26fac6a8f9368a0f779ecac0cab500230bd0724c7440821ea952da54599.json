@@ -1,0 +1,48 @@
+{
+  "raw_text": "Theodore, [2026.12.11 00:28]\r\nEste é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.\r\n\r\nDaisy, [2026.12.11 10:11]\r\nBom dia\r\n\r\nDaisy, [2026.12.11 10:12]\r\nMais um levantamento efetuado com sucesso\r\n\r\nDaisy, [2026.12.11 10:12]\r\n[ Foto ]",
+  "raw_sha256": "fdedf3fc7df1c12f96a61a94e8a1cbba92c053123852a39b0e2a536e2ffc9b6b",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-11",
+      "time": "00:28",
+      "offset": 0
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-11",
+      "time": "10:11",
+      "offset": 171
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-11",
+      "time": "10:12",
+      "offset": 209
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-11",
+      "time": "10:12",
+      "offset": 281
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    544,
+    216
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:33:28.724993",
+  "selected_messages": 5,
+  "header_count_matches_selection": false,
+  "elapsed_seconds": 2.4819119999883696,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "4fe060724194a598cc9d04747753d5ecaef5304bb9f281b03a5063a37f98a638",
+  "block_id": "fbefd26fac6a8f9368a0f779ecac0cab500230bd0724c7440821ea952da54599",
+  "original_sha256": "ade5eb143fb79c0ce8d18b070083ef9b3eb34192058abd11aaebdf20c2050951",
+  "context_image": "knowledge_base/assets/originals/ade5eb143fb79c0ce8d18b070083ef9b3eb34192058abd11aaebdf20c2050951.png",
+  "context_image_kind": "conversation_screenshot"
+}
