@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T18:54:58.419342",
+  "at": "2026-12-12T18:55:23.094353",
   "mode": "text_only",
   "shift": "RECUPERACAO_SUPERVISIONADA_CONTEXTMENU_11",
   "target_date": "2026-12-11",
@@ -126,13 +126,14 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "d79dd90d16d5e409b113d206b7ec0ff67d6691d5d5e6fdc745645812e6b7c2ab",
       "frames": 67,
       "native_blocks": 11,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "NATIVE_BATCH_WINDOW_CHANGED"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -169,7 +170,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 27.172
+    "elapsed_seconds": 51.844
   },
   "purpose": null,
   "scope_id": null,
