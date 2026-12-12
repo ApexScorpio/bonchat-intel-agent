@@ -6127,3 +6127,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1a63c2d44f26a5b166b6557a11b033e683d619d82e92b67463899c92435f332e.png)
 [Contexto 8](../../assets/originals/39dcf7a3dcb9c4d7d6321947e8c612aa7ff7be65a79ecf458022887184abc545.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/e1abc9a2767a3467d83a858cba0d9e7d3abcd438704d4bba4495689187426895.png)
+
+```text
+TIMI, [2026.12.11 18:05]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+
+Quintino, [2026.12.11 18:07]
+[ Foto ]
+
+Quintino, [2026.12.11 18:07]
+Salário recebido. 
+Obrigado James.
+
+TIMI, [2026.12.11 18:11]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.11 18:11]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+
+Márcio Santos, [2026.12.11 18:11]
+[ Foto ]
+
+Márcio Santos, [2026.12.11 18:12]
+[ Foto ]
+
+Márcio Santos, [2026.12.11 18:12]
+salário recebido , obrigado Theodore 👍
+
+Paulo Ramalho, [2026.12.11 18:14]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.11 18:14]
+salario recebido.  Obrigado Theodore
+
+Eduardo Pita, [2026.12.11 18:16]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/178dac59b41048ca6e1ca6832528f83120138ca2ec5823d8e1e0910889484da3.png)
+[Contexto 2](../../assets/originals/fc40e4756bcd6d176c05dad832bd201c8ac509503db7c2ceb961fc64eef7a514.png)
+[Contexto 3](../../assets/originals/6d8f79de76da41bc4db9cf52f1879a6d404a0b11b6a566db5303bd4e43267345.png)
+[Contexto 4](../../assets/originals/30e037b3d1de2b377e8244e766fb1939dbffe234a40d7c05ae8dee19dd49522c.png)
+[Contexto 5](../../assets/originals/bf758ce96e5f3e2c73cf9195bff24811270a56465a269b61d6b72def439c1735.png)
+[Contexto 6](../../assets/originals/673a072e9bee209100fef2d8cf4e4818659809e8fd0d6ce78a20eb70e0e21175.png)
+[Contexto 7](../../assets/originals/0442f438cb7ee1dc3bcea34770a7de2b882a30080cb2be9f9ba3761c5fb40f9b.png)
+[Contexto 8](../../assets/originals/e1abc9a2767a3467d83a858cba0d9e7d3abcd438704d4bba4495689187426895.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/e91aac0a7f462dc1ced42399d23a90293d7681ec6adf6b49c4adf529fbe47e44.png)
+
+```text
+Jvieira Assistente, [2026.12.11 17:32]
+[ Foto ]
+
+TIMI, [2026.12.11 17:44]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:44]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+WSousa, [2026.12.11 17:48]
+Boa meu garoto que orgulho
+É a equipe se desenvolvendo. 👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼
+
+Ana Carolina, [2026.12.11 17:59]
+Olá a todos! Sou o Ana.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 300 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas: 506 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Rodrigues, [2026.12.11 18:01]
+[ Foto ]
+
+Rodrigues, [2026.12.11 18:01]
+Mais um salário de agente 🙏, a Timi e o Alexey nunca falham 🙏🙏, muito obrigada
+
+TIMI, [2026.12.11 18:02]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:03]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.11 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:05]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+
+Quintino, [2026.12.11 18:07]
+[ Foto ]
+
+Quintino, [2026.12.11 18:07]
+Salário recebido. 
+Obrigado James.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1abc9a2767a3467d83a858cba0d9e7d3abcd438704d4bba4495689187426895.png)
+[Contexto 2](../../assets/originals/3850b508a94da273e34a61ebe523247f4532544b54f627e0cfbe8642620adade.png)
+[Contexto 3](../../assets/originals/c9f4b86bb11f34caaad646bf6d6351d43afd02f64635196a2cfb238f7322211b.png)
+[Contexto 4](../../assets/originals/9a9a86a54d2df6324a3d738c26b600b3e7d4c4e4a4c3b538c7e7d181bc75b502.png)
+[Contexto 5](../../assets/originals/3a3ce3903b649d1cb9474a06ea4838de5338b1fe6e0e1ec8697ee2e4e021820a.png)
+[Contexto 6](../../assets/originals/64c2c2fb7f75e6c34d0ff394068e20cd585eaa7398d1fa818034a497032f672e.png)
+[Contexto 7](../../assets/originals/45818e45945491268fb4306a50a41d45840e3e650b6002b7239d72046915faa1.png)
+[Contexto 8](../../assets/originals/e91aac0a7f462dc1ced42399d23a90293d7681ec6adf6b49c4adf529fbe47e44.png)
+
