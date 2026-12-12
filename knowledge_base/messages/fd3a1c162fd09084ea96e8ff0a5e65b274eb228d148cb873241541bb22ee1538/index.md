@@ -2633,3 +2633,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1207aa3264e7f736f43baecaaf351f8e78773d3c7cb11f24749f635266355a89.png)
 [Contexto 8](../../assets/originals/e49bdeb9a9fe18622587fc922606762cc80654749541f03c2af7bcb16e85a6f2.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/dc96c3a2fe8c2423d751ca2a2cfcf994f0965767b6ee5a7eff80afcd130f86e7.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+
+Rafael Reis, [2026.12.11 12:42]
+[ Foto ]
+
+Justino, [2026.12.11 12:42]
+[ Foto ]
+
+Goncalves, [2026.12.11 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e49bdeb9a9fe18622587fc922606762cc80654749541f03c2af7bcb16e85a6f2.png)
+[Contexto 2](../../assets/originals/fb9c84318dc838c8cd207a1647952fcd640e95c2c8698cee2f5cc94cd0c1d1fb.png)
+[Contexto 3](../../assets/originals/d19837a3cd8496cadfe49d90d779d80cec7d74ad09b134f53474e02530c4bc9d.png)
+[Contexto 4](../../assets/originals/365c9cd807b8138a097274fd77bec4c4c9058af74ac5e64315daa2e403a27701.png)
+[Contexto 5](../../assets/originals/082c863dc98a148ec07a0d7225bd99171279c43ee8c31e3e305b020680c14f2d.png)
+[Contexto 6](../../assets/originals/45abf227c99cae1e760104d31de499ce3ffa3ddae25d66a41039a8627cda34ea.png)
+[Contexto 7](../../assets/originals/0e66e4d1a6eb55f35097f54817cc6596ade6dbc7903bb0661f60fe7e36d8fe54.png)
+[Contexto 8](../../assets/originals/dc96c3a2fe8c2423d751ca2a2cfcf994f0965767b6ee5a7eff80afcd130f86e7.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/af64bdb253efdc25fb621cf15a8b3322efbab419559693189eca8961ef80afc7.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Inês, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+
+Pedro Morais, [2026.12.11 12:42]
+[ Foto ]
+
+Bruno, [2026.12.11 12:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec5cf0062703f39efed1dd22007a3c268af28b6ffed9d4ea274a658d61499593.png)
+[Contexto 2](../../assets/originals/99db8ddaef9b219ddffa6800a59dd5fc739b5513ef94d98fa1a7e88288f408b9.png)
+[Contexto 3](../../assets/originals/afba4f12e220c4b5e70f985e68cf799dc66f1c282a23937c6b0155e1e36dadc4.png)
+[Contexto 4](../../assets/originals/0a05544f5d5562b473baa7b75339ca4896604a3d864883f6056c2d0aef9681bc.png)
+[Contexto 5](../../assets/originals/ee219f7698d532571bfe7e247d4423fedc6b86f12a05416379d52baa58a7e614.png)
+[Contexto 6](../../assets/originals/ca0c60272c869a38b9f19cdcb19845eea323268e2c1fa65df01ffd3b245f6e9f.png)
+[Contexto 7](../../assets/originals/546b5824cca632e1032e74c383a441791429990b1a06928e2d024bac1d35a9dd.png)
+[Contexto 8](../../assets/originals/af64bdb253efdc25fb621cf15a8b3322efbab419559693189eca8961ef80afc7.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/523986090ea13fa5b54bfc08ae16a3da350f0a99a3180e045586b6cd31f67504.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Katty, [2026.12.11 12:25]
+[ Foto ]
+
+Katty, [2026.12.11 12:25]
+😍😍
+
+Violeta, [2026.12.11 12:29]
+Digo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?
+
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Inês, [2026.12.11 12:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af64bdb253efdc25fb621cf15a8b3322efbab419559693189eca8961ef80afc7.png)
+[Contexto 2](../../assets/originals/86c7f069314fe57e1163f8461722494f37eca60192e6955f74c5bfbbfe1ebf9f.png)
+[Contexto 3](../../assets/originals/ee5ac5e29d528c8f8afeb150e1277c492d68942f8eab8c3b6de03e25da1563b4.png)
+[Contexto 4](../../assets/originals/e14bd69e609da7208291096ba10fd26a7645314f65577c06775541ce1edaffda.png)
+[Contexto 5](../../assets/originals/69c305cea5e159193873a431ab19c8ff48a1939311e35ee778e683eb517de5d9.png)
+[Contexto 6](../../assets/originals/dbcf8134e0c353377535af9b46552a6d005fff503ca8ed60a01e83464f89e4a4.png)
+[Contexto 7](../../assets/originals/1ae3ed6dd116177821686f8c83184c3b5899f957f5a3a83f1b07d6026c94a4cd.png)
+[Contexto 8](../../assets/originals/523986090ea13fa5b54bfc08ae16a3da350f0a99a3180e045586b6cd31f67504.png)
+
