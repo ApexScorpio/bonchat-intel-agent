@@ -1,0 +1,50 @@
+{
+  "raw_text": "nuno, [2026.12.11 19:59]\r\n[ Foto ]\r\n\r\nCelsius, [2026.12.11 19:59]\r\n[ Foto ]\r\n\r\nF.lopes, [2026.12.11 19:59]\r\nboa noite\r\n\r\nAndre Oliveira, [2026.12.11 19:59]\r\nBoa noite",
+  "raw_sha256": "880e43d5d45429391abd4de299f5b20401191513bd28a747ab40c7e18e8c8712",
+  "native_headers": [
+    {
+      "author": "nuno",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 0
+    },
+    {
+      "author": "Celsius",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 38
+    },
+    {
+      "author": "F.lopes",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 79
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 121
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    581,
+    548
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:51:54.478043",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.2871547000249848,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "650ffc8b89f2432717ecaf373c6adf4ffd1679f29852d29a303afe0dcf96490e",
+  "block_id": "c0993c1d6f4872acf413c778730c8f8761aaa28737c11682dde6d3c93be9ca76",
+  "original_sha256": "cbde3b5d7a065acb32cdcebf5a5536c37423cfe16e2f0b7035f2f7f18a5dd662",
+  "context_image": "knowledge_base/assets/originals/cbde3b5d7a065acb32cdcebf5a5536c37423cfe16e2f0b7035f2f7f18a5dd662.png",
+  "context_image_kind": "conversation_screenshot"
+}

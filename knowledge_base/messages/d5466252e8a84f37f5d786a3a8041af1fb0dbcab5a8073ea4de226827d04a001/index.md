@@ -9128,3 +9128,168 @@ madalena rocha, [2026.12.11 19:59]
 [ Foto ]
 ```
 
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/545afe62059afe812fbc4e308dfb9fdf2c1ba7614de39cc81be5e0cdd04267fa.png)
+
+```text
+nuno, [2026.12.11 19:59]
+[ Foto ]
+
+Celsius, [2026.12.11 19:59]
+[ Foto ]
+
+F.lopes, [2026.12.11 19:59]
+boa noite
+
+Andre Oliveira, [2026.12.11 19:59]
+Boa noite
+
+madalena rocha, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/cbde3b5d7a065acb32cdcebf5a5536c37423cfe16e2f0b7035f2f7f18a5dd662.png)
+
+```text
+nuno, [2026.12.11 19:59]
+[ Foto ]
+
+Celsius, [2026.12.11 19:59]
+[ Foto ]
+
+F.lopes, [2026.12.11 19:59]
+boa noite
+
+Andre Oliveira, [2026.12.11 19:59]
+Boa noite
+```
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/6bac6223d9a449e4e654b8dcc99637dcbc7c0fd29c49c3f99c8dae12acadd7d2.png)
+
+```text
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+
+Celsius, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/ade7a6176ae678a58e89a48627f30bece2f8c1fb586b6e0f90e0a55039a4771c.png)
+
+```text
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+
+Ana Silva, [2026.12.11 19:59]
+boa noite
+
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/9f2f0df4a227080a26e1168191321e806786933c03e9c4f017abf53a043a2f83.png)
+
+```text
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+
+Ana Silva, [2026.12.11 19:59]
+boa noite
+
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/859729dd36474e046f859f98f3219dd059f6a7ee0cd689c2d9b523b16b5f6beb.png)
+
+```text
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+
+Ana Silva, [2026.12.11 19:59]
+boa noite
+
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/e59cf6f54fa2e415a3e877b2779f62889a6b4b8fc37135fa9403b07ed5b82996.png)
+
+```text
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/9dda14db68ffa0ba1ddaf2de199325915e16544a35ec618006e60590a0413163.png)
+
+```text
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/37408682a7a254e8973243c87c73e791b264e6df6cb8a5dde3e19002af11983e.png)
+
+```text
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+```
+
