@@ -1,0 +1,50 @@
+{
+  "raw_text": "Radu, [2026.12.11 19:58]\r\nBoa noite\r\n\r\nBruno Ferreira, [2026.12.11 19:59]\r\npresente\r\n\r\nBob, [2026.12.11 19:59]\r\n[ Foto ]\r\n\r\ncosta, [2026.12.11 19:59]\r\nboa noite",
+  "raw_sha256": "e9add669cbd684ed60db9d662f4071320c29f25f0700f661a28a4bee9b45ccee",
+  "native_headers": [
+    {
+      "author": "Radu",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 0
+    },
+    {
+      "author": "Bruno Ferreira",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 39
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 87
+    },
+    {
+      "author": "costa",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 124
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    236
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:09:00.914595",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4450771999545395,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "8b928aea7412d10873128e0e84c578ae89855103760bf900ade3fa96088fd06f",
+  "block_id": "f37b3dde2a1bba410f10fa21df304b40d331aeb0ba27d4ecda44a526b0a74062",
+  "original_sha256": "6ee3883d7890736e0eae89d6033ccaa037178e2e4046fc19d3c3b0d8591dedc2",
+  "context_image": "knowledge_base/assets/originals/6ee3883d7890736e0eae89d6033ccaa037178e2e4046fc19d3c3b0d8591dedc2.png",
+  "context_image_kind": "conversation_screenshot"
+}

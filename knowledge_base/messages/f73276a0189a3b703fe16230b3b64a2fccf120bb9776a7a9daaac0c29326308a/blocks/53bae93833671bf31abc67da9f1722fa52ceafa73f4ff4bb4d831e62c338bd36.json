@@ -1,0 +1,56 @@
+{
+  "raw_text": "pedrini, [2026.12.11 19:58]\r\nboa noite\r\n\r\nDamaso, [2026.12.11 19:58]\r\nBoas\r\n\r\nRadu, [2026.12.11 19:58]\r\nBoa noite\r\n\r\nBruno Ferreira, [2026.12.11 19:59]\r\npresente\r\n\r\nBob, [2026.12.11 19:59]\r\n[ Foto ]",
+  "raw_sha256": "8100345ade6a8f9f8d3ad38ffe9a642a2426a5f8b7bae26927988071f998f9a3",
+  "native_headers": [
+    {
+      "author": "pedrini",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 0
+    },
+    {
+      "author": "Damaso",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 42
+    },
+    {
+      "author": "Radu",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 78
+    },
+    {
+      "author": "Bruno Ferreira",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 117
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 165
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    238
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:08:48.793610",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2662670999998227,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "95a29de100ddad8c19ac383de0c94089fd945927cfd2c3b349224d3766f3970a",
+  "block_id": "53bae93833671bf31abc67da9f1722fa52ceafa73f4ff4bb4d831e62c338bd36",
+  "original_sha256": "83ef7ecf255494f2c089a09165ec2070be68fb42a538efc3941346cae91b8f20",
+  "context_image": "knowledge_base/assets/originals/83ef7ecf255494f2c089a09165ec2070be68fb42a538efc3941346cae91b8f20.png",
+  "context_image_kind": "conversation_screenshot"
+}

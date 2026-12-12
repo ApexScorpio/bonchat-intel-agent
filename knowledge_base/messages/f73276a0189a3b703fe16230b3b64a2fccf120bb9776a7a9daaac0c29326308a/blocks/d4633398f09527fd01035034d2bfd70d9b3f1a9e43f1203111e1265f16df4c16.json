@@ -1,0 +1,50 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:59]\r\n[ Foto ]\r\n\r\ncosta, [2026.12.11 19:59]\r\nboa noite\r\n\r\nAguiar, [2026.12.11 19:59]\r\nBoa noite\r\n\r\nVictória Alves ✨, [2026.12.11 19:59]\r\nBoa noite",
+  "raw_sha256": "dcaf2db8edbc4bd8325f4c6554fc83df6951016cc8e2de3e09aa998ec34a1cfb",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 0
+    },
+    {
+      "author": "costa",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 37
+    },
+    {
+      "author": "Aguiar",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 77
+    },
+    {
+      "author": "Victória Alves ✨",
+      "date": "2026-12-11",
+      "time": "19:59",
+      "offset": 118
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    234
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:09:12.543876",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.242272200062871,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "98db37d3c06c422585aa3b2eac9e796c3a446bafa8e623d453d2dee0f644ad0c",
+  "block_id": "d4633398f09527fd01035034d2bfd70d9b3f1a9e43f1203111e1265f16df4c16",
+  "original_sha256": "fbb3bdb164e2d1fa2058895e30d4a14263e7f5fe8ed7da3bec5dadc9e740c12a",
+  "context_image": "knowledge_base/assets/originals/fbb3bdb164e2d1fa2058895e30d4a14263e7f5fe8ed7da3bec5dadc9e740c12a.png",
+  "context_image_kind": "conversation_screenshot"
+}
