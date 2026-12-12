@@ -5667,3 +5667,246 @@ Theodore, [2026.12.11 21:01]
 Esta noite ainda não há muitos parceiros a participar na reunião do grupo. Peço a todos que se avisem uns aos outros e notifiquem atempadamente os membros das equipas, para garantir que todos possam participar pontualmente. Durante a reunião, vou acompanhar a participação através de votações; espero que todos deem importância à reunião desta noite e colaborem ativamente!
 ```
 
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/10acb6629fd5e39d7936042569265677bc536fb02f1bf8fb7dd3fc635b2036b0.png)
+
+```text
+priscilla, [2026.12.11 21:00]
+Boa noite
+
+Francisco, [2026.12.11 21:00]
+[ Foto ]
+
+Ana Goreti, [2026.12.11 21:00]
+boa noite
+
+Margarida, [2026.12.11 21:00]
+Boa noite a todos
+
+António Matias, [2026.12.11 21:00]
+boa noite
+
+Ferreira, [2026.12.11 21:00]
+[ Foto ]
+
+Theodore, [2026.12.11 21:00]
+Boa noite a todos os parceiros!
+
+Theodore, [2026.12.11 21:01]
+Esta noite ainda não há muitos parceiros a participar na reunião do grupo. Peço a todos que se avisem uns aos outros e notifiquem atempadamente os membros das equipas, para garantir que todos possam participar pontualmente. Durante a reunião, vou acompanhar a participação através de votações; espero que todos deem importância à reunião desta noite e colaborem ativamente!
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/ff21e2970eee691411e074ccc5fcc8b210348409933820a81fa230fbb65a5a97.png)
+
+```text
+maria quintinhas, [2026.12.11 21:00]
+boa noite
+
+Gouveia, [2026.12.11 21:00]
+Boas
+
+Sandra, [2026.12.11 21:00]
+presente
+
+priscilla, [2026.12.11 21:00]
+Boa noite
+
+Francisco, [2026.12.11 21:00]
+[ Foto ]
+
+Ana Goreti, [2026.12.11 21:00]
+boa noite
+
+Margarida, [2026.12.11 21:00]
+Boa noite a todos
+
+António Matias, [2026.12.11 21:00]
+boa noite
+
+Ferreira, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/cfda6d60c1eb186ba2367fb0e1bd786d0841bdeaaea491601c4929d55776b9d1.png)
+
+```text
+correia, [2026.12.11 21:00]
+[ Foto ]
+
+Carolina, [2026.12.11 21:00]
+Boa noite
+
+maria quintinhas, [2026.12.11 21:00]
+boa noite
+
+Gouveia, [2026.12.11 21:00]
+Boas
+
+Sandra, [2026.12.11 21:00]
+presente
+
+priscilla, [2026.12.11 21:00]
+Boa noite
+
+Francisco, [2026.12.11 21:00]
+[ Foto ]
+
+Ana Goreti, [2026.12.11 21:00]
+boa noite
+
+Margarida, [2026.12.11 21:00]
+Boa noite a todos
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/2066bbff829d44f31dc609fdc88341bf9e455ef621deea3df1b3d6e6b2f7d2b6.png)
+
+```text
+martim neves, [2026.12.11 21:00]
+Boa noite a todos
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+correia, [2026.12.11 21:00]
+[ Foto ]
+
+Carolina, [2026.12.11 21:00]
+Boa noite
+
+maria quintinhas, [2026.12.11 21:00]
+boa noite
+
+Gouveia, [2026.12.11 21:00]
+Boas
+
+Sandra, [2026.12.11 21:00]
+presente
+
+priscilla, [2026.12.11 21:00]
+Boa noite
+
+Francisco, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/a944d37c0802dd25ccd8c3a9e668ca6c3b76d219d6a45e89bb6fd83bb3b30fc6.png)
+
+```text
+alan, [2026.12.11 21:00]
+[ Foto ]
+
+Telma Queiroz, [2026.12.11 21:00]
+Boa noite!😘
+
+martim neves, [2026.12.11 21:00]
+Boa noite a todos
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+correia, [2026.12.11 21:00]
+[ Foto ]
+
+Carolina, [2026.12.11 21:00]
+Boa noite
+
+maria quintinhas, [2026.12.11 21:00]
+boa noite
+
+Gouveia, [2026.12.11 21:00]
+Boas
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/47bdcf8ba586ced300026ec52ee7d0759051cefb750c4a978c74b35cb1f1adf2.png)
+
+```text
+Silvia Marjineanu, [2026.12.11 21:00]
+[ Foto ]
+
+alan, [2026.12.11 21:00]
+[ Foto ]
+
+Telma Queiroz, [2026.12.11 21:00]
+Boa noite!😘
+
+martim neves, [2026.12.11 21:00]
+Boa noite a todos
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+correia, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/03a89bf7334bdd694f876ff1ab08aae18327c19f110c7c4521044cef796c637c.png)
+
+```text
+Dani, [2026.12.11 21:00]
+Boa noite
+
+Gabriel, [2026.12.11 21:00]
+Pronto para mais uma reunião
+
+Roberto, [2026.12.11 21:00]
+Boa noite
+
+Silvia Marjineanu, [2026.12.11 21:00]
+[ Foto ]
+
+alan, [2026.12.11 21:00]
+[ Foto ]
+
+Telma Queiroz, [2026.12.11 21:00]
+Boa noite!😘
+
+martim neves, [2026.12.11 21:00]
+Boa noite a todos
+
+iris, [2026.12.11 21:00]
+Boa noite
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/13aa5fd139f977472794655f579a93429ab00654004dbe5999489405f2dea3ba.png)
+
+```text
+Reis, [2026.12.11 21:00]
+presente
+
+eunice, [2026.12.11 21:00]
+Présente
+
+Laura, [2026.12.11 21:00]
+presente
+
+Dani, [2026.12.11 21:00]
+Boa noite
+
+Gabriel, [2026.12.11 21:00]
+Pronto para mais uma reunião
+
+Roberto, [2026.12.11 21:00]
+Boa noite
+
+Silvia Marjineanu, [2026.12.11 21:00]
+[ Foto ]
+
+alan, [2026.12.11 21:00]
+[ Foto ]
+```
+

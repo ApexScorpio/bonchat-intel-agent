@@ -1,0 +1,72 @@
+{
+  "raw_text": "Reis, [2026.12.11 21:00]\r\npresente\r\n\r\neunice, [2026.12.11 21:00]\r\nPrésente\r\n\r\nLaura, [2026.12.11 21:00]\r\npresente\r\n\r\nDani, [2026.12.11 21:00]\r\nBoa noite\r\n\r\nGabriel, [2026.12.11 21:00]\r\nPronto para mais uma reunião\r\n\r\nRoberto, [2026.12.11 21:00]\r\nBoa noite\r\n\r\nSilvia Marjineanu, [2026.12.11 21:00]\r\n[ Foto ]\r\n\r\nalan, [2026.12.11 21:00]\r\n[ Foto ]",
+  "raw_sha256": "b7678972b8fd3c2a5af2cfad47804dd5311c033854f6bdab979d331bb52cf7d8",
+  "native_headers": [
+    {
+      "author": "Reis",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 0
+    },
+    {
+      "author": "eunice",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 38
+    },
+    {
+      "author": "Laura",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 78
+    },
+    {
+      "author": "Dani",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 117
+    },
+    {
+      "author": "Gabriel",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 156
+    },
+    {
+      "author": "Roberto",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 217
+    },
+    {
+      "author": "Silvia Marjineanu",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 259
+    },
+    {
+      "author": "alan",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 310
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    550,
+    200
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:32:03.620026",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.3839211999438703,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "6185915fa77565c31810bf564aa572f6912625231c247a7a92d2ebfe5a9f87ee",
+  "block_id": "eca1a07bf52cc2fc0125afce3f9a2be306448b654a32de2b5f9094593a3ee6ff",
+  "original_sha256": "13aa5fd139f977472794655f579a93429ab00654004dbe5999489405f2dea3ba",
+  "context_image": "knowledge_base/assets/originals/13aa5fd139f977472794655f579a93429ab00654004dbe5999489405f2dea3ba.png",
+  "context_image_kind": "conversation_screenshot"
+}
