@@ -3987,3 +3987,168 @@ Ribeiro, [2026.12.11 20:33]
 obrigado
 ```
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/9155a53a6ebba9a8998710188f20ed951d0fdf6ef8175070097ccd39b07a9ede.png)
+
+```text
+Leituga, [2026.12.11 20:33]
+Muito top. Obrigado.
+
+António, [2026.12.11 20:33]
+ok
+
+maria quintinhas, [2026.12.11 20:33]
+muito obg
+
+TIMI-Jonathan, [2026.12.11 20:33]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+Amandinha, [2026.12.11 20:33]
+obrigada
+
+José, [2026.12.11 20:33]
+Obrigado
+
+Fortunato, [2026.12.11 20:33]
+Obrigado
+
+Samuel, [2026.12.11 20:33]
+👏👏👏
+
+tecemanuel, [2026.12.11 20:33]
+obrigado
+
+conceiçao vicente, [2026.12.11 20:33]
+Boa sorte
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/a92152fad3ca1072604f0313d9d9e4536c0c948cc77f364188a4a29e4a0d1e44.png)
+
+```text
+Leandro, [2026.12.11 20:32]
+boa noite até a próxima
+
+Diana, [2026.12.11 20:32]
+Obrigada
+
+Costalonga, [2026.12.11 20:33]
+iphone18
+
+Ana Paula, [2026.12.11 20:33]
+Obrigada
+
+dasilva, [2026.12.11 20:33]
+obrigado
+
+Gustavo, [2026.12.11 20:33]
+Obrigado pela reunião
+
+Leituga, [2026.12.11 20:33]
+Muito top. Obrigado.
+
+António, [2026.12.11 20:33]
+ok
+
+maria quintinhas, [2026.12.11 20:33]
+muito obg
+
+TIMI-Jonathan, [2026.12.11 20:33]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/78512801f92c91eef469c4bd2d12ee72fdc9a3c8a2103c4d118bd65f7b9b9e08.png)
+
+```text
+Rui Santos, [2026.12.11 20:32]
+[ Foto ]
+
+Leninha, [2026.12.11 20:32]
+Vou comprar hoje
+
+Alicia, [2026.12.11 20:32]
+Muito obrigada Jonathan
+
+Jéssica, [2026.12.11 20:32]
+muito obrigado
+
+junior, [2026.12.11 20:32]
+sim
+
+Rui Santos, [2026.12.11 20:32]
+Obrigado
+
+Wellington, [2026.12.11 20:32]
+ok
+
+Leandro, [2026.12.11 20:32]
+boa noite até a próxima
+
+Diana, [2026.12.11 20:32]
+Obrigada
+
+Costalonga, [2026.12.11 20:33]
+iphone18
+
+Ana Paula, [2026.12.11 20:33]
+Obrigada
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/6eae2517df34bcfa92510beda1ff654ada0a7e2953f76176f4fcf10a2ed1b629.png)
+
+```text
+Rui Santos, [2026.12.11 20:32]
+[ Foto ]
+
+Leninha, [2026.12.11 20:32]
+Vou comprar hoje
+
+Alicia, [2026.12.11 20:32]
+Muito obrigada Jonathan
+
+Jéssica, [2026.12.11 20:32]
+muito obrigado
+
+junior, [2026.12.11 20:32]
+sim
+
+Rui Santos, [2026.12.11 20:32]
+Obrigado
+
+Wellington, [2026.12.11 20:32]
+ok
+
+Leandro, [2026.12.11 20:32]
+boa noite até a próxima
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/799acf4d19229999fcb7c0dcff2e48e73037af0a0c28c2aa75c3d2622d3dbeec.png)
+
+```text
+Kelly Melo, [2026.12.11 20:32]
+Obrigada
+
+Rui Santos, [2026.12.11 20:32]
+[ Foto ]
+
+Leninha, [2026.12.11 20:32]
+Vou comprar hoje
+
+Alicia, [2026.12.11 20:32]
+Muito obrigada Jonathan
+
+Jéssica, [2026.12.11 20:32]
+muito obrigado
+
+junior, [2026.12.11 20:32]
+sim
+```
+
