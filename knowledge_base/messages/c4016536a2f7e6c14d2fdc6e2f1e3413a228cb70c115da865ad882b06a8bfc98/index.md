@@ -921,3 +921,153 @@ A partir desta reunião, os agentes que faltarem sem justificação terão o fun
 Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/8fb094ceefcf3e1819174d4be8a07f2b36be4d834da67d024198b6289925c148.png)
+
+```text
+Ferr.:, [2026.12.11 20:41]
+Empresa séria e honesta TIMI uma evolução total
+
+Neuza Alexandra, [2026.12.11 20:42]
+também a assisti á reunião do Jonathan
+
+maria quintinhas, [2026.12.11 20:51]
+eu tambem  a ssisti a reunião
+
+Diogo maia, [2026.12.11 20:57]
+Ja recebi obrigado
+
+Theodore, [2026.12.11 20:58]
+Agora vamos começar a reunião no grupo 68.
+
+Theodore, [2026.12.11 20:58]
+Verifiquem cada um por si se há membros da equipa que não estão a participar, e avisem-se uns aos outros.
+
+JE Castanheira, [2026.12.11 21:00]
+👍👍
+
+Theodore, [2026.12.11 21:04]
+Boa noite a todos os gestores e agentes!
+
+Theodore, [2026.12.11 21:04]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/ac4018f54160c74e259912f9be5a240d9c45ddc368b59f5894b61893d0020c23.png)
+
+```text
+maria quintinhas, [2026.12.11 20:14]
+boa noite
+
+Maria Esteves, [2026.12.11 20:15]
+Boa noite. Estou também a assistir á reunião do Jonathan
+
+calais, [2026.12.11 20:39]
+Já recebi meu primeiro salário de agente
+
+Ferr.:, [2026.12.11 20:40]
+Bh
+
+Ferr.:, [2026.12.11 20:40]
+Sim eu também
+
+Ferr.:, [2026.12.11 20:40]
+Top
+
+Ferr.:, [2026.12.11 20:41]
+Empresa séria e honesta TIMI uma evolução total
+
+Neuza Alexandra, [2026.12.11 20:42]
+também a assisti á reunião do Jonathan
+
+maria quintinhas, [2026.12.11 20:51]
+eu tambem  a ssisti a reunião
+
+Diogo maia, [2026.12.11 20:57]
+Ja recebi obrigado
+
+Theodore, [2026.12.11 20:58]
+Agora vamos começar a reunião no grupo 68.
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/49be062743ac6fed89184fef6637c9a36aaf698e953225d65d18cd8f862abdee.png)
+
+```text
+Fernanda, [2026.12.11 20:02]
+Recebido.
+
+Filipa pires, [2026.12.11 20:04]
+boa noite
+
+Dinis, [2026.12.11 20:08]
+boa noite
+
+Paulo, [2026.12.11 20:08]
+Salário recebido
+
+FabioPires, [2026.12.11 20:11]
+Boa noite
+
+pedrini, [2026.12.11 20:12]
+boa noite
+
+maria quintinhas, [2026.12.11 20:14]
+boa noite
+
+Maria Esteves, [2026.12.11 20:15]
+Boa noite. Estou também a assistir á reunião do Jonathan
+
+calais, [2026.12.11 20:39]
+Já recebi meu primeiro salário de agente
+
+Ferr.:, [2026.12.11 20:40]
+Bh
+
+Ferr.:, [2026.12.11 20:40]
+Sim eu também
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/0d76fc3f5d241287f5db18f111b4f69ea9d0c70d6472b93c72e7a08bfd2070cb.png)
+
+```text
+stanley alberto, [2026.12.11 19:40]
+Salario recibido
+
+Svitlana, [2026.12.11 19:45]
+Recebido salário, obrigado.
+
+Alis, [2026.12.11 19:47]
+Não recebi ainda
+
+Cristiana Calixto, [2026.12.11 19:48]
+já recebi o meu
+
+Marcia, [2026.12.11 19:52]
+recebi
+
+Brice Cunha, [2026.12.11 20:00]
+Sou ainda Agente Júnior, ainda não tenho salário.
+
+Fernanda, [2026.12.11 20:02]
+Recebido.
+
+Filipa pires, [2026.12.11 20:04]
+boa noite
+
+Dinis, [2026.12.11 20:08]
+boa noite
+
+Paulo, [2026.12.11 20:08]
+Salário recebido
+
+FabioPires, [2026.12.11 20:11]
+Boa noite
+```
+
