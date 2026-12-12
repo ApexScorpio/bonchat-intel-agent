@@ -1,0 +1,48 @@
+{
+  "raw_text": "Patrício, [2026.12.11 20:03]\r\nEu não recebi salario\r\n\r\nKelly Borges, [2026.12.11 20:03]\r\nboa noite\r\n\r\nAlice, [2026.12.11 20:04]\r\n[ Foto ]\r\n\r\nluis Vicente, [2026.12.11 20:04]\r\n[ Foto ]",
+  "raw_sha256": "42f2e9ff3d7192f42b5a19d386ad5cbcb26cf1ee73b823ae786fb282457e36a8",
+  "native_headers": [
+    {
+      "author": "Patrício",
+      "date": "2026-12-11",
+      "time": "20:03",
+      "offset": 0
+    },
+    {
+      "author": "Kelly Borges",
+      "date": "2026-12-11",
+      "time": "20:03",
+      "offset": 55
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 102
+    },
+    {
+      "author": "luis Vicente",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 141
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    597,
+    184
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T04:53:48.689970",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.9924890999682248,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "b1adeb8fa21001a869284acec8394526b8dab0e1d5898fd3e73f178aa3912e16",
+  "frame_hash": "9bc349ec36fd55782fef568154b1107a42f4841fe07a2531e66ce30745e94361",
+  "block_id": "8004e0cc624765da3543d89856f66bda5ef05a31fe198a8f1720b944277ca01f",
+  "original_sha256": "0540a2ae0ae6512014b84f3b958879bf31387778f51e4c5b755f1e1d4e378318",
+  "context_image": "knowledge_base/assets/originals/0540a2ae0ae6512014b84f3b958879bf31387778f51e4c5b755f1e1d4e378318.png",
+  "context_image_kind": "conversation_screenshot"
+}
