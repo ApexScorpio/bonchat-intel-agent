@@ -1609,3 +1609,162 @@ Francisco, [2026.12.11 19:38]
 [ Foto ]
 ```
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/cbf617670081e0b57fbaf208a0608ea7b5d5bc3974f2955ec0da86c422c4cca9.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/ac58391834c01e89501ecd08d540e09283325da33d8923944582b7af4735740a.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/a1b046646436113acf23e9170c7877eeed98aa5466b5f257569583a50b7f6493.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/b2d0abe4ee86be1918df64ad53aa54c9986dc8ba67f2f5034905fb5d2053ed8a.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/0882838513682040c452d33b400f7bae168852b78d48fe25baa2528e3080ba07.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/f80875b0707567bdbd093f1659a48b686b3343b9e6950e49506e0cc5526dcf70.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/2788056b385779dbcd1f90e75b5357b91460dc6624504a71932a6c32b70f342c.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/e85309d3ea40cfffdf6499e735eee9cec894009cc7d1f4c0ed320283b0546784.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/6519bf3c89a9f8babe223ea3ff21eed4b7fa2f401d7393d7360aef1fc9f1695f.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/fb480e80314aff0cd241f5d3701285b2b8871fb5749ab1c91a38a0f04dbff875.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/4bc03f6b176108722e0878fe5167a7268ad6bb4b538d9816426cba217a5a1257.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:39]
+Basta esperar que chegue a hora para começar a comprar.
+
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+```
+
