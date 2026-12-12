@@ -184,3 +184,123 @@ Nuno Rebelo, [2026.12.12 00:13]
 obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/634a6e6d7621c420474657b429956bb7620b0a19eb157b263c274a1c3025b0c9.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/114ab76aff30f612ca5e9e3c29c52f2d23ed53b82526e95bf62e3a613847abcf.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/01712a489c4ce5e575b4d0d149da18905df16320823cffde9b81d44d0cb6cb7c.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/5439bee36b1974d4a71f0f63219aed46357641147077dbc8e652325132e37bf1.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/22ce91ee1595ca885784d60bc5d8b9c71f7064f32adeceab0b9c137dd6390eba.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/3d054fa03b31d224044c97b7c6313e37bff93d3344d931e789259cb8b09e93c4.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/86382a6a67383ca33846394fd747760d7f3fd6048058406e1e723a42dd668ddd.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/7369af1d5981aa1396d43fa4ed13c6d4ef9b97db384e44e66cc6398f38c722f6.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d92068bef22818ada3eede14bbe259cd8666c95c70d87bc9cd102aab77bbff81.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
