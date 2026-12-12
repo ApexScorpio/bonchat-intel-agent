@@ -5736,3 +5736,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4de952aafa79834ed34305e6c0753490039d2219b0aa8c25a5922c25cb4bfe81.png)
 [Contexto 8](../../assets/originals/1e943d5b0ccf2859a816efcfdd721bc161f95578e32e8b7a2e63968fae684935.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/b8cd1db04bb2aefb8a4c8804a270dbd3b8d988dc3728507a8b0e50fbd3f061de.png)
+
+```text
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+
+Tkapa, [2026.12.11 19:50]
+[ Foto ]
+
+Débora, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+
+Alis, [2026.12.11 19:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e943d5b0ccf2859a816efcfdd721bc161f95578e32e8b7a2e63968fae684935.png)
+[Contexto 2](../../assets/originals/c3ebe093cfda49f4b3e6f06022388c5509dd72678f3958610010584e38b55ae9.png)
+[Contexto 3](../../assets/originals/c1c3903a08efb814f0e4f2fb8d8748f379c5a9be4244146447fcd97d0410a73b.png)
+[Contexto 4](../../assets/originals/0997b463a8e44a51ecf2d1479fa61c8cf797a4ecf4ff2d0801eb0024aef6107b.png)
+[Contexto 5](../../assets/originals/3b3fac7727ab3e07112159d7d399ee0b2769e66ae8364a927b71a088d8b58008.png)
+[Contexto 6](../../assets/originals/f50fbd84d13247534ce1a00a56a7eb777ea5a5dfa53917c3fa59de329d590780.png)
+[Contexto 7](../../assets/originals/203fb822c8dd186df717a9ec0cdd94b25f4cd1f41d2685da9e2d050635c832ac.png)
+[Contexto 8](../../assets/originals/b8cd1db04bb2aefb8a4c8804a270dbd3b8d988dc3728507a8b0e50fbd3f061de.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/034854f7904c16d65f09c0a5e9faf6c698a8416b511abce0201405325f061c6f.png)
+
+```text
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+teresa, [2026.12.11 19:46]
+👍
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.11 19:47]
+[ Foto ]
+
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+
+Tkapa, [2026.12.11 19:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8cd1db04bb2aefb8a4c8804a270dbd3b8d988dc3728507a8b0e50fbd3f061de.png)
+[Contexto 2](../../assets/originals/2469d3ad038a25d999eedb830a05437e48db081e2057cefb9454a49872ffcca1.png)
+[Contexto 3](../../assets/originals/6d8d9a578cc47fdcffba1ad8fc9f46b6a4e841c55119bb1784289942cdb326d1.png)
+[Contexto 4](../../assets/originals/1621b2635dd0a8aa9c5b9a8b149adb4bff9e27cf718bee8c0c4dedec0d642f7d.png)
+[Contexto 5](../../assets/originals/6889954f74aa0e98218e2b5857697b944be50bfc8c014ecaf34205b8dad59c08.png)
+[Contexto 6](../../assets/originals/f62d94ca3be34ec8c12fc006f310cb13300d350fad590f2eed001b22d9f41470.png)
+[Contexto 7](../../assets/originals/2dce6d839bfeca3123483c7fc15f38bb8c9a4e5fb1331e07d74a660680e63cce.png)
+[Contexto 8](../../assets/originals/034854f7904c16d65f09c0a5e9faf6c698a8416b511abce0201405325f061c6f.png)
+
