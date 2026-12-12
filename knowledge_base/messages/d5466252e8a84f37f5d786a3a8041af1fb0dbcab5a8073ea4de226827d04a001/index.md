@@ -7073,3 +7073,268 @@ Paula Silva, [2026.12.11 20:14]
 não
 ```
 
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/e92d6d6e45e4909bc5a841fb87b7127408fe1149701e122bf9a934f4034c3a79.png)
+
+```text
+keliane, [2026.12.11 20:14]
+Não
+
+Fábio, [2026.12.11 20:14]
+não
+
+Santiago, [2026.12.11 20:14]
+Nao
+
+Carvalho etc, [2026.12.11 20:14]
+Não
+
+lidia, [2026.12.11 20:14]
+não
+
+Filipa pires, [2026.12.11 20:14]
+nao
+
+Danny, [2026.12.11 20:14]
+não
+
+Sally, [2026.12.11 20:14]
+não
+
+castanheira, [2026.12.11 20:14]
+não
+
+Markinho, [2026.12.11 20:14]
+Não
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/fcfa5452392c02206cfc1cadb4e4b74cb22c65385bb70e18a087560ddb7b092c.png)
+
+```text
+Costinha, [2026.12.11 20:14]
+não
+
+Alexandre Souza - Brasil, [2026.12.11 20:14]
+nao
+
+Simão, [2026.12.11 20:14]
+não
+
+mucaji, [2026.12.11 20:14]
+não
+
+Andréia Sousa, [2026.12.11 20:14]
+Não
+
+Sousa, [2026.12.11 20:14]
+não
+
+keliane, [2026.12.11 20:14]
+Não
+
+Fábio, [2026.12.11 20:14]
+não
+
+Santiago, [2026.12.11 20:14]
+Nao
+
+Carvalho etc, [2026.12.11 20:14]
+Não
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/e3bdf6031cad472af77cc31ee43ca9c5e75acff3b87a04fa705978ac19385c3d.png)
+
+```text
+Débora, [2026.12.11 20:14]
+nao
+
+odete fugareu, [2026.12.11 20:14]
+nao
+
+Marco, [2026.12.11 20:14]
+não
+
+Cristiana Calixto, [2026.12.11 20:14]
+nao
+
+Fabinhosp, [2026.12.11 20:14]
+Não
+
+António, [2026.12.11 20:14]
+nao
+
+Costinha, [2026.12.11 20:14]
+não
+
+Alexandre Souza - Brasil, [2026.12.11 20:14]
+nao
+
+Simão, [2026.12.11 20:14]
+não
+
+mucaji, [2026.12.11 20:14]
+não
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/de84bda004284fffc53ef16c37ffefa3d2174291aed8ac068c5d980b651c40b0.png)
+
+```text
+Sónia Leal, [2026.12.11 20:14]
+Não
+
+Daisy, [2026.12.11 20:14]
+Não
+
+Irlla Magalhães, [2026.12.11 20:14]
+não
+
+Alicia, [2026.12.11 20:14]
+Impossível
+
+Susana leal Assistente, [2026.12.11 20:14]
+não
+
+ritha, [2026.12.11 20:14]
+não
+
+Débora, [2026.12.11 20:14]
+nao
+
+odete fugareu, [2026.12.11 20:14]
+nao
+
+Marco, [2026.12.11 20:14]
+não
+
+Cristiana Calixto, [2026.12.11 20:14]
+nao
+```
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/ec102991552198e423381018650ceccbed6be91dec14b72bd74154867d55e53d.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:13]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Herson Loth, [2026.12.11 20:14]
+Não
+
+Ramos, [2026.12.11 20:14]
+não
+
+Sónia Leal, [2026.12.11 20:14]
+Não
+
+Daisy, [2026.12.11 20:14]
+Não
+
+Irlla Magalhães, [2026.12.11 20:14]
+não
+
+Alicia, [2026.12.11 20:14]
+Impossível
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/2e3934248a714058da2d59a8fe610666fe02ae9b582ca023b5e7d9d78e913e05.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:12]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Considero que uma das razões mais importantes é a proatividade.
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+```
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/a260dbab39109550eafcfd549d15154fe075d80d6facaffabbf983b34a8dd087.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:11]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+TIMI-Jonathan, [2026.12.11 20:12]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Considero que uma das razões mais importantes é a proatividade.
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/b9402320d343aa8822502375390d2de6a3b6b25bb179099cb2017a34ebf26569.png)
+
+```text
+heliodoro, [2026.12.11 20:10]
+4 novos
+
+Rose, [2026.12.11 20:10]
+1 novo membro
+
+Rafael Reis, [2026.12.11 20:10]
+Entraram 4 novos membros
+
+Micaela, [2026.12.11 20:10]
+3
+
+Silvia Marjineanu, [2026.12.11 20:10]
+2
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+TIMI-Jonathan, [2026.12.11 20:12]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+```
+
