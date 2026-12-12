@@ -10314,3 +10314,177 @@ Sílvia Diogo, [2026.12.11 19:14]
 Esperamos que os parceiros que já cumpriram os requisitos para a promoção mantenham o empenho e continuem a progredir Para aqueles que ainda estão a trabalhar para alcançar esse objetivo não tenham pressa Planeiem bem os próximos passos e avancem gradualmente em direção à vossa meta
 ```
 
+## Bloco 425
+
+[Imagem de contexto](../../assets/originals/192994bb7c839d34d11e632795537fd2bd9fccb58e0737e9f233c75ce1475592.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Sílvia Diogo, [2026.12.11 19:14]
+Boa noite a todos os parceiros da TIMI
+```
+
+## Bloco 426
+
+[Imagem de contexto](../../assets/originals/833266b2fea8444473f170d6e376dd55929463dda86d61bd62f52fed3fc4f8ea.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 427
+
+[Imagem de contexto](../../assets/originals/d1556b3a31faa1c16d1ea0ff2d935b0985194d98bc8f0b8b2906df1ac84706e5.png)
+
+```text
+Paula Ferreira, [2026.12.11 19:07]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 19:08]
+O meu primeiro salário. Fruto de muito trabalho e empenho. Obrigado Theodore e TIMI
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+```
+
+## Bloco 428
+
+[Imagem de contexto](../../assets/originals/aaae092959428323e0bde96d5105e779359d0fb513b7c439f4792535ea61d4b7.png)
+
+```text
+Paula Ferreira, [2026.12.11 19:07]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 19:08]
+O meu primeiro salário. Fruto de muito trabalho e empenho. Obrigado Theodore e TIMI
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 429
+
+[Imagem de contexto](../../assets/originals/13edb41a53cef6ad8b50e0fdc7589b2b4c8b1dbcb9094ea91e5a349152fa954e.png)
+
+```text
+TIMI--NO.08, [2026.12.11 19:04]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+Paula Ferreira, [2026.12.11 19:07]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 19:08]
+O meu primeiro salário. Fruto de muito trabalho e empenho. Obrigado Theodore e TIMI
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+```
+
+## Bloco 430
+
+[Imagem de contexto](../../assets/originals/ad4c491f862ebc08e15c7087685213d94b41204a07546cf4c09c6a4ae8b16162.png)
+
+```text
+TIMI--NO.08, [2026.12.11 19:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:04]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+Paula Ferreira, [2026.12.11 19:07]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 19:08]
+O meu primeiro salário. Fruto de muito trabalho e empenho. Obrigado Theodore e TIMI
+```
+
+## Bloco 431
+
+[Imagem de contexto](../../assets/originals/5756cdd5e1e41445f249d0d8015ed95c45393ea3403c3a4662b2b718feb465e4.png)
+
+```text
+deise, [2026.12.11 19:02]
+Obrigada
+
+Gênero da Cruz, [2026.12.11 19:04]
+boa noite pessoal Timi
+
+TIMI--NO.08, [2026.12.11 19:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:04]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+Paula Ferreira, [2026.12.11 19:07]
+[ Foto ]
+```
+
+## Bloco 432
+
+[Imagem de contexto](../../assets/originals/6c925b863423524cb3b27e3fbfed600f398ae44324c74eb1d17768eadb716311.png)
+
+```text
+Gilberto, [2026.12.11 19:02]
+Daqui a pouco Deise
+
+Gilberto, [2026.12.11 19:02]
+Olha no grupo 08
+
+Gilberto, [2026.12.11 19:02]
+Agora
+
+deise, [2026.12.11 19:02]
+Obrigada
+
+Gênero da Cruz, [2026.12.11 19:04]
+boa noite pessoal Timi
+
+TIMI--NO.08, [2026.12.11 19:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:04]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+Paula Ferreira, [2026.12.11 19:07]
+[ Foto ]
+```
+
