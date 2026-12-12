@@ -1,0 +1,2231 @@
+# Equipa de Agentes de Elite da TIMI
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/0d475e8cb296d12160fce96a50a33d5c4b44c2458100d0b2c37685a87d4f8e44.png)
+
+```text
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:40]
+mas isso seria cada um a enviar,
+
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+
+Jonathan, [2026.12.12 01:48]
+[ Foto ]
+
+Jonathan, [2026.12.12 01:49]
+Mais um levantamento...
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/39f5a5d260a327600a07e7e244b5be1483566da5118073fb16e9aad419c5e33f.png)
+
+```text
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:40]
+mas isso seria cada um a enviar,
+
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+
+Jonathan, [2026.12.12 01:48]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/487d8c14654d9380c4a78dfbaec8826f1d00fca77f06391dc05d024102ee77e6.png)
+
+```text
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:40]
+mas isso seria cada um a enviar,
+
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/5a17eee2a9c5c7ad9ece349de3b12e8bfbca944c8ce0662125e339bb71b3fadc.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/5fdcf490308e81b303fcaff7f36ab7f8f609729ec307234fdbb04709462bde2b.png)
+
+```text
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/5daecfa01518b6c7779114874638482ed89697697b676b48b046a8b3786be5e1.png)
+
+```text
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/20cd8f62d2e75a5d00d8092aad4155447cc22a236fec7b2623e2c9d149e3d585.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/ec721dd20bf3632a73a41e685b89c67cfcecc0d610e2502af976a6bd9347f671.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/412c252af0ad0dad4b49249ac417940740e6ef089fa34058ccec9eded10574d9.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/24191976a964afd4620155893c26839c4273d28ed9ff4edbdde4276a1bdb17a7.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/634a6e6d7621c420474657b429956bb7620b0a19eb157b263c274a1c3025b0c9.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/114ab76aff30f612ca5e9e3c29c52f2d23ed53b82526e95bf62e3a613847abcf.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/01712a489c4ce5e575b4d0d149da18905df16320823cffde9b81d44d0cb6cb7c.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/5439bee36b1974d4a71f0f63219aed46357641147077dbc8e652325132e37bf1.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/22ce91ee1595ca885784d60bc5d8b9c71f7064f32adeceab0b9c137dd6390eba.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/3d054fa03b31d224044c97b7c6313e37bff93d3344d931e789259cb8b09e93c4.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/86382a6a67383ca33846394fd747760d7f3fd6048058406e1e723a42dd668ddd.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/7369af1d5981aa1396d43fa4ed13c6d4ef9b97db384e44e66cc6398f38c722f6.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d92068bef22818ada3eede14bbe259cd8666c95c70d87bc9cd102aab77bbff81.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/2681f92104c7687c1a424c61494b75f846ea613c008838986ef267bcc92c9abe.png)
+
+```text
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/f0df4dbdad06e8ad68bc91ebc50b16b1efe0738cb8e85685ed71643290cb191a.png)
+
+```text
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/91e783cfebddab373cbe0631175cd578dd2d55c1311699e4b020357df2464fef.png)
+
+```text
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/ad5bb84467e75efa43beaf73b87b8a9bd6933eeb40a9b02a56d965a06ecd44dc.png)
+
+```text
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/d4b50887b7a63a3bd073a3d7a4cb722c0ad337491dc815ba54c87d2d19434fa5.png)
+
+```text
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0615e3de925cfacf6b3930d56aa16d23750cece182e0b0a706f76cfd2476dd36.png)
+
+```text
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/4738edd718a47dc9daa0332605aeae92d65e484c23771d5e37512a12bdc2eecb.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/1a5155b2d1b58cb2dfa2c0395aad4187555f2949be2ae40d582caa4a7977cc63.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/9612adc4249af74baf60e691a9eb76d8226e59e32b86e7a4ff2948f312a8a947.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/129deb4eb5e9a94b2e059c8416a695a439371d0e4cc4e337a2e02ce6311485c5.png)
+
+```text
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/8049a9160b1d43c3ba832827cd7013112f14ecc8b5324d99adc522ce61eb9501.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/dc594a512afef83556ee31bb000feee150a4a473e6226b6e599ea4a89260ab3b.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/a9e419fa8d490dbd979e6591aff7165f57d7b76f416c2398441389c5ae4e5e6b.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/f5a25d2ae490d206de638170d1c067246785ee6cbf365800adf192e42d1466fc.png)
+
+```text
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/fa3f34dbe3a723d9e553ec915b38465e124ba35aab34269f558fe19b46eff44a.png)
+
+```text
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c377ea0098b4123beac77b2c64fa6a399cce1a10902c2ee78e9c7b5d0f7ddf05.png)
+
+```text
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/acffd925f88513ba96972c5970f43f501ea16e596addee9935f81e0e9d16c177.png)
+
+```text
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/1595d940f2f5280f2fb010e2ec2ff69086a42c1e1927acaf322b707a469e6455.png)
+
+```text
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/378fd18630b6baf03e1c7440af1165f52d96c3df42d73287cedc92acef1fa1fa.png)
+
+```text
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/39547ac2a522c57068bbcb4ca519bc0b84a2d4440544ab9a0f171a8719038d27.png)
+
+```text
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/dac7a2c2fdddede977839f6651e673002a507aab4f2c29f2b7d67bf2de29a333.png)
+
+```text
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/4bf9a4c950de3550d7306a5906c1e889c3b7401b048d47594458489a8df63409.png)
+
+```text
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/0c1d991a38a4e667f131ee9cbae9054306c275f09ac667b84d4997db04481c1c.png)
+
+```text
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/288061f2a2d57841987f598dc1bc4fb1e221894f50a3d24d36f607d801451625.png)
+
+```text
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/288061f2a2d57841987f598dc1bc4fb1e221894f50a3d24d36f607d801451625.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/3a64f0386475c544ab6ea13f5af885a5a73c379128bda72064fed4adaeada4db.png)
+
+```text
+Márcia Oliveira, [2026.12.11 21:19]
+Execelente reunião
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+
+Ana Silva, [2026.12.11 21:56]
+👏👏🩷💪
+
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+
+Nhaka, [2026.12.11 22:04]
+💪
+
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/759e04ef6d0f9a39a8b041dc601319146432d2f19cc2a58d852a171bb0b7a3a1.png)
+[Contexto 2](../../assets/originals/9025172a2a31d696dc28c1f269bfdff27931b26e597ec1f49d0808403787e635.png)
+[Contexto 3](../../assets/originals/bbb141b9fc2883d57c50d22188af53aeeeadea3f39d59cf08ad92ce1b8c683e9.png)
+[Contexto 4](../../assets/originals/1d6a0e65c73270dfef1003337e404846a5679268e6dec6fcb596ac84f4e65966.png)
+[Contexto 5](../../assets/originals/fdca53407936416d81bc0bf134cf44af4de019a135ce1ec17f754c300977c642.png)
+[Contexto 6](../../assets/originals/e35e78ae50c2b027c85e025b9af9b4940b60c2534e20416a771893828d9092cd.png)
+[Contexto 7](../../assets/originals/a150b61b9382769e39b24fdafea01c1254ff641eef784a13a0a2e5683c665e7d.png)
+[Contexto 8](../../assets/originals/3a64f0386475c544ab6ea13f5af885a5a73c379128bda72064fed4adaeada4db.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/3e0bd263cce6728228c1848e0e4b96467a74ddc1d88d405a8544a156e8a352c0.png)
+
+```text
+ricardo, [2026.12.11 21:13]
+obrigado Jhonatan
+
+Pedrosa, [2026.12.11 21:13]
+[ Foto ]
+
+Pedrosa, [2026.12.11 21:13]
+Obrigado por mais um salário de agente.
+
+Silva, [2026.12.11 21:14]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+ciri, [2026.12.11 21:15]
+[ Foto ]
+
+ciri, [2026.12.11 21:15]
+obrigada por mi salário de agentes
+
+Iza, [2026.12.11 21:16]
+Obrigada, meu gestor James! Pra cima 💪🏾😍🚀🚀🇧🇷🚲
+
+Iza, [2026.12.11 21:16]
+[ Foto ]
+
+Márcia Oliveira, [2026.12.11 21:19]
+Execelente reunião
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a64f0386475c544ab6ea13f5af885a5a73c379128bda72064fed4adaeada4db.png)
+[Contexto 2](../../assets/originals/fa76467ea9c454dc1ee7a777694cd7798964fa9529774ea2fd22d8e234206700.png)
+[Contexto 3](../../assets/originals/fbbb2473095155dc5e4a70e14fb0d4c8192eca13922753b686982e32ecee289c.png)
+[Contexto 4](../../assets/originals/933bcb753b916fff991e074b40d340f404d512b0113e7dfbdbd6c6b1b72e5a2e.png)
+[Contexto 5](../../assets/originals/efc28fa47476a2db3d2751ef762461469917132a03ccbededfd62fae4c11836c.png)
+[Contexto 6](../../assets/originals/7084fd782b651012e59943058733a1b5c467dc89d2a50e8401252eeee65dd92c.png)
+[Contexto 7](../../assets/originals/f29f4f15df41de88f24543af30ff780b23d7ff247ef9b9a06e3d613f7e54b422.png)
+[Contexto 8](../../assets/originals/3e0bd263cce6728228c1848e0e4b96467a74ddc1d88d405a8544a156e8a352c0.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/eee1a7e032df351ea3512857db8c415e6389eafef7fd73724c88d418d2b56049.png)
+
+```text
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+A vitória vem ao os poucos
+
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+
+ciri, [2026.12.11 21:12]
+obrigada excelente
+
+ricardo, [2026.12.11 21:13]
+obrigado Jhonatan
+
+Pedrosa, [2026.12.11 21:13]
+[ Foto ]
+
+Pedrosa, [2026.12.11 21:13]
+Obrigado por mais um salário de agente.
+
+Silva, [2026.12.11 21:14]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e0bd263cce6728228c1848e0e4b96467a74ddc1d88d405a8544a156e8a352c0.png)
+[Contexto 2](../../assets/originals/9b5ca4cdeec63503a97560f6d02ba4b79484f25889a29ca250a9fcf96b2024f3.png)
+[Contexto 3](../../assets/originals/82f375b15d8afed1e25083cdeeed572e12c75cf9411cb7d2f9518f4cc144c4e5.png)
+[Contexto 4](../../assets/originals/be9bf62660f75cfbdf70b368f94c377f6a4aabdd36a5ad8685c19c9858d96796.png)
+[Contexto 5](../../assets/originals/bf18227b1b6f00f042c2948b1bf2d6bb92bb81c9b27b41e6771f443cbbf93b87.png)
+[Contexto 6](../../assets/originals/130003493a53d6dc404f5026ceffd1c08f5036cc17b079f73a98af2b531c1c64.png)
+[Contexto 7](../../assets/originals/024269de7367beb3922c8762feea50ebba1146d1006dc44ce8cb6e034385b026.png)
+[Contexto 8](../../assets/originals/eee1a7e032df351ea3512857db8c415e6389eafef7fd73724c88d418d2b56049.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/4c9e93d9b18fd808142dc959dc08e674fd9a9000d10c1aab3f535ba05b0add7f.png)
+
+```text
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Moura, [2026.12.11 20:52]
+Só com trabalho e dedicação é possível termos estes números que trazem prémios fabulosos!!!
+
+Diogo maia, [2026.12.11 20:52]
+Parabens
+
+vasco, [2026.12.11 20:52]
+👏👏👏👏👏💪💪
+
+Vanessa, [2026.12.11 20:52]
+Dei formação para comprar equipamentos e o meu L1 tornou se agente nível 1
+
+Fortunato, [2026.12.11 20:52]
+Parabéns a todos!
+
+Fábio Pinto, [2026.12.11 20:52]
+Parabéns
+
+Rozelia, [2026.12.11 20:52]
+Parabéns a todos ganhadores
+
+Moura, [2026.12.11 20:53]
+Confesso que já estive por várias vezes com diversos números, sem que a sorte tenha batido, ate hoje!
+
+Moura, [2026.12.11 20:53]
+Sinal que devemos ser persistentes!
+Os resultados aparece.!
+
+JE Castanheira, [2026.12.11 20:54]
+Parabéns Moura 👍👍👍
+
+Moura, [2026.12.11 20:54]
+Muito.obrigado, Jonathan!
+Um agradecimento especial ao THEODORE, que sempre nos apoia, incentiva e não desiste de nós!
+Muito obrigado, TIMI!
+
+Costinha, [2026.12.11 20:55]
+Ganhei 100 dólares 🥳
+
+Alexandre, [2026.12.11 20:55]
+Parabéns
+
+Abreu, [2026.12.11 20:55]
+👏👏
+
+Moura, [2026.12.11 20:56]
+É um excelente  prémio!
+Qualquer dia, podes ser tu! 👍
+
+JE Castanheira, [2026.12.11 20:57]
+😀😀😀 Espero que sim! Vamos trabalhar para isso 👍👍👍
+
+RRego, [2026.12.11 20:58]
+boa noite
+
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eee1a7e032df351ea3512857db8c415e6389eafef7fd73724c88d418d2b56049.png)
+[Contexto 2](../../assets/originals/01d1dc3d3a6a77e7a566c18a7deba83404323389ea7521ec9f6fc1490b60f790.png)
+[Contexto 3](../../assets/originals/1e64d8299c8af1bdd18eb7520da9ac22c531e1decbfff7d308f43629507fc928.png)
+[Contexto 4](../../assets/originals/d01970022501d65686ef1f369db9e128024e1ee69600b96476e988c331014243.png)
+[Contexto 5](../../assets/originals/d524944b9ad9aba0cad7e6b19fbbf7e6d40574db84e56c450e14a6cd1efcfedf.png)
+[Contexto 6](../../assets/originals/9b4594cf425a730deb2c9a7baef20431e43eff0470261678c4b960de592f9dc7.png)
+[Contexto 7](../../assets/originals/650ad6dbe38ce953af2ae5f046426dc9b1560d90e0e03a3c8a08f7c6aebb2193.png)
+[Contexto 8](../../assets/originals/4c9e93d9b18fd808142dc959dc08e674fd9a9000d10c1aab3f535ba05b0add7f.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/5dbf00979e6a67460b91d2fe481e6863416530c3deaf57396cfa35dd1c0cfc25.png)
+
+```text
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+
+Alessandro, [2026.12.11 20:49]
+Obrigado
+
+Isis, [2026.12.11 20:49]
+😭😭
+
+Rui Santos, [2026.12.11 20:49]
+👏👏👏👏👏👏👏👏👏
+
+Lucas Passos, [2026.12.11 20:49]
+Sou o número 118 😁
+
+Miguel, [2026.12.11 20:49]
+Obrigado
+
+Cleitin, [2026.12.11 20:50]
+obrigado otima reunião
+
+Sally, [2026.12.11 20:50]
+Comecei na TIMI há alguns meses, no nível T1, e não foi uma jornada fácil, já que muitas pessoas não estavam dispostas a entrar. 
+Mais tarde, avancei para o nível T3 e, no mês passado, consegui trazer mais 3 amigos para se tornarem parceiros (ainda no nível T3). Isso me tornou um agente júnior. 
+No dia 4 de dezembro, fiz um upgrade no meu equipamento para o nível T4.
+Não estou avançando tão rápido quanto outros, mas me orgulho do meu crescimento, especialmente considerando a barreira do idioma.
+Meu sonho é progredir até me tornar um "Elite SS" e liderar uma equipe maior.
+A pessoa que me apresentou à TIMI ainda está um pouco atrás de mim, mas sigo avançando, um passo de cada vez.
+
+Lisa, [2026.12.11 20:50]
+parabéns aos vencedores 👏🏽
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+
+JE Castanheira, [2026.12.11 20:50]
+Parabéns aos vencedores!  Temos um vencedor na nossa equipa! Obrigado Theodore! Obrigado Jonathan! Obrigado TIMI
+
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ce94f98bf28f2fb715e8768d5ac2a052300323132c85f9e922b93d00d0307e9.png)
+[Contexto 2](../../assets/originals/fadd6164001f46cb88b9e2cf0767f5acfdbaf316f17483f487de3a41c2c39663.png)
+[Contexto 3](../../assets/originals/f582b9c19a5c35a261c57b6e30e622d82d1f16500d4fab0fec1e88de1a124412.png)
+[Contexto 4](../../assets/originals/bf4c07512476383f8fee48a498f5b03d15017afdb00fc5795369f6892d96eeeb.png)
+[Contexto 5](../../assets/originals/67bff543721ab2456fb4b1f2f27833c7e5dcc2e524e2db9da700e75e94db3d34.png)
+[Contexto 6](../../assets/originals/ca657cee8ad45d61c6261c48ce30a4a5763bc03afa532569137075984c6b6bae.png)
+[Contexto 7](../../assets/originals/dcc2a1ad53e7afde1703feefeb667768c217797aa79de7827cb3591311126421.png)
+[Contexto 8](../../assets/originals/5dbf00979e6a67460b91d2fe481e6863416530c3deaf57396cfa35dd1c0cfc25.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/7cf725f12dcdd4f4dbdd52149ff7740820c18f3f6552e7a4267400c89faae237.png)
+
+```text
+ekira, [2026.12.11 20:47]
+Nem o meu
+
+ekira, [2026.12.11 20:47]
+💔💔
+
+jorge, [2026.12.11 20:47]
+👏👏
+
+sandra, [2026.12.11 20:48]
+👏🏼👏🏼👏🏼👏🏼
+
+Anaisa Clementina, [2026.12.11 20:48]
+boa noite nao estou conseguir ver ao vivo
+
+Anaisa Clementina, [2026.12.11 20:48]
+como faço
+
+Rui Santos, [2026.12.11 20:48]
+👏👏👏👏👏
+
+domingos, [2026.12.11 20:48]
+não
+
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+
+Diego, [2026.12.11 20:48]
+acho q ja acabou
+
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+
+Gaspar, [2026.12.11 20:48]
+👏👏👏👏👏
+
+Nuno Rebelo, [2026.12.11 20:48]
+muito obrigado pela reunião Jonathan 👏👏❤️
+
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+
+Alessandro, [2026.12.11 20:49]
+Obrigado
+
+Isis, [2026.12.11 20:49]
+😭😭
+
+Rui Santos, [2026.12.11 20:49]
+👏👏👏👏👏👏👏👏👏
+
+Lucas Passos, [2026.12.11 20:49]
+Sou o número 118 😁
+
+Miguel, [2026.12.11 20:49]
+Obrigado
+
+Cleitin, [2026.12.11 20:50]
+obrigado otima reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5dbf00979e6a67460b91d2fe481e6863416530c3deaf57396cfa35dd1c0cfc25.png)
+[Contexto 2](../../assets/originals/8a931c5763439c7562c48e7d948228dce52e5d9622beb1f3e17ff98825635f43.png)
+[Contexto 3](../../assets/originals/8f54aafd95cc253cdb441a46b31913b3cbef9abfa14cc8f6131664e5e1469454.png)
+[Contexto 4](../../assets/originals/f758044872728ff55dc4ecdca8a5a7a16e02afe9896836149f452cd0059c47d4.png)
+[Contexto 5](../../assets/originals/86cea6ace432627e17a8a124b4ff393aa42726e367138c66b88363d91ed122e7.png)
+[Contexto 6](../../assets/originals/833ed32ff7eab7854ff531df30eddcfb820d8c624e2f0dc2ebe1a3a0482a1799.png)
+[Contexto 7](../../assets/originals/1a6ecdebe38405ef445a3e3ee3f6733e4cdd2bee459e4d92fb47444d78b95937.png)
+[Contexto 8](../../assets/originals/7cf725f12dcdd4f4dbdd52149ff7740820c18f3f6552e7a4267400c89faae237.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/c661ad5946138905f718bb3a9b177a7aa00af5f761e294bf688e38aab11bddc2.png)
+
+```text
+Andrei Marjineanu, [2026.12.11 20:45]
+👏👏👏
+
+Esteves, [2026.12.11 20:45]
+boa
+
+Fatima Vicente, [2026.12.11 20:46]
+👏👏👏👏👏👏👏👏
+
+Silvia Marjineanu, [2026.12.11 20:46]
+👏👏👏
+
+jociel soares, [2026.12.11 20:46]
+parabéns ao ganhadores dos prêmios
+
+Vanessa, [2026.12.11 20:46]
+Parabéns
+
+Raiane Schlickmann, [2026.12.11 20:46]
+sou o 94
+
+TIMI-Jonathan, [2026.12.11 20:46]
+Os prémios do próximo sorteio mantêm-se iguais! 🎁
+
+Quem não ganhou desta vez não deve desanimar — quem sabe se o próximo sortudo não serás tu!
+
+Arlete, [2026.12.11 20:46]
+Parabéns 👏👏👏 Rui 👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:46]
+to aceitando metade 😂
+
+Lucas Passos, [2026.12.11 20:46]
+Parabéns a todos
+
+Aliona, [2026.12.11 20:46]
+480 número dê sorte é ou meu 200 USD
+
+António Vicente, [2026.12.11 20:46]
+👏👏👏👏
+
+ekira, [2026.12.11 20:46]
+👏🏽👏🏽👏🏽
+
+João, [2026.12.11 20:46]
+parabéns a todos
+
+Hugo C., [2026.12.11 20:46]
+Parabéns a quem saiu os prémios
+
+Hugo C., [2026.12.11 20:47]
+Tudo de bom para todos
+
+Vitor, [2026.12.11 20:47]
+👏👏👏👏👏
+
+Bernardino, [2026.12.11 20:47]
+obrigado pela reunião
+
+Carolina, [2026.12.11 20:47]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Elsa, [2026.12.11 20:47]
+Meu Não saiu
+
+TIMI-Jonathan, [2026.12.11 20:47]
+Espero que todos analisem com atenção o conteúdo da reunião desta noite e o concretizem verdadeiramente nas vossas ações.
+
+Espero que, nos próximos 10 dias, possa ver mudanças em cada agente — que vos veja a gerir proativamente as equipas, a formar os membros com dedicação e a ajudar mais parceiros a crescer até se tornarem agentes de excelência.
+
+Na próxima reunião, espero que me tragam não apenas promessas verbais, mas sim resultados concretos.
+
+Provem a vossa capacidade com ações e demonstrem o vosso valor com resultados!
+
+Paulo, [2026.12.11 20:47]
+Parabéns aos vencedores
+
+Moura, [2026.12.11 20:47]
+Boa noite, pessoal!
+
+ekira, [2026.12.11 20:47]
+Nem o meu
+
+ekira, [2026.12.11 20:47]
+💔💔
+
+jorge, [2026.12.11 20:47]
+👏👏
+
+sandra, [2026.12.11 20:48]
+👏🏼👏🏼👏🏼👏🏼
+
+Anaisa Clementina, [2026.12.11 20:48]
+boa noite nao estou conseguir ver ao vivo
+
+Anaisa Clementina, [2026.12.11 20:48]
+como faço
+
+Rui Santos, [2026.12.11 20:48]
+👏👏👏👏👏
+
+domingos, [2026.12.11 20:48]
+não
+
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+
+Diego, [2026.12.11 20:48]
+acho q ja acabou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cf725f12dcdd4f4dbdd52149ff7740820c18f3f6552e7a4267400c89faae237.png)
+[Contexto 2](../../assets/originals/c5141390e545cdd9e55428322c33bf869397e1716d1cd552b1d12475b232a7d0.png)
+[Contexto 3](../../assets/originals/c51c5e802b702e9e627d89a1a88f813c4bf7d5994c5c32d70fa7d0cbc4ec35f7.png)
+[Contexto 4](../../assets/originals/12d581c35cb84fffde239ffaaadb534ab09080cd86f091075f63ddcfccac4b4d.png)
+[Contexto 5](../../assets/originals/9bac2ac24de3408ff64edba6e0242e645f5347cb62e31c89e66f1492048fa1b0.png)
+[Contexto 6](../../assets/originals/e02228687e4fe37fb46db1763f6736492846402c141449a975a82e8e25cc877b.png)
+[Contexto 7](../../assets/originals/78c09a6f065b0a9e5c6652f5dd80bae5eb1f23efca78d77de23c93b49f6e39f3.png)
+[Contexto 8](../../assets/originals/c661ad5946138905f718bb3a9b177a7aa00af5f761e294bf688e38aab11bddc2.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/f5aa24b191ff509d295ea88f15de577599bd6916c1ca187574876430fe2445c4.png)
+
+```text
+Tiago Jorge, [2026.12.11 20:44]
+👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:44]
+🫶 parabéns aos vencedores 🫶🏻
+
+Suzana Alcantara, [2026.12.11 20:44]
+Parabéns a todos os colegas que foram premiados
+
+Carvalho etc, [2026.12.11 20:44]
+👏🏿👏🏿👏🏿
+
+Gisele, [2026.12.11 20:44]
+Parabéns aos ganhadores!!! 👏👏👏
+
+Telmo, [2026.12.11 20:44]
+👏👏👏
+
+Alis, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Paulo, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Júlio, [2026.12.11 20:44]
+👏
+
+Gonçalo, [2026.12.11 20:44]
+👏👏👏👏
+
+Neuza Alexandra, [2026.12.11 20:44]
+👏👏
+
+Pedrosa, [2026.12.11 20:44]
+Parabéns 🎉
+
+Castro, [2026.12.11 20:44]
+👏👏👏👏
+
+Nora Teixeira, [2026.12.11 20:44]
+Parabéns aos ganhadores 👏🏻👏🏻👏🏻👏🏻🎉🎉👏🏻🍀
+
+doces, [2026.12.11 20:44]
+Parabéns aos parceiros excelentes que receberam a recompensa. 👏👏👏👏👏👏
+
+Adinilson Oliveira, [2026.12.11 20:44]
+parabéns 👏👏👏
+
+Miguel Santos, [2026.12.11 20:44]
+Parabéns a todos 👏🏻👏🏻
+
+Irlla Magalhães, [2026.12.11 20:44]
+👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼
+
+Fatima Carvalho, [2026.12.11 20:45]
+Parabéns aos vencedores 😘😘😘
+
+Costalonga, [2026.12.11 20:45]
+Onde eu acho as imagens dos nuneros das contas e os númeors da sorte que dê para enxergar melhor??
+
+machado, [2026.12.11 20:45]
+Parabéns aos vencedores 👏👏👏
+
+Arlete, [2026.12.11 20:45]
+Parabéns 👏👏👏👏👏👏 a todos que ganharam e vão ter um Natal mais feliz.
+
+Leninha, [2026.12.11 20:45]
+Parabéns a todos os premiados
+
+Amandinha, [2026.12.11 20:45]
+👏👏👏👏
+
+Joana Sofia, [2026.12.11 20:45]
+👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Márcia Sacuienga, [2026.12.11 20:45]
+Parabéns aos vencedores
+
+Alexandre Souza - Brasil, [2026.12.11 20:45]
+Parabens aos vencedore
+
+Silva, [2026.12.11 20:45]
+mais uma vez peço desculpa pelo atraso devido  a um problema no trabalho de ultima hora  ! vou agora visualizar tudo o que não apanhei na reunião e vou visualizar . peço desculpa a toda a gente e boa noite
+
+vasco, [2026.12.11 20:45]
+muitos parabéns a todos
+
+Rui Lopes, [2026.12.11 20:45]
+👏🏻👏🏻
+
+Lillian, [2026.12.11 20:45]
+Que pena, não recebi a recompensa. Tenho de me esforçar mais. 😊😊😊😊👏👏👏👏
+
+Cleitin, [2026.12.11 20:45]
+Ganhei 200 usdt
+
+Cleitin, [2026.12.11 20:45]
+😄
+
+Andrei Marjineanu, [2026.12.11 20:45]
+👏👏👏
+
+Esteves, [2026.12.11 20:45]
+boa
+
+Fatima Vicente, [2026.12.11 20:46]
+👏👏👏👏👏👏👏👏
+
+Silvia Marjineanu, [2026.12.11 20:46]
+👏👏👏
+
+jociel soares, [2026.12.11 20:46]
+parabéns ao ganhadores dos prêmios
+
+Vanessa, [2026.12.11 20:46]
+Parabéns
+
+Raiane Schlickmann, [2026.12.11 20:46]
+sou o 94
+
+TIMI-Jonathan, [2026.12.11 20:46]
+Os prémios do próximo sorteio mantêm-se iguais! 🎁
+
+Quem não ganhou desta vez não deve desanimar — quem sabe se o próximo sortudo não serás tu!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c661ad5946138905f718bb3a9b177a7aa00af5f761e294bf688e38aab11bddc2.png)
+[Contexto 2](../../assets/originals/fdd2029503f3524980532a2b25404e74ddd3f6cf49f477ac91a009991d22f34a.png)
+[Contexto 3](../../assets/originals/500bca143dd5ef28bab79687c5ddafe19072c1b8b633d52a575d1e29d6cf1bb7.png)
+[Contexto 4](../../assets/originals/2347d690c373fe150f669d864ff6b80d64ad375824b8d551d36884d46a011fe6.png)
+[Contexto 5](../../assets/originals/2f77e95b1e84c01dc8486799bbf8276e6adb59887357afa32e476fa21458015e.png)
+[Contexto 6](../../assets/originals/dab77c65c66b07be1a1c515f271399cb8b353e9750d31e9b60858879d8c5b103.png)
+[Contexto 7](../../assets/originals/d0e29b5ef901779c55fa2227ca81d7f07372c50073e23a81661e3e68794d1520.png)
+[Contexto 8](../../assets/originals/f5aa24b191ff509d295ea88f15de577599bd6916c1ca187574876430fe2445c4.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/278225918627e430dec8b4c32ca273e50229b2b55080c2aedb441e4e74fe6f04.png)
+
+```text
+Barbara, [2026.12.11 20:42]
+Parabéns aos vendedores
+
+michael, [2026.12.11 20:42]
+Ainda não foi desta
+
+Alexandre, [2026.12.11 20:42]
+Não
+
+michael, [2026.12.11 20:42]
+E com dois números
+
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+
+Heverton, [2026.12.11 20:43]
+156*
+
+Ana Silva, [2026.12.11 20:43]
+nada... Parabéns aos que foram sorteados!
+
+Heverton, [2026.12.11 20:43]
+kkkk
+
+marcelo vieira, [2026.12.11 20:43]
+Com 2 números e não calhou nada
+
+Heverton, [2026.12.11 20:43]
+poxa vida
+
+Esteves, [2026.12.11 20:43]
+Parabéns aos vencedores
+
+dudu, [2026.12.11 20:43]
+parabens aos vencedores
+
+Reginaldo Junior, [2026.12.11 20:43]
+também não vejo direito, mesmo baixando
+
+Alessandro, [2026.12.11 20:43]
+parabéns
+
+TIMI-Jonathan, [2026.12.11 20:43]
+Vamos todos dar uma salva de palmas calorosa para felicitar todos os sortudos premiados desta noite! 👏🎉
+
+Fatima Carvalho, [2026.12.11 20:43]
+E mesmo assim roda da sorte😊
+
+CelinaG, [2026.12.11 20:44]
+👏👏👏👏
+
+Teixeira, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Ruan, [2026.12.11 20:44]
+👏👏👏👏👏👏👏
+
+Silva, [2026.12.11 20:44]
+🙏👏
+
+Simão, [2026.12.11 20:44]
+👏👏👏👏
+
+calais, [2026.12.11 20:44]
+🥳🥳🥳
+
+Jhonatan, [2026.12.11 20:44]
+parabéns aos sortudos
+
+Alex, [2026.12.11 20:44]
+👏👏👏👏👏👏
+
+Suzana Dos Anjos Rodrigues, [2026.12.11 20:44]
+👏👏👏👏
+
+Alicia, [2026.12.11 20:44]
+👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾
+
+Alessandro, [2026.12.11 20:44]
+👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Costa, [2026.12.11 20:44]
+👏👏
+
+Hernâni, [2026.12.11 20:44]
+👏
+
+Tavares, [2026.12.11 20:44]
+👏👏👏👏
+
+Ju Oliveira, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Jhonatan, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Tiago Jorge, [2026.12.11 20:44]
+👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:44]
+🫶 parabéns aos vencedores 🫶🏻
+
+Suzana Alcantara, [2026.12.11 20:44]
+Parabéns a todos os colegas que foram premiados
+
+Carvalho etc, [2026.12.11 20:44]
+👏🏿👏🏿👏🏿
+
+Gisele, [2026.12.11 20:44]
+Parabéns aos ganhadores!!! 👏👏👏
+
+Telmo, [2026.12.11 20:44]
+👏👏👏
+
+Alis, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Paulo, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Júlio, [2026.12.11 20:44]
+👏
+
+Gonçalo, [2026.12.11 20:44]
+👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5aa24b191ff509d295ea88f15de577599bd6916c1ca187574876430fe2445c4.png)
+[Contexto 2](../../assets/originals/2f95d60e863186921f30b196c790e7796d8f4deaf370c17de9a7275e3144479f.png)
+[Contexto 3](../../assets/originals/a0b1d75cd3cec8c5eb8e20dae148d380d33c94803e450d8446c2bb265a12e5e2.png)
+[Contexto 4](../../assets/originals/c66eabfe00bc1463aa26b9ec93312f3ef126652620d64b7fccd317c983d0d0b3.png)
+[Contexto 5](../../assets/originals/a28add5a96b8a194c924d47087df06345e553487ec0897010ec03508f5a45ed3.png)
+[Contexto 6](../../assets/originals/134aa2854b65c65b03e9758d356570c0effb9bfefbcfd628a19a5aa6b4cd87df.png)
+[Contexto 7](../../assets/originals/6eb944d2f4867b1fbac6518184bd5b8765af97a1df46662b8b7485182229aadf.png)
+[Contexto 8](../../assets/originals/278225918627e430dec8b4c32ca273e50229b2b55080c2aedb441e4e74fe6f04.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/0350e685d7e385ad8a8946e5972bef0a0357529ca2e3425ca1aebefbb72390b3.png)
+
+```text
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+
+Costalonga, [2026.12.11 20:41]
+nunca sai numero pequena.... 😭
+
+Costalonga, [2026.12.11 20:41]
+pequeno**
+
+Nelson Sousa, [2026.12.11 20:41]
+baixe a imagem, vá na galeria e aumente
+
+lidia, [2026.12.11 20:41]
+obrigada pela reunião Jonathan
+
+Irlla Magalhães, [2026.12.11 20:41]
+parabéns aos vencedores
+
+Alicia, [2026.12.11 20:41]
+Parabéns a todos ganhadores
+
+paty, [2026.12.11 20:41]
+como saber quem ganhou o prêmio
+
+Leituga, [2026.12.11 20:41]
+Parabéns a quem ganhou
+
+CelinaG, [2026.12.11 20:41]
+Obrigado 🙂👋🏻
+
+Adriele, [2026.12.11 20:41]
+parabéns ganhadores
+
+Costalonga, [2026.12.11 20:41]
+Obrigada e parabéns a todos os vencedores
+
+Jessé, [2026.12.11 20:41]
+parabéns!
+
+Fernando Domingos, [2026.12.11 20:41]
+eu passei a agente junior.
+
+stanley alberto, [2026.12.11 20:41]
+E verdad
+
+Diana, [2026.12.11 20:41]
+parabéns
+
+Pereira, [2026.12.11 20:42]
+Verdade
+
+Ferr.:, [2026.12.11 20:42]
+Parabéns
+
+Teixeira, [2026.12.11 20:42]
+Ainda não
+
+Fatima Carvalho, [2026.12.11 20:42]
+Não goi desta sera na próxima 🤪🤪🤪
+
+Nelson Sousa, [2026.12.11 20:42]
+😱 e eu sou o 11 no próximo sorteio 😂😂😂
+
+António Freitas, [2026.12.11 20:42]
+quais foram os números
+
+Heverton, [2026.12.11 20:42]
+146 sou eu!
+
+Barbara, [2026.12.11 20:42]
+Parabéns aos vendedores
+
+michael, [2026.12.11 20:42]
+Ainda não foi desta
+
+Alexandre, [2026.12.11 20:42]
+Não
+
+michael, [2026.12.11 20:42]
+E com dois números
+
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+
+Heverton, [2026.12.11 20:43]
+156*
+
+Ana Silva, [2026.12.11 20:43]
+nada... Parabéns aos que foram sorteados!
+
+Heverton, [2026.12.11 20:43]
+kkkk
+
+marcelo vieira, [2026.12.11 20:43]
+Com 2 números e não calhou nada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/278225918627e430dec8b4c32ca273e50229b2b55080c2aedb441e4e74fe6f04.png)
+[Contexto 2](../../assets/originals/73745218b4e4608b88f2b51d746cdfa6c4d51b5a698fa7d1e8cd0b7c29cce89e.png)
+[Contexto 3](../../assets/originals/919c650035efc8bd8317d19b6460e16c56a296c5f79a3123f3883d6869e05332.png)
+[Contexto 4](../../assets/originals/412afdb03a27ced52773d3f8cead237e4948f72e794984ef27fb8b840fa7facd.png)
+[Contexto 5](../../assets/originals/e6bef3e05971e359f3c9e3d60e3b66af934d6322acaeb8da31fd7d38c8473b51.png)
+[Contexto 6](../../assets/originals/aab06b95127415a66a6265fc3c735e5675b4bbb571351bf5e4022458c1b8e038.png)
+[Contexto 7](../../assets/originals/eb19a777fae2d8a9431a8e43281cf1778883bce3c23e898ee23ce7c6ca25fb62.png)
+[Contexto 8](../../assets/originals/0350e685d7e385ad8a8946e5972bef0a0357529ca2e3425ca1aebefbb72390b3.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/b58c2f673adc9f3066b94786a72e725607664b747e95ae6b626f02e9bff619e5.png)
+
+```text
+ekira, [2026.12.11 20:38]
+👏🏽👏🏽👏🏽
+
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+
+Costalonga, [2026.12.11 20:38]
+Paranbéns aos vencedores
+
+edouard, [2026.12.11 20:38]
+Obrigado
+
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+
+António Freitas, [2026.12.11 20:39]
+obrigado
+
+André, [2026.12.11 20:39]
+obrigado
+
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+
+Mary B., [2026.12.11 20:39]
+Parabéns para os vencedores
+
+cynthia, [2026.12.11 20:39]
+Parabéns aos vencedores ❤️❤️
+
+Sâmara, [2026.12.11 20:39]
+meu salário ainda não caiu.
+
+Costalonga, [2026.12.11 20:39]
+não dá pra ver direito 😢
+
+maria quintinhas, [2026.12.11 20:40]
+Parabéns  aus vencedores  mas eu n tive direito
+
+jak, [2026.12.11 20:40]
+Parabéns ao vendedor
+
+maria quintinhas, [2026.12.11 20:40]
+au numero
+
+Manuel, [2026.12.11 20:40]
+parabéns aos parceiros vencedores
+
+paloma, [2026.12.11 20:40]
+obrigada
+
+joaquim, [2026.12.11 20:40]
+Não consigo ver
+
+Fabiano, [2026.12.11 20:40]
+parabéns aos vencedores
+
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0350e685d7e385ad8a8946e5972bef0a0357529ca2e3425ca1aebefbb72390b3.png)
+[Contexto 2](../../assets/originals/651815a6b5ec217e8a57e13daf65158bcb9c06069802e2250f7540dc0adf286e.png)
+[Contexto 3](../../assets/originals/41209df1382e3d29a6dd8c1318be1c5b76c0169ad80338d88f15cfe2cb7246a1.png)
+[Contexto 4](../../assets/originals/8c45de9d09c0beef94810a9620826db162f1a1aaff7510084745c4e5ad88a329.png)
+[Contexto 5](../../assets/originals/cc7ff2275d84aabd720c3309f62bc96e2c37b0a0f0593176e37814ed5bcec6bc.png)
+[Contexto 6](../../assets/originals/12fbf80a62cae31cfeb85e7c4467412410736b75a17a61f12b70ec4e13f20f61.png)
+[Contexto 7](../../assets/originals/06c19710534a8c4f01832603257e3ddc6ca5457103ea99c6b6a69251fa9f660b.png)
+[Contexto 8](../../assets/originals/b58c2f673adc9f3066b94786a72e725607664b747e95ae6b626f02e9bff619e5.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/8be384e19f83acef5dacf08634cec438a0d2b52a7688e65b41f03353ceb1ccb0.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+
+Da Silva, [2026.12.11 20:38]
+[ Foto ]
+
+Marco, [2026.12.11 20:38]
+Parabéns aos vencedores
+
+Fernanda, [2026.12.11 20:38]
+obrigada
+
+Aliona, [2026.12.11 20:38]
+480 é meu número
+
+ekira, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+Andreia Christiane, [2026.12.11 20:38]
+presente
+
+Bica, [2026.12.11 20:38]
+obrigado
+
+ekira, [2026.12.11 20:38]
+👏🏽👏🏽👏🏽
+
+maria quintinhas, [2026.12.11 20:38]
+não  tive numero
+
+Costalonga, [2026.12.11 20:38]
+Paranbéns aos vencedores
+
+edouard, [2026.12.11 20:38]
+Obrigado
+
+MJSilva, [2026.12.11 20:38]
+[ Foto ]
+
+Renata, [2026.12.11 20:39]
+Obrigada
+
+António Freitas, [2026.12.11 20:39]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/212d35256b58979a30a5221c49fb53f65ef56fafa9885874567631905ca22c48.png)
+[Contexto 2](../../assets/originals/76e46afe4548d0932f88c90f7031cf7b4ad5d4b8808e4d586aa28e7caa89f613.png)
+[Contexto 3](../../assets/originals/63ed902076a52bb93d7a5d3def2db24d80b6b7646b038954fdda86c9ab0f5dd7.png)
+[Contexto 4](../../assets/originals/586808d560f7a0c6de8dd1bcd10308bfc0cedd6b3048096201b8215cd304b847.png)
+[Contexto 5](../../assets/originals/ca7ed46f528f71ecec7a66f8ca9d8840c596fbbc2f33b315e3528eabfdca18b1.png)
+[Contexto 6](../../assets/originals/4822d23015636abaf7fc0fe84da83421d5ebf3b4fabf88d517c7f4f93aa5473c.png)
+[Contexto 7](../../assets/originals/ea9815458b5d8fa29f1498de15c28207b1cbe96c6e7afe544b983eb1bffce41e.png)
+[Contexto 8](../../assets/originals/8be384e19f83acef5dacf08634cec438a0d2b52a7688e65b41f03353ceb1ccb0.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/7e4d81352808a9f2bacd20ba2a2981f19c3d7350a8442094801ff0306428037a.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e4d81352808a9f2bacd20ba2a2981f19c3d7350a8442094801ff0306428037a.png)
+

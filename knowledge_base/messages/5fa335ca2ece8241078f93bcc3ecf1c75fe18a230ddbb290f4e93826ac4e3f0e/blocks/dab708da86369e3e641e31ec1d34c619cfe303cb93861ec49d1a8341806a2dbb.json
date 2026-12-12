@@ -1,0 +1,43 @@
+{
+  "raw_text": "Quintino Merik, [2026.12.12 00:08]\r\nObrigado James pelo saque bem sucedido.\r\n\r\nMicaela, [2026.12.12 00:10]\r\n[ Foto ]\r\n\r\nNuno Rebelo, [2026.12.12 00:12]\r\n[ Foto ]",
+  "raw_sha256": "e0f365b7cf77d8e3c7f372c9a1ab5e6863ad6446e4620b692bbef87d5ad2c244",
+  "native_headers": [
+    {
+      "author": "Quintino Merik",
+      "date": "2026-12-12",
+      "time": "00:08",
+      "offset": 0
+    },
+    {
+      "author": "Micaela",
+      "date": "2026-12-12",
+      "time": "00:10",
+      "offset": 79
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-12",
+      "time": "00:12",
+      "offset": 120
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    659,
+    184
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T05:12:28.820080",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.7233564000343904,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "5fa335ca2ece8241078f93bcc3ecf1c75fe18a230ddbb290f4e93826ac4e3f0e",
+  "frame_hash": "a46f17f63f49ac8ebf7200d80f83433ce0687f04dc8a3d1bf465bd53fdd8a9b7",
+  "block_id": "dab708da86369e3e641e31ec1d34c619cfe303cb93861ec49d1a8341806a2dbb",
+  "original_sha256": "86382a6a67383ca33846394fd747760d7f3fd6048058406e1e723a42dd668ddd",
+  "inherited_from_scan": "d83d585e1360dfdef024058b4c4567e2a948ed231fb8d0455816aedaaa0f940f",
+  "context_image": "knowledge_base/assets/originals/86382a6a67383ca33846394fd747760d7f3fd6048058406e1e723a42dd668ddd.png",
+  "context_image_kind": "conversation_screenshot"
+}
