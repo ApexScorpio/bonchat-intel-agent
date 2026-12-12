@@ -1,0 +1,48 @@
+{
+  "raw_text": "Samuel, [2026.12.11 21:42]\r\n[ Foto ]\r\n\r\nAnna Patterson, [2026.12.11 21:42]\r\n[ Foto ]\r\n\r\nOliveira, [2026.12.11 21:42]\r\nboa noite\r\n\r\nseven, [2026.12.11 21:42]\r\naté amanhã a todos.\r\ntheodore vá ver as minhas mensagens",
+  "raw_sha256": "125c3069d6e8c0dd684c7173c63f6d2562064888e90dd9a4d4e5d292bc77807a",
+  "native_headers": [
+    {
+      "author": "Samuel",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "offset": 0
+    },
+    {
+      "author": "Anna Patterson",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "offset": 40
+    },
+    {
+      "author": "Oliveira",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "offset": 88
+    },
+    {
+      "author": "seven",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "offset": 131
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    645,
+    192
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:03:03.517298",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.498216899926774,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "64904612e157367b4d9d33d6e8daf08b80a7bee5e61fb82ebd3931ce8fa62df5",
+  "block_id": "b1601d5950e17015a543c044690c5eaf47ad4386c97e9bf84354140e78db8b79",
+  "original_sha256": "5c381a90739efe007a449793508ffb381e638ccdf49bcc471d6ec213946c2c1f",
+  "context_image": "knowledge_base/assets/originals/5c381a90739efe007a449793508ffb381e638ccdf49bcc471d6ec213946c2c1f.png",
+  "context_image_kind": "conversation_screenshot"
+}
