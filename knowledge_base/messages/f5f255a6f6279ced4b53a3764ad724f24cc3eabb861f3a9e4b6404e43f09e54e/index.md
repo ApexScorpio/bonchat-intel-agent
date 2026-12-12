@@ -30,3 +30,221 @@ Theodore, [2026.12.12 00:06]
 Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/97469e2a05a8fb0b4564d6d5d1f34d0e5706141c7f0c9b6d0e11bda905cd99b7.png)
+
+```text
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/83f7fee7f865f9b55eef3312cd7b477d86cd06540b28c563bc7ff5317ecbad0d.png)
+
+```text
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/dce1afb710f0252ee3196e898a92efaa08a5ceabcc1b2412dca4ad11b31fff83.png)
+
+```text
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+[ Vídeo ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/b0df0b670088648e6e71ec841bd9bde0ee88f39932a7e1aa00291d8b9b64bc30.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/385b83a81a50a1b9e9ba2f966b854e196d0c246dcc1089fb775d24e677b427e4.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/5e3a4157dfc16fcf1fc89db5ed752605c502a926e302bb15ae28138edf275fcc.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/721e90f072870de5477d6c2a589e3f58978245495ac52cdfd3c01228e355496c.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/4b1871e94ba29457daa95c70577fff545c2036990de8c38fc94b1f1c533abe60.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/679ae55a6ec563db787a1a73555bc61c764ce7e1cfff848e6fe145cc53391f04.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+```
+
