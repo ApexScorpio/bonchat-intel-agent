@@ -6237,3 +6237,186 @@ Goncalves, [2026.12.11 15:22]
 [ Foto ]
 ```
 
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/fc93026d0b3b957a487556ac60ad33f7d0695635254fd11f4f9d29f1f743598f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:17]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Vicente, [2026.12.11 15:18]
+Ouvi dizer que agora já é possível comprar produtos de benefício no TIMI Mall. Essa informação é verdadeira?
+
+ramonsampaio, [2026.12.11 15:21]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/17e0928f6a4330bd8f38e08097fb5148893632cb042aeae0a226faf8d45af39a.png)
+
+```text
+ramonsampaio, [2026.12.11 15:16]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:16]
+acabo de fazer o investimento no novo produto da timi mall, vamos pra cima
+
+TIMI Mall — Administrador, [2026.12.11 15:17]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+```
+
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/e44d9ef97ae1e38f3dd96f1b5a298e92bf0133bb41dd89e1c4f9b297337691ef.png)
+
+```text
+ramonsampaio, [2026.12.11 15:16]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:16]
+acabo de fazer o investimento no novo produto da timi mall, vamos pra cima
+
+TIMI Mall — Administrador, [2026.12.11 15:17]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+```
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/ea781602f0280fd6f497661438f61438d108adb2fa7a58b8accd2d43a5d9bc37.png)
+
+```text
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+Graça, [2026.12.11 15:10]
+Boas tenho uma dúvida os produtos da timi mall
+
+Graça, [2026.12.11 15:11]
+Eu tenho sempre que voltar a investir em um próximo produto por só tem utilidade uma vez.
+
+Graça, [2026.12.11 15:11]
+Fiz investemento de 200 agora para voltar a investir só em 500.
+
+João, [2026.12.11 15:14]
+Só agora é que soube: já é possível comprar produtos de benefício no TIMI Mall, é verdade?
+
+ramonsampaio, [2026.12.11 15:16]
+[ Foto ]
+```
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/3afad0be2345b26b9454951676ae1beff3b174a640a592b050c307d3e24a4108.png)
+
+```text
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+Graça, [2026.12.11 15:10]
+Boas tenho uma dúvida os produtos da timi mall
+
+Graça, [2026.12.11 15:11]
+Eu tenho sempre que voltar a investir em um próximo produto por só tem utilidade uma vez.
+
+Graça, [2026.12.11 15:11]
+Fiz investemento de 200 agora para voltar a investir só em 500.
+
+João, [2026.12.11 15:14]
+Só agora é que soube: já é possível comprar produtos de benefício no TIMI Mall, é verdade?
+
+ramonsampaio, [2026.12.11 15:16]
+[ Foto ]
+```
+
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/bd1ebef73e2121785f47e0c2bb86d5c9e19ee53b77242da210a2ee9bd26b7fa2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+```
+
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/a500abfd6ab0583bed397912232cf18a91626af224707bdfef18e7381b93ea1f.png)
+
+```text
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+```
+
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/cf20a70f3d54c0f5aa1e38e7c3a6eda4e4be776161bcd56b60e89ed21669b30d.png)
+
+```text
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+```
+
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/6fe46c4dec3a4c05f371ab947696f20bf21b1ec1d14cf9784e86fdebf43891f6.png)
+
+```text
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+```
+
