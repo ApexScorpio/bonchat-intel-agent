@@ -15179,3 +15179,162 @@ Bob, [2026.12.11 11:28]
 📌📌📌Atenção a todos os parceiros: faltam apenas 2 dias para o fim da campanha em que podem convidar amigos para participar no período de experiência e usufruir do dispositivo T4. Esperamos que todos aproveitem bem o tempo para ajudar os vossos amigos a ganhar 90 USDT de rendimento e, ao mesmo tempo, também ajudarem-se a vocês próprios a ganhar recompensas.
 ```
 
+## Bloco 651
+
+[Imagem de contexto](../../assets/originals/85a8e921d7ac2ac7ed1c4cea1389293d5df92260433610b194325a9e6cb66a14.png)
+
+```text
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+
+Fonseca, [2026.12.11 11:25]
+bom dia amigos já tem o código de hoje
+
+Edgar montes, [2026.12.11 11:27]
+536467
+
+Bob, [2026.12.11 11:28]
+📌📌📌Novo Centro de Experiência TIMI｜Aviso sobre o progresso das obras
+
+🔥🔥🔥O novo Centro de Experiência TIMI encontra-se atualmente em obras, e todos os trabalhos de preparação estão a avançar de forma ordenada. Aguardamos com expectativa a conclusão breve das obras e a inauguração oficial do centro de experiência.
+
+Endereço: Alameda do Mosteiro, 4590-504 Paços de Ferreira,
+
+Endereço Google: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+```
+
+## Bloco 652
+
+[Imagem de contexto](../../assets/originals/7d5c7b17af486319f13bfbf9e94636ba430f6c37b8f3aab67d0fc775b2cd60b5.png)
+
+```text
+Nataliya, [2026.12.11 11:21]
+Bom dia!
+
+MNEVES, [2026.12.11 11:22]
+Bom dia parceiros
+
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+
+Fonseca, [2026.12.11 11:25]
+bom dia amigos já tem o código de hoje
+
+Edgar montes, [2026.12.11 11:27]
+536467
+```
+
+## Bloco 653
+
+[Imagem de contexto](../../assets/originals/7aa5c8b9de9b79609b9333f54445142038427741246d3b4ab07fe137afe992c7.png)
+
+```text
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+
+Mário Santos, [2026.12.11 11:21]
+Bom dia
+
+Nataliya, [2026.12.11 11:21]
+Bom dia!
+
+MNEVES, [2026.12.11 11:22]
+Bom dia parceiros
+
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+```
+
+## Bloco 654
+
+[Imagem de contexto](../../assets/originals/3bf48d7e29174895b120339a7f41c9f7f227ea922d3749042a409a3a3f477583.png)
+
+```text
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+
+Mário Santos, [2026.12.11 11:21]
+Bom dia
+
+Nataliya, [2026.12.11 11:21]
+Bom dia!
+
+MNEVES, [2026.12.11 11:22]
+Bom dia parceiros
+
+Roberta, [2026.12.11 11:24]
+[ Foto ]
+```
+
+## Bloco 655
+
+[Imagem de contexto](../../assets/originals/531a848197ef57c88f5d299d38782292c55c58797b2d720d74d8f5f97effe956.png)
+
+```text
+Marlon BRASIL, [2026.12.11 11:19]
+por nada
+
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+
+Mário Santos, [2026.12.11 11:21]
+Bom dia
+
+Nataliya, [2026.12.11 11:21]
+Bom dia!
+
+MNEVES, [2026.12.11 11:22]
+Bom dia parceiros
+```
+
+## Bloco 656
+
+[Imagem de contexto](../../assets/originals/e34f069bbc22c1c467b401200ec2e390a771785efd66c26bd8fd22fb3ed64787.png)
+
+```text
+Marlon BRASIL, [2026.12.11 11:19]
+536467]
+
+Nanda Barroso, [2026.12.11 11:19]
+Obrigada
+
+Marlon BRASIL, [2026.12.11 11:19]
+👍
+
+Marlon BRASIL, [2026.12.11 11:19]
+por nada
+
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+```
+
+## Bloco 657
+
+[Imagem de contexto](../../assets/originals/33cfffd03f29d349d915556c54e57d97f59051b71b1d488c0bade4fa97b790ae.png)
+
+```text
+Emanuel Q, [2026.12.11 11:18]
+bom dia família TIMI
+
+Oliveira, [2026.12.11 11:18]
+Bom dia
+
+Nanda Barroso, [2026.12.11 11:18]
+Bom dia já temos o código de hoje para pedalar?
+
+Marlon BRASIL, [2026.12.11 11:19]
+536467]
+
+Nanda Barroso, [2026.12.11 11:19]
+Obrigada
+
+Marlon BRASIL, [2026.12.11 11:19]
+👍
+
+Marlon BRASIL, [2026.12.11 11:19]
+por nada
+
+Jesselainy Quaresma, [2026.12.11 11:20]
+[ Foto ]
+```
+
