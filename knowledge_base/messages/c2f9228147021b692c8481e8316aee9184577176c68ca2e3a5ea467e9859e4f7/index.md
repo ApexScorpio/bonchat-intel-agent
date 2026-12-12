@@ -9492,3 +9492,153 @@ Pereira, [2026.12.11 19:52]
 [ Foto ]
 ```
 
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/d6c3992eeffdbe95f607be5a89209f23210e359aa05bc0112ca515336c2a8b9a.png)
+
+```text
+Jsilva, [2026.12.11 19:52]
+[ Foto ]
+
+Lopes, [2026.12.11 19:52]
+Boa noite
+
+Manuel Amândio, [2026.12.11 19:52]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:52]
+o sorteio vai dar aqui
+
+Gonçalo, [2026.12.11 19:52]
+?
+
+Pereira, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/89eb0c8516318655a6a046f9fb987be3546efe34db4ba4a6ea3129fd18d99101.png)
+
+```text
+Jsilva, [2026.12.11 19:52]
+[ Foto ]
+
+Lopes, [2026.12.11 19:52]
+Boa noite
+
+Manuel Amândio, [2026.12.11 19:52]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:52]
+o sorteio vai dar aqui
+
+Gonçalo, [2026.12.11 19:52]
+?
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/71affe938581d8a28ab0ebdb568b8c69970f3900b4472b8a7272be6e960df94e.png)
+
+```text
+Jsilva, [2026.12.11 19:52]
+[ Foto ]
+
+Lopes, [2026.12.11 19:52]
+Boa noite
+
+Manuel Amândio, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/25b013ecb006db6efb6127fc4fc9f44cf4e6611d6c3774a4efb8a8d42b27924b.png)
+
+```text
+Sónia Leal, [2026.12.11 19:51]
+[ Foto ]
+
+Tiago, [2026.12.11 19:51]
+Equipa James 💪🏽
+
+Maria Santos, [2026.12.11 19:52]
+Sempre TIMI
+
+lucy, [2026.12.11 19:52]
+Boa noite
+
+Jsilva, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/d1c61ca6a06c4f847e8aa73d5f04f85f064725945c1b07fcf4f6b0ac84938be7.png)
+
+```text
+Sónia Leal, [2026.12.11 19:51]
+[ Foto ]
+
+Tiago, [2026.12.11 19:51]
+Equipa James 💪🏽
+
+Maria Santos, [2026.12.11 19:52]
+Sempre TIMI
+
+lucy, [2026.12.11 19:52]
+Boa noite
+
+Jsilva, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/4d8f04ac706217111c4b2d71a76e0f1593a2c451e7a64cc61c1fea8f56ae2af8.png)
+
+```text
+Sónia Leal, [2026.12.11 19:51]
+[ Foto ]
+
+Tiago, [2026.12.11 19:51]
+Equipa James 💪🏽
+
+Maria Santos, [2026.12.11 19:52]
+Sempre TIMI
+
+lucy, [2026.12.11 19:52]
+Boa noite
+
+Jsilva, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/fe62e22e9619b33fa7bfd1cc781d5bc8c03d6f4323ade84e5263f14d2b5e21a1.png)
+
+```text
+gilliardsoares, [2026.12.11 19:51]
+[ Foto ]
+
+Sónia Leal, [2026.12.11 19:51]
+[ Foto ]
+
+Tiago, [2026.12.11 19:51]
+Equipa James 💪🏽
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/7e15e82a1402c87cf0dbe1b88c62540cf0321d9399e30038b748c5bf7e3468ef.png)
+
+```text
+gilliardsoares, [2026.12.11 19:51]
+[ Foto ]
+
+Sónia Leal, [2026.12.11 19:51]
+[ Foto ]
+```
+
