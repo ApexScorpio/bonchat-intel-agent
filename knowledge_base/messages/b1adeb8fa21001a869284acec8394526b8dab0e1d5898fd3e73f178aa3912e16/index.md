@@ -4593,3 +4593,181 @@ iris, [2026.12.11 19:24]
 [ Foto ]
 ```
 
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/d346c38834745af2667173070f656f7184618119a0c5338441006b26e2d8f12b.png)
+
+```text
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/39e4a8bc4894e61a0094e81e46e1f3a83cc54f8c87c8e04e07e3ccb5c4c8fbd7.png)
+
+```text
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/b37ddd559c90a08f00f52876e3a1bf9fcb1df03b639fcfccc9c51c95c211268f.png)
+
+```text
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/7865f420361d0e4bd7f5bdbdf551600784133f7ebdd0bd9868ba805f165cda1e.png)
+
+```text
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/2bc4a152f6cbea00933f64bfd1160f18cac621af7d1a76d4262e7c6650ebaff0.png)
+
+```text
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/df212f5825283f5bf3d84cc3895f3b317779ee4feab1cb34c5a9f6f9169e394e.png)
+
+```text
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/934c6eebee1d9c9bd7f1453663fe0808580568dc241bf8969ea25bd33e4a2397.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/4609e5bfd8dabd45430e26a18f7b393de65c2c80ee37797969168bcb59a27acc.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
