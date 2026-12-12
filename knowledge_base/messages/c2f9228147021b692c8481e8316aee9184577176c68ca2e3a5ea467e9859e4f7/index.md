@@ -11394,3 +11394,166 @@ Any_123, [2026.12.11 19:46]
 [ Foto ]
 ```
 
+## Bloco 454
+
+[Imagem de contexto](../../assets/originals/4f6c98935b1bda5130da8809a264db28b423b8e8bb3c4d66f64fe9c9bbed3f02.png)
+
+```text
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+teresa, [2026.12.11 19:46]
+👍
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 455
+
+[Imagem de contexto](../../assets/originals/cc9ff89b8d47d6120b8407fbd4d44bef0d5efdea07cd5c5001957bf363f90355.png)
+
+```text
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+teresa, [2026.12.11 19:46]
+👍
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 456
+
+[Imagem de contexto](../../assets/originals/8f873cf7e52d3dcffde028a1a7cb93f771c00ed772df82a47414d53863f9f176.png)
+
+```text
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+teresa, [2026.12.11 19:46]
+👍
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 457
+
+[Imagem de contexto](../../assets/originals/8b3b76e2af11edd143eda345ca6afd1463c256bca712ea36bbb5fb15e3cfddd6.png)
+
+```text
+gomes, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 458
+
+[Imagem de contexto](../../assets/originals/b50ea7e081a59e0066e774bc048dedf1a94a878740b430426c4c2117bddd1ad1.png)
+
+```text
+gomes, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 459
+
+[Imagem de contexto](../../assets/originals/e6421753cce9fe21f7f1306c0dc5b091778ba9d55b7aa44b8c54200ae2eef8d0.png)
+
+```text
+TIMI, [2026.12.11 19:45]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+
+gomes, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 460
+
+[Imagem de contexto](../../assets/originals/7ae6a74bbdc53f98179176388eee9507bdffbc6ea3fbbfdee6a0360bf1dbcba1.png)
+
+```text
+TIMI, [2026.12.11 19:45]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+
+gomes, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 461
+
+[Imagem de contexto](../../assets/originals/280c46d9cc234f25f1dec6a86ed802f542cf4e2c386d827cb336470b04fb0333.png)
+
+```text
+teresa, [2026.12.11 19:45]
+Boa noite
+
+TIMI, [2026.12.11 19:45]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.11 19:45]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+
+gomes, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 462
+
+[Imagem de contexto](../../assets/originals/90b54121f9faaebffd3ff8e3ec87aa2dc1e86cd5e02ce480e8834c57d5a8cc2a.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+Vanessa, [2026.12.11 19:44]
+Boa noite
+
+teresa, [2026.12.11 19:45]
+Boa noite
+
+TIMI, [2026.12.11 19:45]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.11 19:45]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+```
+
