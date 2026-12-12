@@ -3851,3 +3851,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ba97b5b6f05590801989d31a9c221bf45f673c5db230b84c35d2f85a0305404e.png)
 [Contexto 8](../../assets/originals/fa1e77ed0c98b73f31bbab433f4caa67d5c5b5d529d1b68bf7bc8a08f44df6ee.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/a8778bd6234af055b972db7fcf3903d90dd24fda207cc7c78ed19e449bafe655.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:23]
+Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
+
+TIMI-Jonathan, [2026.12.11 20:23]
+Espero que não sejais apenas agentes da TIMI, mas também exemplos em quem os membros da equipa possam confiar e que possam seguir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+2026 está quase a terminar e 2027 está quase a chegar. Espero que todos entrem em 2027 com uma equipa mais madura, com mais capacidade de execução e mais coesa.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:25]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:28]
+A propósito, a MALL lançou um produto com benefícios. Todos já viram este produto?
+
+Já compraste ou ainda não compraste?
+
+Kabi Isabel, [2026.12.11 20:28]
+Já
+
+Leituga, [2026.12.11 20:28]
+amanhã
+
+Paula Silva, [2026.12.11 20:28]
+não
+
+Inês Duarte, [2026.12.11 20:28]
+Vou comprar hoje
+
+iris, [2026.12.11 20:28]
+ja
+
+monica abreu, [2026.12.11 20:28]
+Nao
+
+Dylan M70🇪🇬, [2026.12.11 20:28]
+não
+
+Ana Paula, [2026.12.11 20:28]
+Ainda não
+
+Irlla Magalhães, [2026.12.11 20:28]
+Não
+
+Pedro Barbosa, [2026.12.11 20:28]
+Ainda não
+
+Lucena, [2026.12.11 20:28]
+sim
+
+CelinaG, [2026.12.11 20:28]
+sim
+
+Nelson Sousa, [2026.12.11 20:28]
+já
+
+ritha, [2026.12.11 20:28]
+ainda não
+
+Doris, [2026.12.11 20:28]
+sim
+
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+
+gilliardsoares, [2026.12.11 20:28]
+sim
+
+Jsilva, [2026.12.11 20:28]
+ja
+
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+
+Neves, [2026.12.11 20:28]
+não
+
+Sónia Leal assistente, [2026.12.11 20:28]
+Não
+
+Santiago, [2026.12.11 20:28]
+não
+
+Cátia, [2026.12.11 20:28]
+ainda não
+
+Alis, [2026.12.11 20:28]
+ainda não comprei
+
+santos, [2026.12.11 20:28]
+ja
+
+Lisa, [2026.12.11 20:28]
+já vi
+
+Afonso Sacramento, [2026.12.11 20:28]
+Ainda
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa1e77ed0c98b73f31bbab433f4caa67d5c5b5d529d1b68bf7bc8a08f44df6ee.png)
+[Contexto 2](../../assets/originals/0cabf03b25a6a7b0441ca1a616985e1e6051a267bc61c8335f63e1d851d93bbf.png)
+[Contexto 3](../../assets/originals/9f46591128c64cd93fcd274b41af88449a3177ca8670e0bcac6e6f864db0abfc.png)
+[Contexto 4](../../assets/originals/f17b7e47a4c7779b346187dd8207b7d10cd805adf6737c2c5b25dad4c5dc1968.png)
+[Contexto 5](../../assets/originals/bb6e49ed38bf09e7ab8b69b6f914f76b8a4fa0cccfa7f06d82a1f1ddafbb48fc.png)
+[Contexto 6](../../assets/originals/38b3375a6e5766c3a1aa55b5b31ad4264f34d38d694d05696651a95495e5ff79.png)
+[Contexto 7](../../assets/originals/b0d29d4ad158b665147131065d6d495ecea65b5582f89553e8a2c94f399a0dcf.png)
+[Contexto 8](../../assets/originals/a8778bd6234af055b972db7fcf3903d90dd24fda207cc7c78ed19e449bafe655.png)
+
