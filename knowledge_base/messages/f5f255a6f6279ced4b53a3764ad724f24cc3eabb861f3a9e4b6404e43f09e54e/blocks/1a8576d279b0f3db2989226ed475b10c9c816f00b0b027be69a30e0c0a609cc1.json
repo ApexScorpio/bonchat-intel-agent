@@ -1,0 +1,96 @@
+{
+  "raw_text": "santos, [2026.12.11 20:04]\r\nboa noite\r\n\r\ncabeça, [2026.12.11 20:04]\r\nboa noite\r\n\r\nJorge, [2026.12.11 20:04]\r\nboa noite\r\n\r\nLucas, [2026.12.11 20:04]\r\nboa noite\r\n\r\nCarlos, [2026.12.11 20:04]\r\nboa noite\r\n\r\nMarta pereira, [2026.12.11 20:05]\r\nola boa noite\r\n\r\nJorge, [2026.12.11 20:05]\r\npresente\r\n\r\nMiguel, [2026.12.11 20:07]\r\nBoa  noite\r\n\r\nCiso, [2026.12.11 20:07]\r\nboa noite\r\n\r\ndiego, [2026.12.11 20:08]\r\nboa noite\r\n\r\nMuniz, [2026.12.11 20:08]\r\nboa noite\r\n\r\nAnibal, [2026.12.11 20:08]\r\npronto",
+  "raw_sha256": "7186657097fa23f24c19b2062b09c01cc234f103082900903fb7849ab5e27286",
+  "native_headers": [
+    {
+      "author": "santos",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 0
+    },
+    {
+      "author": "cabeça",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 41
+    },
+    {
+      "author": "Jorge",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 82
+    },
+    {
+      "author": "Lucas",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 122
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 162
+    },
+    {
+      "author": "Marta pereira",
+      "date": "2026-12-11",
+      "time": "20:05",
+      "offset": 203
+    },
+    {
+      "author": "Jorge",
+      "date": "2026-12-11",
+      "time": "20:05",
+      "offset": 255
+    },
+    {
+      "author": "Miguel",
+      "date": "2026-12-11",
+      "time": "20:07",
+      "offset": 294
+    },
+    {
+      "author": "Ciso",
+      "date": "2026-12-11",
+      "time": "20:07",
+      "offset": 336
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-11",
+      "time": "20:08",
+      "offset": 375
+    },
+    {
+      "author": "Muniz",
+      "date": "2026-12-11",
+      "time": "20:08",
+      "offset": 415
+    },
+    {
+      "author": "Anibal",
+      "date": "2026-12-11",
+      "time": "20:08",
+      "offset": 455
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    560,
+    222
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:53:32.689999",
+  "selected_messages": 12,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 16.73253139993176,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "82453174c6c148ae5d7240ab7f339475cfb1926e6885bf60bea4509ee9eee031",
+  "block_id": "1a8576d279b0f3db2989226ed475b10c9c816f00b0b027be69a30e0c0a609cc1",
+  "original_sha256": "12803c8246d972b32c1bed17ee804ad2e5d8486104e7b83eae0380e4cc1cea59",
+  "context_image": "knowledge_base/assets/originals/12803c8246d972b32c1bed17ee804ad2e5d8486104e7b83eae0380e4cc1cea59.png",
+  "context_image_kind": "conversation_screenshot"
+}
