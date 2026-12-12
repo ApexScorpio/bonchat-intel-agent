@@ -8254,3 +8254,167 @@ Fatima Vicente, [2026.12.11 19:58]
 [ Foto ]
 ```
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/6fe8fc720df743802d59cd02089999b5225ed0cb61198190020dfb303e58dba7.png)
+
+```text
+Sr Sousa, [2026.12.11 19:57]
+[ Foto ]
+
+Placido, [2026.12.11 19:57]
+Presente e boa noite
+
+Sirlei Aparecida Silva, [2026.12.11 19:57]
+boa tarde a todos
+
+janpaz djalo, [2026.12.11 19:57]
+Boa noite
+
+Sousa, [2026.12.11 19:57]
+boa noite
+
+odete fugareu, [2026.12.11 19:58]
+salário de agente recebido
+
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/2d347c903dd134440e78db687e3fef01e8c8091d5f75b3d84f50969b1bdc8b8f.png)
+
+```text
+Sr Sousa, [2026.12.11 19:57]
+[ Foto ]
+
+Placido, [2026.12.11 19:57]
+Presente e boa noite
+
+Sirlei Aparecida Silva, [2026.12.11 19:57]
+boa tarde a todos
+
+janpaz djalo, [2026.12.11 19:57]
+Boa noite
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/f9a2683db9473dd519e6930f3dc206a9a13b8a13e9cdd699482b00ca0dcafd8b.png)
+
+```text
+Frank, [2026.12.11 19:57]
+vamos que vamos
+
+Tiago Jorge, [2026.12.11 19:57]
+boa noite
+
+Xinha, [2026.12.11 19:57]
+boa noite
+
+Sr Sousa, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/87cbf90c61d49a703592f68e23129ffbd4e0dec6741794a8f0cae1262d41665c.png)
+
+```text
+Barbara, [2026.12.11 19:57]
+Boa noite
+
+Karen Merik, [2026.12.11 19:57]
+Boa noite
+
+Dany, [2026.12.11 19:57]
+boa noite é o mesmo que presente
+
+Frank, [2026.12.11 19:57]
+vamos que vamos
+
+Tiago Jorge, [2026.12.11 19:57]
+boa noite
+
+Xinha, [2026.12.11 19:57]
+boa noite
+
+Sr Sousa, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/af6e04ac34c60f9d59117d7d03a242115c962ed3209006bef4c5ffeb18402baf.png)
+
+```text
+perdomo, [2026.12.11 19:57]
+ola boa noite
+
+Mendes, [2026.12.11 19:57]
+Olá gente boa 
+boa noite
+
+Fábio Renan, [2026.12.11 19:57]
+presente
+
+Barbara, [2026.12.11 19:57]
+Boa noite
+
+Karen Merik, [2026.12.11 19:57]
+Boa noite
+
+Dany, [2026.12.11 19:57]
+boa noite é o mesmo que presente
+
+Frank, [2026.12.11 19:57]
+vamos que vamos
+
+Tiago Jorge, [2026.12.11 19:57]
+boa noite
+
+Xinha, [2026.12.11 19:57]
+boa noite
+
+Sr Sousa, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/74928cbe6d98d85e82c78fa4c71422e22cd90089766abd7e32c5572d6cb21ecf.png)
+
+```text
+deyvison, [2026.12.11 19:57]
+presente
+
+Diana, [2026.12.11 19:57]
+Presente
+
+michael, [2026.12.11 19:57]
+👌
+
+perdomo, [2026.12.11 19:57]
+ola boa noite
+
+Mendes, [2026.12.11 19:57]
+Olá gente boa 
+boa noite
+
+Fábio Renan, [2026.12.11 19:57]
+presente
+
+Barbara, [2026.12.11 19:57]
+Boa noite
+
+Karen Merik, [2026.12.11 19:57]
+Boa noite
+
+Dany, [2026.12.11 19:57]
+boa noite é o mesmo que presente
+
+Frank, [2026.12.11 19:57]
+vamos que vamos
+```
+
