@@ -618,3 +618,152 @@ Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/bf9d066524eb6ef3ac82f779055b27081a56cec86d78ca9e131d36ef6e346efe.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/7e109832222590788faf2cf0ea926ccc3f4b599ef64f01203270516e93086d8c.png)
+
+```text
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+
+Natalie, [2026.12.11 21:12]
+É mesmo assim. Hoje também ajudei os novos membros da equipa a carregar USDT na conta TIMI MALL.
+
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf9d066524eb6ef3ac82f779055b27081a56cec86d78ca9e131d36ef6e346efe.png)
+[Contexto 2](../../assets/originals/6911086049866540fd935a4875ec080531e6c34b802bb5ced4f7694274d9612c.png)
+[Contexto 3](../../assets/originals/cb80ae617b8f030076b167af30f06b667ff57fad596209b869120f9a16bcac33.png)
+[Contexto 4](../../assets/originals/60b2aebce02d66733c5c67f35d4da0e58bcdf815aeae71cb46cfc171d91993d3.png)
+[Contexto 5](../../assets/originals/6f80912bca96f160d04b7421e527becce3d0ab26912a5f4ba6a58c9a62665398.png)
+[Contexto 6](../../assets/originals/0aab1d457d48f4f11aceb6994b50613c49bf7dae213f179464600963f5faf119.png)
+[Contexto 7](../../assets/originals/68a80b80fd1638d02fb5ca078eba806cacd3b04901761afb517e43c3abea3651.png)
+[Contexto 8](../../assets/originals/7e109832222590788faf2cf0ea926ccc3f4b599ef64f01203270516e93086d8c.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/abf9d2570502bb7f280140386e48afa4d94c7a836ce0d6eacbfc8624dac773e4.png)
+
+```text
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+
+Alice, [2026.12.11 21:03]
+[ Foto ]
+
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+
+Natalie, [2026.12.11 21:12]
+É mesmo assim. Hoje também ajudei os novos membros da equipa a carregar USDT na conta TIMI MALL.
+
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e109832222590788faf2cf0ea926ccc3f4b599ef64f01203270516e93086d8c.png)
+[Contexto 2](../../assets/originals/f8ac9f7b9d8f2fe7db9e1e7c0c81c0aa73908b309a79630768a2d3d13143758d.png)
+[Contexto 3](../../assets/originals/ca0663748edd3bf070b0193b71ba9cda9f64d8794f031763deda0bdc04de1999.png)
+[Contexto 4](../../assets/originals/c7c591712c0dc62a6c0e0529c298491f592d489509ed8657e4b75a17a845a916.png)
+[Contexto 5](../../assets/originals/b224ed4889a060a1c59ee4709552c9d82025a9c0f43ffc2298351f1e1472ec4f.png)
+[Contexto 6](../../assets/originals/439d5551af90189c7612f8a02e36d68065cbc04f2908e6fb97963d33b1a1e754.png)
+[Contexto 7](../../assets/originals/02fa506d00a6bbd9f7e5ffcec3412875bf609e1f31f769e45ae20300c54d7568.png)
+[Contexto 8](../../assets/originals/abf9d2570502bb7f280140386e48afa4d94c7a836ce0d6eacbfc8624dac773e4.png)
+
