@@ -1839,3 +1839,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f1cb3c252ff6aa2fc6ec3d4af7f279e67c0c931935b59518b86245329bbbb2b7.png)
 [Contexto 8](../../assets/originals/eafdf46298d46fbcd8591fc92815b84beee2ba2d8bd2b7e85f527ce3784d3365.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/680339e6d7cc24832ac5f54722074712e5fa8b63a8b1cdbfe70b6f505cbf80de.png)
+
+```text
+Sol, [2026.12.11 20:32]
+[ Foto ]
+
+Cida, [2026.12.11 20:32]
+[ Foto ]
+
+Sol, [2026.12.11 20:33]
+O pessoal é rápido,mas estou a ser tb rs
+
+amaralguiamaral@gmail.com, [2026.12.11 20:33]
+Não vai ter outro código não ?
+
+Selma Paz, [2026.12.11 20:33]
+Código esgotado haaaa tempos
+
+luana, [2026.12.11 20:33]
+Boa noite
+
+Man, [2026.12.11 20:34]
+Live é a onde
+
+Sol, [2026.12.11 20:34]
+No YouTube mas finalizada
+
+Emília, [2026.12.11 20:34]
+[ Foto ]
+
+barata, [2026.12.11 20:37]
+A trabalhar
+
+Wagner, [2026.12.11 20:37]
+olá
+
+Yolanda, [2026.12.11 20:38]
+se estiverem na live pegaram o número do código se não estiveram não pegam o código
+
+Carla, [2026.12.11 20:38]
+diz esgotado
+
+Johnny, [2026.12.11 20:40]
+boa noite
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:40]
+boa noite
+
+sandro, [2026.12.11 20:41]
+boa noite amigos então  código não sai
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Yolanda, [2026.12.11 20:43]
+[ Foto ]
+
+Yolanda, [2026.12.11 20:43]
+obrigado gestor Theodore
+
+João Fonseca, [2026.12.11 20:43]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ecb2db6097fe85d06681c87e87e4123351c9f553e6a29e93671c9c3f9790064.png)
+[Contexto 2](../../assets/originals/b67c689d6576bb5e13652612e922fc6edb4a210971ef385acff817f98f3ef543.png)
+[Contexto 3](../../assets/originals/36f02c87fb0db7e5187e5ce95562f7f1c793a9f3343b708155c3cdcc4658b275.png)
+[Contexto 4](../../assets/originals/27cec636e647d3a6f87f4ffd4818e23c2ce2d2e9b159151f07e01ff2dbfbdafe.png)
+[Contexto 5](../../assets/originals/1aa7dbc2be29baba7807b177ec0d67ab7cf7ef5ab1b76d4bcc6777daba2b6882.png)
+[Contexto 6](../../assets/originals/cd921870c92b2dad52afa36c3f98453b88d0058a6d25b117fde33db7b58d4d78.png)
+[Contexto 7](../../assets/originals/c677a09509b224e5fd607708713c5f29a75750ed0fc6749a5c2b87e1d57d578e.png)
+[Contexto 8](../../assets/originals/680339e6d7cc24832ac5f54722074712e5fa8b63a8b1cdbfe70b6f505cbf80de.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/03d60db33dcd88311bec47ef19e7df39f2fcfd3d83b3f6829c0e5efb4d0df8f7.png)
+
+```text
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+joaquim, [2026.12.11 20:27]
+Boa noite
+
+Tiago, [2026.12.11 20:28]
+esta tendo reunião
+
+Anna, [2026.12.11 20:28]
+O código foi igual fumaça
+
+Anna, [2026.12.11 20:28]
+Kkkkk
+
+Francisca, [2026.12.11 20:30]
+Boa tarde
+
+Brys177, [2026.12.11 20:30]
+Boa noite
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Cida, [2026.12.11 20:31]
+boa
+
+coelho, [2026.12.11 20:31]
+Boa noite
+
+Sol, [2026.12.11 20:31]
+Como sai do trabalho mais cedo aproveitei para assistir a live do  professor Davison, obrigado querido vc é fera 🙌🙌
+
+Yolanda, [2026.12.11 20:31]
+qual código?
+
+Yolanda, [2026.12.11 20:31]
+muito
+
+Sol, [2026.12.11 20:32]
+[ Foto ]
+
+Cida, [2026.12.11 20:32]
+[ Foto ]
+
+Sol, [2026.12.11 20:33]
+O pessoal é rápido,mas estou a ser tb rs
+
+amaralguiamaral@gmail.com, [2026.12.11 20:33]
+Não vai ter outro código não ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/680339e6d7cc24832ac5f54722074712e5fa8b63a8b1cdbfe70b6f505cbf80de.png)
+[Contexto 2](../../assets/originals/19c859cfee980278ae85607c5d66a456e81a815e952d2103771f37b8ea17ed32.png)
+[Contexto 3](../../assets/originals/2a238d59a129d5751f86ace3de45d086c13015f5e8bfdd62fdc1d9212a4716d0.png)
+[Contexto 4](../../assets/originals/806cbd431d3175dac9e81200e4e52a4b4ea0f094db530d676d8671607edda0f1.png)
+[Contexto 5](../../assets/originals/fa984bbebc5b45210bfe7fe9a13c59db30e3c4fc97cf1dc21b6dde4ce6cefffb.png)
+[Contexto 6](../../assets/originals/0285c441bd9c5adf9136f1686f355af0a50d039b16b6a4da1dabc00be6d7aa7a.png)
+[Contexto 7](../../assets/originals/113600f3ffa5789ae1b66397b19d50e4054782c62317faae5fa43aa3db8db573.png)
+[Contexto 8](../../assets/originals/03d60db33dcd88311bec47ef19e7df39f2fcfd3d83b3f6829c0e5efb4d0df8f7.png)
+
