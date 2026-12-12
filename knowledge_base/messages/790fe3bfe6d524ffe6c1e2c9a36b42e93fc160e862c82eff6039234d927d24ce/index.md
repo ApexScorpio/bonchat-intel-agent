@@ -7189,3 +7189,70 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/976f6ec572a73dc4ba7a3bcc4f5c493af2cee05028e1ce589937dcdfe2b520b1.png)
 [Contexto 8](../../assets/originals/7b138e2689171a45948fd2db51f2a1b9d0edd72e604bbf8aff9608709dd75de5.png)
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/1eec265f2eaa28223dfb4d6a8e7645fbcce281dfeaa296ed23c2838f7fea4e41.png)
+
+```text
+joao Dakosta, [2026.12.11 12:00]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 12:00]
+Feito
+
+jociel soares, [2026.12.11 12:12]
+bom dia,
+quando eu vou apresentar  a timi pra uma pessoa?
+
+1- logo de cara eles falam que é burla
+
+2- dificuldade financeira 
+3- isso é  pirâmide 
+
+Mesmo vc mostrando todo o projeto, de como funciona?
+
+Rosi Soares, [2026.12.11 12:22]
+[ Foto ]
+
+TIMI, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Tania Martins, [2026.12.11 12:26]
+1- você pode mostrar os seus levantamento e mostrar que não é burla
+2- já existe créditos e maneiras de ajudar nessa situação ( fale com o seu gestor) 
+3- você primeiro pode perguntar, o que é uma pirâmide... e aí se você tem conhecimento da TIMI, e vai conseguir contrapor cada coisa que lhe disserem . 😀 eu sei que é complicado no princípio.... o não é garantido, só os bons guerreiros conseguem não desistir 🙏🏼 força
+
+TIMI, [2026.12.11 12:31]
+[ Vídeo ]
+
+Jvieira Assistente, [2026.12.11 12:32]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b138e2689171a45948fd2db51f2a1b9d0edd72e604bbf8aff9608709dd75de5.png)
+[Contexto 2](../../assets/originals/ea3907aba1b19dfbd7adf0afb91d8f7487d4712db496a3c2f06e13d61b5aea42.png)
+[Contexto 3](../../assets/originals/3d613d9ff0d040ff8f2ffc1db998198c3adec12848caabbf34dd9c04b41d8269.png)
+[Contexto 4](../../assets/originals/d0e61cbc8c54d4586c48cb05c5e3f89fa54a351903fa996edff938fe94ed5d4e.png)
+[Contexto 5](../../assets/originals/26edb1e3f5e950fd886101e2b18b740fa269d1fd916654c5b7ce0baad51de824.png)
+[Contexto 6](../../assets/originals/afbb51fcc53c51c3e4a8084490256ea57fd376d62ca270559cb287d0bcee6305.png)
+[Contexto 7](../../assets/originals/333065fc77e0cbec7492c92cf1177eaa0d8fa5434511cbc53db7e1afdd92a315.png)
+[Contexto 8](../../assets/originals/1eec265f2eaa28223dfb4d6a8e7645fbcce281dfeaa296ed23c2838f7fea4e41.png)
+
