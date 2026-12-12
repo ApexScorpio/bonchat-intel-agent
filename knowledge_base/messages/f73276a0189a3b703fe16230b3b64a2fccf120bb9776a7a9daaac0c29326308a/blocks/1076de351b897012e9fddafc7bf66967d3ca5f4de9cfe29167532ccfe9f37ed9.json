@@ -1,0 +1,44 @@
+{
+  "raw_text": "lá gomes, [2026.12.11 19:53]\r\nBoa tarde\r\n\r\nAnderson Felipe, [2026.12.11 19:53]\r\nObrigado\r\n\r\nBenedita, [2026.12.11 19:53]\r\n[ Foto ]",
+  "raw_sha256": "3728ddf4d01fbc0c72e464476377a6a68245d6a94e31de1ba4d16c4f1e6b1ede",
+  "native_headers": [
+    {
+      "author": "lá gomes",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 0
+    },
+    {
+      "author": "Anderson Felipe",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 43
+    },
+    {
+      "author": "Benedita",
+      "date": "2026-12-11",
+      "time": "19:53",
+      "offset": 92
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    543,
+    282
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:46:16.043405",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.92273109999951,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "54924a1335b5517e4807ec30e2b9d64479b733beadc3a3b2789ff356fcf7cc5f",
+  "block_id": "1076de351b897012e9fddafc7bf66967d3ca5f4de9cfe29167532ccfe9f37ed9",
+  "original_sha256": "e32a000a8dc40b5d6d4e1be8908dc9ec7b0ab1d751e289b8130711b3c638dff9",
+  "context_image": "knowledge_base/assets/originals/e32a000a8dc40b5d6d4e1be8908dc9ec7b0ab1d751e289b8130711b3c638dff9.png",
+  "context_image_kind": "conversation_screenshot"
+}
