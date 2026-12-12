@@ -7837,3 +7837,135 @@ Pedro Soares, [2026.12.11 19:59]
 [ Foto ]
 ```
 
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/344524c3421ef1924bf707f28a33ecd1a2547cc283bc9e22d0e9f66788d391d8.png)
+
+```text
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/0a0d2f1174de98155ca838234d8b10a266086253b241e859432dbf4b25dc02b5.png)
+
+```text
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/ce124b65c10bcdd65f42e9091fb53fceb586717198d6eed00b5542e9f35c177e.png)
+
+```text
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/6fca1347ff9889aaae86142d80c793e014b382fe3f252058f5433084e6b2911f.png)
+
+```text
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/4b4815b50b3c5c3f49ee440b3293e7167adc3256129ac316fc311b04b25024cc.png)
+
+```text
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/f651cded60de7a6297cd628d270c83cfdcc14c75820c61dddaa0dfb9e523aea1.png)
+
+```text
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/b9272b0bbb3127bb4f651ef4b99c1aaa608f1ffd62254df543d7726c82f74ccc.png)
+
+```text
+Pereira, [2026.12.11 19:59]
+Presente
+
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/b965fb47a4d8f7a22cb6417f7aa9e2029c1b8ee1d1468f5e91031c8fd5c0b2c9.png)
+
+```text
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+
+Pereira, [2026.12.11 19:59]
+Presente
+
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+```
+
