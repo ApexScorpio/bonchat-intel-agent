@@ -1825,3 +1825,178 @@ Francisco, [2026.12.11 21:16]
 [ Foto ]
 ```
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/b802952868d231ddb93c88456867dee9cf0c7a39d09ef20a578231e341360bd4.png)
+
+```text
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+
+Natalie, [2026.12.11 21:12]
+É mesmo assim. Hoje também ajudei os novos membros da equipa a carregar USDT na conta TIMI MALL.
+
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/d2a5ee751c9fe4ca344c3c0528b0e66682c94ad578f8eb5add602faca5667a33.png)
+
+```text
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/18b740d5db47cb77bf45d23682d891541e2c9b00ddf671b581438c15541a8316.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/eb41d1989c8a979c00115169250f8e5ce6570c2f860f642e87a991f9062bcca1.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/c53eb0338979ca7993908bd34da21ce62b11fa8048aec38e5e6e58e2ca56d607.png)
+
+```text
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/e19b2048c84ac22279012531582f050f37e56d33c7589f7c77a867aad7969f8c.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/fb1e88bcf89f42a9cacf4560144509687ceebdbe12881315d96b4d197fd809fb.png)
+
+```text
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/a436e25f9e32c0ed38164f98a5445269cd24d771be520009b116007d261f1ef2.png)
+
+```text
+Alice, [2026.12.11 21:03]
+[ Foto ]
+
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+```
+
