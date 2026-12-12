@@ -1069,3 +1069,153 @@ Paula Nunes, [2026.12.11 21:49]
 Obrigada  Branca pela informação
 ```
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/e1aacb8f606c40bb6b79471be08cded151b10182f79537a26af2145f816c0072.png)
+
+```text
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/363a9fee1cf0d055eb211b6ef1ae31e5285b9dcc3af7694dee58a1985dd12471.png)
+
+```text
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/ee8367c9b3e0ff74b33c751c97257e7d109b8796576ebe80215eb385cb5902bc.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/6287e6dfbf181620af78f3e12db18aae38b65832d27dd7154cd1a1a1b1922bec.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/52a811279a2bcedcd79f17c96ea04a3bafdbf60bdb8d6f6120ee563a0d4e275d.png)
+
+```text
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/1bb1ccc345b485e0638aba5f13e619bf015b6a081a89d45919af0b38f603285e.png)
+
+```text
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/3396b4543d1690ed323440d56e113b793238f2e06ca298d642e80cf61a349d00.png)
+
+```text
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+```
+
