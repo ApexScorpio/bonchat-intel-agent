@@ -650,3 +650,138 @@ Léu, [2026.12.11 22:11]
 [ Foto ]
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/337522691aa1bfeaface34846c3c504f1a983994ddc775832924888d5f0c0cb8.png)
+
+```text
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/437157a24fb2cf264d7d7b469f1a7fdae6e9c29732e237c4922483281871bc45.png)
+
+```text
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ed1349bb84948478300146a55dd8db79f40f50c054d8b49178135bd2fa1f3a62.png)
+
+```text
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/ba2705e00618334d423082aecbf450d525918589b1a1d71b79ed77dafd524de5.png)
+
+```text
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/4c6a209cca7bb39fc101841e51741911995570bb3fa78c43920f965d05efbe5d.png)
+
+```text
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/5f368c270f25817317c8ed4d90fcc536266a11503f2233741442437b2078df89.png)
+
+```text
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/cb42245137c8629a1680429aa7cb6366647ad8d138dda25a101810ed513c9c3d.png)
+
+```text
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+```
+
