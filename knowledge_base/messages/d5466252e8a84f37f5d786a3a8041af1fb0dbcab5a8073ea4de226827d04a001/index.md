@@ -12425,3 +12425,177 @@ Pereira, [2026.12.11 19:50]
 [ Foto ]
 ```
 
+## Bloco 496
+
+[Imagem de contexto](../../assets/originals/491fc348f9efa587d6a24e274639ecb2a43c86495313221b2accd3d1fee8fa0f.png)
+
+```text
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 497
+
+[Imagem de contexto](../../assets/originals/3d59084082dd2e5bc4031ce4c0cb863749d56c2ef6d2c389f9f48ec6a32cd581.png)
+
+```text
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 498
+
+[Imagem de contexto](../../assets/originals/98aad807d3fb15e6c5990dbd4f0fa12d8e53d9eee9c09a6c1e5aa736d7e6dccc.png)
+
+```text
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 499
+
+[Imagem de contexto](../../assets/originals/02c9e4862f8d490434883bb53814f92b256ff56e0bb3e75bbaba742e7de2ddfd.png)
+
+```text
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/2d4121b119420350cb55beb334d24a65c91cb6312e5b63aaa68abfffc7e6bc1b.png)
+
+```text
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/785b6a938f3e9785b51e00e7f3e126cbac75996e9186f942389e21fcd6fb3dd9.png)
+
+```text
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/7b273d807fe16c5855580591dffdde2f3947dce0cc07cf62e7d7452461b7ad36.png)
+
+```text
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/6c308eefdbc38d7687d884aa94df01f2631e9066e277ca294d414baaa5f0b773.png)
+
+```text
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/7c63aebf9de7e95d43978c17dc2dce33128cbd2f44c268a1b3a23ef0260f4d87.png)
+
+```text
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 505
+
+[Imagem de contexto](../../assets/originals/0b076241754821330607d6e56322292ce04f10069d99adc2ce8bb26db8d6a7a5.png)
+
+```text
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+```
+
