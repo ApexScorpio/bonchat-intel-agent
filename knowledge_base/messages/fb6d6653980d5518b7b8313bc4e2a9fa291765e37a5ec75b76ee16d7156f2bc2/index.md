@@ -345,3 +345,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/41764871da377bae44ec4bbb50669dfdfed5c846342a68c2026eea4e463e04eb.png)
 [Contexto 8](../../assets/originals/3bb71fc6d839c6b0dab71e66ae1844e0bb0391d35cd75cd2805341a56e36fc68.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/07267c32a393edd90befbae26c88d41acb550681f9001811b5a36eff11322918.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bb71fc6d839c6b0dab71e66ae1844e0bb0391d35cd75cd2805341a56e36fc68.png)
+[Contexto 2](../../assets/originals/14b0a70ff4c7632f6f08cfc48513b63b2f0bc57ebabe5d49b4c1e8e9b0b53b8d.png)
+[Contexto 3](../../assets/originals/fddaafe0bf12acf45b12d848e6b6e0cc235c0543fe500ad8e7fb3f98a2dca6d3.png)
+[Contexto 4](../../assets/originals/375dea91abfe317daf8b3fff1fdb04e6326eef7b8279a9a4b0faa5b330ba8825.png)
+[Contexto 5](../../assets/originals/53d0b3aa7a52ddb794e4dc29343c70a71e7bec45dbeefcc8069e2fe32730e7fd.png)
+[Contexto 6](../../assets/originals/20074d492546dda7ed401097df234894d47f65934c8bd496a33f8f3bbc0635b8.png)
+[Contexto 7](../../assets/originals/dc6113fbe5dee9dbe2fe22b567dcb9ac36a594deeb09091af5a14254fad3c144.png)
+[Contexto 8](../../assets/originals/07267c32a393edd90befbae26c88d41acb550681f9001811b5a36eff11322918.png)
+
