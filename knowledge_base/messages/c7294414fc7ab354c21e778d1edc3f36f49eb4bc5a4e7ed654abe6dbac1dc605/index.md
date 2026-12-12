@@ -7832,3 +7832,154 @@ Carla Góis, [2026.12.11 12:54]
 [ Foto ]
 ```
 
+## Bloco 408
+
+[Imagem de contexto](../../assets/originals/41bd1b2b2bf5b00181d54e9e85949db714d909d2534d11c072b63c3db5f909dd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+```
+
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/6b63f6c4d0a5a999e80df864a8edf11987bb6ec782d8ac05bcf89eaf7f091646.png)
+
+```text
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+```
+
+## Bloco 410
+
+[Imagem de contexto](../../assets/originals/85231a3f0de48549e85ad87403d13a4f49e00339bb196c5f58682fccabc5db1f.png)
+
+```text
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+```
+
+## Bloco 411
+
+[Imagem de contexto](../../assets/originals/73ad6a61ba25ce29e9efce8615504eaa9a4cfff970b9fca8f1bd6bd478b6de7a.png)
+
+```text
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+```
+
+## Bloco 412
+
+[Imagem de contexto](../../assets/originals/91ca354a597421650d48da933378a63949408aa2332e7dfab6cf0a1266e0e3fe.png)
+
+```text
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+Feito
+
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+```
+
+## Bloco 413
+
+[Imagem de contexto](../../assets/originals/4cade020e6fcde12306b962a3094d4c57cce31a35ff5908fa4f2341fc804c8b0.png)
+
+```text
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+Feito
+
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+```
+
+## Bloco 414
+
+[Imagem de contexto](../../assets/originals/38021da02f1174c18a64c81ce66ee3ffec0d061d7e1c25cc3952df7646e66357.png)
+
+```text
+Karen, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+Feito
+
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+```
+
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/c579356843bd16ef16a99ac0868ef5e849aa001988991c46aa855bdafa1263d5.png)
+
+```text
+Karen, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+```
+
+## Bloco 416
+
+[Imagem de contexto](../../assets/originals/d2c0d54cc677802ee2999d5637f9fa450b9f39586f11d7ad9a9fde2b16c22843.png)
+
+```text
+Karen, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+```
+

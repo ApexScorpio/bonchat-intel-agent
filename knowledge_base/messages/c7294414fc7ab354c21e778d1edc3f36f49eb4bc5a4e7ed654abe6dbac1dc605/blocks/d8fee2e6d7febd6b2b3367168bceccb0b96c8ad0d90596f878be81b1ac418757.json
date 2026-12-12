@@ -1,0 +1,54 @@
+{
+  "raw_text": "Karen, [2026.12.11 12:51]\r\n[ Foto ]\r\n\r\nClaudio, [2026.12.11 12:51]\r\n[ Foto ]\r\n\r\nClaudio, [2026.12.11 12:51]\r\nFeito\r\n\r\nVioleta, [2026.12.11 12:52]\r\neu sei Paula, obrigada\r\n\r\nPaula Nunes, [2026.12.11 12:52]\r\n[ Foto ]",
+  "raw_sha256": "bbd5977e314a09624fe22794ecf361b62b20e66e87f6ed92b2cf94ec1c440725",
+  "native_headers": [
+    {
+      "author": "Karen",
+      "date": "2026-12-11",
+      "time": "12:51",
+      "offset": 0
+    },
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "12:51",
+      "offset": 39
+    },
+    {
+      "author": "Claudio",
+      "date": "2026-12-11",
+      "time": "12:51",
+      "offset": 80
+    },
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "12:52",
+      "offset": 118
+    },
+    {
+      "author": "Paula Nunes",
+      "date": "2026-12-11",
+      "time": "12:52",
+      "offset": 173
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    660,
+    222
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:20:19.438349",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.952641800045967,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "01b482bbdf01ebc7ee5c085762d80346b07c88a894276fb15895353812172b33",
+  "block_id": "d8fee2e6d7febd6b2b3367168bceccb0b96c8ad0d90596f878be81b1ac418757",
+  "original_sha256": "38021da02f1174c18a64c81ce66ee3ffec0d061d7e1c25cc3952df7646e66357",
+  "context_image": "knowledge_base/assets/originals/38021da02f1174c18a64c81ce66ee3ffec0d061d7e1c25cc3952df7646e66357.png",
+  "context_image_kind": "conversation_screenshot"
+}
