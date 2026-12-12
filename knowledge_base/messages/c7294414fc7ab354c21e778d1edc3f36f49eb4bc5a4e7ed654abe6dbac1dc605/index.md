@@ -5896,3 +5896,215 @@ Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
 você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
 ```
 
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/72eb074e011df2f2333a2148653b51d2434ce6c146c8119c975ab5a4fe19865e.png)
+
+```text
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+PADRINHO, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+```
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/98d7860c72ea8697a506d98f882a11d0b8afaed2ce1620a973b8904f60e6041a.png)
+
+```text
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+PADRINHO, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/61cfc00b8c688d57030671079049262ec9b220860dae3281191927711fb79496.png)
+
+```text
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+PADRINHO, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/825b19c5cf8dcc289fd927420e51b29447b48f0fa1b6e044592adedbb6cd335a.png)
+
+```text
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/a15bb9b880e79bbf91739c60bdc1a4b25f8703ed5ebf849bc6f550db87aedaf8.png)
+
+```text
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+```
+
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/cce472baa01c3b20b9749a0fa88278bb3611e683e3416c0e0bfaf6ea4f715693.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+```
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/ea94a011ead62ebdfbdb49e033f4fc51fe6bfdc2a59737eb552bfb2ef2832127.png)
+
+```text
+ARL &ALA&JP, [2026.12.11 15:47]
+meus parabéns.
+
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+```
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/4944d02e2695a4b765efc4b8189c7d0961aab356a1dbcfa2fef0f1cce7ca1bf4.png)
+
+```text
+Fénix Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+ARL &ALA&JP, [2026.12.11 15:47]
+meus parabéns.
+
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+```
+
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/e5669fd02cf53695d96a03bd7093fadb4c1afff6977b073912a20d2df2e99ee1.png)
+
+```text
+Fénix Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+ARL &ALA&JP, [2026.12.11 15:47]
+meus parabéns.
+
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+```
+

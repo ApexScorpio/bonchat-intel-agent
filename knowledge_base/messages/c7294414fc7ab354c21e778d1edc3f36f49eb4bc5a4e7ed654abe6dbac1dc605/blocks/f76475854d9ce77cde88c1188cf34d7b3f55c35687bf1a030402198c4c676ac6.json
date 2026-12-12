@@ -1,0 +1,42 @@
+{
+  "raw_text": "Natalie, [2026.12.11 15:51]\r\n[ Foto ]\r\n\r\nCélia, [2026.12.11 15:54]\r\nQuando poderei comprar o produto? Já tenho o dinheiro preparado\r\n\r\nCélia, [2026.12.11 15:54]\r\n[ Foto ]",
+  "raw_sha256": "2306fe37c4200ada52b22a968d3ee1508ba0f75d7a90490c9798a6baaed68676",
+  "native_headers": [
+    {
+      "author": "Natalie",
+      "date": "2026-12-11",
+      "time": "15:51",
+      "offset": 0
+    },
+    {
+      "author": "Célia",
+      "date": "2026-12-11",
+      "time": "15:54",
+      "offset": 41
+    },
+    {
+      "author": "Célia",
+      "date": "2026-12-11",
+      "time": "15:54",
+      "offset": 135
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    698,
+    380
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:08:11.140698",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4732696999562904,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "0cef2c71e216143c5aafa0a0f1359fbad9885340ebe31160c837c38c09843f94",
+  "block_id": "f76475854d9ce77cde88c1188cf34d7b3f55c35687bf1a030402198c4c676ac6",
+  "original_sha256": "825b19c5cf8dcc289fd927420e51b29447b48f0fa1b6e044592adedbb6cd335a",
+  "context_image": "knowledge_base/assets/originals/825b19c5cf8dcc289fd927420e51b29447b48f0fa1b6e044592adedbb6cd335a.png",
+  "context_image_kind": "conversation_screenshot"
+}
