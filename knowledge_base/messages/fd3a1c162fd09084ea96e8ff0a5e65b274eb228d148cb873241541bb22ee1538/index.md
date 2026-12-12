@@ -1674,3 +1674,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ce94ace11edb323e524bd606edf06786cc9dd605200256595d18b610344c9110.png)
 [Contexto 8](../../assets/originals/ac1aa5cc77e2090608aee2481965250fe5b2bb889f4a64ba6150d778544a0d4b.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/2b5d0b60e2fda1ecc31c9c217302512e7fca916f10db75f8338bb65e051862fe.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+so a espera da hora
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+Olá boa tarde já recebi o meu investimento na Timi Mall .
+
+Andreia Marques, [2026.12.11 17:28]
+Rápido e fácil! 👌
+
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac1aa5cc77e2090608aee2481965250fe5b2bb889f4a64ba6150d778544a0d4b.png)
+[Contexto 2](../../assets/originals/eab3ef3a7314804da0fd71c14d6571db7aee50de534ea3bc289847ee85dff8a6.png)
+[Contexto 3](../../assets/originals/c631f85446bd5c058b6d7ca27852927f1ab5e69c813e41d3098c9939e609be81.png)
+[Contexto 4](../../assets/originals/0644ce6ebdb329cc75d21078dd3d6b760617697daee0572b35e6cb561afb2e30.png)
+[Contexto 5](../../assets/originals/d697d28d2625834adb444fed92e0ce1b5dc32899a59f3f18e900723d09c00977.png)
+[Contexto 6](../../assets/originals/46d1b67b076cc4bebcf80e97d73fc620e810338a24a7ad82025ea1f96d3dbb97.png)
+[Contexto 7](../../assets/originals/97a975f3e1e26dbcc6212d4d5d921cb4d1a26762962fbc2c73127e740c3abb8c.png)
+[Contexto 8](../../assets/originals/2b5d0b60e2fda1ecc31c9c217302512e7fca916f10db75f8338bb65e051862fe.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/7c1c02df9c7bdda15c56265fbd00fa9e2f73628fc429a20bf8269d5f7a7aaddc.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b5d0b60e2fda1ecc31c9c217302512e7fca916f10db75f8338bb65e051862fe.png)
+[Contexto 2](../../assets/originals/961dccd953e500719192bd2a66c8a2d6a931ca91a1574ce5aba25176a2002135.png)
+[Contexto 3](../../assets/originals/9539cb8749f2e37ceaad09f9cd027264edc00b595308668f5f9bf38b5f572b31.png)
+[Contexto 4](../../assets/originals/087a46da6a27dfbeead2877b122bc24f5db1bb41b49fcfc8aef8f92f6003728d.png)
+[Contexto 5](../../assets/originals/e7bbe6d00b411b8b48264926963ada9742eee5af8355db529f9b40ccb60e23a3.png)
+[Contexto 6](../../assets/originals/97eb37a85534e34bbcb45f6fdccf4cd4aa4c207c212cc1909b7e973d7e54b6fd.png)
+[Contexto 7](../../assets/originals/8605895f20cb22ca620d70486aceefe07f39f74e512cc8573623c88131b45aa2.png)
+[Contexto 8](../../assets/originals/7c1c02df9c7bdda15c56265fbd00fa9e2f73628fc429a20bf8269d5f7a7aaddc.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c36d46d44aa05da4eca2ea3815375d7c977b83e8cdf348e50a7742546033cc89.png)
+
+```text
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Vailavai, [2026.12.11 16:35]
+igual como fazes na Timi
+
+Joao Claudio P., [2026.12.11 16:37]
+E como aceder Timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c1c02df9c7bdda15c56265fbd00fa9e2f73628fc429a20bf8269d5f7a7aaddc.png)
+[Contexto 2](../../assets/originals/c5b9ea3fe1048e49e10a1951076fa23c92a966c30f7a6ed3b0cc24c94c698fdb.png)
+[Contexto 3](../../assets/originals/5b173eaa2b7106466510262c7ca4807d054c995ebe0bdf55ccd8b7299e797244.png)
+[Contexto 4](../../assets/originals/bc56ad83dd3500e36af0f6e6ba38b47018218c5667374c630bd4ce897fca9a15.png)
+[Contexto 5](../../assets/originals/c6bf359125bbba00811c5f4981cbe38151886ed496294c54cdd7ee01ffb5d226.png)
+[Contexto 6](../../assets/originals/54e5a250d219dc6f3f00ca5dfa757f5a71c8829f08cd6e9b6f0aef328721a64a.png)
+[Contexto 7](../../assets/originals/d6ae3b68699acad5e96753e1cb1dbc6ce55f9ff8562e9ddcfe42ff491f513407.png)
+[Contexto 8](../../assets/originals/c36d46d44aa05da4eca2ea3815375d7c977b83e8cdf348e50a7742546033cc89.png)
+
