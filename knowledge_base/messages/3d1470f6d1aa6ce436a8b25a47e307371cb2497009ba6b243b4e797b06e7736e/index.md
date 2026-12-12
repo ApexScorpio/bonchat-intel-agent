@@ -424,3 +424,100 @@ TIMI, [2026.12.11 18:38]
 💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/943b6d013b3bc928d3deb46ece9cdeae671e213a91ffd375854a41e633e290cd.png)
+
+```text
+TIMI, [2026.12.11 18:17]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:17]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.11 18:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:27]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.11 18:38]
+[ Vídeo ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/663578967c40c2f6d90bc70d0b6234c3d62aeacfc405cd2f60bbac3ee00fb700.png)
+
+```text
+TIMI, [2026.12.11 18:05]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+
+TIMI, [2026.12.11 18:17]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:17]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.11 18:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:27]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/da6b50bb834e731251c3072818aaa5801030c9cf0c9480d9f99d82acb56e8ade.png)
+
+```text
+TIMI, [2026.12.11 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:05]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+
+TIMI, [2026.12.11 18:17]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:17]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.11 18:27]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/7c72e7e6fdeadfa8de89b09f06af4d3d00b95b8880a99d1c5540de774348bb57.png)
+
+```text
+TIMI, [2026.12.10 22:18]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:05]
+👏 O parceiro Márcio, da equipa do Alexey, organizou com sucesso no Brasil uma reunião presencial de equipa com mais de 20 participantes.
+
+Esperamos que mais parceiros possam organizar ativamente atividades de intercâmbio de equipa, partilhar experiências, reforçar a coesão da equipa e criar mais oportunidades de crescimento com ações concretas! 💪
+
+TIMI, [2026.12.11 18:17]
+[ Vídeo ]
+```
+
