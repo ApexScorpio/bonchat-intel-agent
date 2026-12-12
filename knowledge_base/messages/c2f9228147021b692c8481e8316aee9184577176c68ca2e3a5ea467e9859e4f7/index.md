@@ -6442,3 +6442,111 @@ TIMI-Jonathan, [2026.12.11 20:13]
 Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
 ```
 
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/d2ba355c609fc758fe5f27b094e265788d3f4909d4ead9d3ebccf4607f74bcce.png)
+
+```text
+Rose, [2026.12.11 20:10]
+1 novo membro
+
+Rafael Reis, [2026.12.11 20:10]
+Entraram 4 novos membros
+
+Micaela, [2026.12.11 20:10]
+3
+
+Silvia Marjineanu, [2026.12.11 20:10]
+2
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+TIMI-Jonathan, [2026.12.11 20:12]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/ecb531715af319949b1ff4565359d4726921e3525e364eec940de90051cb1396.png)
+
+```text
+Marisa Sousa, [2026.12.11 20:10]
+4
+
+Jhonatan, [2026.12.11 20:10]
+ajudei 3 membros a fazerem o primeiro registo
+
+larissa, [2026.12.11 20:10]
+1
+
+Júlio, [2026.12.11 20:10]
+2
+
+Nora Teixeira, [2026.12.11 20:10]
+2 L1 tornaram Agentes NÍVEL 1
+
+heliodoro, [2026.12.11 20:10]
+4 novos
+
+Rose, [2026.12.11 20:10]
+1 novo membro
+
+Rafael Reis, [2026.12.11 20:10]
+Entraram 4 novos membros
+
+Micaela, [2026.12.11 20:10]
+3
+
+Silvia Marjineanu, [2026.12.11 20:10]
+2
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/ae3a926212529c9daa463246d1c68f7948e21fd6c1cd5d3d37b6c6f27124e2cd.png)
+
+```text
+Svetlana Percic, [2026.12.11 20:10]
+3
+
+alexandre, [2026.12.11 20:10]
+Formei minha equipe, fiz o upgrade
+
+Adinilson Oliveira, [2026.12.11 20:10]
+1
+
+Carlos Henrique, [2026.12.11 20:10]
+2
+
+Ferreira, [2026.12.11 20:10]
+ajudei meu L1 a recruta primeiro membro
+
+Hugo Valério Assistente, [2026.12.11 20:10]
+Ajudei um parceiro a se tornar agente Junior
+
+Marisa Sousa, [2026.12.11 20:10]
+4
+
+Jhonatan, [2026.12.11 20:10]
+ajudei 3 membros a fazerem o primeiro registo
+
+larissa, [2026.12.11 20:10]
+1
+
+Júlio, [2026.12.11 20:10]
+2
+```
+
