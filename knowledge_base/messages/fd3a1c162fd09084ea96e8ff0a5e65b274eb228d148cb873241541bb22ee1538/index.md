@@ -1340,3 +1340,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5db42a3bc27428b140e5d4422941c14f63449fa515dcac753131418155782fcb.png)
 [Contexto 8](../../assets/originals/fde53ef75e6002aaa4786d292f415441583724879568a848b6e5594ed81bbde4.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/3330e1061a944c6547fb14d5263b9a86f3cd5d00b4530df905a11a82f70435bd.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fde53ef75e6002aaa4786d292f415441583724879568a848b6e5594ed81bbde4.png)
+[Contexto 2](../../assets/originals/de5fcabf85717f59c3ec1db38d76685b65bd50e9fa833bb1bdb07e184faa038d.png)
+[Contexto 3](../../assets/originals/85dafe512e3e0c4d45a97f97aaae8662ff552e269ccb31aed92beede2796929f.png)
+[Contexto 4](../../assets/originals/a1a174bc4f82ec00b26d1eeb7fda04f2eba8fab3d4da777875c377de6838f3e1.png)
+[Contexto 5](../../assets/originals/9e407d82ab121d0de532bb7704127c4c71b0e49ae10d37be01d450b42625882d.png)
+[Contexto 6](../../assets/originals/3aeb84a8a654096b01eb22603f556c209bbe74b445c3cc1232247fdc6a8d9fc1.png)
+[Contexto 7](../../assets/originals/a46a6e00d573e3a7ce209062b9fe5062c46abe0ad20389de5d80687cd31f93ad.png)
+[Contexto 8](../../assets/originals/3330e1061a944c6547fb14d5263b9a86f3cd5d00b4530df905a11a82f70435bd.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/b650d36304352fd7ff111d2569e9d54637293d10ff463eab99c156b7abf86f14.png)
+
+```text
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+Basta esperar que chegue a hora para começar a comprar.
+
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3330e1061a944c6547fb14d5263b9a86f3cd5d00b4530df905a11a82f70435bd.png)
+[Contexto 2](../../assets/originals/b27f361608b7419d27393dedd4fd872c5d0ead103584c86e9887620b5606da08.png)
+[Contexto 3](../../assets/originals/b08583dbfc628b79b6c179ef6ebef2c2cdf376df99100aac7181082badbead84.png)
+[Contexto 4](../../assets/originals/d1743227aa52e1310b075e7c541901b4608286cf9c5764f6beb20baed2e5fbba.png)
+[Contexto 5](../../assets/originals/0346502f4cad58b1f10f409183333810949a234f196b4934960c2d753e981e50.png)
+[Contexto 6](../../assets/originals/a9cfd2fd44b488bdfed1d6d3269c6d6b52f609454708608b378b512c81009930.png)
+[Contexto 7](../../assets/originals/f9ef9c293d2046590c88eef0cb89ad9f43b3c4a88b59323ae5e8d52fd29fd1a9.png)
+[Contexto 8](../../assets/originals/b650d36304352fd7ff111d2569e9d54637293d10ff463eab99c156b7abf86f14.png)
+
