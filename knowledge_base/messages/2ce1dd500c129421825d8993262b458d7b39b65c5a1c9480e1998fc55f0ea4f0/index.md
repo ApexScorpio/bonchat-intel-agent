@@ -1051,3 +1051,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8506d2fdeccc1752387a4663629e194bc4784cdc78c7af180bb46e437a96b7f2.png)
 [Contexto 8](../../assets/originals/65e79863681a564766f7609da25adaed679a354dfd1885988a31947ae4ac72e0.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/9c32a02b710c2bd119bc6a92c20af4fcdcc7cafb45431f5e695d54ec91e3cb1c.png)
+
+```text
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Filipe Mealha, [2026.12.11 21:10]
+torna difícil a comunicação
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Neves, [2026.12.11 21:10]
+[ Foto ]
+
+Bonfim, [2026.12.11 21:11]
+parabém minha tia,agora pertences a ss
+
+carlos, [2026.12.11 21:12]
+o número que ganhamos uma vez fica para sempre?
+
+Cardoso, [2026.12.11 21:12]
+Olá
+
+Andreia Lima, [2026.12.11 21:12]
+Boa noite
+
+TIMI, [2026.12.11 21:12]
+[ Foto ]
+
+fofa, [2026.12.11 21:12]
+Boa noite
+
+Peixoto, [2026.12.11 21:12]
+Ola boa noite
+
+TIMI, [2026.12.11 21:12]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+Jeca, [2026.12.11 21:13]
+boa noite
+
+vargas, [2026.12.11 21:13]
+boa noite
+
+Silva, [2026.12.11 21:13]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+baltazar, [2026.12.11 21:13]
+Boa noite
+
+Miguel Santos, [2026.12.11 21:13]
+Não é assim três sorteios são realizados por mês e quando o sorteio termina os números deixam de ser válidos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65e79863681a564766f7609da25adaed679a354dfd1885988a31947ae4ac72e0.png)
+[Contexto 2](../../assets/originals/cef62c7fb4f795f2cd2300f2a961ea51cb6290a01e4d4cdf19395da6777a3477.png)
+[Contexto 3](../../assets/originals/3c3e8bf4f702f1b22751cd1096b33248ece13dfe7e30bc8449ab8e53dda89453.png)
+[Contexto 4](../../assets/originals/cf4477ebcc98450021107dea1851e3be1ac50e0de78a2732585f239b1f24a3ac.png)
+[Contexto 5](../../assets/originals/1a1b22da0d87c1539080a8cf853219a5098aae292bd0d2b287ecaa132d92d626.png)
+[Contexto 6](../../assets/originals/77be3014bac3ff11c77bad8ffa4f50a2b5f625f729be0f83ed316a23b7174d25.png)
+[Contexto 7](../../assets/originals/f2d57ffedd6e9dd4df9388136e5df241ea4734fb213b3b8e019ef640d0ad5380.png)
+[Contexto 8](../../assets/originals/9c32a02b710c2bd119bc6a92c20af4fcdcc7cafb45431f5e695d54ec91e3cb1c.png)
+
