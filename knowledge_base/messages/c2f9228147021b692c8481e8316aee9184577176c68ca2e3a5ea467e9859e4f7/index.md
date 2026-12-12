@@ -5478,3 +5478,180 @@ Karen Merik, [2026.12.11 20:28]
 Ja
 ```
 
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/e0fff0f2d778135dd54debd0a90a0ad7a99f60ef15e6c5c53b4a7ddf2b6f0b51.png)
+
+```text
+susana, [2026.12.11 20:28]
+Nao
+
+Samuel, [2026.12.11 20:28]
+sim
+
+olga pitel, [2026.12.11 20:28]
+ja
+
+dasilva, [2026.12.11 20:28]
+sim
+
+Eva Horta, [2026.12.11 20:28]
+sim
+
+Tatiana, [2026.12.11 20:28]
+amanhã
+
+wuilson Mejia, [2026.12.11 20:28]
+nao
+
+Fábio, [2026.12.11 20:28]
+já
+
+joao Dakosta, [2026.12.11 20:28]
+Sim já
+
+Lanoria, [2026.12.11 20:28]
+ja
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/8ac3ab4fb400c74f58aeacdd7e4c1ea70e7e871605e5e894a5c5fe0a3b8f84fe.png)
+
+```text
+Branca Correia, [2026.12.11 20:28]
+Já
+
+Diana, [2026.12.11 20:28]
+Já
+
+João Dias, [2026.12.11 20:28]
+sim
+
+Adolfo, [2026.12.11 20:28]
+vai ser hoje
+
+Joyce, [2026.12.11 20:28]
+Não
+
+Daisy, [2026.12.11 20:28]
+Ainda não
+
+susana, [2026.12.11 20:28]
+Nao
+
+Samuel, [2026.12.11 20:28]
+sim
+
+olga pitel, [2026.12.11 20:28]
+ja
+
+dasilva, [2026.12.11 20:28]
+sim
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/d715dcbd5108accd7d7aae77abfc219af8660cdcd80e323b63d46a4b00c82a19.png)
+
+```text
+Cátia, [2026.12.11 20:28]
+ainda não
+
+Alis, [2026.12.11 20:28]
+ainda não comprei
+
+santos, [2026.12.11 20:28]
+ja
+
+Lisa, [2026.12.11 20:28]
+já vi
+
+Afonso Sacramento, [2026.12.11 20:28]
+Ainda
+
+Ruan, [2026.12.11 20:28]
+sim
+
+Branca Correia, [2026.12.11 20:28]
+Já
+
+Diana, [2026.12.11 20:28]
+Já
+
+João Dias, [2026.12.11 20:28]
+sim
+
+Adolfo, [2026.12.11 20:28]
+vai ser hoje
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/760699effa7ee84a3d9d61596ee036504334e0ca2a16b084c786cbf502a69961.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+
+Neves, [2026.12.11 20:28]
+não
+
+Sónia Leal, [2026.12.11 20:28]
+Não
+
+Santiago, [2026.12.11 20:28]
+não
+
+Cátia, [2026.12.11 20:28]
+ainda não
+
+Alis, [2026.12.11 20:28]
+ainda não comprei
+
+santos, [2026.12.11 20:28]
+ja
+
+Lisa, [2026.12.11 20:28]
+já vi
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/9b978d8097f08ac15b2f2548b184fa75c3f80edde94caa7f06db617a835bce66.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+
+Neves, [2026.12.11 20:28]
+não
+
+Sónia Leal, [2026.12.11 20:28]
+Não
+
+Santiago, [2026.12.11 20:28]
+não
+
+Cátia, [2026.12.11 20:28]
+ainda não
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/c5384259576e6902c245cd04c62b4c8d10d90801e9f55ce50fb5fa895e0924c8.png)
+
+```text
+gilliardsoares, [2026.12.11 20:28]
+sim
+
+Jsilva, [2026.12.11 20:28]
+ja
+
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+
+Neves, [2026.12.11 20:28]
+não
+```
+
