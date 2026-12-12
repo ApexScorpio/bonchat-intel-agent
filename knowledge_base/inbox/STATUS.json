@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T12:24:53.316020",
+  "at": "2026-12-12T12:26:12.221908",
   "mode": "text_only",
   "shift": "RECUPERACAO SUPERVISIONADA MENU 11-12",
   "target_date": "2026-12-11",
@@ -10,9 +10,9 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "2dd7342fdf886c9da57fe4455ae4ca77cff5ee95f73155d1d4b23b31eb74db3d",
-      "frames": 61,
-      "native_blocks": 11,
-      "native_error_count": 0,
+      "frames": 76,
+      "native_blocks": 13,
+      "native_error_count": 1,
       "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
@@ -163,14 +163,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 5,
-    "native_copy_seconds": 44.89,
+    "native_copy_calls": 7,
+    "native_copy_seconds": 67.921,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 171.25,
-    "native_batch_elapsed_seconds": 151.813,
-    "native_batch_views": 33,
-    "native_batch_messages": 50
+    "elapsed_seconds": 250.156,
+    "native_batch_elapsed_seconds": 226.205,
+    "native_batch_views": 49,
+    "native_batch_messages": 73
   },
   "purpose": null,
   "scope_id": null,
@@ -965,9 +965,9 @@
     {
       "scan_key": "2dd7342fdf886c9da57fe4455ae4ca77cff5ee95f73155d1d4b23b31eb74db3d",
       "channel": "TIMI-68",
-      "frames": 61,
+      "frames": 76,
       "captured_at": "2026-12-12T11:45:45.470606"
     }
   ],
-  "latest_native_commit": "765d7ccd32b379a621a98e29aacd7b007a27d766"
+  "latest_native_commit": "1e780f69e0a8171a0b4608fae35649df6e3e6b48"
 }

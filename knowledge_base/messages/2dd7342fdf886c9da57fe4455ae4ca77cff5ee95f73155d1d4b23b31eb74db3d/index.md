@@ -529,3 +529,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ee6d6d37d40e53f54968a442e8c64657ba337819ff22b93ee94065fb3c72cf37.png)
 [Contexto 8](../../assets/originals/a18b5a2250e97e12c9322a9aeb771eedc098cd2d499ecbbefcc062d0c301e156.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/31dc22f04f2f301370ae84f65d79b770c05191a89294cd9ea084e6ac9011c2d9.png)
+
+```text
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+Ferreira, [2026.12.12 10:20]
+[ Vídeo ]
+
+Miguel, [2026.12.12 10:21]
+[ Foto ]
+
+Miguel, [2026.12.12 10:21]
+Recebi o meu primeiro pagamento da t6
+
+deadsix227, [2026.12.12 10:27]
+bom dia
+
+TIMI, [2026.12.12 10:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+Nuno Ferreira TIMI, [2026.12.12 10:31]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65a7248b45546fc64b7ff6e486ed96e20492ac316154cb7ce52ac3ab767aa018.png)
+[Contexto 2](../../assets/originals/7f9bbd8ba50fd37c00e633d0ff9dea0bc42b547900c420d92a8ee7e21eb63cd1.png)
+[Contexto 3](../../assets/originals/5298d2a03f387e89cd158fd6990eae538c0235c9813b6611328889c927c4cd4e.png)
+[Contexto 4](../../assets/originals/b1d3bcd38c66f33540b672c9c9b8448549f34bf0b3f6f6dfdd88c6618797e91e.png)
+[Contexto 5](../../assets/originals/0122c705470e629e65c8b701b4108722d0e5d63e312c97f570bed4084125dab9.png)
+[Contexto 6](../../assets/originals/85ef2d2e0ba056254c7c0a2fde691578c9e838960213d3137792a52e63636b98.png)
+[Contexto 7](../../assets/originals/1346e721849089cec147dce35e7ed697b66fc1cdfb624eaa378b544394ed8699.png)
+[Contexto 8](../../assets/originals/31dc22f04f2f301370ae84f65d79b770c05191a89294cd9ea084e6ac9011c2d9.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/13f2b59073552f0f10496feabef7ac3d09e31a82e0e87172817341da650862f7.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Theodore, [2026.12.12 00:06]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Nuno Rebelo, [2026.12.12 10:12]
+olá Timi's 💫😊✨️
+
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+Ferreira, [2026.12.12 10:20]
+[ Vídeo ]
+
+Miguel, [2026.12.12 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31dc22f04f2f301370ae84f65d79b770c05191a89294cd9ea084e6ac9011c2d9.png)
+[Contexto 2](../../assets/originals/f407382dc2f448c1adf1334e5a0bf6699a961187f47ce954708c5311f79352f9.png)
+[Contexto 3](../../assets/originals/ea694fed1cd573c69b7dd9e4ad9fe41b4bb819034c5043e7a43d97300d656dd6.png)
+[Contexto 4](../../assets/originals/96db3c079fbedbb40e64d21d5e96235f5ee9c11479c165162e78ca8feab516b9.png)
+[Contexto 5](../../assets/originals/751b556a0573e5005288294b31598acc9d82295d8a89e44a2d1f96b72e76e597.png)
+[Contexto 6](../../assets/originals/4f6db57c1d2a327e9b1b5e8459b00e4ab5a4be2857e03ee113474d8d655f42d0.png)
+[Contexto 7](../../assets/originals/7c357db0792a44c5daacbea85dd0c7bab4bbed402745aad0a34519fb4c48680f.png)
+[Contexto 8](../../assets/originals/13f2b59073552f0f10496feabef7ac3d09e31a82e0e87172817341da650862f7.png)
+
