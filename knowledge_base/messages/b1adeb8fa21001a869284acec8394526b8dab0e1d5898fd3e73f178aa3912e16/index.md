@@ -4771,3 +4771,130 @@ Tarde:
 🇧🇷 17h até as 18h
 ```
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/844281ea5649d15c8f5c25a5e57f8c43cb5ba71526eefff905d5de3b29f0a9b1.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/6b9b90cde20eb2acc00e9a888292f869628806e30a5d3e488144e249cd9b9782.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/69916d35bc3c55e8d1e455dfb9fc03dfed02ce21abbe27e7517bd176aa3527f8.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/de858a5deaa0773486ec6d07c807263975da246fc711d0431b264d676b457cb5.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/43e6764470f77ca37c70da19ee7973b81abe68549ecef9d975246e997043d732.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/e644171c0f1fd018e59a0521afdd651210e806c0489b1e27ff947e260b0186ae.png)
+
+```text
+Igor, [2026.12.11 18:41]
+Levantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!
+
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/0cb47150aaa7a7f43a0a7cdd58e77b9dd64cf6e561b723fef8f076182fad3d66.png)
+
+```text
+Igor, [2026.12.11 18:40]
+[ Foto ]
+
+Igor, [2026.12.11 18:41]
+Levantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!
+
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/7a6edebb5e5da4d4d1d85f3ac2a11d0e4263861d2d3520318d857816cf524a8e.png)
+
+```text
+Igor, [2026.12.11 18:40]
+[ Foto ]
+
+Igor, [2026.12.11 18:41]
+Levantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!
+
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+```
+
