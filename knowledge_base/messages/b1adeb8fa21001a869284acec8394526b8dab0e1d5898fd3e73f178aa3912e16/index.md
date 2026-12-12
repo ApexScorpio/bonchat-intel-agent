@@ -3306,3 +3306,123 @@ Miguel, [2026.12.11 20:11]
 [ Foto ]
 ```
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/2b696832a20477e08944300680cc6f4b7e1939d0919889aad62ad712f6cd281d.png)
+
+```text
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/05c2daa3ed2f8dd7d648b334af3773d565c80060f3f0868e3ba123fad008b021.png)
+
+```text
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/6e0ca795fc6f1665f702ef904c251f0e1cf48bf5d679474b5308c9aedd8cf734.png)
+
+```text
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/23e95b8c08fab8e36cff9a519344efc25e22f7595d64533c74092682cb0e9381.png)
+
+```text
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/a5accf2a9d62687235dfb41e06a44385eed57d88a5073e32f27c52deba39716b.png)
+
+```text
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/bfda24965de3b54aac750ddf5de5299736191d1aa7ad8d9081ef5b4637c3e1c4.png)
+
+```text
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/dd739dc3f0d3d37492bbf344475737f0746198b2cd631ba310704d1f38167f95.png)
+
+```text
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/724ea81e641c3f0d832e17146ef9aa6fb6b058c08208af7cbfec3a8b042d572e.png)
+
+```text
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+```
+
