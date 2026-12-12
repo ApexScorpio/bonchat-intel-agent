@@ -6108,3 +6108,187 @@ Natalie, [2026.12.11 15:50]
 Já terminei de carregar as contas dos novos membros da equipa.
 ```
 
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/fab57818aea3a38b0f354658763ff86e2a275a24a064e774991210d5ca53636d.png)
+
+```text
+Fénix Infinity, [2026.12.11 15:46]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+ARL &ALA&JP, [2026.12.11 15:47]
+meus parabéns.
+
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+```
+
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/7467af2e1316d2c0cd1a95b81baf3ad889cf4ca94c4e3b6a411b17b44b7a9476.png)
+
+```text
+Fénix Infinity, [2026.12.11 15:46]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/ecb83c451ece460a867c66a6004cfbaaf6ac047bb9f6233d3ed3c5d47657d0c7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+Fénix Infinity, [2026.12.11 15:46]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/31dd356654baa570ac803ec2fabb6aaac31a2c9b2a58afb53f0b520a40bfb6b8.png)
+
+```text
+Margarida, [2026.12.11 15:43]
+Olá a todos
+
+AmáliA, [2026.12.11 15:45]
+Só agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?
+
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+Fénix Infinity, [2026.12.11 15:46]
+[ Foto ]
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/99a165e69e3d3ca7c0fd439edf68896c50c8ca742687b6f1e68b6404cdd0b8c8.png)
+
+```text
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+
+Margarida, [2026.12.11 15:43]
+Olá a todos
+
+AmáliA, [2026.12.11 15:45]
+Só agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?
+
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+Fénix Infinity, [2026.12.11 15:46]
+[ Foto ]
+```
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/70377caf268210cb5c9b9b7fbdb77fd45849cecc8139f7d0941ed8a87b980b9a.png)
+
+```text
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+
+Margarida, [2026.12.11 15:43]
+Olá a todos
+
+AmáliA, [2026.12.11 15:45]
+Só agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?
+
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+```
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/dd409c04e9d12bf2c898d17314b5bbe44fe910c9324502816848dd2cc774ad53.png)
+
+```text
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+
+Margarida, [2026.12.11 15:43]
+Olá a todos
+
+AmáliA, [2026.12.11 15:45]
+Só agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?
+```
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/f039d9cbb93dca777ece66697d3f5fc2f26668a991acd60cb11790dc968f004d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+```
+

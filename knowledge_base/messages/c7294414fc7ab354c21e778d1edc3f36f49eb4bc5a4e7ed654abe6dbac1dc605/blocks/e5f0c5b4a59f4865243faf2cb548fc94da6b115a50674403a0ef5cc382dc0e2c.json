@@ -1,0 +1,48 @@
+{
+  "raw_text": "Rozelia, [2026.12.11 15:39]\r\n[ Foto ]\r\n\r\nRozelia, [2026.12.11 15:40]\r\nobrigado TIMI \r\nlevantamento feito com sucesso\r\n\r\nMargarida, [2026.12.11 15:43]\r\nOlá a todos\r\n\r\nAmáliA, [2026.12.11 15:45]\r\nSó agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?",
+  "raw_sha256": "cf434344bcc528c986f11d54359549c9e1f6062d29e2f034d05b3d93688b2fc2",
+  "native_headers": [
+    {
+      "author": "Rozelia",
+      "date": "2026-12-11",
+      "time": "15:39",
+      "offset": 0
+    },
+    {
+      "author": "Rozelia",
+      "date": "2026-12-11",
+      "time": "15:40",
+      "offset": 41
+    },
+    {
+      "author": "Margarida",
+      "date": "2026-12-11",
+      "time": "15:43",
+      "offset": 120
+    },
+    {
+      "author": "AmáliA",
+      "date": "2026-12-11",
+      "time": "15:45",
+      "offset": 166
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    599,
+    190
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:09:45.578457",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5450637000612915,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "28a193ef86d851a542105c99da5a18ca0610e188c7e2a8ee463dec7ddf660f11",
+  "block_id": "e5f0c5b4a59f4865243faf2cb548fc94da6b115a50674403a0ef5cc382dc0e2c",
+  "original_sha256": "dd409c04e9d12bf2c898d17314b5bbe44fe910c9324502816848dd2cc774ad53",
+  "context_image": "knowledge_base/assets/originals/dd409c04e9d12bf2c898d17314b5bbe44fe910c9324502816848dd2cc774ad53.png",
+  "context_image_kind": "conversation_screenshot"
+}
