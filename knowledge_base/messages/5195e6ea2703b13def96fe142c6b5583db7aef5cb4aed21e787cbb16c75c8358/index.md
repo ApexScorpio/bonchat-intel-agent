@@ -6973,3 +6973,186 @@ João Dias, [2026.12.11 13:11]
 [ Foto ]
 ```
 
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/20d990c555d00f076ec028c0f7ea874d8f8e8c53b15856d348d2e369b30f6574.png)
+
+```text
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/7c51bc86bb4efd8c8cf2704aae14046fc17a807980c69a03c9bf346824d467aa.png)
+
+```text
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/1092bc7c9f0059c4028f64b76caa5c5faf52ed72af571238e32f7cf0a3503987.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+mazoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/0bcf250890757d48d189327e213b276f8ed622b48e29419c3f2dd0d961b072cf.png)
+
+```text
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+mazoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/a2a275a4e34933344bd7deb1f9e64b04a945b691838a28f17e851ae0208355fb.png)
+
+```text
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+```
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/ed4d62d62afeb5cca50d9e3af0cb0793263dee94102aa4ea3274f10ec41d80db.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+Compra concluída 2 vezes.
+
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/cae021be4c12ef699219cfd80758babac96951b9961000ebe1b82d46d827d882.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+Compra concluída 2 vezes.
+
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/f8e570c3ff93fc639975cb0346de0bb94aaa1cf2bc4397d02b658434409fb944.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/a51352582c52ede822830209ce7845f881ca57896c87a7e410ece09c24bec358.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/a008430a529060d5a40d9f86c4ddd3d3222d560f00fc84a4bd4544705785fc7d.png)
+
+```text
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/a2688987aa2cda21afdcc9b3ae2bbf14466cbdf948acb6ae137ce0b84842d1b7.png)
+
+```text
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
