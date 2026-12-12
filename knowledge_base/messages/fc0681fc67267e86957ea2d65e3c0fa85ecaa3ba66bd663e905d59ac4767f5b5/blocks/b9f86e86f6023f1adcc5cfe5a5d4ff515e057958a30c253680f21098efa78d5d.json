@@ -1,0 +1,43 @@
+{
+  "raw_text": "Clara, [2026.12.11 21:00]\r\n[ Foto ]\r\n\r\nBenedita, [2026.12.11 21:01]\r\nFui lento/a a reagir. O tempo era demasiado pouco.\r\n\r\nSuzana Alcantara, [2026.12.11 21:01]\r\n📢 TIMI MALL | Aviso de compra por tempo limitado\r\n\r\nAtenção a todos os parceiros!\r\n\r\nEsta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):\r\n11 a 15 de dezembro\r\n☀️ Meio-dia: 12h00—13h00\r\n🌙 Noite: 20h00—21h00\r\n\r\nCada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!\r\nO período de compra da noite do dia 11 é das 20h00 às 21h00.\r\nPeço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!",
+  "raw_sha256": "f35037c1a243a3189343f4b43c7c8231ff434eacd91b4dae365e82829a863060",
+  "native_headers": [
+    {
+      "author": "Clara",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 0
+    },
+    {
+      "author": "Benedita",
+      "date": "2026-12-11",
+      "time": "21:01",
+      "offset": 39
+    },
+    {
+      "author": "Suzana Alcantara",
+      "date": "2026-12-11",
+      "time": "21:01",
+      "offset": 123
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    202
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T04:42:08.611859",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.88751319993753,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "frame_hash": "f66a33b63f87e9bd5fd254cd4da08a037083c593f254bc11b1c238db7a115850",
+  "block_id": "b9f86e86f6023f1adcc5cfe5a5d4ff515e057958a30c253680f21098efa78d5d",
+  "original_sha256": "bb87b1a9f5db8354112e5c994d1ddb6b676608f14635ad119635a904d618ee14",
+  "inherited_from_scan": "416fc55ff219c3872337e62f2ae73e3d2b9522df5722a5580f693cb354bd1675",
+  "context_image": "knowledge_base/assets/originals/bb87b1a9f5db8354112e5c994d1ddb6b676608f14635ad119635a904d618ee14.png",
+  "context_image_kind": "conversation_screenshot"
+}

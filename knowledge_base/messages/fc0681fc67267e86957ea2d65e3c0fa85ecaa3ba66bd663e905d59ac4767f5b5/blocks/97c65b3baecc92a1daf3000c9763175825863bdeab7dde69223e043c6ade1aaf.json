@@ -1,0 +1,45 @@
+{
+  "raw_text": "Lillian, [2026.12.11 12:52]\r\n[ Foto ]\r\n\r\nnadia, [2026.12.11 12:53]\r\nBom dia\r\n\r\nCarla Góis, [2026.12.11 12:54]\r\n[ Foto ]",
+  "raw_sha256": "0de17e531cefaa00f56bd3a7107e14e62dd98688936f0d34e112eb543bafe50a",
+  "native_headers": [
+    {
+      "author": "Lillian",
+      "date": "2026-12-11",
+      "time": "12:52",
+      "offset": 0
+    },
+    {
+      "author": "nadia",
+      "date": "2026-12-11",
+      "time": "12:53",
+      "offset": 41
+    },
+    {
+      "author": "Carla Góis",
+      "date": "2026-12-11",
+      "time": "12:54",
+      "offset": 79
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    450
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T08:37:28.995072",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.15438159997575,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "frame_hash": "2aca9d411290df5e70da3d44233d5c7a1db265902c28da0ace679e223718c06c",
+  "block_id": "97c65b3baecc92a1daf3000c9763175825863bdeab7dde69223e043c6ade1aaf",
+  "original_sha256": "2f44c6b6ec091d0690f9b32548d8806d0db49d50c6b5ef60a442e5699351c99f",
+  "inherited_from_scan": "416fc55ff219c3872337e62f2ae73e3d2b9522df5722a5580f693cb354bd1675",
+  "context_image": "knowledge_base/assets/originals/2f44c6b6ec091d0690f9b32548d8806d0db49d50c6b5ef60a442e5699351c99f.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,51 @@
+{
+  "raw_text": "Martins, [2026.12.11 14:41]\r\nEu estou com o mesmo problema 😕\r\n\r\nLana, [2026.12.11 14:48]\r\n[ Foto ]\r\n\r\nLana, [2026.12.11 14:48]\r\nOlá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.\r\n\r\nManela, [2026.12.11 14:50]\r\nFoi no dia 7 às 11h\r\nObrigada",
+  "raw_sha256": "968a0c1d272ad5393f2755554a44fd0d2c2e07c1d0fd7322b65e4369e0ab988e",
+  "native_headers": [
+    {
+      "author": "Martins",
+      "date": "2026-12-11",
+      "time": "14:41",
+      "offset": 0
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-11",
+      "time": "14:48",
+      "offset": 64
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-11",
+      "time": "14:48",
+      "offset": 102
+    },
+    {
+      "author": "Manela",
+      "date": "2026-12-11",
+      "time": "14:50",
+      "offset": 207
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    539,
+    194
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T08:33:04.006098",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.145533400005661,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "frame_hash": "26d2a7d00276b7bf7690d520f8d989135e09f08e818cd9ba4a18bc8aba505254",
+  "block_id": "8fde482348de6cd0be39f79f4a9944845afdfee0b4aac0852186133d3bed2cf4",
+  "original_sha256": "6fe46c4dec3a4c05f371ab947696f20bf21b1ec1d14cf9784e86fdebf43891f6",
+  "inherited_from_scan": "416fc55ff219c3872337e62f2ae73e3d2b9522df5722a5580f693cb354bd1675",
+  "context_image": "knowledge_base/assets/originals/6fe46c4dec3a4c05f371ab947696f20bf21b1ec1d14cf9784e86fdebf43891f6.png",
+  "context_image_kind": "conversation_screenshot"
+}

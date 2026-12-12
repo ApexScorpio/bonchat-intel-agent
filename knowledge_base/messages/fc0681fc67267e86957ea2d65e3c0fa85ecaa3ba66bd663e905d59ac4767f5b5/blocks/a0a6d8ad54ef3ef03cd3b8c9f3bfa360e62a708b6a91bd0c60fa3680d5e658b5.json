@@ -1,0 +1,51 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.11 15:36]\r\n[ Vídeo ]\r\n\r\nRozelia, [2026.12.11 15:39]\r\n[ Foto ]\r\n\r\nRozelia, [2026.12.11 15:40]\r\nobrigado TIMI \r\nlevantamento feito com sucesso\r\n\r\nMargarida, [2026.12.11 15:43]\r\nOlá a todos",
+  "raw_sha256": "cc0c92b0b6f8823b35a93d4776568119e177afbb986b4d674bef15174d55e7d3",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "15:36",
+      "offset": 0
+    },
+    {
+      "author": "Rozelia",
+      "date": "2026-12-11",
+      "time": "15:39",
+      "offset": 60
+    },
+    {
+      "author": "Rozelia",
+      "date": "2026-12-11",
+      "time": "15:40",
+      "offset": 101
+    },
+    {
+      "author": "Margarida",
+      "date": "2026-12-11",
+      "time": "15:43",
+      "offset": 180
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    599,
+    290
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T08:31:22.874146",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.410771799972281,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "frame_hash": "34db32bc617fd38299ecbd02f6028c2c112657bc12549f9ffc8440ee2045814a",
+  "block_id": "a0a6d8ad54ef3ef03cd3b8c9f3bfa360e62a708b6a91bd0c60fa3680d5e658b5",
+  "original_sha256": "b1dd532a1047273f673d8061af244db846ad9cf85701701ce9754292136f25b2",
+  "inherited_from_scan": "416fc55ff219c3872337e62f2ae73e3d2b9522df5722a5580f693cb354bd1675",
+  "context_image": "knowledge_base/assets/originals/b1dd532a1047273f673d8061af244db846ad9cf85701701ce9754292136f25b2.png",
+  "context_image_kind": "conversation_screenshot"
+}
