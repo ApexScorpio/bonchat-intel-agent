@@ -1,0 +1,67 @@
+{
+  "raw_text": "TIMI, [2026.12.12 11:36]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 11:36]\r\n👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.\r\n\r\nMaria, [2026.12.12 11:38]\r\n[ Foto ]",
+  "raw_sha256": "44693c40699967800ec47ce4dad49a7db30ac3316bba6c6b0f930f48b9e73bd7",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:36",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:36",
+      "offset": 38
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-12",
+      "time": "11:38",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 4,
+  "copy_menu_point": [
+    712,
+    404
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T12:20:10.461723",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "frame_hash": "577a5530e0ca5b79a4fddf27bb9555fbfae9c397d2827784113a492a97688f55"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 10.0985354000004,
+  "elapsed_seconds": 14.504582299967296,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "577a5530e0ca5b79a4fddf27bb9555fbfae9c397d2827784113a492a97688f55",
+      "original_sha256": "49531a6ca51bdca11eb96de891806303d74f196593ec63c0f9de2c6436e2106a"
+    }
+  ],
+  "frame_hash": "577a5530e0ca5b79a4fddf27bb9555fbfae9c397d2827784113a492a97688f55",
+  "original_sha256": "49531a6ca51bdca11eb96de891806303d74f196593ec63c0f9de2c6436e2106a",
+  "scan_key": "2dd7342fdf886c9da57fe4455ae4ca77cff5ee95f73155d1d4b23b31eb74db3d",
+  "block_id": "cafbc89d641901aa89daf893a7b5f64e2fd6dfc51029740e1d8b334b14df25f7",
+  "context_images": [
+    {
+      "frame_hash": "577a5530e0ca5b79a4fddf27bb9555fbfae9c397d2827784113a492a97688f55",
+      "original_sha256": "49531a6ca51bdca11eb96de891806303d74f196593ec63c0f9de2c6436e2106a",
+      "image": "knowledge_base/assets/originals/49531a6ca51bdca11eb96de891806303d74f196593ec63c0f9de2c6436e2106a.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/49531a6ca51bdca11eb96de891806303d74f196593ec63c0f9de2c6436e2106a.png",
+  "context_image_kind": "conversation_screenshot"
+}

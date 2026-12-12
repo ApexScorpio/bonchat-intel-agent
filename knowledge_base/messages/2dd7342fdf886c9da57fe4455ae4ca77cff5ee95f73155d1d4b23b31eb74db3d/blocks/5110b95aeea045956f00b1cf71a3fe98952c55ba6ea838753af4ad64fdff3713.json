@@ -1,0 +1,67 @@
+{
+  "raw_text": "TIMI, [2026.12.12 11:36]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 11:36]\r\n👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.\r\n\r\nMaria, [2026.12.12 11:38]\r\n[ Foto ]",
+  "raw_sha256": "44693c40699967800ec47ce4dad49a7db30ac3316bba6c6b0f930f48b9e73bd7",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:36",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:36",
+      "offset": 38
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-12",
+      "time": "11:38",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 4,
+  "copy_menu_point": [
+    710,
+    278
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T11:46:00.936527",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "frame_hash": "03d32a814971619012c3cbec3d81b3ebaf6177094a8917fd2ea46012383ed4c8"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 10.674511599936523,
+  "elapsed_seconds": 15.105385300004855,
+  "batch_context_frames": [
+    {
+      "frame_hash": "03d32a814971619012c3cbec3d81b3ebaf6177094a8917fd2ea46012383ed4c8",
+      "original_sha256": "97b1dabd9cb0babb17309f384d8c5e39e47afa1efe71eafaaebd2df850716523"
+    }
+  ],
+  "frame_hash": "03d32a814971619012c3cbec3d81b3ebaf6177094a8917fd2ea46012383ed4c8",
+  "original_sha256": "97b1dabd9cb0babb17309f384d8c5e39e47afa1efe71eafaaebd2df850716523",
+  "scan_key": "2dd7342fdf886c9da57fe4455ae4ca77cff5ee95f73155d1d4b23b31eb74db3d",
+  "block_id": "5110b95aeea045956f00b1cf71a3fe98952c55ba6ea838753af4ad64fdff3713",
+  "inherited_from_scan": "2324b5c0d74415bca34c39dcae2d3e2493f31401c65d50c5549b09ca4e945245",
+  "context_images": [
+    {
+      "frame_hash": "03d32a814971619012c3cbec3d81b3ebaf6177094a8917fd2ea46012383ed4c8",
+      "original_sha256": "97b1dabd9cb0babb17309f384d8c5e39e47afa1efe71eafaaebd2df850716523",
+      "image": "knowledge_base/assets/originals/97b1dabd9cb0babb17309f384d8c5e39e47afa1efe71eafaaebd2df850716523.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/97b1dabd9cb0babb17309f384d8c5e39e47afa1efe71eafaaebd2df850716523.png",
+  "context_image_kind": "conversation_screenshot"
+}
