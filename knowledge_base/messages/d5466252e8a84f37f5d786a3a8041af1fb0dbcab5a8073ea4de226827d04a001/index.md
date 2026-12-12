@@ -10034,3 +10034,228 @@ António Vicente, [2026.12.11 19:56]
 [ Foto ]
 ```
 
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/71353f39629bae714a733cc61d28d5db190aedb3ce50bacf95613199a9ebb2bf.png)
+
+```text
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+
+Rozelia, [2026.12.11 19:56]
+Boa noite
+
+Costa, [2026.12.11 19:56]
+boa noite agentes
+
+Gil, [2026.12.11 19:56]
+boa noite todos os agentes
+
+Dany, [2026.12.11 19:56]
+boa noite
+
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/76aebe3370d7e8687e623de9c81d4c872efdd7e84658b5401a3d231c0826b9dc.png)
+
+```text
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+
+Rozelia, [2026.12.11 19:56]
+Boa noite
+
+Costa, [2026.12.11 19:56]
+boa noite agentes
+
+Gil, [2026.12.11 19:56]
+boa noite todos os agentes
+
+Dany, [2026.12.11 19:56]
+boa noite
+
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/3f1932db6ccf2a39803d360022b18b17435fb4d126110f74a5594d8990d093c1.png)
+
+```text
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+
+Rozelia, [2026.12.11 19:56]
+Boa noite
+
+Costa, [2026.12.11 19:56]
+boa noite agentes
+```
+
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/21abd9d3e92b157d1d4e92dac5eba125b258eda74b66da0471e81f6d9b1d2a57.png)
+
+```text
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+```
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/5065b0661c6375ef4470efaf2c8c8b740aa4779a60099418155eb7322dc4bd0d.png)
+
+```text
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/35455faf98e4236476785646a6c69d30546400d5cd91c2c9224d9e64fca642d2.png)
+
+```text
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/63b6248e4122b2b55a4fb1aba96d2b795cf5ae08758ee928094fd8a1d45ca9fa.png)
+
+```text
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/c6a6461ff34e4a9dc827d29732736ad74773a81fa55000af76de7c7b2e6eafe1.png)
+
+```text
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/a15ef91f80309c47db9d26e72eb4212e92bec055459d2d91b4608d9cc74a6ff9.png)
+
+```text
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/b233c1df6e121dd9696ff1505da389554b83c21fc896aea90565616c89e6625a.png)
+
+```text
+sampaio, [2026.12.11 19:55]
+[ Foto ]
+
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/209c8d134ca496b610dfcc617d1ccdfab7e6349bb9fc0f36af92c32cf88432c7.png)
+
+```text
+Diogo, [2026.12.11 19:55]
+Olá
+
+kadu, [2026.12.11 19:55]
+Boa noite
+
+sampaio, [2026.12.11 19:55]
+[ Foto ]
+
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+```
+

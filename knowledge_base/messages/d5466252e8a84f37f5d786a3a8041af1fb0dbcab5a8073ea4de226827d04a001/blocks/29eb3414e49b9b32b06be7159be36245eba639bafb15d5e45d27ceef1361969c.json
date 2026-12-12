@@ -1,0 +1,50 @@
+{
+  "raw_text": "Mary B., [2026.12.11 19:56]\r\nBoa noite presente\r\n\r\nsampaio, [2026.12.11 19:56]\r\n[ Foto ]\r\n\r\nnegreiros, [2026.12.11 19:56]\r\npresente\r\n\r\ndiogo, [2026.12.11 19:56]\r\nJa foi pedido para nao mandarem a dizer\r\nBom dia \r\nBoa tarde\r\nBoa noite",
+  "raw_sha256": "d56adca27818536ef26bd97e2785ec24f7df7011f2b21c0c13359bab16abf83f",
+  "native_headers": [
+    {
+      "author": "Mary B.",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 0
+    },
+    {
+      "author": "sampaio",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 51
+    },
+    {
+      "author": "negreiros",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 92
+    },
+    {
+      "author": "diogo",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 135
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    232
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:57:21.251070",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.1841183999786153,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "5ed1ba5f7af9e74ae5065d6f5b6f85acbe931bf8539cb02b3740102c29a31e94",
+  "block_id": "29eb3414e49b9b32b06be7159be36245eba639bafb15d5e45d27ceef1361969c",
+  "original_sha256": "21abd9d3e92b157d1d4e92dac5eba125b258eda74b66da0471e81f6d9b1d2a57",
+  "context_image": "knowledge_base/assets/originals/21abd9d3e92b157d1d4e92dac5eba125b258eda74b66da0471e81f6d9b1d2a57.png",
+  "context_image_kind": "conversation_screenshot"
+}
