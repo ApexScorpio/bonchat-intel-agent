@@ -2724,3 +2724,132 @@ Martim, [2026.12.11 20:42]
 [ Foto ]
 ```
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/0d8e29e02d46d098f97067ca3e54c7d4573e2c1320430f4fdd5df287166df380.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/0c08cdffb41238b798934e0ce922ddee78043716fe5e4d91e004c2ee7cd5fe6d.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/92e55126a96892067c7155284a3fb9d9b5c08d570a9b52decfaeceaab283e11e.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/18d42f452e721b8744cd9b9b03afbacdd208c306fa06fda814b13fc8ab335cc2.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/51210fc2264aaec2a2a500a15a1e97e5375d74be22c545f4e39b7d0679df7e64.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/a645137a322ba0965963598e5a4289f4a1851ad2962fb4afc1f1e8d5e14f1cfc.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/4431ba2db40da93305fc0d709d540bd47fb658b02cb6d6f37ab3a8b8a11ff02a.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
