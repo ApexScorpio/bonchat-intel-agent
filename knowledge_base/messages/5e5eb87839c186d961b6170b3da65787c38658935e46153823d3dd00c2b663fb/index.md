@@ -5263,3 +5263,243 @@ Andreia Marques, [2026.12.11 17:28]
 [ Foto ]
 ```
 
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/de6e67754cf099aa87380d25813f796e3835d98a476d41c5b58a332d300e2f16.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+so a espera da hora
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/40ace0aa5df2d594b683bb83c533f2e4288a7d818c842932b7f7dbd4b0d40d08.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/987adbbd1e03e109acf619babfd5166ca54d301712c8859c2c7ae26dce5af022.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/f47ede039975eee88ddb8f031c2472c66ca5a5780c51f19fdb6590bf22725f8f.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/dd4f752fc0d83e26b9ee34d6bfefef83192014cd616aaa6d9f491c8a6fa160aa.png)
+
+```text
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/f0a80650f3ed169dbe8c0a2ab25256c236fc955a09b5a690cfe960c8de8871b1.png)
+
+```text
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/b133301cc7eadf40549b6cb81cab87f467f2f5852a5e306aded0b7aa6fe1692b.png)
+
+```text
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/c05bb4c133465abb51653d0dd524b3856c78a8677ef7552d9a473d157fcd9fa7.png)
+
+```text
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/ae77948f2865fce65575abcbb9a0a66224ed229a11ef11749f6c498faa800bed.png)
+
+```text
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
