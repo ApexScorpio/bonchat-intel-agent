@@ -357,3 +357,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9ac9998c022c9117399e35d93b43c7d599452ed0590c921933b4caace84ad53c.png)
 [Contexto 8](../../assets/originals/29b3055ce8d05f543d3b944a4cb1e684ec4a66357e5ecc92c427443f85b0d89f.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/424cfb6c9df33c6903ae82a24e2228b6dc21665720944394f50eb36e803f8a8d.png)
+
+```text
+Tania Martins, [2026.12.11 21:49]
+[ Foto ]
+
+Tania Martins, [2026.12.11 21:49]
+mais uma tarde de experiências e compras 😊
+
+Denis Cabral, [2026.12.11 21:50]
+[ Foto ]
+
+Denis Cabral, [2026.12.11 21:50]
+👏👏 😉
+
+carlos bastos, [2026.12.11 21:51]
+0.48
+
+Samuel jr, [2026.12.11 21:51]
+obrigado
+
+Denis Cabral, [2026.12.11 21:52]
+👏👏😉
+
+Carlos, [2026.12.11 21:53]
+obrigado Theodore
+
+Sandra, [2026.12.11 21:54]
+como recebo?
+
+Ana Goreti, [2026.12.11 21:54]
+Obrigada
+
+Margarida, [2026.12.11 21:54]
+Obrigado
+
+martim neves, [2026.12.11 21:54]
+Obrigado
+
+Dias, [2026.12.11 21:55]
+obrigado
+
+MNEVES, [2026.12.11 21:55]
+obrigado
+
+Marcelino, [2026.12.11 21:58]
+[ Foto ]
+
+Bob, [2026.12.11 22:03]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29b3055ce8d05f543d3b944a4cb1e684ec4a66357e5ecc92c427443f85b0d89f.png)
+[Contexto 2](../../assets/originals/bb08ebb173b402d404330d50f9cf3a0a19492366ca12da3926544038c1724f9b.png)
+[Contexto 3](../../assets/originals/24d836361b04777bdcf36464872c5a74b37330215da9b858b8889b2d45fdb1f5.png)
+[Contexto 4](../../assets/originals/6a7fc8bee5e17d2ffdff92782faedb9d149ab37de57c6046b88862ce3416914f.png)
+[Contexto 5](../../assets/originals/d0c6d242fc11e43d8b94988b73c9329be9e774d2f5e551abe3a4be20e9180124.png)
+[Contexto 6](../../assets/originals/a8ec6c58e92bd66fda9efa6369e1bde54bd9e4b87db1fb1e0f8c59ac85d09405.png)
+[Contexto 7](../../assets/originals/e1640eb41b64b8085c993787bdb8502c570ca96c44cca526f520f310e2ecd916.png)
+[Contexto 8](../../assets/originals/424cfb6c9df33c6903ae82a24e2228b6dc21665720944394f50eb36e803f8a8d.png)
+
