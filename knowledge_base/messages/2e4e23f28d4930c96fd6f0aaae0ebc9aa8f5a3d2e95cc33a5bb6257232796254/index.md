@@ -1939,3 +1939,70 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c8f5e189340d2ec9ff6cffdac8dac44850ca8acc6fa5146ff4441b56293e7d5.png)
 [Contexto 8](../../assets/originals/bd3950b3b6a18aad4337d708c2dbdb0533765f2f02ba3064918745e4d96847b6.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/e5b8d29209b485099b4bb70639b1e5a4ad93b7fb4b04c8af91ffe93e329e9678.png)
+
+```text
+Theodore, [2026.12.11 21:05]
+Para os novos, talvez ainda não esteja claro por onde começar; para os parceiros que já entraram há algum tempo, também é preciso pensar em como superar-se, formar novos membros e dinamizar a equipa.
+
+Theodore, [2026.12.11 21:05]
+O verdadeiro crescimento de uma equipa não consiste apenas no aumento do número de membros; mais importante ainda é que cada pessoa consiga dominar os métodos, definir objetivos claros e encontrar gradualmente a sua própria direção de desenvolvimento.
+
+Theodore, [2026.12.11 21:06]
+Por isso, esta noite vou partilhar com todos um tema importante: os três passos do crescimento — da participação experimental à promoção a agente.
+
+Theodore, [2026.12.11 21:07]
+Primeiro passo: aproveitar a atividade de experiência de três dias por 100 dólares para iniciar o caminho do desenvolvimento.
+
+Theodore, [2026.12.11 21:07]
+Para os parceiros que acabaram de conhecer a TIMI, a atividade de experiência de três dias por 100 dólares pode servir como ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:08]
+[ Foto ]
+
+Theodore, [2026.12.11 21:08]
+Ao mesmo tempo, é preciso aprender a organizar jantares, encontros de amigos e pequenas reuniões de formação, para que os amigos interessados tenham a oportunidade de conhecer a TIMI cara a cara.
+
+Theodore, [2026.12.11 21:09]
+Não te limites a reencaminhar informações online; deves também organizar ativamente encontros, explicar com seriedade e responder às perguntas com paciência.
+
+Theodore, [2026.12.11 21:09]
+O ponto central do primeiro passo é precisamente isto: primeiro conhecer, primeiro aprender, primeiro familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:10]
+Segundo passo: desenvolver o primeiro membro e lutar pela recompensa por progressão.
+
+Theodore, [2026.12.11 21:10]
+Depois de te familiarizares com o processo, podes começar a ajudar o primeiro membro interessado a conhecer a TIMI.
+
+Theodore, [2026.12.11 21:10]
+[ Foto ]
+
+Theodore, [2026.12.11 21:11]
+Todos devem ter bem claro: a recompensa por progressão começa a contar a partir da data de adesão oficial do novo membro, e é obrigatório desenvolver com sucesso o primeiro membro no prazo de 15 dias para cumprir as condições da recompensa.
+
+Theodore, [2026.12.11 21:12]
+Através de jantares, encontros de amigos ou pequenas reuniões de formação, partilhar as informações relevantes, para que a outra pessoa compreenda bem o projeto e as condições de participação, e depois decida por si própria se participa ou não.
+
+Theodore, [2026.12.11 21:12]
+Quando o membro cumprir as condições correspondentes de acordo com os requisitos formais do desafio de progressão, podes solicitar a recompensa por progressão segundo as regras.
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd3950b3b6a18aad4337d708c2dbdb0533765f2f02ba3064918745e4d96847b6.png)
+[Contexto 2](../../assets/originals/727231d1dd4829de2da89e80c89e40328d9a75ecb350deff9ee3b2f2a434ddc7.png)
+[Contexto 3](../../assets/originals/984295687d1d41890b512cf9abfa52421a309e9ff9bf56cf0ad717cb9933092b.png)
+[Contexto 4](../../assets/originals/0e4ee23e279509173bf8e1f0df527641c65affc3df1ae0f817559d4987795634.png)
+[Contexto 5](../../assets/originals/972d8715a9f480d0dbe80b29facdf33e110058a33a08029089d25623a71495a2.png)
+[Contexto 6](../../assets/originals/44708c86bb7b491d22b4acf70ec0cf5c5661100aa9391867843e146994b4714f.png)
+[Contexto 7](../../assets/originals/fb46fec5153af51f47f8c7fa2543192d2ef3af7ea6801c17801a7cf3a23ac73b.png)
+[Contexto 8](../../assets/originals/e5b8d29209b485099b4bb70639b1e5a4ad93b7fb4b04c8af91ffe93e329e9678.png)
+
