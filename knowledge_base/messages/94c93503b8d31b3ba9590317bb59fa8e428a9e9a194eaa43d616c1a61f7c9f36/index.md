@@ -589,3 +589,31 @@ Theodore, [2026.12.11 19:51]
 A reunião de agentes vai começar já. Depois de terminar, reunimo-nos aqui.
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/1e98a8fc3e1ce0e3768cccbe00db21d5ea2498443f62e785e530ec4f47bb9f0d.png)
+
+```text
+Theodore, [2026.12.10 22:32]
+Ver tantos parceiros já a carregar as contas e a prepararem-se para comprar deixa-me muito contente! Isto não é só um reconhecimento da atividade, é acima de tudo a vossa confiança em mim, o Theodore.
+
+Sinceramente, 600 dólares não significam grande coisa para mim; convidar-vos para um jantar pode custar bem mais do que isso. Mas o que realmente me importa não é a quantia, é o apoio e a confiança mútuos.
+
+As pessoas são recíprocas: quem me apoia de coração e está disposto a crescer junto com a equipa, eu, o Theodore, vejo e guardo na memória. Hoje apoias-me tu; no futuro, eu farei o meu melhor para te apoiar! Cada esforço vosso, eu não vou esquecer.
+
+Theodore, [2026.12.11 14:40]
+[ Foto ]
+
+Theodore, [2026.12.11 14:42]
+Há muitos novos membros que já estão na empresa há mais de uma semana, mas ainda não conhecem sequer as informações básicas sobre a empresa. Todos devem prestar atenção a este problema. É fundamental dar acompanhamento e formação aos novos membros; caso contrário, a equipa acabará por ficar estagnada.
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Theodore, [2026.12.11 18:55]
+Notifiquem imediatamente os membros das vossas equipas, uns aos outros, e garantam que todos os agentes participam pontualmente na reunião de agentes esta noite! Ultimamente há bastantes agentes júnior recém-promovidos que ainda não sabem qual é a entrada e como participar na reunião; os responsáveis devem contactá-los proativamente e notificá-los um a um, garantindo que todos os novos agentes recebem a informação atempadamente e que ninguém fica de fora!
+```
+
