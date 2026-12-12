@@ -889,3 +889,229 @@ Carolina, [2026.12.11 22:21]
 [ Foto ]
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/7aa397dd7f2f9126b7a050f5d683d6abf3d32267c0be93311a71645df70dc979.png)
+
+```text
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+
+silva, [2026.12.11 22:18]
+Boa noite
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/8158d257375b11e7861dc383a652303a130cd0f395dc100f1ba037a33b48c65c.png)
+
+```text
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/5d796b921f9e97832f9d34327dc5f708d0976a9b8957c8515aa3fce56a506be8.png)
+
+```text
+Bob, [2026.12.11 22:03]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/beeba3351ff1a51f56919d2a44a86c3c22681fdd07db524ad9c9ef59729c5c87.png)
+
+```text
+Bob, [2026.12.11 22:03]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/b7d2e1ff39f60f9fbf9a4e19da0ad6fc979a96114638bec2af896003106888fa.png)
+
+```text
+Marcelino, [2026.12.11 21:58]
+[ Foto ]
+
+Bob, [2026.12.11 22:03]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/f87b9b09eeddf25faeaa74e2074250fb6ec285e7bd7f9197d55dc54794f65bcb.png)
+
+```text
+Marcelino, [2026.12.11 21:58]
+[ Foto ]
+
+Bob, [2026.12.11 22:03]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/1ad1a74bb1268d438ab03155118eb5813fd78fa3f8fea002ad1591558070547e.png)
+
+```text
+MNEVES, [2026.12.11 21:55]
+obrigado
+
+Marcelino, [2026.12.11 21:58]
+[ Foto ]
+
+Bob, [2026.12.11 22:03]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/e3ebe68e88c7daff6cc8090f5a5573c0f14768d9a5c98402bb82547238a65c72.png)
+
+```text
+Margarida, [2026.12.11 21:54]
+Obrigado
+
+martim neves, [2026.12.11 21:54]
+Obrigado
+
+Dias, [2026.12.11 21:55]
+obrigado
+
+MNEVES, [2026.12.11 21:55]
+obrigado
+
+Marcelino, [2026.12.11 21:58]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/1115f73ae59c7277c5dea9cba2c06a6aa76e6a8b3f75dfb52190ae81a05bd5e7.png)
+
+```text
+Carlos, [2026.12.11 21:53]
+obrigado Theodore
+
+Sandra, [2026.12.11 21:54]
+como recebo?
+
+Ana Goreti, [2026.12.11 21:54]
+Obrigada
+
+Margarida, [2026.12.11 21:54]
+Obrigado
+
+martim neves, [2026.12.11 21:54]
+Obrigado
+
+Dias, [2026.12.11 21:55]
+obrigado
+
+MNEVES, [2026.12.11 21:55]
+obrigado
+
+Marcelino, [2026.12.11 21:58]
+[ Foto ]
+```
+

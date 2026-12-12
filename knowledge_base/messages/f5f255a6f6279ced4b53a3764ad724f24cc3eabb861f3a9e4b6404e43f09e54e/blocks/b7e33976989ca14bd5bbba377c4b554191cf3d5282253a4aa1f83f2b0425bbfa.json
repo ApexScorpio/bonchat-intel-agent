@@ -1,0 +1,54 @@
+{
+  "raw_text": "Margarida, [2026.12.11 21:54]\r\nObrigado\r\n\r\nmartim neves, [2026.12.11 21:54]\r\nObrigado\r\n\r\nDias, [2026.12.11 21:55]\r\nobrigado\r\n\r\nMNEVES, [2026.12.11 21:55]\r\nobrigado\r\n\r\nMarcelino, [2026.12.11 21:58]\r\n[ Foto ]",
+  "raw_sha256": "84bd8aa0282ce76e0745c3ae9bd42ac2ed12c448f76dc88011f9a4d30b3a3e6f",
+  "native_headers": [
+    {
+      "author": "Margarida",
+      "date": "2026-12-11",
+      "time": "21:54",
+      "offset": 0
+    },
+    {
+      "author": "martim neves",
+      "date": "2026-12-11",
+      "time": "21:54",
+      "offset": 43
+    },
+    {
+      "author": "Dias",
+      "date": "2026-12-11",
+      "time": "21:55",
+      "offset": 89
+    },
+    {
+      "author": "MNEVES",
+      "date": "2026-12-11",
+      "time": "21:55",
+      "offset": 127
+    },
+    {
+      "author": "Marcelino",
+      "date": "2026-12-11",
+      "time": "21:58",
+      "offset": 167
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    196
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T00:57:26.308593",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.341796400025487,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "daa28b41f3009f6647954b177da0d7542579c0ce3fc4a8875c54182ecd40d25c",
+  "block_id": "b7e33976989ca14bd5bbba377c4b554191cf3d5282253a4aa1f83f2b0425bbfa",
+  "original_sha256": "e3ebe68e88c7daff6cc8090f5a5573c0f14768d9a5c98402bb82547238a65c72",
+  "context_image": "knowledge_base/assets/originals/e3ebe68e88c7daff6cc8090f5a5573c0f14768d9a5c98402bb82547238a65c72.png",
+  "context_image_kind": "conversation_screenshot"
+}
