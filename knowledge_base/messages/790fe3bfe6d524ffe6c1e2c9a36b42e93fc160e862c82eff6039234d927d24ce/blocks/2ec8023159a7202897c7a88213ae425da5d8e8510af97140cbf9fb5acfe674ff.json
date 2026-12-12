@@ -1,0 +1,37 @@
+{
+  "raw_text": "Micaela, [2026.12.12 00:10]\r\n[ Foto ]\r\n\r\nNuno Rebelo, [2026.12.12 00:12]\r\n[ Foto ]",
+  "raw_sha256": "8be6c9e55c47b78427d40aa2f9f8f14c728802636f1e233f84864ab54c6d39b3",
+  "native_headers": [
+    {
+      "author": "Micaela",
+      "date": "2026-12-12",
+      "time": "00:10",
+      "offset": 0
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-12",
+      "time": "00:12",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    583,
+    490
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T05:12:21.655757",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.785054099978879,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "790fe3bfe6d524ffe6c1e2c9a36b42e93fc160e862c82eff6039234d927d24ce",
+  "frame_hash": "b08483b018d448333ebc5aac89efc99b2122107cd77e86e9d24ad0163a742d1f",
+  "block_id": "2ec8023159a7202897c7a88213ae425da5d8e8510af97140cbf9fb5acfe674ff",
+  "original_sha256": "3d054fa03b31d224044c97b7c6313e37bff93d3344d931e789259cb8b09e93c4",
+  "inherited_from_scan": "5fa335ca2ece8241078f93bcc3ecf1c75fe18a230ddbb290f4e93826ac4e3f0e",
+  "context_image": "knowledge_base/assets/originals/3d054fa03b31d224044c97b7c6313e37bff93d3344d931e789259cb8b09e93c4.png",
+  "context_image_kind": "conversation_screenshot"
+}
