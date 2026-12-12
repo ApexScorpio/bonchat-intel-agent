@@ -1719,3 +1719,223 @@ Lilia, [2026.12.11 20:50]
 [ Foto ]
 ```
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/70f6f13b32f9d9d7316a67214b433a8a64bcef8ca95a8dbd0ddcb77007a87b19.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+
+JE Castanheira, [2026.12.11 20:50]
+Parabéns aos vencedores!  Temos um vencedor na nossa equipa! Obrigado Theodore! Obrigado Jonathan! Obrigado TIMI
+
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/0df334d365e2b192b21b8a55c1a87167469cc708a8cb3bd360a8943259bf93d6.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+
+JE Castanheira, [2026.12.11 20:50]
+Parabéns aos vencedores!  Temos um vencedor na nossa equipa! Obrigado Theodore! Obrigado Jonathan! Obrigado TIMI
+
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/20ac57a0b53cd3a0fcd05071b77da31b9e6148c526eec286d2ed207535023ad7.png)
+
+```text
+Sally, [2026.12.11 20:50]
+Comecei na TIMI há alguns meses, no nível T1, e não foi uma jornada fácil, já que muitas pessoas não estavam dispostas a entrar. 
+Mais tarde, avancei para o nível T3 e, no mês passado, consegui trazer mais 3 amigos para se tornarem parceiros (ainda no nível T3). Isso me tornou um agente júnior. 
+No dia 4 de dezembro, fiz um upgrade no meu equipamento para o nível T4.
+Não estou avançando tão rápido quanto outros, mas me orgulho do meu crescimento, especialmente considerando a barreira do idioma.
+Meu sonho é progredir até me tornar um "Elite SS" e liderar uma equipe maior.
+A pessoa que me apresentou à TIMI ainda está um pouco atrás de mim, mas sigo avançando, um passo de cada vez.
+
+Lisa, [2026.12.11 20:50]
+parabéns aos vencedores 👏🏽
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a278e2a4d81cab4eea48b0a313b924ed918a5973b036185c747624bc0d60d5de.png)
+
+```text
+Sally, [2026.12.11 20:50]
+Comecei na TIMI há alguns meses, no nível T1, e não foi uma jornada fácil, já que muitas pessoas não estavam dispostas a entrar. 
+Mais tarde, avancei para o nível T3 e, no mês passado, consegui trazer mais 3 amigos para se tornarem parceiros (ainda no nível T3). Isso me tornou um agente júnior. 
+No dia 4 de dezembro, fiz um upgrade no meu equipamento para o nível T4.
+Não estou avançando tão rápido quanto outros, mas me orgulho do meu crescimento, especialmente considerando a barreira do idioma.
+Meu sonho é progredir até me tornar um "Elite SS" e liderar uma equipe maior.
+A pessoa que me apresentou à TIMI ainda está um pouco atrás de mim, mas sigo avançando, um passo de cada vez.
+
+Lisa, [2026.12.11 20:50]
+parabéns aos vencedores 👏🏽
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+[ Foto ]
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/a7ade3706a01ee4d825f087d0d570f58776eea46e702fe8a16d9cd5d3c6b2e93.png)
+
+```text
+Miguel, [2026.12.11 20:49]
+Obrigado
+
+Cleitin, [2026.12.11 20:50]
+obrigado otima reunião
+
+Sally, [2026.12.11 20:50]
+Comecei na TIMI há alguns meses, no nível T1, e não foi uma jornada fácil, já que muitas pessoas não estavam dispostas a entrar. 
+Mais tarde, avancei para o nível T3 e, no mês passado, consegui trazer mais 3 amigos para se tornarem parceiros (ainda no nível T3). Isso me tornou um agente júnior. 
+No dia 4 de dezembro, fiz um upgrade no meu equipamento para o nível T4.
+Não estou avançando tão rápido quanto outros, mas me orgulho do meu crescimento, especialmente considerando a barreira do idioma.
+Meu sonho é progredir até me tornar um "Elite SS" e liderar uma equipe maior.
+A pessoa que me apresentou à TIMI ainda está um pouco atrás de mim, mas sigo avançando, um passo de cada vez.
+
+Lisa, [2026.12.11 20:50]
+parabéns aos vencedores 👏🏽
+
+Carlos Samuel de Sousa, [2026.12.11 20:50]
+[ Foto ]
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/de9a5965e5adb9795acab2060bfde845b1f9ad7e56d888feca7a15f789a78a60.png)
+
+```text
+Isis, [2026.12.11 20:49]
+😭😭
+
+Rui Santos, [2026.12.11 20:49]
+👏👏👏👏👏👏👏👏👏
+
+Lucas Passos, [2026.12.11 20:49]
+Sou o número 118 😁
+
+Miguel, [2026.12.11 20:49]
+Obrigado
+
+Cleitin, [2026.12.11 20:50]
+obrigado otima reunião
+
+Sally, [2026.12.11 20:50]
+Comecei na TIMI há alguns meses, no nível T1, e não foi uma jornada fácil, já que muitas pessoas não estavam dispostas a entrar. 
+Mais tarde, avancei para o nível T3 e, no mês passado, consegui trazer mais 3 amigos para se tornarem parceiros (ainda no nível T3). Isso me tornou um agente júnior. 
+No dia 4 de dezembro, fiz um upgrade no meu equipamento para o nível T4.
+Não estou avançando tão rápido quanto outros, mas me orgulho do meu crescimento, especialmente considerando a barreira do idioma.
+Meu sonho é progredir até me tornar um "Elite SS" e liderar uma equipe maior.
+A pessoa que me apresentou à TIMI ainda está um pouco atrás de mim, mas sigo avançando, um passo de cada vez.
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/b651035f7eab265b51283ad3604d252d3e8dc6729eeba0ac598df103b210acf1.png)
+
+```text
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+
+Alessandro, [2026.12.11 20:49]
+Obrigado
+
+Isis, [2026.12.11 20:49]
+😭😭
+
+Rui Santos, [2026.12.11 20:49]
+👏👏👏👏👏👏👏👏👏
+
+Lucas Passos, [2026.12.11 20:49]
+Sou o número 118 😁
+
+Miguel, [2026.12.11 20:49]
+Obrigado
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/316a33fea1319b53af19204d0bbf59df1cfe3b50975af9b44388f4222321218f.png)
+
+```text
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+
+Gaspar, [2026.12.11 20:48]
+👏👏👏👏👏
+
+Nuno Rebelo, [2026.12.11 20:48]
+muito obrigado pela reunião Jonathan 👏👏❤️
+
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+```
+
