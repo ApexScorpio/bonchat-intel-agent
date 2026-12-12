@@ -255,3 +255,177 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/577362e6b3b734670d1f5d64e1184aaa49c42d63b05d4ce4c787b7189b03cf56.png)
 [Contexto 8](../../assets/originals/acf94f8236efb854987ace5c5adc5239aaa041c22da274c0466517def2fe1879.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/4f262d5194ee4d84a9c17c3c894f911633afa03f0cd1f78521ae0b63a8789d37.png)
+
+```text
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+
+Rui Lopes, [2026.12.11 22:19]
+Apenas os agentes podem usufruir destes benefícios Os parceiros comuns não têm acesso a estas vantagens
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+
+Clara, [2026.12.11 22:21]
+Então quanto mais elevado for o nível de agente maiores serão os prémios?
+
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Lucas Passos, [2026.12.11 22:22]
+Sim o prémio de promoção para agente de nível 2 é de 200 USDT para nível 3 é de 400 USDT e para nível 4 é de 800 USDT
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Miguel Santos, [2026.12.11 22:23]
+Parabéns a ela 👏🏻👏🏻
+
+Clara, [2026.12.11 22:25]
+Também reparei que a partir do nível 3 há um tablet e no nível 4 há um computador portátil Estes também são prémios de nível?
+
+Ferr.:, [2026.12.11 22:26]
+Show
+
+Rui Lopes, [2026.12.11 22:27]
+Exatamente os agentes de nível 5 também recebem um iPhone como prémio e os níveis superiores têm ainda benefícios como ouro e automóveis
+
+Clara, [2026.12.11 22:28]
+Parece que os agentes recebem não só prémios em dinheiro mas também outros benefícios E quanto ao apoio médico?
+
+Lucas Passos, [2026.12.11 22:29]
+A tabela indica que o benefício médico é de 400 USDT para agentes de nível 1 600 USDT para agentes de nível 2 e 1000 USDT para agentes de nível 3 Cada nível corresponde a um valor diferente
+
+Clara, [2026.12.11 22:31]
+Então os agentes também precisam de ajudar outros membros a subir de nível e não apenas aumentar o número de membros da sua própria equipa?
+
+TIMI, [2026.12.11 22:59]
+[ Vídeo ]
+
+TIMI, [2026.12.11 23:00]
+🎉🎉🎉O excelente parceiro Diego, da equipa do gestor Theodore, juntou-se à TIMI e hoje foi promovido a agente de nível 3.
+
+O Diego ajudou 2 membros subordinados da equipa a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.11 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.11 23:01]
+👏👏👏 A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/acf94f8236efb854987ace5c5adc5239aaa041c22da274c0466517def2fe1879.png)
+[Contexto 2](../../assets/originals/2c70e8c202a7a2377379efa30ea37b451ab91330d2b17ebf23c8ed341fce6eda.png)
+[Contexto 3](../../assets/originals/06b4d54a560079a8365ff19007ee4bbe07e84b366cc0fdad972b8b2ce88078b3.png)
+[Contexto 4](../../assets/originals/4ccdde6be4ccc9ff4b3ecf4ea94493d19c51dad5d8cb9a29db976bb28e6f47a9.png)
+[Contexto 5](../../assets/originals/f3c872959b91aab1abb6f77b6905d4f1899122fd1e3771201eaa2c992b8c8b9c.png)
+[Contexto 6](../../assets/originals/050da4236d010d4dfe47e098c9aaae2f4108d199c7a200fa2292e2b6584342ec.png)
+[Contexto 7](../../assets/originals/5d71df85d3aa2a5120b0b43ab59214e6dbcbf94ca397100026174e459d369586.png)
+[Contexto 8](../../assets/originals/4f262d5194ee4d84a9c17c3c894f911633afa03f0cd1f78521ae0b63a8789d37.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/9d97b81b9fb9a6f1432bdf7440c3d2e4f74a2f63aea80993aae95e87ad0e6122.png)
+
+```text
+Joelma, [2026.12.11 22:10]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Léu, [2026.12.11 22:10]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+Léu, [2026.12.11 22:11]
+[ Foto ]
+
+Andrade, [2026.12.11 22:11]
+Sim
+A cada promoção de agente, as recompensas aumentam
+
+Rui Lopes, [2026.12.11 22:12]
+Sim os agentes de nível 1 precisam de recrutar 5 membros L1 e recebem um prémio de promoção de 120 USDT
+
+Mariana, [2026.12.11 22:13]
+James Vick te mandei mensagem em privado
+
+Andrade, [2026.12.11 22:13]
+Agente Júnior, vc precisa recrutar 3 pessoas, agente nível 1= cinco pessoas, e daí em diante para subir de nível, os seus recrutador precisam subir de nível, para que vc suba tb
+
+Mariama, [2026.12.11 22:14]
+Boa noite
+
+Miguel Santos, [2026.12.11 22:14]
+Tem paciência e aguarda Tenho a certeza de que o James vai responder-te em breve
+
+Clara, [2026.12.11 22:14]
+Também reparei que a tabela apresenta prémios aos 10 20 e 30 dias Estes são prémios adicionais?
+
+Lucas Passos, [2026.12.11 22:16]
+Sim os prémios por etapas para os agentes de nível 1 são respetivamente 30 USDT 60 USDT e 90 USDT
+
+Clara, [2026.12.11 22:18]
+Então os agentes recebem prémios de promoção e também prémios por etapas Os parceiros comuns também têm direito a estes benefícios?
+
+silva, [2026.12.11 22:18]
+Boa noite
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+
+Rui Lopes, [2026.12.11 22:19]
+Apenas os agentes podem usufruir destes benefícios Os parceiros comuns não têm acesso a estas vantagens
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+
+Clara, [2026.12.11 22:21]
+Então quanto mais elevado for o nível de agente maiores serão os prémios?
+
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f262d5194ee4d84a9c17c3c894f911633afa03f0cd1f78521ae0b63a8789d37.png)
+[Contexto 2](../../assets/originals/454fe34251abfe8ebc4edd32ea5ce56f6f915e6f0544fa322a31f350a037e881.png)
+[Contexto 3](../../assets/originals/ac457d735119ba1699a2d828e7bbe17ac03a6ea20b7db9712d4b62bbdb6451a2.png)
+[Contexto 4](../../assets/originals/e71c303b72e1619b16da60ec539ccf9a9c98ad59656f1269b87b27939713b13a.png)
+[Contexto 5](../../assets/originals/6830a72450b46eee1af67d30b3280681844425b91794d34e0226a936a163e245.png)
+[Contexto 6](../../assets/originals/bb581a496025bfe7cbf339cbf0c3c7128063fffe19e2939bd4d9e656101d145a.png)
+[Contexto 7](../../assets/originals/9d42a70fd439a69a5124207f999b70efaddec03bab77d47067f718534f7b35a8.png)
+[Contexto 8](../../assets/originals/9d97b81b9fb9a6f1432bdf7440c3d2e4f74a2f63aea80993aae95e87ad0e6122.png)
+
