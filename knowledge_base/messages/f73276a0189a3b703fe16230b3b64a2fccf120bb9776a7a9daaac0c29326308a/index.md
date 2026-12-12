@@ -3637,3 +3637,210 @@ Conceição, [2026.12.11 19:46]
 Presente
 ```
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/b13149b3acf8068ccb19f67b6d64fd8cf4c6ab1f270343d207268ce10e4a3a0d.png)
+
+```text
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/14bce59f1a586f8b3c5c248035bc8b9150f128f4e76da6508b276d7bcf87d6f5.png)
+
+```text
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/781a75c497c9ee27a42d1211bc69babedc7d30dc1f903bb9829ac4c96cdf2bee.png)
+
+```text
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/2d2259ca62a9bdbba7df04aace45eeb99d6b02532f6cc0451d0d782489653acc.png)
+
+```text
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/3f35e8c10cbab3a7c938bbb38a013a45b072574df1a662e6a3b6f97832a495a1.png)
+
+```text
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/dfb51e5d4e7adc12732819c89a5d8b56b44009ad3c483290d2afc5d024ea25e5.png)
+
+```text
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/4e6ee6bf8b46bf75adc308767d29ff63e3f832ef4358ec5ef79c489e25e88057.png)
+
+```text
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/193831c14574c978852a45cc7cd29533974516ce8bf14c9bf0a3ee760f809f62.png)
+
+```text
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+```
+
