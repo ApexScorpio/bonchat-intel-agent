@@ -4911,3 +4911,201 @@ Fábio, [2026.12.11 20:32]
 obg
 ```
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/0c7b4f789e68593126908f29e4412d9262682d18556bcbf3cc22eaede740b053.png)
+
+```text
+Quibela, [2026.12.11 20:32]
+Obrigado
+
+Patricia, [2026.12.11 20:32]
+obrigada
+
+Ilto, [2026.12.11 20:32]
+obrigado
+
+Alis, [2026.12.11 20:32]
+ok
+
+Hugo Valério Assistente, [2026.12.11 20:32]
+Vamos a isso
+
+Sâmara, [2026.12.11 20:32]
+obrigada
+
+Paula Duarte, [2026.12.11 20:32]
+Obrigada
+
+Silva, [2026.12.11 20:32]
+ok
+
+lucy, [2026.12.11 20:32]
+ok
+
+Hernâni, [2026.12.11 20:32]
+Boa
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/75afc3b6b88ce2f86470b0b155da311877e62d94960324de8b75cdbc9bc51b00.png)
+
+```text
+Paulo, [2026.12.11 20:32]
+obrigado
+
+Lopes, [2026.12.11 20:32]
+siga
+
+Marcia, [2026.12.11 20:32]
+obrigada
+
+Abdulay90, [2026.12.11 20:32]
+Ok
+
+Demetrius, [2026.12.11 20:32]
+🙌
+
+Dany, [2026.12.11 20:32]
+top
+
+Quibela, [2026.12.11 20:32]
+Obrigado
+
+Patricia, [2026.12.11 20:32]
+obrigada
+
+Ilto, [2026.12.11 20:32]
+obrigado
+
+Alis, [2026.12.11 20:32]
+ok
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/53ce1ccfc1c67e8e8e6ae8aca7699d660cf609f2a784d7f7c0167480ef50e3df.png)
+
+```text
+Sâmara, [2026.12.11 20:31]
+oba
+
+paty, [2026.12.11 20:31]
+oba
+
+Inês Duarte, [2026.12.11 20:31]
+Obrigada
+
+Patricia, [2026.12.11 20:32]
+ok
+
+heliodoro, [2026.12.11 20:32]
+ok
+
+maria quintinhas, [2026.12.11 20:32]
+ok
+
+Paulo, [2026.12.11 20:32]
+obrigado
+
+Lopes, [2026.12.11 20:32]
+siga
+
+Marcia, [2026.12.11 20:32]
+obrigada
+
+Abdulay90, [2026.12.11 20:32]
+Ok
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/47786632a163f18c54a9aa7e6eb89831f4181b2e0f7d770fd290a5ca3dc969d2.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:30]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+TIMI-Jonathan, [2026.12.11 20:30]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+TIMI-Jonathan, [2026.12.11 20:31]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Costalonga, [2026.12.11 20:31]
+oba
+
+Costinha, [2026.12.11 20:31]
+ok
+
+Sâmara, [2026.12.11 20:31]
+oba
+
+paty, [2026.12.11 20:31]
+oba
+
+Inês Duarte, [2026.12.11 20:31]
+Obrigada
+
+Patricia, [2026.12.11 20:32]
+ok
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/ee51384ddf0f75a5d88635bda257a44fdedc4bfae28e594fda6ead74ee0a7bdb.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:29]
+Investe 600 USDT e, ao fim de 15 dias, podes levantar 808,1 USDT.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Este produto com benefícios, eu pessoalmente apoio fortemente que todos o comprem.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Depois de comprarem para vocês próprios, também podem ajudar os membros da equipa a comprar. Enquanto líder, ajudares os membros da equipa a ganhar dinheiro também é um motivo de orgulho e sucesso!
+
+TIMI-Jonathan, [2026.12.11 20:30]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+TIMI-Jonathan, [2026.12.11 20:30]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+TIMI-Jonathan, [2026.12.11 20:31]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/4a684f6f1327d801dff924e12b31376a39b1c94d663bbdd8ecf92def430a8983.png)
+
+```text
+luis dias, [2026.12.11 20:28]
+ja
+
+CostaIvo, [2026.12.11 20:28]
+Ainda não
+
+Márcio Santos, [2026.12.11 20:28]
+já
+
+Pedro, [2026.12.11 20:28]
+já
+
+Arlete, [2026.12.11 20:28]
+sim
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Investe 600 USDT e, ao fim de 15 dias, podes levantar 808,1 USDT.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Este produto com benefícios, eu pessoalmente apoio fortemente que todos o comprem.
+
+TIMI-Jonathan, [2026.12.11 20:29]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+```
+
