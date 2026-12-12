@@ -8907,3 +8907,153 @@ Rick, [2026.12.11 19:55]
 boa tarde a todos
 ```
 
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/78a584421e30e0c3fc1b7b5ebb36ced6a92ae13b7c33e02c4068109598b896a0.png)
+
+```text
+Paula Ferreira, [2026.12.11 19:55]
+[ Foto ]
+
+gomes, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/c213afdc9abc100b45c93aed71db0a2e72535cc39f5f7f1bb4e3173e4eda3999.png)
+
+```text
+Paula Ferreira, [2026.12.11 19:55]
+[ Foto ]
+
+gomes, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/40a2b505ccc63cd779ec1f3aed0c624b199fdb855c08a4c380080ce69c7f2f2c.png)
+
+```text
+Dylan M70🇪🇬, [2026.12.11 19:55]
+boa noite
+
+diogo, [2026.12.11 19:55]
+Mesmo que estejas o tempo todo a enviar isto ou a dizer para nao fazer, muitos vao mandar na mesma😅
+
+Paula Ferreira, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/4ec2b01928b949c501b17defdb968154bfd4caa8edc957cf060edee82da80708.png)
+
+```text
+Paulo, [2026.12.11 19:55]
+Olá boa noite
+
+dudu, [2026.12.11 19:55]
+boa noite
+
+negreiros, [2026.12.11 19:55]
+presente
+
+Dylan M70🇪🇬, [2026.12.11 19:55]
+boa noite
+
+diogo, [2026.12.11 19:55]
+Mesmo que estejas o tempo todo a enviar isto ou a dizer para nao fazer, muitos vao mandar na mesma😅
+
+Paula Ferreira, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/9fda16ee3d72ea71416e42cd71b47714743c790b2d32c6080da9ccb989699faf.png)
+
+```text
+Pedro Azevedo, [2026.12.11 19:54]
+[ Foto ]
+
+Daisy, [2026.12.11 19:55]
+Boa noite
+
+Paulo, [2026.12.11 19:55]
+Olá boa noite
+
+dudu, [2026.12.11 19:55]
+boa noite
+
+negreiros, [2026.12.11 19:55]
+presente
+
+Dylan M70🇪🇬, [2026.12.11 19:55]
+boa noite
+
+diogo, [2026.12.11 19:55]
+Mesmo que estejas o tempo todo a enviar isto ou a dizer para nao fazer, muitos vao mandar na mesma😅
+
+Paula Ferreira, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 338
+
+[Imagem de contexto](../../assets/originals/c4eae65a4089f101c13eb5c493d1efefb101395b99326b60b28a777c4cb51c64.png)
+
+```text
+Pedro Azevedo, [2026.12.11 19:54]
+[ Foto ]
+
+Daisy, [2026.12.11 19:55]
+Boa noite
+
+Paulo, [2026.12.11 19:55]
+Olá boa noite
+
+dudu, [2026.12.11 19:55]
+boa noite
+
+negreiros, [2026.12.11 19:55]
+presente
+
+Dylan M70🇪🇬, [2026.12.11 19:55]
+boa noite
+```
+
+## Bloco 339
+
+[Imagem de contexto](../../assets/originals/b20801200f1ae2645811745c03bfd39ce342706689ca26aeca9b0c9f988ad4ba.png)
+
+```text
+João Dias, [2026.12.11 19:54]
+👍
+
+Pedro Azevedo, [2026.12.11 19:54]
+[ Foto ]
+
+Daisy, [2026.12.11 19:55]
+Boa noite
+
+Paulo, [2026.12.11 19:55]
+Olá boa noite
+```
+
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/fa387b85113bbddceb00ab155be23803cb7784284b528b5f99065d7896e8beca.png)
+
+```text
+Tkapa, [2026.12.11 19:54]
+[ Foto ]
+
+João Dias, [2026.12.11 19:54]
+👍
+
+Pedro Azevedo, [2026.12.11 19:54]
+[ Foto ]
+```
+
