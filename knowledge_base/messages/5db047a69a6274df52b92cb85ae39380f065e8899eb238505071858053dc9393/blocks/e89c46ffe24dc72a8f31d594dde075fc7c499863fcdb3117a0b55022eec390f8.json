@@ -1,0 +1,45 @@
+{
+  "raw_text": "Violeta, [2026.12.11 13:10]\r\nJá sei o meu gestor já falou comigo, obrigada\r\n\r\nJoão Dias, [2026.12.11 13:11]\r\n[ Foto ]\r\n\r\nJoão Dias, [2026.12.11 13:11]\r\n[ Foto ]",
+  "raw_sha256": "6505d123282bb179d014ec15b339c7eed2f40b28a7074ff1a5115d2ea3ca3fa9",
+  "native_headers": [
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "13:10",
+      "offset": 0
+    },
+    {
+      "author": "João Dias",
+      "date": "2026-12-11",
+      "time": "13:11",
+      "offset": 78
+    },
+    {
+      "author": "João Dias",
+      "date": "2026-12-11",
+      "time": "13:11",
+      "offset": 121
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    286
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T08:35:42.247560",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.122892100014724,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+  "frame_hash": "e3036632058639e254fbb993b53a0da24c2bc2397957dcde2e9c38607f9ea23e",
+  "block_id": "e89c46ffe24dc72a8f31d594dde075fc7c499863fcdb3117a0b55022eec390f8",
+  "original_sha256": "151b3701ff2b8723448f5282c9be6968b58570ddbcbc9410900cfbccd571d987",
+  "inherited_from_scan": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "context_image": "knowledge_base/assets/originals/151b3701ff2b8723448f5282c9be6968b58570ddbcbc9410900cfbccd571d987.png",
+  "context_image_kind": "conversation_screenshot"
+}

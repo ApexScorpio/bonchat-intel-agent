@@ -1,0 +1,43 @@
+{
+  "raw_text": "Igor, [2026.12.11 18:40]\r\n[ Foto ]\r\n\r\nIgor, [2026.12.11 18:41]\r\nLevantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!\r\n\r\nGabriel, [2026.12.11 18:59]\r\n[ Foto ]",
+  "raw_sha256": "bae039629afddeab30619df8e87361410157c7803fdde8604ed50685078ddbbf",
+  "native_headers": [
+    {
+      "author": "Igor",
+      "date": "2026-12-11",
+      "time": "18:40",
+      "offset": 0
+    },
+    {
+      "author": "Igor",
+      "date": "2026-12-11",
+      "time": "18:41",
+      "offset": 38
+    },
+    {
+      "author": "Gabriel",
+      "date": "2026-12-11",
+      "time": "18:59",
+      "offset": 172
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    705,
+    336
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T05:03:18.610532",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.725589200039394,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+  "frame_hash": "44fe8ff9e7c87e06f5d9b934096fe0c4d1b6b3cabdd8fffed5e5318dbb5eb18c",
+  "block_id": "b77f0d74902967330ef7ba92ded4d11388eb1c9a7c9537c98ec534cc505d8a29",
+  "original_sha256": "0cb47150aaa7a7f43a0a7cdd58e77b9dd64cf6e561b723fef8f076182fad3d66",
+  "inherited_from_scan": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "context_image": "knowledge_base/assets/originals/0cb47150aaa7a7f43a0a7cdd58e77b9dd64cf6e561b723fef8f076182fad3d66.png",
+  "context_image_kind": "conversation_screenshot"
+}

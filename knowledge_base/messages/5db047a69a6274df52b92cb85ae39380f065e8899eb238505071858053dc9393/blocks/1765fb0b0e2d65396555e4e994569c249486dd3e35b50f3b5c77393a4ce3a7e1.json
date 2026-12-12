@@ -1,0 +1,51 @@
+{
+  "raw_text": "Margarida, [2026.12.11 15:43]\r\nOlá a todos\r\n\r\nAmáliA, [2026.12.11 15:45]\r\nSó agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?\r\n\r\nTIMI Mall — Administrador, [2026.12.11 15:46]\r\nSe hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.\r\n\r\nInfinity, [2026.12.11 15:46]\r\n[ Foto ]",
+  "raw_sha256": "1fe594d8c0e73363e2ca8f015065c6364a4cb4e2b17d6814fb585df9d63a4b16",
+  "native_headers": [
+    {
+      "author": "Margarida",
+      "date": "2026-12-11",
+      "time": "15:43",
+      "offset": 0
+    },
+    {
+      "author": "AmáliA",
+      "date": "2026-12-11",
+      "time": "15:45",
+      "offset": 46
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "15:46",
+      "offset": 171
+    },
+    {
+      "author": "Infinity",
+      "date": "2026-12-11",
+      "time": "15:46",
+      "offset": 492
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    574,
+    196
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T08:31:08.847011",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.230914199957624,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+  "frame_hash": "15b95e65a8958275f08018bcca34252456ab38e8363527008f5293eb6d31d10f",
+  "block_id": "1765fb0b0e2d65396555e4e994569c249486dd3e35b50f3b5c77393a4ce3a7e1",
+  "original_sha256": "f1699a8467cdfdd25f6e52394af07d005f14f1742a833ac63f3f937cfdc4a80d",
+  "inherited_from_scan": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "context_image": "knowledge_base/assets/originals/f1699a8467cdfdd25f6e52394af07d005f14f1742a833ac63f3f937cfdc4a80d.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,61 @@
+{
+  "raw_text": "Rodrigo, [2026.12.11 12:30]\r\n[ Foto ]\r\n\r\nJvieira Assistente, [2026.12.11 12:31]\r\n[ Foto ]",
+  "raw_sha256": "20aa17a0e25419d5375dbed24209e9bef63be21906a3e090b84ded04fba3ba04",
+  "native_headers": [
+    {
+      "author": "Rodrigo",
+      "date": "2026-12-11",
+      "time": "12:30",
+      "offset": 0
+    },
+    {
+      "author": "Jvieira Assistente",
+      "date": "2026-12-11",
+      "time": "12:31",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 2,
+  "copy_menu_point": [
+    498,
+    564
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T12:30:35.556926",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "frame_hash": "fc79d33f85013382d5f479bff7ce51bead2cfce313ea23e9b2e25b86e52feb25"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 4.051584100001492,
+  "elapsed_seconds": 6.971082599950023,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "fc79d33f85013382d5f479bff7ce51bead2cfce313ea23e9b2e25b86e52feb25",
+      "original_sha256": "7670731ff6abe13f3f391c58a2634bdf28af3a1801e7c8966395591c7da06040"
+    }
+  ],
+  "frame_hash": "fc79d33f85013382d5f479bff7ce51bead2cfce313ea23e9b2e25b86e52feb25",
+  "original_sha256": "7670731ff6abe13f3f391c58a2634bdf28af3a1801e7c8966395591c7da06040",
+  "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+  "block_id": "c7dd6a7acb395828ecf2baf89cd3f6d238d46213860666b9c6b6482aa8c146a9",
+  "context_images": [
+    {
+      "frame_hash": "fc79d33f85013382d5f479bff7ce51bead2cfce313ea23e9b2e25b86e52feb25",
+      "original_sha256": "7670731ff6abe13f3f391c58a2634bdf28af3a1801e7c8966395591c7da06040",
+      "image": "knowledge_base/assets/originals/7670731ff6abe13f3f391c58a2634bdf28af3a1801e7c8966395591c7da06040.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/7670731ff6abe13f3f391c58a2634bdf28af3a1801e7c8966395591c7da06040.png",
+  "context_image_kind": "conversation_screenshot"
+}

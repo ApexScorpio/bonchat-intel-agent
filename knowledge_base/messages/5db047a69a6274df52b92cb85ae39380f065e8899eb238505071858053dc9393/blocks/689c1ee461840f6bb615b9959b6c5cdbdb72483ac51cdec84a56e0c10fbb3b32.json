@@ -1,0 +1,39 @@
+{
+  "raw_text": "Bruno, [2026.12.11 12:42]\r\n[ Foto ]\r\n\r\nRafael Reis, [2026.12.11 12:42]\r\n[ Foto ]",
+  "raw_sha256": "12a11d6e5e093e5f9328586a0a23e7ad87fb241fd0d10bf64e1cf03844df47a1",
+  "native_headers": [
+    {
+      "author": "Bruno",
+      "date": "2026-12-11",
+      "time": "12:42",
+      "offset": 0
+    },
+    {
+      "author": "Rafael Reis",
+      "date": "2026-12-11",
+      "time": "12:42",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    480
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T08:39:41.610288",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.031618500011973,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+  "frame_hash": "1aa990fd400fd41bbd1a422fad3168ef13f4a1d30da274c9401ac57fabe4ddfb",
+  "block_id": "689c1ee461840f6bb615b9959b6c5cdbdb72483ac51cdec84a56e0c10fbb3b32",
+  "original_sha256": "5c53121ca3b391c8c33b9d7517d1e4896ff48631e0616e498cef5326700a55e0",
+  "inherited_from_scan": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "context_image": "knowledge_base/assets/originals/5c53121ca3b391c8c33b9d7517d1e4896ff48631e0616e498cef5326700a55e0.png",
+  "context_image_kind": "conversation_screenshot"
+}

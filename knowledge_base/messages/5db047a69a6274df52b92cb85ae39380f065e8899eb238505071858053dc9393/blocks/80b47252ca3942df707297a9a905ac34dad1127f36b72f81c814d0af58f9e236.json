@@ -1,0 +1,43 @@
+{
+  "raw_text": "Muniz, [2026.12.11 20:08]\r\nboa noite\r\n\r\nFrancisco, [2026.12.11 20:09]\r\n[ Foto ]\r\n\r\ndebora, [2026.12.11 20:09]\r\nboa noite",
+  "raw_sha256": "083c89ef85d3fa94d53615d5f4b19256cc8109baca70ff97fa257f048d73799e",
+  "native_headers": [
+    {
+      "author": "Muniz",
+      "date": "2026-12-11",
+      "time": "20:08",
+      "offset": 0
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-11",
+      "time": "20:09",
+      "offset": 40
+    },
+    {
+      "author": "debora",
+      "date": "2026-12-11",
+      "time": "20:09",
+      "offset": 83
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    567,
+    285
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T04:51:26.357816",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.139301700051874,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+  "frame_hash": "abb7b29e7f250fedbb3efb82321193309622255a966354fadb4d9fe8313f9a6c",
+  "block_id": "80b47252ca3942df707297a9a905ac34dad1127f36b72f81c814d0af58f9e236",
+  "original_sha256": "2b696832a20477e08944300680cc6f4b7e1939d0919889aad62ad712f6cd281d",
+  "inherited_from_scan": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+  "context_image": "knowledge_base/assets/originals/2b696832a20477e08944300680cc6f4b7e1939d0919889aad62ad712f6cd281d.png",
+  "context_image_kind": "conversation_screenshot"
+}

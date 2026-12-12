@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T12:29:54.860088",
+  "at": "2026-12-12T12:30:37.359112",
   "mode": "text_only",
   "shift": "RECUPERACAO SUPERVISIONADA MENU 11-12",
   "target_date": "2026-12-11",
@@ -111,11 +111,11 @@
       "read_complete": false,
       "reason": "leitura nativa por lotes",
       "group_header_verified": true,
-      "scan_key": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
-      "frames": 425,
+      "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+      "frames": 426,
       "boundary_review_required": false,
       "elapsed_seconds": 833.547,
-      "native_blocks": 413,
+      "native_blocks": 414,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -163,14 +163,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 8,
-    "native_copy_seconds": 72.083,
+    "native_copy_calls": 9,
+    "native_copy_seconds": 76.135,
     "reused_frames": 0,
-    "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 472.781,
-    "native_batch_elapsed_seconds": 233.336,
-    "native_batch_views": 50,
-    "native_batch_messages": 75
+    "guardian_wait_seconds": 4.266,
+    "elapsed_seconds": 515.281,
+    "native_batch_elapsed_seconds": 240.307,
+    "native_batch_views": 51,
+    "native_batch_messages": 77
   },
   "purpose": null,
   "scope_id": null,
@@ -971,9 +971,15 @@
     {
       "scan_key": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
       "channel": "TIMI Mall",
-      "frames": 425,
+      "frames": 426,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+      "channel": "TIMI Mall",
+      "frames": 426,
       "captured_at": "2026-12-12T04:26:33.136612"
     }
   ],
-  "latest_native_commit": "7b18556b0b5323c1a67b6cf5bd552d86aa4f350f"
+  "latest_native_commit": "efd753d7648525af3475e6ade8a1148ffcdf0a9f"
 }
