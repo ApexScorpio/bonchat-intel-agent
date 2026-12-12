@@ -433,3 +433,159 @@ Jhonatan, [2026.12.11 20:45]
 theodore sabe perfeitamente quem teve
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/bccf8ee7b8f0e6e4419986cd8cf27f1b183eecded049fb27930e9717c2a60df8.png)
+
+```text
+Theodore, [2026.12.11 20:01]
+Os agentes que não participarem na reunião de agentes esta noite terão a sua relação de cooperação diretamente rescindida.
+
+Theodore, [2026.12.11 20:01]
+Vou acompanhar tudo de perto durante toda a reunião; assim que terminar, será executado diretamente.
+
+Morais.H, [2026.12.11 20:02]
+certo
+
+D. Reis, [2026.12.11 20:03]
+Vamos lá
+
+Alexandre Souza - Brasil, [2026.12.11 20:08]
+certo estou a participar
+
+Jhonatan, [2026.12.11 20:31]
+sorteio em direto agentes
+
+Rui Santos, [2026.12.11 20:39]
+nao foi por falta de aviso, foram avisados com antecedência,  tenho alertado quem não poder mesmo assistir é avisarem com antecedência
+
+Rui Santos, [2026.12.11 20:39]
+por vezes só aprendem quando as bicicletas nao andarem depois vêm pedir ajuda
+
+Jhonatan, [2026.12.11 20:42]
+eu sei bem oque é ter o equipamento suspenso por um dia ,. depois disso nunca mais , estou atento sempre
+
+Osvaldo Neto, [2026.12.11 20:43]
+verdade
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/5aed6f6e2cd543594b64212599227d2ac1765399096445f5e7a3c07be7b30b02.png)
+
+```text
+Jhonatan, [2026.12.11 19:59]
+reunimos logo após a reunião? ou depois do sorteio ?
+
+Theodore, [2026.12.11 20:00]
+Muito poucos agentes participaram na reunião — só neste grupo há pelo menos 50 pessoas que não compareceram.
+
+Tania Martins, [2026.12.11 20:00]
+ok
+
+Theodore, [2026.12.11 20:00]
+Ninguém dá importância às notificações da empresa nem à reunião de agentes — isto é demais.
+
+Theodore, [2026.12.11 20:01]
+Os agentes que não participarem na reunião de agentes esta noite terão a sua relação de cooperação diretamente rescindida.
+
+Theodore, [2026.12.11 20:01]
+Vou acompanhar tudo de perto durante toda a reunião; assim que terminar, será executado diretamente.
+
+Morais.H, [2026.12.11 20:02]
+certo
+
+D. Reis, [2026.12.11 20:03]
+Vamos lá
+
+Alexandre Souza - Brasil, [2026.12.11 20:08]
+certo estou a participar
+
+Jhonatan, [2026.12.11 20:31]
+sorteio em direto agentes
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/56703991aeb9b5bccd3dbe6eb9a8ad9383e495c0d09da6d1d4f31042d159b4db.png)
+
+```text
+Theodore, [2026.12.11 18:55]
+Notifiquem imediatamente os membros das vossas equipas, uns aos outros, e garantam que todos os agentes participam pontualmente na reunião de agentes esta noite! Ultimamente há bastantes agentes júnior recém-promovidos que ainda não sabem qual é a entrada e como participar na reunião; os responsáveis devem contactá-los proativamente e notificá-los um a um, garantindo que todos os novos agentes recebem a informação atempadamente e que ninguém fica de fora!
+
+Theodore, [2026.12.11 19:51]
+A reunião de agentes vai começar já. Depois de terminar, reunimo-nos aqui.
+
+Jhonatan, [2026.12.11 19:55]
+ok chefe
+
+Osvaldo Neto, [2026.12.11 19:55]
+ok
+
+Jhonatan, [2026.12.11 19:59]
+reunimos logo após a reunião? ou depois do sorteio ?
+
+Theodore, [2026.12.11 20:00]
+Muito poucos agentes participaram na reunião — só neste grupo há pelo menos 50 pessoas que não compareceram.
+
+Tania Martins, [2026.12.11 20:00]
+ok
+
+Theodore, [2026.12.11 20:00]
+Ninguém dá importância às notificações da empresa nem à reunião de agentes — isto é demais.
+
+Theodore, [2026.12.11 20:01]
+Os agentes que não participarem na reunião de agentes esta noite terão a sua relação de cooperação diretamente rescindida.
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/48c3a08b6633bc99d3456cea70827f90aa4983011982e355abd8a2ff682ce559.png)
+
+```text
+Theodore, [2026.12.11 14:42]
+Há muitos novos membros que já estão na empresa há mais de uma semana, mas ainda não conhecem sequer as informações básicas sobre a empresa. Todos devem prestar atenção a este problema. É fundamental dar acompanhamento e formação aos novos membros; caso contrário, a equipa acabará por ficar estagnada.
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Theodore, [2026.12.11 18:55]
+Notifiquem imediatamente os membros das vossas equipas, uns aos outros, e garantam que todos os agentes participam pontualmente na reunião de agentes esta noite! Ultimamente há bastantes agentes júnior recém-promovidos que ainda não sabem qual é a entrada e como participar na reunião; os responsáveis devem contactá-los proativamente e notificá-los um a um, garantindo que todos os novos agentes recebem a informação atempadamente e que ninguém fica de fora!
+
+Theodore, [2026.12.11 19:51]
+A reunião de agentes vai começar já. Depois de terminar, reunimo-nos aqui.
+
+Jhonatan, [2026.12.11 19:55]
+ok chefe
+
+Osvaldo Neto, [2026.12.11 19:55]
+ok
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/79eb680fd2fb723c84cc7d8486899bcaa703b21ae7629ee9023c22f97cc817ed.png)
+
+```text
+Theodore, [2026.12.11 14:40]
+[ Foto ]
+
+Theodore, [2026.12.11 14:42]
+Há muitos novos membros que já estão na empresa há mais de uma semana, mas ainda não conhecem sequer as informações básicas sobre a empresa. Todos devem prestar atenção a este problema. É fundamental dar acompanhamento e formação aos novos membros; caso contrário, a equipa acabará por ficar estagnada.
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Theodore, [2026.12.11 18:55]
+Notifiquem imediatamente os membros das vossas equipas, uns aos outros, e garantam que todos os agentes participam pontualmente na reunião de agentes esta noite! Ultimamente há bastantes agentes júnior recém-promovidos que ainda não sabem qual é a entrada e como participar na reunião; os responsáveis devem contactá-los proativamente e notificá-los um a um, garantindo que todos os novos agentes recebem a informação atempadamente e que ninguém fica de fora!
+
+Theodore, [2026.12.11 19:51]
+A reunião de agentes vai começar já. Depois de terminar, reunimo-nos aqui.
+```
+
