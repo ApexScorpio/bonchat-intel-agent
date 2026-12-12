@@ -1,0 +1,44 @@
+{
+  "raw_text": "Jesus, [2026.12.11 19:38]\r\npresente\r\n\r\nSuzana Alcantara, [2026.12.11 19:38]\r\n[ Foto ]\r\n\r\nFrancisco, [2026.12.11 19:38]\r\n[ Foto ]",
+  "raw_sha256": "e32838451e7f0574db89d733484fc8ab44dc378109cf17b44ea96406b51fe47e",
+  "native_headers": [
+    {
+      "author": "Jesus",
+      "date": "2026-12-11",
+      "time": "19:38",
+      "offset": 0
+    },
+    {
+      "author": "Suzana Alcantara",
+      "date": "2026-12-11",
+      "time": "19:38",
+      "offset": 39
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-11",
+      "time": "19:38",
+      "offset": 89
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    606,
+    344
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:25:27.191123",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.207942000008188,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "252bf09252f2304a8f8c8d7c9d6d40dcb6094a51283c54da24bf9b9581570dec",
+  "block_id": "16f176ff7c7fb7a9fe2373b63914616b93518806f9fb2ba18ec115a9d814110f",
+  "original_sha256": "a348ad7b7d3eb6e45ec5fc72acdb374ce8ff5312d84a6f1245c8197f19ed9cfe",
+  "context_image": "knowledge_base/assets/originals/a348ad7b7d3eb6e45ec5fc72acdb374ce8ff5312d84a6f1245c8197f19ed9cfe.png",
+  "context_image_kind": "conversation_screenshot"
+}

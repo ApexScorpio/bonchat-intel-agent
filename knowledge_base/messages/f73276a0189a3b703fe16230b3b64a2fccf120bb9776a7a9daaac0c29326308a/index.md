@@ -1380,3 +1380,232 @@ Suzana Alcantara, [2026.12.11 19:38]
 [ Foto ]
 ```
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/c236243d02bdd4f9b4e89cf31dd5ff2d42536eb88d6dce6f33a48af639fb4924.png)
+
+```text
+Patrícia, [2026.12.11 19:37]
+presente
+
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/cee7dfd2ee9a4119c3db08c6fa177be9e4288ea82bf95c7dd5ad53322a1488cf.png)
+
+```text
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/6753bca160d7a1fa4fcb6a9d8af517304f4e4a5d1f3186a783c7bee268678dde.png)
+
+```text
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/7cc25477a6ece767a9913d188bbffcb8eddcaf7f33fa4bf08d78ce28c39b46b4.png)
+
+```text
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/598cdc4957b2d4dc4f0448b84a06f2464a3e33f05b0417f42b8a125b5cf21399.png)
+
+```text
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/c0e81f6b52640c4b75cda47a55b1e05d17e0d72c6530d2c281ce908aa9a7afb4.png)
+
+```text
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/8725f0cbf83eae7c99dbbc6429b000e64577722238c347a0f827c0e918bd88c3.png)
+
+```text
+Miguel Santos, [2026.12.11 19:38]
+Junte-se a nós todas as noites às 19:30 para descobrir mais conteúdos interessantes sobre a TIMI
+
+Na minha transmissão em direto não só poderá aprender estratégias para aumentar os seus rendimentos como também acompanhar todas as novidades da TIMI
+
+📌 Horário da transmissão 11 de dezembro de 2026 sexta feira das 19:30 às 20:30
+
+Link da transmissão
+https://www.youtube.com/live/aCDq1Ww8xYY?is=uAR7-JcIDvUAcs1mK
+
+Link do canal
+https://www.youtube.com/@timisharinginstrucoes
+
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/a348ad7b7d3eb6e45ec5fc72acdb374ce8ff5312d84a6f1245c8197f19ed9cfe.png)
+
+```text
+Jesus, [2026.12.11 19:38]
+presente
+
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/e6fe8cef7e0da1ef096b419e7ecda2a1f770e28e84a00f527b86c51ca727c1b7.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/7ef6d2ec3461ed66cf7f034447c3936add42bceb746eb56d1d9ffeb6d6e9bdcf.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/02ccaeaa630fba6082dc5977027bed5a076dc579ca06b1e38088effde4bc8761.png)
+
+```text
+Suzana Alcantara, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
