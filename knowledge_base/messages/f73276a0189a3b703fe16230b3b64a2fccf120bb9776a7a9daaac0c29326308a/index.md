@@ -9175,3 +9175,243 @@ TIMI--NO.08, [2026.12.11 19:58]
 [ Vídeo ]
 ```
 
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/5b63bbe60dc22c847b6db78103f1ee5fafe338faad102b5e85ccb285040de486.png)
+
+```text
+Marcelo C, [2026.12.11 19:58]
+boa noite
+
+Gouveia, [2026.12.11 19:58]
+presente
+
+maria Lourenço, [2026.12.11 19:58]
+Boa noite a todos
+
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/d4d13a2d44ba4ee5bfe4834adf1083f1c0d8f625d95bd8d39d36e53e4b93f65c.png)
+
+```text
+Gouveia, [2026.12.11 19:58]
+presente
+
+maria Lourenço, [2026.12.11 19:58]
+Boa noite a todos
+
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/9722741e8860a7c5e042000381f83ef334a37b74d2d912f06e16ec3cf68957b2.png)
+
+```text
+maria Lourenço, [2026.12.11 19:58]
+Boa noite a todos
+
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:58]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/5412d433ef766bc771163aca401e3b2077e66f1828c956bd46ffe904b6e62025.png)
+
+```text
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:58]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/a1c818be14211a94be4737db887c6c5bfd4e71e871e4625d3e2427ef4ec4003b.png)
+
+```text
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:58]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/14a28a30e5e83c5d96b07872233da46ee380e02e2a58c2427c7dc53d01504758.png)
+
+```text
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:58]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/2489a3f33a3d251b611bb060b918dae6258a6f780f4b0ee06d29c97614d52374.png)
+
+```text
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:58]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+CZ, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/5efece6463ff77ad460ef11feeda782170bd7f462671fffda8dbf4c6dd6fc550.png)
+
+```text
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:58]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+CZ, [2026.12.11 19:58]
+[ Foto ]
+```
+
