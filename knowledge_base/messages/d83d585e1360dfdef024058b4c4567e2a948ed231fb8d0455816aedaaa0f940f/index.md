@@ -1130,3 +1130,224 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f29f4f15df41de88f24543af30ff780b23d7ff247ef9b9a06e3d613f7e54b422.png)
 [Contexto 8](../../assets/originals/3e0bd263cce6728228c1848e0e4b96467a74ddc1d88d405a8544a156e8a352c0.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/eee1a7e032df351ea3512857db8c415e6389eafef7fd73724c88d418d2b56049.png)
+
+```text
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:08]
+A vitória vem ao os poucos
+
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+
+ciri, [2026.12.11 21:12]
+obrigada excelente
+
+ricardo, [2026.12.11 21:13]
+obrigado Jhonatan
+
+Pedrosa, [2026.12.11 21:13]
+[ Foto ]
+
+Pedrosa, [2026.12.11 21:13]
+Obrigado por mais um salário de agente.
+
+Silva, [2026.12.11 21:14]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e0bd263cce6728228c1848e0e4b96467a74ddc1d88d405a8544a156e8a352c0.png)
+[Contexto 2](../../assets/originals/9b5ca4cdeec63503a97560f6d02ba4b79484f25889a29ca250a9fcf96b2024f3.png)
+[Contexto 3](../../assets/originals/82f375b15d8afed1e25083cdeeed572e12c75cf9411cb7d2f9518f4cc144c4e5.png)
+[Contexto 4](../../assets/originals/be9bf62660f75cfbdf70b368f94c377f6a4aabdd36a5ad8685c19c9858d96796.png)
+[Contexto 5](../../assets/originals/bf18227b1b6f00f042c2948b1bf2d6bb92bb81c9b27b41e6771f443cbbf93b87.png)
+[Contexto 6](../../assets/originals/130003493a53d6dc404f5026ceffd1c08f5036cc17b079f73a98af2b531c1c64.png)
+[Contexto 7](../../assets/originals/024269de7367beb3922c8762feea50ebba1146d1006dc44ce8cb6e034385b026.png)
+[Contexto 8](../../assets/originals/eee1a7e032df351ea3512857db8c415e6389eafef7fd73724c88d418d2b56049.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/4c9e93d9b18fd808142dc959dc08e674fd9a9000d10c1aab3f535ba05b0add7f.png)
+
+```text
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Moura, [2026.12.11 20:52]
+Só com trabalho e dedicação é possível termos estes números que trazem prémios fabulosos!!!
+
+Diogo maia, [2026.12.11 20:52]
+Parabens
+
+vasco, [2026.12.11 20:52]
+👏👏👏👏👏💪💪
+
+Vanessa, [2026.12.11 20:52]
+Dei formação para comprar equipamentos e o meu L1 tornou se agente nível 1
+
+Fortunato, [2026.12.11 20:52]
+Parabéns a todos!
+
+Fábio Pinto, [2026.12.11 20:52]
+Parabéns
+
+Rozelia, [2026.12.11 20:52]
+Parabéns a todos ganhadores
+
+Moura, [2026.12.11 20:53]
+Confesso que já estive por várias vezes com diversos números, sem que a sorte tenha batido, ate hoje!
+
+Moura, [2026.12.11 20:53]
+Sinal que devemos ser persistentes!
+Os resultados aparece.!
+
+JE Castanheira, [2026.12.11 20:54]
+Parabéns Moura 👍👍👍
+
+Moura, [2026.12.11 20:54]
+Muito.obrigado, Jonathan!
+Um agradecimento especial ao THEODORE, que sempre nos apoia, incentiva e não desiste de nós!
+Muito obrigado, TIMI!
+
+Costinha, [2026.12.11 20:55]
+Ganhei 100 dólares 🥳
+
+Alexandre, [2026.12.11 20:55]
+Parabéns
+
+Abreu, [2026.12.11 20:55]
+👏👏
+
+Moura, [2026.12.11 20:56]
+É um excelente  prémio!
+Qualquer dia, podes ser tu! 👍
+
+JE Castanheira, [2026.12.11 20:57]
+😀😀😀 Espero que sim! Vamos trabalhar para isso 👍👍👍
+
+RRego, [2026.12.11 20:58]
+boa noite
+
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eee1a7e032df351ea3512857db8c415e6389eafef7fd73724c88d418d2b56049.png)
+[Contexto 2](../../assets/originals/01d1dc3d3a6a77e7a566c18a7deba83404323389ea7521ec9f6fc1490b60f790.png)
+[Contexto 3](../../assets/originals/1e64d8299c8af1bdd18eb7520da9ac22c531e1decbfff7d308f43629507fc928.png)
+[Contexto 4](../../assets/originals/d01970022501d65686ef1f369db9e128024e1ee69600b96476e988c331014243.png)
+[Contexto 5](../../assets/originals/d524944b9ad9aba0cad7e6b19fbbf7e6d40574db84e56c450e14a6cd1efcfedf.png)
+[Contexto 6](../../assets/originals/9b4594cf425a730deb2c9a7baef20431e43eff0470261678c4b960de592f9dc7.png)
+[Contexto 7](../../assets/originals/650ad6dbe38ce953af2ae5f046426dc9b1560d90e0e03a3c8a08f7c6aebb2193.png)
+[Contexto 8](../../assets/originals/4c9e93d9b18fd808142dc959dc08e674fd9a9000d10c1aab3f535ba05b0add7f.png)
+
