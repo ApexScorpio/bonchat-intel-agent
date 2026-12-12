@@ -4863,3 +4863,186 @@ Theodore, [2026.12.11 21:25]
 [ Foto ]
 ```
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/dd86b442214faa076d9b8f427f7a4c5c6a9c43483c535ce1f1a8082ebfbe07c6.png)
+
+```text
+Theodore, [2026.12.11 21:22]
+Não duvidem de vocês próprios só porque estão temporariamente atrás, nem recuem só porque encontram dificuldades. Aquilo que os outros conseguem fazer, nós também temos oportunidade de fazer.
+
+Theodore, [2026.12.11 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:23]
+Podem ver este vídeo.
+
+Theodore, [2026.12.11 21:24]
+Quando ela acabou de entrar na empresa, comprou apenas um dispositivo T1; começou com um investimento de 60 dólares e, até agora, já ganhou mais de vinte mil dólares.
+
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/1eb54f33cc5549c82a937c69b33e43b33484e4c3fad1011f1fee4d474e57e8ca.png)
+
+```text
+Theodore, [2026.12.11 21:22]
+Espero que, depois de ouvirem a partilha desta noite, todos consigam definir claramente o seu próximo passo e, a partir de agora, transformar os objetivos em ações concretas, percorrendo passo a passo o vosso próprio caminho de crescimento.
+
+Theodore, [2026.12.11 21:22]
+Todos se lembrem: o que verdadeiramente determina até onde uma pessoa pode chegar não é o que ela tem agora, mas sim se tem a determinação de mudar a situação atual e a coragem de perseverar até ao fim.
+
+Theodore, [2026.12.11 21:22]
+Não duvidem de vocês próprios só porque estão temporariamente atrás, nem recuem só porque encontram dificuldades. Aquilo que os outros conseguem fazer, nós também temos oportunidade de fazer.
+
+Theodore, [2026.12.11 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:23]
+Podem ver este vídeo.
+
+Theodore, [2026.12.11 21:24]
+Quando ela acabou de entrar na empresa, comprou apenas um dispositivo T1; começou com um investimento de 60 dólares e, até agora, já ganhou mais de vinte mil dólares.
+
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/6d31731f29dceae347d9f4efe3c7bcadd354c6e5b3fdabdcd08e8c85db030702.png)
+
+```text
+Theodore, [2026.12.11 21:21]
+O crescimento individual é o começo; ajudar os novos membros é uma responsabilidade; e o progresso conjunto da equipa é a base para um desenvolvimento a longo prazo.
+
+Theodore, [2026.12.11 21:22]
+Espero que, depois de ouvirem a partilha desta noite, todos consigam definir claramente o seu próximo passo e, a partir de agora, transformar os objetivos em ações concretas, percorrendo passo a passo o vosso próprio caminho de crescimento.
+
+Theodore, [2026.12.11 21:22]
+Todos se lembrem: o que verdadeiramente determina até onde uma pessoa pode chegar não é o que ela tem agora, mas sim se tem a determinação de mudar a situação atual e a coragem de perseverar até ao fim.
+
+Theodore, [2026.12.11 21:22]
+Não duvidem de vocês próprios só porque estão temporariamente atrás, nem recuem só porque encontram dificuldades. Aquilo que os outros conseguem fazer, nós também temos oportunidade de fazer.
+
+Theodore, [2026.12.11 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:23]
+Podem ver este vídeo.
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/68b1f1f3439ae174b0c03621b525c43f4bfcc5844b8bb71436551c7e934c9598.png)
+
+```text
+Theodore, [2026.12.11 21:20]
+Terceiro passo: conhecer o plano de realização de elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.11 21:21]
+Para os novos membros, primeiro aprendam bem os conhecimentos básicos e não fiquem perdidos por ainda não estarem familiarizados; para os parceiros que já são agentes, não se concentrem apenas no próprio progresso, mas prestem mais atenção ao crescimento dos membros da equipa.
+
+Theodore, [2026.12.11 21:21]
+O crescimento individual é o começo; ajudar os novos membros é uma responsabilidade; e o progresso conjunto da equipa é a base para um desenvolvimento a longo prazo.
+
+Theodore, [2026.12.11 21:22]
+Espero que, depois de ouvirem a partilha desta noite, todos consigam definir claramente o seu próximo passo e, a partir de agora, transformar os objetivos em ações concretas, percorrendo passo a passo o vosso próprio caminho de crescimento.
+
+Theodore, [2026.12.11 21:22]
+Todos se lembrem: o que verdadeiramente determina até onde uma pessoa pode chegar não é o que ela tem agora, mas sim se tem a determinação de mudar a situação atual e a coragem de perseverar até ao fim.
+
+Theodore, [2026.12.11 21:22]
+Não duvidem de vocês próprios só porque estão temporariamente atrás, nem recuem só porque encontram dificuldades. Aquilo que os outros conseguem fazer, nós também temos oportunidade de fazer.
+
+Theodore, [2026.12.11 21:23]
+[ Vídeo ]
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/cc28e0dbf0d8e7ec55702e02bf43ec7427214c2403cfa13a76fd43a0111f292e.png)
+
+```text
+Theodore, [2026.12.11 21:20]
+Primeiro passo: conhecer o projeto e familiarizar-se com o processo através das atividades de experiência.
+
+Theodore, [2026.12.11 21:20]
+Segundo passo: ajudar o primeiro membro a conhecer o projeto e, segundo as regras, lutar pela recompensa por progressão.
+
+Theodore, [2026.12.11 21:20]
+Terceiro passo: conhecer o plano de realização de elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.11 21:21]
+Para os novos membros, primeiro aprendam bem os conhecimentos básicos e não fiquem perdidos por ainda não estarem familiarizados; para os parceiros que já são agentes, não se concentrem apenas no próprio progresso, mas prestem mais atenção ao crescimento dos membros da equipa.
+
+Theodore, [2026.12.11 21:21]
+O crescimento individual é o começo; ajudar os novos membros é uma responsabilidade; e o progresso conjunto da equipa é a base para um desenvolvimento a longo prazo.
+
+Theodore, [2026.12.11 21:22]
+Espero que, depois de ouvirem a partilha desta noite, todos consigam definir claramente o seu próximo passo e, a partir de agora, transformar os objetivos em ações concretas, percorrendo passo a passo o vosso próprio caminho de crescimento.
+
+Theodore, [2026.12.11 21:22]
+Todos se lembrem: o que verdadeiramente determina até onde uma pessoa pode chegar não é o que ela tem agora, mas sim se tem a determinação de mudar a situação atual e a coragem de perseverar até ao fim.
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/abb38a90c845c0537d265aac3dde7339a66b5067b5878df9a44022315a52ffe3.png)
+
+```text
+Theodore, [2026.12.11 21:18]
+Tornar-se agente não é apenas obter um nível, significa sobretudo assumir responsabilidades: organizar a equipa, ajudar os novos membros, resolver problemas e fazer com que a equipa adquira gradualmente a capacidade de se desenvolver de forma independente.
+
+Theodore, [2026.12.11 21:19]
+O nosso objetivo a longo prazo é, através da aprendizagem contínua e da ação prática, trabalhar no sentido de um rendimento mensal superior a 2500 euros.
+
+Theodore, [2026.12.11 21:19]
+Do crescimento individual ao crescimento da equipa.
+
+Theodore, [2026.12.11 21:19]
+Caros parceiros, os três passos do crescimento de hoje são, na verdade, muito claros:
+
+Theodore, [2026.12.11 21:20]
+Primeiro passo: conhecer o projeto e familiarizar-se com o processo através das atividades de experiência.
+
+Theodore, [2026.12.11 21:20]
+Segundo passo: ajudar o primeiro membro a conhecer o projeto e, segundo as regras, lutar pela recompensa por progressão.
+
+Theodore, [2026.12.11 21:20]
+Terceiro passo: conhecer o plano de realização de elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.11 21:21]
+Para os novos membros, primeiro aprendam bem os conhecimentos básicos e não fiquem perdidos por ainda não estarem familiarizados; para os parceiros que já são agentes, não se concentrem apenas no próprio progresso, mas prestem mais atenção ao crescimento dos membros da equipa.
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/852df375ab2bf415989e303e25ce43d416f5528dcd5cbee3d357764100957e7b.png)
+
+```text
+Theodore, [2026.12.11 21:16]
+Depois de concluíres as duas primeiras fases, deves olhar mais longe e concentrar-te em compreender o plano de realização de elite da empresa.
+
+Theodore, [2026.12.11 21:16]
+De acordo com as regras do plano, após atingir o nível de agente júnior e cumprir as condições, podes solicitar a recompensa da fase correspondente; mais tarde, ao atingir os requisitos de agente de nível 1, podes solicitar a recompensa restante segundo as regras.
+
+Theodore, [2026.12.11 21:17]
+Todos devem conhecer antecipadamente as condições de promoção, definir objetivos e melhorar continuamente as suas capacidades de comunicação, organização e gestão de equipas.
+
+Theodore, [2026.12.11 21:18]
+Tornar-se agente não é apenas obter um nível, significa sobretudo assumir responsabilidades: organizar a equipa, ajudar os novos membros, resolver problemas e fazer com que a equipa adquira gradualmente a capacidade de se desenvolver de forma independente.
+
+Theodore, [2026.12.11 21:19]
+O nosso objetivo a longo prazo é, através da aprendizagem contínua e da ação prática, trabalhar no sentido de um rendimento mensal superior a 2500 euros.
+
+Theodore, [2026.12.11 21:19]
+Do crescimento individual ao crescimento da equipa.
+
+Theodore, [2026.12.11 21:19]
+Caros parceiros, os três passos do crescimento de hoje são, na verdade, muito claros:
+```
+
