@@ -1,0 +1,36 @@
+{
+  "raw_text": "Eduardo Pita, [2026.12.11 18:15]\r\n[ Foto ]\r\n\r\nBernardo, [2026.12.11 18:19]\r\n[ Foto ]",
+  "raw_sha256": "a326197acbdeb8f3b56a2b3e94afbd2ba084e336f7dd8156b7b3d7393b83ff6d",
+  "native_headers": [
+    {
+      "author": "Eduardo Pita",
+      "date": "2026-12-11",
+      "time": "18:15",
+      "offset": 0
+    },
+    {
+      "author": "Bernardo",
+      "date": "2026-12-11",
+      "time": "18:19",
+      "offset": 46
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    606,
+    482
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:02:10.778294",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.3831933999899775,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "a1c008a91a78dde2532304e1d5168a7a3c2406346a21fa7e8c1264a660452ab2",
+  "block_id": "1e22ad38fcd9ffef6a0819300c044de4619f4aa4dd632c32a7ba583d5a4065c4",
+  "original_sha256": "45afd709978492fe90a2f24a8a0e2ca97a80c9f51bcb93649857f0c794f88e2d",
+  "context_image": "knowledge_base/assets/originals/45afd709978492fe90a2f24a8a0e2ca97a80c9f51bcb93649857f0c794f88e2d.png",
+  "context_image_kind": "conversation_screenshot"
+}

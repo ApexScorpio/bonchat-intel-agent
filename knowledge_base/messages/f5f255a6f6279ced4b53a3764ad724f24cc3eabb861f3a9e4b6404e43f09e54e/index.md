@@ -10676,3 +10676,166 @@ TIMI, [2026.12.11 18:49]
 [ Foto ]
 ```
 
+## Bloco 441
+
+[Imagem de contexto](../../assets/originals/4bb6044ace1c697ba04a544b4d3dba4f06000f9cdf3016c765b224067746c3bf.png)
+
+```text
+Bernardo, [2026.12.11 18:19]
+[ Foto ]
+
+Bernardo, [2026.12.11 18:19]
+Mais um levantamento concluído.
+
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:29]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+
+TIMI, [2026.12.11 18:49]
+[ Foto ]
+```
+
+## Bloco 442
+
+[Imagem de contexto](../../assets/originals/7a73f4b420dc50ccbe560ccb65511345156dc3cc0ec40d4e8cfadde8d9833603.png)
+
+```text
+Bernardo, [2026.12.11 18:19]
+[ Foto ]
+
+Bernardo, [2026.12.11 18:19]
+Mais um levantamento concluído.
+
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:29]
+💰💰💰A membro da equipa do gestor Alexey, Elsa, como conseguiu obter um rendimento de 830 USDT num só dia?
+```
+
+## Bloco 443
+
+[Imagem de contexto](../../assets/originals/e65ed3bb64e20f5f663b06488c16f951979f78c1ed862b9cf561d4d20e9fbf25.png)
+
+```text
+Eduardo Pita, [2026.12.11 18:15]
+[ Foto ]
+
+Bernardo, [2026.12.11 18:19]
+[ Foto ]
+
+Bernardo, [2026.12.11 18:19]
+Mais um levantamento concluído.
+
+TIMI, [2026.12.11 18:29]
+[ Vídeo ]
+```
+
+## Bloco 444
+
+[Imagem de contexto](../../assets/originals/45afd709978492fe90a2f24a8a0e2ca97a80c9f51bcb93649857f0c794f88e2d.png)
+
+```text
+Eduardo Pita, [2026.12.11 18:15]
+[ Foto ]
+
+Bernardo, [2026.12.11 18:19]
+[ Foto ]
+```
+
+## Bloco 445
+
+[Imagem de contexto](../../assets/originals/c046a6058b167190e7ce8fecf9d64a836fe31d7ae75730df31d19e6135fefb57.png)
+
+```text
+Eduardo Pita, [2026.12.11 18:15]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:15]
+[ Foto ]
+
+Bernardo, [2026.12.11 18:19]
+[ Foto ]
+```
+
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/8639936b9f46d3c749db49498d6ffc495ce098a6afb970dd0fa193bffee35e22.png)
+
+```text
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Eduardo Pita, [2026.12.11 18:15]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:15]
+[ Foto ]
+```
+
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/6a5514d88916ad4b5c080e1d4cd64188cd806c0e13afa2b23e0dd0f843bfe23e.png)
+
+```text
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Eduardo Pita, [2026.12.11 18:15]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:15]
+[ Foto ]
+```
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/07701893c4ef3e21897d7f6e59265bbc030f8544770f38758c9bce6cde7510f5.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Eduardo Pita, [2026.12.11 18:15]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:15]
+[ Foto ]
+```
+
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/5a3c48730003a3a6acdfbdb5dc697fa14381061720b642a9a11fd6514fea1de9.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+```
+

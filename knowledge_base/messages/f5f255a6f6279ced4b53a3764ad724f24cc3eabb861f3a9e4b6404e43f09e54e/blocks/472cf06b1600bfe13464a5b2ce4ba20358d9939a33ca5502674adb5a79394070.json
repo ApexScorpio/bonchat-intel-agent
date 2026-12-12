@@ -1,0 +1,48 @@
+{
+  "raw_text": "Eduardo Pita, [2026.12.11 18:15]\r\n[ Foto ]\r\n\r\nBernardo, [2026.12.11 18:19]\r\n[ Foto ]\r\n\r\nBernardo, [2026.12.11 18:19]\r\nMais um levantamento concluído.\r\n\r\nTIMI, [2026.12.11 18:29]\r\n[ Vídeo ]",
+  "raw_sha256": "22e7cee4beb703fa6b084c5760c968afada89f60670d99442d81b337fd60e818",
+  "native_headers": [
+    {
+      "author": "Eduardo Pita",
+      "date": "2026-12-11",
+      "time": "18:15",
+      "offset": 0
+    },
+    {
+      "author": "Bernardo",
+      "date": "2026-12-11",
+      "time": "18:19",
+      "offset": 46
+    },
+    {
+      "author": "Bernardo",
+      "date": "2026-12-11",
+      "time": "18:19",
+      "offset": 88
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-11",
+      "time": "18:29",
+      "offset": 153
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    606,
+    302
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:02:04.024945",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.763983799959533,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "44be0f18eb7a235b4e70ad46c501e4c02bf9f055dc42e428700afcf2856cb89f",
+  "block_id": "472cf06b1600bfe13464a5b2ce4ba20358d9939a33ca5502674adb5a79394070",
+  "original_sha256": "e65ed3bb64e20f5f663b06488c16f951979f78c1ed862b9cf561d4d20e9fbf25",
+  "context_image": "knowledge_base/assets/originals/e65ed3bb64e20f5f663b06488c16f951979f78c1ed862b9cf561d4d20e9fbf25.png",
+  "context_image_kind": "conversation_screenshot"
+}
