@@ -1,0 +1,60 @@
+{
+  "raw_text": "vera, [2026.12.11 15:30]\r\n[ Vídeo ]\r\n\r\nvera, [2026.12.11 15:30]\r\n[ Vídeo ]\r\n\r\nvera, [2026.12.11 15:30]\r\n[ Vídeo ]\r\n\r\nAna Goreti, [2026.12.11 15:31]\r\nOlá parceiros timi\r\n\r\nDias, [2026.12.11 15:35]\r\nola a todos\r\n\r\nEsteves, [2026.12.11 15:36]\r\n[ Foto ]",
+  "raw_sha256": "0dbc3561ac96a2e31f954e57844474c3e1e3ab4f89ccec604f7e90622fc186fc",
+  "native_headers": [
+    {
+      "author": "vera",
+      "date": "2026-12-11",
+      "time": "15:30",
+      "offset": 0
+    },
+    {
+      "author": "vera",
+      "date": "2026-12-11",
+      "time": "15:30",
+      "offset": 39
+    },
+    {
+      "author": "vera",
+      "date": "2026-12-11",
+      "time": "15:30",
+      "offset": 78
+    },
+    {
+      "author": "Ana Goreti",
+      "date": "2026-12-11",
+      "time": "15:31",
+      "offset": 117
+    },
+    {
+      "author": "Dias",
+      "date": "2026-12-11",
+      "time": "15:35",
+      "offset": 171
+    },
+    {
+      "author": "Esteves",
+      "date": "2026-12-11",
+      "time": "15:36",
+      "offset": 212
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    204
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:12:39.464918",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.409915200085379,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "c53618e56f9b6032eb29a964921d1230c7e1aa60b42bd8750079a3cddbf58ea8",
+  "block_id": "08b9ac32ae7854583177423f886469ec1ee751ed0f6a26737d8d95e58d5bc373",
+  "original_sha256": "f6a592f539a62c679a6bc38db63b353666455d89f850f610fb1fd5629433730c",
+  "context_image": "knowledge_base/assets/originals/f6a592f539a62c679a6bc38db63b353666455d89f850f610fb1fd5629433730c.png",
+  "context_image_kind": "conversation_screenshot"
+}

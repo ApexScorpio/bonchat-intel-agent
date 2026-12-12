@@ -1,0 +1,48 @@
+{
+  "raw_text": "vera, [2026.12.11 15:30]\r\n[ Vídeo ]\r\n\r\nAna Goreti, [2026.12.11 15:31]\r\nOlá parceiros timi\r\n\r\nDias, [2026.12.11 15:35]\r\nola a todos\r\n\r\nEsteves, [2026.12.11 15:36]\r\n[ Foto ]",
+  "raw_sha256": "83230c3cec6ba374f4cd1a9f51ce2a48e94105347f759cc9ea6f8fc96106f2aa",
+  "native_headers": [
+    {
+      "author": "vera",
+      "date": "2026-12-11",
+      "time": "15:30",
+      "offset": 0
+    },
+    {
+      "author": "Ana Goreti",
+      "date": "2026-12-11",
+      "time": "15:31",
+      "offset": 39
+    },
+    {
+      "author": "Dias",
+      "date": "2026-12-11",
+      "time": "15:35",
+      "offset": 93
+    },
+    {
+      "author": "Esteves",
+      "date": "2026-12-11",
+      "time": "15:36",
+      "offset": 134
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    192
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:12:32.921997",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.389982199994847,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "9c1a667329b2a241fa9f37dd87c9db06ae38f28bcb4943d9abca2bbecfb33ff4",
+  "block_id": "0395bd253fa6b8d8d2d147aa34552704efff0e2e618b84df9a995ae22a74dd9e",
+  "original_sha256": "e75b32722c1828b2c32341ea467f8520366775ac0b8db737014146effe338fcc",
+  "context_image": "knowledge_base/assets/originals/e75b32722c1828b2c32341ea467f8520366775ac0b8db737014146effe338fcc.png",
+  "context_image_kind": "conversation_screenshot"
+}
