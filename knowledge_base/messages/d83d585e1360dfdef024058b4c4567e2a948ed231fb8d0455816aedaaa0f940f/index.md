@@ -1,0 +1,976 @@
+# Equipa de Agentes de Elite da TIMI
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/0d475e8cb296d12160fce96a50a33d5c4b44c2458100d0b2c37685a87d4f8e44.png)
+
+```text
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:40]
+mas isso seria cada um a enviar,
+
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+
+Jonathan, [2026.12.12 01:48]
+[ Foto ]
+
+Jonathan, [2026.12.12 01:49]
+Mais um levantamento...
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/39f5a5d260a327600a07e7e244b5be1483566da5118073fb16e9aad419c5e33f.png)
+
+```text
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:40]
+mas isso seria cada um a enviar,
+
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+
+Jonathan, [2026.12.12 01:48]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/487d8c14654d9380c4a78dfbaec8826f1d00fca77f06391dc05d024102ee77e6.png)
+
+```text
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:40]
+mas isso seria cada um a enviar,
+
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/5a17eee2a9c5c7ad9ece349de3b12e8bfbca944c8ce0662125e339bb71b3fadc.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/5fdcf490308e81b303fcaff7f36ab7f8f609729ec307234fdbb04709462bde2b.png)
+
+```text
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/5daecfa01518b6c7779114874638482ed89697697b676b48b046a8b3786be5e1.png)
+
+```text
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+
+Rhayssa, [2026.12.12 00:31]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/20cd8f62d2e75a5d00d8092aad4155447cc22a236fec7b2623e2c9d149e3d585.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+
+Íris Fernandes, [2026.12.12 00:31]
+Deve ser dele e da família
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/ec721dd20bf3632a73a41e685b89c67cfcecc0d610e2502af976a6bd9347f671.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/412c252af0ad0dad4b49249ac417940740e6ef089fa34058ccec9eded10574d9.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino Merik, [2026.12.12 00:16]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/24191976a964afd4620155893c26839c4273d28ed9ff4edbdde4276a1bdb17a7.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/634a6e6d7621c420474657b429956bb7620b0a19eb157b263c274a1c3025b0c9.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/114ab76aff30f612ca5e9e3c29c52f2d23ed53b82526e95bf62e3a613847abcf.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/01712a489c4ce5e575b4d0d149da18905df16320823cffde9b81d44d0cb6cb7c.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/5439bee36b1974d4a71f0f63219aed46357641147077dbc8e652325132e37bf1.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/22ce91ee1595ca885784d60bc5d8b9c71f7064f32adeceab0b9c137dd6390eba.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/3d054fa03b31d224044c97b7c6313e37bff93d3344d931e789259cb8b09e93c4.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/86382a6a67383ca33846394fd747760d7f3fd6048058406e1e723a42dd668ddd.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/7369af1d5981aa1396d43fa4ed13c6d4ef9b97db384e44e66cc6398f38c722f6.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d92068bef22818ada3eede14bbe259cd8666c95c70d87bc9cd102aab77bbff81.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/2681f92104c7687c1a424c61494b75f846ea613c008838986ef267bcc92c9abe.png)
+
+```text
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/f0df4dbdad06e8ad68bc91ebc50b16b1efe0738cb8e85685ed71643290cb191a.png)
+
+```text
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/91e783cfebddab373cbe0631175cd578dd2d55c1311699e4b020357df2464fef.png)
+
+```text
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/ad5bb84467e75efa43beaf73b87b8a9bd6933eeb40a9b02a56d965a06ecd44dc.png)
+
+```text
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/d4b50887b7a63a3bd073a3d7a4cb722c0ad337491dc815ba54c87d2d19434fa5.png)
+
+```text
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0615e3de925cfacf6b3930d56aa16d23750cece182e0b0a706f76cfd2476dd36.png)
+
+```text
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/4738edd718a47dc9daa0332605aeae92d65e484c23771d5e37512a12bdc2eecb.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/1a5155b2d1b58cb2dfa2c0395aad4187555f2949be2ae40d582caa4a7977cc63.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/9612adc4249af74baf60e691a9eb76d8226e59e32b86e7a4ff2948f312a8a947.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/129deb4eb5e9a94b2e059c8416a695a439371d0e4cc4e337a2e02ce6311485c5.png)
+
+```text
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/8049a9160b1d43c3ba832827cd7013112f14ecc8b5324d99adc522ce61eb9501.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/dc594a512afef83556ee31bb000feee150a4a473e6226b6e599ea4a89260ab3b.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:34]
+🎉🎉🎉Esta noite, a repetição da transmissão em direto do sorteio da sorte do grupo de elite está disponível. Todos são bem-vindos a descarregar, guardar e partilhar com os membros da equipa. Esperamos que todos participem ativamente; o próximo a receber um iPhone 18 podes ser tu.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/a9e419fa8d490dbd979e6591aff7165f57d7b76f416c2398441389c5ae4e5e6b.png)
+
+```text
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+
+TIMI, [2026.12.11 22:34]
+[ Vídeo ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/f5a25d2ae490d206de638170d1c067246785ee6cbf365800adf192e42d1466fc.png)
+
+```text
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/fa3f34dbe3a723d9e553ec915b38465e124ba35aab34269f558fe19b46eff44a.png)
+
+```text
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c377ea0098b4123beac77b2c64fa6a399cce1a10902c2ee78e9c7b5d0f7ddf05.png)
+
+```text
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Pedrosa, [2026.12.11 22:32]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+4 (aumento de nível pessoal, indicações de lojas parceiras e indicação de novos membros.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+1, o meu líder.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+5 ou mais.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/acffd925f88513ba96972c5970f43f501ea16e596addee9935f81e0e9d16c177.png)
+
+```text
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/1595d940f2f5280f2fb010e2ec2ff69086a42c1e1927acaf322b707a469e6455.png)
+
+```text
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/378fd18630b6baf03e1c7440af1165f52d96c3df42d73287cedc92acef1fa1fa.png)
+
+```text
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/39547ac2a522c57068bbcb4ca519bc0b84a2d4440544ab9a0f171a8719038d27.png)
+
+```text
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/dac7a2c2fdddede977839f6651e673002a507aab4f2c29f2b7d67bf2de29a333.png)
+
+```text
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/4bf9a4c950de3550d7306a5906c1e889c3b7401b048d47594458489a8df63409.png)
+
+```text
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/0c1d991a38a4e667f131ee9cbae9054306c275f09ac667b84d4997db04481c1c.png)
+
+```text
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/78a020007ad509442e701b6f935919250209ad158dabf82caaebd46b37f1a9ab.png)
+
+```text
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+
+Nhaka, [2026.12.11 22:04]
+💪
+
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/4e791c0950a0f800f17d8d97fa0af441b39cc932961c6f88fd6b13116b2e03c1.png)
+
+```text
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+
+Nhaka, [2026.12.11 22:04]
+💪
+
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/880598c40f3eeb3c79a3197ab2e87f5fd4b2a623056e1785df3e6c9bf81bc21f.png)
+
+```text
+Sónia Leal, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+
+Ana Silva, [2026.12.11 21:56]
+👏👏🩷💪
+
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/288061f2a2d57841987f598dc1bc4fb1e221894f50a3d24d36f607d801451625.png)
+
+```text
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/288061f2a2d57841987f598dc1bc4fb1e221894f50a3d24d36f607d801451625.png)
+

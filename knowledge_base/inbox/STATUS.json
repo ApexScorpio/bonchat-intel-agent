@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T14:14:53.182830",
+  "at": "2026-12-12T14:17:55.460026",
   "mode": "text_only",
   "shift": "RECUPERACAO_SUPERVISIONADA_COORDENACAO_11",
   "target_date": "2026-12-11",
@@ -112,16 +112,15 @@
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "read_complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "group_header_verified": true,
-      "scan_key": "cc0f9f9d853a4cbe03b59048fb532a92c27f3c2d32cf135080ac969e3978ff2b",
-      "frames": 19,
+      "scan_key": "d83d585e1360dfdef024058b4c4567e2a948ed231fb8d0455816aedaaa0f940f",
+      "frames": 46,
       "boundary_review_required": false,
       "elapsed_seconds": 2096.062,
-      "native_blocks": 3,
+      "native_blocks": 46,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SEARCH_VALUE_NOT_CONFIRMED"
+      "native_text_complete": false
     },
     "TIMI-68": {
       "complete": false,
@@ -168,14 +167,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 2,
-    "native_copy_seconds": 30.016,
+    "native_copy_calls": 3,
+    "native_copy_seconds": 37.986,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 301.765,
-    "native_batch_elapsed_seconds": 67.331,
-    "native_batch_views": 9,
-    "native_batch_messages": 16
+    "elapsed_seconds": 484.047,
+    "native_batch_elapsed_seconds": 78.921,
+    "native_batch_views": 10,
+    "native_batch_messages": 21
   },
   "purpose": null,
   "scope_id": null,
@@ -1008,6 +1007,12 @@
       "channel": "TIMI Mall",
       "frames": 14,
       "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "d83d585e1360dfdef024058b4c4567e2a948ed231fb8d0455816aedaaa0f940f",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 46,
+      "captured_at": "2026-12-12T05:10:24.129650"
     }
   ],
   "latest_native_commit": "6925391815b942ea5ef61b8128e0595acc32c738"
