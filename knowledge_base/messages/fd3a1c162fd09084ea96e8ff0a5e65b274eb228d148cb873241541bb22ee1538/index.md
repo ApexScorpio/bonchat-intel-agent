@@ -880,3 +880,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eca704612414277221cf3ca303a03491b5431d3bc07fbfe5940cb2909a8a7301.png)
 [Contexto 8](../../assets/originals/0d09ea437b8be39044b679b63efbc2c79524f56afe5cdf600aeb7c16f956cc20.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/cbd9c3caed4481d7575488263edb0d1bde7a33404588be7605a2d1d69168e8ee.png)
+
+```text
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+
+william santos, [2026.12.11 20:45]
+🙏🏾
+
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:52]
+.
+
+mazoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d09ea437b8be39044b679b63efbc2c79524f56afe5cdf600aeb7c16f956cc20.png)
+[Contexto 2](../../assets/originals/dcccdfb700661587859a7a6aaa60fb8de444657c6973db4b27d20a1ff65b411d.png)
+[Contexto 3](../../assets/originals/4a6b6749cc43d0e6e703dcf501a8067841038398b0a4e0c86cea0dde82a3830b.png)
+[Contexto 4](../../assets/originals/ebc0b1dfb3cabcfc0af831d8b1a292d981e1af4e027a51e8ace5b88ff454feb1.png)
+[Contexto 5](../../assets/originals/e96f9e19c5b841192c73b2c9eaf02cd1a0dc3cc75a8590c9cd005056cc27ac44.png)
+[Contexto 6](../../assets/originals/9153afd39a2e3da289dd42bec606fec03da83092ab31d821992f4d678e237346.png)
+[Contexto 7](../../assets/originals/18d4127e55c0fb03b2ca478c2c6c2deb1fe67e7048dbefc6a1c396ee959037be.png)
+[Contexto 8](../../assets/originals/cbd9c3caed4481d7575488263edb0d1bde7a33404588be7605a2d1d69168e8ee.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/9b0322ff4b9a220162e11859489adf4e842d91da04091835e0d6e84f223b8ed4.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dfb9b49e4023f35c65de60c537270dc4bdc9613138613b684ccf1c2c8a254a2.png)
+[Contexto 2](../../assets/originals/67f46af59cf1d8916b022aa34f34f46be8575b98fbbef6b2605a81d9ac834487.png)
+[Contexto 3](../../assets/originals/b67a75b53465178b0db5603e2d8f8609fe363849eea23daedae7a81ade8318a1.png)
+[Contexto 4](../../assets/originals/5c3e0758778d08a7c4db88f5ebb0865c0d7405712f12c59e09ccd89fae44b416.png)
+[Contexto 5](../../assets/originals/579188685bed590b8560338f05bb969085335b01e335df963e125d41bb1b4a88.png)
+[Contexto 6](../../assets/originals/cc056e294bb0394ea8400364bb30b3053033adf4857a5ab925b628cfc70d39e0.png)
+[Contexto 7](../../assets/originals/c0979b0cb8aed266a43628f48dbbfe4c41abe1cf0b54195b3811271b31cbb594.png)
+[Contexto 8](../../assets/originals/9b0322ff4b9a220162e11859489adf4e842d91da04091835e0d6e84f223b8ed4.png)
+
