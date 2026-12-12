@@ -1,0 +1,50 @@
+{
+  "raw_text": "Oliver, [2026.12.11 19:51]\r\n[ Foto ]\r\n\r\nJúlio, [2026.12.11 19:51]\r\nBoa noite\r\n\r\nJsilva, [2026.12.11 19:51]\r\nboa noite\r\n\r\nSónia Leal assistente, [2026.12.11 19:51]\r\n[ Foto ]",
+  "raw_sha256": "2b7ff863b17107ec8a5c8566cbbee597ddf0cffed763acc47567e91e1b727193",
+  "native_headers": [
+    {
+      "author": "Oliver",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 0
+    },
+    {
+      "author": "Júlio",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 40
+    },
+    {
+      "author": "Jsilva",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 80
+    },
+    {
+      "author": "Sónia Leal assistente",
+      "date": "2026-12-11",
+      "time": "19:51",
+      "offset": 121
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    560,
+    526
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T09:04:38.410083",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.1222203000215814,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "d76b9f21b6c46d71cd0508929e1f5e82c5d1e38a48bfaa6868817a0d6f6aead5",
+  "block_id": "45bd11cf97c2995066510d15cdd3411420be8af1eb79ab1b47e11c77f87c4b6a",
+  "original_sha256": "b88cdc3fdce50d3b4e5e5614a10fbbd31c7bd650822c9312a872eec49ec71934",
+  "context_image": "knowledge_base/assets/originals/b88cdc3fdce50d3b4e5e5614a10fbbd31c7bd650822c9312a872eec49ec71934.png",
+  "context_image_kind": "conversation_screenshot"
+}
