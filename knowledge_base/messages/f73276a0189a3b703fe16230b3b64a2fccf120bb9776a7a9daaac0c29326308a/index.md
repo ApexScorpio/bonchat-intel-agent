@@ -7455,3 +7455,219 @@ elvira1244, [2026.12.11 19:57]
 Presente
 ```
 
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/2f5f4915b225bc08179744bd476b54c64ef70a72c702ffbe627a0779b5bd17cd.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+```
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/2dce2c40552e7476d16bbb478240e5c40e60ab6fe1596c6718d828d316f50324.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/cd89a41af0b27e6cd924a746c76f645e44dc443b980d7a667781699cb334afa8.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/9a48f1dd1c2ed04b634d8d5db58ddb32565eeb81cc2f10c32282497425c9c1f9.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/76a3f512a33d7b6817d358612ce5594229755d950b2e7d958b93c97908042235.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/37e6713d2b3d73acaf6e153afd21fa241ff3fbe4083a452d6868ea08af9a4e44.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/071e5a02a1edf902163865068f9096ae9d57e64d713b905a76352819c891159b.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/036b0995ba8223e7d27d55eb205dfdfd41345a503a10bf4a5c589287e09591b8.png)
+
+```text
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/d4a3323f7011d439db689226bc8ba917ae8b6eb86fde831801ff4818e46e2d15.png)
+
+```text
+elvira1244, [2026.12.11 19:57]
+Presente
+
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/e8b16211dff0d405fdb9ec5eaae1925fdf1bdc58747952681982c03933c357da.png)
+
+```text
+Fabio, [2026.12.11 19:57]
+Bora
+
+Aliona, [2026.12.11 19:57]
+Presente
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+maria Lourenço, [2026.12.11 19:57]
+presente
+```
+
