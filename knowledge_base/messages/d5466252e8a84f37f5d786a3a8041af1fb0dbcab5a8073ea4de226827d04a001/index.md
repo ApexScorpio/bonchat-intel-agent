@@ -4132,3 +4132,246 @@ Rui Santos, [2026.12.11 20:34]
 muito bom, ver se os agentes assumem as suas funções
 ```
 
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/3ec223e76e70d19adf04ec241e0e51d966ed1d3f4368dd1dbb7ab31b4344b5ef.png)
+
+```text
+Sr Sousa, [2026.12.11 20:33]
+Obrigado Sr Jonathan
+
+Sally, [2026.12.11 20:33]
+obrigada
+
+Eliana, [2026.12.11 20:33]
+excelente reunião obrigada
+
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Rui Santos, [2026.12.11 20:34]
+muito bom, ver se os agentes assumem as suas funções
+
+Fabinhosp, [2026.12.11 20:34]
+Obrigado
+
+susana, [2026.12.11 20:34]
+Obrigado pela reunioa e boa noite
+
+Moises Luz, [2026.12.11 20:34]
+boa reunião
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/7862124b958e209d5c9b9a5d0ed6bb44dc728f51c26d3c103a17b92338e7a531.png)
+
+```text
+Sally, [2026.12.11 20:33]
+obrigada
+
+Eliana, [2026.12.11 20:33]
+excelente reunião obrigada
+
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Rui Santos, [2026.12.11 20:34]
+muito bom, ver se os agentes assumem as suas funções
+
+Fabinhosp, [2026.12.11 20:34]
+Obrigado
+
+susana, [2026.12.11 20:34]
+Obrigado pela reunioa e boa noite
+
+Moises Luz, [2026.12.11 20:34]
+boa reunião
+
+Clarice Correia, [2026.12.11 20:34]
+Obrigada
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/5609af64511ee7e5a838bf849c83a840a70b5e4c92ec0e7d1886db66be6f475a.png)
+
+```text
+Eliana, [2026.12.11 20:33]
+excelente reunião obrigada
+
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Rui Santos, [2026.12.11 20:34]
+muito bom, ver se os agentes assumem as suas funções
+
+Fabinhosp, [2026.12.11 20:34]
+Obrigado
+
+susana, [2026.12.11 20:34]
+Obrigado pela reunioa e boa noite
+
+Moises Luz, [2026.12.11 20:34]
+boa reunião
+
+Clarice Correia, [2026.12.11 20:34]
+Obrigada
+
+Mendes, [2026.12.11 20:34]
+obrigado
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/ebd773168ba63544fe46fe599725da3212023a816c1b16c271b96c91aab08aaa.png)
+
+```text
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Rui Santos, [2026.12.11 20:34]
+muito bom, ver se os agentes assumem as suas funções
+
+Fabinhosp, [2026.12.11 20:34]
+Obrigado
+
+susana, [2026.12.11 20:34]
+Obrigado pela reunioa e boa noite
+
+Moises Luz, [2026.12.11 20:34]
+boa reunião
+
+Clarice Correia, [2026.12.11 20:34]
+Obrigada
+
+Mendes, [2026.12.11 20:34]
+obrigado
+
+Santiago, [2026.12.11 20:34]
+Obrigado pela reunião.
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/7f5bd4a10668cf1ed347efd5306dc14a7985998b73aa2ba9c77e8487ab06bcdb.png)
+
+```text
+kadu, [2026.12.11 20:33]
+Obrigado
+
+RICKI PIRI, [2026.12.11 20:33]
+Obrigado Grande Jonathan!!!
+
+Quibela, [2026.12.11 20:33]
+Obrigada
+
+Pedro Azevedo, [2026.12.11 20:33]
+obrigado
+
+Sr Sousa, [2026.12.11 20:33]
+Obrigado Sr Jonathan
+
+Sally, [2026.12.11 20:33]
+obrigada
+
+Eliana, [2026.12.11 20:33]
+excelente reunião obrigada
+
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/57975152018a99bb075d641929dd73962b1417ae4d736714cc42232f4ba40a44.png)
+
+```text
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+
+Rodrigues, [2026.12.11 20:33]
+Excelente reunião, como sempre, obrigada
+
+kadu, [2026.12.11 20:33]
+Obrigado
+
+RICKI PIRI, [2026.12.11 20:33]
+Obrigado Grande Jonathan!!!
+
+Quibela, [2026.12.11 20:33]
+Obrigada
+
+Pedro Azevedo, [2026.12.11 20:33]
+obrigado
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/f3a82ecf45faed8fa5af3797a090b564b702fe9be68c5c67f15825b0e9365f99.png)
+
+```text
+António Gomes, [2026.12.11 20:33]
+👏🏼
+
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+
+Rodrigues, [2026.12.11 20:33]
+Excelente reunião, como sempre, obrigada
+
+kadu, [2026.12.11 20:33]
+Obrigado
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/8b6878836e469d212d41d48e8ad3aa2d235a4031ce3f4ff27d499518166ee481.png)
+
+```text
+eunice, [2026.12.11 20:33]
+Obrigado
+
+Manuel, [2026.12.11 20:33]
+Boa reunião
+
+saulo, [2026.12.11 20:33]
+obrigado
+
+António Gomes, [2026.12.11 20:33]
+👏🏼
+
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+```
+
