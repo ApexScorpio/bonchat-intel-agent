@@ -1,0 +1,50 @@
+{
+  "raw_text": "Placido, [2026.12.11 20:00]\r\nDream team TIMI Theodore!\r\n\r\nGeovanna, [2026.12.11 20:00]\r\nPresente\r\n\r\nMonica ld, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\nCordeiroElizeu, [2026.12.11 20:00]\r\nsalário recebido",
+  "raw_sha256": "749286e9610ea73d76d4685c9c4f993b2cdc6b5422e24cda9c3b9474b6ab6c58",
+  "native_headers": [
+    {
+      "author": "Placido",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "Geovanna",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 58
+    },
+    {
+      "author": "Monica ld",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 100
+    },
+    {
+      "author": "CordeiroElizeu",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 143
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    618,
+    207
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:49:51.806842",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.069354000035673,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "9ae9046b05c8d415126cc25c64a1bf86a3cd29e6fbe42bcd7ff9cdc26abecdab",
+  "block_id": "95c9bf2775b2eaa7069f2c2810d6bbfaac0a77febe6700f201fb07e533d7fe1c",
+  "original_sha256": "cc445cbf850c3748a8b05f750fee9a79d1cdc052cd9c7e953f17ccf78bc0a7fe",
+  "context_image": "knowledge_base/assets/originals/cc445cbf850c3748a8b05f750fee9a79d1cdc052cd9c7e953f17ccf78bc0a7fe.png",
+  "context_image_kind": "conversation_screenshot"
+}

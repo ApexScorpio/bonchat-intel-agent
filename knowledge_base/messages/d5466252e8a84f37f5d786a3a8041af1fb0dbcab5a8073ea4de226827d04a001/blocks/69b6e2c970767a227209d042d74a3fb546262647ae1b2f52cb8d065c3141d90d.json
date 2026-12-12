@@ -1,0 +1,74 @@
+{
+  "raw_text": "Alicia, [2026.12.11 20:00]\r\nPresente para reunião\r\n\r\nsusana, [2026.12.11 20:00]\r\n[ Vídeo ]\r\n\r\nSantiago, [2026.12.11 20:00]\r\nTheodore Team\r\n\r\nSr Sousa, [2026.12.11 20:00]\r\nSalário de agente recebido\r\n\r\nCordeiroElizeu, [2026.12.11 20:00]\r\npresença\r\n\r\nLucena, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\nJoyce, [2026.12.11 20:00]\r\n✋🏾\r\n\r\nPlacido, [2026.12.11 20:00]\r\nDream team TIMI Theodore!",
+  "raw_sha256": "35eea2b7b569a58ef4ee6d80893684a20f5224f6fad17ce89f87ee4b85e4f8fc",
+  "native_headers": [
+    {
+      "author": "Alicia",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "susana",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 53
+    },
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 94
+    },
+    {
+      "author": "Sr Sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 141
+    },
+    {
+      "author": "CordeiroElizeu",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 201
+    },
+    {
+      "author": "Lucena",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 249
+    },
+    {
+      "author": "Joyce",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 289
+    },
+    {
+      "author": "Placido",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 322
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    228
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:50:19.029711",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.355050900019705,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "88dbace12c877f4059a0a31141280f5de4ed9542bae9dbe6cee050da32177c3d",
+  "block_id": "69b6e2c970767a227209d042d74a3fb546262647ae1b2f52cb8d065c3141d90d",
+  "original_sha256": "243bb31bbf5a8f9f4bda40b06929f54397c2bbc90f75269c5144e01b72d7944f",
+  "context_image": "knowledge_base/assets/originals/243bb31bbf5a8f9f4bda40b06929f54397c2bbc90f75269c5144e01b72d7944f.png",
+  "context_image_kind": "conversation_screenshot"
+}
