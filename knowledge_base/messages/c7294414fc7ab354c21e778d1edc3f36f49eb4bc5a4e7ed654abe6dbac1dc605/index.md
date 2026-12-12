@@ -6619,3 +6619,187 @@ ramonsampaio, [2026.12.11 15:16]
 [ Foto ]
 ```
 
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/e6e63940c0c4f75ff4357aeb880c5b9856aa31c639c49657189858cbb35f76e6.png)
+
+```text
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+Graça, [2026.12.11 15:10]
+Boas tenho uma dúvida os produtos da timi mall
+
+Graça, [2026.12.11 15:11]
+Eu tenho sempre que voltar a investir em um próximo produto por só tem utilidade uma vez.
+
+Graça, [2026.12.11 15:11]
+Fiz investemento de 200 agora para voltar a investir só em 500.
+
+João, [2026.12.11 15:14]
+Só agora é que soube: já é possível comprar produtos de benefício no TIMI Mall, é verdade?
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/22ac0cb68b57cd93b0365beaa43e53f41ec0d2091e9bb1e5b231e0fddf46319a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+Graça, [2026.12.11 15:10]
+Boas tenho uma dúvida os produtos da timi mall
+
+Graça, [2026.12.11 15:11]
+Eu tenho sempre que voltar a investir em um próximo produto por só tem utilidade uma vez.
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/6754b774a048076d97ac720ba2b3f02a55a46b001c53a31eaaeb29ef18c6ad52.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/d856337825b001d1a6a1040282a3d1c4eda7bebd71534fa2448e238c99b24bc2.png)
+
+```text
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+```
+
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/64f379274fa54cae7380597dbaa2bc03958cb0253009cb46ebe5a5b5572ceb08.png)
+
+```text
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+```
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/16af40239d017dc358612b20fa04f916af7772c7cf08bc19582af3744771bdca.png)
+
+```text
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+```
+
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/339f8fe145121b2b0e83a777bd88f9c69d3345a5a4f953fb7d410d3b9cf14aac.png)
+
+```text
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+```
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/4b27710781b206a58d0e7d9de2ca9498f95ed67f462aaaffc7f35de7f4b241e7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:31]
+Podes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.
+
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/6d1f4251d4556d6fd3b2da19d58bcbbb64334837391029840908acb1d7259cdf.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nuno, [2026.12.11 14:30]
+🙏
+
+TIMI Mall — Administrador, [2026.12.11 14:31]
+Podes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.
+
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+
+Lana, [2026.12.11 14:48]
+[ Foto ]
+```
+

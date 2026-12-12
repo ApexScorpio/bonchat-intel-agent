@@ -1,0 +1,48 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.11 14:31]\r\nPodes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.\r\n\r\nMartins, [2026.12.11 14:41]\r\nEu estou com o mesmo problema 😕\r\n\r\nLana, [2026.12.11 14:48]\r\n[ Foto ]\r\n\r\nLana, [2026.12.11 14:48]\r\nOlá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.",
+  "raw_sha256": "9801f728b0d5fbc0d6e7514ca606ca914fe3ce0e77d54fb4c98efab2d7e66bd9",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "14:31",
+      "offset": 0
+    },
+    {
+      "author": "Martins",
+      "date": "2026-12-11",
+      "time": "14:41",
+      "offset": 125
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-11",
+      "time": "14:48",
+      "offset": 189
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-11",
+      "time": "14:48",
+      "offset": 227
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    548,
+    274
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:13:00.986846",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.81873880000785,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "84f71b51ff34c64f17f045bef8e8d7aeaa88368f2037094179f8f4c8dc27466f",
+  "block_id": "9cea6eaa1384e32d5f8dab64609220e6280c923a232b0bf8fb1725da3cb8bccf",
+  "original_sha256": "4b27710781b206a58d0e7d9de2ca9498f95ed67f462aaaffc7f35de7f4b241e7",
+  "context_image": "knowledge_base/assets/originals/4b27710781b206a58d0e7d9de2ca9498f95ed67f462aaaffc7f35de7f4b241e7.png",
+  "context_image_kind": "conversation_screenshot"
+}

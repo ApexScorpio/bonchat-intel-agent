@@ -1,0 +1,42 @@
+{
+  "raw_text": "Lana, [2026.12.11 14:48]\r\n[ Foto ]\r\n\r\nLana, [2026.12.11 14:48]\r\nOlá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.\r\n\r\nManela, [2026.12.11 14:50]\r\nFoi no dia 7 às 11h\r\nObrigada",
+  "raw_sha256": "f444266a11844c91c91db7ac8335f088a0d7125aa1969593c07092843a49eec9",
+  "native_headers": [
+    {
+      "author": "Lana",
+      "date": "2026-12-11",
+      "time": "14:48",
+      "offset": 0
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-11",
+      "time": "14:48",
+      "offset": 38
+    },
+    {
+      "author": "Manela",
+      "date": "2026-12-11",
+      "time": "14:50",
+      "offset": 143
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    200
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:12:53.013756",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2562928999541327,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "6b69c31594455dad14e393681e08dc57f5c6034c36da528b626ffab8dca43708",
+  "block_id": "605f420741447019b739318d9c335852fd9b68055345fc427ed5fa1f21bb007a",
+  "original_sha256": "339f8fe145121b2b0e83a777bd88f9c69d3345a5a4f953fb7d410d3b9cf14aac",
+  "context_image": "knowledge_base/assets/originals/339f8fe145121b2b0e83a777bd88f9c69d3345a5a4f953fb7d410d3b9cf14aac.png",
+  "context_image_kind": "conversation_screenshot"
+}
