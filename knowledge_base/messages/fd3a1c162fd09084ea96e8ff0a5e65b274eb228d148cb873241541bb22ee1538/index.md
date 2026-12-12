@@ -2933,3 +2933,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cd57acbfe7d47409e6bb369824a40d9c2d545fd99d022c1049a5927783e533ea.png)
 [Contexto 8](../../assets/originals/ec9729a20d68c636ab14654fc533e0276eae0cae287264dcd418e6cb721ab7d8.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/4e8d1df7e86a68048266bbcc26ec33206308951c05a29f53667c588da540df18.png)
+
+```text
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+
+MI, [2026.12.11 12:12]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:13]
+Logo segunda não conta certo? São 72 horas de dias úteis
+
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+
+Violeta, [2026.12.11 12:15]
+porque não conta?
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+
+Amílcar, [2026.12.11 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec9729a20d68c636ab14654fc533e0276eae0cae287264dcd418e6cb721ab7d8.png)
+[Contexto 2](../../assets/originals/c4e8c53112e6a856f9d87ac38690de2f3847abd70fdba16ea5a1b3c159147a32.png)
+[Contexto 3](../../assets/originals/bc542f8505b2bd4962d4d7a01d662134f4b4bc73e18ce521c659d9e5a5e31305.png)
+[Contexto 4](../../assets/originals/69e4017ce97454dcb0a0e87d9e1d25cd9a6d6b28f436b0672faab8c31651d668.png)
+[Contexto 5](../../assets/originals/0688f1ab425267f22faa2d93d12d2861ebeef16b6f0092e418515468b85a346b.png)
+[Contexto 6](../../assets/originals/0d29baf3be26c7f0575ee7648f36025221e5a7c224db7c8ff7fabccc1d9a5030.png)
+[Contexto 7](../../assets/originals/6f970b379706c1def73869b73ae179cad3536b11d6e1ef9e8dfc934ba4c2eb62.png)
+[Contexto 8](../../assets/originals/4e8d1df7e86a68048266bbcc26ec33206308951c05a29f53667c588da540df18.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/e5d7cc9f9a4917fded608205a790167018f211df25c8b3d64d80469aa88d7bd0.png)
+
+```text
+Alice, [2026.12.11 12:09]
+[ Foto ]
+
+César, [2026.12.11 12:09]
+[ Foto ]
+
+Fernando, [2026.12.11 12:09]
+[ Arquivo : Screenshot_20261211_120502_Chrome.jpg ]
+
+Fernando, [2026.12.11 12:10]
+Bom dia, concluído,
+
+André, [2026.12.11 12:10]
+[ Foto ]
+
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e8d1df7e86a68048266bbcc26ec33206308951c05a29f53667c588da540df18.png)
+[Contexto 2](../../assets/originals/42975b59d4f97f6d675c49eb2fd3fa2f2a76c0e50ac8a3a4dd67916f19530f53.png)
+[Contexto 3](../../assets/originals/f998332e579363ba17dc49f69a92de777d85c9e32a2192e2eec8b3dd8ded7053.png)
+[Contexto 4](../../assets/originals/2d417590d1e38f18c1e0ba0d4ad669c3ba96da79ecefe5b81676203bc0c39653.png)
+[Contexto 5](../../assets/originals/b5087836d6d12d963b9bcf37d0eb5a8b9511b7cfd3b50fd0b2054170dd8875b9.png)
+[Contexto 6](../../assets/originals/41b3e3c11f6e4498a0615e4207eaa1c5b7e8966c03df926e3ef2fe890506ecbc.png)
+[Contexto 7](../../assets/originals/43930fe9712852472e236b428ba07eb21681e2c7f6b0102872d08d17b13872c7.png)
+[Contexto 8](../../assets/originals/e5d7cc9f9a4917fded608205a790167018f211df25c8b3d64d80469aa88d7bd0.png)
+
