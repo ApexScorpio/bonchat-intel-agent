@@ -429,3 +429,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9d42a70fd439a69a5124207f999b70efaddec03bab77d47067f718534f7b35a8.png)
 [Contexto 8](../../assets/originals/9d97b81b9fb9a6f1432bdf7440c3d2e4f74a2f63aea80993aae95e87ad0e6122.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/aeacccb1edf9b7ce449a51a34741754b583f90dcab116c41d996ee51b251a794.png)
+
+```text
+Pailam Kakdn, [2026.12.11 22:05]
+[ Foto ]
+
+Clara, [2026.12.11 22:05]
+Então quais são os requisitos que um parceiro comum precisa de cumprir para se tornar agente
+
+Cleusa, [2026.12.11 22:05]
+[ Foto ]
+
+Cleusa, [2026.12.11 22:05]
+Mais um levantamento feito com sucesso na timi
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Cleusa, [2026.12.11 22:06]
+Estou muito feliz
+
+Pailam Kakdn, [2026.12.11 22:06]
+O meu bom amigo, após concluir a experiência com o dispositivo T4, foi ajudado por mim a completar a diferença de 1.110 USDT para comprar o dispositivo T4 e tornar-se parceiro TIMI.
+
+Lucas Passos, [2026.12.11 22:08]
+De acordo com a tabela os agentes de nível inicial precisam de recrutar 3 membros L1 para cumprirem os requisitos e receberem um prémio de promoção de 80 USDT
+
+Pailam Kakdn, [2026.12.11 22:08]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.11 22:09]
+Olá a todos, sou o Pailam Kakdn. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+LeilaZ, [2026.12.11 22:10]
+Olá a todos, eu sou a Leila.
+
+Hoje, ajudei minha colega de equipe Ana a alcançar o nível S Elite!
+
+💰 Ganhei um total de 100 USDT em recompensas de formação de equipe Elite! 💰
+
+Clara, [2026.12.11 22:10]
+Depois de ser promovido a agente de nível 1 os prémios também aumentam?
+
+Joelma, [2026.12.11 22:10]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Léu, [2026.12.11 22:10]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+Léu, [2026.12.11 22:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d97b81b9fb9a6f1432bdf7440c3d2e4f74a2f63aea80993aae95e87ad0e6122.png)
+[Contexto 2](../../assets/originals/9a086b0be1b4d193ce9c86f960ada1d37cda9692d96f614d0b751a640270090e.png)
+[Contexto 3](../../assets/originals/fb90cda785503a1a781b180d185a3d7a866ff1b0f5407cb20e71de1d43b42b3a.png)
+[Contexto 4](../../assets/originals/2b90e9f23a14a5c0c1eafe3a9b76711aa1acd827b576b3215edcb2a10592eb52.png)
+[Contexto 5](../../assets/originals/a9a89a0bd577d4eec444fe41ae3be70b24239acb9cda86cfba94b5e728fb49e6.png)
+[Contexto 6](../../assets/originals/1e791087b1f410f16ad0319d3d6a938250075a70101c42d5b3ff24ceee9aac71.png)
+[Contexto 7](../../assets/originals/0bfa177d639f6ee0298f4d658999463b01eb66417711fbedfb7a1bdae2521161.png)
+[Contexto 8](../../assets/originals/aeacccb1edf9b7ce449a51a34741754b583f90dcab116c41d996ee51b251a794.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/1f0827c5c9b5b39f8b396d780f581f1fb8f698b820c16339ad7e4ea9e099111f.png)
+
+```text
+Lucas Passos, [2026.12.11 21:52]
+[ Foto ]
+
+Lucas Passos, [2026.12.11 21:52]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Suzana Alcantara, [2026.12.11 21:57]
+👏🏻👏🏻
+
+Clara, [2026.12.11 21:58]
+Acabei de ver a tabela de benefícios dos agentes e só agora percebi que existem tantas diferenças entre os agentes e os parceiros comuns
+
+carlos bastos, [2026.12.11 21:58]
+[ Vídeo ]
+
+Nunes, [2026.12.11 21:58]
+top
+
+Manela, [2026.12.11 21:59]
+boa noite
+
+Joana, [2026.12.11 22:01]
+presente
+
+Lucas Passos, [2026.12.11 22:01]
+Sim os parceiros comuns participam principalmente nas atividades diárias do projeto enquanto os agentes também têm a responsabilidade de desenvolver a equipa e ajudar os membros a crescerem
+
+Lucas Passos, [2026.12.11 22:01]
+[ Foto ]
+
+Rui Lopes, [2026.12.11 22:03]
+Exatamente quando os agentes cumprem os requisitos correspondentes não só recebem prémios de promoção como também podem usufruir de benefícios de diferentes níveis
+
+Pailam Kakdn, [2026.12.11 22:05]
+[ Foto ]
+
+Clara, [2026.12.11 22:05]
+Então quais são os requisitos que um parceiro comum precisa de cumprir para se tornar agente
+
+Cleusa, [2026.12.11 22:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aeacccb1edf9b7ce449a51a34741754b583f90dcab116c41d996ee51b251a794.png)
+[Contexto 2](../../assets/originals/8ce0533de1e17902ce2ad0c258c1591d220a905d22333a2ff0951b6db06fbc82.png)
+[Contexto 3](../../assets/originals/59859c10f21ad24624ba3f93e95bd4ac4e8c515b6e4e91b64dab5825c847a138.png)
+[Contexto 4](../../assets/originals/6f4b614fa7bc8ada085ac762c40237c5a9125dc7aa9ecd2f6079dc11efbe49b9.png)
+[Contexto 5](../../assets/originals/ada2c70b2264921105a67284e40e0e163ebf37a68830b227f8a15ae4e1c212a4.png)
+[Contexto 6](../../assets/originals/3c01939040b44d54447652afa829514f4e2efacd769a92e8b02bbc207bf83968.png)
+[Contexto 7](../../assets/originals/43796edb360d412828d694c4260137ca68d1ea52a4049aa537c14457445a63a3.png)
+[Contexto 8](../../assets/originals/1f0827c5c9b5b39f8b396d780f581f1fb8f698b820c16339ad7e4ea9e099111f.png)
+
