@@ -9019,3 +9019,159 @@ ana, [2026.12.11 19:58]
 presente
 ```
 
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/7531e4c7a67ab0d1e31db9ab87e8ad7132e2d5e49e8ffd0092bb564232a3ab41.png)
+
+```text
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+
+Cristina, [2026.12.11 19:58]
+boa noite
+
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+
+Rogerio, [2026.12.11 19:58]
+presente
+
+Marcelo C, [2026.12.11 19:58]
+boa noite
+
+Gouveia, [2026.12.11 19:58]
+presente
+
+maria Lourenço, [2026.12.11 19:58]
+Boa noite a todos
+
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/39c6f60b18916d11517995dde1e0a0114d19f507fe23778c602a47ed6f0cbd5c.png)
+
+```text
+Cristina, [2026.12.11 19:58]
+boa noite
+
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+
+Rogerio, [2026.12.11 19:58]
+presente
+
+Marcelo C, [2026.12.11 19:58]
+boa noite
+
+Gouveia, [2026.12.11 19:58]
+presente
+
+maria Lourenço, [2026.12.11 19:58]
+Boa noite a todos
+
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/19e7bf0e66421582071858da87842eebed5943895121ba3be0f4603b61a01e17.png)
+
+```text
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+
+Rogerio, [2026.12.11 19:58]
+presente
+
+Marcelo C, [2026.12.11 19:58]
+boa noite
+
+Gouveia, [2026.12.11 19:58]
+presente
+
+maria Lourenço, [2026.12.11 19:58]
+Boa noite a todos
+
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/386123913b9e3c9248d3a72e055a169635c476e490f870dc8b926daa669e0ac5.png)
+
+```text
+Rogerio, [2026.12.11 19:58]
+presente
+
+Marcelo C, [2026.12.11 19:58]
+boa noite
+
+Gouveia, [2026.12.11 19:58]
+presente
+
+maria Lourenço, [2026.12.11 19:58]
+Boa noite a todos
+
+micaela jimenez, [2026.12.11 19:58]
+boa noite
+
+Graziele, [2026.12.11 19:58]
+Boa noite
+
+ana, [2026.12.11 19:58]
+presente
+
+Fernandes, [2026.12.11 19:58]
+presente
+
+Almeida, [2026.12.11 19:58]
+presente
+
+Elena, [2026.12.11 19:58]
+Boa noite pessoal presente
+
+TIMI--NO.08, [2026.12.11 19:58]
+[ Vídeo ]
+```
+
