@@ -8451,3 +8451,228 @@ Kaka, [2026.12.11 20:56]
 boa noite
 ```
 
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/89e1da6527866523a7b37ec0701b0e2a0875fd457f7b47df564d5aae554f8669.png)
+
+```text
+Patricia, [2026.12.11 20:54]
+👍🏼
+
+Jorgedias, [2026.12.11 20:54]
+boa noite
+
+Paulo Ramalho, [2026.12.11 20:55]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.11 20:55]
+salario de agente recebido
+
+Fatima Carvalho, [2026.12.11 20:56]
+[ Foto ]
+```
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/b755e199a756cd5ce0705cf3ef3431c502e12855140c9ab33ae131fae4e3e6a0.png)
+
+```text
+luana, [2026.12.11 20:53]
+Olá
+
+Irailde, [2026.12.11 20:53]
+salario de agente recebido.
+
+Sonia, [2026.12.11 20:53]
+Boa noite.
+
+Patricia, [2026.12.11 20:54]
+👍🏼
+
+Jorgedias, [2026.12.11 20:54]
+boa noite
+
+Paulo Ramalho, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/5f6f4d6f5c356fb0879e63052f33f76abda987ea59357984a6bbe597bc06849f.png)
+
+```text
+Irailde, [2026.12.11 20:53]
+[ Foto ]
+
+luana, [2026.12.11 20:53]
+Olá
+
+Irailde, [2026.12.11 20:53]
+salario de agente recebido.
+
+Sonia, [2026.12.11 20:53]
+Boa noite.
+
+Patricia, [2026.12.11 20:54]
+👍🏼
+
+Jorgedias, [2026.12.11 20:54]
+boa noite
+
+Paulo Ramalho, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/90fdb5e7d12b305ecd9d68de537db0cc3a670a4fbd53ac2669864f11fc25f713.png)
+
+```text
+Irailde, [2026.12.11 20:53]
+[ Foto ]
+
+luana, [2026.12.11 20:53]
+Olá
+
+Irailde, [2026.12.11 20:53]
+salario de agente recebido.
+
+Sonia, [2026.12.11 20:53]
+Boa noite.
+
+Patricia, [2026.12.11 20:54]
+👍🏼
+
+Jorgedias, [2026.12.11 20:54]
+boa noite
+```
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/11487b2c08001e95e37375af154504cff6fc9b763f34d49bcb471a44962737a2.png)
+
+```text
+martim neves, [2026.12.11 20:51]
+Ola a todos
+
+Alexandra, [2026.12.11 20:53]
+Estou presente na reunião  Theodore
+
+Irailde, [2026.12.11 20:53]
+[ Foto ]
+
+luana, [2026.12.11 20:53]
+Olá
+
+Irailde, [2026.12.11 20:53]
+salario de agente recebido.
+```
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/aee0083c9c23e7f566c36a7ae8644163f8dd9545e4e118d1c536cdeabec80594.png)
+
+```text
+Joel ferros, [2026.12.11 20:50]
+boa noite
+
+Helena, [2026.12.11 20:51]
+[ Arquivo : VID-20261211-WA0016.mp4 ]
+
+martim neves, [2026.12.11 20:51]
+Ola a todos
+
+Alexandra, [2026.12.11 20:53]
+Estou presente na reunião  Theodore
+
+Irailde, [2026.12.11 20:53]
+[ Foto ]
+```
+
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/9da50b4db1f945f40ab8f27dec9b0517fdb1b79699c4d0376ee62ad9a01fd657.png)
+
+```text
+Gênero da Cruz, [2026.12.11 20:46]
+[ Foto ]
+
+Martins, [2026.12.11 20:49]
+boa noite
+
+Joel ferros, [2026.12.11 20:50]
+boa noite
+
+Helena, [2026.12.11 20:51]
+[ Arquivo : VID-20261211-WA0016.mp4 ]
+
+martim neves, [2026.12.11 20:51]
+Ola a todos
+
+Alexandra, [2026.12.11 20:53]
+Estou presente na reunião  Theodore
+
+Irailde, [2026.12.11 20:53]
+[ Foto ]
+```
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/cacdfff63ee48c3fa89630333c7689aa1fa1cb8ee893e08913ae774f5999e9ab.png)
+
+```text
+Gênero da Cruz, [2026.12.11 20:46]
+[ Foto ]
+
+Martins, [2026.12.11 20:49]
+boa noite
+
+Joel ferros, [2026.12.11 20:50]
+boa noite
+
+Helena, [2026.12.11 20:51]
+[ Arquivo : VID-20261211-WA0016.mp4 ]
+
+martim neves, [2026.12.11 20:51]
+Ola a todos
+
+Alexandra, [2026.12.11 20:53]
+Estou presente na reunião  Theodore
+```
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/a35603b3c57e3d633449bd8cf5a1c8cfd502126495430a7c5b7fd708cf30163c.png)
+
+```text
+Neuza Alexandra, [2026.12.11 20:46]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 20:46]
+[ Foto ]
+
+Martins, [2026.12.11 20:49]
+boa noite
+
+Joel ferros, [2026.12.11 20:50]
+boa noite
+
+Helena, [2026.12.11 20:51]
+[ Arquivo : VID-20261211-WA0016.mp4 ]
+```
+
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/53eb3a353c3dcb8bc53deb6a01717069f65f01f5945f9ce10290b3ca7d58171b.png)
+
+```text
+Neuza Alexandra, [2026.12.11 20:46]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.11 20:46]
+[ Foto ]
+
+Martins, [2026.12.11 20:49]
+boa noite
+```
+
