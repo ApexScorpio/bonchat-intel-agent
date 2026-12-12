@@ -2497,3 +2497,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d5e32c33aeaeee6fb87ce2514e79f9cc7dce6297b5007c982e6a54931581fa9.png)
 [Contexto 8](../../assets/originals/3e2d4afc99fdd04bccfe6b0a85d6a82fc2f44c2107b6eecec842b399d53f3f7c.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/2a09472f2939609e065956842ccc9be019979f93c7a44eec6a2d8586e1e273b2.png)
+
+```text
+Giullia Vida, [2026.12.11 20:10]
+Oi
+
+Dudinha, [2026.12.11 20:10]
+Olá Boa noite
+
+Radu, [2026.12.11 20:10]
+🕙
+
+barros, [2026.12.11 20:10]
+presente
+
+Micaela.Costa, [2026.12.11 20:11]
+boa noite
+
+Cristina, [2026.12.11 20:11]
+boa noite a tds
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+FabioPires, [2026.12.11 20:11]
+Boa noite
+
+Dougfvieira, [2026.12.11 20:11]
+Vai ser aqui a reunião?
+
+Jessé, [2026.12.11 20:11]
+boa noite
+
+Trindade, [2026.12.11 20:11]
+Boa noite
+
+Beatriz, [2026.12.11 20:11]
+Boa noite
+
+Tatyna, [2026.12.11 20:11]
+boa noite
+
+Ruth, [2026.12.11 20:11]
+Boa noite
+
+Pedro Santos, [2026.12.11 20:11]
+Boa noite
+
+Andreia B., [2026.12.11 20:11]
+[ Foto ]
+
+diego, [2026.12.11 20:11]
+[ Foto ]
+
+Saninho, [2026.12.11 20:11]
+[ Foto ]
+
+Eugeniu, [2026.12.11 20:12]
+Boa noite
+
+Saninho, [2026.12.11 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e2d4afc99fdd04bccfe6b0a85d6a82fc2f44c2107b6eecec842b399d53f3f7c.png)
+[Contexto 2](../../assets/originals/0df5885c4a78629de6d795481524146b27d5fe9f25416d361f2527f313873d35.png)
+[Contexto 3](../../assets/originals/98018cc5d5fa84adb3cc3a80dd9d8f87e883e8a21a16ca0c8701c0da16ce67ff.png)
+[Contexto 4](../../assets/originals/14d29a2775c8d76c1ade804d463a11e72ad6488093b65fe52ba1914a43f5e0ec.png)
+[Contexto 5](../../assets/originals/b9d2eec24537f09683c4f7383be33e32e4190feb38cd74fa550f35c50a88fbfa.png)
+[Contexto 6](../../assets/originals/90fe775bbc874b4ea4216a6afa4818eaa5f0965c11e550a37ec555c6a95fb6d9.png)
+[Contexto 7](../../assets/originals/dda3d17cb3be13354bcf4bdfabe69eed891ec98421008498db7bbf6aa0abc29e.png)
+[Contexto 8](../../assets/originals/2a09472f2939609e065956842ccc9be019979f93c7a44eec6a2d8586e1e273b2.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/44805a435f1bacdd7ec2420a9d7a08f9ce7bd913bcbcadc58729f8b0f3c346b5.png)
+
+```text
+marylene, [2026.12.11 20:07]
+bonsoir
+
+SiriusBar, [2026.12.11 20:07]
+Nesse caso.. retiro-me. Obrigado
+
+vitinho, [2026.12.11 20:07]
+Olá
+
+Vitor, [2026.12.11 20:07]
+boa noite
+
+molina, [2026.12.11 20:07]
+boa noite
+
+vitinho, [2026.12.11 20:07]
+Boa noite
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Gouveia, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Tania, [2026.12.11 20:09]
+Boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:09]
+.
+
+maria quintinhas, [2026.12.11 20:10]
+boa noite
+
+Giullia Vida, [2026.12.11 20:10]
+Oi
+
+Dudinha, [2026.12.11 20:10]
+Olá Boa noite
+
+Radu, [2026.12.11 20:10]
+🕙
+
+barros, [2026.12.11 20:10]
+presente
+
+Micaela.Costa, [2026.12.11 20:11]
+boa noite
+
+Cristina, [2026.12.11 20:11]
+boa noite a tds
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a09472f2939609e065956842ccc9be019979f93c7a44eec6a2d8586e1e273b2.png)
+[Contexto 2](../../assets/originals/edbc6c1d6aaf54a183bff956c4c01eadc1d3b3848ced82d33da042fc323c7f21.png)
+[Contexto 3](../../assets/originals/284d906159ff985891d4b0eed6736b7d844c6b3693c40ecc0d059cc83b71e9f8.png)
+[Contexto 4](../../assets/originals/47df5203b38a44b4b8347da0b664fc0ebe6c7f4e89216d516a8738d9645ca603.png)
+[Contexto 5](../../assets/originals/fee6bbb6172b1193eef1122051fb88e10c42400fc03646e4ca14802a4dc347c6.png)
+[Contexto 6](../../assets/originals/abff70959f13aa61586ced2fe406f2df7033ca7b3361dd07b844b2ee9d6a57e7.png)
+[Contexto 7](../../assets/originals/e56f3b591cb1734ae810267a1304787381f2e2881fdd576eee06d73a9bb9f6d8.png)
+[Contexto 8](../../assets/originals/44805a435f1bacdd7ec2420a9d7a08f9ce7bd913bcbcadc58729f8b0f3c346b5.png)
+
