@@ -7983,3 +7983,129 @@ Claudio, [2026.12.11 12:51]
 [ Foto ]
 ```
 
+## Bloco 417
+
+[Imagem de contexto](../../assets/originals/e8317eb7fa989f73e26df489647efd41a69b80684e74f4b9379a169794622476.png)
+
+```text
+Paula Nunes, [2026.12.11 12:50]
+Não se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.
+
+Karen, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+```
+
+## Bloco 418
+
+[Imagem de contexto](../../assets/originals/89955afb6b5956f4f03b538618c1b1fa7fb46d6f42b0aa19b8b72dca19a16eee.png)
+
+```text
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Paula Nunes, [2026.12.11 12:50]
+Não se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.
+
+Karen, [2026.12.11 12:51]
+[ Foto ]
+```
+
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/50d31257e304c24ddf4801146f02381356ef9fa797a68ea3bb0d064f6036eb44.png)
+
+```text
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Paula Nunes, [2026.12.11 12:50]
+Não se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.
+
+Karen, [2026.12.11 12:51]
+[ Foto ]
+```
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/4d5d905fdf8ade81d42193628fd29c12d0cc108dd021fc5a9ef94103ef3b9233.png)
+
+```text
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Paula Nunes, [2026.12.11 12:50]
+Não se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.
+```
+
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/4851b8f4d046ac53f15b8e0de6d605fe70a42fe79b12bd29a66a45ffdafd8357.png)
+
+```text
+André, [2026.12.11 12:46]
+[ Foto ]
+
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/2144c11c484f4899a7da976039248cae87749a925e43af97b48d805274de60aa.png)
+
+```text
+André, [2026.12.11 12:46]
+[ Foto ]
+
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/a70815694eb254d63d138f368a3b2430e0f3d4976f82a029b7599ac5dd6c8f1d.png)
+
+```text
+André, [2026.12.11 12:46]
+[ Foto ]
+
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/46fb97bf08b6a0a9dc525d769112832c6af43cdd8f8edf8d3765d7abfe35d21d.png)
+
+```text
+Lanoria, [2026.12.11 12:46]
+[ Foto ]
+
+André, [2026.12.11 12:46]
+[ Foto ]
+```
+

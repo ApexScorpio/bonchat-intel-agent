@@ -1,0 +1,48 @@
+{
+  "raw_text": "Eliete, [2026.12.11 12:47]\r\nbom dia\r\n\r\nLuís, [2026.12.11 12:48]\r\n[ Foto ]\r\n\r\nLuís, [2026.12.11 12:49]\r\nTambém já comprei para o meu familiar.\r\n\r\nPaula Nunes, [2026.12.11 12:50]\r\nNão se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.",
+  "raw_sha256": "df28da1f2f092269f1aa74693467111a142ff088e7b23fa646534616c18dc173",
+  "native_headers": [
+    {
+      "author": "Eliete",
+      "date": "2026-12-11",
+      "time": "12:47",
+      "offset": 0
+    },
+    {
+      "author": "Luís",
+      "date": "2026-12-11",
+      "time": "12:48",
+      "offset": 39
+    },
+    {
+      "author": "Luís",
+      "date": "2026-12-11",
+      "time": "12:49",
+      "offset": 77
+    },
+    {
+      "author": "Paula Nunes",
+      "date": "2026-12-11",
+      "time": "12:50",
+      "offset": 145
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    186
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:21:05.261630",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.3493307000026107,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "35620b4cf2f9e58187b447a4b0b374275d9f6975c9d3bb3551ca415ccc340fad",
+  "block_id": "1fb6527fdc51c6e8b50ad0cadb0aa3806205ddcfd3da5fc8a3b2709a0f1204cd",
+  "original_sha256": "4d5d905fdf8ade81d42193628fd29c12d0cc108dd021fc5a9ef94103ef3b9233",
+  "context_image": "knowledge_base/assets/originals/4d5d905fdf8ade81d42193628fd29c12d0cc108dd021fc5a9ef94103ef3b9233.png",
+  "context_image_kind": "conversation_screenshot"
+}
