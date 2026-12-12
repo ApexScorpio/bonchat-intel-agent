@@ -1,0 +1,56 @@
+{
+  "raw_text": "João Morrão, [2026.12.11 19:56]\r\nBOM dia\r\n\r\nlucas henrique, [2026.12.11 19:56]\r\nReunião agora né ?\r\n\r\nHorta, [2026.12.11 19:56]\r\npresnte\r\n\r\nSilva, [2026.12.11 19:56]\r\nBoa noite\r\n\r\nGonçalo, [2026.12.11 19:56]\r\n[ Foto ]",
+  "raw_sha256": "bb61681e2334d59696c1cd3e6119c9ecc8adb638e66ce69c519924bea1c20d2a",
+  "native_headers": [
+    {
+      "author": "João Morrão",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 0
+    },
+    {
+      "author": "lucas henrique",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 44
+    },
+    {
+      "author": "Horta",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 102
+    },
+    {
+      "author": "Silva",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 140
+    },
+    {
+      "author": "Gonçalo",
+      "date": "2026-12-11",
+      "time": "19:56",
+      "offset": 180
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    553,
+    236
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:54:43.304774",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.188571300008334,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "9d50b116aa064262cfd6763a4771c1c79a604c4e46a942cbd6c16fcdc8b176fd",
+  "block_id": "8d2d0ef9298300a3d5112e71938762a3f092f1f243acc114521ad50db244f55d",
+  "original_sha256": "d3e5161ce37eadbc6a3ff1579769c393c09673ec3818bd77d0e9892f48d49f65",
+  "context_image": "knowledge_base/assets/originals/d3e5161ce37eadbc6a3ff1579769c393c09673ec3818bd77d0e9892f48d49f65.png",
+  "context_image_kind": "conversation_screenshot"
+}

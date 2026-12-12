@@ -7188,3 +7188,270 @@ lucas henrique, [2026.12.11 19:56]
 Reunião agora né ?
 ```
 
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/342a0cbbcc7e0177ac5379e3016ff4879bbaf1d1e76586e21f27ab4423581e00.png)
+
+```text
+Infinity, [2026.12.11 19:56]
+[ Foto ]
+
+Wilson, [2026.12.11 19:56]
+Boa noite
+
+Cunha, [2026.12.11 19:56]
+Boa noite
+
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/93cf71aba744ff61d994d6f2334b9e9ca1578271d734aee5da552aaa1c3dfb2a.png)
+
+```text
+Infinity, [2026.12.11 19:56]
+[ Foto ]
+
+Wilson, [2026.12.11 19:56]
+Boa noite
+
+Cunha, [2026.12.11 19:56]
+Boa noite
+
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/cba926a58deeeaf50b0e3dcf1c7543ff26dc861099aeae057bf91104b3ce4dd6.png)
+
+```text
+Infinity, [2026.12.11 19:56]
+[ Foto ]
+
+Wilson, [2026.12.11 19:56]
+Boa noite
+
+Cunha, [2026.12.11 19:56]
+Boa noite
+
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/0294a9e2f9e30bc0ee29c2f188b5584f2041470b08fe8c9910c38e60c14346d0.png)
+
+```text
+Infinity, [2026.12.11 19:56]
+[ Foto ]
+
+Wilson, [2026.12.11 19:56]
+Boa noite
+
+Cunha, [2026.12.11 19:56]
+Boa noite
+
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/c235f5864d23b06b356fc84e82811da708fba12c944f5393b12f691ece5e7d68.png)
+
+```text
+Infinity, [2026.12.11 19:56]
+[ Foto ]
+
+Wilson, [2026.12.11 19:56]
+Boa noite
+
+Cunha, [2026.12.11 19:56]
+Boa noite
+
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/c2db701d473b1168dc28c4f75f4619cbdf6177a5b9a7c0007cd2350d0b37c2fe.png)
+
+```text
+Wilson, [2026.12.11 19:56]
+Boa noite
+
+Cunha, [2026.12.11 19:56]
+Boa noite
+
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/358e7ec29110ae7de2254147555346a0ecf010c25dd2480fb534d361bbe77eba.png)
+
+```text
+Cunha, [2026.12.11 19:56]
+Boa noite
+
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/d3e5161ce37eadbc6a3ff1579769c393c09673ec3818bd77d0e9892f48d49f65.png)
+
+```text
+João Morrão, [2026.12.11 19:56]
+BOM dia
+
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/b0c452ae91f00d15e4aefcea19ce8111217cbe8a5c5baf2e7d53d2a72fe906dd.png)
+
+```text
+lucas henrique, [2026.12.11 19:56]
+Reunião agora né ?
+
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/71538c09e2fa00cdb97f147131233768f4d927e0c3005ca1678c7abd4a46db26.png)
+
+```text
+Horta, [2026.12.11 19:56]
+presnte
+
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/0c7922eadacf58232950f1f1d803f529a1ce79749b0fa27d46b0d8a4fb192da1.png)
+
+```text
+Silva, [2026.12.11 19:56]
+Boa noite
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Samuel jr, [2026.12.11 19:56]
+Presente
+
+elvira1244, [2026.12.11 19:57]
+Presente
+```
+
