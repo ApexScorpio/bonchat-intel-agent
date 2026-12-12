@@ -6029,3 +6029,174 @@ sampaio, [2026.12.11 20:28]
 ja
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/964ae0dbc0d51fd25909350594ee7e04f8d5b3fc710c302154e1290745a97d14.png)
+
+```text
+RRego, [2026.12.11 20:28]
+sim
+
+Sacramento, [2026.12.11 20:28]
+não
+
+Hernani, [2026.12.11 20:28]
+ainda não
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/d18f83fa53377a6aef0e83e326452b5f3e96b45124e0a479320d36b5b082404b.png)
+
+```text
+Jose, [2026.12.11 20:28]
+ainda não
+
+susana, [2026.12.11 20:28]
+Compro terca
+
+Mendes, [2026.12.11 20:28]
+não
+
+RRego, [2026.12.11 20:28]
+sim
+
+Sacramento, [2026.12.11 20:28]
+não
+
+Hernani, [2026.12.11 20:28]
+ainda não
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/79f87d4cd3b789fe262b61f62c63a95edd03a8900bd17047c52cbd87ad238e21.png)
+
+```text
+iris, [2026.12.11 20:28]
+[ Foto ]
+
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+
+Sirlei Aparecida Silva, [2026.12.11 20:28]
+eu vi mas não comprei , não tenho dinheiro
+
+Jose, [2026.12.11 20:28]
+ainda não
+
+susana, [2026.12.11 20:28]
+Compro terca
+
+Mendes, [2026.12.11 20:28]
+não
+
+RRego, [2026.12.11 20:28]
+sim
+
+Sacramento, [2026.12.11 20:28]
+não
+
+Hernani, [2026.12.11 20:28]
+ainda não
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/014223f5c253be1ea38123c94d0f75ec993dddbcc32fc5cb013df94d91f3c9fd.png)
+
+```text
+iris, [2026.12.11 20:28]
+[ Foto ]
+
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+
+Sirlei Aparecida Silva, [2026.12.11 20:28]
+eu vi mas não comprei , não tenho dinheiro
+
+Jose, [2026.12.11 20:28]
+ainda não
+
+susana, [2026.12.11 20:28]
+Compro terca
+
+Mendes, [2026.12.11 20:28]
+não
+
+RRego, [2026.12.11 20:28]
+sim
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/29aa0f534b8efcc9c663456ce60fdc5f3d7a131ea9689b84f419a25bc5ebb6a1.png)
+
+```text
+iris, [2026.12.11 20:28]
+[ Foto ]
+
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+
+Sirlei Aparecida Silva, [2026.12.11 20:28]
+eu vi mas não comprei , não tenho dinheiro
+
+Jose, [2026.12.11 20:28]
+ainda não
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/5270c2f5baa9ed080e8eb665de1af42c8e1edd914948942cdfc537ea2a8adc35.png)
+
+```text
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+
+Vicente, [2026.12.11 20:28]
+Ainda não
+
+iris, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/d8723a826209b9336323ce10dacc57e52489d08280eb5f4299299adaf9643af4.png)
+
+```text
+Alessandro, [2026.12.11 20:28]
+sim
+
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+
+Vicente, [2026.12.11 20:28]
+Ainda não
+
+iris, [2026.12.11 20:28]
+[ Foto ]
+```
+

@@ -1,0 +1,48 @@
+{
+  "raw_text": "iris, [2026.12.11 20:28]\r\n[ Foto ]\r\n\r\nTIMI-405-Estetica, [2026.12.11 20:28]\r\nNão\r\n\r\nSirlei Aparecida Silva, [2026.12.11 20:28]\r\neu vi mas não comprei , não tenho dinheiro\r\n\r\nJose, [2026.12.11 20:28]\r\nainda não",
+  "raw_sha256": "70560327305549bdb6d8bb2ea8bd9fc0ad03563c84d2235f571e6eae0e7adc07",
+  "native_headers": [
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 0
+    },
+    {
+      "author": "TIMI-405-Estetica",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 38
+    },
+    {
+      "author": "Sirlei Aparecida Silva",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 84
+    },
+    {
+      "author": "Jose",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 174
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    607,
+    200
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T05:46:53.738753",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 10.694404999958351,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "a9607b0077b3cce16d22eabe09c96c6123fb1ae6ba5ccb2d5b09f0c728d60850",
+  "block_id": "2be822e54496efa4b560f17f18916fca42a0121901e18f4c60b60f98918bace2",
+  "original_sha256": "29aa0f534b8efcc9c663456ce60fdc5f3d7a131ea9689b84f419a25bc5ebb6a1",
+  "context_image": "knowledge_base/assets/originals/29aa0f534b8efcc9c663456ce60fdc5f3d7a131ea9689b84f419a25bc5ebb6a1.png",
+  "context_image_kind": "conversation_screenshot"
+}
