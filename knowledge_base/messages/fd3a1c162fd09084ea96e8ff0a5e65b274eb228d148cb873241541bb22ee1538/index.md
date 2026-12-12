@@ -2309,3 +2309,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/63b1ceb54569e101d91b7a8df8f4d55a79bcae5e30641d5eda750d340489ac02.png)
 [Contexto 8](../../assets/originals/065b485742fd7712f89a54c0dc389850517355aca36fcfe86b26ba4e9fcd59b8.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/626a533f021511c01bd1ef6c3b269f3657f17b9fcdc7db3e73cc4a56285b6589.png)
+
+```text
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+
+Natalie, [2026.12.11 13:17]
+Já carreguei as contas dos novos membros da equipa. As compras começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 13:21]
+Por favor, não te preocupes. Agora podes preparar fundos suficientes, 600 USDT, e esperar pelas 20h00 para voltares a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+Man, [2026.12.11 13:22]
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 13:22]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+Rodrigues, [2026.12.11 13:23]
+De nada!
+
+Marisa, [2026.12.11 13:23]
+O meu superior está a ajudar-me a depositar 600 USDT; esta noite tenho mesmo de comprar os produtos com benefícios.
+
+Mary B., [2026.12.11 13:23]
+Boa tarde Millie. tenho um problema. Le escribi ao privado. Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 13:26]
+Por favor, não te preocupes. Agora já podes contactar o assistente da loja do teu gestor; eu já o ajudei a notificar.
+
+Lillian, [2026.12.11 13:26]
+[ Foto ]
+
+Lillian, [2026.12.11 13:27]
+Os novos membros que acabaram de se juntar à equipa também já têm a conta carregada. Estamos a aguardar as 20h00 para fazer as compras. 👏👏👏
+
+Gaspar, [2026.12.11 13:27]
+Já preparei 1200 USDT e quero comprar duas vezes os produtos com benefícios, mas quando introduzo a palavra-passe de transação aparece uma mensagem a dizer que a palavra-passe está errada. Podes ajudar-me?
+
+Graciano, [2026.12.11 13:28]
+Wau que boa escolha
+
+Lurdes, [2026.12.11 13:32]
+123456
+
+ARL &ALA&JP, [2026.12.11 13:40]
+muito bem 👏👏
+
+doces, [2026.12.11 13:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/065b485742fd7712f89a54c0dc389850517355aca36fcfe86b26ba4e9fcd59b8.png)
+[Contexto 2](../../assets/originals/bbd54865d65c059d51a12b833995ad8f13a8f219cf9ee0bca8ecceb60e83ae5f.png)
+[Contexto 3](../../assets/originals/961076d5ebcfea4428f1e164e801c56d1f71a2061beefbd64aed720a2194f4b7.png)
+[Contexto 4](../../assets/originals/8219eb08f83033e97993e4bb26444e4d07af5f284839bbd2da4d2de2571d2c1c.png)
+[Contexto 5](../../assets/originals/f59b23466e3ca1941a43d9cb26ff1cd314ef54e20bcc22b2eae7ce14b580dd71.png)
+[Contexto 6](../../assets/originals/b3ac228e6a044c36d3752ccda1da6ee5780c681c11fc425c4177aec6530e2ab0.png)
+[Contexto 7](../../assets/originals/21df6a290f9578dd6e020918309ac8fc3b23de4ec5686c3f1414f11167487ded.png)
+[Contexto 8](../../assets/originals/626a533f021511c01bd1ef6c3b269f3657f17b9fcdc7db3e73cc4a56285b6589.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/c0f1daec3c5d7693ec21129eb0d89ea2821c59773f743632d38d81a26559cc79.png)
+
+```text
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+mazoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+doces, [2026.12.11 13:13]
+Não precisa de se preocupar, à noite já poderá comprar novamente, porque quando a barra de progresso em baixo fica cheia, já não é possível comprar produtos no TIMI MALL — é uma compra por tempo limitado.
+
+Lillian, [2026.12.11 13:14]
+Hora de Portugal: à noite, das 20h00 às 21h00, é possível comprar produtos no TIMI MALL.
+
+Maria, [2026.12.11 13:16]
+obrigada
+
+Marisa, [2026.12.11 13:16]
+O meu recomendante disse-me que agora já é possível comprar os novos produtos com benefícios. Porque é que eu não os posso comprar?
+
+Mr.Cavalcante, [2026.12.11 13:16]
+Copiado!
+
+ingred, [2026.12.11 13:17]
+O meu não caiu ainda to no aguardo
+
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+
+Natalie, [2026.12.11 13:17]
+Já carreguei as contas dos novos membros da equipa. As compras começam às 20h00.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26a1cf73ac1303a460c392ca18f5c6bbfbbe7506b26d1713b829082048936d9f.png)
+[Contexto 2](../../assets/originals/5c54171a6a4fb487b2b8e293fcc2afe6e895add1665877589c1403a8b2d8c539.png)
+[Contexto 3](../../assets/originals/b98994230e5660a1f7fa07f6c0424ea2bd86e02e8e7b31bf8d4ee1e0e7b0d0bb.png)
+[Contexto 4](../../assets/originals/d40937481b02ccfcf1175359ec5f01bb26cec6284af40e71e28539046ab31624.png)
+[Contexto 5](../../assets/originals/88dbdd25f3b49d8e5c63703a64af3718999ab461411945a3bb333d3a4929d307.png)
+[Contexto 6](../../assets/originals/b565391dc4aef114097e71da538593ec982dce1c92e497cd9bef853101b36a50.png)
+[Contexto 7](../../assets/originals/d8dd2b70598224b6affa362cab6fa4cce39746b1cfe0a0f6185f0299862ac53a.png)
+[Contexto 8](../../assets/originals/c0f1daec3c5d7693ec21129eb0d89ea2821c59773f743632d38d81a26559cc79.png)
+
