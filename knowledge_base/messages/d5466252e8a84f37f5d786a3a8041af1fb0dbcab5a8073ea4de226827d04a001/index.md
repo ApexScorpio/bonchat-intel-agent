@@ -1378,3 +1378,224 @@ Tanabe, [2026.12.11 21:08]
 [ Foto ]
 ```
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/3aa5c8c38e0ef09b64944a0fee65dcf115d492a368bbe040c06742e6f04fdf77.png)
+
+```text
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/a3b72a2df949cc058445eed20a07fa1ff56a1dd3c034b75364b057b742a1a0da.png)
+
+```text
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+
+Tanabe, [2026.12.11 21:07]
+👏👏👏👏👏 vamos equipa
+
+viegas, [2026.12.11 21:07]
+Ótima reunião
+
+Tanabe, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/67ff06f341c1618fa9d8b3023983353503d8fe4a7fae8c8cf1d96e6cf7287923.png)
+
+```text
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+
+Adelino Sousa, [2026.12.11 21:03]
+Parabéns à vencedora.
+
+PlyKatrini, [2026.12.11 21:03]
+Ótima reunião
+
+Alexandre Biasotto, [2026.12.11 21:06]
+167🔥
+
+Alexandre Biasotto, [2026.12.11 21:06]
+Parabéns a todos ganhadores !
+
+Alexandre Biasotto, [2026.12.11 21:07]
+Reunião Toop
+
+Moisés, [2026.12.11 21:07]
+reunião top
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/0ea06d4030d1b4a5071738550a1098566ab6b0fff1b3df8a0fc564581b57dc87.png)
+
+```text
+Moura, [2026.12.11 20:56]
+É um excelente  prémio!
+Qualquer dia, podes ser tu! 👍
+
+JE Castanheira, [2026.12.11 20:57]
+😀😀😀 Espero que sim! Vamos trabalhar para isso 👍👍👍
+
+RRego, [2026.12.11 20:58]
+boa noite
+
+Giullia Vida, [2026.12.11 20:59]
+Parabéns a todos
+
+Neto, [2026.12.11 21:02]
+meus parabéns a todo
+
+Neto, [2026.12.11 21:03]
+a reunião foi ótima
+
+Adelino Sousa, [2026.12.11 21:03]
+parab
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/bfba6284b78bb4bdf7731512d262c142189cca951c3ce57b98c19e2852d58ce0.png)
+
+```text
+Moura, [2026.12.11 20:54]
+Muito.obrigado, Jonathan!
+Um agradecimento especial ao THEODORE, que sempre nos apoia, incentiva e não desiste de nós!
+Muito obrigado, TIMI!
+
+Costinha, [2026.12.11 20:55]
+Ganhei 100 dólares 🥳
+
+Alexandre, [2026.12.11 20:55]
+Parabéns
+
+Abreu, [2026.12.11 20:55]
+👏👏
+
+Moura, [2026.12.11 20:56]
+É um excelente  prémio!
+Qualquer dia, podes ser tu! 👍
+
+JE Castanheira, [2026.12.11 20:57]
+😀😀😀 Espero que sim! Vamos trabalhar para isso 👍👍👍
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/face4ab6206b2ad5e100c521e953c16003403a5b1d71069e03bc90e7987c3f17.png)
+
+```text
+Fábio Pinto, [2026.12.11 20:52]
+Parabéns
+
+Rozelia, [2026.12.11 20:52]
+Parabéns a todos ganhadores
+
+Moura, [2026.12.11 20:53]
+Confesso que já estive por várias vezes com diversos números, sem que a sorte tenha batido, ate hoje!
+
+Moura, [2026.12.11 20:53]
+Sinal que devemos ser persistentes!
+Os resultados aparece.!
+
+JE Castanheira, [2026.12.11 20:54]
+Parabéns Moura 👍👍👍
+
+Moura, [2026.12.11 20:54]
+Muito.obrigado, Jonathan!
+Um agradecimento especial ao THEODORE, que sempre nos apoia, incentiva e não desiste de nós!
+Muito obrigado, TIMI!
+
+Costinha, [2026.12.11 20:55]
+Ganhei 100 dólares 🥳
+
+Alexandre, [2026.12.11 20:55]
+Parabéns
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/f53cf02e3e215f55617108a28ec17dbf34e6c250ff8ef288dcc0a2d6fdedd725.png)
+
+```text
+Moura, [2026.12.11 20:52]
+Só com trabalho e dedicação é possível termos estes números que trazem prémios fabulosos!!!
+
+Diogo maia, [2026.12.11 20:52]
+Parabens
+
+vasco, [2026.12.11 20:52]
+👏👏👏👏👏💪💪
+
+Vanessa, [2026.12.11 20:52]
+Dei formação para comprar equipamentos e o meu L1 tornou se agente nível 1
+
+Fortunato, [2026.12.11 20:52]
+Parabéns a todos!
+
+Fábio Pinto, [2026.12.11 20:52]
+Parabéns
+
+Rozelia, [2026.12.11 20:52]
+Parabéns a todos ganhadores
+
+Moura, [2026.12.11 20:53]
+Confesso que já estive por várias vezes com diversos números, sem que a sorte tenha batido, ate hoje!
+
+Moura, [2026.12.11 20:53]
+Sinal que devemos ser persistentes!
+Os resultados aparece.!
+```
+
