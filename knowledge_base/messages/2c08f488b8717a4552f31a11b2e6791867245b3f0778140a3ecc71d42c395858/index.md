@@ -19,3 +19,125 @@ Sérgio, [2026.12.12 11:53]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0a18c70132e4d036317d51552e74c4878450a79b92b548ea9fef82f2a9c949a7.png)
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/f9e8db46aa5bbe726ee7daa9271608110cf142f4bfcb9b6bdb8ebdd88672b205.png)
+
+```text
+Sofia, [2026.12.12 11:48]
+[ Foto ]
+
+MJSilva, [2026.12.12 11:50]
+[ Foto ]
+
+MJSilva, [2026.12.12 11:50]
+[ Foto ]
+
+MJSilva, [2026.12.12 11:50]
+Quero agradecer ao @James e a TIMI por sempre ter cumprido o que falou e indicou, pagamento tanto da TIMI como da TIMIMALL efetuado com sucesso.
+
+Obrigado 
+
+👏👏👏
+
+Mariana, [2026.12.12 11:51]
+@jamesvick enviei-lhe mensagem em privado
+
+Sérgio, [2026.12.12 11:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:52]
+📌📌📌 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa dentro de 10 minutos.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+Sérgio, [2026.12.12 11:53]
+O meu amigo concluiu a experiência de 3 dias com o dispositivo T4 e decidiu, sem hesitar, juntar-se ao TIMI como parceiro TIMI. Completou a diferença de 1.110 USDT e juntou-se ao TIMI sem problemas.
+
+Marco, [2026.12.12 11:53]
+Obrigado James !! Trabalho a dar frutos
+
+Marco, [2026.12.12 11:53]
+[ Foto ]
+
+Sérgio, [2026.12.12 11:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a18c70132e4d036317d51552e74c4878450a79b92b548ea9fef82f2a9c949a7.png)
+[Contexto 2](../../assets/originals/a171f06d2eccb4ec230f4e2a6566b8f29cb4378d8f9acefa3b089b104a1d4b4e.png)
+[Contexto 3](../../assets/originals/4677075d1def6116061a384ba215ee2c0e3f12fcc83f40cf8d65f804c1101d01.png)
+[Contexto 4](../../assets/originals/3eb0f9acb18d24a218d212256e7a53137c57241654837b4ef461baa3581ae407.png)
+[Contexto 5](../../assets/originals/5cef0e3192fc7c0ec57abb2a70a74d9a1dd2bb74b75036c5c32454a9205e7966.png)
+[Contexto 6](../../assets/originals/55c025d970c8d98f6d5a13c67369f728a6cc8a0f2816ac968d5b84088f50ca18.png)
+[Contexto 7](../../assets/originals/bbd3d1bc4f506e410b210a80e95a3de57e0339ff55770b76629a0807cce0b18b.png)
+[Contexto 8](../../assets/originals/f9e8db46aa5bbe726ee7daa9271608110cf142f4bfcb9b6bdb8ebdd88672b205.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/ddaeae3ba3be739a8b34c9738eef386b93c15ca363a82b100268cb8059c9a8ac.png)
+
+```text
+Maria, [2026.12.12 11:38]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 11:41]
+bom dia a todos.
+ontem teve a primeira reunião da TIMI em Belém do Pará. 
+parabéns para o Wellington e Rafael Reis os líderes da TIMI aqui em Belém do Pará pela reunião e pela coordenação. Obrigado por me adicionar a seleta equipe TIMI.
+JUNTOS SOMOS MAIS FORTES
+
+ARL &ALA&JP, [2026.12.12 11:41]
+[ Vídeo ]
+
+ARL &ALA&JP, [2026.12.12 11:41]
+[ Vídeo ]
+
+Luís, [2026.12.12 11:45]
+[ Vídeo ]
+
+Luís, [2026.12.12 11:45]
+mais um levantamento recebido. obrigado Timi
+
+ramonsampaio, [2026.12.12 11:46]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.12 11:47]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.12 11:47]
+bom dia a todos.
+ontem teve a primeira reunião da TIMI em Belém do Pará. 
+parabéns para o Wellington e Rafael Reis os líderes da TIMI aqui em Belém do Pará pela reunião e pela coordenação. Obrigado por me adicionar a seleta equipe TIMI.
+JUNTOS SOMOS MAIS FORTES
+
+Sofia, [2026.12.12 11:48]
+[ Foto ]
+
+MJSilva, [2026.12.12 11:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9e8db46aa5bbe726ee7daa9271608110cf142f4bfcb9b6bdb8ebdd88672b205.png)
+[Contexto 2](../../assets/originals/a88beab80e31342f145d8e82d26756c0bbc6aa724d36fe8f6c5ee6fa80b18430.png)
+[Contexto 3](../../assets/originals/f1a679308627f14fd04d6eaf305eee18654462f319a6491fee46f5a27bfb1c19.png)
+[Contexto 4](../../assets/originals/0ee39126d7bda50605ce4d67d5146191095976722e90bba648d957a75c31a32e.png)
+[Contexto 5](../../assets/originals/969e10196cabd12db21414ab6d178fa8ac8ec210a50059ccea51e4e80f4f2980.png)
+[Contexto 6](../../assets/originals/01c175941489c66015d2a80518a87802e415fcc3d88c339fcc73ce130d78a6d7.png)
+[Contexto 7](../../assets/originals/608a4dd685032af7224dbd4c8a55f66ad7595c0855c9a33656b1f696a68ce360.png)
+[Contexto 8](../../assets/originals/ddaeae3ba3be739a8b34c9738eef386b93c15ca363a82b100268cb8059c9a8ac.png)
+
