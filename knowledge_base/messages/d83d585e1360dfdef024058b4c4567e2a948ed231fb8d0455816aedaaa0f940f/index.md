@@ -1967,3 +1967,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6eb944d2f4867b1fbac6518184bd5b8765af97a1df46662b8b7485182229aadf.png)
 [Contexto 8](../../assets/originals/278225918627e430dec8b4c32ca273e50229b2b55080c2aedb441e4e74fe6f04.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/0350e685d7e385ad8a8946e5972bef0a0357529ca2e3425ca1aebefbb72390b3.png)
+
+```text
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+
+Costalonga, [2026.12.11 20:41]
+nunca sai numero pequena.... 😭
+
+Costalonga, [2026.12.11 20:41]
+pequeno**
+
+Nelson Sousa, [2026.12.11 20:41]
+baixe a imagem, vá na galeria e aumente
+
+lidia, [2026.12.11 20:41]
+obrigada pela reunião Jonathan
+
+Irlla Magalhães, [2026.12.11 20:41]
+parabéns aos vencedores
+
+Alicia, [2026.12.11 20:41]
+Parabéns a todos ganhadores
+
+paty, [2026.12.11 20:41]
+como saber quem ganhou o prêmio
+
+Leituga, [2026.12.11 20:41]
+Parabéns a quem ganhou
+
+CelinaG, [2026.12.11 20:41]
+Obrigado 🙂👋🏻
+
+Adriele, [2026.12.11 20:41]
+parabéns ganhadores
+
+Costalonga, [2026.12.11 20:41]
+Obrigada e parabéns a todos os vencedores
+
+Jessé, [2026.12.11 20:41]
+parabéns!
+
+Fernando Domingos, [2026.12.11 20:41]
+eu passei a agente junior.
+
+stanley alberto, [2026.12.11 20:41]
+E verdad
+
+Diana, [2026.12.11 20:41]
+parabéns
+
+Pereira, [2026.12.11 20:42]
+Verdade
+
+Ferr.:, [2026.12.11 20:42]
+Parabéns
+
+Teixeira, [2026.12.11 20:42]
+Ainda não
+
+Fatima Carvalho, [2026.12.11 20:42]
+Não goi desta sera na próxima 🤪🤪🤪
+
+Nelson Sousa, [2026.12.11 20:42]
+😱 e eu sou o 11 no próximo sorteio 😂😂😂
+
+António Freitas, [2026.12.11 20:42]
+quais foram os números
+
+Heverton, [2026.12.11 20:42]
+146 sou eu!
+
+Barbara, [2026.12.11 20:42]
+Parabéns aos vendedores
+
+michael, [2026.12.11 20:42]
+Ainda não foi desta
+
+Alexandre, [2026.12.11 20:42]
+Não
+
+michael, [2026.12.11 20:42]
+E com dois números
+
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+
+Heverton, [2026.12.11 20:43]
+156*
+
+Ana Silva, [2026.12.11 20:43]
+nada... Parabéns aos que foram sorteados!
+
+Heverton, [2026.12.11 20:43]
+kkkk
+
+marcelo vieira, [2026.12.11 20:43]
+Com 2 números e não calhou nada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/278225918627e430dec8b4c32ca273e50229b2b55080c2aedb441e4e74fe6f04.png)
+[Contexto 2](../../assets/originals/73745218b4e4608b88f2b51d746cdfa6c4d51b5a698fa7d1e8cd0b7c29cce89e.png)
+[Contexto 3](../../assets/originals/919c650035efc8bd8317d19b6460e16c56a296c5f79a3123f3883d6869e05332.png)
+[Contexto 4](../../assets/originals/412afdb03a27ced52773d3f8cead237e4948f72e794984ef27fb8b840fa7facd.png)
+[Contexto 5](../../assets/originals/e6bef3e05971e359f3c9e3d60e3b66af934d6322acaeb8da31fd7d38c8473b51.png)
+[Contexto 6](../../assets/originals/aab06b95127415a66a6265fc3c735e5675b4bbb571351bf5e4022458c1b8e038.png)
+[Contexto 7](../../assets/originals/eb19a777fae2d8a9431a8e43281cf1778883bce3c23e898ee23ce7c6ca25fb62.png)
+[Contexto 8](../../assets/originals/0350e685d7e385ad8a8946e5972bef0a0357529ca2e3425ca1aebefbb72390b3.png)
+
