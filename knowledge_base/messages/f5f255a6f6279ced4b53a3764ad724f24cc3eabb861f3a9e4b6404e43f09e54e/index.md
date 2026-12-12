@@ -12851,3 +12851,286 @@ Sílvia Diogo, [2026.12.11 14:51]
 [ Vídeo ]
 ```
 
+## Bloco 545
+
+[Imagem de contexto](../../assets/originals/6bc14c75557f17091eb8ffa641f52cbfbc6bc974b6ad76cbc8bcd201c620ed62.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Sílvia Diogo, [2026.12.11 14:51]
+[ Vídeo ]
+```
+
+## Bloco 546
+
+[Imagem de contexto](../../assets/originals/a87fb2262826204b24169e50664c5b42d4f256c5838216f07d404f0008f655fd.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+## Bloco 547
+
+[Imagem de contexto](../../assets/originals/c2d3d082091d4afeec7fa70bd680dc617519313938a6030ef2bbf9a5cb6935d7.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+## Bloco 548
+
+[Imagem de contexto](../../assets/originals/51911bdc003dd00e45162e1d8bb192a704ca1659ec7da5318173ed52b2e348f5.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 549
+
+[Imagem de contexto](../../assets/originals/b577e0c94af2558c66842f283684204c1d438b911eb86a63ce2c9dadb431cfa9.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 550
+
+[Imagem de contexto](../../assets/originals/b4c1987b3f9d33463862e97913075c0beef5fa9d551dcc5d9cf8a971672ef3c0.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+```
+
+## Bloco 551
+
+[Imagem de contexto](../../assets/originals/0aaf6bbb4fe35bff9b4e8559a2911b86c848ac8505802cc3d966c2cb6fa20674.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 552
+
+[Imagem de contexto](../../assets/originals/00c699062b290822f8d5d292a3eac262fd49e1e278dd85693ed23f0d84bcdf0c.png)
+
+```text
+Sílvia Diogo, [2026.12.11 14:50]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.11 14:50]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
