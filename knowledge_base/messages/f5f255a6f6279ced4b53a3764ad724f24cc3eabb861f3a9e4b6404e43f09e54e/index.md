@@ -7179,3 +7179,129 @@ Salomé, [2026.12.11 20:58]
 normalmente no final
 ```
 
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/d3a6db83d686c11eec0df517957eb2c4f1529483dcf7e4ba63669c9d0e6425a6.png)
+
+```text
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/3777a6f4637cb190c3b36b1fd696801af25d47b5618d7a123f9cf56e7d47d7af.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/e3702675c1fb8d6c30db6f6693fb3b256d65be7d852eddf4e3c6ef8e2a7e60bd.png)
+
+```text
+matheus, [2026.12.11 20:58]
+Quando ele manda o codigo pra resgatar ? Nao estou muito por dentro ainda
+
+Guilherme silva, [2026.12.11 20:58]
+Bom dia
+
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/25707b884728b23f78069ff7e1672290ec622a4815512a222c859336c63edbfd.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Bom dia
+
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/57d81bef4cb46b727fb179749de107460a54b24957770824565dce50405c2391.png)
+
+```text
+Sandra, [2026.12.11 20:58]
+boa noite
+
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
