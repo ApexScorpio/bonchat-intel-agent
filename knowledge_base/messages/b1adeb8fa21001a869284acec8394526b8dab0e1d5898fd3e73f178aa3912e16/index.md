@@ -3713,3 +3713,157 @@ Wilson, [2026.12.11 20:02]
 [ Foto ]
 ```
 
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/63462b31df1046271b8ed415c90c0ff96a8b8bb4765fe9e635b5c0a8a8470061.png)
+
+```text
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/c014b37b3a38b941288972d480dfb40e2762b2ed983c7250c1033e70f7169b34.png)
+
+```text
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/e0627e28ea1c332caf38c207bd41b3f8ca0c44a33c8ee5a07a9d2f6d2cdc349a.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/8497eba1afeacb8d2c2102bed6e2f9c61b03ac7a72ac74ea1f3f7bfa404f438c.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/c114a7bf3651e3a3bedef366d65472706f7dcb2b7a15df8a420e42207e2b6df5.png)
+
+```text
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/965afde899a4b2f9f42d7d01a5aa05664039af6ef790261d6185bdfb0e6e7adc.png)
+
+```text
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/b1822ec43d5ff03876422eba080431b1d116279310312bdbe9765f034353ecca.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/7457511ec76ba83dba7497bf5cac9abbc075776388ea9706927a1608f77ae399.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+```
+
