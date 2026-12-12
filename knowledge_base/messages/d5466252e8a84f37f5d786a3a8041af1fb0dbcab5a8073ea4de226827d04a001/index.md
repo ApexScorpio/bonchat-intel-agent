@@ -6488,3 +6488,206 @@ santos, [2026.12.11 20:28]
 ja
 ```
 
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/7954835f85239fcec72328826794d53122ac094cfbea94ddb55a9365d4a61e35.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+
+Neves, [2026.12.11 20:28]
+não
+
+Sónia Leal, [2026.12.11 20:28]
+Não
+
+Santiago, [2026.12.11 20:28]
+não
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/6fb954b79ceeb55704029fd0c7c5003a64b70b5d9d5de4c8c9fd3fff56d8daa0.png)
+
+```text
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+
+gilliardsoares, [2026.12.11 20:28]
+sim
+
+Jsilva, [2026.12.11 20:28]
+ja
+
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/95e619b4c1e76a1676b48bb6a70a64a6f77569b2a7cd8da822593cc67e782d74.png)
+
+```text
+Nelson Sousa, [2026.12.11 20:28]
+já
+
+ritha, [2026.12.11 20:28]
+ainda não
+
+Doris, [2026.12.11 20:28]
+sim
+
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+
+gilliardsoares, [2026.12.11 20:28]
+sim
+
+Jsilva, [2026.12.11 20:28]
+ja
+
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/761763a585b5600baf2edb463a961bbe23db1349edc06170391d7524a0120eea.png)
+
+```text
+Pedro Barbosa, [2026.12.11 20:28]
+Ainda não
+
+Lucena, [2026.12.11 20:28]
+sim
+
+CelinaG, [2026.12.11 20:28]
+sim
+
+Nelson Sousa, [2026.12.11 20:28]
+já
+
+ritha, [2026.12.11 20:28]
+ainda não
+
+Doris, [2026.12.11 20:28]
+sim
+
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+
+gilliardsoares, [2026.12.11 20:28]
+sim
+
+Jsilva, [2026.12.11 20:28]
+ja
+
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/4060a4e5bafd572bc7e5bfad665984603a8424e99e4c1fb11ce51f18f5da8510.png)
+
+```text
+Dylan M70🇪🇬, [2026.12.11 20:28]
+não
+
+Ana Paula, [2026.12.11 20:28]
+Ainda não
+
+Irlla Magalhães, [2026.12.11 20:28]
+Não
+
+Pedro Barbosa, [2026.12.11 20:28]
+Ainda não
+
+Lucena, [2026.12.11 20:28]
+sim
+
+CelinaG, [2026.12.11 20:28]
+sim
+
+Nelson Sousa, [2026.12.11 20:28]
+já
+
+ritha, [2026.12.11 20:28]
+ainda não
+
+Doris, [2026.12.11 20:28]
+sim
+
+JE Castanheira, [2026.12.11 20:28]
+sim ja
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/adcd36949198e780fbca891ef0c836f775d5e206451734a3c129ea1e71d6c74f.png)
+
+```text
+Kabi Isabel, [2026.12.11 20:28]
+Já
+
+Leituga, [2026.12.11 20:28]
+amanhã
+
+Paula Silva, [2026.12.11 20:28]
+não
+
+Inês Duarte, [2026.12.11 20:28]
+Vou comprar hoje
+
+iris, [2026.12.11 20:28]
+ja
+
+monica abreu, [2026.12.11 20:28]
+Nao
+
+Dylan M70🇪🇬, [2026.12.11 20:28]
+não
+
+Ana Paula, [2026.12.11 20:28]
+Ainda não
+
+Irlla Magalhães, [2026.12.11 20:28]
+Não
+
+Pedro Barbosa, [2026.12.11 20:28]
+Ainda não
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/fce364e71b9c471f50fda5c4144db40349d835abd5d2b460278a77e3542b5ee6.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:24]
+2026 está quase a terminar e 2027 está quase a chegar. Espero que todos entrem em 2027 com uma equipa mais madura, com mais capacidade de execução e mais coesa.
+
+TIMI-Jonathan, [2026.12.11 20:24]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:25]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+TIMI-Jonathan, [2026.12.11 20:28]
+A propósito, a MALL lançou um produto com benefícios. Todos já viram este produto?
+
+Já compraste ou ainda não compraste?
+
+Kabi Isabel, [2026.12.11 20:28]
+Já
+
+Leituga, [2026.12.11 20:28]
+amanhã
+
+Paula Silva, [2026.12.11 20:28]
+não
+
+Inês Duarte, [2026.12.11 20:28]
+Vou comprar hoje
+```
+
