@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T02:33:52.738140",
+  "at": "2026-12-12T02:34:46.291454",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (correcoes carregadas)",
   "target_date": "2026-12-11",
@@ -7,13 +7,18 @@
   "channels": {
     "TIMI-68": {
       "complete": false,
-      "reason": "leitura em curso",
       "read_complete": false,
+      "reason": "inicio do dia confirmado; teste ate a captura, dia ainda aberto",
+      "group_header_verified": true,
       "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
-      "frames": 695,
-      "native_blocks": 695,
-      "native_error_count": 10,
-      "native_text_complete": false
+      "frames": 700,
+      "draft_exported": false,
+      "boundary_review_required": false,
+      "elapsed_seconds": 2999.688,
+      "native_published": true,
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e/index.md",
+      "remote_commit": "f872fd5fbc87b17686df6d74feed4ef6a9b85d0e"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
@@ -157,16 +162,17 @@
     "4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4",
     "dd3a0e09f6cdf7868b101950f2cdcfe3916c4c0a4b0d8105c47a549be56a0496",
     "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77",
-    "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56"
+    "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
+    "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 379,
-    "native_copy_seconds": 2109.653,
+    "native_copy_calls": 384,
+    "native_copy_seconds": 2137.949,
     "reused_frames": 1,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2958.687
+    "elapsed_seconds": 3012.234
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -838,13 +844,7 @@
       "channel": "TIMI--NO.08",
       "frames": 2,
       "captured_at": "2026-12-12T00:02:47.618135"
-    },
-    {
-      "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
-      "channel": "TIMI-68",
-      "frames": 695,
-      "captured_at": "2026-12-12T00:52:16.869897"
     }
   ],
-  "latest_native_commit": "c151434a531beadd729c35df77dec084c8921e3d"
+  "latest_native_commit": "f872fd5fbc87b17686df6d74feed4ef6a9b85d0e"
 }
