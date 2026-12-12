@@ -2131,3 +2131,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a6effaaad584d6a892c23e9fb83915552760a6b07999bdf5d18b4a78fa68aea.png)
 [Contexto 8](../../assets/originals/fa68c174a9db0c823ecd141291c8d715fe02f5add9c61ca36047df6de214cab7.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/f101826e61cf05514a3c56f2c4458ba4147468a1123f91c1bdbf9a393b444fab.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+Nataliya, [2026.12.11 20:17]
+esgotado
+
+Fabiano, [2026.12.11 20:17]
+foi nem 1 segundo esse código kkk
+
+Fabiano, [2026.12.11 20:17]
+é assim msm
+
+Fabiano, [2026.12.11 20:17]
+vamos pra cimaaa
+
+Milene, [2026.12.11 20:17]
+verdade
+
+Fabiano, [2026.12.11 20:17]
+🙏🏽
+
+Luciana Monteiro, [2026.12.11 20:17]
+esgotado
+
+Elsa, [2026.12.11 20:17]
+logo esgotado
+
+Manuel 👑, [2026.12.11 20:17]
+q aconteceu
+
+Tatarovska, [2026.12.11 20:17]
+esgotado
+
+sousa, [2026.12.11 20:18]
+esgotado
+
+Tatyna, [2026.12.11 20:18]
+esgueira
+
+Nataliya, [2026.12.11 20:18]
+uma brincadeira
+
+Rosangela, [2026.12.11 20:18]
+esgotado
+
+lucas henrique, [2026.12.11 20:18]
+Esgotou
+
+Tatyna, [2026.12.11 20:18]
+esgotado
+
+Jorge, [2026.12.11 20:18]
+esgotado
+
+Manuel 👑, [2026.12.11 20:18]
+están a brincar 🙄
+
+lucas henrique, [2026.12.11 20:18]
+Rápido
+
+Jessica, [2026.12.11 20:18]
+Pois é ééeee
+
+Nazária, [2026.12.11 20:18]
+esgotado
+
+paulo h, [2026.12.11 20:18]
+Presente
+
+Selma Paz, [2026.12.11 20:19]
+Nem deu pra ver .. ah nem
+
+Luciana Monteiro, [2026.12.11 20:19]
+boa noite TIMI
+
+Beckham Das Neves, [2026.12.11 20:19]
+Boa noite
+
+Sara Santos, [2026.12.11 20:19]
+Boa noite
+
+AntonioBarreto, [2026.12.11 20:19]
+Boa noite 🌙
+
+Rui, [2026.12.11 20:19]
+Boa noite a todos
+
+Teixeira, [2026.12.11 20:19]
+boa noite a todos
+
+Fernando Martins, [2026.12.11 20:20]
+não há reunião
+
+Jesus, [2026.12.11 20:20]
+tem que ficar atento
+
+Fernando Martins, [2026.12.11 20:20]
+???
+
+Selma Paz, [2026.12.11 20:20]
+Eu estava
+
+olga pitel, [2026.12.11 20:20]
+[ Foto ]
+
+Cunha, [2026.12.11 20:21]
+Eh pá.     ..
+
+Maria, [2026.12.11 20:21]
+Boa noite
+
+Elsa, [2026.12.11 20:21]
+[ Arquivo : VID-20261122-WA0001.mp4 ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa68c174a9db0c823ecd141291c8d715fe02f5add9c61ca36047df6de214cab7.png)
+[Contexto 2](../../assets/originals/295cbd14380ab65dbd2ec937b0ded353497c326585747a45173d813b0d5a5694.png)
+[Contexto 3](../../assets/originals/4318e038671dae68e69c71ca6c0e697eb27a878771e5638dd9eeedf12c12e845.png)
+[Contexto 4](../../assets/originals/fa79cfff10d0913401f3d9100543a02ad72c812fab79303a7aaa951c92958422.png)
+[Contexto 5](../../assets/originals/fc674a55ebf348cfd2bd0fcc5315be58754b09d7128c25f0c093cc45fecde20d.png)
+[Contexto 6](../../assets/originals/b0facc749654accd99bfddfd306d03c0e1b1df6b550f3a827c7f6216cad80427.png)
+[Contexto 7](../../assets/originals/45bf385c19b0cea444e684f3b4069b21b327bcc712d32393305f7c163c363420.png)
+[Contexto 8](../../assets/originals/f101826e61cf05514a3c56f2c4458ba4147468a1123f91c1bdbf9a393b444fab.png)
+
