@@ -5638,3 +5638,31 @@ EstrelaAnibal, [2026.12.11 16:38]
 [ Foto ]
 ```
 
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/fee449e3cb295698a3b240bf600101cbcf04d048d3bc91a3294890188db3e32d.png)
+
+```text
+Joao Claudio P., [2026.12.11 16:37]
+E como aceder Timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+```
+
