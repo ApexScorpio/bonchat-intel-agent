@@ -5520,3 +5520,102 @@ Theodore, [2026.12.11 21:08]
 Ao mesmo tempo, é preciso aprender a organizar jantares, encontros de amigos e pequenas reuniões de formação, para que os amigos interessados tenham a oportunidade de conhecer a TIMI cara a cara.
 ```
 
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/18ed91d1839e403004570fbe0acabc61ce3c49544fd10c1bdac3cef2a059f148.png)
+
+```text
+Theodore, [2026.12.11 21:05]
+O verdadeiro crescimento de uma equipa não consiste apenas no aumento do número de membros; mais importante ainda é que cada pessoa consiga dominar os métodos, definir objetivos claros e encontrar gradualmente a sua própria direção de desenvolvimento.
+
+Theodore, [2026.12.11 21:06]
+Por isso, esta noite vou partilhar com todos um tema importante: os três passos do crescimento — da participação experimental à promoção a agente.
+
+Theodore, [2026.12.11 21:07]
+Primeiro passo: aproveitar a atividade de experiência de três dias por 100 dólares para iniciar o caminho do desenvolvimento.
+
+Theodore, [2026.12.11 21:07]
+Para os parceiros que acabaram de conhecer a TIMI, a atividade de experiência de três dias por 100 dólares pode servir como ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/f3bcebc29643f25f60adc3b68b23537c64a48169170fae201a6afab9965b803b.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+A entrada de novos parceiros trouxe uma nova dinâmica e, ao mesmo tempo, significa que precisamos de assumir mais responsabilidades.
+
+Theodore, [2026.12.11 21:05]
+Para os novos, talvez ainda não esteja claro por onde começar; para os parceiros que já entraram há algum tempo, também é preciso pensar em como superar-se, formar novos membros e dinamizar a equipa.
+
+Theodore, [2026.12.11 21:05]
+O verdadeiro crescimento de uma equipa não consiste apenas no aumento do número de membros; mais importante ainda é que cada pessoa consiga dominar os métodos, definir objetivos claros e encontrar gradualmente a sua própria direção de desenvolvimento.
+
+Theodore, [2026.12.11 21:06]
+Por isso, esta noite vou partilhar com todos um tema importante: os três passos do crescimento — da participação experimental à promoção a agente.
+
+Theodore, [2026.12.11 21:07]
+Primeiro passo: aproveitar a atividade de experiência de três dias por 100 dólares para iniciar o caminho do desenvolvimento.
+
+Theodore, [2026.12.11 21:07]
+Para os parceiros que acabaram de conhecer a TIMI, a atividade de experiência de três dias por 100 dólares pode servir como ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/eac8a6955b302ee2d07d6db9f9aaf99f9a1e51f5ce2860adffa87f6b52954191.png)
+
+```text
+Theodore, [2026.12.11 21:03]
+É um prazer voltar a reunir-nos com todos esta noite.
+
+Theodore, [2026.12.11 21:03]
+Ultimamente, a equipa tem recebido muitos membros novos e tem vindo a crescer continuamente.
+
+Theodore, [2026.12.11 21:04]
+A entrada de novos parceiros trouxe uma nova dinâmica e, ao mesmo tempo, significa que precisamos de assumir mais responsabilidades.
+
+Theodore, [2026.12.11 21:05]
+Para os novos, talvez ainda não esteja claro por onde começar; para os parceiros que já entraram há algum tempo, também é preciso pensar em como superar-se, formar novos membros e dinamizar a equipa.
+
+Theodore, [2026.12.11 21:05]
+O verdadeiro crescimento de uma equipa não consiste apenas no aumento do número de membros; mais importante ainda é que cada pessoa consiga dominar os métodos, definir objetivos claros e encontrar gradualmente a sua própria direção de desenvolvimento.
+
+Theodore, [2026.12.11 21:06]
+Por isso, esta noite vou partilhar com todos um tema importante: os três passos do crescimento — da participação experimental à promoção a agente.
+
+Theodore, [2026.12.11 21:07]
+Primeiro passo: aproveitar a atividade de experiência de três dias por 100 dólares para iniciar o caminho do desenvolvimento.
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/61ef362586ca5de2551be0afc3cf1e28becefbc52b97f399f309f4ea92c99fe2.png)
+
+```text
+Theodore, [2026.12.11 21:00]
+Boa noite a todos os parceiros!
+
+Theodore, [2026.12.11 21:01]
+Esta noite ainda não há muitos parceiros a participar na reunião do grupo. Peço a todos que se avisem uns aos outros e notifiquem atempadamente os membros das equipas, para garantir que todos possam participar pontualmente. Durante a reunião, vou acompanhar a participação através de votações; espero que todos deem importância à reunião desta noite e colaborem ativamente!
+
+Theodore, [2026.12.11 21:03]
+É um prazer voltar a reunir-nos com todos esta noite.
+
+Theodore, [2026.12.11 21:03]
+Ultimamente, a equipa tem recebido muitos membros novos e tem vindo a crescer continuamente.
+
+Theodore, [2026.12.11 21:04]
+A entrada de novos parceiros trouxe uma nova dinâmica e, ao mesmo tempo, significa que precisamos de assumir mais responsabilidades.
+
+Theodore, [2026.12.11 21:05]
+Para os novos, talvez ainda não esteja claro por onde começar; para os parceiros que já entraram há algum tempo, também é preciso pensar em como superar-se, formar novos membros e dinamizar a equipa.
+```
+
