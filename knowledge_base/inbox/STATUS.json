@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T00:01:56.426398",
+  "at": "2026-12-12T00:02:14.829701",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (sobreposicao corrigida)",
   "target_date": "2026-12-11",
@@ -112,13 +112,14 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "leitura em curso",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "4bd98e665d47d4803ba3f4be723719e2d8d66fb43f16e1565598f61380e828a9",
       "frames": 11,
       "native_blocks": 11,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_SEARCH_FOCUS_NOT_CONFIRMED"
     },
     "TIMI-68": {
       "complete": false,
@@ -147,7 +148,7 @@
     "native_copy_seconds": 239.218,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 496.797
+    "elapsed_seconds": 515.203
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
