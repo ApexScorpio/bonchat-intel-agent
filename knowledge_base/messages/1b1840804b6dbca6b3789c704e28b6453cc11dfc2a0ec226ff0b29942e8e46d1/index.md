@@ -3366,3 +3366,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5ac262730e0a01c3c89f7f093b6233fcde14e9ffbd7862562fd9c9304561de8.png)
 [Contexto 8](../../assets/originals/b878bc81515239415413e38b5d604efc5a7e9fe6dabcf1797c098c2ff2d162e6.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/5de2e8ef108ee9c0b563fb1fad59215a298bea9c141200977cd18754204fee3a.png)
+
+```text
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b878bc81515239415413e38b5d604efc5a7e9fe6dabcf1797c098c2ff2d162e6.png)
+[Contexto 2](../../assets/originals/57db10fbeea67d78eb2c27e9dc389f7533bd49bbb73f1c7781a5fb8533aa16bc.png)
+[Contexto 3](../../assets/originals/f2b735d180ea691b37be318f5780f09c5988f44e68c61f48c2d8756d7374d05d.png)
+[Contexto 4](../../assets/originals/90ccc4743b90725a4652bfa5f4e46b43991c822e247eac84f7f22fc444ad29f1.png)
+[Contexto 5](../../assets/originals/5eed1f0822e5ed043ed122d43cb1de98729ead543d9480887ff2c741514dbe1b.png)
+[Contexto 6](../../assets/originals/768e0792ae0844dfc2379e701e514cba0401f4c80f74c3e65e965f31d7634001.png)
+[Contexto 7](../../assets/originals/5d72d2860b8ac47ce52626b5211d9d1fc41da3e6df27644873e6b16f002d0a1c.png)
+[Contexto 8](../../assets/originals/5de2e8ef108ee9c0b563fb1fad59215a298bea9c141200977cd18754204fee3a.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/eb77c80703c6313676732413ba0f8cc18c627d7da84bb5ba5f00201c1828733d.png)
+
+```text
+Callifo, [2026.12.11 10:39]
+[ Foto ]
+
+Manuella Pollo, [2026.12.11 10:40]
+bom dia
+
+Victor De Avila, [2026.12.11 10:40]
+Bonjour! Ainda não entendi direito como funciona para participar… Fiz a aquisição da minha bike há 10 dias, então não sei se já estou apto a participar
+
+Nadisonc7, [2026.12.11 10:42]
+bom dia
+
+José André, [2026.12.11 10:42]
+Preciso depositar?
+
+Inês, [2026.12.11 10:43]
+[ Foto ]
+
+Bernardo, [2026.12.11 10:45]
+Boa tarde preciso de ajuda, esqueci-me da palavra pass do Timi mall como faço pra recuperar?
+
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5de2e8ef108ee9c0b563fb1fad59215a298bea9c141200977cd18754204fee3a.png)
+[Contexto 2](../../assets/originals/5a9454f5520feffd45496a1272a0cfae86188e39dac4cb5896a3faded0ffe62b.png)
+[Contexto 3](../../assets/originals/be3627fa6c0635759f4532829b4157c8cfd1a8fe71e65a5d56ac40c4a3453d3b.png)
+[Contexto 4](../../assets/originals/cf27e21118a7d19693ed9cc9645a6125bc034d3cadc276c92ed429534b1f0be2.png)
+[Contexto 5](../../assets/originals/334a6730a9758df0fb4659814660cfca07b7cee04c25db56b26a5ec580a4daa8.png)
+[Contexto 6](../../assets/originals/c3082d9c503b95f33896929bcf0ccfa5fa112f9db913a9f2b347304a1b2b474f.png)
+[Contexto 7](../../assets/originals/5be92b7598cc775c578f18767b25e01b1e79363ab59d7cc4256356e412ff8abb.png)
+[Contexto 8](../../assets/originals/eb77c80703c6313676732413ba0f8cc18c627d7da84bb5ba5f00201c1828733d.png)
+
