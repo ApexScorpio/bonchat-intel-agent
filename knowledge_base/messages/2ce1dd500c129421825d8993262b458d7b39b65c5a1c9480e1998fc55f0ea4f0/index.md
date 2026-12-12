@@ -1985,3 +1985,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/113600f3ffa5789ae1b66397b19d50e4054782c62317faae5fa43aa3db8db573.png)
 [Contexto 8](../../assets/originals/03d60db33dcd88311bec47ef19e7df39f2fcfd3d83b3f6829c0e5efb4d0df8f7.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/a7a995314d1af4ea50d6be6795c84bdfe5f2d7c41dc2c84a70e46e62c7c05475.png)
+
+```text
+Jesus, [2026.12.11 20:23]
+[ Foto ]
+
+Vieira, [2026.12.11 20:23]
+boa noite
+
+micaela jimenez, [2026.12.11 20:24]
+Boa noite
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Dahnert, [2026.12.11 20:24]
+boa noite qual é o código de hoje a noite?
+
+Jorgedias, [2026.12.11 20:24]
+[ Foto ]
+
+sandra, [2026.12.11 20:24]
+Oi, que horas vai ser a reunião?
+
+Jesus, [2026.12.11 20:25]
+21h
+
+Eliete, [2026.12.11 20:25]
+boa noite
+
+lopes, [2026.12.11 20:25]
+é em que grupo
+
+Alessandro, [2026.12.11 20:25]
+boas
+
+frances, [2026.12.11 20:25]
+ok
+
+Eugerio, [2026.12.11 20:26]
+Boa noite
+
+luzannyr, [2026.12.11 20:26]
+Boa noite
+
+Nataliya, [2026.12.11 20:27]
+estava escrito hoje às 20.00 no grupo 08
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+joaquim, [2026.12.11 20:27]
+Boa noite
+
+Tiago, [2026.12.11 20:28]
+esta tendo reunião
+
+Anna, [2026.12.11 20:28]
+O código foi igual fumaça
+
+Anna, [2026.12.11 20:28]
+Kkkkk
+
+Francisca, [2026.12.11 20:30]
+Boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abf22c34b1d50159d34080b3e1e2f024390f078bfb65580598fbff80780cde85.png)
+[Contexto 2](../../assets/originals/c83a612ace797dd1ca8b36e119f28f0bcf177499778c89339f64174b4c3cccca.png)
+[Contexto 3](../../assets/originals/f17ae9d79add1bec97d86f9b49d4b9241212bd9895dd8d9c4ec1654ecbce3e6b.png)
+[Contexto 4](../../assets/originals/6f8a3691d4cef02357f1057307bb7c2c5a66d414b62e9c1905867d9dc79ff881.png)
+[Contexto 5](../../assets/originals/cb73adf80bd852e6b5a2a46eda4453b667a757ca200ceb87b533bd4d9be767e2.png)
+[Contexto 6](../../assets/originals/afb00d0caa90d5b2af2bfca6264a0d66cbdf79fe79256bc1a2694229c3ed1aa5.png)
+[Contexto 7](../../assets/originals/aeec0fdae91b4717c693c4665bf5f5b4355d8b0f97a6bff52d0227601c6c9f2d.png)
+[Contexto 8](../../assets/originals/a7a995314d1af4ea50d6be6795c84bdfe5f2d7c41dc2c84a70e46e62c7c05475.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/fa68c174a9db0c823ecd141291c8d715fe02f5add9c61ca36047df6de214cab7.png)
+
+```text
+Selma Paz, [2026.12.11 20:20]
+Eu estava
+
+olga pitel, [2026.12.11 20:20]
+[ Foto ]
+
+Cunha, [2026.12.11 20:21]
+Eh pá.     ..
+
+Maria, [2026.12.11 20:21]
+Boa noite
+
+Elsa, [2026.12.11 20:21]
+[ Arquivo : VID-20261122-WA0001.mp4 ]
+
+Manuel 👑, [2026.12.11 20:21]
+Theodore q aconteceu con u código
+
+matheus, [2026.12.11 20:22]
+Boa noite
+
+Dudinha, [2026.12.11 20:22]
+☝️☝️☝️☝️☝️☝️
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+maria galopim, [2026.12.11 20:22]
+boa noite
+
+luis, [2026.12.11 20:22]
+boa noite
+
+Silva, [2026.12.11 20:22]
+boa noite
+
+Sergio Santos, [2026.12.11 20:22]
+[ Foto ]
+
+Jesus, [2026.12.11 20:23]
+[ Foto ]
+
+Vieira, [2026.12.11 20:23]
+boa noite
+
+micaela jimenez, [2026.12.11 20:24]
+Boa noite
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cca92cb23dffb62cb33f93c47d8cd2ffdd681f739df29a6b0db0323b3571b537.png)
+[Contexto 2](../../assets/originals/8b4c28dc6d61267802da0cd6dad58071a264196b9e05318f891aa74e962a2c1b.png)
+[Contexto 3](../../assets/originals/b9844f652161534cc00851a50994f7493fefed88d76c2f5e2a9bf17666e653ff.png)
+[Contexto 4](../../assets/originals/631fd04e3aabcef603b5636ea9b8fa10a8519f6eac7b930fe74d4ceada149ea6.png)
+[Contexto 5](../../assets/originals/0b570b31edf6d6d5fed594a1ff0b5e325fc467ed448ee286ff5654b35df311c2.png)
+[Contexto 6](../../assets/originals/8c2ab414f41bbd7d53bcc1b425456f11d5bb7e041585875ca32456d3c176477b.png)
+[Contexto 7](../../assets/originals/6a6effaaad584d6a892c23e9fb83915552760a6b07999bdf5d18b4a78fa68aea.png)
+[Contexto 8](../../assets/originals/fa68c174a9db0c823ecd141291c8d715fe02f5add9c61ca36047df6de214cab7.png)
+
