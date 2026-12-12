@@ -216,3 +216,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7f392420810dd83fb46dda0253109ab24552d30047e2471c937b60680d9e9598.png)
 [Contexto 8](../../assets/originals/6d4f3126812f4eb641f35ca091483f1f41f6738ba3eaac11e23fe73e29df1d0f.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/1ee69dd4c21114ba993c5b1197ad5435bbdf04d9bfcde1cf947cb5d0b567518f.png)
+
+```text
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Léu, [2026.12.11 22:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 22:15]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d4f3126812f4eb641f35ca091483f1f41f6738ba3eaac11e23fe73e29df1d0f.png)
+[Contexto 2](../../assets/originals/9521c1c1873f4e51f2f5dc2282177678f9a842742cce827570bb28d5b2c5d448.png)
+[Contexto 3](../../assets/originals/c0a066d9f36701f8a93152bf3bc7db7d8b0d82d03b26490dcd40b5bf6bf4da4a.png)
+[Contexto 4](../../assets/originals/cdc7494774787da7b5accf24edf63e2687b359c3472644d6b4102d149e783e71.png)
+[Contexto 5](../../assets/originals/4f23f08fb457938b7e2981a61deda60bc64a85d68aea6656731aeef2187a56ec.png)
+[Contexto 6](../../assets/originals/955ee54e50316345365df7425c99f777c3ec7d6ec645dde26091b0e7ad54f1b9.png)
+[Contexto 7](../../assets/originals/e3ca5c2280b8ea70185c05c29e37d09f44090f458fd8c15644a0c7f9c0bf77ef.png)
+[Contexto 8](../../assets/originals/1ee69dd4c21114ba993c5b1197ad5435bbdf04d9bfcde1cf947cb5d0b567518f.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/3bb71fc6d839c6b0dab71e66ae1844e0bb0391d35cd75cd2805341a56e36fc68.png)
+
+```text
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+Marques, [2026.12.11 21:52]
+Fiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. 
+Alguém na mesma situação.
+
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+
+Branca Correia, [2026.12.11 21:54]
+😃
+
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ee69dd4c21114ba993c5b1197ad5435bbdf04d9bfcde1cf947cb5d0b567518f.png)
+[Contexto 2](../../assets/originals/267e1022168ccd592bab44b179c65798809bbcbf776ced0e6c76a9f355c40dc5.png)
+[Contexto 3](../../assets/originals/5ad2f1ad79ecbb6eff99649ac557e90a958c2c77e961b649330ad023a67b03eb.png)
+[Contexto 4](../../assets/originals/eed31f28fc1bbc76572f7950423272d98ffa4ca594add3f15a7ca60b9e7034a7.png)
+[Contexto 5](../../assets/originals/2c78269d8f56f541ff074682b5a67074e82a262f99e7aa3622491bbd6b7c9840.png)
+[Contexto 6](../../assets/originals/68e5312eb0c5d8e3ca59a0369c4f8a85096ecd10aec6cb4b928d4816915c42e7.png)
+[Contexto 7](../../assets/originals/41764871da377bae44ec4bbb50669dfdfed5c846342a68c2026eea4e463e04eb.png)
+[Contexto 8](../../assets/originals/3bb71fc6d839c6b0dab71e66ae1844e0bb0391d35cd75cd2805341a56e36fc68.png)
+
