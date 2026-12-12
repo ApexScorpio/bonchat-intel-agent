@@ -3742,3 +3742,249 @@ sergio, [2026.12.11 20:35]
 Já vi, vou comprar
 ```
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/eb265c6c5105c67e53389c702665bdd5bf4cc85f3aa4c0e462588fcda5e98033.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+
+Elsa, [2026.12.11 20:35]
+Obrigado pela reunião 🤝
+
+Manuel, [2026.12.11 20:35]
+Não estou conseguindo perceber  este sorteio
+
+Luísa, [2026.12.11 20:35]
+Obrigada pela reunião
+
+mneves, [2026.12.11 20:35]
+Obrigado !!
+
+Costalonga, [2026.12.11 20:35]
+parabens as vencedores
+
+Daisy, [2026.12.11 20:35]
+Obrigada pela reunião
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/0229ebc114eb12d5ba077abbf522faa14a151a900d4f81a9df79caf7fb536f92.png)
+
+```text
+Mónica Pinheiro, [2026.12.11 20:35]
+ótimo reunião Jonathan
+
+Lanoria, [2026.12.11 20:35]
+Obrigada
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+
+Elsa, [2026.12.11 20:35]
+Obrigado pela reunião 🤝
+
+Manuel, [2026.12.11 20:35]
+Não estou conseguindo perceber  este sorteio
+
+Luísa, [2026.12.11 20:35]
+Obrigada pela reunião
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/cf8ce6b7d35fd04c47826699fb33f85528e9a6c4426accf15086600de6808d20.png)
+
+```text
+Andrei Marjineanu, [2026.12.11 20:35]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:35]
+obrigada
+
+sergio, [2026.12.11 20:35]
+Sim
+
+Mónica Pinheiro, [2026.12.11 20:35]
+ótimo reunião Jonathan
+
+Lanoria, [2026.12.11 20:35]
+Obrigada
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/8667ce206d86db2debe48363b2593a14cc1f47923b48a1bf4cdf5f0c63d8e2f9.png)
+
+```text
+Danny, [2026.12.11 20:35]
+muito obrigado
+
+soares, [2026.12.11 20:35]
+Obrigada
+
+Agnalda, [2026.12.11 20:35]
+Já não cheguei a tempo, infelizmente
+
+Andrei Marjineanu, [2026.12.11 20:35]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:35]
+obrigada
+
+sergio, [2026.12.11 20:35]
+Sim
+
+Mónica Pinheiro, [2026.12.11 20:35]
+ótimo reunião Jonathan
+
+Lanoria, [2026.12.11 20:35]
+Obrigada
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/717307014a9ea50e1f8553e949b57b7127237f6b0f61fc5edaab2cc65ae2df57.png)
+
+```text
+Silvia Marjineanu, [2026.12.11 20:34]
+obrigada
+
+joao, [2026.12.11 20:34]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:34]
+ok
+
+Danny, [2026.12.11 20:35]
+muito obrigado
+
+soares, [2026.12.11 20:35]
+Obrigada
+
+Agnalda, [2026.12.11 20:35]
+Já não cheguei a tempo, infelizmente
+
+Andrei Marjineanu, [2026.12.11 20:35]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:35]
+obrigada
+
+sergio, [2026.12.11 20:35]
+Sim
+
+Mónica Pinheiro, [2026.12.11 20:35]
+ótimo reunião Jonathan
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/311e4a15ff1cd286dfa2f552b75efbf2cfe72f2b567e73016ca596fe91a8f021.png)
+
+```text
+olga pitel, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Albertina, [2026.12.11 20:34]
+Obrigada pela a reunião e desejo uma boa noite para todos
+
+Rui Santos, [2026.12.11 20:34]
+Obrigado
+
+Ildo Antonio, [2026.12.11 20:34]
+Gostei
+
+Diana Pereira, [2026.12.11 20:34]
+Obrigado
+
+Silvia Marjineanu, [2026.12.11 20:34]
+obrigada
+
+joao, [2026.12.11 20:34]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:34]
+ok
+
+Danny, [2026.12.11 20:35]
+muito obrigado
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/0227f24faf60e4e65a0507ad336e47547b4262bec9e848618e8f007e34598233.png)
+
+```text
+natalia, [2026.12.11 20:34]
+Obrigada pela reunião
+
+Micaela, [2026.12.11 20:34]
+óptima reunião obrigada Jhonatan
+
+Joelma, [2026.12.11 20:34]
+Boa noite
+
+Danny, [2026.12.11 20:34]
+vamos pra cima
+
+Sayuri - Assistente, [2026.12.11 20:34]
+👏🏻👏🏻👏🏻
+
+Dinis, [2026.12.11 20:34]
+obrigado pela reunião grande chefe pela sua atenção e disponibilidade
+
+olga pitel, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Albertina, [2026.12.11 20:34]
+Obrigada pela a reunião e desejo uma boa noite para todos
+
+Rui Santos, [2026.12.11 20:34]
+Obrigado
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/a4ff1ce2f6ede117fe7035256c9231a145f7cee2d31665c5bbb6b9652b1e3d18.png)
+
+```text
+Danny, [2026.12.11 20:34]
+muito obrigado
+
+Felix De Jesus Cardoso, [2026.12.11 20:34]
+Boa noite
+
+Manuel, [2026.12.11 20:34]
+Eu consegui ajuda 2 membros da minha Equipa entraram 3 parceiros
+
+Joelma, [2026.12.11 20:34]
+Obrigada
+
+Niine, [2026.12.11 20:34]
+obrigada ☺️
+
+Sacramento, [2026.12.11 20:34]
+oba
+
+natalia, [2026.12.11 20:34]
+Obrigada pela reunião
+
+Micaela, [2026.12.11 20:34]
+óptima reunião obrigada Jhonatan
+
+Joelma, [2026.12.11 20:34]
+Boa noite
+
+Danny, [2026.12.11 20:34]
+vamos pra cima
+```
+
