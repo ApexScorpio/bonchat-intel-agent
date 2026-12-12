@@ -2517,3 +2517,249 @@ Denis Cabral, [2026.12.11 21:41]
 [ Foto ]
 ```
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/c485ee91516bc3d7055ae2906f9800eddcb671c1919601b5eece044e5ec85012.png)
+
+```text
+FabioPires, [2026.12.11 21:41]
+[ Foto ]
+
+Sónia, [2026.12.11 21:41]
+Obrigada,  até amanhã
+
+olga pitel, [2026.12.11 21:41]
+0.74
+
+Roque, [2026.12.11 21:41]
+0.07
+
+joao pedro, [2026.12.11 21:41]
+obrigado pela reunião
+
+Nezinho_fonseca, [2026.12.11 21:41]
+0.44
+
+YARA VARELA, [2026.12.11 21:41]
+Boa noite, obrigada pela reunião
+
+FabioPires, [2026.12.11 21:41]
+0.03 kkkkk
+
+Santos, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Carlos Sousa, [2026.12.11 21:41]
+o.35
+
+Suely Domingues, [2026.12.11 21:41]
+Muito obrigado Theodore, reunião ótima
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/63bd367bfb7f912949c40d31e817b1e0866e847cfb14d0c441e07771ea4409bf.png)
+
+```text
+FabioPires, [2026.12.11 21:41]
+[ Foto ]
+
+Sónia, [2026.12.11 21:41]
+Obrigada,  até amanhã
+
+olga pitel, [2026.12.11 21:41]
+0.74
+
+Roque, [2026.12.11 21:41]
+0.07
+
+joao pedro, [2026.12.11 21:41]
+obrigado pela reunião
+
+Nezinho_fonseca, [2026.12.11 21:41]
+0.44
+
+YARA VARELA, [2026.12.11 21:41]
+Boa noite, obrigada pela reunião
+
+FabioPires, [2026.12.11 21:41]
+0.03 kkkkk
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/d81b29410fb37cd369edffa254b992e306000438811a053c1ca13c7434327c5f.png)
+
+```text
+FabioPires, [2026.12.11 21:41]
+[ Foto ]
+
+Sónia, [2026.12.11 21:41]
+Obrigada,  até amanhã
+
+olga pitel, [2026.12.11 21:41]
+0.74
+
+Roque, [2026.12.11 21:41]
+0.07
+
+joao pedro, [2026.12.11 21:41]
+obrigado pela reunião
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/c761aef7553e8df0c3ec7613332cf1386a570b735232f9bd860f5b72a7aad544.png)
+
+```text
+Fatima Carvalho, [2026.12.11 21:41]
+[ Foto ]
+
+FabioPires, [2026.12.11 21:41]
+[ Foto ]
+
+Sónia, [2026.12.11 21:41]
+Obrigada,  até amanhã
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/a95789b8ab3b0544361ceeb9c0a5a579e7ef7791ac151541c7b35f2827f5870c.png)
+
+```text
+mariana, [2026.12.11 21:41]
+0.7 obrigada por mais uma boa reunião!
+
+Said Ali, [2026.12.11 21:41]
+Obrigada pela reunião Theodore 😊🚴🙋
+
+carla, [2026.12.11 21:41]
+0.54
+
+Fatima Carvalho, [2026.12.11 21:41]
+[ Foto ]
+
+FabioPires, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/43f1863cefd2d9b747ae8c78c739b5eff0697a40e789d9619e0a7cad90b9831d.png)
+
+```text
+João Batista, [2026.12.11 21:41]
+Já estou desenvolvendo minha equipa e faço algumas reuniões com eles. Sempre procurando melhorar. Excelente reunião Theodore. sem falar os benefícios que estão disponíveis para ajudar
+
+Amaral, [2026.12.11 21:41]
+Excelente
+
+Braz, [2026.12.11 21:41]
+0.02 
+obrigada
+
+mariana, [2026.12.11 21:41]
+0.7 obrigada por mais uma boa reunião!
+
+Said Ali, [2026.12.11 21:41]
+Obrigada pela reunião Theodore 😊🚴🙋
+
+carla, [2026.12.11 21:41]
+0.54
+
+Fatima Carvalho, [2026.12.11 21:41]
+[ Foto ]
+
+FabioPires, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/6f5e5737c538759c5736082f40ee2d844531ca3859812f9d4fffda4c0ba01f0d.png)
+
+```text
+Marcelino, [2026.12.11 21:41]
+Só consegui chegar agora...
+
+Olinda, [2026.12.11 21:41]
+obrigada Sr Theodore
+
+João Batista, [2026.12.11 21:41]
+Já estou desenvolvendo minha equipa e faço algumas reuniões com eles. Sempre procurando melhorar. Excelente reunião Theodore. sem falar os benefícios que estão disponíveis para ajudar
+
+Amaral, [2026.12.11 21:41]
+Excelente
+
+Braz, [2026.12.11 21:41]
+0.02 
+obrigada
+
+mariana, [2026.12.11 21:41]
+0.7 obrigada por mais uma boa reunião!
+
+Said Ali, [2026.12.11 21:41]
+Obrigada pela reunião Theodore 😊🚴🙋
+
+carla, [2026.12.11 21:41]
+0.54
+
+Fatima Carvalho, [2026.12.11 21:41]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/f3d775b4b5615bef6e1a2d48c4e5524f0a2f28a992e42ab07e1e670cd51edd55.png)
+
+```text
+Miguel, [2026.12.11 21:41]
+[ Foto ]
+
+Marcelino, [2026.12.11 21:41]
+Só consegui chegar agora...
+
+Olinda, [2026.12.11 21:41]
+obrigada Sr Theodore
+
+João Batista, [2026.12.11 21:41]
+Já estou desenvolvendo minha equipa e faço algumas reuniões com eles. Sempre procurando melhorar. Excelente reunião Theodore. sem falar os benefícios que estão disponíveis para ajudar
+
+Amaral, [2026.12.11 21:41]
+Excelente
+
+Braz, [2026.12.11 21:41]
+0.02 
+obrigada
+
+mariana, [2026.12.11 21:41]
+0.7 obrigada por mais uma boa reunião!
+
+Said Ali, [2026.12.11 21:41]
+Obrigada pela reunião Theodore 😊🚴🙋
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/192d5c69564c7dc72b3995ec0613e5159e4100eca3aee21bbd1891f771ea4fa2.png)
+
+```text
+Neuza Alexandra, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Miguel, [2026.12.11 21:41]
+[ Foto ]
+
+Marcelino, [2026.12.11 21:41]
+Só consegui chegar agora...
+
+Olinda, [2026.12.11 21:41]
+obrigada Sr Theodore
+
+João Batista, [2026.12.11 21:41]
+Já estou desenvolvendo minha equipa e faço algumas reuniões com eles. Sempre procurando melhorar. Excelente reunião Theodore. sem falar os benefícios que estão disponíveis para ajudar
+
+Amaral, [2026.12.11 21:41]
+Excelente
+```
+
