@@ -1071,3 +1071,165 @@ FabioPires, [2026.12.11 20:11]
 Boa noite
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/037423e59be6bec960b5cfe3e84722c09bc424068a55e9e17b69a29c302770af.png)
+
+```text
+Daisy, [2026.12.11 19:27]
+Boa noite
+
+Daisy, [2026.12.11 19:27]
+Salário recebido. Obrigada 🙏
+
+Bob, [2026.12.11 19:31]
+Eu ainda nao recebi nada 😭😭😭
+
+Bob, [2026.12.11 19:32]
+Quero o meu salario kkk 😭😭😭
+
+Alicia, [2026.12.11 19:38]
+Recebi obrigada
+
+stanley alberto, [2026.12.11 19:40]
+Salario recibido
+
+Svitlana, [2026.12.11 19:45]
+Recebido salário, obrigado.
+
+Alis, [2026.12.11 19:47]
+Não recebi ainda
+
+Cristiana Calixto, [2026.12.11 19:48]
+já recebi o meu
+
+Marcia, [2026.12.11 19:52]
+recebi
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/50249a241acfe95dee8a36f94b56233095a3ea6df4ed6ecae3d321b3a0cb9186.png)
+
+```text
+Theodore, [2026.12.11 18:54]
+Chefes, já todos receberam o salário? Se não receberam, avisem-me para tratar disso.
+
+Além disso, hoje há reunião de agentes no grupo de elite, não faltem! Também podem participar no sorteio e ganhar um iPhone 18.
+
+Avisem uns aos outros! A reunião é às 20:00 (hora de Portugal).
+
+Nuno Rebelo, [2026.12.11 18:59]
+recebi obrigado theodore
+
+Paula Ferreira, [2026.12.11 19:15]
+Recebi hoje o meu primeiro salário. Obrigado
+
+Freitas, [2026.12.11 19:20]
+boa noite . meu salário já entrou, obrigado
+
+Svetlana Percic, [2026.12.11 19:26]
+Já recebi o meu salário, obrigada 🙏
+
+Daisy, [2026.12.11 19:27]
+Boa noite
+
+Daisy, [2026.12.11 19:27]
+Salário recebido. Obrigada 🙏
+
+Bob, [2026.12.11 19:31]
+Eu ainda nao recebi nada 😭😭😭
+
+Bob, [2026.12.11 19:32]
+Quero o meu salario kkk 😭😭😭
+
+Alicia, [2026.12.11 19:38]
+Recebi obrigada
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/61376fb834f152bcbf2e6d2751af92b65e5ada2f43bbb339f45bd08dd3272432.png)
+
+```text
+Eduardo Pita, [2026.12.11 18:16]
+[ Foto ]
+
+Theodore, [2026.12.11 18:54]
+Chefes, já todos receberam o salário? Se não receberam, avisem-me para tratar disso.
+
+Além disso, hoje há reunião de agentes no grupo de elite, não faltem! Também podem participar no sorteio e ganhar um iPhone 18.
+
+Avisem uns aos outros! A reunião é às 20:00 (hora de Portugal).
+
+Nuno Rebelo, [2026.12.11 18:59]
+recebi obrigado theodore
+
+Paula Ferreira, [2026.12.11 19:15]
+Recebi hoje o meu primeiro salário. Obrigado
+
+Freitas, [2026.12.11 19:20]
+boa noite . meu salário já entrou, obrigado
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/0e5eabf6741071e9b83af54301e85b5e0be332ff62d4a047ef79e036d034ae27.png)
+
+```text
+Eduardo Pita, [2026.12.11 18:16]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:16]
+[ Foto ]
+
+Theodore, [2026.12.11 18:54]
+Chefes, já todos receberam o salário? Se não receberam, avisem-me para tratar disso.
+
+Além disso, hoje há reunião de agentes no grupo de elite, não faltem! Também podem participar no sorteio e ganhar um iPhone 18.
+
+Avisem uns aos outros! A reunião é às 20:00 (hora de Portugal).
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/c22c0681d28c32953753112ec9b219d09c243ad74c7a8e86c419bcc240989ac4.png)
+
+```text
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Diana Pereira, [2026.12.11 18:15]
+Sim
+
+Eduardo Pita, [2026.12.11 18:16]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:16]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/d1a8f0c89e5cd62f41ba81f782503e0a9461a8a65ac9d5b141ba1aa0c94b073b.png)
+
+```text
+Theodore, [2026.12.11 18:13]
+[ Vídeo ]
+
+Theodore, [2026.12.11 18:13]
+A excelente agente de Aveiro, Claudilene, alcançou o seu objectivo e ganhou um iPhone 18 novinho em folha! Cliquem para ver o vídeo e conhecer o esforço e os resultados que alcançou. Todos devem definir claramente os seus objectivos e dar o máximo para alcançarem a próxima meta!
+
+Diana Pereira, [2026.12.11 18:15]
+Sim
+
+Eduardo Pita, [2026.12.11 18:16]
+Mais um levantamento feito com sucesso! 🙏🏻
+Agradeço ao meu gestor Theodore e agradeço à TIMI. 🙌🏻
+
+Eduardo Pita, [2026.12.11 18:16]
+[ Foto ]
+```
+
