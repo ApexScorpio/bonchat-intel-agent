@@ -1,0 +1,78 @@
+{
+  "raw_text": "Rodrigo Carvalho, [2026.12.12 11:10]\r\n[ Foto ]\r\n\r\nRodrigo Carvalho, [2026.12.12 11:10]\r\nMais um levantamento bem concluído obrigado Theodoro e obrigado TIMI 🤑\r\n\r\nRodrigo Carvalho, [2026.12.12 11:10]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 11:29]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 11:30]\r\n👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.",
+  "raw_sha256": "153084ab0076cfbb6d6bfdf5dfb1f4a0740f74a85b2d235492a3494590baf5e8",
+  "native_headers": [
+    {
+      "author": "Rodrigo Carvalho",
+      "date": "2026-12-12",
+      "time": "11:10",
+      "offset": 0
+    },
+    {
+      "author": "Rodrigo Carvalho",
+      "date": "2026-12-12",
+      "time": "11:10",
+      "offset": 50
+    },
+    {
+      "author": "Rodrigo Carvalho",
+      "date": "2026-12-12",
+      "time": "11:10",
+      "offset": 162
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:29",
+      "offset": 212
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:30",
+      "offset": 251
+    }
+  ],
+  "copy_menu_attempts": 5,
+  "copy_menu_point": [
+    579,
+    368
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T11:50:17.498136",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 5,
+      "visible_controls": 4,
+      "frame_hash": "e4830f0a6fb6e20d352e21b407231a8ef5558aa5dbd2418ed59276c719f67498"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 13.622858499991708,
+  "elapsed_seconds": 16.52960420004092,
+  "batch_context_frames": [
+    {
+      "frame_hash": "e4830f0a6fb6e20d352e21b407231a8ef5558aa5dbd2418ed59276c719f67498",
+      "original_sha256": "24442eb8cca3687c6f0c3f62ff5b83d5faf194afa1ea7181d15a74152281c0ec"
+    }
+  ],
+  "frame_hash": "e4830f0a6fb6e20d352e21b407231a8ef5558aa5dbd2418ed59276c719f67498",
+  "original_sha256": "24442eb8cca3687c6f0c3f62ff5b83d5faf194afa1ea7181d15a74152281c0ec",
+  "scan_key": "fd0a0a9907d00476c13160b841bfdc423880368925a122f0e930d3f46998d165",
+  "block_id": "e3eea52560aacf691ba499994932fc419211da7c8e0ce3f0219747cf35f17d08",
+  "context_images": [
+    {
+      "frame_hash": "e4830f0a6fb6e20d352e21b407231a8ef5558aa5dbd2418ed59276c719f67498",
+      "original_sha256": "24442eb8cca3687c6f0c3f62ff5b83d5faf194afa1ea7181d15a74152281c0ec",
+      "image": "knowledge_base/assets/originals/24442eb8cca3687c6f0c3f62ff5b83d5faf194afa1ea7181d15a74152281c0ec.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/24442eb8cca3687c6f0c3f62ff5b83d5faf194afa1ea7181d15a74152281c0ec.png",
+  "context_image_kind": "conversation_screenshot"
+}
