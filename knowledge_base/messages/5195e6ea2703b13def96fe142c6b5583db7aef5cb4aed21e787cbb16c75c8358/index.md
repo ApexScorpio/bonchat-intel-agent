@@ -6420,3 +6420,211 @@ Foi no dia 7 às 11h
 Obrigada
 ```
 
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/124698dfa68466fd77f91df554d0fd32a2100ad0e2768e73f56192fa915be05f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nuno, [2026.12.11 14:30]
+🙏
+
+TIMI Mall — Administrador, [2026.12.11 14:31]
+Podes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.
+
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+
+Lana, [2026.12.11 14:48]
+[ Foto ]
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/e5880ab412995de650e00c705afa6eec6cd6e752b3ffadc0a38347053f8b6f5b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nuno, [2026.12.11 14:30]
+🙏
+
+TIMI Mall — Administrador, [2026.12.11 14:31]
+Podes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.
+
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+```
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/9b12e0035a9463e9d2250d93a79b37887102954bbdf7d169db3da648289dfab9.png)
+
+```text
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+
+nuno, [2026.12.11 14:29]
+como se manda o link para os nossos L1
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+```
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/7cedb6b4784433f1cf6ad0fb605dc4b43dbbb792d4a0c70c87380e8f6ec075f7.png)
+
+```text
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+
+carlos, [2026.12.11 14:24]
+os saques dizem no mínimo 72h não que é feito em 72h
+
+Micaela Meireles, [2026.12.11 14:25]
+não se conta com o feriado
+
+Patrocínio, [2026.12.11 14:27]
+Olá ,eu esqueci a pass de transação por favor ajudem-me
+
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+
+nuno, [2026.12.11 14:29]
+como se manda o link para os nossos L1
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+```
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/941a08414a35f5c408e010e314bcd717d1cd7a16b72b0a2bd88022e0d63d474a.png)
+
+```text
+Manela, [2026.12.11 14:19]
+Boa tarde a todos.
+Fiz pedido de levantamento na 2f de manhã e ainda não recebi.
+Alguém com o mesmo problema?
+
+carlos, [2026.12.11 14:20]
+não te esqueças que terça foi feriado
+
+carlos, [2026.12.11 14:20]
+pode ser que caia hoje durante o dia ou à noite. ou então segunda
+
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+
+carlos, [2026.12.11 14:24]
+os saques dizem no mínimo 72h não que é feito em 72h
+
+Micaela Meireles, [2026.12.11 14:25]
+não se conta com o feriado
+
+Patrocínio, [2026.12.11 14:27]
+Olá ,eu esqueci a pass de transação por favor ajudem-me
+
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+```
+
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/81c022bb3e527691c7a07fcd6d0bbf53b957d9be4139eea8b58ac4fffb6db77b.png)
+
+```text
+Nanda, [2026.12.11 14:13]
+Boa tarde, preciso de ajuda lara fazer a retirada do valor do TMI MALL, mas eu cadastrei o  endereço da carteira de forma errada e não consigo editar, por favor, alguém sabe me orientar para corrigir?
+
+TIMI Mall — Administrador, [2026.12.11 14:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Nanda, [2026.12.11 14:15]
+obrigada, mas onde consigo acompanhar isso?
+
+carlos, [2026.12.11 14:15]
+nada tu consegues adicionar outro endereço de saque
+
+carlos, [2026.12.11 14:16]
+tens é de falar com o teu gestor, ou com a alice do mall
+
+Manela, [2026.12.11 14:19]
+Boa tarde a todos.
+Fiz pedido de levantamento na 2f de manhã e ainda não recebi.
+Alguém com o mesmo problema?
+
+carlos, [2026.12.11 14:20]
+não te esqueças que terça foi feriado
+
+carlos, [2026.12.11 14:20]
+pode ser que caia hoje durante o dia ou à noite. ou então segunda
+
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+```
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/d6f0fd788d7f6700803aa2363b8239831f225568b8182f8d5fad426dbc46d888.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:03]
+[ Vídeo ]
+
+Luciana Rocha, [2026.12.11 14:09]
+Boa tarde a todos
+
+Edmundo, [2026.12.11 14:11]
+Está bem, o meu recomendante já me ajudou a depositar 600 USDT na conta da loja TIMI. Hoje às 20h00, ele vai ajudar-me a fazer a compra.
+
+Nanda, [2026.12.11 14:13]
+Boa tarde, preciso de ajuda lara fazer a retirada do valor do TMI MALL, mas eu cadastrei o  endereço da carteira de forma errada e não consigo editar, por favor, alguém sabe me orientar para corrigir?
+
+TIMI Mall — Administrador, [2026.12.11 14:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Nanda, [2026.12.11 14:15]
+obrigada, mas onde consigo acompanhar isso?
+
+carlos, [2026.12.11 14:15]
+nada tu consegues adicionar outro endereço de saque
+```
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/5c19952b751b2000aba5a80aad4e66fbd20fae38d20ea9b3dae61f04b12feecc.png)
+
+```text
+Edmundo, [2026.12.11 13:57]
+Ouvi dizer que agora já é possível comprar produtos com benefícios na loja TIMI, é verdade?
+
+TIMI Mall — Administrador, [2026.12.11 14:02]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+TIMI Mall — Administrador, [2026.12.11 14:03]
+[ Vídeo ]
+
+Luciana Rocha, [2026.12.11 14:09]
+Boa tarde a todos
+
+Edmundo, [2026.12.11 14:11]
+Está bem, o meu recomendante já me ajudou a depositar 600 USDT na conta da loja TIMI. Hoje às 20h00, ele vai ajudar-me a fazer a compra.
+
+Nanda, [2026.12.11 14:13]
+Boa tarde, preciso de ajuda lara fazer a retirada do valor do TMI MALL, mas eu cadastrei o  endereço da carteira de forma errada e não consigo editar, por favor, alguém sabe me orientar para corrigir?
+```
+
