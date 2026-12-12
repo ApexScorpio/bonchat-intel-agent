@@ -5046,3 +5046,168 @@ Theodore, [2026.12.11 21:19]
 Caros parceiros, os três passos do crescimento de hoje são, na verdade, muito claros:
 ```
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/c8e158813eac5be0c23a7109d72c4f6c17bdbad9033b77edc46c2847fe656002.png)
+
+```text
+Theodore, [2026.12.11 21:16]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+Depois de concluíres as duas primeiras fases, deves olhar mais longe e concentrar-te em compreender o plano de realização de elite da empresa.
+
+Theodore, [2026.12.11 21:16]
+De acordo com as regras do plano, após atingir o nível de agente júnior e cumprir as condições, podes solicitar a recompensa da fase correspondente; mais tarde, ao atingir os requisitos de agente de nível 1, podes solicitar a recompensa restante segundo as regras.
+
+Theodore, [2026.12.11 21:17]
+Todos devem conhecer antecipadamente as condições de promoção, definir objetivos e melhorar continuamente as suas capacidades de comunicação, organização e gestão de equipas.
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/68cb76102f2412033b7bb18e41e3bde19338a505b316c4d727536da0f7c921f7.png)
+
+```text
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+Depois de concluíres as duas primeiras fases, deves olhar mais longe e concentrar-te em compreender o plano de realização de elite da empresa.
+
+Theodore, [2026.12.11 21:16]
+De acordo com as regras do plano, após atingir o nível de agente júnior e cumprir as condições, podes solicitar a recompensa da fase correspondente; mais tarde, ao atingir os requisitos de agente de nível 1, podes solicitar a recompensa restante segundo as regras.
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/937d1c164f8d0c6445e72f70a3b211c9075ef2553eea73937881cfc28a31a61d.png)
+
+```text
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/9b103e3324e286000a378d243a8c6aa995d1a1eef7bb06407b2a45fef7310447.png)
+
+```text
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/9468e043f9f43303716821a730b332a1fcc26960aa9fd2ec2669665a58fbd857.png)
+
+```text
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/7055da3f22606a1c37154e126749ee6a834c539a2094f33b1a24ade551fc77cf.png)
+
+```text
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/12d621fb7e068c95b4b56667389cf1b62a61784e3c2e79e137269d8863ceaae9.png)
+
+```text
+Theodore, [2026.12.11 21:14]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/7ceb706ef83bdd744bdd26bb3b5fb1c5aa2846dadb9e6a931f44164644b9fe7b.png)
+
+```text
+Theodore, [2026.12.11 21:14]
+Terceiro passo: aproveitar o plano de realização de elite para lutar pela recompensa de promoção.
+
+Theodore, [2026.12.11 21:14]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/b7a72c6ce8c2c4cc8ca3ee31e802f206a617481e23102fe982c6aaa23777b1e2.png)
+
+```text
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+Este passo não é apenas a transição da participação individual para o desenvolvimento de uma equipa, mas também um processo de treinar a capacidade de comunicação, a capacidade de organização e o sentido de responsabilidade.
+
+Theodore, [2026.12.11 21:14]
+Terceiro passo: aproveitar o plano de realização de elite para lutar pela recompensa de promoção.
+
+Theodore, [2026.12.11 21:14]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+```
+
