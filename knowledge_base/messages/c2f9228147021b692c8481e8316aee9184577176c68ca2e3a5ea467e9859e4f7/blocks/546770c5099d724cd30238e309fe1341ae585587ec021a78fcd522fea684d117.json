@@ -1,0 +1,42 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:46]\r\n[ Foto ]\r\n\r\nAny_123, [2026.12.11 19:46]\r\n[ Foto ]\r\n\r\nAndrei Marjineanu, [2026.12.11 19:47]\r\n[ Foto ]",
+  "raw_sha256": "2b5d6797b6b54b9653303886eb761cd00bd34f792bd856680189b94299b265de",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:46",
+      "offset": 0
+    },
+    {
+      "author": "Any_123",
+      "date": "2026-12-11",
+      "time": "19:46",
+      "offset": 37
+    },
+    {
+      "author": "Andrei Marjineanu",
+      "date": "2026-12-11",
+      "time": "19:47",
+      "offset": 78
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    300
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:54:38.770308",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5005993999075145,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "066302935bcb7413fd67c548ae572b58ebbf5a7a5b375e96a15cb6a14e58e1e8",
+  "block_id": "546770c5099d724cd30238e309fe1341ae585587ec021a78fcd522fea684d117",
+  "original_sha256": "da31a184a100beec47065aadeb4d158ed8401e3b682a3623a8ac57c205f2e5c9",
+  "context_image": "knowledge_base/assets/originals/da31a184a100beec47065aadeb4d158ed8401e3b682a3623a8ac57c205f2e5c9.png",
+  "context_image_kind": "conversation_screenshot"
+}

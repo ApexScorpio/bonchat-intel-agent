@@ -1,0 +1,48 @@
+{
+  "raw_text": "Any_123, [2026.12.11 19:46]\r\n[ Foto ]\r\n\r\nAndrei Marjineanu, [2026.12.11 19:47]\r\n[ Foto ]\r\n\r\nMaria Esteves, [2026.12.11 19:48]\r\nBoa noite, presente\r\n\r\nCelinaG, [2026.12.11 19:48]\r\nPresente 💚",
+  "raw_sha256": "8290d33c45707596f8da0debb1845e3cd2ebe84391815ace15277990d2536709",
+  "native_headers": [
+    {
+      "author": "Any_123",
+      "date": "2026-12-11",
+      "time": "19:46",
+      "offset": 0
+    },
+    {
+      "author": "Andrei Marjineanu",
+      "date": "2026-12-11",
+      "time": "19:47",
+      "offset": 41
+    },
+    {
+      "author": "Maria Esteves",
+      "date": "2026-12-11",
+      "time": "19:48",
+      "offset": 92
+    },
+    {
+      "author": "CelinaG",
+      "date": "2026-12-11",
+      "time": "19:48",
+      "offset": 150
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    581,
+    548
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:54:31.194259",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.016611100058071,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "fe7c61f669ae695e7f2d75bd876c83d6c0828ee13dd4a032d145deea48e8c34d",
+  "block_id": "9d0db320590af43ea8c88038f504d9249ac2c50b6b3f6279d1d83c85f11d04cd",
+  "original_sha256": "b156c5cc89ef270e294b819301b5b77a48fe8fa07df90e2d854ec10ce061361a",
+  "context_image": "knowledge_base/assets/originals/b156c5cc89ef270e294b819301b5b77a48fe8fa07df90e2d854ec10ce061361a.png",
+  "context_image_kind": "conversation_screenshot"
+}

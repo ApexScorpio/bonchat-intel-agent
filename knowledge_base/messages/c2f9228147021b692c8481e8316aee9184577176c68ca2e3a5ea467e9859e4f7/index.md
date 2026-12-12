@@ -11220,3 +11220,177 @@ Edmar, [2026.12.11 19:49]
 11 minutos
 ```
 
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/11ce42953f036e89f629acfb54edec74938bafeed286a22a5a93d04c7da4e344.png)
+
+```text
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/0ee5d84733069f85d138081a9c344bbb3fcd0fdfd9b7ab4734c85fccd4c8b0f8.png)
+
+```text
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+```
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/eed4b0cbf2923398b237b8dcc7c353552e77b54680144c45aa5d2de02bdb4f9f.png)
+
+```text
+Andrei Marjineanu, [2026.12.11 19:47]
+[ Foto ]
+
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+```
+
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/69f0d09d9c59a0e60fabfe27bb273b49d2561276c7f6260090041d5b0e7291b4.png)
+
+```text
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.11 19:47]
+[ Foto ]
+
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/b156c5cc89ef270e294b819301b5b77a48fe8fa07df90e2d854ec10ce061361a.png)
+
+```text
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.11 19:47]
+[ Foto ]
+
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+```
+
+## Bloco 451
+
+[Imagem de contexto](../../assets/originals/da31a184a100beec47065aadeb4d158ed8401e3b682a3623a8ac57c205f2e5c9.png)
+
+```text
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 452
+
+[Imagem de contexto](../../assets/originals/1743f734fb4cde4db18e5f997377e9b61a9f09356560cb98725d9651255c0477.png)
+
+```text
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 453
+
+[Imagem de contexto](../../assets/originals/7bbfac9d04df6c1c298aa0f34d0f95a33e03885fc55b179edc1af9e5e3371ae5.png)
+
+```text
+teresa, [2026.12.11 19:46]
+👍
+
+Bob, [2026.12.11 19:46]
+[ Foto ]
+
+Any_123, [2026.12.11 19:46]
+[ Foto ]
+```
+
