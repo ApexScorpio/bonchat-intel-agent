@@ -7725,3 +7725,81 @@ Jvieira Assistente, [2026.12.11 12:31]
 [ Foto ]
 ```
 
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/713e43769cf52fa5fd253f53a2f0e08b22da05c742ac957a56021f132c33c47e.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/bbbe85f6500239b47a232c5fad8124a64c5b53d533c44be3148c6db22b94a893.png)
+
+```text
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/840de7379075edf503e3844d9b73f63031537eaf36da34262fcb3b7fc9c84a19.png)
+
+```text
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 407
+
+[Imagem de contexto](../../assets/originals/72987e7791cf22d45af94ef9014d7e8627a13ec480e65b47cf423135b98f7936.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 408
+
+[Imagem de contexto](../../assets/originals/169e34bac874e88ab1f4ee17f649a2771098f32830207bcd7e8d62935a935035.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/96fc95e1272f3a58feffd8ed5891aae06e919a807a046baa6bb447663b58327c.png)
+
+```text
+Inês, [2026.12.11 12:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96fc95e1272f3a58feffd8ed5891aae06e919a807a046baa6bb447663b58327c.png)
+
