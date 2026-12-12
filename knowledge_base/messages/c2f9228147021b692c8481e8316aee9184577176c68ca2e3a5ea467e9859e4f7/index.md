@@ -3497,3 +3497,219 @@ Albertina, [2026.12.11 20:34]
 Obrigada pela a reunião e desejo uma boa noite para todos
 ```
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/ea2810bad553e458ac6740fe0d2055bf1921959ae7ca77927740535fbd779a1f.png)
+
+```text
+Cristovão, [2026.12.11 20:34]
+Obrigada
+
+Gabriel Freitas, [2026.12.11 20:34]
+🙏
+
+Danny, [2026.12.11 20:34]
+muito obrigado
+
+Felix De Jesus Cardoso, [2026.12.11 20:34]
+Boa noite
+
+Manuel, [2026.12.11 20:34]
+Eu consegui ajuda 2 membros da minha Equipa entraram 3 parceiros
+
+Joelma, [2026.12.11 20:34]
+Obrigada
+
+Niine, [2026.12.11 20:34]
+obrigada ☺️
+
+Sacramento, [2026.12.11 20:34]
+oba
+
+natalia, [2026.12.11 20:34]
+Obrigada pela reunião
+
+Micaela, [2026.12.11 20:34]
+óptima reunião obrigada Jhonatan
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/99d805bfd9e669d625ecf6797adb902ab04135867cba8519eb466acee93cf4c1.png)
+
+```text
+Marcos Souza, [2026.12.11 20:34]
+ótima reuniao
+
+Leonor, [2026.12.11 20:34]
+Obrigada
+
+Ludmila, [2026.12.11 20:34]
+Obrigada 🙏
+
+Tatiana, [2026.12.11 20:34]
+Obrigada
+
+luis dias, [2026.12.11 20:34]
+obrigado
+
+Danny, [2026.12.11 20:34]
+reunião muito produtiva
+
+Cristovão, [2026.12.11 20:34]
+Obrigada
+
+Gabriel Freitas, [2026.12.11 20:34]
+🙏
+
+Danny, [2026.12.11 20:34]
+muito obrigado
+
+Felix De Jesus Cardoso, [2026.12.11 20:34]
+Boa noite
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/285140dcb163e1761bcdbb79b8b4bb4ab5a0ade5d05bc8985d103ed2f23a3976.png)
+
+```text
+Fatima Carvalho, [2026.12.11 20:34]
+Jonathan obrigada 🙏
+
+junior, [2026.12.11 20:34]
+Boa reunião 👍👍👍
+
+Renata, [2026.12.11 20:34]
+Obrigada!
+
+jeff, [2026.12.11 20:34]
+Obrigado
+
+Mariana Santos, [2026.12.11 20:34]
+Obrigada!
+
+Quintino Merik, [2026.12.11 20:34]
+Boa noite a todos e obrigado pela reunião
+
+Marcos Souza, [2026.12.11 20:34]
+ótima reuniao
+
+Leonor, [2026.12.11 20:34]
+Obrigada
+
+Ludmila, [2026.12.11 20:34]
+Obrigada 🙏
+
+Tatiana, [2026.12.11 20:34]
+Obrigada
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/7d9bdea360e40a895c4231d248486e998b277caeefc6bdce9a5a0e5de63c25d1.png)
+
+```text
+Fabinhosp, [2026.12.11 20:34]
+Obrigado
+
+susana, [2026.12.11 20:34]
+Obrigado pela reunioa e boa noite
+
+Moises Luz, [2026.12.11 20:34]
+boa reunião
+
+Clarice Correia, [2026.12.11 20:34]
+Obrigada
+
+Mendes, [2026.12.11 20:34]
+obrigado
+
+Santiago, [2026.12.11 20:34]
+Obrigado pela reunião.
+
+Fatima Carvalho, [2026.12.11 20:34]
+Jonathan obrigada 🙏
+
+junior, [2026.12.11 20:34]
+Boa reunião 👍👍👍
+
+Renata, [2026.12.11 20:34]
+Obrigada!
+
+jeff, [2026.12.11 20:34]
+Obrigado
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/403cc68850645a9d4e106d2c5ffd1ce19b74d70eae19e8919f8250bd0044efb8.png)
+
+```text
+Sally, [2026.12.11 20:33]
+obrigada
+
+Eliana, [2026.12.11 20:33]
+excelente reunião obrigada
+
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+
+Costalonga, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Rui Santos, [2026.12.11 20:34]
+muito bom, ver se os agentes assumem as suas funções
+
+Fabinhosp, [2026.12.11 20:34]
+Obrigado
+
+susana, [2026.12.11 20:34]
+Obrigado pela reunioa e boa noite
+
+Moises Luz, [2026.12.11 20:34]
+boa reunião
+
+Clarice Correia, [2026.12.11 20:34]
+Obrigada
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/bd23aa1aed7e89b84fef5beade584f97b611d85b0fe2d8539da67174ec01b055.png)
+
+```text
+Rodrigues, [2026.12.11 20:33]
+Excelente reunião, como sempre, obrigada
+
+kadu, [2026.12.11 20:33]
+Obrigado
+
+RICKI PIRI, [2026.12.11 20:33]
+Obrigado Grande Jonathan!!!
+
+Quibela, [2026.12.11 20:33]
+Obrigada
+
+Pedro Azevedo, [2026.12.11 20:33]
+obrigado
+
+Sr Sousa, [2026.12.11 20:33]
+Obrigado Sr Jonathan
+
+Sally, [2026.12.11 20:33]
+obrigada
+
+Eliana, [2026.12.11 20:33]
+excelente reunião obrigada
+
+teresa, [2026.12.11 20:33]
+Obrigada !
+
+Pedro Barbosa, [2026.12.11 20:33]
+Obrigado
+```
+

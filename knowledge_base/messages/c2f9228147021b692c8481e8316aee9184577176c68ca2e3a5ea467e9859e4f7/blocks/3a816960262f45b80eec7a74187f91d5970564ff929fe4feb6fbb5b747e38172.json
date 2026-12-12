@@ -1,0 +1,84 @@
+{
+  "raw_text": "Sally, [2026.12.11 20:33]\r\nobrigada\r\n\r\nEliana, [2026.12.11 20:33]\r\nexcelente reunião obrigada\r\n\r\nteresa, [2026.12.11 20:33]\r\nObrigada !\r\n\r\nPedro Barbosa, [2026.12.11 20:33]\r\nObrigado\r\n\r\nCostalonga, [2026.12.11 20:34]\r\nObrigada Jonathan\r\n\r\nRui Santos, [2026.12.11 20:34]\r\nmuito bom, ver se os agentes assumem as suas funções\r\n\r\nFabinhosp, [2026.12.11 20:34]\r\nObrigado\r\n\r\nsusana, [2026.12.11 20:34]\r\nObrigado pela reunioa e boa noite\r\n\r\nMoises Luz, [2026.12.11 20:34]\r\nboa reunião\r\n\r\nClarice Correia, [2026.12.11 20:34]\r\nObrigada",
+  "raw_sha256": "18790b71ebc9324a96feecccdf452acb0966a5b4da06f96a764a1d2b607e6906",
+  "native_headers": [
+    {
+      "author": "Sally",
+      "date": "2026-12-11",
+      "time": "20:33",
+      "offset": 0
+    },
+    {
+      "author": "Eliana",
+      "date": "2026-12-11",
+      "time": "20:33",
+      "offset": 39
+    },
+    {
+      "author": "teresa",
+      "date": "2026-12-11",
+      "time": "20:33",
+      "offset": 97
+    },
+    {
+      "author": "Pedro Barbosa",
+      "date": "2026-12-11",
+      "time": "20:33",
+      "offset": 139
+    },
+    {
+      "author": "Costalonga",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 186
+    },
+    {
+      "author": "Rui Santos",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 239
+    },
+    {
+      "author": "Fabinhosp",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 327
+    },
+    {
+      "author": "susana",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 370
+    },
+    {
+      "author": "Moises Luz",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 435
+    },
+    {
+      "author": "Clarice Correia",
+      "date": "2026-12-11",
+      "time": "20:34",
+      "offset": 482
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    607,
+    236
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:07:50.804886",
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2583731999620795,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "d9c66af0ad0310c598acc2493d2ad2bdd4864e15105d7c5e7c19bf3695dbc2cc",
+  "block_id": "3a816960262f45b80eec7a74187f91d5970564ff929fe4feb6fbb5b747e38172",
+  "original_sha256": "403cc68850645a9d4e106d2c5ffd1ce19b74d70eae19e8919f8250bd0044efb8",
+  "context_image": "knowledge_base/assets/originals/403cc68850645a9d4e106d2c5ffd1ce19b74d70eae19e8919f8250bd0044efb8.png",
+  "context_image_kind": "conversation_screenshot"
+}
