@@ -4762,3 +4762,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92d5a6193db65c36eec2df5be7d9ba77cea9ae7e11f384d042a4ce2d5cb058e5.png)
 [Contexto 8](../../assets/originals/8375c3ad79d41bda3f229fbc8473a98edf6930e7eeae90eaa40a343ba43e25b2.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/18b7bce0118013ef91d08a633facb31dad56cf4fbb1aa0e14345e0a2bdb435d3.png)
+
+```text
+Anaisa Clementina, [2026.12.11 20:00]
+[ Foto ]
+
+Carlos Henrique, [2026.12.11 20:00]
+Presente
+
+Xinha, [2026.12.11 20:00]
+ja ca estou 🙂
+
+Anaisa Clementina, [2026.12.11 20:00]
+boa noite
+
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+
+Kaisser, [2026.12.11 20:00]
+Presente para a reunião,  força TziMI
+
+natalia, [2026.12.11 20:00]
+Presente
+
+diogo, [2026.12.11 20:00]
+[ Foto ]
+
+Leituga, [2026.12.11 20:00]
+Boa noite
+
+pedro, [2026.12.11 20:00]
+Oi
+
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+
+Sousa, [2026.12.11 20:00]
+presente
+
+Andre, [2026.12.11 20:00]
+boa noite
+
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8375c3ad79d41bda3f229fbc8473a98edf6930e7eeae90eaa40a343ba43e25b2.png)
+[Contexto 2](../../assets/originals/68563ab5d970536c56f74c6a4fa6ebea8170257943290ebab47b27b7283af354.png)
+[Contexto 3](../../assets/originals/2b1c9a5f8c9b8a339948a023032019ee7c5252d7fee27282fdb3d0c083ba3d74.png)
+[Contexto 4](../../assets/originals/628d7bb3207bdb707354751b42851218e76ce0221f11068a2b598e01d1042cb8.png)
+[Contexto 5](../../assets/originals/f37ff5498cb51df4172ed3da281ec007121ee9ac46aae7d1efb7d23831e3c9a2.png)
+[Contexto 6](../../assets/originals/36b2027a95d84e71455391c0c346331d37771415d3d3504f353a1f62c92a766f.png)
+[Contexto 7](../../assets/originals/313e6c99071b65e26aecfdab7c38c2fb4e47639a15ffc011f19b6fb6643969b9.png)
+[Contexto 8](../../assets/originals/18b7bce0118013ef91d08a633facb31dad56cf4fbb1aa0e14345e0a2bdb435d3.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/8a601b6653c286da6c6600d7faa8893bb0380afca469803291eecee9eb9ac431.png)
+
+```text
+Monica ld, [2026.12.11 19:59]
+[ Foto ]
+
+yvann, [2026.12.11 19:59]
+👋
+
+mucaji, [2026.12.11 19:59]
+boa noite
+
+Santos, [2026.12.11 19:59]
+alexey na area
+
+paty, [2026.12.11 19:59]
+presente
+
+Monica ld, [2026.12.11 19:59]
+[ Vídeo ]
+
+Marcia Ferreira, [2026.12.11 20:00]
+boa noite equipe do alexey
+
+Alicia, [2026.12.11 20:00]
+Presente para reunião
+
+susana, [2026.12.11 20:00]
+[ Vídeo ]
+
+Santiago, [2026.12.11 20:00]
+Theodore Team
+
+Sr Sousa, [2026.12.11 20:00]
+Salário de agente recebido
+
+CordeiroElizeu, [2026.12.11 20:00]
+presença
+
+Lucena, [2026.12.11 20:00]
+[ Foto ]
+
+Joyce, [2026.12.11 20:00]
+✋🏾
+
+Placido, [2026.12.11 20:00]
+Dream team TIMI Theodore!
+
+Geovanna, [2026.12.11 20:00]
+Presente
+
+Monica ld, [2026.12.11 20:00]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.11 20:00]
+salário recebido
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+Tiago Santos, [2026.12.11 20:00]
+Boa noite
+
+Anaisa Clementina, [2026.12.11 20:00]
+[ Foto ]
+
+Carlos Henrique, [2026.12.11 20:00]
+Presente
+
+Xinha, [2026.12.11 20:00]
+ja ca estou 🙂
+
+Anaisa Clementina, [2026.12.11 20:00]
+boa noite
+
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18b7bce0118013ef91d08a633facb31dad56cf4fbb1aa0e14345e0a2bdb435d3.png)
+[Contexto 2](../../assets/originals/b59a3d3b4c7407a742574971d0478619365941835ac1573255df1b56b51d158b.png)
+[Contexto 3](../../assets/originals/31e77c242122f8505f373e2b8f1c9b5e07b0d5800a5d8f25113268ac5a081ce4.png)
+[Contexto 4](../../assets/originals/ea9497df3dcaab0127296480b59f8aec813ddba1966689013028d6b1024ab1cd.png)
+[Contexto 5](../../assets/originals/2948e254eea59053b30b83d46d9d76be25805046b28cfdd610b6c63d46d4b596.png)
+[Contexto 6](../../assets/originals/16896cfa416942ae224a9b18d3a30535daf4af2525d410be011e5764f657fd04.png)
+[Contexto 7](../../assets/originals/5487be32ce485ed963807b8e7204c7886aff20dd135fa5bf8f86d324ab406696.png)
+[Contexto 8](../../assets/originals/8a601b6653c286da6c6600d7faa8893bb0380afca469803291eecee9eb9ac431.png)
+
