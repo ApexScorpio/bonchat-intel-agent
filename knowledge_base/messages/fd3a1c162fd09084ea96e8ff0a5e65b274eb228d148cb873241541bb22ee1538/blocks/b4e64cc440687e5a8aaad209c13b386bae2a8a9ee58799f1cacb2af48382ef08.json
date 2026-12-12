@@ -1,0 +1,91 @@
+{
+  "raw_text": "Tiago, [2026.12.11 21:18]\r\nA pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏\r\n\r\nConstança, [2026.12.11 21:19]\r\nTambém vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊\r\n\r\nPedro, [2026.12.11 21:25]\r\n[ Vídeo ]\r\n\r\nAndrade, [2026.12.11 21:27]\r\nPara quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?\r\n\r\nAndrade, [2026.12.11 21:28]\r\n600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.\r\n\r\nRebello, [2026.12.11 21:29]\r\nconcordo 👍\r\n\r\nPedro, [2026.12.11 21:30]\r\nEm que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.",
+  "raw_sha256": "5c7248b232780bf34184fc71688d2ea74985f5e4016c1be1302be5b50b1fa538",
+  "native_headers": [
+    {
+      "author": "Tiago",
+      "date": "2026-12-11",
+      "time": "21:18",
+      "offset": 0
+    },
+    {
+      "author": "Constança",
+      "date": "2026-12-11",
+      "time": "21:19",
+      "offset": 179
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "21:25",
+      "offset": 304
+    },
+    {
+      "author": "Andrade",
+      "date": "2026-12-11",
+      "time": "21:27",
+      "offset": 344
+    },
+    {
+      "author": "Andrade",
+      "date": "2026-12-11",
+      "time": "21:28",
+      "offset": 491
+    },
+    {
+      "author": "Rebello",
+      "date": "2026-12-11",
+      "time": "21:29",
+      "offset": 607
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "21:30",
+      "offset": 650
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    652,
+    191
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T19:09:36.240911",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 7,
+      "visible_controls": 7,
+      "frame_hash": "235fcdb9b3e4ed3e5721668536f969aa2b77a091c0f0a0f1b3f1ba934cd7d5d6"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.08563139999751,
+  "elapsed_seconds": 17.717279199976474,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "235fcdb9b3e4ed3e5721668536f969aa2b77a091c0f0a0f1b3f1ba934cd7d5d6",
+      "original_sha256": "bf9d066524eb6ef3ac82f779055b27081a56cec86d78ca9e131d36ef6e346efe"
+    }
+  ],
+  "frame_hash": "235fcdb9b3e4ed3e5721668536f969aa2b77a091c0f0a0f1b3f1ba934cd7d5d6",
+  "original_sha256": "bf9d066524eb6ef3ac82f779055b27081a56cec86d78ca9e131d36ef6e346efe",
+  "scan_key": "fd3a1c162fd09084ea96e8ff0a5e65b274eb228d148cb873241541bb22ee1538",
+  "block_id": "b4e64cc440687e5a8aaad209c13b386bae2a8a9ee58799f1cacb2af48382ef08",
+  "context_images": [
+    {
+      "frame_hash": "235fcdb9b3e4ed3e5721668536f969aa2b77a091c0f0a0f1b3f1ba934cd7d5d6",
+      "original_sha256": "bf9d066524eb6ef3ac82f779055b27081a56cec86d78ca9e131d36ef6e346efe",
+      "image": "knowledge_base/assets/originals/bf9d066524eb6ef3ac82f779055b27081a56cec86d78ca9e131d36ef6e346efe.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/bf9d066524eb6ef3ac82f779055b27081a56cec86d78ca9e131d36ef6e346efe.png",
+  "context_image_kind": "conversation_screenshot"
+}

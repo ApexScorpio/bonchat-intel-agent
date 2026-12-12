@@ -1,0 +1,86 @@
+{
+  "raw_text": "Maria Santos, [2026.12.11 22:41]\r\nJá comprei o meu com sucesso.\r\n\r\nMaria Santos, [2026.12.11 22:42]\r\nAmigos vamos aproveitar a oportunidade. Apenas 5 dias. Não percam essa chance. Obrigada ☺️!\r\n\r\nTIMI Mall — Administrador, [2026.12.11 22:56]\r\n[ Vídeo ]\r\n\r\nAndrade, [2026.12.11 23:01]\r\nObrigado mas sou de Lisboa.\r\n\r\nAndrade, [2026.12.11 23:04]\r\nPara ver se percebi bem. Eu tenho um T2 e gostaria de ter a máquina mais acima para ter melhores rendimentos. Se chegar a um centro de experiência TIMI e expuser a situação vão-me ajudar?\r\n\r\nTIMI Mall — Administrador, [2026.12.11 23:14]\r\nPodes ver as informações do grupo TIMI008 e depois contactar o teu gestor; receberás uma boa ajuda.",
+  "raw_sha256": "36cbed238966b9fa61cc85634a6c4b3c9a52ab957c85e7eccaac72d803e773c3",
+  "native_headers": [
+    {
+      "author": "Maria Santos",
+      "date": "2026-12-11",
+      "time": "22:41",
+      "offset": 0
+    },
+    {
+      "author": "Maria Santos",
+      "date": "2026-12-11",
+      "time": "22:42",
+      "offset": 67
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "22:56",
+      "offset": 196
+    },
+    {
+      "author": "Andrade",
+      "date": "2026-12-11",
+      "time": "23:01",
+      "offset": 256
+    },
+    {
+      "author": "Andrade",
+      "date": "2026-12-11",
+      "time": "23:04",
+      "offset": 316
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "23:14",
+      "offset": 536
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    775,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T18:20:08.673530",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 6,
+      "visible_controls": 5,
+      "frame_hash": "8c6d96baf13d73777a8af2f56aea5556ace3f8c7132334a2d073e2f3be3e1cad"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.0614107999717817,
+  "elapsed_seconds": 20.99980939994566,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "8c6d96baf13d73777a8af2f56aea5556ace3f8c7132334a2d073e2f3be3e1cad",
+      "original_sha256": "2ee10cf1c53d1c9f73d884d91f884b208fc201bf9145cde33b81f4f8e8b6db86"
+    }
+  ],
+  "frame_hash": "8c6d96baf13d73777a8af2f56aea5556ace3f8c7132334a2d073e2f3be3e1cad",
+  "original_sha256": "2ee10cf1c53d1c9f73d884d91f884b208fc201bf9145cde33b81f4f8e8b6db86",
+  "scan_key": "fd3a1c162fd09084ea96e8ff0a5e65b274eb228d148cb873241541bb22ee1538",
+  "block_id": "e1012d3d08f09f61d61f747e5ef7425e00a3d468bbacb3f0a3cdb737d03804a7",
+  "inherited_from_scan": "6b062dd58223f444e7b9c7bdd2fb59feeb4668e577d27b55b2e06c00b13c8c24",
+  "context_images": [
+    {
+      "frame_hash": "8c6d96baf13d73777a8af2f56aea5556ace3f8c7132334a2d073e2f3be3e1cad",
+      "original_sha256": "2ee10cf1c53d1c9f73d884d91f884b208fc201bf9145cde33b81f4f8e8b6db86",
+      "image": "knowledge_base/assets/originals/2ee10cf1c53d1c9f73d884d91f884b208fc201bf9145cde33b81f4f8e8b6db86.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/2ee10cf1c53d1c9f73d884d91f884b208fc201bf9145cde33b81f4f8e8b6db86.png",
+  "context_image_kind": "conversation_screenshot"
+}
