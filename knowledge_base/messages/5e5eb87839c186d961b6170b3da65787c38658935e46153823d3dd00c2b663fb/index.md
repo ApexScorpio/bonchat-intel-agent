@@ -5503,3 +5503,138 @@ Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
 Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/7fa7d449b9d41e0a7829142824e2e965b0c132ebe736fbbd6f86c3804f07d403.png)
+
+```text
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/e6d945c63ffd939cbf020c028a4208f1f52150968efe9b626f46f64004acd651.png)
+
+```text
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/92490d9700d68782c4fc669530955dd40b03f7bc05b6a7f90641916b2131b29f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/3be0a11cdab23ae7921dbca43de99b00b4daedfbc425ee37a2dd43da0da74930.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/cd2a744961c3de7f25ccca8cb01865cb967f0b372f1974847bb459f8e6f61c0c.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/137697b45087632676865bb1981c87f411ffbab3344c9dca5431d7660f9292a7.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+```
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/25befdab767786bf8541f8a3dfa59993e8146d762fa2310862fc1a86c71cddfe.png)
+
+```text
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/ef286db9a9dd5ad0c6a3d466dc8e3c9c7e1710869d5cffff0e17e020e8894ff2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+```
+
