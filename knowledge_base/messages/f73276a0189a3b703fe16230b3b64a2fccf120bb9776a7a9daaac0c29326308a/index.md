@@ -5688,3 +5688,291 @@ Manuel 👑, [2026.12.11 19:53]
 boa tarde
 ```
 
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/9904fce23f1f9a88ff256d73eb9957f3a4e0412e0b090a1f22819c71ecbb7ba0.png)
+
+```text
+Anderson Felipe, [2026.12.11 19:53]
+Obrigado
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/8c49754b8f70c51aede82afa8702fde6de91518398e6eead10678053fdd54522.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+```
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/06dd0e7e6439bac1e89b40411aec204b3a3d930a2476aa3c4231b9f39c158fcb.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/f4059508f7067272a63201e45b73a5e01a9cd76d001d496c7e83a8b29cdb08ee.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/eb6764036d131af5d83b36b4ca43433840a758e210953e5a6684ebb3e2025acf.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/26d9b4df32572db36139561b2d4c93c2fdecf09c8ba62e853bd5439543b9cfd5.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/db94f415d7bb67caaa4ef5f8ff1dba61aa50844749632b2916ce2f7ba54ab025.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/056f4e9ee6e38aae96fc3c9e54ceb7545fcfef233918609f4d53465121b287f4.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+```
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/4b86d2216d958ec85825e19259f79d7f658dd450b5672522c585d9a4d0022aaa.png)
+
+```text
+Manuel 👑, [2026.12.11 19:53]
+boa tarde
+
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/c91712310c218c8a289b70e3cad153e96e2fdcacb39ee5dc99d82607aec9d8e2.png)
+
+```text
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+```
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/07dc1cc33c7d5e6a8eb34d24bec6072e27f84bcbace099d35bb349a389b15610.png)
+
+```text
+iris, [2026.12.11 19:54]
+👊👊👊👊
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+```
+
