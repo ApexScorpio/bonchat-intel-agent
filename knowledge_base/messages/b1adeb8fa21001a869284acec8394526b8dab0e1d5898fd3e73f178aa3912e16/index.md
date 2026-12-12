@@ -4122,3 +4122,135 @@ domingos, [2026.12.11 19:47]
 [ Foto ]
 ```
 
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/a0c6d16d5b37ffd34529182eafa20ac5c8e342a689d725b5d3e59a318721072a.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/66f4521d03beaa1b7a6b8d0040e42ffd9cb2e18acb306b3c606708413d80a558.png)
+
+```text
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/805873a4238b6add4acb8fae919f4bd8a43a233373615484b13697c9e627c1db.png)
+
+```text
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/95b18bb6cc21799decf13b24c5d6bee024866ef23ccd4ec2736cf8449b9f67d0.png)
+
+```text
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/1e524cbceec5c3542d3e6173343d780ff5e6e63659cf67150da4803331cc2a7c.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/318141707abb4fd3da5ce877868e1e6013c647536a3cf68a78ecce27eb586ef4.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/dac0383d98aa95d92a546a01776c3adea28fc5436942079baae521d20cdae961.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/d01d581a54101df7ea1d4a47a1b8919dd43f750a3925d5765cbe3ce9995b1524.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+```
+
