@@ -254,3 +254,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4799d910ec2d14958d7ecfef9b35f27eb92d652a46a231667bcdb4ec92f8c485.png)
 [Contexto 8](../../assets/originals/20be4e1166be8bee59af8d0fbfaea307f4b9a990953b5bcb819d46e033461120.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/29b3055ce8d05f543d3b944a4cb1e684ec4a66357e5ecc92c427443f85b0d89f.png)
+
+```text
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+
+silva, [2026.12.11 22:18]
+Boa noite
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20be4e1166be8bee59af8d0fbfaea307f4b9a990953b5bcb819d46e033461120.png)
+[Contexto 2](../../assets/originals/7918f5d00a2f4ed772fbcb897f660c00764835fb24f7c329a81f761bd113f9c0.png)
+[Contexto 3](../../assets/originals/c0a2e04da715b2d9e7f6d9547291fd1b9e84f92c0eecbdc7bbc8fb47d554ec6b.png)
+[Contexto 4](../../assets/originals/334556e90926ccd3a56ed6c23b30651c0e7f882de2cdba160c91cc64f5fdad14.png)
+[Contexto 5](../../assets/originals/bd40e936982445851694651a1c5488764d3148c83180e84140f47e42cdeaf420.png)
+[Contexto 6](../../assets/originals/21532565c49024e72264bc80ee6a34e38d5e8dc37fc20b75ef89d2db298aed41.png)
+[Contexto 7](../../assets/originals/9ac9998c022c9117399e35d93b43c7d599452ed0590c921933b4caace84ad53c.png)
+[Contexto 8](../../assets/originals/29b3055ce8d05f543d3b944a4cb1e684ec4a66357e5ecc92c427443f85b0d89f.png)
+
