@@ -9862,3 +9862,175 @@ Xinha, [2026.12.11 19:57]
 boa noite
 ```
 
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/4bc1ce0f2ebd69a1baace2819c05f5516850a494bf128a141787dc0d92ffb866.png)
+
+```text
+sampaio, [2026.12.11 19:57]
+presente
+
+diogo, [2026.12.11 19:57]
+Exato
+
+Amandinha, [2026.12.11 19:57]
+[ Foto ]
+
+deyvison, [2026.12.11 19:57]
+presente
+
+Diana, [2026.12.11 19:57]
+Presente
+
+michael, [2026.12.11 19:57]
+👌
+
+perdomo, [2026.12.11 19:57]
+ola boa noite
+
+Mendes, [2026.12.11 19:57]
+Olá gente boa 
+boa noite
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/798a591df0b3e46361b922fb0b1e94dd58f0dc9bbdaf708f15a77e7e66afda7e.png)
+
+```text
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+
+Jose, [2026.12.11 19:57]
+presente
+
+sampaio, [2026.12.11 19:57]
+presente
+
+diogo, [2026.12.11 19:57]
+Exato
+
+Amandinha, [2026.12.11 19:57]
+[ Foto ]
+
+deyvison, [2026.12.11 19:57]
+presente
+
+Diana, [2026.12.11 19:57]
+Presente
+
+michael, [2026.12.11 19:57]
+👌
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/92496443b3b5524d8e5ed4745cdd0e44944e9ade1e1b4bebe7c290e9bc22213c.png)
+
+```text
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+
+Jose, [2026.12.11 19:57]
+presente
+
+sampaio, [2026.12.11 19:57]
+presente
+
+diogo, [2026.12.11 19:57]
+Exato
+
+Amandinha, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/5aecd289e4b3fb2d210558c6ea393bcf4dacfe878a06d6672111d1e3d53285a1.png)
+
+```text
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+
+Jose, [2026.12.11 19:57]
+presente
+
+sampaio, [2026.12.11 19:57]
+presente
+
+diogo, [2026.12.11 19:57]
+Exato
+```
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/c5d878228e275d00de12fc50f49e0c33c55068f00aceb2133554ac86c9a90213.png)
+
+```text
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+
+Ferreira, [2026.12.11 19:56]
+presente
+
+Andrade, [2026.12.11 19:56]
+Se os próprios agentes não param de mandar boa noite, enchendo o chat de msgs, imaginem os seus parceiros 🤦🏼‍♀️
+
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/6b6c91af698f2298c4b90c2de2fccaed2398f78de610d7806370f55050a2366a.png)
+
+```text
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+
+Ferreira, [2026.12.11 19:56]
+presente
+
+Andrade, [2026.12.11 19:56]
+Se os próprios agentes não param de mandar boa noite, enchendo o chat de msgs, imaginem os seus parceiros 🤦🏼‍♀️
+
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/23fd272161277cb66c457db0295ac73ae62ff81752fa0d6512ebcff5a166ca42.png)
+
+```text
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+
+Ferreira, [2026.12.11 19:56]
+presente
+
+Andrade, [2026.12.11 19:56]
+Se os próprios agentes não param de mandar boa noite, enchendo o chat de msgs, imaginem os seus parceiros 🤦🏼‍♀️
+
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/6f53266d950c2b82d7e3153e36639597134859135b34172d6d3881af1c2d66e3.png)
+
+```text
+Costa, [2026.12.11 19:56]
+boa noite agentes
+
+Gil, [2026.12.11 19:56]
+boa noite todos os agentes
+
+Dany, [2026.12.11 19:56]
+boa noite
+
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+```
+
