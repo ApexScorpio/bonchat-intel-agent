@@ -7311,3 +7311,153 @@ Karen, [2026.12.11 12:51]
 [ Foto ]
 ```
 
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/f1e2b4015560e007acd6a12fe5bbafedb7cb330ca8fbd67cc3b8036f3ad347bd.png)
+
+```text
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Paula Nunes, [2026.12.11 12:50]
+Não se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.
+
+Karen, [2026.12.11 12:51]
+[ Foto ]
+```
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/930b76c5a709bd915e111643e2dc3add81ba457cd25207e925c92d2bcbadcbda.png)
+
+```text
+André, [2026.12.11 12:46]
+[ Foto ]
+
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+```
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/4804cfc13eae5208410cb86d607ff237e40b811cd97e0fd6f900ae715ff52f01.png)
+
+```text
+André, [2026.12.11 12:46]
+[ Foto ]
+
+Eliete, [2026.12.11 12:47]
+bom dia
+
+Luís, [2026.12.11 12:48]
+[ Foto ]
+```
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/477ce2f328e57cce132524fabd8650cd0a74ef7395c15740aebbbdc86edacdb8.png)
+
+```text
+Lanoria, [2026.12.11 12:46]
+[ Foto ]
+
+André, [2026.12.11 12:46]
+[ Foto ]
+```
+
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/04f0d421c1c0c83c0443cf0d490f9b5848685fbd26beed84a35e79bf866dcada.png)
+
+```text
+Lanoria, [2026.12.11 12:45]
+[ Foto ]
+
+Lanoria, [2026.12.11 12:46]
+[ Foto ]
+
+André, [2026.12.11 12:46]
+[ Foto ]
+```
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/1c724125dd94c2a81a8a15d19966145691de9cca2d3e0ea388c2d4ea280eab2c.png)
+
+```text
+Justino, [2026.12.11 12:43]
+Investi em dois produtos
+
+Lanoria, [2026.12.11 12:45]
+[ Foto ]
+
+Lanoria, [2026.12.11 12:46]
+[ Foto ]
+```
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/50abdb03c6a7c31c1b11c5cb745359fa85d92a63741d301637188b78fba6274f.png)
+
+```text
+Goncalves, [2026.12.11 12:43]
+[ Foto ]
+
+Justino, [2026.12.11 12:43]
+Investi em dois produtos
+
+Lanoria, [2026.12.11 12:45]
+[ Foto ]
+```
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/9f590d6940f868a56b7f069cbccd619bd52e22df77204c32468ec7c48b437d72.png)
+
+```text
+Justino, [2026.12.11 12:42]
+[ Foto ]
+
+Goncalves, [2026.12.11 12:43]
+[ Foto ]
+
+Justino, [2026.12.11 12:43]
+Investi em dois produtos
+```
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/26dff2e853ba1e6a4a2151366113cc1ec4e0d66b247a5e523a46758170610574.png)
+
+```text
+Rafael Reis, [2026.12.11 12:42]
+[ Foto ]
+
+Justino, [2026.12.11 12:42]
+[ Foto ]
+
+Goncalves, [2026.12.11 12:43]
+[ Foto ]
+```
+
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/9b6a9e01b51b89fd401e3f21c02d46b430e362f97f228c9825d0ad3610a7d0ed.png)
+
+```text
+Rafael Reis, [2026.12.11 12:42]
+[ Foto ]
+
+Justino, [2026.12.11 12:42]
+[ Foto ]
+```
+
