@@ -274,3 +274,159 @@ Nuno Rebelo, [2026.12.12 00:12]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/7369af1d5981aa1396d43fa4ed13c6d4ef9b97db384e44e66cc6398f38c722f6.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d92068bef22818ada3eede14bbe259cd8666c95c70d87bc9cd102aab77bbff81.png)
+
+```text
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/2681f92104c7687c1a424c61494b75f846ea613c008838986ef267bcc92c9abe.png)
+
+```text
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino Merik, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/f0df4dbdad06e8ad68bc91ebc50b16b1efe0738cb8e85685ed71643290cb191a.png)
+
+```text
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/91e783cfebddab373cbe0631175cd578dd2d55c1311699e4b020357df2464fef.png)
+
+```text
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+
+Quintino Merik, [2026.12.12 00:08]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/ad5bb84467e75efa43beaf73b87b8a9bd6933eeb40a9b02a56d965a06ecd44dc.png)
+
+```text
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+
+Fabinhosp, [2026.12.11 23:37]
+Obrigado TIMImais um depósito recebido 😎
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/d4b50887b7a63a3bd073a3d7a4cb722c0ad337491dc815ba54c87d2d19434fa5.png)
+
+```text
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0615e3de925cfacf6b3930d56aa16d23750cece182e0b0a706f76cfd2476dd36.png)
+
+```text
+Wesley, [2026.12.11 23:03]
+[ Arquivo : VID-20261211-WA0164.mp4 ]
+
+Ana Paula, [2026.12.11 23:29]
+Olá a todos! Sou a Ana Paula 
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 326 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+dwartty, [2026.12.11 23:33]
+😱😱😱
+
+Fabinhosp, [2026.12.11 23:36]
+[ Foto ]
+```
+
