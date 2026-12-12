@@ -6659,3 +6659,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50b628055e4361b02f073c3012a0cdbf4af64698f8f4edc3ff462acdf82d1d66.png)
 [Contexto 8](../../assets/originals/1915d1da9b4f775743b79e4831943c633fa1f6aa39a6bf3655d4de8ab9143a12.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/1d7433a975c5e4b01bf863877bd492d4427197cdb56aca090efa7464313d7515.png)
+
+```text
+Lucena, [2026.12.11 15:55]
+salário recebido 🫡
+
+TIMI, [2026.12.11 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:57]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+Rosi Soares, [2026.12.11 15:57]
+salário de agente na conta. Obrigado ☺️
+
+Rosi Soares, [2026.12.11 15:57]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.11 16:02]
+pagamento do salário de agente na conta TIMI
+
+Sirlei Aparecida Silva, [2026.12.11 16:02]
+[ Foto ]
+
+Alessandro, [2026.12.11 16:03]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.11 16:03]
+[ Foto ]
+
+Helenita, [2026.12.11 16:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1915d1da9b4f775743b79e4831943c633fa1f6aa39a6bf3655d4de8ab9143a12.png)
+[Contexto 2](../../assets/originals/3e7c09e80556b900941e1661d9a2d406b7f7a59180b64d88ecc5e7864aa6d6e9.png)
+[Contexto 3](../../assets/originals/1856e9bc65984ac5d3f72d4244e9415e538bc99988ae007268c6d2f6e3f5e026.png)
+[Contexto 4](../../assets/originals/8d4f53ddf45c223b5cb8798cf0f3e261a899dea5277cd7ea7851bcbdf2ded008.png)
+[Contexto 5](../../assets/originals/c5317dc7fa59806e03291980837230f65f0a30ffcef553617e2e2e15a1e18baf.png)
+[Contexto 6](../../assets/originals/50d9c20c8d08aefbbbee95a3737c669d53ba5565df003cbb13820933cd2dbc89.png)
+[Contexto 7](../../assets/originals/9010d3c025e7c782473162ef7c1c7feedabb49092d73ff22fdac183b979e6033.png)
+[Contexto 8](../../assets/originals/1d7433a975c5e4b01bf863877bd492d4427197cdb56aca090efa7464313d7515.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/f9674f44688f25e05daf73e2806fd6c63fe1f38b986f7026611f333117351a97.png)
+
+```text
+Sónia Leal assistente, [2026.12.11 15:52]
+Salário de agente recebido 👍
+Obrigado
+
+sid, [2026.12.11 15:52]
+[ Foto ]
+
+sid, [2026.12.11 15:53]
+Salário de agente na conta 💵 obrigado james
+
+Albertino Costa, [2026.12.11 15:53]
+[ Foto ]
+
+Darcylene, [2026.12.11 15:53]
+[ Foto ]
+
+Albertino Costa, [2026.12.11 15:53]
+Salário recebido com sucesso, obrigado
+
+Darcylene, [2026.12.11 15:54]
+Salário de agente recebido obrigada
+
+TIMI, [2026.12.11 15:54]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:54]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Lucena, [2026.12.11 15:55]
+[ Foto ]
+
+Lucena, [2026.12.11 15:55]
+salário recebido 🫡
+
+TIMI, [2026.12.11 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.11 15:57]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+Rosi Soares, [2026.12.11 15:57]
+salário de agente na conta. Obrigado ☺️
+
+Rosi Soares, [2026.12.11 15:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d7433a975c5e4b01bf863877bd492d4427197cdb56aca090efa7464313d7515.png)
+[Contexto 2](../../assets/originals/4f8d8c22bdd5d5b1d498dd943a76c5f34cca8e28fbcd057bc241917107165cbf.png)
+[Contexto 3](../../assets/originals/b5fd18fd6ad6cded0c56aefd41c5eb34c9caa3e78343045378201e201d1c8ecc.png)
+[Contexto 4](../../assets/originals/e3f2bb9645b8436324f4d3c3ba1771f4b7aecfc4441e776ef7a237900218b971.png)
+[Contexto 5](../../assets/originals/1a08eeac4be6b1a328511920a8bf2baef0b2083418fc7ad9a727308eee83f878.png)
+[Contexto 6](../../assets/originals/a37ba27d8df72fd941d81cda391d776a97f8e285530484bd0375a3c15f26eb80.png)
+[Contexto 7](../../assets/originals/00a14e92bf081f57251b94c062123f90367cd030c0b955fe7abfa34fa6f933f8.png)
+[Contexto 8](../../assets/originals/f9674f44688f25e05daf73e2806fd6c63fe1f38b986f7026611f333117351a97.png)
+
