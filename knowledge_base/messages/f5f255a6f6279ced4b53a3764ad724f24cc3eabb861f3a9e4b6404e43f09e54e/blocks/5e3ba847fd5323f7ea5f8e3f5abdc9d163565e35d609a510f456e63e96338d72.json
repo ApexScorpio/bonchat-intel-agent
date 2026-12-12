@@ -1,0 +1,60 @@
+{
+  "raw_text": "Thiago Madeira, [2026.12.11 20:39]\r\nBoa noite\r\n\r\nPatrícia, [2026.12.11 20:39]\r\n[ Foto ]\r\n\r\ncoelho, [2026.12.11 20:40]\r\nBoa noite\r\n\r\nPaula Morais, [2026.12.11 20:40]\r\nBoa noite a todos!\r\n\r\ntiago fotógrafo, [2026.12.11 20:40]\r\nboa noite\r\n\r\nPatrícia, [2026.12.11 20:41]\r\n[ Foto ]",
+  "raw_sha256": "9bcfd0222cf25ca5c8aebac6fc76eba2c14972121320b5c788459ea09d17434b",
+  "native_headers": [
+    {
+      "author": "Thiago Madeira",
+      "date": "2026-12-11",
+      "time": "20:39",
+      "offset": 0
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-11",
+      "time": "20:39",
+      "offset": 49
+    },
+    {
+      "author": "coelho",
+      "date": "2026-12-11",
+      "time": "20:40",
+      "offset": 91
+    },
+    {
+      "author": "Paula Morais",
+      "date": "2026-12-11",
+      "time": "20:40",
+      "offset": 132
+    },
+    {
+      "author": "tiago fotógrafo",
+      "date": "2026-12-11",
+      "time": "20:40",
+      "offset": 188
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-11",
+      "time": "20:41",
+      "offset": 238
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    717,
+    224
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:51:04.292608",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.42941699991934,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "e602b3e1db1735c6f6fea3acddc44b57fdd049de1e82a90a0e6facc736ef7b41",
+  "block_id": "5e3ba847fd5323f7ea5f8e3f5abdc9d163565e35d609a510f456e63e96338d72",
+  "original_sha256": "5ff58992145039b0b18979b2219350beb5007b8618d5c3e76d338165022022d7",
+  "context_image": "knowledge_base/assets/originals/5ff58992145039b0b18979b2219350beb5007b8618d5c3e76d338165022022d7.png",
+  "context_image_kind": "conversation_screenshot"
+}
