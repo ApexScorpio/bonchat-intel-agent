@@ -767,3 +767,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/02fa506d00a6bbd9f7e5ffcec3412875bf609e1f31f769e45ae20300c54d7568.png)
 [Contexto 8](../../assets/originals/abf9d2570502bb7f280140386e48afa4d94c7a836ce0d6eacbfc8624dac773e4.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/98b8402926ee79c7269cc5fd5f480f35e494ac2a8084b34f4dec8b1ca9b5ae56.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+Clara, [2026.12.11 21:00]
+Porque é que já não consigo fazer a compra se já tenho o dinheiro preparado
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Benedita, [2026.12.11 21:01]
+Fui lento/a a reagir. O tempo era demasiado pouco.
+
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abf9d2570502bb7f280140386e48afa4d94c7a836ce0d6eacbfc8624dac773e4.png)
+[Contexto 2](../../assets/originals/f526d5d09885a05467665210a8d59768afaeda3058e5a2b7cea2762176b09e8b.png)
+[Contexto 3](../../assets/originals/e26a272ce8d3692616e48baef151327686a1738b49e073090f43d3469acf34f2.png)
+[Contexto 4](../../assets/originals/b1de4c47a307375a1a260927f5705d5e0ab276758b4c8fe7483fa26bab51d6ab.png)
+[Contexto 5](../../assets/originals/2576f2d7166493756fa2433c7ae9497f3e4ceee274dee220bfd33be145456e7d.png)
+[Contexto 6](../../assets/originals/37eea5a8ca05e8687e79a804a1b692f7d4a073f10bd875d3e721066ea1ff297a.png)
+[Contexto 7](../../assets/originals/a32f83d08ebc40e11569fe583cc52231eb25f3ecbc897f9ca59c80186e9b7fc2.png)
+[Contexto 8](../../assets/originals/98b8402926ee79c7269cc5fd5f480f35e494ac2a8084b34f4dec8b1ca9b5ae56.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/0d09ea437b8be39044b679b63efbc2c79524f56afe5cdf600aeb7c16f956cc20.png)
+
+```text
+mazoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+mazoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a12a77ffb9a41504770a7815ab6ab6f39e400e36ac9e5be9ac06a69c24a6d8a.png)
+[Contexto 2](../../assets/originals/534f306b1eefd3595aa6f69d08e193c5dec7516c2553d30f8d6a5565f98061f2.png)
+[Contexto 3](../../assets/originals/aba4805122b11ff47b0f603c8fab9fd04cf695e3674dfdd61ada577c69edc76b.png)
+[Contexto 4](../../assets/originals/260d8b81c7e901cd424074739c86e2e9d6533457c1e97e672290485620ed108e.png)
+[Contexto 5](../../assets/originals/42102dfc56eb4d36b6b28d4d8d3f28377163d4dcb18ee1d57a61c8dd560f174e.png)
+[Contexto 6](../../assets/originals/afa088cfa63248f729bb586074c1474cc4bd05252201bf74ea358218b94c87de.png)
+[Contexto 7](../../assets/originals/eca704612414277221cf3ca303a03491b5431d3bc07fbfe5940cb2909a8a7301.png)
+[Contexto 8](../../assets/originals/0d09ea437b8be39044b679b63efbc2c79524f56afe5cdf600aeb7c16f956cc20.png)
+
