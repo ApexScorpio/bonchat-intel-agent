@@ -10153,3 +10153,163 @@ Miguel Santos, [2026.12.11 11:46]
 [ Foto ]
 ```
 
+## Bloco 550
+
+[Imagem de contexto](../../assets/originals/2172f5cda0ecb2616870365c53a5b275e807eb897401d13ba38c1665f2a35b75.png)
+
+```text
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+
+Paulo formiga, [2026.12.11 11:43]
+alguem me ajuda a entrar
+
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 11:45]
+bom dia
+```
+
+## Bloco 551
+
+[Imagem de contexto](../../assets/originals/4ed9c639f85466395ba87176ef54a4d3f989f48c5bff04473c95c90bddf9542e.png)
+
+```text
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+
+Paulo formiga, [2026.12.11 11:43]
+alguem me ajuda a entrar
+
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+```
+
+## Bloco 552
+
+[Imagem de contexto](../../assets/originals/6528a0a570c70f2b9c56de0f8601046bd52796bf59b8556feb6cedd4c6e44c20.png)
+
+```text
+Paulo formiga, [2026.12.11 11:43]
+como entro pa timi mall
+
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+
+Paulo formiga, [2026.12.11 11:43]
+alguem me ajuda a entrar
+
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+```
+
+## Bloco 553
+
+[Imagem de contexto](../../assets/originals/3566a87989b3538cbd3d81cfee451d8fb688f6ca4eabcad9bfebad3712087073.png)
+
+```text
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+
+Violeta, [2026.12.11 11:42]
+está bem, obrigada pela atenção
+
+Paulo formiga, [2026.12.11 11:43]
+como entro pa timi mall
+
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+```
+
+## Bloco 554
+
+[Imagem de contexto](../../assets/originals/2511c64c00213e52eaf6a06593e21b4fece26caa7f9af85bbe89cc021f93bad0.png)
+
+```text
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+
+Violeta, [2026.12.11 11:42]
+está bem, obrigada pela atenção
+
+Paulo formiga, [2026.12.11 11:43]
+como entro pa timi mall
+
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+```
+
+## Bloco 555
+
+[Imagem de contexto](../../assets/originals/9e92303ebfd8552fc4582dd31c009a28b0cd1f4a5d4287ae8b5404778f55e01d.png)
+
+```text
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+
+Violeta, [2026.12.11 11:42]
+está bem, obrigada pela atenção
+
+Paulo formiga, [2026.12.11 11:43]
+como entro pa timi mall
+
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+```
+
+## Bloco 556
+
+[Imagem de contexto](../../assets/originals/623f90a5dda3a5a9c138e36f295231b52c3c4031575d506d2ed810adf492f4b3.png)
+
+```text
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+
+Violeta, [2026.12.11 11:42]
+está bem, obrigada pela atenção
+```
+
+## Bloco 557
+
+[Imagem de contexto](../../assets/originals/2a655c0041cb220d501a2045af5cf17f222513cd94ec57055745aab266c254de.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+```
+
