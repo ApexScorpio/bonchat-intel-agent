@@ -3382,3 +3382,258 @@ Arlete, [2026.12.11 19:45]
 Equipa do Alexey
 ```
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/74475232d4fe90bcdc229e256521224bcca2f4c03b71ab18c09aec8edc1f1656.png)
+
+```text
+nunes, [2026.12.11 19:44]
+Presente
+
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/9beb21405099189f0c0ab342d2318ba36ab712eb19d98572e87da2572e9de103.png)
+
+```text
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/a09f022aef9f57d2dab2fc4db1d591787ebdf85b24b30dc544bcb10c0a06b257.png)
+
+```text
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/53b65992f57f6c46f77d8836c80b844e989691fc156a0acc823037bc09da9896.png)
+
+```text
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/85c79acd3e65aa51f5d2625dab77197aeffb09cbc132d8cd3095154fad71b4cf.png)
+
+```text
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/83aac1c68cd27b59c220eb0e560cef3441f088ec900de54d38bac64dbab32f21.png)
+
+```text
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/2b54e5979db7ca186e627d8e342de9a52cb3efbcd3f7b60661e49e6a9196b933.png)
+
+```text
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+
+sandracaldas, [2026.12.11 19:45]
+Boa noite
+
+Tiago Martinho, [2026.12.11 19:45]
+presente
+
+Yama, [2026.12.11 19:45]
+Boa noite
+
+Filipe duarte, [2026.12.11 19:45]
+boa noite
+
+Bob, [2026.12.11 19:46]
+alguem me pode diser onde posso ver o sortio
+
+Elisa, [2026.12.11 19:46]
+presente
+
+Conceição, [2026.12.11 19:46]
+Presente
+```
+
