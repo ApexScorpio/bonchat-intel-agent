@@ -7,7 +7,7 @@ Esta agenda reúne o calendário histórico e as confirmações posteriores. Uma
 | Dias | Tipo | Hora confirmada | Grupo / contas |
 |---|---|---|---|
 | Segunda / quarta / sexta | Reunião Oficial da Equipa | Não indicada no excerto histórico | Usar anúncio confirmado ou destino configurado; não deduzir local do grupo que publicou o aviso |
-| Terça / quinta / sábado | Interação e Comunicação no Grupo: dúvidas, discussão de casos e troca de ideias | **21:00**, corrigida diretamente pelo utilizador em12/12 | **TIMI-68**; contas participantes |
+| Terça / quinta / sábado | Interação e Comunicação no Grupo: dúvidas, discussão de casos e troca de ideias | **Acompanhamento desde20:00**; início às20:00 ou21:00, conforme a sessão | **TIMI-68**; contas participantes |
 | Domingo | Reunião de Balanço da Equipa + Sorteio de Sorte | Não indicada no excerto histórico | Confirmar destino e hora pelo aviso; não atribuir à roda a hora de outra sessão |
 | Dias1,11,21 de cada mês | Reunião dos Agentes de Elite | **20:00**, indicada diretamente pelo utilizador em12/12 | **Equipa de Agentes de Elite da TIMI; só a conta447** |
 
@@ -32,3 +32,7 @@ Texto dos três itens já arquivados:
 Antes de responder sobre agenda ou obrigações, consultar esta página, [agenda_fixa.json](agenda_fixa.json), a fonte histórica e os avisos posteriores. Distinguir atividade, reunião e promoção comercial. Datas e horários de exceções confirmadas prevalecem sobre a rotina; conservar a origem e o histórico de cada correção. Não usar ausência de notícias recentes como prova de ausência de agenda fixa.
 
 O JSON é a referência estruturada para a consulta operacional do Guardian. Os campos técnicos de fim de acompanhamento não são horas anunciadas de fim. Horas sem confirmação ficam pendentes, sem reutilizar automaticamente horários do código antigo.
+
+## Atualização de12/12/2026 — acompanhamento desde20:00
+
+O utilizador esclareceu que a atividade pode começar às20:00 ouàs21:00. Iniciar a monitorização às20:00, Europe/Lisbon, independentemente da hora prevista para o início. A referência anterior21:00 fica no histórico e não deve atrasar a leitura. A reunião mensal daElite continua às20:00 nos dias1/11/21, só com447.

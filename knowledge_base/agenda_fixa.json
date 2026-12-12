@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-12T21:08:51",
+  "updated_at": "2026-12-12T21:13:43",
   "historical_source": {
     "path": "knowledge_base/THEODORE_DIRECT_INTEL.md",
     "entry_date": "2026-09-21",
@@ -27,7 +27,8 @@
       "title": "Reunião Oficial da Equipa",
       "source": "knowledge_base/THEODORE_DIRECT_INTEL.md#21-de-setembro-de-2026",
       "time_verified": false,
-      "verification_note": "Tipo e dias constam da tabela histórica; o excerto não indica hora."
+      "verification_note": "Tipo e dias constam da tabela histórica; o excerto não indica hora.",
+      "monitor_from": "20:00"
     },
     {
       "id": "weekly_qa",
@@ -54,7 +55,15 @@
       ],
       "source_quote": "21:00 !!!",
       "confirmed_at": "2026-12-12T21:07:04.612944",
-      "time_verified": true
+      "time_verified": true,
+      "monitor_from": "20:00",
+      "start_may_vary": true,
+      "possible_start_times": [
+        "20:00",
+        "21:00"
+      ],
+      "monitor_source": "USER_EXPLICIT_INSTRUCTION",
+      "monitor_source_quote": "o ideal é começares a monotorizar apartir das 20... as vzes é 20 outras é 21"
     },
     {
       "id": "weekly_sunday",
@@ -69,7 +78,8 @@
       "title": "Reunião de Balanço da Equipa + Sorteio de Sorte",
       "source": "knowledge_base/THEODORE_DIRECT_INTEL.md#21-de-setembro-de-2026",
       "time_verified": false,
-      "verification_note": "Tipo e dias constam da tabela histórica; o excerto não indica hora."
+      "verification_note": "Tipo e dias constam da tabela histórica; o excerto não indica hora.",
+      "monitor_from": "20:00"
     }
   ],
   "recurring_meetings": [
@@ -109,6 +119,12 @@
       "user_time_quote": "21:00 !!!",
       "rejected_time": "21:30",
       "rejection_reason": "Hora antiga do código não confirmada; substituída pela indicação direta do utilizador."
+    },
+    {
+      "at": "2026-12-12T21:13:43",
+      "action": "Começar acompanhamento noturno às20:00, mesmo com início previsto às21:00; não alterar conta/grupo confirmados.",
+      "source": "USER_EXPLICIT_INSTRUCTION",
+      "source_quote": "o ideal é começares a monotorizar apartir das 20... as vzes é 20 outras é 21"
     }
   ]
 }
