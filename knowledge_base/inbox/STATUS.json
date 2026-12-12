@@ -1,24 +1,19 @@
 {
-  "at": "2026-12-12T11:05:05.797159",
+  "at": "2026-12-12T11:46:01.240891",
   "mode": "text_only",
-  "shift": "RECUPERACAO LOTES 11-12",
+  "shift": "RECUPERACAO LOTES CORRIGIDOS 11-12",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
-    "TIMI Mall": {
+    "TIMI-68": {
       "complete": false,
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "reason": "erro RuntimeError",
-      "group_header_verified": true,
-      "scan_key": "5195e6ea2703b13def96fe142c6b5583db7aef5cb4aed21e787cbb16c75c8358",
-      "frames": 410,
-      "draft_exported": false,
-      "boundary_review_required": false,
-      "elapsed_seconds": 833.547,
-      "native_blocks": 409,
+      "scan_key": "2324b5c0d74415bca34c39dcae2d3e2493f31401c65d50c5549b09ca4e945245",
+      "frames": 1,
+      "native_blocks": 1,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "NATIVE_BATCH_CONTINUITY_NOT_CONFIRMED"
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -110,6 +105,21 @@
       "archive": "knowledge_base/messages/c4016536a2f7e6c14d2fdc6e2f1e3413a228cb70c115da865ad882b06a8bfc98/index.md",
       "remote_commit": "ac15bdbecb1d416d0ca61e0235dee2c84916dd84"
     },
+    "TIMI Mall": {
+      "complete": false,
+      "read_complete": false,
+      "reason": "erro RuntimeError",
+      "group_header_verified": true,
+      "scan_key": "5195e6ea2703b13def96fe142c6b5583db7aef5cb4aed21e787cbb16c75c8358",
+      "frames": 410,
+      "draft_exported": false,
+      "boundary_review_required": false,
+      "elapsed_seconds": 833.547,
+      "native_blocks": 409,
+      "native_error_count": 0,
+      "native_text_complete": false,
+      "error_code": "NATIVE_BATCH_CONTINUITY_NOT_CONFIRMED"
+    },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "read_complete": false,
@@ -120,17 +130,6 @@
       "draft_exported": false,
       "boundary_review_required": false,
       "elapsed_seconds": 2096.062
-    },
-    "TIMI-68": {
-      "complete": false,
-      "reason": "erro RuntimeError",
-      "read_complete": false,
-      "scan_key": "1c775a7aacd77546e843e3cff0f34d78ed9ca916dd2e01cdc6fd4dd9bda2feae",
-      "frames": 4,
-      "native_blocks": 3,
-      "native_error_count": 1,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SELECTION_BACKGROUND_NOT_CONFIRMED"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -158,13 +157,13 @@
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
     "native_copy_calls": 1,
-    "native_copy_seconds": 4.19,
+    "native_copy_seconds": 10.675,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 218.0,
-    "native_batch_elapsed_seconds": 8.082,
+    "elapsed_seconds": 25.25,
+    "native_batch_elapsed_seconds": 15.105,
     "native_batch_views": 1,
-    "native_batch_messages": 1
+    "native_batch_messages": 3
   },
   "purpose": null,
   "scope_id": null,
@@ -919,7 +918,12 @@
       "channel": "TIMI--NO.08",
       "frames": 424,
       "captured_at": "2026-12-12T09:18:16.289898"
+    },
+    {
+      "scan_key": "2324b5c0d74415bca34c39dcae2d3e2493f31401c65d50c5549b09ca4e945245",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-12T11:45:45.470606"
     }
-  ],
-  "latest_native_commit": "95d6471f6183d34679bc63f95a26f20ab2298c24"
+  ]
 }
