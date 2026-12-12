@@ -8098,3 +8098,159 @@ Monica ld, [2026.12.11 19:58]
 [ Foto ]
 ```
 
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/19bb43caa4f09f4774ad4cd6de134e29a2577f96e545e216850cee85c2618d83.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+[ Foto ]
+
+julio fonseca, [2026.12.11 19:58]
+boa noite presente para a reunião
+
+Monica ld, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/38949f4ed5baa5d8893aa25450bc8ee5277f92104f73c73b8f2b3f4070008fb0.png)
+
+```text
+Fortunato, [2026.12.11 19:58]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+salário de agente recebido
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+[ Foto ]
+
+julio fonseca, [2026.12.11 19:58]
+boa noite presente para a reunião
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/810295a2a9a6ac405b9a81be591eace05bd555cc09c3c234fb94726d0812dc83.png)
+
+```text
+Fortunato, [2026.12.11 19:58]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+salário de agente recebido
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/8de14f25786c12519e0e14b9698533044480bb4c3624b79b9ac6326dac2f4818.png)
+
+```text
+Fortunato, [2026.12.11 19:58]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+salário de agente recebido
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/d8682c86eb58230ac058607490ca98da01b37d7299cead5fd345425676e88203.png)
+
+```text
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+
+diogo, [2026.12.11 19:58]
+Nao existe necessidade de mandarem essas mensagens eles conseguem ver o login no grupo de cada um🤦🏽‍♂️
+
+Fortunato, [2026.12.11 19:58]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+salário de agente recebido
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/fdd8e0689c874c3e0556793c62c05fa5d5643ee8a84772559223f28a2f3c0647.png)
+
+```text
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+
+diogo, [2026.12.11 19:58]
+Nao existe necessidade de mandarem essas mensagens eles conseguem ver o login no grupo de cada um🤦🏽‍♂️
+
+Fortunato, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/23da678bd627045b142c88967453a4f101bd70ab9b7bf20204d6143b35677c53.png)
+
+```text
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+
+diogo, [2026.12.11 19:58]
+Nao existe necessidade de mandarem essas mensagens eles conseguem ver o login no grupo de cada um🤦🏽‍♂️
+
+Fortunato, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/f12169303f3adec3fab7037f07ea135ee57529a43a761f46ac342b04cec9201b.png)
+
+```text
+janpaz djalo, [2026.12.11 19:57]
+Boa noite
+
+Sousa, [2026.12.11 19:57]
+boa noite
+
+odete fugareu, [2026.12.11 19:58]
+salário de agente recebido
+
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/654c1b7a827d738c4376d360288483b8d48dadb4b8a49a9a86f3be86ce03baf1.png)
+
+```text
+Sr Sousa, [2026.12.11 19:57]
+[ Foto ]
+
+Placido, [2026.12.11 19:57]
+Presente e boa noite
+
+Sirlei Aparecida Silva, [2026.12.11 19:57]
+boa tarde a todos
+
+janpaz djalo, [2026.12.11 19:57]
+Boa noite
+
+Sousa, [2026.12.11 19:57]
+boa noite
+
+odete fugareu, [2026.12.11 19:58]
+salário de agente recebido
+
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+```
+
