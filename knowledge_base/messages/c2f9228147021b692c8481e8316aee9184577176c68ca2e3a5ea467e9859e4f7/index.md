@@ -8586,3 +8586,180 @@ António Vicente, [2026.12.11 19:56]
 [ Foto ]
 ```
 
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/889eb21163a39e815d91c999d0d070c91f476df1290a44f1c5321a4f5fd3721f.png)
+
+```text
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+
+Rozelia, [2026.12.11 19:56]
+Boa noite
+
+Costa, [2026.12.11 19:56]
+boa noite agentes
+
+Gil, [2026.12.11 19:56]
+boa noite todos os agentes
+
+Dany, [2026.12.11 19:56]
+boa noite
+
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/f2e973bc3f7e99088c2a7f52b2d047f6f7a600f0aafac28eb9b78ffce907a654.png)
+
+```text
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+
+Rozelia, [2026.12.11 19:56]
+Boa noite
+
+Costa, [2026.12.11 19:56]
+boa noite agentes
+
+Gil, [2026.12.11 19:56]
+boa noite todos os agentes
+
+Dany, [2026.12.11 19:56]
+boa noite
+```
+
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/3204164a968cc441929ac235156864b12443a13ddb4b98f83e23e01749bc06aa.png)
+
+```text
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+
+Rozelia, [2026.12.11 19:56]
+Boa noite
+```
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/9abb2db14c1eb9aa25ec3f6ceecd1d256dfa436380690fa885f94f2410e5bfb3.png)
+
+```text
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+```
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/e4c3e445c34f64137001fe27bff650525aff99f6607104dce3c12bf898dd1252.png)
+
+```text
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/c1fbc97dac08b91e8259a6d19adcebb44fbe3a919fab972f0a7be08e5f0fcece.png)
+
+```text
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/258cd5c1eec2a6f414ae103b94493c898586bfe093f88087164399024146cee0.png)
+
+```text
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+```
+
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/75be7fd0aa03696520964c1e7044bd08d4b4ed9e8cf1a6943416cbb4af8a62f7.png)
+
+```text
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+```
+
