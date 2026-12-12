@@ -2352,3 +2352,223 @@ paty, [2026.12.11 20:41]
 como saber quem ganhou o prêmio
 ```
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/91247eaec947a1124571b7d5def8ed7ee26438a751c05719a293d3ca30bc1d23.png)
+
+```text
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+
+Costalonga, [2026.12.11 20:41]
+nunca sai numero pequena.... 😭
+
+Costalonga, [2026.12.11 20:41]
+pequeno**
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/fe3a7a8981ee9a137cf6fec92a76146ef5506694621ff4422ffe68652fd43e7e.png)
+
+```text
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/fbd169dccead2802d346af791139f97b93a0a4c015fd51f3eeec0f7be5a07756.png)
+
+```text
+paloma, [2026.12.11 20:40]
+obrigada
+
+joaquim, [2026.12.11 20:40]
+Não consigo ver
+
+Fabiano, [2026.12.11 20:40]
+parabéns aos vencedores
+
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/65221797401e82041aefa4d38d2f9e0173db821bddf5f08cadcf99215cd40f8a.png)
+
+```text
+jak, [2026.12.11 20:40]
+Parabéns ao vendedor
+
+maria quintinhas, [2026.12.11 20:40]
+au numero
+
+Manuel, [2026.12.11 20:40]
+parabéns aos parceiros vencedores
+
+paloma, [2026.12.11 20:40]
+obrigada
+
+joaquim, [2026.12.11 20:40]
+Não consigo ver
+
+Fabiano, [2026.12.11 20:40]
+parabéns aos vencedores
+
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/f739d82cba98324fa7f3b1ce2418c60f946cea266f77379a92571dafb5d7d29e.png)
+
+```text
+Mary B., [2026.12.11 20:39]
+Parabéns para os vencedores
+
+cynthia, [2026.12.11 20:39]
+Parabéns aos vencedores ❤️❤️
+
+Sâmara, [2026.12.11 20:39]
+meu salário ainda não caiu.
+
+Costalonga, [2026.12.11 20:39]
+não dá pra ver direito 😢
+
+maria quintinhas, [2026.12.11 20:40]
+Parabéns  aus vencedores  mas eu n tive direito
+
+jak, [2026.12.11 20:40]
+Parabéns ao vendedor
+
+maria quintinhas, [2026.12.11 20:40]
+au numero
+
+Manuel, [2026.12.11 20:40]
+parabéns aos parceiros vencedores
+
+paloma, [2026.12.11 20:40]
+obrigada
+
+joaquim, [2026.12.11 20:40]
+Não consigo ver
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/809b33474fca8664be1428e63d0871b007c959dcd4d8f7e637888f652b88928f.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+
+Mary B., [2026.12.11 20:39]
+Parabéns para os vencedores
+
+cynthia, [2026.12.11 20:39]
+Parabéns aos vencedores ❤️❤️
+
+Sâmara, [2026.12.11 20:39]
+meu salário ainda não caiu.
+
+Costalonga, [2026.12.11 20:39]
+não dá pra ver direito 😢
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/464545baf48fd66b713d0237caf417f6737772a066e65d572eafcb7ac0de2274.png)
+
+```text
+MariaMendes, [2026.12.11 20:39]
+Excelente reunião obrigado
+
+TIMI-Jonathan, [2026.12.11 20:39]
+[ Foto ]
+
+Jerónimo, [2026.12.11 20:39]
+parabéns aos vencedores
+
+Yuri Dallas, [2026.12.11 20:39]
+Excelente reunião 😊😊
+
+MayaCesar, [2026.12.11 20:39]
+obrigada querida vc e alexey tem me ajudado muito,esta experiencia na TIMI tem sido muito enriquecedora e gratificante  para mim😍😍😍🙏🙏🙏
+
+Mary B., [2026.12.11 20:39]
+Parabéns para os vencedores
+```
+
