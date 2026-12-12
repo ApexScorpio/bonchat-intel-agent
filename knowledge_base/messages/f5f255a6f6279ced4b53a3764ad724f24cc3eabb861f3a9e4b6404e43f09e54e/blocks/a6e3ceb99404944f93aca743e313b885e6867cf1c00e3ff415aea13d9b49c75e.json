@@ -1,0 +1,42 @@
+{
+  "raw_text": "Rick, [2026.12.11 20:59]\r\n[ Foto ]\r\n\r\nBoy on Fleek, [2026.12.11 20:59]\r\n[ Foto ]\r\n\r\nAndrei Marjineanu, [2026.12.11 20:59]\r\n[ Foto ]",
+  "raw_sha256": "20ef261263e051451aa64cbc139a1fb74171c8d2877a7a873182176f5dbafc66",
+  "native_headers": [
+    {
+      "author": "Rick",
+      "date": "2026-12-11",
+      "time": "20:59",
+      "offset": 0
+    },
+    {
+      "author": "Boy on Fleek",
+      "date": "2026-12-11",
+      "time": "20:59",
+      "offset": 38
+    },
+    {
+      "author": "Andrei Marjineanu",
+      "date": "2026-12-11",
+      "time": "20:59",
+      "offset": 84
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    732,
+    290
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:32:54.193131",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8154016999760643,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "a683d64232c10c37ba71fb94887e3a4442dbb63fdfd9a631d30da83c7ed04495",
+  "block_id": "a6e3ceb99404944f93aca743e313b885e6867cf1c00e3ff415aea13d9b49c75e",
+  "original_sha256": "4314eaa08119271ba276cad6322f7cfd6aec36d4a3186f2a54deb0b49998949a",
+  "context_image": "knowledge_base/assets/originals/4314eaa08119271ba276cad6322f7cfd6aec36d4a3186f2a54deb0b49998949a.png",
+  "context_image_kind": "conversation_screenshot"
+}
