@@ -11425,3 +11425,229 @@ Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
 Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
 ```
 
+## Bloco 476
+
+[Imagem de contexto](../../assets/originals/d7fbfbad039b74b16471b8150b04a5acd2e616396e75698feada95c9a2fa2cea.png)
+
+```text
+TIMI, [2026.12.11 16:29]
+📌📌📌Atenção, parceiros: resta apenas 1 dia para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Placido, [2026.12.11 16:49]
+É isso aí 👏👏👏👏
+
+MNEVES, [2026.12.11 17:04]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+```
+
+## Bloco 477
+
+[Imagem de contexto](../../assets/originals/2976a3c433021b998888e82fa3f59680f3cc35a8e0f9babea1608da97e8497b6.png)
+
+```text
+TIMI, [2026.12.11 16:29]
+📌📌📌Atenção, parceiros: resta apenas 1 dia para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Placido, [2026.12.11 16:49]
+É isso aí 👏👏👏👏
+
+MNEVES, [2026.12.11 17:04]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/a59377aff9fac88da4d48e00b0e01d4bcd5f2fabff27abbfa58ddbade9c18f83.png)
+
+```text
+TIMI, [2026.12.11 16:29]
+[ Foto ]
+
+TIMI, [2026.12.11 16:29]
+📌📌📌Atenção, parceiros: resta apenas 1 dia para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+
+Placido, [2026.12.11 16:49]
+É isso aí 👏👏👏👏
+
+MNEVES, [2026.12.11 17:04]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/e6f40c542f758c21ca09ee15d1b695ec4ac8fe474023f79742f7ea633c7ea26f.png)
+
+```text
+TIMI, [2026.12.11 16:29]
+[ Foto ]
+
+TIMI, [2026.12.11 16:29]
+📌📌📌Atenção, parceiros: resta apenas 1 dia para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+```
+
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/bc30fa0ba37b2c4b4444e3a4d9a4c56105a848b25fc52efdf25a268acba89b90.png)
+
+```text
+Gaspar, [2026.12.11 16:28]
+[ Vídeo ]
+
+TIMI, [2026.12.11 16:29]
+[ Foto ]
+
+TIMI, [2026.12.11 16:29]
+📌📌📌Atenção, parceiros: resta apenas 1 dia para esta campanha de convidar novos amigos para experimentarem o dispositivo T4.
+
+Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+
+Após o período de experiência, podem escolher livremente:
+Solicitar o levantamento do saldo da conta de 190 USDT;
+Ou utilizar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-se oficialmente parceiro da TIMI.
+
+Esperamos que todos ajudem os amigos a ganhar rendimento e, ao mesmo tempo, também ajudem a si próprios a ganhar recompensas.
+```
+
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/fd5c9d86ea0f66e53338c306299183aef93803ca3c18bf586d8667024a5fc3cf.png)
+
+```text
+TIMI, [2026.12.11 16:24]
+Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Todos são bem-vindos a trazer os vossos amigos para experimentarem as bicicletas partilhadas.
+
+Gaspar, [2026.12.11 16:28]
+[ Vídeo ]
+
+TIMI, [2026.12.11 16:29]
+[ Foto ]
+```
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/12e4aaf32ebcf5bab62106c7ab211d4bc5c2c2e5447124edbef52663267c1353.png)
+
+```text
+TIMI, [2026.12.11 16:24]
+[ Foto ]
+
+TIMI, [2026.12.11 16:24]
+Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Todos são bem-vindos a trazer os vossos amigos para experimentarem as bicicletas partilhadas.
+
+Gaspar, [2026.12.11 16:28]
+[ Vídeo ]
+
+TIMI, [2026.12.11 16:29]
+[ Foto ]
+```
+
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/f30f49e513e13be343bb551bfcd3a11e01c5371a724d50344c7d841719826438.png)
+
+```text
+TIMI, [2026.12.11 16:24]
+[ Foto ]
+
+TIMI, [2026.12.11 16:24]
+Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Todos são bem-vindos a trazer os vossos amigos para experimentarem as bicicletas partilhadas.
+
+Gaspar, [2026.12.11 16:28]
+[ Vídeo ]
+
+TIMI, [2026.12.11 16:29]
+[ Foto ]
+```
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/2d8655e82f5d0cbbcb8d67f56ff0727f2faf58d2b354100ef88fb4380e6fe504.png)
+
+```text
+TIMI, [2026.12.11 16:24]
+[ Foto ]
+
+TIMI, [2026.12.11 16:24]
+Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Todos são bem-vindos a trazer os vossos amigos para experimentarem as bicicletas partilhadas.
+
+Gaspar, [2026.12.11 16:28]
+[ Vídeo ]
+```
+
