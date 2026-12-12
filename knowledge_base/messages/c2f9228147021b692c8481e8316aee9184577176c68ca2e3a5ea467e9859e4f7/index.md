@@ -11885,3 +11885,164 @@ Nora Teixeira, [2026.12.11 19:30]
 [ Foto ]
 ```
 
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/c302938e029a5442441e5df12c5cc24caa27cd805cca360943dfd673b85cb096.png)
+
+```text
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Felipe TIMI 🇧🇷, [2026.12.11 19:21]
+A lista está errada. Existem números que estão errados.
+
+Felipe TIMI 🇧🇷, [2026.12.11 19:22]
+olha aí diretoria!
+```
+
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/4cb7ba59eeeae1b7afe2f420606ccec8ec5545a15e9838e5446b469670818e79.png)
+
+```text
+Márcio Santos, [2026.12.11 19:08]
+173   Este é o teu número da sorte. Podes participar no sorteio do grupo de agentes elite.
+
+Márcio Santos, [2026.12.11 19:09]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Felipe TIMI 🇧🇷, [2026.12.11 19:21]
+A lista está errada. Existem números que estão errados.
+```
+
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/e5ec9bf16be2ebdf6ac536ead38f5df2ebe148d0905d4929672d1e690a2e7fb3.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+173   Este é o teu número da sorte. Podes participar no sorteio do grupo de agentes elite.
+
+Márcio Santos, [2026.12.11 19:09]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:13]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/49b315a1e55c68d519e3b423eee861d5ec12472118250aea811d9ea7e9f0892b.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+173   Este é o teu número da sorte. Podes participar no sorteio do grupo de agentes elite.
+
+Márcio Santos, [2026.12.11 19:09]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:13]
+[ Vídeo ]
+```
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/d16a6f0fd8de0dfa45127119829b0e1687e9795da6e1d3038c492265d71b5df4.png)
+
+```text
+TIMI, [2026.12.11 18:52]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+173   Este é o teu número da sorte. Podes participar no sorteio do grupo de agentes elite.
+```
+
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/4ff8788570cad1a9d0538340519e9d26295c0cda128df794880436e7d66e2627.png)
+
+```text
+TIMI, [2026.12.11 18:52]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/156948874ac89390521a15658683555824f6a01a3b17edc03d84e8cdb70f63ad.png)
+
+```text
+Oliver, [2026.12.11 18:51]
+sim
+
+TIMI, [2026.12.11 18:52]
+[ Vídeo ]
+
+TIMI, [2026.12.11 18:52]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+Márcio Santos, [2026.12.11 19:08]
+meu número de celular não está aparecendo em parte alguma para participar . o número que Theodore me deu é 173 está com outra pessoa
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+```
+
