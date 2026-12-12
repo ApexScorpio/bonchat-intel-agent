@@ -974,3 +974,159 @@ Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa �
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/288061f2a2d57841987f598dc1bc4fb1e221894f50a3d24d36f607d801451625.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/3a64f0386475c544ab6ea13f5af885a5a73c379128bda72064fed4adaeada4db.png)
+
+```text
+Márcia Oliveira, [2026.12.11 21:19]
+Execelente reunião
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+
+Ana Silva, [2026.12.11 21:56]
+👏👏🩷💪
+
+Andrade, [2026.12.11 21:56]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Ana Silva, [2026.12.11 21:57]
+pois... acontece o mesmo por aqui!!!...2 números e nada! fica para uma próxima.  continuar a trabalhar!
+
+Nhaka, [2026.12.11 22:04]
+💪
+
+Silva, [2026.12.11 22:05]
+@jonathan boa noite peço desculpa pelo meu atraso a esta reunião que quando consegui entrar já tinha começado ! foi devido a um problema no trabalho e fiquei retido no trabalho  ! já visualizei tudo o que foi falado na reunião antes de eu ter chegado e dei um varrimento também ao que foi falado após eu ter chegado para assim ter uma leitura de princípio ao fim de toda a reunião  ! peço desculpa também aos membros k estiveram a tempo e horas na reunião ...mas foi um problema no trabalho e fiquei lá retido ! o meu muito obrigado a todos ! foi uma reunião muito produtiva de incentivo a nós mesmos para trabalharmos e ajudarmos os nossos L1 a compreender tudo dentro da timi e a fazermos um acompanhamento completo de os ajudar  !  Trabalho de equipa e espírito de entreajuda e apoio aos demais . ! mais uma vez peço desculpa @jonathan e caros amigos da @Timi Jonathan
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/759e04ef6d0f9a39a8b041dc601319146432d2f19cc2a58d852a171bb0b7a3a1.png)
+[Contexto 2](../../assets/originals/9025172a2a31d696dc28c1f269bfdff27931b26e597ec1f49d0808403787e635.png)
+[Contexto 3](../../assets/originals/bbb141b9fc2883d57c50d22188af53aeeeadea3f39d59cf08ad92ce1b8c683e9.png)
+[Contexto 4](../../assets/originals/1d6a0e65c73270dfef1003337e404846a5679268e6dec6fcb596ac84f4e65966.png)
+[Contexto 5](../../assets/originals/fdca53407936416d81bc0bf134cf44af4de019a135ce1ec17f754c300977c642.png)
+[Contexto 6](../../assets/originals/e35e78ae50c2b027c85e025b9af9b4940b60c2534e20416a771893828d9092cd.png)
+[Contexto 7](../../assets/originals/a150b61b9382769e39b24fdafea01c1254ff641eef784a13a0a2e5683c665e7d.png)
+[Contexto 8](../../assets/originals/3a64f0386475c544ab6ea13f5af885a5a73c379128bda72064fed4adaeada4db.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/3e0bd263cce6728228c1848e0e4b96467a74ddc1d88d405a8544a156e8a352c0.png)
+
+```text
+ricardo, [2026.12.11 21:13]
+obrigado Jhonatan
+
+Pedrosa, [2026.12.11 21:13]
+[ Foto ]
+
+Pedrosa, [2026.12.11 21:13]
+Obrigado por mais um salário de agente.
+
+Silva, [2026.12.11 21:14]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+ciri, [2026.12.11 21:15]
+[ Foto ]
+
+ciri, [2026.12.11 21:15]
+obrigada por mi salário de agentes
+
+Iza, [2026.12.11 21:16]
+Obrigada, meu gestor James! Pra cima 💪🏾😍🚀🚀🇧🇷🚲
+
+Iza, [2026.12.11 21:16]
+[ Foto ]
+
+Márcia Oliveira, [2026.12.11 21:19]
+Execelente reunião
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.11 21:46]
+1. Nos últimos 10 dias, a quantos membros L1 ajudaste?
+
+Tenho procurado acompanhar os membros L1, ajudando a esclarecer dúvidas, dando orientação e partilhando conhecimentos para que possam evoluir.
+
+2. Quantos novos agentes entraram na tua equipa?
+
+A minha prioridade tem sido continuar a desenvolver a equipa e incentivar os parceiros a crescer.
+
+3. Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+
+Tenho ajudado vários membros a compreender melhor os conhecimentos da TIMI, as responsabilidades dos parceiros e a importância do trabalho em equipa.
+
+4. Depois da última reunião, o que fizeste pela tua equipa?
+
+Continuei a acompanhar a equipa, a partilhar informações, a incentivar a participação nas formações e a motivar todos a trabalharem em conjunto para alcançarmos os nossos objetivos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a64f0386475c544ab6ea13f5af885a5a73c379128bda72064fed4adaeada4db.png)
+[Contexto 2](../../assets/originals/fa76467ea9c454dc1ee7a777694cd7798964fa9529774ea2fd22d8e234206700.png)
+[Contexto 3](../../assets/originals/fbbb2473095155dc5e4a70e14fb0d4c8192eca13922753b686982e32ecee289c.png)
+[Contexto 4](../../assets/originals/933bcb753b916fff991e074b40d340f404d512b0113e7dfbdbd6c6b1b72e5a2e.png)
+[Contexto 5](../../assets/originals/efc28fa47476a2db3d2751ef762461469917132a03ccbededfd62fae4c11836c.png)
+[Contexto 6](../../assets/originals/7084fd782b651012e59943058733a1b5c467dc89d2a50e8401252eeee65dd92c.png)
+[Contexto 7](../../assets/originals/f29f4f15df41de88f24543af30ff780b23d7ff247ef9b9a06e3d613f7e54b422.png)
+[Contexto 8](../../assets/originals/3e0bd263cce6728228c1848e0e4b96467a74ddc1d88d405a8544a156e8a352c0.png)
+
