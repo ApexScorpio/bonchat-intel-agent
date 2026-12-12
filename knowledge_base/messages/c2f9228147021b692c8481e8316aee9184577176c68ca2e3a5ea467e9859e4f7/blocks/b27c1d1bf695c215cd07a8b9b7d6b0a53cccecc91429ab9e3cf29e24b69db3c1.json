@@ -1,0 +1,48 @@
+{
+  "raw_text": "Mimi, [2026.12.11 20:28]\r\nsim\r\n\r\nVicente, [2026.12.11 20:28]\r\nAinda não\r\n\r\niris, [2026.12.11 20:28]\r\n[ Foto ]\r\n\r\nTIMI-405-Estetica, [2026.12.11 20:28]\r\nNão",
+  "raw_sha256": "ae3c144ab1979d8e08ce83bd5fd89c819eb90def68bea562c9ec25abc4bc1da5",
+  "native_headers": [
+    {
+      "author": "Mimi",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 0
+    },
+    {
+      "author": "Vicente",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 33
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 75
+    },
+    {
+      "author": "TIMI-405-Estetica",
+      "date": "2026-12-11",
+      "time": "20:28",
+      "offset": 113
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    535,
+    202
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:17:33.721239",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 10.422874400042929,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "70f42c142f124775fd769b148f2b7a9e954576dbc721bfda1bbba9d96ef7b145",
+  "block_id": "b27c1d1bf695c215cd07a8b9b7d6b0a53cccecc91429ab9e3cf29e24b69db3c1",
+  "original_sha256": "a0d9c10d4ee79e1d2cc9b379d548a2ebffab983d84e34114cc0f7b4d59dc8fe5",
+  "context_image": "knowledge_base/assets/originals/a0d9c10d4ee79e1d2cc9b379d548a2ebffab983d84e34114cc0f7b4d59dc8fe5.png",
+  "context_image_kind": "conversation_screenshot"
+}

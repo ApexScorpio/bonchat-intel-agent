@@ -5286,3 +5286,195 @@ susana, [2026.12.11 20:28]
 Compro terca
 ```
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/a0d9c10d4ee79e1d2cc9b379d548a2ebffab983d84e34114cc0f7b4d59dc8fe5.png)
+
+```text
+Mimi, [2026.12.11 20:28]
+sim
+
+Vicente, [2026.12.11 20:28]
+Ainda não
+
+iris, [2026.12.11 20:28]
+[ Foto ]
+
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/15d7c775ff4bf83c1c6fff3920e445aa660df248047ae278a5d83d757f1b5cd3.png)
+
+```text
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+
+Vicente, [2026.12.11 20:28]
+Ainda não
+
+iris, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/6f76a3ff120bdac51db51b296826400d5bc112ee12a9a604cce871060290a103.png)
+
+```text
+Lopes, [2026.12.11 20:28]
+não
+
+Hernâni, [2026.12.11 20:28]
+Sim
+
+Alessandro, [2026.12.11 20:28]
+sim
+
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+
+Vicente, [2026.12.11 20:28]
+Ainda não
+
+iris, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/69298dbf7fd23b4a3dae60822dcbd56bedcc70b0b28c6966aa40093721138646.png)
+
+```text
+Fabinhosp, [2026.12.11 20:28]
+não
+
+jorge, [2026.12.11 20:28]
+Ja
+
+António, [2026.12.11 20:28]
+vou comprar
+
+Ion Ursu, [2026.12.11 20:28]
+não
+
+Lopes, [2026.12.11 20:28]
+não
+
+Hernâni, [2026.12.11 20:28]
+Sim
+
+Alessandro, [2026.12.11 20:28]
+sim
+
+Wellington, [2026.12.11 20:28]
+conheça e vou comprar hoje
+
+Heverton, [2026.12.11 20:28]
+não comprei
+
+Silva, [2026.12.11 20:28]
+ainda não
+
+Mimi, [2026.12.11 20:28]
+sim
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/b5627063cabe04e0c6267876d70682ca9476932e4aac5484df90fbae83e494ec.png)
+
+```text
+CristiaCarvalho, [2026.12.11 20:28]
+agora
+
+Sr Sousa, [2026.12.11 20:28]
+Sim já
+
+Jhonatan, [2026.12.11 20:28]
+irei comprar
+
+Boni, [2026.12.11 20:28]
+não
+
+Karen Merik, [2026.12.11 20:28]
+Ja
+
+Paula Duarte, [2026.12.11 20:28]
+vou conprat hoje
+
+Fabinhosp, [2026.12.11 20:28]
+não
+
+jorge, [2026.12.11 20:28]
+Ja
+
+António, [2026.12.11 20:28]
+vou comprar
+
+Ion Ursu, [2026.12.11 20:28]
+não
+
+Lopes, [2026.12.11 20:28]
+não
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/c2255d4919d0d30ad1975eb1290f1c4d7fbf0494ca94474d1f2b48df00ca359a.png)
+
+```text
+wuilson Mejia, [2026.12.11 20:28]
+nao
+
+Fábio, [2026.12.11 20:28]
+já
+
+joao Dakosta, [2026.12.11 20:28]
+Sim já
+
+Lanoria, [2026.12.11 20:28]
+ja
+
+Brice Cunha, [2026.12.11 20:28]
+Ainda não
+
+Monica ld, [2026.12.11 20:28]
+Vou comprar
+
+CristiaCarvalho, [2026.12.11 20:28]
+agora
+
+Sr Sousa, [2026.12.11 20:28]
+Sim já
+
+Jhonatan, [2026.12.11 20:28]
+irei comprar
+
+Boni, [2026.12.11 20:28]
+não
+
+Karen Merik, [2026.12.11 20:28]
+Ja
+```
+
