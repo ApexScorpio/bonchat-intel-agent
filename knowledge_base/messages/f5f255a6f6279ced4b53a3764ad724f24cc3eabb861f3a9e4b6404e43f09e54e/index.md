@@ -5334,3 +5334,189 @@ Theodore, [2026.12.11 21:13]
 [ Foto ]
 ```
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/209654038c0e0dde230e2e5381ce40c3ba5200cb20c1e232b4ca485180dbf5c9.png)
+
+```text
+Theodore, [2026.12.11 21:10]
+[ Foto ]
+
+Theodore, [2026.12.11 21:11]
+Todos devem ter bem claro: a recompensa por progressão começa a contar a partir da data de adesão oficial do novo membro, e é obrigatório desenvolver com sucesso o primeiro membro no prazo de 15 dias para cumprir as condições da recompensa.
+
+Theodore, [2026.12.11 21:12]
+Através de jantares, encontros de amigos ou pequenas reuniões de formação, partilhar as informações relevantes, para que a outra pessoa compreenda bem o projeto e as condições de participação, e depois decida por si própria se participa ou não.
+
+Theodore, [2026.12.11 21:12]
+Quando o membro cumprir as condições correspondentes de acordo com os requisitos formais do desafio de progressão, podes solicitar a recompensa por progressão segundo as regras.
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/4a2b15db9fa56adb12176af632764f4fe54c39f6918877f29fdf5b316d37275f.png)
+
+```text
+Theodore, [2026.12.11 21:10]
+[ Foto ]
+
+Theodore, [2026.12.11 21:11]
+Todos devem ter bem claro: a recompensa por progressão começa a contar a partir da data de adesão oficial do novo membro, e é obrigatório desenvolver com sucesso o primeiro membro no prazo de 15 dias para cumprir as condições da recompensa.
+
+Theodore, [2026.12.11 21:12]
+Através de jantares, encontros de amigos ou pequenas reuniões de formação, partilhar as informações relevantes, para que a outra pessoa compreenda bem o projeto e as condições de participação, e depois decida por si própria se participa ou não.
+
+Theodore, [2026.12.11 21:12]
+Quando o membro cumprir as condições correspondentes de acordo com os requisitos formais do desafio de progressão, podes solicitar a recompensa por progressão segundo as regras.
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/e6742dd1026de4b3f4cd952916e03a9bcdc6a6259533d9b93f18af298f9ffc2c.png)
+
+```text
+Theodore, [2026.12.11 21:10]
+[ Foto ]
+
+Theodore, [2026.12.11 21:11]
+Todos devem ter bem claro: a recompensa por progressão começa a contar a partir da data de adesão oficial do novo membro, e é obrigatório desenvolver com sucesso o primeiro membro no prazo de 15 dias para cumprir as condições da recompensa.
+
+Theodore, [2026.12.11 21:12]
+Através de jantares, encontros de amigos ou pequenas reuniões de formação, partilhar as informações relevantes, para que a outra pessoa compreenda bem o projeto e as condições de participação, e depois decida por si própria se participa ou não.
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/24ce02e665e1756ba7c19661395c62e9af2ab3838b84baaf32d0d35e0cc2981c.png)
+
+```text
+Theodore, [2026.12.11 21:09]
+O ponto central do primeiro passo é precisamente isto: primeiro conhecer, primeiro aprender, primeiro familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:10]
+Segundo passo: desenvolver o primeiro membro e lutar pela recompensa por progressão.
+
+Theodore, [2026.12.11 21:10]
+Depois de te familiarizares com o processo, podes começar a ajudar o primeiro membro interessado a conhecer a TIMI.
+
+Theodore, [2026.12.11 21:10]
+[ Foto ]
+
+Theodore, [2026.12.11 21:11]
+Todos devem ter bem claro: a recompensa por progressão começa a contar a partir da data de adesão oficial do novo membro, e é obrigatório desenvolver com sucesso o primeiro membro no prazo de 15 dias para cumprir as condições da recompensa.
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/a40dc5b2ccc275509c0cd04993c213415d0b67c442838c2fdf347cefdcf11792.png)
+
+```text
+Theodore, [2026.12.11 21:09]
+Não te limites a reencaminhar informações online; deves também organizar ativamente encontros, explicar com seriedade e responder às perguntas com paciência.
+
+Theodore, [2026.12.11 21:09]
+O ponto central do primeiro passo é precisamente isto: primeiro conhecer, primeiro aprender, primeiro familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:10]
+Segundo passo: desenvolver o primeiro membro e lutar pela recompensa por progressão.
+
+Theodore, [2026.12.11 21:10]
+Depois de te familiarizares com o processo, podes começar a ajudar o primeiro membro interessado a conhecer a TIMI.
+
+Theodore, [2026.12.11 21:10]
+[ Foto ]
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/93d337073fb2c12a564398ca0a6d077d0c9301048b00638c76c5a98881c74b93.png)
+
+```text
+Theodore, [2026.12.11 21:08]
+[ Foto ]
+
+Theodore, [2026.12.11 21:08]
+Ao mesmo tempo, é preciso aprender a organizar jantares, encontros de amigos e pequenas reuniões de formação, para que os amigos interessados tenham a oportunidade de conhecer a TIMI cara a cara.
+
+Theodore, [2026.12.11 21:09]
+Não te limites a reencaminhar informações online; deves também organizar ativamente encontros, explicar com seriedade e responder às perguntas com paciência.
+
+Theodore, [2026.12.11 21:09]
+O ponto central do primeiro passo é precisamente isto: primeiro conhecer, primeiro aprender, primeiro familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:10]
+Segundo passo: desenvolver o primeiro membro e lutar pela recompensa por progressão.
+
+Theodore, [2026.12.11 21:10]
+Depois de te familiarizares com o processo, podes começar a ajudar o primeiro membro interessado a conhecer a TIMI.
+
+Theodore, [2026.12.11 21:10]
+[ Foto ]
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/637f51b243670cc985776795beb013c443af187f4c4656fda9354abf1ee1bb73.png)
+
+```text
+Theodore, [2026.12.11 21:08]
+[ Foto ]
+
+Theodore, [2026.12.11 21:08]
+Ao mesmo tempo, é preciso aprender a organizar jantares, encontros de amigos e pequenas reuniões de formação, para que os amigos interessados tenham a oportunidade de conhecer a TIMI cara a cara.
+
+Theodore, [2026.12.11 21:09]
+Não te limites a reencaminhar informações online; deves também organizar ativamente encontros, explicar com seriedade e responder às perguntas com paciência.
+
+Theodore, [2026.12.11 21:09]
+O ponto central do primeiro passo é precisamente isto: primeiro conhecer, primeiro aprender, primeiro familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:10]
+Segundo passo: desenvolver o primeiro membro e lutar pela recompensa por progressão.
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/ddc80c8b69d73ef94c5a9e17b01b0584c6b4228e55bfbd3a68e8e17b78c0a7b7.png)
+
+```text
+Theodore, [2026.12.11 21:07]
+Para os parceiros que acabaram de conhecer a TIMI, a atividade de experiência de três dias por 100 dólares pode servir como ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:08]
+[ Foto ]
+
+Theodore, [2026.12.11 21:08]
+Ao mesmo tempo, é preciso aprender a organizar jantares, encontros de amigos e pequenas reuniões de formação, para que os amigos interessados tenham a oportunidade de conhecer a TIMI cara a cara.
+
+Theodore, [2026.12.11 21:09]
+Não te limites a reencaminhar informações online; deves também organizar ativamente encontros, explicar com seriedade e responder às perguntas com paciência.
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/289d4b7d4d629a4e492ac3186deae4d703203a7105d36be7a0149fcbf11ecb50.png)
+
+```text
+Theodore, [2026.12.11 21:06]
+Por isso, esta noite vou partilhar com todos um tema importante: os três passos do crescimento — da participação experimental à promoção a agente.
+
+Theodore, [2026.12.11 21:07]
+Primeiro passo: aproveitar a atividade de experiência de três dias por 100 dólares para iniciar o caminho do desenvolvimento.
+
+Theodore, [2026.12.11 21:07]
+Para os parceiros que acabaram de conhecer a TIMI, a atividade de experiência de três dias por 100 dólares pode servir como ponto de partida para conhecer o projeto e familiarizar-se com o processo.
+
+Theodore, [2026.12.11 21:08]
+[ Foto ]
+
+Theodore, [2026.12.11 21:08]
+Ao mesmo tempo, é preciso aprender a organizar jantares, encontros de amigos e pequenas reuniões de formação, para que os amigos interessados tenham a oportunidade de conhecer a TIMI cara a cara.
+```
+
