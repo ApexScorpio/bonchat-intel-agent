@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "scan_key": "0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3",
+  "channel": "Grupo de Recompensas por Objetivos 1",
+  "target_date": "2026-12-11",
+  "scan_since": "2026-12-11",
+  "collector_version": 5,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-12T04:00:40.771280",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-10-08",
+      "2026-10-20"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "742b4b3d5212b1ca75e47f78d6112c688fdef551b17df3d47000e51566650ad0",
+      "file": "blocks/742b4b3d5212b1ca75e47f78d6112c688fdef551b17df3d47000e51566650ad0.json",
+      "raw_sha256": "01ab458f4bb3156fc222d73c2fec9949dcdf7cbbf57aeffd6d77a225d164c331",
+      "frame_hash": "305dbb111333aeada57db711ae11182ca86e3d07f471f1f550f5821b6acd82d5"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "305dbb111333aeada57db711ae11182ca86e3d07f471f1f550f5821b6acd82d5",
+      "original_sha256": "14f607da9bc1e7f2d05c4fac2f6126f649bd68009bb0328750960f4f3c6bd39c",
+      "image": "knowledge_base/assets/originals/14f607da9bc1e7f2d05c4fac2f6126f649bd68009bb0328750960f4f3c6bd39c.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": []
+}
