@@ -1,0 +1,34 @@
+# Agenda fixa TIMI
+
+Fuso horário: Europe/Lisbon. Atualização: 12/12/2026, por indicação direta do utilizador.
+
+Esta agenda reúne o calendário histórico e as confirmações posteriores. Uma recolha diária incompleta ou sem anúncios novos não cancela compromissos recorrentes.
+
+| Dias | Tipo | Hora confirmada | Grupo / contas |
+|---|---|---|---|
+| Segunda / quarta / sexta | Reunião Oficial da Equipa | Não indicada no excerto histórico | Usar anúncio confirmado ou destino configurado; não deduzir local do grupo que publicou o aviso |
+| Terça / quinta / sábado | Interação e Comunicação no Grupo: dúvidas, discussão de casos e troca de ideias | **21:00**, corrigida diretamente pelo utilizador em12/12 | **TIMI-68**; contas participantes |
+| Domingo | Reunião de Balanço da Equipa + Sorteio de Sorte | Não indicada no excerto histórico | Confirmar destino e hora pelo aviso; não atribuir à roda a hora de outra sessão |
+| Dias1,11,21 de cada mês | Reunião dos Agentes de Elite | **20:00**, indicada diretamente pelo utilizador em12/12 | **Equipa de Agentes de Elite da TIMI; só a conta447** |
+
+## Fonte histórica preservada
+
+A tabela semanal já se encontrava em [THEODORE_DIRECT_INTEL.md](THEODORE_DIRECT_INTEL.md), entrada de21/09/2026 às23:37: cartaz «AVISO SOBRE AS ATIVIDADES DA EQUIPA PARA ESTA SEMANA». O ficheiro continua no GitHub, com blob38bbf9594fad560779713b33ff71e74409899cb2, e foi introduzido no commitd045b55e557871c4c90318ef284fc320c180d8b6. Esta atualização não altera esse ficheiro.
+
+Texto dos três itens já arquivados:
+
+* **Segunda / Quarta / Sexta:** *Reunião Oficial da Equipa* (divisão de metas, partilha de experiências, avanço dos negócios)
+* **Terça / Quinta / Sábado:** *Interação e Comunicação no Grupo* (esclarecimento de dúvidas, discussão de casos, troca de ideias entre membros)
+* **Domingo:** *Reunião de Balanço da Equipa + Sorteio de Sorte* (resumo da semana + atividade de sorteio ao vivo pontualmente ao domingo à noite)
+
+## Confirmações posteriores
+
+- 12/12/2026: utilizador corrigiu a hora com «21:00 !!!», no contexto da interação de terça/quinta/sábado. A indicação21:30 do código antigo foi rejeitada; não é a hora vigente desta atividade.
+- 12/12/2026: utilizador indicou «todos os dias1 11 e21 reuniao as20 no grupo de agente de elite... so a447 é que tem esse grupo».
+- Não enviar «Boa Noite» antes das reuniões. Os códigos das13:00 e16:00 no grupo08 dispensam interação, conforme instruções do utilizador.
+
+## Consulta e atualização
+
+Antes de responder sobre agenda ou obrigações, consultar esta página, [agenda_fixa.json](agenda_fixa.json), a fonte histórica e os avisos posteriores. Distinguir atividade, reunião e promoção comercial. Datas e horários de exceções confirmadas prevalecem sobre a rotina; conservar a origem e o histórico de cada correção. Não usar ausência de notícias recentes como prova de ausência de agenda fixa.
+
+O JSON é a referência estruturada para a consulta operacional do Guardian. Os campos técnicos de fim de acompanhamento não são horas anunciadas de fim. Horas sem confirmação ficam pendentes, sem reutilizar automaticamente horários do código antigo.
