@@ -1860,3 +1860,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d6ae3b68699acad5e96753e1cb1dbc6ce55f9ff8562e9ddcfe42ff491f513407.png)
 [Contexto 8](../../assets/originals/c36d46d44aa05da4eca2ea3815375d7c977b83e8cdf348e50a7742546033cc89.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/c2d460f0da1789f1e5e4ac06a5e0163d56168c63175d2d040641f61bf63fdac1.png)
+
+```text
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+Vailavai, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:11]
+⏰ Hora de Portugal: 20h00—21h00
+⏰ Hora de Belém, Brasil: 17h00—18h00
+
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c36d46d44aa05da4eca2ea3815375d7c977b83e8cdf348e50a7742546033cc89.png)
+[Contexto 2](../../assets/originals/fc91bad951c6c3df8b719d36d1a07e17f69c61893135bab8f17cbde78f3cc333.png)
+[Contexto 3](../../assets/originals/8ec11a3d5cb00a1250cce9a92b3b116863be9e595b0940862685370b4ebf51cf.png)
+[Contexto 4](../../assets/originals/9c64cdbf0ebbe826f5ab1be986e4cf5593c4262874432b4821e4a005a66dbb10.png)
+[Contexto 5](../../assets/originals/31ce77a38fb61fd84649cecd077b9b8582b5c2cfda8f408436bba0e3747437ce.png)
+[Contexto 6](../../assets/originals/375c3b61a23317aee9ae12a63c870fa33af0ea984902de52965001e1717c34f0.png)
+[Contexto 7](../../assets/originals/94201f268bcc1407a0b9ae114d9151f7bf8e9e8e3c1625b1b745e7a7d394b38e.png)
+[Contexto 8](../../assets/originals/c2d460f0da1789f1e5e4ac06a5e0163d56168c63175d2d040641f61bf63fdac1.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/dbd61b8695fac5bbd56c1c5ed7228e7a091fad2118413ef936e1d392b81d9d9c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+
+Margarida, [2026.12.11 15:43]
+Olá a todos
+
+AmáliA, [2026.12.11 15:45]
+Só agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?
+
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+Infinity, [2026.12.11 15:46]
+[ Foto ]
+
+Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+ARL &ALA&JP, [2026.12.11 15:47]
+meus parabéns.
+
+TIMI Mall — Administrador, [2026.12.11 15:49]
+[ Vídeo ]
+
+Natalie, [2026.12.11 15:50]
+Já terminei de carregar as contas dos novos membros da equipa.
+
+Natalie, [2026.12.11 15:51]
+[ Foto ]
+
+Célia, [2026.12.11 15:54]
+Quando poderei comprar o produto? Já tenho o dinheiro preparado
+
+Célia, [2026.12.11 15:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2d460f0da1789f1e5e4ac06a5e0163d56168c63175d2d040641f61bf63fdac1.png)
+[Contexto 2](../../assets/originals/bf7804b446d14444048b5eac7adf094bedb2a3eb2c48aa2a7449b328f1010048.png)
+[Contexto 3](../../assets/originals/9ba30e08f977241c2ccf11f1f7accfa7c9cf3b98264feba168dba94ef85feb26.png)
+[Contexto 4](../../assets/originals/d75f0fda2fce6c51f0233a6de532332813f53b16c2b045e8dd0b0f588538151c.png)
+[Contexto 5](../../assets/originals/46bba496e8294866ca4dedadab835f91c7da9744cfa9b74ef4a5be3325709bee.png)
+[Contexto 6](../../assets/originals/c26c0f4d7a5c46a0b90fa4287adc95d0ffde8962e7eeb87cbc81272fc7f746a4.png)
+[Contexto 7](../../assets/originals/109ba5f1fee4bfe5f0ab43c79ef24e25c67b8915e97b61b476e9d436fefc5600.png)
+[Contexto 8](../../assets/originals/dbd61b8695fac5bbd56c1c5ed7228e7a091fad2118413ef936e1d392b81d9d9c.png)
+
