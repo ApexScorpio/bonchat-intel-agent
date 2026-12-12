@@ -1808,3 +1808,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f5c967ebc23a4e42398db0b7852f2b3755efb3208777c888765f10ce6b5c848a.png)
 [Contexto 8](../../assets/originals/b1e28fed7f0eb5157019aae7845528d877cf2eefbbf92c4a755a785cf6d90f41.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/2f471b3be1af215003120a664bfc61ed8e380105e0eb4e314f9a878c347f9885.png)
+
+```text
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+Depois de concluíres as duas primeiras fases, deves olhar mais longe e concentrar-te em compreender o plano de realização de elite da empresa.
+
+Theodore, [2026.12.11 21:16]
+De acordo com as regras do plano, após atingir o nível de agente júnior e cumprir as condições, podes solicitar a recompensa da fase correspondente; mais tarde, ao atingir os requisitos de agente de nível 1, podes solicitar a recompensa restante segundo as regras.
+
+Theodore, [2026.12.11 21:17]
+Todos devem conhecer antecipadamente as condições de promoção, definir objetivos e melhorar continuamente as suas capacidades de comunicação, organização e gestão de equipas.
+
+Theodore, [2026.12.11 21:18]
+Tornar-se agente não é apenas obter um nível, significa sobretudo assumir responsabilidades: organizar a equipa, ajudar os novos membros, resolver problemas e fazer com que a equipa adquira gradualmente a capacidade de se desenvolver de forma independente.
+
+Theodore, [2026.12.11 21:19]
+O nosso objetivo a longo prazo é, através da aprendizagem contínua e da ação prática, trabalhar no sentido de um rendimento mensal superior a 2500 euros.
+
+Theodore, [2026.12.11 21:19]
+Do crescimento individual ao crescimento da equipa.
+
+Theodore, [2026.12.11 21:19]
+Caros parceiros, os três passos do crescimento de hoje são, na verdade, muito claros:
+
+Theodore, [2026.12.11 21:20]
+Primeiro passo: conhecer o projeto e familiarizar-se com o processo através das atividades de experiência.
+
+Theodore, [2026.12.11 21:20]
+Segundo passo: ajudar o primeiro membro a conhecer o projeto e, segundo as regras, lutar pela recompensa por progressão.
+
+Theodore, [2026.12.11 21:20]
+Terceiro passo: conhecer o plano de realização de elite, lutar pela recompensa de promoção e avançar para agente de nível 1.
+
+Theodore, [2026.12.11 21:21]
+Para os novos membros, primeiro aprendam bem os conhecimentos básicos e não fiquem perdidos por ainda não estarem familiarizados; para os parceiros que já são agentes, não se concentrem apenas no próprio progresso, mas prestem mais atenção ao crescimento dos membros da equipa.
+
+Theodore, [2026.12.11 21:21]
+O crescimento individual é o começo; ajudar os novos membros é uma responsabilidade; e o progresso conjunto da equipa é a base para um desenvolvimento a longo prazo.
+
+Theodore, [2026.12.11 21:22]
+Espero que, depois de ouvirem a partilha desta noite, todos consigam definir claramente o seu próximo passo e, a partir de agora, transformar os objetivos em ações concretas, percorrendo passo a passo o vosso próprio caminho de crescimento.
+
+Theodore, [2026.12.11 21:22]
+Todos se lembrem: o que verdadeiramente determina até onde uma pessoa pode chegar não é o que ela tem agora, mas sim se tem a determinação de mudar a situação atual e a coragem de perseverar até ao fim.
+
+Theodore, [2026.12.11 21:22]
+Não duvidem de vocês próprios só porque estão temporariamente atrás, nem recuem só porque encontram dificuldades. Aquilo que os outros conseguem fazer, nós também temos oportunidade de fazer.
+
+Theodore, [2026.12.11 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:23]
+Podem ver este vídeo.
+
+Theodore, [2026.12.11 21:24]
+Quando ela acabou de entrar na empresa, comprou apenas um dispositivo T1; começou com um investimento de 60 dólares e, até agora, já ganhou mais de vinte mil dólares.
+
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1e28fed7f0eb5157019aae7845528d877cf2eefbbf92c4a755a785cf6d90f41.png)
+[Contexto 2](../../assets/originals/09de8d87a3515c4d18cd6687ece4e0cb86e0c675da20cb6e7b38291f544670f5.png)
+[Contexto 3](../../assets/originals/c0bf3090b63ad38253e10fb6566f14658651b7c71503994245443f576dbe6045.png)
+[Contexto 4](../../assets/originals/ca1b2af8b8701b53476b4f8860ccc91da6a70878ff2be67f4312880165964ab0.png)
+[Contexto 5](../../assets/originals/9db047d81e93f6aad266563ff3274704289d222d8c0abcc7d95db49d276b9927.png)
+[Contexto 6](../../assets/originals/d116108d2e6c123abd8c54da9ca714265642c984e2183d7cc2e19a2512c212df.png)
+[Contexto 7](../../assets/originals/9dc9070ef6bc2448ff5bb875a72409fd113bc77d447fccf544caaab2d5ff748c.png)
+[Contexto 8](../../assets/originals/2f471b3be1af215003120a664bfc61ed8e380105e0eb4e314f9a878c347f9885.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/bd3950b3b6a18aad4337d708c2dbdb0533765f2f02ba3064918745e4d96847b6.png)
+
+```text
+Theodore, [2026.12.11 21:12]
+Quando o membro cumprir as condições correspondentes de acordo com os requisitos formais do desafio de progressão, podes solicitar a recompensa por progressão segundo as regras.
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+[ Foto ]
+
+Theodore, [2026.12.11 21:13]
+Este passo não é apenas a transição da participação individual para o desenvolvimento de uma equipa, mas também um processo de treinar a capacidade de comunicação, a capacidade de organização e o sentido de responsabilidade.
+
+Theodore, [2026.12.11 21:14]
+Terceiro passo: aproveitar o plano de realização de elite para lutar pela recompensa de promoção.
+
+Theodore, [2026.12.11 21:14]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+[ Foto ]
+
+Theodore, [2026.12.11 21:16]
+Depois de concluíres as duas primeiras fases, deves olhar mais longe e concentrar-te em compreender o plano de realização de elite da empresa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f471b3be1af215003120a664bfc61ed8e380105e0eb4e314f9a878c347f9885.png)
+[Contexto 2](../../assets/originals/050d5c499e348215f5310976513733c15f3b165d8c1479832c583ec9ee1f1db2.png)
+[Contexto 3](../../assets/originals/2a172fa940c86ad9ae2d78370b8ac7fae31f52090aef5f8d155a6aff88c00a5b.png)
+[Contexto 4](../../assets/originals/0d96a5b5fdeed48191114f6daa62ebfd46d56f3405c0acad00cfdf6e5e527033.png)
+[Contexto 5](../../assets/originals/ae511707579a0629a001b44fe21a1f2827fd52e9f67185094663c21d0f6c9b45.png)
+[Contexto 6](../../assets/originals/0071a78c84827da59d7ce7141499bc84fb2e2a7765e710997cbeee835c957348.png)
+[Contexto 7](../../assets/originals/5c8f5e189340d2ec9ff6cffdac8dac44850ca8acc6fa5146ff4441b56293e7d5.png)
+[Contexto 8](../../assets/originals/bd3950b3b6a18aad4337d708c2dbdb0533765f2f02ba3064918745e4d96847b6.png)
+
