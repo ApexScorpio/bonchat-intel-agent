@@ -1046,3 +1046,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c37d6165af599f763f19cfe2919a90612230bdd8b1065ec13093ccbce583ae97.png)
 [Contexto 8](../../assets/originals/cbd191e6d1a5cca394d92fbc4165f1d2130347a7667fff0bc7e378383090bf39.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/94eca7f18bbb3e516a13c362ed5ca46a05603c518d59b0e0369f754bebcd5ba7.png)
+
+```text
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Saninho, [2026.12.11 20:12]
+[ Foto ]
+
+Saninho, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+Vailavai, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c1a700a911cfb44081ba03c27b10dd24831b615dd446662830f94ec67f77266.png)
+[Contexto 2](../../assets/originals/7f35158ede627aa7adba65d82c3118f6dba2821edfd443c7f17ac835ff94b207.png)
+[Contexto 3](../../assets/originals/2dd5757cba671a2942888d293487b254326ac18507c69d4e7964dc01e24c6686.png)
+[Contexto 4](../../assets/originals/9d0885ce15e685b8b924401c6fd9d40f3dbbfdbcd95c94be0c6d46feac7ef1fd.png)
+[Contexto 5](../../assets/originals/c348de45ff1ebdfa6c17336d8c253bd28a30b94a9d2bed70c0f91b28a431c4e4.png)
+[Contexto 6](../../assets/originals/35613cc3e30d7b4be3c05a5d4ec25dc7eb3c69e190418037cace449fe062b427.png)
+[Contexto 7](../../assets/originals/8538f95b02478ac38f60f7e2384e31ded6feee88ab89cac2468086fa4a7d725d.png)
+[Contexto 8](../../assets/originals/94eca7f18bbb3e516a13c362ed5ca46a05603c518d59b0e0369f754bebcd5ba7.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/df1c41437012204988539d31b9d57b63379e9bdb8a9a0ff640267c4994e42b6d.png)
+
+```text
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Saninho, [2026.12.11 20:12]
+[ Foto ]
+
+Saninho, [2026.12.11 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94eca7f18bbb3e516a13c362ed5ca46a05603c518d59b0e0369f754bebcd5ba7.png)
+[Contexto 2](../../assets/originals/9578e125ddb54865d3f3af7b5ca90764df33b19786eaa9943d942681ee9a3b94.png)
+[Contexto 3](../../assets/originals/0f52be0b9dd8796bff302d2b4516b257d26afa1a80b956717c8809e27c405490.png)
+[Contexto 4](../../assets/originals/28a203eafa5b84d8633bfd0dfff990cfaf076dd887e396eb79ca99cc4b05233d.png)
+[Contexto 5](../../assets/originals/869b525643dc3ef803650ba06b4cca6b4c7663e7a67eef0264dc48f8e17ea51d.png)
+[Contexto 6](../../assets/originals/b6e307df9dffa18d96ae8d65f6d02a6d660034974f9ecdc28601d448bb867102.png)
+[Contexto 7](../../assets/originals/af4fad35cd1e9d3940c0c284c0b645d6bacc693539b1ccf21aadfe5b885bb758.png)
+[Contexto 8](../../assets/originals/df1c41437012204988539d31b9d57b63379e9bdb8a9a0ff640267c4994e42b6d.png)
+
