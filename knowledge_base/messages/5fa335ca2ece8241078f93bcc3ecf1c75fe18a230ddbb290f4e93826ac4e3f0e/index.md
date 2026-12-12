@@ -6427,3 +6427,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb65a5b148852e0e3676b3abc936d7339e4c2d4baf8e41eacc0ed6fa6829a0fc.png)
 [Contexto 8](../../assets/originals/403366c46aabddb31ceca66b2aa1a9b0f8cd1617a78bb3301f9a105dde968dc3.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/c1bf5cab4bcc602449d2fcb2231f1f19f248915c1da7d321595ebace92aa428b.png)
+
+```text
+Fortunato, [2026.12.11 16:29]
+Obrigado TIMI/James, salário recebido
+
+RBP, [2026.12.11 16:30]
+[ Foto ]
+
+RBP, [2026.12.11 16:30]
+Obrigada salário recebido
+
+Jean Farias, [2026.12.11 16:31]
+[ Foto ]
+
+Jean Farias, [2026.12.11 16:31]
+Obrigado TIMI, Obrigado James. salário recebido.
+
+RBP, [2026.12.11 16:31]
+Gratidão Theodore 🫶
+
+Marcio Souza, [2026.12.11 16:33]
+[ Foto ]
+
+Ferr.:, [2026.12.11 16:34]
+[ Foto ]
+
+Amandinha, [2026.12.11 16:35]
+salário recebido obrigada Alexey,
+obrigada TIMI
+
+Amandinha, [2026.12.11 16:35]
+[ Foto ]
+
+Bernardino, [2026.12.11 16:40]
+Olá a todos, sou o Ana.
+
+A minha equipa tinha anteriormente 4 membros. Hoje, consegui recrutar um novo membro e fui promovido a Junior S-Elite.
+
+Comissões de recrutamento: 56 USDT
+Bónus de promoção a agente de nível 1: 120 USDT
+Bónus de progressão para S-Elite: 300 USDT
+
+💰 Recompensa total: 476 USDT!
+
+Quero agradecer ao gerente Alexey! Vou continuar a dar o meu melhor e a liderar a minha equipa para crescermos juntos! 👏
+
+Joyce, [2026.12.11 16:41]
+Primeiro salário TIMI na conta!!
+Obrigada 🙏🏾
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/403366c46aabddb31ceca66b2aa1a9b0f8cd1617a78bb3301f9a105dde968dc3.png)
+[Contexto 2](../../assets/originals/c6e0b49a306dd622756f05a7db225b8187da255154626e56e399fb6b2c9192be.png)
+[Contexto 3](../../assets/originals/762c1b797df9695dcd9f777b14b03c57e5c46cbb3e72ce6720f875ac75095553.png)
+[Contexto 4](../../assets/originals/a912569d7cb88d581191054369cbf28b94dcb401415f843c76b65331a6dcd48e.png)
+[Contexto 5](../../assets/originals/69871c6d89b801b7f387e0ec5302a94bede51be6cd2b27e23d7d0741fe5bd8a1.png)
+[Contexto 6](../../assets/originals/a62776d5874c04d4286e28a138ff11a873c3ae11d01f09498208a668fadab657.png)
+[Contexto 7](../../assets/originals/6c07e1c01e426dd0a767106007c6c040c968a07f8f68968b14f6cdafa65487fb.png)
+[Contexto 8](../../assets/originals/c1bf5cab4bcc602449d2fcb2231f1f19f248915c1da7d321595ebace92aa428b.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/cf10d1b7e1316367ea3763bae49382d905cf8b36fc5d0c42be367f951babb795.png)
+
+```text
+Heverton, [2026.12.11 16:21]
+[ Foto ]
+
+Heverton, [2026.12.11 16:21]
+Boa tarde! 
+
+Ontem recebi meu levantamento da TIMI, fiz o levantamento no dia 04/12 e recebi no dia 10/12. Esse demorou mais que o normal devido ao feriado do dia 08/12 em Portugal. Mas mais uma vez tudo correu dentro do previsto!
+
+Agradeço a TIMI e ao meu gestor Theodore, essa renda extra está fazendo muita diferença para mim!
+
+jeff, [2026.12.11 16:24]
+Salário na conta, Obrigado James
+
+jeff, [2026.12.11 16:24]
+[ Foto ]
+
+RRego, [2026.12.11 16:26]
+[ Foto ]
+
+RRego, [2026.12.11 16:27]
+salário agente recebido, obrigado TIMI
+
+Niine, [2026.12.11 16:28]
+[ Foto ]
+
+Niine, [2026.12.11 16:28]
+🎉🎉🎉
+
+Neves, [2026.12.11 16:28]
+[ Foto ]
+
+Neves, [2026.12.11 16:28]
+salário recebido obrigado Alexey 
+obrigado TIMI
+
+Fortunato, [2026.12.11 16:29]
+[ Foto ]
+
+Fortunato, [2026.12.11 16:29]
+Obrigado TIMI/James, salário recebido
+
+RBP, [2026.12.11 16:30]
+[ Foto ]
+
+RBP, [2026.12.11 16:30]
+Obrigada salário recebido
+
+Jean Farias, [2026.12.11 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1bf5cab4bcc602449d2fcb2231f1f19f248915c1da7d321595ebace92aa428b.png)
+[Contexto 2](../../assets/originals/c191e20062da898dc36ab0e4ea9f299eee5772bebab0adfe0fb135a974757e98.png)
+[Contexto 3](../../assets/originals/933e7c670cd74a59f1137e0533a6ffaa86b2517707cd0f1b3663895ed50c6385.png)
+[Contexto 4](../../assets/originals/6b690dbf0b710aebefd3649edc94c422fe05fde14813c964f09de63cecf01832.png)
+[Contexto 5](../../assets/originals/98290b1f8972a65eebc0f4fad3a56d4f8c4f5b04e303c34912d69920902efcc9.png)
+[Contexto 6](../../assets/originals/3a6a36a085c3f151c8022670e657b55f6a4bee86438edd8233207d7027b46c63.png)
+[Contexto 7](../../assets/originals/b38f9a2bb296c6d05029d26a89b85eb506f65278072eb354e2e5932f26c2ad7f.png)
+[Contexto 8](../../assets/originals/cf10d1b7e1316367ea3763bae49382d905cf8b36fc5d0c42be367f951babb795.png)
+
