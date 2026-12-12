@@ -24,3 +24,209 @@ TIMI, [2026.12.11 22:54]
 🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/7a34a2b86d96fb1cbe9f6159ba3497921ab8c9bcdb3c5533a9ffdfa786cef2f3.png)
+
+```text
+TIMI, [2026.12.11 22:09]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+TIMI, [2026.12.11 22:53]
+[ Vídeo ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/0699d52e3afc4fccf3922b2fbf72ef92082d29ac5e4b5a33e270b34fbdd2950e.png)
+
+```text
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.11 22:09]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/56666ad1773e4cea58260126a52c11a645837216866db7e44ec35653642abc66.png)
+
+```text
+TIMI, [2026.12.11 19:19]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.11 22:09]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/89eee5a1351806598868ca7b5a60197be15ce4fdf90de9a7384f7ecafa093bfc.png)
+
+```text
+TIMI, [2026.12.11 19:19]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:19]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.11 22:09]
+[ Vídeo ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/121c868319b0e12deb2c865c7f497687953f22de600ffc6b9efd4caedc8786b2.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:19]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:19]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/c514bf289440dcda5537fd4020d5467967a3ef4c3740d6bc400224e5b1a325b6.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:19]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:19]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/49e7e9fedfc945dfe13cfac294c944197072fc1069abb22b5504fcdcf9fc17c4.png)
+
+```text
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:19]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:19]
+🎉🎉🎉O agente Isac, da região do Brasil, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+As reuniões presenciais de equipa não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/f308e24051e5d1ade5a95827c5841b0972a81e7bc31c5293c11dbf2cf61f8f4b.png)
+
+```text
+TIMI--NO.08, [2026.12.11 19:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:04]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI, [2026.12.11 19:19]
+[ Vídeo ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/f0e39446098387749ef006698651505334944706826877e0464d530cd8f4d1aa.png)
+
+```text
+TIMI, [2026.12.11 18:51]
+🔥 🔥 🔥 O excelente agente Miguel, da região de Lisboa, organizou uma reunião presencial de equipa, com mais de 30 participantes.
+
+As reuniões presenciais não só permitem a todos comunicar cara a cara e partilhar experiências, como também ajudam os novos membros a conhecer mais rapidamente a TIMI, a esclarecer dúvidas e a criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI--NO.08, [2026.12.11 19:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.11 19:04]
+Independentemente do valor do levantamento, cada pedido chega sempre a horas — para que todos tenham mais tranquilidade e confiança.
+
+TIMI, [2026.12.11 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.11 19:08]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+```
+
