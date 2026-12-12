@@ -699,3 +699,122 @@ Pedrosa, [2026.12.11 22:32]
 Eu os acompanho, incentivo, esclareço dúvidas, partilho  informações enviadas nos grupos, a incentivo a participação nas formações e reuniões, utilizo exemplos de sucesso para motiva-los. Também já forneci banners e empréstimo de USDTs para alguns.
 ```
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/acffd925f88513ba96972c5970f43f501ea16e596addee9935f81e0e9d16c177.png)
+
+```text
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/1595d940f2f5280f2fb010e2ec2ff69086a42c1e1927acaf322b707a469e6455.png)
+
+```text
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/378fd18630b6baf03e1c7440af1165f52d96c3df42d73287cedc92acef1fa1fa.png)
+
+```text
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/39547ac2a522c57068bbcb4ca519bc0b84a2d4440544ab9a0f171a8719038d27.png)
+
+```text
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+
+Nuno Afilhado, [2026.12.11 22:20]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/56504523a8a1a375c16faa2d41a4d346e493fd59442f0fbcd20889cc1e30dd16.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:08]
+👍
+
+António Gomes, [2026.12.11 21:10]
+Como conseguiu a recompensa target? 🚀🚀🚀🚀🚀
+Parabens
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Arnaldo, [2026.12.11 22:14]
+boa noite
+
+sergio, [2026.12.11 22:19]
+Boa noite, 
+
+Boa reunião, defenir objectivos é sempre importante para também nos desafiarmos a nós próprios 
+
+
+
+Obrigado james vick por toda ajuda e apoio no desenvolvimento da minha equipa 🙏🏽
+```
+
