@@ -6353,3 +6353,138 @@ Boni, [2026.12.11 20:28]
 não
 ```
 
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/b1030a942225ac4510322a0fbb38cee5bb1ba7f628e840474f29dfc48614ea09.png)
+
+```text
+Daisy, [2026.12.11 20:28]
+Ainda não
+
+susana, [2026.12.11 20:28]
+Nao
+
+Samuel, [2026.12.11 20:28]
+sim
+
+olga pitel, [2026.12.11 20:28]
+ja
+
+dasilva, [2026.12.11 20:28]
+sim
+
+Eva Horta, [2026.12.11 20:28]
+sim
+
+Tatiana, [2026.12.11 20:28]
+amanhã
+
+wuilson Mejia, [2026.12.11 20:28]
+nao
+
+Fábio, [2026.12.11 20:28]
+já
+
+joao Dakosta, [2026.12.11 20:28]
+Sim já
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/93cfd9d86e758e1d3f2be6b8fbe449ef08b49a3bc2f5980ebaec8156da25bd49.png)
+
+```text
+Ruan, [2026.12.11 20:28]
+sim
+
+Branca Correia, [2026.12.11 20:28]
+Já
+
+Diana, [2026.12.11 20:28]
+Já
+
+João Dias, [2026.12.11 20:28]
+sim
+
+Adolfo, [2026.12.11 20:28]
+vai ser hoje
+
+Joyce, [2026.12.11 20:28]
+Não
+
+Daisy, [2026.12.11 20:28]
+Ainda não
+
+susana, [2026.12.11 20:28]
+Nao
+
+Samuel, [2026.12.11 20:28]
+sim
+
+olga pitel, [2026.12.11 20:28]
+ja
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/69f7b3c9f27906e53ed85c317a01825b18f5ec7df214b1bc8b3fbcba0bcea7b0.png)
+
+```text
+Santiago, [2026.12.11 20:28]
+não
+
+Cátia, [2026.12.11 20:28]
+ainda não
+
+Alis, [2026.12.11 20:28]
+ainda não comprei
+
+santos, [2026.12.11 20:28]
+ja
+
+Lisa, [2026.12.11 20:28]
+já vi
+
+Afonso Sacramento, [2026.12.11 20:28]
+Ainda
+
+Ruan, [2026.12.11 20:28]
+sim
+
+Branca Correia, [2026.12.11 20:28]
+Já
+
+Diana, [2026.12.11 20:28]
+Já
+
+João Dias, [2026.12.11 20:28]
+sim
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/02c205a016aed7fecbbc31cba0d3964ee10b8612d8db139c98ff46bd5e9695f1.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 20:28]
+[ Foto ]
+
+Neves, [2026.12.11 20:28]
+não
+
+Sónia Leal, [2026.12.11 20:28]
+Não
+
+Santiago, [2026.12.11 20:28]
+não
+
+Cátia, [2026.12.11 20:28]
+ainda não
+
+Alis, [2026.12.11 20:28]
+ainda não comprei
+
+santos, [2026.12.11 20:28]
+ja
+```
+
