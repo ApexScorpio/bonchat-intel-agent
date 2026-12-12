@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T08:10:15.124326",
+  "at": "2026-12-12T08:10:48.699562",
   "mode": "text_only",
   "shift": "RECUPERACAO COPIA 11-12",
   "target_date": "2026-12-11",
@@ -119,7 +119,8 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -144,7 +145,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 169.985
+    "elapsed_seconds": 203.563
   },
   "purpose": null,
   "scope_id": null,
