@@ -1,0 +1,87 @@
+{
+  "raw_text": "Santos, [2026.12.11 21:41]\r\nObrigado pela reunião\r\n\r\nCarlos Sousa, [2026.12.11 21:41]\r\no.35\r\n\r\nSuely Domingues, [2026.12.11 21:41]\r\nMuito obrigado Theodore, reunião ótima\r\n\r\nSandra, [2026.12.11 21:41]\r\nganhei\r\n\r\nTiago, [2026.12.11 21:41]\r\nobrigado\r\n\r\nDenis Cabral, [2026.12.11 21:41]\r\n[ Foto ]",
+  "raw_sha256": "4d370c7f7eef7e1b4d940882aaba6bbfb2862b02703e14d393d7dfa63265d4f1",
+  "native_headers": [
+    {
+      "author": "Santos",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 0
+    },
+    {
+      "author": "Carlos Sousa",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 53
+    },
+    {
+      "author": "Suely Domingues",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 95
+    },
+    {
+      "author": "Sandra",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 174
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 212
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 251
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    593,
+    104
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T22:58:42.079283",
+  "clipboard_owner_pid": 39804,
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 6,
+      "visible_controls": 6,
+      "begin_elapsed_seconds": 4.0698488999623805,
+      "frame_hash": "def98eaae30ae83ce9f4c82d342b933e27b4edc943084316cf86ab72e2c3937c"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.213095000013709,
+  "elapsed_seconds": 6.592877399991266,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "def98eaae30ae83ce9f4c82d342b933e27b4edc943084316cf86ab72e2c3937c",
+      "original_sha256": "31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c"
+    }
+  ],
+  "frame_hash": "def98eaae30ae83ce9f4c82d342b933e27b4edc943084316cf86ab72e2c3937c",
+  "original_sha256": "31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c",
+  "scan_key": "2e4e23f28d4930c96fd6f0aaae0ebc9aa8f5a3d2e95cc33a5bb6257232796254",
+  "block_id": "626330aa4148fab0f50c5d819e59c3520f7d1a0dec45ad4ed3ae85193b71e35b",
+  "inherited_from_scan": "d79dd90d16d5e409b113d206b7ec0ff67d6691d5d5e6fdc745645812e6b7c2ab",
+  "context_images": [
+    {
+      "frame_hash": "def98eaae30ae83ce9f4c82d342b933e27b4edc943084316cf86ab72e2c3937c",
+      "original_sha256": "31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c",
+      "image": "knowledge_base/assets/originals/31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c.png",
+  "context_image_kind": "conversation_screenshot"
+}

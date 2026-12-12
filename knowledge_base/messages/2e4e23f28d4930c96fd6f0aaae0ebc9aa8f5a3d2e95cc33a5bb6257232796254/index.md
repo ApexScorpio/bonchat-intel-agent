@@ -1,0 +1,1032 @@
+# TIMI-68
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/b28b3b6863995b4c7279a1273e5f8baf445b0a646ea0b487fe79cb138e7ec4e7.png)
+
+```text
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:15]
+[ Foto ]
+
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:06]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/5e817ecdf026c45765d844c2e87c7494fb9da5a316cde603d6cf04b1eaa9e960.png)
+
+```text
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e817ecdf026c45765d844c2e87c7494fb9da5a316cde603d6cf04b1eaa9e960.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/a08a0971adde40ae3b1dc1e4a3bc344ee2d57ce3cc62dbaf0a0a399b0210f06e.png)
+
+```text
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+
+renato, [2026.12.11 23:44]
+[ Foto ]
+
+renato, [2026.12.11 23:45]
+Levantei a 1x e caiu dinheiro, obrigada theodoro
+
+Sergio, [2026.12.11 23:46]
+Fiz o primeiro levantamento hoje. Muito grato a TIMI, obrigado theodore
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e817ecdf026c45765d844c2e87c7494fb9da5a316cde603d6cf04b1eaa9e960.png)
+[Contexto 2](../../assets/originals/cfa830b13e2ced191b69437ceab6db8bc252e2405687853660b9982c5b2fedcc.png)
+[Contexto 3](../../assets/originals/45511123fb26e576c90e00e26b8e3b8d4e2a496652eac15e33baf14a71fc0e5e.png)
+[Contexto 4](../../assets/originals/c5ad1c45f416bb2d291563aca33688377fd92d943070b664db89d6720013cfc1.png)
+[Contexto 5](../../assets/originals/0af16340a6ebd175a2592161b32686372ffa78147e77bd2fa93648e6d1289aa0.png)
+[Contexto 6](../../assets/originals/91afc84f59b2a2dc94e2673a22656661ac28204308500a01472f14e4053e6009.png)
+[Contexto 7](../../assets/originals/47352aa70bfa1946e911426d3f5fab28dd5ac2eeb2d8e3716bfd37159dee96a1.png)
+[Contexto 8](../../assets/originals/a08a0971adde40ae3b1dc1e4a3bc344ee2d57ce3cc62dbaf0a0a399b0210f06e.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/20be4e1166be8bee59af8d0fbfaea307f4b9a990953b5bcb819d46e033461120.png)
+
+```text
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+
+Ernesto Nunes, [2026.12.11 23:11]
+Levantamento feito obrigado Timi
+
+Tiago, [2026.12.11 23:23]
+[ Foto ]
+
+Tiago, [2026.12.11 23:23]
+primeiro levantamento
+
+Denis Cabral, [2026.12.11 23:24]
+[ Foto ]
+
+Ferr.:, [2026.12.11 23:41]
+Quero agradece ao meu gestor Theodore pelo o número da sorte de hoje , já está na minha conta TIMI os 50 USDT isto é seriedade comprometimento  … empresa TIMI maravilhosa gestor nota 10000””% 
+
+
+
+Obs: O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+21:32
+
+Nota 10000”% parabéns mesmo
+
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+
+renato, [2026.12.11 23:44]
+[ Foto ]
+
+renato, [2026.12.11 23:45]
+Levantei a 1x e caiu dinheiro, obrigada theodoro
+
+Sergio, [2026.12.11 23:46]
+Fiz o primeiro levantamento hoje. Muito grato a TIMI, obrigado theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a08a0971adde40ae3b1dc1e4a3bc344ee2d57ce3cc62dbaf0a0a399b0210f06e.png)
+[Contexto 2](../../assets/originals/1c843ad8dfec8dbe0193e7bff8af8409976f750c446a82b217c3f145ebf5e685.png)
+[Contexto 3](../../assets/originals/bff318d976f0895dee58f2cbefed56752e8f91716d9b914e170839fd311c3fb6.png)
+[Contexto 4](../../assets/originals/4eba2ddb9c513f920a9477f886e6a4aee9d2a63fea4047d39c1e0e2ed4941895.png)
+[Contexto 5](../../assets/originals/94798eacb45bf3c004e35e26c48e57089e49ceffe665df69dc70bf16b08dc679.png)
+[Contexto 6](../../assets/originals/3801b04ed3c5ffd623028952a452f886a8fa2adf257818bdd0c5e7d5e12a4067.png)
+[Contexto 7](../../assets/originals/4799d910ec2d14958d7ecfef9b35f27eb92d652a46a231667bcdb4ec92f8c485.png)
+[Contexto 8](../../assets/originals/20be4e1166be8bee59af8d0fbfaea307f4b9a990953b5bcb819d46e033461120.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/29b3055ce8d05f543d3b944a4cb1e684ec4a66357e5ecc92c427443f85b0d89f.png)
+
+```text
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+
+silva, [2026.12.11 22:18]
+Boa noite
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Ernesto Nunes, [2026.12.11 23:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20be4e1166be8bee59af8d0fbfaea307f4b9a990953b5bcb819d46e033461120.png)
+[Contexto 2](../../assets/originals/7918f5d00a2f4ed772fbcb897f660c00764835fb24f7c329a81f761bd113f9c0.png)
+[Contexto 3](../../assets/originals/c0a2e04da715b2d9e7f6d9547291fd1b9e84f92c0eecbdc7bbc8fb47d554ec6b.png)
+[Contexto 4](../../assets/originals/334556e90926ccd3a56ed6c23b30651c0e7f882de2cdba160c91cc64f5fdad14.png)
+[Contexto 5](../../assets/originals/bd40e936982445851694651a1c5488764d3148c83180e84140f47e42cdeaf420.png)
+[Contexto 6](../../assets/originals/21532565c49024e72264bc80ee6a34e38d5e8dc37fc20b75ef89d2db298aed41.png)
+[Contexto 7](../../assets/originals/9ac9998c022c9117399e35d93b43c7d599452ed0590c921933b4caace84ad53c.png)
+[Contexto 8](../../assets/originals/29b3055ce8d05f543d3b944a4cb1e684ec4a66357e5ecc92c427443f85b0d89f.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/424cfb6c9df33c6903ae82a24e2228b6dc21665720944394f50eb36e803f8a8d.png)
+
+```text
+Tania Martins, [2026.12.11 21:49]
+[ Foto ]
+
+Tania Martins, [2026.12.11 21:49]
+mais uma tarde de experiências e compras 😊
+
+Denis Cabral, [2026.12.11 21:50]
+[ Foto ]
+
+Denis Cabral, [2026.12.11 21:50]
+👏👏 😉
+
+carlos bastos, [2026.12.11 21:51]
+0.48
+
+Samuel jr, [2026.12.11 21:51]
+obrigado
+
+Denis Cabral, [2026.12.11 21:52]
+👏👏😉
+
+Carlos, [2026.12.11 21:53]
+obrigado Theodore
+
+Sandra, [2026.12.11 21:54]
+como recebo?
+
+Ana Goreti, [2026.12.11 21:54]
+Obrigada
+
+Margarida, [2026.12.11 21:54]
+Obrigado
+
+martim neves, [2026.12.11 21:54]
+Obrigado
+
+Dias, [2026.12.11 21:55]
+obrigado
+
+MNEVES, [2026.12.11 21:55]
+obrigado
+
+Marcelino, [2026.12.11 21:58]
+[ Foto ]
+
+Bob, [2026.12.11 22:03]
+🚀 🚀 🚀 O Programa de Experiência Cidadã da TIMI dá a mais cidadãos a oportunidade de contactar, conhecer e experimentar os produtos e serviços da TIMI. Através da comunicação cara a cara e da experiência real dos produtos, ajudamos todos a conhecer a TIMI de forma mais intuitiva.
+
+Ao mesmo tempo, esperamos também que todos os parceiros organizem ativamente atividades de experiência presenciais, partilhem conhecimentos sobre os produtos e recolham feedback dos cidadãos, para que mais pessoas conheçam a TIMI e se ampliem ainda mais a notoriedade da marca e a influência social.
+
+Bob, [2026.12.11 22:04]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.11 22:05]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:05]
+🎉🎉🎉 O excelente parceiro Matthew partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29b3055ce8d05f543d3b944a4cb1e684ec4a66357e5ecc92c427443f85b0d89f.png)
+[Contexto 2](../../assets/originals/bb08ebb173b402d404330d50f9cf3a0a19492366ca12da3926544038c1724f9b.png)
+[Contexto 3](../../assets/originals/24d836361b04777bdcf36464872c5a74b37330215da9b858b8889b2d45fdb1f5.png)
+[Contexto 4](../../assets/originals/6a7fc8bee5e17d2ffdff92782faedb9d149ab37de57c6046b88862ce3416914f.png)
+[Contexto 5](../../assets/originals/d0c6d242fc11e43d8b94988b73c9329be9e774d2f5e551abe3a4be20e9180124.png)
+[Contexto 6](../../assets/originals/a8ec6c58e92bd66fda9efa6369e1bde54bd9e4b87db1fb1e0f8c59ac85d09405.png)
+[Contexto 7](../../assets/originals/e1640eb41b64b8085c993787bdb8502c570ca96c44cca526f520f310e2ecd916.png)
+[Contexto 8](../../assets/originals/424cfb6c9df33c6903ae82a24e2228b6dc21665720944394f50eb36e803f8a8d.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/876c51cfcfcf18f5161382d59532957a8dbaabf5912e394a324d7e30aa392162.png)
+
+```text
+jociel soares, [2026.12.11 21:44]
+obrigado pela reunião Teodoro
+
+Laura, [2026.12.11 21:44]
+obrigado
+
+maria quintinhas, [2026.12.11 21:44]
+obrigada
+
+Tavares Lourenço, [2026.12.11 21:44]
+Obrigada
+
+Aliona, [2026.12.11 21:44]
+0.65 Obrigada Theodore, É Obrigada pêlo reunião
+
+Ana Dantas, [2026.12.11 21:44]
+obrigada
+
+diego, [2026.12.11 21:44]
+ótima reunião Theodore
+
+Josephine Finney, [2026.12.11 21:45]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:45]
+obrigada theodore e pela recompensa 068
+
+isaias, [2026.12.11 21:45]
+boa reunião
+
+Arlinda, [2026.12.11 21:46]
+0,93
+
+maria quintinhas, [2026.12.11 21:46]
+[ Foto ]
+
+Xiomara, [2026.12.11 21:46]
+obrigada 1,05
+
+Ritaf, [2026.12.11 21:47]
+obrigada
+
+Alexandra, [2026.12.11 21:48]
+0.5
+
+Tania Martins, [2026.12.11 21:49]
+[ Foto ]
+
+Tania Martins, [2026.12.11 21:49]
+mais uma tarde de experiências e compras 😊
+
+Denis Cabral, [2026.12.11 21:50]
+[ Foto ]
+
+Denis Cabral, [2026.12.11 21:50]
+👏👏 😉
+
+carlos bastos, [2026.12.11 21:51]
+0.48
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/424cfb6c9df33c6903ae82a24e2228b6dc21665720944394f50eb36e803f8a8d.png)
+[Contexto 2](../../assets/originals/127c70ac6afe21a9c79033eec9dbcc06b18e9e13aaa638cc02029b0933b207a9.png)
+[Contexto 3](../../assets/originals/aeca11031baa4a18641f013ce3a7b4d297c17a25fd944fc396e814170213c11f.png)
+[Contexto 4](../../assets/originals/ba1e744fa6dc1677242d4ae718d850fd31b50a1a154e9aa88ffc7cc2a96f8bfb.png)
+[Contexto 5](../../assets/originals/74958fb1bc47f3094c52ba2b235bc1f5f7c6714fcf47c9e4978eecbe401e7b08.png)
+[Contexto 6](../../assets/originals/bf943d8bd102db7469069b94b6a614c059241c3b3c196d2f1d4f80c23fd6ac4e.png)
+[Contexto 7](../../assets/originals/a142ce1e1f8564d69ed3625c4394771cff8a4ac68a738974d55f6caa78729bb0.png)
+[Contexto 8](../../assets/originals/876c51cfcfcf18f5161382d59532957a8dbaabf5912e394a324d7e30aa392162.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/8a6ea5279187811fd21f318299e8c279c484c150d6e56acd453112076794034a.png)
+
+```text
+Francisco, [2026.12.11 21:43]
+[ Foto ]
+
+Diana, [2026.12.11 21:43]
+0.38 
+obrigado
+
+Neves, [2026.12.11 21:43]
+Obrigada pela reunião
+
+Welington, [2026.12.11 21:43]
+[ Foto ]
+
+Andreia Baron, [2026.12.11 21:43]
+Obrigada
+
+Alexandre Souza - Brasil, [2026.12.11 21:43]
+obrigado
+
+Miguel, [2026.12.11 21:43]
+obrigado
+
+jociel soares, [2026.12.11 21:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:43]
+muito obrigada theodore
+
+Cleitin, [2026.12.11 21:43]
+obrigado
+
+Samuel, [2026.12.11 21:43]
+obrigado
+
+Welington, [2026.12.11 21:43]
+obrigado
+
+Patinhas, [2026.12.11 21:43]
+obrigada
+
+Marcelino, [2026.12.11 21:43]
+Vou rever a reunião, pois não consegui assistir
+
+Cristina, [2026.12.11 21:43]
+obrigado
+
+Denis Cabral, [2026.12.11 21:43]
+Fiz antes de iniciar a reunião.
+Investi 500 (2 alforjes de 250, cada) com o lucro cheguei a 628 e reinvesti, agora no tênis de ciclista. 🤑🎉🥳🤑🎉🥳🤑🎉🥳
+
+Hugo, [2026.12.11 21:43]
+obrigado
+
+Xinha, [2026.12.11 21:43]
+obrigado
+
+Michele, [2026.12.11 21:44]
+obrigado
+
+Sandra sousa, [2026.12.11 21:44]
+parabéns para a ganhadora
+
+Sandra sousa, [2026.12.11 21:44]
+boa noite a todos
+
+jociel soares, [2026.12.11 21:44]
+obrigado pela reunião Teodoro
+
+Laura, [2026.12.11 21:44]
+obrigado
+
+maria quintinhas, [2026.12.11 21:44]
+obrigada
+
+Tavares Lourenço, [2026.12.11 21:44]
+Obrigada
+
+Aliona, [2026.12.11 21:44]
+0.65 Obrigada Theodore, É Obrigada pêlo reunião
+
+Ana Dantas, [2026.12.11 21:44]
+obrigada
+
+diego, [2026.12.11 21:44]
+ótima reunião Theodore
+
+Josephine Finney, [2026.12.11 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7d6edbf63d5654664584ded76a3cafbbbb20009723847062939a1994f0bbd21.png)
+[Contexto 2](../../assets/originals/f7f5683c9c01a0cc21cfbe3e0865e12376991a42b2e53c95c50599931c9b85ea.png)
+[Contexto 3](../../assets/originals/1062232aeba698af0c3ecce0610512699c969d6a6ba02d75d339c8c0b0d69f02.png)
+[Contexto 4](../../assets/originals/38bfed0c7cf193ff1371ca87c5c2766d7d8b5469e9a1d72efdd4cdef702fac7d.png)
+[Contexto 5](../../assets/originals/68543509116ce3fba412af5254094bef370ea9f645364a8b9aab817c553af56f.png)
+[Contexto 6](../../assets/originals/99eb9c17db8f4a30e500972735e72cee66b00f0d572eeeb56c97ee081a3ed804.png)
+[Contexto 7](../../assets/originals/25b2974798687e0d5efc06c38f99d8f241063638759a08bdfa6d6b1362708bac.png)
+[Contexto 8](../../assets/originals/8a6ea5279187811fd21f318299e8c279c484c150d6e56acd453112076794034a.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/6aa576f85d1e7f36ca9dc3279b47fb67de54aa2afcb4fb40583fa372fcb56150.png)
+
+```text
+Anna Patterson, [2026.12.11 21:42]
+[ Foto ]
+
+Oliveira, [2026.12.11 21:42]
+boa noite
+
+seven, [2026.12.11 21:42]
+até amanhã a todos.
+theodore vá ver as minhas mensagens
+
+Gustavo henrique, [2026.12.11 21:42]
+[ Foto ]
+
+Francisco, [2026.12.11 21:42]
+[ Foto ]
+
+Lopes, [2026.12.11 21:42]
+0.14
+
+Gustavo henrique, [2026.12.11 21:42]
+Obrigado pela reunião Theodore
+
+Josephine Finney, [2026.12.11 21:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:43]
+068
+
+Francisco, [2026.12.11 21:43]
+[ Foto ]
+
+Diana, [2026.12.11 21:43]
+0.38 
+obrigado
+
+Neves, [2026.12.11 21:43]
+Obrigada pela reunião
+
+Welington, [2026.12.11 21:43]
+[ Foto ]
+
+Andreia Baron, [2026.12.11 21:43]
+Obrigada
+
+Alexandre Souza - Brasil, [2026.12.11 21:43]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a338e00ba269d448aa2991c6ecbdd5a492e94a0e51f775b20b5e187782a210c.png)
+[Contexto 2](../../assets/originals/dacfb09b0a68878c251d60ee45b970957bdf8f9eb5b7a2150d57e7b3d54c79a2.png)
+[Contexto 3](../../assets/originals/1b1f9baaf12a2956da9da727851ab3925a2be709e24ab218af0d3a2c876073b5.png)
+[Contexto 4](../../assets/originals/1192bf31d0ef1d571de0e5c223efcea4c0bc64178f9cb466b051788736fb6042.png)
+[Contexto 5](../../assets/originals/f4449f4bf597d0d422f1ba572a7f52f7df3c834578d25dc8ea07eb058b432156.png)
+[Contexto 6](../../assets/originals/0b64a221317a64a4dee37cc71ca792e1d52a0f0f6db9a157edd92ca6907abe7b.png)
+[Contexto 7](../../assets/originals/613b7cb85dc89b8c3d33ca3af9e0dd25af703abdf1f29471e6b0ffc25aad946a.png)
+[Contexto 8](../../assets/originals/6aa576f85d1e7f36ca9dc3279b47fb67de54aa2afcb4fb40583fa372fcb56150.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/78498083369e5f2ff418b4fb4c414fc0daeaa3368dae4f54a5ba273a91f902ec.png)
+
+```text
+olga pitel, [2026.12.11 21:41]
+Obrigada pela reunião Theodore
+
+Sandra, [2026.12.11 21:41]
+obrigado pela reunião
+
+Jorgedias, [2026.12.11 21:41]
+0.22 obrigado pela reunião Theodore
+
+Gustavo henrique, [2026.12.11 21:41]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.11 21:41]
+0.66
+
+Jorge Santos, [2026.12.11 21:41]
+obrigado
+
+Marco, [2026.12.11 21:41]
+Obrigado Theodore
+
+SERGIOSILVA, [2026.12.11 21:41]
+[ Foto ]
+
+Gabriel Lucas, [2026.12.11 21:41]
+obrigado pela reunião
+
+Carlos Fernandes, [2026.12.11 21:42]
+zero
+
+angilo, [2026.12.11 21:42]
+0;92
+
+Paulo, [2026.12.11 21:42]
+.98 obrigado
+
+Dionicio, [2026.12.11 21:42]
+obrigado
+
+Alis, [2026.12.11 21:42]
+Obrigada
+
+Fábio, [2026.12.11 21:42]
+🙏
+
+MORETTO, [2026.12.11 21:42]
+Valeu Theodore1
+
+Afonso, [2026.12.11 21:42]
+ola
+
+maria quintinhas, [2026.12.11 21:42]
+o meu e o 068
+
+Daisy, [2026.12.11 21:42]
+Obrigada
+
+Paulo Ramalho, [2026.12.11 21:42]
+boa noite e obrigado.
+
+Ana María, [2026.12.11 21:42]
+obrigada
+
+Wesley, [2026.12.11 21:42]
+o.58
+
+Sandra, [2026.12.11 21:42]
+Fiquei impressionada com a Claudilene 👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Samuel, [2026.12.11 21:42]
+[ Foto ]
+
+Anna Patterson, [2026.12.11 21:42]
+[ Foto ]
+
+Oliveira, [2026.12.11 21:42]
+boa noite
+
+seven, [2026.12.11 21:42]
+até amanhã a todos.
+theodore vá ver as minhas mensagens
+
+Gustavo henrique, [2026.12.11 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6aa576f85d1e7f36ca9dc3279b47fb67de54aa2afcb4fb40583fa372fcb56150.png)
+[Contexto 2](../../assets/originals/e570c536105d7696be4e956a99e8b11b275077d88b2c54b9a66cd1c44809e140.png)
+[Contexto 3](../../assets/originals/0ae3f8a1ece6abaa74cbe141294248d6e579035e12de9f55132a6106f2ad4bb9.png)
+[Contexto 4](../../assets/originals/751ab4fb2d606e3dbd7fe32c7d60e1292267d85e763761e7d54d93d249600a3b.png)
+[Contexto 5](../../assets/originals/aba73ce6950ed1e78f593d7a21dd7add3ce33ff6ab57de06c20dbf6059df615a.png)
+[Contexto 6](../../assets/originals/294bd2552bf9cc714c70b7a71e27c7c598a41f7d50480622139ffbbb737577ab.png)
+[Contexto 7](../../assets/originals/fcefc8ae6d7dce063d7a910c15642eae006b802464f14e6bc2f56c84695ff57f.png)
+[Contexto 8](../../assets/originals/78498083369e5f2ff418b4fb4c414fc0daeaa3368dae4f54a5ba273a91f902ec.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/03d944c710266ed3f55f8756bb98e42e20ef38c71a0ae791af2318ea967c7092.png)
+
+```text
+Santos, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Carlos Sousa, [2026.12.11 21:41]
+o.35
+
+Suely Domingues, [2026.12.11 21:41]
+Muito obrigado Theodore, reunião ótima
+
+Sandra, [2026.12.11 21:41]
+ganhei
+
+Tiago, [2026.12.11 21:41]
+obrigado
+
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+
+micaela jimenez, [2026.12.11 21:41]
+excelente reunião Theodore
+
+Sandra, [2026.12.11 21:41]
+[ Foto ]
+
+Nezinho_fonseca, [2026.12.11 21:41]
+Obrigado Theodore
+
+Ligia, [2026.12.11 21:41]
+0.25
+
+Fernanda, [2026.12.11 21:41]
+obg
+
+maria quintinhas, [2026.12.11 21:41]
+[ Foto ]
+
+Agnalda, [2026.12.11 21:41]
+obrigada pela reunião
+
+Almas, [2026.12.11 21:41]
+[ Foto ]
+
+olga pitel, [2026.12.11 21:41]
+Obrigada pela reunião Theodore
+
+Sandra, [2026.12.11 21:41]
+obrigado pela reunião
+
+Jorgedias, [2026.12.11 21:41]
+0.22 obrigado pela reunião Theodore
+
+Gustavo henrique, [2026.12.11 21:41]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.11 21:41]
+0.66
+
+Jorge Santos, [2026.12.11 21:41]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78498083369e5f2ff418b4fb4c414fc0daeaa3368dae4f54a5ba273a91f902ec.png)
+[Contexto 2](../../assets/originals/448953b2978722ded42c84550c88b7e07d852626a9ce08a098db9e1e974e1376.png)
+[Contexto 3](../../assets/originals/95b172cd5918d27814811a770eb2fafa9c536b074ddc82d5c9298a8cfecf1e29.png)
+[Contexto 4](../../assets/originals/ccea06da3cafd77235b77528eed7b482cfb1258681b06cc559c36ed2468afccd.png)
+[Contexto 5](../../assets/originals/d4697f5fada3cbdd8c2169f2d37180561d3a705602eec22e08cb1fbcac59ac31.png)
+[Contexto 6](../../assets/originals/14aa8adbd7611bd70b39130f61afeb155af307f52935df4b57494bbbd03bd272.png)
+[Contexto 7](../../assets/originals/25eeb932f9d1f1d1efb620901dc47c4a3b3f46295ed659cacee488453a84f3c8.png)
+[Contexto 8](../../assets/originals/03d944c710266ed3f55f8756bb98e42e20ef38c71a0ae791af2318ea967c7092.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c.png)
+
+```text
+Santos, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Carlos Sousa, [2026.12.11 21:41]
+o.35
+
+Suely Domingues, [2026.12.11 21:41]
+Muito obrigado Theodore, reunião ótima
+
+Sandra, [2026.12.11 21:41]
+ganhei
+
+Tiago, [2026.12.11 21:41]
+obrigado
+
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/966b662df138ae522977614b667ae9093177a92b660f9ecd33f9516fe3878c71.png)
+
+```text
+Denis Cabral, [2026.12.11 21:41]
+🥳🎉 0,38🤑🎉🥳 Tks!
+
+Luciana Monteiro, [2026.12.11 21:41]
+0.01
+
+benedito, [2026.12.11 21:41]
+obrigado ótima reunião
+
+Neuza Alexandra, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Miguel, [2026.12.11 21:41]
+[ Foto ]
+
+Marcelino, [2026.12.11 21:41]
+Só consegui chegar agora...
+
+Olinda, [2026.12.11 21:41]
+obrigada Sr Theodore
+
+João Batista, [2026.12.11 21:41]
+Já estou desenvolvendo minha equipa e faço algumas reuniões com eles. Sempre procurando melhorar. Excelente reunião Theodore. sem falar os benefícios que estão disponíveis para ajudar
+
+Amaral, [2026.12.11 21:41]
+Excelente
+
+Braz, [2026.12.11 21:41]
+0.02 
+obrigada
+
+mariana, [2026.12.11 21:41]
+0.7 obrigada por mais uma boa reunião!
+
+Said Ali, [2026.12.11 21:41]
+Obrigada pela reunião Theodore 😊🚴🙋
+
+carla, [2026.12.11 21:41]
+0.54
+
+Fatima Carvalho, [2026.12.11 21:41]
+[ Foto ]
+
+FabioPires, [2026.12.11 21:41]
+[ Foto ]
+
+Sónia, [2026.12.11 21:41]
+Obrigada,  até amanhã
+
+olga pitel, [2026.12.11 21:41]
+0.74
+
+Roque, [2026.12.11 21:41]
+0.07
+
+joao pedro, [2026.12.11 21:41]
+obrigado pela reunião
+
+Nezinho_fonseca, [2026.12.11 21:41]
+0.44
+
+YARA VARELA, [2026.12.11 21:41]
+Boa noite, obrigada pela reunião
+
+FabioPires, [2026.12.11 21:41]
+0.03 kkkkk
+
+Santos, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Carlos Sousa, [2026.12.11 21:41]
+o.35
+
+Suely Domingues, [2026.12.11 21:41]
+Muito obrigado Theodore, reunião ótima
+
+Sandra, [2026.12.11 21:41]
+ganhei
+
+Tiago, [2026.12.11 21:41]
+obrigado
+
+Denis Cabral, [2026.12.11 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31211e02911e20099d0e4cf444cd3379ac178c9f8b6f30b5e0cf0ca012cdb05c.png)
+[Contexto 2](../../assets/originals/9fc1788ed5d0af3b7d621827d35ca714a9bcb71db4f89eb13bb696e00b767924.png)
+[Contexto 3](../../assets/originals/3a314c4d3e8eddd5cdeb5fa987da528d14b7b34e3f56d88169eceb835369dd74.png)
+[Contexto 4](../../assets/originals/8d77e4393a572111f299a7b9b695ea7c63ea707871f9594a495aadf16bbc9d54.png)
+[Contexto 5](../../assets/originals/32fcc8fee8ab561cf7b13f83e7b1c07c2a721c1ace3d955f2a448e067dad5e3f.png)
+[Contexto 6](../../assets/originals/8a69ee4eb67c1d28f7f544578762464c2a188f15bba7f35f29624a9ce61e9835.png)
+[Contexto 7](../../assets/originals/a6170a15094898f1550e33febdf974125da1e4405b89101f30fcea3b02395356.png)
+[Contexto 8](../../assets/originals/966b662df138ae522977614b667ae9093177a92b660f9ecd33f9516fe3878c71.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7a00bff4fbde15586acd2876fcbbf0aca2479a340daa45e9500f253ec493d6c7.png)
+
+```text
+Miguel, [2026.12.11 21:41]
+[ Foto ]
+
+Marcelino, [2026.12.11 21:41]
+Só consegui chegar agora...
+
+Olinda, [2026.12.11 21:41]
+obrigada Sr Theodore
+
+João Batista, [2026.12.11 21:41]
+Já estou desenvolvendo minha equipa e faço algumas reuniões com eles. Sempre procurando melhorar. Excelente reunião Theodore. sem falar os benefícios que estão disponíveis para ajudar
+
+Amaral, [2026.12.11 21:41]
+Excelente
+
+Braz, [2026.12.11 21:41]
+0.02 
+obrigada
+
+mariana, [2026.12.11 21:41]
+0.7 obrigada por mais uma boa reunião!
+
+Said Ali, [2026.12.11 21:41]
+Obrigada pela reunião Theodore 😊🚴🙋
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a00bff4fbde15586acd2876fcbbf0aca2479a340daa45e9500f253ec493d6c7.png)
+
