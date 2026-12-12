@@ -5158,3 +5158,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0c4f19041e942c256f9c21b7602e468faa46e8e36422dacc1def805ccc2ca45b.png)
 [Contexto 8](../../assets/originals/87eaf8fc82183d84416b6757dbe402fd4f72e0b269513511dccd44c5dfee0c76.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/c7221a49f4d6b5d7247b6c73ab17ced9167d07a49612b340568064caf77e15e1.png)
+
+```text
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+
+Jose, [2026.12.11 19:57]
+presente
+
+sampaio, [2026.12.11 19:57]
+presente
+
+diogo, [2026.12.11 19:57]
+Exato
+
+Amandinha, [2026.12.11 19:57]
+[ Foto ]
+
+deyvison, [2026.12.11 19:57]
+presente
+
+Diana, [2026.12.11 19:57]
+Presente
+
+michael, [2026.12.11 19:57]
+👌
+
+perdomo, [2026.12.11 19:57]
+ola boa noite
+
+Mendes, [2026.12.11 19:57]
+Olá gente boa 
+boa noite
+
+Fábio Renan, [2026.12.11 19:57]
+presente
+
+Barbara, [2026.12.11 19:57]
+Boa noite
+
+Karen, [2026.12.11 19:57]
+Boa noite
+
+Dany, [2026.12.11 19:57]
+boa noite é o mesmo que presente
+
+Frank, [2026.12.11 19:57]
+vamos que vamos
+
+Tiago Jorge, [2026.12.11 19:57]
+boa noite
+
+Xinha, [2026.12.11 19:57]
+boa noite
+
+Sr Sousa, [2026.12.11 19:57]
+[ Foto ]
+
+Placido, [2026.12.11 19:57]
+Presente e boa noite
+
+Sirlei Aparecida Silva, [2026.12.11 19:57]
+boa tarde a todos
+
+janpaz djalo, [2026.12.11 19:57]
+Boa noite
+
+Sousa, [2026.12.11 19:57]
+boa noite
+
+odete fugareu, [2026.12.11 19:58]
+salário de agente recebido
+
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+
+diogo, [2026.12.11 19:58]
+Nao existe necessidade de mandarem essas mensagens eles conseguem ver o login no grupo de cada um🤦🏽‍♂️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87eaf8fc82183d84416b6757dbe402fd4f72e0b269513511dccd44c5dfee0c76.png)
+[Contexto 2](../../assets/originals/8b1e6e5fdd2abf64df962d54b2a153d1586ad9bdcf8756224c80b3f4534956f8.png)
+[Contexto 3](../../assets/originals/a6f10e9d05d345a71f217264a2bb37ed0a995972cd4c18ee4fb589da528c82cd.png)
+[Contexto 4](../../assets/originals/bd78b80b8082e70f9c7d9d0eeabbccc673ced53bbf881cfef5c7c33443cacb53.png)
+[Contexto 5](../../assets/originals/1f45736c25082bdf66d0e202035402cc672bd8368e1b58c45ffb976a49f7be8f.png)
+[Contexto 6](../../assets/originals/1d4e96fc9ae81d86898f15eb5ce72d6672af79a990e505d3369be029c499c3f9.png)
+[Contexto 7](../../assets/originals/40304cb8ac862fe26e02efd6fcf469a51b15815cc143802b2464da36c2278a03.png)
+[Contexto 8](../../assets/originals/c7221a49f4d6b5d7247b6c73ab17ced9167d07a49612b340568064caf77e15e1.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/5157b7ea2bff1fd7bc41b677bed6d9df1b1b3d1660973d4c85c63dc2e22d8739.png)
+
+```text
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+
+luciana, [2026.12.11 19:56]
+olá, boa noite
+
+Ferreira, [2026.12.11 19:56]
+boa noite parceiros
+
+Mary B., [2026.12.11 19:56]
+Boa noite presente
+
+sampaio, [2026.12.11 19:56]
+[ Foto ]
+
+negreiros, [2026.12.11 19:56]
+presente
+
+diogo, [2026.12.11 19:56]
+Ja foi pedido para nao mandarem a dizer
+Bom dia 
+Boa tarde
+Boa noite
+
+Rozelia, [2026.12.11 19:56]
+Boa noite
+
+Costa, [2026.12.11 19:56]
+boa noite agentes
+
+Gil, [2026.12.11 19:56]
+boa noite todos os agentes
+
+Dany, [2026.12.11 19:56]
+boa noite
+
+António Vicente, [2026.12.11 19:56]
+[ Foto ]
+
+Ferreira, [2026.12.11 19:56]
+presente
+
+Andrade, [2026.12.11 19:56]
+Se os próprios agentes não param de mandar boa noite, enchendo o chat de msgs, imaginem os seus parceiros 🤦🏼‍♀️
+
+Ilto, [2026.12.11 19:57]
+[ Foto ]
+
+Jose, [2026.12.11 19:57]
+presente
+
+sampaio, [2026.12.11 19:57]
+presente
+
+diogo, [2026.12.11 19:57]
+Exato
+
+Amandinha, [2026.12.11 19:57]
+[ Foto ]
+
+deyvison, [2026.12.11 19:57]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48beb627f52ef2c8005c6ab79e27b3db7310a1222295a3f8fe1ab6e77490a32f.png)
+[Contexto 2](../../assets/originals/b8a6951b2209aa8f40764b150721c0d44a24bf030532e264cb3a43b4fa77d7df.png)
+[Contexto 3](../../assets/originals/109ab84d60ba390213a83c5858247ed27e4cb8d0feab41219a72010e87acd789.png)
+[Contexto 4](../../assets/originals/321802f5fcf60bbe18139e4528e082ff4a593aaaa93e07948535fdd57edd0010.png)
+[Contexto 5](../../assets/originals/3a81194193db52ea6652019b9d9600e675cc4a17270aecfed0d80f6af93c6dd9.png)
+[Contexto 6](../../assets/originals/30279e0170d34f6454e1f0432253248cafa34af67ce7a4b923b23d52740343ce.png)
+[Contexto 7](../../assets/originals/baea1efbb935b91c9448c977bc1e4b93cc2a3aedc5a78554f100af09290efabd.png)
+[Contexto 8](../../assets/originals/5157b7ea2bff1fd7bc41b677bed6d9df1b1b3d1660973d4c85c63dc2e22d8739.png)
+
