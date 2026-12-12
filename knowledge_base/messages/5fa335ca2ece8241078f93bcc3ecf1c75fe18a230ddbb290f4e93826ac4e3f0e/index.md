@@ -2331,3 +2331,256 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca0fb781c4c8083761743982ea6a2e3d9e450727504524a2de302687c3b9122d.png)
 [Contexto 8](../../assets/originals/1c0c17737dc1c7cfe752426dbacb0965d01a1e59f8895e73b7d4039d2137c6d5.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/8b455bb3c2d7d504b930b7b79fcd87723211cb95bba95903dddbed9d71d123da.png)
+
+```text
+soares, [2026.12.11 20:35]
+Obrigada
+
+Agnalda, [2026.12.11 20:35]
+Já não cheguei a tempo, infelizmente
+
+Andrei Marjineanu, [2026.12.11 20:35]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:35]
+obrigada
+
+sergio, [2026.12.11 20:35]
+Sim
+
+Mónica Pinheiro, [2026.12.11 20:35]
+ótimo reunião Jonathan
+
+Lanoria, [2026.12.11 20:35]
+Obrigada
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+
+Elsa, [2026.12.11 20:35]
+Obrigado pela reunião 🤝
+
+Manuel, [2026.12.11 20:35]
+Não estou conseguindo perceber  este sorteio
+
+Luísa, [2026.12.11 20:35]
+Obrigada pela reunião
+
+mneves, [2026.12.11 20:35]
+Obrigado !!
+
+Costalonga, [2026.12.11 20:35]
+parabens as vencedores
+
+Daisy, [2026.12.11 20:35]
+Obrigada pela reunião
+
+Luciene, [2026.12.11 20:35]
+obrigada pela reunião
+
+Karen, [2026.12.11 20:35]
+Uma reunião produtiva. 
+Obrigada e boa noite a todos.
+
+Hernâni, [2026.12.11 20:35]
+Boa sorte a todos!!
+
+Agnalda, [2026.12.11 20:35]
+Vou fazer revisão 🫡
+
+Luciene, [2026.12.11 20:35]
+meu salário já está na conta 🤑
+
+sergio, [2026.12.11 20:35]
+Já vi, vou comprar
+
+Daisy, [2026.12.11 20:35]
+Parabéns aos vencedores
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+
+Costalonga, [2026.12.11 20:35]
+parabéns aos vencedores
+
+Bruna de Lima, [2026.12.11 20:35]
+Boa sorte a todos
+
+Rui Santos, [2026.12.11 20:35]
+esta semana tive 40 subidas e novos parceiros que subiram a agentes
+
+Joelma, [2026.12.11 20:36]
+Hoje minha L1 Maya se tornou agente Júnior parabéns o seu sucesso é o meu sucesso,continue nessa caminhada e o sucesso vira parabéns Maya César
+
+Xinha, [2026.12.11 20:36]
+obrigado
+
+Rui Santos, [2026.12.11 20:36]
+total de 110 agentes
+
+Carlos Samuel de Sousa, [2026.12.11 20:36]
+nos últimos 10 dias andei um L1 a chegar a agente junior e, em breve, este mesmo parceiro, vai retribuir, fazendo de mim, um Agente nível 2.
+Por outro lado, tendo outro L1 que teve muitas dificuldades mas aguardo que chegue a Agente Junior antes do final do ano.
+
+Maria Santos, [2026.12.11 20:36]
+Parabéns aos vendedores
+
+Teixeira, [2026.12.11 20:36]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c0c17737dc1c7cfe752426dbacb0965d01a1e59f8895e73b7d4039d2137c6d5.png)
+[Contexto 2](../../assets/originals/049f7e3758845f1941295e8483ee825df5c6346ca02818f72b5e06d20aef876f.png)
+[Contexto 3](../../assets/originals/a325c148d98f32007a001075370b4781d6e0509ee1c81f33ab76ad982abbf0b6.png)
+[Contexto 4](../../assets/originals/2cc3102fe2c78322114d56cfb05c9fe7475317085562bae567586e01f97abe6a.png)
+[Contexto 5](../../assets/originals/dc4efed58356d8c293e726813c385ac43f4a38ac4b3cbfd8442ccd8b0ccbbc57.png)
+[Contexto 6](../../assets/originals/77404aeb651338192cb1e111d5b36049ad6fa338692a9cb6404a58200650742b.png)
+[Contexto 7](../../assets/originals/731324d3125ff589b0a41d695d9899ec09dc35ebc19f2c69e23c1285dd8c2771.png)
+[Contexto 8](../../assets/originals/8b455bb3c2d7d504b930b7b79fcd87723211cb95bba95903dddbed9d71d123da.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/2a2f62260563bdd29421eec1830354205423f714b8df6a9700d9765902ec96b9.png)
+
+```text
+junior, [2026.12.11 20:34]
+Boa reunião 👍👍👍
+
+Renata, [2026.12.11 20:34]
+Obrigada!
+
+jeff, [2026.12.11 20:34]
+Obrigado
+
+Mariana Santos, [2026.12.11 20:34]
+Obrigada!
+
+Quintino, [2026.12.11 20:34]
+Boa noite a todos e obrigado pela reunião
+
+Marcos Souza, [2026.12.11 20:34]
+ótima reuniao
+
+Leonor, [2026.12.11 20:34]
+Obrigada
+
+Ludmila, [2026.12.11 20:34]
+Obrigada 🙏
+
+Tatiana, [2026.12.11 20:34]
+Obrigada
+
+luis dias, [2026.12.11 20:34]
+obrigado
+
+Danny, [2026.12.11 20:34]
+reunião muito produtiva
+
+Cristovão, [2026.12.11 20:34]
+Obrigada
+
+Gabriel Freitas, [2026.12.11 20:34]
+🙏
+
+Danny, [2026.12.11 20:34]
+muito obrigado
+
+Felix De Jesus Cardoso, [2026.12.11 20:34]
+Boa noite
+
+Manuel, [2026.12.11 20:34]
+Eu consegui ajuda 2 membros da minha Equipa entraram 3 parceiros
+
+Joelma, [2026.12.11 20:34]
+Obrigada
+
+Niine, [2026.12.11 20:34]
+obrigada ☺️
+
+Sacramento, [2026.12.11 20:34]
+oba
+
+natalia, [2026.12.11 20:34]
+Obrigada pela reunião
+
+Micaela, [2026.12.11 20:34]
+óptima reunião obrigada Jhonatan
+
+Joelma, [2026.12.11 20:34]
+Boa noite
+
+Danny, [2026.12.11 20:34]
+vamos pra cima
+
+sayuri, [2026.12.11 20:34]
+👏🏻👏🏻👏🏻
+
+Dinis, [2026.12.11 20:34]
+obrigado pela reunião grande chefe pela sua atenção e disponibilidade
+
+olga pitel, [2026.12.11 20:34]
+Obrigada Jonathan
+
+Albertina, [2026.12.11 20:34]
+Obrigada pela a reunião e desejo uma boa noite para todos
+
+Rui Santos, [2026.12.11 20:34]
+Obrigado
+
+Ildo Antonio, [2026.12.11 20:34]
+Gostei
+
+Diana Pereira, [2026.12.11 20:34]
+Obrigado
+
+Silvia Marjineanu, [2026.12.11 20:34]
+obrigada
+
+joao, [2026.12.11 20:34]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:34]
+ok
+
+Danny, [2026.12.11 20:35]
+muito obrigado
+
+soares, [2026.12.11 20:35]
+Obrigada
+
+Agnalda, [2026.12.11 20:35]
+Já não cheguei a tempo, infelizmente
+
+Andrei Marjineanu, [2026.12.11 20:35]
+obrigado
+
+Fabiana Oliveira, [2026.12.11 20:35]
+obrigada
+
+sergio, [2026.12.11 20:35]
+Sim
+
+Mónica Pinheiro, [2026.12.11 20:35]
+ótimo reunião Jonathan
+
+Lanoria, [2026.12.11 20:35]
+Obrigada
+
+TIMI-Jonathan, [2026.12.11 20:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b455bb3c2d7d504b930b7b79fcd87723211cb95bba95903dddbed9d71d123da.png)
+[Contexto 2](../../assets/originals/aa6b6f105d1825c0c0cf2659dafcb24b14a35400727f578f4bea9ccad0704844.png)
+[Contexto 3](../../assets/originals/36ce39363fcbf55d1ba12e561bc1568633e54bc793f76af6742fd2d7e3dba65b.png)
+[Contexto 4](../../assets/originals/b5fe30e370737fb5a1699cb3ac77bea6c01a8ad31762cba92f60f0518945664a.png)
+[Contexto 5](../../assets/originals/725dd610518edd55e8667013a43ba9df1c9161fff1297180601809826dc99c8c.png)
+[Contexto 6](../../assets/originals/dc232ab49dedf9a1a760f77c56b04549f5ef4ffe8f5e894ca239098cf9dcb5fe.png)
+[Contexto 7](../../assets/originals/13492c7c56bc98ee1cd2daccd3ffbca42e685f8ba0172706c5dea164a1b75837.png)
+[Contexto 8](../../assets/originals/2a2f62260563bdd29421eec1830354205423f714b8df6a9700d9765902ec96b9.png)
+
