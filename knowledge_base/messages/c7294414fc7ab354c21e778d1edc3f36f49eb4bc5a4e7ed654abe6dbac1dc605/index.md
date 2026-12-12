@@ -8841,3 +8841,129 @@ Rosi Soares, [2026.12.11 12:21]
 [ Foto ]
 ```
 
+## Bloco 469
+
+[Imagem de contexto](../../assets/originals/afcade89ed31bf4bb4b9867652c2d9692d5c36ee60651ef643f22213fe3cd7a1.png)
+
+```text
+luis Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+```
+
+## Bloco 470
+
+[Imagem de contexto](../../assets/originals/96f381ea7ff5306cbaa1e8476a924301eaad5b555430fc8a694c75763de9cbf4.png)
+
+```text
+luis Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 471
+
+[Imagem de contexto](../../assets/originals/f15e636beb58a3a62b892523433313b84acee40cd499192843a1460575aecb32.png)
+
+```text
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+luis Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 472
+
+[Imagem de contexto](../../assets/originals/17ed3fc88fee34d808ba4f7ddb7e8441988417e2e5e1b3869ccd44074a1b2a86.png)
+
+```text
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+luis Vicente, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 473
+
+[Imagem de contexto](../../assets/originals/2622b16140f8017dd70d0da82d782d6bcaf68ff2dbec873fea3d6af4ce2bb7a2.png)
+
+```text
+Diana, [2026.12.11 12:18]
+[ Foto ]
+
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+luis Vicente, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 474
+
+[Imagem de contexto](../../assets/originals/5ac0b4ee096cb0ea5feb9aa76f5b75a9faf8fbf8487a7dad4c66f60ac00ac4bd.png)
+
+```text
+Diana, [2026.12.11 12:18]
+[ Foto ]
+
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 475
+
+[Imagem de contexto](../../assets/originals/82e61e4af3fc444fde4463b54a89b55906858b1d85918a739fddc6c935c3c091.png)
+
+```text
+Diana, [2026.12.11 12:18]
+[ Foto ]
+
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 476
+
+[Imagem de contexto](../../assets/originals/1f851c84c13147ad102b28a6f597e2cb13dbe30c774475ae70e3a325fd4d400b.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:17]
+Diga lá a que horas fez a compra
+
+Diana, [2026.12.11 12:18]
+[ Foto ]
+
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+```
+
+## Bloco 477
+
+[Imagem de contexto](../../assets/originals/6b188a33ba5742ce37daf251667819e422db3baa8d7ae6eba1a84c19c15480b0.png)
+
+```text
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:17]
+Diga lá a que horas fez a compra
+
+Diana, [2026.12.11 12:18]
+[ Foto ]
+```
+

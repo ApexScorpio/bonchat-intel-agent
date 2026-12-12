@@ -1,0 +1,42 @@
+{
+  "raw_text": "Bernardo, [2026.12.11 12:17]\r\n[ Foto ]\r\n\r\nRodrigues, [2026.12.11 12:17]\r\nDiga lá a que horas fez a compra\r\n\r\nDiana, [2026.12.11 12:18]\r\n[ Foto ]",
+  "raw_sha256": "7645e29c734c7c484314b7e36844ee935f79aa6e311916d65da8c53063b2848c",
+  "native_headers": [
+    {
+      "author": "Bernardo",
+      "date": "2026-12-11",
+      "time": "12:17",
+      "offset": 0
+    },
+    {
+      "author": "Rodrigues",
+      "date": "2026-12-11",
+      "time": "12:17",
+      "offset": 42
+    },
+    {
+      "author": "Diana",
+      "date": "2026-12-11",
+      "time": "12:18",
+      "offset": 109
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    542,
+    428
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:27:47.686399",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.513486500014551,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "182c935b5edae2a7811ad293a99ab2ef86700022066f63080dfdc49ba2d75afd",
+  "block_id": "588c847f6b05dbca15d4ed64a0b677f73ea5a0a0844926093242774c65231f41",
+  "original_sha256": "6b188a33ba5742ce37daf251667819e422db3baa8d7ae6eba1a84c19c15480b0",
+  "context_image": "knowledge_base/assets/originals/6b188a33ba5742ce37daf251667819e422db3baa8d7ae6eba1a84c19c15480b0.png",
+  "context_image_kind": "conversation_screenshot"
+}

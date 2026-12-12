@@ -1,0 +1,36 @@
+{
+  "raw_text": "luis Vicente, [2026.12.11 12:20]\r\n[ Foto ]\r\n\r\nMónica, [2026.12.11 12:20]\r\n[ Foto ]",
+  "raw_sha256": "645b02deef58cc2fabf59c9245dedcc34d8294f66495913141938c5043171219",
+  "native_headers": [
+    {
+      "author": "luis Vicente",
+      "date": "2026-12-11",
+      "time": "12:20",
+      "offset": 0
+    },
+    {
+      "author": "Mónica",
+      "date": "2026-12-11",
+      "time": "12:20",
+      "offset": 46
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    664,
+    558
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:26:59.894082",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.740183599991724,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "60fe1e5ce7e1a85235ac6af94580ca86dc603afba7977820fc688b3b022a3f8a",
+  "block_id": "a16d03499bd8e015909bfb7650a6b5368eb4d9ae3b84f090f6e7959abcf11db9",
+  "original_sha256": "96f381ea7ff5306cbaa1e8476a924301eaad5b555430fc8a694c75763de9cbf4",
+  "context_image": "knowledge_base/assets/originals/96f381ea7ff5306cbaa1e8476a924301eaad5b555430fc8a694c75763de9cbf4.png",
+  "context_image_kind": "conversation_screenshot"
+}
