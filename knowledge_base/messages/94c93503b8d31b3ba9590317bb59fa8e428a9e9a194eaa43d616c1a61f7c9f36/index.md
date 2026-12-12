@@ -280,3 +280,156 @@ Sim
 Patrão
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/3c26dc6e20a13e7d32e6d2a328a0af7fc9150ae44f72de0d18b63bfe90cac57e.png)
+
+```text
+Osvaldo Neto, [2026.12.11 20:53]
+sim
+
+Jhonatan, [2026.12.11 20:53]
+sim completa
+
+Marisa, [2026.12.11 20:55]
+sim
+
+Noleto, [2026.12.11 20:55]
+Sim
+
+Miguel, [2026.12.11 20:55]
+Sim
+
+jociel soares, [2026.12.11 21:02]
+sim
+
+Neuza Alexandra, [2026.12.11 21:04]
+sim
+
+Rhayssa, [2026.12.11 21:10]
+Sim
+
+Inês Duarte, [2026.12.11 21:11]
+Sim
+
+Paula Duarte, [2026.12.11 21:11]
+sim
+
+Alexandre Souza - Brasil, [2026.12.11 21:19]
+sim
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3b3474a5922e2dc7505e80593ab4e36fac3ce542a9d4a1fe6d38ff4bc7ea4102.png)
+
+```text
+jociel soares, [2026.12.11 20:49]
+eu nunca  perdi uma reunião, quando eu não  participo  eu aviso antes.
+
+Alexandre Souza - Brasil, [2026.12.11 20:50]
+essa reunião foi muito boa, gostei muito
+
+Theodore, [2026.12.11 20:52]
+Boa noite a todos.
+
+Theodore, [2026.12.11 20:52]
+Já leram todos a ata da reunião?
+
+Paula Silva, [2026.12.11 20:53]
+sim
+
+Osvaldo Neto, [2026.12.11 20:53]
+sim
+
+Jhonatan, [2026.12.11 20:53]
+sim completa
+
+Marisa, [2026.12.11 20:55]
+sim
+
+Noleto, [2026.12.11 20:55]
+Sim
+
+Miguel, [2026.12.11 20:55]
+Sim
+
+jociel soares, [2026.12.11 21:02]
+sim
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/975473440ab1d2ae7b46242e1f779a72c0c0f03daca40868dccea9d3cf204798.png)
+
+```text
+Preciosa Correia, [2026.12.11 20:43]
+estive presente , assisti a toda a reunião .
+
+Neuza Alexandra, [2026.12.11 20:44]
+Boa noite. Estou também a assistir á reunião do Jonathan
+
+F.lopes, [2026.12.11 20:44]
+eu estive presente o tempo todo!
+
+Noleto, [2026.12.11 20:45]
+Eu também
+
+Noleto, [2026.12.11 20:45]
+Assistir toda reunião
+
+Jhonatan, [2026.12.11 20:45]
+theodore sabe perfeitamente quem teve
+
+jociel soares, [2026.12.11 20:49]
+eu nunca  perdi uma reunião, quando eu não  participo  eu aviso antes.
+
+Alexandre Souza - Brasil, [2026.12.11 20:50]
+essa reunião foi muito boa, gostei muito
+
+Theodore, [2026.12.11 20:52]
+Boa noite a todos.
+
+Theodore, [2026.12.11 20:52]
+Já leram todos a ata da reunião?
+
+Paula Silva, [2026.12.11 20:53]
+sim
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7c7ee2880ec67aa16f65c9cfacea41a7d14500edadb3bf89235ddd28d3745307.png)
+
+```text
+Rui Santos, [2026.12.11 20:39]
+nao foi por falta de aviso, foram avisados com antecedência,  tenho alertado quem não poder mesmo assistir é avisarem com antecedência
+
+Rui Santos, [2026.12.11 20:39]
+por vezes só aprendem quando as bicicletas nao andarem depois vêm pedir ajuda
+
+Jhonatan, [2026.12.11 20:42]
+eu sei bem oque é ter o equipamento suspenso por um dia ,. depois disso nunca mais , estou atento sempre
+
+Osvaldo Neto, [2026.12.11 20:43]
+verdade
+
+Preciosa Correia, [2026.12.11 20:43]
+estive presente , assisti a toda a reunião .
+
+Neuza Alexandra, [2026.12.11 20:44]
+Boa noite. Estou também a assistir á reunião do Jonathan
+
+F.lopes, [2026.12.11 20:44]
+eu estive presente o tempo todo!
+
+Noleto, [2026.12.11 20:45]
+Eu também
+
+Noleto, [2026.12.11 20:45]
+Assistir toda reunião
+
+Jhonatan, [2026.12.11 20:45]
+theodore sabe perfeitamente quem teve
+```
+
