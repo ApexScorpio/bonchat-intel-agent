@@ -5976,3 +5976,363 @@ JoelRibeiro, [2026.12.11 19:54]
 Siga
 ```
 
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/5718a3bf1abebe79ab8974d039400fb3c08747c8ede8d0109d70cdbbfa123927.png)
+
+```text
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+```
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/3bc3a52f1cc114721eb9873bd34b8c906c88aa3e7b69c25abf00ae286d67bf20.png)
+
+```text
+Simoes1974, [2026.12.11 19:54]
+Presente
+
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+```
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/3d26b9356e25f0e9b9d56a97c65343645f53af2ea0402828d1f7bb0d8c41511a.png)
+
+```text
+Bob, [2026.12.11 19:54]
+presente
+
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+```
+
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/60ce16cc43e9f833a8c878e502408d5f38696d9a3b1af8fc933047e5e105ad6d.png)
+
+```text
+Andreia, [2026.12.11 19:54]
+presnte
+
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+```
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/4ae52d17d6a62b6cc25a9e7846fdb1014dc05788787e1f823e26f4b184495cd5.png)
+
+```text
+Fabíola Mourão, [2026.12.11 19:54]
+Presente
+
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+```
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/d85e7ee54e38d74e1953de96042f8a116b7fc9b833cefc062d2505a86e870ebe.png)
+
+```text
+Helena, [2026.12.11 19:54]
+presentes
+
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+```
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/a1e4c6ff4f48b0af03a4547b693ef225aa0c9251516de9c0b462465461119810.png)
+
+```text
+Mário Machado, [2026.12.11 19:54]
+Presente
+
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+```
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/271b787ba864af863e03c897c3ba4fbe8c83b385b6101753761d2ba035c3e58a.png)
+
+```text
+Fabinhosp, [2026.12.11 19:54]
+Presente
+
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+```
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/fa0b0810d1df784ebb37e2655611130c63695196dc509a402f2fbcc4e4c5be80.png)
+
+```text
+JoelRibeiro, [2026.12.11 19:54]
+Siga
+
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+```
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/78c81b611d352f426b7cbc41f6b56eb726a55544769deb8d720ca9fb4977cd77.png)
+
+```text
+Braz, [2026.12.11 19:54]
+Presente
+
+Manuel 👑, [2026.12.11 19:54]
+presenteeeeee
+
+Elaine, [2026.12.11 19:55]
+Presente
+
+Fabio, [2026.12.11 19:55]
+Presente
+
+Teixeira, [2026.12.11 19:55]
+presente
+
+Carlos Nazaré, [2026.12.11 19:55]
+presente
+
+Dougfvieira, [2026.12.11 19:55]
+Presente
+
+Lucas, [2026.12.11 19:55]
+boa noite presente
+
+Laura, [2026.12.11 19:55]
+presente
+
+Selma Paz, [2026.12.11 19:55]
+Reunião Jajá
+```
+
