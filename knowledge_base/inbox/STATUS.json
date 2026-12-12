@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T08:11:28.585850",
+  "at": "2026-12-12T08:23:44.174841",
   "mode": "text_only",
   "shift": "RECUPERACAO COPIA 11-12",
   "target_date": "2026-12-11",
@@ -7,14 +7,13 @@
   "channels": {
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "b1adeb8fa21001a869284acec8394526b8dab0e1d5898fd3e73f178aa3912e16",
-      "frames": 289,
-      "native_blocks": 288,
-      "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SEARCH_WINDOW_NOT_CONFIRMED"
+      "frames": 290,
+      "native_blocks": 289,
+      "native_error_count": 1,
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -119,17 +118,15 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3",
@@ -142,11 +139,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 4.297,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 243.454
+    "elapsed_seconds": 263.75
   },
   "purpose": null,
   "scope_id": null,
@@ -875,7 +872,7 @@
     {
       "scan_key": "b1adeb8fa21001a869284acec8394526b8dab0e1d5898fd3e73f178aa3912e16",
       "channel": "TIMI Mall",
-      "frames": 289,
+      "frames": 290,
       "captured_at": "2026-12-12T04:26:33.136612"
     },
     {
