@@ -7590,3 +7590,138 @@ Pedro Morais, [2026.12.11 12:42]
 [ Foto ]
 ```
 
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/4d543ac7a57aa6d51c08064a962838686a35bca2cefb1e0ad2c75426549ae905.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/ea4b46b17afff9842af2589489f7470c00ba578c5de7eaac7ff748ec26d890b2.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/f7c402184b3931fa190b71afd49e5cd565dfe04824606dffc5251c6328b817b4.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 396
+
+[Imagem de contexto](../../assets/originals/d6217e84e1a5af4ff12fd069637288e9da4ef2de1e07e44c128c3dcdc8f4c58f.png)
+
+```text
+Inês, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 397
+
+[Imagem de contexto](../../assets/originals/c25570092a76c59d7a3425eb9755d9704f0afc57bca298c7ecabcc8b879158cb.png)
+
+```text
+Inês, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/7f34663686d92602edbd542af327d0732a25c6aef91528e0740ce417fee7eea5.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Inês, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/6d9a9df4b2651d13393015a7eb8fafa07985896472c8544a17e9d311395ae986.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Inês, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/f1d6865d8367391824c075c93d8799b545c85c5ca7fa344e9a46ba8a45b472be.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Inês, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/06078ec98d4d0e7ea63e4364c37719a0ad57ecb5ec7167f25ac23f3b9da301aa.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/78b0a0d25bbe57a876acc34acfa4735688100a94498bef8376162c642622e82a.png)
+
+```text
+Rodrigo, [2026.12.11 12:30]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/604a84ab30c4caf759bd85a708669ee52d0d2b2aebedb29b3b0305fcf526154d.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
