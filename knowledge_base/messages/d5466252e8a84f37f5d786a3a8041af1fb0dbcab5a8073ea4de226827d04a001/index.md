@@ -7487,3 +7487,158 @@ stanley alberto, [2026.12.11 20:10]
 1
 ```
 
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/c0210ed6af0d16f768eccd0024b821ce6c15ab7b2f2c0f5dcf79213260c00a98.png)
+
+```text
+Danny, [2026.12.11 20:10]
+2 membros
+
+Samuel, [2026.12.11 20:10]
+ajudei a formar um agente junior
+
+Victor Bruno, [2026.12.11 20:10]
+Vendi uma T3 e me tornei agente nível 1
+
+Valdemar Baptista, [2026.12.11 20:10]
+2
+
+Irailde, [2026.12.11 20:10]
+5
+
+Coelho, [2026.12.11 20:10]
+4
+
+sampaio, [2026.12.11 20:10]
+2
+
+RICKI PIRI, [2026.12.11 20:10]
+5
+
+Santiago, [2026.12.11 20:10]
+10
+
+Abreu, [2026.12.11 20:10]
+4
+
+João Dias, [2026.12.11 20:10]
+sim 
+estou motivado 
+passei a Agente Nivel 2
+```
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/eb208f3b8ae1fb4b41e19ff141a3b413baf73823555aa6b6c2272f4100db5943.png)
+
+```text
+Íris Fernandes, [2026.12.11 20:10]
+7
+
+Marcos Souza, [2026.12.11 20:10]
+2
+
+Andrei Marjineanu, [2026.12.11 20:10]
+2
+
+Tkapa, [2026.12.11 20:10]
+algumas coisas
+
+edouard, [2026.12.11 20:10]
+1
+
+Manuel, [2026.12.11 20:10]
+Bia noite
+
+Danny, [2026.12.11 20:10]
+2 membros
+
+Samuel, [2026.12.11 20:10]
+ajudei a formar um agente junior
+
+Victor Bruno, [2026.12.11 20:10]
+Vendi uma T3 e me tornei agente nível 1
+
+Valdemar Baptista, [2026.12.11 20:10]
+2
+
+Irailde, [2026.12.11 20:10]
+5
+```
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/141646a2a959215eff234590e6344549e0226cd010b18d05e0c03cebe3ca9cca.png)
+
+```text
+Pedro Costa, [2026.12.11 20:10]
+5
+
+pedro sousa, [2026.12.11 20:10]
+1
+
+fahig, [2026.12.11 20:10]
+1
+
+CostaIvo, [2026.12.11 20:10]
+1
+
+Marta, [2026.12.11 20:10]
+Ajudei 1
+
+C. Ferreira, [2026.12.11 20:10]
+2
+
+Íris Fernandes, [2026.12.11 20:10]
+7
+
+Marcos Souza, [2026.12.11 20:10]
+2
+
+Andrei Marjineanu, [2026.12.11 20:10]
+2
+
+Tkapa, [2026.12.11 20:10]
+algumas coisas
+
+edouard, [2026.12.11 20:10]
+1
+```
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/21f39610dd64cadc2e5ae6d95c08a69a5038b13f1b97d476f9963a5ac087e051.png)
+
+```text
+Darcylene, [2026.12.11 20:10]
+Ajudei a entrar 13 no
+
+António, [2026.12.11 20:10]
+4
+
+Paulo, [2026.12.11 20:10]
+2
+
+paty, [2026.12.11 20:10]
+2
+
+Neuza Alexandra, [2026.12.11 20:10]
+4
+
+Arlete, [2026.12.11 20:10]
+boa noite
+
+Pedro Costa, [2026.12.11 20:10]
+5
+
+pedro sousa, [2026.12.11 20:10]
+1
+
+fahig, [2026.12.11 20:10]
+1
+
+CostaIvo, [2026.12.11 20:10]
+1
+```
+
