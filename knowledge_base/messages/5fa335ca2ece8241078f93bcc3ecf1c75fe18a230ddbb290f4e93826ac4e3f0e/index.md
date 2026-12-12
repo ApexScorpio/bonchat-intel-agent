@@ -4637,3 +4637,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/917de9171b9ccc9442d47849c7fc1a3a1e57e8665a33a8ef6f70917902cfd228.png)
 [Contexto 8](../../assets/originals/019894d8e4eda6b201f2d9e721c2c49cb68a2aa25bbd29706483179e2810285a.png)
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/8375c3ad79d41bda3f229fbc8473a98edf6930e7eeae90eaa40a343ba43e25b2.png)
+
+```text
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+
+Sousa, [2026.12.11 20:00]
+presente
+
+Andre, [2026.12.11 20:00]
+boa noite
+
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:03]
+Antes de a reunião começar, vou enviar uma recompensa em USDT a todos — vamos celebrar juntos esta feliz ocasião!
+
+TIMI-Jonathan, [2026.12.11 20:05]
+Código de resgate da sorte: 394996
+
+TIMI-Jonathan, [2026.12.11 20:07]
+Em cada reunião do grupo de elite, aviso sempre todos com um dia de antecedência, na esperança de que todos os agentes participem ativamente.
+
+Enquanto líder de equipa, se nem sequer participas nas reuniões de gestão importantes da empresa, como é que vais conseguir gerir bem a tua equipa?
+
+A partir desta reunião, os agentes que faltarem sem justificação terão o funcionamento do equipamento suspenso durante 1 dia; em caso de faltas repetidas sem justificação, o estatuto de agente será cancelado. Se tiverem uma situação especial, solicitem autorização de ausência ao gestor com antecedência.
+
+Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
+
+TIMI-Jonathan, [2026.12.11 20:08]
+Cada agente deve verificar: nos últimos 10 dias, o que mudou na tua equipa?
+
+TIMI-Jonathan, [2026.12.11 20:08]
+Na reunião do grupo de elite de 1 de dezembro, apresentei exigências claras a todos os agentes: espero que, sempre que recebam o salário a cada 10 dias, façam uma revisão do desenvolvimento da vossa equipa.
+
+TIMI-Jonathan, [2026.12.11 20:09]
+Então, hoje quero perguntar a todos:
+Nos últimos 10 dias, a quantos membros L1 ajudaste?
+Quantos novos agentes entraram na tua equipa?
+Quantos membros, com a tua ajuda, adquiriram novos conhecimentos e capacidades?
+Depois da última reunião, o que fizeste pela tua equipa?
+
+TIMI-Jonathan, [2026.12.11 20:10]
+Cada um de vós deve falar sobre o que fez nestes 10 dias enquanto líder de equipa.
+
+CZ, [2026.12.11 20:10]
+3
+
+Dany, [2026.12.11 20:10]
+2
+
+Farias, [2026.12.11 20:10]
+4
+
+junior, [2026.12.11 20:10]
+Boa noite
+
+Mónica Pinheiro, [2026.12.11 20:10]
+3
+
+Leituga, [2026.12.11 20:10]
+4
+
+Adolfo, [2026.12.11 20:10]
+1
+
+Pedro Soares, [2026.12.11 20:10]
+1
+
+Brito, [2026.12.11 20:10]
+4
+
+pedro, [2026.12.11 20:10]
+3 novos l1
+
+Goncalves, [2026.12.11 20:10]
+22 dias tenho eu
+
+jak, [2026.12.11 20:10]
+3
+
+Ricardo, [2026.12.11 20:10]
+1
+
+Tatiana, [2026.12.11 20:10]
+1
+
+Dylan M70🇪🇬, [2026.12.11 20:10]
+2
+
+Darcylene, [2026.12.11 20:10]
+Ajudei a entrar 13 no
+
+António, [2026.12.11 20:10]
+4
+
+Paulo, [2026.12.11 20:10]
+2
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/019894d8e4eda6b201f2d9e721c2c49cb68a2aa25bbd29706483179e2810285a.png)
+[Contexto 2](../../assets/originals/e8567c9eb43fe4bff65a999b6635812be47e581dd777b01bb6e1bf7b80672a04.png)
+[Contexto 3](../../assets/originals/1983d98080839da471fa8a62b3282385df6b03b5af599767a016b7573f1dc2b2.png)
+[Contexto 4](../../assets/originals/f482549f8fdaa6fccbf04ea70c3cadc68a282e9ef3403c06c0ca196c55efe4e0.png)
+[Contexto 5](../../assets/originals/35c5425b691eb03e0130557ca00ca7a2c5378b53a784723f7eb4d27fe447eeaf.png)
+[Contexto 6](../../assets/originals/1d441dcc7f930b354c56a8654fede275b81d08be6d8f81745e03212a58428567.png)
+[Contexto 7](../../assets/originals/92d5a6193db65c36eec2df5be7d9ba77cea9ae7e11f384d042a4ce2d5cb058e5.png)
+[Contexto 8](../../assets/originals/8375c3ad79d41bda3f229fbc8473a98edf6930e7eeae90eaa40a343ba43e25b2.png)
+
