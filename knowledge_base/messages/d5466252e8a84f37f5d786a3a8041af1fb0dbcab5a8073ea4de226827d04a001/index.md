@@ -3421,3 +3421,184 @@ TIMI-Jonathan, [2026.12.11 20:38]
 [ Foto ]
 ```
 
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/f9e8cc20c598ec24b2ecbafe833310ea8c06ea98dfcf0c1143abf5ec1d233ea9.png)
+
+```text
+Liliana, [2026.12.11 20:37]
+obrigado
+
+Duarte, [2026.12.11 20:37]
+reunião top
+
+isac dantas, [2026.12.11 20:37]
+muito bom
+
+Demetrius, [2026.12.11 20:37]
+parabénss
+
+Brice Cunha, [2026.12.11 20:37]
+Como funciona este sorteio?
+Não estou a entender nada.
+
+ekira, [2026.12.11 20:37]
+Eu também
+
+VerAntunes, [2026.12.11 20:37]
+reunião top
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/1e87a0ceba06e0e9a49e498939fb084e8ed9627d2ef64970abff2f4cc8e4f9bf.png)
+
+```text
+Iris, [2026.12.11 20:37]
+Recebi meu primeiro salário de agente hoje
+
+Placido, [2026.12.11 20:37]
+Excelente reunião🤝
+
+julio fonseca, [2026.12.11 20:37]
+muito obrigado
+
+Liliana, [2026.12.11 20:37]
+obrigado
+
+Duarte, [2026.12.11 20:37]
+reunião top
+
+isac dantas, [2026.12.11 20:37]
+muito bom
+
+Demetrius, [2026.12.11 20:37]
+parabénss
+
+Brice Cunha, [2026.12.11 20:37]
+Como funciona este sorteio?
+Não estou a entender nada.
+
+ekira, [2026.12.11 20:37]
+Eu também
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/e05301813501e78bac1269e047e7b2f677ddc4ce2d62c87db29d0668f12f7566.png)
+
+```text
+João Dias, [2026.12.11 20:36]
+👍
+
+perdomo, [2026.12.11 20:36]
+boa reunião,  obrigada
+
+Costalonga, [2026.12.11 20:36]
+68 ganhou mais uma vez parabéns
+
+calais, [2026.12.11 20:36]
+Ainda não
+
+Manuel, [2026.12.11 20:36]
+não 👎 consegui visualizar
+
+Iris, [2026.12.11 20:37]
+Recebi meu primeiro salário de agente hoje
+
+Placido, [2026.12.11 20:37]
+Excelente reunião🤝
+
+julio fonseca, [2026.12.11 20:37]
+muito obrigado
+
+Liliana, [2026.12.11 20:37]
+obrigado
+
+Duarte, [2026.12.11 20:37]
+reunião top
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/ee28feb6ce27c1ae78f20991cfe139482ab3e3dc71b9aa64f9f5ffd34ba6d1be.png)
+
+```text
+Teixeira, [2026.12.11 20:36]
+Sim
+
+Afonso, [2026.12.11 20:36]
+boa noite
+
+Sirlei Aparecida Silva, [2026.12.11 20:36]
+excelente reunião
+
+Rosamila, [2026.12.11 20:36]
+parabéns aos vencedores
+
+Bytaciana, [2026.12.11 20:36]
+obrigado
+
+João Dias, [2026.12.11 20:36]
+👍
+
+perdomo, [2026.12.11 20:36]
+boa reunião,  obrigada
+
+Costalonga, [2026.12.11 20:36]
+68 ganhou mais uma vez parabéns
+
+calais, [2026.12.11 20:36]
+Ainda não
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/2a0aded9f0be6019f8bbf4f17916f1d75be3f0b1810c6591e4b0951f2e4d1344.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.11 20:36]
+nos últimos 10 dias andei um L1 a chegar a agente junior e, em breve, este mesmo parceiro, vai retribuir, fazendo de mim, um Agente nível 2.
+Por outro lado, tendo outro L1 que teve muitas dificuldades mas aguardo que chegue a Agente Junior antes do final do ano.
+
+Maria Santos, [2026.12.11 20:36]
+Parabéns aos vendedores
+
+Teixeira, [2026.12.11 20:36]
+Sim
+
+Afonso, [2026.12.11 20:36]
+boa noite
+
+Sirlei Aparecida Silva, [2026.12.11 20:36]
+excelente reunião
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/a51ae1b508fc947678a69b1b2a7c4b1808e6d56db095527c800b9e3eaf9c0040.png)
+
+```text
+Rui Santos, [2026.12.11 20:35]
+esta semana tive 40 subidas e novos parceiros que subiram a agentes
+
+Joelma, [2026.12.11 20:36]
+Hoje minha L1 Maya se tornou agente Júnior parabéns o seu sucesso é o meu sucesso,continue nessa caminhada e o sucesso vira parabéns Maya César
+
+Xinha, [2026.12.11 20:36]
+obrigado
+
+Rui Santos, [2026.12.11 20:36]
+total de 110 agentes
+
+Carlos Samuel de Sousa, [2026.12.11 20:36]
+nos últimos 10 dias andei um L1 a chegar a agente junior e, em breve, este mesmo parceiro, vai retribuir, fazendo de mim, um Agente nível 2.
+Por outro lado, tendo outro L1 que teve muitas dificuldades mas aguardo que chegue a Agente Junior antes do final do ano.
+
+Maria Santos, [2026.12.11 20:36]
+Parabéns aos vendedores
+```
+
