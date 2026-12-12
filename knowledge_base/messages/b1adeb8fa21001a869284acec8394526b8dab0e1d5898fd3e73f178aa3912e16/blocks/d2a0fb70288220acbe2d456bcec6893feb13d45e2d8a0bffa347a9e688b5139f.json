@@ -1,0 +1,54 @@
+{
+  "raw_text": "Natalie, [2026.12.11 21:00]\r\nAs vagas esgotaram, já não é possível comprar o produto.\r\n\r\niris, [2026.12.11 21:00]\r\nBoa noite\r\n\r\nClara, [2026.12.11 21:00]\r\nPorque é que já não consigo fazer a compra se já tenho o dinheiro preparado\r\n\r\nClara, [2026.12.11 21:00]\r\n[ Foto ]\r\n\r\nBenedita, [2026.12.11 21:01]\r\nFui lento/a a reagir. O tempo era demasiado pouco.",
+  "raw_sha256": "19b87bab3fbedbcda762e857bb99c41be606675df1375d5ddaf91c9f6d4ac27b",
+  "native_headers": [
+    {
+      "author": "Natalie",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 0
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 89
+    },
+    {
+      "author": "Clara",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 128
+    },
+    {
+      "author": "Clara",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "offset": 234
+    },
+    {
+      "author": "Benedita",
+      "date": "2026-12-11",
+      "time": "21:01",
+      "offset": 273
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    246
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T04:42:26.038432",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 12.447281099972315,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "b1adeb8fa21001a869284acec8394526b8dab0e1d5898fd3e73f178aa3912e16",
+  "frame_hash": "52966515b9c51e0f32b1d50c031cac5f4bbc61aabe82cfe3f096d7f9f90a5d6d",
+  "block_id": "d2a0fb70288220acbe2d456bcec6893feb13d45e2d8a0bffa347a9e688b5139f",
+  "original_sha256": "b77012e49f37d3853ee57f95e64e5c84ad0f3d141abbbd66aa9d130ffa3ff9ad",
+  "context_image": "knowledge_base/assets/originals/b77012e49f37d3853ee57f95e64e5c84ad0f3d141abbbd66aa9d130ffa3ff9ad.png",
+  "context_image_kind": "conversation_screenshot"
+}
