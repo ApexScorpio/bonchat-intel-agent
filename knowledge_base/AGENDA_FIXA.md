@@ -36,3 +36,7 @@ O JSON é a referência estruturada para a consulta operacional do Guardian. Os 
 ## Atualização de12/12/2026 — acompanhamento desde20:00
 
 O utilizador esclareceu que a atividade pode começar às20:00 ouàs21:00. Iniciar a monitorização às20:00, Europe/Lisbon, independentemente da hora prevista para o início. A referência anterior21:00 fica no histórico e não deve atrasar a leitura. A reunião mensal daElite continua às20:00 nos dias1/11/21, só com447.
+
+## Interações porTelegram — confirmação de12/12/2026
+
+Nos momentos de interação doTIMI-68, Agentes20 eElite, o script encaminha o pedido literal do administrador paraTelegram. O utilizador responde ali; o script publica exclusivamente essa resposta, sem gerar outra por IA ou consenso. Antes de escrever, limpa o rascunho existente e confirma a caixa vazia; só submete após conferir o texto integral, incluindo acentos e pontuação. Um envio sem confirmação não é repetido automaticamente. Perguntas de sessões anteriores não autorizam envios na sessão atual. Um convite explícito para responder depois do encerramento pode manter-se disponível enquanto o chat estiver aberto; encerrar a exposição não elimina esse pedido final. A regra só447 naElite continua válida.

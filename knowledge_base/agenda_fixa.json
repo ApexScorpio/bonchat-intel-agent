@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-12T21:13:43",
+  "updated_at": "2026-12-12T21:36:43",
   "historical_source": {
     "path": "knowledge_base/THEODORE_DIRECT_INTEL.md",
     "entry_date": "2026-09-21",
@@ -125,6 +125,27 @@
       "action": "Começar acompanhamento noturno às20:00, mesmo com início previsto às21:00; não alterar conta/grupo confirmados.",
       "source": "USER_EXPLICIT_INSTRUCTION",
       "source_quote": "o ideal é começares a monotorizar apartir das 20... as vzes é 20 outras é 21"
+    },
+    {
+      "at": "2026-12-12T21:36:43",
+      "action": "Confirmado encaminhamento das perguntas de interação paraTelegram; publicar exclusivamente resposta do utilizador após limpar e conferir rascunho. Erro de âmbitoTIMI-68 e estado encerrado herdado corrigidos."
     }
-  ]
+  ],
+  "telegram_interaction_policy": {
+    "enabled": true,
+    "channels": [
+      "TIMI-68",
+      "Theodore.Grupo de Agentes20",
+      "Equipa de Agentes de Elite da TIMI"
+    ],
+    "human_reply_only": true,
+    "automatic_consensus": false,
+    "forward_literal_admin_request": true,
+    "clear_old_draft": true,
+    "verify_full_reply_before_single_submit": true,
+    "exact_user_reply": true,
+    "expire_on_closed_chat_or_new_session": true,
+    "source": "USER_EXPLICIT_TELEGRAM_REPLY_ONLY",
+    "confirmed_at": "2026-12-12T21:36:43"
+  }
 }
