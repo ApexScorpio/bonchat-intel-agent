@@ -1,0 +1,54 @@
+{
+  "raw_text": "Francisco, [2026.12.11 21:42]\r\n[ Foto ]\r\n\r\nLopes, [2026.12.11 21:42]\r\n0.14\r\n\r\nGustavo henrique, [2026.12.11 21:42]\r\nObrigado pela reunião Theodore\r\n\r\nJosephine Finney, [2026.12.11 21:43]\r\n[ Foto ]\r\n\r\nmaria quintinhas, [2026.12.11 21:43]\r\n068",
+  "raw_sha256": "e8b1001d490e15ec8ba05f0270cd9e9dbc8bb91ab6b1857630f9d73d48702800",
+  "native_headers": [
+    {
+      "author": "Francisco",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "offset": 0
+    },
+    {
+      "author": "Lopes",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "offset": 43
+    },
+    {
+      "author": "Gustavo henrique",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "offset": 78
+    },
+    {
+      "author": "Josephine Finney",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 150
+    },
+    {
+      "author": "maria quintinhas",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 200
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    532,
+    256
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:02:07.171648",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.075700499932282,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "32341a8b9714950922047ee2ac82506fdb4fa3b516184947884beaf7d77c705d",
+  "block_id": "cc350e5140d11bc0756d95485ff0d7935f23ff7de2f5e53cb237ae08b24454da",
+  "original_sha256": "808dc97a0ed792bfc7879f3d7e2835e6959530c86d8cc4a41d409c33107472d3",
+  "context_image": "knowledge_base/assets/originals/808dc97a0ed792bfc7879f3d7e2835e6959530c86d8cc4a41d409c33107472d3.png",
+  "context_image_kind": "conversation_screenshot"
+}
