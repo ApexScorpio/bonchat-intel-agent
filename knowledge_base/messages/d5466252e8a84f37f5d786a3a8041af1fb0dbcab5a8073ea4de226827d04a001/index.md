@@ -7338,3 +7338,152 @@ TIMI-Jonathan, [2026.12.11 20:12]
 O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
 ```
 
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/0e50c542571dc30bd06b224a809e9d91dc1eafe88624bf81c4cbdc9dc8f07a2e.png)
+
+```text
+Hugo Valério Assistente, [2026.12.11 20:10]
+Ajudei um parceiro a se tornar agente Junior
+
+Marisa Sousa, [2026.12.11 20:10]
+4
+
+Jhonatan, [2026.12.11 20:10]
+ajudei 3 membros a fazerem o primeiro registo
+
+larissa, [2026.12.11 20:10]
+1
+
+Júlio, [2026.12.11 20:10]
+2
+
+Nora Teixeira, [2026.12.11 20:10]
+2 L1 tornaram Agentes NÍVEL 1
+
+heliodoro, [2026.12.11 20:10]
+4 novos
+
+Rose, [2026.12.11 20:10]
+1 novo membro
+
+Rafael Reis, [2026.12.11 20:10]
+Entraram 4 novos membros
+
+Micaela, [2026.12.11 20:10]
+3
+
+Silvia Marjineanu, [2026.12.11 20:10]
+2
+```
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/45a3b36d16a0c7a5bc496b3fcc89fd995fbe7592852847f0f2aab86f4cece42a.png)
+
+```text
+Ion Ursu, [2026.12.11 20:10]
+6
+
+Svetlana Percic, [2026.12.11 20:10]
+3
+
+alexandre, [2026.12.11 20:10]
+Formei minha equipe, fiz o upgrade
+
+Adinilson Oliveira, [2026.12.11 20:10]
+1
+
+Carlos Henrique, [2026.12.11 20:10]
+2
+
+Ferreira, [2026.12.11 20:10]
+ajudei meu L1 a recruta primeiro membro
+
+Hugo Valério Assistente, [2026.12.11 20:10]
+Ajudei um parceiro a se tornar agente Junior
+
+Marisa Sousa, [2026.12.11 20:10]
+4
+
+Jhonatan, [2026.12.11 20:10]
+ajudei 3 membros a fazerem o primeiro registo
+
+larissa, [2026.12.11 20:10]
+1
+```
+
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/6a1a320ad84d310985018e3fe9cb27112b8fc449c8aec169adcc4022c42f2e37.png)
+
+```text
+joao Dakosta, [2026.12.11 20:10]
+Vários parceiros
+
+FabioPires, [2026.12.11 20:10]
+Boa noite
+
+Joana Sofia, [2026.12.11 20:10]
+2
+
+stanley alberto, [2026.12.11 20:10]
+1
+
+Nuno Afilhado, [2026.12.11 20:10]
+2
+
+lucy, [2026.12.11 20:10]
+2
+
+Ion Ursu, [2026.12.11 20:10]
+6
+
+Svetlana Percic, [2026.12.11 20:10]
+3
+
+alexandre, [2026.12.11 20:10]
+Formei minha equipe, fiz o upgrade
+
+Adinilson Oliveira, [2026.12.11 20:10]
+1
+```
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/18bcfe3f90a3e810c1bd85ea7824a5a6f2664ed73fb4ab270854d5b6654eae2a.png)
+
+```text
+sampaio, [2026.12.11 20:10]
+2
+
+RICKI PIRI, [2026.12.11 20:10]
+5
+
+Santiago, [2026.12.11 20:10]
+10
+
+Abreu, [2026.12.11 20:10]
+4
+
+João Dias, [2026.12.11 20:10]
+sim 
+estou motivado 
+passei a Agente Nivel 2
+
+Andreia Marques, [2026.12.11 20:10]
+1
+
+joao Dakosta, [2026.12.11 20:10]
+Vários parceiros
+
+FabioPires, [2026.12.11 20:10]
+Boa noite
+
+Joana Sofia, [2026.12.11 20:10]
+2
+
+stanley alberto, [2026.12.11 20:10]
+1
+```
+
