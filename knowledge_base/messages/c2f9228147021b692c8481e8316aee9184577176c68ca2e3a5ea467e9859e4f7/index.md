@@ -1365,3 +1365,290 @@ Lisa, [2026.12.11 20:50]
 parabéns aos vencedores 👏🏽
 ```
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/011202366ae8b67a59d3e3777f9b9c6336ebe40b9e66ccf6a08fdd82628bae96.png)
+
+```text
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+
+Alessandro, [2026.12.11 20:49]
+Obrigado
+
+Isis, [2026.12.11 20:49]
+😭😭
+
+Rui Santos, [2026.12.11 20:49]
+👏👏👏👏👏👏👏👏👏
+
+Lucas Passos, [2026.12.11 20:49]
+Sou o número 118 😁
+
+Miguel, [2026.12.11 20:49]
+Obrigado
+
+Cleitin, [2026.12.11 20:50]
+obrigado otima reunião
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/60412d1e157056ccf0d1085df4e82aee7aa86bda4652ef0661d00c66c6901601.png)
+
+```text
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+
+Gaspar, [2026.12.11 20:48]
+👏👏👏👏👏
+
+Nuno Rebelo, [2026.12.11 20:48]
+muito obrigado pela reunião Jonathan 👏👏❤️
+
+Irlla Magalhães, [2026.12.11 20:48]
+268 é o meu número 🥳
+
+machado, [2026.12.11 20:48]
+Boa noite Jonathan e obrigado pela reunião até breve
+
+AlineMedeiros, [2026.12.11 20:48]
+Muito obrigada pela reunião 🙏🏽✨
+
+Eliana, [2026.12.11 20:49]
+parabéns para todos vencedores
+
+Alessandro, [2026.12.11 20:49]
+Obrigado
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/a937a7874bcaa0e496e44101a33af97b8b129fc29d342376a32cecea87c71950.png)
+
+```text
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+
+Gaspar, [2026.12.11 20:48]
+👏👏👏👏👏
+
+Nuno Rebelo, [2026.12.11 20:48]
+muito obrigado pela reunião Jonathan 👏👏❤️
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/331428063feb1acbb9deac16d65ac95f39c1e3edb2b1e35f8ef375312f335947.png)
+
+```text
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+
+Diego, [2026.12.11 20:48]
+acho q ja acabou
+
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/7f036419c28f6e7d7c128988ea740f76ea999d91a049c976b3b39eb8a2198fdc.png)
+
+```text
+Rui Santos, [2026.12.11 20:48]
+👏👏👏👏👏
+
+domingos, [2026.12.11 20:48]
+não
+
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+
+Diego, [2026.12.11 20:48]
+acho q ja acabou
+
+TIMI, [2026.12.11 20:48]
+👏👏👏Parabéns aos seguintes parceiros por receberem as recompensas de sorte.👏👏👏
+
+
+Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+193.504.209.146
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedore
+118.445.809.652
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+107.94.844.873.679.
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+68.268.356.480.647.423.167.600.75.493.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+112.143.226.252.299.334.388.414.528.653.316.172.666.798.183.603.139.853.173.272
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+62.138.198.232.247.274.294.331.360.382.408.449.476.500.571.242.631.838.148.597.760.470.116.230.820.139.527.496.270.818.
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/7031116279e938abead868804f487a51cb910dbec1d35b7c44432e991ea05b7d.png)
+
+```text
+ekira, [2026.12.11 20:47]
+Nem o meu
+
+ekira, [2026.12.11 20:47]
+💔💔
+
+jorge, [2026.12.11 20:47]
+👏👏
+
+sandra, [2026.12.11 20:48]
+👏🏼👏🏼👏🏼👏🏼
+
+Anaisa Clementina, [2026.12.11 20:48]
+boa noite nao estou conseguir ver ao vivo
+
+Anaisa Clementina, [2026.12.11 20:48]
+como faço
+
+Rui Santos, [2026.12.11 20:48]
+👏👏👏👏👏
+
+domingos, [2026.12.11 20:48]
+não
+
+AlineMedeiros, [2026.12.11 20:48]
+Parabéns!!!
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/151d7ed31dfd83b6cca5ce921f13a0a5ad4715088085393179142ff573a6a1a0.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:47]
+Espero que todos analisem com atenção o conteúdo da reunião desta noite e o concretizem verdadeiramente nas vossas ações.
+
+Espero que, nos próximos 10 dias, possa ver mudanças em cada agente — que vos veja a gerir proativamente as equipas, a formar os membros com dedicação e a ajudar mais parceiros a crescer até se tornarem agentes de excelência.
+
+Na próxima reunião, espero que me tragam não apenas promessas verbais, mas sim resultados concretos.
+
+Provem a vossa capacidade com ações e demonstrem o vosso valor com resultados!
+
+Paulo, [2026.12.11 20:47]
+Parabéns aos vencedores
+
+Moura, [2026.12.11 20:47]
+Boa noite, pessoal!
+
+ekira, [2026.12.11 20:47]
+Nem o meu
+
+ekira, [2026.12.11 20:47]
+💔💔
+
+jorge, [2026.12.11 20:47]
+👏👏
+
+sandra, [2026.12.11 20:48]
+👏🏼👏🏼👏🏼👏🏼
+```
+
