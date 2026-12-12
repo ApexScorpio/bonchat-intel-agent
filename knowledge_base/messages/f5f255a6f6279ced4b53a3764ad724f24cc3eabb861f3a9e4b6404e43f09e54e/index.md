@@ -14428,3 +14428,216 @@ José, [2026.12.11 12:37]
 [ Foto ]
 ```
 
+## Bloco 614
+
+[Imagem de contexto](../../assets/originals/e1f0cb3c45a832d5adcb78369a75c1b722018fdf6e9ff03b12dc06877564a59e.png)
+
+```text
+Joao Ursu, [2026.12.11 12:19]
+[ Foto ]
+
+TIMI, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+TIMI, [2026.12.11 12:31]
+[ Vídeo ]
+```
+
+## Bloco 615
+
+[Imagem de contexto](../../assets/originals/b4a382ca49d5c90e4addb829a580bc1f243ab0a7a72b1f58ca7b13a13262bf72.png)
+
+```text
+Joao Ursu, [2026.12.11 12:19]
+[ Foto ]
+
+TIMI, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 616
+
+[Imagem de contexto](../../assets/originals/b3e5e62f01455203ecf642d7974a375163f2637ba9f9dbde96649c8d8a6d4d69.png)
+
+```text
+Rafael Lima, [2026.12.11 12:11]
+gracias
+
+medronheira, [2026.12.11 12:13]
+Bom dia
+
+Joao Ursu, [2026.12.11 12:19]
+[ Foto ]
+
+TIMI, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 617
+
+[Imagem de contexto](../../assets/originals/6cc57207db2e6c254655b5d5acaeb54b7fd7ec24abe41f67ce5be86e60f83a93.png)
+
+```text
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+Rafael Lima, [2026.12.11 12:11]
+gracias
+
+medronheira, [2026.12.11 12:13]
+Bom dia
+
+Joao Ursu, [2026.12.11 12:19]
+[ Foto ]
+```
+
+## Bloco 618
+
+[Imagem de contexto](../../assets/originals/d6fb9f0d970b11e1cd01871fa6b800b9d08c9c5515121896d6b7f15b8f99fe75.png)
+
+```text
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+Rafael Lima, [2026.12.11 12:11]
+gracias
+
+medronheira, [2026.12.11 12:13]
+Bom dia
+
+Joao Ursu, [2026.12.11 12:19]
+[ Foto ]
+```
+
+## Bloco 619
+
+[Imagem de contexto](../../assets/originals/144e99944bee1c3cae37271e5c9f18cd2f9d1d4d12bc4e4cc45515605bd3a77c.png)
+
+```text
+João silva, [2026.12.11 11:52]
+bom dia
+
+Rui, [2026.12.11 11:55]
+Bom dia a todos, vamos lá !!
+
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+Rafael Lima, [2026.12.11 12:11]
+gracias
+```
+
+## Bloco 620
+
+[Imagem de contexto](../../assets/originals/a6f184d05c87936b975a255116a46f5a5e937c0d57d6f7661b7dd4f517b8444c.png)
+
+```text
+Fernando, [2026.12.11 11:52]
+[ Foto ]
+
+João silva, [2026.12.11 11:52]
+bom dia
+
+Rui, [2026.12.11 11:55]
+Bom dia a todos, vamos lá !!
+
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+```
+
+## Bloco 621
+
+[Imagem de contexto](../../assets/originals/ee0f08ce651466bfff71e295c20f184b8809a6a040ec676e211ad83994955254.png)
+
+```text
+Fernando, [2026.12.11 11:52]
+[ Foto ]
+
+João silva, [2026.12.11 11:52]
+bom dia
+
+Rui, [2026.12.11 11:55]
+Bom dia a todos, vamos lá !!
+
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+```
+
+## Bloco 622
+
+[Imagem de contexto](../../assets/originals/6936a48107d2c873fdd91e03b150b90a2cb2b54ecdd4259fd65941ba6e69490b.png)
+
+```text
+Fernando, [2026.12.11 11:51]
+[ Foto ]
+
+Angela, [2026.12.11 11:52]
+bom dia !
+
+Fernando, [2026.12.11 11:52]
+[ Foto ]
+
+João silva, [2026.12.11 11:52]
+bom dia
+
+Rui, [2026.12.11 11:55]
+Bom dia a todos, vamos lá !!
+```
+
+## Bloco 623
+
+[Imagem de contexto](../../assets/originals/4bb55d41b4731740a0dcfb09fddefdf0ba7998fadf3f77fdc9da31f8e4216084.png)
+
+```text
+Fernando, [2026.12.11 11:51]
+[ Foto ]
+
+Angela, [2026.12.11 11:52]
+bom dia !
+
+Fernando, [2026.12.11 11:52]
+[ Foto ]
+```
+

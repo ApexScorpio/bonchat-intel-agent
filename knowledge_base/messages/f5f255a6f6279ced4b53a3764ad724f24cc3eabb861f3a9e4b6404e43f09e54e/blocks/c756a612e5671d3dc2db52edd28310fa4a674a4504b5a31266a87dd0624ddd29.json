@@ -1,0 +1,48 @@
+{
+  "raw_text": "JE Castanheira, [2026.12.11 12:00]\r\n[ Foto ]\r\n\r\nRafael Lima, [2026.12.11 12:11]\r\ngracias\r\n\r\nmedronheira, [2026.12.11 12:13]\r\nBom dia\r\n\r\nJoao Ursu, [2026.12.11 12:19]\r\n[ Foto ]",
+  "raw_sha256": "4374920d5a159c76668c968f093f0cc6a9f7806b35227c0acfa9bdeb4a295178",
+  "native_headers": [
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "offset": 0
+    },
+    {
+      "author": "Rafael Lima",
+      "date": "2026-12-11",
+      "time": "12:11",
+      "offset": 48
+    },
+    {
+      "author": "medronheira",
+      "date": "2026-12-11",
+      "time": "12:13",
+      "offset": 92
+    },
+    {
+      "author": "Joao Ursu",
+      "date": "2026-12-11",
+      "time": "12:19",
+      "offset": 136
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    562,
+    540
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:23:19.049123",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.3917028000578284,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "f04af4cbd6780273c18349b69fe2fddc98bdccd43bf13c6eb8147d8a32f32bcd",
+  "block_id": "c756a612e5671d3dc2db52edd28310fa4a674a4504b5a31266a87dd0624ddd29",
+  "original_sha256": "d6fb9f0d970b11e1cd01871fa6b800b9d08c9c5515121896d6b7f15b8f99fe75",
+  "context_image": "knowledge_base/assets/originals/d6fb9f0d970b11e1cd01871fa6b800b9d08c9c5515121896d6b7f15b8f99fe75.png",
+  "context_image_kind": "conversation_screenshot"
+}
