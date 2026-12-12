@@ -8701,3 +8701,204 @@ juliocastro, [2026.12.11 19:58]
 Boa noite a todos
 ```
 
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/841f1a0bcfe93a4ff15316495a0ad9125f97d89a815316c2fb8795be119bc150.png)
+
+```text
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+
+Freitas, [2026.12.11 19:58]
+Boa noite
+
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+
+Cristina, [2026.12.11 19:58]
+boa noite
+```
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/b5d961bda1cd88a6159e725223f1c3cd6eb180996efc4b0846649ef3696b6570.png)
+
+```text
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+
+Freitas, [2026.12.11 19:58]
+Boa noite
+
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+
+Cristina, [2026.12.11 19:58]
+boa noite
+
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+```
+
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/014eef4cd6af40b8ddf40fc1f883ca9d5043a6acfb2ad95f2598ac91796f8f31.png)
+
+```text
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+
+Freitas, [2026.12.11 19:58]
+Boa noite
+
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+
+Cristina, [2026.12.11 19:58]
+boa noite
+
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+
+Rogerio, [2026.12.11 19:58]
+presente
+```
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/8e83c3ecabdb0c7d75525e1aaf46b747d46dfcb26fbea1969ea6dfc3de0a33ed.png)
+
+```text
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+
+Freitas, [2026.12.11 19:58]
+Boa noite
+
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+
+Cristina, [2026.12.11 19:58]
+boa noite
+
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+
+Rogerio, [2026.12.11 19:58]
+presente
+
+Marcelo C, [2026.12.11 19:58]
+boa noite
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/a52f97127911607c0d6280bc3711dbd9d5681012b28e86cbf4c3f1e14d64a238.png)
+
+```text
+Bob, [2026.12.11 19:58]
+[ Foto ]
+
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+
+Freitas, [2026.12.11 19:58]
+Boa noite
+
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+
+Cristina, [2026.12.11 19:58]
+boa noite
+
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+
+Rogerio, [2026.12.11 19:58]
+presente
+
+Marcelo C, [2026.12.11 19:58]
+boa noite
+
+Gouveia, [2026.12.11 19:58]
+presente
+```
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/4afe295468c55918695c0e8377b7e4d1af4318cfd4ae45d796b41c2b5907da57.png)
+
+```text
+FSousa, [2026.12.11 19:58]
+presente
+
+CZ, [2026.12.11 19:58]
+Presente
+
+Luís, [2026.12.11 19:58]
+Ola presente
+
+Freitas, [2026.12.11 19:58]
+Boa noite
+
+juliocastro, [2026.12.11 19:58]
+Boa noite a todos
+
+Cristina, [2026.12.11 19:58]
+boa noite
+
+Arleth Dambi, [2026.12.11 19:58]
+Presente
+
+Rogerio, [2026.12.11 19:58]
+presente
+
+Marcelo C, [2026.12.11 19:58]
+boa noite
+
+Gouveia, [2026.12.11 19:58]
+presente
+```
+

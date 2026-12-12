@@ -1,0 +1,80 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:58]\r\n[ Foto ]\r\n\r\nFSousa, [2026.12.11 19:58]\r\npresente\r\n\r\nCZ, [2026.12.11 19:58]\r\nPresente\r\n\r\nLuís, [2026.12.11 19:58]\r\nOla presente\r\n\r\nFreitas, [2026.12.11 19:58]\r\nBoa noite\r\n\r\njuliocastro, [2026.12.11 19:58]\r\nBoa noite a todos\r\n\r\nCristina, [2026.12.11 19:58]\r\nboa noite\r\n\r\nArleth Dambi, [2026.12.11 19:58]\r\nPresente\r\n\r\nRogerio, [2026.12.11 19:58]\r\npresente",
+  "raw_sha256": "09787c266382fd3abfd35db501b0a76f6975da5c90048143bcbedc0d4a37928b",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 0
+    },
+    {
+      "author": "FSousa",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 37
+    },
+    {
+      "author": "CZ",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 77
+    },
+    {
+      "author": "Luís",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 113
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 155
+    },
+    {
+      "author": "juliocastro",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 197
+    },
+    {
+      "author": "Cristina",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 251
+    },
+    {
+      "author": "Arleth Dambi",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 294
+    },
+    {
+      "author": "Rogerio",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 340
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    402
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:03:13.489177",
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.7250056999037042,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "badc2d2eca78ee07cf1743324d79f0f5157678c284e9863d4eabab43f2d2654b",
+  "block_id": "58567566b41cf5bc48026d239de436836defce14e877b4647f1afe365f778d62",
+  "original_sha256": "014eef4cd6af40b8ddf40fc1f883ca9d5043a6acfb2ad95f2598ac91796f8f31",
+  "context_image": "knowledge_base/assets/originals/014eef4cd6af40b8ddf40fc1f883ca9d5043a6acfb2ad95f2598ac91796f8f31.png",
+  "context_image_kind": "conversation_screenshot"
+}
