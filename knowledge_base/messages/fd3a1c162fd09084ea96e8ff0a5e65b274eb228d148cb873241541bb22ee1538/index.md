@@ -2005,3 +2005,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/109ba5f1fee4bfe5f0ab43c79ef24e25c67b8915e97b61b476e9d436fefc5600.png)
 [Contexto 8](../../assets/originals/dbd61b8695fac5bbd56c1c5ed7228e7a091fad2118413ef936e1d392b81d9d9c.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/6b95ca8e2d8353349e8aafa2b09684d13004ea8cdf56432b0473565833bc9cbb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:17]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Vicente, [2026.12.11 15:18]
+Ouvi dizer que agora já é possível comprar produtos de benefício no TIMI Mall. Essa informação é verdadeira?
+
+ramonsampaio, [2026.12.11 15:21]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:21]
+ontem caiu o investimento feito na promoção de novo cliente timi mall, vamos pra cima timi.😎😎
+
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 15:27]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+
+Margarida, [2026.12.11 15:43]
+Olá a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbd61b8695fac5bbd56c1c5ed7228e7a091fad2118413ef936e1d392b81d9d9c.png)
+[Contexto 2](../../assets/originals/4590f8381ee49cf8f59073cdba3d2f5ba310f23e0447a60c609be27eec1887ae.png)
+[Contexto 3](../../assets/originals/f4c893b6eb0a3c6e7e933f6473b1377ac8a31fd2f280a6cb9b228690c8dc8be5.png)
+[Contexto 4](../../assets/originals/efb28c97dc5622b0889bb2bf5dff426e31acf0526b417a600ccd31224775be51.png)
+[Contexto 5](../../assets/originals/4e60fe7315137b4b407828632fbc9c7de2116dd4d8e1e241554fb72b09a63405.png)
+[Contexto 6](../../assets/originals/ccd8719fdbe78fc34b1ee441e17c61d30f5df791992b277d0907b27889a72d58.png)
+[Contexto 7](../../assets/originals/7c42fbe7f775a74073df7dbf09a5f1e3eea5ec673c747090fc7755a886eb213d.png)
+[Contexto 8](../../assets/originals/6b95ca8e2d8353349e8aafa2b09684d13004ea8cdf56432b0473565833bc9cbb.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c079c228638445ed89c3a73584eac26b554ce1b1338fa547009b7c065ffe69db.png)
+
+```text
+Lana, [2026.12.11 14:48]
+[ Foto ]
+
+Lana, [2026.12.11 14:48]
+Olá, não me diga se já passaram 72 horas, mas todo o tempo em consideração.
+
+Manela, [2026.12.11 14:50]
+Foi no dia 7 às 11h
+Obrigada
+
+TIMI Mall — Administrador, [2026.12.11 15:01]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+TIMI Mall — Administrador, [2026.12.11 15:02]
+Como terça-feira foi feriado, se solicitaste o levantamento na segunda-feira, hoje à tarde ou à noite receberás certamente os fundos. Por favor, aguardem com paciência.
+
+AmáliA, [2026.12.11 15:07]
+[ Foto ]
+
+AmáliA, [2026.12.11 15:07]
+Os produtos do TIMI MALL já estão com o carregamento concluído.
+
+Graça, [2026.12.11 15:10]
+Boas tenho uma dúvida os produtos da timi mall
+
+Graça, [2026.12.11 15:11]
+Eu tenho sempre que voltar a investir em um próximo produto por só tem utilidade uma vez.
+
+Graça, [2026.12.11 15:11]
+Fiz investemento de 200 agora para voltar a investir só em 500.
+
+João, [2026.12.11 15:14]
+Só agora é que soube: já é possível comprar produtos de benefício no TIMI Mall, é verdade?
+
+ramonsampaio, [2026.12.11 15:16]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:16]
+acabo de fazer o investimento no novo produto da timi mall, vamos pra cima
+
+TIMI Mall — Administrador, [2026.12.11 15:17]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:18]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Vicente, [2026.12.11 15:18]
+Ouvi dizer que agora já é possível comprar produtos de benefício no TIMI Mall. Essa informação é verdadeira?
+
+ramonsampaio, [2026.12.11 15:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b95ca8e2d8353349e8aafa2b09684d13004ea8cdf56432b0473565833bc9cbb.png)
+[Contexto 2](../../assets/originals/47f3c1a357114c10e3bc0fe0ecfce197a07e4b660aeb40d2b386623cc5d69140.png)
+[Contexto 3](../../assets/originals/25ed4476531ee154398cd920b9681b05b611e5586f3bbf2e72f635d58f4dd8fc.png)
+[Contexto 4](../../assets/originals/ad00e5b76680674cc564e71583b04bd661beb7e9bf13b7698cc4c7e55e7358b7.png)
+[Contexto 5](../../assets/originals/ef7d9ef2f82458d1b1f1541be81f7dd2aa836d65fe75922f3ab3b393867eb743.png)
+[Contexto 6](../../assets/originals/170178eb084f810dba6da15a33c59689e572db010f02bdd7b9c56f48ae833e4a.png)
+[Contexto 7](../../assets/originals/abd797689a395e29b31ff12709e0d6a7963a7f08e9faf962fbd4bbee74414f0c.png)
+[Contexto 8](../../assets/originals/c079c228638445ed89c3a73584eac26b554ce1b1338fa547009b7c065ffe69db.png)
+
