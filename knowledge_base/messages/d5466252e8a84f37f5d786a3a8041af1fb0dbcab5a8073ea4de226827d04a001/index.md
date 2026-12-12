@@ -5219,3 +5219,150 @@ Ramos, [2026.12.11 20:32]
 ver se tenho sorte no 1 sorteio
 ```
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/1f89dbf9cef3c857c66b6c003fddcd89409732801c3f7b6e9a93a12171a2db95.png)
+
+```text
+Filipa pires, [2026.12.11 20:32]
+boa sorte
+
+bruh_08, [2026.12.11 20:32]
+Boa
+
+D. Reis, [2026.12.11 20:32]
+👍
+
+yvann, [2026.12.11 20:32]
+ok
+
+keliane, [2026.12.11 20:32]
+Ok
+
+fernando, [2026.12.11 20:32]
+Muito obrigado
+
+Rosi Bolinos, [2026.12.11 20:32]
+Obrigada
+
+Elsa, [2026.12.11 20:32]
+BoaOk
+
+Fatima Carvalho, [2026.12.11 20:32]
+😎
+
+Ramos, [2026.12.11 20:32]
+ver se tenho sorte no 1 sorteio
+
+OtaciliaSilva, [2026.12.11 20:32]
+Infelizmente n entro dessa vez
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/78acbff8ee844c0c355d0d77142957b7c630d7e00853e39f8af4ab47d3efc0e0.png)
+
+```text
+Ricardo, [2026.12.11 20:32]
+ok
+
+Fábio, [2026.12.11 20:32]
+obrigado
+
+Alex, [2026.12.11 20:32]
+Sim
+
+Manuel, [2026.12.11 20:32]
+ok
+
+Carlos, [2026.12.11 20:32]
+ob Sr
+
+Pedro, [2026.12.11 20:32]
+obrigado
+
+olga pitel, [2026.12.11 20:32]
+ok
+
+Filipa pires, [2026.12.11 20:32]
+boa sorte
+
+bruh_08, [2026.12.11 20:32]
+Boa
+
+D. Reis, [2026.12.11 20:32]
+👍
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/fd4fa1c62a0284b330d2095c5ff17d6bf8ee045f63b4b0da2181c31d65f60555.png)
+
+```text
+heliodoro, [2026.12.11 20:32]
+Obrigado
+
+Svitlana, [2026.12.11 20:32]
+obrigado
+
+Carlos, [2026.12.11 20:32]
+gostei demais
+
+Manuel Amândio, [2026.12.11 20:32]
+Obrigado
+
+Deus e fiel, [2026.12.11 20:32]
+ok
+
+António Gomes, [2026.12.11 20:32]
+Obrigado
+
+Ricardo, [2026.12.11 20:32]
+ok
+
+Fábio, [2026.12.11 20:32]
+obrigado
+
+Alex, [2026.12.11 20:32]
+Sim
+
+Manuel, [2026.12.11 20:32]
+ok
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/342adf8dfbb8a7e5f2bb171edec148e9464cb1b00e202fb3ca536d6a4e5da1cd.png)
+
+```text
+Marco, [2026.12.11 20:32]
+Ok
+
+Andrei Marjineanu, [2026.12.11 20:32]
+ainda naºook
+
+maria quintinhas, [2026.12.11 20:32]
+obrigada
+
+vasco, [2026.12.11 20:32]
+ok,muito obrigado
+
+Joyce, [2026.12.11 20:32]
+Ok
+
+Carlos Henrique, [2026.12.11 20:32]
+Ok
+
+heliodoro, [2026.12.11 20:32]
+Obrigado
+
+Svitlana, [2026.12.11 20:32]
+obrigado
+
+Carlos, [2026.12.11 20:32]
+gostei demais
+
+Manuel Amândio, [2026.12.11 20:32]
+Obrigado
+```
+
