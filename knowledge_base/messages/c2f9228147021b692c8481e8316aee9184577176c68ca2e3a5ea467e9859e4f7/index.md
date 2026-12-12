@@ -10380,3 +10380,273 @@ Pereira, [2026.12.11 19:50]
 [ Foto ]
 ```
 
+## Bloco 418
+
+[Imagem de contexto](../../assets/originals/16fa96924da27c130ea5d916f7a0b08806dcba1112bd5f8e1cdb481582312da4.png)
+
+```text
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+```
+
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/5a1a092f08b134c09536e0df5a3992d0e3ac3c60a54d0aec8dbe0922ea97d2ca.png)
+
+```text
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/3a479a85c11d66d07d3633410ae6887425037e5e7602b58eb3d5b3fc3e44969b.png)
+
+```text
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+```
+
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/8dea9808170c195ba5671142827a5e4b199c889adf09a47e18ac6fd2145b5f94.png)
+
+```text
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/7f97f50633184992dc3b0a23e236ddf754959ec6889fb593826f567410e9afb9.png)
+
+```text
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+```
+
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/80285da223a36e31a35cefca6db09225e83df47bc125db2499c0d06d9794c168.png)
+
+```text
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/100d6a9db7aaed3506f12aca0174e0000141caa30083099b828d8ebe9f747be7.png)
+
+```text
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+```
+
+## Bloco 425
+
+[Imagem de contexto](../../assets/originals/185ed8d2a4016e1c2ba4273f52adc9afa7b0a6bb94323fab4400bbfb087a6fa5.png)
+
+```text
+Maria Esteves, [2026.12.11 19:48]
+Boa noite, presente
+
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+```
+
+## Bloco 426
+
+[Imagem de contexto](../../assets/originals/7273b040df943921b33eafcdc0fb003eb2afe196d5f668e1bcef3f2b8867570e.png)
+
+```text
+CelinaG, [2026.12.11 19:48]
+Presente 💚
+
+Patrício, [2026.12.11 19:48]
+Boa noite Theodore presente
+
+Eva Horta, [2026.12.11 19:49]
+boa noite presente
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Jhonatan, [2026.12.11 19:49]
+bora reunião futuros gerentes regionais
+
+Hector Marin, [2026.12.11 19:49]
+[ Foto ]
+
+Edmar, [2026.12.11 19:49]
+11 minutos
+
+Pereira, [2026.12.11 19:50]
+[ Foto ]
+```
+
