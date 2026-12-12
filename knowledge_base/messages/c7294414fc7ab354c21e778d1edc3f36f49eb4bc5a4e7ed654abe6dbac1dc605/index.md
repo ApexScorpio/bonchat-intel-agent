@@ -10500,3 +10500,145 @@ Miguel, [2026.12.11 11:20]
 [ Foto ]
 ```
 
+## Bloco 567
+
+[Imagem de contexto](../../assets/originals/8683c31eb56f89eea8d1e26f5dcb1096cab3176171446997230648906d30c221.png)
+
+```text
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+
+Rodrigues, [2026.12.11 11:19]
+Sim é! Devido ao feriado do dia 8
+
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+```
+
+## Bloco 568
+
+[Imagem de contexto](../../assets/originals/f167c99582379914c110b41eb616e33bb9b2d7f31824c9c834813b58a7242cab.png)
+
+```text
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+```
+
+## Bloco 569
+
+[Imagem de contexto](../../assets/originals/9087fb552d1d9b75ce0b83f1fb4f5b91c8d34255ffd8b6676aab6593a7474d65.png)
+
+```text
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+```
+
+## Bloco 570
+
+[Imagem de contexto](../../assets/originals/ee48d4da7195717f7b1598e813cd0a36944d45d17eff909285d15b2fe8211b2d.png)
+
+```text
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+```
+
+## Bloco 571
+
+[Imagem de contexto](../../assets/originals/d0e874b6bec68cfcd1291ebf29a825a60055c9bb1db4968b94da55f9390c3b15.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+```
+
+## Bloco 572
+
+[Imagem de contexto](../../assets/originals/ec25511f3c7f888c732bd784b412efb293c92d8a1f2fab075bc5bde23fb86d4c.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+```
+
+## Bloco 573
+
+[Imagem de contexto](../../assets/originals/726fd62e10668c35a58e15c6824334669edafe437b84e77b1779af2ac7dd2553.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+```
+
+## Bloco 574
+
+[Imagem de contexto](../../assets/originals/c393309711021d0cd423287318393f30be0a2b4bb3e15d15a254fc615a7efc02.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 575
+
+[Imagem de contexto](../../assets/originals/e1e86459e70453305a56407def693423148be3f8ca6f0c13e48b809d74c5792c.png)
+
+```text
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
