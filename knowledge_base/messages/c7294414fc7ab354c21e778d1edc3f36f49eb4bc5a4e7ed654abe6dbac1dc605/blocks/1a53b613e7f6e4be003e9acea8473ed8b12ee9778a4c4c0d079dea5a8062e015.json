@@ -1,0 +1,78 @@
+{
+  "raw_text": "Fernanda, [2026.12.11 14:13]\r\nBoa tarde, preciso de ajuda lara fazer a retirada do valor do TMI MALL, mas eu cadastrei o  endereço da carteira de forma errada e não consigo editar, por favor, alguém sabe me orientar para corrigir?\r\n\r\nTIMI Mall — Administrador, [2026.12.11 14:14]\r\nPor favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.\r\n\r\nFernanda, [2026.12.11 14:15]\r\nobrigada, mas onde consigo acompanhar isso?\r\n\r\ncarlos, [2026.12.11 14:15]\r\nnada tu consegues adicionar outro endereço de saque\r\n\r\ncarlos, [2026.12.11 14:16]\r\ntens é de falar com o teu gestor, ou com a alice do mall\r\n\r\nManela, [2026.12.11 14:19]\r\nBoa tarde a todos.\r\nFiz pedido de levantamento na 2f de manhã e ainda não recebi.\r\nAlguém com o mesmo problema?\r\n\r\ncarlos, [2026.12.11 14:20]\r\nnão te esqueças que terça foi feriado\r\n\r\ncarlos, [2026.12.11 14:20]\r\npode ser que caia hoje durante o dia ou à noite. ou então segunda\r\n\r\nManela, [2026.12.11 14:22]\r\nSim, contei com o feriado, e hoje de manhã fez as 72h.\r\nPor isso ter estranhado",
+  "raw_sha256": "5b032c12fb637622c0eb430588f30eee1ad717786737ced8813451413f73b24a",
+  "native_headers": [
+    {
+      "author": "Fernanda",
+      "date": "2026-12-11",
+      "time": "14:13",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-11",
+      "time": "14:14",
+      "offset": 234
+    },
+    {
+      "author": "Fernanda",
+      "date": "2026-12-11",
+      "time": "14:15",
+      "offset": 433
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:15",
+      "offset": 510
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:16",
+      "offset": 593
+    },
+    {
+      "author": "Manela",
+      "date": "2026-12-11",
+      "time": "14:19",
+      "offset": 681
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:20",
+      "offset": 824
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:20",
+      "offset": 893
+    },
+    {
+      "author": "Manela",
+      "date": "2026-12-11",
+      "time": "14:22",
+      "offset": 990
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    546,
+    236
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:14:11.447095",
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.226159899961203,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "a3ec3f9f2499833c26bb7bfb5250e9b617fe106239ba9bfd32f493127c504dae",
+  "block_id": "1a53b613e7f6e4be003e9acea8473ed8b12ee9778a4c4c0d079dea5a8062e015",
+  "original_sha256": "a5b4c3313e75e1742f1ccdf7bcd02c32dbb3b3a52c819914f10a641b5909d4dc",
+  "context_image": "knowledge_base/assets/originals/a5b4c3313e75e1742f1ccdf7bcd02c32dbb3b3a52c819914f10a641b5909d4dc.png",
+  "context_image_kind": "conversation_screenshot"
+}

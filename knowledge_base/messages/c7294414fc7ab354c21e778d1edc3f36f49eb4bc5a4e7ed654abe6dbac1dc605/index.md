@@ -6803,3 +6803,208 @@ Lana, [2026.12.11 14:48]
 [ Foto ]
 ```
 
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/d684354cd8a68ca12b3f61c25603b788aff22c2f6c5736e0796d39b4d94785f5.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nuno, [2026.12.11 14:30]
+🙏
+
+TIMI Mall — Administrador, [2026.12.11 14:31]
+Podes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.
+
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+
+Lana, [2026.12.11 14:48]
+[ Foto ]
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/ce08b2c77bd0185acb4ccb4ab51de91f7d77ab7117f2f44fac03e954a9563c52.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nuno, [2026.12.11 14:30]
+🙏
+
+TIMI Mall — Administrador, [2026.12.11 14:31]
+Podes dizer-me qual é a data do teu levantamento? Eu ajudo-te a verificar.
+
+Martins, [2026.12.11 14:41]
+Eu estou com o mesmo problema 😕
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/f7ea1516ebd2e15de705aecc144f33a3d7abfc96d02436fd83f641d314f2eb77.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nuno, [2026.12.11 14:30]
+🙏
+```
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/d274c4219bc304ec8894b3decb4be37ccd78944147750ccdd6c3f22d5ad12395.png)
+
+```text
+Patrocínio, [2026.12.11 14:27]
+Olá ,eu esqueci a pass de transação por favor ajudem-me
+
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+
+nuno, [2026.12.11 14:29]
+como se manda o link para os nossos L1
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/66d85028eabdee93f8fd2d57c619be57da94cc03376ef6ff95a47f61b30e2e06.png)
+
+```text
+carlos, [2026.12.11 14:24]
+os saques dizem no mínimo 72h não que é feito em 72h
+
+Micaela Meireles, [2026.12.11 14:25]
+não se conta com o feriado
+
+Patrocínio, [2026.12.11 14:27]
+Olá ,eu esqueci a pass de transação por favor ajudem-me
+
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+
+nuno, [2026.12.11 14:29]
+como se manda o link para os nossos L1
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/187dc34ae5a077eac3592e1f756f379f1e7d17f390ef4a65ea2ffc28e37ea97e.png)
+
+```text
+carlos, [2026.12.11 14:20]
+pode ser que caia hoje durante o dia ou à noite. ou então segunda
+
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+
+carlos, [2026.12.11 14:24]
+os saques dizem no mínimo 72h não que é feito em 72h
+
+Micaela Meireles, [2026.12.11 14:25]
+não se conta com o feriado
+
+Patrocínio, [2026.12.11 14:27]
+Olá ,eu esqueci a pass de transação por favor ajudem-me
+
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+
+nuno, [2026.12.11 14:29]
+como se manda o link para os nossos L1
+
+TIMI Mall — Administrador, [2026.12.11 14:30]
+[ Foto ]
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/4a8c44e6e4cf8e0bbcca16f0731f2e503cd1c12660d49cbef3a84bda2fce808f.png)
+
+```text
+carlos, [2026.12.11 14:16]
+tens é de falar com o teu gestor, ou com a alice do mall
+
+Manela, [2026.12.11 14:19]
+Boa tarde a todos.
+Fiz pedido de levantamento na 2f de manhã e ainda não recebi.
+Alguém com o mesmo problema?
+
+carlos, [2026.12.11 14:20]
+não te esqueças que terça foi feriado
+
+carlos, [2026.12.11 14:20]
+pode ser que caia hoje durante o dia ou à noite. ou então segunda
+
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+
+carlos, [2026.12.11 14:24]
+os saques dizem no mínimo 72h não que é feito em 72h
+
+Micaela Meireles, [2026.12.11 14:25]
+não se conta com o feriado
+
+Patrocínio, [2026.12.11 14:27]
+Olá ,eu esqueci a pass de transação por favor ajudem-me
+
+carlos, [2026.12.11 14:27]
+ou é a tua pass ou 123456
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/a5b4c3313e75e1742f1ccdf7bcd02c32dbb3b3a52c819914f10a641b5909d4dc.png)
+
+```text
+Fernanda, [2026.12.11 14:13]
+Boa tarde, preciso de ajuda lara fazer a retirada do valor do TMI MALL, mas eu cadastrei o  endereço da carteira de forma errada e não consigo editar, por favor, alguém sabe me orientar para corrigir?
+
+TIMI Mall — Administrador, [2026.12.11 14:14]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Fernanda, [2026.12.11 14:15]
+obrigada, mas onde consigo acompanhar isso?
+
+carlos, [2026.12.11 14:15]
+nada tu consegues adicionar outro endereço de saque
+
+carlos, [2026.12.11 14:16]
+tens é de falar com o teu gestor, ou com a alice do mall
+
+Manela, [2026.12.11 14:19]
+Boa tarde a todos.
+Fiz pedido de levantamento na 2f de manhã e ainda não recebi.
+Alguém com o mesmo problema?
+
+carlos, [2026.12.11 14:20]
+não te esqueças que terça foi feriado
+
+carlos, [2026.12.11 14:20]
+pode ser que caia hoje durante o dia ou à noite. ou então segunda
+
+Manela, [2026.12.11 14:22]
+Sim, contei com o feriado, e hoje de manhã fez as 72h.
+Por isso ter estranhado
+```
+

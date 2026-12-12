@@ -1,0 +1,78 @@
+{
+  "raw_text": "carlos, [2026.12.11 14:16]\r\ntens é de falar com o teu gestor, ou com a alice do mall\r\n\r\nManela, [2026.12.11 14:19]\r\nBoa tarde a todos.\r\nFiz pedido de levantamento na 2f de manhã e ainda não recebi.\r\nAlguém com o mesmo problema?\r\n\r\ncarlos, [2026.12.11 14:20]\r\nnão te esqueças que terça foi feriado\r\n\r\ncarlos, [2026.12.11 14:20]\r\npode ser que caia hoje durante o dia ou à noite. ou então segunda\r\n\r\nManela, [2026.12.11 14:22]\r\nSim, contei com o feriado, e hoje de manhã fez as 72h.\r\nPor isso ter estranhado\r\n\r\ncarlos, [2026.12.11 14:24]\r\nos saques dizem no mínimo 72h não que é feito em 72h\r\n\r\nMicaela Meireles, [2026.12.11 14:25]\r\nnão se conta com o feriado\r\n\r\nPatrocínio, [2026.12.11 14:27]\r\nOlá ,eu esqueci a pass de transação por favor ajudem-me\r\n\r\ncarlos, [2026.12.11 14:27]\r\nou é a tua pass ou 123456",
+  "raw_sha256": "020a72312a4efaa3c3e42212a5e36892d2063dbb9c0a3b6c24ff3193a508bb7b",
+  "native_headers": [
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:16",
+      "offset": 0
+    },
+    {
+      "author": "Manela",
+      "date": "2026-12-11",
+      "time": "14:19",
+      "offset": 88
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:20",
+      "offset": 231
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:20",
+      "offset": 300
+    },
+    {
+      "author": "Manela",
+      "date": "2026-12-11",
+      "time": "14:22",
+      "offset": 397
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:24",
+      "offset": 508
+    },
+    {
+      "author": "Micaela Meireles",
+      "date": "2026-12-11",
+      "time": "14:25",
+      "offset": 592
+    },
+    {
+      "author": "Patrocínio",
+      "date": "2026-12-11",
+      "time": "14:27",
+      "offset": 660
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-11",
+      "time": "14:27",
+      "offset": 751
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    578,
+    222
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:14:02.558820",
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8615430999780074,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "6d0239fc20c205a06bb7cd584a12c842301baaa5e37dba344c95be7f3698c69b",
+  "block_id": "21c6e663eb552577676f8744b064782563ebff9325a499f72c6f306546f7210b",
+  "original_sha256": "4a8c44e6e4cf8e0bbcca16f0731f2e503cd1c12660d49cbef3a84bda2fce808f",
+  "context_image": "knowledge_base/assets/originals/4a8c44e6e4cf8e0bbcca16f0731f2e503cd1c12660d49cbef3a84bda2fce808f.png",
+  "context_image_kind": "conversation_screenshot"
+}
