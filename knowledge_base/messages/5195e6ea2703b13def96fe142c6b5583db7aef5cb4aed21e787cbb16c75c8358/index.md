@@ -6042,3 +6042,198 @@ TIMI Mall — Administrador, [2026.12.11 15:49]
 [ Vídeo ]
 ```
 
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/e73afecd6a4efc614ac8ae223c72df83b84df842f44eab068d5e4de2cc435da6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+Infinity, [2026.12.11 15:46]
+[ Foto ]
+
+Infinity, [2026.12.11 15:46]
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/f1699a8467cdfdd25f6e52394af07d005f14f1742a833ac63f3f937cfdc4a80d.png)
+
+```text
+Margarida, [2026.12.11 15:43]
+Olá a todos
+
+AmáliA, [2026.12.11 15:45]
+Só agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?
+
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+Infinity, [2026.12.11 15:46]
+[ Foto ]
+```
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/b85fa569675b5ed15bcda384e3bd0476078c09d1987564093f2e8f393db0b755.png)
+
+```text
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+
+Margarida, [2026.12.11 15:43]
+Olá a todos
+
+AmáliA, [2026.12.11 15:45]
+Só agora é que soube que o TIMI Mall lançou produtos de benefício. Já os posso comprar agora?
+
+TIMI Mall — Administrador, [2026.12.11 15:46]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+Infinity, [2026.12.11 15:46]
+[ Foto ]
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/b1dd532a1047273f673d8061af244db846ad9cf85701701ce9754292136f25b2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+
+Rozelia, [2026.12.11 15:40]
+obrigado TIMI 
+levantamento feito com sucesso
+
+Margarida, [2026.12.11 15:43]
+Olá a todos
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/bbd7f7899d8bb6b33fd0115e3e11ae7622170e3419379803a24df8c9c5421b38.png)
+
+```text
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 15:27]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+
+Rozelia, [2026.12.11 15:39]
+[ Foto ]
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/afa471d93bcfdca15a61b4e591edd6f3cfc85639bd03c185357c9334d20857b1.png)
+
+```text
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 15:27]
+Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para voltar a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online. Sugiro que prepares com antecedência fundos suficientes.
+
+TIMI Mall — Administrador, [2026.12.11 15:36]
+[ Vídeo ]
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/c1b9492e13884b82c98711afc57e2f60b39105611baefb645cc9fc053c942845.png)
+
+```text
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+
+Martim, [2026.12.11 15:26]
+As contas TIMI MALL dos membros da equipa já estão carregadas. As compras de produtos no TIMI MALL começam às 20h00.
+```
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/553d3967eb96e217e6a2acd5f4415a461e1f5e08ba81f09ddb56a3677abb0748.png)
+
+```text
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+
+Martim, [2026.12.11 15:26]
+[ Foto ]
+```
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/4e4aba3a55b84d81f6e1b39681893386b57a8b271eb8dc299fdadf7ea3e8b225.png)
+
+```text
+ramonsampaio, [2026.12.11 15:21]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:21]
+ontem caiu o investimento feito na promoção de novo cliente timi mall, vamos pra cima timi.😎😎
+
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+
+Goncalves, [2026.12.11 15:25]
+[ Vídeo ]
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/fd7e21143fefe8c17e37873063eb1bc989f70c0acafc027b6453ce6a13602c3f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:18]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Vicente, [2026.12.11 15:18]
+Ouvi dizer que agora já é possível comprar produtos de benefício no TIMI Mall. Essa informação é verdadeira?
+
+ramonsampaio, [2026.12.11 15:21]
+[ Foto ]
+
+ramonsampaio, [2026.12.11 15:21]
+ontem caiu o investimento feito na promoção de novo cliente timi mall, vamos pra cima timi.😎😎
+
+Goncalves, [2026.12.11 15:22]
+[ Foto ]
+```
+
