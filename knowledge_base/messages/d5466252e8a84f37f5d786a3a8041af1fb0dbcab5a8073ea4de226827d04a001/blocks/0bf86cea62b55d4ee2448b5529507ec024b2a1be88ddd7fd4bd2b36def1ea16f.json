@@ -1,0 +1,56 @@
+{
+  "raw_text": "Monica ld, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\nCordeiroElizeu, [2026.12.11 20:00]\r\nsalário recebido\r\n\r\nTIMI-Jonathan, [2026.12.11 20:00]\r\nBoa noite a todos os gestores e agentes!\r\n\r\nTiago Santos, [2026.12.11 20:00]\r\nBoa noite\r\n\r\nAnaisa Clementina, [2026.12.11 20:00]\r\n[ Foto ]",
+  "raw_sha256": "109728e0f84c39d90414339d97e7b827f13124f82196338c2e0a7596d55cd96a",
+  "native_headers": [
+    {
+      "author": "Monica ld",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "CordeiroElizeu",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 43
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 99
+    },
+    {
+      "author": "Tiago Santos",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 178
+    },
+    {
+      "author": "Anaisa Clementina",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 225
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    574,
+    212
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T08:49:26.649114",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.0500767999328673,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+  "frame_hash": "ed92258a3baf1f53580551ebe3e37d05d6d457481c459b29f6332e5dbc698fad",
+  "block_id": "0bf86cea62b55d4ee2448b5529507ec024b2a1be88ddd7fd4bd2b36def1ea16f",
+  "original_sha256": "0a45a27a84f99c170194ee9ae6702d681a35d201a58a15b2e66414c945e049c8",
+  "context_image": "knowledge_base/assets/originals/0a45a27a84f99c170194ee9ae6702d681a35d201a58a15b2e66414c945e049c8.png",
+  "context_image_kind": "conversation_screenshot"
+}
