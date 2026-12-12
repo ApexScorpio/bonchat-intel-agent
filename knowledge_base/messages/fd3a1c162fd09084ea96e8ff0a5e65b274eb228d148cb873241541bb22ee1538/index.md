@@ -1240,3 +1240,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4334b79b7894a6287ee2a861eb32682a637b62f96b86ba151ebd6383714c36a7.png)
 [Contexto 8](../../assets/originals/b6d5144c6345bd0cb0acbdd5d3cbbc55b4067a0483a262545e92bc566ba0c2e9.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/9d8f1bce2b7d54584cfa0cdccf85a5f6b2a1dcd2afcf6efbf11b9fbd931fd884.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6d5144c6345bd0cb0acbdd5d3cbbc55b4067a0483a262545e92bc566ba0c2e9.png)
+[Contexto 2](../../assets/originals/6705e5bbd58d8fc7b9e9296570388559c998289c6a2b0b6c1dc7c837dccead1e.png)
+[Contexto 3](../../assets/originals/b50476bae6fe4a9edfc498c0575ac713378846172f32100a308227a365662866.png)
+[Contexto 4](../../assets/originals/a54ae31fade1f3e856907900475e62ea852049b8271768f6f2f28a5288ce44b2.png)
+[Contexto 5](../../assets/originals/0203714c35228a6f0433b29dabe706537c172c4bcfa92c2bbcc1bd2d06e9e530.png)
+[Contexto 6](../../assets/originals/cb19146dd20a6c7c51df3f707fb3321e51f183bf13481bd040d6ec87fbe7f0a0.png)
+[Contexto 7](../../assets/originals/ff17f526d973b3cd9fd87fcb623d738bacae0bd9fab2c9d6186781f5fad4e30e.png)
+[Contexto 8](../../assets/originals/9d8f1bce2b7d54584cfa0cdccf85a5f6b2a1dcd2afcf6efbf11b9fbd931fd884.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/fde53ef75e6002aaa4786d292f415441583724879568a848b6e5594ed81bbde4.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d8f1bce2b7d54584cfa0cdccf85a5f6b2a1dcd2afcf6efbf11b9fbd931fd884.png)
+[Contexto 2](../../assets/originals/735b67a31cbfb1c5d6e49557a72561db468e771e669d7c83f42074069cbc166a.png)
+[Contexto 3](../../assets/originals/33ac0f83a0cfbe4556f525a95b82bb9de13b6207493b2223260380720316b174.png)
+[Contexto 4](../../assets/originals/dde6fb2220ae4498a77f168e4f21057128ad4cde2cb3f74c09b75b06e6384e5f.png)
+[Contexto 5](../../assets/originals/be4404da554a4ab38df97e76fd371598f5f7c229683228effdedb3f04e5317ee.png)
+[Contexto 6](../../assets/originals/7a69d4bbc10ebac6bb119935ef2e2fbd1476fd967b6002e0ea7bfe91afd4a213.png)
+[Contexto 7](../../assets/originals/5db42a3bc27428b140e5d4422941c14f63449fa515dcac753131418155782fcb.png)
+[Contexto 8](../../assets/originals/fde53ef75e6002aaa4786d292f415441583724879568a848b6e5594ed81bbde4.png)
+
