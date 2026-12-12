@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T11:55:57.001752",
+  "at": "2026-12-12T11:56:48.296674",
   "mode": "text_only",
   "shift": "RECUPERACAO LOTES CORRIGIDOS 11-12",
   "target_date": "2026-12-11",
@@ -137,13 +137,14 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "2c08f488b8717a4552f31a11b2e6791867245b3f0778140a3ecc71d42c395858",
-      "frames": 30,
-      "native_blocks": 5,
+      "frames": 37,
+      "native_blocks": 6,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED"
     }
   },
   "complete": false,
@@ -160,14 +161,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 10,
-    "native_copy_seconds": 89.448,
+    "native_copy_calls": 11,
+    "native_copy_seconds": 105.366,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 621.015,
-    "native_batch_elapsed_seconds": 262.396,
-    "native_batch_views": 59,
-    "native_batch_messages": 85
+    "elapsed_seconds": 672.297,
+    "native_batch_elapsed_seconds": 304.391,
+    "native_batch_views": 67,
+    "native_batch_messages": 101
   },
   "purpose": null,
   "scope_id": null,
@@ -944,9 +945,9 @@
     {
       "scan_key": "2c08f488b8717a4552f31a11b2e6791867245b3f0778140a3ecc71d42c395858",
       "channel": "TIMI--NO.08",
-      "frames": 30,
+      "frames": 37,
       "captured_at": "2026-12-12T11:53:35.294652"
     }
   ],
-  "latest_native_commit": "43817b0f10caf3e898eb69becd517b044543b33a"
+  "latest_native_commit": "7194de3a7702501c1165f02b99afea63061b30b4"
 }
