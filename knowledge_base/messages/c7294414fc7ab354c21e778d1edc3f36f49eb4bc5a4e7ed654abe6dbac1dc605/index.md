@@ -7374,3 +7374,174 @@ TIMI Mall — Administrador, [2026.12.11 13:22]
 Se hoje ao meio-dia não conseguiste comprar os produtos com benefícios, podes esperar pelas 20h00 para participar na compra; mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
 ```
 
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/c7bc51c82ef36738dfd48dade2143cd5c50daccc1a8d49c7e14e08573857d7ff.png)
+
+```text
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+
+Natalie, [2026.12.11 13:17]
+Já carreguei as contas dos novos membros da equipa. As compras começam às 20h00.
+
+TIMI Mall — Administrador, [2026.12.11 13:21]
+Por favor, não te preocupes. Agora podes preparar fundos suficientes, 600 USDT, e esperar pelas 20h00 para voltares a participar na compra. Mas lembro-te: todas as noites, das 20h00 às 22h00, há muitos parceiros online.
+
+Man, [2026.12.11 13:22]
+Obrigada
+```
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/5e16efe6951cd23ccd3f7ecd77365a9a039a61fb91fd1c08bc835a577624fa40.png)
+
+```text
+ingred, [2026.12.11 13:17]
+O meu não caiu ainda to no aguardo
+
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+
+Natalie, [2026.12.11 13:17]
+Já carreguei as contas dos novos membros da equipa. As compras começam às 20h00.
+```
+
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/b896b2d6ee248e162554c61d324e49d4e772f053160bcc247656b16cb7bee052.png)
+
+```text
+Marisa, [2026.12.11 13:16]
+O meu recomendante disse-me que agora já é possível comprar os novos produtos com benefícios. Porque é que eu não os posso comprar?
+
+Mr.Cavalcante, [2026.12.11 13:16]
+Copiado!
+
+ingred, [2026.12.11 13:17]
+O meu não caiu ainda to no aguardo
+
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+```
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/3a0c482c4fbbd2c6a003fa5129531fa4625178ab57bf484278572028b949b5e0.png)
+
+```text
+Lillian, [2026.12.11 13:14]
+Hora de Portugal: à noite, das 20h00 às 21h00, é possível comprar produtos no TIMI MALL.
+
+Maria, [2026.12.11 13:16]
+obrigada
+
+Marisa, [2026.12.11 13:16]
+O meu recomendante disse-me que agora já é possível comprar os novos produtos com benefícios. Porque é que eu não os posso comprar?
+
+Mr.Cavalcante, [2026.12.11 13:16]
+Copiado!
+
+ingred, [2026.12.11 13:17]
+O meu não caiu ainda to no aguardo
+
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+
+Natalie, [2026.12.11 13:17]
+[ Foto ]
+```
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/b19ac2a86a9ed7837a2e0c1cfc6eb0811f96e8a86ed892db71f8f639fae19664.png)
+
+```text
+doces, [2026.12.11 13:13]
+Não precisa de se preocupar, à noite já poderá comprar novamente, porque quando a barra de progresso em baixo fica cheia, já não é possível comprar produtos no TIMI MALL — é uma compra por tempo limitado.
+
+Lillian, [2026.12.11 13:14]
+Hora de Portugal: à noite, das 20h00 às 21h00, é possível comprar produtos no TIMI MALL.
+
+Maria, [2026.12.11 13:16]
+obrigada
+
+Marisa, [2026.12.11 13:16]
+O meu recomendante disse-me que agora já é possível comprar os novos produtos com benefícios. Porque é que eu não os posso comprar?
+
+Mr.Cavalcante, [2026.12.11 13:16]
+Copiado!
+
+ingred, [2026.12.11 13:17]
+O meu não caiu ainda to no aguardo
+
+Basílio, [2026.12.11 13:17]
+O administrador acabou de dizer algo muito sensato. Agora vou investir 600 USDT e, ao fim de 15 dias, poderei usar os 200 USDT que ganhei para levar os meus amigos a um jantar farto.
+```
+
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/899ab5185205719621882de548e4b3b71256787959c66a740fad661d23c1d313.png)
+
+```text
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+doces, [2026.12.11 13:13]
+Não precisa de se preocupar, à noite já poderá comprar novamente, porque quando a barra de progresso em baixo fica cheia, já não é possível comprar produtos no TIMI MALL — é uma compra por tempo limitado.
+
+Lillian, [2026.12.11 13:14]
+Hora de Portugal: à noite, das 20h00 às 21h00, é possível comprar produtos no TIMI MALL.
+
+Maria, [2026.12.11 13:16]
+obrigada
+```
+
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/211cf31c9a1ff1795113a87bfce0fb5e937a25db104e663042a24693b4f37003.png)
+
+```text
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+doces, [2026.12.11 13:13]
+Não precisa de se preocupar, à noite já poderá comprar novamente, porque quando a barra de progresso em baixo fica cheia, já não é possível comprar produtos no TIMI MALL — é uma compra por tempo limitado.
+```
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/4bc64b13e8598e94c1087296b36d207702ce29ec667e6f9cc85a458bb7baf853.png)
+
+```text
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/d2c472f1d3f10b72f26d349fbd3f0ea11ac1d011942fe19ad1670a39349d1414.png)
+
+```text
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
