@@ -785,3 +785,139 @@ Rivane, [2026.12.11 22:03]
 [ Foto ]
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/80a822519d2db126c254389b49eaf2ba090c17a2f44d0a345a3926b65424dbe7.png)
+
+```text
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/fc69abbd99ba2724f0c249cf4f0ccda0c85162213ebc9defa81a33e5ab8a56b9.png)
+
+```text
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/749d27c9d960f06fa8d7337341602ce0a848bb7d908738cdfc6a6324e40873e7.png)
+
+```text
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/f27c609eef9d7b8c808652828b5dc9a82425313dc4a7af0808998107118afd87.png)
+
+```text
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/8e0745ef9c59dff7f781aa000fca3cb97449f3fe84da40fd24c9d8daca66f959.png)
+
+```text
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/4e4b5618f52a07f1b46ed13d8521a02c4c3c058f0b60285361acfe40f17ac74d.png)
+
+```text
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+
+Branca Correia, [2026.12.11 21:54]
+😃
+
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/697a9bce1a6163e1f2e8dd698e0395fcb75382c78896cebde84040814d38fb2c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+Marques, [2026.12.11 21:52]
+Fiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. 
+Alguém na mesma situação.
+
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+
+Branca Correia, [2026.12.11 21:54]
+😃
+
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+```
+
