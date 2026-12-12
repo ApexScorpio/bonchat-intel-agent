@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T01:24:56.967689",
+  "at": "2026-12-12T01:27:04.274847",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (sobreposicao corrigida)",
   "target_date": "2026-12-11",
@@ -126,9 +126,9 @@
       "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
-      "frames": 231,
-      "native_blocks": 231,
-      "native_error_count": 3,
+      "frames": 232,
+      "native_blocks": 232,
+      "native_error_count": 4,
       "native_text_complete": false
     },
     "TIMI--NO.08": {
@@ -162,11 +162,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 579,
-    "native_copy_seconds": 3346.275,
+    "native_copy_calls": 580,
+    "native_copy_seconds": 3470.993,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4729.547
+    "elapsed_seconds": 4856.86
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -842,7 +842,7 @@
     {
       "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
       "channel": "TIMI-68",
-      "frames": 231,
+      "frames": 232,
       "captured_at": "2026-12-12T00:52:16.869897"
     }
   ],
