@@ -1,0 +1,72 @@
+{
+  "raw_text": "Francisco, [2026.12.11 21:43]\r\n[ Foto ]\r\n\r\nDiana, [2026.12.11 21:43]\r\n0.38 \r\nobrigado\r\n\r\nNeves, [2026.12.11 21:43]\r\nObrigada pela reunião\r\n\r\nWelington, [2026.12.11 21:43]\r\n[ Foto ]\r\n\r\nAndreia Baron, [2026.12.11 21:43]\r\nObrigada\r\n\r\nAlexandre Souza - Brasil, [2026.12.11 21:43]\r\nobrigado\r\n\r\nMiguel, [2026.12.11 21:43]\r\nobrigado\r\n\r\njociel soares, [2026.12.11 21:43]\r\n[ Foto ]",
+  "raw_sha256": "73b4d90b464ab0e8346b7e3ce3ae202ba3e724539b124329b865f9f668cd88e9",
+  "native_headers": [
+    {
+      "author": "Francisco",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 0
+    },
+    {
+      "author": "Diana",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 43
+    },
+    {
+      "author": "Neves",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 89
+    },
+    {
+      "author": "Welington",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 141
+    },
+    {
+      "author": "Andreia Baron",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 184
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 231
+    },
+    {
+      "author": "Miguel",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 289
+    },
+    {
+      "author": "jociel soares",
+      "date": "2026-12-11",
+      "time": "21:43",
+      "offset": 329
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    530,
+    210
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:01:23.652639",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.7757379999384284,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "dabccce0918000d9959280c8d289262d7116cd89186d040a61a6863343e1d2d4",
+  "block_id": "1579fc42f988bb35a017282f209b079abc2c29435111597504cd9c8ba7505834",
+  "original_sha256": "5fa66618af8c160fe03abb62979c1f1527afb132a453d179b0ec2ab04b9dc649",
+  "context_image": "knowledge_base/assets/originals/5fa66618af8c160fe03abb62979c1f1527afb132a453d179b0ec2ab04b9dc649.png",
+  "context_image_kind": "conversation_screenshot"
+}

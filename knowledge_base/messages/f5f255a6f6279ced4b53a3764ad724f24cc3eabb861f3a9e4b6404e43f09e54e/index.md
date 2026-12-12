@@ -1557,3 +1557,212 @@ jociel soares, [2026.12.11 21:44]
 obrigado pela reunião Teodoro
 ```
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/6bdca97cc11f32df811cd15f65dc1ee8e6fbd1a31b2347b172a1ba3a84a011cc.png)
+
+```text
+jociel soares, [2026.12.11 21:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:43]
+muito obrigada theodore
+
+Cleitin, [2026.12.11 21:43]
+obrigado
+
+Samuel, [2026.12.11 21:43]
+obrigado
+
+Welington, [2026.12.11 21:43]
+obrigado
+
+Paula Morais, [2026.12.11 21:43]
+obrigada
+
+Marcelino, [2026.12.11 21:43]
+Vou rever a reunião, pois não consegui assistir
+
+Cristina, [2026.12.11 21:43]
+obrigado
+
+Denis Cabral, [2026.12.11 21:43]
+Fiz antes de iniciar a reunião.
+Investi 500 (2 alforjes de 250, cada) com o lucro cheguei a 628 e reinvesti, agora no tênis de ciclista. 🤑🎉🥳🤑🎉🥳🤑🎉🥳
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/de68957cb871069af2391e44f677b13f53986636a93dae923b92dd104d9954f2.png)
+
+```text
+jociel soares, [2026.12.11 21:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:43]
+muito obrigada theodore
+
+Cleitin, [2026.12.11 21:43]
+obrigado
+
+Samuel, [2026.12.11 21:43]
+obrigado
+
+Welington, [2026.12.11 21:43]
+obrigado
+
+Paula Morais, [2026.12.11 21:43]
+obrigada
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/1985999b28be553f59582d720b97d1ebad5dceedee98efba1f6ec3dd01b7f30c.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.11 21:43]
+obrigado
+
+Miguel, [2026.12.11 21:43]
+obrigado
+
+jociel soares, [2026.12.11 21:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:43]
+muito obrigada theodore
+
+Cleitin, [2026.12.11 21:43]
+obrigado
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/7346caaebf1d3af04c2cdc9c6b9748b82bc06f1f5889105c60b881c8e292825d.png)
+
+```text
+Welington, [2026.12.11 21:43]
+[ Foto ]
+
+Andreia Baron, [2026.12.11 21:43]
+Obrigada
+
+Alexandre Souza - Brasil, [2026.12.11 21:43]
+obrigado
+
+Miguel, [2026.12.11 21:43]
+obrigado
+
+jociel soares, [2026.12.11 21:43]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/31bf623018149eb8d53d63ea4c9272c949d81e5d930bf8c6a16ca291d731e827.png)
+
+```text
+Welington, [2026.12.11 21:43]
+[ Foto ]
+
+Andreia Baron, [2026.12.11 21:43]
+Obrigada
+
+Alexandre Souza - Brasil, [2026.12.11 21:43]
+obrigado
+
+Miguel, [2026.12.11 21:43]
+obrigado
+
+jociel soares, [2026.12.11 21:43]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/5fa66618af8c160fe03abb62979c1f1527afb132a453d179b0ec2ab04b9dc649.png)
+
+```text
+Francisco, [2026.12.11 21:43]
+[ Foto ]
+
+Diana, [2026.12.11 21:43]
+0.38 
+obrigado
+
+Neves, [2026.12.11 21:43]
+Obrigada pela reunião
+
+Welington, [2026.12.11 21:43]
+[ Foto ]
+
+Andreia Baron, [2026.12.11 21:43]
+Obrigada
+
+Alexandre Souza - Brasil, [2026.12.11 21:43]
+obrigado
+
+Miguel, [2026.12.11 21:43]
+obrigado
+
+jociel soares, [2026.12.11 21:43]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/de69eeafffc6cf59e8226a90d4ddf5bb0ae7cd84cf6ba2a709dd8b36261ea60c.png)
+
+```text
+Francisco, [2026.12.11 21:43]
+[ Foto ]
+
+Diana, [2026.12.11 21:43]
+0.38 
+obrigado
+
+Neves, [2026.12.11 21:43]
+Obrigada pela reunião
+
+Welington, [2026.12.11 21:43]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/44ce82907fbe708268081779cef30250148de1a31d9c8ea828ff99bf1dda3f8a.png)
+
+```text
+Francisco, [2026.12.11 21:43]
+[ Foto ]
+
+Diana, [2026.12.11 21:43]
+0.38 
+obrigado
+
+Neves, [2026.12.11 21:43]
+Obrigada pela reunião
+
+Welington, [2026.12.11 21:43]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/fa45d2af7ba693a892b7dac80b1f58f98698ec38a2e3d49fd1cd1247e2c18a7b.png)
+
+```text
+Josephine Finney, [2026.12.11 21:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:43]
+068
+
+Francisco, [2026.12.11 21:43]
+[ Foto ]
+
+Diana, [2026.12.11 21:43]
+0.38 
+obrigado
+```
+
