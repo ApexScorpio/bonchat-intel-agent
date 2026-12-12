@@ -1567,3 +1567,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fdd24d19484b0c03eef6573e572896d05e0460505ae177c64d51bec2518d1901.png)
 [Contexto 8](../../assets/originals/1870975496c9a0f803083442c7d6d4a9aa8f1f94956a6062a6e06ef34cd0affe.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/605f2d0d63b3a41384344dc70ad724fb04f6c88a2a1aafe0fca8b4af53e35b26.png)
+
+```text
+Martim, [2026.12.11 18:28]
+[ Foto ]
+
+Martim, [2026.12.11 18:28]
+O carregamento das contas dos membros da equipa foi concluído. Comprar produtos do TIMI MALL 2 vezes.
+
+Rodrigo, [2026.12.11 18:29]
+Top
+
+Anjos, [2026.12.11 18:35]
+Alguém sabe como se troca a senha da Tra sanção da TIMI mall
+
+nanda, [2026.12.11 18:35]
+[ Foto ]
+
+Igor, [2026.12.11 18:40]
+[ Foto ]
+
+Igor, [2026.12.11 18:41]
+Levantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!
+
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1870975496c9a0f803083442c7d6d4a9aa8f1f94956a6062a6e06ef34cd0affe.png)
+[Contexto 2](../../assets/originals/0686616fe13f7cd7dd33503e5929cef004a3d66d7834dd5dad1ca8b007635899.png)
+[Contexto 3](../../assets/originals/ae91d696f183a589b920608e26e67aa29a4a7b27342546bf20e08ccfac29c571.png)
+[Contexto 4](../../assets/originals/4940978d9351e42800c4bd38e7e4d83cbd0e6904db752db4f5584e57fcb381a0.png)
+[Contexto 5](../../assets/originals/b4ef77bc3311b0401b68513caf9c56ca36519c3e70f376c4b0a6e908beeb2cb3.png)
+[Contexto 6](../../assets/originals/5fab517ae1a59d6de5bdd77db1ffc304fc0cc4ca22a1579e9b1d5ad326739eb6.png)
+[Contexto 7](../../assets/originals/72ef11351d9361db25b6426271741a3b1c5e910f999f8831682cbe9f43e1c872.png)
+[Contexto 8](../../assets/originals/605f2d0d63b3a41384344dc70ad724fb04f6c88a2a1aafe0fca8b4af53e35b26.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ac1aa5cc77e2090608aee2481965250fe5b2bb889f4a64ba6150d778544a0d4b.png)
+
+```text
+Andreia Marques, [2026.12.11 17:28]
+Olá boa tarde já recebi o meu investimento na Timi Mall .
+
+Andreia Marques, [2026.12.11 17:28]
+Rápido e fácil! 👌
+
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+
+Ricardo, [2026.12.11 18:04]
+timi wall...
+
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+
+Martim, [2026.12.11 18:28]
+O carregamento das contas dos membros da equipa foi concluído. Comprar produtos do TIMI MALL 2 vezes.
+
+Rodrigo, [2026.12.11 18:29]
+Top
+
+Anjos, [2026.12.11 18:35]
+Alguém sabe como se troca a senha da Tra sanção da TIMI mall
+
+nanda, [2026.12.11 18:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/605f2d0d63b3a41384344dc70ad724fb04f6c88a2a1aafe0fca8b4af53e35b26.png)
+[Contexto 2](../../assets/originals/17ecad1781ceaaaff23f329e9bf25d49cf4443f6543a52b80dedba98b867a074.png)
+[Contexto 3](../../assets/originals/1b9fda26e11736f6a835668b2593cac6c408eb890893db3421f72a95b8c48c71.png)
+[Contexto 4](../../assets/originals/d8d60ca97b1f12b651687e5ee95a8996d28229fb2ffff31c3cb03e0f7cccec85.png)
+[Contexto 5](../../assets/originals/996295a34109de20c97738a42e0d27d78308bbf9668491763fe195995760e66f.png)
+[Contexto 6](../../assets/originals/da5b95e661f526ada116bd8d14b6c0e0d5a46b3af9d1d1ac3f873569825f6b73.png)
+[Contexto 7](../../assets/originals/ce94ace11edb323e524bd606edf06786cc9dd605200256595d18b610344c9110.png)
+[Contexto 8](../../assets/originals/ac1aa5cc77e2090608aee2481965250fe5b2bb889f4a64ba6150d778544a0d4b.png)
+
