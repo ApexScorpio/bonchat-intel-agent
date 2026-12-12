@@ -6777,3 +6777,138 @@ Salomé, [2026.12.11 20:58]
 normalmente no final
 ```
 
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/f4aedcccd64c5afe2c34142f704acc7309de957be6854a4382954c9c2eca1c56.png)
+
+```text
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/86a760be65ab27eef66e3e4376608638e5f8a91380ed36f6b54f016422cfae11.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/83c4a9c15eb945092d01f698964e6ac2c9bbedad4f1b1d0ec2cd4f991ce2c10d.png)
+
+```text
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/2f31683a8a2ef0a364a3cace2630cd629dcd3f1d8f7ed517c8b946ab5506da92.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/d5461371700bda7ab384e0cda2f8fe0524a465869387b59c8626181011228cf8.png)
+
+```text
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/74233c4e9089eb71c3ce7f9b16583efc483cd616795a4ca589390ba96fc056c4.png)
+
+```text
+Guilherme silva, [2026.12.11 20:58]
+Boa noite
+
+Gicu, [2026.12.11 20:58]
+[ Foto ]
+
+Almas, [2026.12.11 20:58]
+[ Foto ]
+
+Paula Ferreira, [2026.12.11 20:58]
+[ Foto ]
+
+luiza, [2026.12.11 20:58]
+boa noite
+
+Salomé, [2026.12.11 20:58]
+normalmente no final
+```
+
