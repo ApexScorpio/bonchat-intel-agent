@@ -5650,3 +5650,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/08441dc75edb6a513c267de331cf896fd5fe3010a964d4717e147ab8eabff2dc.png)
 [Contexto 8](../../assets/originals/fdb3d4ba0cbdc133106e2dc61633e770ba43b9e6e878e1b9c31e2aa3f4c8e010.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/bba1f18baacead6a11b80d9196046e91600c35c7ae436d01d752606f4ea2b683.png)
+
+```text
+Silvia Marjineanu, [2026.12.11 19:51]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.11 19:51]
+[ Foto ]
+
+cruz, [2026.12.11 19:51]
+boa noite
+
+Jose, [2026.12.11 19:51]
+[ Foto ]
+
+Oliver, [2026.12.11 19:51]
+[ Foto ]
+
+Júlio, [2026.12.11 19:51]
+Boa noite
+
+Jsilva, [2026.12.11 19:51]
+boa noite
+
+Sónia Leal assistente, [2026.12.11 19:51]
+[ Foto ]
+
+Any_123, [2026.12.11 19:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a8845917ac98be130340a1d106badd796c79c224a3f8f157b5bc55fd8bfcb10.png)
+[Contexto 2](../../assets/originals/cea5d34329b68387b51d428a0ff69c1d1eff47d25f083dc920d36338b19bd5f5.png)
+[Contexto 3](../../assets/originals/14fe8e99a3d09055549b9a429cefb0aa87c59b1bab41ad92c8c2b16bdef5fda8.png)
+[Contexto 4](../../assets/originals/7f618a3dd3525a9c824e3142b09699729c0fcb031d3c4c5423a33d6bf70b1d0f.png)
+[Contexto 5](../../assets/originals/5b39cf30e0aeaa4ee66ab3c77b0b85f860cd3c7e90a4ec0b812d3c05d8eecfe1.png)
+[Contexto 6](../../assets/originals/830863c7cbb30e14cda84cb11be7b732baefd857a620455cc47a1752ccdb3489.png)
+[Contexto 7](../../assets/originals/783f5d1e58b2172a64bd31e2659852a05a0c89abd1b211942b0f6ddf2e091dd7.png)
+[Contexto 8](../../assets/originals/bba1f18baacead6a11b80d9196046e91600c35c7ae436d01d752606f4ea2b683.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/1e943d5b0ccf2859a816efcfdd721bc161f95578e32e8b7a2e63968fae684935.png)
+
+```text
+Sandra Ferreira, [2026.12.11 19:50]
+[ Foto ]
+
+Alis, [2026.12.11 19:50]
+[ Foto ]
+
+CelinaG, [2026.12.11 19:50]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.11 19:50]
+[ Foto ]
+
+Bob, [2026.12.11 19:50]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.11 19:51]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.11 19:51]
+[ Foto ]
+
+cruz, [2026.12.11 19:51]
+boa noite
+
+Jose, [2026.12.11 19:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f74451b245a0037ef41a1743851a1b906523897f04b72047ec6ca79c32c0d3f2.png)
+[Contexto 2](../../assets/originals/66b20757fc39694514f212e03cdad118f5b0ef31ef8a1206d08885f8811f240c.png)
+[Contexto 3](../../assets/originals/2f4401f5cdf0b889c13d94a5ee30aabf29ede1d09394338d305c75ea21ebdc79.png)
+[Contexto 4](../../assets/originals/31357c6e15ea367c513a4bb5fd2a78176d8ee1bc38b49381ff60a9e57fb42582.png)
+[Contexto 5](../../assets/originals/74769033b7bf93eebe911fa84baae07bacaff04d1adf340d5856888f3657de48.png)
+[Contexto 6](../../assets/originals/2c8534868087cd5211ecdd26b5c21b798fced18e80c95a72c15ebcff3adc1182.png)
+[Contexto 7](../../assets/originals/4de952aafa79834ed34305e6c0753490039d2219b0aa8c25a5922c25cb4bfe81.png)
+[Contexto 8](../../assets/originals/1e943d5b0ccf2859a816efcfdd721bc161f95578e32e8b7a2e63968fae684935.png)
+
