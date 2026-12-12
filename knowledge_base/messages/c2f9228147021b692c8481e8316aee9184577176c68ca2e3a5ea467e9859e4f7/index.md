@@ -7147,3 +7147,144 @@ gilliardsoares, [2026.12.11 20:00]
 [ Foto ]
 ```
 
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/40a6123948b33e8157922c670e15d9af5c50620a2f41987b527fcaa885c412ec.png)
+
+```text
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+
+Kaisser, [2026.12.11 20:00]
+Presente para a reunião,  força TziMI
+
+natalia, [2026.12.11 20:00]
+Presente
+
+diogo, [2026.12.11 20:00]
+[ Foto ]
+
+Leituga, [2026.12.11 20:00]
+Boa noite
+
+pedro, [2026.12.11 20:00]
+Oi
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/c565c69f2f20f054ef02feb811cd05a639eae22ba4e1245a889a9c230cc304e8.png)
+
+```text
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+
+Kaisser, [2026.12.11 20:00]
+Presente para a reunião,  força TziMI
+
+natalia, [2026.12.11 20:00]
+Presente
+
+diogo, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/faf3f25ea80ec654edc6aaf1988dc8e393855d69304d9adb1140ecb73925214d.png)
+
+```text
+Carlos Henrique, [2026.12.11 20:00]
+Presente
+
+Xinha, [2026.12.11 20:00]
+ja ca estou 🙂
+
+Anaisa Clementina, [2026.12.11 20:00]
+boa noite
+
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/207c62290cd3e497cc2c4808c05e6958071687156123f49f843ad48eec59ceee.png)
+
+```text
+Anaisa Clementina, [2026.12.11 20:00]
+[ Foto ]
+
+Carlos Henrique, [2026.12.11 20:00]
+Presente
+
+Xinha, [2026.12.11 20:00]
+ja ca estou 🙂
+
+Anaisa Clementina, [2026.12.11 20:00]
+boa noite
+
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/66179566319057ff0603e821966f5fb51fec55430bd4f11a766038d92c208929.png)
+
+```text
+Anaisa Clementina, [2026.12.11 20:00]
+[ Foto ]
+
+Carlos Henrique, [2026.12.11 20:00]
+Presente
+
+Xinha, [2026.12.11 20:00]
+ja ca estou 🙂
+
+Anaisa Clementina, [2026.12.11 20:00]
+boa noite
+
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/0bb3b923cd58f779994b23c789f37dfba0dffa21f1b02160f55fa28fdd19568a.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+Tiago Santos, [2026.12.11 20:00]
+Boa noite
+
+Anaisa Clementina, [2026.12.11 20:00]
+[ Foto ]
+
+Carlos Henrique, [2026.12.11 20:00]
+Presente
+```
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/126229d93e759a8e1e70f2aa87301590942b909722f7c2f9d130e298c35dbb0b.png)
+
+```text
+Monica ld, [2026.12.11 20:00]
+[ Foto ]
+
+Elizeu Cordeiro, [2026.12.11 20:00]
+salário recebido
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+Tiago Santos, [2026.12.11 20:00]
+Boa noite
+
+Anaisa Clementina, [2026.12.11 20:00]
+[ Foto ]
+```
+
