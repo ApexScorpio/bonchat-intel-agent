@@ -6985,3 +6985,165 @@ A partir desta reunião, os agentes que faltarem sem justificação terão o fun
 Para gerir bem uma equipa, primeiro tens de te saber gerir a ti próprio!
 ```
 
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/2b639b01a24714e00f02dfbf8e53f8305b295e73c999a1716846a4c3286b4c9e.png)
+
+```text
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+
+Sousa, [2026.12.11 20:00]
+presente
+
+Andre, [2026.12.11 20:00]
+boa noite
+
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Passaram-se mais 10 dias e hoje chegou novamente o dia de recebermos o salário de agente. Antes de mais, parabéns a todos!
+
+TIMI-Jonathan, [2026.12.11 20:01]
+Receber o salário a cada 10 dias não é apenas um reconhecimento do esforço que todos fizeram no passado, mas também um momento para voltarmos a analisar o nosso próprio desenvolvimento e o da equipa.
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/b997a2298b81f88a044584960d6118f9fa3b8c34524109c857f657b2d8dc5072.png)
+
+```text
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+
+Sousa, [2026.12.11 20:00]
+presente
+
+Andre, [2026.12.11 20:00]
+boa noite
+
+Tania Martins, [2026.12.11 20:00]
+obrigada pelo salário
+
+TIMI-Jonathan, [2026.12.11 20:00]
+Boa noite a todos os gestores e agentes!
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/99e969ef237181b91907d2abba7092412b988c4d831ae258077eef43c9543f9c.png)
+
+```text
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+
+Gil, [2026.12.11 20:00]
+[ Foto ]
+
+pedro sousa, [2026.12.11 20:00]
+Presente
+```
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/3d738e585cde359eb502f8c7ffd349710415299c3605ab520e77443b895bdcc0.png)
+
+```text
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+
+Gil, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/d78807b1192872907a04d18870b72e614069892cb5ace749a15f2417a6167c9f.png)
+
+```text
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+
+Gil, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/2a0b6c6c40cfb49c5b695f5b8328295c7ce6c5142f919fa8a7cac994512a4a32.png)
+
+```text
+Leituga, [2026.12.11 20:00]
+Boa noite
+
+pedro, [2026.12.11 20:00]
+Oi
+
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+
+Lucas Reis, [2026.12.11 20:00]
+Hello boss
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/5c6c5780e41d47045084047ddad114e97dfbe1c59b363794a1e103ed8dc1185b.png)
+
+```text
+diogo, [2026.12.11 20:00]
+[ Foto ]
+
+Leituga, [2026.12.11 20:00]
+Boa noite
+
+pedro, [2026.12.11 20:00]
+Oi
+
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/7d2b7a0fce3c272c523bd73f1751f1c33fa67428295f03c7f0017f29396e52d1.png)
+
+```text
+castanheira, [2026.12.11 20:00]
+[ Foto ]
+
+Kaisser, [2026.12.11 20:00]
+Presente para a reunião,  força TziMI
+
+natalia, [2026.12.11 20:00]
+Presente
+
+diogo, [2026.12.11 20:00]
+[ Foto ]
+
+Leituga, [2026.12.11 20:00]
+Boa noite
+
+pedro, [2026.12.11 20:00]
+Oi
+
+gilliardsoares, [2026.12.11 20:00]
+[ Foto ]
+```
+

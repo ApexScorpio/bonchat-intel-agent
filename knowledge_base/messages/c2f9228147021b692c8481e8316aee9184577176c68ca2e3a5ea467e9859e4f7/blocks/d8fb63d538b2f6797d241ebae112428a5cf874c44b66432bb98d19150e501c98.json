@@ -1,0 +1,60 @@
+{
+  "raw_text": "Gil, [2026.12.11 20:00]\r\n[ Foto ]\r\n\r\npedro sousa, [2026.12.11 20:00]\r\nPresente\r\n\r\nSousa, [2026.12.11 20:00]\r\npresente\r\n\r\nAndre, [2026.12.11 20:00]\r\nboa noite\r\n\r\nTania Martins, [2026.12.11 20:00]\r\nobrigada pelo salário\r\n\r\nTIMI-Jonathan, [2026.12.11 20:00]\r\nBoa noite a todos os gestores e agentes!",
+  "raw_sha256": "ebe2ff97ba96fe64455e1e081e04625dae111dd5a263053f21fd1191a396ad49",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "pedro sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 37
+    },
+    {
+      "author": "Sousa",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 82
+    },
+    {
+      "author": "Andre",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 121
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 161
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "offset": 221
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    557,
+    526
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:27:18.930204",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.732533499947749,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "2672c9ffb0a8ae92372377e7297fe8a186c713768fb1a452da2e0cce1f47a3ab",
+  "block_id": "d8fb63d538b2f6797d241ebae112428a5cf874c44b66432bb98d19150e501c98",
+  "original_sha256": "b997a2298b81f88a044584960d6118f9fa3b8c34524109c857f657b2d8dc5072",
+  "context_image": "knowledge_base/assets/originals/b997a2298b81f88a044584960d6118f9fa3b8c34524109c857f657b2d8dc5072.png",
+  "context_image_kind": "conversation_screenshot"
+}
