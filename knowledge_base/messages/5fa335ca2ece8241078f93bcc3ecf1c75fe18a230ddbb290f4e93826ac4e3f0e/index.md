@@ -4348,3 +4348,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/80a53ffdfe3447be127273f887e74a263da997113c68895d8577e86f6c3ed716.png)
 [Contexto 8](../../assets/originals/1a4bf47b62f8693977c83a2dfb20629e9999d5ddf591b7693221144414386587.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/dd354b7672ab161071a6dc216f96ca1138dfe5cd52010c2957d69c6aa2397359.png)
+
+```text
+João Dias, [2026.12.11 20:10]
+sim 
+estou motivado 
+passei a Agente Nivel 2
+
+Andreia Marques, [2026.12.11 20:10]
+1
+
+joao Dakosta, [2026.12.11 20:10]
+Vários parceiros
+
+FabioPires, [2026.12.11 20:10]
+Boa noite
+
+Joana Sofia, [2026.12.11 20:10]
+2
+
+stanley alberto, [2026.12.11 20:10]
+1
+
+Nuno Afilhado, [2026.12.11 20:10]
+2
+
+lucy, [2026.12.11 20:10]
+2
+
+Ion Ursu, [2026.12.11 20:10]
+6
+
+Svetlana Percic, [2026.12.11 20:10]
+3
+
+alexandre, [2026.12.11 20:10]
+Formei minha equipe, fiz o upgrade
+
+Adinilson Oliveira, [2026.12.11 20:10]
+1
+
+Carlos Henrique, [2026.12.11 20:10]
+2
+
+Ferreira, [2026.12.11 20:10]
+ajudei meu L1 a recruta primeiro membro
+
+Hugo Valério Assistente, [2026.12.11 20:10]
+Ajudei um parceiro a se tornar agente Junior
+
+Marisa Sousa, [2026.12.11 20:10]
+4
+
+Jhonatan, [2026.12.11 20:10]
+ajudei 3 membros a fazerem o primeiro registo
+
+larissa, [2026.12.11 20:10]
+1
+
+Júlio, [2026.12.11 20:10]
+2
+
+Nora Teixeira, [2026.12.11 20:10]
+2 L1 tornaram Agentes NÍVEL 1
+
+heliodoro, [2026.12.11 20:10]
+4 novos
+
+Rose, [2026.12.11 20:10]
+1 novo membro
+
+Rafael Reis, [2026.12.11 20:10]
+Entraram 4 novos membros
+
+Micaela, [2026.12.11 20:10]
+3
+
+Silvia Marjineanu, [2026.12.11 20:10]
+2
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Espero que todos pensem seriamente nestas questões.
+Se passaram 10 dias e a tua equipa não mudou nada, então deves pensar: são os membros da equipa que não querem agir, ou foste tu que não encontraste o método de gestão correto?
+
+TIMI-Jonathan, [2026.12.11 20:11]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+TIMI-Jonathan, [2026.12.11 20:12]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Considero que uma das razões mais importantes é a proatividade.
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Herson Loth, [2026.12.11 20:14]
+Não
+
+Ramos, [2026.12.11 20:14]
+não
+
+Sónia Leal assistente, [2026.12.11 20:14]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a4bf47b62f8693977c83a2dfb20629e9999d5ddf591b7693221144414386587.png)
+[Contexto 2](../../assets/originals/6c3a07d618e755176d0b9a82f2bb6a215de33ab24f3c565d0adae46ea3d875d9.png)
+[Contexto 3](../../assets/originals/141f768de1ae2713f8d31351eec62ef8265f912e3dce664695591eceac2027a2.png)
+[Contexto 4](../../assets/originals/cfa17b4e1e23fd69a61d17354a4e812478abd5e756025db299ad3d203eda4f67.png)
+[Contexto 5](../../assets/originals/02d95ffaa90466487155dfb8b0db593d1d78c51bb71471e7cb2c7b8f3f9b4a43.png)
+[Contexto 6](../../assets/originals/666527f6839b0b5d410bae6c7d50e3c0b6c2bc5c2887cb3cee2988f9a31819a2.png)
+[Contexto 7](../../assets/originals/a72eca89f7aa1deff05fb015af3eb11c5ee37697f5601f74dcb06315a5ffe2f2.png)
+[Contexto 8](../../assets/originals/dd354b7672ab161071a6dc216f96ca1138dfe5cd52010c2957d69c6aa2397359.png)
+
