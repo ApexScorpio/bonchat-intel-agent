@@ -5582,3 +5582,252 @@ Pedro, [2026.12.11 16:45]
 [ Foto ]
 ```
 
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/e19a954ccbc3eca086e49f5bcf4ea9a701b8a7d256ad2454b1c76a357f84d781.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+```
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/7ec9c70ca5049f454485461c29c91d02959da40d843dfec004e517e794838344.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/0ee6d789574bbadcc6d3c4c4ecdf6623a1c174165806f74b10f23da785e7c2cb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/234e67575354b5791686e5c1e9618bbc613114cbd146062223190e7b893d2a69.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Vailavai, [2026.12.11 16:35]
+igual como fazes na Timi
+
+Joao Claudio P., [2026.12.11 16:37]
+E como aceder Timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/a0fb95f46403c681ad573fcc13510b335afb8c7135fd40216b300dc3d48125ac.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Vailavai, [2026.12.11 16:35]
+igual como fazes na Timi
+
+Joao Claudio P., [2026.12.11 16:37]
+E como aceder Timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/c49e9973a324d81fc2866e92cf9c795636a0eb69e0e9804639b2e310f46c319a.png)
+
+```text
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/de2611f2dc3453d308e995da33ad0e761449d1a18c669a4953ec319395eab606.png)
+
+```text
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:11]
+⏰ Hora de Portugal: 20h00—21h00
+⏰ Hora de Belém, Brasil: 17h00—18h00
+
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/6d670502b656043ea389ee3e68adacc4e422c3d8f1a414f6f92d5984693239cb.png)
+
+```text
+Vailavai, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:11]
+⏰ Hora de Portugal: 20h00—21h00
+⏰ Hora de Belém, Brasil: 17h00—18h00
+
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/6cdaeac8eeac6caa0fc6284eea2381e2ba0f604c23279d772980db15601f9e3f.png)
+
+```text
+Célia, [2026.12.11 15:54]
+[ Foto ]
+
+Vailavai, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+```
+
