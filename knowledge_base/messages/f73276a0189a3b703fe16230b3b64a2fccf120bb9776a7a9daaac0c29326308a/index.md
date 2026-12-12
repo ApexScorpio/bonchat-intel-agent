@@ -3844,3 +3844,192 @@ Gonçalo, [2026.12.11 19:46]
 Já concluí o carregamento
 ```
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/71873334e016c51fa053fe23db8af172d88f67af50214ae2626d8fe724958ef4.png)
+
+```text
+Conceição, [2026.12.11 19:46]
+Presente
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/6c1976d7de583fb9adfc92efa87ad141c3e2814d4a7efd39a5360c419c4e5621.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/647ff2c0f2ed09c1ff4f105f943259ee62d580113d609f9556de4d26bae20a8b.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/27306329cbfd1d09a27f119cbc1b836ff99d8f7571b7397dd57a79b61c6a6925.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/1118c20484c19cf94767515af3b230a1a9693555454619927890ff68533dd327.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/5b95946e5b3646d68b3a25c903ce08b21dbf868b5ec24a1c6a5b4db6e091bb45.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/6636bf8d8cac548c600378e4d664c9759fe4dfb4d01df3345ec5b7537e30dcff.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/d1668b515ac61794ee0231478e4f53132947065f7da6ad219327adf739797d51.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+```
+
