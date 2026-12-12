@@ -8349,3 +8349,117 @@ Pedro Morais, [2026.12.11 12:42]
 [ Foto ]
 ```
 
+## Bloco 443
+
+[Imagem de contexto](../../assets/originals/88f9192462fcdb3299145974085601f161645d725d5087d91f96348c088038db.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 444
+
+[Imagem de contexto](../../assets/originals/4a2b82320a38fa8f901fab495377edd7f1cb76b4cfd9774f569d76c06575bb52.png)
+
+```text
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 445
+
+[Imagem de contexto](../../assets/originals/942919c431f592502b2c198f7ca9adf4e0bdcb6f396d4bd9df8619f2cd800ddb.png)
+
+```text
+Inês, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/51a6fc23f9ef07ac58765c253d28cdd9a936b5727c1fbb09a3e6bb7dbb1519ab.png)
+
+```text
+Inês, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/08aff855a6f5318745d78335b9d216193ec8cb15ae16595699f7152365278130.png)
+
+```text
+Inês, [2026.12.11 12:38]
+[ Foto ]
+
+José, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/a0c297250e14de6224d58865c4942b8d83e712ffa9763a26a5082171981f28e1.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Inês, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/41a5e57ad604b0f9cd068a7276248352d20fd5ac0b2885e29a98b9002fe30a15.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Inês, [2026.12.11 12:38]
+[ Foto ]
+```
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/37770c3fe76ea29b87e5cba66e61cfccc32f464ffddbd53f5c25f7a714b5a4f9.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
+## Bloco 451
+
+[Imagem de contexto](../../assets/originals/a2635f06d3cbb77a096da6a77d186fc9b3b8500afa76d867be69c7e2ffb1c8d5.png)
+
+```text
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 12:31]
+[ Foto ]
+```
+
