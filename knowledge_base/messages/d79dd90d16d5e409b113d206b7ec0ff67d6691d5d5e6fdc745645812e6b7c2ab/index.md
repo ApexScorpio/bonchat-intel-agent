@@ -628,3 +628,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/25b2974798687e0d5efc06c38f99d8f241063638759a08bdfa6d6b1362708bac.png)
 [Contexto 8](../../assets/originals/8a6ea5279187811fd21f318299e8c279c484c150d6e56acd453112076794034a.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/6aa576f85d1e7f36ca9dc3279b47fb67de54aa2afcb4fb40583fa372fcb56150.png)
+
+```text
+Anna Patterson, [2026.12.11 21:42]
+[ Foto ]
+
+Oliveira, [2026.12.11 21:42]
+boa noite
+
+seven, [2026.12.11 21:42]
+até amanhã a todos.
+theodore vá ver as minhas mensagens
+
+Gustavo henrique, [2026.12.11 21:42]
+[ Foto ]
+
+Francisco, [2026.12.11 21:42]
+[ Foto ]
+
+Lopes, [2026.12.11 21:42]
+0.14
+
+Gustavo henrique, [2026.12.11 21:42]
+Obrigado pela reunião Theodore
+
+Josephine Finney, [2026.12.11 21:43]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 21:43]
+068
+
+Francisco, [2026.12.11 21:43]
+[ Foto ]
+
+Diana, [2026.12.11 21:43]
+0.38 
+obrigado
+
+Neves, [2026.12.11 21:43]
+Obrigada pela reunião
+
+Welington, [2026.12.11 21:43]
+[ Foto ]
+
+Andreia Baron, [2026.12.11 21:43]
+Obrigada
+
+Alexandre Souza - Brasil, [2026.12.11 21:43]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a338e00ba269d448aa2991c6ecbdd5a492e94a0e51f775b20b5e187782a210c.png)
+[Contexto 2](../../assets/originals/dacfb09b0a68878c251d60ee45b970957bdf8f9eb5b7a2150d57e7b3d54c79a2.png)
+[Contexto 3](../../assets/originals/1b1f9baaf12a2956da9da727851ab3925a2be709e24ab218af0d3a2c876073b5.png)
+[Contexto 4](../../assets/originals/1192bf31d0ef1d571de0e5c223efcea4c0bc64178f9cb466b051788736fb6042.png)
+[Contexto 5](../../assets/originals/f4449f4bf597d0d422f1ba572a7f52f7df3c834578d25dc8ea07eb058b432156.png)
+[Contexto 6](../../assets/originals/0b64a221317a64a4dee37cc71ca792e1d52a0f0f6db9a157edd92ca6907abe7b.png)
+[Contexto 7](../../assets/originals/613b7cb85dc89b8c3d33ca3af9e0dd25af703abdf1f29471e6b0ffc25aad946a.png)
+[Contexto 8](../../assets/originals/6aa576f85d1e7f36ca9dc3279b47fb67de54aa2afcb4fb40583fa372fcb56150.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/78498083369e5f2ff418b4fb4c414fc0daeaa3368dae4f54a5ba273a91f902ec.png)
+
+```text
+olga pitel, [2026.12.11 21:41]
+Obrigada pela reunião Theodore
+
+Sandra, [2026.12.11 21:41]
+obrigado pela reunião
+
+Jorgedias, [2026.12.11 21:41]
+0.22 obrigado pela reunião Theodore
+
+Gustavo henrique, [2026.12.11 21:41]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.11 21:41]
+0.66
+
+Jorge Santos, [2026.12.11 21:41]
+obrigado
+
+Marco, [2026.12.11 21:41]
+Obrigado Theodore
+
+SERGIOSILVA, [2026.12.11 21:41]
+[ Foto ]
+
+Gabriel Lucas, [2026.12.11 21:41]
+obrigado pela reunião
+
+Carlos Fernandes, [2026.12.11 21:42]
+zero
+
+angilo, [2026.12.11 21:42]
+0;92
+
+Paulo, [2026.12.11 21:42]
+.98 obrigado
+
+Dionicio, [2026.12.11 21:42]
+obrigado
+
+Alis, [2026.12.11 21:42]
+Obrigada
+
+Fábio, [2026.12.11 21:42]
+🙏
+
+MORETTO, [2026.12.11 21:42]
+Valeu Theodore1
+
+Afonso, [2026.12.11 21:42]
+ola
+
+maria quintinhas, [2026.12.11 21:42]
+o meu e o 068
+
+Daisy, [2026.12.11 21:42]
+Obrigada
+
+Paulo Ramalho, [2026.12.11 21:42]
+boa noite e obrigado.
+
+Ana María, [2026.12.11 21:42]
+obrigada
+
+Wesley, [2026.12.11 21:42]
+o.58
+
+Sandra, [2026.12.11 21:42]
+Fiquei impressionada com a Claudilene 👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Samuel, [2026.12.11 21:42]
+[ Foto ]
+
+Anna Patterson, [2026.12.11 21:42]
+[ Foto ]
+
+Oliveira, [2026.12.11 21:42]
+boa noite
+
+seven, [2026.12.11 21:42]
+até amanhã a todos.
+theodore vá ver as minhas mensagens
+
+Gustavo henrique, [2026.12.11 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6aa576f85d1e7f36ca9dc3279b47fb67de54aa2afcb4fb40583fa372fcb56150.png)
+[Contexto 2](../../assets/originals/e570c536105d7696be4e956a99e8b11b275077d88b2c54b9a66cd1c44809e140.png)
+[Contexto 3](../../assets/originals/0ae3f8a1ece6abaa74cbe141294248d6e579035e12de9f55132a6106f2ad4bb9.png)
+[Contexto 4](../../assets/originals/751ab4fb2d606e3dbd7fe32c7d60e1292267d85e763761e7d54d93d249600a3b.png)
+[Contexto 5](../../assets/originals/aba73ce6950ed1e78f593d7a21dd7add3ce33ff6ab57de06c20dbf6059df615a.png)
+[Contexto 6](../../assets/originals/294bd2552bf9cc714c70b7a71e27c7c598a41f7d50480622139ffbbb737577ab.png)
+[Contexto 7](../../assets/originals/fcefc8ae6d7dce063d7a910c15642eae006b802464f14e6bc2f56c84695ff57f.png)
+[Contexto 8](../../assets/originals/78498083369e5f2ff418b4fb4c414fc0daeaa3368dae4f54a5ba273a91f902ec.png)
+
