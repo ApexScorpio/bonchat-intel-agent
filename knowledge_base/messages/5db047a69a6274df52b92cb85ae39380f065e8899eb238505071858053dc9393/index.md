@@ -8156,3 +8156,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/856011dad48105a921545847d9f5c876c77aa6641cf6a329da7810146e23b958.png)
 [Contexto 8](../../assets/originals/8272e5d43bdbf203de0c6d92e64027f7cd562b0291baf26dbac6436a9ab8813c.png)
 
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/0e72230210db28bf7d2ed0ae9ec1cb51f9654847fde874168d69b28db4bd7c40.png)
+
+```text
+Rodrigues, [2026.12.11 12:13]
+Logo segunda não conta certo? São 72 horas de dias úteis
+
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+
+Violeta, [2026.12.11 12:15]
+porque não conta?
+
+Lucas Passos, [2026.12.11 12:15]
+[ Foto ]
+
+Amílcar, [2026.12.11 12:15]
+[ Foto ]
+
+Torcato, [2026.12.11 12:15]
+[ Foto ]
+
+Violeta, [2026.12.11 12:16]
+segunda feira tem 24h, não?
+
+Rodrigues, [2026.12.11 12:16]
+O seu superior deve indicar lhe o endereço de convite para poder baixar a aplicação
+
+Bernardo, [2026.12.11 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8272e5d43bdbf203de0c6d92e64027f7cd562b0291baf26dbac6436a9ab8813c.png)
+[Contexto 2](../../assets/originals/370ae4b2f5db9d5442acca7558b151a6b058358cf8939600c145dece278c9cdc.png)
+[Contexto 3](../../assets/originals/9c86a330c4f890bb7d2c488a6d47d6d1408f1014ad80753a60e2ab13a88248b8.png)
+[Contexto 4](../../assets/originals/cda422022b16d068ae2bb5d3b998d8c261cfa93992bfbd49a694d685030a3cd7.png)
+[Contexto 5](../../assets/originals/03f41555cff1184b285b610126f7f7bd38b07f500c35b530cc2cd181403827f9.png)
+[Contexto 6](../../assets/originals/39f1e36f769db3a8e8dcd6b912e4c9de171fc6f1140d3083e523795bd5af7696.png)
+[Contexto 7](../../assets/originals/87a48b79bd04e12cdef262fecbe42e4bd056550a461f8f5a137a99d436c4e230.png)
+[Contexto 8](../../assets/originals/0e72230210db28bf7d2ed0ae9ec1cb51f9654847fde874168d69b28db4bd7c40.png)
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/a94c6132369477d4abd227ee4acd66d233e891b6feb13368a1452f2dcb680294.png)
+
+```text
+Bermudo, [2026.12.11 12:11]
+[ Foto ]
+
+Sara, [2026.12.11 12:11]
+[ Foto ]
+
+Bruno, [2026.12.11 12:12]
+[ Foto ]
+
+MI, [2026.12.11 12:12]
+[ Foto ]
+
+Rodrigues, [2026.12.11 12:13]
+Logo segunda não conta certo? São 72 horas de dias úteis
+
+Cátia, [2026.12.11 12:13]
+[ Foto ]
+
+Violeta, [2026.12.11 12:15]
+porque não conta?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e72230210db28bf7d2ed0ae9ec1cb51f9654847fde874168d69b28db4bd7c40.png)
+[Contexto 2](../../assets/originals/f706c6a1b225f45f12a46b8deaccc22e4885913bd1625eb5beda185aba53c3b9.png)
+[Contexto 3](../../assets/originals/1bcd4a34d854a3c1be8635ac168d2c7c12d46ecde864b5f8fcaba475a82b6cff.png)
+[Contexto 4](../../assets/originals/b297c8ffc5c791d2a5f1432f71406ba9d41243c65b544c1b73bf82290967d831.png)
+[Contexto 5](../../assets/originals/2f1a124a740742a38bd19d77872cd3317a1a1d3cda7bee51ff8d7c3583e30cef.png)
+[Contexto 6](../../assets/originals/6b9062ebea25bdcb8b5fac168c5f39ac0d2c72e5c1e50a0f2110c2bfcedfabea.png)
+[Contexto 7](../../assets/originals/7570ed0aadc972e5a7a41251651f31f2823c465c81b5960a9e7c52c9c068a8b3.png)
+[Contexto 8](../../assets/originals/a94c6132369477d4abd227ee4acd66d233e891b6feb13368a1452f2dcb680294.png)
+
