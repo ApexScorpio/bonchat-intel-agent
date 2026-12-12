@@ -1,0 +1,36 @@
+{
+  "raw_text": "JE Castanheira, [2026.12.11 12:00]\r\n[ Foto ]\r\n\r\njoao Dakosta, [2026.12.11 12:01]\r\n[ Foto ]",
+  "raw_sha256": "599ff19bbddd49567a120658b185cfacae56d6c7abef7034c7a050728e7b3f78",
+  "native_headers": [
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "offset": 0
+    },
+    {
+      "author": "joao Dakosta",
+      "date": "2026-12-11",
+      "time": "12:01",
+      "offset": 48
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    597,
+    204
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:34:23.254588",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.477782899979502,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "aa77159ff3b59489b1782fdc14dd67fc4c46686847177b67a6db143388fb8d5b",
+  "block_id": "96df6c0a492a8e81166fc4239efe1b005a5c6a6021352cacf5976f2c0a9b4b1e",
+  "original_sha256": "7c5fb6c8ba627918a3770088858cb02903bb97cde0f3571d725d03ef2c72f56f",
+  "context_image": "knowledge_base/assets/originals/7c5fb6c8ba627918a3770088858cb02903bb97cde0f3571d725d03ef2c72f56f.png",
+  "context_image_kind": "conversation_screenshot"
+}

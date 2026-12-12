@@ -9735,3 +9735,237 @@ OLIM, [2026.12.11 12:01]
 [ Foto ]
 ```
 
+## Bloco 532
+
+[Imagem de contexto](../../assets/originals/d788d6f9a029195de1d722c60f9d89af06ac9e5c178d58f42b2b0e056dc4f09a.png)
+
+```text
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 12:01]
+[ Foto ]
+
+OLIM, [2026.12.11 12:01]
+[ Foto ]
+```
+
+## Bloco 533
+
+[Imagem de contexto](../../assets/originals/6b8f74c8224a25a4ecebe64c0b432eaa84c03c830c9fdbed1012e43ac0dfdd63.png)
+
+```text
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 12:01]
+[ Foto ]
+```
+
+## Bloco 534
+
+[Imagem de contexto](../../assets/originals/7c5fb6c8ba627918a3770088858cb02903bb97cde0f3571d725d03ef2c72f56f.png)
+
+```text
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 12:01]
+[ Foto ]
+```
+
+## Bloco 535
+
+[Imagem de contexto](../../assets/originals/47c81f71805df48ecd0bf73a682e982379c33b0ed6b837772f1677b7015719fd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Marquinhos95, [2026.12.11 11:58]
+Bom dia
+Vocês tiraram o bônus de boas vindas do Timi Mall?
+
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 12:01]
+[ Foto ]
+```
+
+## Bloco 536
+
+[Imagem de contexto](../../assets/originals/e11b8c4ec2ce5b3f8159954a5451dcfdcd531904f5110353288f157323479272.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+TIMI Mall — Administrador, [2026.12.11 11:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Marquinhos95, [2026.12.11 11:58]
+Bom dia
+Vocês tiraram o bônus de boas vindas do Timi Mall?
+
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+```
+
+## Bloco 537
+
+[Imagem de contexto](../../assets/originals/62a1306708b26aa718fea16c8f7d5d1e7f183e011f6502e74ffc874b8c46d329.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+TIMI Mall — Administrador, [2026.12.11 11:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Marquinhos95, [2026.12.11 11:58]
+Bom dia
+Vocês tiraram o bônus de boas vindas do Timi Mall?
+
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+```
+
+## Bloco 538
+
+[Imagem de contexto](../../assets/originals/0e7bc8d011b2b26f7a24d388fbd5c463d6a2fc5c0d2fef0c2d140ac3b84ad88b.png)
+
+```text
+Othão, [2026.12.11 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+TIMI Mall — Administrador, [2026.12.11 11:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 539
+
+[Imagem de contexto](../../assets/originals/3e3d4ed24d880b7037a4c4ce3ef9aa3486193e45bab2d67a3a0f411304f2b9f5.png)
+
+```text
+Othão, [2026.12.11 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+TIMI Mall — Administrador, [2026.12.11 11:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 540
+
+[Imagem de contexto](../../assets/originals/a1a49c6b5dcb6b314761e40b44c017b6ee55275ef4f800e35645ffa7c6dc1c13.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 11:48]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Paulo formiga, [2026.12.11 11:50]
+alguem me pode esclarecer
+
+Othão, [2026.12.11 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+```
+
