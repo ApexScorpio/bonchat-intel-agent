@@ -1822,3 +1822,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d0e29b5ef901779c55fa2227ca81d7f07372c50073e23a81661e3e68794d1520.png)
 [Contexto 8](../../assets/originals/f5aa24b191ff509d295ea88f15de577599bd6916c1ca187574876430fe2445c4.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/278225918627e430dec8b4c32ca273e50229b2b55080c2aedb441e4e74fe6f04.png)
+
+```text
+Barbara, [2026.12.11 20:42]
+Parabéns aos vendedores
+
+michael, [2026.12.11 20:42]
+Ainda não foi desta
+
+Alexandre, [2026.12.11 20:42]
+Não
+
+michael, [2026.12.11 20:42]
+E com dois números
+
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+
+Heverton, [2026.12.11 20:43]
+156*
+
+Ana Silva, [2026.12.11 20:43]
+nada... Parabéns aos que foram sorteados!
+
+Heverton, [2026.12.11 20:43]
+kkkk
+
+marcelo vieira, [2026.12.11 20:43]
+Com 2 números e não calhou nada
+
+Heverton, [2026.12.11 20:43]
+poxa vida
+
+Esteves, [2026.12.11 20:43]
+Parabéns aos vencedores
+
+dudu, [2026.12.11 20:43]
+parabens aos vencedores
+
+Reginaldo Junior, [2026.12.11 20:43]
+também não vejo direito, mesmo baixando
+
+Alessandro, [2026.12.11 20:43]
+parabéns
+
+TIMI-Jonathan, [2026.12.11 20:43]
+Vamos todos dar uma salva de palmas calorosa para felicitar todos os sortudos premiados desta noite! 👏🎉
+
+Fatima Carvalho, [2026.12.11 20:43]
+E mesmo assim roda da sorte😊
+
+CelinaG, [2026.12.11 20:44]
+👏👏👏👏
+
+Teixeira, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Ruan, [2026.12.11 20:44]
+👏👏👏👏👏👏👏
+
+Silva, [2026.12.11 20:44]
+🙏👏
+
+Simão, [2026.12.11 20:44]
+👏👏👏👏
+
+calais, [2026.12.11 20:44]
+🥳🥳🥳
+
+Jhonatan, [2026.12.11 20:44]
+parabéns aos sortudos
+
+Alex, [2026.12.11 20:44]
+👏👏👏👏👏👏
+
+Suzana Dos Anjos Rodrigues, [2026.12.11 20:44]
+👏👏👏👏
+
+Alicia, [2026.12.11 20:44]
+👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾
+
+Alessandro, [2026.12.11 20:44]
+👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Costa, [2026.12.11 20:44]
+👏👏
+
+Hernâni, [2026.12.11 20:44]
+👏
+
+Tavares, [2026.12.11 20:44]
+👏👏👏👏
+
+Ju Oliveira, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Jhonatan, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Tiago Jorge, [2026.12.11 20:44]
+👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:44]
+🫶 parabéns aos vencedores 🫶🏻
+
+Suzana Alcantara, [2026.12.11 20:44]
+Parabéns a todos os colegas que foram premiados
+
+Carvalho etc, [2026.12.11 20:44]
+👏🏿👏🏿👏🏿
+
+Gisele, [2026.12.11 20:44]
+Parabéns aos ganhadores!!! 👏👏👏
+
+Telmo, [2026.12.11 20:44]
+👏👏👏
+
+Alis, [2026.12.11 20:44]
+👏👏👏👏👏
+
+Paulo, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Júlio, [2026.12.11 20:44]
+👏
+
+Gonçalo, [2026.12.11 20:44]
+👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5aa24b191ff509d295ea88f15de577599bd6916c1ca187574876430fe2445c4.png)
+[Contexto 2](../../assets/originals/2f95d60e863186921f30b196c790e7796d8f4deaf370c17de9a7275e3144479f.png)
+[Contexto 3](../../assets/originals/a0b1d75cd3cec8c5eb8e20dae148d380d33c94803e450d8446c2bb265a12e5e2.png)
+[Contexto 4](../../assets/originals/c66eabfe00bc1463aa26b9ec93312f3ef126652620d64b7fccd317c983d0d0b3.png)
+[Contexto 5](../../assets/originals/a28add5a96b8a194c924d47087df06345e553487ec0897010ec03508f5a45ed3.png)
+[Contexto 6](../../assets/originals/134aa2854b65c65b03e9758d356570c0effb9bfefbcfd628a19a5aa6b4cd87df.png)
+[Contexto 7](../../assets/originals/6eb944d2f4867b1fbac6518184bd5b8765af97a1df46662b8b7485182229aadf.png)
+[Contexto 8](../../assets/originals/278225918627e430dec8b4c32ca273e50229b2b55080c2aedb441e4e74fe6f04.png)
+
