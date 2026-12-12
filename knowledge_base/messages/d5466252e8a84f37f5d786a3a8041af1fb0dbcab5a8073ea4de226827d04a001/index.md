@@ -2663,3 +2663,248 @@ Reginaldo Junior, [2026.12.11 20:43]
 também não vejo direito, mesmo baixando
 ```
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/80682a39a40d3d56412b05c8526c03f0a8e24ffabd2ef8882cea62dccf29fb7a.png)
+
+```text
+António Freitas, [2026.12.11 20:42]
+quais foram os números
+
+Heverton, [2026.12.11 20:42]
+146 sou eu!
+
+Barbara, [2026.12.11 20:42]
+Parabéns aos vendedores
+
+michael, [2026.12.11 20:42]
+Ainda não foi desta
+
+Alexandre, [2026.12.11 20:42]
+Não
+
+michael, [2026.12.11 20:42]
+E com dois números
+
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+
+Heverton, [2026.12.11 20:43]
+156*
+
+Ana Silva, [2026.12.11 20:43]
+nada... Parabéns aos que foram sorteados!
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/79d1a66cf3da24c089f64453df3353c2eb9e6b7fb55614c6da37edbbb847ebdc.png)
+
+```text
+Pereira, [2026.12.11 20:42]
+Verdade
+
+Ferr.:, [2026.12.11 20:42]
+Parabéns
+
+Teixeira, [2026.12.11 20:42]
+Ainda não
+
+Fatima Carvalho, [2026.12.11 20:42]
+Não goi desta sera na próxima 🤪🤪🤪
+
+Nelson Sousa, [2026.12.11 20:42]
+😱 e eu sou o 11 no próximo sorteio 😂😂😂
+
+António Freitas, [2026.12.11 20:42]
+quais foram os números
+
+Heverton, [2026.12.11 20:42]
+146 sou eu!
+
+Barbara, [2026.12.11 20:42]
+Parabéns aos vendedores
+
+michael, [2026.12.11 20:42]
+Ainda não foi desta
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/9965dbd39010e4d95bcda6937d9456d7902807ff2aa8a45cbe20833d86bff18e.png)
+
+```text
+Jessé, [2026.12.11 20:41]
+parabéns!
+
+Fernando Domingos, [2026.12.11 20:41]
+eu passei a agente junior.
+
+stanley alberto, [2026.12.11 20:41]
+E verdad
+
+Diana, [2026.12.11 20:41]
+parabéns
+
+Pereira, [2026.12.11 20:42]
+Verdade
+
+Ferr.:, [2026.12.11 20:42]
+Parabéns
+
+Teixeira, [2026.12.11 20:42]
+Ainda não
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/b6e4d388cd10c230a28afe9cd3f0328f3a2e9a3a4a2b4e0f27c217f58e1693ba.png)
+
+```text
+Alicia, [2026.12.11 20:41]
+Parabéns a todos ganhadores
+
+paty, [2026.12.11 20:41]
+como saber quem ganhou o prêmio
+
+Leituga, [2026.12.11 20:41]
+Parabéns a quem ganhou
+
+CelinaG, [2026.12.11 20:41]
+Obrigado 🙂👋🏻
+
+Adriele, [2026.12.11 20:41]
+parabéns ganhadores
+
+Costalonga, [2026.12.11 20:41]
+Obrigada e parabéns a todos os vencedores
+
+Jessé, [2026.12.11 20:41]
+parabéns!
+
+Fernando Domingos, [2026.12.11 20:41]
+eu passei a agente junior.
+
+stanley alberto, [2026.12.11 20:41]
+E verdad
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/d6e991d35a4e7e1f27fb551bb42cbcd0b649b3b074ee2a275555bc7011deecbb.png)
+
+```text
+paloma, [2026.12.11 20:41]
+873 é o meu!
+
+Costalonga, [2026.12.11 20:41]
+nunca sai numero pequena.... 😭
+
+Costalonga, [2026.12.11 20:41]
+pequeno**
+
+Nelson Sousa, [2026.12.11 20:41]
+baixe a imagem, vá na galeria e aumente
+
+lidia, [2026.12.11 20:41]
+obrigada pela reunião Jonathan
+
+Irlla Magalhães, [2026.12.11 20:41]
+parabéns aos vencedores
+
+Alicia, [2026.12.11 20:41]
+Parabéns a todos ganhadores
+
+paty, [2026.12.11 20:41]
+como saber quem ganhou o prêmio
+
+Leituga, [2026.12.11 20:41]
+Parabéns a quem ganhou
+
+CelinaG, [2026.12.11 20:41]
+Obrigado 🙂👋🏻
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/47a2c2144ca8eed97bd56865c305962677bb5fd254936778b8f59a5e83cff86a.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+
+Costalonga, [2026.12.11 20:41]
+nunca sai numero pequena.... 😭
+
+Costalonga, [2026.12.11 20:41]
+pequeno**
+
+Nelson Sousa, [2026.12.11 20:41]
+baixe a imagem, vá na galeria e aumente
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/280aa5b2c5b1a54b161e09ca6db7e9d5cf6f6075706cd8e34661e85853427952.png)
+
+```text
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+
+Costalonga, [2026.12.11 20:41]
+nunca sai numero pequena.... 😭
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/342cf5a05d9941f45ae407559dab06aafc3c4be2b96f893a89adc6b0697a0ade.png)
+
+```text
+Fabiano, [2026.12.11 20:40]
+parabéns aos vencedores
+
+Pedro Valente, [2026.12.11 20:40]
+😎
+
+lidia, [2026.12.11 20:40]
+Ainda não
+
+kadu, [2026.12.11 20:40]
+Parabens aos vencedores
+
+MJSilva, [2026.12.11 20:40]
+Reunião motivadora, para nunca nos esquecermos dos nossos compromissos, das nossas obrigações e que temos sempre o apoio do Director e dos nossos gestores.
+
+Passei 1 agente a Júnior e quase a completar o 2.
+
+Objetivo grande até 2027 🤞🙏
+
+TIMI-Jonathan, [2026.12.11 20:40]
+[ Foto ]
+```
+
