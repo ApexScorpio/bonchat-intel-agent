@@ -141,3 +141,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/608a4dd685032af7224dbd4c8a55f66ad7595c0855c9a33656b1f696a68ce360.png)
 [Contexto 8](../../assets/originals/ddaeae3ba3be739a8b34c9738eef386b93c15ca363a82b100268cb8059c9a8ac.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/88ce9fd7df4694d70eb074e13b3568fe6ecd9ee5d9519488295350b93d193197.png)
+
+```text
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+📌📌📌Por favor, todos os parceiros verifiquem as vossas contas e confirmem se receberam os fundos ontem à noite. Se já chegaram, partilhem uma captura de ecrã no grupo, para que mais parceiros possam testemunhar em conjunto a chegada real dos fundos. Agradecemos a colaboração de todos!
+
+Ailine, [2026.12.12 11:35]
+qual o condigo de hoje
+
+Junior, [2026.12.12 11:36]
+sábado e domingo e feriado nao tem condigo de acesso
+
+Carlos, [2026.12.12 11:36]
+[ Foto ]
+
+Carlos, [2026.12.12 11:36]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.12 11:37]
+[ Foto ]
+
+TIMI, [2026.12.12 11:37]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+Maria, [2026.12.12 11:38]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 11:41]
+bom dia a todos.
+ontem teve a primeira reunião da TIMI em Belém do Pará. 
+parabéns para o Wellington e Rafael Reis os líderes da TIMI aqui em Belém do Pará pela reunião e pela coordenação. Obrigado por me adicionar a seleta equipe TIMI.
+JUNTOS SOMOS MAIS FORTES
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f7e9fe4e7409ac3ea2163a59c58cc84684b523f65472d2a42359bdef33314d4.png)
+[Contexto 2](../../assets/originals/2bdb5ab88b9587bbca3ddd5de023b852bd90f0c4d5d0eea79a8c3c2c42dea887.png)
+[Contexto 3](../../assets/originals/2f97c8eb70b487cd60cb971857dd4d14a1b10d3677cf11c010a67ea5ce6208ef.png)
+[Contexto 4](../../assets/originals/5701e5cc968429af4ceeb8c36af89c17838befb8930e5821b79e18e133b3dcff.png)
+[Contexto 5](../../assets/originals/a4cbb282f1e431c1a3d9b582055f11033e81eb129ccb306b8947e7f3dd5bd0c2.png)
+[Contexto 6](../../assets/originals/51684055913f555777995e316d869363c03fde10acb48febb1be21573fbf5934.png)
+[Contexto 7](../../assets/originals/d07ba35f04513631bebcf929aa2608f542490fdc9eeedfd022bc805d9dc649ab.png)
+[Contexto 8](../../assets/originals/88ce9fd7df4694d70eb074e13b3568fe6ecd9ee5d9519488295350b93d193197.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f7acc74896b845324f01d864b6ddda6889540687a636bf9a2e9de585e20ba026.png)
+
+```text
+Carlos, [2026.12.12 11:31]
+[ Foto ]
+
+Carlos, [2026.12.12 11:32]
+Convidei um colega para experimentar o dispositivo T4 durante 3 dias. No fim, ele pediu-me para o ajudar a comprar o dispositivo T5, mas não tinha USDT suficiente. Emprestei-lhe 1.000 USDT para comprar o dispositivo T5 e, por isso, também recebi 405 USDT de recompensa pela comissão de convite.
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+📌📌📌Por favor, todos os parceiros verifiquem as vossas contas e confirmem se receberam os fundos ontem à noite. Se já chegaram, partilhem uma captura de ecrã no grupo, para que mais parceiros possam testemunhar em conjunto a chegada real dos fundos. Agradecemos a colaboração de todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88ce9fd7df4694d70eb074e13b3568fe6ecd9ee5d9519488295350b93d193197.png)
+[Contexto 2](../../assets/originals/024a3b4b5764e20fe7dfa7d7f5b0945da04bfad3524c879ee925af7bdfad03d5.png)
+[Contexto 3](../../assets/originals/7de347714205d1fa5a0dbc46f22fc8ebb730e52528c032e2b58fce8d3aac01fd.png)
+[Contexto 4](../../assets/originals/5bcede614d96e27fd9149bc8c04a286101c3607e33f05a0d6ebca29fc3511eec.png)
+[Contexto 5](../../assets/originals/bbd4607ae19191d0c9273bce15abb6b21fe220aa2d4d07b88f9cbc18ff7c9e2a.png)
+[Contexto 6](../../assets/originals/52737688e5d92e2440e318d382592de84ca6372946a415299cde79a0ba1882b0.png)
+[Contexto 7](../../assets/originals/e3bb6f713f025f7de9ba00007f78f43abcf6047bdf9376b2c03f4d7e074a4e80.png)
+[Contexto 8](../../assets/originals/f7acc74896b845324f01d864b6ddda6889540687a636bf9a2e9de585e20ba026.png)
+
