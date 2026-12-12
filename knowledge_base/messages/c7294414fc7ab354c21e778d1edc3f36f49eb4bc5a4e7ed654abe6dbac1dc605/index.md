@@ -10642,3 +10642,194 @@ Jvieira - Assistente, [2026.12.11 11:04]
 [ Foto ]
 ```
 
+## Bloco 576
+
+[Imagem de contexto](../../assets/originals/a980924549aa611fcb94dc8b07d3153b89708c80fdfaa4a393c62560febd0797.png)
+
+```text
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.11 11:04]
+[ Foto ]
+```
+
+## Bloco 577
+
+[Imagem de contexto](../../assets/originals/6f2b640cea0836d85a0cb977dc89e55a7344919b7bdee24330908899a5a923a0.png)
+
+```text
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+```
+
+## Bloco 578
+
+[Imagem de contexto](../../assets/originals/1650250a1c0163b91e48bf4e087194d125c5eedbcd26059d0adb00560317a218.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 11:02]
+[ Foto ]
+```
+
+## Bloco 579
+
+[Imagem de contexto](../../assets/originals/1645ebe7eacccfa7096ba3e832d683393a833c65865538ca6ab31fd34057c7e3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+```
+
+## Bloco 580
+
+[Imagem de contexto](../../assets/originals/f0803b788232aaa5d5eefc0d8ad305e64e9a7e727ca93bf5ae38bb21cb0e95e8.png)
+
+```text
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+
+Torcato, [2026.12.11 11:01]
+[ Foto ]
+```
+
+## Bloco 581
+
+[Imagem de contexto](../../assets/originals/49abd0bfc759efc53d104b3241851fa641f3beeb82a34fbe647108dd6900ba1e.png)
+
+```text
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+joao Dakosta, [2026.12.11 11:01]
+Já estou preparado. E tu???
+```
+
+## Bloco 582
+
+[Imagem de contexto](../../assets/originals/ee07fe067c63f896bfeb2fc890af2634d8e0bc22e289157878a17574558eaa75.png)
+
+```text
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+O meu levantamento na TIMI MALL 👍
+
+TIMI Mall — Administrador, [2026.12.11 10:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 583
+
+[Imagem de contexto](../../assets/originals/de726a65ab0140a419fb1ed4028aa93a5341590a89049d66be64e4ded506d016.png)
+
+```text
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+```
+
+## Bloco 584
+
+[Imagem de contexto](../../assets/originals/a033c7937e06230b4fd70582bf9f3ee7e432236779ebf9f135e19f556a715cc7.png)
+
+```text
+Anikk, [2026.12.11 10:49]
+[ Foto ]
+
+Telmó, [2026.12.11 10:50]
+[ Foto ]
+```
+
