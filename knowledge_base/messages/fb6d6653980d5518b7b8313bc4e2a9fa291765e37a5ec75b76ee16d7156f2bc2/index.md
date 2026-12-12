@@ -433,3 +433,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dc6113fbe5dee9dbe2fe22b567dcb9ac36a594deeb09091af5a14254fad3c144.png)
 [Contexto 8](../../assets/originals/07267c32a393edd90befbae26c88d41acb550681f9001811b5a36eff11322918.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/8908f18952ca1278641b113253b79bdd029f4c9791265a9da089af870903d7fa.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07267c32a393edd90befbae26c88d41acb550681f9001811b5a36eff11322918.png)
+[Contexto 2](../../assets/originals/ac4321aed144e2921ed9677dc9711c073b12f4b45e3eefd7bd9bcca4eb660677.png)
+[Contexto 3](../../assets/originals/82c886dde5abaaed1cc2bc1c954635f68b83868d105425beb5f5ce24af294cc9.png)
+[Contexto 4](../../assets/originals/f7ca3f65490fcb40b5500047433280c7dc59dcc94476f35c915c0ebf4db9eb13.png)
+[Contexto 5](../../assets/originals/1dc8fc2c2c4700a984b44bad1bf7ccd128641b4d496ba008a79a5127a06f98fb.png)
+[Contexto 6](../../assets/originals/7cd094e59949d956d2b611e27a001d315bd88e0ad501ac6edc3cf81304c65e42.png)
+[Contexto 7](../../assets/originals/265dd9b38e39ed12616da69ad453bede6d085b30e2277c81f16b640ae40c67a7.png)
+[Contexto 8](../../assets/originals/8908f18952ca1278641b113253b79bdd029f4c9791265a9da089af870903d7fa.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/e40f75e3422132082073aac247d6852310d48d6fd53e757819f2d175361e9932.png)
+
+```text
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+
+Andrade, [2026.12.11 21:31]
+Estou na região de Lisboa
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2953d0de09beaedfc8560add7797fa55df911d677a802100a7db43b9433f8bd.png)
+[Contexto 2](../../assets/originals/5230b835330e4e19b4f55d15d810675cdef6790812c24ac032b25c181d22d61d.png)
+[Contexto 3](../../assets/originals/fa7d183236695f88003f7f1a9983357364a962e4b95b65c47dd1f5dea2e61bf4.png)
+[Contexto 4](../../assets/originals/55bf5fa29e2fba6c9d472c0aa96eaf4748b2aaaf085d634af42559ea6be48e73.png)
+[Contexto 5](../../assets/originals/45e6dcc4ebca28c7576161b64c5ffcde55fa123c5520bbaa0df851accef0297c.png)
+[Contexto 6](../../assets/originals/1e1568eed1b4b652f0f349f64553298546df4c48517a7cf4b6329fa9db6915a2.png)
+[Contexto 7](../../assets/originals/9e45f2480844fd0900907f5307b2398e94a020a78c73a897537fd5b7b47464ef.png)
+[Contexto 8](../../assets/originals/e40f75e3422132082073aac247d6852310d48d6fd53e757819f2d175361e9932.png)
+
