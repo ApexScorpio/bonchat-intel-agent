@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T00:43:55.768904",
+  "at": "2026-12-12T00:45:23.749637",
   "mode": "text_only",
   "shift": "TESTE REAL DIA 11 (sobreposicao corrigida)",
   "target_date": "2026-12-11",
@@ -112,14 +112,13 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "4bd98e665d47d4803ba3f4be723719e2d8d66fb43f16e1565598f61380e828a9",
-      "frames": 11,
-      "native_blocks": 11,
+      "frames": 19,
+      "native_blocks": 19,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SEARCH_FOCUS_NOT_CONFIRMED"
+      "native_text_complete": false
     },
     "TIMI-68": {
       "complete": false,
@@ -156,11 +155,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 302,
-    "native_copy_seconds": 1571.199,
+    "native_copy_calls": 303,
+    "native_copy_seconds": 1575.871,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2268.36
+    "elapsed_seconds": 2356.328
   },
   "purpose": "open_calendar_day_test",
   "scope_id": "2026-12-11T22:30:58.989159",
@@ -824,7 +823,7 @@
     {
       "scan_key": "4bd98e665d47d4803ba3f4be723719e2d8d66fb43f16e1565598f61380e828a9",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 18,
+      "frames": 19,
       "captured_at": "2026-12-11T23:51:38.663869"
     },
     {
