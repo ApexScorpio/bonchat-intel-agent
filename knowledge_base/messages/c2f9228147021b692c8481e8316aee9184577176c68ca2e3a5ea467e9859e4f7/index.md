@@ -6278,3 +6278,167 @@ lidia, [2026.12.11 20:14]
 não
 ```
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/c3466a1ea78b25bb6318d7b9aee7802ded0b469054cb0fc8704ab55062aa9e90.png)
+
+```text
+odete fugareu, [2026.12.11 20:14]
+nao
+
+Marco, [2026.12.11 20:14]
+não
+
+Cristiana Calixto, [2026.12.11 20:14]
+nao
+
+Fabinhosp, [2026.12.11 20:14]
+Não
+
+António, [2026.12.11 20:14]
+nao
+
+Costinha, [2026.12.11 20:14]
+não
+
+Alexandre Souza - Brasil, [2026.12.11 20:14]
+nao
+
+Simão, [2026.12.11 20:14]
+não
+
+mucaji, [2026.12.11 20:14]
+não
+
+Andréia Sousa, [2026.12.11 20:14]
+Não
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/63573fcc2609a1268081687b1a4dacb427f1dd43b7eb366f96f56130787d8801.png)
+
+```text
+Daisy, [2026.12.11 20:14]
+Não
+
+Irlla Magalhães, [2026.12.11 20:14]
+não
+
+Alicia, [2026.12.11 20:14]
+Impossível
+
+Susana leal Assistente, [2026.12.11 20:14]
+não
+
+ritha, [2026.12.11 20:14]
+não
+
+Débora, [2026.12.11 20:14]
+nao
+
+odete fugareu, [2026.12.11 20:14]
+nao
+
+Marco, [2026.12.11 20:14]
+não
+
+Cristiana Calixto, [2026.12.11 20:14]
+nao
+
+Fabinhosp, [2026.12.11 20:14]
+Não
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/ae071a6ec221925124744ea0d657a60c86b6c864511a4058d51f00eb690173dc.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:14]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Herson Loth, [2026.12.11 20:14]
+Não
+
+Ramos, [2026.12.11 20:14]
+não
+
+Sónia Leal, [2026.12.11 20:14]
+Não
+
+Daisy, [2026.12.11 20:14]
+Não
+
+Irlla Magalhães, [2026.12.11 20:14]
+não
+
+Alicia, [2026.12.11 20:14]
+Impossível
+
+Susana leal Assistente, [2026.12.11 20:14]
+não
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/0ff21526441020cb80adfd5c2baa79e6cfbd4f52d989232c49e5d75a9ee6ea44.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:12]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Considero que uma das razões mais importantes é a proatividade.
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Se o gestor não o contactar, ele não age.
+Se o gestor não o lembrar, ele não transmite.
+Se os membros da equipa não o procurarem, ele não procura ativamente saber como estão os membros da equipa.
+
+TIMI-Jonathan, [2026.12.11 20:14]
+Todos acham que este tipo de gestão consegue formar uma equipa excelente?
+
+Herson Loth, [2026.12.11 20:14]
+Não
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/78c2cbde523edf8f052c374cace2197ac5d6a7d138cbbff0b105c5bba21379f0.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:11]
+Se em todas as reuniões sou eu a falar e vocês a ouvir, e em todas as vezes é o gestor a organizar e vocês a responder, mas depois da reunião não há qualquer ação concreta, então qual é o sentido de realizarmos as reuniões?
+
+TIMI-Jonathan, [2026.12.11 20:12]
+O valor de uma reunião não está em quanto compreendeste, mas em quanto realmente aplicaste depois de a reunião terminar.
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Espero que cada agente consiga criar o hábito de fazer revisões.
+O que foi feito bem, continuem a manter; o que ficou aquém, melhorem atempadamente; quando encontrarem problemas que não conseguem resolver, procurem proativamente a ajuda do gestor.
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Parte II: Passar da gestão passiva para a gestão ativa
+
+TIMI-Jonathan, [2026.12.11 20:12]
+Recentemente, tenho pensado numa questão: porque é que algumas equipas de agentes conseguem desenvolver-se continuamente, enquanto outras ficam paradas no mesmo lugar durante muito tempo?
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Considero que uma das razões mais importantes é a proatividade.
+
+TIMI-Jonathan, [2026.12.11 20:13]
+Alguns agentes procuram todos os dias saber ativamente como estão os membros da equipa, ajudam ativamente os membros a resolver problemas e aprendem ativamente novos métodos com o gestor. Outros agentes só se lembram de que têm uma equipa para gerir quando o gestor os contacta e lhes atribui tarefas.
+```
+
