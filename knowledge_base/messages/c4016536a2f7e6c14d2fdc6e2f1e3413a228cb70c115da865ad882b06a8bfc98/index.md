@@ -365,3 +365,193 @@ Theodore, [2026.12.11 21:04]
 https://youtube.com/live/U2oxvrASRCI?feature=share
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/433b9d954c7165c9af4a4e5cb2e25ad219a75f6460951f1ba012ae01afd36a71.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+
+Theodore, [2026.12.11 21:04]
+2026 está quase a terminar e 2027 está quase a chegar. Espero que todos entrem em 2027 com uma equipa mais madura, com mais capacidade de execução e mais coesa.
+
+Theodore, [2026.12.11 21:04]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+Theodore, [2026.12.11 21:04]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+
+Theodore, [2026.12.11 21:04]
+A propósito, a MALL lançou um produto com benefícios. Todos já viram este produto?
+
+Já compraste ou ainda não compraste?
+
+Theodore, [2026.12.11 21:04]
+Investe 600 USDT e, ao fim de 15 dias, podes levantar 808,1 USDT.
+
+Theodore, [2026.12.11 21:04]
+Este produto com benefícios, eu pessoalmente apoio fortemente que todos o comprem.
+
+Theodore, [2026.12.11 21:04]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/6565920fe32d76ea56efac33ece8c4fbec5e5425f949dbd7adee46d88aa952aa.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Os objetivos determinam a tua direção, as ações determinam o teu progresso e a capacidade de execução determina os teus resultados.
+
+Theodore, [2026.12.11 21:04]
+Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
+
+Theodore, [2026.12.11 21:04]
+Espero que não sejais apenas agentes da TIMI, mas também exemplos em quem os membros da equipa possam confiar e que possam seguir.
+
+Theodore, [2026.12.11 21:04]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+
+Theodore, [2026.12.11 21:04]
+2026 está quase a terminar e 2027 está quase a chegar. Espero que todos entrem em 2027 com uma equipa mais madura, com mais capacidade de execução e mais coesa.
+
+Theodore, [2026.12.11 21:04]
+Não deixes que o teu nível de agente avance enquanto a tua capacidade de gestão fica parada no mesmo lugar.
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/a429b9458c9b45a4cf6710c3169c1b3c006447e6d4adb0de8cd23d463998910f.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Quinto, no próximo recebimento do salário, reportar ao gestor os resultados efetivamente alcançados.
+
+Theodore, [2026.12.11 21:04]
+Espero que os objetivos que todos definirem deixem de ser apenas um número e passem a ter métodos de execução claros, ações concretas e resultados que possam ser verificados.
+
+Theodore, [2026.12.11 21:04]
+Não digas todos os dias a ti próprio: quero ser promovido, quero desenvolver a equipa, quero aumentar o rendimento.
+
+Deverias antes perguntar-te: para alcançar estes objetivos, o que fiz hoje concretamente?
+
+Theodore, [2026.12.11 21:04]
+Os objetivos determinam a tua direção, as ações determinam o teu progresso e a capacidade de execução determina os teus resultados.
+
+Theodore, [2026.12.11 21:04]
+Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
+
+Theodore, [2026.12.11 21:04]
+Espero que não sejais apenas agentes da TIMI, mas também exemplos em quem os membros da equipa possam confiar e que possam seguir.
+
+Theodore, [2026.12.11 21:04]
+Quando os membros da equipa enfrentarem dificuldades, conseguirem lembrar-se de ti.
+Quando os membros da equipa precisarem de aprender, conseguires ensiná-los.
+Quando os membros da equipa não tiverem direção, conseguires ajudá-los a encontrá-la.
+Quando os membros da equipa alcançarem resultados, conseguires sentir orgulho por eles.
+É este o verdadeiro valor que um líder de equipa deve possuir.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/8ee0330b3afa1bcef6a5e14eb8df888acee55d4084a6a1fbee42d4dce1e96b0d.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Primeiro, verificar o progresso da concretização da meta-desafio de dezembro.
+
+Theodore, [2026.12.11 21:04]
+Segundo, definir os membros da equipa que precisam de formação prioritária nos próximos 10 dias.
+
+Theodore, [2026.12.11 21:04]
+Terceiro, definir para cada membro em formação prioritária um plano concreto de aprendizagem e ação.
+
+Theodore, [2026.12.11 21:04]
+Quarto, transmitir atempadamente aos membros da equipa as políticas mais recentes da empresa, a dinâmica do mercado e as informações sobre as atividades de produtos da MALL, ajudando-os a compreender bem o negócio relacionado.
+
+Theodore, [2026.12.11 21:04]
+Quinto, no próximo recebimento do salário, reportar ao gestor os resultados efetivamente alcançados.
+
+Theodore, [2026.12.11 21:04]
+Espero que os objetivos que todos definirem deixem de ser apenas um número e passem a ter métodos de execução claros, ações concretas e resultados que possam ser verificados.
+
+Theodore, [2026.12.11 21:04]
+Não digas todos os dias a ti próprio: quero ser promovido, quero desenvolver a equipa, quero aumentar o rendimento.
+
+Deverias antes perguntar-te: para alcançar estes objetivos, o que fiz hoje concretamente?
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/128e03101b82cd48a8a109c78fd676329347aa65d7d8e86c3f32c222f7e0ffa3.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Na última reunião, pedi a cada agente que definisse para si próprio uma meta-desafio para dezembro.
+
+Theodore, [2026.12.11 21:04]
+Agora, já passou um terço do mês de dezembro.
+
+Quanto do teu objetivo já foi cumprido?
+Quão longe estás da próxima promoção a agente?
+Que progressos alcançaram os agentes que planeaste formar?
+Se o teu objetivo ainda não foi cumprido, o que planeias fazer nos próximos 20 dias?
+
+Theodore, [2026.12.11 21:04]
+Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
+
+Theodore, [2026.12.11 21:04]
+Primeiro, verificar o progresso da concretização da meta-desafio de dezembro.
+
+Theodore, [2026.12.11 21:04]
+Segundo, definir os membros da equipa que precisam de formação prioritária nos próximos 10 dias.
+
+Theodore, [2026.12.11 21:04]
+Terceiro, definir para cada membro em formação prioritária um plano concreto de aprendizagem e ação.
+
+Theodore, [2026.12.11 21:04]
+Quarto, transmitir atempadamente aos membros da equipa as políticas mais recentes da empresa, a dinâmica do mercado e as informações sobre as atividades de produtos da MALL, ajudando-os a compreender bem o negócio relacionado.
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/4d3c1b28fa8cfcf5b78a6eb2c8824db3fd576e38035b799da6478cdfae41d9b6.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Quando os teus 5 membros L1 forem adquirindo gradualmente a capacidade de gerir uma equipa de forma independente, a tua equipa deixará de depender apenas de ti para se desenvolver. É esta a base para que a equipa possa crescer de forma contínua.
+
+Theodore, [2026.12.11 21:04]
+Espero que, no futuro, cada agente sénior consiga formar um conjunto de líderes verdadeiramente capazes, responsáveis e aptos a trabalhar de forma independente.
+
+Theodore, [2026.12.11 21:04]
+Ser excelente por si próprio é uma capacidade; conseguir formar mais pessoas excelentes é o verdadeiro valor de um líder.
+
+Theodore, [2026.12.11 21:04]
+Hoje já é 11 de dezembro; faltam apenas 20 dias para o fim de 2026.
+
+Theodore, [2026.12.11 21:04]
+Na última reunião, pedi a cada agente que definisse para si próprio uma meta-desafio para dezembro.
+
+Theodore, [2026.12.11 21:04]
+Agora, já passou um terço do mês de dezembro.
+
+Quanto do teu objetivo já foi cumprido?
+Quão longe estás da próxima promoção a agente?
+Que progressos alcançaram os agentes que planeaste formar?
+Se o teu objetivo ainda não foi cumprido, o que planeias fazer nos próximos 20 dias?
+
+Theodore, [2026.12.11 21:04]
+Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
+```
+
