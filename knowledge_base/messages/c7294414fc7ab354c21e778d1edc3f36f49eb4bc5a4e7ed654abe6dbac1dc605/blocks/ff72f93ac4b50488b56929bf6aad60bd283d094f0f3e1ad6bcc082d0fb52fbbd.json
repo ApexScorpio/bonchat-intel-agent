@@ -1,0 +1,42 @@
+{
+  "raw_text": "Violeta, [2026.12.11 12:15]\r\nporque não conta?\r\n\r\nLucas Passos, [2026.12.11 12:15]\r\n[ Foto ]\r\n\r\nAmílcar, [2026.12.11 12:15]\r\n[ Foto ]",
+  "raw_sha256": "53a5cf26fe264cd23501632b2a79296a3123cc34202ced719f0b3b691d1a3514",
+  "native_headers": [
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "12:15",
+      "offset": 0
+    },
+    {
+      "author": "Lucas Passos",
+      "date": "2026-12-11",
+      "time": "12:15",
+      "offset": 50
+    },
+    {
+      "author": "Amílcar",
+      "date": "2026-12-11",
+      "time": "12:15",
+      "offset": 96
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    619,
+    262
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:29:45.671810",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4783484999788925,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "7b9519a08b8f115927e3668907a8c815a173a1bfc44e4f7adc5fbb437e6ba5b7",
+  "block_id": "ff72f93ac4b50488b56929bf6aad60bd283d094f0f3e1ad6bcc082d0fb52fbbd",
+  "original_sha256": "28c8d2b688f1d88971aa8971a9690d5c9c653db22b770ec489006594f3fe38f3",
+  "context_image": "knowledge_base/assets/originals/28c8d2b688f1d88971aa8971a9690d5c9c653db22b770ec489006594f3fe38f3.png",
+  "context_image_kind": "conversation_screenshot"
+}

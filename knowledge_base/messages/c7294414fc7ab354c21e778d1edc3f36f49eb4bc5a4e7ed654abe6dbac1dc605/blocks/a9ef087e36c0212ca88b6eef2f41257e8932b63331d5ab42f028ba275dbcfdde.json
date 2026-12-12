@@ -1,0 +1,48 @@
+{
+  "raw_text": "Torcato, [2026.12.11 12:15]\r\n[ Foto ]\r\n\r\nVioleta, [2026.12.11 12:16]\r\nsegunda feira tem 24h, não?\r\n\r\nRodrigues, [2026.12.11 12:16]\r\nO seu superior deve indicar lhe o endereço de convite para poder baixar a aplicação\r\n\r\nBernardo, [2026.12.11 12:17]\r\n[ Foto ]",
+  "raw_sha256": "ec2d135cb204d1cef1d12bf5c24c103980bca0cfdb5a2472755964e86bd308d3",
+  "native_headers": [
+    {
+      "author": "Torcato",
+      "date": "2026-12-11",
+      "time": "12:15",
+      "offset": 0
+    },
+    {
+      "author": "Violeta",
+      "date": "2026-12-11",
+      "time": "12:16",
+      "offset": 41
+    },
+    {
+      "author": "Rodrigues",
+      "date": "2026-12-11",
+      "time": "12:16",
+      "offset": 101
+    },
+    {
+      "author": "Bernardo",
+      "date": "2026-12-11",
+      "time": "12:17",
+      "offset": 219
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    287
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T00:28:58.514586",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.756953899981454,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "7dfca79ca3468c6241bf8de6a289f3ba53004c374b41dc382d79b74a221171a2",
+  "block_id": "a9ef087e36c0212ca88b6eef2f41257e8932b63331d5ab42f028ba275dbcfdde",
+  "original_sha256": "dd3fcf5b43eef568d3890e180230bdb876415c1286948c18d413810f5ba833f9",
+  "context_image": "knowledge_base/assets/originals/dd3fcf5b43eef568d3890e180230bdb876415c1286948c18d413810f5ba833f9.png",
+  "context_image_kind": "conversation_screenshot"
+}
