@@ -5699,3 +5699,200 @@ timiltz.com
 Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
 ```
 
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/98ee32037b3bc055ed798d9078e6656083b05611eee537a8c69fb73d30812858.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+PADRINHO, [2026.12.11 16:35]
+igual como fazes na Timi
+
+Joao Claudio P., [2026.12.11 16:37]
+E como aceder Timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+```
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/f6b0db9011d0a5ad315fe309a37de71d2e275b5c4eeb04faa5e17cb9e532a2ba.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+```
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/5c7aa41b7de68f9f44a81d5f38a63d1fcd3b602838c5e7dc99d68fc79632aeeb.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:11]
+⏰ Hora de Portugal: 20h00—21h00
+⏰ Hora de Belém, Brasil: 17h00—18h00
+
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/6db5556be6c3de15e59e5a203f34fe9b6dacb885b81e08cb8ad978bdaf87c307.png)
+
+```text
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:11]
+⏰ Hora de Portugal: 20h00—21h00
+⏰ Hora de Belém, Brasil: 17h00—18h00
+
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/0a08145ede43be59cc847495b1127f37856df890bcca8ed4bc155c642a138e1d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 15:59]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:11]
+⏰ Hora de Portugal: 20h00—21h00
+⏰ Hora de Belém, Brasil: 17h00—18h00
+
+Joao Claudio P., [2026.12.11 16:31]
+olá familia TIMI,  gostaria sabet como que pode se fazer compra na timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/b4172683b397bf647817359e52afda8eabade28796cdadd7892b7d527aeddd29.png)
+
+```text
+PADRINHO, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:11]
+⏰ Hora de Portugal: 20h00—21h00
+⏰ Hora de Belém, Brasil: 17h00—18h00
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/d7c5dfcf622e4ccbdef975f24bc0a72d0890e28f267e617fbe17094a61c0df9b.png)
+
+```text
+PADRINHO, [2026.12.11 15:56]
+Tendo a referencia hora de Portugal
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 15:59]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Victor De Avila, [2026.12.11 16:05]
+Quando os produtos são comprados, eles são mandados gratuitamente para o comprador? Chega em casa?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.11 16:10]
+você compra um produto virtual.  é um investimento! Este que está agora em alta é um produto de 600 usdc e depois de 15 dias pode levantar 800 usdc.
+```
+
