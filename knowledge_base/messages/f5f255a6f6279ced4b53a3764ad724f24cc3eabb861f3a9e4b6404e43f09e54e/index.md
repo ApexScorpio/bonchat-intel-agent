@@ -16168,3 +16168,127 @@ Theodore, [2026.12.11 00:28]
 Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
 ```
 
+## Bloco 696
+
+[Imagem de contexto](../../assets/originals/783aac54866c8ad53c6a94d76c61866e226be33de909860ced96f4cda6f67156.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 697
+
+[Imagem de contexto](../../assets/originals/ba70fe4b395e77de7de5b49116933856d6569ea05d680edc127c4560d1de64a7.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+
+Theodore, [2026.12.11 00:27]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 698
+
+[Imagem de contexto](../../assets/originals/9c10f59f0b4954825dfeef5ef9802fffc7085ed478c830386ee54ebf90a6a401.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.11 00:27]
+[ Vídeo ]
+```
+
+## Bloco 699
+
+[Imagem de contexto](../../assets/originals/ec075dc68f03941a541d12accfe3b3b39f62234cb62306458cfeab6405e702cf.png)
+
+```text
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
+## Bloco 700
+
+[Imagem de contexto](../../assets/originals/4f44c66165c7cb709dc15329c81084999ccd94dcf6f8158432c85991902a2a70.png)
+
+```text
+Andrea Bispo, [2026.12.10 23:04]
+🤣Não sei desculpem,  vou pesquisar. 🤗
+
+Theodore, [2026.12.11 00:25]
+[ Foto ]
+
+Theodore, [2026.12.11 00:25]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
