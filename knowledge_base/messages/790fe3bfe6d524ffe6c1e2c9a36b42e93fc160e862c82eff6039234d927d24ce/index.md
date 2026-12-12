@@ -7049,3 +7049,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/202af3cf5387783a754cb561f0da5dcebe94aec842ba7465ba46eb3127352c64.png)
 [Contexto 8](../../assets/originals/6655d8589ff455b73aef2f3da26597045f6961f0b7b42468e3af4503cbc66b08.png)
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/fa5e54785e0cc714dcd76695c23ca812ebfc2c4b6b02697c2ce2cb96b1a0ed6e.png)
+
+```text
+Rose e Rodrigo, [2026.12.11 13:00]
+[ Foto ]
+
+Rose e Rodrigo, [2026.12.11 13:00]
+Mais um saque realizado com Sucesso!!
+
+Felipe TIMI 🇧🇷, [2026.12.11 13:09]
+bom dia/ tarde. alguém conseguiu falar com o Theodore hoje?
+
+Felipe TIMI 🇧🇷, [2026.12.11 13:09]
+Preciso falar com ele
+
+Rhayssa, [2026.12.11 13:10]
+Sim
+
+Felipe TIMI 🇧🇷, [2026.12.11 13:11]
+Obrigado por informar
+
+João Dias, [2026.12.11 13:14]
+[ Foto ]
+
+João Dias, [2026.12.11 13:14]
+[ Foto ]
+
+duartejm@sapo.pt, [2026.12.11 13:17]
+Olá a todos, eu sou o João.
+
+Ontem, recrutei com sucesso 5 membros para a equipa e fui promovido ao estatuto "S-Elite".
+Comissões por recrutamento: 56 USDT
+Bónus de promoção (Agente Nível 1): 120 USDT
+Bónus de crescimento S-Elite: 300 USDT
+
+💰 Recompensas totais: 476 USDT!
+
+Muito obrigado ao gerente Alexei! Continuarei a dedicar-me ao máximo e a conduzir a minha equipa rumo a um crescimento ainda maior! 👏
+
+Fortunato, [2026.12.11 13:29]
+[ Foto ]
+
+Fortunato, [2026.12.11 13:29]
+Obrigado TIMI/James!
+
+Levantamento recebido!
+
+Grato 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6655d8589ff455b73aef2f3da26597045f6961f0b7b42468e3af4503cbc66b08.png)
+[Contexto 2](../../assets/originals/5afcd61d990406294bfa08e8de9f47740df3c96fae5a1c52e432b89578dff6d2.png)
+[Contexto 3](../../assets/originals/d25d546d266a5f4627fdf0450533c4fcb008c161c856cc70104a049399fb8780.png)
+[Contexto 4](../../assets/originals/2ab4cb9e63ad0d1d38c814bcb7c7e6eb9172ef3c0abf67a76e00b96c5e96bee9.png)
+[Contexto 5](../../assets/originals/ee8c18953dffcb9ebd1b654a5aefb2479f85596c2fe2b5aebd37174f82c18b02.png)
+[Contexto 6](../../assets/originals/f2f77e8dae8c8b241c85bc87941f2af6f82e5273ed6424ae49a20a9182c991df.png)
+[Contexto 7](../../assets/originals/8b0d98ce804681e6c9ac8f19e38ded99f9485e7bec8defe3ab5752715c93b6b1.png)
+[Contexto 8](../../assets/originals/fa5e54785e0cc714dcd76695c23ca812ebfc2c4b6b02697c2ce2cb96b1a0ed6e.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/7b138e2689171a45948fd2db51f2a1b9d0edd72e604bbf8aff9608709dd75de5.png)
+
+```text
+Jvieira Assistente, [2026.12.11 12:32]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.11 12:32]
+[ Foto ]
+
+TIMI, [2026.12.11 12:47]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+joao Dakosta, [2026.12.11 12:52]
+👏👏👏👏👏
+
+TIMI, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+TIMI, [2026.12.11 12:57]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Rodrigues, [2026.12.11 12:59]
+👍
+
+Rose e Rodrigo, [2026.12.11 13:00]
+[ Foto ]
+
+Rose e Rodrigo, [2026.12.11 13:00]
+Mais um saque realizado com Sucesso!!
+
+Felipe TIMI 🇧🇷, [2026.12.11 13:09]
+bom dia/ tarde. alguém conseguiu falar com o Theodore hoje?
+
+Felipe TIMI 🇧🇷, [2026.12.11 13:09]
+Preciso falar com ele
+
+Rhayssa, [2026.12.11 13:10]
+Sim
+
+Felipe TIMI 🇧🇷, [2026.12.11 13:11]
+Obrigado por informar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa5e54785e0cc714dcd76695c23ca812ebfc2c4b6b02697c2ce2cb96b1a0ed6e.png)
+[Contexto 2](../../assets/originals/14ee8139d7451c374e99574b12e1579320b1211204cd7a3761df09fbb3f5f64e.png)
+[Contexto 3](../../assets/originals/26e89819df2b502d3cb2c9270c37b4344e3962d2e9dc605e9f8096613f02e1e5.png)
+[Contexto 4](../../assets/originals/9737c66fcfe5c7d3cfeb82e951b91ed7a70b95f7fc2b9942780f79916f869bc0.png)
+[Contexto 5](../../assets/originals/76a46319c0ea0f0efd4d45ff21df6ff59ba475570574c03b4fbaab591f15f1cf.png)
+[Contexto 6](../../assets/originals/5ddbaa6c2e7b296fc625ac9c27834ae5b71770fe3189b63e6b15f42f19d21836.png)
+[Contexto 7](../../assets/originals/976f6ec572a73dc4ba7a3bcc4f5c493af2cee05028e1ce589937dcdfe2b520b1.png)
+[Contexto 8](../../assets/originals/7b138e2689171a45948fd2db51f2a1b9d0edd72e604bbf8aff9608709dd75de5.png)
+
