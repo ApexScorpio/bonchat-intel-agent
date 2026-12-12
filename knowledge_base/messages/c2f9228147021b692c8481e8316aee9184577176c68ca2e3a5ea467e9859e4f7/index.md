@@ -1652,3 +1652,256 @@ sandra, [2026.12.11 20:48]
 👏🏼👏🏼👏🏼👏🏼
 ```
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/ddc53550a8028f79af2661286109bae4ac8bbb76c48a77dbb8cd811f230e0f2f.png)
+
+```text
+Hugo C., [2026.12.11 20:47]
+Tudo de bom para todos
+
+Vitor, [2026.12.11 20:47]
+👏👏👏👏👏
+
+Bernardino, [2026.12.11 20:47]
+obrigado pela reunião
+
+Carolina, [2026.12.11 20:47]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Elsa, [2026.12.11 20:47]
+Meu Não saiu
+
+TIMI-Jonathan, [2026.12.11 20:47]
+Espero que todos analisem com atenção o conteúdo da reunião desta noite e o concretizem verdadeiramente nas vossas ações.
+
+Espero que, nos próximos 10 dias, possa ver mudanças em cada agente — que vos veja a gerir proativamente as equipas, a formar os membros com dedicação e a ajudar mais parceiros a crescer até se tornarem agentes de excelência.
+
+Na próxima reunião, espero que me tragam não apenas promessas verbais, mas sim resultados concretos.
+
+Provem a vossa capacidade com ações e demonstrem o vosso valor com resultados!
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/598455b015a5fdd4c0280f452b2a0d3b61781a7ddf8dafe5622cf936a6ed1b10.png)
+
+```text
+Aliona, [2026.12.11 20:46]
+480 número dê sorte é ou meu 200 USD
+
+António Vicente, [2026.12.11 20:46]
+👏👏👏👏
+
+ekira, [2026.12.11 20:46]
+👏🏽👏🏽👏🏽
+
+João, [2026.12.11 20:46]
+parabéns a todos
+
+Hugo C., [2026.12.11 20:46]
+Parabéns a quem saiu os prémios
+
+Hugo C., [2026.12.11 20:47]
+Tudo de bom para todos
+
+Vitor, [2026.12.11 20:47]
+👏👏👏👏👏
+
+Bernardino, [2026.12.11 20:47]
+obrigado pela reunião
+
+Carolina, [2026.12.11 20:47]
+👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Elsa, [2026.12.11 20:47]
+Meu Não saiu
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/c50b975ad4857f7c754a8639b896502020a38b16934509d8c0395efea3eb6d83.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:46]
+Os prémios do próximo sorteio mantêm-se iguais! 🎁
+
+Quem não ganhou desta vez não deve desanimar — quem sabe se o próximo sortudo não serás tu!
+
+Arlete, [2026.12.11 20:46]
+Parabéns 👏👏👏 Rui 👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:46]
+to aceitando metade 😂
+
+Lucas Passos, [2026.12.11 20:46]
+Parabéns a todos
+
+Aliona, [2026.12.11 20:46]
+480 número dê sorte é ou meu 200 USD
+
+António Vicente, [2026.12.11 20:46]
+👏👏👏👏
+
+ekira, [2026.12.11 20:46]
+👏🏽👏🏽👏🏽
+
+João, [2026.12.11 20:46]
+parabéns a todos
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/ff6213f4b7fd910919f8815377180708fef8c0797ddeb1677164523beb2c12ec.png)
+
+```text
+jociel soares, [2026.12.11 20:46]
+parabéns ao ganhadores dos prêmios
+
+Vanessa, [2026.12.11 20:46]
+Parabéns
+
+Raiane Schlickmann, [2026.12.11 20:46]
+sou o 94
+
+TIMI-Jonathan, [2026.12.11 20:46]
+Os prémios do próximo sorteio mantêm-se iguais! 🎁
+
+Quem não ganhou desta vez não deve desanimar — quem sabe se o próximo sortudo não serás tu!
+
+Arlete, [2026.12.11 20:46]
+Parabéns 👏👏👏 Rui 👏👏👏👏
+
+Nelson Sousa, [2026.12.11 20:46]
+to aceitando metade 😂
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/c7e0bee2c74361f0e77225cb67666d4e1219f44f367666db5339906188779ad2.png)
+
+```text
+Cleitin, [2026.12.11 20:45]
+Ganhei 200 usdt
+
+Cleitin, [2026.12.11 20:45]
+😄
+
+Andrei Marjineanu, [2026.12.11 20:45]
+👏👏👏
+
+Esteves, [2026.12.11 20:45]
+boa
+
+Fatima Vicente, [2026.12.11 20:46]
+👏👏👏👏👏👏👏👏
+
+Silvia Marjineanu, [2026.12.11 20:46]
+👏👏👏
+
+jociel soares, [2026.12.11 20:46]
+parabéns ao ganhadores dos prêmios
+
+Vanessa, [2026.12.11 20:46]
+Parabéns
+
+Raiane Schlickmann, [2026.12.11 20:46]
+sou o 94
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/07fa71bab39e04796fa2f457145d378d3f295605648ce5fb833cfa2cf4398113.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.11 20:45]
+Parabens aos vencedore
+
+Silva, [2026.12.11 20:45]
+mais uma vez peço desculpa pelo atraso devido  a um problema no trabalho de ultima hora  ! vou agora visualizar tudo o que não apanhei na reunião e vou visualizar . peço desculpa a toda a gente e boa noite
+
+vasco, [2026.12.11 20:45]
+muitos parabéns a todos
+
+Rui Lopes, [2026.12.11 20:45]
+👏🏻👏🏻
+
+Lillian, [2026.12.11 20:45]
+Que pena, não recebi a recompensa. Tenho de me esforçar mais. 😊😊😊😊👏👏👏👏
+
+Cleitin, [2026.12.11 20:45]
+Ganhei 200 usdt
+
+Cleitin, [2026.12.11 20:45]
+😄
+
+Andrei Marjineanu, [2026.12.11 20:45]
+👏👏👏
+
+Esteves, [2026.12.11 20:45]
+boa
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/6ec94a1e7d023245d99492cf201c503b0050bd0c21558e8474537d47b69f2845.png)
+
+```text
+Arlete, [2026.12.11 20:45]
+Parabéns 👏👏👏👏👏👏 a todos que ganharam e vão ter um Natal mais feliz.
+
+Leninha, [2026.12.11 20:45]
+Parabéns a todos os premiados
+
+Amandinha, [2026.12.11 20:45]
+👏👏👏👏
+
+Joana Sofia, [2026.12.11 20:45]
+👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Márcia Sacuienga, [2026.12.11 20:45]
+Parabéns aos vencedores
+
+Alexandre Souza - Brasil, [2026.12.11 20:45]
+Parabens aos vencedore
+
+Silva, [2026.12.11 20:45]
+mais uma vez peço desculpa pelo atraso devido  a um problema no trabalho de ultima hora  ! vou agora visualizar tudo o que não apanhei na reunião e vou visualizar . peço desculpa a toda a gente e boa noite
+
+vasco, [2026.12.11 20:45]
+muitos parabéns a todos
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/2acbfc4ecd002d54430be5d6a0c51089d3065082c3d60f2193bdc0cc174523d2.png)
+
+```text
+Adinilson Oliveira, [2026.12.11 20:44]
+parabéns 👏👏👏
+
+Miguel Santos, [2026.12.11 20:44]
+Parabéns a todos 👏🏻👏🏻
+
+Irlla Magalhães, [2026.12.11 20:44]
+👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼
+
+Fatima Carvalho, [2026.12.11 20:45]
+Parabéns aos vencedores 😘😘😘
+
+Costalonga, [2026.12.11 20:45]
+Onde eu acho as imagens dos nuneros das contas e os númeors da sorte que dê para enxergar melhor??
+
+machado, [2026.12.11 20:45]
+Parabéns aos vencedores 👏👏👏
+
+Arlete, [2026.12.11 20:45]
+Parabéns 👏👏👏👏👏👏 a todos que ganharam e vão ter um Natal mais feliz.
+
+Leninha, [2026.12.11 20:45]
+Parabéns a todos os premiados
+
+Amandinha, [2026.12.11 20:45]
+👏👏👏👏
+```
+
