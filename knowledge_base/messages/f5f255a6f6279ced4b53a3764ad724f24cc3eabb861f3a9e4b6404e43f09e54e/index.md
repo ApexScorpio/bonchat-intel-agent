@@ -652,3 +652,240 @@ Tarde:
 Por favor, aproveitem o tempo para comprar.
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/fa7ec9358387a2e01922c14fa5d2db73db178abe1b50ac7d0354ef9ad7ec5669.png)
+
+```text
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Bob, [2026.12.11 23:05]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/30ca5fe0738e6734abcd7b6703510ec1843d51cd0b07ac7d91b40e2e48ecaac5.png)
+
+```text
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/8f043fb14eafa6ab990ab97308d93b3369961e6089cf381146b2f113c9e02632.png)
+
+```text
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:55]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+Bob, [2026.12.11 23:04]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ab0e3d1a3008bdad3fc0d5516a2bf0b797a97e105020843ba400af41815911c4.png)
+
+```text
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+TIMI, [2026.12.11 22:55]
+[ Vídeo ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/d539776e9bbc539ed841d3fbd3e9232484d075fec999f0cc5cdf9c8c57c895df.png)
+
+```text
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/856e82da6e513eea40108cd4e531c6fef6a63625cc423787386816488c12c32e.png)
+
+```text
+silva, [2026.12.11 22:18]
+Boa noite
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:22]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c455f251b451df57ad0b99c72a64846b65cea55a6d85fc8e196e850ea2fb63af.png)
+
+```text
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+
+silva, [2026.12.11 22:18]
+Boa noite
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+
+Carolina, [2026.12.11 22:21]
+Olá a todos, sou a Carolina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.11 22:22]
+[ Vídeo ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/d3c7557d8803b5383ef68036d2840a25149c33798734721135fab0066398235f.png)
+
+```text
+Denis Cabral, [2026.12.11 22:06]
+Envie esse print pro Theodore.
+
+Dora, [2026.12.11 22:18]
+boa noite descansada
+
+Carolina, [2026.12.11 22:18]
+[ Vídeo ]
+
+silva, [2026.12.11 22:18]
+Boa noite
+
+Carolina, [2026.12.11 22:20]
+Comprei o dispositivo T4 para a minha irmã, para ela se tornar parceira TIMI e gerar rendimentos no TIMI.
+
+Carolina, [2026.12.11 22:21]
+[ Foto ]
+```
+
