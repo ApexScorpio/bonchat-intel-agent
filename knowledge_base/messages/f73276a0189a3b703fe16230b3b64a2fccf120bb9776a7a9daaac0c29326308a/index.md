@@ -1974,3 +1974,326 @@ Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
 Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
 ```
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/5316f8f58b4fff916ceae91b1a7beffeb566f8daa18470830aa22048fd5d1c40.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/5907427e27b54b9e65201f4e5ef231acbee8e89ecb340de882dc0fb02079fbfa.png)
+
+```text
+Rui Lopes, [2026.12.11 19:39]
+[ Foto ]
+
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/f519e24cfb88467091477fdde8f9a0ed5583c22ce6221e1d58f91acee8ffe5d0.png)
+
+```text
+Andrés, [2026.12.11 19:39]
+Boa noite a todos
+
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/396668617f21889cd81c2ee4163d62e3a754ba2e7b2316e9061adbe9482b355e.png)
+
+```text
+José André, [2026.12.11 19:40]
+Boa noite a vocês
+
+Felipe, [2026.12.11 19:40]
+boa noite presente
+
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/221a978234bfa5e0b400ce4770493f1f0c17a5bde420c7313cf5d660cedf61ee.png)
+
+```text
+Carvalho, [2026.12.11 19:41]
+Boa noite
+
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/b6bdb667ca0aa3a1da4f69c7b459a72c0eeaa11e68daa59e3e3322eb42fafc54.png)
+
+```text
+Elena, [2026.12.11 19:41]
+Boa noite
+
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/78e8dd650a81f9a0961321de1f888aebde76f3335506426d8e85bf1632a0b6af.png)
+
+```text
+Martins, [2026.12.11 19:41]
+presente
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/9e796c8e9feae235bf01c45dd679f2e2cc6893d36ec34c0360605063922f0978.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/ab04facfc175212f2474f38f6c7db89b193cd06a3d1fcdbf0da51b8001f0374b.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/a13565fadca63c0717078ed574cb4480d3ba9868c6644b27ba8271806a1333cb.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/98a52ba7d09a12e2fb8a3e9456a232a8f211155c6ad6bd3cafe2b6c4fc820e68.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
