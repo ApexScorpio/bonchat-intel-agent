@@ -158,3 +158,61 @@ Podes ver as informações do grupo TIMI008 e depois contactar o teu gestor; rec
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/2ee10cf1c53d1c9f73d884d91f884b208fc201bf9145cde33b81f4f8e8b6db86.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/6d4f3126812f4eb641f35ca091483f1f41f6738ba3eaac11e23fe73e29df1d0f.png)
+
+```text
+Léu, [2026.12.11 22:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 22:15]
+[ Vídeo ]
+
+silva, [2026.12.11 22:19]
+Boa noite
+
+taci, [2026.12.11 22:30]
+Boa noite pessoal
+
+TIMI Mall — Administrador, [2026.12.11 22:31]
+[ Vídeo ]
+
+Marques, [2026.12.11 22:32]
+Obrigado.
+
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+Já comprei o meu com sucesso.
+
+Maria Santos, [2026.12.11 22:42]
+Amigos vamos aproveitar a oportunidade. Apenas 5 dias. Não percam essa chance. Obrigada ☺️!
+
+TIMI Mall — Administrador, [2026.12.11 22:56]
+[ Vídeo ]
+
+Andrade, [2026.12.11 23:01]
+Obrigado mas sou de Lisboa.
+
+Andrade, [2026.12.11 23:04]
+Para ver se percebi bem. Eu tenho um T2 e gostaria de ter a máquina mais acima para ter melhores rendimentos. Se chegar a um centro de experiência TIMI e expuser a situação vão-me ajudar?
+
+TIMI Mall — Administrador, [2026.12.11 23:14]
+Podes ver as informações do grupo TIMI008 e depois contactar o teu gestor; receberás uma boa ajuda.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ee10cf1c53d1c9f73d884d91f884b208fc201bf9145cde33b81f4f8e8b6db86.png)
+[Contexto 2](../../assets/originals/b020e66c6876eb433edd9fefa4512d69568255d41f5b9c48b0386b0d438dfe93.png)
+[Contexto 3](../../assets/originals/d815cf6a89e9bf3f64caebbcbcc1ace62bb0649629cba859c15de2c08591d419.png)
+[Contexto 4](../../assets/originals/c6454f4274e2d09405749e38493e6625f516c9f80fda25bdbcfacf4d0ee0363d.png)
+[Contexto 5](../../assets/originals/d2cee084993c6f452a1c703a10a2b168be0b39072f676a4cf20ece49e4722a80.png)
+[Contexto 6](../../assets/originals/9a05f230a0683d51ef9c34e9ca13ce7b7b42bae9dbbbffd7bbd71a4451165361.png)
+[Contexto 7](../../assets/originals/7f392420810dd83fb46dda0253109ab24552d30047e2471c937b60680d9e9598.png)
+[Contexto 8](../../assets/originals/6d4f3126812f4eb641f35ca091483f1f41f6738ba3eaac11e23fe73e29df1d0f.png)
+
