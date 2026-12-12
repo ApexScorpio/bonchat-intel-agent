@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T04:06:45.812844",
+  "at": "2026-12-12T04:07:05.052405",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-11",
@@ -51,14 +51,19 @@
       "remote_commit": "c43db25b6a34647445f05f7f0b5066ab3ba726cd"
     },
     "Parceiro sénior.": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; mensagem anterior ao dia pedido confirmada por copia nativa",
+      "group_header_verified": true,
       "scan_key": "94c93503b8d31b3ba9590317bb59fa8e428a9e9a194eaa43d616c1a61f7c9f36",
-      "frames": 19,
-      "native_blocks": 19,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "frames": 20,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 252.39,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/94c93503b8d31b3ba9590317bb59fa8e428a9e9a194eaa43d616c1a61f7c9f36/index.md",
+      "remote_commit": "5eb3ee590cb9ee73103bb8af52ffabdbcdd1509a"
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -91,16 +96,17 @@
   "scans": [
     "0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3",
     "7e80000bd2243f377127f33c74f7c250580f504f182d4c5eb1ed3c502d1a0d85",
-    "a904df95121ff6da8aa287af67777d035de4a2415b12aa772020e73df2aafc7e"
+    "a904df95121ff6da8aa287af67777d035de4a2415b12aa772020e73df2aafc7e",
+    "94c93503b8d31b3ba9590317bb59fa8e428a9e9a194eaa43d616c1a61f7c9f36"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 22,
-    "native_copy_seconds": 170.407,
+    "native_copy_calls": 23,
+    "native_copy_seconds": 176.704,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 402.594
+    "elapsed_seconds": 421.844
   },
   "purpose": null,
   "scope_id": null,
@@ -825,13 +831,7 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 488,
       "captured_at": "2026-12-12T02:46:08.641659"
-    },
-    {
-      "scan_key": "94c93503b8d31b3ba9590317bb59fa8e428a9e9a194eaa43d616c1a61f7c9f36",
-      "channel": "Parceiro sénior.",
-      "frames": 19,
-      "captured_at": "2026-12-12T04:03:27.980029"
     }
   ],
-  "latest_native_commit": "5f2718bc25c8c5125fa5d6e092e718e83818cd61"
+  "latest_native_commit": "5eb3ee590cb9ee73103bb8af52ffabdbcdd1509a"
 }
