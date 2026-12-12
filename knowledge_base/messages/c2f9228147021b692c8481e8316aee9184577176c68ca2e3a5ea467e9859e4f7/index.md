@@ -4539,3 +4539,183 @@ Gabi, [2026.12.11 20:32]
 Obrigada
 ```
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/86773ea5360c38cf05f0e78a8d271c81bd4392a9388f2457003c72ac3796ee22.png)
+
+```text
+Manuel, [2026.12.11 20:32]
+ok
+
+Carlos, [2026.12.11 20:32]
+ob Sr
+
+Pedro, [2026.12.11 20:32]
+obrigado
+
+olga pitel, [2026.12.11 20:32]
+ok
+
+Filipa pires, [2026.12.11 20:32]
+boa sorte
+
+bruh_08, [2026.12.11 20:32]
+Boa
+
+D. Reis, [2026.12.11 20:32]
+👍
+
+yvann, [2026.12.11 20:32]
+ok
+
+keliane, [2026.12.11 20:32]
+Ok
+
+fernando, [2026.12.11 20:32]
+Muito obrigado
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/7d5fd50404a1a7d9c53b7fc2089d2552275b00febe7acb941ce1b625d345213a.png)
+
+```text
+Manuel Amândio, [2026.12.11 20:32]
+Obrigado
+
+Deus e fiel, [2026.12.11 20:32]
+ok
+
+António Gomes, [2026.12.11 20:32]
+Obrigado
+
+Ricardo, [2026.12.11 20:32]
+ok
+
+Fábio, [2026.12.11 20:32]
+obrigado
+
+Alex, [2026.12.11 20:32]
+Sim
+
+Manuel, [2026.12.11 20:32]
+ok
+
+Carlos, [2026.12.11 20:32]
+ob Sr
+
+Pedro, [2026.12.11 20:32]
+obrigado
+
+olga pitel, [2026.12.11 20:32]
+ok
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/16fca9bea50aa367faef4770d65a9f948de58690ababbc4299768a812ba2239c.png)
+
+```text
+vasco, [2026.12.11 20:32]
+ok,muito obrigado
+
+Joyce, [2026.12.11 20:32]
+Ok
+
+Carlos Henrique, [2026.12.11 20:32]
+Ok
+
+heliodoro, [2026.12.11 20:32]
+Obrigado
+
+Svitlana, [2026.12.11 20:32]
+obrigado
+
+Carlos, [2026.12.11 20:32]
+gostei demais
+
+Manuel Amândio, [2026.12.11 20:32]
+Obrigado
+
+Deus e fiel, [2026.12.11 20:32]
+ok
+
+António Gomes, [2026.12.11 20:32]
+Obrigado
+
+Ricardo, [2026.12.11 20:32]
+ok
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/365f50d3547242903be6d6b5431fe7843eb9fa342eb4589a61a46911795997cb.png)
+
+```text
+Costalonga, [2026.12.11 20:32]
+hoje eu ganho
+
+Lucena, [2026.12.11 20:32]
+obrigado
+
+Nora Teixeira, [2026.12.11 20:32]
+Boa😀
+
+Marco, [2026.12.11 20:32]
+Ok
+
+Andrei Marjineanu, [2026.12.11 20:32]
+ainda naºook
+
+maria quintinhas, [2026.12.11 20:32]
+obrigada
+
+vasco, [2026.12.11 20:32]
+ok,muito obrigado
+
+Joyce, [2026.12.11 20:32]
+Ok
+
+Carlos Henrique, [2026.12.11 20:32]
+Ok
+
+heliodoro, [2026.12.11 20:32]
+Obrigado
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/2fa7773093b09763c79b898e2dba1851f7acbdbf228b612cee3467b0c5fe4348.png)
+
+```text
+Adinilson Oliveira, [2026.12.11 20:32]
+ok
+
+Patrício, [2026.12.11 20:32]
+Ok
+
+joao Dakosta, [2026.12.11 20:32]
+Vamos lá
+
+luciana, [2026.12.11 20:32]
+obrigada
+
+Lima, [2026.12.11 20:32]
+ok
+
+Mary B., [2026.12.11 20:32]
+obrigado
+
+Costalonga, [2026.12.11 20:32]
+hoje eu ganho
+
+Lucena, [2026.12.11 20:32]
+obrigado
+
+Nora Teixeira, [2026.12.11 20:32]
+Boa😀
+
+Marco, [2026.12.11 20:32]
+Ok
+```
+
