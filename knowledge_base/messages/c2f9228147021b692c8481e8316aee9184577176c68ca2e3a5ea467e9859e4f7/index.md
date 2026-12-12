@@ -11557,3 +11557,185 @@ Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio e
 Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
 ```
 
+## Bloco 463
+
+[Imagem de contexto](../../assets/originals/4d7d8aa3e23da2f9e1d77d57f2b40ff1926e23b6216cd92dc64a7e21949fc7df.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+Vanessa, [2026.12.11 19:44]
+Boa noite
+
+teresa, [2026.12.11 19:45]
+Boa noite
+
+TIMI, [2026.12.11 19:45]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.11 19:45]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+```
+
+## Bloco 464
+
+[Imagem de contexto](../../assets/originals/7f3b4e86a540aec5a89a5072f26a03c845223d4e5b7c9c62c9e7137598cee40e.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+
+Vanessa, [2026.12.11 19:44]
+Boa noite
+
+teresa, [2026.12.11 19:45]
+Boa noite
+```
+
+## Bloco 465
+
+[Imagem de contexto](../../assets/originals/fff46b42783085abb2b7856452021d8276f2e48e710fd2e7ab3991a5b36b207b.png)
+
+```text
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 466
+
+[Imagem de contexto](../../assets/originals/e39d2b5155b379d8f1f5fd8d17249e05db83aa953eb27a1735486712ddee439d.png)
+
+```text
+luff, [2026.12.11 19:39]
+essa lista e antiga do último sorteio
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+
+Ana Paula, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 467
+
+[Imagem de contexto](../../assets/originals/fb0d2fa14ca15ddf9aaecafa35bf4cc046c7fe8b63c4282a015f16e3e80bd863.png)
+
+```text
+Márcio Santos, [2026.12.11 19:37]
+o meu número é o 173  más não está no meu número de celular
+
+Mansata, [2026.12.11 19:38]
+o meu é 475, também não está no meu contacto,e nunca é sorteado
+
+luff, [2026.12.11 19:39]
+essa lista e antiga do último sorteio
+
+Ana Paula, [2026.12.11 19:41]
+Olá a todos! Sou a Ana Paula.
+
+Após recrutar com sucesso a quinta pessoa, fui promovido a S Elite.
+
+Já recebi 56+120+150 USDT como recompensa do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total das recompensas:  326 USDT!**
+
+Agradeço ao meu gestor James Vick! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos! 👏
+```
+
+## Bloco 468
+
+[Imagem de contexto](../../assets/originals/ae366370dda6fb35838da86163e211a758ce8ab567a70433c58db4c5655a3685.png)
+
+```text
+Alicia, [2026.12.11 19:35]
+[ Foto ]
+
+Alicia, [2026.12.11 19:35]
+Salário recebido obrigada
+
+Márcio Santos, [2026.12.11 19:37]
+o meu número é o 173  más não está no meu número de celular
+
+Mansata, [2026.12.11 19:38]
+o meu é 475, também não está no meu contacto,e nunca é sorteado
+
+luff, [2026.12.11 19:39]
+essa lista e antiga do último sorteio
+```
+
+## Bloco 469
+
+[Imagem de contexto](../../assets/originals/81510150f8299ae7b6f10b9eb0030e4c018121dd91fa6f643c1f1a69645dc73d.png)
+
+```text
+Alicia, [2026.12.11 19:35]
+[ Foto ]
+
+Alicia, [2026.12.11 19:35]
+Salário recebido obrigada
+
+Márcio Santos, [2026.12.11 19:37]
+o meu número é o 173  más não está no meu número de celular
+```
+
+## Bloco 470
+
+[Imagem de contexto](../../assets/originals/6934de0207db1c38b5f2a9de4233275156d2defa1abf4699265c857a854f7537.png)
+
+```text
+iris, [2026.12.11 19:31]
+[ Foto ]
+
+iris, [2026.12.11 19:32]
+salário pago com sucesso, obrigada
+
+Gui Costa, [2026.12.11 19:35]
+boa noite
+
+Alicia, [2026.12.11 19:35]
+[ Foto ]
+```
+

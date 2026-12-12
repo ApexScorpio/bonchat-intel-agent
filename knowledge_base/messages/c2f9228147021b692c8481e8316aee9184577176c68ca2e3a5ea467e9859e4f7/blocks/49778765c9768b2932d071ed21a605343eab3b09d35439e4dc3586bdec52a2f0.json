@@ -1,0 +1,48 @@
+{
+  "raw_text": "iris, [2026.12.11 19:31]\r\n[ Foto ]\r\n\r\niris, [2026.12.11 19:32]\r\nsalário pago com sucesso, obrigada\r\n\r\nGui Costa, [2026.12.11 19:35]\r\nboa noite\r\n\r\nAlicia, [2026.12.11 19:35]\r\n[ Foto ]",
+  "raw_sha256": "2dc5e193effc4695aa9b4b494bd7fd93b8a1f39a0f902c7d0554ed1e25bf900c",
+  "native_headers": [
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "19:31",
+      "offset": 0
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "19:32",
+      "offset": 38
+    },
+    {
+      "author": "Gui Costa",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 102
+    },
+    {
+      "author": "Alicia",
+      "date": "2026-12-11",
+      "time": "19:35",
+      "offset": 146
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    630,
+    260
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:57:02.890805",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.070613899966702,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "ba7e2fc32efb17dc7a94cb0991a3eb88b186d9fd1f0b35123f91fbdced86d87a",
+  "block_id": "49778765c9768b2932d071ed21a605343eab3b09d35439e4dc3586bdec52a2f0",
+  "original_sha256": "6934de0207db1c38b5f2a9de4233275156d2defa1abf4699265c857a854f7537",
+  "context_image": "knowledge_base/assets/originals/6934de0207db1c38b5f2a9de4233275156d2defa1abf4699265c857a854f7537.png",
+  "context_image_kind": "conversation_screenshot"
+}
