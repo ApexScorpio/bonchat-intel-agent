@@ -2437,3 +2437,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d8dd2b70598224b6affa362cab6fa4cce39746b1cfe0a0f6185f0299862ac53a.png)
 [Contexto 8](../../assets/originals/c0f1daec3c5d7693ec21129eb0d89ea2821c59773f743632d38d81a26559cc79.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/7b154b663ae6ebbabba26d375c37c7aa6c05d38b675996273858db93b97cd164.png)
+
+```text
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+
+doces, [2026.12.11 12:55]
+Compra concluída 2 vezes.
+
+Aliu djau, [2026.12.11 12:56]
+Boa tarde
+
+Francisco, [2026.12.11 12:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 13:00]
+📌📌📌 Produtos com benefícios da loja TIMI: esta ronda de compras já terminou.
+Os parceiros que ainda não conseguiram comprar devem preparar-se! Se perderam esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Rodrigues, [2026.12.11 13:01]
+Receberá durante o dia de hoje
+
+Duarte, [2026.12.11 13:09]
+Porque é que já não consigo fazer a compra se já carreguei o dinheiro na minha conta?
+
+mazoni, [2026.12.11 13:09]
+Qual é o valor da comissão da Timi nessa sapatilha
+
+Violeta, [2026.12.11 13:10]
+Já sei o meu gestor já falou comigo, obrigada
+
+João Dias, [2026.12.11 13:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0f1daec3c5d7693ec21129eb0d89ea2821c59773f743632d38d81a26559cc79.png)
+[Contexto 2](../../assets/originals/d5afc0ae28c8ab95fb4808eeeac416da45791065e565c6f66a9697ba4795edec.png)
+[Contexto 3](../../assets/originals/b32258dac8f649e67100afcfe66bfbe485125488656b424119f10790ec89718c.png)
+[Contexto 4](../../assets/originals/56dac1bd41914e8ae2cb66e62493e9fe94c6ef5cd803ca3799da43807ff116fa.png)
+[Contexto 5](../../assets/originals/ec454788db1df42355b14bc844dfbfa899d56df49b2363eb5c9bd97b33cd1a45.png)
+[Contexto 6](../../assets/originals/e31967463555596d228928508b336c45ae277fa3197de3ec94b4a39a3fc6d030.png)
+[Contexto 7](../../assets/originals/a62a1c4edf0c2eea203296313daef21ec09c9dc5cc169fa53699eef05db70a7e.png)
+[Contexto 8](../../assets/originals/7b154b663ae6ebbabba26d375c37c7aa6c05d38b675996273858db93b97cd164.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/4c1ab2afac974ee4007ddefd18f2d17fbd7ad9334c26e3b2385815e11151675e.png)
+
+```text
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+Feito
+
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+
+nadia, [2026.12.11 12:53]
+Bom dia
+
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b154b663ae6ebbabba26d375c37c7aa6c05d38b675996273858db93b97cd164.png)
+[Contexto 2](../../assets/originals/7271f2cb100ae72836dc63a5f3ce1bc3e126b87cfdd4d33b0edeaa4218a98fb4.png)
+[Contexto 3](../../assets/originals/7d124e1364b01e6f9b38dd9151bd7b2ac17809c4576de6e3b4b4aa8cf5d96772.png)
+[Contexto 4](../../assets/originals/e20ecd9f47bcd3d85fe1f28ea86ad3e906bfa0f17ea8918c6854afb4219eff42.png)
+[Contexto 5](../../assets/originals/beccf0a31bfee261631ba3bf2277a9f6014f707a7ed51d758b8e8c0c6e4b56ee.png)
+[Contexto 6](../../assets/originals/85d84dc8780b26d5ce9d9c98f06b08543e15524e331fab8b0ef83d4b03a29d87.png)
+[Contexto 7](../../assets/originals/b610dcb04733ac4f85e8e21327860050125db0658d535e0099515cf4617d0036.png)
+[Contexto 8](../../assets/originals/4c1ab2afac974ee4007ddefd18f2d17fbd7ad9334c26e3b2385815e11151675e.png)
+
