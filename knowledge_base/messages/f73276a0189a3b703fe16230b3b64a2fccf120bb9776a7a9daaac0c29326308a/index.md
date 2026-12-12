@@ -4202,3 +4202,288 @@ Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E par
 Passem a palavra! A reunião é às 20:00 (hora de Portugal).
 ```
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/b1325eb906403857fc169693bcf5abf7acfdbf36eda48b6b568072635a160bc6.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/2a262ea12d49b53d036587d7e5513156c0d6a88240ea4c799f1132226a1e0b1e.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/e5409c969554e91ef898a30e6d86863320a1846116258b0f9d2b3d7d037dfad8.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+
+Ana Cunha, [2026.12.11 19:48]
+Boa noite equipa TIMI e James
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/96ce8a23447c094c25f4570b1a1b7c905f88e0e7d4446692d12f913cc10d0a4d.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+
+Ana Cunha, [2026.12.11 19:48]
+Boa noite equipa TIMI e James
+
+ARL &ALA&JP, [2026.12.11 19:48]
+presente
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/b53af4c84e66a7f6dad05c8e8551d7bca55f0d26f40a6d66c3bf2407bab52dc5.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+
+Ana Cunha, [2026.12.11 19:48]
+Boa noite equipa TIMI e James
+
+ARL &ALA&JP, [2026.12.11 19:48]
+presente
+
+Ana Cunha, [2026.12.11 19:49]
+Boa noite equipa TIMI e James
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/2184b351df6cf96745f3fd10de108a235f461b84cc87950aa2ce4cb310b94631.png)
+
+```text
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+
+Ana Cunha, [2026.12.11 19:48]
+Boa noite equipa TIMI e James
+
+ARL &ALA&JP, [2026.12.11 19:48]
+presente
+
+Ana Cunha, [2026.12.11 19:49]
+Boa noite equipa TIMI e James
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/622a70c83c0df8ad9def2ee91d85c643721c58d52e7ecb4a2e9581db5ccb9d7d.png)
+
+```text
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+
+Ana Cunha, [2026.12.11 19:48]
+Boa noite equipa TIMI e James
+
+ARL &ALA&JP, [2026.12.11 19:48]
+presente
+
+Ana Cunha, [2026.12.11 19:49]
+Boa noite equipa TIMI e James
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/96379e29aba68750e89309d59e04537fefae68c4e99ca4e43dd989f1059ee9c0.png)
+
+```text
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+
+Ana Cunha, [2026.12.11 19:48]
+Boa noite equipa TIMI e James
+
+ARL &ALA&JP, [2026.12.11 19:48]
+presente
+
+Ana Cunha, [2026.12.11 19:49]
+Boa noite equipa TIMI e James
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/d7ac9387b993f41e1b5d08129c0d8ed949f37c41b7bdadc0d7ddd47808fc66e3.png)
+
+```text
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+
+Castro, [2026.12.11 19:48]
+boa noite
+
+Ana Cunha, [2026.12.11 19:48]
+Boa noite equipa TIMI e James
+
+ARL &ALA&JP, [2026.12.11 19:48]
+presente
+
+Ana Cunha, [2026.12.11 19:49]
+Boa noite equipa TIMI e James
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
