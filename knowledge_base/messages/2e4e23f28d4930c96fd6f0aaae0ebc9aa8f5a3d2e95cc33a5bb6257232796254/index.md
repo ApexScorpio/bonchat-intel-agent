@@ -1030,3 +1030,210 @@ Obrigada pela reunião Theodore 😊🚴🙋
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7a00bff4fbde15586acd2876fcbbf0aca2479a340daa45e9500f253ec493d6c7.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/09689284ba58d9d4ce954046351896be9632062e252a66f133fcdfa840865ff6.png)
+
+```text
+sandra, [2026.12.11 21:40]
+[ Foto ]
+
+Maria Patrocinio, [2026.12.11 21:40]
+Obrigada
+
+Andreia Lima, [2026.12.11 21:40]
+Boa noite
+
+maria quintinhas, [2026.12.11 21:41]
+068
+
+Cleitin, [2026.12.11 21:41]
+[ Foto ]
+
+Aguiar, [2026.12.11 21:41]
+0.13 obrigada
+
+Dália Da Silva, [2026.12.11 21:41]
+0,79
+
+Jorgedias, [2026.12.11 21:41]
+[ Foto ]
+
+Neves, [2026.12.11 21:41]
+top
+
+iara isidro, [2026.12.11 21:41]
+obrigado e boa noite
+
+sandra, [2026.12.11 21:41]
+Obrigada Theodore
+
+Denis Cabral, [2026.12.11 21:41]
+🥳🎉 0,38🤑🎉🥳 Tks!
+
+Luciana Monteiro, [2026.12.11 21:41]
+0.01
+
+benedito, [2026.12.11 21:41]
+obrigado ótima reunião
+
+Neuza Alexandra, [2026.12.11 21:41]
+Obrigado pela reunião
+
+Miguel, [2026.12.11 21:41]
+[ Foto ]
+
+Marcelino, [2026.12.11 21:41]
+Só consegui chegar agora...
+
+Olinda, [2026.12.11 21:41]
+obrigada Sr Theodore
+
+João Batista, [2026.12.11 21:41]
+Já estou desenvolvendo minha equipa e faço algumas reuniões com eles. Sempre procurando melhorar. Excelente reunião Theodore. sem falar os benefícios que estão disponíveis para ajudar
+
+Amaral, [2026.12.11 21:41]
+Excelente
+
+Braz, [2026.12.11 21:41]
+0.02 
+obrigada
+
+mariana, [2026.12.11 21:41]
+0.7 obrigada por mais uma boa reunião!
+
+Said Ali, [2026.12.11 21:41]
+Obrigada pela reunião Theodore 😊🚴🙋
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a00bff4fbde15586acd2876fcbbf0aca2479a340daa45e9500f253ec493d6c7.png)
+[Contexto 2](../../assets/originals/bd19da734b48113b1f25d8d6140982181d143ae55a19c1ef205bb6a7455e4257.png)
+[Contexto 3](../../assets/originals/fe34574ecf6a2f108d65a31f5d53991d96598cdbc1bc3b5c9beddb929422c39c.png)
+[Contexto 4](../../assets/originals/3fe4d417b9a5587176385f10bbd6576b896d6f46cd90740830854b030d7d853a.png)
+[Contexto 5](../../assets/originals/9152ed74ca94608699c2a255c02564750fb7c15dc9a771de16b4f84be7d22033.png)
+[Contexto 6](../../assets/originals/4d0837eebc54e9cf4ae09ff14b421f7ad5d197408bab136f4c7c95e00139123a.png)
+[Contexto 7](../../assets/originals/5fbe169602f331e0121a50ebb740313013e8558cf7a5ade87cf39af7dfbaa839.png)
+[Contexto 8](../../assets/originals/09689284ba58d9d4ce954046351896be9632062e252a66f133fcdfa840865ff6.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/ef7f3e5781abb60da7e3d14dd5f4eea637d4c0498ebd81f244cfaa9bcea12b6e.png)
+
+```text
+Fábio, [2026.12.11 21:40]
+0.20
+
+Amaral, [2026.12.11 21:40]
+0.08
+
+micaela jimenez, [2026.12.11 21:40]
+Obrigada pela recompensa Theodore
+
+Oliveira, [2026.12.11 21:40]
+Boa reunião
+
+PushMePT, [2026.12.11 21:40]
+0,63
+
+Said Ali, [2026.12.11 21:40]
+0.99 Obrigada Theodore 🙋🚴😊
+
+Eliane Souza, [2026.12.11 21:40]
+boa noite. obrigada, participei da reunião,  mas nao cheguei a tempo p votar na enquete
+
+Mariana, [2026.12.11 21:40]
+obrigada Theodore pela reunião
+
+sandra, [2026.12.11 21:40]
+0,61
+
+Dulce, [2026.12.11 21:40]
+Obrigada Theodore.
+
+Marina, [2026.12.11 21:40]
+parabéns
+
+susana, [2026.12.11 21:40]
+0.89
+
+Andreia Lima, [2026.12.11 21:40]
+obrigada 🙏
+
+Laura, [2026.12.11 21:40]
+0,76
+
+catia maia, [2026.12.11 21:40]
+obrigada
+
+Olga, [2026.12.11 21:40]
+Obrigada pela reunião
+
+PC Cosmetics - Paula Cristina, [2026.12.11 21:40]
+0.14
+
+Luciana Monteiro, [2026.12.11 21:40]
+obrigada
+
+Neves, [2026.12.11 21:40]
+o,19
+
+Suely Domingues, [2026.12.11 21:40]
+0,85
+
+armelys, [2026.12.11 21:40]
+.97
+
+Alexandre Souza - Brasil, [2026.12.11 21:40]
+[ Foto ]
+
+Jesselainy Quaresma, [2026.12.11 21:40]
+0.1
+
+Roger, [2026.12.11 21:40]
+Obrigado Theodore
+
+micaela jimenez, [2026.12.11 21:40]
+0.82
+
+Eliane Souza, [2026.12.11 21:40]
+0,03
+
+Zuleica, [2026.12.11 21:40]
+Obrigada Theodore
+
+Albertino Costa, [2026.12.11 21:40]
+E também pela reunião e foi um sucesso
+
+Roger, [2026.12.11 21:40]
+0.58
+
+Radu, [2026.12.11 21:40]
+Obrigado pela reunião
+
+sandra, [2026.12.11 21:40]
+[ Foto ]
+
+Maria Patrocinio, [2026.12.11 21:40]
+Obrigada
+
+Andreia Lima, [2026.12.11 21:40]
+Boa noite
+
+maria quintinhas, [2026.12.11 21:41]
+068
+
+Cleitin, [2026.12.11 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fcfd5f4ed83f50c06239b34651ce532e752815cc4917909fcea4813680fff4e6.png)
+[Contexto 2](../../assets/originals/0a5e70a5ec8d62349a577ff4cad415774e2f3821fb63f5ea946e0fda3a63a769.png)
+[Contexto 3](../../assets/originals/269bef37d06d5281f5accecd00ec960ff3291ae68fd3567d492f0f8ba0b311c1.png)
+[Contexto 4](../../assets/originals/21cf92a324689459bc24c17d65c93627bb5382f365ee856571408879fcd37e26.png)
+[Contexto 5](../../assets/originals/cd24f17dc63ce7bae6dbd1928344e63a71cdd729fb3c03529fb13dda68d87e0d.png)
+[Contexto 6](../../assets/originals/890f5b65f0649e48112fd33d474f4a684a78efa3e6ae78fe975b6e4aca7ac019.png)
+[Contexto 7](../../assets/originals/729e010cb926efde762e18305b6106316e2be30481d2c1856e3e8f4bbb058766.png)
+[Contexto 8](../../assets/originals/ef7f3e5781abb60da7e3d14dd5f4eea637d4c0498ebd81f244cfaa9bcea12b6e.png)
+
