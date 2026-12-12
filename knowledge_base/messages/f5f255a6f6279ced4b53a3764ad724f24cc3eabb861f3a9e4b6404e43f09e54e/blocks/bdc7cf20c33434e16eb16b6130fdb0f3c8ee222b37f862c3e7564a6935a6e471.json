@@ -1,0 +1,42 @@
+{
+  "raw_text": "Luís, [2026.12.11 12:49]\r\nTambém já comprei para o meu familiar.\r\n\r\nAnikk, [2026.12.11 13:07]\r\n[ Foto ]\r\n\r\nAnikk, [2026.12.11 13:08]\r\n[ Foto ]",
+  "raw_sha256": "ccbeecbaa898a2a55f12bce1b9846106679a59e0d83a26063a25d007a095053a",
+  "native_headers": [
+    {
+      "author": "Luís",
+      "date": "2026-12-11",
+      "time": "12:49",
+      "offset": 0
+    },
+    {
+      "author": "Anikk",
+      "date": "2026-12-11",
+      "time": "13:07",
+      "offset": 68
+    },
+    {
+      "author": "Anikk",
+      "date": "2026-12-11",
+      "time": "13:08",
+      "offset": 107
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    653,
+    294
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T02:20:50.190588",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.357303300057538,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "7423dabed580c8aec9da09f5b4c1ebb83fc047c5661b0cb4214cd9492e79c0ef",
+  "block_id": "bdc7cf20c33434e16eb16b6130fdb0f3c8ee222b37f862c3e7564a6935a6e471",
+  "original_sha256": "6558b86b2b40c41373fdcd6eed2b5202296ea927b26d9197726d147fdaeb2aec",
+  "context_image": "knowledge_base/assets/originals/6558b86b2b40c41373fdcd6eed2b5202296ea927b26d9197726d147fdaeb2aec.png",
+  "context_image_kind": "conversation_screenshot"
+}
