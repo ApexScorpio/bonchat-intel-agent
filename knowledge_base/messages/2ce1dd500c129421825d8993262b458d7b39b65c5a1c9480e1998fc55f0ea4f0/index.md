@@ -723,3 +723,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c9b281fad0d3ce94ac8a93cdd27aad1bef243fec0b8676fd637063fc3af8f534.png)
 [Contexto 8](../../assets/originals/7e733554c1203bd46cb486c1684248c598b95d43ba2a1bcc772c89eb4f490a88.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/882aa59e4392fb250b7f3ea33b18e05e727df05a46c2ec04195f77ca6a72a465.png)
+
+```text
+Rafael Reis, [2026.12.11 21:31]
+[ Foto ]
+
+Rafael Reis, [2026.12.11 21:31]
+Os critérios estão na imagem, na parte inferior esquerda.
+
+Peixoto, [2026.12.11 21:31]
+Obrigada
+
+Pedrosa, [2026.12.11 21:32]
+Obrigado
+
+JaimeP, [2026.12.11 21:34]
+Obrigado
+
+Vitalii, [2026.12.11 21:34]
+Obrigado
+
+Vitalii, [2026.12.11 21:34]
+[ Arquivo : Screenshot_2026-12-11-21-31-31-070_com.android.chrome.jpg ]
+
+Papi, [2026.12.11 21:35]
+Obrigada
+
+nunes, [2026.12.11 21:36]
+Boa noite família timi
+
+REMO, [2026.12.11 21:36]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.11 21:36]
+boa noite
+
+Bruna Mendes, [2026.12.11 21:36]
+Boa noite
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+Victor De Avila, [2026.12.11 21:37]
+[ Foto ]
+
+Amélia, [2026.12.11 21:37]
+Obrigado à TIMI por garantir que recebo sempre os pagamentos a tempo
+
+ss, [2026.12.11 21:38]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e733554c1203bd46cb486c1684248c598b95d43ba2a1bcc772c89eb4f490a88.png)
+[Contexto 2](../../assets/originals/8bc118894134992de9cfeb55206f6d2dbaad51ded8dc43328498493bc99cbfb8.png)
+[Contexto 3](../../assets/originals/d941a64fb42dbb65c9797bff53812822fb26ce84f18f9a1ae49c095c8934c0ee.png)
+[Contexto 4](../../assets/originals/193d31f4628d46d33659e8561b202dbb4d1951040948f76f66249e163f9603d4.png)
+[Contexto 5](../../assets/originals/9a299d7b4640ea4def4f0bd72c55158df300501affd848876ccb1cc6a0958bc3.png)
+[Contexto 6](../../assets/originals/74c40139780534a5f9d7a4c3f3362e5b9eb4c7d6df6bdd5604c9780b48d7343d.png)
+[Contexto 7](../../assets/originals/f226fcd8cf76bec93f22a5161297fbd01afb5aefcfc3b10af8ce5c0bc31a4307.png)
+[Contexto 8](../../assets/originals/882aa59e4392fb250b7f3ea33b18e05e727df05a46c2ec04195f77ca6a72a465.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/047ccc2d9127d88409d70e65739f08ccbf6a86fa73d5e4db0371f5a7f555ae0e.png)
+
+```text
+Ferr.:, [2026.12.11 21:25]
+[ Foto ]
+
+Carlos Brandão, [2026.12.11 21:26]
+Perfeito. Obrigado 💪💪
+
+RPM, [2026.12.11 21:26]
+Tudo a prestar atenção à reunião
+
+Pedrosa, [2026.12.11 21:26]
+Meu número não está na lista
+
+Ferr.:, [2026.12.11 21:27]
+[ Foto ]
+
+Wagner, [2026.12.11 21:28]
+presente
+
+Natalie, [2026.12.11 21:28]
+O meu amigo ficou muito contente por se ter tornado parceiro TIMI, porque sabe que o dispositivo T5 rende 63 USDT por dia; e eu fico entusiasmado por poder receber 405 USDT de recompensa pela comissão de convite.
+
+Antonio Luis, [2026.12.11 21:28]
+Ola
+
+Anderson Felipe, [2026.12.11 21:29]
+Esse sorteio é somente para agentes ?
+
+Natalie, [2026.12.11 21:30]
+[ Foto ]
+
+Any_123, [2026.12.11 21:30]
+Sim
+
+Natalie, [2026.12.11 21:30]
+Olá a todos, sou a Natalie. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+nunes, [2026.12.11 21:31]
+obrigado pela recompensa timi
+
+Peixoto, [2026.12.11 21:31]
+boa noite
+
+Rafael Reis, [2026.12.11 21:31]
+[ Foto ]
+
+Rafael Reis, [2026.12.11 21:31]
+Os critérios estão na imagem, na parte inferior esquerda.
+
+Peixoto, [2026.12.11 21:31]
+Obrigada
+
+Pedrosa, [2026.12.11 21:32]
+Obrigado
+
+JaimeP, [2026.12.11 21:34]
+Obrigado
+
+Vitalii, [2026.12.11 21:34]
+Obrigado
+
+Vitalii, [2026.12.11 21:34]
+[ Arquivo : Screenshot_2026-12-11-21-31-31-070_com.android.chrome.jpg ]
+
+Papi, [2026.12.11 21:35]
+Obrigada
+
+nunes, [2026.12.11 21:36]
+Boa noite família timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/882aa59e4392fb250b7f3ea33b18e05e727df05a46c2ec04195f77ca6a72a465.png)
+[Contexto 2](../../assets/originals/c2b468eda1667fe940bac91cc045d7e2d75424045be372cf2144c344574e2956.png)
+[Contexto 3](../../assets/originals/236528dcb76a84d3b931c113172dba7fbe32dc3c43613bcaae76367f7308cab0.png)
+[Contexto 4](../../assets/originals/2e172aded89ce3841a71f9464cf0be38aa9e34347a39a67eec98b5c477115311.png)
+[Contexto 5](../../assets/originals/8e072913b179e062996b8d9a49bf62062781e9fc62c9d541bc05bba645673495.png)
+[Contexto 6](../../assets/originals/db0711005b7c5e13f3f59918a2069f1171d8cf3e551622d84d94b18baaf1d7b8.png)
+[Contexto 7](../../assets/originals/7867815f73850e9484e7f7a38b59d95ab52b0d9ae19e9ca48e35dcfe93735cfb.png)
+[Contexto 8](../../assets/originals/047ccc2d9127d88409d70e65739f08ccbf6a86fa73d5e4db0371f5a7f555ae0e.png)
+
