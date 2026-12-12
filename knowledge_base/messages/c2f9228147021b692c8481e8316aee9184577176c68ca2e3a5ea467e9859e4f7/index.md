@@ -7690,3 +7690,150 @@ madalena rocha, [2026.12.11 19:59]
 [ Foto ]
 ```
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/783b555c7cd2100d3a7d227134284ecae51fa1db6395786982774f9bfeb948dc.png)
+
+```text
+nuno, [2026.12.11 19:59]
+[ Foto ]
+
+Celsius, [2026.12.11 19:59]
+[ Foto ]
+
+F.lopes, [2026.12.11 19:59]
+boa noite
+
+Andre Oliveira, [2026.12.11 19:59]
+Boa noite
+
+madalena rocha, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/4bb90bde303a4edb4aea6434eae09c3eebf433f135458fd1e37d6309a5143aae.png)
+
+```text
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+
+Celsius, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/62847c4bbfe7a93ff1f8d735d540142b9c8803400c094f66652b69d68f5cb7f6.png)
+
+```text
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/c806f3a8a1f656ea0cb67c1b8f6b3decf58b9dd2475fb8da3cb80be26ebdd332.png)
+
+```text
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+
+Ana Silva, [2026.12.11 19:59]
+boa noite
+
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/cc6aee3d08f83fe8e9ee5b9fea71a3220c524fa681855cd0ec26e24adf1ca7b3.png)
+
+```text
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+
+Ana Silva, [2026.12.11 19:59]
+boa noite
+
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.11 19:59]
+Pronto
+
+nuno, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/c1a47789757d80327ceb67d9f9cb7080f08593b2596fe3519b00bb233c88dab0.png)
+
+```text
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+
+Ana Silva, [2026.12.11 19:59]
+boa noite
+
+castanheira, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/a8b1d04ef0a36a2befa294e7ca4ac08dcd774df2abeee1f3b3d5a6a94f147c07.png)
+
+```text
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/d86b4e4aba9ef48eb93b320ecf59c2cbe0581e2e18773023188f8b504acb35a9.png)
+
+```text
+Rafael Reis, [2026.12.11 19:59]
+[ Foto ]
+
+Mariana Miranda, [2026.12.11 19:59]
+TIMI Lucena
+
+Lucena, [2026.12.11 19:59]
+[ Foto ]
+
+Pedro Soares, [2026.12.11 19:59]
+[ Foto ]
+```
+
