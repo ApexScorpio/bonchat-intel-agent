@@ -3297,3 +3297,127 @@ ekira, [2026.12.11 20:38]
 Obrigada pela reunião Jonathan
 ```
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/61936d3f656bd4428e8c41540b4d648a9fa47017de4063245207a4e43faf942f.png)
+
+```text
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+
+Da Silva, [2026.12.11 20:38]
+[ Foto ]
+
+Marco, [2026.12.11 20:38]
+Parabéns aos vencedores
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/2ee6a77e14d90e04586ec052fcfb775492092ec7fc9ecff85e6b71de810eb94b.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/2f2f5a025e132fcb5082727102a1a3202985dca53975cf050c910a559f086335.png)
+
+```text
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/04bc0048afac65601b9438d091ed90b4c816a0877528ec901af87464490f9823.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Nelson Sousa, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/02b4dfdf38d01a7ce1b1da7efc3eb74673bc2aefb33a70871292b1e6b7ded12d.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/507fc136112208a8796e8f456472d976d6db71dd7dfb42e2d438468ebe38ecc7.png)
+
+```text
+ekira, [2026.12.11 20:37]
+Eu também
+
+VerAntunes, [2026.12.11 20:37]
+reunião top
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+
+Paulo Machado, [2026.12.11 20:38]
+Muito bom
+
+Aliona, [2026.12.11 20:38]
+Obrigada pela reunião Jonathan
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/33f05c0f8ba280677d43f07e50b5234d16b85e03e15e9da976e55163ae049ec3.png)
+
+```text
+Demetrius, [2026.12.11 20:37]
+parabénss
+
+Brice Cunha, [2026.12.11 20:37]
+Como funciona este sorteio?
+Não estou a entender nada.
+
+ekira, [2026.12.11 20:37]
+Eu também
+
+VerAntunes, [2026.12.11 20:37]
+reunião top
+
+TIMI-Jonathan, [2026.12.11 20:38]
+[ Foto ]
+```
+
