@@ -285,3 +285,121 @@ renato, [2026.12.12 11:15]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/50830a47debd0edd5e26b4ada0e1ce3b52b039f02d257c87b45d73bcf305853c.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/8256496ef44fed1e8462aa04886b39a36d217d85203d190ba669efb5de367137.png)
+
+```text
+Cipriano, [2026.12.12 11:04]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 500 USDT; eles escolheram os dispositivos T4 e T5. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 2700 USDT (T5)
+Recompensa de recrutamento: 195 USDT + 405 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1180 USDT
+
+Agradeço ao meu amigo Paulo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Eva Horta, [2026.12.12 11:04]
+[ Foto ]
+
+TIMI, [2026.12.12 11:05]
+[ Foto ]
+
+TIMI, [2026.12.12 11:05]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 13 horas.
+
+Rodrigo Carvalho, [2026.12.12 11:09]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 11:09]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI 🤑
+
+Rodrigo Carvalho, [2026.12.12 11:09]
+[ Foto ]
+
+Ailine, [2026.12.12 11:10]
+bom dia
+
+Aliona, [2026.12.12 11:11]
+Bom dia
+
+Maria, [2026.12.12 11:12]
+[ Foto ]
+
+Nadisonc7, [2026.12.12 11:13]
+bom dia
+
+renato, [2026.12.12 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50830a47debd0edd5e26b4ada0e1ce3b52b039f02d257c87b45d73bcf305853c.png)
+[Contexto 2](../../assets/originals/6bbde964d1ba8937ebc31a3c1672ec4374080a1ca0768bcd43419828fd6ffd2d.png)
+[Contexto 3](../../assets/originals/cbeeb6283732721fbb72d1ebb42d4026a1bfdb8bca0f60eabbd1ec1e6638a0ae.png)
+[Contexto 4](../../assets/originals/bd5d5edfc4d241e655a46188503cd6db77b50d06771c4564dfe3b49144baba35.png)
+[Contexto 5](../../assets/originals/659b386a9e1feae98d8284e069dc8a7d5125b333484b483e1953bf4ad01d05a8.png)
+[Contexto 6](../../assets/originals/9f940ba4ad8b6463e140d96eff9c5a046224d49cedbcaafe80d5f7c3b0e50815.png)
+[Contexto 7](../../assets/originals/6ffee731f5f2dd9fd49e75624be0216e884ac6bc87cec745483962043c7db0ca.png)
+[Contexto 8](../../assets/originals/8256496ef44fed1e8462aa04886b39a36d217d85203d190ba669efb5de367137.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/75ae6df0a272ca19b4658a6ab2c88cb0e7ad5d3d771d3ff88b8b6147a63efdf1.png)
+
+```text
+JE Castanheira, [2026.12.12 10:57]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 10:57]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+
+moreira, [2026.12.12 11:03]
+[ Foto ]
+
+moreira, [2026.12.12 11:03]
+Mais um levantamento
+
+Cipriano, [2026.12.12 11:04]
+[ Foto ]
+
+Cipriano, [2026.12.12 11:04]
+O meu amigo concluiu o período de experiência. Convidei 2 amigos para se juntarem à minha equipa e emprestei-lhes 500 USDT; eles escolheram os dispositivos T4 e T5. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 2700 USDT (T5)
+Recompensa de recrutamento: 195 USDT + 405 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 1180 USDT
+
+Agradeço ao meu amigo Paulo por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Eva Horta, [2026.12.12 11:04]
+[ Foto ]
+
+TIMI, [2026.12.12 11:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8256496ef44fed1e8462aa04886b39a36d217d85203d190ba669efb5de367137.png)
+[Contexto 2](../../assets/originals/f5746d69dcd264566524c04c74b7425e0119d9a8d03b225639f676be1244031a.png)
+[Contexto 3](../../assets/originals/35f51622d032fe1f90c54518389d152918e7cd2148a1e92f59a8e5447b29a000.png)
+[Contexto 4](../../assets/originals/a127b663f12b6a67b02a49f4b61e6499c39220db647d747b684c284dcbcfc195.png)
+[Contexto 5](../../assets/originals/5ff16e84bf0bcab6a12b927e7423903388890da25db83e5c875580a10d5107bd.png)
+[Contexto 6](../../assets/originals/045e1231dba6337699ac250999f3652a9c996d2a289845e77a30debc806a03e8.png)
+[Contexto 7](../../assets/originals/e398d4fc6e6e38c2294e7d18b5d6910ad9368872010d7f09b9d0e4f21af3aaa7.png)
+[Contexto 8](../../assets/originals/75ae6df0a272ca19b4658a6ab2c88cb0e7ad5d3d771d3ff88b8b6147a63efdf1.png)
+
