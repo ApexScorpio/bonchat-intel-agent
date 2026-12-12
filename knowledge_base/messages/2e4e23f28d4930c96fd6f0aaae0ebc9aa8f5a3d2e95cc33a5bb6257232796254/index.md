@@ -1602,3 +1602,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d5eb317973b8f0d3e6acf15038727f2fe962965773ec676b1ab455b7a5ec5b5.png)
 [Contexto 8](../../assets/originals/90ed75739690f403b0880eb82237be3def70020beb0df5a14973187e19dbbfcb.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/97293f0d131027c1c6f60082ea54b4a5a9d5aebec4806a964d95607635b186fd.png)
+
+```text
+Theodore, [2026.12.11 21:39]
+Código de troca da sorte: 614114
+
+Pedro Azevedo, [2026.12.11 21:39]
+0.5
+
+Olga, [2026.12.11 21:39]
+0.54
+
+Carlos Sampaio, [2026.12.11 21:39]
+0.51
+
+Sandra sousa, [2026.12.11 21:39]
+obrigado
+
+Pedro Azevedo, [2026.12.11 21:39]
+obrigado Theodore
+
+lais, [2026.12.11 21:39]
+0,13
+
+Dangelo, [2026.12.11 21:39]
+0.59
+
+oliveira, [2026.12.11 21:39]
+0.41
+
+Daisy, [2026.12.11 21:39]
+0,76
+
+António Matias, [2026.12.11 21:39]
+0.5
+
+Ana Paula, [2026.12.11 21:39]
+0.39
+
+Joana, [2026.12.11 21:39]
+0.1
+
+Furtado, [2026.12.11 21:39]
+0,14
+
+Jorge Santos, [2026.12.11 21:39]
+0,5
+
+Ester Nunes, [2026.12.11 21:39]
+0.6
+obrigada
+
+Joana, [2026.12.11 21:39]
+obrigada
+
+Rafaela, [2026.12.11 21:39]
+0.89
+
+Ediney007, [2026.12.11 21:39]
+obrigado
+
+Brice Cunha, [2026.12.11 21:39]
+0.55
+
+deise, [2026.12.11 21:39]
+[ Foto ]
+
+Joel ferros, [2026.12.11 21:39]
+[ Foto ]
+
+Soraia, [2026.12.11 21:39]
+0.58
+
+Gustavo Gomes, [2026.12.11 21:39]
+obrigado
+
+Tiago, [2026.12.11 21:39]
+1.2
+
+maria quintinhas, [2026.12.11 21:39]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.11 21:39]
+0.3
+
+Maria, [2026.12.11 21:39]
+0.2
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90ed75739690f403b0880eb82237be3def70020beb0df5a14973187e19dbbfcb.png)
+[Contexto 2](../../assets/originals/6d9cdd7feed5dbe30d06ae5e5c30a57f9f48c8d0dcf499d7e68fd97584b88d1d.png)
+[Contexto 3](../../assets/originals/9edaced8119a16a19423216c8665405f106ed10baa52696315064b0a52cf91e8.png)
+[Contexto 4](../../assets/originals/85c6a0d25109c03557b967d802ef4743f7c1c1be6f3e55db3418f9243e35daa2.png)
+[Contexto 5](../../assets/originals/f3256c2afc0439dcb69d77e2acb290c5cc6bd5e4c13be6429e4edcd7ff475a06.png)
+[Contexto 6](../../assets/originals/e758f78d95f66ae191b5ec2de6908c20fe936a901d247b91434adc61dabab8f2.png)
+[Contexto 7](../../assets/originals/b82f09155cd971923e7ebd87a141020ecee205f2af94aae3617981569139be2b.png)
+[Contexto 8](../../assets/originals/97293f0d131027c1c6f60082ea54b4a5a9d5aebec4806a964d95607635b186fd.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/b1e28fed7f0eb5157019aae7845528d877cf2eefbbf92c4a755a785cf6d90f41.png)
+
+```text
+Theodore, [2026.12.11 21:22]
+Todos se lembrem: o que verdadeiramente determina até onde uma pessoa pode chegar não é o que ela tem agora, mas sim se tem a determinação de mudar a situação atual e a coragem de perseverar até ao fim.
+
+Theodore, [2026.12.11 21:22]
+Não duvidem de vocês próprios só porque estão temporariamente atrás, nem recuem só porque encontram dificuldades. Aquilo que os outros conseguem fazer, nós também temos oportunidade de fazer.
+
+Theodore, [2026.12.11 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.11 21:23]
+Podem ver este vídeo.
+
+Theodore, [2026.12.11 21:24]
+Quando ela acabou de entrar na empresa, comprou apenas um dispositivo T1; começou com um investimento de 60 dólares e, até agora, já ganhou mais de vinte mil dólares.
+
+Theodore, [2026.12.11 21:25]
+[ Foto ]
+
+Theodore, [2026.12.11 21:25]
+A partir de hoje, define os objetivos com mais clareza e torna as ações mais firmes.
+
+Theodore, [2026.12.11 21:26]
+Acredita em ti, mantém os objetivos firmes e dá tudo por tudo. Não estamos aqui para esperar pela mudança — estamos aqui para criar a mudança.
+
+Theodore, [2026.12.11 21:27]
+Vou falar mais uma vez sobre este produto de benefício por tempo limitado lançado pela MALL: o rendimento previsto para 15 dias é de 208,1 USDT, o equivalente ao rendimento de 2 T3.
+
+Theodore, [2026.12.11 21:27]
+Comprar 1 vez: investimento de 600 USDT, montante a levantar no vencimento: 808,1 USDT.
+Comprar 2 vezes: investimento de 1200 USDT, montante a levantar no vencimento: 1616,2 USDT.
+Comprar 3 vezes: investimento de 1800 USDT, montante a levantar no vencimento: 2424,3 USDT.
+
+Theodore, [2026.12.11 21:28]
+Todos devem prestar atenção a uma questão: no vencimento da MALL, o levantamento inclui o capital inicial juntamente com o rendimento.
+
+Theodore, [2026.12.11 21:29]
+Como vosso gestor e líder de equipa, poder ajudar-vos a aumentar os rendimentos é a coisa que me deixa mais feliz e me dá mais sentido de realização. Cada cêntimo que vos ajudo a ganhar é o meu orgulho.
+
+Theodore, [2026.12.11 21:30]
+Compre 1 pedido e pode dar a si próprio um presente de Natal; compre 3 pedidos e pode preparar presentes de Natal para toda a família!
+
+Theodore, [2026.12.11 21:30]
+Por isso, desta vez incentivo todos os membros da minha equipa a comprarem na MALL este produto de benefício, de acordo com as suas capacidades!
+
+Theodore, [2026.12.11 21:31]
+Daqui a 15 dias, espero que todos partilhem comigo esta alegria, enviando capturas de ecrã dos vossos rendimentos e dos registos de levantamento! Ver os vossos rendimentos a aumentar e a vossa vida a melhorar é a maior realização para mim como líder de equipa!
+
+Theodore, [2026.12.11 21:32]
+Dentro de 5 minutos vou abrir o grupo e oferecer a todos uma recompensa da sorte.
+
+Theodore, [2026.12.11 21:32]
+O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+
+Theodore, [2026.12.11 21:33]
+Obrigado a todos.
+
+Theodore, [2026.12.11 21:39]
+Código de troca da sorte: 614114
+
+Pedro Azevedo, [2026.12.11 21:39]
+0.5
+
+Olga, [2026.12.11 21:39]
+0.54
+
+Carlos Sampaio, [2026.12.11 21:39]
+0.51
+
+Sandra sousa, [2026.12.11 21:39]
+obrigado
+
+Pedro Azevedo, [2026.12.11 21:39]
+obrigado Theodore
+
+lais, [2026.12.11 21:39]
+0,13
+
+Dangelo, [2026.12.11 21:39]
+0.59
+
+oliveira, [2026.12.11 21:39]
+0.41
+
+Daisy, [2026.12.11 21:39]
+0,76
+
+António Matias, [2026.12.11 21:39]
+0.5
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41a1e8bbf58485f208105e05689b3940add4653c5254820874ae51debec7ef84.png)
+[Contexto 2](../../assets/originals/752d2a01abac6ccf92a855c2d9124b61bde10a1f7c85628d54a6532404e83e84.png)
+[Contexto 3](../../assets/originals/c784876ed6f8ec3e9b91437a9f754c115bbc3b9eb3ea78791e474a539a53a26f.png)
+[Contexto 4](../../assets/originals/8f066d292b6e9234966a6b78af90941e4316776ff4cf3113379ce59b1fcc0cd9.png)
+[Contexto 5](../../assets/originals/b577c2fb74d381b30c3073761b373d347a1f39f251d4665fb04e8bf96df9f177.png)
+[Contexto 6](../../assets/originals/77c9ceca8054aa6681ab5a2f164d35f7e9b6bc95dc2812e02f9862fded92535c.png)
+[Contexto 7](../../assets/originals/f5c967ebc23a4e42398db0b7852f2b3755efb3208777c888765f10ce6b5c848a.png)
+[Contexto 8](../../assets/originals/b1e28fed7f0eb5157019aae7845528d877cf2eefbbf92c4a755a785cf6d90f41.png)
+
