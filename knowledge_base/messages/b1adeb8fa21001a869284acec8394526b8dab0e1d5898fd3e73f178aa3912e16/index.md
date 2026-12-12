@@ -3426,3 +3426,132 @@ Carlos, [2026.12.11 20:07]
 [ Foto ]
 ```
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/6abf2649433dde2d68bc94411916d34c81bdc39bb99fcb9a91de52178b4e2e45.png)
+
+```text
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/75fab6d7452b3e0bb05e75e8332dfdedf05e62ac93a573b4aae45e06910d8558.png)
+
+```text
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+
+iris, [2026.12.11 20:05]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/61620fd1bf7a001aa81828ba8f3b47cd31e7c194b68903f53b2194f0915e4c52.png)
+
+```text
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+
+iris, [2026.12.11 20:05]
+[ Foto ]
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/f09d5efdda5dea52e817b65e2d3a74618c8bde0dfc7e9834c9586a98f41f6937.png)
+
+```text
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/0bb83e1b796f2444ac2e71d2c91579076c7672bb292c2724e6ae013343e8c359.png)
+
+```text
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/759d94fccbe2e10885d9f8563d2dd611c8a8df5eb43fad3d52f75188b886bb31.png)
+
+```text
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/d5944109331a7f89936692697d8c25fb06742bd44c69df6e2da8c0ff36677ed6.png)
+
+```text
+Alice, [2026.12.11 20:04]
+[ Foto ]
+
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+```
+
