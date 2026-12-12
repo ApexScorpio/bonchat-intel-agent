@@ -1671,3 +1671,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0cb6e53a4e86d46f7293d3d1c3c7f9b4e63c444ef8dab7c0038f729032d55140.png)
 [Contexto 8](../../assets/originals/d96daa6d264fd99f2bb8885c3839edb6e4255a1d4686fcf5d81c41dcd38ad55e.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/5210ffc2e151d3b8b5fec86ed4955eb1cfdaa7248dd8217a4a1be95d88a7daf8.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.11 20:49]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.11 20:49]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+
+Vanda, [2026.12.11 20:50]
+Boa noite
+
+Joel ferros, [2026.12.11 20:50]
+boa noite
+
+melo, [2026.12.11 20:50]
+Boa noite a todos TIMIS
+
+Diogo maia, [2026.12.11 20:50]
+Boa noite
+
+Andreia, [2026.12.11 20:51]
+Boa noite
+
+maltego, [2026.12.11 20:51]
+[ Foto ]
+
+sandro, [2026.12.11 20:51]
+boa noite
+
+maltego, [2026.12.11 20:51]
+ajudei um membro da minha equipa a fazer  teste t4
+
+martim neves, [2026.12.11 20:51]
+Ola a todos
+
+barata, [2026.12.11 20:53]
+Boa noite
+
+Tania, [2026.12.11 20:54]
+Boa noite
+
+Patricia, [2026.12.11 20:54]
+👍🏼
+
+Jorgedias, [2026.12.11 20:54]
+boa noite
+
+Neves, [2026.12.11 20:54]
+boa noite
+
+Amadeu, [2026.12.11 20:54]
+boa noite
+
+VivianaSilva, [2026.12.11 20:55]
+boa noite
+
+Nascimento, [2026.12.11 20:55]
+boa noite 🌃
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Eduardo, [2026.12.11 20:55]
+boa noite
+
+Amadeu, [2026.12.11 20:55]
+boa noite
+
+Nascimento, [2026.12.11 20:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fda3cc247756ad01f34f7ef5bcf057a05709aa6f4994912ab8e63505548befd8.png)
+[Contexto 2](../../assets/originals/d726426e4eb8ce3052c3eb4469bfd4670f839d52444e334c51a54b807b5d0121.png)
+[Contexto 3](../../assets/originals/c7f7ddea4fd50ced5df2c37a8f084bde93e050f95f9d49d45f0938a6139fe76a.png)
+[Contexto 4](../../assets/originals/8c61ff742dca148a6f0df4fc1f5d6ab1391e767626880bcb70a489a213ae0b38.png)
+[Contexto 5](../../assets/originals/d171eb621705f7c3fd49499c6636d67e86934d4c3371202be6858ea58ce83eac.png)
+[Contexto 6](../../assets/originals/e505f96178eaf4fc76d25ce8cb52885a88ae1130d36aa84391fc2552e596175b.png)
+[Contexto 7](../../assets/originals/70c6cbf9d5c94df85b610e476bfab5b22659aa3871d2368b983001333d2db499.png)
+[Contexto 8](../../assets/originals/5210ffc2e151d3b8b5fec86ed4955eb1cfdaa7248dd8217a4a1be95d88a7daf8.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/eafdf46298d46fbcd8591fc92815b84beee2ba2d8bd2b7e85f527ce3784d3365.png)
+
+```text
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Yolanda, [2026.12.11 20:43]
+[ Foto ]
+
+Yolanda, [2026.12.11 20:43]
+obrigado gestor Theodore
+
+João Fonseca, [2026.12.11 20:43]
+boa noite
+
+Merlo, [2026.12.11 20:43]
+[ Foto ]
+
+Bianca Lopes, [2026.12.11 20:44]
+boa noite
+
+Merlo, [2026.12.11 20:44]
+Mais um levantamento feito com sucesso!
+
+Diana, [2026.12.11 20:44]
+boa noite
+
+Giovana, [2026.12.11 20:45]
+Boa noite
+
+Hugo C., [2026.12.11 20:45]
+Boa noite a todos
+
+António, [2026.12.11 20:45]
+Boa noite!!!!
+
+Carla, [2026.12.11 20:45]
+boa noite pessoal
+
+Amado, [2026.12.11 20:47]
+Boa noite
+
+Márcio, [2026.12.11 20:47]
+[ Foto ]
+
+Márcio, [2026.12.11 20:48]
+Olá a todos! Sou o Márcio.
+
+Hoje consegui ajudar o membro da minha equipa, José, a ser promovido a agente júnior S Elite!
+
+💰 Recebi com sucesso 100 USDT de recompensa pela formação da equipa S Elite! 💰
+
+Carlos Samuel de Sousa, [2026.12.11 20:49]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.11 20:49]
+mais um salário, um sorteio, uma voltinha nas bikes e um saque da TIMI MALL. obrigado TIMI, Theodore, João e tia a equipa
+
+Vanda, [2026.12.11 20:50]
+Boa noite
+
+Joel ferros, [2026.12.11 20:50]
+boa noite
+
+melo, [2026.12.11 20:50]
+Boa noite a todos TIMIS
+
+Diogo maia, [2026.12.11 20:50]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5210ffc2e151d3b8b5fec86ed4955eb1cfdaa7248dd8217a4a1be95d88a7daf8.png)
+[Contexto 2](../../assets/originals/955e9f663da20abeaf433c408679714e323bfacf5de0f0c47e9b8c9597ad7b63.png)
+[Contexto 3](../../assets/originals/5572550215e37c81c1a61d3de0af59eca89897afb03b7bde80434ce55ef6d80d.png)
+[Contexto 4](../../assets/originals/bc25ab3eeaa09dca8fbf947234b46ae60163591e5160d4f5a58aaf2024bc3b97.png)
+[Contexto 5](../../assets/originals/7d1c8654c6ad04eb1880b1ed7313213af81db1d76329d8176f4461a29e326af3.png)
+[Contexto 6](../../assets/originals/f56fe808b0f6fd5829fabaf489f9b683321e9bd7fe88b6886e2937764daedd65.png)
+[Contexto 7](../../assets/originals/f1cb3c252ff6aa2fc6ec3d4af7f279e67c0c931935b59518b86245329bbbb2b7.png)
+[Contexto 8](../../assets/originals/eafdf46298d46fbcd8591fc92815b84beee2ba2d8bd2b7e85f527ce3784d3365.png)
+
