@@ -2088,3 +2088,267 @@ Alessandro, [2026.12.11 20:44]
 👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏
 ```
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/b2f7b9ed75789be4ca79834bbe4aa0ec21154c964c1282908694f1580d5b5a64.png)
+
+```text
+Reginaldo Junior, [2026.12.11 20:43]
+também não vejo direito, mesmo baixando
+
+Alessandro, [2026.12.11 20:43]
+parabéns
+
+TIMI-Jonathan, [2026.12.11 20:43]
+Vamos todos dar uma salva de palmas calorosa para felicitar todos os sortudos premiados desta noite! 👏🎉
+
+Fatima Carvalho, [2026.12.11 20:43]
+E mesmo assim roda da sorte😊
+
+CelinaG, [2026.12.11 20:44]
+👏👏👏👏
+
+Teixeira, [2026.12.11 20:44]
+Parabéns aos vencedores
+
+Ruan, [2026.12.11 20:44]
+👏👏👏👏👏👏👏
+
+Silva, [2026.12.11 20:44]
+🙏👏
+
+Simão, [2026.12.11 20:44]
+👏👏👏👏
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/20b6f00498c4005a1a5f44db37d02f4e25cac53df4b15e274eaecd94fab65ca2.png)
+
+```text
+Heverton, [2026.12.11 20:43]
+kkkk
+
+marcelo vieira, [2026.12.11 20:43]
+Com 2 números e não calhou nada
+
+Heverton, [2026.12.11 20:43]
+poxa vida
+
+Esteves, [2026.12.11 20:43]
+Parabéns aos vencedores
+
+dudu, [2026.12.11 20:43]
+parabens aos vencedores
+
+Reginaldo Junior, [2026.12.11 20:43]
+também não vejo direito, mesmo baixando
+
+Alessandro, [2026.12.11 20:43]
+parabéns
+
+TIMI-Jonathan, [2026.12.11 20:43]
+Vamos todos dar uma salva de palmas calorosa para felicitar todos os sortudos premiados desta noite! 👏🎉
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/5ab8099f8c082f8ba628e497f9310500cb9490c262a7bee27dc28735397667ee.png)
+
+```text
+Alexandre, [2026.12.11 20:42]
+Não
+
+michael, [2026.12.11 20:42]
+E com dois números
+
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+
+Heverton, [2026.12.11 20:43]
+156*
+
+Ana Silva, [2026.12.11 20:43]
+nada... Parabéns aos que foram sorteados!
+
+Heverton, [2026.12.11 20:43]
+kkkk
+
+marcelo vieira, [2026.12.11 20:43]
+Com 2 números e não calhou nada
+
+Heverton, [2026.12.11 20:43]
+poxa vida
+
+Esteves, [2026.12.11 20:43]
+Parabéns aos vencedores
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/a5e6b7e98c4fcd7bfbfa5486e9a1237f1bdcc196752709d61a5f90beddf93ecd.png)
+
+```text
+Fatima Carvalho, [2026.12.11 20:42]
+Não goi desta sera na próxima 🤪🤪🤪
+
+Nelson Sousa, [2026.12.11 20:42]
+😱 e eu sou o 11 no próximo sorteio 😂😂😂
+
+António Freitas, [2026.12.11 20:42]
+quais foram os números
+
+Heverton, [2026.12.11 20:42]
+146 sou eu!
+
+Barbara, [2026.12.11 20:42]
+Parabéns aos vendedores
+
+michael, [2026.12.11 20:42]
+Ainda não foi desta
+
+Alexandre, [2026.12.11 20:42]
+Não
+
+michael, [2026.12.11 20:42]
+E com dois números
+
+michael, [2026.12.11 20:43]
+😉
+
+CelinaG, [2026.12.11 20:43]
+Fica para uma próxima 🙂
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/14763388f30f8cbecc05d6519b03f0c58c9828d0fc607ad6c54d26c68a139fff.png)
+
+```text
+Diana, [2026.12.11 20:41]
+parabéns
+
+Pereira, [2026.12.11 20:42]
+Verdade
+
+Ferr.:, [2026.12.11 20:42]
+Parabéns
+
+Teixeira, [2026.12.11 20:42]
+Ainda não
+
+Fatima Carvalho, [2026.12.11 20:42]
+Não goi desta sera na próxima 🤪🤪🤪
+
+Nelson Sousa, [2026.12.11 20:42]
+😱 e eu sou o 11 no próximo sorteio 😂😂😂
+
+António Freitas, [2026.12.11 20:42]
+quais foram os números
+
+Heverton, [2026.12.11 20:42]
+146 sou eu!
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/1d33dbc1e3e85e821d89e0e99d683e53549bf35f78488eee88bffbbc7afd2425.png)
+
+```text
+Adriele, [2026.12.11 20:41]
+parabéns ganhadores
+
+Costalonga, [2026.12.11 20:41]
+Obrigada e parabéns a todos os vencedores
+
+Jessé, [2026.12.11 20:41]
+parabéns!
+
+Fernando Domingos, [2026.12.11 20:41]
+eu passei a agente junior.
+
+stanley alberto, [2026.12.11 20:41]
+E verdad
+
+Diana, [2026.12.11 20:41]
+parabéns
+
+Pereira, [2026.12.11 20:42]
+Verdade
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/80a6377d1a37d86841955191966c9a55f38fd73c6f492815886ce14fde946df9.png)
+
+```text
+Nelson Sousa, [2026.12.11 20:41]
+baixe a imagem, vá na galeria e aumente
+
+lidia, [2026.12.11 20:41]
+obrigada pela reunião Jonathan
+
+Irlla Magalhães, [2026.12.11 20:41]
+parabéns aos vencedores
+
+Alicia, [2026.12.11 20:41]
+Parabéns a todos ganhadores
+
+paty, [2026.12.11 20:41]
+como saber quem ganhou o prêmio
+
+Leituga, [2026.12.11 20:41]
+Parabéns a quem ganhou
+
+CelinaG, [2026.12.11 20:41]
+Obrigado 🙂👋🏻
+
+Adriele, [2026.12.11 20:41]
+parabéns ganhadores
+
+Costalonga, [2026.12.11 20:41]
+Obrigada e parabéns a todos os vencedores
+
+Jessé, [2026.12.11 20:41]
+parabéns!
+
+Fernando Domingos, [2026.12.11 20:41]
+eu passei a agente junior.
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/f815c335b1cec7eb06b76272dab27f49b1d86a1ef64534fed86d7116f1c7e862.png)
+
+```text
+Sr Sousa, [2026.12.11 20:41]
+Parabéns aos vencedores
+
+paloma, [2026.12.11 20:41]
+873 é o meu!
+
+Costalonga, [2026.12.11 20:41]
+nunca sai numero pequena.... 😭
+
+Costalonga, [2026.12.11 20:41]
+pequeno**
+
+Nelson Sousa, [2026.12.11 20:41]
+baixe a imagem, vá na galeria e aumente
+
+lidia, [2026.12.11 20:41]
+obrigada pela reunião Jonathan
+
+Irlla Magalhães, [2026.12.11 20:41]
+parabéns aos vencedores
+
+Alicia, [2026.12.11 20:41]
+Parabéns a todos ganhadores
+
+paty, [2026.12.11 20:41]
+como saber quem ganhou o prêmio
+```
+
