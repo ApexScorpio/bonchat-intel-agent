@@ -1,0 +1,48 @@
+{
+  "raw_text": "joao pedro, [2026.12.11 21:39]\r\n[ Foto ]\r\n\r\nMarta pereira, [2026.12.11 21:39]\r\nObrigada\r\n\r\nRick, [2026.12.11 21:39]\r\n[ Foto ]\r\n\r\nSophie, [2026.12.11 21:39]\r\nObrigada pela reunião de hoje",
+  "raw_sha256": "db4e6c82b1bcd20ef58429416fa774623785d2c7de3a12e0fce042f6778a8eab",
+  "native_headers": [
+    {
+      "author": "joao pedro",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 0
+    },
+    {
+      "author": "Marta pereira",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 44
+    },
+    {
+      "author": "Rick",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 91
+    },
+    {
+      "author": "Sophie",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 129
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    316
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:14:53.464124",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9648248000303283,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "3d2ec94c5c8ed96d48cb3cdc202be8c49e86c6fdf02873a35d590782f68ec959",
+  "block_id": "1859e6136d90061c4eef987d6a92cc7d974abe42c4dc69b1ae89e0d21f362cdf",
+  "original_sha256": "f6e94a2e337b3075e38891106cd82bf3cf72225d6d1ba914f449db34bc9c81d4",
+  "context_image": "knowledge_base/assets/originals/f6e94a2e337b3075e38891106cd82bf3cf72225d6d1ba914f449db34bc9c81d4.png",
+  "context_image_kind": "conversation_screenshot"
+}

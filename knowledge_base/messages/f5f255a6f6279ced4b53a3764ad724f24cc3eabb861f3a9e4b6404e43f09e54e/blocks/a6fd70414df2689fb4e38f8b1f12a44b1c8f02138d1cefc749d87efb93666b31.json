@@ -1,0 +1,42 @@
+{
+  "raw_text": "joao pedro, [2026.12.11 21:39]\r\n[ Foto ]\r\n\r\nMarta pereira, [2026.12.11 21:39]\r\nObrigada\r\n\r\nRick, [2026.12.11 21:39]\r\n[ Foto ]",
+  "raw_sha256": "ad540f00bd6ba7fb57283fec256e017994ebb106685ad29e46fe8430e00d9ae3",
+  "native_headers": [
+    {
+      "author": "joao pedro",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 0
+    },
+    {
+      "author": "Marta pereira",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 44
+    },
+    {
+      "author": "Rick",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 91
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    496
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:15:00.347437",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5603553999681026,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "4ec0951d0dbc324c425ca8ae2b43a0e843992c72de9d217b4852cadf3345732e",
+  "block_id": "a6fd70414df2689fb4e38f8b1f12a44b1c8f02138d1cefc749d87efb93666b31",
+  "original_sha256": "c32daf8f2996dd5fe9a5b08138053eeb0c6ed232f7095fd75d89efc6bee1101e",
+  "context_image": "knowledge_base/assets/originals/c32daf8f2996dd5fe9a5b08138053eeb0c6ed232f7095fd75d89efc6bee1101e.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,54 @@
+{
+  "raw_text": "barata, [2026.12.11 21:39]\r\n0.1 obrigada\r\n\r\ncarolina, [2026.12.11 21:39]\r\n0.56\r\n\r\nAlbertino Costa, [2026.12.11 21:39]\r\n0,33 obrigado Theodore pela recompensa\r\n\r\ncarina, [2026.12.11 21:39]\r\nObrigada tchau\r\n\r\njoao pedro, [2026.12.11 21:39]\r\n[ Foto ]",
+  "raw_sha256": "cf1056b46d600dc641180aa99f2f546e1d2eb1843d40ee159361f6af806574ca",
+  "native_headers": [
+    {
+      "author": "barata",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 0
+    },
+    {
+      "author": "carolina",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 44
+    },
+    {
+      "author": "Albertino Costa",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 82
+    },
+    {
+      "author": "carina",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 161
+    },
+    {
+      "author": "joao pedro",
+      "date": "2026-12-11",
+      "time": "21:39",
+      "offset": 207
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    565,
+    192
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:15:14.912842",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4856366000603884,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "131a21d74be00eaed2d63650517a04e7cccb6b47755f430e33780d2520bcdcde",
+  "block_id": "1b03dcb0fd991f649943d8c16a8c9a64d251dfe1bc6b371226eb80d37eabb87e",
+  "original_sha256": "b6a46211365f23aebdfc03e902b4e6df8e5cc4214dace403f2a2d53182cab7ee",
+  "context_image": "knowledge_base/assets/originals/b6a46211365f23aebdfc03e902b4e6df8e5cc4214dace403f2a2d53182cab7ee.png",
+  "context_image_kind": "conversation_screenshot"
+}
