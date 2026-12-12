@@ -6557,3 +6557,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b38f9a2bb296c6d05029d26a89b85eb506f65278072eb354e2e5932f26c2ad7f.png)
 [Contexto 8](../../assets/originals/cf10d1b7e1316367ea3763bae49382d905cf8b36fc5d0c42be367f951babb795.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/4f00e73e4e4aecd33986eca4c795f6cc399c99acc5cfba8363894dcfd06d7eb3.png)
+
+```text
+Claudilene, [2026.12.11 16:06]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:06]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:06]
+mais um salário recebido, obrigado Theodore
+
+Juh, [2026.12.11 16:06]
+essa é uma parte do meu primeiro de muitos salários obrigada James
+
+Andreia, [2026.12.11 16:09]
+[ Foto ]
+
+Andreia, [2026.12.11 16:09]
+Olá a todos, sou a Andreia.
+
+Hoje consegui recrutar o meu 5.º membro e fui promovida a Elite SS!
+
+Já recebi o prémio de 1000 USDT do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui: 195 USDT de comissão de recrutamento, 120 USDT de prémio de promoção a Agente de Nível 1 e ainda a recompensa de equipa Elite SS.
+
+💰 **Valor total desta recompensa: 2175 USDT!**
+
+Agradeço ao meu convidante Tiago e ao meu gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Tiago Jorge, [2026.12.11 16:15]
+boa tarde.
+salário de agente, recebido.
+obrigado TIMI, obrigado James, obrigado Jonathan.
+
+Heverton, [2026.12.11 16:21]
+[ Foto ]
+
+Heverton, [2026.12.11 16:21]
+Boa tarde! 
+
+Ontem recebi meu levantamento da TIMI, fiz o levantamento no dia 04/12 e recebi no dia 10/12. Esse demorou mais que o normal devido ao feriado do dia 08/12 em Portugal. Mas mais uma vez tudo correu dentro do previsto!
+
+Agradeço a TIMI e ao meu gestor Theodore, essa renda extra está fazendo muita diferença para mim!
+
+jeff, [2026.12.11 16:24]
+Salário na conta, Obrigado James
+
+jeff, [2026.12.11 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf10d1b7e1316367ea3763bae49382d905cf8b36fc5d0c42be367f951babb795.png)
+[Contexto 2](../../assets/originals/61fd9d93f15f6892ac2cbc59a8a3380042e2a21a404dd106ca3e3324be887785.png)
+[Contexto 3](../../assets/originals/8f7028b4876989e7dddb8327c0beae8852148a67a860e7ef59f74ffa302e4b0f.png)
+[Contexto 4](../../assets/originals/feebdf6649d0ab9c017fd7d99be96e77728680ae436f128f4aef6456aca9c129.png)
+[Contexto 5](../../assets/originals/6a360e07b70fd1ecf852de3c76493460ada5ee5555f2b585f0657c24c7035696.png)
+[Contexto 6](../../assets/originals/3bd0825e2bce227c7140216e4863689e86b62f040c203b5d2726ea7aae087c4a.png)
+[Contexto 7](../../assets/originals/cd1e2e4494f7179d022412f8947435d61f9326a6b2d3990b89090f832f29863e.png)
+[Contexto 8](../../assets/originals/4f00e73e4e4aecd33986eca4c795f6cc399c99acc5cfba8363894dcfd06d7eb3.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/1915d1da9b4f775743b79e4831943c633fa1f6aa39a6bf3655d4de8ab9143a12.png)
+
+```text
+Raiane Schlickmann, [2026.12.11 16:03]
+[ Foto ]
+
+Helenita, [2026.12.11 16:03]
+[ Foto ]
+
+Helenita, [2026.12.11 16:03]
+Salário de agente nível 1
+
+Juh, [2026.12.11 16:05]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:06]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:06]
+[ Foto ]
+
+Claudilene, [2026.12.11 16:06]
+mais um salário recebido, obrigado Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b540cbbba133b434b9cbdb62837ce464b7369539ab05d94de4054631b581aeb7.png)
+[Contexto 2](../../assets/originals/cbb949e871599b72b57cadf5affdd749cb5941b22c4a5fb4ec2982c745a9d9d5.png)
+[Contexto 3](../../assets/originals/13112783e6277140d2a53a6c057311aa1b3c3a60e785e47948d625080ed126f6.png)
+[Contexto 4](../../assets/originals/d9229de5f5f6e17ab00cf82e3c510b91dc149fce76d6bda0864e79b48908d780.png)
+[Contexto 5](../../assets/originals/958d126fdf6e6b7e78d80156dbb74aa463f709851e2b72836a5eb23da5ab14fe.png)
+[Contexto 6](../../assets/originals/4ab02758f2826df9b8f4a30f524941b3cb0915d35021131aaa804b89c1303437.png)
+[Contexto 7](../../assets/originals/50b628055e4361b02f073c3012a0cdbf4af64698f8f4edc3ff462acdf82d1d66.png)
+[Contexto 8](../../assets/originals/1915d1da9b4f775743b79e4831943c633fa1f6aa39a6bf3655d4de8ab9143a12.png)
+
