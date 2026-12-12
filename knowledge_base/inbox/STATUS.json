@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T09:17:03.474164",
+  "at": "2026-12-12T09:17:30.189432",
   "mode": "text_only",
   "shift": "RECUPERACAO COPIA 11-12",
   "target_date": "2026-12-11",
@@ -109,20 +109,23 @@
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "read_complete": false,
-      "reason": "leitura em curso",
+      "reason": "salto de datas / conteudo sem sobreposicao confirmada; leitura parcial",
       "group_header_verified": true,
       "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
-      "frames": 559,
+      "frames": 560,
       "draft_exported": false,
       "boundary_review_required": false,
-      "elapsed_seconds": 1586.953,
-      "native_blocks": 559,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "elapsed_seconds": 2096.062
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "1c775a7aacd77546e843e3cff0f34d78ed9ca916dd2e01cdc6fd4dd9bda2feae",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 1,
+      "native_text_complete": false
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -143,11 +146,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 390,
-    "native_copy_seconds": 1799.144,
+    "native_copy_calls": 392,
+    "native_copy_seconds": 1807.05,
     "reused_frames": 21,
     "guardian_wait_seconds": 6.469,
-    "elapsed_seconds": 2924.031
+    "elapsed_seconds": 2950.75
   },
   "purpose": null,
   "scope_id": null,
@@ -882,7 +885,7 @@
     {
       "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 559,
+      "frames": 560,
       "captured_at": "2026-12-12T05:10:24.129650"
     },
     {
@@ -890,7 +893,13 @@
       "channel": "TIMI Mall",
       "frames": 408,
       "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "1c775a7aacd77546e843e3cff0f34d78ed9ca916dd2e01cdc6fd4dd9bda2feae",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-12T09:17:25.270546"
     }
   ],
-  "latest_native_commit": "b0f45a4d08d12bfd673c5bff28e21c7adf9bab13"
+  "latest_native_commit": "feba2b775a61a846ec558efa54614ca0e9c6b641"
 }
