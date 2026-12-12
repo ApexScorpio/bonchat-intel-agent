@@ -9369,3 +9369,126 @@ gilliardsoares, [2026.12.11 19:52]
 [ Foto ]
 ```
 
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/67d4406ae595cffe9cd2807a7516b8dd7f5c81833f32fb75634e3959ff0cf99a.png)
+
+```text
+nuno, [2026.12.11 19:52]
+[ Foto ]
+
+Adinilson Oliveira, [2026.12.11 19:52]
+boa noite
+
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/8dd8c2dee559f08a90d0cd70eab42895026d8166455ed293252d5aaef99304e1.png)
+
+```text
+Igor, [2026.12.11 19:52]
+Boa noite!
+
+nuno, [2026.12.11 19:52]
+[ Foto ]
+
+Adinilson Oliveira, [2026.12.11 19:52]
+boa noite
+
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/2da37e8ca39b561c42ba2f5abf14ee04bd971052ee43a9d82375ef7903460749.png)
+
+```text
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+
+Igor, [2026.12.11 19:52]
+Boa noite!
+
+nuno, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/d21a48cd1b6990819fa1017a6b92462718b9bc12ccc7cf64164c728dd4e3b77b.png)
+
+```text
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+
+Igor, [2026.12.11 19:52]
+Boa noite!
+
+nuno, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/609968dcb8d774c0624e6cd9bd9922cc6d22d02ff559a5c51fc60b781793f127.png)
+
+```text
+Pereira, [2026.12.11 19:52]
+[ Foto ]
+
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+
+Igor, [2026.12.11 19:52]
+Boa noite!
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/6ebd33605d45a6b0866ab2d5116dfc9c003d9ced0674b3be08e31024e968efb9.png)
+
+```text
+Pereira, [2026.12.11 19:52]
+[ Foto ]
+
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/f6e5a5afb1f505a2964ab042bfe2a2c1a341345f14c665fa2008ee3fc461a5f6.png)
+
+```text
+Gonçalo, [2026.12.11 19:52]
+?
+
+Pereira, [2026.12.11 19:52]
+[ Foto ]
+
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/1f7b0a560f9524fa91c79203eb5f0b3693b940226a302bdb961d0cf938990399.png)
+
+```text
+Manuel Amândio, [2026.12.11 19:52]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:52]
+o sorteio vai dar aqui
+
+Gonçalo, [2026.12.11 19:52]
+?
+
+Pereira, [2026.12.11 19:52]
+[ Foto ]
+```
+
