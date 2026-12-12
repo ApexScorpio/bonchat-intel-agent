@@ -6257,3 +6257,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/45818e45945491268fb4306a50a41d45840e3e650b6002b7239d72046915faa1.png)
 [Contexto 8](../../assets/originals/e91aac0a7f462dc1ced42399d23a90293d7681ec6adf6b49c4adf529fbe47e44.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/67f21da8071d39bb160679f62e36adf1c7b263992e8688f16ffaf4d254397b7b.png)
+
+```text
+mucaji, [2026.12.11 17:10]
+[ Foto ]
+
+mucaji, [2026.12.11 17:10]
+salário recebido obrigado Alexey
+
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Rick, [2026.12.11 17:18]
+[ Foto ]
+
+Rick, [2026.12.11 17:18]
+salário de agente recebido obrigado Theodore
+
+IA, [2026.12.11 17:23]
+Obrigado Time e James 
+Mais um salário recebido 🙏
+
+IA, [2026.12.11 17:23]
+[ Foto ]
+
+TIMI, [2026.12.11 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:27]
+🔥🔥🔥Parabéns à Maria, do Brasil, pela promoção bem-sucedida a agente de nível 1!
+
+Esta promoção é o resultado faseado do seu esforço pessoal e do trabalho em equipa.
+
+Esperamos que a Maria continue a crescer no trabalho seguinte, melhore a sua capacidade de gestão de equipa, avance de mãos dadas com os parceiros e alcancem juntos novos objetivos!
+
+Jvieira Assistente, [2026.12.11 17:31]
+Salário de agente recebido.
+Obrigado TIMI e Theodore.
+
+Jvieira Assistente, [2026.12.11 17:32]
+[ Foto ]
+
+TIMI, [2026.12.11 17:44]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:44]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+WSousa, [2026.12.11 17:48]
+Boa meu garoto que orgulho
+É a equipe se desenvolvendo. 👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e91aac0a7f462dc1ced42399d23a90293d7681ec6adf6b49c4adf529fbe47e44.png)
+[Contexto 2](../../assets/originals/939b834aeb212778cbaf1240007c4aaef6c1747c2c4ec9036cfdc47f48fb18ce.png)
+[Contexto 3](../../assets/originals/d29c413521564329cef936db3d3bc9e28e1711aebca60557b4ed9ce2ed6329f1.png)
+[Contexto 4](../../assets/originals/0ec77c838cd728122d3256ba833050f3d3890466aa997bcbe332d52fd1e9835a.png)
+[Contexto 5](../../assets/originals/f6ec6a6257a8abd876935d90c2a5734a6882a034ad131d22ebfe122c20747293.png)
+[Contexto 6](../../assets/originals/6d92587bc122bbe8c7bdfc1e63f42a3426469dda9e1e8aa27ad87727e07bec4d.png)
+[Contexto 7](../../assets/originals/bbba893b04571b44a4147934ac83bab80a8ca7c3670a1e11b38fa04c9d87d7c5.png)
+[Contexto 8](../../assets/originals/67f21da8071d39bb160679f62e36adf1c7b263992e8688f16ffaf4d254397b7b.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/403366c46aabddb31ceca66b2aa1a9b0f8cd1617a78bb3301f9a105dde968dc3.png)
+
+```text
+Amandinha, [2026.12.11 16:35]
+salário recebido obrigada Alexey,
+obrigada TIMI
+
+Amandinha, [2026.12.11 16:35]
+[ Foto ]
+
+Bernardino, [2026.12.11 16:40]
+Olá a todos, sou o Ana.
+
+A minha equipa tinha anteriormente 4 membros. Hoje, consegui recrutar um novo membro e fui promovido a Junior S-Elite.
+
+Comissões de recrutamento: 56 USDT
+Bónus de promoção a agente de nível 1: 120 USDT
+Bónus de progressão para S-Elite: 300 USDT
+
+💰 Recompensa total: 476 USDT!
+
+Quero agradecer ao gerente Alexey! Vou continuar a dar o meu melhor e a liderar a minha equipa para crescermos juntos! 👏
+
+Joyce, [2026.12.11 16:41]
+Primeiro salário TIMI na conta!!
+Obrigada 🙏🏾
+
+Joyce, [2026.12.11 16:41]
+[ Foto ]
+
+gomes, [2026.12.11 16:46]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Placido, [2026.12.11 16:46]
+Parabéns parceiro e toda equipa:) 👏👏👏👏 Sempre a pedalar com a TIMI...
+
+Eliana, [2026.12.11 16:48]
+[ Foto ]
+
+Eliana, [2026.12.11 16:49]
+obrigada Alexey
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+mucaji, [2026.12.11 17:10]
+[ Foto ]
+
+mucaji, [2026.12.11 17:10]
+salário recebido obrigado Alexey
+
+TIMI, [2026.12.11 17:15]
+[ Vídeo ]
+
+TIMI, [2026.12.11 17:15]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67f21da8071d39bb160679f62e36adf1c7b263992e8688f16ffaf4d254397b7b.png)
+[Contexto 2](../../assets/originals/f1094766601d0f2d64bef1fc70c9c3abb4693aeab6b6d4e54cf77bd53f235be7.png)
+[Contexto 3](../../assets/originals/733cb6aab4bf0dbb7fd1254095a278aa0adbb85dedceeed3fcd2fbe5e6a46d50.png)
+[Contexto 4](../../assets/originals/6e074792a0fc3eb293aea9bf3bdd736262958f2f26cb5304dd82a19dc02460ed.png)
+[Contexto 5](../../assets/originals/96b5dafd6dc98b4b385a0f12faa79c969070f4265e40212bdef198046fb2f45e.png)
+[Contexto 6](../../assets/originals/035160f12db37f5b17b6a89084ca31a667827fc0257bf1b4dc8490dd4ea49ff0.png)
+[Contexto 7](../../assets/originals/eb65a5b148852e0e3676b3abc936d7339e4c2d4baf8e41eacc0ed6fa6829a0fc.png)
+[Contexto 8](../../assets/originals/403366c46aabddb31ceca66b2aa1a9b0f8cd1617a78bb3301f9a105dde968dc3.png)
+
