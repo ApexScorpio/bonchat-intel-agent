@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-12T18:50:34.374613",
+  "at": "2026-12-12T18:54:58.419342",
   "mode": "text_only",
-  "shift": "RECUPERACAO_SUPERVISIONADA_IDENTIDADE_11",
+  "shift": "RECUPERACAO_SUPERVISIONADA_CONTEXTMENU_11",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
@@ -17,7 +17,7 @@
       "native_blocks": 11,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_COPIAR"
+      "error_code": "NATIVE_BATCH_WINDOW_CHANGED"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -154,25 +154,22 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "8deadcda19be10da45431476f65f7931228dea8deeb56343aceddedd7d816094",
     "0b232583436418337c58048c2fc7d12bbb6c0e2619aa0f65eb9c0995e046d3c3",
     "7e80000bd2243f377127f33c74f7c250580f504f182d4c5eb1ed3c502d1a0d85",
     "a904df95121ff6da8aa287af67777d035de4a2415b12aa772020e73df2aafc7e",
     "94c93503b8d31b3ba9590317bb59fa8e428a9e9a194eaa43d616c1a61f7c9f36",
     "3d1470f6d1aa6ce436a8b25a47e307371cb2497009ba6b243b4e797b06e7736e",
-    "c4016536a2f7e6c14d2fdc6e2f1e3413a228cb70c115da865ad882b06a8bfc98"
+    "c4016536a2f7e6c14d2fdc6e2f1e3413a228cb70c115da865ad882b06a8bfc98",
+    "8deadcda19be10da45431476f65f7931228dea8deeb56343aceddedd7d816094"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 18,
-    "native_copy_seconds": 234.149,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1884.031,
-    "native_batch_elapsed_seconds": 1025.731,
-    "native_batch_views": 130,
-    "native_batch_messages": 283
+    "elapsed_seconds": 27.172
   },
   "purpose": null,
   "scope_id": null,
@@ -1042,6 +1039,5 @@
       "frames": 67,
       "captured_at": "2026-12-12T09:17:25.270546"
     }
-  ],
-  "latest_native_commit": "2c2ef2c2cc77f8dd0a66eb0f73cfe6a0c9f1d828"
+  ]
 }
