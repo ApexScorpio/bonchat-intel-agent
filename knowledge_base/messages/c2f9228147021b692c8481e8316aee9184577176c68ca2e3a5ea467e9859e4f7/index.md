@@ -8763,3 +8763,147 @@ OtaciliaSilva, [2026.12.11 19:55]
 [ Foto ]
 ```
 
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/7753b21bbefc4c7ef4c4e3974e757fa0dd59d4f7802486b696f0f6222b561ba7.png)
+
+```text
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/2d6c5b1294d39dc933b225bf7694b0a1e91f1c2dac05e0e6c995585e8aa26b53.png)
+
+```text
+kadu, [2026.12.11 19:55]
+Boa noite
+
+sampaio, [2026.12.11 19:55]
+[ Foto ]
+
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/986c3f462402f4a6d691cc8bfceabcf1adf16bc379063990e24143e402a2d050.png)
+
+```text
+Rick, [2026.12.11 19:55]
+[ Foto ]
+
+Diogo, [2026.12.11 19:55]
+Olá
+
+kadu, [2026.12.11 19:55]
+Boa noite
+
+sampaio, [2026.12.11 19:55]
+[ Foto ]
+
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/57cddb922467d6033e0756cff6385b81b792bb60ef181f43baccfed571e0b8de.png)
+
+```text
+Rick, [2026.12.11 19:55]
+boa tarde a todos
+
+Gustavo, [2026.12.11 19:55]
+Boa noite
+
+Rick, [2026.12.11 19:55]
+[ Foto ]
+
+Diogo, [2026.12.11 19:55]
+Olá
+
+kadu, [2026.12.11 19:55]
+Boa noite
+
+sampaio, [2026.12.11 19:55]
+[ Foto ]
+
+Vitor, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/8dc2b03d2aceebb6524a0c92d701a8d5566612b366e5f0cad8a974fdf05297ef.png)
+
+```text
+gomes, [2026.12.11 19:55]
+[ Foto ]
+
+Edson oliveira, [2026.12.11 19:55]
+Boa noite
+
+Rick, [2026.12.11 19:55]
+boa tarde a todos
+
+Gustavo, [2026.12.11 19:55]
+Boa noite
+
+Rick, [2026.12.11 19:55]
+[ Foto ]
+
+Diogo, [2026.12.11 19:55]
+Olá
+
+kadu, [2026.12.11 19:55]
+Boa noite
+
+sampaio, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/360260ae3fd704c4fec01b938caaaccac36d9d60ff071a4cd0f7427ad54aa237.png)
+
+```text
+gomes, [2026.12.11 19:55]
+[ Foto ]
+
+Edson oliveira, [2026.12.11 19:55]
+Boa noite
+
+Rick, [2026.12.11 19:55]
+boa tarde a todos
+
+Gustavo, [2026.12.11 19:55]
+Boa noite
+
+Rick, [2026.12.11 19:55]
+[ Foto ]
+```
+
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/2977eff3c0515d3e8be9970aa09449bcd934d8cb4b281ed3f441ebada6f9d950.png)
+
+```text
+Paula Ferreira, [2026.12.11 19:55]
+[ Foto ]
+
+gomes, [2026.12.11 19:55]
+[ Foto ]
+
+Edson oliveira, [2026.12.11 19:55]
+Boa noite
+
+Rick, [2026.12.11 19:55]
+boa tarde a todos
+```
+

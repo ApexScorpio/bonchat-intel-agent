@@ -1,0 +1,66 @@
+{
+  "raw_text": "Rick, [2026.12.11 19:55]\r\nboa tarde a todos\r\n\r\nGustavo, [2026.12.11 19:55]\r\nBoa noite\r\n\r\nRick, [2026.12.11 19:55]\r\n[ Foto ]\r\n\r\nDiogo, [2026.12.11 19:55]\r\nOlá\r\n\r\nkadu, [2026.12.11 19:55]\r\nBoa noite\r\n\r\nsampaio, [2026.12.11 19:55]\r\n[ Foto ]\r\n\r\nVitor, [2026.12.11 19:55]\r\n[ Foto ]",
+  "raw_sha256": "c6012e46c02a44c7fcacc948184c45468a4551f9ee660eafea29310134c3283a",
+  "native_headers": [
+    {
+      "author": "Rick",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 0
+    },
+    {
+      "author": "Gustavo",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 47
+    },
+    {
+      "author": "Rick",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 89
+    },
+    {
+      "author": "Diogo",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 127
+    },
+    {
+      "author": "kadu",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 161
+    },
+    {
+      "author": "sampaio",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 200
+    },
+    {
+      "author": "Vitor",
+      "date": "2026-12-11",
+      "time": "19:55",
+      "offset": 241
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    582,
+    208
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-12T03:39:34.001040",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 12.54353759996593,
+  "clipboard_owner_pid": 51684,
+  "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+  "frame_hash": "8f30a21ccdea18ce46c58b75f3f5c445597bdeeb52c8e607984d1794ae6fbebc",
+  "block_id": "b7bcb03cfd36ad12728c756c9d85374ebd09c243bb43274118a8b375947f4d44",
+  "original_sha256": "57cddb922467d6033e0756cff6385b81b792bb60ef181f43baccfed571e0b8de",
+  "context_image": "knowledge_base/assets/originals/57cddb922467d6033e0756cff6385b81b792bb60ef181f43baccfed571e0b8de.png",
+  "context_image_kind": "conversation_screenshot"
+}
