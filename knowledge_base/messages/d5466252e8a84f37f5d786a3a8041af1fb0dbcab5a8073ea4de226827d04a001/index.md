@@ -4375,3 +4375,247 @@ Tkapa, [2026.12.11 20:33]
 [ Foto ]
 ```
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/6d9328f2b2135a71ff6f58aaba3e5cc09493d6bd6192d2f620ca0ecd4697e626.png)
+
+```text
+Jsilva, [2026.12.11 20:33]
+ok
+
+Elizeu Cordeiro, [2026.12.11 20:33]
+obrigado
+
+José, [2026.12.11 20:33]
+Obrigado pela reunião
+
+eunice, [2026.12.11 20:33]
+Obrigado
+
+Manuel, [2026.12.11 20:33]
+Boa reunião
+
+saulo, [2026.12.11 20:33]
+obrigado
+
+António Gomes, [2026.12.11 20:33]
+👏🏼
+
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/8ead6875a25c56dc2e09c7d1b4f8193a2d10d9aafb12b643bdfff5ede2695e6b.png)
+
+```text
+Mariana Miranda, [2026.12.11 20:33]
+Obrigada
+
+Maria Esteves, [2026.12.11 20:33]
+Obrigado pelos excelentos
+
+Elaine cristina, [2026.12.11 20:33]
+Obrigada pela reunião excelente
+
+Jsilva, [2026.12.11 20:33]
+ok
+
+Elizeu Cordeiro, [2026.12.11 20:33]
+obrigado
+
+José, [2026.12.11 20:33]
+Obrigado pela reunião
+
+eunice, [2026.12.11 20:33]
+Obrigado
+
+Manuel, [2026.12.11 20:33]
+Boa reunião
+
+saulo, [2026.12.11 20:33]
+obrigado
+
+António Gomes, [2026.12.11 20:33]
+👏🏼
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/566ca7d8f5dd34cf11837473d26dad04700eb57be74d17f8419bd26f3b3619b0.png)
+
+```text
+Edite, [2026.12.11 20:33]
+boa noite e bom descanso para todos
+
+Costinha, [2026.12.11 20:33]
+Obrigado pela reunião e pelas dicas
+
+FabioPires, [2026.12.11 20:33]
+Obrigado
+
+António, [2026.12.11 20:33]
+🎅
+
+Infante, [2026.12.11 20:33]
+Excelente reunião, boa noite a todos e boa sorte.
+
+Márcio Santos, [2026.12.11 20:33]
+gostaria de saber como vai ficar minha situação
+
+Mariana Miranda, [2026.12.11 20:33]
+Obrigada
+
+Maria Esteves, [2026.12.11 20:33]
+Obrigado pelos excelentos
+
+Elaine cristina, [2026.12.11 20:33]
+Obrigada pela reunião excelente
+
+Jsilva, [2026.12.11 20:33]
+ok
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/23fe990abf2fff939a09479aef66a183791c420b9fee19156c143189b87597fc.png)
+
+```text
+joao, [2026.12.11 20:33]
+obrigado
+
+Deus, [2026.12.11 20:33]
+obrigado pela reunião
+
+João, [2026.12.11 20:33]
+obrigado
+
+Maria Santos, [2026.12.11 20:33]
+Muito obrigada pela reunião
+
+Mendes, [2026.12.11 20:33]
+muito obrigado pela informação 
+tivemos uma boa reunião
+
+OtaciliaSilva, [2026.12.11 20:33]
+Boa sorte parceiros🍀
+
+Edite, [2026.12.11 20:33]
+boa noite e bom descanso para todos
+
+Costinha, [2026.12.11 20:33]
+Obrigado pela reunião e pelas dicas
+
+FabioPires, [2026.12.11 20:33]
+Obrigado
+
+António, [2026.12.11 20:33]
+🎅
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/bcfde1be94fdfb634baf4f169c2517aeb0cd99dc3fbcf702262db5739abafe0c.png)
+
+```text
+igor Ferreira, [2026.12.11 20:33]
+Obrigado
+
+Ronny Fotiadis, [2026.12.11 20:33]
+obrigado pela reunião.
+
+Ribeiro, [2026.12.11 20:33]
+obrigado
+
+Fabiano, [2026.12.11 20:33]
+excelente reunião
+
+Alexandre Souza - Brasil, [2026.12.11 20:33]
+👍 parabens Rui
+
+joao, [2026.12.11 20:33]
+obrigado
+
+Deus, [2026.12.11 20:33]
+obrigado pela reunião
+
+João, [2026.12.11 20:33]
+obrigado
+
+Maria Santos, [2026.12.11 20:33]
+Muito obrigada pela reunião
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/4a057747abccb77f685804854571299fb09f4fed6f2edadea7948420f146da5f.png)
+
+```text
+Samuel, [2026.12.11 20:33]
+👏👏👏
+
+tecemanuel, [2026.12.11 20:33]
+obrigado
+
+conceiçao vicente, [2026.12.11 20:33]
+Boa sorte
+
+Isis, [2026.12.11 20:33]
+Obrigada Jonathan
+
+Carla Loth, [2026.12.11 20:33]
+Obrigada
+
+Gisele, [2026.12.11 20:33]
+Excelente reunião diretor!!! 👏👏👏
+
+igor Ferreira, [2026.12.11 20:33]
+Obrigado
+
+Ronny Fotiadis, [2026.12.11 20:33]
+obrigado pela reunião.
+
+Ribeiro, [2026.12.11 20:33]
+obrigado
+
+Fabiano, [2026.12.11 20:33]
+excelente reunião
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/6b56bd76c97dd51e7a374d11f981f2defe36fc5a38d46381d9ae006c11496645.png)
+
+```text
+António, [2026.12.11 20:33]
+ok
+
+maria quintinhas, [2026.12.11 20:33]
+muito obg
+
+TIMI-Jonathan, [2026.12.11 20:33]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+Amandinha, [2026.12.11 20:33]
+obrigada
+
+José, [2026.12.11 20:33]
+Obrigado
+
+Fortunato, [2026.12.11 20:33]
+Obrigado
+
+Samuel, [2026.12.11 20:33]
+👏👏👏
+
+tecemanuel, [2026.12.11 20:33]
+obrigado
+
+conceiçao vicente, [2026.12.11 20:33]
+Boa sorte
+
+Isis, [2026.12.11 20:33]
+Obrigada Jonathan
+```
+
