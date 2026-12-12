@@ -1,0 +1,48 @@
+{
+  "raw_text": "Pedro, [2026.12.11 19:43]\r\n[ Foto ]\r\n\r\nPedro, [2026.12.11 19:43]\r\nJá está tudo pronto para comprar às 20h00 em ponto. 😊\r\n\r\nJoel ferros, [2026.12.11 19:47]\r\nboa noite\r\n\r\nbenedito, [2026.12.11 19:54]\r\nboa noite a todos",
+  "raw_sha256": "c94aeca84a3be9c9ade2d1d6308b1808e8bf9f6f3d61509b5a09171b8fb2e722",
+  "native_headers": [
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 0
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 39
+    },
+    {
+      "author": "Joel ferros",
+      "date": "2026-12-11",
+      "time": "19:47",
+      "offset": 123
+    },
+    {
+      "author": "benedito",
+      "date": "2026-12-11",
+      "time": "19:54",
+      "offset": 169
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    662,
+    204
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:54:29.830850",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.585660699987784,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "d15d1cceacaa896332ae95960fda77700635e1ed84639a29cf042482af450d05",
+  "block_id": "c1bf66d60be45721ec65265557c547d20c601ca8e617f8cd5eceef98ebacb2fb",
+  "original_sha256": "80cffc08562f32c02f033276d83def0e7d8fbb75abdc214d5edb306647f15159",
+  "context_image": "knowledge_base/assets/originals/80cffc08562f32c02f033276d83def0e7d8fbb75abdc214d5edb306647f15159.png",
+  "context_image_kind": "conversation_screenshot"
+}

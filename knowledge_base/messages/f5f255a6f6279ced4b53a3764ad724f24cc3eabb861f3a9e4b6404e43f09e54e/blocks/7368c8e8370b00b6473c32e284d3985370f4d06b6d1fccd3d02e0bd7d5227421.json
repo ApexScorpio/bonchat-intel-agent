@@ -1,0 +1,54 @@
+{
+  "raw_text": "Alice, [2026.12.11 19:36]\r\n[ Foto ]\r\n\r\nElena, [2026.12.11 19:41]\r\nBoa noite\r\n\r\nmicaela jimenez, [2026.12.11 19:42]\r\nBoa noite\r\n\r\nLuís, [2026.12.11 19:42]\r\nboa noite\r\n\r\nJoana, [2026.12.11 19:42]\r\nboa noite",
+  "raw_sha256": "6a211ac493711cd2f3a36561595dbf59a12b75c805cb1e9742b84b7910692100",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "offset": 0
+    },
+    {
+      "author": "Elena",
+      "date": "2026-12-11",
+      "time": "19:41",
+      "offset": 39
+    },
+    {
+      "author": "micaela jimenez",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 79
+    },
+    {
+      "author": "Luís",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 129
+    },
+    {
+      "author": "Joana",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 168
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    592,
+    204
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:55:19.896553",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 10.077582099940628,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "c8a007f5b3b9565c435aa8a6b2343ec0ac65dd7a1e2f5332ce369fa71e781f3c",
+  "block_id": "7368c8e8370b00b6473c32e284d3985370f4d06b6d1fccd3d02e0bd7d5227421",
+  "original_sha256": "a800ffc14631d15523813062e92a7144f2b1d79448c9ab345646d9235c3ec64d",
+  "context_image": "knowledge_base/assets/originals/a800ffc14631d15523813062e92a7144f2b1d79448c9ab345646d9235c3ec64d.png",
+  "context_image_kind": "conversation_screenshot"
+}
