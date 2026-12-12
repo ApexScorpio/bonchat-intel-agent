@@ -3111,3 +3111,125 @@ OLIM, [2026.12.11 12:01]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ecc54bd5a25050ea08675fa953c150ce74b5a741c53d39943fee9a992e7cb1ab.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/e319dbf356b88e71cb8d83822689d62b5981e6f43671259738909a18f1e895ac.png)
+
+```text
+Paulo formiga, [2026.12.11 11:50]
+alguem me pode esclarecer
+
+Othão, [2026.12.11 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+TIMI Mall — Administrador, [2026.12.11 11:56]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Marquinhos95, [2026.12.11 11:58]
+Bom dia
+Vocês tiraram o bônus de boas vindas do Timi Mall?
+
+JE Castanheira, [2026.12.11 12:00]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 12:01]
+[ Foto ]
+
+OLIM, [2026.12.11 12:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ecc54bd5a25050ea08675fa953c150ce74b5a741c53d39943fee9a992e7cb1ab.png)
+[Contexto 2](../../assets/originals/bd453c58bf13d8b335ba41cc75c04eecbda31b2382fbd5da7599ccefb3e28c9c.png)
+[Contexto 3](../../assets/originals/e05a3a77248a00d70c590438e9b28efc02552a04ad75b1dbd5f8c8e16cb0f732.png)
+[Contexto 4](../../assets/originals/a6619eedb2b8c38b16d06f5db59d5e99c4352676e2904d6795ea10a82e195c85.png)
+[Contexto 5](../../assets/originals/1b71e3e4946412452cd63ae0848f9ce180471834add9e3662d089f9d0d438a23.png)
+[Contexto 6](../../assets/originals/5ff7d303a99f5c5d5194fea9fe08410c59805d10932db155ffd9f4bcc9791ccf.png)
+[Contexto 7](../../assets/originals/e09b3f8a84f99689ca8d84481ecbb72a1ffa50c3c67d62561d6346d3b0c56540.png)
+[Contexto 8](../../assets/originals/e319dbf356b88e71cb8d83822689d62b5981e6f43671259738909a18f1e895ac.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/bf3252ce9a325e4ccbc3080d1a6623b8c173aabc3d9eac12852b08c06b857f4f.png)
+
+```text
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+
+Paulo formiga, [2026.12.11 11:43]
+alguem me ajuda a entrar
+
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 11:45]
+bom dia
+
+Denise, [2026.12.11 11:45]
+bom dia a todos
+
+Miguel Santos, [2026.12.11 11:46]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.11 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:48]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Paulo formiga, [2026.12.11 11:50]
+alguem me pode esclarecer
+
+Othão, [2026.12.11 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 11:52]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e319dbf356b88e71cb8d83822689d62b5981e6f43671259738909a18f1e895ac.png)
+[Contexto 2](../../assets/originals/ec3bc78072d9ce1b18f85e9d3ae756891673db9cab4314dae1559d2735460d56.png)
+[Contexto 3](../../assets/originals/97d08a94500bff3b8251655815777476387682b4b8261dff11f38d7fa69d5ac8.png)
+[Contexto 4](../../assets/originals/c24e7c24583c2e790fdeb2e6162c18f1aa070a99ed6ce9c3bbc98e7e2f1d6ad8.png)
+[Contexto 5](../../assets/originals/6535226eb42cd30b0e84a6332d89b1fca4f05e56cb30f5a96676896397050705.png)
+[Contexto 6](../../assets/originals/164f3f6191b10486f076db9392c1a5567cf6067e99567deb30abb8202720c1ef.png)
+[Contexto 7](../../assets/originals/61efdc75e11e70c5795bae5f838a6f14aa601bac01dfa97d94d87565adc6cdd5.png)
+[Contexto 8](../../assets/originals/bf3252ce9a325e4ccbc3080d1a6623b8c173aabc3d9eac12852b08c06b857f4f.png)
+
