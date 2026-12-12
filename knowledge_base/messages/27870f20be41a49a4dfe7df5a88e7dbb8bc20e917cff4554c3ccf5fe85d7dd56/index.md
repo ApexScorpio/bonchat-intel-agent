@@ -252,3 +252,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ae20d5fc95e4d57471ae76f2aabea07816f21c75d0bf68d96c84148f980650c.png)
 [Contexto 8](../../assets/originals/7e996f3b77162cbc5065017e6bd9d9512922b9d7e1e57ff8639afef4320e1dec.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/3eb30dc0fb2be99e3a360c8a8d112a545d86bad332f81d56deaf1ee050b4e8a3.png)
+
+```text
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Margarida, [2026.12.12 12:32]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+Ajudei os membros da equipa a comprar produtos do TIMI MALL 3 vezes.
+
+Catarina, [2026.12.12 12:34]
+Já não consigo comprar?
+
+TIMI Mall — Administrador, [2026.12.12 12:36]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+Sofia, [2026.12.12 12:36]
+Ainda há 1 membro da minha equipa que também não conseguiu comprar.
+
+TIMI Mall — Administrador, [2026.12.12 12:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:37]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+Madalena, [2026.12.12 12:37]
+Preciso de ajuda.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4429569394d4390ff22c06143037e29311d1ef1b4c58dd864a4480f90f52096d.png)
+[Contexto 2](../../assets/originals/ce7b463719802db32dda34ca446046b2c7f2a250448e99e5844fc7f3148062ae.png)
+[Contexto 3](../../assets/originals/8d5339e36d08193d878a367ba81f438d86cf11ce38f2c251c69151828ec4b072.png)
+[Contexto 4](../../assets/originals/566fe2c4d02abb3739ac35867268188cc35c88daf11ebc3efc4ec72d468193cd.png)
+[Contexto 5](../../assets/originals/f39d910482877e8ce0222ad5708839608e47fa22c215fce675d61acb3a2a2440.png)
+[Contexto 6](../../assets/originals/6e0ac0401fe6e6b7a3a1bf6ecc76d67b006dbd1473eaa51a3244781d8c1d8ded.png)
+[Contexto 7](../../assets/originals/ea12473a6385ed0901e9fb38a50e20d6d531297a55a2cf107afe5eb4e382f4ba.png)
+[Contexto 8](../../assets/originals/3eb30dc0fb2be99e3a360c8a8d112a545d86bad332f81d56deaf1ee050b4e8a3.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/5037ee666bcb4db2c92b8ac0089452a3f19507e2ee0146d5d17a2b390ebc8887.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:29]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Margarida, [2026.12.12 12:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/005a812399ff49c98d12166dfd02b6d174246516e8dbd4f63ce1d731a4bb7db7.png)
+[Contexto 2](../../assets/originals/5d0987775797efc86463fcd27e440153de58e13e753a9db9fb4505dcbec4c2fe.png)
+[Contexto 3](../../assets/originals/24e7be490efee9b3232c9650df182a6d49b4f61204eb0efabf1322845bee2680.png)
+[Contexto 4](../../assets/originals/99fdfa48d8743a7fef59214ab9c4d5511bed14f6bec5e8f50b22f4546d8d5735.png)
+[Contexto 5](../../assets/originals/72f51fc9e4df1997b0d7bb76add937e1d0c061af88c6a255fe0d132247d492ac.png)
+[Contexto 6](../../assets/originals/3cd1c6bf7f763372ee3557d4de8e3d3e5fffac1cbc0c460a710f7da31080bb23.png)
+[Contexto 7](../../assets/originals/af0e489d904cb1dd5aa13d09fdb3251243833f4523f5e4403c22d107c18c2635.png)
+[Contexto 8](../../assets/originals/5037ee666bcb4db2c92b8ac0089452a3f19507e2ee0146d5d17a2b390ebc8887.png)
+
