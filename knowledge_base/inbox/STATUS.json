@@ -1,23 +1,22 @@
 {
-  "at": "2026-12-12T15:36:05.708996",
+  "at": "2026-12-12T15:42:27.884307",
   "mode": "text_only",
-  "shift": "RECUPERACAO_SUPERVISIONADA_SELECAO_INFERIOR_11",
+  "shift": "RECUPERACAO_SUPERVISIONADA_UI_11",
   "target_date": "2026-12-11",
   "collector_version": 5,
   "channels": {
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "read_complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "group_header_verified": true,
-      "scan_key": "5fa335ca2ece8241078f93bcc3ecf1c75fe18a230ddbb290f4e93826ac4e3f0e",
-      "frames": 501,
+      "scan_key": "cb3d950bd073de12d70506c68f59bcaf677825ea35d0ba7d08c82bd9c005d5d2",
+      "frames": 1,
       "boundary_review_required": false,
       "elapsed_seconds": 2096.062,
-      "native_blocks": 107,
+      "native_blocks": 1,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_BOTTOM_MESSAGE_NOT_CONFIRMED"
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -168,11 +167,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 17.696,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 377.344
+    "elapsed_seconds": 195.156,
+    "native_batch_elapsed_seconds": 21.438,
+    "native_batch_views": 1,
+    "native_batch_messages": 4
   },
   "purpose": null,
   "scope_id": null,
@@ -1017,6 +1019,12 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 501,
       "captured_at": "2026-12-12T05:10:24.129650"
+    },
+    {
+      "scan_key": "cb3d950bd073de12d70506c68f59bcaf677825ea35d0ba7d08c82bd9c005d5d2",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 1,
+      "captured_at": "2026-12-12T15:42:03.404049"
     }
   ]
 }
