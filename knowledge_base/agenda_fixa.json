@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "timezone": "Europe/Lisbon",
-  "updated_at": "2026-12-12T21:36:43",
+  "updated_at": "2026-12-12T21:52:14",
   "historical_source": {
     "path": "knowledge_base/THEODORE_DIRECT_INTEL.md",
     "entry_date": "2026-09-21",
@@ -129,6 +129,11 @@
     {
       "at": "2026-12-12T21:36:43",
       "action": "Confirmado encaminhamento das perguntas de interação paraTelegram; publicar exclusivamente resposta do utilizador após limpar e conferir rascunho. Erro de âmbitoTIMI-68 e estado encerrado herdado corrigidos."
+    },
+    {
+      "at": "2026-12-12T21:52:14",
+      "source": "USER_EXPLICIT_INSTRUCTION",
+      "action": "Nas sessões com três contas, anunciar ordem451/447/801 e receber uma resposta por mensagem; enviar cada texto exclusivamente pela conta indicada. A ordem configurada é filtrada pelos membros do grupo; Elite permanece só447."
     }
   ],
   "telegram_interaction_policy": {
@@ -146,6 +151,16 @@
     "exact_user_reply": true,
     "expire_on_closed_chat_or_new_session": true,
     "source": "USER_EXPLICIT_TELEGRAM_REPLY_ONLY",
-    "confirmed_at": "2026-12-12T21:36:43"
+    "confirmed_at": "2026-12-12T21:36:43",
+    "reply_mode": "one_message_per_participating_account",
+    "reply_account_order": [
+      "451",
+      "447",
+      "801"
+    ],
+    "announce_account_order_with_question": true,
+    "keep_independent_reply_for_each_account": true,
+    "never_redirect_to_other_account": true,
+    "missing_account_keeps_its_reply": true
   }
 }
