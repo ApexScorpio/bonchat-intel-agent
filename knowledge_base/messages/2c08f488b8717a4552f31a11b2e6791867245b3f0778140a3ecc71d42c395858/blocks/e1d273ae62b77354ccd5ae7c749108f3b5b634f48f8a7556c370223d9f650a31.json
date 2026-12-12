@@ -1,0 +1,60 @@
+{
+  "raw_text": "Marco, [2026.12.12 11:53]\r\n[ Foto ]\r\n\r\nSérgio, [2026.12.12 11:53]\r\n[ Foto ]",
+  "raw_sha256": "99b654ed40a99975f627ade0dd4007ba02266051ac86738725599ca85d718e68",
+  "native_headers": [
+    {
+      "author": "Marco",
+      "date": "2026-12-12",
+      "time": "11:53",
+      "offset": 0
+    },
+    {
+      "author": "Sérgio",
+      "date": "2026-12-12",
+      "time": "11:53",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 3,
+  "copy_menu_point": [
+    607,
+    238
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T11:53:45.284648",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 2,
+      "frame_hash": "0e51c800ed83d1f1e617e69304b95ed78efbc7e282aa6e87651e20a6510d6378"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 6.919831499923021,
+  "elapsed_seconds": 9.643126399954781,
+  "batch_context_frames": [
+    {
+      "frame_hash": "0e51c800ed83d1f1e617e69304b95ed78efbc7e282aa6e87651e20a6510d6378",
+      "original_sha256": "0a18c70132e4d036317d51552e74c4878450a79b92b548ea9fef82f2a9c949a7"
+    }
+  ],
+  "frame_hash": "0e51c800ed83d1f1e617e69304b95ed78efbc7e282aa6e87651e20a6510d6378",
+  "original_sha256": "0a18c70132e4d036317d51552e74c4878450a79b92b548ea9fef82f2a9c949a7",
+  "scan_key": "2c08f488b8717a4552f31a11b2e6791867245b3f0778140a3ecc71d42c395858",
+  "block_id": "e1d273ae62b77354ccd5ae7c749108f3b5b634f48f8a7556c370223d9f650a31",
+  "context_images": [
+    {
+      "frame_hash": "0e51c800ed83d1f1e617e69304b95ed78efbc7e282aa6e87651e20a6510d6378",
+      "original_sha256": "0a18c70132e4d036317d51552e74c4878450a79b92b548ea9fef82f2a9c949a7",
+      "image": "knowledge_base/assets/originals/0a18c70132e4d036317d51552e74c4878450a79b92b548ea9fef82f2a9c949a7.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/0a18c70132e4d036317d51552e74c4878450a79b92b548ea9fef82f2a9c949a7.png",
+  "context_image_kind": "conversation_screenshot"
+}
