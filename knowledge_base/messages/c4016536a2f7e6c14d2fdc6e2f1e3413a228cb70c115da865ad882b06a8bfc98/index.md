@@ -206,3 +206,162 @@ Dora, [2026.12.11 22:21]
 sim
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/4bf2289d623445cf17664fb7a59ea58753ef15e1bcb0b04de470fb90ad5e9e6e.png)
+
+```text
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+mais uns investimentos da Timi Mall !! 👌
+
+Theodore, [2026.12.11 22:09]
+Desta vez há muitos agentes premiados. Os agentes premiados precisam de gravar um vídeo do prémio para mim, explicando também as regras do sorteio no grupo de agentes e como participar no sorteio.
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/aece7fc162cd03804790383153450f889288a485e2e23cb20cb1ad3f47b5821c.png)
+
+```text
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/1bcc005bf2072b52ce5c7d05cd795dd6103a42f3d61b50b2ae5af5430a672683.png)
+
+```text
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/4216fcc53fb37bc0e54d8a88de18008dc863ce1ec40e42331e51461619cfdf22.png)
+
+```text
+Solange, [2026.12.11 21:30]
+Boa noite caro Theodore , respondendo aos seus questionamentos, tenho procurado ser presente na caminhada dos membros da minha equipe e te garanto que não é um trabalho de meia hora por dia mas sim de disponibilidade administrada alguns dias várias vezes por dia e outras vezes menos mas com certeza tenho buscado resolver as dificuldades e dúvidas e qdo não as tenho busco informação com os demais agentes, líderes e consigo próprio como meu gestor . 
+ Acredito que os demais agentes tb tem procurado dar o seu melhor .
+
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/3ef92e55e24b4d7134550044637e57e9220d1b43c640c8864ab1844d2de1b688.png)
+
+```text
+Solange, [2026.12.11 21:30]
+Boa noite caro Theodore , respondendo aos seus questionamentos, tenho procurado ser presente na caminhada dos membros da minha equipe e te garanto que não é um trabalho de meia hora por dia mas sim de disponibilidade administrada alguns dias várias vezes por dia e outras vezes menos mas com certeza tenho buscado resolver as dificuldades e dúvidas e qdo não as tenho busco informação com os demais agentes, líderes e consigo próprio como meu gestor . 
+ Acredito que os demais agentes tb tem procurado dar o seu melhor .
+
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/60c76df45fe2e68eaa7159869c8ce969304bdfdaf3ab39fefcd46647c825eefc.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+Theodore, [2026.12.11 21:04]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+Theodore, [2026.12.11 21:04]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Solange, [2026.12.11 21:30]
+Boa noite caro Theodore , respondendo aos seus questionamentos, tenho procurado ser presente na caminhada dos membros da minha equipe e te garanto que não é um trabalho de meia hora por dia mas sim de disponibilidade administrada alguns dias várias vezes por dia e outras vezes menos mas com certeza tenho buscado resolver as dificuldades e dúvidas e qdo não as tenho busco informação com os demais agentes, líderes e consigo próprio como meu gestor . 
+ Acredito que os demais agentes tb tem procurado dar o seu melhor .
+
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+
+Andreia Marques, [2026.12.11 21:49]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/1aa0e87beebe1d389290a3ab0332a1af79f6c69a69be7f26caa1e757f070fbc8.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+
+Theodore, [2026.12.11 21:04]
+Depois de comprarem para vocês próprios, também podem ajudar os membros da equipa a comprar. Enquanto líder, ajudares os membros da equipa a ganhar dinheiro também é um motivo de orgulho e sucesso!
+
+Theodore, [2026.12.11 21:04]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+Theodore, [2026.12.11 21:04]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+Theodore, [2026.12.11 21:04]
+Link da transmissão ao vivo do sorteio — cliquem e vejam se são os sortudos desta edição!
+
+Solange, [2026.12.11 21:30]
+Boa noite caro Theodore , respondendo aos seus questionamentos, tenho procurado ser presente na caminhada dos membros da minha equipe e te garanto que não é um trabalho de meia hora por dia mas sim de disponibilidade administrada alguns dias várias vezes por dia e outras vezes menos mas com certeza tenho buscado resolver as dificuldades e dúvidas e qdo não as tenho busco informação com os demais agentes, líderes e consigo próprio como meu gestor . 
+ Acredito que os demais agentes tb tem procurado dar o seu melhor .
+
+Fernando, [2026.12.11 21:33]
+Tenho atendido a medida do possível, as questões dos meus parceiros, mas ainda com dificuldades de tê-los mais à frente, exceto dois wue tem se esforçado bastante para ganhar novos membros.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/d0f9a039f9b7b805e872b2baa3c9805807ab665b4c7d71b5c5d6df638b14f7e8.png)
+
+```text
+Theodore, [2026.12.11 21:04]
+A propósito, a MALL lançou um produto com benefícios. Todos já viram este produto?
+
+Já compraste ou ainda não compraste?
+
+Theodore, [2026.12.11 21:04]
+Investe 600 USDT e, ao fim de 15 dias, podes levantar 808,1 USDT.
+
+Theodore, [2026.12.11 21:04]
+Este produto com benefícios, eu pessoalmente apoio fortemente que todos o comprem.
+
+Theodore, [2026.12.11 21:04]
+Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
+
+Theodore, [2026.12.11 21:04]
+Depois de comprarem para vocês próprios, também podem ajudar os membros da equipa a comprar. Enquanto líder, ajudares os membros da equipa a ganhar dinheiro também é um motivo de orgulho e sucesso!
+
+Theodore, [2026.12.11 21:04]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+Theodore, [2026.12.11 21:04]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+```
+
