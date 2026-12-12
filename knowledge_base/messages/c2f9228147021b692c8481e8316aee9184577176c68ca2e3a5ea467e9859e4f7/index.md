@@ -1025,3 +1025,184 @@ Adelino Sousa, [2026.12.11 21:03]
 Parabéns à vencedora.
 ```
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/62c9bcba9c1b4b948be847ae694c66e1af51e5021d329595f9e613e88a7653e5.png)
+
+```text
+Moura, [2026.12.11 20:54]
+Muito.obrigado, Jonathan!
+Um agradecimento especial ao THEODORE, que sempre nos apoia, incentiva e não desiste de nós!
+Muito obrigado, TIMI!
+
+Costinha, [2026.12.11 20:55]
+Ganhei 100 dólares 🥳
+
+Alexandre, [2026.12.11 20:55]
+Parabéns
+
+Abreu, [2026.12.11 20:55]
+👏👏
+
+Moura, [2026.12.11 20:56]
+É um excelente  prémio!
+Qualquer dia, podes ser tu! 👍
+
+JE Castanheira, [2026.12.11 20:57]
+😀😀😀 Espero que sim! Vamos trabalhar para isso 👍👍👍
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/aef3189222428ad0f2bdd66eed128f4ae3cafdd21bca384f5f6d8fe69133667b.png)
+
+```text
+Rozelia, [2026.12.11 20:52]
+Parabéns a todos ganhadores
+
+Moura, [2026.12.11 20:53]
+Confesso que já estive por várias vezes com diversos números, sem que a sorte tenha batido, ate hoje!
+
+Moura, [2026.12.11 20:53]
+Sinal que devemos ser persistentes!
+Os resultados aparece.!
+
+JE Castanheira, [2026.12.11 20:54]
+Parabéns Moura 👍👍👍
+
+Moura, [2026.12.11 20:54]
+Muito.obrigado, Jonathan!
+Um agradecimento especial ao THEODORE, que sempre nos apoia, incentiva e não desiste de nós!
+Muito obrigado, TIMI!
+
+Costinha, [2026.12.11 20:55]
+Ganhei 100 dólares 🥳
+
+Alexandre, [2026.12.11 20:55]
+Parabéns
+
+Abreu, [2026.12.11 20:55]
+👏👏
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/b9ba561db705e637c4fe78baea89443e0e6c1ab270d43be9fd124eedef1f5547.png)
+
+```text
+Diogo maia, [2026.12.11 20:52]
+Parabens
+
+vasco, [2026.12.11 20:52]
+👏👏👏👏👏💪💪
+
+Vanessa, [2026.12.11 20:52]
+Dei formação para comprar equipamentos e o meu L1 tornou se agente nível 1
+
+Fortunato, [2026.12.11 20:52]
+Parabéns a todos!
+
+Fábio Pinto, [2026.12.11 20:52]
+Parabéns
+
+Rozelia, [2026.12.11 20:52]
+Parabéns a todos ganhadores
+
+Moura, [2026.12.11 20:53]
+Confesso que já estive por várias vezes com diversos números, sem que a sorte tenha batido, ate hoje!
+
+Moura, [2026.12.11 20:53]
+Sinal que devemos ser persistentes!
+Os resultados aparece.!
+
+JE Castanheira, [2026.12.11 20:54]
+Parabéns Moura 👍👍👍
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/005a064a3cfbbaf418a392b391f1094607ed668ce0f69f7a62df752df16c5146.png)
+
+```text
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Moura, [2026.12.11 20:52]
+Só com trabalho e dedicação é possível termos estes números que trazem prémios fabulosos!!!
+
+Diogo maia, [2026.12.11 20:52]
+Parabens
+
+vasco, [2026.12.11 20:52]
+👏👏👏👏👏💪💪
+
+Vanessa, [2026.12.11 20:52]
+Dei formação para comprar equipamentos e o meu L1 tornou se agente nível 1
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/c820220e25e6d724c207997d509172fa775504cd53877c0111e7c3fc35f4f131.png)
+
+```text
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+
+Reginaldo Junior, [2026.12.11 20:51]
+parabéns
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/f1ddf88135781d90c40a60b82affb25e2e41a52979f8cfe1b1bd53b35ee14b7d.png)
+
+```text
+Lilia, [2026.12.11 20:50]
+[ Foto ]
+
+Lilia, [2026.12.11 20:50]
+470 é meu número
+
+Rui Lopes, [2026.12.11 20:50]
+Sou o número 268 e ganhei um vale de 200 em dinheiro 🥳🥳
+
+Sally, [2026.12.11 20:50]
+Obrigado pela reunião de hoje, Jonathan. Aprendi muito.
+
+Sally, [2026.12.11 20:51]
+parabéns aos vencedores 👏🏽
+
+Moura, [2026.12.11 20:51]
+Finalmente, um dos dos premios mais cobiçados, saiu num dos meus números de sorte!!!
+
+Ana Silva, [2026.12.11 20:51]
+Parabéns 🎉
+```
+
