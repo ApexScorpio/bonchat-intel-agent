@@ -1,0 +1,74 @@
+{
+  "raw_text": "Manuel, [2026.12.11 19:57]\r\npresente\r\n\r\nMCruz82, [2026.12.11 19:57]\r\nboa noite\r\n\r\nDiego, [2026.12.11 19:57]\r\nBoa noite presente\r\n\r\nMarta Domingos, [2026.12.11 19:57]\r\npresente\r\n\r\nJeferson, [2026.12.11 19:58]\r\npresente\r\n\r\nSERGIOSILVA, [2026.12.11 19:58]\r\n[ Foto ]\r\n\r\nSouza, [2026.12.11 19:58]\r\nPresente\r\n\r\nSilva, [2026.12.11 19:58]\r\nBoa noite",
+  "raw_sha256": "2d888bbc0264ae4ce3690d4743bd358cd0ee18f6f61a86e5bc462642960ec96f",
+  "native_headers": [
+    {
+      "author": "Manuel",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 0
+    },
+    {
+      "author": "MCruz82",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 40
+    },
+    {
+      "author": "Diego",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 82
+    },
+    {
+      "author": "Marta Domingos",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 131
+    },
+    {
+      "author": "Jeferson",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 179
+    },
+    {
+      "author": "SERGIOSILVA",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 221
+    },
+    {
+      "author": "Souza",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 266
+    },
+    {
+      "author": "Silva",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 305
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    562,
+    255
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:00:26.846851",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 13.624230799963698,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "a5be2c6526c5ebc92f9d620b8960b0259f2485c08d68b7f3ba5aba18d930fdbf",
+  "block_id": "750532d0eb1dd76c465a6ceb02ba2ace83f6b3ea53860d17808b115d50cf7965",
+  "original_sha256": "04b4d9f343d3958288bb541ae2659e42bf307b8661bc87346fdef5c6a34d59a2",
+  "context_image": "knowledge_base/assets/originals/04b4d9f343d3958288bb541ae2659e42bf307b8661bc87346fdef5c6a34d59a2.png",
+  "context_image_kind": "conversation_screenshot"
+}
