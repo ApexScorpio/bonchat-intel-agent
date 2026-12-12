@@ -1,0 +1,74 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:44]\r\npresente\r\n\r\nmaria, [2026.12.11 19:44]\r\nPresente\r\n\r\nmimi, [2026.12.11 19:44]\r\nPresente\r\n\r\nnunes, [2026.12.11 19:44]\r\nPresente\r\n\r\nJania Ludimila, [2026.12.11 19:45]\r\nBoa noite\r\n\r\nRosangela, [2026.12.11 19:45]\r\npresente\r\n\r\nArlete, [2026.12.11 19:45]\r\nboa noite\r\n\r\nMarcoGaspar, [2026.12.11 19:45]\r\npresente",
+  "raw_sha256": "fd35e31785be3f48b4c356e3a490c515046e12eddec2398197b6d6893bfa0f9a",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 0
+    },
+    {
+      "author": "maria",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 37
+    },
+    {
+      "author": "mimi",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 76
+    },
+    {
+      "author": "nunes",
+      "date": "2026-12-11",
+      "time": "19:44",
+      "offset": 114
+    },
+    {
+      "author": "Jania Ludimila",
+      "date": "2026-12-11",
+      "time": "19:45",
+      "offset": 153
+    },
+    {
+      "author": "Rosangela",
+      "date": "2026-12-11",
+      "time": "19:45",
+      "offset": 202
+    },
+    {
+      "author": "Arlete",
+      "date": "2026-12-11",
+      "time": "19:45",
+      "offset": 245
+    },
+    {
+      "author": "MarcoGaspar",
+      "date": "2026-12-11",
+      "time": "19:45",
+      "offset": 286
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    553,
+    268
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:33:42.473658",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.0968976001022384,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "94589e464945ef9998bda193567a6b7a5356ded0994ce1e5594d765454b45cf1",
+  "block_id": "ab2bc8ee81404d90022e99577f554eaa189dea28992a1a554660594fbd3551ea",
+  "original_sha256": "488a6d94584423ebf57d78e15cd07c34b6e371f2c9a7d0b694ee7404b1659d22",
+  "context_image": "knowledge_base/assets/originals/488a6d94584423ebf57d78e15cd07c34b6e371f2c9a7d0b694ee7404b1659d22.png",
+  "context_image_kind": "conversation_screenshot"
+}

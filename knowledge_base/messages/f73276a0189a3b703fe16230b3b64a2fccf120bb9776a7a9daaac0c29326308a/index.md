@@ -3223,3 +3223,162 @@ Rosangela, [2026.12.11 19:45]
 presente
 ```
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/b3fcae0d6914da3cfffe9a8bf142993e424ad99a09ca38af636b56f3d96ce461.png)
+
+```text
+Hele, [2026.12.11 19:44]
+Presente 🥰
+
+Bob, [2026.12.11 19:44]
+presente
+
+maria, [2026.12.11 19:44]
+Presente
+
+mimi, [2026.12.11 19:44]
+Presente
+
+nunes, [2026.12.11 19:44]
+Presente
+
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/488a6d94584423ebf57d78e15cd07c34b6e371f2c9a7d0b694ee7404b1659d22.png)
+
+```text
+Bob, [2026.12.11 19:44]
+presente
+
+maria, [2026.12.11 19:44]
+Presente
+
+mimi, [2026.12.11 19:44]
+Presente
+
+nunes, [2026.12.11 19:44]
+Presente
+
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/be342160c53738438f6d9e10b9049a10d4d6d63cdcb7c377763f74ad050e9600.png)
+
+```text
+Bob, [2026.12.11 19:44]
+presente
+
+maria, [2026.12.11 19:44]
+Presente
+
+mimi, [2026.12.11 19:44]
+Presente
+
+nunes, [2026.12.11 19:44]
+Presente
+
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/75bc66b2322bef3fdd8e2ec8202cfb0ed25a111fcd1f2b52b21529bca843ab25.png)
+
+```text
+maria, [2026.12.11 19:44]
+Presente
+
+mimi, [2026.12.11 19:44]
+Presente
+
+nunes, [2026.12.11 19:44]
+Presente
+
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/cb7017aa583252fe117c5da0d42a621728733c114f9a1ec3db087521c37b78a7.png)
+
+```text
+mimi, [2026.12.11 19:44]
+Presente
+
+nunes, [2026.12.11 19:44]
+Presente
+
+Jania Ludimila, [2026.12.11 19:45]
+Boa noite
+
+Rosangela, [2026.12.11 19:45]
+presente
+
+Arlete, [2026.12.11 19:45]
+boa noite
+
+MarcoGaspar, [2026.12.11 19:45]
+presente
+
+Helena, [2026.12.11 19:45]
+boa noite,  presente
+
+ruth, [2026.12.11 19:45]
+Boa noite
+
+Arlete, [2026.12.11 19:45]
+Equipa do Alexey
+```
+
