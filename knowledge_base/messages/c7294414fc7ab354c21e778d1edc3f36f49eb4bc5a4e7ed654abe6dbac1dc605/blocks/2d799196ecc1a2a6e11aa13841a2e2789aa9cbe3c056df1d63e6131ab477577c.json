@@ -1,0 +1,43 @@
+{
+  "raw_text": "Francisco, [2026.12.11 21:16]\r\n[ Foto ]\r\n\r\nFrancisco, [2026.12.11 21:16]\r\nJá carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.\r\n\r\nTiago, [2026.12.11 21:18]\r\n[ Foto ]",
+  "raw_sha256": "04729434066cfd7b6bff4cd5bf9867417171ef84b48747f1210c1a9f3ec2ff4a",
+  "native_headers": [
+    {
+      "author": "Francisco",
+      "date": "2026-12-11",
+      "time": "21:16",
+      "offset": 0
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-11",
+      "time": "21:16",
+      "offset": 43
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-11",
+      "time": "21:18",
+      "offset": 197
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    714,
+    300
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:49:37.001954",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.3920076999347657,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "7a6e0a094c7c602419eaedba21c721c8c02e37a238e4633bc58b03b02987390d",
+  "block_id": "2d799196ecc1a2a6e11aa13841a2e2789aa9cbe3c056df1d63e6131ab477577c",
+  "original_sha256": "acc254d960e252ac3e297b5d4b0b8e468ff5f90c8f08777e1d7b1078fa196284",
+  "inherited_from_scan": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "context_image": "knowledge_base/assets/originals/acc254d960e252ac3e297b5d4b0b8e468ff5f90c8f08777e1d7b1078fa196284.png",
+  "context_image_kind": "conversation_screenshot"
+}

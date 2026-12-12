@@ -1,0 +1,49 @@
+{
+  "raw_text": "iris, [2026.12.11 20:02]\r\n[ Foto ]\r\n\r\nMan, [2026.12.11 20:02]\r\nBoa noite\r\n\r\niris, [2026.12.11 20:02]\r\ninvestimento concluido com sucesso\r\n\r\nMORETTO, [2026.12.11 20:02]\r\nNo meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???",
+  "raw_sha256": "ff1353ccb35c1c91719adc1db64c50ad2cc54fd7eeec83fabe056727753f799e",
+  "native_headers": [
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "20:02",
+      "offset": 0
+    },
+    {
+      "author": "Man",
+      "date": "2026-12-11",
+      "time": "20:02",
+      "offset": 38
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "20:02",
+      "offset": 76
+    },
+    {
+      "author": "MORETTO",
+      "date": "2026-12-11",
+      "time": "20:02",
+      "offset": 140
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    607,
+    207
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:24:54.452337",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.5170316000003368,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "6fae39d5cf99629eca00de614ff4984c635e99caad93be5826c094cceb2eba7a",
+  "block_id": "626c84dca5d1845f2dbecdc362489dd2335b758c0c5f53988ab17a53bc81b54a",
+  "original_sha256": "35184fe66c86a08c90e3725665f7e0f086486edd39fc1553ad63c29869545492",
+  "inherited_from_scan": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "context_image": "knowledge_base/assets/originals/35184fe66c86a08c90e3725665f7e0f086486edd39fc1553ad63c29869545492.png",
+  "context_image_kind": "conversation_screenshot"
+}

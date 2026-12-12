@@ -1,0 +1,43 @@
+{
+  "raw_text": "Santiago, [2026.12.11 19:17]\r\n[ Foto ]\r\n\r\nconstancia, [2026.12.11 19:19]\r\nboa noite\r\n\r\niris, [2026.12.11 19:21]\r\n[ Foto ]",
+  "raw_sha256": "38b56d827bf63c2fc8e0bd2a06fe5dcb00c25870988963d33b0d90633969f1c4",
+  "native_headers": [
+    {
+      "author": "Santiago",
+      "date": "2026-12-11",
+      "time": "19:17",
+      "offset": 0
+    },
+    {
+      "author": "constancia",
+      "date": "2026-12-11",
+      "time": "19:19",
+      "offset": 42
+    },
+    {
+      "author": "iris",
+      "date": "2026-12-11",
+      "time": "19:21",
+      "offset": 87
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    559,
+    568
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:30:27.282532",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.6153185000875965,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "841f4d4bb16a26e579e2bc0d5d558caf2bffc910627de5610f0fa7e286a0612a",
+  "block_id": "08ecc9dbeab3ff9e585a009288e0e9be1e86af2a5e42565e704a59b04130123b",
+  "original_sha256": "c8669ee3be57da7906046c0d9c1b109669a18d85d0fc6e0a221e0cbe383b22a9",
+  "inherited_from_scan": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "context_image": "knowledge_base/assets/originals/c8669ee3be57da7906046c0d9c1b109669a18d85d0fc6e0a221e0cbe383b22a9.png",
+  "context_image_kind": "conversation_screenshot"
+}

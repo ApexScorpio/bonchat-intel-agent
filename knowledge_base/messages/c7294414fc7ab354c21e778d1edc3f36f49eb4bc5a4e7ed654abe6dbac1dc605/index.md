@@ -1,0 +1,5701 @@
+# TIMI Mall
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/5c71d1cfcd3b07a90744ba1637d845783d81bc640fd313ab683a6cad53131df4.png)
+
+```text
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+Já comprei o meu com sucesso.
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/56121bd25528f9cab44583933f696f8c552228b6be70654800730cb683e64817.png)
+
+```text
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/8fcaccb639895563ccddbb748fb662295c1ab6512850e85bc3993989c50d5fc8.png)
+
+```text
+Marques, [2026.12.11 22:32]
+Obrigado.
+
+Clara, [2026.12.11 22:35]
+[ Foto ]
+
+Maria Santos, [2026.12.11 22:41]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/9c902fac306959e8249fc15042f4c1a9c497f7ca743f831f45115ee3aa87c5ca.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 22:31]
+[ Vídeo ]
+
+Marques, [2026.12.11 22:32]
+Obrigado.
+
+Clara, [2026.12.11 22:35]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/8cba74fa751ab0f55d4711bd2caa497b7a6d9b893d4956ca79009b01cce2c8b7.png)
+
+```text
+silva, [2026.12.11 22:19]
+Boa noite
+
+taci, [2026.12.11 22:30]
+Boa noite pessoal
+
+TIMI Mall — Administrador, [2026.12.11 22:31]
+[ Vídeo ]
+
+Marques, [2026.12.11 22:32]
+Obrigado.
+
+Clara, [2026.12.11 22:35]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/aa153d656b2331ed3fd15ed2e193f14b82f89adecb292aba75eed2ca5aeacae7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 22:15]
+[ Vídeo ]
+
+silva, [2026.12.11 22:19]
+Boa noite
+
+taci, [2026.12.11 22:30]
+Boa noite pessoal
+
+TIMI Mall — Administrador, [2026.12.11 22:31]
+[ Vídeo ]
+
+Marques, [2026.12.11 22:32]
+Obrigado.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/32a6b3450a7f243e944910ab855cf24087caf3c701ec9fc80477bcb2a4eb60d7.png)
+
+```text
+Léu, [2026.12.11 22:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 22:15]
+[ Vídeo ]
+
+silva, [2026.12.11 22:19]
+Boa noite
+
+taci, [2026.12.11 22:30]
+Boa noite pessoal
+
+TIMI Mall — Administrador, [2026.12.11 22:31]
+[ Vídeo ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/1d7520bdb915c7ecca13c9cc7760854990244b9d966ab520e85a3d3b0b8d9600.png)
+
+```text
+Léu, [2026.12.11 22:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 22:15]
+[ Vídeo ]
+
+silva, [2026.12.11 22:19]
+Boa noite
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/612304f0241d29cd46392a1b7249974ae7e2a1da28d55c62d23b4674c9233f38.png)
+
+```text
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Léu, [2026.12.11 22:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 22:15]
+[ Vídeo ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/3caa30799376e540668f67a1503408ee06c225ed9aa479ff7596688346e6096d.png)
+
+```text
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Léu, [2026.12.11 22:11]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/b250634a142e319027a03bf6716f1953867449cb166b4b5c911b0890d8ba053f.png)
+
+```text
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Léu, [2026.12.11 22:11]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d138bc34f1407d90978477a65e1caa5ae88e3c2ab0c0c2d8441a98bde5311017.png)
+
+```text
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+
+Joelma, [2026.12.11 22:11]
+Olá a todos! Sou a Joelma.
+
+Hoje, consegui ajudar o meu colega de equipa Mailda a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/2aa53be4c6f91efefd9cda6e4232b613346ad72330e802bb4387eb59b9d25fec.png)
+
+```text
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/950f37eeb0c4f5385b652a465d33fbabd1bcf31fbf35fa4c35107d45f9de2d2b.png)
+
+```text
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+
+Léu, [2026.12.11 22:11]
+Olá a todos! Sou a Léury.
+
+Consegui recrutar o meu quinto membro e fui promovida a S Elite.
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Valor total desta recompensa: 724 USDT!**
+
+Agradeço ao gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para que a minha equipa cresça em conjunto! 👏
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/c70569c9f65479cf9269d44641786fadf19a86397b8f0c796f98e9edf513c47e.png)
+
+```text
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/27c9c03bc32d6cefd1a8c957694ab96608ac387158f749ec8bc223ade12aa59d.png)
+
+```text
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+
+Márcio, [2026.12.11 22:06]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/8df06646cff1461e649f17c6325cc1ec71e1138abe3ced7ac3d043c0dd5d53b8.png)
+
+```text
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+
+Lurdes, [2026.12.11 22:04]
+Correto... Fins de semana e feriados não é possível realizar levantamentos porque o departamento financeiro da TIMI está fechado para descanso dos funcionários
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/42867a214e9bb77e71ccc84d4959bb8d1cd7297679557dd9b45b65ce12ddad6d.png)
+
+```text
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/39af4fdb91dc04d96761288addd29b2aa66b8cbee37314cd4c8e93bcb79febca.png)
+
+```text
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+
+Rivane, [2026.12.11 22:03]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/5e73b0437aaf0cb54deae993685811df6d487665292b5135c34f46c79d30cc8a.png)
+
+```text
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+
+jociano lopes, [2026.12.11 22:00]
+investimento feito com susseco
+
+Natasha, [2026.12.11 22:02]
+Acho que não é possível que tenhas solicitado o levantamento na terça-feira, porque terça-feira foi feriado.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/75d34e839dff6a80b96a6d68b0e1049818c0e41594502bb1011893e81afb5333.png)
+
+```text
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/732cc617058786745c25264eca3183f79bb8d042bfbdedf2d11d5cef3b929172.png)
+
+```text
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/d76d2dfd0104627052f82cd3ad19448f10189774b30b8655663d4c33d102f76a.png)
+
+```text
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+
+Branca Correia, [2026.12.11 21:58]
+Aqui tem a resposta à  sua questão
+
+jociano lopes, [2026.12.11 22:00]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/d779d94e67e13ea74c6bd80c4fa79057ea58a82d7c7470f7b10bd9c01847b227.png)
+
+```text
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/cc7b1872cda487f2bcccbc25bfbaba74295b838b9798bd3b5920faab7fc43b12.png)
+
+```text
+Marques, [2026.12.11 21:52]
+Fiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. 
+Alguém na mesma situação.
+
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+
+Branca Correia, [2026.12.11 21:54]
+😃
+
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/92664b957c8b0bf5ab2265589bcf83ac4a14088f8d4d5f3b76271a3420f1f85e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+Marques, [2026.12.11 21:52]
+Fiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. 
+Alguém na mesma situação.
+
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+
+Branca Correia, [2026.12.11 21:54]
+😃
+
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+
+Branca Correia, [2026.12.11 21:57]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/eec8fdf8887e3de49c5f146ba5b9fbacc60bcfe3c18ed130870745f7da1958e0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+Marques, [2026.12.11 21:52]
+Fiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. 
+Alguém na mesma situação.
+
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+
+Branca Correia, [2026.12.11 21:54]
+😃
+
+Hermes, [2026.12.11 21:54]
+Consegui comprar o produto MALL 3 vezes.
+Fiz um investimento  de 1800 dólares que vai me permite levantar 2424,3 dólares no vencimento daqui a 15 dias.
+
+comprei o produto por tempo limitado, pois o período da campanha é de 11 a 15 de Dezembro.
+Aproveitem amigos!
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/f722f2c8bee5603dd469ccdd4fd5aae610aec90152d8fa968194aadc5238b7d2.png)
+
+```text
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+Marques, [2026.12.11 21:52]
+Fiz a retirada na terça feira de manhã cedo e pelas minhas contas, já passou as 72 horas. 
+Alguém na mesma situação.
+
+Carlos, [2026.12.11 21:53]
+cae hoje a noite
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/1bfbe313d72c1d9605d8c97c911583376b3795c1ed2385e65bd51300c12ffbb0.png)
+
+```text
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/cdaa9f3ef6798a68ba8199e1dbf3b77fc91d12c7808b481ada92f2f3e7fc369a.png)
+
+```text
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+
+TIMI Mall — Administrador, [2026.12.11 21:50]
+[ Vídeo ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/0142cdd31fcc4f14164c96b829b589e122ea2c5efcedc55f3411320e88d98c02.png)
+
+```text
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+
+Paula Nunes, [2026.12.11 21:49]
+Obrigada  Branca pela informação
+
+Pedro, [2026.12.11 21:49]
+Primeiro tens de levantar os fundos da conta TIMI; depois de receberes os fundos, deposita-os na conta da loja TIMI e já poderás comprar os produtos com benefícios.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/880035568c3a01fde8dc7fdbf9f79c67563668b9ff76d55786e04401f2628694.png)
+
+```text
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+
+Branca Correia, [2026.12.11 21:47]
+Tem sempre de levantar os seus fundos da TIMI
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/2cf0573591ca564fba453af44253af7d51aa1c2ea886b3a292690ef4eb753ec1.png)
+
+```text
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+
+Natasha, [2026.12.11 21:47]
+[ Vídeo ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/7327e04710f47861e91be290a6833620a1d49293ff51722d813f21358ec8ea5e.png)
+
+```text
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+
+Paula Nunes, [2026.12.11 21:46]
+Boa noite, é possível enviar os USDT da TIMI para a TIMI Mall?
+
+Ed, [2026.12.11 21:46]
+Boa noite
+
+Branca Correia, [2026.12.11 21:46]
+Não.
+
+Yolanda, [2026.12.11 21:46]
+procura a Liliana do centro de formação de São João da madeira ela te ajuda
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/0a52e400c2e79148e4d8cc3f23033c2e059ebb2180fcd88884c71f3e49750fe0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+
+Natasha, [2026.12.11 21:45]
+Podes ir ao Centro de Experiência TIMI a qualquer momento; só precisas de contactar o teu gestor para obter o contacto do Centro de Experiência mais próximo de ti, e os colegas do Centro de Experiência ajudar-te-ão a resolver o problema.
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/49fc5ae26ebb4608d8d149b05ecb6cad1badb08994a68dbbf6a89c262f47bae3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+
+Andrade, [2026.12.11 21:42]
+Muito obrigado. Posso ir pessoalmente só eu ou tenho sempre de levar o meu upline, ou seja, a pessoa que me convidou? Estou na TIMI há algum tempo mas não tenho fundos suficientes para suspender 600USDT na promoção e esse é o ponto.
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/897ead36191506e546bbf7ccfc6fbea37c82bdbb27a48c3c071c9252ce46aa46.png)
+
+```text
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/6a7b3d4cb9d445c1a3559d0e16d4814f6e323cc44cb008658dd1831391074161.png)
+
+```text
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/d08c6c2e99d1a21dcd33dc0df92fd8bcc421d82b44fcb58f72f7d2726d9743db.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+
+Natasha, [2026.12.11 21:40]
+Podes ir pessoalmente com o teu convidante ao Centro de Experiência TIMI, e o responsável do Centro de Experiência ajudará a resolver todos os problemas.
+
+Hugo Pereira, [2026.12.11 21:41]
+qual a taxa de saque nas sapatilhas?
+
+TIMI Mall — Administrador, [2026.12.11 21:42]
+A taxa de levantamento de fundos da loja TIMI é de 5%.
+
+Hugo Pereira, [2026.12.11 21:42]
+obrigado
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/8cf31813f21d42ca73eaffae849345a122cf01a0dea8a9b59b048336487baf0c.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Hugo Pereira, [2026.12.11 21:39]
+Qual a percentagem de saque nas sapatilhas?
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/8ff1d60f33ad842af8524801431b13c47aaebe9bdefb8da80e24ad9726f12549.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/9167d4e81a7c69d396a9b76f1685b2ea3a3e93e8be49d01ec7a6aa6edb800965.png)
+
+```text
+Rui, [2026.12.11 21:38]
+[ Foto ]
+
+Andrade, [2026.12.11 21:38]
+Isto não é apenas para novos parceiros que querem entrar?
+
+TIMI Mall — Administrador, [2026.12.11 21:39]
+🔥🔥Atenção, parceiros: informem-se uns aos outros. Os parceiros que ainda não compraram os produtos com benefícios da loja podem agora contactar o vosso recomendante ou o assistente da loja do gestor, preparar fundos suficientes e continuar a participar na compra amanhã;
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/1fd0714a1d4eb044d0b7d59bc5ddaf5ea14f489d1cb4da3a1f15c67cfeda84f6.png)
+
+```text
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/062b6ab81949c4b3185370c5e96f427cb826aac50f77042fe7fb2d67c07e26fa.png)
+
+```text
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/45fb1859dc1ab28962ebb76b7ffc53a13b91d59691e33251671d1e9ad5e2dc52.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:38]
+A conta TIMI MALL do parceiro já está carregada. Amanhã, assim que chegar a hora, começamos a comprar. 👏😊
+
+Rui, [2026.12.11 21:38]
+[ Foto ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/3b6c3abfaaac5a09c4081ce28cebdaf62a4c009e38ad0251beba45a569bbcee5.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/5f2332bbbfaea9acff2b95202f5b151edd83ff286e3c6d330aca3485d9806fd8.png)
+
+```text
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/67573b23b37380a9c6dbc31c31971da034e43f7aab947f116c7f11f687cda620.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+
+ss, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/7209488cbe57ba0a4523adc076273ee830f9f9bb8484349bd70bc5b7a65ae634.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/63c5e7970bc93978959541f0aa3a75a27965ea907c9b433458d32656a43f6925.png)
+
+```text
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+
+Nobre, [2026.12.11 21:36]
+Primeiro investimo concluído ☺️
+
+Amélia, [2026.12.11 21:37]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/36bd805388dbbb9f28c73e9c3fd252445bcb3068ee1d2c8c32c25d55248d5f93.png)
+
+```text
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/6ef2f8e8d9135a4707bf068c6ef1a278f1c84baa413839a8fcedf889f246303a.png)
+
+```text
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/9457244c460fff0754c9eec3518bbe7cd9c7cc3ae41b15703b1f1f9684b6dcf8.png)
+
+```text
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+
+Pedro, [2026.12.11 21:34]
+Estava à procura deste vídeo e, por acaso, foste tu que o encontraste.
+
+Nobre, [2026.12.11 21:36]
+[ Foto ]
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/499ea6a298afb8f9365fe9f77cd7dcf9fdf2526834ebb9ea9f38f915b26154a8.png)
+
+```text
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+
+Andrade, [2026.12.11 21:31]
+Estou na região de Lisboa
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:34]
+Hoje já metade dos parceiros da minha equipa comprou este produto com benefícios. Disse a todos que, quanto mais cedo comprarem, mais cedo poderão usufruir dos benefícios; se não tiverem fundos suficientes, posso emprestar-lhes uma parte. Por isso, todos continuam muito proativos.
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/9752475e8c57a8d359cb9cfd25e6a4f4cec46acf13ea1ba44e0e5d5c79adfbe4.png)
+
+```text
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+
+Andrade, [2026.12.11 21:31]
+Estou na região de Lisboa
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/735ee4d4118ad0e99b529111ceb891a1aeaa904de04fb6cfa5466abd2139f24b.png)
+
+```text
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+
+Andrade, [2026.12.11 21:31]
+Estou na região de Lisboa
+
+Natasha, [2026.12.11 21:32]
+[ Vídeo ]
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/5d234b0d9189989fd8fdd1e1b74d1f83356dab40c58355dee07caad18aad82c2.png)
+
+```text
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+
+Rebello, [2026.12.11 21:29]
+concordo 👍
+
+Pedro, [2026.12.11 21:30]
+Em que região estás? Sei que recentemente a empresa TIMI tem uma boa solução que te pode ajudar; mesmo que queiras fazer o upgrade da bicicleta para T5, também é possível.
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/77a2b52609b5b61e981fa3739d721658ef3faa87ff369a593ed2b6ddf0954c19.png)
+
+```text
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+
+Andrade, [2026.12.11 21:27]
+Para quem quiser aderir à promoção TIMI Mall haverá algum empréstimo de valor e pagar quando obtivermos os ganhos?
+
+Andrade, [2026.12.11 21:28]
+600USDT nesta promoção o valor é bastante elevado para quem iniciou há pouco tempo.
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c993cd62e3d691d21295a5b89a2ef93b0ce426c2379b9cf4ac127caa25327dd6.png)
+
+```text
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+
+Pedro, [2026.12.11 21:25]
+[ Vídeo ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/0a86cd0efe017c98b89237cea00c6442e1f04914144059a5fe1787c200f3107e.png)
+
+```text
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+
+Tiago, [2026.12.11 21:18]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL com 1.200 USDT. Estou a pensar comprar produtos do TIMI MALL 2 vezes amanhã. 😊👏👏👏
+
+Constança, [2026.12.11 21:19]
+Também vou aproveitar para contactar já a pessoa que me convidou, para ela me ajudar. 😊😊😊😊
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/acc254d960e252ac3e297b5d4b0b8e468ff5f90c8f08777e1d7b1078fa196284.png)
+
+```text
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/54036700ada19830fd785bbf936a9269a7a790274500a36ceece94539d866d03.png)
+
+```text
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/f21a3c422b6e9a1abe68c545ff3f476126ad3adc706e15aafb9dd465b5d3ac7d.png)
+
+```text
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+
+Francisco, [2026.12.11 21:16]
+Já carreguei 1.800 USDT na minha conta TIMI MALL. Amanhã, ao meio-dia (12h00), estou a pensar comprar produtos 3 vezes.
+
+Tiago, [2026.12.11 21:18]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/4dd1431b572935822855e488db9de3fb37fb7c2a715aa2a871c2a130fdb5067a.png)
+
+```text
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/e2b7fec43c4ff4f94a0ad338d35bc51d836b8a602baf9283f8e6033d7619110f.png)
+
+```text
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/d52b2f214ee10f95428b0c33a5b554309285fba3f00fd5fa4b17b2de82f09e7a.png)
+
+```text
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+
+Natalie, [2026.12.11 21:12]
+É mesmo assim. Hoje também ajudei os novos membros da equipa a carregar USDT na conta TIMI MALL.
+
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.11 21:16]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/75805cf791f929bf00552fe1c6b0cf1990031ecd976da39947b65575aa5dc2fb.png)
+
+```text
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+
+Natalie, [2026.12.11 21:12]
+É mesmo assim. Hoje também ajudei os novos membros da equipa a carregar USDT na conta TIMI MALL.
+
+Pedro, [2026.12.11 21:12]
+Vou contactar a pessoa que me convidou para me ajudar a carregar a conta TIMI MALL, para amanhã poder comprar os produtos.
+
+Silva, [2026.12.11 21:15]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/fe30624ca3db1c1ee4e80263e52515725c75c7bfff0a1cb9f0e53eedac22159d.png)
+
+```text
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+
+doces, [2026.12.11 21:10]
+Na minha equipa, ainda há 4 novos membros que não conseguiram comprar os produtos do TIMI MALL e estão sempre a perguntar-me porque é que já não conseguem comprar. Já os estou a ajudar: vou carregar as contas para comprarem os produtos do TIMI MALL amanhã.
+
+doces, [2026.12.11 21:11]
+Já disse aos novos membros da equipa que amanhã podem comprar produtos do TIMI MALL às 12h00 e às 20h00, durante 1 hora. 😊
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/bacbb42cb489776f1fd8c78b8e516527a27dadd2482784a903d8bad8a8d4d157.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+
+Tanabe, [2026.12.11 21:09]
+Vou lá fazer mais uma compra
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/642ea1251fd55e8276b1149cf8a224c23d2d7fb9434a80405a477690fc50c026.png)
+
+```text
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/d97d9b47f9fb6bfa6e79f0341e5ff4d607822508990bb9adeec8a2c58c426fe6.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+
+Aires, [2026.12.11 21:08]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/a84e10afbd9fbe121f68c242bf93bf8b85abb561776a797294d515335ddfabfb.png)
+
+```text
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Celeste, [2026.12.11 21:04]
+Então agora só posso esperar até amanhã para comprar, certo? Acabei de chegar a casa do trabalho; queria comprar mais cedo para poder usufruir dos benefícios mais cedo.
+
+Inês, [2026.12.11 21:06]
+Parece que também perdi o horário de compra. Estou muito triste.
+
+TIMI-Jonathan, [2026.12.11 21:08]
+Não há problema — a atividade vai manter-se aberta durante 5 dias. Carreguem com antecedência e preparem-se para garantir uma vaga!
+
+Se já concluíste o carregamento, fica atento: amanhã, a partir das 12h00, começa a compra!
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/ecfcba212333c428c7976d94e3816ddb8ab25d7b5bf6fbfdeef57f4047f33953.png)
+
+```text
+Alice, [2026.12.11 21:03]
+[ Foto ]
+
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+
+TIMI-Jonathan, [2026.12.11 21:04]
+Dado que a quantidade de produtos disponíveis para aquisição é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na aquisição, de modo a não perderem a oportunidade.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/ea390c0b278d91f3178cca43650611df5036c0897152ec8185b21c58216942c9.png)
+
+```text
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+
+Alice, [2026.12.11 21:03]
+[ Foto ]
+
+Alice, [2026.12.11 21:03]
+A minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/95f54758b50a9b3ad01265ba29c153e7467381e1ade917280dae93f7d5caa5f9.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+
+Alice, [2026.12.11 21:03]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/ef70bf53d430a575ddcfa66ff2550ebab2d4fcf1d38dfcfa0392f0576ceb56bd.png)
+
+```text
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+
+Alice, [2026.12.11 21:03]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/f8093d60a12f84642c1469f975a01419d336db6b34f690144859cb6715341f0b.png)
+
+```text
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Inês, [2026.12.11 21:03]
+Também estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/87e3d18f90a6c0989e3d6ee22abfb907e24490e02784a5c4d7636bb8ab8a8078.png)
+
+```text
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+
+TIMI-Jonathan, [2026.12.11 21:03]
+As vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.
+
+Amanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.
+
+Dado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/bbee569ee9272831daf783bf15708e03ee0dc484c6febed152d37be19dce5528.png)
+
+```text
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+
+Celeste, [2026.12.11 21:02]
+Preciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/1854d85298947a96af53fcdc8990ec25f56c2ef2e9a98fb002bf426b8ec98079.png)
+
+```text
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/a81396fd753f3f20bf549c06d16d1aaeb52991a3da5d7d01d00e4374d28d7608.png)
+
+```text
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+
+Celeste, [2026.12.11 21:02]
+[ Foto ]
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a1f0e6da589d3c7ca1ec1d8e3d846d525442603a7ab7d207b84fc6fb59f7bbef.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Benedita, [2026.12.11 21:01]
+Fui lento/a a reagir. O tempo era demasiado pouco.
+
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Pedro, [2026.12.11 21:02]
+Já tinha feito o carregamento todo, mas o tempo foi demasiado curto e não consegui comprar os produtos do TIMI MALL a tempo.
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/fd30a3aae0d790d511aa90d54810cfa5d1b8080ff30f5fe359c5caa8d5d0e82c.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Benedita, [2026.12.11 21:01]
+Fui lento/a a reagir. O tempo era demasiado pouco.
+
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/9bd7fda8721f3d74c6edd75ae073bbe63348f2bf8d0f76553e04f2f0812eb54b.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Benedita, [2026.12.11 21:01]
+Fui lento/a a reagir. O tempo era demasiado pouco.
+
+Suzana Alcantara, [2026.12.11 21:01]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/86718d3d1dc3431c6621a97c762fedb025017366d789da9ec6e961a9a7feb1ee.png)
+
+```text
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+Clara, [2026.12.11 21:00]
+Porque é que já não consigo fazer a compra se já tenho o dinheiro preparado
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/a51c86eaf708698bf26796a0bf97dff706aeef628494a4e3b7067fec90c1b6f0.png)
+
+```text
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+Clara, [2026.12.11 21:00]
+Porque é que já não consigo fazer a compra se já tenho o dinheiro preparado
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/e25c6e821732cd134f9964f7f4c7ae32ba90686ae32f726cec6157cf2ffc891e.png)
+
+```text
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+
+iris, [2026.12.11 21:00]
+Boa noite
+
+Clara, [2026.12.11 21:00]
+Porque é que já não consigo fazer a compra se já tenho o dinheiro preparado
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/87c92f1a7d642154afb3163f304d0ec25bd01b7e94aeec2ea9542bfdb941ea3c.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+As vagas esgotaram, já não é possível comprar o produto.
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/34ccc5a4e0cb2b4b39670e152fa32d1cfb94e49522c0cc46bbd727515133f3e3.png)
+
+```text
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/9edf7940f0c527a7e3f9394402d9d9b8072644485c1aa113d67bdf1d6ac81a9b.png)
+
+```text
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+
+Natalie, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/7451bcd5926f8f483686f2185ddfca64bfb389657678d1c067ec7ad1977d5923.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/34a64233169f5ce858e83fdf939399106af0ed64730602d5c047ba5f68cd0ae3.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/92b2808d2ad3104f9ac013da79adbaad817e973c1023ed0b15bcb21152d12b66.png)
+
+```text
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+
+Wilson, [2026.12.11 20:55]
+Meus agradecimentos ao gestor André. Ele é o cara!
+
+Gaspar, [2026.12.11 20:59]
+Porque é que agora não posso comprar os produtos com benefícios?
+
+Clara, [2026.12.11 21:00]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/dae6ffa4161ad5749fe84e449a608dfb80a27391d3a8518b674a882d3b8bc51a.png)
+
+```text
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/a0ffa54722cbb88f1c6ff0e4e74bb97db6d1954f62d8818607d27cbe3dfe6e92.png)
+
+```text
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/b561bd007e36aeacb9ea0c01ebdb648934b50404be2460b5eba029944880442e.png)
+
+```text
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+
+Manzoni, [2026.12.11 20:52]
+Com sucesso obrigado ao meu gestor James pelo incentivo
+
+Beatriz, [2026.12.11 20:55]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/c99c90103344a2e960a40b61b769fb4e17f1aff9eaf7e66b8833569f58d35dfc.png)
+
+```text
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/034e9af2c32ca303d829c78c1564a3ffc1912d67932f17ea26088629a83954f6.png)
+
+```text
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+
+António Vicente, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/ebd16a90e647d82ed58556a8964faa76a310821518dc7afc62c0c897db5ac044.png)
+
+```text
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:52]
+.
+
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/b77e2e85302ec06147b4ec6f9149be66982835627b1150d110a849f092e7931f.png)
+
+```text
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:52]
+.
+
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/f49d4385bb1aae2edd6f4a30d88a01ba9149a755e0fb7e51d08069e231bb7560.png)
+
+```text
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+
+maria quintinhas, [2026.12.11 20:52]
+.
+
+Manzoni, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/c1d87f054f01b54a7aa3ef871cdaef293e3c2c606230d7bb1a338b14caf71fa0.png)
+
+```text
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/3744599a43e7f27df503fa8f6393a5d29666814e1c3c145ae8785c29836ab780.png)
+
+```text
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+
+MF5472, [2026.12.11 20:52]
+hoje recebi mais um saque! obrigado
+
+MF5472, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/27f709d7a77fa919bcbcfb9c5e64427536ab9d5d536b38c87e95aff9051370c4.png)
+
+```text
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+
+william santos, [2026.12.11 20:45]
+🙏🏾
+
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/3a2936cd9dcdcedaa00f3242361d0fe05f80fe41b7deddce111dd59f5462fa80.png)
+
+```text
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+
+william santos, [2026.12.11 20:45]
+🙏🏾
+
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+
+Vitor, [2026.12.11 20:52]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/c22d333f2ede061d4a7a0828ba7efaa269246f64e325f5eb89d2cc91d31fc989.png)
+
+```text
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+
+william santos, [2026.12.11 20:45]
+🙏🏾
+
+luis dias, [2026.12.11 20:51]
+[ Arquivo : Screenshot_20261211_202945_TIMI Mall.jpg ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/333b2f4a3d2b19937b4489167e50aabb59c5ebe80a0e46b61c51b79df2c83251.png)
+
+```text
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/e18ae92f83bc87ea062c8533ddb25f962d17ba2894b484109a9746fa78a3057f.png)
+
+```text
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/6eb7d95987ec17916ef52d0dc888419c510931113f5046ee9d2b2c2b840e59d8.png)
+
+```text
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/cfd6e8ec7cc9e1ce83a6efb0f0e85aa1a1113a9e2e24a3dff21776f6910eb6b2.png)
+
+```text
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/333be3cdd4ceee7e5ddebb1fb7f9a502de5b1835f11767156cabdcf6d00aa0a7.png)
+
+```text
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/2ccb1be9bd6dc26196ac67d145a0cd1534a5ac4136cd295fdbb0d0302a38a3cf.png)
+
+```text
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+
+Fatima Vicente, [2026.12.11 20:43]
+[ Foto ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/e98160a144b7c830f5109e2536ab2b6bc2ba1c326b3301a1b52a1848b637fad5.png)
+
+```text
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/b9e7a77737087c5f76847db88095f5df2045c351d291b272d81bcb551cbe899f.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/da1e63bd2779e52635b8bc335a099bffa6c7194ba8857e6dad5dc17647211d85.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+
+Jerónimo, [2026.12.11 20:41]
+funciona igual a timi
+
+Martim, [2026.12.11 20:42]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/70deccb5baca7ce910115ef78ce79fb0b5bdca5c99c177505f54e9010b8ca5ff.png)
+
+```text
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+como posso retirar o meu dinheiro do mall
+
+Thiago Madeira, [2026.12.11 20:40]
+Boa noite
+
+Joaodelrei, [2026.12.11 20:41]
+boa noite
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/ec65bd7b3a7674cc99b56234598d53c7ff1be0d1a7c7c3d55e16f00574e48e40.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+
+Elizabeth Conceição Iponema, [2026.12.11 20:36]
+boa noite
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/44979a1b72d8b0892b00a98ecbd6ec153d898b638f985e4bf1ba28b833306aad.png)
+
+```text
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/cb5413d0189a7b53098f0924d19c03daee18a88449459da2a9d0c1acaf89d631.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+
+Emília, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/e83420545557ab64d4b328938bde15e031c241e67b7d8512a856db51219e2274.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/a1b0dc75d56a06e6f1253b8644d231bd6633192e65dec7708272e4b4dcfe54fc.png)
+
+```text
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+
+Tomás, [2026.12.11 20:34]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/a60d04e7db7ca7da60a8e69038a7c07a08583661e49dcf6df2ac2d498577ee58.png)
+
+```text
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+
+Hermes, [2026.12.11 20:34]
+Investimento feito ✔️
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/8fb0634e01a1b016d4bd9884e7f2529d3ae2f4414eff7b823643c06090006e32.png)
+
+```text
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/77e6738d1a36190b350f65a206353a22eba4adc1c2bd82797154779a44df573a.png)
+
+```text
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+Valter, [2026.12.11 20:29]
+[ Foto ]
+
+Galvão, [2026.12.11 20:30]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/94cd2348a1b26ddca75c7773f4d65b432b257ee4b81cc95ed3b228dc52587f8d.png)
+
+```text
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+Valter, [2026.12.11 20:29]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/b4c436a54ae56f527e19dc96fa56120c1b26b36d67c40be969b85aa645c41a1b.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+
+Valter, [2026.12.11 20:29]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/1ae2d5c8bffec2a751f5b46ab3e824defed2d3181795a0edc5297fe462292d6f.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/37c20e340cc915d69bfcb723f55c1942dc7a74ba65791c756fa4e789cc0e0ee2.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/5a56b743badd5dbf568b48e54da3d68f80cce5f7e6fa5c236cd263dc9d391b3e.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Lopo, [2026.12.11 20:27]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/fc36a3c204d4d2cda577388c363ceb7a7d46a51052f37f5f90583adc08fdc9e1.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/48edb9e09beac629177143035c5743ad5475b589f8219f6f4287ecf8645eadc1.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/98275aae9c7a98d010185cd133e043267dbda67fb089676172f116ff13c84358.png)
+
+```text
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/71e25308c821e86e236c27e19ec8be8fc6bdb007acbe05e5813fa9284dfdd827.png)
+
+```text
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/3ed824457467392183232832ba71cb61aaaae5a653ed468fdd3acb07152d71c7.png)
+
+```text
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/a9b8f3ae4aba86d4007a7bb903c543cfc1fda6f7586dd6c11d78e21001ab81f5.png)
+
+```text
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/9911db2f0251150e55838fa2326367b06e9bb64356d7002adc77d05cb2c58037.png)
+
+```text
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+
+Cintia, [2026.12.11 20:25]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/9efdee1e44c26517c43f841e03b8c9c83ca9754e90bcfa152b93f544612d57f4.png)
+
+```text
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/bef9fdf811e134f83dc88139d166e04fb19bc196087b1aa8e7eaf162b153f967.png)
+
+```text
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+
+Duarte, [2026.12.11 20:24]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/4bcc581c5ecde0e0bb22864547febdf0e41b13a125c6613e124ff55645d7d302.png)
+
+```text
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/378d5bafa0e09def8a0aac39b1c389b0aee28fc04f20721abe2f9dce1ef5ed6f.png)
+
+```text
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+
+Othão, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/4a1012274e45d9781b60c0a7b016d7c4ab40495d8bdd22c73007fec43b0b92ad.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/c1bfc52df9e2a27a750a3a6c5973ed7f241c7d654c7117631a07c3bee4b2ab57.png)
+
+```text
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/501351e8a741a887ac66577a7eb6e937105ce9a27d152b1d2dd327f5aea3753c.png)
+
+```text
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+
+PADRINHO, [2026.12.11 20:18]
+Ai o Pina Amores ta forte O padrinho esta fraco
+
+Diana, [2026.12.11 20:22]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/a8f129a15e77924fc9a5bddaae601c52d34a8fa3fe5d77b9407f59a3a2a02776.png)
+
+```text
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/d70614e7a87edd1e8e68e92d2a7d305bbc9a474073e1f8d93f797dd60e4dfaed.png)
+
+```text
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/5db87c8e95095c3feb89b7bb2ebf3abb710540ef469d80c31608a0e6e25dd3c3.png)
+
+```text
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+
+Jorgedias, [2026.12.11 20:14]
+boa noite
+
+Maria, [2026.12.11 20:14]
+Boa noite
+
+Duarte, [2026.12.11 20:17]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/f2c0a066cbefcfbb302646ea756043d08b58a8ffe0b4abd390d62c4c016d673a.png)
+
+```text
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/a2a7aca4953209290c36733e27d3fccf30ef6ce35675ae914408dbb8e85e32db.png)
+
+```text
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/d9193ae2b08cff898556843f15a157d7f897e10809047726b820b973dcd78cd7.png)
+
+```text
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:13]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/15e199e8dea1854f128d30885dbc7df71e8febe93ce410b661463a36219b2349.png)
+
+```text
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/a6ef241850220cc90f1b8bab7590a517c149edde69dea6c2270d8ed93d2aac66.png)
+
+```text
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+
+Afelhado, [2026.12.11 20:12]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/96201fc23c9e3ec10d955f88287c109c4a35132356cecc6f626e0709513902dd.png)
+
+```text
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/65cfb9ae89ffac09dc8832c540acc39b497c8c0d5cada30c21e23f5780a69bc9.png)
+
+```text
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/574a6d5873ffc4dee61e650e30a2d5beb6cfd0251ee49d510cb697403b6a7227.png)
+
+```text
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+
+debora, [2026.12.11 20:09]
+boa noite
+
+Dudinha, [2026.12.11 20:09]
+Olá 👋👋👋
+
+Miguel, [2026.12.11 20:11]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/fa1d517762bb17a71254e91b49fdbfe948002bd7327c1d2f8d59ee0db35c96c4.png)
+
+```text
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/1e28cc4b28032dd4b5806006016cce031d0421a7ca912511d2970fe3b1bb3289.png)
+
+```text
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/5149a787e8d0ff5adbe53f8717cd019a552f80da14c9cd9e54c9106612d4bf7a.png)
+
+```text
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+
+Muniz, [2026.12.11 20:08]
+boa noite
+
+Francisco, [2026.12.11 20:09]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/c6c51f77ccfa8b7d0d15cfaac151e5a18ed1856c31351fee247310681e4c9b1e.png)
+
+```text
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/1bf9a348d0d431350fd4435b903b7047b14fbc5993f879c4039014987f83743c.png)
+
+```text
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+
+Jorginho, [2026.12.11 20:08]
+[ Foto ]
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/0e4814d535b34a416791daa1f07a540136aba338e99b8968d85694895defa783.png)
+
+```text
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+
+Jorginho, [2026.12.11 20:08]
+Feito
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/a577eea7a3e60d0ca85ca4198d47888e355c61c1cb68a1e12a74fa9272b71b4a.png)
+
+```text
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/aeb8a049b9ad2fe5271dfaeeef8ca958c8640130197783da649aee5712368bb1.png)
+
+```text
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+
+iris, [2026.12.11 20:05]
+[ Foto ]
+
+Carlos, [2026.12.11 20:07]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/d4c0332b3c6ed40ba6870daed415cd0ac0d69a99071fb3ce4edb306c68602ded.png)
+
+```text
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+
+iris, [2026.12.11 20:05]
+[ Foto ]
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/1bdb01d93777e8a71f66da851abe12d35e23be5a636c61e33e0338e71ed5982a.png)
+
+```text
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+
+iris, [2026.12.11 20:05]
+[ Foto ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/338b25c9822afb2dda8d8ef0e67c94fe5428987e5402c49caf4f87979d913549.png)
+
+```text
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/5973b3e82c60607a8cb4c931506b45503cb9374f44ae077d5aa2b963a0ca9e9b.png)
+
+```text
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/b9d819e5aa5e17076f622a170be8b987cb662cc61b6cdb210781466265e73210.png)
+
+```text
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+
+Mungongo, [2026.12.11 20:04]
+Boa noite
+
+Tanabe, [2026.12.11 20:04]
+Boas
+
+Pedro, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/e711da7f4069315c3cd8504489d088b62f55dafa3d5711fde13364e6d8875923.png)
+
+```text
+Alice, [2026.12.11 20:04]
+[ Foto ]
+
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+
+Luciana Rocha, [2026.12.11 20:04]
+Boa noite
+
+Carlos, [2026.12.11 20:04]
+boa noite
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/4b5b622f88e71705393a3d187abfb455ee2c2e8894c132989a65d8418e193abb.png)
+
+```text
+Alice, [2026.12.11 20:04]
+[ Foto ]
+
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/6a1f0f03bffa5f63a7777123306bf4bc55fe6c263492ed78ab55e81e79b5395e.png)
+
+```text
+Kelly Borges, [2026.12.11 20:03]
+boa noite
+
+Alice, [2026.12.11 20:04]
+[ Foto ]
+
+luis Vicente, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/a0526d622a41645f1bba1878bbf699d690fa8b4af735f89fc25146d03aa81851.png)
+
+```text
+Wilson, [2026.12.11 20:03]
+Consegui realizar o investimento
+
+Patrício, [2026.12.11 20:03]
+Eu não recebi salario
+
+Kelly Borges, [2026.12.11 20:03]
+boa noite
+
+Alice, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/b4dd50ebc43c868f82346b15fed021859c581ade513fe28d8ffbd040f1c8f507.png)
+
+```text
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+
+Wilson, [2026.12.11 20:03]
+Consegui realizar o investimento
+
+Patrício, [2026.12.11 20:03]
+Eu não recebi salario
+
+Kelly Borges, [2026.12.11 20:03]
+boa noite
+
+Alice, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/2fdddf6c1a81a2f3aa8106afa8ceb9f72b2a80c47b69e6fcaad794c4f13f076c.png)
+
+```text
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+
+Wilson, [2026.12.11 20:03]
+Consegui realizar o investimento
+
+Patrício, [2026.12.11 20:03]
+Eu não recebi salario
+
+Kelly Borges, [2026.12.11 20:03]
+boa noite
+
+Alice, [2026.12.11 20:04]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/32578c8dc95d83994f881754a0e45b0bfbc7ee568891d53228e9529948ec1a0e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+
+Wilson, [2026.12.11 20:03]
+Consegui realizar o investimento
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/9e64b756a3d106914ab9f11d78aec4764b6537a9c0b757b5e05a25174d136421.png)
+
+```text
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/cd65b83fd0810dc57eb28b42b7d703bf27330720600770bf983b4bb519e5ace8.png)
+
+```text
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+Wilson, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/4a90e371360d84b48bd101c74a9df60d670de03d0ee1df28fb963542103fb4d2.png)
+
+```text
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/4399513f07eed69daa9492d2703d1e8253e5e510368492078a681cacdc31b01b.png)
+
+```text
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 20:02]
+🔥 O período de compras noturno da TIMI Mall já começou oficialmente!
+
+⏰ Hora de Portugal: 20h00–21h00, durante 1 hora apenas! Os parceiros que querem comprar devem aproveitar o tempo! 🚴💚
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/296401f9b85588524a937ed981ed0ed3e7219b33a66d49c6fac217a31bb38759.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/adf94ef215ffbc40fb89b0ce373bba163b4fbbf50af8b8ee0e1a5d7ed4e1ae5b.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+
+Gonçalo, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/35184fe66c86a08c90e3725665f7e0f086486edd39fc1553ad63c29869545492.png)
+
+```text
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+
+iris, [2026.12.11 20:02]
+investimento concluido com sucesso
+
+MORETTO, [2026.12.11 20:02]
+No meu caso solicitei o resgate em USDT-BEP20, o saque aconetce normalmente???
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/7f3476012b3edecfd4114b68bdc5f7859886b418d4c525f23cfe5a216755fb3f.png)
+
+```text
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+
+Man, [2026.12.11 20:02]
+Boa noite
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/c076e4d7a1587f3f504ee148b8f5ae4ce8a5f3112403627d694e54bfc257d353.png)
+
+```text
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/9e7b6f656e1c3cd8c60233e780c1532f422d3a771513dddaa51541a1a3993e44.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+
+André, [2026.12.11 20:01]
+Eu recebi o saque de 140$.
+
+iris, [2026.12.11 20:02]
+[ Foto ]
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/2cbf585f9f982b16c3ba8fd666cc615edb3b18bb6cc910e4d31316fee78feeef.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/321a248795c21410483999859d53755228e3f7a8040fe0fe92c27fa3cbe98fb3.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+
+Joaosousa, [2026.12.11 20:01]
+Boa noite, já recebi o saque de 140$
+
+Joaosousa, [2026.12.11 20:01]
+[ Foto ]
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/fc04af84fef3578ae3b272b92116f52bf09901351f9cce00afb1fbcaa5e4ed65.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/a341cce084c6259892aa1c2d8b05fc05ea69c850050ab5bd1fa6262f5ab41ec6.png)
+
+```text
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/77ce6090fbb74d91cf93d1f23792215dc390248f3f987661d8b0bdf0e19d71c7.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:00]
+[ Foto ]
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/b9caf7ef901705921b3de4b7981631d1254c2cd3ec0a2e6f20d660313091ad9f.png)
+
+```text
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/9dc9b1fbbdace5aa06c7f43fbcad6bdbd1ff9ff30fbc59d7b7094d5d47d5b231.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+
+Constança, [2026.12.11 19:57]
+[ Foto ]
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/552f00806e171e4140240893017e59b2500e620d791d623568cc05fd6a6ef904.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/55d1664018169b82a38a443eb0ed1dd7862a2a0ca933999f3f6744f3b3fe0c19.png)
+
+```text
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+
+Gonçalo, [2026.12.11 19:56]
+[ Foto ]
+```
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/318602092e8d5da1dfab571b04f9ec75d94a350828ed96cb573c089858a21730.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+
+Benedita, [2026.12.11 19:54]
+As 20h00 estão quase a chegar.
+```
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/8f083f1a32c5c842a00ffb546889e4378c830f5f58bef0c19097e03694864180.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/e2201e46cdca9c90668cdf465eb51601c03a4e8f2509501b419fc64d3a659cd9.png)
+
+```text
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+
+Benedita, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/02af461141752b51a1dd08cd96b700dadce66c4dc6c326693222791971b02aa1.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+
+Teresa, [2026.12.11 19:49]
+Faltam 10 minutos para já ser possível comprar. Que bom! 👏👏👏👏
+```
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/6ce8bc8648732e11ac5374cd575aa73a04ce8ab63e8ce8350b90a4610d0b43fb.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/d9c466721b563501bca1d76426a57e12e8b2d058121da607aaa98df41976a1b1.png)
+
+```text
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+
+domingos, [2026.12.11 19:48]
+Foi buscar a loja de formação de Braga
+
+Teresa, [2026.12.11 19:49]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/81856452f19651d966bfc40bafb27b357aa2781b2a824fef73f6cad7f440cc27.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+
+domingos, [2026.12.11 19:47]
+Por ter investido no pacote de boas vindas da TIMI Mall.Obrigado Timi
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/1b16394e5b7760d0d06603f816e341984ae37df17522606c5091bd5a4a477ea8.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/4df83e04e7c5b8c177aecfbefb263bbec9e0b074525b53e1d40c16653174b3f4.png)
+
+```text
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+domingos, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/f3925bf14e66ebe9816e6409a39aa6c7748bd50fd31d33a23c28faa1e4ba8ae3.png)
+
+```text
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/a3da24db07d4e4773f9e519acfb9441c03d1bcfb6f9ff6fb34b0ce58e8fc6a74.png)
+
+```text
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/ed3046deb02ded828463cdbba71fd4710ed16c99bc57e7712fe4b14c48439507.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+
+Pedro, [2026.12.11 19:43]
+Já está tudo pronto para comprar às 20h00 em ponto. 😊
+
+Gonçalo, [2026.12.11 19:46]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/9e5e074b6b649cbba30dcae9e4efd421e0b94d0606c01b455b209c6f14ab14c5.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/c41cad49687edec24b1954e2f8c20c3f887e2d8e455ae06609bf23c0f2eb7ce9.png)
+
+```text
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/9ff6fa330e6389e04d3d9eb783d5b72086676ce269a55944a98c8c2b1c157bd2.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+
+iris, [2026.12.11 19:41]
+Estou esperar .
+
+Pedro, [2026.12.11 19:42]
+[ Foto ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/b9bdf9eb5412c6d077b068264aa4c57eee3f87aafa2b754d81fc3acd0a498581.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/d5f63a1add21d64ce91b31668160b339a8bda66f286cfd9b23d133335daea870.png)
+
+```text
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+
+iris, [2026.12.11 19:41]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/62003a76217c81bae47739dae38096ca3f6def670591b9b0eb0b7fb34a53ac0c.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+Basta esperar que chegue a hora para começar a comprar.
+
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+
+Tiago, [2026.12.11 19:40]
+A contagem decrescente já começou. Dentro de 20 minutos já será possível comprar produtos no TIMI MALL.
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/234353bd9780d15c75620e63b4b235cb1f4c7d807333a3dc40d0dc39906aab88.png)
+
+```text
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+Basta esperar que chegue a hora para começar a comprar.
+
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/3fe98b7fa5ee2e2da468369bb242d2747e7e27e008ecc4d3f90242c98894e1f3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+
+Francisco, [2026.12.11 19:38]
+Basta esperar que chegue a hora para começar a comprar.
+
+Tiago, [2026.12.11 19:40]
+[ Foto ]
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/040872fe6041e8f5eea2d3fb89e6aa96ade92d4ddaabd4b6ea9136e600843659.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/956b12a19b118686f1d2e4e7f41cc8148f505ae3b6903f72d4ecca9a6c116bc3.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/c49b2d24eee787e29ab636481c8af6f1f93a26e4da697acdbb494d80d08ebdce.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Francisco, [2026.12.11 19:38]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/7f3e1430486307e89ef692885eddf82d4f50d1251202161dbc40d31e5440f03b.png)
+
+```text
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/2232d9d97764d7e90b65846c50e695843f784ba0d88b5aa9327a40396c2614b3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 19:36]
+📌 📌 📌 Atenção, parceiros: a próxima ronda de compras dos produtos com benefícios da loja TIMI vai começar em breve. Os parceiros interessados podem agora contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, para evitarem perder o melhor momento.
+
+
+Tarde:
+  12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/12489e84bb6c538cf08a9569da06c62159872ea7a3f939fa26f153cc15b00e99.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+```
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/c51bd57a4cd5b3fa627ca1538168469cc52be2227e0061271085565ce1dd7ee7.png)
+
+```text
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+
+Alice, [2026.12.11 19:36]
+[ Foto ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/24fd54bd9ae633d13099789b9b8d043bd92a3413763e7669381630b146f1aa75.png)
+
+```text
+iris, [2026.12.11 19:24]
+[ Foto ]
+
+Man, [2026.12.11 19:26]
+Sim
+
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Nadisonc7, [2026.12.11 19:35]
+boa tarde
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/c9699d87a05974b2de12ff8b9d0836dea89452a90a9b3438ffc9993817e6a8fd.png)
+
+```text
+iris, [2026.12.11 19:24]
+[ Foto ]
+
+Man, [2026.12.11 19:26]
+Sim
+
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/c7a994ac76b463c74c6765b1310916391c67856f8d27dccd4f695428062b2bfc.png)
+
+```text
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+
+Man, [2026.12.11 19:26]
+Sim
+
+Nelson, [2026.12.11 19:26]
+presente para reunião
+
+TIMI Mall — Administrador, [2026.12.11 19:32]
+[ Vídeo ]
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/97204e62a0d6530087e902f84aa70832e67e6ba517e9bb42507cb4b29dbf4847.png)
+
+```text
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/5b09a95b2f1c9b16cd73ac7a2ec917daa0a88606588e9f6166345485acacdb27.png)
+
+```text
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+```
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/23a5490902314d97260410316c0333812f0b682658cfb4582156fe5b935072ac.png)
+
+```text
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+
+iris, [2026.12.11 19:21]
+pronta para próxima rodada
+
+iris, [2026.12.11 19:24]
+[ Foto ]
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/53f27a5a8588ccd584eb4b0195c115113a6180c2e9843c1493377ae55a035cbc.png)
+
+```text
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/c8669ee3be57da7906046c0d9c1b109669a18d85d0fc6e0a221e0cbe383b22a9.png)
+
+```text
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/a2893c712ebd45353a7bc004108de03a1470bcba7b1537e75ea5704d6ad3ba84.png)
+
+```text
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+
+constancia, [2026.12.11 19:19]
+boa noite
+
+iris, [2026.12.11 19:21]
+[ Foto ]
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/792798a38c71597823c19c42c58a3c7559b88ba3538d2491ee3ec893b476bb0e.png)
+
+```text
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/d144b6c7a48626239a26f605182b12d7c1da0a455ee28400a6e3f6ce6847ad47.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Santiago, [2026.12.11 19:17]
+[ Foto ]
+```
+
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/8b7ac3dccd388c41b61c48a785ff9aee24cd2fa285387da3965e5fafc505709e.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/ad4479c9c198f570d59b56240ddadfef2f3aad4aac5b327a955d738cd42d0a06.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/182c49fb8e57ed5e2e9b29d035c78acd33ce2b5898dcab792089de7aa5c155ae.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/6d802a0bd7b720da46d8078fcb9d56fb05fbc0a6b48fd3789e654cd9d2e942eb.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/6e09240c1fd7b50be9e54d58aa4e04c2b92216fc346ee9a32017b56d00103dcc.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/28141e63d525272ed0e66a73cf2924595290ba2143e44b444177922d7d3d28fc.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/cfbaf3eb249a29bdc74ad17cf3b4a15ec9ba26433ea77130702a2ca01a6d69a0.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/0b18bff0370e340e5adbb8554127e486161223d794fe34f19a891876bed2ea71.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/626a2f8efd451f3600a0da5a15e41cf877d9303259bd8b0bb1523ff79d4fb525.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/a4527de5550c73a76ccd6d71f19271a690b56d660a697cb0349ee7c87aa81931.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/eae17ff1bd7da0a1ad08ebbd6c12e7b9078a1cc3e1043d9c9752eb077f5aab46.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/5d52e7aa3e51d588345938a4d7be1fb443937ed80118625f5c9b62d917b5b9ca.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/9f309c5b4046a9bff8dff1b9063717805b4bb6980395acc1eb47d8074125a29f.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/93ea1d7ad646dcaccdea268195b4a071281471a2b0bffc01b159588f1459ee93.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/0a1a2165e3bc819f8782bd6a1ee97b240a0c636f561f1bccd227d7e1c634c374.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/25db815be2e4150548f3f3c3c68d5b06ffaf6861c2a4cd75d5ff7030e40851e8.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/a1a056e20734bd4431d1982fbcab5746ef41a4599e9833bddc7a87a328e3d8e4.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/3f4b905da688fb062eb4748e6d05bad8bc821c0821209fe73adf22e3a8282ca9.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/dd4ddaf0c342342c4b9477ffec39093e4780bc2c599d9cf9bdf09b889ae465f7.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/37a3a8ee903813629585008baccaea87ec4bf49cad30e11b5dc10dccdc116afd.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/befbc63ff0b6feafaad53db29b8ecfe3364d739b8c7cc18450da1274d0afb426.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/cc397eb0df27c2b4e66116afee857c57f691c966fa1998dddbc2b5ca04cfce34.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/69c440348eb10119c6247a4c2000f8613a0053d10d5f9be489c52dedd0e0a5a2.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/4b43e324be1d5b0aee3e438a760358b4b49912fb13f9203131de42743771a015.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+Fénix Infinity, [2026.12.11 19:11]
+Olá Célia 
+tem aqui os horários.
+Espero ter ajudado.
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+```
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/f5a930b158228ac4020fca22aa76bc0359678861fcb03f1b94404a6559cd1e09.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/2c9776fdb5ba74297bd5561d706201a1f4cb14c9c0709b0bd0d58023220ddd70.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/150ea693f512c4fe099dad3f2e359a9ba95268e9ac62ce9884b0f9b38f71fa62.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/a67707761c5b5b8e648994e15abe387b1222b8298929c3996bd2505e8a4d6208.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/9b9cdeface2d6d08f158ce66b5f27201dbe33647c1c931894a87bee99ac63d38.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/9929acbd2dea43a60fbcd2bd998a03e036aadb64be0f46a8115c63a08da358ad.png)
+
+```text
+nanda, [2026.12.11 19:10]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/94504b364fb39543e1707367dc41f0a5b6eafb0442a36e5a1ce09f4b498eb0ce.png)
+
+```text
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+
+nanda, [2026.12.11 19:10]
+[ Foto ]
+```
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/7115ef7537885f400e634d7c6829037edb95677793e5860d20ef596713f8022a.png)
+
+```text
+Igor, [2026.12.11 18:40]
+[ Foto ]
+
+Igor, [2026.12.11 18:41]
+Levantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!
+
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+```
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/152a31c6aba0c48f424aa6d9e46d8180681d64bf6617869e18d344eab068ec33.png)
+
+```text
+Igor, [2026.12.11 18:40]
+[ Foto ]
+
+Igor, [2026.12.11 18:41]
+Levantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!
+
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+```
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/17f19bf890884bf4705d22841b5271875197ff28852d1a5c7151a3f6852fe4ec.png)
+
+```text
+nanda, [2026.12.11 18:35]
+[ Foto ]
+
+Igor, [2026.12.11 18:40]
+[ Foto ]
+
+Igor, [2026.12.11 18:41]
+Levantamento do investimento nas luvas de ciclismo já na conta. Muito obrigado ao meu gestor James Vick!
+
+Gabriel, [2026.12.11 18:59]
+[ Foto ]
+```
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/84f994d03e61ad89df9368e7a5cebda764bbce45860d15749449ffcc5b5f6df3.png)
+
+```text
+nanda, [2026.12.11 18:35]
+[ Foto ]
+
+Igor, [2026.12.11 18:40]
+[ Foto ]
+```
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/20780ed859cded90db6ff3250dcc58bc39877cc25b87cf28c8120bc5c93ad927.png)
+
+```text
+nanda, [2026.12.11 18:35]
+[ Foto ]
+
+Igor, [2026.12.11 18:40]
+[ Foto ]
+```
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/dea1a78b68d6aa2c50aa41e21f10436f3f8e59fc704b10a3ee617b3d952a47f7.png)
+
+```text
+Rodrigo, [2026.12.11 18:29]
+Top
+
+Anjos, [2026.12.11 18:35]
+Alguém sabe como se troca a senha da Tra sanção da TIMI mall
+
+nanda, [2026.12.11 18:35]
+[ Foto ]
+
+Igor, [2026.12.11 18:40]
+[ Foto ]
+```
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/046c59b26b2b0966640311c93abbe2837acfc90d7b77dc010ea9beb335d238dc.png)
+
+```text
+Martim, [2026.12.11 18:28]
+[ Foto ]
+
+Martim, [2026.12.11 18:28]
+O carregamento das contas dos membros da equipa foi concluído. Comprar produtos do TIMI MALL 2 vezes.
+
+Rodrigo, [2026.12.11 18:29]
+Top
+
+Anjos, [2026.12.11 18:35]
+Alguém sabe como se troca a senha da Tra sanção da TIMI mall
+
+nanda, [2026.12.11 18:35]
+[ Foto ]
+```
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/a2b731a7f4fd82faa6dc7190880fa176fb8aee294ccd7c39e90b6d8f8b347e76.png)
+
+```text
+Martim, [2026.12.11 18:28]
+[ Foto ]
+
+Martim, [2026.12.11 18:28]
+O carregamento das contas dos membros da equipa foi concluído. Comprar produtos do TIMI MALL 2 vezes.
+
+Rodrigo, [2026.12.11 18:29]
+Top
+
+Anjos, [2026.12.11 18:35]
+Alguém sabe como se troca a senha da Tra sanção da TIMI mall
+
+nanda, [2026.12.11 18:35]
+[ Foto ]
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/68501480bc0a681a74012e79ab1e32f32d5b9376b172abe12bbe10ac3843caad.png)
+
+```text
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+
+Martim, [2026.12.11 18:28]
+O carregamento das contas dos membros da equipa foi concluído. Comprar produtos do TIMI MALL 2 vezes.
+
+Rodrigo, [2026.12.11 18:29]
+Top
+
+Anjos, [2026.12.11 18:35]
+Alguém sabe como se troca a senha da Tra sanção da TIMI mall
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/16ff3d0b57cc92d75bc9b3d03c687763e6993987682a886c1978b3f512994ecd.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/095f5b72c99ce9752fed1d186be1bf9dbdf5589642f83aba7878f3aa99f08f16.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/9106e8cf31a13cf02b599a439857b50edc2d9d33c4ca3a7d2087600668d5371b.png)
+
+```text
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+
+Oliver, [2026.12.11 18:27]
+Link para download da aplicação TIMI MALL: timiaab.com
+
+Martim, [2026.12.11 18:28]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/7f22c6e235428e690de3e651780e3defbd91438b6cdb714078b0f50fcce84948.png)
+
+```text
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+
+Ricardo, [2026.12.11 18:04]
+timi wall...
+
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+
+Alex Souza Colombo, [2026.12.11 18:12]
+levantamento feito com sucesso
+```
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/18e690ff5630260a6327da406fa5df4fb6f3a3d4b1f4a570c824f873035240b0.png)
+
+```text
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+
+Ricardo, [2026.12.11 18:04]
+timi wall...
+
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/7e34d50ee05aa49923b23d983f3877aef9b1dea4e9cf61494f2d9cea4c6867fe.png)
+
+```text
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+
+Ricardo, [2026.12.11 18:04]
+timi wall...
+
+Alex Souza Colombo, [2026.12.11 18:12]
+[ Foto ]
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/eb717c24730be6dd11fd03824599d4be290862ab5904c5b6ac98e35e0828ded3.png)
+
+```text
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+
+Taty, [2026.12.11 17:57]
+Boa tarde à todos TIMI
+
+Ricardo, [2026.12.11 18:04]
+pode me mandar o link da app sff ?
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/e512de8b00c33f12314996d2ca6f211d926babbe91b79bf3891923e0d2714714.png)
+
+```text
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/c129ff29446dc03bf53c5b9c55f98114f2c66e48ff11241dce647608fb8b1dc7.png)
+
+```text
+Andreia Marques, [2026.12.11 17:28]
+Rápido e fácil! 👌
+
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/486dfbbe0e16e553955851a62d830408ae859f0698f0377662118f15069a692f.png)
+
+```text
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+Olá boa tarde já recebi o meu investimento na Timi Mall .
+
+Andreia Marques, [2026.12.11 17:28]
+Rápido e fácil! 👌
+
+Luís, [2026.12.11 17:29]
+[ Foto ]
+
+Vicente, [2026.12.11 17:43]
+[ Foto ]
+```
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/faa9a3c3d29c1c983fc61a0185e471b076368423e45c834c110084f6f13f2ae1.png)
+
+```text
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+Olá boa tarde já recebi o meu investimento na Timi Mall .
+
+Andreia Marques, [2026.12.11 17:28]
+Rápido e fácil! 👌
+
+Luís, [2026.12.11 17:29]
+[ Foto ]
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/76d0cc785d836eb1bd7363ccb56422a9351a6a281cc73e7f32a077fdae444502.png)
+
+```text
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+Olá boa tarde já recebi o meu investimento na Timi Mall .
+
+Andreia Marques, [2026.12.11 17:28]
+Rápido e fácil! 👌
+
+Luís, [2026.12.11 17:29]
+[ Foto ]
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/e68de8b92edd8ccedb8c86b301c5f695fb568f8fd65c8998c3d916dd6c0c9e57.png)
+
+```text
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+Olá boa tarde já recebi o meu investimento na Timi Mall .
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/6414e0665462e7920619f453952e79f523db1384c4a4306bd351bb670bbaa122.png)
+
+```text
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/4cb6742053e2d3fd33e5d1a16e4c39493c90e6f1870bafe8398abe2ed51c954a.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+so a espera da hora
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/2ecf2aaf39a7bd169067b94b2e826ae6679f89b56cbbe69ccc44b8f9be4ba7ad.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+so a espera da hora
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+```
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/1ec49913c562a076eb9cc005bf335c229ff30060274c585e0132baf5be3896fb.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+so a espera da hora
+
+Andreia Marques, [2026.12.11 17:28]
+[ Foto ]
+```
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/de6e67754cf099aa87380d25813f796e3835d98a476d41c5b58a332d300e2f16.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+so a espera da hora
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/40ace0aa5df2d594b683bb83c533f2e4288a7d818c842932b7f7dbd4b0d40d08.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/987adbbd1e03e109acf619babfd5166ca54d301712c8859c2c7ae26dce5af022.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+ja estou preparada
+
+Liliana_Leal 🥰❤️, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/f47ede039975eee88ddb8f031c2472c66ca5a5780c51f19fdb6590bf22725f8f.png)
+
+```text
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/dd4f752fc0d83e26b9ee34d6bfefef83192014cd616aaa6d9f491c8a6fa160aa.png)
+
+```text
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+
+TIMI Administrator, [2026.12.11 17:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/f0a80650f3ed169dbe8c0a2ab25256c236fc955a09b5a690cfe960c8de8871b1.png)
+
+```text
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/b133301cc7eadf40549b6cb81cab87f467f2f5852a5e306aded0b7aa6fe1692b.png)
+
+```text
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/c05bb4c133465abb51653d0dd524b3856c78a8677ef7552d9a473d157fcd9fa7.png)
+
+```text
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Administrator, [2026.12.11 17:14]
+[ Foto ]
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/ae77948f2865fce65575abcbb9a0a66224ed229a11ef11749f6c498faa800bed.png)
+
+```text
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+
+MNEVES, [2026.12.11 17:05]
+Olá a todos, eu sou  Manuel Neves
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S !
+
+Já recebi 120 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 420 USDT!
+
+Agradeço ao meu convidante João esteves e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/7fa7d449b9d41e0a7829142824e2e965b0c132ebe736fbbd6f86c3804f07d403.png)
+
+```text
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/e6d945c63ffd939cbf020c028a4208f1f52150968efe9b626f46f64004acd651.png)
+
+```text
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/92490d9700d68782c4fc669530955dd40b03f7bc05b6a7f90641916b2131b29f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+
+Pedro, [2026.12.11 16:45]
+[ Foto ]
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/3be0a11cdab23ae7921dbca43de99b00b4daedfbc425ee37a2dd43da0da74930.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/cd2a744961c3de7f25ccca8cb01865cb967f0b372f1974847bb459f8e6f61c0c.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+
+Duarte, [2026.12.11 16:44]
+[ Foto ]
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/137697b45087632676865bb1981c87f411ffbab3344c9dca5431d7660f9292a7.png)
+
+```text
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:38]
+Podes contactar o teu convidante para obter o link e o código de convite dele, e assim podes registar uma conta na loja TIMI. Deposita fundos suficientes na tua conta da loja TIMI e poderás comprar os produtos com benefícios que desejas.
+```
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/25befdab767786bf8541f8a3dfa59993e8146d762fa2310862fc1a86c71cddfe.png)
+
+```text
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/ef286db9a9dd5ad0c6a3d466dc8e3c9c7e1710869d5cffff0e17e020e8894ff2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+
+EstrelaAnibal, [2026.12.11 16:38]
+[ Foto ]
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/fee449e3cb295698a3b240bf600101cbcf04d048d3bc91a3294890188db3e32d.png)
+
+```text
+Joao Claudio P., [2026.12.11 16:37]
+E como aceder Timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+Lana, [2026.12.11 16:37]
+Obrigado pela sua resposta devido ao fato de que eu não estou em Portugal e eu não sabia que era uma festa e, portanto, o deslocamento ocorreu, vou esperar, muito obrigado.
+
+EstrelaAnibal, [2026.12.11 16:38]
+Olá boa tarde!
+
+Meu nome é Aníbal, com a ajuda do meu Recrutador Luis Miguel, comprei o pacote de boas vindas do TIMI-Mall e conclui os 5 dias e já tenho o dinheiro na minha carteira, obrigado ao Alexey nosso Gestor.
+
+Obrigado à TIMI-Mall
+```
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/a8b6e2f6234e4b9ae325b2acf945c8e9a435b7a0063ed3c6c94f4d7a7904dd62.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 16:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 16:35]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+PADRINHO, [2026.12.11 16:35]
+igual como fazes na Timi
+
+Joao Claudio P., [2026.12.11 16:37]
+E como aceder Timi mall?
+
+TIMI Mall — Administrador, [2026.12.11 16:37]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+```
+

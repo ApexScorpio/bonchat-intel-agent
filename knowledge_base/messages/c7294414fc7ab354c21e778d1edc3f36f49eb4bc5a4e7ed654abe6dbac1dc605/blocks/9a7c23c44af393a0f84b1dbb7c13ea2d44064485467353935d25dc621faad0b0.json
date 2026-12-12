@@ -1,0 +1,43 @@
+{
+  "raw_text": "Inês, [2026.12.11 21:03]\r\nTambém estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.\r\n\r\nAlice, [2026.12.11 21:03]\r\n[ Foto ]\r\n\r\nAlice, [2026.12.11 21:03]\r\nA minha conta TIMI MALL já está carregada e pronta, mas agora já não é possível comprar.",
+  "raw_sha256": "531440afffab17649871199dac16d382140e146837ce5b001828d47891795e18",
+  "native_headers": [
+    {
+      "author": "Inês",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 156
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 195
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    713,
+    186
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:51:03.098136",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.2975910999812186,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "1ed6840ad2668c37a28371c0906f2f4b00fc06acebb8448132a67a960bd1db84",
+  "block_id": "9a7c23c44af393a0f84b1dbb7c13ea2d44064485467353935d25dc621faad0b0",
+  "original_sha256": "ea390c0b278d91f3178cca43650611df5036c0897152ec8185b21c58216942c9",
+  "inherited_from_scan": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "context_image": "knowledge_base/assets/originals/ea390c0b278d91f3178cca43650611df5036c0897152ec8185b21c58216942c9.png",
+  "context_image_kind": "conversation_screenshot"
+}

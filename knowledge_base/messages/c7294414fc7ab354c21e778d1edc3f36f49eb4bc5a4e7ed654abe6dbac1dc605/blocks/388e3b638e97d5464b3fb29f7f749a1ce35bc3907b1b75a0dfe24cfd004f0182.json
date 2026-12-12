@@ -1,0 +1,49 @@
+{
+  "raw_text": "Celeste, [2026.12.11 21:02]\r\nPreciso de ajuda. Por favor, porque é que não posso comprar os produtos com benefícios?\r\n\r\nTIMI-Jonathan, [2026.12.11 21:03]\r\nAs vagas de compra de hoje esgotaram completamente e o produto foi retirado antecipadamente às 20h50.\r\n\r\nAmanhã, entre as 12h00 e as 13h00 (hora local de Portugal), serão novamente disponibilizadas 200 vagas.\r\n\r\nDado que a quantidade de produtos disponíveis para compra é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.\r\n\r\nInês, [2026.12.11 21:03]\r\nTambém estou com este problema: assim que a reunião terminou, fiquei sem conseguir comprar os produtos com benefícios da loja.\r\n\r\nAlice, [2026.12.11 21:03]\r\n[ Foto ]",
+  "raw_sha256": "cead8b0abfbbd80f7a3f0f0e15abe63f00327afa53b154f5410dd4f8f061f96d",
+  "native_headers": [
+    {
+      "author": "Celeste",
+      "date": "2026-12-11",
+      "time": "21:02",
+      "offset": 0
+    },
+    {
+      "author": "TIMI-Jonathan",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 120
+    },
+    {
+      "author": "Inês",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 577
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "offset": 733
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    714,
+    200
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T22:51:15.443253",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.3437049000058323,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "fa798e545d7cbb177ae75eed20a86517fe3236d6de83a24729de42d3abe887c1",
+  "block_id": "388e3b638e97d5464b3fb29f7f749a1ce35bc3907b1b75a0dfe24cfd004f0182",
+  "original_sha256": "ef70bf53d430a575ddcfa66ff2550ebab2d4fcf1d38dfcfa0392f0576ceb56bd",
+  "inherited_from_scan": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "context_image": "knowledge_base/assets/originals/ef70bf53d430a575ddcfa66ff2550ebab2d4fcf1d38dfcfa0392f0576ceb56bd.png",
+  "context_image_kind": "conversation_screenshot"
+}

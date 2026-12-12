@@ -1,0 +1,49 @@
+{
+  "raw_text": "Alice, [2026.12.11 20:04]\r\n[ Foto ]\r\n\r\nluis Vicente, [2026.12.11 20:04]\r\n[ Foto ]\r\n\r\nLuciana Rocha, [2026.12.11 20:04]\r\nBoa noite\r\n\r\nCarlos, [2026.12.11 20:04]\r\nboa noite",
+  "raw_sha256": "26c347ac2dcd1224f8e9d65308c79a6a3825df61fd5f863bb3ae1367ce18d0ef",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 0
+    },
+    {
+      "author": "luis Vicente",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 39
+    },
+    {
+      "author": "Luciana Rocha",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 85
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-11",
+      "time": "20:04",
+      "offset": 133
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    539,
+    286
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-11T23:23:17.484620",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4708534999517724,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+  "frame_hash": "1616a752ab1777186a83b68423084e722fed51f15cfe78b4513460ce8ccb49cd",
+  "block_id": "551183d7dcfbf163258ef488cdbc5b91ab69687adb960fcf3b61d315992e2137",
+  "original_sha256": "e711da7f4069315c3cd8504489d088b62f55dafa3d5711fde13364e6d8875923",
+  "inherited_from_scan": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+  "context_image": "knowledge_base/assets/originals/e711da7f4069315c3cd8504489d088b62f55dafa3d5711fde13364e6d8875923.png",
+  "context_image_kind": "conversation_screenshot"
+}
