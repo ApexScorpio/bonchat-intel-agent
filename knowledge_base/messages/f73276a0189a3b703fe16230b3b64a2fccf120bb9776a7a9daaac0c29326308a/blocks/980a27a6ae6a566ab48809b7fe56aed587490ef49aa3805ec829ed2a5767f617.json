@@ -1,0 +1,50 @@
+{
+  "raw_text": "Almeida, [2026.12.11 19:46]\r\npresente\r\n\r\nAliona, [2026.12.11 19:47]\r\nBoa noite á reunião vai ser aqui nó 08?\r\n\r\nDino Silva, [2026.12.11 19:47]\r\nBoa noite\r\n\r\nJesus, [2026.12.11 19:47]\r\n[ Foto ]",
+  "raw_sha256": "c3bebd3bc82bda12d0a17f342ca0cb8ed6b6466777d96842432becc70ddb99d6",
+  "native_headers": [
+    {
+      "author": "Almeida",
+      "date": "2026-12-11",
+      "time": "19:46",
+      "offset": 0
+    },
+    {
+      "author": "Aliona",
+      "date": "2026-12-11",
+      "time": "19:47",
+      "offset": 41
+    },
+    {
+      "author": "Dino Silva",
+      "date": "2026-12-11",
+      "time": "19:47",
+      "offset": 112
+    },
+    {
+      "author": "Jesus",
+      "date": "2026-12-11",
+      "time": "19:47",
+      "offset": 157
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    252
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:38:06.949666",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.1014408000046387,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "68983913d476dbca0a7d5cdcf0f0449b7bfdd3cee4df0a91974aa7920ee026aa",
+  "block_id": "980a27a6ae6a566ab48809b7fe56aed587490ef49aa3805ec829ed2a5767f617",
+  "original_sha256": "dd369857ec70fec38643ccba425d651f3b69ecccc7776b1656152c61c0d3a7de",
+  "context_image": "knowledge_base/assets/originals/dd369857ec70fec38643ccba425d651f3b69ecccc7776b1656152c61c0d3a7de.png",
+  "context_image_kind": "conversation_screenshot"
+}

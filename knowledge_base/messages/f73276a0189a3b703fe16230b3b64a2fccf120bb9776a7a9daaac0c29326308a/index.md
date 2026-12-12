@@ -4033,3 +4033,172 @@ Jesus, [2026.12.11 19:47]
 [ Foto ]
 ```
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/290f1743252107c8de22cad3f78e0b71a84aeb1114e9e875a4f6c149a3323a35.png)
+
+```text
+Gonçalo, [2026.12.11 19:46]
+Já concluí o carregamento
+
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/b0b764d6a7d66276215eb9240964241a4299249603f462e347c6137a1ac606a5.png)
+
+```text
+Joel ferros, [2026.12.11 19:46]
+boa noite
+
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/dd369857ec70fec38643ccba425d651f3b69ecccc7776b1656152c61c0d3a7de.png)
+
+```text
+Almeida, [2026.12.11 19:46]
+presente
+
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/c5e23f650f44b6aec951bc1047f39235800b45516f7aef9a03d469f334996e69.png)
+
+```text
+Aliona, [2026.12.11 19:47]
+Boa noite á reunião vai ser aqui nó 08?
+
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/541df6d4901d2765a696f6aedd189768068cb80257704fecf25322358790f4c8.png)
+
+```text
+Dino Silva, [2026.12.11 19:47]
+Boa noite
+
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/7e96f6a3cf6df084cea172ba9262ad6c5ba273e02dcdb12fd26f3d089ef967bd.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/ce040c3d96b7a3ed79f2a02c79cba09edb406ec703da3a469761984726ff8604.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/44c35dff809d6dff4c5855ec46429090246841d7b570a1fef6ae33522a28547c.png)
+
+```text
+Jesus, [2026.12.11 19:47]
+[ Foto ]
+
+mimi, [2026.12.11 19:47]
+Buenas noches 🥷🏽
+
+Yes, [2026.12.11 19:47]
+Boa noite
+
+pardal, [2026.12.11 19:48]
+Boa noite a todos
+
+Monica ld, [2026.12.11 19:48]
+📢📢
+Pessoal, já receberam todos o salário? Se não receberam, contactem-me para tratar disso.
+
+Além disso, não faltem à reunião de agentes de hoje no grupo de elite! E participem no sorteio para ganhar um iPhone 18.
+
+Passem a palavra! A reunião é às 20:00 (hora de Portugal).
+```
+
