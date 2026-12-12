@@ -7156,3 +7156,158 @@ doces, [2026.12.11 12:55]
 [ Foto ]
 ```
 
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/1488f49b88e8e38132f53eb719231dcddd30a29bb077102ca7b6d086e22806a0.png)
+
+```text
+nadia, [2026.12.11 12:53]
+Bom dia
+
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+
+Carla Góis, [2026.12.11 12:54]
+Consegui
+
+doces, [2026.12.11 12:55]
+[ Foto ]
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/2f44c6b6ec091d0690f9b32548d8806d0db49d50c6b5ef60a442e5699351c99f.png)
+
+```text
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+
+nadia, [2026.12.11 12:53]
+Bom dia
+
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+```
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/e9c1a591efc8d8da072845134315ec2a362aa8a675cf93a1f08e9dd3ff5aaf07.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+
+nadia, [2026.12.11 12:53]
+Bom dia
+
+Carla Góis, [2026.12.11 12:54]
+[ Foto ]
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/24a4b6b10b6954ec0348f018ec261b2712da762a68662f027455141652b13412.png)
+
+```text
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+Lillian, [2026.12.11 12:52]
+[ Foto ]
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/2f721823451b98f3f9d3dd89e3bd521a23d7298769a4f879558cf2bdb5fdf618.png)
+
+```text
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+
+TIMI Mall — Administrador, [2026.12.11 12:52]
+📌📌📌⏰ Restam apenas 8 minutos para esta ronda de compras!
+Os parceiros que ainda não conseguiram comprar devem aproveitar o tempo! Se perderem esta ronda, não se preocupem: preparem-se com antecedência, pois a próxima ronda abre hoje às 20h00! 🚴💚
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/02b84cbeb8c48d51d90ed2127f9d0411306ad1a40990c59d93f31006997e63f6.png)
+
+```text
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+Feito
+
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+
+Paula Nunes, [2026.12.11 12:52]
+[ Foto ]
+```
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/482a9af05d7c4034b9af41022f156cceb4725af4f20e2fba8514310422b22b68.png)
+
+```text
+Karen, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+Feito
+
+Violeta, [2026.12.11 12:52]
+eu sei Paula, obrigada
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/1848b9cbada811bf3aa3ad5317e33d1e03d59674aeade7d4fa7413943be29cc0.png)
+
+```text
+Karen, [2026.12.11 12:51]
+[ Foto ]
+
+Claudio, [2026.12.11 12:51]
+[ Foto ]
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/80075182197b18f2a66117c79a2e58559d83fbe2607c4976ba7881c86b26939f.png)
+
+```text
+Luís, [2026.12.11 12:49]
+Também já comprei para o meu familiar.
+
+Paula Nunes, [2026.12.11 12:50]
+Não se preocupe, receberá até às 23h59 de hoje. Porque na terça feira foi feriado e o departamento financeiro não trabalhou.
+
+Karen, [2026.12.11 12:51]
+[ Foto ]
+```
+
