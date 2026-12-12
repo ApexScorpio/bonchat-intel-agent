@@ -5905,3 +5905,207 @@ TIMI-Jonathan, [2026.12.11 20:23]
 Caros agentes, espero que todos compreendam: a empresa criou o grupo de elite não apenas para vos oferecer mais benefícios, mas, mais importante ainda, para formar um conjunto de líderes excelentes capazes de impulsionar o desenvolvimento do mercado e com capacidade de gestão independente.
 ```
 
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/11b70b44a02ed2e40f1eef681b95c45f0a3c36e02291d7a0ceb07d2da6539024.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:21]
+Agora, já passou um terço do mês de dezembro.
+
+Quanto do teu objetivo já foi cumprido?
+Quão longe estás da próxima promoção a agente?
+Que progressos alcançaram os agentes que planeaste formar?
+Se o teu objetivo ainda não foi cumprido, o que planeias fazer nos próximos 20 dias?
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Primeiro, verificar o progresso da concretização da meta-desafio de dezembro.
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Segundo, definir os membros da equipa que precisam de formação prioritária nos próximos 10 dias.
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Terceiro, definir para cada membro em formação prioritária um plano concreto de aprendizagem e ação.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Quarto, transmitir atempadamente aos membros da equipa as políticas mais recentes da empresa, a dinâmica do mercado e as informações sobre as atividades de produtos da MALL, ajudando-os a compreender bem o negócio relacionado.
+
+TIMI-Jonathan, [2026.12.11 20:22]
+Quinto, no próximo recebimento do salário, reportar ao gestor os resultados efetivamente alcançados.
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/ee4758200c5fd5445adf4f9840039a735e515f4271d8975a12c3ca73333b23a7.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:19]
+Espero que, no futuro, cada agente sénior consiga formar um conjunto de líderes verdadeiramente capazes, responsáveis e aptos a trabalhar de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Ser excelente por si próprio é uma capacidade; conseguir formar mais pessoas excelentes é o verdadeiro valor de um líder.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Hoje já é 11 de dezembro; faltam apenas 20 dias para o fim de 2026.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Na última reunião, pedi a cada agente que definisse para si próprio uma meta-desafio para dezembro.
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Agora, já passou um terço do mês de dezembro.
+
+Quanto do teu objetivo já foi cumprido?
+Quão longe estás da próxima promoção a agente?
+Que progressos alcançaram os agentes que planeaste formar?
+Se o teu objetivo ainda não foi cumprido, o que planeias fazer nos próximos 20 dias?
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Espero que, após o fim da reunião desta noite, cada agente procure proativamente o seu gestor e, em conjunto, concluam as seguintes tarefas:
+
+TIMI-Jonathan, [2026.12.11 20:21]
+Primeiro, verificar o progresso da concretização da meta-desafio de dezembro.
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/e0452ca4114a69ebb30ec42f366fc255aeb0dbb7b368c93b7590e26bff173947.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Quando os teus 5 membros L1 forem adquirindo gradualmente a capacidade de gerir uma equipa de forma independente, a tua equipa deixará de depender apenas de ti para se desenvolver. É esta a base para que a equipa possa crescer de forma contínua.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Espero que, no futuro, cada agente sénior consiga formar um conjunto de líderes verdadeiramente capazes, responsáveis e aptos a trabalhar de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Ser excelente por si próprio é uma capacidade; conseguir formar mais pessoas excelentes é o verdadeiro valor de um líder.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Hoje já é 11 de dezembro; faltam apenas 20 dias para o fim de 2026.
+
+TIMI-Jonathan, [2026.12.11 20:20]
+Na última reunião, pedi a cada agente que definisse para si próprio uma meta-desafio para dezembro.
+```
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/9d29eb81d551fc5bfa17b1d5e007a9bdc864ba7526452931d53e5000a4addc67.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:18]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O quarto ainda não conhece suficientemente bem o negócio e as regras da empresa; então, ajudas-lo a reaprender os conhecimentos básicos.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+O quinto não tem, por enquanto, uma direção de desenvolvimento clara; então, toma a iniciativa de comunicar com ele e conhecer as suas ideias e necessidades reais.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
+
+TIMI-Jonathan, [2026.12.11 20:19]
+Quando os teus 5 membros L1 forem adquirindo gradualmente a capacidade de gerir uma equipa de forma independente, a tua equipa deixará de depender apenas de ti para se desenvolver. É esta a base para que a equipa possa crescer de forma contínua.
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/cc9e70931753d28415dc1f97fb0297e159b574b929342f2cfa1f120f922a6363.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:17]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Não esperes até o gestor te perguntar para só então ires conhecer a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O quarto ainda não conhece suficientemente bem o negócio e as regras da empresa; então, ajudas-lo a reaprender os conhecimentos básicos.
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/04af05c9cfc4e83e800430f060da4e5b2aae0db540ebcb3a9a3dd59e658cb626.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:16]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Não esperes até o gestor te perguntar para só então ires conhecer a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/4cc47a54c80ad458a2bcfbbfaaa14f23fa4cb3eac50787a8c78ee56a4952b85c.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:15]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Já és um líder, por isso deves ter a proatividade de um líder. Este é um ponto importante que hoje quero transmitir a cada agente: proatividade e capacidade de execução.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+```
+
