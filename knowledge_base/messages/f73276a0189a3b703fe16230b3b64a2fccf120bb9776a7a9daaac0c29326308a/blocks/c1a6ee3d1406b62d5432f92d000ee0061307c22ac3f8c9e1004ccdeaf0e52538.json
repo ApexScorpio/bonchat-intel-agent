@@ -1,0 +1,86 @@
+{
+  "raw_text": "Bob, [2026.12.11 19:42]\r\nboa noite\r\n\r\nMax Tomio, [2026.12.11 19:42]\r\nBoa noite\r\n\r\nresende, [2026.12.11 19:42]\r\npresente\r\n\r\nSonia, [2026.12.11 19:42]\r\nboa noite\r\n\r\nVanda, [2026.12.11 19:42]\r\npresente\r\n\r\nDiego, [2026.12.11 19:42]\r\nBoa noite pessoal\r\n\r\nJoana, [2026.12.11 19:43]\r\nboa noite\r\n\r\nBob, [2026.12.11 19:43]\r\nonde posso ver o.sorteio em.direto. Obrigado\r\n\r\nekira, [2026.12.11 19:43]\r\nPresente\r\n\r\nadelina, [2026.12.11 19:43]\r\nPresente",
+  "raw_sha256": "a3da31ae2a8c6f201e30643fd012f17ac396e4f77b85ce30cdccc67a54df010b",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 0
+    },
+    {
+      "author": "Max Tomio",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 38
+    },
+    {
+      "author": "resende",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 82
+    },
+    {
+      "author": "Sonia",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 123
+    },
+    {
+      "author": "Vanda",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 163
+    },
+    {
+      "author": "Diego",
+      "date": "2026-12-11",
+      "time": "19:42",
+      "offset": 202
+    },
+    {
+      "author": "Joana",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 250
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 290
+    },
+    {
+      "author": "ekira",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 363
+    },
+    {
+      "author": "adelina",
+      "date": "2026-12-11",
+      "time": "19:43",
+      "offset": 402
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    282
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T09:30:43.918110",
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 13.784665799932554,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "9763939263f6b9406b13069b65e1ce39a7445d05f228ca04f69d6a69af9caa0a",
+  "block_id": "c1a6ee3d1406b62d5432f92d000ee0061307c22ac3f8c9e1004ccdeaf0e52538",
+  "original_sha256": "660af2766a537c68c70f754fa1bf4f33b8a4f41b31ae31bdfb69b14ebd2e2dc3",
+  "context_image": "knowledge_base/assets/originals/660af2766a537c68c70f754fa1bf4f33b8a4f41b31ae31bdfb69b14ebd2e2dc3.png",
+  "context_image_kind": "conversation_screenshot"
+}

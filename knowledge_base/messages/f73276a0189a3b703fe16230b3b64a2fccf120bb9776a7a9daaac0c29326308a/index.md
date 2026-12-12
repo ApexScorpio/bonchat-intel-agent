@@ -2587,3 +2587,225 @@ Bob, [2026.12.11 19:43]
 onde posso ver o.sorteio em.direto. Obrigado
 ```
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/3f876d5c15706da16bc420607d5ee1d86033f588f5fe8174a2445aed518325f6.png)
+
+```text
+Bob, [2026.12.11 19:42]
+presente
+
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/660af2766a537c68c70f754fa1bf4f33b8a4f41b31ae31bdfb69b14ebd2e2dc3.png)
+
+```text
+Bob, [2026.12.11 19:42]
+boa noite
+
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/574f4bdad29df53d8a9688192668c9ac58adf3e635121a27402301c30dde69b3.png)
+
+```text
+Max Tomio, [2026.12.11 19:42]
+Boa noite
+
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/7ee0ead4b90076a48768178c3ebc649016bf6711e4a00741361cccd0a711684b.png)
+
+```text
+resende, [2026.12.11 19:42]
+presente
+
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/8c1197471ad17e1de6ac380e73bbb9715398aa14d05822cf3373de125716295f.png)
+
+```text
+Sonia, [2026.12.11 19:42]
+boa noite
+
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/94f9fbcdc6f080410607a2cfa8d8c21d59a6397d12277082846fb43bf52e524f.png)
+
+```text
+Vanda, [2026.12.11 19:42]
+presente
+
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/e76657a67fdcba68758b4621ab580f2bda68d6ffc01f64155d25e095316b350c.png)
+
+```text
+Diego, [2026.12.11 19:42]
+Boa noite pessoal
+
+Joana, [2026.12.11 19:43]
+boa noite
+
+Bob, [2026.12.11 19:43]
+onde posso ver o.sorteio em.direto. Obrigado
+
+ekira, [2026.12.11 19:43]
+Presente
+
+adelina, [2026.12.11 19:43]
+Presente
+
+Pedro, [2026.12.11 19:43]
+[ Foto ]
+```
+
