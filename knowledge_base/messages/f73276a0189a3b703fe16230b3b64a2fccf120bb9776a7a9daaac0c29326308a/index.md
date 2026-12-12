@@ -8389,3 +8389,174 @@ edouard, [2026.12.11 19:58]
 Présente
 ```
 
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/73d0f4b2795fe8e03dd52c022143c0c419e7bca3c003d8be0902342b3a3519a1.png)
+
+```text
+Diego, [2026.12.11 19:57]
+Boa noite presente
+
+Marta Domingos, [2026.12.11 19:57]
+presente
+
+Jeferson, [2026.12.11 19:58]
+presente
+
+SERGIOSILVA, [2026.12.11 19:58]
+[ Foto ]
+
+Souza, [2026.12.11 19:58]
+Presente
+
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+```
+
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/e57ff05dae449dc184d1fad0814c66e07b2571cb1fda216ae510cc00b7c666e2.png)
+
+```text
+Marta Domingos, [2026.12.11 19:57]
+presente
+
+Jeferson, [2026.12.11 19:58]
+presente
+
+SERGIOSILVA, [2026.12.11 19:58]
+[ Foto ]
+
+Souza, [2026.12.11 19:58]
+Presente
+
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+```
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/afc728eb83ca4942079609dafeee272b7b2dd2a6ddd706a4d17984f3038e8cc9.png)
+
+```text
+Jeferson, [2026.12.11 19:58]
+presente
+
+SERGIOSILVA, [2026.12.11 19:58]
+[ Foto ]
+
+Souza, [2026.12.11 19:58]
+Presente
+
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/7179b4fa139d06692ef141f1a2d02c4b7b453442fe879c2f035b286a29a37575.png)
+
+```text
+SERGIOSILVA, [2026.12.11 19:58]
+[ Foto ]
+
+Souza, [2026.12.11 19:58]
+Presente
+
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/ad2f1181a86fdfdb1bcadaab191264dea80b292b0ea1bc39daff562cca93d90e.png)
+
+```text
+SERGIOSILVA, [2026.12.11 19:58]
+[ Foto ]
+
+Souza, [2026.12.11 19:58]
+Presente
+
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/71615b57a1ee7fa6907ab70b975dc77771848c86375a1895d2178b278a0feb2b.png)
+
+```text
+SERGIOSILVA, [2026.12.11 19:58]
+[ Foto ]
+
+Souza, [2026.12.11 19:58]
+Presente
+
+Silva, [2026.12.11 19:58]
+Boa noite
+
+edouard, [2026.12.11 19:58]
+Présente
+
+Freitas, [2026.12.11 19:58]
+Boa noite presente
+
+mariocosta, [2026.12.11 19:58]
+Boa noite a todos
+
+Bob, [2026.12.11 19:58]
+[ Foto ]
+```
+

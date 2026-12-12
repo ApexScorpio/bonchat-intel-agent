@@ -1,0 +1,74 @@
+{
+  "raw_text": "Diego, [2026.12.11 19:57]\r\nBoa noite presente\r\n\r\nMarta Domingos, [2026.12.11 19:57]\r\npresente\r\n\r\nJeferson, [2026.12.11 19:58]\r\npresente\r\n\r\nSERGIOSILVA, [2026.12.11 19:58]\r\n[ Foto ]\r\n\r\nSouza, [2026.12.11 19:58]\r\nPresente\r\n\r\nSilva, [2026.12.11 19:58]\r\nBoa noite\r\n\r\nedouard, [2026.12.11 19:58]\r\nPrésente\r\n\r\nFreitas, [2026.12.11 19:58]\r\nBoa noite presente",
+  "raw_sha256": "90fa51ec0805ef889c955ec04217dd0ebdd7f7d2f323be41fb7bca5a88f565bd",
+  "native_headers": [
+    {
+      "author": "Diego",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 0
+    },
+    {
+      "author": "Marta Domingos",
+      "date": "2026-12-11",
+      "time": "19:57",
+      "offset": 49
+    },
+    {
+      "author": "Jeferson",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 97
+    },
+    {
+      "author": "SERGIOSILVA",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 139
+    },
+    {
+      "author": "Souza",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 184
+    },
+    {
+      "author": "Silva",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 223
+    },
+    {
+      "author": "edouard",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 263
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-11",
+      "time": "19:58",
+      "offset": 304
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    253
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-12T10:01:02.953078",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 14.132373300031759,
+  "clipboard_owner_pid": 36904,
+  "copy_attempts": 1,
+  "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+  "frame_hash": "4fca577735cd0a5a6a8fd995fada44a4b5a79e55324c9b19a74fc74179d6b515",
+  "block_id": "d8e1c9d32537297ff3303b855d0be51ccbe46806373c77ff18a841ab6b7dd2cb",
+  "original_sha256": "73d0f4b2795fe8e03dd52c022143c0c419e7bca3c003d8be0902342b3a3519a1",
+  "context_image": "knowledge_base/assets/originals/73d0f4b2795fe8e03dd52c022143c0c419e7bca3c003d8be0902342b3a3519a1.png",
+  "context_image_kind": "conversation_screenshot"
+}
