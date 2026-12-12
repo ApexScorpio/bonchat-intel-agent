@@ -2755,3 +2755,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ae3ed6dd116177821686f8c83184c3b5899f957f5a3a83f1b07d6026c94a4cd.png)
 [Contexto 8](../../assets/originals/523986090ea13fa5b54bfc08ae16a3da350f0a99a3180e045586b6cd31f67504.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/5115d6351ebd54ee4619e4439cab295503c7abc061a23ca2bb8ac37f509ad33c.png)
+
+```text
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+[ Foto ]
+
+Alejandro, [2026.12.11 12:21]
+😎
+
+TIMI Mall — Administrador, [2026.12.11 12:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+TIMI Mall — Administrador, [2026.12.11 12:24]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Katty, [2026.12.11 12:25]
+[ Foto ]
+
+Katty, [2026.12.11 12:25]
+😍😍
+
+Violeta, [2026.12.11 12:29]
+Digo aqui que se eu fizer a operação as 9h da manhã de segunda, as 9h da manha de quarta faz 24h, as 9h da manha de quinta faz 48h e as 9h de sexta faz 72h, correto?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/523986090ea13fa5b54bfc08ae16a3da350f0a99a3180e045586b6cd31f67504.png)
+[Contexto 2](../../assets/originals/d8c9eb7e652e9d4c5070074a969e0f64344fca7259bfbfa51f396490b065f42a.png)
+[Contexto 3](../../assets/originals/f4e03ca4746b22e61c7297dda165e3d8ae1065299172b69d70ba5a7fa3a6bee3.png)
+[Contexto 4](../../assets/originals/a5f0943efe82ae668f86f22507baf5b4360848e6d75a2fa93f6f6a58b6b7cb35.png)
+[Contexto 5](../../assets/originals/e539bddfd775e0d3c84c87b7773b5a139b582832de6ead61ab561063a11c7790.png)
+[Contexto 6](../../assets/originals/efbebbd5b50153a208548e8a36aefddb0fa2adb5c6e9302c2c6f8e6717f9a5df.png)
+[Contexto 7](../../assets/originals/af383d880e47a6538198e87c808f5e56a62e85faa1d771bc790bf3adf06167b8.png)
+[Contexto 8](../../assets/originals/5115d6351ebd54ee4619e4439cab295503c7abc061a23ca2bb8ac37f509ad33c.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/3a6ebd49c02c02714ab353c0174973ea223c67fac01f0e15e731032181bf3798.png)
+
+```text
+Rodrigues, [2026.12.11 12:17]
+Diga lá a que horas fez a compra
+
+Diana, [2026.12.11 12:18]
+[ Foto ]
+
+Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+luis Vicente, [2026.12.11 12:20]
+[ Foto ]
+
+Mónica, [2026.12.11 12:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.11 12:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ff6e1263eb56e59310031c8a76f2fb061b75f24ef23c8aae382218f7c7c81c5.png)
+[Contexto 2](../../assets/originals/4f8ecf91f4d25702927c06f6238dc93bfeb2cd6eebaf6afe6f6d60c978ac92cb.png)
+[Contexto 3](../../assets/originals/0cb32f2625f2974b3baed68cfa82f92c693b37759c47b0cd4a336e2006cb6302.png)
+[Contexto 4](../../assets/originals/e91295c50a92a28dcdfacbd3e2405272e6520de941b31c9874489af53dfe0574.png)
+[Contexto 5](../../assets/originals/132cf5a4eaee389b74c791996783ac33d388d3c14e573226f81d8abf627fe443.png)
+[Contexto 6](../../assets/originals/1055d9d261e2712fc10b9721d302376fa5ccc171005e3e21887f8dc8fea3b70b.png)
+[Contexto 7](../../assets/originals/c7cf69b5c589a4093960c3bdd0f600d5193ee2f723ee431aa23c806a73b100ef.png)
+[Contexto 8](../../assets/originals/3a6ebd49c02c02714ab353c0174973ea223c67fac01f0e15e731032181bf3798.png)
+
