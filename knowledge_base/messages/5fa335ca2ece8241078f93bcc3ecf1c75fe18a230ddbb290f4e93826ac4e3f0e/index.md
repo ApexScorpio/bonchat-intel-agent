@@ -5057,3 +5057,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1c415d22e9a7c1830a2e4791b4e0c0364d185d68aaa08df1001cdac30604248b.png)
 [Contexto 8](../../assets/originals/c69401bb59b215dc9021f117c64e9b4e9aaae940c2933bed835c1796632e4956.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/3220b7755ad571cb8129ea53ab2e2ca899ec60655910e5d2c7aa0749cbe9f17c.png)
+
+```text
+Monica ld, [2026.12.11 19:58]
+[ Foto ]
+
+Frank, [2026.12.11 19:58]
+salário de agente recebido
+
+Nhaka, [2026.12.11 19:58]
+💪
+
+nuno, [2026.12.11 19:58]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+
+Pereira, [2026.12.11 19:59]
+Presente
+
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+
+Gil, [2026.12.11 19:59]
+[ Foto ]
+
+Bytaciana, [2026.12.11 19:59]
+presente
+
+Ana Silva, [2026.12.11 19:59]
+Presente... Equipa Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c69401bb59b215dc9021f117c64e9b4e9aaae940c2933bed835c1796632e4956.png)
+[Contexto 2](../../assets/originals/6633c6ff3b0c205a1b295432ccfce1bb1a7fcfcb90d170149600f2f9f566ca1f.png)
+[Contexto 3](../../assets/originals/f54cda9b3b7e9a55d2de5fcde4233a470a2a9fbd83f9e60a25bdc9c5e92c49f0.png)
+[Contexto 4](../../assets/originals/e588f1291c595e7d20530ed9cc5d9068eb9df6b66790923433237f652f9457df.png)
+[Contexto 5](../../assets/originals/18be68c4b56c57837da3049de417d590cfbd49544913735779ecb150587341c6.png)
+[Contexto 6](../../assets/originals/dc6b640958d99030fbcd18a5c25754d4bfb8663006c87511ffaa3c33e737fbca.png)
+[Contexto 7](../../assets/originals/fd5db24aef1b6cb9d3d6194c5e8f877896be591e1356ea73447fc1876496bedf.png)
+[Contexto 8](../../assets/originals/3220b7755ad571cb8129ea53ab2e2ca899ec60655910e5d2c7aa0749cbe9f17c.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/87eaf8fc82183d84416b6757dbe402fd4f72e0b269513511dccd44c5dfee0c76.png)
+
+```text
+Sousa, [2026.12.11 19:57]
+boa noite
+
+odete fugareu, [2026.12.11 19:58]
+salário de agente recebido
+
+Fatima Vicente, [2026.12.11 19:58]
+[ Foto ]
+
+diogo, [2026.12.11 19:58]
+Nao existe necessidade de mandarem essas mensagens eles conseguem ver o login no grupo de cada um🤦🏽‍♂️
+
+Fortunato, [2026.12.11 19:58]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+salário de agente recebido
+
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+[ Foto ]
+
+julio fonseca, [2026.12.11 19:58]
+boa noite presente para a reunião
+
+Monica ld, [2026.12.11 19:58]
+[ Foto ]
+
+Frank, [2026.12.11 19:58]
+salário de agente recebido
+
+Nhaka, [2026.12.11 19:58]
+💪
+
+nuno, [2026.12.11 19:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3220b7755ad571cb8129ea53ab2e2ca899ec60655910e5d2c7aa0749cbe9f17c.png)
+[Contexto 2](../../assets/originals/0b6d6fadcc927ff8cf1099aa8fb9dcfe08f6d6a0c26d626bea6b2e33587240b7.png)
+[Contexto 3](../../assets/originals/1ae51c02ac5399b80cd0d1169032437f35dc95cc2f5820f23b7795da56d46157.png)
+[Contexto 4](../../assets/originals/45e83777614b04254800c08933c095e4fc40a0d78c569ee6b059c38a64cde7ad.png)
+[Contexto 5](../../assets/originals/1e636e54b499816787d67edf600e07fe595e3528d3b1e723b62a6c38496325fa.png)
+[Contexto 6](../../assets/originals/990e761fd4712a8fbdcf6d97d8bf447e9148cee6b75b454065c06d4292d3c738.png)
+[Contexto 7](../../assets/originals/0c4f19041e942c256f9c21b7602e468faa46e8e36422dacc1def805ccc2ca45b.png)
+[Contexto 8](../../assets/originals/87eaf8fc82183d84416b6757dbe402fd4f72e0b269513511dccd44c5dfee0c76.png)
+
