@@ -1,0 +1,54 @@
+{
+  "raw_text": "Patrícia, [2026.12.11 20:35]\r\n[ Foto ]\r\n\r\nPatrícia, [2026.12.11 20:38]\r\n[ Foto ]\r\n\r\nJosephine Finney, [2026.12.11 20:39]\r\nBoa noite\r\n\r\nThiago Madeira, [2026.12.11 20:39]\r\nBoa noite\r\n\r\nPatrícia, [2026.12.11 20:39]\r\n[ Foto ]",
+  "raw_sha256": "857ca5b3460503bfb404776a18f1f4db809ff762bc07716461cf5ac6d83b4e5a",
+  "native_headers": [
+    {
+      "author": "Patrícia",
+      "date": "2026-12-11",
+      "time": "20:35",
+      "offset": 0
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-11",
+      "time": "20:38",
+      "offset": 42
+    },
+    {
+      "author": "Josephine Finney",
+      "date": "2026-12-11",
+      "time": "20:39",
+      "offset": 84
+    },
+    {
+      "author": "Thiago Madeira",
+      "date": "2026-12-11",
+      "time": "20:39",
+      "offset": 135
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-11",
+      "time": "20:39",
+      "offset": 184
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    360
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:51:33.764546",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.483308000024408,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "332d783c783acba8d8be159f37ef8ae1a2ef7baa57d0a14f957ecb1f0b41e28d",
+  "block_id": "2304f0424365bfa13b80906e3036e0ea2088c2d329eb77ecf998e7f5c09d58de",
+  "original_sha256": "b5925ed9b40dba675aca02fa909b84b3b9ad74c0203d5d98e1eb9280d3b34a2a",
+  "context_image": "knowledge_base/assets/originals/b5925ed9b40dba675aca02fa909b84b3b9ad74c0203d5d98e1eb9280d3b34a2a.png",
+  "context_image_kind": "conversation_screenshot"
+}

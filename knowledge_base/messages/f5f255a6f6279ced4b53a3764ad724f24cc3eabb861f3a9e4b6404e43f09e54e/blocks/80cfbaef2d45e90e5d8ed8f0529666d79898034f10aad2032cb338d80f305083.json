@@ -1,0 +1,48 @@
+{
+  "raw_text": "Carla, [2026.12.11 20:31]\r\nhttps://youtube.com/live/U2oxvrASRCI?feature=share\r\n\r\nsandro, [2026.12.11 20:31]\r\nboa noite amigos\r\n\r\nPatrícia, [2026.12.11 20:35]\r\n[ Foto ]\r\n\r\nPatrícia, [2026.12.11 20:35]\r\n[ Foto ]",
+  "raw_sha256": "fe7507aa5324c23f187fae375f43fe374345f8833b44aa58fa5066a268d15e18",
+  "native_headers": [
+    {
+      "author": "Carla",
+      "date": "2026-12-11",
+      "time": "20:31",
+      "offset": 0
+    },
+    {
+      "author": "sandro",
+      "date": "2026-12-11",
+      "time": "20:31",
+      "offset": 81
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-11",
+      "time": "20:35",
+      "offset": 129
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-11",
+      "time": "20:35",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    683,
+    204
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:52:00.525947",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.559201799915172,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "9317b25dcdfe8848457d6bad76ae13018bff96cb56210e1403ebacb825536917",
+  "block_id": "80cfbaef2d45e90e5d8ed8f0529666d79898034f10aad2032cb338d80f305083",
+  "original_sha256": "9b22cd8ee8f5b9317d52c18c02dce60babe87a5652dd9be1e3ba62c3263a6a17",
+  "context_image": "knowledge_base/assets/originals/9b22cd8ee8f5b9317d52c18c02dce60babe87a5652dd9be1e3ba62c3263a6a17.png",
+  "context_image_kind": "conversation_screenshot"
+}

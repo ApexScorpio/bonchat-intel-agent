@@ -8865,3 +8865,156 @@ Patrícia, [2026.12.11 20:41]
 [ Foto ]
 ```
 
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/9598387681201691bb6303deb3026a08a96a8d7310d651648e0de7c9b4fa5924.png)
+
+```text
+Patrícia, [2026.12.11 20:38]
+[ Foto ]
+
+Josephine Finney, [2026.12.11 20:39]
+Boa noite
+
+Thiago Madeira, [2026.12.11 20:39]
+Boa noite
+
+Patrícia, [2026.12.11 20:39]
+[ Foto ]
+
+coelho, [2026.12.11 20:40]
+Boa noite
+
+Paula Morais, [2026.12.11 20:40]
+Boa noite a todos!
+
+tiago fotógrafo, [2026.12.11 20:40]
+boa noite
+
+Patrícia, [2026.12.11 20:41]
+[ Foto ]
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/a762e35f640873f61eaceef8bbf3cfbd3b347fba78c875d80f74093bd46218c4.png)
+
+```text
+Patrícia, [2026.12.11 20:38]
+[ Foto ]
+
+Josephine Finney, [2026.12.11 20:39]
+Boa noite
+
+Thiago Madeira, [2026.12.11 20:39]
+Boa noite
+
+Patrícia, [2026.12.11 20:39]
+[ Foto ]
+
+coelho, [2026.12.11 20:40]
+Boa noite
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/b5925ed9b40dba675aca02fa909b84b3b9ad74c0203d5d98e1eb9280d3b34a2a.png)
+
+```text
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+
+Patrícia, [2026.12.11 20:38]
+[ Foto ]
+
+Josephine Finney, [2026.12.11 20:39]
+Boa noite
+
+Thiago Madeira, [2026.12.11 20:39]
+Boa noite
+
+Patrícia, [2026.12.11 20:39]
+[ Foto ]
+```
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/1dae2c25dd264c2cc289a5a32c72a01fc8f2cd98a742c0264e2063c25ef18788.png)
+
+```text
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+
+Patrícia, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/0726c7dd245246b1192efdc8495ebc1364e477ed46335437f420452004fad8ce.png)
+
+```text
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+
+Patrícia, [2026.12.11 20:38]
+[ Foto ]
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/7f3e65261910db609ee8784bb3d23d2d2e31d9477c1a32cb4868be636fc1d13d.png)
+
+```text
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/9b22cd8ee8f5b9317d52c18c02dce60babe87a5652dd9be1e3ba62c3263a6a17.png)
+
+```text
+Carla, [2026.12.11 20:31]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+sandro, [2026.12.11 20:31]
+boa noite amigos
+
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+```
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/5b7eb25e5361cd40fcf19af5073907fcb09f955076af4bbb048f9a262e1ffdb9.png)
+
+```text
+Lucília, [2026.12.11 20:21]
+[ Foto ]
+
+Eliete, [2026.12.11 20:25]
+boa noite
+
+Carla, [2026.12.11 20:31]
+A seguir, vamos entrar na parte que todos mais esperam esta noite — o sorteio exclusivo do grupo de elite! 🎉
+
+Carla, [2026.12.11 20:31]
+https://youtube.com/live/U2oxvrASRCI?feature=share
+
+sandro, [2026.12.11 20:31]
+boa noite amigos
+
+Patrícia, [2026.12.11 20:35]
+[ Foto ]
+```
+
