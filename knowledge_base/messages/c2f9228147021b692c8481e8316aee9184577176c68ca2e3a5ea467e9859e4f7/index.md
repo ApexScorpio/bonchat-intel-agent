@@ -5109,3 +5109,180 @@ TIMI-Jonathan, [2026.12.11 20:29]
 Porque daqui a 15 dias é exatamente a altura do Natal, e poderás levantar o dinheiro para comprar um presente para ti. Compra uma unidade para te dares um presente a ti próprio; compra três unidades para dares presentes a toda a família.
 ```
 
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/014f1bbd216f9b5914d24a4cf2ab2053a2980104b2c2edd37a09fb2019973543.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+
+Pires Dos Santos, [2026.12.11 20:28]
+Ainda não!
+
+sampaio, [2026.12.11 20:28]
+ja
+
+luis dias, [2026.12.11 20:28]
+ja
+
+CostaIvo, [2026.12.11 20:28]
+Ainda não
+
+Márcio Santos, [2026.12.11 20:28]
+já
+
+Pedro, [2026.12.11 20:28]
+já
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/75cfe2688ef2c5f0c2e1f7adeb65bf6847996cc5d7f45895a66b21c1ecfe9518.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+
+Pires Dos Santos, [2026.12.11 20:28]
+Ainda não!
+
+sampaio, [2026.12.11 20:28]
+ja
+
+luis dias, [2026.12.11 20:28]
+ja
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/39a422e0a54f2a0fc6ae9b20fdd398d9d756f9154ba86fce9949222013a54fb0.png)
+
+```text
+Sacramento, [2026.12.11 20:28]
+não
+
+Hernani, [2026.12.11 20:28]
+ainda não
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+
+Diogo, [2026.12.11 20:28]
+sim
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/46fff22f9a4661bcf10f7176f370972b31a79b71e4d4ad8aeae4fd650eac39ed.png)
+
+```text
+susana, [2026.12.11 20:28]
+Compro terca
+
+Mendes, [2026.12.11 20:28]
+não
+
+RRego, [2026.12.11 20:28]
+sim
+
+Sacramento, [2026.12.11 20:28]
+não
+
+Hernani, [2026.12.11 20:28]
+ainda não
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/f2d55e2c8bc58e8aaa093bfb4b62c88f6b3ab7a0d2edf08bbc52c94c3754dcc0.png)
+
+```text
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+
+Sirlei Aparecida Silva, [2026.12.11 20:28]
+eu vi mas não comprei , não tenho dinheiro
+
+Jose, [2026.12.11 20:28]
+ainda não
+
+susana, [2026.12.11 20:28]
+Compro terca
+
+Mendes, [2026.12.11 20:28]
+não
+
+RRego, [2026.12.11 20:28]
+sim
+
+Sacramento, [2026.12.11 20:28]
+não
+
+Hernani, [2026.12.11 20:28]
+ainda não
+
+Liliana_Leal 🥰❤️, [2026.12.11 20:28]
+[ Foto ]
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/75e585d0c32e47fa4e1fb735e4744968b9796c97f9f011ddf5661026fe8436dc.png)
+
+```text
+iris, [2026.12.11 20:28]
+[ Foto ]
+
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+
+Sirlei Aparecida Silva, [2026.12.11 20:28]
+eu vi mas não comprei , não tenho dinheiro
+
+Jose, [2026.12.11 20:28]
+ainda não
+
+susana, [2026.12.11 20:28]
+Compro terca
+
+Mendes, [2026.12.11 20:28]
+não
+
+RRego, [2026.12.11 20:28]
+sim
+
+Sacramento, [2026.12.11 20:28]
+não
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/4afff4b9b87d999e6a4ecdbde0017c8f78ff29c14ef5c4c48353d096aa851401.png)
+
+```text
+iris, [2026.12.11 20:28]
+[ Foto ]
+
+TIMI-405-Estetica, [2026.12.11 20:28]
+Não
+
+Sirlei Aparecida Silva, [2026.12.11 20:28]
+eu vi mas não comprei , não tenho dinheiro
+
+Jose, [2026.12.11 20:28]
+ainda não
+
+susana, [2026.12.11 20:28]
+Compro terca
+```
+
