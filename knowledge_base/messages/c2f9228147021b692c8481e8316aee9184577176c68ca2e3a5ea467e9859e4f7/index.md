@@ -7969,3 +7969,132 @@ Nora Teixeira, [2026.12.11 19:59]
 [ Foto ]
 ```
 
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/8321887b019134763b5527f8586c3daf5aabf3dd985ddd68832393a2a1b52b01.png)
+
+```text
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+
+Pereira, [2026.12.11 19:59]
+Presente
+
+duartejm@sapo.pt, [2026.12.11 19:59]
+Boas
+
+Nora Teixeira, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/b139ee17969c33c993d2d53ac3183058df0c9d71d6bd28e68e6a907b485c9c7b.png)
+
+```text
+nuno, [2026.12.11 19:58]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+
+Pereira, [2026.12.11 19:59]
+Presente
+```
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/1dd8f4f52de204ca97da7413e87ca20317f5f8900e13a68be86df410ffde095a.png)
+
+```text
+nuno, [2026.12.11 19:58]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/74fb3853d7c0e76f32a1cd7e8b6d67f8200ff22b7cac07fd18f1f9dde6a0f652.png)
+
+```text
+Nhaka, [2026.12.11 19:58]
+💪
+
+nuno, [2026.12.11 19:58]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.11 19:59]
+[ Foto ]
+```
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/a2678fb261e718a0dc17fbf66f6ef2b419abf167104599b0c1d3029533667db6.png)
+
+```text
+Monica ld, [2026.12.11 19:58]
+[ Foto ]
+
+Frank, [2026.12.11 19:58]
+salário de agente recebido
+
+Nhaka, [2026.12.11 19:58]
+💪
+
+nuno, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/684ca85419632612fdc729d124e47a155cc1f932b4725b5103abe579ac9a45fc.png)
+
+```text
+Monica ld, [2026.12.11 19:58]
+[ Foto ]
+
+Frank, [2026.12.11 19:58]
+salário de agente recebido
+
+Nhaka, [2026.12.11 19:58]
+💪
+
+nuno, [2026.12.11 19:58]
+[ Foto ]
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/7f317909fc71ef7155d7aad1f29fa386ae3935be2df8422158d7218aa1df906c.png)
+
+```text
+julio fonseca, [2026.12.11 19:58]
+boa noite presente para a reunião
+
+Monica ld, [2026.12.11 19:58]
+[ Foto ]
+
+Frank, [2026.12.11 19:58]
+salário de agente recebido
+
+Nhaka, [2026.12.11 19:58]
+💪
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/a100d1edae3a139bac3a8e848e0c0e2cd6a4f991952126c785cba5f38c6680a1.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.11 19:58]
+[ Foto ]
+
+julio fonseca, [2026.12.11 19:58]
+boa noite presente para a reunião
+
+Monica ld, [2026.12.11 19:58]
+[ Foto ]
+```
+
