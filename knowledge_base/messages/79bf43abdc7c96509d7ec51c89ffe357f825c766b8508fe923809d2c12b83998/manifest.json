@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "scan_key": "79bf43abdc7c96509d7ec51c89ffe357f825c766b8508fe923809d2c12b83998",
+  "channel": "TIMI--NO.08",
+  "target_date": "2026-12-11",
+  "scan_since": "2026-12-11",
+  "collector_version": 5,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": "open_calendar_day_test",
+  "scope_id": "2026-12-11T22:30:58.989159",
+  "read_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-12T00:02:47.618135",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-11"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "da9b953173e6e2443e37846d80427ba60705db38c6ed2acc6c0fc3a22ec9e966",
+      "file": "blocks/da9b953173e6e2443e37846d80427ba60705db38c6ed2acc6c0fc3a22ec9e966.json",
+      "raw_sha256": "15fb4ff8b647ac71416390335249b8c0cfd4991b582425dc957d210dc62ae940",
+      "frame_hash": "86e58831740fd34151ab0a241accd220adcdddc807580867baf5d3e129e30c41"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "86e58831740fd34151ab0a241accd220adcdddc807580867baf5d3e129e30c41",
+      "original_sha256": "a034a301c8d9cc9204dd23809d14a8966a2260dfa3723a1bd6497ff4f349d5b2",
+      "image": "knowledge_base/assets/originals/a034a301c8d9cc9204dd23809d14a8966a2260dfa3723a1bd6497ff4f349d5b2.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": []
+}
