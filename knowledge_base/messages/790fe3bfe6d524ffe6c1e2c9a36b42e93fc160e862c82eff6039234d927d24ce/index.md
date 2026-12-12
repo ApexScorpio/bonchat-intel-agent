@@ -7256,3 +7256,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/333065fc77e0cbec7492c92cf1177eaa0d8fa5434511cbc53db7e1afdd92a315.png)
 [Contexto 8](../../assets/originals/1eec265f2eaa28223dfb4d6a8e7645fbcce281dfeaa296ed23c2838f7fea4e41.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/654532c2e1bc2ad037aba1f7863a2371247de2cd440af202069dc7408b18f80f.png)
+
+```text
+sayuri, [2026.12.11 11:17]
+📢 TIMI MALL – Promoção Especial de 11 a 15 de dezembro
+
+Caros parceiros, desta vez a TIMI Mall apresenta uma promoção especial com sapatilhas profissionais de ciclismo em fibra de carbono.
+
+Vou explicar de forma simples para que todos possam perceber como funciona.
+
+1. Quanto é necessário investir?
+
+Para participar nesta campanha, é necessário ter 600 USDT disponíveis para adquirir o produto.
+
+2. Quais são os benefícios apresentados?
+
+* Investimento: 600 USDT.
+* Taxa de rentabilidade anunciada: 2,09%.
+* Bónus de compra: 20 USDT.
+* Rendimento indicado no vencimento: 808,1 USDT.
+* Ciclo do produto: 15 dias.
+* Comissão de indicação: 30 USDT para o nível superior.
+
+3. Quando podemos comprar?
+
+A campanha decorre de 11 a 15 de dezembro, com duas sessões diárias:
+
+* Sessão da tarde: 12h00 às 13h00.
+* Sessão da noite: 20h00 às 21h00.
+
+Cada sessão dura uma hora.
+
+4. Quantas compras podemos fazer?
+
+* Máximo de 3 compras por pessoa.
+* Existem 2.000 unidades disponíveis.
+* Limite de 400 unidades por dia.
+
+5. O que devemos ter em atenção?
+
+Como a quantidade é limitada, a publicidade recomenda que os participantes preparem antecipadamente o saldo para poderem participar nas sessões de compra.
+
+Em resumo: É uma campanha especial da TIMI Mall para adquirir um produto com um investimento de 600 USDT e um ciclo anunciado de 15 dias, com um valor de vencimento apresentado de 808,1 USDT.
+
+sayuri, [2026.12.11 11:17]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.11 11:19]
+👍👍
+
+Manuel 👑, [2026.12.11 11:44]
+bom dia
+
+joao Dakosta, [2026.12.11 12:00]
+[ Foto ]
+
+joao Dakosta, [2026.12.11 12:00]
+Feito
+
+jociel soares, [2026.12.11 12:12]
+bom dia,
+quando eu vou apresentar  a timi pra uma pessoa?
+
+1- logo de cara eles falam que é burla
+
+2- dificuldade financeira 
+3- isso é  pirâmide 
+
+Mesmo vc mostrando todo o projeto, de como funciona?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e5e4f53083f6948099ce988d2fd1f613e4b71d92fc47ccb93717a12c1d10a96.png)
+[Contexto 2](../../assets/originals/1aecabfead722b35ffb02c0688cbe8baf53aaafc3efa51ffa29e7206ab73fc58.png)
+[Contexto 3](../../assets/originals/50445e67d6f2c94d7acb89a33245ba5b317e155f78705161a142ea713d9bad46.png)
+[Contexto 4](../../assets/originals/60fbe79bf3e0eaad888d04fe2c1100e35fb31d823396cc09796f999b0c5dfc5a.png)
+[Contexto 5](../../assets/originals/4945df351065b8dd26d314d655b85c0e1a8299e78a269473285c258dfe25379e.png)
+[Contexto 6](../../assets/originals/027aadbaab1371798d4fcf783f31e452244408e8e5953751bf661d0a17f63e9a.png)
+[Contexto 7](../../assets/originals/64be2f88c5f5945b34bd666da3916aacb10b2525e4092a8c92a0953251c76ae6.png)
+[Contexto 8](../../assets/originals/654532c2e1bc2ad037aba1f7863a2371247de2cd440af202069dc7408b18f80f.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/7fd5c41711072cd04a51db35c8146098407bf2e4049639f391f8a1b6c5386887.png)
+
+```text
+Carlos, [2026.12.11 10:01]
+aqui no Brasil já as pessoas parceiras estão muito alegres porque semanalmente estão tendo bom rendimento nas contas 
+
+obrigado TIMI e ob Gestor Alexey
+
+Lielson Lima, [2026.12.11 10:15]
+Bom dia
+
+TIMI, [2026.12.11 10:56]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Hugo Valério Assistente, [2026.12.11 10:58]
+Vou estar presente e já avisei a minha equipa
+
+TIMI, [2026.12.11 11:04]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+Manuel Amândio, [2026.12.11 11:06]
+Vou estar presente 👍
+
+joao Dakosta, [2026.12.11 11:06]
+Já estou preparado. E tu???
+
+joao Dakosta, [2026.12.11 11:06]
+[ Foto ]
+
+TIMI, [2026.12.11 11:09]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.11 11:10]
+📌📌📌Os números da sorte desta edição do sorteio já foram contabilizados. Todos podem consultar os seus números da sorte. Caso tenham alguma dúvida, entrem em contacto com o vosso gestor o mais rapidamente possível.
+
+Hoje, às 20h00, após a reunião do Grupo de Elite, será realizado o sorteio em direto.
+
+Pedimos a todos que informem os vossos amigos e colegas de equipa. Contamos com a participação de todos na reunião. Não percam esta oportunidade! 🍀
+
+sayuri, [2026.12.11 11:17]
+📢 TIMI MALL – Promoção Especial de 11 a 15 de dezembro
+
+Caros parceiros, desta vez a TIMI Mall apresenta uma promoção especial com sapatilhas profissionais de ciclismo em fibra de carbono.
+
+Vou explicar de forma simples para que todos possam perceber como funciona.
+
+1. Quanto é necessário investir?
+
+Para participar nesta campanha, é necessário ter 600 USDT disponíveis para adquirir o produto.
+
+2. Quais são os benefícios apresentados?
+
+* Investimento: 600 USDT.
+* Taxa de rentabilidade anunciada: 2,09%.
+* Bónus de compra: 20 USDT.
+* Rendimento indicado no vencimento: 808,1 USDT.
+* Ciclo do produto: 15 dias.
+* Comissão de indicação: 30 USDT para o nível superior.
+
+3. Quando podemos comprar?
+
+A campanha decorre de 11 a 15 de dezembro, com duas sessões diárias:
+
+* Sessão da tarde: 12h00 às 13h00.
+* Sessão da noite: 20h00 às 21h00.
+
+Cada sessão dura uma hora.
+
+4. Quantas compras podemos fazer?
+
+* Máximo de 3 compras por pessoa.
+* Existem 2.000 unidades disponíveis.
+* Limite de 400 unidades por dia.
+
+5. O que devemos ter em atenção?
+
+Como a quantidade é limitada, a publicidade recomenda que os participantes preparem antecipadamente o saldo para poderem participar nas sessões de compra.
+
+Em resumo: É uma campanha especial da TIMI Mall para adquirir um produto com um investimento de 600 USDT e um ciclo anunciado de 15 dias, com um valor de vencimento apresentado de 808,1 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/654532c2e1bc2ad037aba1f7863a2371247de2cd440af202069dc7408b18f80f.png)
+[Contexto 2](../../assets/originals/8aa43efcea708e281336156a3397309d2b14660975af106bf456bbcc4f1d1928.png)
+[Contexto 3](../../assets/originals/4a4eef3b03f54c775df5f7f6a514a366a74c783777fa12ba4344bba3301c115b.png)
+[Contexto 4](../../assets/originals/5ed43620304cd08dbff4754c4d3e7e9a08f16e09e618eecbd771e118c129f8b5.png)
+[Contexto 5](../../assets/originals/6cd992c80dc88a0e3ccbf4abf9cbcd9070ec78766091ddcd85ea604e1717588a.png)
+[Contexto 6](../../assets/originals/fd3337e35467c01f49ad093fc575e85d75eb5304de930d9d2a8c7479e3963d5b.png)
+[Contexto 7](../../assets/originals/e860a12ecf98e95b70cd4062cabdfcb3f937611cdd108161a4340f89ee728b12.png)
+[Contexto 8](../../assets/originals/7fd5c41711072cd04a51db35c8146098407bf2e4049639f391f8a1b6c5386887.png)
+
