@@ -3713,3 +3713,277 @@ Pedro Barbosa, [2026.12.11 20:33]
 Obrigado
 ```
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/2e02a0b991b3b0f5b0c88c12ddb7541f831a2d72c683a8040f6949aaf564f61f.png)
+
+```text
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+
+Rodrigues, [2026.12.11 20:33]
+Excelente reunião, como sempre, obrigada
+
+kadu, [2026.12.11 20:33]
+Obrigado
+
+RICKI PIRI, [2026.12.11 20:33]
+Obrigado Grande Jonathan!!!
+
+Quibela, [2026.12.11 20:33]
+Obrigada
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/4ea9168908b174315c3c150fba07b120d2820a39032fe2282d62616f026631ae.png)
+
+```text
+saulo, [2026.12.11 20:33]
+obrigado
+
+António Gomes, [2026.12.11 20:33]
+👏🏼
+
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+
+Rodrigues, [2026.12.11 20:33]
+Excelente reunião, como sempre, obrigada
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/fdf01a19832ec6a5bc924ed00861ee009aa7c8632538917a390fdad4f55b0b4b.png)
+
+```text
+José, [2026.12.11 20:33]
+Obrigado pela reunião
+
+eunice, [2026.12.11 20:33]
+Obrigado
+
+Manuel, [2026.12.11 20:33]
+Boa reunião
+
+saulo, [2026.12.11 20:33]
+obrigado
+
+António Gomes, [2026.12.11 20:33]
+👏🏼
+
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/ba0402e7710fa561d3f460f8c0acd4309526227b72e1c4bbed635503855d633b.png)
+
+```text
+Elaine cristina, [2026.12.11 20:33]
+Obrigada pela reunião excelente
+
+Jsilva, [2026.12.11 20:33]
+ok
+
+Elizeu Cordeiro, [2026.12.11 20:33]
+obrigado
+
+José, [2026.12.11 20:33]
+Obrigado pela reunião
+
+eunice, [2026.12.11 20:33]
+Obrigado
+
+Manuel, [2026.12.11 20:33]
+Boa reunião
+
+saulo, [2026.12.11 20:33]
+obrigado
+
+António Gomes, [2026.12.11 20:33]
+👏🏼
+
+Tkapa, [2026.12.11 20:33]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/75016df2e3824ceb7e24c50974e71cef2bf676bb4774b201ed14e751b63647ae.png)
+
+```text
+Márcio Santos, [2026.12.11 20:33]
+gostaria de saber como vai ficar minha situação
+
+Mariana Miranda, [2026.12.11 20:33]
+Obrigada
+
+Maria Esteves, [2026.12.11 20:33]
+Obrigado pelos excelentos
+
+Elaine cristina, [2026.12.11 20:33]
+Obrigada pela reunião excelente
+
+Jsilva, [2026.12.11 20:33]
+ok
+
+Elizeu Cordeiro, [2026.12.11 20:33]
+obrigado
+
+José, [2026.12.11 20:33]
+Obrigado pela reunião
+
+eunice, [2026.12.11 20:33]
+Obrigado
+
+Manuel, [2026.12.11 20:33]
+Boa reunião
+
+saulo, [2026.12.11 20:33]
+obrigado
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/a788a9185dc7f6ea24050912aef4055322eee691e96a5b3531598c0bfef3e899.png)
+
+```text
+OtaciliaSilva, [2026.12.11 20:33]
+Boa sorte parceiros🍀
+
+Edite, [2026.12.11 20:33]
+boa noite e bom descanso para todos
+
+Costinha, [2026.12.11 20:33]
+Obrigado pela reunião e pelas dicas
+
+FabioPires, [2026.12.11 20:33]
+Obrigado
+
+António, [2026.12.11 20:33]
+🎅
+
+Infante, [2026.12.11 20:33]
+Excelente reunião, boa noite a todos e boa sorte.
+
+Márcio Santos, [2026.12.11 20:33]
+gostaria de saber como vai ficar minha situação
+
+Mariana Miranda, [2026.12.11 20:33]
+Obrigada
+
+Maria Esteves, [2026.12.11 20:33]
+Obrigado pelos excelentos
+
+Elaine cristina, [2026.12.11 20:33]
+Obrigada pela reunião excelente
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/3d514de3b13a835d691f6b6e7166fb942312a5cb56b8ac332bdf4f5b16abe03d.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.11 20:33]
+👍 parabens Rui
+
+joao, [2026.12.11 20:33]
+obrigado
+
+Deus, [2026.12.11 20:33]
+obrigado pela reunião
+
+João, [2026.12.11 20:33]
+obrigado
+
+Maria Santos, [2026.12.11 20:33]
+Muito obrigada pela reunião
+
+Mendes, [2026.12.11 20:33]
+muito obrigado pela informação 
+tivemos uma boa reunião
+
+OtaciliaSilva, [2026.12.11 20:33]
+Boa sorte parceiros🍀
+
+Edite, [2026.12.11 20:33]
+boa noite e bom descanso para todos
+
+Costinha, [2026.12.11 20:33]
+Obrigado pela reunião e pelas dicas
+
+FabioPires, [2026.12.11 20:33]
+Obrigado
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/f2c2e175bfca9a2c57169d79027f50fb20f1c2bb7067e1910f49ca33d4270c32.png)
+
+```text
+Gisele, [2026.12.11 20:33]
+Excelente reunião diretor!!! 👏👏👏
+
+igor Ferreira, [2026.12.11 20:33]
+Obrigado
+
+Ronny Fotiadis, [2026.12.11 20:33]
+obrigado pela reunião.
+
+Ribeiro, [2026.12.11 20:33]
+obrigado
+
+Fabiano, [2026.12.11 20:33]
+excelente reunião
+
+Alexandre Souza - Brasil, [2026.12.11 20:33]
+👍 parabens Rui
+
+joao, [2026.12.11 20:33]
+obrigado
+
+Deus, [2026.12.11 20:33]
+obrigado pela reunião
+
+João, [2026.12.11 20:33]
+obrigado
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/9a737ede661008c06ee4554c728c25e21944685226dbf407ac78657434a5b198.png)
+
+```text
+Fortunato, [2026.12.11 20:33]
+Obrigado
+
+Samuel, [2026.12.11 20:33]
+👏👏👏
+
+tecemanuel, [2026.12.11 20:33]
+obrigado
+
+conceiçao vicente, [2026.12.11 20:33]
+Boa sorte
+
+Isis, [2026.12.11 20:33]
+Obrigada Jonathan
+
+Carla Loth, [2026.12.11 20:33]
+Obrigada
+
+Gisele, [2026.12.11 20:33]
+Excelente reunião diretor!!! 👏👏👏
+
+igor Ferreira, [2026.12.11 20:33]
+Obrigado
+
+Ronny Fotiadis, [2026.12.11 20:33]
+obrigado pela reunião.
+
+Ribeiro, [2026.12.11 20:33]
+obrigado
+```
+
