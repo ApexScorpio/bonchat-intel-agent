@@ -6892,3 +6892,184 @@ TIMI-Jonathan, [2026.12.11 20:19]
 Enquanto líder de equipa, deves identificar os problemas de cada pessoa e ajudá-la a encontrar formas de os resolver.
 ```
 
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/04f9311ef5110c9d10b57b1001a3c89cd8901b3bf2289632fd9957ad5143e772.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:17]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Não esperes até o gestor te perguntar para só então ires conhecer a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Por exemplo: na tua equipa há 5 membros L1.
+
+O primeiro já consegue apresentar a empresa de forma independente, mas falta-lhe experiência na organização de atividades presenciais; então, ajudas-lo a aprender a organizar atividades.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O segundo está disposto a aprender, mas não é bom a expressar-se; então, acompanha-o mais a praticar, para que ele vá criando confiança gradualmente.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+O terceiro já tem a sua própria equipa, mas não sabe como geri-la; então, ensinas-lhe métodos de gestão de equipa.
+```
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/779d85c80679d637e5f327b9f92e1e037c4ff1d0de17402bc82fd13a155e092e.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:16]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Se não consegues responder a estas perguntas, isso significa que ainda não conheces suficientemente bem a tua equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+É por isso que peço a cada agente que crie uma tabela de gestão dos membros da equipa ou um mapa mental da equipa, registando a situação atual de cada membro L1, os problemas que enfrenta, os objetivos de desenvolvimento e o progresso da formação.
+
+TIMI-Jonathan, [2026.12.11 20:18]
+Não esperes até o gestor te perguntar para só então ires conhecer a tua equipa.
+```
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/3731e8e79637ba37842d76a6af82b299f26a907bcc21d884d08c0f43a6efe934.png)
+
+```text
+TIMI-Jonathan, [2026.12.11 20:15]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Já és um líder, por isso deves ter a proatividade de um líder. Este é um ponto importante que hoje quero transmitir a cada agente: proatividade e capacidade de execução.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Parte III: Uma equipa verdadeiramente excelente é aquela que consegue formar continuamente novos líderes.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Espero que todos voltem a conhecer os vossos 5 membros L1. Não os vejam apenas como os vossos 5 parceiros diretos, mas pensem se, no futuro, eles poderão tornar-se 5 excelentes líderes de equipa.
+
+TIMI-Jonathan, [2026.12.11 20:17]
+Precisas de saber com clareza:
+Quem já consegue apresentar a TIMI de forma independente?
+Quem consegue organizar autonomamente atividades de intercâmbio presenciais?
+Quem consegue ajudar os novos membros a concluir a formação?
+Quem tem capacidade para gerir uma equipa?
+Quem ainda precisa da tua ajuda prioritária neste momento?
+```
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/2e63d94446b93ec0bdd9ebe3456caa0b2b559b7629fa5f7e739d74cd35b786df.png)
+
+```text
+Eduardo Pita, [2026.12.11 20:14]
+não
+
+Hugo Valério Assistente, [2026.12.11 20:14]
+não
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Basta estares um dia ausente do restaurante e todos deixam de saber o que devem fazer. Então, consideras que construíste uma equipa de gestão madura ou uma equipa totalmente dependente de ti?
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Pela mesma lógica, não espero que os agentes dependam sempre do seu gestor. O gestor pode ensinar-te métodos, pode ajudar-te a resolver problemas e pode dar-te apoio, mas tens de adquirir gradualmente a capacidade de gerir a equipa de forma independente.
+
+TIMI-Jonathan, [2026.12.11 20:16]
+Os parceiros comuns precisam de aprender a fazer as coisas, enquanto os agentes precisam de aprender a liderar outros para fazer as coisas.
+```
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/29b8a96c9c5fb6bd2e03089492890459c5ed20bfe8f4c2d3bd6591d5eaa6a926.png)
+
+```text
+dasilva, [2026.12.11 20:14]
+não
+
+Leituga, [2026.12.11 20:14]
+não
+
+Neuza Alexandra, [2026.12.11 20:14]
+não
+
+Paula Silva, [2026.12.11 20:14]
+não
+
+Ramos, [2026.12.11 20:14]
+tem que ter iniciativa
+
+Niine, [2026.12.11 20:14]
+não
+
+Eduardo Pita, [2026.12.11 20:14]
+não
+
+Hugo Valério Assistente, [2026.12.11 20:14]
+não
+
+TIMI-Jonathan, [2026.12.11 20:15]
+Vou dar-vos um exemplo simples:
+
+Imagina que geres um restaurante e contrataste 5 empregados. Todos os dias tens de lhes lembrar pessoalmente quando é a hora de abrir, quando devem preparar os ingredientes e quando devem receber os clientes.
+```
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/27c4f3650deb001c3dea4de80140e00911befae24742caa4ecc93ffaecfa349f.png)
+
+```text
+Danny, [2026.12.11 20:14]
+não
+
+Sally, [2026.12.11 20:14]
+não
+
+castanheira, [2026.12.11 20:14]
+não
+
+Markinho, [2026.12.11 20:14]
+Não
+
+Pedro Soares, [2026.12.11 20:14]
+Não
+
+Alessandro, [2026.12.11 20:14]
+não
+
+dasilva, [2026.12.11 20:14]
+não
+
+Leituga, [2026.12.11 20:14]
+não
+
+Neuza Alexandra, [2026.12.11 20:14]
+não
+
+Paula Silva, [2026.12.11 20:14]
+não
+```
+
