@@ -10817,3 +10817,153 @@ dasilva, [2026.12.11 19:53]
 [ Foto ]
 ```
 
+## Bloco 413
+
+[Imagem de contexto](../../assets/originals/a75fd5036bfa3c93f5d21e5d33a871b1d59b9a22182c06e6d71cc4e5d2e5f6be.png)
+
+```text
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+
+bryan, [2026.12.11 19:52]
+[ Foto ]
+
+dasilva, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 414
+
+[Imagem de contexto](../../assets/originals/d1bbc5de87e4343a6d6a0fad153c566697a3f87e57ed70863aff5936af7f1c4f.png)
+
+```text
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+
+bryan, [2026.12.11 19:52]
+[ Foto ]
+
+dasilva, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/e686f06e43118b6f59cf0a7dd2c2e084f0a2c878bb0b7e3ff6ce4e6650e321e8.png)
+
+```text
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+
+bryan, [2026.12.11 19:52]
+[ Foto ]
+
+dasilva, [2026.12.11 19:53]
+[ Foto ]
+```
+
+## Bloco 416
+
+[Imagem de contexto](../../assets/originals/7c2261448f6c3bda951830eb65c131791c0c095244d5c7439f463ae41adbc431.png)
+
+```text
+Adinilson Oliveira, [2026.12.11 19:52]
+boa noite
+
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+
+bryan, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 417
+
+[Imagem de contexto](../../assets/originals/9f41e790e1189e09a46254215ec66a982d880c5e238e08d68a80f839123a645f.png)
+
+```text
+nuno, [2026.12.11 19:52]
+[ Foto ]
+
+Adinilson Oliveira, [2026.12.11 19:52]
+boa noite
+
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 418
+
+[Imagem de contexto](../../assets/originals/fee13cada7a080a443d82126b9eaa027358e200f8a057f14ee81d1aaee956dcb.png)
+
+```text
+nuno, [2026.12.11 19:52]
+[ Foto ]
+
+Adinilson Oliveira, [2026.12.11 19:52]
+boa noite
+
+gilliardsoares, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 419
+
+[Imagem de contexto](../../assets/originals/4d20f69ce995f03f8203c731891187a8251baa8c87587f1a3e6cd977b44619cf.png)
+
+```text
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+
+Igor, [2026.12.11 19:52]
+Boa noite!
+
+nuno, [2026.12.11 19:52]
+[ Foto ]
+
+Adinilson Oliveira, [2026.12.11 19:52]
+boa noite
+```
+
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/437d232db4a95de3fffbfeb26bce2f1d57b473cd975d9a7945effd7b32ed15ea.png)
+
+```text
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+
+Igor, [2026.12.11 19:52]
+Boa noite!
+
+nuno, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/3844f48be75ac23de7d95b97f8106612c17d4ff2ea07314add336665edff6a4e.png)
+
+```text
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+
+Igor, [2026.12.11 19:52]
+Boa noite!
+
+nuno, [2026.12.11 19:52]
+[ Foto ]
+```
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/43b8b1cc47f11348565652f261ebcac3b4b6efd64c7eaa56ffcb40566889fa37.png)
+
+```text
+Pereira, [2026.12.11 19:52]
+[ Foto ]
+
+CelinaG, [2026.12.11 19:52]
+[ Foto ]
+```
+
