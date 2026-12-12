@@ -248,3 +248,181 @@ Theodore, [2026.12.12 00:02]
 [ Foto ]
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/845f1de3eebeae827e4093972cfad5292894260f45bad76a1bd1db49021468f7.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/717edb45b62d2780a27b21994970c91515ada14cc677304c000aee7a537f92aa.png)
+
+```text
+renato, [2026.12.11 23:44]
+[ Foto ]
+
+renato, [2026.12.11 23:45]
+Levantei a 1x e caiu dinheiro, obrigada theodoro
+
+Sergio, [2026.12.11 23:46]
+Fiz o primeiro levantamento hoje. Muito grato a TIMI, obrigado theodore
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/97acc8796a26da8cda701214401442624c5e32ee82ce81b2d3b228be36ca4ada.png)
+
+```text
+renato, [2026.12.11 23:44]
+[ Foto ]
+
+renato, [2026.12.11 23:45]
+Levantei a 1x e caiu dinheiro, obrigada theodoro
+
+Sergio, [2026.12.11 23:46]
+Fiz o primeiro levantamento hoje. Muito grato a TIMI, obrigado theodore
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7b6dfe8e9cbb00cfa9fa0627a90d86e0a0d414af4f45dfea263b199330476e5b.png)
+
+```text
+renato, [2026.12.11 23:44]
+[ Foto ]
+
+renato, [2026.12.11 23:45]
+Levantei a 1x e caiu dinheiro, obrigada theodoro
+
+Sergio, [2026.12.11 23:46]
+Fiz o primeiro levantamento hoje. Muito grato a TIMI, obrigado theodore
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/4195c5fc7c9f1920e2e74941d0b17f7fb0497a2afbc03484477517309f062190.png)
+
+```text
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+
+renato, [2026.12.11 23:44]
+[ Foto ]
+
+renato, [2026.12.11 23:45]
+Levantei a 1x e caiu dinheiro, obrigada theodoro
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/3d30e045184ec4a41a18723d1ca8dd552508829546d9e09b63f9ddb8c78504eb.png)
+
+```text
+Ferr.:, [2026.12.11 23:41]
+Quero agradece ao meu gestor Theodore pelo o número da sorte de hoje , já está na minha conta TIMI os 50 USDT isto é seriedade comprometimento  … empresa TIMI maravilhosa gestor nota 10000””% 
+
+
+
+Obs: O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+21:32
+
+Nota 10000”% parabéns mesmo
+
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+
+renato, [2026.12.11 23:44]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/35854644da2b055962afeb8856b6ab508162148dead3f39c25d0816f3cccebb3.png)
+
+```text
+Ferr.:, [2026.12.11 23:41]
+Quero agradece ao meu gestor Theodore pelo o número da sorte de hoje , já está na minha conta TIMI os 50 USDT isto é seriedade comprometimento  … empresa TIMI maravilhosa gestor nota 10000””% 
+
+
+
+Obs: O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+21:32
+
+Nota 10000”% parabéns mesmo
+
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+
+renato, [2026.12.11 23:44]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/b154cdfe71db243a858ee43397800c8aab7d850eddb6f1f4389dab93c61b7b99.png)
+
+```text
+Denis Cabral, [2026.12.11 23:24]
+[ Foto ]
+
+Ferr.:, [2026.12.11 23:41]
+Quero agradece ao meu gestor Theodore pelo o número da sorte de hoje , já está na minha conta TIMI os 50 USDT isto é seriedade comprometimento  … empresa TIMI maravilhosa gestor nota 10000””% 
+
+
+
+Obs: O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+21:32
+
+Nota 10000”% parabéns mesmo
+
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/c83512315c7f5c9232f853857bcde4c095362a1252b61e79dffb127e50824166.png)
+
+```text
+Tiago, [2026.12.11 23:23]
+primeiro levantamento
+
+Denis Cabral, [2026.12.11 23:24]
+[ Foto ]
+
+Ferr.:, [2026.12.11 23:41]
+Quero agradece ao meu gestor Theodore pelo o número da sorte de hoje , já está na minha conta TIMI os 50 USDT isto é seriedade comprometimento  … empresa TIMI maravilhosa gestor nota 10000””% 
+
+
+
+Obs: O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+21:32
+
+Nota 10000”% parabéns mesmo
+
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+```
+

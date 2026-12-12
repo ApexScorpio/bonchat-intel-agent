@@ -1,0 +1,48 @@
+{
+  "raw_text": "renato, [2026.12.11 23:44]\r\n[ Foto ]\r\n\r\nrenato, [2026.12.11 23:45]\r\nLevantei a 1x e caiu dinheiro, obrigada theodoro\r\n\r\nSergio, [2026.12.11 23:46]\r\nFiz o primeiro levantamento hoje. Muito grato a TIMI, obrigado theodore\r\n\r\nTheodore, [2026.12.12 00:02]\r\n[ Foto ]",
+  "raw_sha256": "9fad7bc1b10b4beaa36370217b1bccb0852ac6bda6d0f2479a04368a60b72c78",
+  "native_headers": [
+    {
+      "author": "renato",
+      "date": "2026-12-11",
+      "time": "23:44",
+      "offset": 0
+    },
+    {
+      "author": "renato",
+      "date": "2026-12-11",
+      "time": "23:45",
+      "offset": 40
+    },
+    {
+      "author": "Sergio",
+      "date": "2026-12-11",
+      "time": "23:46",
+      "offset": 120
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "00:02",
+      "offset": 223
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    688,
+    603
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T00:53:51.032592",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.533001499949023,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "39046a6de43094c1243673f9737f36623d4f0ab6e7a9d82912a7b8d94b485b30",
+  "block_id": "4a39af3de621b630987519f968bc7099070c134c3832351fcfd62a6608903053",
+  "original_sha256": "7b6dfe8e9cbb00cfa9fa0627a90d86e0a0d414af4f45dfea263b199330476e5b",
+  "context_image": "knowledge_base/assets/originals/7b6dfe8e9cbb00cfa9fa0627a90d86e0a0d414af4f45dfea263b199330476e5b.png",
+  "context_image_kind": "conversation_screenshot"
+}
