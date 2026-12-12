@@ -1,0 +1,54 @@
+{
+  "raw_text": "sandra, [2026.12.11 21:40]\r\n[ Foto ]\r\n\r\nMaria Patrocinio, [2026.12.11 21:40]\r\nObrigada\r\n\r\nAndreia Lima, [2026.12.11 21:40]\r\nBoa noite\r\n\r\nmaria quintinhas, [2026.12.11 21:41]\r\n068\r\n\r\nCleitin, [2026.12.11 21:41]\r\n[ Foto ]",
+  "raw_sha256": "3c4f606367e209b4e838bf90777aa15141ca61ebe0185b89df307339823f9abc",
+  "native_headers": [
+    {
+      "author": "sandra",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 0
+    },
+    {
+      "author": "Maria Patrocinio",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 40
+    },
+    {
+      "author": "Andreia Lima",
+      "date": "2026-12-11",
+      "time": "21:40",
+      "offset": 90
+    },
+    {
+      "author": "maria quintinhas",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 137
+    },
+    {
+      "author": "Cleitin",
+      "date": "2026-12-11",
+      "time": "21:41",
+      "offset": 182
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    428
+  ],
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-12T01:08:22.867696",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.4485954999690875,
+  "clipboard_owner_pid": 18336,
+  "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+  "frame_hash": "f7b11dea090e323bd919a5a2a7d4badcf82c3d0a752c07023158e9cc7ac3d5e2",
+  "block_id": "bf30fe48b1c7fc204971a605f17d98bf211f16af45dd59e49c1b782f540cfb59",
+  "original_sha256": "892c61aed86c6e36bc9bfd2b870cd434402a3979a49397da54258b1d419feb58",
+  "context_image": "knowledge_base/assets/originals/892c61aed86c6e36bc9bfd2b870cd434402a3979a49397da54258b1d419feb58.png",
+  "context_image_kind": "conversation_screenshot"
+}
