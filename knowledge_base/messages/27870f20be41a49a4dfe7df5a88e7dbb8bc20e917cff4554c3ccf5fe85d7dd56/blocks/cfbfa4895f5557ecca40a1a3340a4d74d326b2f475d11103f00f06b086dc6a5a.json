@@ -1,0 +1,73 @@
+{
+  "raw_text": "Pedro Morais, [2026.12.12 13:22]\r\n[ Foto ]\r\n\r\nBERALDO, [2026.12.12 13:46]\r\nAlexey ajuda aqui ...eu ti enviei um mensagem no privado.\r\n\r\nAndre Oliveira, [2026.12.12 13:49]\r\n[ Foto ]\r\n\r\nAndre Oliveira, [2026.12.12 13:49]\r\nmais um saque",
+  "raw_sha256": "0c85344ec61af1f79bc939f8c1dfcff8cae6b6b066fcaf5d0983b06d1ee3909e",
+  "native_headers": [
+    {
+      "author": "Pedro Morais",
+      "date": "2026-12-12",
+      "time": "13:22",
+      "offset": 0
+    },
+    {
+      "author": "BERALDO",
+      "date": "2026-12-12",
+      "time": "13:46",
+      "offset": 46
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-12",
+      "time": "13:49",
+      "offset": 136
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-12",
+      "time": "13:49",
+      "offset": 184
+    }
+  ],
+  "copy_menu_attempts": 2,
+  "copy_menu_point": [
+    678,
+    725
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-12T13:50:34.998597",
+  "clipboard_owner_pid": 25352,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "frame_hash": "4e620e98c72158dc5048be44cf0f03d8229fb9c0a9218318c68923c0a36602d1"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 4.489026199909858,
+  "elapsed_seconds": 8.227480000001378,
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "4e620e98c72158dc5048be44cf0f03d8229fb9c0a9218318c68923c0a36602d1",
+      "original_sha256": "c09f3d744a74f69a9da01b7ac00be84e694d9330d672e920477c53a8614f9565"
+    }
+  ],
+  "frame_hash": "4e620e98c72158dc5048be44cf0f03d8229fb9c0a9218318c68923c0a36602d1",
+  "original_sha256": "c09f3d744a74f69a9da01b7ac00be84e694d9330d672e920477c53a8614f9565",
+  "scan_key": "27870f20be41a49a4dfe7df5a88e7dbb8bc20e917cff4554c3ccf5fe85d7dd56",
+  "block_id": "cfbfa4895f5557ecca40a1a3340a4d74d326b2f475d11103f00f06b086dc6a5a",
+  "context_images": [
+    {
+      "frame_hash": "4e620e98c72158dc5048be44cf0f03d8229fb9c0a9218318c68923c0a36602d1",
+      "original_sha256": "c09f3d744a74f69a9da01b7ac00be84e694d9330d672e920477c53a8614f9565",
+      "image": "knowledge_base/assets/originals/c09f3d744a74f69a9da01b7ac00be84e694d9330d672e920477c53a8614f9565.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/c09f3d744a74f69a9da01b7ac00be84e694d9330d672e920477c53a8614f9565.png",
+  "context_image_kind": "conversation_screenshot"
+}
