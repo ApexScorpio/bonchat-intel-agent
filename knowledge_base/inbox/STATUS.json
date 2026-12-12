@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T15:33:22.615783",
+  "at": "2026-12-12T15:36:05.708996",
   "mode": "text_only",
   "shift": "RECUPERACAO_SUPERVISIONADA_SELECAO_INFERIOR_11",
   "target_date": "2026-12-11",
@@ -121,7 +121,7 @@
       "native_blocks": 7,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED"
     },
     "TIMI-68": {
       "complete": false,
@@ -172,7 +172,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 214.25
+    "elapsed_seconds": 377.344
   },
   "purpose": null,
   "scope_id": null,
