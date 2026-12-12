@@ -3233,3 +3233,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/61efdc75e11e70c5795bae5f838a6f14aa601bac01dfa97d94d87565adc6cdd5.png)
 [Contexto 8](../../assets/originals/bf3252ce9a325e4ccbc3080d1a6623b8c173aabc3d9eac12852b08c06b857f4f.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/9d1fa4490437a766bd88f09d60205089b5166e60beaea3e166fab1e56b29d17f.png)
+
+```text
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Duarte, [2026.12.11 11:35]
+[ Foto ]
+
+Aline, [2026.12.11 11:37]
+Bom dia
+
+joao Dakosta, [2026.12.11 11:40]
+Os fundos chegam sempre por volta das 23 horas até meia noite
+
+Violeta, [2026.12.11 11:42]
+está bem, obrigada pela atenção
+
+Paulo formiga, [2026.12.11 11:43]
+como entro pa timi mall
+
+Natalie, [2026.12.11 11:43]
+[ Foto ]
+
+Paulo formiga, [2026.12.11 11:43]
+alguem me ajuda a entrar
+
+Lucas Passos, [2026.12.11 11:45]
+[ Foto ]
+
+Manuel 👑, [2026.12.11 11:45]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2de35f22fc7f94bbd9aff8e75f07932917ee24c193022acb9e6b5d6cfc4333c.png)
+[Contexto 2](../../assets/originals/b9742997d3450cc4b693e4c89006a0182948cab3c0c16d400af87febc5062f63.png)
+[Contexto 3](../../assets/originals/66aab447dea49adcaa96f30d2584e5be920f6761ace16594c86217be09c72acf.png)
+[Contexto 4](../../assets/originals/f49598d73ad935818e9afb7d36e28599f90be5c015dacac2c738e0728154f2a7.png)
+[Contexto 5](../../assets/originals/f7e47af7817761092ab44ce0cd503eab8ca787c830ef2d0e9303b89158b8f201.png)
+[Contexto 6](../../assets/originals/02bef4f563c22e8e3d7002f6b1a119a0175098f97ac1e71ad85026a01907cae7.png)
+[Contexto 7](../../assets/originals/25e0dee2102e2e012307d12505d476d64b9598d1ab9c258f5d1ba95c377f8b69.png)
+[Contexto 8](../../assets/originals/9d1fa4490437a766bd88f09d60205089b5166e60beaea3e166fab1e56b29d17f.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/b878bc81515239415413e38b5d604efc5a7e9fe6dabcf1797c098c2ff2d162e6.png)
+
+```text
+Jvieira Assistente, [2026.12.11 11:04]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+[ Foto ]
+
+Hugo T., [2026.12.11 11:09]
+preparado
+
+Violeta, [2026.12.11 11:15]
+Bom dia
+eu fiz a retirada na segunda feira do dinheiro do pacote de boas vindas que comprei e ainda está em análise, isso é normal?
+
+Ludmila, [2026.12.11 11:16]
+[ Foto ]
+
+Rodrigues, [2026.12.11 11:19]
+Sim é! Devido ao feriado do dia 8
+
+Miguel, [2026.12.11 11:20]
+[ Foto ]
+
+António Gomes, [2026.12.11 11:22]
+[ Foto ]
+
+Violeta, [2026.12.11 11:24]
+Mesmo assim, já tem segunda, quarta e quinta. já deveria de estar disponível hoje, não?
+
+Repuche, [2026.12.11 11:24]
+podes participar logo
+fala com o teu gestor por causa do convite
+
+Sebastião Pedro, [2026.12.11 11:26]
+Boa
+
+TIMI Mall — Administrador, [2026.12.11 11:28]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d1fa4490437a766bd88f09d60205089b5166e60beaea3e166fab1e56b29d17f.png)
+[Contexto 2](../../assets/originals/e51b2b676f8c04c2a94bbbd94b805f39c1e3628f9e32cf36d5669cecc414a63a.png)
+[Contexto 3](../../assets/originals/60cc776c452a6237cfbbcc5d305964616642d465b0461de2ee7b814f3b21ea50.png)
+[Contexto 4](../../assets/originals/69ebd28076a73da96f8891241f681ef9be69c5f24655a678a85ab09a2b53fece.png)
+[Contexto 5](../../assets/originals/fc41f68e900982814719420aa2dcf57f6d5a915db9172dc4a8981f2891537797.png)
+[Contexto 6](../../assets/originals/0369d094f3a7300515ac0801f7f4ed55cb06e2f3a6647842d05a2d0886be504d.png)
+[Contexto 7](../../assets/originals/a5ac262730e0a01c3c89f7f093b6233fcde14e9ffbd7862562fd9c9304561de8.png)
+[Contexto 8](../../assets/originals/b878bc81515239415413e38b5d604efc5a7e9fe6dabcf1797c098c2ff2d162e6.png)
+
