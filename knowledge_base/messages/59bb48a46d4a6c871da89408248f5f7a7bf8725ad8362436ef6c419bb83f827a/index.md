@@ -5187,3 +5187,96 @@ azarela, [2026.12.12 12:02]
 [ Foto ]
 ```
 
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/86eae22a78baba8cc655534b08cf40a7e1303ec37d53e276e706e3f86a253e7c.png)
+
+```text
+Elena, [2026.12.12 12:02]
+[ Foto ]
+
+António, [2026.12.12 12:02]
+Comprei com sucesso produtos do TIMI MALL duas vezes.
+
+Rita, [2026.12.12 12:02]
+[ Foto ]
+```
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/915b330c4afe7c94f344383f81157f751623aadf59983aedc830faa7d0709a2d.png)
+
+```text
+António, [2026.12.12 12:01]
+[ Foto ]
+
+Elena, [2026.12.12 12:02]
+[ Foto ]
+```
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/e2b7714bbe6132a05759514bbc9b09684619ddeb7828c8b36c8471c71a5fef3a.png)
+
+```text
+Eduardo Pita, [2026.12.12 12:00]
+[ Foto ]
+
+Eduardo Pita, [2026.12.12 12:00]
+Compra realizada com sucesso.
+
+António, [2026.12.12 12:01]
+[ Foto ]
+
+Elena, [2026.12.12 12:02]
+[ Foto ]
+```
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/189fce916cdb968fd25279077a0e0e1bfde760697b39ccb6b95b1668e20a8ed2.png)
+
+```text
+Eduardo Pita, [2026.12.12 12:00]
+[ Foto ]
+
+Eduardo Pita, [2026.12.12 12:00]
+Compra realizada com sucesso.
+
+António, [2026.12.12 12:01]
+[ Foto ]
+```
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/5921ff2e5a9f853722436556b62188964025dfed3e3cf6b9d0ff2f4cfa9bfc0c.png)
+
+```text
+Sara, [2026.12.12 12:00]
+[ Foto ]
+
+Sara, [2026.12.12 12:00]
+Compra realizada com sucesso.
+
+Eduardo Pita, [2026.12.12 12:00]
+[ Foto ]
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/64b4836bb68de06321b0c2f99de24515f8ca832f95200b01f59dddc6e5403b34.png)
+
+```text
+Lima, [2026.12.12 12:00]
+Está aberto?
+
+Sara, [2026.12.12 12:00]
+[ Foto ]
+
+Sara, [2026.12.12 12:00]
+Compra realizada com sucesso.
+
+Eduardo Pita, [2026.12.12 12:00]
+[ Foto ]
+```
+

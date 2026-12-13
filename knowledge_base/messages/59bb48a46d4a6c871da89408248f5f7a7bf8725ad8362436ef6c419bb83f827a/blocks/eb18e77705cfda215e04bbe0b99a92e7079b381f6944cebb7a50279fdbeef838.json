@@ -1,0 +1,55 @@
+{
+  "raw_text": "Eduardo Pita, [2026.12.12 12:00]\r\n[ Foto ]\r\n\r\nEduardo Pita, [2026.12.12 12:00]\r\nCompra realizada com sucesso.\r\n\r\nAntónio, [2026.12.12 12:01]\r\n[ Foto ]",
+  "raw_sha256": "21e523cf7fbe3f706ac5f6d63b9c5895542820accd08bf6bd75f9fe603ccbd10",
+  "native_headers": [
+    {
+      "author": "Eduardo Pita",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "offset": 0
+    },
+    {
+      "author": "Eduardo Pita",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "offset": 46
+    },
+    {
+      "author": "António",
+      "date": "2026-12-12",
+      "time": "12:01",
+      "offset": 113
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    613,
+    561
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:20:37.475511",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.3207743000239134,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "f5e7d02e6d029da5773f769c9bcefd78e57e63943ddcce04bf3f873d7074f95f",
+    "after_sha256": "f5e7d02e6d029da5773f769c9bcefd78e57e63943ddcce04bf3f873d7074f95f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "8bbc34b30f29086ef61e4f88f6a68110e6c03025f80f77cd0e3978f68ab48869",
+  "block_id": "eb18e77705cfda215e04bbe0b99a92e7079b381f6944cebb7a50279fdbeef838",
+  "original_sha256": "189fce916cdb968fd25279077a0e0e1bfde760697b39ccb6b95b1668e20a8ed2",
+  "context_image": "knowledge_base/assets/originals/189fce916cdb968fd25279077a0e0e1bfde760697b39ccb6b95b1668e20a8ed2.png",
+  "context_image_kind": "conversation_screenshot"
+}
