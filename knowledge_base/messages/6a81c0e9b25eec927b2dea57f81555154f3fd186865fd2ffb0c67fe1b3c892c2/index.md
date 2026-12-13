@@ -466,3 +466,57 @@ TIMI Administrator, [2026.12.12 15:31]
 [ Foto ]
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/9d50a7a820f1ac477f926a940fba773f46d27119fd62f8c582297d3ae30ad802.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.12 15:17]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/5dea72192bbea7e122bbdd85282783611e3d7ea2985371d4e84deca379e18b94.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.12 15:17]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/fb6853c37c3b21575c280497624f97760bfce632094b2c1b4fb723d4d2e85dd2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+```
+
