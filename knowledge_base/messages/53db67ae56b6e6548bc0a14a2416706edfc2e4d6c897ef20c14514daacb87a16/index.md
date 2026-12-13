@@ -8524,3 +8524,87 @@ TIMI Mall — Administrador, [2026.12.12 20:11]
 As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
 ```
 
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/751c5a8b56fbe6749a84bbc7ae039d36879e0589f3f2e3dcf3d635ffa3c6de0a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 33%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+TIMI Mall — Administrador, [2026.12.12 20:11]
+[ Foto ]
+```
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/cc56e4b47d84ec4724848cdaafd926b6c1bceab315595918236da9c8b99819ff.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 33%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+TIMI Mall — Administrador, [2026.12.12 20:11]
+[ Foto ]
+```
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/061f22d4dfeda98d578bcada45036100771dc88aea18218074eec3be2dd6f444.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Ferreira, [2026.12.12 20:04]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 33%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/debd838d291ef8e5d51c2aa19fc6951f30f39a7a11476a8cd74c3297b52bead4.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Ferreira, [2026.12.12 20:04]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+[ Foto ]
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/970067cf5640d9e60e8559143cfa3a742be6f849961bdeda415ee5113cd0eba1.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Ferreira, [2026.12.12 20:04]
+Boa noite
+```
+
