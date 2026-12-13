@@ -330,3 +330,82 @@ TIMI, [2026.12.12 16:44]
 [ Foto ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/f4d3aa22cd6ed28ca7e4310de1fb6072050b9d06e3bad3c3935e51f73e1b895a.png)
+
+```text
+TIMI, [2026.12.12 16:20]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/085fea51d6a05b0a951d1248d52331263318b3b175cbc2948e263ad2ec96e2f4.png)
+
+```text
+TIMI Administrator, [2026.12.12 15:31]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI, [2026.12.12 16:20]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:20]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/ef32d105436f6d613b44b0aad3c858b9029c05040b277ed6b2843ba6b201bfb1.png)
+
+```text
+TIMI Administrator, [2026.12.12 15:31]
+[ Foto ]
+
+TIMI Administrator, [2026.12.12 15:31]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI, [2026.12.12 16:20]
+[ Vídeo ]
+```
+
