@@ -1,0 +1,55 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 20:31]\r\nAtenção, parceiros: a comissão dos produtos com benefícios por tempo limitado da loja TIMI não é calculada em 10%. As regras detalhadas são explicadas em pormenor em cada campanha.\r\n\r\nDaisy, [2026.12.12 20:32]\r\nOk\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:32]\r\n[ Foto ]",
+  "raw_sha256": "4d97bc8623e70bd7f2d20bfc108e43dfa0282fc57cc1a12b8f60476496a385bb",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:31",
+      "offset": 0
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-12",
+      "time": "20:32",
+      "offset": 231
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:32",
+      "offset": 264
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    594,
+    184
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:09:31.205560",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.239607699913904,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "fd69b2a8f2f2d4d79728963392191a4d550bcacf05d33e4408ae928dfefc72aa",
+    "after_sha256": "fd69b2a8f2f2d4d79728963392191a4d550bcacf05d33e4408ae928dfefc72aa"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "031fb96bb77fdc50ee58a9af2779b8eb4079f3a02148f3d73f135d299d3256d2",
+  "block_id": "6d7bf04b5728077fe2f464a6876a8c326284b306700b0a31517b2204580ee01a",
+  "original_sha256": "d3a99e920f6290b4c0af9498af246a0cadb6ca5d9d3755aff80bd4b31886fceb",
+  "context_image": "knowledge_base/assets/originals/d3a99e920f6290b4c0af9498af246a0cadb6ca5d9d3755aff80bd4b31886fceb.png",
+  "context_image_kind": "conversation_screenshot"
+}

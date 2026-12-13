@@ -723,3 +723,60 @@ Doroteia, [2026.12.12 20:57]
 Porque é que as vagas de hoje terminaram tão depressa? Quando estava a voltar do trabalho, cliquei para comprar e descobri que já tinha acabado. Estou muito triste.
 ```
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/75119137235132f455b2c6633198308be94501f0b853990c0ea7aed52936bf98.png)
+
+```text
+Daisy, [2026.12.12 20:34]
+👍
+
+Lillian, [2026.12.12 20:35]
+Alguns membros da equipa não conseguiram comprar os produtos do TIMI MALL. Já lhes disse que amanhã podem voltar a comprar.
+
+Cola, [2026.12.12 20:36]
+🙄quero hoje .
+
+TIMI Mall — Administrador, [2026.12.12 20:36]
+Enquanto líder de equipa, podes ajudar todos a preparar os fundos com antecedência; quando o período de compra começar, será mais fácil para todos conseguirem comprar os produtos com benefícios.
+
+Lillian, [2026.12.12 20:38]
+Carrega o dinheiro na conta TIMI MALL. Amanhã, ao meio-dia (12h00), é só aproveitar e comprar. 😊
+
+TIMI Mall — Administrador, [2026.12.12 20:45]
+Agora já podes preparar fundos suficientes para participares na compra amanhã ao meio-dia, às 12h00. Como há apenas 400 vagas por dia — 200 ao meio-dia e 200 à noite —, quando as vagas esgotarem, é preciso esperar pela ronda seguinte. Esperamos que todos se avisem uns aos outros.
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/b70e3a431c9c25b75c989bdf446aca31e2455c56478d1010f2cb92e0710227a3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:32]
+[ Foto ]
+
+Daisy, [2026.12.12 20:34]
+👍
+
+Lillian, [2026.12.12 20:35]
+Alguns membros da equipa não conseguiram comprar os produtos do TIMI MALL. Já lhes disse que amanhã podem voltar a comprar.
+
+Cola, [2026.12.12 20:36]
+🙄quero hoje .
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/d3a99e920f6290b4c0af9498af246a0cadb6ca5d9d3755aff80bd4b31886fceb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:31]
+Atenção, parceiros: a comissão dos produtos com benefícios por tempo limitado da loja TIMI não é calculada em 10%. As regras detalhadas são explicadas em pormenor em cada campanha.
+
+Daisy, [2026.12.12 20:32]
+Ok
+
+TIMI Mall — Administrador, [2026.12.12 20:32]
+[ Foto ]
+```
+
