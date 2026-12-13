@@ -9086,3 +9086,75 @@ TIMI, [2026.12.12 19:31]
 [ Vídeo ]
 ```
 
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/9d4549cbd8633cb9af4c0b1cfe2ad1ab2905567663ab3409e361c963916906b0.png)
+
+```text
+Miguel Ferreira, [2026.12.12 19:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.12 19:18]
+venho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore
+
+TIMI Mall — Administrador, [2026.12.12 19:29]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/41f325b3a4866153ea01b6c243f213f5271fce9a210081ab2c7d9f05980ea26e.png)
+
+```text
+Constança, [2026.12.12 19:12]
+Hoje convidei um total de 5 amigos para participarem no período de experiência. Eles estão muito satisfeitos com o dispositivo T4, e espero que, ao concluírem o período de experiência, se possam juntar à minha equipa.
+
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.12 19:17]
+[ Foto ]
+```
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/1632c698ae991112107f01820dc3233ad3676dbc16e4c4136bf0a183cfc7baf6.png)
+
+```text
+Constança, [2026.12.12 19:12]
+[ Foto ]
+
+Constança, [2026.12.12 19:12]
+Hoje convidei um total de 5 amigos para participarem no período de experiência. Eles estão muito satisfeitos com o dispositivo T4, e espero que, ao concluírem o período de experiência, se possam juntar à minha equipa.
+
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.12 19:17]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/cc4a014ba8e2f854850f796d09108457e72c81a94d3de4b6b280382c9d89fbf3.png)
+
+```text
+Constança, [2026.12.12 19:12]
+[ Foto ]
+
+Constança, [2026.12.12 19:12]
+Hoje convidei um total de 5 amigos para participarem no período de experiência. Eles estão muito satisfeitos com o dispositivo T4, e espero que, ao concluírem o período de experiência, se possam juntar à minha equipa.
+
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+```
+
