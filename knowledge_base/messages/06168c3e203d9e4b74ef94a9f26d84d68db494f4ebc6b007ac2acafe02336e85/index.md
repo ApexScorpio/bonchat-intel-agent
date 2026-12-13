@@ -3286,3 +3286,92 @@ coelho, [2026.12.12 19:18]
 Boa noite
 ```
 
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/db5cbb8f9bd310916505bbc672ee7a344795e04a3c2118769921928886c483df.png)
+
+```text
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Yolanda, [2026.12.12 19:13]
+alguém sabe informar se saiu algum código as 19hrs
+
+Cido, [2026.12.12 19:15]
+não
+
+Edneusa dos Santos, [2026.12.12 19:15]
+Código é só dias da semana , final de semana não tem
+
+Graciano, [2026.12.12 19:15]
+Hoje é sábado, pelo que aos finais de semana não é possível ligar o equipamento
+
+Yolanda, [2026.12.12 19:16]
+eu não me expliquei bem
+não e a bicicleta 
+código secreto
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/c8b6cc64ebd55ccccc7512f859c0e504bfaea587ca97030dc17d7277bebc78c4.png)
+
+```text
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:13]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Yolanda, [2026.12.12 19:13]
+alguém sabe informar se saiu algum código as 19hrs
+
+Cido, [2026.12.12 19:15]
+não
+
+Edneusa dos Santos, [2026.12.12 19:15]
+Código é só dias da semana , final de semana não tem
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/59bd13b839f47d283c743deace06b9b3535686ae371e8e5b8e8070423cd41f69.png)
+
+```text
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:13]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Yolanda, [2026.12.12 19:13]
+alguém sabe informar se saiu algum código as 19hrs
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/16446bcf8524fdcd80dcb5b6a043696696eb379ee7c0b8b7096998ed7edda452.png)
+
+```text
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:13]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+```
+
