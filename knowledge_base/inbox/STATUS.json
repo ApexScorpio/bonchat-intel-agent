@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:54:33.165616",
+  "at": "2026-12-13T02:54:50.809192",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -134,7 +134,11 @@
       "native_blocks": 6,
       "native_error_count": 2,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49/index.md",
+      "remote_commit": "57836089ea99b87617bc56470e4aaf906ec7e7ad"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -163,7 +167,8 @@
     "45e942afcf9a70b670207fe1fef4cd0ef97bf3cfbd377f3f7767528f5609ab68",
     "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
     "ccdd584510fce66956b34f98d80bff04600614316d9dd84bf2afa15bb1d66a8e",
-    "22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c"
+    "22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c",
+    "b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -172,7 +177,7 @@
     "native_copy_seconds": 305.295,
     "reused_frames": 2,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 693.672
+    "elapsed_seconds": 711.312
   },
   "purpose": null,
   "scope_id": null,
@@ -1168,13 +1173,7 @@
       "channel": "TIMI-68",
       "frames": 2,
       "captured_at": "2026-12-13T02:36:12.967998"
-    },
-    {
-      "scan_key": "b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49",
-      "channel": "TIMI-68",
-      "frames": 7,
-      "captured_at": "2026-12-13T02:50:32.890874"
     }
   ],
-  "latest_native_commit": "c3e09df871d6bffd49ea26a2fe404e98b5d5d1bb"
+  "latest_native_commit": "57836089ea99b87617bc56470e4aaf906ec7e7ad"
 }
