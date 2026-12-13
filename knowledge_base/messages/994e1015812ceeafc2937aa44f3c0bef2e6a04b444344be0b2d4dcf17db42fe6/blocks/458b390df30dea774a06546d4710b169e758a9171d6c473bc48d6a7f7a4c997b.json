@@ -1,0 +1,104 @@
+{
+  "raw_text": "Igor, [2026.12.12 21:18]\r\ncasa\r\n\r\nANGELINA GOMEZ, [2026.12.12 21:18]\r\nCarro nuevo\r\n\r\nPatrício, [2026.12.12 21:18]\r\nCasa\r\n\r\nSuzi, [2026.12.12 21:18]\r\ncasa\r\n\r\nvera, [2026.12.12 21:18]\r\ndinheiro\r\n\r\nmaria, [2026.12.12 21:18]\r\niPhone 18\r\n\r\nManuel Duarte, [2026.12.12 21:18]\r\ncasa\r\n\r\nElena Marjineanu, [2026.12.12 21:18]\r\nequipa\r\n\r\nPaul, [2026.12.12 21:18]\r\nCasa 🏡\r\n\r\nAlbertino Costa, [2026.12.12 21:18]\r\ncasal\r\n\r\nDiego Lopes, [2026.12.12 21:18]\r\ncasa",
+  "raw_sha256": "70cbecf047a43207349ea07490cc5581ed3170ad708c1120274581d9ed2e7ff6",
+  "native_headers": [
+    {
+      "author": "Igor",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 0
+    },
+    {
+      "author": "ANGELINA GOMEZ",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 34
+    },
+    {
+      "author": "Patrício",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 85
+    },
+    {
+      "author": "Suzi",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 123
+    },
+    {
+      "author": "vera",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 157
+    },
+    {
+      "author": "maria",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 195
+    },
+    {
+      "author": "Manuel Duarte",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 235
+    },
+    {
+      "author": "Elena Marjineanu",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 278
+    },
+    {
+      "author": "Paul",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 326
+    },
+    {
+      "author": "Albertino Costa",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 362
+    },
+    {
+      "author": "Diego Lopes",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 408
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    535,
+    119
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:09:53.319155",
+  "selected_messages": 11,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.058909400133416,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "de97f271532fe928f7ec57a71e4214028ac59943f2c21f30baa41bd560903b03",
+    "after_sha256": "de97f271532fe928f7ec57a71e4214028ac59943f2c21f30baa41bd560903b03"
+  },
+  "copy_attempts": 1,
+  "scan_key": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+  "frame_hash": "b94d2a8fba3bda1d7db9a762b9481c951a8c56e4e7d0722fcd813099c5580120",
+  "block_id": "458b390df30dea774a06546d4710b169e758a9171d6c473bc48d6a7f7a4c997b",
+  "original_sha256": "e5f30340b687cde78b5010a4874c97c2080d880da5628368dcbcc3ba821a41c2",
+  "inherited_from_scan": "94b2bccb5e9740e2842cfea4110ddcb9d3b5bdf2f5df0c4e0c6ce163b34eceb1",
+  "context_image": "knowledge_base/assets/originals/e5f30340b687cde78b5010a4874c97c2080d880da5628368dcbcc3ba821a41c2.png",
+  "context_image_kind": "conversation_screenshot"
+}

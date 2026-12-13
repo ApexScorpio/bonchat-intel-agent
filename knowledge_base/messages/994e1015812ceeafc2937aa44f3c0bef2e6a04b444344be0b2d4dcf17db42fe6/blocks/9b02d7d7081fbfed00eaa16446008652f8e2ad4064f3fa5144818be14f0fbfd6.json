@@ -1,0 +1,74 @@
+{
+  "raw_text": "TIMI, [2026.12.12 22:00]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 22:00]\r\n📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.\r\n\r\nMORETTO, [2026.12.12 22:00]\r\nUmmmm....eu imaginei que pra ter o T5 vc ja tivesse que estar com uma euipe ja...\r\n\r\nTeresa, [2026.12.12 22:00]\r\nOlá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.\r\n\r\nNível de adesão do novo membro: 2700 USDT (T4)\r\nComissão de recrutamento obtida desta vez: 405 USDT\r\n\r\nAgradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.\r\n\r\nMartfil, [2026.12.12 22:00]\r\naté antes das 00:00 ainda posso depositar na promoção ?\r\n\r\nMartfil, [2026.12.12 22:01]\r\npor favor quero saber",
+  "raw_sha256": "6d73869b3e42247d66f071563bf1d6596e616b59e39188c0988d493fb742c7ef",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "offset": 38
+    },
+    {
+      "author": "MORETTO",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "offset": 237
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "offset": 351
+    },
+    {
+      "author": "Martfil",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "offset": 682
+    },
+    {
+      "author": "Martfil",
+      "date": "2026-12-12",
+      "time": "22:01",
+      "offset": 770
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    719,
+    280
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:37:22.962680",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.784888699883595,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "6f78b2ae1a68924ce48af3a17e1ed1fbad055daec6ded32698108c596d05ad83",
+    "after_sha256": "6f78b2ae1a68924ce48af3a17e1ed1fbad055daec6ded32698108c596d05ad83"
+  },
+  "copy_attempts": 1,
+  "scan_key": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+  "frame_hash": "8ef3a2e445b71ee87dc64b2610d7850c92be4916b8f1e956ec3929f70678d0a8",
+  "block_id": "9b02d7d7081fbfed00eaa16446008652f8e2ad4064f3fa5144818be14f0fbfd6",
+  "original_sha256": "e53c3dfe300181ebb54f8038e30acf3c9b618c81c24663e799afd50f2704c225",
+  "inherited_from_scan": "94b2bccb5e9740e2842cfea4110ddcb9d3b5bdf2f5df0c4e0c6ce163b34eceb1",
+  "context_image": "knowledge_base/assets/originals/e53c3dfe300181ebb54f8038e30acf3c9b618c81c24663e799afd50f2704c225.png",
+  "context_image_kind": "conversation_screenshot"
+}

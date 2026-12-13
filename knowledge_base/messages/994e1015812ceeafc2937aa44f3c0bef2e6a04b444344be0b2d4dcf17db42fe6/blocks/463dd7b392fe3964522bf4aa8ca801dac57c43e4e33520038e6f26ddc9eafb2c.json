@@ -1,0 +1,68 @@
+{
+  "raw_text": "Denis Cabral, [2026.12.12 23:42]\r\nassim como eu e vc, tem sim, muita gente\r\nque gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️\r\n\r\nDenis Cabral, [2026.12.12 23:46]\r\n[ Foto ]\r\n\r\nDenis Cabral, [2026.12.12 23:46]\r\n[ Foto ]",
+  "raw_sha256": "8b12a5b1f3634326f873ef47c94383c2bb5f165c3b96195d48858f2a967cc548",
+  "native_headers": [
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "23:42",
+      "offset": 0
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "23:46",
+      "offset": 220
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "23:46",
+      "offset": 266
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    544,
+    192
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:31:36.654698",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.187309799948707,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_body_except_native_clock_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "aae15ac407c9ebfb21548c6d97cf9a20b1dcba91f5f7cd1c182117773b28d0f8",
+    "after_sha256": "8026aae314d1f692815f941b7b6f7cf498993da5cc1827f0b41fc637e7518fb4",
+    "outside_sha256": "841d5ce3aa4134a7e3d851f1a6235cfdcd955d026bef0a2122c2ab8a4b1b4c08",
+    "after_outside_sha256": "841d5ce3aa4134a7e3d851f1a6235cfdcd955d026bef0a2122c2ab8a4b1b4c08",
+    "native_clock": {
+      "rect": [
+        432,
+        463,
+        474,
+        485
+      ],
+      "time": "23:46",
+      "original_sha256": "05c688134ccfc14cd7ee01d9559c76b43a82d5fa446e185139f134054501a187"
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+  "frame_hash": "fc102144dbd4c13714adc01f11eaf329e11082fe9765aa9c5e0888405fc1b39b",
+  "block_id": "463dd7b392fe3964522bf4aa8ca801dac57c43e4e33520038e6f26ddc9eafb2c",
+  "original_sha256": "d675344176f4e217d48049edbb01ffbd0a3551cea1a279a9c932e35ca4b262a1",
+  "inherited_from_scan": "94b2bccb5e9740e2842cfea4110ddcb9d3b5bdf2f5df0c4e0c6ce163b34eceb1",
+  "context_image": "knowledge_base/assets/originals/d675344176f4e217d48049edbb01ffbd0a3551cea1a279a9c932e35ca4b262a1.png",
+  "context_image_kind": "conversation_screenshot"
+}
