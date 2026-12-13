@@ -3543,3 +3543,108 @@ TIMI, [2026.12.12 18:59]
 [ Foto ]
 ```
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/3055e2d66b464ded691c90b7e4f95c6d5242049245790cb756dae27947fcf610.png)
+
+```text
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+Quero agradecer a Timi e o meu gestor James por mais um reembolso 💚
+
+Anne, [2026.12.12 18:56]
+Alexey enviei mensagem privada
+
+Dolores, [2026.12.12 18:58]
+Tem paciência para esperar Acredito que o gestor vai responder à tua mensagem em breve
+
+João Victor, [2026.12.12 18:59]
+boa tarde a todos
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/5013585c5145f6a3c6e8d304b81a34d2e1af7c72fe81bd8de6c0deba22ff1765.png)
+
+```text
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+Quero agradecer a Timi e o meu gestor James por mais um reembolso 💚
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/a352762ea3121604e3c9f65c6ce61c71d2a0400be2914e1547c9c49676988bd6.png)
+
+```text
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Gênero da Cruz, [2026.12.12 18:52]
+boa noite
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/b962545a614db7b292c237867ae37fd156c306efce4683dd03fb151fc27bc57d.png)
+
+```text
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Gênero da Cruz, [2026.12.12 18:52]
+boa noite
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/60fc942370c116d364bb2112327b10a7299fa64a465b914c0121cf28e56a41a6.png)
+
+```text
+Flor, [2026.12.12 18:46]
+Alguém sabe onde se vai realizar esta atividade?
+
+susana, [2026.12.12 18:48]
+mortagua
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+```
+
