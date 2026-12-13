@@ -1,0 +1,68 @@
+{
+  "raw_text": "Flor, [2026.12.12 20:08]\r\n[ Foto ]\r\n\r\nSamuel, [2026.12.12 20:08]\r\nBoa noite!!\r\n\r\nYolanda, [2026.12.12 20:09]\r\nobrigado 🙏\r\n\r\nnunes, [2026.12.12 20:09]\r\nBoa noite não a código resgate\r\n\r\nSiriusBar, [2026.12.12 20:09]\r\n[ Foto ]",
+  "raw_sha256": "4dfcb72d86df3698e312a2e5cd55decc9d06e61e385916d01e6f55e628576667",
+  "native_headers": [
+    {
+      "author": "Flor",
+      "date": "2026-12-12",
+      "time": "20:08",
+      "offset": 0
+    },
+    {
+      "author": "Samuel",
+      "date": "2026-12-12",
+      "time": "20:08",
+      "offset": 38
+    },
+    {
+      "author": "Yolanda",
+      "date": "2026-12-12",
+      "time": "20:09",
+      "offset": 81
+    },
+    {
+      "author": "nunes",
+      "date": "2026-12-12",
+      "time": "20:09",
+      "offset": 124
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "20:09",
+      "offset": 185
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    571,
+    472
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:18:46.937703",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.562702599912882,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "90f3e727843a1bbf82b48a6702bb3cc6f9c2c9d19c7c93108e6bf4be1849b84c",
+    "after_sha256": "90f3e727843a1bbf82b48a6702bb3cc6f9c2c9d19c7c93108e6bf4be1849b84c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "f747f33993bca7b5aae6aa28eba89469c86ff9e01681233e33babf8e9d63d848",
+  "frame_hash": "f7e178be7cb76c700ab4f8bf4ab67370ef4c65f411db39c6438478a849773843",
+  "block_id": "7351b8e6efa5efa4a8c2bc3c9998154b072862d7fe1a705e3f8df5a7950d88ce",
+  "original_sha256": "9e3349019413c1560b19f96dbdb40790cfe1a8d21799ec72c57a69e196cd83fd",
+  "inherited_from_scan": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "context_image": "knowledge_base/assets/originals/9e3349019413c1560b19f96dbdb40790cfe1a8d21799ec72c57a69e196cd83fd.png",
+  "context_image_kind": "conversation_screenshot"
+}

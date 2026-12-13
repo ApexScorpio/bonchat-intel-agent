@@ -1,0 +1,50 @@
+{
+  "raw_text": "Dolores, [2026.12.12 20:02]\r\n[ Foto ]\r\n\r\nNeto, [2026.12.12 20:02]\r\n[ Foto ]",
+  "raw_sha256": "061243048320502cc6857bc0d7e3b0942861f355f1f1eb81bd38c77326604845",
+  "native_headers": [
+    {
+      "author": "Dolores",
+      "date": "2026-12-12",
+      "time": "20:02",
+      "offset": 0
+    },
+    {
+      "author": "Neto",
+      "date": "2026-12-12",
+      "time": "20:02",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    544
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:22:50.938433",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.990919000003487,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "6d0ad87c87373138ad0fb114fb081f09dcce43a28712f1f5361140850f690fe5",
+    "after_sha256": "6d0ad87c87373138ad0fb114fb081f09dcce43a28712f1f5361140850f690fe5"
+  },
+  "copy_attempts": 1,
+  "scan_key": "f747f33993bca7b5aae6aa28eba89469c86ff9e01681233e33babf8e9d63d848",
+  "frame_hash": "ea9b087731db61d3ab696d3209b2a3a637eed253fdfb33301f130337d4f6bd9b",
+  "block_id": "8066987f07a4b9d13f16dc5780018f9dcebe41d2f2b87a00c6d030d6fe19cf80",
+  "original_sha256": "6dffe480ddb0ab47583fda066a3aabee70cb1161ba0815e09561973701b57506",
+  "inherited_from_scan": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "context_image": "knowledge_base/assets/originals/6dffe480ddb0ab47583fda066a3aabee70cb1161ba0815e09561973701b57506.png",
+  "context_image_kind": "conversation_screenshot"
+}

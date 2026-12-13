@@ -1,0 +1,85 @@
+{
+  "raw_text": "Maia, [2026.12.12 14:48]\r\nTambém estou a preparar-me para convidar o meu bom amigo a juntar-se ao TIMI e tornar-se parceiro TIMI. Já o convidei para experimentar o dispositivo T4 durante 3 dias e a experiência terminou. Falta apenas um passo para ele se tornar parceiro TIMI.\r\n\r\nCarlos, [2026.12.12 14:50]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 14:52]\r\nOlá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.\r\n\r\nNível de adesão do novo membro: 1300 USDT (T4)\r\nComissão de recrutamento obtida desta vez: 195 USDT\r\n\r\nRendimento de hoje até agora: 195 USDT\r\nAgradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.\r\n\r\nTIMI Mall — Administrador, [2026.12.12 14:52]\r\n[ Vídeo ]",
+  "raw_sha256": "8e6ad932bd9fce774f03239b98cb5a9e60f4b234b3d60d75006fdd76e1b689bf",
+  "native_headers": [
+    {
+      "author": "Maia",
+      "date": "2026-12-12",
+      "time": "14:48",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "14:50",
+      "offset": 279
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "14:52",
+      "offset": 319
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "14:52",
+      "offset": 716
+    }
+  ],
+  "copy_menu_attempts": 2,
+  "copy_menu_point": [
+    701,
+    398
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T19:04:44.536078",
+  "clipboard_owner_pid": 34944,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 2.6375170000828803,
+      "frame_hash": "01f1216bb7657403af230fa607aea1d301cbc2babdb9ca02b162939952dd12ce"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 4.771453800145537,
+  "elapsed_seconds": 7.690971200121567,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "42b8b24d471bd09af9adea14f6589ae727eb981cbfd1742b76e1be25ded9e2b3",
+    "after_sha256": "42b8b24d471bd09af9adea14f6589ae727eb981cbfd1742b76e1be25ded9e2b3"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "01f1216bb7657403af230fa607aea1d301cbc2babdb9ca02b162939952dd12ce",
+      "original_sha256": "69b3ea4da78001ae2cbe653aaeb0b5fd19858e5710ca4b0d5e289a1b585a2105"
+    }
+  ],
+  "frame_hash": "01f1216bb7657403af230fa607aea1d301cbc2babdb9ca02b162939952dd12ce",
+  "original_sha256": "69b3ea4da78001ae2cbe653aaeb0b5fd19858e5710ca4b0d5e289a1b585a2105",
+  "scan_key": "f747f33993bca7b5aae6aa28eba89469c86ff9e01681233e33babf8e9d63d848",
+  "block_id": "9a5a7f0be380f0164424335ac87a4a0e0d4c89f0f28f945ed570c890579b8e06",
+  "context_images": [
+    {
+      "frame_hash": "01f1216bb7657403af230fa607aea1d301cbc2babdb9ca02b162939952dd12ce",
+      "original_sha256": "69b3ea4da78001ae2cbe653aaeb0b5fd19858e5710ca4b0d5e289a1b585a2105",
+      "image": "knowledge_base/assets/originals/69b3ea4da78001ae2cbe653aaeb0b5fd19858e5710ca4b0d5e289a1b585a2105.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/69b3ea4da78001ae2cbe653aaeb0b5fd19858e5710ca4b0d5e289a1b585a2105.png",
+  "context_image_kind": "conversation_screenshot"
+}

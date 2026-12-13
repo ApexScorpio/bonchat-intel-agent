@@ -1,0 +1,74 @@
+{
+  "raw_text": "Rosa, [2026.12.12 19:13]\r\n[ Foto ]\r\n\r\nYolanda, [2026.12.12 19:13]\r\nalguém sabe informar se saiu algum código as 19hrs\r\n\r\nCido, [2026.12.12 19:15]\r\nnão\r\n\r\nEdneusa dos Santos, [2026.12.12 19:15]\r\nCódigo é só dias da semana , final de semana não tem\r\n\r\nGraciano, [2026.12.12 19:15]\r\nHoje é sábado, pelo que aos finais de semana não é possível ligar o equipamento\r\n\r\nYolanda, [2026.12.12 19:16]\r\neu não me expliquei bem\r\nnão e a bicicleta \r\ncódigo secreto",
+  "raw_sha256": "64156822280d181b96fcd5d62d4ed1702c0545824c78cd407352bfb0dbaccced",
+  "native_headers": [
+    {
+      "author": "Rosa",
+      "date": "2026-12-12",
+      "time": "19:13",
+      "offset": 0
+    },
+    {
+      "author": "Yolanda",
+      "date": "2026-12-12",
+      "time": "19:13",
+      "offset": 38
+    },
+    {
+      "author": "Cido",
+      "date": "2026-12-12",
+      "time": "19:15",
+      "offset": 121
+    },
+    {
+      "author": "Edneusa dos Santos",
+      "date": "2026-12-12",
+      "time": "19:15",
+      "offset": 154
+    },
+    {
+      "author": "Graciano",
+      "date": "2026-12-12",
+      "time": "19:15",
+      "offset": 250
+    },
+    {
+      "author": "Yolanda",
+      "date": "2026-12-12",
+      "time": "19:16",
+      "offset": 363
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    672,
+    278
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:29:16.026619",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.14880060008727,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "fe9404786e08ac3408b2c604e480dc51da65b951a869b34b3fe38f67ac8780a8",
+    "after_sha256": "fe9404786e08ac3408b2c604e480dc51da65b951a869b34b3fe38f67ac8780a8"
+  },
+  "copy_attempts": 1,
+  "scan_key": "f747f33993bca7b5aae6aa28eba89469c86ff9e01681233e33babf8e9d63d848",
+  "frame_hash": "0c74620b91202f0360d881284c6463306bf604b0becd959474b74a6e457aa4c7",
+  "block_id": "4db25bc13dc5e86e79e60102e8af9925b1bf0ef71969ad61cfed009644d8d4b9",
+  "original_sha256": "db5cbb8f9bd310916505bbc672ee7a344795e04a3c2118769921928886c483df",
+  "inherited_from_scan": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "context_image": "knowledge_base/assets/originals/db5cbb8f9bd310916505bbc672ee7a344795e04a3c2118769921928886c483df.png",
+  "context_image_kind": "conversation_screenshot"
+}

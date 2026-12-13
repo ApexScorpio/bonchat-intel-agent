@@ -1,0 +1,80 @@
+{
+  "raw_text": "Francisco, [2026.12.12 22:13]\r\nSim existem duas opções A primeira é solicitar o levantamento dos 190 USDT da conta A segunda é tornarse parceiro oficial e utilizar o saldo disponível para comprar um equipamento T3 ou superior pagando a diferença necessária\r\n\r\nmiss, [2026.12.12 22:16]\r\nSe escolheres comprar o equipamento T3 a imagem indica que terás de acrescentar mais 370 USDT E quanto terás de acrescentar para comprar o equipamento T4?\r\n\r\nPreet, [2026.12.12 22:18]\r\nBoa notie\r\n\r\nPreet, [2026.12.12 22:18]\r\nNoite\r\n\r\nA.D, [2026.12.12 22:18]\r\nPara comprar o equipamento T4 é necessário acrescentar mais 1110 USDT de diferença\r\n\r\nmiss, [2026.12.12 22:21]\r\nNunca prestei muita atenção a estas informações porque quando entrei já comprei diretamente um equipamento T4\r\n\r\nVanda, [2026.12.12 22:21]\r\nok",
+  "raw_sha256": "6e240f4cbaac38d7bb1378fbf9a7149e8aecc565b648cfe463a6b0f64f597ef0",
+  "native_headers": [
+    {
+      "author": "Francisco",
+      "date": "2026-12-12",
+      "time": "22:13",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-12",
+      "time": "22:16",
+      "offset": 260
+    },
+    {
+      "author": "Preet",
+      "date": "2026-12-12",
+      "time": "22:18",
+      "offset": 444
+    },
+    {
+      "author": "Preet",
+      "date": "2026-12-12",
+      "time": "22:18",
+      "offset": 484
+    },
+    {
+      "author": "A.D",
+      "date": "2026-12-12",
+      "time": "22:18",
+      "offset": 520
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-12",
+      "time": "22:21",
+      "offset": 631
+    },
+    {
+      "author": "Vanda",
+      "date": "2026-12-12",
+      "time": "22:21",
+      "offset": 770
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    559,
+    230
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T10:57:11.890437",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.047292299801484,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "88ed2e7eedd61cc5d4a95657b1aad216ef28d3f4572249d70c0fa078fb152281",
+    "after_sha256": "88ed2e7eedd61cc5d4a95657b1aad216ef28d3f4572249d70c0fa078fb152281"
+  },
+  "copy_attempts": 1,
+  "scan_key": "f747f33993bca7b5aae6aa28eba89469c86ff9e01681233e33babf8e9d63d848",
+  "frame_hash": "7b6c4e33916200dddcae78c62413673f2104ad64fd1cd05dd37cbfc44de2cafe",
+  "block_id": "5a36cda607c6c92f989bd9e9d9971451635c697d4242e15d05be791b9102eb63",
+  "original_sha256": "52f8b6b50977888d39c1d2bf5a4c260968656a865da4476595ddf237342b72e0",
+  "inherited_from_scan": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "context_image": "knowledge_base/assets/originals/52f8b6b50977888d39c1d2bf5a4c260968656a865da4476595ddf237342b72e0.png",
+  "context_image_kind": "conversation_screenshot"
+}

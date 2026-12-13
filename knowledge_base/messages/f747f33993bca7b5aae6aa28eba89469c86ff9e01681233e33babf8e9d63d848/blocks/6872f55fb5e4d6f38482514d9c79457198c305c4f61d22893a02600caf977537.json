@@ -1,0 +1,56 @@
+{
+  "raw_text": "António Gomes, [2026.12.12 20:31]\r\n[ Arquivo : photo_2026-12-03_11-59-04.jpg ]\r\n\r\nValentyn, [2026.12.12 20:34]\r\n[ Foto ]\r\n\r\nNunes, [2026.12.12 20:35]\r\nboa noite",
+  "raw_sha256": "d4bee1501537bf0d096f5eb85b8443361d2c992d0ad7b6fbefb30b39b06c6b9f",
+  "native_headers": [
+    {
+      "author": "António Gomes",
+      "date": "2026-12-12",
+      "time": "20:31",
+      "offset": 0
+    },
+    {
+      "author": "Valentyn",
+      "date": "2026-12-12",
+      "time": "20:34",
+      "offset": 82
+    },
+    {
+      "author": "Nunes",
+      "date": "2026-12-12",
+      "time": "20:35",
+      "offset": 124
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    599,
+    300
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:14:31.274830",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.478201899910346,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "82030c49bc7c6fa30c0b67bf9547870e5ceb1e42fc799a6edd6042ba40d0176f",
+    "after_sha256": "82030c49bc7c6fa30c0b67bf9547870e5ceb1e42fc799a6edd6042ba40d0176f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "f747f33993bca7b5aae6aa28eba89469c86ff9e01681233e33babf8e9d63d848",
+  "frame_hash": "0c6423c09e4b3a94d4928587c9cf5150f1beb53578049bfdfcdde85868b844e7",
+  "block_id": "6872f55fb5e4d6f38482514d9c79457198c305c4f61d22893a02600caf977537",
+  "original_sha256": "70c22ee99dc42407cc29fcdb01740bce4ed120702a836c383fc0e4a47edaa742",
+  "inherited_from_scan": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "context_image": "knowledge_base/assets/originals/70c22ee99dc42407cc29fcdb01740bce4ed120702a836c383fc0e4a47edaa742.png",
+  "context_image_kind": "conversation_screenshot"
+}
