@@ -10024,3 +10024,192 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5f83d91debf5466b72d789f8529d5d9b31792456a82594a50c866d302e14a65.png)
 [Contexto 8](../../assets/originals/05b9e44ef8d30a45ea82e850a23bfff10a770576d8bf8c34c7f6cec85cc2a700.png)
 
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/98ee477e3a3f3e9da26792f61c2c43780ca39b3b66ba624ec91b5a7184eea446.png)
+
+```text
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+As contas TIMI MALL dos membros da equipa já estão prontas e os USDT também já foram carregados. Assim que der 12h00, começamos a comprar os produtos do TIMI MALL. ☺️☺️👏👏👏
+
+Mariama, [2026.12.12 11:17]
+Bom dia
+
+Arlete, [2026.12.12 11:20]
+[ Vídeo ]
+
+Arlete, [2026.12.12 11:20]
+Parabéns 👏👏👏👏 Gisele e muito sucesso na empresa Timi.
+Bora lá garota conquistar o Nivel 4.
+
+TIMI Administrator, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+Arlete, [2026.12.12 11:22]
+Parabéns 👏👏👏👏 amiga por partilhares a tua experiência na empresa Timi.
+muito sucesso.
+
+Junior, [2026.12.12 11:23]
+bom dia ontem consegui ajudar o meu líder a ajudar uma pessoa a fazer parte da nosa equipe 😎😎😎😎😎
+
+Pedro Esteves, [2026.12.12 11:27]
+Bom fim de semana
+
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+
+costa, [2026.12.12 11:28]
+🙏Parabéns, que belo testemunho 👏👏👏
+
+TIMI, [2026.12.12 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:30]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+Andrade, [2026.12.12 11:30]
+Muito obrigado pela informação. Seria possível enviar-me o folheto que apresentou?
+
+Carlos, [2026.12.12 11:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f0dfb0ce1011177551caa956edb6417dea147689339423961296859c1f3f7bb.png)
+[Contexto 2](../../assets/originals/56b44f207703e163149a87343da3596f6b5f8f7269a9fccb85f9444f8ea2ee0d.png)
+[Contexto 3](../../assets/originals/5476d8f57bb88a1026d9d253a209c4c545671d725cc98cc99691b3a402dc7730.png)
+[Contexto 4](../../assets/originals/bb1221530ee65a07795658bd5a54ac2daa88e1e80b1b5c033ba278e6342290e8.png)
+[Contexto 5](../../assets/originals/c562edcd19e05ab41b6c032de6a99b75ffc055934fd3db454792a5295a9016fa.png)
+[Contexto 6](../../assets/originals/6d46a40a3a3b6c37244a788faa5ff53637f87dde460da0c9dd02ce27c7ab252f.png)
+[Contexto 7](../../assets/originals/e9331071af7d954c83c7d351ef38ec8f1733fa08663c5000650aa79bd55d1e4a.png)
+[Contexto 8](../../assets/originals/98ee477e3a3f3e9da26792f61c2c43780ca39b3b66ba624ec91b5a7184eea446.png)
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/0d178bb593fea076f17e47cf321f6bcd77ea934cb8d4ffcf5d2d7c4a845045a1.png)
+
+```text
+Bernardo, [2026.12.12 11:10]
+[ Foto ]
+
+Aliona, [2026.12.12 11:11]
+Bom dia TIMI
+
+Ailine, [2026.12.12 11:11]
+bom dia
+
+marylene, [2026.12.12 11:11]
+bonjour
+
+Maria, [2026.12.12 11:12]
+[ Foto ]
+
+zuleica, [2026.12.12 11:12]
+Olá a todos! Sou a Zuleica.
+
+Ontem consegui recrutar 3 novos membros para a minha equipa e fui promovida a S Elite Júnior.
+
+Comissões de recrutamento: 168 USDT\
+Recompensa pela promoção a agente júnior: 80 USDT\
+Recompensa de S Elite Júnior: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Agradeço ao gerente Alexei! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Nadisonc7, [2026.12.12 11:13]
+bom dia
+
+Le, [2026.12.12 11:13]
+bom dia família TIMI 🌻
+
+lei, [2026.12.12 11:14]
+bom dia
+
+Daniel, [2026.12.12 11:14]
+Olá a todos TIMI! Meu nome é Daniel.
+Estou a poucos dias e fui indicado por Paulo Bica e Helio Placido. Gestor Theodore. Tenho estado a observar e aprender como funciona, Bonchat/ TIMI. Tem sido uma experiência agradável e agradeço às informações, para trabalhar com mais conhecimento. 
+Saúde física e financeira, é o caminho para o sucesso. Boas 🎉🎉  💶 💰
+
+Leopoldino, [2026.12.12 11:14]
+Bom dia
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+As contas TIMI MALL dos membros da equipa já estão prontas e os USDT também já foram carregados. Assim que der 12h00, começamos a comprar os produtos do TIMI MALL. ☺️☺️👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98ee477e3a3f3e9da26792f61c2c43780ca39b3b66ba624ec91b5a7184eea446.png)
+[Contexto 2](../../assets/originals/6bf12ba724487dd3096fc1f4a58b21c0b51756264d1a6f533a1a1b4f72a912f7.png)
+[Contexto 3](../../assets/originals/259fe78d84ba5021a91416ab976fe9c678fc70c617f54e04a6146269b52de1d4.png)
+[Contexto 4](../../assets/originals/1cc70b13e705e9cf21eaf1791d22d33a33aa7bdc47e6322bb115f175fc61a33c.png)
+[Contexto 5](../../assets/originals/f84b935c8dbc09d3d1819a13d0961617666a942d3489283679cb6546c68d1f43.png)
+[Contexto 6](../../assets/originals/6f85baa55dd8486f0731a4f1500535d67858176d47c9a389b3cda5f03fcabf70.png)
+[Contexto 7](../../assets/originals/27eaf405761bc7cfe84c49fc70bcbc459c06850fd13c6ca379bcd085a90bd275.png)
+[Contexto 8](../../assets/originals/0d178bb593fea076f17e47cf321f6bcd77ea934cb8d4ffcf5d2d7c4a845045a1.png)
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/25f3acd3792e7861244c7c6b249a6cff5f1b43a56658671af783e8c30bfd8dc0.png)
+
+```text
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI 🤑
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+
+Edilson, [2026.12.12 11:10]
+Alexey pode chegar no meu off por favor?
+
+Bernardo, [2026.12.12 11:10]
+[ Foto ]
+
+Bernardo, [2026.12.12 11:10]
+[ Foto ]
+
+Bernardo, [2026.12.12 11:10]
+[ Foto ]
+
+Aliona, [2026.12.12 11:11]
+Bom dia TIMI
+
+Ailine, [2026.12.12 11:11]
+bom dia
+
+marylene, [2026.12.12 11:11]
+bonjour
+
+Maria, [2026.12.12 11:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d178bb593fea076f17e47cf321f6bcd77ea934cb8d4ffcf5d2d7c4a845045a1.png)
+[Contexto 2](../../assets/originals/736acb49bf4075fd4455dfe71a94553ed97b0527929b7aae85cff90f2e1d8341.png)
+[Contexto 3](../../assets/originals/0db861ab758b329d3e3b33dcb7da7c5671226fd274e8f4d640a4140bf4529402.png)
+[Contexto 4](../../assets/originals/debb4ace575a00d9cea4a30b997ef499679ac37a41a7fb4accd80ba0e2d9de98.png)
+[Contexto 5](../../assets/originals/277bb61f49f4fb1d28c42248c5a54bd0454a76d31c75be6d37e62d695502dea9.png)
+[Contexto 6](../../assets/originals/7dff32bf1e344cd54b04a35c653c1b17b3365d7f0b320b0957752205d9672999.png)
+[Contexto 7](../../assets/originals/674105a5e0c3c94905bf2e4d96a715983bcd8261a6c4b20a5e950a1eb8498e5a.png)
+[Contexto 8](../../assets/originals/1c1b8bc4f2236a9ebd932e9978264df6007a4f84dd820e55c5bc78b70211f59b.png)
+[Contexto 9](../../assets/originals/25f3acd3792e7861244c7c6b249a6cff5f1b43a56658671af783e8c30bfd8dc0.png)
+
