@@ -4322,3 +4322,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/68b7a5c637b993f3dc71d6b0cb8c7633a5fed70915b294b40eeea207ab648355.png)
 [Contexto 8](../../assets/originals/7f5e646c44b744cde0cb62153eeeca49d533b3320551ff8fa747fd1af372c9b1.png)
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/d17ce8f38d000e83161e77217abd06e2b66632608bde00c9fb6357b1bca451b7.png)
+
+```text
+TIMI--NO.08, [2026.12.12 17:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 17:08]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+Flor, [2026.12.12 17:10]
+Vi que a recompensa pela promoção a agente júnior é de 80 USDT Então primeiro é necessário cumprir os requisitos para se tornar agente júnior e depois continuar a desenvolver a equipa para alcançar o nível 1?
+
+Sol, [2026.12.12 17:11]
+Que pena não teremos sua live ,mas fico feliz por vc aí evoluindo 🙏
+
+Sol, [2026.12.12 17:12]
+Amanhã teremos o prazer de assisti lo
+
+TIMI, [2026.12.12 17:13]
+[ Foto ]
+
+TIMI, [2026.12.12 17:13]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 7 horas.
+
+Dolores, [2026.12.12 17:13]
+Sim para te tornares agente júnior precisas de recrutar 3 membros L1 que cumpram os requisitos enquanto para alcançares o nível 1 precisas de ter 5 membros Por isso o desenvolvimento da equipa deve ser feito passo a passo
+
+Silva, [2026.12.12 17:13]
+[ Foto ]
+
+Brenda, [2026.12.12 17:13]
+boa tarde
+
+Flor, [2026.12.12 17:14]
+Já percebi Então além da recompensa de promoção de 120 USDT os agentes de nível 1 também recebem bónus por etapas correspondentes a 10 20 e 30 dias?
+
+Silva, [2026.12.12 17:15]
+[ Foto ]
+
+Silva, [2026.12.12 17:15]
+um prêmio pelo meu membro que adicionou se amigo para a família TIMI. parabéns Wagner. seja bem vindo Isaías ao nosso time
+
+Mário, [2026.12.12 17:17]
+Olá a todos, sou o Mário.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Cátia, [2026.12.12 17:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f5e646c44b744cde0cb62153eeeca49d533b3320551ff8fa747fd1af372c9b1.png)
+[Contexto 2](../../assets/originals/731d9707a24caec119443ba012bbecdfd035798b06a6b94a18dfcb6efc478091.png)
+[Contexto 3](../../assets/originals/9e3d18cc1fbd620e0c92ad4ad706c54ebfff4567612edb3b2aa3d5273bb60134.png)
+[Contexto 4](../../assets/originals/0bdab77930719bc996a1ff3a99137a96b656e4e11c3eac48d9723e782acc7c84.png)
+[Contexto 5](../../assets/originals/3d36380e1348f77dc6ad730cfd9a3bda1e91f5f29b38d671c5330c4ccae3e507.png)
+[Contexto 6](../../assets/originals/9e661f60eddef0f3e9e3707af46d603dd8e42f1dbe5c606f5bd09e17f28f49ba.png)
+[Contexto 7](../../assets/originals/c03ba968de529b2d8c6c0a4b7e7844a5acd7f011426be9187ac1ad733c01fac4.png)
+[Contexto 8](../../assets/originals/d17ce8f38d000e83161e77217abd06e2b66632608bde00c9fb6357b1bca451b7.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/7ff75539e241c820634fc69a8d8d10c074788960c2a07644f74279f8fee49ccc.png)
+
+```text
+Ray, [2026.12.12 17:00]
+[ Foto ]
+
+Ray, [2026.12.12 17:01]
+Hoje recrutei o meu primeiro membro e ganhei 56 USDT. obg James e a TIMI
+
+Dolores, [2026.12.12 17:02]
+Sim podes começar por organizar a situação dos 4 membros atuais e depois confirmar com o gestor se todos cumprem os requisitos Assim também evitas possíveis problemas quando fizeres o pedido de promoção
+
+Flor, [2026.12.12 17:04]
+Então se conseguir reunir 5 membros L1 que cumpram os requisitos já posso candidatar-me a agente de nível 1 Depois da promoção também existem recompensas correspondentes?
+
+larissa, [2026.12.12 17:05]
+[ Foto ]
+
+larissa, [2026.12.12 17:05]
+Hj ajudei o parceiro da minha equipe a recrutar seu primeiro membro e ganhei uma recompensa de 11.2 USDT obg James e TIMI pela recompensa
+
+A.D, [2026.12.12 17:06]
+Parabéns 👏🏻👏🏻
+
+Infinity, [2026.12.12 17:07]
+Muito Obrigada pelas tuas palavras Francisco.
+sim eu quero o melhor para todos.
+Por isso Deus também me consede tudo o que desejo.
+Se a TIMI tiver bem, todos nós também estamos.
+Se todos remarmos com força e disciplina para o mesmo lado, damos a volta ao mundo juntos e conquistamos todos os objetivos que nos são propostos e melhoramos a nossa vida e nomeadamente dos nossos familiares e Amigos.
+Sei que muitas pessoas com a Azáfama da vida esquece as datas, prazos e horas, por isso eu como sou metódica 🙈😅 acabo por tomar a iniciativa de relembrar a todos.
+Mais uma vez, muito Obrigada pelas tuas lindas palavras, quem humildemente louva e reconhece é louvado.
+Deus te abençoe Sempre.
+😉👍🏻😘
+
+María, [2026.12.12 17:08]
+De acordo com a imagem a recompensa pela promoção a agente de nível 1 é de 120 USDT mas antes de fazeres o pedido deves confirmar que cumpres todos os requisitos para a promoção
+
+TIMI--NO.08, [2026.12.12 17:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 17:08]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+Flor, [2026.12.12 17:10]
+Vi que a recompensa pela promoção a agente júnior é de 80 USDT Então primeiro é necessário cumprir os requisitos para se tornar agente júnior e depois continuar a desenvolver a equipa para alcançar o nível 1?
+
+Sol, [2026.12.12 17:11]
+Que pena não teremos sua live ,mas fico feliz por vc aí evoluindo 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d17ce8f38d000e83161e77217abd06e2b66632608bde00c9fb6357b1bca451b7.png)
+[Contexto 2](../../assets/originals/3d653191e0f0c9946c2add1a10a1974d6ab93fd5b6830569348534bf8534a2b9.png)
+[Contexto 3](../../assets/originals/dd295155e50f358cf4340f9413c0f467ff24f52d43637bd26cac5229497dc41d.png)
+[Contexto 4](../../assets/originals/185e7ce29fc60159777ee85356cc21be12acc5779fe29062cfafcb8de511e3d4.png)
+[Contexto 5](../../assets/originals/2b22830cc213f8df425c4c447a122cabacadac468e3e3d46da1215043b4fcbd4.png)
+[Contexto 6](../../assets/originals/75de431a3dc86b0c7f98536986c630ef8ebc92f648c8510ae4ab053a4d613c8d.png)
+[Contexto 7](../../assets/originals/9c3ff78fe8ed1affb6745d324732c410664304a5a691969fb2fb30e3467cad3a.png)
+[Contexto 8](../../assets/originals/7ff75539e241c820634fc69a8d8d10c074788960c2a07644f74279f8fee49ccc.png)
+
