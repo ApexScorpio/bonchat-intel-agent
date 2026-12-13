@@ -883,3 +883,99 @@ seven, [2026.12.12 21:47]
 amanhã já há recompensas.aguardem
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/9eb994d67129b5e0fe21c3b34999c033aae8f4a5ea7482a34b7f1887d987ef4d.png)
+
+```text
+Lana, [2026.12.12 21:44]
+🤣
+
+Tiago, [2026.12.12 21:44]
+😅
+
+Aline, [2026.12.12 21:44]
+Pois...
+
+maria quintinhas, [2026.12.12 21:46]
+o theodore esta cansado foi dormir fes ele muito bem
+
+seven, [2026.12.12 21:46]
+boa noite a todos.ate amanhã
+
+Guilherme, [2026.12.12 21:47]
+boa noite
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/b66b3f44c8b3feee3fece5871ed4212438fd1a390063d1cc416edbfc944a5514.png)
+
+```text
+Oliveira, [2026.12.12 21:43]
+Boa noite
+
+barata, [2026.12.12 21:43]
+Eu aos 67 anos e continuar a aprender ! Crescer e conquistar um futuro + confortável 🥰🥰🥰🙏🙏
+
+Lana, [2026.12.12 21:43]
+👍
+
+seven, [2026.12.12 21:43]
+eu tenho sorte não compro bacalhau ninguém gosta
+
+Lana, [2026.12.12 21:44]
+🤣
+
+Tiago, [2026.12.12 21:44]
+😅
+
+Aline, [2026.12.12 21:44]
+Pois...
+
+maria quintinhas, [2026.12.12 21:46]
+o theodore esta cansado foi dormir fes ele muito bem
+
+seven, [2026.12.12 21:46]
+boa noite a todos.ate amanhã
+
+Guilherme, [2026.12.12 21:47]
+boa noite
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/f4c1c03be6bc8e71c92cb338fd85562d07e885280595b5520bfc749c7aed2eb2.png)
+
+```text
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.12 21:42]
+o meu objetivo está semana é poder comprar o Bacalhau 🤣🤣🤣🤣🤣 que está a preço de ouro
+
+maria quintinhas, [2026.12.12 21:43]
+😂😂😂😂😂
+
+Oliveira, [2026.12.12 21:43]
+Boa noite
+
+barata, [2026.12.12 21:43]
+Eu aos 67 anos e continuar a aprender ! Crescer e conquistar um futuro + confortável 🥰🥰🥰🙏🙏
+
+Lana, [2026.12.12 21:43]
+👍
+
+seven, [2026.12.12 21:43]
+eu tenho sorte não compro bacalhau ninguém gosta
+
+Lana, [2026.12.12 21:44]
+🤣
+```
+
