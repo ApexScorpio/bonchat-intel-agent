@@ -4386,3 +4386,94 @@ Bia, [2026.12.12 12:34]
 [ Foto ]
 ```
 
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/77556043914a620c9cb6a2152e7fea48a1b7f1df23c36226fc8efd02d1daef7d.png)
+
+```text
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Margarida, [2026.12.12 12:32]
+[ Foto ]
+```
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/67ad92815f6911a6188208763fbe298639578b1ede1fbc30144c19a016590d88.png)
+
+```text
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Margarida, [2026.12.12 12:32]
+[ Foto ]
+```
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/019810d6860819ce7a16e0dc0e5bebdbc2d50106794b5545fb2d38baa73d21a2.png)
+
+```text
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+```
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/8517e024243846d7dadb1e5627829e225e7fc8b9e0b4e422367cfc84e59b56df.png)
+
+```text
+Carlos, [2026.12.12 12:29]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+```
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/8749a7c564e947c04e997cb3036b72d10e22258752bdbc481e2fac3478b533e8.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:29]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+```
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/fcfc9d347b49fdd64c187a081360d41cbdca63d397edeb61cca7232967c1a238.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:29]
+[ Foto ]
+```
+
