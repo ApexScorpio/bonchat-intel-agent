@@ -3458,3 +3458,99 @@ lopes, [2026.12.12 15:24]
 fiz assim
 ```
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/3b50576a92a467888176aad948207a8c75bb07d37bb7d8b74b9ef971937d4d73.png)
+
+```text
+lopes, [2026.12.12 15:20]
+[ Foto ]
+
+Vailavai, [2026.12.12 15:20]
+ok entao ja deve estar na tua carteira timi mall
+
+lopes, [2026.12.12 15:21]
+como sei se está correto agora estou a ficar preocupado
+
+Vailavai, [2026.12.12 15:21]
+tem calma
+
+lopes, [2026.12.12 15:22]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/d071ce75205cade1012bd6a57ec2dead1738f9ddcb5dbd117e30e444f0892477.png)
+
+```text
+lopes, [2026.12.12 15:20]
+[ Foto ]
+
+Vailavai, [2026.12.12 15:20]
+ok entao ja deve estar na tua carteira timi mall
+
+lopes, [2026.12.12 15:21]
+como sei se está correto agora estou a ficar preocupado
+
+Vailavai, [2026.12.12 15:21]
+tem calma
+
+lopes, [2026.12.12 15:22]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/62b3c2c7ab101d18f9fb0d187a61ca171a1b0e0dea6657a76db110457ed69b8b.png)
+
+```text
+Vailavai, [2026.12.12 15:19]
+[ Foto ]
+
+lopes, [2026.12.12 15:20]
+ja saiu da conta
+
+lopes, [2026.12.12 15:20]
+o mail que recebi foi este
+
+lopes, [2026.12.12 15:20]
+[ Foto ]
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/184c2d0024c9d77322e9c3acfec228d0bfa4b72a8414a0c3693d7f70e8787162.png)
+
+```text
+Vailavai, [2026.12.12 15:19]
+[ Foto ]
+
+lopes, [2026.12.12 15:20]
+ja saiu da conta
+
+lopes, [2026.12.12 15:20]
+o mail que recebi foi este
+
+lopes, [2026.12.12 15:20]
+[ Foto ]
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/529da97a02f86258b50ea8428592f4c74d7f8187c0dcf2446c6a87785b2067ab.png)
+
+```text
+Vailavai, [2026.12.12 15:17]
+fizeste bem, mas recebestes os cod de autorizares e de reconhacimento do email
+
+lopes, [2026.12.12 15:18]
+vou ver no mail espera
+
+Vailavai, [2026.12.12 15:18]
+ja verificasye que o dinheiro saiu da conta
+
+Vailavai, [2026.12.12 15:19]
+[ Foto ]
+```
+

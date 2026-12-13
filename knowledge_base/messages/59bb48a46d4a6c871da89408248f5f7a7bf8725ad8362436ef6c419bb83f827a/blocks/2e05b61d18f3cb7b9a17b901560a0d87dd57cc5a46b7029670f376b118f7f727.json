@@ -1,0 +1,61 @@
+{
+  "raw_text": "Vailavai, [2026.12.12 15:19]\r\n[ Foto ]\r\n\r\nlopes, [2026.12.12 15:20]\r\nja saiu da conta\r\n\r\nlopes, [2026.12.12 15:20]\r\no mail que recebi foi este\r\n\r\nlopes, [2026.12.12 15:20]\r\n[ Foto ]",
+  "raw_sha256": "a8a1072c6966345ee79bff750eb6375c22d80cef57c2c5da5ae432a7d00f1d0b",
+  "native_headers": [
+    {
+      "author": "Vailavai",
+      "date": "2026-12-12",
+      "time": "15:19",
+      "offset": 0
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:20",
+      "offset": 42
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:20",
+      "offset": 89
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:20",
+      "offset": 146
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    680,
+    179
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:59:32.544591",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.1141135999932885,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "6c4bde6352a18f16282fde9a90d6ffd8d0f33deb071514ea8b34c8d45a380456",
+    "after_sha256": "6c4bde6352a18f16282fde9a90d6ffd8d0f33deb071514ea8b34c8d45a380456"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "86d901c35c7431689ee81034182a76f3c49378e5c5054861368a0cfe872dd21f",
+  "block_id": "2e05b61d18f3cb7b9a17b901560a0d87dd57cc5a46b7029670f376b118f7f727",
+  "original_sha256": "184c2d0024c9d77322e9c3acfec228d0bfa4b72a8414a0c3693d7f70e8787162",
+  "context_image": "knowledge_base/assets/originals/184c2d0024c9d77322e9c3acfec228d0bfa4b72a8414a0c3693d7f70e8787162.png",
+  "context_image_kind": "conversation_screenshot"
+}
