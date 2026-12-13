@@ -316,3 +316,81 @@ Osvaldo Neto, [2026.12.12 17:10]
 [ Vídeo ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/fa8fcef0799cdac1deb926ac7dbb7c795f94e97b49ad7736b7c83be7a6c39a27.png)
+
+```text
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/832eb4d4681061f1a943748118af96616bdb6abe617ba114c8d969d4de48688a.png)
+
+```text
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/3aad51001caf9bcd34176a054a3ae9183938b10365a19093871f93abbe21beaf.png)
+
+```text
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/ce0a6496314a5ac59f05a696526831c249bff7ed8e1d5b9524499a01e01a363f.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/0739ebb6855839d510e22dc4bcfca202aecc18db27beffdbb0a7d3fd65300c58.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+```
+
