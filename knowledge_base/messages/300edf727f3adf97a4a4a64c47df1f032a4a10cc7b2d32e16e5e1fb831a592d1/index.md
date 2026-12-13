@@ -55,3 +55,96 @@ O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
 Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
 ```
 
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/3e35c7187e1872d0db4726711afef3214d1bce38fdc0ec19b4791fc9b4e5eb9f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 23:08]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/b87b210f80ebdd1c9cb7d50d7fa6ebfad282d22016f2e3ee5901157ef02df39a.png)
+
+```text
+juliana, [2026.12.12 22:53]
+👏👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Vídeo ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/be2c364380fe1d1b6b2db00885431c2f1ae1b8afc0dce7ddbcd3e017c56689a5.png)
+
+```text
+Maria, [2026.12.12 22:51]
+[ Foto ]
+
+juliana, [2026.12.12 22:53]
+👏👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/82d802daa64291e57944bc3a1a84ae29ad36f6db294f323590abbef2b19c5a4e.png)
+
+```text
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+mais um a render.
+
+Maria, [2026.12.12 22:51]
+[ Foto ]
+
+juliana, [2026.12.12 22:53]
+👏👏👏👏👏👏
+```
+
