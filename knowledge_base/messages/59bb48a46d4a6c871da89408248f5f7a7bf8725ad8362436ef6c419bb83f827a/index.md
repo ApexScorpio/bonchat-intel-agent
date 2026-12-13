@@ -642,3 +642,84 @@ TIMI Mall — Administrador, [2026.12.12 21:09]
 Por isso, agora podes depositar os fundos na tua conta; amanhã será muito mais fácil comprar os produtos com benefícios.
 ```
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a189d6255851d5e326b5a90ebae399d4f03ca0696bdca73bbedab4c73dfa3b34.png)
+
+```text
+Hugo T., [2026.12.12 20:59]
+muita gente investir
+
+Casimira, [2026.12.12 20:59]
+Também estou muito triste: quando depositei 1200 USDC, já não consegui comprar.
+
+Hugo T., [2026.12.12 21:00]
+agora só amanhã ao 12:00
+
+Diogo, [2026.12.12 21:04]
+Eu já estava a pensar comprar hoje, mas só quando terminei o carregamento é que descobri que as vagas já se tinham esgotado.
+
+Sofia, [2026.12.12 21:05]
+Desta vez foi realmente uma pena, mas é preciso preparar tudo com antecedência.
+
+TIMI Mall — Administrador, [2026.12.12 21:06]
+Por favor, não fiques triste. Agora deposita fundos suficientes na tua conta da loja TIMI e acompanha as informações do grupo; amanhã ao meio-dia, às 12h00, poderás continuar a participar na compra.
+
+Diogo, [2026.12.12 21:06]
+Estou mesmo arrependido agora. Se soubesse, tinha preparado e carregado a conta TIMI MALL logo esta manhã.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/6a1952a9c7b2f4333a2be0501b7ec50cc53da755004cd4199636f46d91963f05.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:45]
+Agora já podes preparar fundos suficientes para participares na compra amanhã ao meio-dia, às 12h00. Como há apenas 400 vagas por dia — 200 ao meio-dia e 200 à noite —, quando as vagas esgotarem, é preciso esperar pela ronda seguinte. Esperamos que todos se avisem uns aos outros.
+
+Antonio Cordeiro, [2026.12.12 20:48]
+Hoje já fechou o investimento dos 600?
+
+TIMI Mall — Administrador, [2026.12.12 20:48]
+Sim. Podes preparar fundos suficientes para participares na compra amanhã ao meio-dia, às 12h00.
+
+Doroteia, [2026.12.12 20:57]
+Porque é que as vagas de hoje terminaram tão depressa? Quando estava a voltar do trabalho, cliquei para comprar e descobri que já tinha acabado. Estou muito triste.
+
+Hugo T., [2026.12.12 20:59]
+muita gente investir
+
+Casimira, [2026.12.12 20:59]
+Também estou muito triste: quando depositei 1200 USDC, já não consegui comprar.
+
+Hugo T., [2026.12.12 21:00]
+agora só amanhã ao 12:00
+
+Diogo, [2026.12.12 21:04]
+Eu já estava a pensar comprar hoje, mas só quando terminei o carregamento é que descobri que as vagas já se tinham esgotado.
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/6a6ef0160aad9fec31ba154af14074085ce57c2a36aeb7dac294e98252debcea.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:36]
+Enquanto líder de equipa, podes ajudar todos a preparar os fundos com antecedência; quando o período de compra começar, será mais fácil para todos conseguirem comprar os produtos com benefícios.
+
+Lillian, [2026.12.12 20:38]
+Carrega o dinheiro na conta TIMI MALL. Amanhã, ao meio-dia (12h00), é só aproveitar e comprar. 😊
+
+TIMI Mall — Administrador, [2026.12.12 20:45]
+Agora já podes preparar fundos suficientes para participares na compra amanhã ao meio-dia, às 12h00. Como há apenas 400 vagas por dia — 200 ao meio-dia e 200 à noite —, quando as vagas esgotarem, é preciso esperar pela ronda seguinte. Esperamos que todos se avisem uns aos outros.
+
+Antonio Cordeiro, [2026.12.12 20:48]
+Hoje já fechou o investimento dos 600?
+
+TIMI Mall — Administrador, [2026.12.12 20:48]
+Sim. Podes preparar fundos suficientes para participares na compra amanhã ao meio-dia, às 12h00.
+
+Doroteia, [2026.12.12 20:57]
+Porque é que as vagas de hoje terminaram tão depressa? Quando estava a voltar do trabalho, cliquei para comprar e descobri que já tinha acabado. Estou muito triste.
+```
+
