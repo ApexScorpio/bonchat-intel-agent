@@ -1,0 +1,73 @@
+{
+  "raw_text": "José Gonçalves, [2026.12.12 20:21]\r\n[ Foto ]\r\n\r\nmiss, [2026.12.12 20:21]\r\nPorque é que já não é possível comprar? Só agora consegui arranjar tempo para fazer a compra mas reparei que já não está disponível\r\n\r\nIsadora, [2026.12.12 20:21]\r\nTambém me aconteceu o mesmo: não consigo concluir a compra.\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:22]\r\nAtenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:22]\r\nAtenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.\r\n\r\nmiss, [2026.12.12 20:23]\r\n[ Foto ]",
+  "raw_sha256": "0f225600429b8b03b4a21dec78746bb95b79728a5816fb4c7e2ce1452e448e75",
+  "native_headers": [
+    {
+      "author": "José Gonçalves",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 48
+    },
+    {
+      "author": "Isadora",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 209
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:22",
+      "offset": 301
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:22",
+      "offset": 481
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-12",
+      "time": "20:23",
+      "offset": 661
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    712,
+    290
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:13:05.554297",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.838270499836653,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "f4d3180678935cff6fc8a274d283c754a49ece9122330083df9afcbd39165b57",
+    "after_sha256": "f4d3180678935cff6fc8a274d283c754a49ece9122330083df9afcbd39165b57"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "314fbde16ac524d7c3d87e222c3d187a169765967bf6d3d0f0ea1c01568fedbc",
+  "block_id": "68ad86b993f86518faad84b4459f2f985ed70b2b1fddcecca26e34c92eb5d065",
+  "original_sha256": "8f224fafa9111ed74cbd04da982af7fdedce1dd6a88e66009378017e39f56b69",
+  "context_image": "knowledge_base/assets/originals/8f224fafa9111ed74cbd04da982af7fdedce1dd6a88e66009378017e39f56b69.png",
+  "context_image_kind": "conversation_screenshot"
+}

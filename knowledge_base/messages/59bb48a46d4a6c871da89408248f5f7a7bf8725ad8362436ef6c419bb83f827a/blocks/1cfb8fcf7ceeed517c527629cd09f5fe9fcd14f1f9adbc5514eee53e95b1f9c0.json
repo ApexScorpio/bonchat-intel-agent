@@ -1,0 +1,61 @@
+{
+  "raw_text": "José Gonçalves, [2026.12.12 20:21]\r\n[ Foto ]\r\n\r\nmiss, [2026.12.12 20:21]\r\nPorque é que já não é possível comprar? Só agora consegui arranjar tempo para fazer a compra mas reparei que já não está disponível\r\n\r\nIsadora, [2026.12.12 20:21]\r\nTambém me aconteceu o mesmo: não consigo concluir a compra.\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:22]\r\nAtenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.",
+  "raw_sha256": "409edcae10aef114b7f5d3e78c240023d40dab6e41d54be4c7a203a1f4426256",
+  "native_headers": [
+    {
+      "author": "José Gonçalves",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 48
+    },
+    {
+      "author": "Isadora",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 209
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:22",
+      "offset": 301
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    712,
+    590
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:13:24.722049",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.337819500127807,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "67b6f91301e322250fdb252a4fe8b603c4c46162d7abfce03add82c0d07c9ead",
+    "after_sha256": "67b6f91301e322250fdb252a4fe8b603c4c46162d7abfce03add82c0d07c9ead"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "6296b153995dfa65361c4d226de12ad5eeccc0ffc38a9339df7906e99f3b27ea",
+  "block_id": "1cfb8fcf7ceeed517c527629cd09f5fe9fcd14f1f9adbc5514eee53e95b1f9c0",
+  "original_sha256": "9064c7736d9b0a61c3399eae75ab1fb96e050452e4c1b19206b030047c2e7f25",
+  "context_image": "knowledge_base/assets/originals/9064c7736d9b0a61c3399eae75ab1fb96e050452e4c1b19206b030047c2e7f25.png",
+  "context_image_kind": "conversation_screenshot"
+}

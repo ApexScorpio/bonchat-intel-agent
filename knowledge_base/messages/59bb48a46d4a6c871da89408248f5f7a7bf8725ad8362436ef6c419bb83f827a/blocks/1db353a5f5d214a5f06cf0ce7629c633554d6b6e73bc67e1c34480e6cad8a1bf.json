@@ -1,0 +1,61 @@
+{
+  "raw_text": "anna, [2026.12.12 20:18]\r\n[ Foto ]\r\n\r\nBenvinda, [2026.12.12 20:21]\r\nPreciso de ajuda: quando introduzo a palavra-passe de transação, a operação não é concluída.\r\n\r\nJosé Gonçalves, [2026.12.12 20:21]\r\nOlá. Acabei de concluir a compra de 3 pares de sapatos de ciclismo, em que investi 1800 USDT. Está previsto, que ao fim de 15 dias, venha a ter um rendimento de 624,3 USDT. Esta possibilidade de investimento é por tempo limitado e está disponível desde ontem, na TIMI MALL, até ao próximo dia 15 de dezembro. É uma rendibilidade fantástica que recomento a todos para aproveitarem.\r\n\r\nJosé Gonçalves, [2026.12.12 20:21]\r\n[ Foto ]",
+  "raw_sha256": "b553598d81d72bdebca4f9dbde7e62a930800e92bfb86c7722a5601eddb7f30d",
+  "native_headers": [
+    {
+      "author": "anna",
+      "date": "2026-12-12",
+      "time": "20:18",
+      "offset": 0
+    },
+    {
+      "author": "Benvinda",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 38
+    },
+    {
+      "author": "José Gonçalves",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 164
+    },
+    {
+      "author": "José Gonçalves",
+      "date": "2026-12-12",
+      "time": "20:21",
+      "offset": 584
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    723,
+    518
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:14:02.023961",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.569609200116247,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "2444231cf4b2b2923601cb0be88ddf6a57ee1ad786386925bd691e0791fcc629",
+    "after_sha256": "2444231cf4b2b2923601cb0be88ddf6a57ee1ad786386925bd691e0791fcc629"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "b83528e79a72934c6afd5e1080418b2a60c6513292c6ed4d063d5a50ef32fbb0",
+  "block_id": "1db353a5f5d214a5f06cf0ce7629c633554d6b6e73bc67e1c34480e6cad8a1bf",
+  "original_sha256": "cb950454e99942a2f05c9b199f2c3c9301a7529b619c7606982b6842a0584b68",
+  "context_image": "knowledge_base/assets/originals/cb950454e99942a2f05c9b199f2c3c9301a7529b619c7606982b6842a0584b68.png",
+  "context_image_kind": "conversation_screenshot"
+}

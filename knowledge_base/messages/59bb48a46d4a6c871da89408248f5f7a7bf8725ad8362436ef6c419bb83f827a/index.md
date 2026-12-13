@@ -993,3 +993,78 @@ miss, [2026.12.12 20:23]
 [ Foto ]
 ```
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/8f224fafa9111ed74cbd04da982af7fdedce1dd6a88e66009378017e39f56b69.png)
+
+```text
+José Gonçalves, [2026.12.12 20:21]
+[ Foto ]
+
+miss, [2026.12.12 20:21]
+Porque é que já não é possível comprar? Só agora consegui arranjar tempo para fazer a compra mas reparei que já não está disponível
+
+Isadora, [2026.12.12 20:21]
+Também me aconteceu o mesmo: não consigo concluir a compra.
+
+TIMI Mall — Administrador, [2026.12.12 20:22]
+Atenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.
+
+TIMI Mall — Administrador, [2026.12.12 20:22]
+Atenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.
+
+miss, [2026.12.12 20:23]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/9064c7736d9b0a61c3399eae75ab1fb96e050452e4c1b19206b030047c2e7f25.png)
+
+```text
+José Gonçalves, [2026.12.12 20:21]
+[ Foto ]
+
+miss, [2026.12.12 20:21]
+Porque é que já não é possível comprar? Só agora consegui arranjar tempo para fazer a compra mas reparei que já não está disponível
+
+Isadora, [2026.12.12 20:21]
+Também me aconteceu o mesmo: não consigo concluir a compra.
+
+TIMI Mall — Administrador, [2026.12.12 20:22]
+Atenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/86bec55e1af90ebc225ec03942c61e5bfdb5eb2f1079936e22715d770ed7aaca.png)
+
+```text
+Benvinda, [2026.12.12 20:21]
+Preciso de ajuda: quando introduzo a palavra-passe de transação, a operação não é concluída.
+
+José Gonçalves, [2026.12.12 20:21]
+Olá. Acabei de concluir a compra de 3 pares de sapatos de ciclismo, em que investi 1800 USDT. Está previsto, que ao fim de 15 dias, venha a ter um rendimento de 624,3 USDT. Esta possibilidade de investimento é por tempo limitado e está disponível desde ontem, na TIMI MALL, até ao próximo dia 15 de dezembro. É uma rendibilidade fantástica que recomento a todos para aproveitarem.
+
+José Gonçalves, [2026.12.12 20:21]
+[ Foto ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/cb950454e99942a2f05c9b199f2c3c9301a7529b619c7606982b6842a0584b68.png)
+
+```text
+anna, [2026.12.12 20:18]
+[ Foto ]
+
+Benvinda, [2026.12.12 20:21]
+Preciso de ajuda: quando introduzo a palavra-passe de transação, a operação não é concluída.
+
+José Gonçalves, [2026.12.12 20:21]
+Olá. Acabei de concluir a compra de 3 pares de sapatos de ciclismo, em que investi 1800 USDT. Está previsto, que ao fim de 15 dias, venha a ter um rendimento de 624,3 USDT. Esta possibilidade de investimento é por tempo limitado e está disponível desde ontem, na TIMI MALL, até ao próximo dia 15 de dezembro. É uma rendibilidade fantástica que recomento a todos para aproveitarem.
+
+José Gonçalves, [2026.12.12 20:21]
+[ Foto ]
+```
+
