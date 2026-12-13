@@ -4363,3 +4363,93 @@ Alis, [2026.12.12 21:18]
 Um carro
 ```
 
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/b7f26ede6ab99f3718b3e7955f302a83ab6316238d26b018b8c66fad043c4d95.png)
+
+```text
+Theodore, [2026.12.12 21:15]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.12 21:15]
+[ Foto ]
+
+Theodore, [2026.12.12 21:16]
+A seguir, vamos falar sobre o futuro.
+
+Theodore, [2026.12.12 21:16]
+Se tiveres um mês, qual é o objetivo que mais gostarias de cumprir?
+
+Theodore, [2026.12.12 21:17]
+É comprar um iPhone 18, ou um carro, ou comprar as tuas joias de ouro preferidas, ou tens um objetivo ainda maior?
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/0dcf2a338e47c8efd52c2e8193b5d3fcc906ff2b6a4432f37af2798914ce16d3.png)
+
+```text
+Theodore, [2026.12.12 21:14]
+Como responsável da equipa, o que tenho de fazer não é apenas dizer-vos que recompensas existem, mas também ajudar os membros a compreender as condições concretas, a forma de as cumprir e os requisitos associados.
+
+Theodore, [2026.12.12 21:15]
+Espero que cada parceiro crie um bom hábito: antes de participar em qualquer atividade de recompensa, conhecer primeiro as regras, definir um plano de acordo com a sua situação real, não seguir a multidão cegamente e não assumir investimentos além das suas capacidades apenas por causa das recompensas.
+
+Theodore, [2026.12.12 21:15]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.12 21:15]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/dd422977733421842788dbe80f765f21a807a11384d964f41dc549dfae3bf864.png)
+
+```text
+Theodore, [2026.12.12 21:13]
+Quando cumprimos um objetivo, melhoramos as nossas capacidades ou ajudamos os novos membros a resolver problemas, tudo isto são progressos que merecem ser reconhecidos.
+
+Theodore, [2026.12.12 21:14]
+A equipa tem diferentes planos de recompensa, e cada recompensa tem as suas próprias condições de participação e regras.
+
+Theodore, [2026.12.12 21:14]
+Como responsável da equipa, o que tenho de fazer não é apenas dizer-vos que recompensas existem, mas também ajudar os membros a compreender as condições concretas, a forma de as cumprir e os requisitos associados.
+
+Theodore, [2026.12.12 21:15]
+Espero que cada parceiro crie um bom hábito: antes de participar em qualquer atividade de recompensa, conhecer primeiro as regras, definir um plano de acordo com a sua situação real, não seguir a multidão cegamente e não assumir investimentos além das suas capacidades apenas por causa das recompensas.
+
+Theodore, [2026.12.12 21:15]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.12 21:15]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/98c8ccdd85e3903d18f3313473ef5ed34947b2cfaca581fc14d452fc0e0d6c56.png)
+
+```text
+Theodore, [2026.12.12 21:12]
+O significado de uma recompensa não é apenas receber um presente; mais importante ainda é fazer-nos ver que o nosso esforço deu resultados.
+
+Theodore, [2026.12.12 21:13]
+Por isso, todos devem vir ativamente ter comigo para definir objetivos.
+
+Theodore, [2026.12.12 21:13]
+Podes dizer-me diretamente o que queres, e depois eu ajudo-te a definir objetivos e ajudo-te a cumpri-los juntos.
+
+Theodore, [2026.12.12 21:13]
+Quando cumprimos um objetivo, melhoramos as nossas capacidades ou ajudamos os novos membros a resolver problemas, tudo isto são progressos que merecem ser reconhecidos.
+
+Theodore, [2026.12.12 21:14]
+A equipa tem diferentes planos de recompensa, e cada recompensa tem as suas próprias condições de participação e regras.
+
+Theodore, [2026.12.12 21:14]
+Como responsável da equipa, o que tenho de fazer não é apenas dizer-vos que recompensas existem, mas também ajudar os membros a compreender as condições concretas, a forma de as cumprir e os requisitos associados.
+
+Theodore, [2026.12.12 21:15]
+Espero que cada parceiro crie um bom hábito: antes de participar em qualquer atividade de recompensa, conhecer primeiro as regras, definir um plano de acordo com a sua situação real, não seguir a multidão cegamente e não assumir investimentos além das suas capacidades apenas por causa das recompensas.
+```
+
