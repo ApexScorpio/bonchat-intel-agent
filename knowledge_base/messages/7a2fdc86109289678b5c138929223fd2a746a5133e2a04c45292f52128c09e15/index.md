@@ -5954,3 +5954,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5634a4b743758acd6ed277673600aa78ca646e5ce49fc52f7fb3e7bdcf3aeb34.png)
 [Contexto 8](../../assets/originals/b2e97640b30cd733f36f70331ceb19d44bbed18d83178b95b14913fd889dad81.png)
 
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/c992e9741cfc5d2ac62b7d01f1e1249861a9018c5987b28981e1f734d6a14d72.png)
+
+```text
+Maria Rego, [2026.12.12 16:08]
+não
+
+Araújo, [2026.12.12 16:08]
+não é fácil
+
+Gustavo Gomes, [2026.12.12 16:08]
+difícil conseguir
+
+Pires, [2026.12.12 16:08]
+Não é fácil mas é possível
+
+Ana Cunha, [2026.12.12 16:08]
+É muito difícil
+
+santos, [2026.12.12 16:08]
+não
+
+Cristiane, [2026.12.12 16:08]
+Nenhum
+
+costa, [2026.12.12 16:08]
+Não
+
+K Ferreira, [2026.12.12 16:08]
+Difícil mesmo
+
+steve, [2026.12.12 16:08]
+não
+
+Iolanda Gomes, [2026.12.12 16:08]
+Não
+
+juh, [2026.12.12 16:08]
+só na TIMI
+
+Camila, [2026.12.12 16:08]
+Não
+
+Hugo T., [2026.12.12 16:08]
+patrão
+
+Dangelo, [2026.12.12 16:08]
+difícil
+
+Lu, [2026.12.12 16:08]
+não
+
+Patinhas, [2026.12.12 16:08]
+Não
+
+OLIM, [2026.12.12 16:08]
+1 ano salário  mínimo
+
+Maria, [2026.12.12 16:08]
+não é fácil
+
+Tavares, [2026.12.12 16:08]
+a dar pontapés na bola talvez
+
+Fernandes, [2026.12.12 16:08]
+ninguém
+
+Sol, [2026.12.12 16:08]
+penso ser difícil
+
+Sergio Santos, [2026.12.12 16:08]
+difícil
+
+Luciane, [2026.12.12 16:08]
+Não
+
+jorgefig, [2026.12.12 16:08]
+nao
+
+costa, [2026.12.12 16:08]
+N
+
+Scila, [2026.12.12 16:08]
+Não
+
+Julia903, [2026.12.12 16:08]
+Não
+
+Mary B., [2026.12.12 16:08]
+nenhum
+
+Neves, [2026.12.12 16:08]
+nao
+
+Arliany, [2026.12.12 16:08]
+não
+
+João Pereira, [2026.12.12 16:08]
+não
+
+vera, [2026.12.12 16:08]
+não
+
+Ncono, [2026.12.12 16:08]
+não
+
+costa, [2026.12.12 16:08]
+Não
+
+Filipe, [2026.12.12 16:08]
+não
+
+Vailavai, [2026.12.12 16:08]
+empresaris sim
+
+Nahara, [2026.12.12 16:08]
+não
+
+ekira, [2026.12.12 16:08]
+Não
+
+MarDa, [2026.12.12 16:08]
+nenhum
+
+costa, [2026.12.12 16:08]
+Não
+
+Nahara, [2026.12.12 16:08]
+não
+
+Gouveia, [2026.12.12 16:08]
+não
+
+Infinity, [2026.12.12 16:08]
+É uma triste realidade, mas em Portugal. Só 2%
+
+TIMI, [2026.12.12 16:08]
+Espero que todos não se limitem a entrar no grupo todos os dias para ver as mensagens, mas que consigam realmente reservar algum tempo para aprender e melhorar. Ao mesmo tempo, também podem aprender com estes parceiros excelentes e ajudar-se a ganhar mais recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2e97640b30cd733f36f70331ceb19d44bbed18d83178b95b14913fd889dad81.png)
+[Contexto 2](../../assets/originals/7738b608ea081bc3858c0b20ecdbc26140462e3c2ba1a387c9f5a592e0537504.png)
+[Contexto 3](../../assets/originals/d26875f0283743f87bb8fbda155faf25de5c6b01c8030c89b95380fb691aa844.png)
+[Contexto 4](../../assets/originals/0302d4ee488c01f2c8614623cb26b7ccc68492a52e504f49967fc1bb328ab703.png)
+[Contexto 5](../../assets/originals/9f2d55f13082dbe3aa8b224965651f18798a1abe9bfda32b4f561accb82b1c1a.png)
+[Contexto 6](../../assets/originals/edae9f637c3a975ca38b842bf9f435547f6ad5a01a6fa6b3ae0577d15fe90b90.png)
+[Contexto 7](../../assets/originals/003abfada40839463b4f50ee9701df669c5ec2cf3466c8a04f875a3178f5e63c.png)
+[Contexto 8](../../assets/originals/c992e9741cfc5d2ac62b7d01f1e1249861a9018c5987b28981e1f734d6a14d72.png)
+
