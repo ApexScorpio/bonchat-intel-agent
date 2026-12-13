@@ -5842,3 +5842,192 @@ Paulo Ramalho, [2026.12.12 21:09]
 dinheiro e uma viagem
 ```
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/f71d708e5a2dd91d20a178f76ec87c54b848b8b09050264d28e48d5be032d509.png)
+
+```text
+LenaMoreira, [2026.12.12 21:09]
+dinheiro
+
+Ana B. Coelho, [2026.12.12 21:09]
+Dinheiro
+
+Ludovino, [2026.12.12 21:09]
+Surpresa Especial
+
+Edgar, [2026.12.12 21:09]
+surpresa especial
+
+Suely Domingues, [2026.12.12 21:09]
+Em dinheiro
+
+maria quintinhas, [2026.12.12 21:09]
+o telemovel
+
+Alessandra, [2026.12.12 21:09]
+dinheiro
+
+Vânia, [2026.12.12 21:09]
+um telemóvel
+
+Rosamila, [2026.12.12 21:09]
+dinheiro
+
+Marco, [2026.12.12 21:09]
+recompensa em dinheiro
+
+Rosário Matoso, [2026.12.12 21:09]
+telemóvel
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/ae4f830dd9b43a9a943617fc894a414b24a80273fdcadde262bc1edb348774dd.png)
+
+```text
+Sandra sousa, [2026.12.12 21:09]
+dinheiro
+
+Jorgedias, [2026.12.12 21:09]
+dinheiro ou computador
+
+Carlos, [2026.12.12 21:09]
+surpresa
+
+Alis, [2026.12.12 21:09]
+surpresa especial
+
+Ilto, [2026.12.12 21:09]
+surpresa especial
+
+Miguel, [2026.12.12 21:09]
+$
+
+Da Silva, [2026.12.12 21:09]
+dinheiro
+
+LenaMoreira, [2026.12.12 21:09]
+dinheiro
+
+Ana B. Coelho, [2026.12.12 21:09]
+Dinheiro
+
+Ludovino, [2026.12.12 21:09]
+Surpresa Especial
+
+Edgar, [2026.12.12 21:09]
+surpresa especial
+
+Suely Domingues, [2026.12.12 21:09]
+Em dinheiro
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/f337aada4d01c6e5bc3c4bc1eaad686dc80fe2f5a799563f4dc07bf491eb7fec.png)
+
+```text
+Arsénia Brandão, [2026.12.12 21:09]
+dinheiro
+
+Carlos Sampaio, [2026.12.12 21:09]
+DINHEIROOOOO
+
+Max, [2026.12.12 21:09]
+dinheiro
+
+Patricia, [2026.12.12 21:09]
+Dinheiro
+
+Gustavo Gomes, [2026.12.12 21:09]
+uma T6
+
+Daisy, [2026.12.12 21:09]
+Viagem
+
+Sandra sousa, [2026.12.12 21:09]
+dinheiro
+
+Jorgedias, [2026.12.12 21:09]
+dinheiro ou computador
+
+Carlos, [2026.12.12 21:09]
+surpresa
+
+Alis, [2026.12.12 21:09]
+surpresa especial
+
+Ilto, [2026.12.12 21:09]
+surpresa especial
+
+Miguel, [2026.12.12 21:09]
+$
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/93a3b7cb2e00018f62495f60d0d1b724beb7d257770b31f40ea330a73e76a628.png)
+
+```text
+Theodore, [2026.12.12 21:08]
+[ Foto ]
+
+Theodore, [2026.12.12 21:08]
+Vou primeiro fazer-vos uma pergunta.
+
+Theodore, [2026.12.12 21:08]
+Se agora pudessem escolher uma recompensa, o que gostariam mais de receber? Uma recompensa em dinheiro, um telemóvel, uma oportunidade de viagem ou uma surpresa especial?
+
+Cátia, [2026.12.12 21:09]
+dinheiro
+
+Vanessa Cardoso, [2026.12.12 21:09]
+dinheiro
+
+Arsénia Brandão, [2026.12.12 21:09]
+dinheiro
+
+Carlos Sampaio, [2026.12.12 21:09]
+DINHEIROOOOO
+
+Max, [2026.12.12 21:09]
+dinheiro
+
+Patricia, [2026.12.12 21:09]
+Dinheiro
+
+Gustavo Gomes, [2026.12.12 21:09]
+uma T6
+
+Daisy, [2026.12.12 21:09]
+Viagem
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/5918a4b8b8e12e113926d68aa29e926183275072c0edf5363197fa4ce9a5b6dd.png)
+
+```text
+Theodore, [2026.12.12 21:08]
+[ Foto ]
+
+Theodore, [2026.12.12 21:08]
+Vou primeiro fazer-vos uma pergunta.
+
+Theodore, [2026.12.12 21:08]
+Se agora pudessem escolher uma recompensa, o que gostariam mais de receber? Uma recompensa em dinheiro, um telemóvel, uma oportunidade de viagem ou uma surpresa especial?
+
+Cátia, [2026.12.12 21:09]
+dinheiro
+
+Vanessa Cardoso, [2026.12.12 21:09]
+dinheiro
+
+Arsénia Brandão, [2026.12.12 21:09]
+dinheiro
+
+Carlos Sampaio, [2026.12.12 21:09]
+DINHEIROOOOO
+```
+
