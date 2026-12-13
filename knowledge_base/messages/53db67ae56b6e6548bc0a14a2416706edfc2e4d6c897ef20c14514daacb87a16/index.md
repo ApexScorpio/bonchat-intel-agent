@@ -9928,3 +9928,122 @@ TIMI, [2026.12.12 17:42]
 Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
 ```
 
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/b8d73d098d0fb6169d01bf8d1563900f69b101f0efe688092c72e6f451f92fd8.png)
+
+```text
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+
+Cipriano, [2026.12.12 17:32]
+Ao meio-dia não estava preparado com antecedência, mas agora já está tudo pronto! É só esperar que abra à noite para comprar logo 
+desta vez consigo comprar de certeza💪
+
+renato, [2026.12.12 17:37]
+[ Vídeo ]
+
+renato, [2026.12.12 17:37]
+Consegui o meu 1 parceiro hoje, obrigado a equipa TIMI
+
+TIMI, [2026.12.12 17:42]
+[ Vídeo ]
+```
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/69d4347ea0a7e82862a771e28275e74ad22f7cd0d1df4e7f6b642bf471f04752.png)
+
+```text
+Carlos, [2026.12.12 17:24]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+
+Cipriano, [2026.12.12 17:32]
+Ao meio-dia não estava preparado com antecedência, mas agora já está tudo pronto! É só esperar que abra à noite para comprar logo 
+desta vez consigo comprar de certeza💪
+
+renato, [2026.12.12 17:37]
+[ Vídeo ]
+```
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/e1bbd3859a326fd9b4f0121952971048ed18d077507827f9893ffe002987da15.png)
+
+```text
+Carlos, [2026.12.12 17:24]
+[ Foto ]
+
+Carlos, [2026.12.12 17:24]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+```
+
+## Bloco 359
+
+[Imagem de contexto](../../assets/originals/31d6e025944d3ce100500c3fe31e6bd2e1f765ed45710d3d17bb080f337fa9f8.png)
+
+```text
+Cátia, [2026.12.12 17:20]
+[ Foto ]
+
+Cátia, [2026.12.12 17:21]
+Agradeço ao meu convidante pela ajuda: após eu ter concluído a experiência com o dispositivo T4, emprestou-me 1.000 USDT para eu comprar o dispositivo T5, tornar-me parceiro TIMI e gerar rendimentos no TIMI.
+
+Carlos, [2026.12.12 17:24]
+[ Foto ]
+
+Carlos, [2026.12.12 17:24]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+```
+
+## Bloco 360
+
+[Imagem de contexto](../../assets/originals/d1ca711f0f1da8e2988463499a01b4aff03e804e1cc31511fce3d3c46183de34.png)
+
+```text
+Cátia, [2026.12.12 17:20]
+[ Foto ]
+
+Cátia, [2026.12.12 17:21]
+Agradeço ao meu convidante pela ajuda: após eu ter concluído a experiência com o dispositivo T4, emprestou-me 1.000 USDT para eu comprar o dispositivo T5, tornar-me parceiro TIMI e gerar rendimentos no TIMI.
+
+Carlos, [2026.12.12 17:24]
+[ Foto ]
+
+Carlos, [2026.12.12 17:24]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+```
+
