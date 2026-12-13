@@ -541,3 +541,107 @@ Tiago, [2026.12.12 22:06]
 A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/ca6c2628ad11f58227425f9068e4fcd87010a44e72d54357a42fa9f04009bf81.png)
+
+```text
+MORETTO, [2026.12.12 22:00]
+Ummmm....eu imaginei que pra ter o T5 vc ja tivesse que estar com uma euipe ja...
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Martfil, [2026.12.12 22:00]
+até antes das 00:00 ainda posso depositar na promoção ?
+
+Martfil, [2026.12.12 22:01]
+por favor quero saber
+
+Sílvia Diogo, [2026.12.12 22:02]
+sim até às 23h59 ainda pode convidar para participar na experiência
+
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/e53c3dfe300181ebb54f8038e30acf3c9b618c81c24663e799afd50f2704c225.png)
+
+```text
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+MORETTO, [2026.12.12 22:00]
+Ummmm....eu imaginei que pra ter o T5 vc ja tivesse que estar com uma euipe ja...
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Martfil, [2026.12.12 22:00]
+até antes das 00:00 ainda posso depositar na promoção ?
+
+Martfil, [2026.12.12 22:01]
+por favor quero saber
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/3abed7d742b96f95adc0026703c4b7c7c6a781ac11c7d1b89e0d5e904310e328.png)
+
+```text
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+MORETTO, [2026.12.12 22:00]
+Ummmm....eu imaginei que pra ter o T5 vc ja tivesse que estar com uma euipe ja...
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/eaeaf9f954380ea62927564d72079429f8fe65f8c51e0383014e8861d0766d11.png)
+
+```text
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
