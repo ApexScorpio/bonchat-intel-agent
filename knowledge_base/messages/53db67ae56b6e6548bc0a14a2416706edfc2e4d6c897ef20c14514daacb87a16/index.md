@@ -12479,3 +12479,90 @@ Josephine Finney, [2026.12.12 12:34]
 Porque é que não consigo fazer a compra?
 ```
 
+## Bloco 475
+
+[Imagem de contexto](../../assets/originals/7f3dd81cac6d3da363f7a5a42106e46682dce3136f789263b9085f640fece18a.png)
+
+```text
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+
+TIMI, [2026.12.12 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:31]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+```
+
+## Bloco 476
+
+[Imagem de contexto](../../assets/originals/e2abf15fecc589a43ad778647b80f753fb89edee56660f9cde133f7d783a33b4.png)
+
+```text
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+
+TIMI, [2026.12.12 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:31]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+```
+
+## Bloco 477
+
+[Imagem de contexto](../../assets/originals/4b867fe5888a08305fd3d28e35cca6590e1704371c015b86f6e0e5f778a77b55.png)
+
+```text
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+
+TIMI, [2026.12.12 12:31]
+[ Vídeo ]
+```
+
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/068fd77851e1ed52c93f6b35e57b2b7a9afda261641438848f2082fd97379434.png)
+
+```text
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+```
+
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/f06eda014fd7b94b56e58cfcccbfb7b0b16c3cfe60ad762d4f7f6ff63ded851e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+```
+
