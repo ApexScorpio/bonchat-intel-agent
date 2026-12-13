@@ -2102,3 +2102,107 @@ Hugo Valério Assistente, [2026.12.12 12:40]
 [ Foto ]
 ```
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/282df0c2d4ed4062096524792e96c7f0da0ec7b9cd27c07e59144ad4a4dc5b70.png)
+
+```text
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/28c125592287d7ca7bc3f56c4a58a69d19f2024bc383282d9d9f8f88e5230f79.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/4b17a057d62220932d2dac119bae13668aec061792a0e0d9152cc6676a311a6c.png)
+
+```text
+Pedro, [2026.12.12 12:33]
+hoje consegui comprar o novo equipamento TIMi Mall 👍💪
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/388aacd15a31b17fac7d5b7be09910ff683ebd1cad64b54b0312b58cc355fa16.png)
+
+```text
+Pedro, [2026.12.12 12:32]
+[ Foto ]
+
+Pedro, [2026.12.12 12:33]
+hoje consegui comprar o novo equipamento TIMi Mall 👍💪
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/7e310df004b712f6fda1ed49d9e7940ded6fedb8866c05671c2eac493a3a5441.png)
+
+```text
+Pedro, [2026.12.12 12:32]
+[ Foto ]
+
+Pedro, [2026.12.12 12:33]
+hoje consegui comprar o novo equipamento TIMi Mall 👍💪
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/8511712e7da2890165d5b5d3694b8cae0b601cccb18716312b3f2a581e4c1d44.png)
+
+```text
+TIMI, [2026.12.12 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:31]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+Pedro, [2026.12.12 12:32]
+[ Foto ]
+```
+
