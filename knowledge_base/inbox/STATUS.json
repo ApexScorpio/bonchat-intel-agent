@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T05:14:04.771402",
+  "at": "2026-12-13T05:15:09.675051",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -100,8 +100,8 @@
       "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
-      "frames": 49,
-      "native_blocks": 49,
+      "frames": 52,
+      "native_blocks": 52,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -160,11 +160,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 67,
-    "native_copy_seconds": 770.348,
+    "native_copy_calls": 70,
+    "native_copy_seconds": 802.832,
     "reused_frames": 2,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1820.875
+    "elapsed_seconds": 1885.781
   },
   "purpose": null,
   "scope_id": null,
@@ -1254,7 +1254,7 @@
     {
       "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
       "channel": "TIMI Mall",
-      "frames": 49,
+      "frames": 52,
       "captured_at": "2026-12-13T02:10:55.702009"
     }
   ],
