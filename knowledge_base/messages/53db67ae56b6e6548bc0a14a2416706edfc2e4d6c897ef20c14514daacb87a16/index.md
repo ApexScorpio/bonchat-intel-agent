@@ -9541,3 +9541,71 @@ Tarde:
 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
 ```
 
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/56050cd55b957b6897d873e929c9e8a2866728ecc5a5134b2af9d7fe9d1a7ace.png)
+
+```text
+Carlos, [2026.12.12 18:43]
+[ Foto ]
+
+Carlos, [2026.12.12 18:43]
+Os novos membros que se juntaram à equipa já têm as contas carregadas e estão prontos para começar a comprar assim que chegar a hora.
+
+Bob, [2026.12.12 18:46]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+```
+
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/544db0547a093d6c72c5189eb249bd1990ad59d85fc4ec3d3c96a4e8da56129f.png)
+
+```text
+Matilde, [2026.12.12 18:31]
+[ Foto ]
+
+Matilde, [2026.12.12 18:31]
+meu primeiro saque na TIMI MALL foi um sucesso
+
+Carlos, [2026.12.12 18:43]
+[ Foto ]
+
+Carlos, [2026.12.12 18:43]
+Os novos membros que se juntaram à equipa já têm as contas carregadas e estão prontos para começar a comprar assim que chegar a hora.
+```
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/724a9b0601b6ce832cf2057b04194f823871fa47155884fcd340ec6c6b9f146b.png)
+
+```text
+Matilde, [2026.12.12 18:31]
+[ Foto ]
+
+Matilde, [2026.12.12 18:31]
+meu primeiro saque na TIMI MALL foi um sucesso
+
+Carlos, [2026.12.12 18:43]
+[ Foto ]
+```
+
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/fcb22d1858b1c82df70af3690d90dab9649a6e954cadad83ef5034de1cbd3a3d.png)
+
+```text
+maria quintinhas, [2026.12.12 18:30]
+Hoje é o último dia da atividade de experiência de três dias por 100 dólares; faltam apenas algumas horas para o fim e, por agora, não voltará a abrir. Peço a todos que aproveitem o tempo, contactem atempadamente os membros já registados e interessados e os lembrem de conhecer esta última oportunidade de participação, para não perderem o prazo da atividade!
+
+Xinha, [2026.12.12 18:30]
+[ Arquivo : VID-20261212-WA0020.mp4 ]
+
+Matilde, [2026.12.12 18:31]
+[ Foto ]
+
+Matilde, [2026.12.12 18:31]
+meu primeiro saque na TIMI MALL foi um sucesso
+```
+

@@ -1,0 +1,55 @@
+{
+  "raw_text": "Matilde, [2026.12.12 18:31]\r\n[ Foto ]\r\n\r\nMatilde, [2026.12.12 18:31]\r\nmeu primeiro saque na TIMI MALL foi um sucesso\r\n\r\nCarlos, [2026.12.12 18:43]\r\n[ Foto ]",
+  "raw_sha256": "cb88dc6c21ae265c250a3a0d431e10d2f4573dc18bc0816cc1c94ed60cbcce1b",
+  "native_headers": [
+    {
+      "author": "Matilde",
+      "date": "2026-12-12",
+      "time": "18:31",
+      "offset": 0
+    },
+    {
+      "author": "Matilde",
+      "date": "2026-12-12",
+      "time": "18:31",
+      "offset": 41
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "18:43",
+      "offset": 120
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    674,
+    488
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:29:24.816226",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.628795600030571,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "465d3e828f546c081ccad9efdf8e7aff44f64d106228c30eec6df08afc742ed9",
+    "after_sha256": "465d3e828f546c081ccad9efdf8e7aff44f64d106228c30eec6df08afc742ed9"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "599ab5d2b7c4c46afe46c4bfeae657c531d03ddf2847b3e07a385d989b7209a4",
+  "block_id": "c3203eb2e8178b5224ebc320f3e00d597245cd897d08e1908d886d17b56a77b8",
+  "original_sha256": "724a9b0601b6ce832cf2057b04194f823871fa47155884fcd340ec6c6b9f146b",
+  "context_image": "knowledge_base/assets/originals/724a9b0601b6ce832cf2057b04194f823871fa47155884fcd340ec6c6b9f146b.png",
+  "context_image_kind": "conversation_screenshot"
+}
