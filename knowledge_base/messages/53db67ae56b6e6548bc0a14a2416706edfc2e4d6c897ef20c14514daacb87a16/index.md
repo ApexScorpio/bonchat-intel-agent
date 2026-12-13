@@ -6289,3 +6289,108 @@ Theodore, [2026.12.12 21:06]
 Antes de mais, quero lembrar a todos uma informação importante: a atividade de experiência T4 de três dias por 100 dólares entra hoje no último dia — faltam apenas algumas horas para terminar!
 ```
 
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/de01ed5f4b87c4a829052b9f4824efd6ef8378e6200d2c086fb98b84e18e4ba2.png)
+
+```text
+maria, [2026.12.12 21:05]
+boa noite
+
+joao pedro, [2026.12.12 21:05]
+boa noite
+
+barata, [2026.12.12 21:05]
+Em
+Portugual tá frio querido!!!kkk já já todos estariam cá
+
+Ediney007, [2026.12.12 21:05]
+eu amo o frio
+
+Tania Martins, [2026.12.12 21:05]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/70e3b27be601b06d79a75f856b1b721755977421187af6dcad414d07fb29c2d5.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:05]
+aqui na serra da estrela não se pode com o frio
+
+mimi, [2026.12.12 21:05]
+[ Foto ]
+
+maria, [2026.12.12 21:05]
+boa noite
+
+joao pedro, [2026.12.12 21:05]
+boa noite
+
+barata, [2026.12.12 21:05]
+Em
+Portugual tá frio querido!!!kkk já já todos estariam cá
+
+Ediney007, [2026.12.12 21:05]
+eu amo o frio
+
+Tania Martins, [2026.12.12 21:05]
+[ Foto ]
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/47fb2b5710afdc86da2de7ad285176fe102505f56f6fa4df0524585a56ed7e8d.png)
+
+```text
+Angela Sousa, [2026.12.12 21:04]
+[ Foto ]
+
+Tania Martins, [2026.12.12 21:05]
+ok
+
+Vanessa Cardoso, [2026.12.12 21:05]
+aqui na serra da estrela não se pode com o frio
+
+mimi, [2026.12.12 21:05]
+[ Foto ]
+
+maria, [2026.12.12 21:05]
+boa noite
+
+joao pedro, [2026.12.12 21:05]
+boa noite
+
+barata, [2026.12.12 21:05]
+Em
+Portugual tá frio querido!!!kkk já já todos estariam cá
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/030a0b0ed98f1a0254f44daeb153a652ea73d5a5000317bca5d15674082d5a19.png)
+
+```text
+mimi, [2026.12.12 21:04]
+[ Foto ]
+
+Theodore, [2026.12.12 21:04]
+Envia este GIF aos vossos membros L1 e às pessoas que vos convidaram, e depois partilhem a captura de ecrã no grupo.
+
+Antonio, [2026.12.12 21:04]
+Hey
+
+Angela Sousa, [2026.12.12 21:04]
+[ Foto ]
+
+Tania Martins, [2026.12.12 21:05]
+ok
+
+Vanessa Cardoso, [2026.12.12 21:05]
+aqui na serra da estrela não se pode com o frio
+
+mimi, [2026.12.12 21:05]
+[ Foto ]
+```
+
