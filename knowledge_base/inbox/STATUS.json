@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T04:27:43.917063",
+  "at": "2026-12-13T04:28:36.434236",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -104,18 +104,13 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c",
-      "frames": 5,
-      "native_blocks": 4,
+      "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+      "frames": 2,
+      "native_blocks": 2,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c/index.md",
-      "remote_commit": "c3e09df871d6bffd49ea26a2fe404e98b5d5d1bb"
+      "native_text_complete": false
     },
     "TIMI-68": {
       "complete": false,
@@ -161,11 +156,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 27,
-    "native_copy_seconds": 289.487,
+    "native_copy_calls": 28,
+    "native_copy_seconds": 299.893,
     "reused_frames": 1,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 644.844
+    "elapsed_seconds": 697.359
   },
   "purpose": null,
   "scope_id": null,
@@ -1245,6 +1240,12 @@
       "channel": "TIMI Mall",
       "frames": 25,
       "captured_at": "2026-12-13T02:10:55.702009"
+    },
+    {
+      "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:11:43.169427"
     }
   ],
   "latest_native_commit": "0b51c5a83e65fd1e4265313e112c71f63ff2685f"
