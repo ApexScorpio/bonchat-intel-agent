@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T14:53:16.825560",
+  "at": "2026-12-13T14:53:51.370732",
   "mode": "text_only",
   "shift": "DIA12_LOTES_SEM_CORTE_HORARIO",
   "target_date": "2026-12-12",
@@ -14,10 +14,10 @@
       "native_blocks": 182,
       "native_error_count": 0,
       "native_text_complete": false,
-      "draft_exported": true,
+      "draft_exported": false,
       "native_published": true,
       "archive": "knowledge_base/messages/06168c3e203d9e4b74ef94a9f26d84d68db494f4ebc6b007ac2acafe02336e85/index.md",
-      "remote_commit": "6af8e12edb6dfaae7c7658fdbdb5911a32b67100"
+      "remote_commit": "1f67debc07d8db643c3ddad2388be211605d15cf"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -162,7 +162,8 @@
     "6a81c0e9b25eec927b2dea57f81555154f3fd186865fd2ffb0c67fe1b3c892c2",
     "9c54644b0af93cb76227d1e87721b55aabcffa450f0af96a3a80b491ca6aaaab",
     "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
-    "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e"
+    "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+    "06168c3e203d9e4b74ef94a9f26d84d68db494f4ebc6b007ac2acafe02336e85"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -171,7 +172,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 479.172
+    "elapsed_seconds": 513.718
   },
   "purpose": null,
   "scope_id": null,
@@ -1265,12 +1266,6 @@
       "captured_at": "2026-12-13T02:18:13.207291"
     },
     {
-      "scan_key": "06168c3e203d9e4b74ef94a9f26d84d68db494f4ebc6b007ac2acafe02336e85",
-      "channel": "TIMI--NO.08",
-      "frames": 186,
-      "captured_at": "2026-12-13T02:18:13.207291"
-    },
-    {
       "scan_key": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
       "channel": "TIMI-68",
       "frames": 189,
@@ -1294,5 +1289,6 @@
       "frames": 215,
       "captured_at": "2026-12-13T02:50:32.890874"
     }
-  ]
+  ],
+  "latest_native_commit": "1f67debc07d8db643c3ddad2388be211605d15cf"
 }
