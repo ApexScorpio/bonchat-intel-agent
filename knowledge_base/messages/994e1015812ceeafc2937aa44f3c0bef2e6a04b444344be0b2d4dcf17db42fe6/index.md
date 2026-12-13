@@ -4996,3 +4996,84 @@ Aline, [2026.12.12 21:10]
 [ Foto ]
 ```
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/a233b1c02ec407cac50940b9e02df683b1ef7f6fb00bc32f957bb0343695929d.png)
+
+```text
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Ligia, [2026.12.12 21:10]
+surpresa especial
+
+pedro, [2026.12.12 21:10]
+Iphone
+
+Theodore, [2026.12.12 21:10]
+👍👍
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/fbd9f70b1ab9a19b3b4068913f18ad8bfc19c38f55065b4b5a20c10ee775c146.png)
+
+```text
+Andrei Marjineanu, [2026.12.12 21:10]
+dinheiro
+
+Miguel, [2026.12.12 21:10]
+Dinheiro
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Ligia, [2026.12.12 21:10]
+surpresa especial
+
+pedro, [2026.12.12 21:10]
+Iphone
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/698656b8154216f8cb1cf5f098d96c533df7c223599965d55e1e922a6054aeed.png)
+
+```text
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.12 21:10]
+dinheiro
+
+Miguel, [2026.12.12 21:10]
+Dinheiro
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/987f49987023e750c463ebf70df518244177bb97bd306bd30068ccd1ba9d219d.png)
+
+```text
+Denis Cabral, [2026.12.12 21:10]
+A recompensa em dinheiro "ti dá asas"
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.12 21:10]
+dinheiro
+
+Miguel, [2026.12.12 21:10]
+Dinheiro
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
