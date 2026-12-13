@@ -1056,3 +1056,108 @@ TIMI, [2026.12.12 13:42]
 [ Vídeo ]
 ```
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/f7ef41101ec6c04ff073e5b1bf5688a689503fa6ab8d66a164c5d8cbe84cc338.png)
+
+```text
+TIMI--NO.08, [2026.12.12 13:17]
+Parabéns à Alaide, parceira da equipa do Alexey! A idade nunca é um obstáculo para perseguir objetivos desde que haja confiança e ação, há sempre novas oportunidades. Basta continuares a dar um passo de cada vez e de certeza que vais conseguir construir a tua própria equipa aos poucos. Força ❤️
+
+TIMI, [2026.12.12 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:18]
+Loja de motos NO.1141
+
+Nome: TIMI.NO.1141 JUNINHO BIKES
+
+Endereço no Google: https://maps.app.goo.gl/niUUez9THCjMkhDc8
+
+Região: Brasil
+
+TIMI, [2026.12.12 13:23]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:23]
+Empório Mineiro João e Victor
+
+Nome: Empório Mineiro João e Victor - TIMI NO.1099
+
+Endereço no Google: https://maps.app.goo.gl/1rVydcZJo6NZdSCV6
+
+Região: Brasil
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/8a888455c50c2d1d9754f8fad930b56e55507d6456e3c064b32035ef3293f612.png)
+
+```text
+TIMI--NO.08, [2026.12.12 12:29]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+TIMI--NO.08, [2026.12.12 13:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 13:17]
+Parabéns à Alaide, parceira da equipa do Alexey! A idade nunca é um obstáculo para perseguir objetivos desde que haja confiança e ação, há sempre novas oportunidades. Basta continuares a dar um passo de cada vez e de certeza que vais conseguir construir a tua própria equipa aos poucos. Força ❤️
+
+TIMI, [2026.12.12 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:18]
+Loja de motos NO.1141
+
+Nome: TIMI.NO.1141 JUNINHO BIKES
+
+Endereço no Google: https://maps.app.goo.gl/niUUez9THCjMkhDc8
+
+Região: Brasil
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/1297828cd050c38ca4ebe7335ce8f8a8d4d01c44a72ce138d424d488b447e079.png)
+
+```text
+TIMI, [2026.12.12 11:35]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+TIMI--NO.08, [2026.12.12 12:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 12:29]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+TIMI--NO.08, [2026.12.12 13:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 13:17]
+Parabéns à Alaide, parceira da equipa do Alexey! A idade nunca é um obstáculo para perseguir objetivos desde que haja confiança e ação, há sempre novas oportunidades. Basta continuares a dar um passo de cada vez e de certeza que vais conseguir construir a tua própria equipa aos poucos. Força ❤️
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/7f3eec204a2547a3ecde76ad1a44bef987eb60bd8c55b68870f47a9c4aea6b03.png)
+
+```text
+TIMI, [2026.12.12 11:35]
+[ Foto ]
+
+TIMI, [2026.12.12 11:35]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+TIMI--NO.08, [2026.12.12 12:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 12:29]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+```
+
