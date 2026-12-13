@@ -1,0 +1,56 @@
+{
+  "raw_text": "TIMI, [2026.12.12 23:02]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 23:02]\r\n🎉🎉🎉Que tipo de garantias te pode trazer juntar-te à TIMI?\r\n\r\nTIMI, [2026.12.12 23:02]\r\n[ Foto ]",
+  "raw_sha256": "a8f8feb0c35a38b4b11c035aa0fdaa9fc3fcc0de8f86e2b6ebdcab1e6106d13f",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "23:02",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "23:02",
+      "offset": 39
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "23:02",
+      "offset": 126
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    638,
+    208
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T10:22:00.453771",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.057955400086939,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "2f99c02500c5bf5feae06acf081a4a172d6e96453523d037eeb4272954b9af96",
+    "after_sha256": "2f99c02500c5bf5feae06acf081a4a172d6e96453523d037eeb4272954b9af96"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "e5718ea1e27211170781d66e3f12e8dd214b9793ee03e2eb486a157521ee7fb5",
+  "block_id": "fde388d2d8089bdf4218d4082b2ca5295a1644b1f599b86709590adfc393a0ab",
+  "original_sha256": "65531661001559f15e46cf2c9f58b6002aff6305dd227d28d5186a381b6b488c",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/65531661001559f15e46cf2c9f58b6002aff6305dd227d28d5186a381b6b488c.png",
+  "context_image_kind": "conversation_screenshot"
+}

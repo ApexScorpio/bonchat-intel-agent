@@ -1,0 +1,68 @@
+{
+  "raw_text": "Bruno, [2026.12.12 21:42]\r\n[ Foto ]\r\n\r\nHugo, [2026.12.12 21:43]\r\nBoa noite\r\n\r\nA.D, [2026.12.12 21:44]\r\nTambém vi A atividade destina-se principalmente a permitir que os novos parceiros experimentem o equipamento T4 durante 3 dias mas antes de participar é importante conhecer bem todas as condições\r\n\r\nMariama, [2026.12.12 21:45]\r\nBoa noite\r\n\r\nGuilherme, [2026.12.12 21:46]\r\nbo noite",
+  "raw_sha256": "b0f774332493313a76fa5b7109f4f69464bd5b08771c08a69ab509d0b5e31590",
+  "native_headers": [
+    {
+      "author": "Bruno",
+      "date": "2026-12-12",
+      "time": "21:42",
+      "offset": 0
+    },
+    {
+      "author": "Hugo",
+      "date": "2026-12-12",
+      "time": "21:43",
+      "offset": 39
+    },
+    {
+      "author": "A.D",
+      "date": "2026-12-12",
+      "time": "21:44",
+      "offset": 78
+    },
+    {
+      "author": "Mariama",
+      "date": "2026-12-12",
+      "time": "21:45",
+      "offset": 302
+    },
+    {
+      "author": "Guilherme",
+      "date": "2026-12-12",
+      "time": "21:46",
+      "offset": 344
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    429
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:04:18.982982",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.102032500086352,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "95ed0b9a1ad76c12cef5c455af2eef6fd95a749663cea28072caa7cc8fe4f5b9",
+    "after_sha256": "95ed0b9a1ad76c12cef5c455af2eef6fd95a749663cea28072caa7cc8fe4f5b9"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "e395e1e5d935cc751e3913c671a05513512b78fd992b67ecd22d1f840a46d771",
+  "block_id": "7332d4a3a6d96c4ea6f88638991c897a4dd5ca45644238da150115cf858e6472",
+  "original_sha256": "1d86f663ce5744bb1124798f64c21a4a3c6f5fe77165af656232dc330c153d80",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/1d86f663ce5744bb1124798f64c21a4a3c6f5fe77165af656232dc330c153d80.png",
+  "context_image_kind": "conversation_screenshot"
+}

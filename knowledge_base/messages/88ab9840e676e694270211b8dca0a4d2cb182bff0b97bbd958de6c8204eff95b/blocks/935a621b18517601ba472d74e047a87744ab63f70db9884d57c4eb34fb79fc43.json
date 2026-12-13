@@ -1,0 +1,62 @@
+{
+  "raw_text": "Yolanda, [2026.12.12 19:19]\r\nokay \r\nmuito obrigado 🙏\r\n\r\nMiguel Ferreira, [2026.12.12 19:19]\r\n[ Foto ]\r\n\r\nMiguel Ferreira, [2026.12.12 19:19]\r\nvenho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore\r\n\r\nGraciano, [2026.12.12 19:19]\r\nNão tem de quê! É um prazer!",
+  "raw_sha256": "01f629bc06a03c50f1439ff9121114cba3572980ae146d2ec7d03ca890c39d1f",
+  "native_headers": [
+    {
+      "author": "Yolanda",
+      "date": "2026-12-12",
+      "time": "19:19",
+      "offset": 0
+    },
+    {
+      "author": "Miguel Ferreira",
+      "date": "2026-12-12",
+      "time": "19:19",
+      "offset": 56
+    },
+    {
+      "author": "Miguel Ferreira",
+      "date": "2026-12-12",
+      "time": "19:19",
+      "offset": 105
+    },
+    {
+      "author": "Graciano",
+      "date": "2026-12-12",
+      "time": "19:19",
+      "offset": 278
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    600,
+    224
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:28:14.342804",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.373145200079307,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "4f4c6ca822974d19eea9a4e647c57891e7d0a8654e60e0ec06d52f98eba6405e",
+    "after_sha256": "4f4c6ca822974d19eea9a4e647c57891e7d0a8654e60e0ec06d52f98eba6405e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "6dd6894adf14dc6af713958e4d8bba7042e5d5474ef59da4d83e34b6db87a5bc",
+  "block_id": "935a621b18517601ba472d74e047a87744ab63f70db9884d57c4eb34fb79fc43",
+  "original_sha256": "c3bae41c3b92161885d47e811e1ef3e72e65067809cb12ac7e85bb48d1176b9d",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/c3bae41c3b92161885d47e811e1ef3e72e65067809cb12ac7e85bb48d1176b9d.png",
+  "context_image_kind": "conversation_screenshot"
+}

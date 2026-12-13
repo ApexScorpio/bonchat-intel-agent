@@ -1,0 +1,68 @@
+{
+  "raw_text": "ARL &ALA&JP, [2026.12.12 20:07]\r\nobrigado TIMI MALL\r\n\r\nLuciana Monteiro, [2026.12.12 20:07]\r\nboa noite\r\n\r\noliveira, [2026.12.12 20:07]\r\n10\r\n\r\nA.D, [2026.12.12 20:07]\r\n[ Foto ]\r\n\r\nFlor, [2026.12.12 20:08]\r\n[ Foto ]",
+  "raw_sha256": "b3a4a17c5d089d0b4d8003e9d0877ef08a83dcd17a14c53f03a76cfedcf1cfef",
+  "native_headers": [
+    {
+      "author": "ARL &ALA&JP",
+      "date": "2026-12-12",
+      "time": "20:07",
+      "offset": 0
+    },
+    {
+      "author": "Luciana Monteiro",
+      "date": "2026-12-12",
+      "time": "20:07",
+      "offset": 55
+    },
+    {
+      "author": "oliveira",
+      "date": "2026-12-12",
+      "time": "20:07",
+      "offset": 106
+    },
+    {
+      "author": "A.D",
+      "date": "2026-12-12",
+      "time": "20:07",
+      "offset": 142
+    },
+    {
+      "author": "Flor",
+      "date": "2026-12-12",
+      "time": "20:08",
+      "offset": 179
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    568,
+    218
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:19:29.185859",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.3896698001772165,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3be7d362660062a000f850a852b97b939138c0b4fc5dea56061e7f93de4ba8ed",
+    "after_sha256": "3be7d362660062a000f850a852b97b939138c0b4fc5dea56061e7f93de4ba8ed"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "9d1ebddb0c4a8e0374fb3b4a99a6dd5196f64ee526cf721eb6095d2509af38c0",
+  "block_id": "8d0c58fd153bbef52e7c2b667d77d75b77318b02a6c01e801f7e7e39d09a86a3",
+  "original_sha256": "ce0e1cd536bd0c71c26dc8d1582cb8eabb8d37909dcadf949b5e6c3f11dd6d0d",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/ce0e1cd536bd0c71c26dc8d1582cb8eabb8d37909dcadf949b5e6c3f11dd6d0d.png",
+  "context_image_kind": "conversation_screenshot"
+}

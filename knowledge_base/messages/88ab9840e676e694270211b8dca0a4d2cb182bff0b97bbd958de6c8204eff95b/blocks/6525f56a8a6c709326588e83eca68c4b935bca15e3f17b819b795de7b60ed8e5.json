@@ -1,0 +1,56 @@
+{
+  "raw_text": "Francisco, [2026.12.12 21:50]\r\nA imagem apresenta uma recompensa de 100 USDT para novos parceiros além da experiência com o equipamento T4 e um rendimento diário de 30 USDT Durante os 3 dias o rendimento totaliza 90 USDT\r\n\r\nmiss, [2026.12.12 21:52]\r\nEntão fazendo as contas 100 USDT mais 90 USDT dá um total de 190 USDT Mas na imagem também aparece o valor de 1200 USDT Qual é a relação entre estes dois valores?\r\n\r\nTeresa, [2026.12.12 21:55]\r\n[ Foto ]",
+  "raw_sha256": "4c148370113f2acc9cb6645ee50c6e9b4e4335c68fd8fff6154cd11a2b5bdccd",
+  "native_headers": [
+    {
+      "author": "Francisco",
+      "date": "2026-12-12",
+      "time": "21:50",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-12",
+      "time": "21:52",
+      "offset": 224
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "21:55",
+      "offset": 416
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    557,
+    307
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:02:47.324719",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9382383001502603,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "4100bd5bf2773ece4fc78e3a8fdb71a48ed5a40f8abcf909120152d1b6319dfd",
+    "after_sha256": "4100bd5bf2773ece4fc78e3a8fdb71a48ed5a40f8abcf909120152d1b6319dfd"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "9bb49df9d72dcd4fec58a2cce7d015a03f263f5263f1e1c99b34f1d6fa238096",
+  "block_id": "6525f56a8a6c709326588e83eca68c4b935bca15e3f17b819b795de7b60ed8e5",
+  "original_sha256": "2d946b001c7ce0820287866036e96adbbc2cdafe9c34632db52d2270cf5ecd82",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/2d946b001c7ce0820287866036e96adbbc2cdafe9c34632db52d2270cf5ecd82.png",
+  "context_image_kind": "conversation_screenshot"
+}

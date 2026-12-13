@@ -1,0 +1,50 @@
+{
+  "raw_text": "Mónica Amaral, [2026.12.12 18:45]\r\n[ Foto ]\r\n\r\nMónica Amaral, [2026.12.12 18:45]\r\n[ Foto ]",
+  "raw_sha256": "43a77fb53edfd4774df21d1e8941e0783fd35265a0f2ac7d1a94747a0faeb939",
+  "native_headers": [
+    {
+      "author": "Mónica Amaral",
+      "date": "2026-12-12",
+      "time": "18:45",
+      "offset": 0
+    },
+    {
+      "author": "Mónica Amaral",
+      "date": "2026-12-12",
+      "time": "18:45",
+      "offset": 47
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    667,
+    354
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T13:57:28.070343",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4977768999524415,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e625bcab064aa0263beaa70e1b96c67ea9098036ee847398efc28532ff4cdb72",
+    "after_sha256": "e625bcab064aa0263beaa70e1b96c67ea9098036ee847398efc28532ff4cdb72"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "c99fca22d0f50a9a44dd3607ae4c46670b4487061be1ee64a0b911b3c4de41ea",
+  "block_id": "511f05cc950b164fca40b6028d56ad6098a0568ce00d2b202bed489ab16f8924",
+  "original_sha256": "d4bdcb73224410b0a37fc0b71b947140bf21fe926693e8bbacd918049a0fef8a",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/d4bdcb73224410b0a37fc0b71b947140bf21fe926693e8bbacd918049a0fef8a.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,50 @@
+{
+  "raw_text": "TIMI, [2026.12.12 23:08]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 23:08]\r\n📢 TIMI MALL | Aviso de compras por tempo limitado\r\nAtenção, parceiros!\r\n\r\nEsta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):\r\nDe 11 a 15 de dezembro\r\n☀️ Ao meio-dia: 12h00—13h00\r\n🌙 À noite: 20h00—21h00\r\n\r\nCada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!\r\n\r\nO primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.\r\n\r\nPor favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!",
+  "raw_sha256": "34a4835f55d986ddbd4e0fddfd6eab04ef556df488f1b2307956d45ced274de9",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "23:08",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "23:08",
+      "offset": 38
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    702,
+    547
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T10:13:18.041364",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.3943800998385996,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "6178748f9fa79af285cee3fe039165bde5a2a922502dbfa6317ce4934b8a629d",
+    "after_sha256": "6178748f9fa79af285cee3fe039165bde5a2a922502dbfa6317ce4934b8a629d"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "256765b122d589ac691f4127131ee5e10a100eb051ce6f3a8c7437c21203a8a5",
+  "block_id": "525b482fba310da7fa92d049498bfa5643f2146e56c70ff9a89929e22576696c",
+  "original_sha256": "1e3cf357278c6f97a27a24ab65607080bc6de8527c48b3dbbfebbfa49d598f2f",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/1e3cf357278c6f97a27a24ab65607080bc6de8527c48b3dbbfebbfa49d598f2f.png",
+  "context_image_kind": "conversation_screenshot"
+}

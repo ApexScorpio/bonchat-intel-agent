@@ -1,0 +1,62 @@
+{
+  "raw_text": "Francisco, [2026.12.12 21:41]\r\n[ Foto ]\r\n\r\nInfinity, [2026.12.12 21:41]\r\ntop Francisco.\r\nmuito bem\r\n\r\nFrancisco, [2026.12.12 21:42]\r\n😘😘\r\n\r\nBruno, [2026.12.12 21:42]\r\n[ Foto ]",
+  "raw_sha256": "5ab0cf003464571b62df88e95c5ac70d2ca09d2fe972762474b8d0fd122bf34f",
+  "native_headers": [
+    {
+      "author": "Francisco",
+      "date": "2026-12-12",
+      "time": "21:41",
+      "offset": 0
+    },
+    {
+      "author": "Infinity",
+      "date": "2026-12-12",
+      "time": "21:41",
+      "offset": 43
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-12",
+      "time": "21:42",
+      "offset": 102
+    },
+    {
+      "author": "Bruno",
+      "date": "2026-12-12",
+      "time": "21:42",
+      "offset": 139
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    567,
+    250
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:04:48.662259",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.460074900183827,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "29283a00dcda6fbd3e15ff451e8fec7113c4d85ff96a640c9e6dbc70dbe0770a",
+    "after_sha256": "29283a00dcda6fbd3e15ff451e8fec7113c4d85ff96a640c9e6dbc70dbe0770a"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "fa6ce9500823c59d8a20cb2b3b11ef6583a383fc81d84f14cb67b45f904f97e5",
+  "block_id": "ab05e3d5e3852baa0db9c68cd9a46f42afd49a30e728d292cbb2483939e40091",
+  "original_sha256": "5cd38172989b0736584bfb1c26c09481034bfac4740681047784586640f46c7d",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/5cd38172989b0736584bfb1c26c09481034bfac4740681047784586640f46c7d.png",
+  "context_image_kind": "conversation_screenshot"
+}

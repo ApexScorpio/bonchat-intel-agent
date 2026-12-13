@@ -1,0 +1,68 @@
+{
+  "raw_text": "Valentyn, [2026.12.12 20:34]\r\n[ Foto ]\r\n\r\nNunes, [2026.12.12 20:35]\r\nboa noite\r\n\r\nMarcus, [2026.12.12 20:38]\r\nBoa noite\r\n\r\nNata, [2026.12.12 20:38]\r\nСупер\r\n\r\nAaA, [2026.12.12 20:42]\r\n[ Foto ]",
+  "raw_sha256": "084fce679bf0b95fec27643281d8bce0734df047663dac8860b41438d3a18c08",
+  "native_headers": [
+    {
+      "author": "Valentyn",
+      "date": "2026-12-12",
+      "time": "20:34",
+      "offset": 0
+    },
+    {
+      "author": "Nunes",
+      "date": "2026-12-12",
+      "time": "20:35",
+      "offset": 42
+    },
+    {
+      "author": "Marcus",
+      "date": "2026-12-12",
+      "time": "20:38",
+      "offset": 82
+    },
+    {
+      "author": "Nata",
+      "date": "2026-12-12",
+      "time": "20:38",
+      "offset": 123
+    },
+    {
+      "author": "AaA",
+      "date": "2026-12-12",
+      "time": "20:42",
+      "offset": 158
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    560,
+    489
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:14:14.301711",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.516055700136349,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "ff1c646be20b57eaf93a1d2787afa12dc5d12e60e0c51e6cabb1043366e13e06",
+    "after_sha256": "ff1c646be20b57eaf93a1d2787afa12dc5d12e60e0c51e6cabb1043366e13e06"
+  },
+  "copy_attempts": 1,
+  "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+  "frame_hash": "db1945f48d0cd787a58c14059b32274cfa61cd58b942d042241a3a22883f021b",
+  "block_id": "0b728d466f5887dff0acff8be9b9709783807cf01ca9204868146c54392e5ee3",
+  "original_sha256": "8feb1138a44f48b2d8ea08c7f81b3db23ce0ea0dd07eae6fe826d82444fe45e2",
+  "inherited_from_scan": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+  "context_image": "knowledge_base/assets/originals/8feb1138a44f48b2d8ea08c7f81b3db23ce0ea0dd07eae6fe826d82444fe45e2.png",
+  "context_image_kind": "conversation_screenshot"
+}
