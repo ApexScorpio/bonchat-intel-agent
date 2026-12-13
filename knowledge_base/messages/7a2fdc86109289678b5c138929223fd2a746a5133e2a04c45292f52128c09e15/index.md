@@ -5110,3 +5110,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a459766bf7a9ad13b4489ce7071c18d2dd82644707321d37b31ff8e7ec6d0bdc.png)
 [Contexto 8](../../assets/originals/9481478369e03475643e2884bfaa622efca5049192a20c52708debd7a8d0ab80.png)
 
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/250e534e03b1682ebec0e94df83ecafc70946f15d85f33f110f231e5d1c98fba.png)
+
+```text
+Fevia, [2026.12.12 16:14]
+Obrigado
+
+Lisa, [2026.12.12 16:14]
+Esgotado de novo rs
+
+Godinho, [2026.12.12 16:14]
+[ Foto ]
+
+Gloria, [2026.12.12 16:14]
+obrigada
+
+paka, [2026.12.12 16:14]
+resgatei 0,34
+
+ana, [2026.12.12 16:14]
+1,01 obrigado James
+
+Tasha, [2026.12.12 16:14]
+[ Foto ]
+
+TIMI, [2026.12.12 16:14]
+[ Foto ]
+
+albusportucalis, [2026.12.12 16:14]
+Esgotado em segundos
+
+TIMI, [2026.12.12 16:14]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Fernanda, [2026.12.12 16:14]
+esgotado
+
+FSousa, [2026.12.12 16:14]
+obrigada
+
+lucy, [2026.12.12 16:14]
+0.76
+obrigada
+
+João Morrão, [2026.12.12 16:14]
+0.71 obrigado James
+
+MayaCesar, [2026.12.12 16:14]
+ezgitado
+
+luzannyr, [2026.12.12 16:14]
+Ganho os 10!
+
+José Ferreira, [2026.12.12 16:14]
+esgotado
+
+Suelen, [2026.12.12 16:14]
+muito rápido
+
+Reji🇧🇷🌹, [2026.12.12 16:15]
+esgotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9481478369e03475643e2884bfaa622efca5049192a20c52708debd7a8d0ab80.png)
+[Contexto 2](../../assets/originals/246cd1575553c503fe3b16b2d87b5abdf514788ad02c605b0747db92d7656658.png)
+[Contexto 3](../../assets/originals/0c25bc67b4cb562fe3f605f9b141fb82d15df2f490523c23e96ed1489b707bb8.png)
+[Contexto 4](../../assets/originals/644b5e1bc315e9373ae1371464c253eb541b2b9aa3742babb414c16599ba74dd.png)
+[Contexto 5](../../assets/originals/668c71a0b5095697eb83cb712020673292ee07d63c58dd4de0d7ed6228623e4f.png)
+[Contexto 6](../../assets/originals/8306efdea680e6117d25917e2d258ba4be45220a51d13de515ae28789305198c.png)
+[Contexto 7](../../assets/originals/5dd896cd2ceac6604c5007175ab4030aef062d8a19f6ade7d588fd08dc95d12b.png)
+[Contexto 8](../../assets/originals/250e534e03b1682ebec0e94df83ecafc70946f15d85f33f110f231e5d1c98fba.png)
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/3a8b44be3e39ef888e60f8f27bd75c67c6a19d30e1018492227ac20654a45a10.png)
+
+```text
+Victória Alves ✨, [2026.12.12 16:13]
+[ Foto ]
+
+Sol, [2026.12.12 16:13]
+obrigada 0,06
+
+lorena, [2026.12.12 16:13]
+0.55
+
+Ana Cunha, [2026.12.12 16:13]
+Obrigada James 1,15🙏
+
+Victória Alves ✨, [2026.12.12 16:13]
+0.87 obrigada 😊
+
+mirianmac, [2026.12.12 16:13]
+0,42
+
+Maria, [2026.12.12 16:13]
+grato. 81
+
+Lopes, [2026.12.12 16:13]
+0,44 obrigada.
+
+Eduardo Pita, [2026.12.12 16:13]
+[ Foto ]
+
+Galyna, [2026.12.12 16:13]
+0.15 obrigada
+
+Laura, [2026.12.12 16:13]
+0,55
+
+Abril, [2026.12.12 16:13]
+1.0
+
+Jessé, [2026.12.12 16:14]
+[ Foto ]
+
+Ncono, [2026.12.12 16:14]
+1.08
+
+Marques, [2026.12.12 16:14]
+0.27
+
+vanessa, [2026.12.12 16:14]
+0.47 bgd
+
+nunes, [2026.12.12 16:14]
+1.12
+
+Joyce, [2026.12.12 16:14]
+Obrigada
+
+Fevia, [2026.12.12 16:14]
+Obrigado
+
+Lisa, [2026.12.12 16:14]
+Esgotado de novo rs
+
+Godinho, [2026.12.12 16:14]
+[ Foto ]
+
+Gloria, [2026.12.12 16:14]
+obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90c533b8d4e80b8ff8400c619203b99bc074222cfc42bb7be0058c22bacdc0a7.png)
+[Contexto 2](../../assets/originals/abeaf6fbc7e939d8b62c6d2132e785dc159100c39fd959f146590f6e514ab676.png)
+[Contexto 3](../../assets/originals/8ee1eed2671ed08990fc0f0c9955c5151b0eca16b94b6f5f2d1558a969dbb366.png)
+[Contexto 4](../../assets/originals/f7c82074b544350f86e8710bd237186a9a71a4ca51b76d84787b4745bbf42bd9.png)
+[Contexto 5](../../assets/originals/983033bf4884a874691eecd98cd9ee5cd63ea90494492cee32525dc01b45cd93.png)
+[Contexto 6](../../assets/originals/f15ae2e0aef102e878bc8984ef92dc84bd99d5b4d8d06c435a0537844dd54fec.png)
+[Contexto 7](../../assets/originals/7fb34b7e9d045abf79bbf2fc15c0437051b209180c1b9889deb5c24828585dae.png)
+[Contexto 8](../../assets/originals/3a8b44be3e39ef888e60f8f27bd75c67c6a19d30e1018492227ac20654a45a10.png)
+
