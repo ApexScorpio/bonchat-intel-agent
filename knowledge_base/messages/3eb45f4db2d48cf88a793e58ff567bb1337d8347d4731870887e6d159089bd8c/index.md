@@ -1,0 +1,476 @@
+# TIMI Mall
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/b018d5a403c96c70e92a541871a3dac9cf50037edfcba44903b67598e3f89593.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/30b40f52424c543a06116da51595e11d97c81a9aab7b2e2ca186f079dfff41b4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/3e35c7187e1872d0db4726711afef3214d1bce38fdc0ec19b4791fc9b4e5eb9f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 23:08]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/b87b210f80ebdd1c9cb7d50d7fa6ebfad282d22016f2e3ee5901157ef02df39a.png)
+
+```text
+juliana, [2026.12.12 22:53]
+👏👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Vídeo ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/be2c364380fe1d1b6b2db00885431c2f1ae1b8afc0dce7ddbcd3e017c56689a5.png)
+
+```text
+Maria, [2026.12.12 22:51]
+[ Foto ]
+
+juliana, [2026.12.12 22:53]
+👏👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:08]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/82d802daa64291e57944bc3a1a84ae29ad36f6db294f323590abbef2b19c5a4e.png)
+
+```text
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+mais um a render.
+
+Maria, [2026.12.12 22:51]
+[ Foto ]
+
+juliana, [2026.12.12 22:53]
+👏👏👏👏👏👏
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/aeb6077fa2c3fbe7a446b7ea693a122b4b3feaa80eabb60afcd6fa4de7a2a95f.png)
+
+```text
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+mais um a render.
+
+Maria, [2026.12.12 22:51]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/40b300f711cff6a1c45e7cf219ffd2115bcf2b81940d404cdf6859967b09b423.png)
+
+```text
+Alice, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b16f99ee8733fc40c20dcac2bf023ab86c81fe3ad94e9e60a2c59297d70bc7a9.png)
+
+```text
+Gabriel, [2026.12.12 22:37]
+[ Foto ]
+
+Alice, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/e68bbdfeccf7dc58cc4891cc88cc3e531dfb4e0fb8e4d0d21e75c6c999e59508.png)
+
+```text
+silva, [2026.12.12 22:33]
+Boa noite
+
+Gabriel, [2026.12.12 22:37]
+[ Foto ]
+
+Alice, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/413830e7c8a9303c4690cdc9c3122a526c24f2dd050a76624d80ebd9ed1e8fd3.png)
+
+```text
+vania, [2026.12.12 22:32]
+[ Foto ]
+
+vania, [2026.12.12 22:32]
+mais um equipamento comprado.
+
+silva, [2026.12.12 22:33]
+Boa noite
+
+Gabriel, [2026.12.12 22:37]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3e3cb4362ae92f076ea5c416e06a2c6ab19f2b31d40e74c16a6c3861ed5c7bb2.png)
+
+```text
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+
+Benedita, [2026.12.12 22:19]
+A conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.
+
+vania, [2026.12.12 22:32]
+[ Foto ]
+
+vania, [2026.12.12 22:32]
+mais um equipamento comprado.
+
+silva, [2026.12.12 22:33]
+Boa noite
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c0a78b791d4c5f26bea7856f59741a11b2b5cdfac7446efb318c25f3f4cc8a71.png)
+
+```text
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+
+Benedita, [2026.12.12 22:19]
+A conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.
+
+vania, [2026.12.12 22:32]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7bd1c557375eaf59c9c998ce227f681bc8cd41c3ef3ca476c07b61240349511d.png)
+
+```text
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+
+Benedita, [2026.12.12 22:19]
+A conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/50c111b668a831d23e13b4c0d4276b55932c0235351e79e53953495b7cf149cf.png)
+
+```text
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/fada84b0323be6f700a60357682abffbf2e76475cecef960b63de9c7815dc710.png)
+
+```text
+María, [2026.12.12 21:56]
+[ Foto ]
+
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3dfbf91f095b4f6df798265b1a7ff8a87d53d65955104cc3929c065dd1f9d6e0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:37]
+[ Vídeo ]
+
+Victor De Avila, [2026.12.12 21:46]
+Obrigado pela resposta! Vou me organizar para amanhã 😉
+
+María, [2026.12.12 21:56]
+[ Foto ]
+
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/4acbb3937fd0eab4396827128e0fa7a20b8e1faa3c9bb67e3fdf5a039a204f2e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Simone, [2026.12.12 21:32]
+obrigada
+
+TIMI Mall — Administrador, [2026.12.12 21:37]
+[ Vídeo ]
+
+Victor De Avila, [2026.12.12 21:46]
+Obrigado pela resposta! Vou me organizar para amanhã 😉
+
+María, [2026.12.12 21:56]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/852694883073a0539aa457b44d69a1de45a62a129bebbef13827d6cb6f9ee655.png)
+
+```text
+Laura, [2026.12.12 21:22]
+[ Foto ]
+
+Laura, [2026.12.12 21:23]
+Está tudo pronto. Preparamo-nos para comprar os produtos do TIMI MALL amanhã.
+
+Simone, [2026.12.12 21:28]
+boa noite, preciso de suporte de vcs.
+não consegui recarregar o valor
+
+Simone, [2026.12.12 21:29]
+minha conta é okx
+
+TIMI Mall — Administrador, [2026.12.12 21:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Simone, [2026.12.12 21:32]
+obrigada
+
+TIMI Mall — Administrador, [2026.12.12 21:37]
+[ Vídeo ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/165c860d923a1461c687c0e2b57a922fb37f94724f7912215800b283759cd605.png)
+
+```text
+Laura, [2026.12.12 21:22]
+[ Foto ]
+
+Laura, [2026.12.12 21:23]
+Está tudo pronto. Preparamo-nos para comprar os produtos do TIMI MALL amanhã.
+
+Simone, [2026.12.12 21:28]
+boa noite, preciso de suporte de vcs.
+não consegui recarregar o valor
+
+Simone, [2026.12.12 21:29]
+minha conta é okx
+
+TIMI Mall — Administrador, [2026.12.12 21:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b4ac41c2878481192563f8b9a3f94535e6fde326dfcb3124fe1eeb37a9579bbb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Laura, [2026.12.12 21:22]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/8e76900618980aac6dc28ce34708d04147f4775d7d492968bf9fafbdaf963d36.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:21]
+Agradeço a tua sugestão; vou submeter a tua mensagem à empresa.
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Todos os dias, quando a compra abre, haverá certamente muitas pessoas. Se preparares fundos suficientes com antecedência, não será mais fácil comprar quando chegar a hora?
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Laura, [2026.12.12 21:22]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/6848696a9dbaff000205b9ed296e04cee1143e40305cbdb97d4c812341b4c843.png)
+
+```text
+Victor De Avila, [2026.12.12 21:20]
+Meio-dia horário de Portugal ou do Brasil??
+
+TIMI Mall — Administrador, [2026.12.12 21:20]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 21:21]
+Agradeço a tua sugestão; vou submeter a tua mensagem à empresa.
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Todos os dias, quando a compra abre, haverá certamente muitas pessoas. Se preparares fundos suficientes com antecedência, não será mais fácil comprar quando chegar a hora?
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
