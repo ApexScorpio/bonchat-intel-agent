@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T10:02:03.874365",
+  "at": "2026-12-13T10:02:50.539816",
   "mode": "text_only",
   "shift": "RECUPERACAO DIA 12 - PERCURSO COMPLETO",
   "target_date": "2026-12-12",
@@ -148,7 +148,7 @@
       "native_published": true,
       "archive": "knowledge_base/messages/c09111791b843e692a95581d98f9a65b013e430a6dced883ded97878146b3c61/index.md",
       "remote_commit": "7041c0c18a4df5aae4dbd47169436462992f05a5",
-      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR"
+      "error_code": "BONCHAT_NATIVE_BOTTOM_MESSAGE_NOT_CONFIRMED"
     }
   },
   "complete": false,
@@ -171,7 +171,7 @@
     "native_copy_seconds": 2218.534,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4827.391
+    "elapsed_seconds": 4874.047
   },
   "purpose": null,
   "scope_id": null,
