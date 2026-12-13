@@ -1516,3 +1516,139 @@ TIMI, [2026.12.12 15:18]
 O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
 ```
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/1572cff5154c632f43e945bba89caa905c0e308e9810b2fa2a25f226fb1cf13d.png)
+
+```text
+zuleica, [2026.12.12 14:46]
+Olá a todos! Sou a Zuleica.
+
+Ontem consegui recrutar 3 novos membros para a minha equipa e fui promovida a S Elite Júnior.
+
+Comissões de recrutamento: 168 USDT\
+Recompensa pela promoção a agente júnior: 80 USDT\
+Recompensa de S Elite Júnior: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Agradeço ao gerente Alexei! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Arnaldo, [2026.12.12 15:06]
+Boa tarde
+
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/50e496ce065724aff956060eebd85c378613ecbc52135bac06986d1a90f689c3.png)
+
+```text
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+zuleica, [2026.12.12 14:46]
+Olá a todos! Sou a Zuleica.
+
+Ontem consegui recrutar 3 novos membros para a minha equipa e fui promovida a S Elite Júnior.
+
+Comissões de recrutamento: 168 USDT\
+Recompensa pela promoção a agente júnior: 80 USDT\
+Recompensa de S Elite Júnior: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Agradeço ao gerente Alexei! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Arnaldo, [2026.12.12 15:06]
+Boa tarde
+
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/78eb612220e3af2af1737cb4e553a57325f1e032dd0745133e6b2292404971ed.png)
+
+```text
+Moura, [2026.12.12 14:17]
+💪🌟😊
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+zuleica, [2026.12.12 14:46]
+Olá a todos! Sou a Zuleica.
+
+Ontem consegui recrutar 3 novos membros para a minha equipa e fui promovida a S Elite Júnior.
+
+Comissões de recrutamento: 168 USDT\
+Recompensa pela promoção a agente júnior: 80 USDT\
+Recompensa de S Elite Júnior: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Agradeço ao gerente Alexei! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/e1fe0cf6199371e9eef8b519f1f76a327a4df3bafd50cf2b57b42025179b0fe8.png)
+
+```text
+TIMI, [2026.12.12 13:58]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:58]
+🚀🚀🚀 O agente Frederico, do Brasil, organizou com sucesso uma reunião presencial de equipa com mais de 15 participantes!
+
+As reuniões presenciais são uma forma importante de partilhar experiências e impulsionar o desenvolvimento da equipa. Esperamos que mais agentes ajam proativamente e organizem reuniões de equipa, para que mais parceiros possam participar no intercâmbio, aprender em conjunto e desenvolver-se em conjunto.
+
+Moura, [2026.12.12 14:17]
+💪🌟😊
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/b8d94375c99edf902eaf236c6756fe062962056e5bdb18807919858be43576b2.png)
+
+```text
+TIMI, [2026.12.12 13:52]
+👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.12 13:58]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:58]
+🚀🚀🚀 O agente Frederico, do Brasil, organizou com sucesso uma reunião presencial de equipa com mais de 15 participantes!
+
+As reuniões presenciais são uma forma importante de partilhar experiências e impulsionar o desenvolvimento da equipa. Esperamos que mais agentes ajam proativamente e organizem reuniões de equipa, para que mais parceiros possam participar no intercâmbio, aprender em conjunto e desenvolver-se em conjunto.
+
+Moura, [2026.12.12 14:17]
+💪🌟😊
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+```
+
