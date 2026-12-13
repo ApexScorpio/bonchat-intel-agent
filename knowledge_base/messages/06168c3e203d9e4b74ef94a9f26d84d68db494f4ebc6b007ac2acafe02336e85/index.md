@@ -962,3 +962,88 @@ TIMI, [2026.12.12 22:00]
 [ Foto ]
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/c89240338760c99dce482ad3b26966d458e9771df89f5dfba3e79940d0d3fd94.png)
+
+```text
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+miss, [2026.12.12 22:00]
+Percebi Então que equipamento é necessário utilizar para participar na atividade de experiência Todos os novos parceiros podem experimentar diretamente o equipamento T4?
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/cf2fd805f14bf8afe75f327f8017d9a57b2cf13c58a3f7f789d4b559316da34e.png)
+
+```text
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/452796b424d3431c75b87059e7d62feefd0aa50af1897189ec6b8a6122a542a0.png)
+
+```text
+Francisco, [2026.12.12 21:57]
+Não existe qualquer relação entre os dois valores No período de experiência anterior da TIMI só podias experimentar o equipamento T1 e ganhar 5 USDT por dia Agora ao carregares 100 USDT podes experimentar o equipamento T4 durante 3 dias e ganhar 30 USDT por cada ativação totalizando 90 USDT nos três dias Somando os 100 USDT carregados na tua conta o total será de 190 USDT
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/b65071f7bc4de897b29e56f719f05c61a1b4fc4694ba9b9413362a2e6612a423.png)
+
+```text
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Francisco, [2026.12.12 21:57]
+Não existe qualquer relação entre os dois valores No período de experiência anterior da TIMI só podias experimentar o equipamento T1 e ganhar 5 USDT por dia Agora ao carregares 100 USDT podes experimentar o equipamento T4 durante 3 dias e ganhar 30 USDT por cada ativação totalizando 90 USDT nos três dias Somando os 100 USDT carregados na tua conta o total será de 190 USDT
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+```
+
