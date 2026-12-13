@@ -4660,3 +4660,93 @@ Liliana, [2026.12.12 21:10]
 [ Foto ]
 ```
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/565c05681fddeee935236eeb11c0f754287aeb7d8e10cb1c591b8e69fefe9859.png)
+
+```text
+Sónia Santos, [2026.12.12 21:10]
+surpresa
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+
+Ana Silva, [2026.12.12 21:10]
+dinheiro
+
+Gouveia, [2026.12.12 21:10]
+Dinheiro
+
+Antonio, [2026.12.12 21:10]
+Money
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/8de87b0126420262437630f1979d4a8f2bc8ea0504d231316b7139228b84183d.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Regina Marcelo, [2026.12.12 21:10]
+dinheiro
+
+cintia cortes, [2026.12.12 21:10]
+😄
+
+Sónia Santos, [2026.12.12 21:10]
+surpresa
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/fc4bd057fca61f936a429cf467eb0143359edfdcf50c0601eb9da61809a6511c.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Regina Marcelo, [2026.12.12 21:10]
+dinheiro
+
+cintia cortes, [2026.12.12 21:10]
+😄
+
+Sónia Santos, [2026.12.12 21:10]
+surpresa
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/88eedb6413b5bb6646896286f04d0d3d700c31015b0efe1da83cf47451c36d95.png)
+
+```text
+Gicu, [2026.12.12 21:10]
+dinheiro
+
+Irailde, [2026.12.12 21:10]
+recompensa em dinheiro
+
+Nilza Batista, [2026.12.12 21:10]
+surpresa especial
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Regina Marcelo, [2026.12.12 21:10]
+dinheiro
+
+cintia cortes, [2026.12.12 21:10]
+😄
+```
+
