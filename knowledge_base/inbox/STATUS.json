@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:08:58.798497",
+  "at": "2026-12-13T02:09:40.464756",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -63,7 +63,13 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "fe860dd2205503967d2157ccb2200278fa564207a93ec11e3223fef7b3fd4ca9",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -97,11 +103,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 9,
-    "native_copy_seconds": 110.47,
+    "native_copy_calls": 10,
+    "native_copy_seconds": 121.564,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 272.531
+    "elapsed_seconds": 314.188
   },
   "purpose": null,
   "scope_id": null,
@@ -1019,6 +1025,12 @@
       "channel": "Parceiro sénior.",
       "frames": 6,
       "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "fe860dd2205503967d2157ccb2200278fa564207a93ec11e3223fef7b3fd4ca9",
+      "channel": "TIMI-NeWs",
+      "frames": 1,
+      "captured_at": "2026-12-13T02:09:27.968770"
     }
   ],
   "latest_native_commit": "97a0422859bd87c46ca2327db3b6354951b73ba9"
