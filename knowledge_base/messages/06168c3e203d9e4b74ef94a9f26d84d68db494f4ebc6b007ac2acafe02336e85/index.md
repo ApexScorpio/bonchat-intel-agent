@@ -1794,3 +1794,111 @@ Gatessa, [2026.12.12 21:00]
 Chega de tantos «boa noite», «ok», «ok»... Já nos pediram e avisaram centenas de vezes para não escrever isso.
 ```
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/d2b1b55accbd3c155bb6e1a7d78b460450e3415aaa031745f7f5e4b318bbe390.png)
+
+```text
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+
+Carol, [2026.12.12 20:57]
+[ Foto ]
+
+Lopes, [2026.12.12 20:59]
+Boa noite
+
+Rodrigo rodrigues, [2026.12.12 20:59]
+boa noite
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/c67a396505918bb9ce2b98404389860b2d86295a7302e81a5a5510d7db5d5a85.png)
+
+```text
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+
+Carol, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/2ea6463952d0be683f24e27770db37cc45fa39b7d1846b6c459daca4a3e54d9e.png)
+
+```text
+Vera, [2026.12.12 20:56]
+boa noite
+
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+
+Carol, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/a05028651ad2ca78b216c43a13619271f35ba8f5ae53a4b652ab2bc763f92d78.png)
+
+```text
+Martim, [2026.12.12 20:54]
+boa note
+
+Ana Medeiros, [2026.12.12 20:54]
+👏
+
+Carolina, [2026.12.12 20:55]
+👏
+
+djalo1, [2026.12.12 20:55]
+boa noite a todos
+
+iris, [2026.12.12 20:56]
+Boa noite
+
+Vera, [2026.12.12 20:56]
+boa noite
+
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/c8dbf2667d6e64633de02be9e8dd66b3a93e71d53035ef292b60fc28146e162d.png)
+
+```text
+vieira, [2026.12.12 20:51]
+Obrigado james
+
+Jorgedias, [2026.12.12 20:53]
+boa noite
+
+maria quintinhas, [2026.12.12 20:53]
+.
+
+Martim, [2026.12.12 20:54]
+boa note
+
+Ana Medeiros, [2026.12.12 20:54]
+👏
+
+Carolina, [2026.12.12 20:55]
+👏
+
+djalo1, [2026.12.12 20:55]
+boa noite a todos
+
+iris, [2026.12.12 20:56]
+Boa noite
+
+Vera, [2026.12.12 20:56]
+boa noite
+
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+```
+
