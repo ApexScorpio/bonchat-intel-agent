@@ -2106,3 +2106,84 @@ AaA, [2026.12.12 20:42]
 [ Foto ]
 ```
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/70c22ee99dc42407cc29fcdb01740bce4ed120702a836c383fc0e4a47edaa742.png)
+
+```text
+António Gomes, [2026.12.12 20:31]
+[ Arquivo : photo_2026-12-03_11-59-04.jpg ]
+
+Valentyn, [2026.12.12 20:34]
+[ Foto ]
+
+Nunes, [2026.12.12 20:35]
+boa noite
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/42c8bf76f69c2423b6d0de6298efef2ae2578ef1bf87f2943ab02dafcd855cf3.png)
+
+```text
+anna, [2026.12.12 20:18]
+[ Foto ]
+
+Saba, [2026.12.12 20:29]
+👏👏
+
+Luciana Rocha, [2026.12.12 20:31]
+Boa noite
+
+António Gomes, [2026.12.12 20:31]
+[ Arquivo : photo_2026-12-03_11-59-04.jpg ]
+
+Valentyn, [2026.12.12 20:34]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/397f1b44328043dc445e4a0a5b6c2f513d05a709feac64158dd01672463a5b62.png)
+
+```text
+anna, [2026.12.12 20:18]
+[ Foto ]
+
+Saba, [2026.12.12 20:29]
+👏👏
+
+Luciana Rocha, [2026.12.12 20:31]
+Boa noite
+
+António Gomes, [2026.12.12 20:31]
+[ Arquivo : photo_2026-12-03_11-59-04.jpg ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/dedbdef8903533a790fb7a0d7177e4c3bc10331ed73180f2069dd46f6f265eea.png)
+
+```text
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+
+anna, [2026.12.12 20:18]
+[ Foto ]
+
+Saba, [2026.12.12 20:29]
+👏👏
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/32a0da991997be3d6b25b6b089fd077e1dc24a29738eccedcdc815039e73c6bc.png)
+
+```text
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+
+anna, [2026.12.12 20:18]
+[ Foto ]
+```
+
