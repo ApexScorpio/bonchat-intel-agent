@@ -4555,3 +4555,108 @@ Marcia, [2026.12.12 21:11]
 [ Foto ]
 ```
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/6c275b101d30fa8846a5d7cd0a056a923ecce1b0ba2076a1c72caf849ea932de.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Simão, [2026.12.12 21:10]
+dinheiro
+
+Fernanda, [2026.12.12 21:10]
+dinheiro
+
+mimi, [2026.12.12 21:11]
+Moneyyy money 💸💸
+
+Sandra Silva, [2026.12.12 21:11]
+Surpresa especial
+
+mimi, [2026.12.12 21:11]
+dinheiro
+
+Taylor, [2026.12.12 21:11]
+Dinheiro
+
+Aline, [2026.12.12 21:11]
+Foi só tiro pra todo o lado
+
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/4054ca4d2a4050fd1a2cb9822cb8cc71fd7d390540722483d16d094288a6f125.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Simão, [2026.12.12 21:10]
+dinheiro
+
+Fernanda, [2026.12.12 21:10]
+dinheiro
+
+mimi, [2026.12.12 21:11]
+Moneyyy money 💸💸
+
+Sandra Silva, [2026.12.12 21:11]
+Surpresa especial
+
+mimi, [2026.12.12 21:11]
+dinheiro
+
+Taylor, [2026.12.12 21:11]
+Dinheiro
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/d6ab6993e7a07ab05cc22ae5177da3827baff3feb04179a2e54b959beacb5dfd.png)
+
+```text
+Ana Silva, [2026.12.12 21:10]
+dinheiro
+
+Gouveia, [2026.12.12 21:10]
+Dinheiro
+
+Antonio, [2026.12.12 21:10]
+Money
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Simão, [2026.12.12 21:10]
+dinheiro
+
+Fernanda, [2026.12.12 21:10]
+dinheiro
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/54bf9330e267098396a271a8ce9c0a53a99d3b3d836155f25253c5599a4653fe.png)
+
+```text
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+
+Ana Silva, [2026.12.12 21:10]
+dinheiro
+
+Gouveia, [2026.12.12 21:10]
+Dinheiro
+
+Antonio, [2026.12.12 21:10]
+Money
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+```
+
