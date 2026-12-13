@@ -13,12 +13,13 @@
   "captured_at": "2026-12-13T02:18:13.207291",
   "coverage": {
     "complete": false,
-    "reason": "leitura interrompida",
+    "reason": "erro RuntimeError",
     "hashes": [],
-    "continuity_confirmed_pairs": 0,
+    "continuity_confirmed_pairs": 1,
     "native_dates": [
       "2026-12-12"
-    ]
+    ],
+    "text_source": "bonchat_native_copy"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": false,
@@ -36,6 +37,12 @@
       "file": "blocks/cdeec69011001e886863d2590d65da0a3103a7fc7c059cbf091abb51d6774dc5.json",
       "raw_sha256": "c552757a91b3bdbab08172ecdac6eaa1702f9a9c9cc1909c057d5e2d25fd7ed1",
       "frame_hash": "ce0c00b48937d2a0dd6a817d0152f70cdf64240ef93c63b2a719a283199ca361"
+    },
+    {
+      "block_id": "58f6b1f845a805c8b308d467b97633444ecb893f8cadcc711fda9ae18ae02c8a",
+      "file": "blocks/58f6b1f845a805c8b308d467b97633444ecb893f8cadcc711fda9ae18ae02c8a.json",
+      "raw_sha256": "ba5fa9550614b2d43d8ca198476c082e8eca084e0b354c9c6b28cece79076e73",
+      "frame_hash": "61bdcaac7ff15595c03df6dc186c55b789099057776b5a10e806e35939b6655c"
     }
   ],
   "images": [
@@ -53,18 +60,35 @@
       "frame_hash": "ce0c00b48937d2a0dd6a817d0152f70cdf64240ef93c63b2a719a283199ca361",
       "original_sha256": "561dad056acacfbadd380d15f788d528a227742791110fca301d853b985813e3",
       "image": "knowledge_base/assets/originals/561dad056acacfbadd380d15f788d528a227742791110fca301d853b985813e3.png"
+    },
+    {
+      "frame_hash": "61bdcaac7ff15595c03df6dc186c55b789099057776b5a10e806e35939b6655c",
+      "original_sha256": "fc388874bb1e6d5de31d1f50c1fc4fdafa4bdd8d9cbedd7953692e08a5681aa3",
+      "image": "knowledge_base/assets/originals/fc388874bb1e6d5de31d1f50c1fc4fdafa4bdd8d9cbedd7953692e08a5681aa3.png"
+    },
+    {
+      "frame_hash": "ff2be3582094b7e0108b1c8915fffe4f50f1dd64c74587d64294b4b8c1972b82",
+      "original_sha256": "aa6a327f3fc74ed89fc9e04a4b8c82eb9b74569d33dbfcf5de323de339ffed3c",
+      "image": "knowledge_base/assets/originals/aa6a327f3fc74ed89fc9e04a4b8c82eb9b74569d33dbfcf5de323de339ffed3c.png"
     }
   ],
   "missing_native_frames": [
-    "ddf0381a979f77264fa9df6f9acbe3304564016473287d33219ee60d0eda592f"
+    "ddf0381a979f77264fa9df6f9acbe3304564016473287d33219ee60d0eda592f",
+    "ff2be3582094b7e0108b1c8915fffe4f50f1dd64c74587d64294b4b8c1972b82"
   ],
   "incomplete_native_frames": [
-    "ddf0381a979f77264fa9df6f9acbe3304564016473287d33219ee60d0eda592f"
+    "ddf0381a979f77264fa9df6f9acbe3304564016473287d33219ee60d0eda592f",
+    "ff2be3582094b7e0108b1c8915fffe4f50f1dd64c74587d64294b4b8c1972b82"
   ],
   "copy_confirmations": [],
   "native_errors": [
     {
       "frame_hash": "ddf0381a979f77264fa9df6f9acbe3304564016473287d33219ee60d0eda592f",
+      "error_type": "RuntimeError",
+      "reason": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+    },
+    {
+      "frame_hash": "ff2be3582094b7e0108b1c8915fffe4f50f1dd64c74587d64294b4b8c1972b82",
       "error_type": "RuntimeError",
       "reason": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
     }
