@@ -12125,3 +12125,86 @@ TIMI, [2026.12.12 12:59]
 [ Foto ]
 ```
 
+## Bloco 457
+
+[Imagem de contexto](../../assets/originals/da21678dd649a2cd40195f22ffe39388c79c66a0ff7d3308f3126b9e01777dd2.png)
+
+```text
+Maia, [2026.12.12 12:54]
+Agradeço ao meu convidante por me ter ajudado a carregar 100 USDT na minha conta TIMI, o que me permitiu concluir a experiência de 3 dias com o dispositivo T4. Depois de a experiência ter terminado ontem, pedi ao meu convidante para me ajudar a completar a diferença de 1.110 USDT para comprar o dispositivo T4 e assim me tornar oficialmente parceiro TIMI. Agradeço também ao TIMI pela oportunidade de me tornar parceiro.
+
+Adelaide, [2026.12.12 12:55]
+[ Foto ]
+
+Santiago, [2026.12.12 12:55]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
+## Bloco 458
+
+[Imagem de contexto](../../assets/originals/f6f79686ccfd040583b304f4faea71023dcdd3b9d73ced23007be9efb884c32c.png)
+
+```text
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:53]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Maia, [2026.12.12 12:54]
+Agradeço ao meu convidante por me ter ajudado a carregar 100 USDT na minha conta TIMI, o que me permitiu concluir a experiência de 3 dias com o dispositivo T4. Depois de a experiência ter terminado ontem, pedi ao meu convidante para me ajudar a completar a diferença de 1.110 USDT para comprar o dispositivo T4 e assim me tornar oficialmente parceiro TIMI. Agradeço também ao TIMI pela oportunidade de me tornar parceiro.
+
+Adelaide, [2026.12.12 12:55]
+[ Foto ]
+
+Santiago, [2026.12.12 12:55]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
+## Bloco 459
+
+[Imagem de contexto](../../assets/originals/c8def17ac4d0ad40ef8845ec6ee49e14ae36ce970c9ed7a23602f9300c9cf055.png)
+
+```text
+Maia, [2026.12.12 12:53]
+[ Foto ]
+
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:53]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Maia, [2026.12.12 12:54]
+Agradeço ao meu convidante por me ter ajudado a carregar 100 USDT na minha conta TIMI, o que me permitiu concluir a experiência de 3 dias com o dispositivo T4. Depois de a experiência ter terminado ontem, pedi ao meu convidante para me ajudar a completar a diferença de 1.110 USDT para comprar o dispositivo T4 e assim me tornar oficialmente parceiro TIMI. Agradeço também ao TIMI pela oportunidade de me tornar parceiro.
+```
+
+## Bloco 460
+
+[Imagem de contexto](../../assets/originals/53492a918385b7b69e815dd0de12daa07f7402384ff68459ce908cb35eac5e9b.png)
+
+```text
+Maia, [2026.12.12 12:53]
+[ Foto ]
+
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:53]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+```
+
