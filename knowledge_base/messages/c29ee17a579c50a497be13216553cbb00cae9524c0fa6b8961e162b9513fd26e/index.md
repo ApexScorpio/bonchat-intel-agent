@@ -2760,3 +2760,93 @@ Edite, [2026.12.12 10:02]
 bom dia para todos 🌞
 ```
 
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/7df294f03d05ff34772a413b1cd5da1be46d8dd4e543fcd2a36f957fbfeb3620.png)
+
+```text
+Nuno Rebelo, [2026.12.12 09:27]
+os 89$ foi enviado por amigo que fiz empréstimo não conta, peço desculpa pelo erro foi colocado sem querer devo ter clicado sem me aperceber 💫🙏🏼✨️
+
+Da Silva, [2026.12.12 09:52]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 09:52]
+os outros são o meu e o do meu filho
+
+Nuno Rebelo, [2026.12.12 09:58]
+Para próxima vez terei mais cuidado e  atenção ao partilhar e ver bem o grupo para não mandar imagens que não sejam as minhas, isto era para ser partilhado com Theodore não neste grupo, mais uma vez peço desculpa pelo meu lapso e erro liliana ✨️🙏🏼🙏🏼
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/e3eb8fa8a905d97d3031a975f6003ae78679805660e955759f906fa10a1ef856.png)
+
+```text
+Paulo Ramalho, [2026.12.12 09:18]
+Bom diq. Obrigada Theodore.  1 levantamento com o equipamento t6 bem sucedido.  como sempre
+
+Paulo Ramalho, [2026.12.12 09:21]
+😎😎
+
+Nuno Rebelo, [2026.12.12 09:27]
+os 89$ foi enviado por amigo que fiz empréstimo não conta, peço desculpa pelo erro foi colocado sem querer devo ter clicado sem me aperceber 💫🙏🏼✨️
+
+Da Silva, [2026.12.12 09:52]
+[ Foto ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/0fa126c4067b08540c517b252efb4af9d73fe835e0129a4019f98a01198b10f1.png)
+
+```text
+Paulo Ramalho, [2026.12.12 09:17]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.12 09:18]
+Bom diq. Obrigada Theodore.  1 levantamento com o equipamento t6 bem sucedido.  como sempre
+
+Paulo Ramalho, [2026.12.12 09:21]
+😎😎
+
+Nuno Rebelo, [2026.12.12 09:27]
+os 89$ foi enviado por amigo que fiz empréstimo não conta, peço desculpa pelo erro foi colocado sem querer devo ter clicado sem me aperceber 💫🙏🏼✨️
+
+Da Silva, [2026.12.12 09:52]
+[ Foto ]
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/15f2a12d671139c6acd5ead91ef8d24c6d65c19f28c780007167ff29bb8bbcce.png)
+
+```text
+Gil, [2026.12.12 08:44]
+pronto para comprar
+
+Paulo Ramalho, [2026.12.12 09:17]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.12 09:18]
+Bom diq. Obrigada Theodore.  1 levantamento com o equipamento t6 bem sucedido.  como sempre
+
+Paulo Ramalho, [2026.12.12 09:21]
+😎😎
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/20241d383c1b970fd04ab0468b92c8355a28be885728bbbda984ce8384e2b60e.png)
+
+```text
+Gil, [2026.12.12 08:44]
+[ Foto ]
+
+Gil, [2026.12.12 08:44]
+pronto para comprar
+
+Paulo Ramalho, [2026.12.12 09:17]
+[ Foto ]
+```
+

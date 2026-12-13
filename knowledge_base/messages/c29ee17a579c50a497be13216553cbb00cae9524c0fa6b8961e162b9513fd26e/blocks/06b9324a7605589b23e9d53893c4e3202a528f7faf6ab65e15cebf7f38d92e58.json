@@ -1,0 +1,61 @@
+{
+  "raw_text": "Gil, [2026.12.12 08:44]\r\npronto para comprar\r\n\r\nPaulo Ramalho, [2026.12.12 09:17]\r\n[ Foto ]\r\n\r\nPaulo Ramalho, [2026.12.12 09:18]\r\nBom diq. Obrigada Theodore.  1 levantamento com o equipamento t6 bem sucedido.  como sempre\r\n\r\nPaulo Ramalho, [2026.12.12 09:21]\r\n😎😎",
+  "raw_sha256": "da967d97f6f4e737b118968fee9fcfe6b95e12165740c773e025adf129695593",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-12",
+      "time": "08:44",
+      "offset": 0
+    },
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-12",
+      "time": "09:17",
+      "offset": 48
+    },
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-12",
+      "time": "09:18",
+      "offset": 95
+    },
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-12",
+      "time": "09:21",
+      "offset": 225
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    599,
+    230
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:48:32.941296",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.361234299838543,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "15b87d9ca44922110ee12b6dcadba62c2c6334bea5331d561119c974e2d77231",
+    "after_sha256": "15b87d9ca44922110ee12b6dcadba62c2c6334bea5331d561119c974e2d77231"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "e65b9e349f9f5426cf13b89330846d5d186edc9a474507ba07fa86e64798688b",
+  "block_id": "06b9324a7605589b23e9d53893c4e3202a528f7faf6ab65e15cebf7f38d92e58",
+  "original_sha256": "15f2a12d671139c6acd5ead91ef8d24c6d65c19f28c780007167ff29bb8bbcce",
+  "context_image": "knowledge_base/assets/originals/15f2a12d671139c6acd5ead91ef8d24c6d65c19f28c780007167ff29bb8bbcce.png",
+  "context_image_kind": "conversation_screenshot"
+}

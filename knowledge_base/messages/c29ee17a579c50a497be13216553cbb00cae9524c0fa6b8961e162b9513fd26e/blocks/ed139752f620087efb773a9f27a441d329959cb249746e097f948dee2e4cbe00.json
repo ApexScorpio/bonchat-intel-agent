@@ -1,0 +1,55 @@
+{
+  "raw_text": "Gil, [2026.12.12 08:44]\r\n[ Foto ]\r\n\r\nGil, [2026.12.12 08:44]\r\npronto para comprar\r\n\r\nPaulo Ramalho, [2026.12.12 09:17]\r\n[ Foto ]",
+  "raw_sha256": "25378f2ccbc710d530eb408904913dbb821e354db69d2aaeb3156ebc99cad930",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-12",
+      "time": "08:44",
+      "offset": 0
+    },
+    {
+      "author": "Gil",
+      "date": "2026-12-12",
+      "time": "08:44",
+      "offset": 37
+    },
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-12",
+      "time": "09:17",
+      "offset": 85
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    589,
+    413
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:48:47.762686",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.7446272000670433,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "8c95e47f2183c82a131163e56a85d1c26c61855953325ec15f2f742a7afa0acb",
+    "after_sha256": "8c95e47f2183c82a131163e56a85d1c26c61855953325ec15f2f742a7afa0acb"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "e736799023fcf1f2dde6a492449f0732fa9c790b8f14659302f4ae9286f7cf26",
+  "block_id": "ed139752f620087efb773a9f27a441d329959cb249746e097f948dee2e4cbe00",
+  "original_sha256": "20241d383c1b970fd04ab0468b92c8355a28be885728bbbda984ce8384e2b60e",
+  "context_image": "knowledge_base/assets/originals/20241d383c1b970fd04ab0468b92c8355a28be885728bbbda984ce8384e2b60e.png",
+  "context_image_kind": "conversation_screenshot"
+}
