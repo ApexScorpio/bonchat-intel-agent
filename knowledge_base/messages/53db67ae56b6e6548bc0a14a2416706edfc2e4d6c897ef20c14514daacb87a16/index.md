@@ -10047,3 +10047,79 @@ Rendimento de hoje até agora: 405 USDT
 Agradeço ao meu gestor e agradeço à empresa TIMI.
 ```
 
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/84beed762468e6c6a282ec8509e922d8f755377234ff13d21c08e00c0daaa39a.png)
+
+```text
+TIMI, [2026.12.12 17:12]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 7 horas.
+
+Brenda, [2026.12.12 17:14]
+boa tarde
+
+Cátia, [2026.12.12 17:20]
+[ Foto ]
+
+Cátia, [2026.12.12 17:21]
+Agradeço ao meu convidante pela ajuda: após eu ter concluído a experiência com o dispositivo T4, emprestou-me 1.000 USDT para eu comprar o dispositivo T5, tornar-me parceiro TIMI e gerar rendimentos no TIMI.
+```
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/a622515805501f746cfcedf430f2c44ea5eb159e038d2ab174234a5d2efc52b5.png)
+
+```text
+TIMI, [2026.12.12 17:12]
+[ Foto ]
+
+TIMI, [2026.12.12 17:12]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 7 horas.
+
+Brenda, [2026.12.12 17:14]
+boa tarde
+
+Cátia, [2026.12.12 17:20]
+[ Foto ]
+```
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/1bfd11863cea66d790c3e5676c0313b7f93eccb2f07b22488d026f28e892ede0.png)
+
+```text
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 17:12]
+[ Foto ]
+
+TIMI, [2026.12.12 17:12]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 7 horas.
+
+Brenda, [2026.12.12 17:14]
+boa tarde
+
+Cátia, [2026.12.12 17:20]
+[ Foto ]
+```
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/115e227672bfe65dd79d87fd7a9cecb026d8bf56c0b230cad2c788787d314f7f.png)
+
+```text
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 17:12]
+[ Foto ]
+```
+
