@@ -1,0 +1,61 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 11:54]\r\n👏Cada viagem merece cuidado.\r\n\r\n🛡A segurança começa antes da partida.\r\n\r\n🛡Protege-te e usa sempre o capacete.\r\n\r\n🌟Um pequeno gesto também pode fazer uma grande diferença.\r\n\r\nTeresa, [2026.12.12 11:56]\r\n[ Foto ]\r\n\r\nTeresa, [2026.12.12 11:56]\r\nEstou a aguardar o início das compras.\r\n\r\nLima, [2026.12.12 12:00]\r\nEstá aberto?",
+  "raw_sha256": "e2abfaac88952d00267f2621ae42fa3f02fbac5b4428400313450528375eeb27",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "11:54",
+      "offset": 0
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "11:56",
+      "offset": 221
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "11:56",
+      "offset": 261
+    },
+    {
+      "author": "Lima",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "offset": 331
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    669,
+    300
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:21:25.703017",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.744330700021237,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "7b327d7556a8a16ebbc2ec6992485d7dcadcbef982a48ae9b8416ec727881f8f",
+    "after_sha256": "7b327d7556a8a16ebbc2ec6992485d7dcadcbef982a48ae9b8416ec727881f8f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "58992f0a907f3fcc65d9924ff1118948ede77c5fd26aa5085bf73534c02065ce",
+  "block_id": "b3198b1477e5e02e890f24db3afb21b5cf742419a784ec045186546a8d36dd54",
+  "original_sha256": "00f9e027b76e78a08fbd6f1ccfc4cd10af2d4396a9864cb52d32fb3fe236a14a",
+  "context_image": "knowledge_base/assets/originals/00f9e027b76e78a08fbd6f1ccfc4cd10af2d4396a9864cb52d32fb3fe236a14a.png",
+  "context_image_kind": "conversation_screenshot"
+}
