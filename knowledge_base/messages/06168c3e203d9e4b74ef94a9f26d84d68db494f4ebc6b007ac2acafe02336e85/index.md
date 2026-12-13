@@ -3777,3 +3777,30 @@ Mónica Amaral, [2026.12.12 18:45]
 [ Foto ]
 ```
 
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/48475eb8c641197602ff05125d4d034f185c86dbe7e38e3f5529ae965522800f.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/f3d0c3b73a90b95ab1a7227a26c95c720a33fe0619196df0c1af63dcb40a447d.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
