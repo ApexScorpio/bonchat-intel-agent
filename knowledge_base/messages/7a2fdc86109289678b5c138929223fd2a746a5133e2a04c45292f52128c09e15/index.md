@@ -4922,3 +4922,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21f8ca4598d98867074d232c43e5f0aba9bcaa5fd296bae31c34bf6d6f78ba0e.png)
 [Contexto 8](../../assets/originals/8d78292f7cf1a22705277de0e9a66c5518d1f453643630b0e7132c1f11dd6309.png)
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/563e55007f04753779a5747b1e131df42473ec174a9a301d826fcd78552a7837.png)
+
+```text
+A.D, [2026.12.12 16:17]
+Tens de ter um número da sorte que corresponda aos números anunciados pelo administrador para poderes contactar o gestor e resgatar a recompensa extra
+
+rayane, [2026.12.12 16:17]
+muito rápido esgotou
+
+Laura, [2026.12.12 16:18]
+[ Foto ]
+
+Vailavai, [2026.12.12 16:18]
+Parabens gangaste  10usdt
+
+edmar, [2026.12.12 16:18]
+eu não sei onde saiu esse códico
+
+Fabiano, [2026.12.12 16:18]
+o código durou apenas uns 30 segundos
+
+Fabiano, [2026.12.12 16:18]
+é relativo dms kkk
+
+edmar, [2026.12.12 16:18]
+ka vasculhei e não vi🤔
+
+Fabiano, [2026.12.12 16:19]
+750502
+
+Vailavai, [2026.12.12 16:19]
+E pouco mais
+
+Fabiano, [2026.12.12 16:19]
+esse foi o código da sorte
+
+Ana Mafalda, [2026.12.12 16:19]
+Número da sorte de hoje:  750502
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Fabiano, [2026.12.12 16:19]
+mas já esgotou
+
+lorena, [2026.12.12 16:19]
+[ Foto ]
+
+María, [2026.12.12 16:19]
+Havia tantas pessoas a participar que esgotou muito rapidamente
+
+Rúben Almeida, [2026.12.12 16:19]
+esgotado
+
+Suelen, [2026.12.12 16:19]
+a gerencia poderia deixar mais uns 90 segundos ou 2 minutos pô
+
+Suelen, [2026.12.12 16:20]
+muito rápido
+
+Ana Mafalda, [2026.12.12 16:20]
+também não consegui
+
+Vailavai, [2026.12.12 16:20]
+manda um printebpara o teu gestor e ele te recompensa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d78292f7cf1a22705277de0e9a66c5518d1f453643630b0e7132c1f11dd6309.png)
+[Contexto 2](../../assets/originals/920f92e16f4ce1ab67fd40313c934c2837ee764fc63283663ecc4a53e9c97c93.png)
+[Contexto 3](../../assets/originals/ed1173e2e08a159618d0c181e6cabf61e4ead052ffeab70edbb30e531fcec77c.png)
+[Contexto 4](../../assets/originals/db2ecf168fbefc390341b0fd741eee509a2ad8b8243a0d750f67d9e466a6cdb9.png)
+[Contexto 5](../../assets/originals/d8ce5a977fa1cd3c9b26c0d3805325ea231905367131e7710e75b4f66bfd4ac9.png)
+[Contexto 6](../../assets/originals/24c67271e815525697a8ddded77409a10d4450a082283c65b6753b4d26563983.png)
+[Contexto 7](../../assets/originals/dc8e4a11f8f4393d8bec90763e157d7248edea7a201fa8acf0620f96be9a5fd5.png)
+[Contexto 8](../../assets/originals/563e55007f04753779a5747b1e131df42473ec174a9a301d826fcd78552a7837.png)
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/9481478369e03475643e2884bfaa622efca5049192a20c52708debd7a8d0ab80.png)
+
+```text
+Fernanda, [2026.12.12 16:14]
+esgotado
+
+FSousa, [2026.12.12 16:14]
+obrigada
+
+lucy, [2026.12.12 16:14]
+0.76
+obrigada
+
+João Morrão, [2026.12.12 16:14]
+0.71 obrigado James
+
+MayaCesar, [2026.12.12 16:14]
+ezgitado
+
+luzannyr, [2026.12.12 16:14]
+Ganho os 10!
+
+José Ferreira, [2026.12.12 16:14]
+esgotado
+
+Suelen, [2026.12.12 16:14]
+muito rápido
+
+Reji🇧🇷🌹, [2026.12.12 16:15]
+esgotado
+
+Kessylla, [2026.12.12 16:15]
+1.2🥳
+
+L.KNeves, [2026.12.12 16:15]
+obrigado
+
+MORETTO, [2026.12.12 16:15]
+Brigado Timiiiii
+
+Quibela, [2026.12.12 16:15]
+Certo
+
+Ana Clara, [2026.12.12 16:15]
+0,67
+
+Dangelo, [2026.12.12 16:15]
+[ Foto ]
+
+Cristian, [2026.12.12 16:15]
+esgotado!
+
+ekira, [2026.12.12 16:15]
+Obrigada
+
+António, [2026.12.12 16:15]
+Esgotado!!!😢
+
+Quintino, [2026.12.12 16:15]
+0,80
+Obrigado
+
+Cristian, [2026.12.12 16:15]
+obrigado pelas dicas!
+
+juh, [2026.12.12 16:15]
+0,32 obrigada
+
+lorena, [2026.12.12 16:16]
+o que preciso fazer se eu tenho o número da sorte?
+
+Silva, [2026.12.12 16:16]
+0.44
+
+alan, [2026.12.12 16:16]
+0.92
+
+mariocosta, [2026.12.12 16:16]
+0.03 obrigado
+
+Diogo, [2026.12.12 16:17]
+750502
+
+Ana Mafalda, [2026.12.12 16:17]
+manda o print para o grupo
+
+A.D, [2026.12.12 16:17]
+Tens de ter um número da sorte que corresponda aos números anunciados pelo administrador para poderes contactar o gestor e resgatar a recompensa extra
+
+rayane, [2026.12.12 16:17]
+muito rápido esgotou
+
+Laura, [2026.12.12 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/563e55007f04753779a5747b1e131df42473ec174a9a301d826fcd78552a7837.png)
+[Contexto 2](../../assets/originals/48a5c0fd982266b96f8461ec1f8682593c048c4aaf32e3f302c46b3686df3cda.png)
+[Contexto 3](../../assets/originals/5e9beefe314e120986c10627771f2f1b5dee9feb3f15f2b87c931ad21a593b11.png)
+[Contexto 4](../../assets/originals/c0a759ee72dfcaa0957d80202b4fca5f2c4083618c25ef8860f5056889111c95.png)
+[Contexto 5](../../assets/originals/d4034b5d7f5f4fdf2bf59122e19c8a1052f97374a23117691bd5aa2e3e965c3e.png)
+[Contexto 6](../../assets/originals/8e7cbb609c1ff4a3a301a6a35685608d47a9ea0ed78ca799e93611d1dd165d01.png)
+[Contexto 7](../../assets/originals/a459766bf7a9ad13b4489ce7071c18d2dd82644707321d37b31ff8e7ec6d0bdc.png)
+[Contexto 8](../../assets/originals/9481478369e03475643e2884bfaa622efca5049192a20c52708debd7a8d0ab80.png)
+
