@@ -561,3 +561,77 @@ Adalberto, [2026.12.12 12:10]
 [ Foto ]
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/a6e3804fffa016baa3b53257d50200eb4ae19fdfb6cc7a3961736a96dee36789.png)
+
+```text
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 12:09]
+ok
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/c9d495d6e076361931463072f0cf17b1275b418a3c42ae0693d24bfbf005bda4.png)
+
+```text
+pedrini, [2026.12.12 12:04]
+bom dia 😎
+
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/c32b760b7db65bf8bd69bcaec0ee523e562d34928fd8521ee644833aaec487ec.png)
+
+```text
+Neuza Alexandra, [2026.12.12 11:35]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI
+
+Theodore, [2026.12.12 11:35]
+Bom dia, aviso importante! Faltam apenas meia hora para a distribuição oficial do TIMI MALL, o tempo está a apertar, preparem-se já e fiquem muito atentos às atualizações da distribuição, não percam! Avisem-se uns aos outros rapidamente e transmitam a informação, para garantir que todos participam a tempo.
+
+Inês Duarte, [2026.12.12 11:43]
+Bom dia 
+Ok
+
+pedrini, [2026.12.12 12:04]
+bom dia 😎
+
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/07ba5d5b68c06d911c877e09557c7c60fc35a8e417ef511bccd15370b6e1d01e.png)
+
+```text
+Neuza Alexandra, [2026.12.12 11:35]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.12 11:35]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI
+
+Theodore, [2026.12.12 11:35]
+Bom dia, aviso importante! Faltam apenas meia hora para a distribuição oficial do TIMI MALL, o tempo está a apertar, preparem-se já e fiquem muito atentos às atualizações da distribuição, não percam! Avisem-se uns aos outros rapidamente e transmitam a informação, para garantir que todos participam a tempo.
+
+Inês Duarte, [2026.12.12 11:43]
+Bom dia 
+Ok
+
+pedrini, [2026.12.12 12:04]
+bom dia 😎
+```
+

@@ -1,0 +1,55 @@
+{
+  "raw_text": "Marreiro, [2026.12.12 12:05]\r\n[ Foto ]\r\n\r\nMarreiro, [2026.12.12 12:08]\r\n[ Foto ]\r\n\r\nNuno Rebelo, [2026.12.12 12:09]\r\nok",
+  "raw_sha256": "3da569e9631db737c2002f1e3ed8687d7dd2351b70ade938e9cac984da89416c",
+  "native_headers": [
+    {
+      "author": "Marreiro",
+      "date": "2026-12-12",
+      "time": "12:05",
+      "offset": 0
+    },
+    {
+      "author": "Marreiro",
+      "date": "2026-12-12",
+      "time": "12:08",
+      "offset": 42
+    },
+    {
+      "author": "Nuno Rebelo",
+      "date": "2026-12-12",
+      "time": "12:09",
+      "offset": 84
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    597,
+    381
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-13T04:50:29.023442",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.363920199917629,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "aec3b298f1f25d1951878e3f4b09c931bb2d739a88421f675e71323ad0c4bece",
+    "after_sha256": "aec3b298f1f25d1951878e3f4b09c931bb2d739a88421f675e71323ad0c4bece"
+  },
+  "copy_attempts": 1,
+  "scan_key": "9c54644b0af93cb76227d1e87721b55aabcffa450f0af96a3a80b491ca6aaaab",
+  "frame_hash": "80038ee0728ddfaf223dc1b6810b9b784ace618f7e69b026229afe50e6fe0888",
+  "block_id": "23ffa4e41124a689b287cf5fdc44fba8db9bac24af5114298fabc2612a5a99b0",
+  "original_sha256": "a6e3804fffa016baa3b53257d50200eb4ae19fdfb6cc7a3961736a96dee36789",
+  "context_image": "knowledge_base/assets/originals/a6e3804fffa016baa3b53257d50200eb4ae19fdfb6cc7a3961736a96dee36789.png",
+  "context_image_kind": "conversation_screenshot"
+}
