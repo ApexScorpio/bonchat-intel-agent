@@ -418,3 +418,105 @@ joao Dakosta, [2026.12.12 22:17]
 [ Foto ]
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/63a0f3e3750d0bd7f07d68a886aa5f01a3b659b00929aa9626a9a3222a9c2e96.png)
+
+```text
+Bruno, [2026.12.12 21:43]
+[ Foto ]
+
+Elton, [2026.12.12 21:48]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Almeida, [2026.12.12 21:51]
+🤩🤩
+
+joao Dakosta, [2026.12.12 22:17]
+Quando se tem uma base de formação temos recompensas adicionais por cada atividade efetuada dentro da base. Temos também sempre brindes para quem nos convida, para quem agenda formações, para quem vem adquirir os equipamentos. Vem e aproveita todas as oportunidades de ganhar mais algum. Todos os USDT contam.
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/b05ffada493a68ee17e3b88afd721f387ecacdac13a2932357735e51b7b1852f.png)
+
+```text
+Bruno, [2026.12.12 21:43]
+[ Foto ]
+
+Elton, [2026.12.12 21:48]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/019c93b9e6a826d5a224a81eb07fb1a382498ea4558a913aba886d3ecefd9ad9.png)
+
+```text
+ekira, [2026.12.12 21:21]
+Parabéns
+
+TIMI, [2026.12.12 21:25]
+[ Vídeo ]
+
+Bruno, [2026.12.12 21:43]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/f469c55186bfb9fb021a12664ed090507884e65a43bb7893a49921aa3c7db480.png)
+
+```text
+lauri, [2026.12.12 20:21]
+Olá a todos, eu sou Laurinda Rodriguez 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S nível 1!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 480.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Kabi e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+pauloeduardo, [2026.12.12 20:25]
+Boa noite
+
+D. Reis, [2026.12.12 20:26]
+👍👍😎
+
+Omar, [2026.12.12 20:32]
+Parabéns
+
+ekira, [2026.12.12 21:21]
+Parabéns
+
+TIMI, [2026.12.12 21:25]
+[ Vídeo ]
+
+Bruno, [2026.12.12 21:43]
+[ Foto ]
+```
+
