@@ -8447,3 +8447,80 @@ Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
 Agradeço ao meu convidante Kabi e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
 ```
 
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/5f0bf15d871dc0b0311b72201d6b627550238e5e77de713db2a40b6c249303f3.png)
+
+```text
+Francisco, [2026.12.12 20:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:17]
+[ Foto ]
+```
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/8219cfc44a18c2b2e296fca2e6181c017c364de41f8db8aebe6bf185febb5aae.png)
+
+```text
+Francisco, [2026.12.12 20:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:17]
+[ Foto ]
+```
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/925db801727ef84dea124f2e59b212c252bf642dec15c22f225d99c287701d83.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:11]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 59%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Francisco, [2026.12.12 20:17]
+[ Foto ]
+```
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/2cdbb1bb097659e3c9dcd202bea6378fa72f3df21bce1adaadfeae24e8778f97.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:11]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 59%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Francisco, [2026.12.12 20:17]
+[ Foto ]
+```
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/b6b81b7be1ff77d3b939ba7530c7aa5fa4d6bda824e02b7d42c903306a0e16e2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:07]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 33%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+TIMI Mall — Administrador, [2026.12.12 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:11]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 59%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+```
+
