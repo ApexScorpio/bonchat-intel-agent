@@ -1,0 +1,38 @@
+{
+  "raw_text": "Esteves, [2026.12.12 14:15]\r\n[ Foto ]\r\n\r\nJhonatan, [2026.12.12 16:50]\r\n[ Foto ]",
+  "raw_sha256": "fe60acffe4ce068ab6b65621ce9c58fe9b303909581293f6eb2908842634c03a",
+  "native_headers": [
+    {
+      "author": "Esteves",
+      "date": "2026-12-12",
+      "time": "14:15",
+      "offset": 0
+    },
+    {
+      "author": "Jhonatan",
+      "date": "2026-12-12",
+      "time": "16:50",
+      "offset": 41
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    733,
+    474
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T00:05:27.540733",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.911698400042951,
+  "clipboard_owner_pid": 39804,
+  "copy_attempts": 1,
+  "scan_key": "801ce8239da50e8dc5c451e47b08bdbabb734842941c4ea29f4ca5528a035602",
+  "frame_hash": "547e56e622402a197975909d05d4f71d5339ee2d22091f8fff67d11fbf394a61",
+  "block_id": "34527673bd2d685f9263e3c401d415a53fd96c59375e8e620cd8d3afac39c69f",
+  "original_sha256": "425a5f39089c1f7b79f59147677a8db0082ad16bb73a13360ab08b9db4c59dea",
+  "context_image": "knowledge_base/assets/originals/425a5f39089c1f7b79f59147677a8db0082ad16bb73a13360ab08b9db4c59dea.png",
+  "context_image_kind": "conversation_screenshot"
+}

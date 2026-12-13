@@ -316,3 +316,118 @@ Osvaldo Neto, [2026.12.12 17:10]
 [ Vídeo ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/dcd885c89337c8d954b52dedee1d2b2f030229923d21f52bb274d37911932902.png)
+
+```text
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/683068c320e385713888062afb2d292bdff95543e219112fd79ccbf25b86e8aa.png)
+
+```text
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/425a5f39089c1f7b79f59147677a8db0082ad16bb73a13360ab08b9db4c59dea.png)
+
+```text
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/ab1784199b267a0ae08341b38e4dcb206ccd55c35d4e43908c3e249c78a2c080.png)
+
+```text
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/70b60bc58ec3382792c3352953a885b088b808ccb3d4da68238dbe20e0ac7248.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/7c9a725ec2b6a8edfa456da63486c4220184e3abcabd8f798a5025aa61f9637a.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Esteves, [2026.12.12 14:15]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/c596b8691f97138c4ea7ee432616dbce184cc2b9db5f5f09f9537ec8f7da5b10.png)
+
+```text
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+```
+
