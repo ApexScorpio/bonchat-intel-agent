@@ -875,3 +875,50 @@ Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o
 Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/c147f4eda308f4070d62597791216aa3bf2c37ca93abbe4d93e6d02fa72f9826.png)
+
+```text
+Theodore, [2026.12.12 00:04]
+[ Foto ]
+
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/aa10e16767f0eae0c3ceb269addab9dc1a5e48a077751948ef6811243e76ef1d.png)
+
+```text
+Solange, [2026.12.11 23:48]
+Parabéns!!!👏🏻👏🏻👏🏻
+
+Theodore, [2026.12.12 00:04]
+[ Foto ]
+
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+```
+
