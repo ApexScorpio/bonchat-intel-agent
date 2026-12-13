@@ -1459,3 +1459,52 @@ Flor, [2026.12.12 20:08]
 [ Foto ]
 ```
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/158fe7cdc5e3b368e5f94e369881e2e8b4fb0acb2128740e196b1ce3aac90ba3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 33%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+SiriusBar, [2026.12.12 20:07]
+Não terá alterado a pass para uma outra??
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/8d0b9d0561784230be546d2812f8defdb855671af5b95051fc0887ba0d2618cb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 33%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+A.D, [2026.12.12 20:07]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/8ab0a20fa100119b265e5a7441c792af213cef2d31eb6b10a842c4faf8065595.png)
+
+```text
+Ricardo, [2026.12.12 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:07]
+[ Foto ]
+```
+
