@@ -31,3 +31,138 @@ Theodore, [2026.12.13 00:06]
 Esta é a minha assistente Millie, se tiveres alguma dúvida sobre a TIMI MALL ou precisares de alguma ajuda, podes contactá-la. Este é o cartão pessoal dela no Bonchat
 ```
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/e06ea361733bb43e29f0bfcf27140ab295dbb1bf1cd63ec78e6b4e372fa8fad3.png)
+
+```text
+Theodore, [2026.12.13 00:05]
+[ Foto ]
+
+Theodore, [2026.12.13 00:05]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/b42f73ba0c89a4d2fd9dfedaaaf5ee40662af3d548fbe1a94dbeead2524d7a95.png)
+
+```text
+Theodore, [2026.12.13 00:04]
+🚴 TIMI Mobilidade Partilhada — o mercado continua a avançar!
+
+À medida que a TIMI continua a impulsionar o desenvolvimento do setor da mobilidade partilhada, os nossos produtos estão a receber cada vez mais atenção. As bicicletas partilhadas não só tornam as deslocações diárias, as compras e os trajetos curtos mais práticos, como também mostram ainda mais o enorme potencial de crescimento do mercado.
+
+O desenvolvimento do mercado depende do esforço conjunto de cada parceiro. Encorajamos todos a conhecerem melhor os nossos produtos, a acompanharem de perto a dinâmica do mercado, a aproveitarem cada oportunidade de crescimento e a avançarem de forma firme, lado a lado com a equipa!
+
+🤝 Vamos unir esforços e acompanhar juntos o percurso da TIMI no mercado português!
+
+Theodore, [2026.12.13 00:05]
+[ Foto ]
+
+Theodore, [2026.12.13 00:05]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/7a93e3725a3c37926371da97b08e7022d01f6760e897f203f4c18b2ea582744a.png)
+
+```text
+Theodore, [2026.12.13 00:04]
+🚴 TIMI Mobilidade Partilhada — o mercado continua a avançar!
+
+À medida que a TIMI continua a impulsionar o desenvolvimento do setor da mobilidade partilhada, os nossos produtos estão a receber cada vez mais atenção. As bicicletas partilhadas não só tornam as deslocações diárias, as compras e os trajetos curtos mais práticos, como também mostram ainda mais o enorme potencial de crescimento do mercado.
+
+O desenvolvimento do mercado depende do esforço conjunto de cada parceiro. Encorajamos todos a conhecerem melhor os nossos produtos, a acompanharem de perto a dinâmica do mercado, a aproveitarem cada oportunidade de crescimento e a avançarem de forma firme, lado a lado com a equipa!
+
+🤝 Vamos unir esforços e acompanhar juntos o percurso da TIMI no mercado português!
+
+Theodore, [2026.12.13 00:05]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/573c1c04b2c6fd1e1b9a2b1e8e483bde4fc2985d05f55749195e0b259043f289.png)
+
+```text
+Theodore, [2026.12.13 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.13 00:04]
+[ Vídeo ]
+
+Theodore, [2026.12.13 00:04]
+🚴 TIMI Mobilidade Partilhada — o mercado continua a avançar!
+
+À medida que a TIMI continua a impulsionar o desenvolvimento do setor da mobilidade partilhada, os nossos produtos estão a receber cada vez mais atenção. As bicicletas partilhadas não só tornam as deslocações diárias, as compras e os trajetos curtos mais práticos, como também mostram ainda mais o enorme potencial de crescimento do mercado.
+
+O desenvolvimento do mercado depende do esforço conjunto de cada parceiro. Encorajamos todos a conhecerem melhor os nossos produtos, a acompanharem de perto a dinâmica do mercado, a aproveitarem cada oportunidade de crescimento e a avançarem de forma firme, lado a lado com a equipa!
+
+🤝 Vamos unir esforços e acompanhar juntos o percurso da TIMI no mercado português!
+
+Theodore, [2026.12.13 00:05]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/b556e7c5e512ad17f5f2bed787466f19db2782a9473a3ab7bb8fe638e68ad6db.png)
+
+```text
+Theodore, [2026.12.13 00:01]
+[ Foto ]
+
+Theodore, [2026.12.13 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.13 00:04]
+[ Vídeo ]
+
+Theodore, [2026.12.13 00:04]
+🚴 TIMI Mobilidade Partilhada — o mercado continua a avançar!
+
+À medida que a TIMI continua a impulsionar o desenvolvimento do setor da mobilidade partilhada, os nossos produtos estão a receber cada vez mais atenção. As bicicletas partilhadas não só tornam as deslocações diárias, as compras e os trajetos curtos mais práticos, como também mostram ainda mais o enorme potencial de crescimento do mercado.
+
+O desenvolvimento do mercado depende do esforço conjunto de cada parceiro. Encorajamos todos a conhecerem melhor os nossos produtos, a acompanharem de perto a dinâmica do mercado, a aproveitarem cada oportunidade de crescimento e a avançarem de forma firme, lado a lado com a equipa!
+
+🤝 Vamos unir esforços e acompanhar juntos o percurso da TIMI no mercado português!
+```
+
