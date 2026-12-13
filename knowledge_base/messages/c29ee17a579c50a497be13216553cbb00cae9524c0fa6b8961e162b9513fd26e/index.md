@@ -2934,3 +2934,78 @@ machado, [2026.12.12 08:15]
 [ Foto ]
 ```
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/861f227c7a9df4b1b902edc6e2a9aa1de2130f52c94acbd3d54e28b8eeebbc4c.png)
+
+```text
+Freitas, [2026.12.12 05:26]
+[ Foto ]
+
+Freitas, [2026.12.12 05:27]
+mais um saque realizado obrigado Timi
+
+Nuno Ferreira TIMI, [2026.12.12 08:12]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/7949c8290c592642d6d6830b79ee4a7c497a576ca3ecbf1e813eb28adf20e525.png)
+
+```text
+Jonathan, [2026.12.12 01:49]
+Mais um levantamento...
+
+Freitas, [2026.12.12 05:26]
+[ Foto ]
+
+Freitas, [2026.12.12 05:27]
+mais um saque realizado obrigado Timi
+
+Nuno Ferreira TIMI, [2026.12.12 08:12]
+[ Foto ]
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/e972504d0151698c0dcb52152b77b56fc089520d271a31b9cef2ceb775d75612.png)
+
+```text
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+
+Jonathan, [2026.12.12 01:48]
+[ Foto ]
+
+Jonathan, [2026.12.12 01:49]
+Mais um levantamento...
+
+Freitas, [2026.12.12 05:26]
+[ Foto ]
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/9a394411dd8d56a1aed75a23f62ce2cf5aa44469ac42538c3c9cabefbb9a5be5.png)
+
+```text
+Rhayssa, [2026.12.12 00:32]
+Mais um levantamento concluído! Muito obrigado Theodore! 😊😊😊
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:40]
+mas isso seria cada um a enviar,
+
+Íris Fernandes, [2026.12.12 00:48]
+🤷🏼‍♀️Pois
+
+Jonathan, [2026.12.12 01:48]
+[ Foto ]
+
+Jonathan, [2026.12.12 01:49]
+Mais um levantamento...
+
+Freitas, [2026.12.12 05:26]
+[ Foto ]
+```
+

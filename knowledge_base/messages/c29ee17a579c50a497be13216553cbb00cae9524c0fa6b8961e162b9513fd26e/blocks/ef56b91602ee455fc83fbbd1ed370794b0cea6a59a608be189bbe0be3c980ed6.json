@@ -1,0 +1,55 @@
+{
+  "raw_text": "Freitas, [2026.12.12 05:26]\r\n[ Foto ]\r\n\r\nFreitas, [2026.12.12 05:27]\r\nmais um saque realizado obrigado Timi\r\n\r\nNuno Ferreira TIMI, [2026.12.12 08:12]\r\n[ Foto ]",
+  "raw_sha256": "4fb2a11eb1f9ce9f526fb8fe5be8ce17ac5a9558ca08e433eee661d9c0c5fe7d",
+  "native_headers": [
+    {
+      "author": "Freitas",
+      "date": "2026-12-12",
+      "time": "05:26",
+      "offset": 0
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-12",
+      "time": "05:27",
+      "offset": 41
+    },
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-12",
+      "time": "08:12",
+      "offset": 111
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    647,
+    449
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:50:18.594143",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.272328600054607,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "1e9d1bebe58b5b7db171ca727851cda3d86106442184280c5207f39f22e49edc",
+    "after_sha256": "1e9d1bebe58b5b7db171ca727851cda3d86106442184280c5207f39f22e49edc"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "282175a009040d4f55d134c1b8d682203d6890c3f2e0bf90173defcd5285e03c",
+  "block_id": "ef56b91602ee455fc83fbbd1ed370794b0cea6a59a608be189bbe0be3c980ed6",
+  "original_sha256": "861f227c7a9df4b1b902edc6e2a9aa1de2130f52c94acbd3d54e28b8eeebbc4c",
+  "context_image": "knowledge_base/assets/originals/861f227c7a9df4b1b902edc6e2a9aa1de2130f52c94acbd3d54e28b8eeebbc4c.png",
+  "context_image_kind": "conversation_screenshot"
+}

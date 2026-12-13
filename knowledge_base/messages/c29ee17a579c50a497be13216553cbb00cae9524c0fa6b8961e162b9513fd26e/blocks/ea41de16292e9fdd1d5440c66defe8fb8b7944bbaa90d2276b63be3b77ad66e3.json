@@ -1,0 +1,61 @@
+{
+  "raw_text": "Jonathan, [2026.12.12 01:49]\r\nMais um levantamento...\r\n\r\nFreitas, [2026.12.12 05:26]\r\n[ Foto ]\r\n\r\nFreitas, [2026.12.12 05:27]\r\nmais um saque realizado obrigado Timi\r\n\r\nNuno Ferreira TIMI, [2026.12.12 08:12]\r\n[ Foto ]",
+  "raw_sha256": "1cdec28e8c4f9a59cc894bb3a51ea326c5bd815f0b233e6657c49aadea31bbb2",
+  "native_headers": [
+    {
+      "author": "Jonathan",
+      "date": "2026-12-12",
+      "time": "01:49",
+      "offset": 0
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-12",
+      "time": "05:26",
+      "offset": 57
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-12",
+      "time": "05:27",
+      "offset": 98
+    },
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-12",
+      "time": "08:12",
+      "offset": 168
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    604,
+    204
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:50:39.835967",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.198517499957234,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "0dcac0eae532bc4bc0d9f072332e3c4072a147524b95e0e234f96df0e8cbcebf",
+    "after_sha256": "0dcac0eae532bc4bc0d9f072332e3c4072a147524b95e0e234f96df0e8cbcebf"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "640700c6085d7bdf35865eec39edb6dcf3148d70892b283b99c99feb98a4f7d6",
+  "block_id": "ea41de16292e9fdd1d5440c66defe8fb8b7944bbaa90d2276b63be3b77ad66e3",
+  "original_sha256": "7949c8290c592642d6d6830b79ee4a7c497a576ca3ecbf1e813eb28adf20e525",
+  "context_image": "knowledge_base/assets/originals/7949c8290c592642d6d6830b79ee4a7c497a576ca3ecbf1e813eb28adf20e525.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,61 @@
+{
+  "raw_text": "Íris Fernandes, [2026.12.12 00:48]\r\n🤷🏼‍♀️Pois\r\n\r\nJonathan, [2026.12.12 01:48]\r\n[ Foto ]\r\n\r\nJonathan, [2026.12.12 01:49]\r\nMais um levantamento...\r\n\r\nFreitas, [2026.12.12 05:26]\r\n[ Foto ]",
+  "raw_sha256": "e379f2ee32e9b38bdd8a2b8428ea917c040dd61b70400cee8af6919f2d01acff",
+  "native_headers": [
+    {
+      "author": "Íris Fernandes",
+      "date": "2026-12-12",
+      "time": "00:48",
+      "offset": 0
+    },
+    {
+      "author": "Jonathan",
+      "date": "2026-12-12",
+      "time": "01:48",
+      "offset": 49
+    },
+    {
+      "author": "Jonathan",
+      "date": "2026-12-12",
+      "time": "01:49",
+      "offset": 91
+    },
+    {
+      "author": "Freitas",
+      "date": "2026-12-12",
+      "time": "05:26",
+      "offset": 148
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    228
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:50:58.993137",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.668041800148785,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "a226058f692752b10a9006073458c9d66710fed407b78884e983dec9aee2f9b1",
+    "after_sha256": "a226058f692752b10a9006073458c9d66710fed407b78884e983dec9aee2f9b1"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "a42de271a88a34efd169de3de4710e3e279a968857a5a605129d45bea803dc1b",
+  "block_id": "caadd67810c2147466a264180163517055ee9a365ba8cdd4e2e985200b588628",
+  "original_sha256": "e972504d0151698c0dcb52152b77b56fc089520d271a31b9cef2ceb775d75612",
+  "context_image": "knowledge_base/assets/originals/e972504d0151698c0dcb52152b77b56fc089520d271a31b9cef2ceb775d75612.png",
+  "context_image_kind": "conversation_screenshot"
+}
