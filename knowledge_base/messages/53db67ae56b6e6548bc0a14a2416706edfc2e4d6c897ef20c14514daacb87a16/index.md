@@ -10123,3 +10123,94 @@ TIMI, [2026.12.12 17:12]
 [ Foto ]
 ```
 
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/54dc7b252a482db16068e70320d9af270aaccb681d58f28c0cc30ef6ff484747.png)
+
+```text
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 17:12]
+[ Foto ]
+```
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/5fe6dc4130460119572585d61fa0a7416c3aa91b13fe9cf4a1256572ae71a9cb.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+```
+
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/77255e6148cad2b5f5a34211584f0a9bc02a52de2becea9ba5cc96b5000bd132.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+```
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/40c8cb9dc21a88a997bd7f3f17da38198d74e6574a9cbb8cc97a3aa84a2c2740.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+```
+
