@@ -6160,3 +6160,60 @@ Theodore, [2026.12.12 21:07]
 [ Foto ]
 ```
 
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/ecb548672f83b6dce6e1bbb7cfc82a2427be7ee74380afae8a04d0a4d5faec4d.png)
+
+```text
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/6d250391cfa08fe2ebdb0852bf6855f8a3ce87ebf6c1927b2892bfec504f606d.png)
+
+```text
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/cd873dacf8779c200ea2398365f8a4bdfaecbe9298c9aed42a602dd5ab6769ea.png)
+
+```text
+Theodore, [2026.12.12 21:07]
+Todos trabalham com empenho e esperam que o seu esforço seja reconhecido. Quer sejam recompensas em dinheiro, bónus de promoção, produtos eletrónicos ou o sentido de realização que advém do crescimento da equipa, tudo isto é uma forma de reconhecer o nosso esforço.
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/551d26a4bb99429610f236efbb4d34a3d8ab10e4f25375b6281222070eb26db4.png)
+
+```text
+Theodore, [2026.12.12 21:06]
+Os parceiros interessados em participar devem aproveitar o tempo para conhecer as regras da atividade o quanto antes.
+
+Theodore, [2026.12.12 21:06]
+Esta noite vamos descontrair um pouco e falar sobre um tema que interessa a todos: as recompensas!
+
+Theodore, [2026.12.12 21:07]
+Todos trabalham com empenho e esperam que o seu esforço seja reconhecido. Quer sejam recompensas em dinheiro, bónus de promoção, produtos eletrónicos ou o sentido de realização que advém do crescimento da equipa, tudo isto é uma forma de reconhecer o nosso esforço.
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
