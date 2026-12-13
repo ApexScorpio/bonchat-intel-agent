@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:47:04.051804",
+  "at": "2026-12-13T02:47:21.108840",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -74,14 +74,13 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "74859d0d5d255a7ad86c5c696051dbdf2f4365d38d86c487d0f9267a33b85170",
-      "frames": 4,
-      "native_blocks": 2,
-      "native_error_count": 1,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "scan_key": "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI Mall": {
       "complete": false,
@@ -153,9 +152,9 @@
   "performance": {
     "native_copy_calls": 13,
     "native_copy_seconds": 140.639,
-    "reused_frames": 0,
+    "reused_frames": 1,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 244.562
+    "elapsed_seconds": 261.609
   },
   "purpose": null,
   "scope_id": null,
@@ -1169,6 +1168,12 @@
       "channel": "TIMI-NeWs",
       "frames": 7,
       "captured_at": "2026-12-13T02:09:27.968770"
+    },
+    {
+      "scan_key": "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 1,
+      "captured_at": "2026-12-13T02:10:12.766788"
     }
   ],
   "latest_native_commit": "46751be5044b4b3a2d1ad3180967c84f2e99f7e6"
