@@ -179,3 +179,57 @@ Theodore, [2026.12.12 21:27]
 Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/932bdbfb7d0d1593dd2282c9bec4dc8db7315d220dd83ceb4119ed3f7d3818e7.png)
+
+```text
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+
+Morais.H, [2026.12.12 15:41]
+Mais um levantamento recebido com sucesso 🎉💰
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Filipa pires, [2026.12.12 19:56]
+boa noite a todos
+
+Rodrigo Carvalho, [2026.12.12 20:29]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/6ced33a51bcd730170dc56010fc2f4e725d6f878007c99cc8d782504e8bce228.png)
+
+```text
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+
+Morais.H, [2026.12.12 15:41]
+Mais um levantamento recebido com sucesso 🎉💰
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/e4ce416b44d6e4b6ff130f180f6bb12b648123df328ee92c7d489fd2521e03cb.png)
+
+```text
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+```
+
