@@ -1,0 +1,68 @@
+{
+  "raw_text": "Benedita, [2026.12.12 22:19]\r\n[ Foto ]\r\n\r\nBenedita, [2026.12.12 22:19]\r\nA conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.\r\n\r\nvania, [2026.12.12 22:32]\r\n[ Foto ]\r\n\r\nvania, [2026.12.12 22:32]\r\nmais um equipamento comprado.\r\n\r\nsilva, [2026.12.12 22:33]\r\nBoa noite",
+  "raw_sha256": "04e99eba2c5a57ad89ed8c6b9a6bd338c9c92f26514ed79ff8eef9ff8850de4b",
+  "native_headers": [
+    {
+      "author": "Benedita",
+      "date": "2026-12-12",
+      "time": "22:19",
+      "offset": 0
+    },
+    {
+      "author": "Benedita",
+      "date": "2026-12-12",
+      "time": "22:19",
+      "offset": 42
+    },
+    {
+      "author": "vania",
+      "date": "2026-12-12",
+      "time": "22:32",
+      "offset": 145
+    },
+    {
+      "author": "vania",
+      "date": "2026-12-12",
+      "time": "22:32",
+      "offset": 184
+    },
+    {
+      "author": "silva",
+      "date": "2026-12-12",
+      "time": "22:33",
+      "offset": 244
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    715,
+    211
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T04:04:12.442433",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 10.169206999940798,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "5a9f4ecf5dbbc786210f0ab75a888a7596a7b4a2af346e8fc56a7fa6c2e36365",
+    "after_sha256": "5a9f4ecf5dbbc786210f0ab75a888a7596a7b4a2af346e8fc56a7fa6c2e36365"
+  },
+  "copy_attempts": 1,
+  "scan_key": "ac20f110b19e0ed6c9a885edc275dd9e9243c93cc018c3d3f57f7fce3e07df0e",
+  "frame_hash": "9e7d291f0c347b991d134a382a63bd157cf0f668b5f6b1087d132f645ed043c0",
+  "block_id": "5388935cd98df7f0044ccd903400ea00aafe1cc40e280aa3b038c3900a0ed5a2",
+  "original_sha256": "3e3cb4362ae92f076ea5c416e06a2c6ab19f2b31d40e74c16a6c3861ed5c7bb2",
+  "inherited_from_scan": "300edf727f3adf97a4a4a64c47df1f032a4a10cc7b2d32e16e5e1fb831a592d1",
+  "context_image": "knowledge_base/assets/originals/3e3cb4362ae92f076ea5c416e06a2c6ab19f2b31d40e74c16a6c3861ed5c7bb2.png",
+  "context_image_kind": "conversation_screenshot"
+}
