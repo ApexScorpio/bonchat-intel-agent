@@ -13087,3 +13087,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d4b65318b247e7f35a2a6301ab59eabde2c6d979f70a4c571667af3f22fc3db4.png)
 [Contexto 8](../../assets/originals/2a5ca139fb9bf75d4d7bd8fd3e10e9f4a65fe61fb11e94aecff1aee720e6e702.png)
 
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/13bb2a60cbbdfaad93da110269b9c245522d74cb4445a0fd8f3537ac0153f10b.png)
+
+```text
+renato, [2026.12.12 11:15]
+Obrigado theodoro
+
+cintia cortes, [2026.12.12 11:15]
+É o Theodore ?
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+As contas TIMI MALL dos membros da equipa já estão prontas e os USDT também já foram carregados. Assim que der 12h00, começamos a comprar os produtos do TIMI MALL. ☺️☺️👏👏👏
+
+Claudinho, [2026.12.12 11:20]
+Finais de semana e feriados não tem.
+
+TIMI Administrator, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+Daniel, [2026.12.12 11:20]
+Olá a todos TIMI! Meu nome é Daniel.
+Estou a poucos dias e fui indicado por Paulo Bica e Helio Placido. Gestor Theodore. Tenho estado a observar e aprender como funciona, Bonchat/ TIMI. Tem sido uma experiência agradável e agradeço às informações, para trabalhar com mais conhecimento. 
+Saúde física e financeira, é o caminho para o sucesso. Boas 🎉🎉  💶 💰
+
+Daniel, [2026.12.12 11:25]
+Sem pressa e aprender rápido🙂
+
+Pedro Esteves, [2026.12.12 11:28]
+Bom fim de semana
+
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+
+TIMI, [2026.12.12 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:30]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+Carlos, [2026.12.12 11:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a5ca139fb9bf75d4d7bd8fd3e10e9f4a65fe61fb11e94aecff1aee720e6e702.png)
+[Contexto 2](../../assets/originals/e80adab10709557e7bb41a3b0f775c5501b33c4515b852473459454866646c7c.png)
+[Contexto 3](../../assets/originals/eff8d462fee33a2f0948ca6b07a22e800f71292db4b872493224ee58a1d36942.png)
+[Contexto 4](../../assets/originals/4717eeab8765f3a01cd749b47a7b24cd0f84b5ca777b7004cda16a95243bf57e.png)
+[Contexto 5](../../assets/originals/588647047c34b1585cc464b5be140052009cc9617ebe6c14e7d074593da3f342.png)
+[Contexto 6](../../assets/originals/a9afb62f47a322b169bf39560867da842669a4ea6438ec5b42732186a8a735d2.png)
+[Contexto 7](../../assets/originals/f4362a58e542d3a964dcf63cd4da784c6f72aab62c1addca1d62296e7191a839.png)
+[Contexto 8](../../assets/originals/13bb2a60cbbdfaad93da110269b9c245522d74cb4445a0fd8f3537ac0153f10b.png)
+
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/13cd326a0be10ce6108dd87da3951b452c5840fdb5cad72f294b61e1d5ba402f.png)
+
+```text
+TIMI, [2026.12.12 11:05]
+[ Foto ]
+
+TIMI, [2026.12.12 11:05]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 13 horas.
+
+Rodrigo Carvalho, [2026.12.12 11:09]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 11:09]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI 🤑
+
+Rodrigo Carvalho, [2026.12.12 11:09]
+[ Foto ]
+
+Ailine, [2026.12.12 11:10]
+bom dia
+
+Aliona, [2026.12.12 11:11]
+Bom dia
+
+Maria, [2026.12.12 11:12]
+[ Foto ]
+
+Nadisonc7, [2026.12.12 11:13]
+bom dia
+
+renato, [2026.12.12 11:15]
+[ Foto ]
+
+renato, [2026.12.12 11:15]
+Obrigado theodoro
+
+cintia cortes, [2026.12.12 11:15]
+É o Theodore ?
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+
+Carlos, [2026.12.12 11:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13bb2a60cbbdfaad93da110269b9c245522d74cb4445a0fd8f3537ac0153f10b.png)
+[Contexto 2](../../assets/originals/b3508a0c782581c1c9f8c4bc0a1d2ac5a0220309fcf17d869b7be01818bdeeb9.png)
+[Contexto 3](../../assets/originals/4abd1d80c991c82aad8a026ceb6dd4bcf546e656464292d23e109340ac8d1fcc.png)
+[Contexto 4](../../assets/originals/ee90c20155c3f5f791a52c961b7ea9941c9403256c795846068dbeef812ff99b.png)
+[Contexto 5](../../assets/originals/8d2146de7602260a0f621ba8dad7471dade9438db99132694ec859350756b65e.png)
+[Contexto 6](../../assets/originals/a20b3ffeeac32a9aa3a61bb7fdd4c4d374f91513c1a8c4bd2686805d36833bde.png)
+[Contexto 7](../../assets/originals/f23793bd03fc5d69d6a17240841b7eb2c6c67be9b2e6eea22d53efb446030174.png)
+[Contexto 8](../../assets/originals/13cd326a0be10ce6108dd87da3951b452c5840fdb5cad72f294b61e1d5ba402f.png)
+
