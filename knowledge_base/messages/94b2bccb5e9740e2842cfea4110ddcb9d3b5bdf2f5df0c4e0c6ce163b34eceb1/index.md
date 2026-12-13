@@ -3369,3 +3369,166 @@ Raiane Schlickmann, [2026.12.12 21:19]
 uma casa
 ```
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/bba689bc99935dc4e7df833b6c6fe263e3d200f5a190a8fb19131d8cc549117b.png)
+
+```text
+monteiro dos reis, [2026.12.12 21:19]
+estabilidade financeiro
+
+sandro, [2026.12.12 21:19]
+ajudar a família
+
+Ilto, [2026.12.12 21:19]
+casa
+
+eunice, [2026.12.12 21:19]
+Objetivo ainda maior
+
+Elena Sirbu, [2026.12.12 21:19]
+equipa
+
+Ana Silva, [2026.12.12 21:19]
+um objetivo maior
+
+Ligia, [2026.12.12 21:19]
+dar uma vida  melhor  por meus  filhos
+
+Jacyra Sebastião, [2026.12.12 21:19]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+Lucília, [2026.12.12 21:19]
+acabar as obras da minha casa
+
+maria quintinhas, [2026.12.12 21:19]
+obras de melhora
+
+Xiomara, [2026.12.12 21:19]
+aumentar mis rendimiento para poder hacer viajes
+
+Aliona, [2026.12.12 21:19]
+Comprar casa é ajudar á família
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/0990b8d20b4282d3165a01bf7799f0cc78994f35ac8b428d16e0b4160b9c8c15.png)
+
+```text
+Andrei Marjineanu, [2026.12.12 21:18]
+agente2
+
+F.lopes, [2026.12.12 21:18]
+casa
+
+Vide, [2026.12.12 21:18]
+viagem
+
+Dani, [2026.12.12 21:19]
+carro
+
+Paulo Ramalho, [2026.12.12 21:19]
+carro
+
+Ana Mar, [2026.12.12 21:19]
+equipa
+
+monteiro dos reis, [2026.12.12 21:19]
+estabilidade financeiro
+
+sandro, [2026.12.12 21:19]
+ajudar a família
+
+Ilto, [2026.12.12 21:19]
+casa
+
+eunice, [2026.12.12 21:19]
+Objetivo ainda maior
+
+Elena Sirbu, [2026.12.12 21:19]
+equipa
+
+Ana Silva, [2026.12.12 21:19]
+um objetivo maior
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/39311ff0e249cc6e32147a78b3b4269a5a65b28b0a02785460f33eb027777068.png)
+
+```text
+Juliana, [2026.12.12 21:18]
+tornar-me agente nivel 2 e ajudar mais 1 membro a subir a nivel 1
+
+Irailde, [2026.12.12 21:18]
+Pagar o meu carro.
+
+Arsénia Brandão, [2026.12.12 21:18]
+uma renda estável
+
+Rosário Matoso, [2026.12.12 21:18]
+comprar um telemóvel ou um carro, o meu telemóvel partiu se e o meu carro está muito velho😊
+
+barata, [2026.12.12 21:18]
+Aprender , compartilhar! E up grade da t4😍
+
+Andrei Marjineanu, [2026.12.12 21:18]
+agente2
+
+F.lopes, [2026.12.12 21:18]
+casa
+
+Vide, [2026.12.12 21:18]
+viagem
+
+Dani, [2026.12.12 21:19]
+carro
+
+Paulo Ramalho, [2026.12.12 21:19]
+carro
+
+Ana Mar, [2026.12.12 21:19]
+equipa
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/7cf67d970f1efa85431135dafee530b80a21a49cad0c32c083066645105a1706.png)
+
+```text
+Sónia Santos, [2026.12.12 21:18]
+e ajudar os meus parceiros a subirem ate a t5
+
+maria quintinhas, [2026.12.12 21:18]
+tenho um objetivo maior e remodelar a casa  que estou pra constroir
+
+LenaMoreira, [2026.12.12 21:18]
+comprar casa
+
+correia, [2026.12.12 21:18]
+Remodelar a minha nova casa
+
+Denis Cabral, [2026.12.12 21:18]
+Meu carrinho está cada vez mais perto com a TIMI
+
+Alexandre, [2026.12.12 21:18]
+carro
+
+Juliana, [2026.12.12 21:18]
+tornar-me agente nivel 2 e ajudar mais 1 membro a subir a nivel 1
+
+Irailde, [2026.12.12 21:18]
+Pagar o meu carro.
+
+Arsénia Brandão, [2026.12.12 21:18]
+uma renda estável
+
+Rosário Matoso, [2026.12.12 21:18]
+comprar um telemóvel ou um carro, o meu telemóvel partiu se e o meu carro está muito velho😊
+
+barata, [2026.12.12 21:18]
+Aprender , compartilhar! E up grade da t4😍
+```
+
