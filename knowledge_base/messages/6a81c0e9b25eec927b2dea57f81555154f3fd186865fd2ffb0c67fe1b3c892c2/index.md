@@ -1161,3 +1161,105 @@ TIMI--NO.08, [2026.12.12 12:29]
 No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
 ```
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/bbd755287f24deff4d95ed7b11aa3fa07dc3b8520e8c5953b4ed3f07a32da802.png)
+
+```text
+TIMI, [2026.12.12 11:26]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:29]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 11:35]
+[ Foto ]
+
+TIMI, [2026.12.12 11:35]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/2a74d664d57b440ea8712d2f669173e234f5ed863b036782771c70984a66a02d.png)
+
+```text
+TIMI, [2026.12.12 11:21]
+Studio Raquel Torres Pro Beauty
+
+Nome: Studio Raquel Torres Pro Beauty/TIMI1000
+
+Endereço no Google: https://maps.app.goo.gl/n1vhZ3L4T3KLPwWy9
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:26]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:29]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 11:35]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/50887f5a0feca7c069b97892decbc4310c18a2b3624af97a03a2f375f36ab913.png)
+
+```text
+TIMI, [2026.12.12 11:21]
+Atarah Personalizados
+
+Nome: Atarah Personalizados | TIMI NO.1064
+
+Endereço no Google: https://maps.app.goo.gl/FmV147suUGrQoaDR6
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:21]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:21]
+Studio Raquel Torres Pro Beauty
+
+Nome: Studio Raquel Torres Pro Beauty/TIMI1000
+
+Endereço no Google: https://maps.app.goo.gl/n1vhZ3L4T3KLPwWy9
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:26]
+[ Vídeo ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/77f97b53a18fbe726923d0ab7b268aa6bfa7d0771a7ab64b5b9754704ede451b.png)
+
+```text
+TIMI, [2026.12.12 11:20]
+Milena Mendes, manicure e pedicure
+
+Nome: Milena Mendes, manicure e pedicure/TIMI1054
+
+Endereço no Google: https://maps.app.goo.gl/ruouBWhw6ndJdgMAA
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:21]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:21]
+Atarah Personalizados
+
+Nome: Atarah Personalizados | TIMI NO.1064
+
+Endereço no Google: https://maps.app.goo.gl/FmV147suUGrQoaDR6
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:21]
+[ Vídeo ]
+```
+
