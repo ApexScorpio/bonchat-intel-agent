@@ -1,0 +1,3821 @@
+# TIMI--NO.08
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/bac3df534f106924c6ba75340e6a8627afb804c50b76880585e3bb9beec83ec3.png)
+
+```text
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+
+TIMI, [2026.12.12 23:08]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/1e3cf357278c6f97a27a24ab65607080bc6de8527c48b3dbbfebbfa49d598f2f.png)
+
+```text
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+
+TIMI, [2026.12.12 23:08]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/7c1a5ea64c1a5f25d4b38d080c1236d148202881afaa0e6cf8bc2178396dca7b.png)
+
+```text
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:08]
+🎊🎊🎊O parceiro Erigladston, da região de Lisboa, partilha contigo se vale a pena investir nos produtos com benefícios da loja TIMI. O Erigladston já investiu um total de 9400 USDT e diz que hoje não conseguiu comprar a terceira unidade dos produtos com benefícios da loja; amanhã vai continuar a tentar comprar pela terceira vez.
+
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/90d3e5e27e29821c4a7fff203cddb3a322cf12cfcdf901c45c9da3336438d77a.png)
+
+```text
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:08]
+🎊🎊🎊O parceiro Erigladston, da região de Lisboa, partilha contigo se vale a pena investir nos produtos com benefícios da loja TIMI. O Erigladston já investiu um total de 9400 USDT e diz que hoje não conseguiu comprar a terceira unidade dos produtos com benefícios da loja; amanhã vai continuar a tentar comprar pela terceira vez.
+
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/bcb246dca6e3d51bf4bf4a948a37916076d9694a27cf18202946ece5786dcbb5.png)
+
+```text
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:08]
+🎊🎊🎊O parceiro Erigladston, da região de Lisboa, partilha contigo se vale a pena investir nos produtos com benefícios da loja TIMI. O Erigladston já investiu um total de 9400 USDT e diz que hoje não conseguiu comprar a terceira unidade dos produtos com benefícios da loja; amanhã vai continuar a tentar comprar pela terceira vez.
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/7e47740e69b80a869c7e7ba6b2e7059eebdb1af8e22dc2d30894161566a940e4.png)
+
+```text
+TIMI, [2026.12.12 23:06]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/2367eb576fd1c8d6d492026166c780ecf1ecfb971f958c9c8d164e78c3c3d80b.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.12 23:06]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e0fe1d0ec18a50450fa688e3d14daf09a9ec5a948c4b7fca5b07b955d7566180.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.12 23:06]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/e2d029385537aa75e5be899dcc2e02fa8a3490ab94349c87e587aeb3d6917df9.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+🎉 🎉 🎉 Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à TIMI?
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/ca1bac16315f68bd24844f73ab8dbf69860203c3989ada7518c7647765e479ef.png)
+
+```text
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+🎉 🎉 🎉 Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à TIMI?
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/8d1fdf6b4f67b576926128ec5a1afdaf19fda0a7e4d9eac3de9be487d2215caa.png)
+
+```text
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:03]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Na reunião, o Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a sua vida.
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+🎉 🎉 🎉 Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à TIMI?
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/71f897dccb29566ff0213ba09a5b38009fb8804eaddb69ff7d9abe2d88def165.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:03]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Na reunião, o Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a sua vida.
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/093d4bb3d1f2c4ec08ddfb55d863d2f5ce58a86e4a761437608d056cc967c0cd.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+
+TIMI, [2026.12.12 23:02]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:03]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Na reunião, o Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a sua vida.
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/30c20095a88ee46803823a82ee1f2a438ea4d2418e7ffae54eab535a3631272a.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+
+TIMI, [2026.12.12 23:02]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/65531661001559f15e46cf2c9f58b6002aff6305dd227d28d5186a381b6b488c.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+🎉🎉🎉Que tipo de garantias te pode trazer juntar-te à TIMI?
+
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/bc11800d5a0e94d0f50b5dae473e5d8d4aeb0721d4a7a53c48c64a2ad026a069.png)
+
+```text
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+❗️Se trabalhares 20 dias, o que podes obter?
+👏A Leila ganhou um telemóvel iPhone 18 na TIMI em 20 dias.
+
+TIMI, [2026.12.12 23:02]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+🎉🎉🎉Que tipo de garantias te pode trazer juntar-te à TIMI?
+
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b15e485a06263af537fed39c64e74d3a7f195060c54ef4715ffd285d9979f33b.png)
+
+```text
+TIMI, [2026.12.12 23:01]
+👏👏👏Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite.
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+❗️Se trabalhares 20 dias, o que podes obter?
+👏A Leila ganhou um telemóvel iPhone 18 na TIMI em 20 dias.
+
+TIMI, [2026.12.12 23:02]
+[ Vídeo ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/3f733e5b355e4ef72c7a6699b4d525ae793b0b9d7c7afa526ce3116e31a16475.png)
+
+```text
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:01]
+👏👏👏Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite.
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/9337a30783db74aa0c4004e69481f0429a5286d4f9fba0020a39105d255375e7.png)
+
+```text
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+🎉🎉🎉Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:01]
+👏👏👏Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite.
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/551552d2e1d39225fb9296a0bfcbcb69f63f979d11bde93c1011b3bbf23cb9b5.png)
+
+```text
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+👏👏👏 A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+🎉🎉🎉Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/667dbb9b4c619b4a13710ea2cca6f37f61110ddd73a693b86bce99bb64f18e9e.png)
+
+```text
+María, [2026.12.12 22:27]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Francisco, [2026.12.12 22:29]
+Não tens de agradecer Ficamos muito felizes por poder ajudarte
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+👏👏👏 A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/5d4d140a76cb824a784af5cf15a10b1de759ddb435f7883fd7ddc4845fb57c29.png)
+
+```text
+María, [2026.12.12 22:27]
+[ Foto ]
+
+María, [2026.12.12 22:27]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Francisco, [2026.12.12 22:29]
+Não tens de agradecer Ficamos muito felizes por poder ajudarte
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/908dd085decc1af543b03fecdc0192083f3a23d2e19d6809aab3a313f86a0a20.png)
+
+```text
+miss, [2026.12.12 22:26]
+Muito obrigado pela tua ajuda Agora já compreendi
+
+María, [2026.12.12 22:27]
+[ Foto ]
+
+María, [2026.12.12 22:27]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Francisco, [2026.12.12 22:29]
+Não tens de agradecer Ficamos muito felizes por poder ajudarte
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/36811ad4ea314c96a2fd5c971f8e09faf934ec73e2b3e7ec6f1b239f69132808.png)
+
+```text
+miss, [2026.12.12 22:26]
+Muito obrigado pela tua ajuda Agora já compreendi
+
+María, [2026.12.12 22:27]
+[ Foto ]
+
+María, [2026.12.12 22:27]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0b9eb44070a7cdde6e874c45751bca204f8cb4ead3eac09a489473239e53448a.png)
+
+```text
+zuleica, [2026.12.12 22:25]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+
+miss, [2026.12.12 22:26]
+Muito obrigado pela tua ajuda Agora já compreendi
+
+María, [2026.12.12 22:27]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/d77a68d448ca2494e453a71a14a7b46d0738c01564bb4e43e3456b751deb44d6.png)
+
+```text
+Francisco, [2026.12.12 22:24]
+Claro cada pessoa tem uma situação financeira e necessidades diferentes É melhor conhecer bem todas as condições antes de decidir e não criar pressão financeira para participar na atividade ou atualizar o equipamento
+
+zuleica, [2026.12.12 22:25]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+
+miss, [2026.12.12 22:26]
+Muito obrigado pela tua ajuda Agora já compreendi
+
+María, [2026.12.12 22:27]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/3a91987f233cdd9f2fbc364129c2a709ab7bee874c4499298da032c44822ee88.png)
+
+```text
+A.D, [2026.12.12 22:18]
+Para comprar o equipamento T4 é necessário acrescentar mais 1110 USDT de diferença
+
+miss, [2026.12.12 22:21]
+Nunca prestei muita atenção a estas informações porque quando entrei já comprei diretamente um equipamento T4
+
+Vanda, [2026.12.12 22:21]
+ok
+
+Francisco, [2026.12.12 22:24]
+Claro cada pessoa tem uma situação financeira e necessidades diferentes É melhor conhecer bem todas as condições antes de decidir e não criar pressão financeira para participar na atividade ou atualizar o equipamento
+
+zuleica, [2026.12.12 22:25]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/52f8b6b50977888d39c1d2bf5a4c260968656a865da4476595ddf237342b72e0.png)
+
+```text
+Francisco, [2026.12.12 22:13]
+Sim existem duas opções A primeira é solicitar o levantamento dos 190 USDT da conta A segunda é tornarse parceiro oficial e utilizar o saldo disponível para comprar um equipamento T3 ou superior pagando a diferença necessária
+
+miss, [2026.12.12 22:16]
+Se escolheres comprar o equipamento T3 a imagem indica que terás de acrescentar mais 370 USDT E quanto terás de acrescentar para comprar o equipamento T4?
+
+Preet, [2026.12.12 22:18]
+Boa notie
+
+Preet, [2026.12.12 22:18]
+Noite
+
+A.D, [2026.12.12 22:18]
+Para comprar o equipamento T4 é necessário acrescentar mais 1110 USDT de diferença
+
+miss, [2026.12.12 22:21]
+Nunca prestei muita atenção a estas informações porque quando entrei já comprei diretamente um equipamento T4
+
+Vanda, [2026.12.12 22:21]
+ok
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/58b09b5dc4b921533b4cad8b91ae9ec6b1a07cfd88e97b1489d534a84ec939cb.png)
+
+```text
+María, [2026.12.12 22:11]
+[ Foto ]
+
+María, [2026.12.12 22:11]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Francisco, [2026.12.12 22:13]
+Sim existem duas opções A primeira é solicitar o levantamento dos 190 USDT da conta A segunda é tornarse parceiro oficial e utilizar o saldo disponível para comprar um equipamento T3 ou superior pagando a diferença necessária
+
+miss, [2026.12.12 22:16]
+Se escolheres comprar o equipamento T3 a imagem indica que terás de acrescentar mais 370 USDT E quanto terás de acrescentar para comprar o equipamento T4?
+
+Preet, [2026.12.12 22:18]
+Boa notie
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/1540ca82efc3e3657d0919d6206d3b462c06c165dc0fed01136698fe55ff7bfe.png)
+
+```text
+María, [2026.12.12 22:11]
+[ Foto ]
+
+María, [2026.12.12 22:11]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Francisco, [2026.12.12 22:13]
+Sim existem duas opções A primeira é solicitar o levantamento dos 190 USDT da conta A segunda é tornarse parceiro oficial e utilizar o saldo disponível para comprar um equipamento T3 ou superior pagando a diferença necessária
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/7a384dbbd22a875073cf04fa34d8f06fe9b41afa056047d0d6d24221ab5600a6.png)
+
+```text
+TIMI, [2026.12.12 22:10]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+María, [2026.12.12 22:11]
+[ Foto ]
+
+María, [2026.12.12 22:11]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/b0547344604efd56be08e2fffcf7fb32ed9c99c96a5f8295da67588bc4e8aafb.png)
+
+```text
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+
+TIMI, [2026.12.12 22:10]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+María, [2026.12.12 22:11]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/451d62b25e84e1b9cdd03a75f73a2e9eb57b21768b8ffb04c7c485466f970319.png)
+
+```text
+miss, [2026.12.12 22:09]
+Então depois de terminar o período de experiência os novos parceiros podem decidir por si próprios o que fazer a seguir sem terem obrigatoriamente de se tornar parceiros oficiais?
+
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+
+TIMI, [2026.12.12 22:10]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/4ff704e2aa492c9a6f55640b1532ed87282c93879144879cc806ea89cd823482.png)
+
+```text
+A.D, [2026.12.12 22:07]
+Sim exatamente Todos os dias às 11 horas deves ir ao grupo 08 para obter o código e depois podes ativar o equipamento para gerar rendimentos Cada ativação do equipamento gera 30 USDT
+
+Mendonça, [2026.12.12 22:08]
+Sim
+
+miss, [2026.12.12 22:09]
+Então depois de terminar o período de experiência os novos parceiros podem decidir por si próprios o que fazer a seguir sem terem obrigatoriamente de se tornar parceiros oficiais?
+
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/6214bf575f816712b2735de07a2581fa5596ac12fec5cb7718d39c30a27277ff.png)
+
+```text
+Ray, [2026.12.12 22:04]
+[ Foto ]
+
+miss, [2026.12.12 22:04]
+O rendimento diário de 30 USDT é fixo ou é necessário realizar outras operações para o obter?
+
+A.D, [2026.12.12 22:07]
+Sim exatamente Todos os dias às 11 horas deves ir ao grupo 08 para obter o código e depois podes ativar o equipamento para gerar rendimentos Cada ativação do equipamento gera 30 USDT
+
+Mendonça, [2026.12.12 22:08]
+Sim
+
+miss, [2026.12.12 22:09]
+Então depois de terminar o período de experiência os novos parceiros podem decidir por si próprios o que fazer a seguir sem terem obrigatoriamente de se tornar parceiros oficiais?
+
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/ac39b307b4d4181fd30cde155a74b6959614b429fb8dfb6ee30a01342c1f6f25.png)
+
+```text
+Ray, [2026.12.12 22:04]
+[ Foto ]
+
+miss, [2026.12.12 22:04]
+O rendimento diário de 30 USDT é fixo ou é necessário realizar outras operações para o obter?
+
+A.D, [2026.12.12 22:07]
+Sim exatamente Todos os dias às 11 horas deves ir ao grupo 08 para obter o código e depois podes ativar o equipamento para gerar rendimentos Cada ativação do equipamento gera 30 USDT
+
+Mendonça, [2026.12.12 22:08]
+Sim
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/ecd6cfd7435736101abafb2d145dcae0598ffcfeed911c6ce94031665901f390.png)
+
+```text
+Ray, [2026.12.12 22:03]
+Olá a todos, sou o Ray e hoje consegui recrutar com sucesso o meu primeiro novo membro para se juntar a TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+
+Comissão de Recrutamento: 56 USDT 
+Recompensa do Gestor: 50 USDT
+Ganho desta vez: 106 USDT
+
+Agradeço a minha convidante Larissa, ao meu Gestor James Vick e à empresa TIMI.
+
+Ray, [2026.12.12 22:04]
+[ Foto ]
+
+miss, [2026.12.12 22:04]
+O rendimento diário de 30 USDT é fixo ou é necessário realizar outras operações para o obter?
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/3d604203c0b57d58ee620e758f9e81b887ac456edb79e7b168af8e78232a508d.png)
+
+```text
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.12 22:03]
+A imagem mostra que o equipamento disponibilizado para esta experiência é o T4 com uma duração de 3 dias
+
+Ray, [2026.12.12 22:03]
+Olá a todos, sou o Ray e hoje consegui recrutar com sucesso o meu primeiro novo membro para se juntar a TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+
+Comissão de Recrutamento: 56 USDT 
+Recompensa do Gestor: 50 USDT
+Ganho desta vez: 106 USDT
+
+Agradeço a minha convidante Larissa, ao meu Gestor James Vick e à empresa TIMI.
+
+Ray, [2026.12.12 22:04]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/302b7dad6e41c94ed2f40ffbe1dde9b6a18106fb8a990dd6b3d64abccfeecdb6.png)
+
+```text
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.12 22:03]
+A imagem mostra que o equipamento disponibilizado para esta experiência é o T4 com uma duração de 3 dias
+
+Ray, [2026.12.12 22:03]
+Olá a todos, sou o Ray e hoje consegui recrutar com sucesso o meu primeiro novo membro para se juntar a TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+
+Comissão de Recrutamento: 56 USDT 
+Recompensa do Gestor: 50 USDT
+Ganho desta vez: 106 USDT
+
+Agradeço a minha convidante Larissa, ao meu Gestor James Vick e à empresa TIMI.
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/1623db35ac0fddc6ac39e7d306d2f6f337ab090d001c10612adc5d35ed5f8944.png)
+
+```text
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.12 22:03]
+A imagem mostra que o equipamento disponibilizado para esta experiência é o T4 com uma duração de 3 dias
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/5ccb3505fdeaae95216f50762a0e890911a121c1895b9e12dc3b9c9a3ae113b6.png)
+
+```text
+miss, [2026.12.12 22:00]
+Percebi Então que equipamento é necessário utilizar para participar na atividade de experiência Todos os novos parceiros podem experimentar diretamente o equipamento T4?
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/be4e03f8c7012ae7f2fdb34e37bd356719bf86f042815a06ddbe2b65171babf5.png)
+
+```text
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+miss, [2026.12.12 22:00]
+Percebi Então que equipamento é necessário utilizar para participar na atividade de experiência Todos os novos parceiros podem experimentar diretamente o equipamento T4?
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/c89240338760c99dce482ad3b26966d458e9771df89f5dfba3e79940d0d3fd94.png)
+
+```text
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+miss, [2026.12.12 22:00]
+Percebi Então que equipamento é necessário utilizar para participar na atividade de experiência Todos os novos parceiros podem experimentar diretamente o equipamento T4?
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/cf2fd805f14bf8afe75f327f8017d9a57b2cf13c58a3f7f789d4b559316da34e.png)
+
+```text
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/452796b424d3431c75b87059e7d62feefd0aa50af1897189ec6b8a6122a542a0.png)
+
+```text
+Francisco, [2026.12.12 21:57]
+Não existe qualquer relação entre os dois valores No período de experiência anterior da TIMI só podias experimentar o equipamento T1 e ganhar 5 USDT por dia Agora ao carregares 100 USDT podes experimentar o equipamento T4 durante 3 dias e ganhar 30 USDT por cada ativação totalizando 90 USDT nos três dias Somando os 100 USDT carregados na tua conta o total será de 190 USDT
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/b65071f7bc4de897b29e56f719f05c61a1b4fc4694ba9b9413362a2e6612a423.png)
+
+```text
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Francisco, [2026.12.12 21:57]
+Não existe qualquer relação entre os dois valores No período de experiência anterior da TIMI só podias experimentar o equipamento T1 e ganhar 5 USDT por dia Agora ao carregares 100 USDT podes experimentar o equipamento T4 durante 3 dias e ganhar 30 USDT por cada ativação totalizando 90 USDT nos três dias Somando os 100 USDT carregados na tua conta o total será de 190 USDT
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/75a78d107635659478aef774698591d3b26a574d89cf67ece704a51438929327.png)
+
+```text
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Francisco, [2026.12.12 21:57]
+Não existe qualquer relação entre os dois valores No período de experiência anterior da TIMI só podias experimentar o equipamento T1 e ganhar 5 USDT por dia Agora ao carregares 100 USDT podes experimentar o equipamento T4 durante 3 dias e ganhar 30 USDT por cada ativação totalizando 90 USDT nos três dias Somando os 100 USDT carregados na tua conta o total será de 190 USDT
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/461699a5f03739c6571803d711f9c899e7946ce190ae7bdfc4f0caa116dd3964.png)
+
+```text
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/c49414d0e6879e57564c9c1a2697a3c78f9bbba68e5e9d0cdea024d3c6783ebb.png)
+
+```text
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/2d946b001c7ce0820287866036e96adbbc2cdafe9c34632db52d2270cf5ecd82.png)
+
+```text
+Francisco, [2026.12.12 21:50]
+A imagem apresenta uma recompensa de 100 USDT para novos parceiros além da experiência com o equipamento T4 e um rendimento diário de 30 USDT Durante os 3 dias o rendimento totaliza 90 USDT
+
+miss, [2026.12.12 21:52]
+Então fazendo as contas 100 USDT mais 90 USDT dá um total de 190 USDT Mas na imagem também aparece o valor de 1200 USDT Qual é a relação entre estes dois valores?
+
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/3c2cd85f75522c0da7e308121848284b8faad053af92dbb4ad13ca9f5bfe3df0.png)
+
+```text
+Elton, [2026.12.12 21:47]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.12 21:50]
+A imagem apresenta uma recompensa de 100 USDT para novos parceiros além da experiência com o equipamento T4 e um rendimento diário de 30 USDT Durante os 3 dias o rendimento totaliza 90 USDT
+
+miss, [2026.12.12 21:52]
+Então fazendo as contas 100 USDT mais 90 USDT dá um total de 190 USDT Mas na imagem também aparece o valor de 1200 USDT Qual é a relação entre estes dois valores?
+
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/6d3e03bf9fa99ba841e877906d6cafca5681b7257b712c3dd2d91b4c3496134f.png)
+
+```text
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Elton, [2026.12.12 21:47]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.12 21:50]
+A imagem apresenta uma recompensa de 100 USDT para novos parceiros além da experiência com o equipamento T4 e um rendimento diário de 30 USDT Durante os 3 dias o rendimento totaliza 90 USDT
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/ea9cae018b554f33987ab264e053a3fb45a59bacd056fffb0e960912e85b72e4.png)
+
+```text
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Elton, [2026.12.12 21:47]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/0aa67f04fd333113e5e7fb11ebba408566422af9c88111db2946c24fcb6565f8.png)
+
+```text
+Mariama, [2026.12.12 21:45]
+Boa noite
+
+Guilherme, [2026.12.12 21:46]
+bo noite
+
+miss, [2026.12.12 21:46]
+Tenho curiosidade em saber que recompensas podem receber os novos parceiros ao participar Na imagem diz que cada novo parceiro pode receber até 1200 USDT Como é composto esse valor?
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/7158f6c35e9aa69dbaa28666af399b0fe95b2ab90222196da2578975e15599ff.png)
+
+```text
+Hugo, [2026.12.12 21:43]
+Boa noite
+
+A.D, [2026.12.12 21:44]
+Também vi A atividade destina-se principalmente a permitir que os novos parceiros experimentem o equipamento T4 durante 3 dias mas antes de participar é importante conhecer bem todas as condições
+
+Mariama, [2026.12.12 21:45]
+Boa noite
+
+Guilherme, [2026.12.12 21:46]
+bo noite
+
+miss, [2026.12.12 21:46]
+Tenho curiosidade em saber que recompensas podem receber os novos parceiros ao participar Na imagem diz que cada novo parceiro pode receber até 1200 USDT Como é composto esse valor?
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/1d86f663ce5744bb1124798f64c21a4a3c6f5fe77165af656232dc330c153d80.png)
+
+```text
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Hugo, [2026.12.12 21:43]
+Boa noite
+
+A.D, [2026.12.12 21:44]
+Também vi A atividade destina-se principalmente a permitir que os novos parceiros experimentem o equipamento T4 durante 3 dias mas antes de participar é importante conhecer bem todas as condições
+
+Mariama, [2026.12.12 21:45]
+Boa noite
+
+Guilherme, [2026.12.12 21:46]
+bo noite
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/118ddb1d689287d2027c77d71a010839bcaf731425a0b0fa1e19210ba2960648.png)
+
+```text
+Francisco, [2026.12.12 21:42]
+😘😘
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Hugo, [2026.12.12 21:43]
+Boa noite
+
+A.D, [2026.12.12 21:44]
+Também vi A atividade destina-se principalmente a permitir que os novos parceiros experimentem o equipamento T4 durante 3 dias mas antes de participar é importante conhecer bem todas as condições
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/5cd38172989b0736584bfb1c26c09481034bfac4740681047784586640f46c7d.png)
+
+```text
+Francisco, [2026.12.12 21:41]
+[ Foto ]
+
+Infinity, [2026.12.12 21:41]
+top Francisco.
+muito bem
+
+Francisco, [2026.12.12 21:42]
+😘😘
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/5ae2a5f2e6fd7fca369b8841e2ab8b5bf1c85176cea3049aaedd6cc54c0e1732.png)
+
+```text
+Francisco, [2026.12.12 21:41]
+[ Foto ]
+
+Infinity, [2026.12.12 21:41]
+top Francisco.
+muito bem
+
+Francisco, [2026.12.12 21:42]
+😘😘
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/bddb73e8ecfb32934e89cf2edb4cac7d29f7f8988bf266e126b21ee0ffe85f23.png)
+
+```text
+Francisco, [2026.12.12 21:41]
+Sim a imagem mostra que a atividade decorre de 3 a 12 de dezembro e já está na contagem decrescente final Se tiveres amigos interessados é melhor que consultem primeiro todas as regras da atividade
+
+Francisco, [2026.12.12 21:41]
+[ Foto ]
+
+Infinity, [2026.12.12 21:41]
+top Francisco.
+muito bem
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/4f014079c54bc722ac519c61f31e079a00dec9bc859fc87f6f703b8c126f3c3c.png)
+
+```text
+A.D, [2026.12.12 21:36]
+👏🏻👏🏻
+
+Neusa Lucia, [2026.12.12 21:36]
+Maravilhoso.Ainda aprendendo.
+
+miss, [2026.12.12 21:38]
+Hoje vi a imagem da atividade de experiência para novos parceiros publicada pelo administrador Parece que já entrou na contagem decrescente final e faltam apenas 3 horas para terminar?
+
+Francisco, [2026.12.12 21:41]
+Sim a imagem mostra que a atividade decorre de 3 a 12 de dezembro e já está na contagem decrescente final Se tiveres amigos interessados é melhor que consultem primeiro todas as regras da atividade
+
+Francisco, [2026.12.12 21:41]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/7048ca02ab2d64245e12b908814dbdd6f6b260d8bf55bbf02c6e686eb36a82a8.png)
+
+```text
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+A.D, [2026.12.12 21:36]
+👏🏻👏🏻
+
+Neusa Lucia, [2026.12.12 21:36]
+Maravilhoso.Ainda aprendendo.
+
+miss, [2026.12.12 21:38]
+Hoje vi a imagem da atividade de experiência para novos parceiros publicada pelo administrador Parece que já entrou na contagem decrescente final e faltam apenas 3 horas para terminar?
+
+Francisco, [2026.12.12 21:41]
+Sim a imagem mostra que a atividade decorre de 3 a 12 de dezembro e já está na contagem decrescente final Se tiveres amigos interessados é melhor que consultem primeiro todas as regras da atividade
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/ecb62348fa76965745c063125c496f63b640eb78959be113aee98805b08758f9.png)
+
+```text
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+A.D, [2026.12.12 21:36]
+👏🏻👏🏻
+
+Neusa Lucia, [2026.12.12 21:36]
+Maravilhoso.Ainda aprendendo.
+
+miss, [2026.12.12 21:38]
+Hoje vi a imagem da atividade de experiência para novos parceiros publicada pelo administrador Parece que já entrou na contagem decrescente final e faltam apenas 3 horas para terminar?
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/5a35bca8e12bbed39471e8d9367ccc82b8968d8cd9459d8a2f1069f49ca4cf37.png)
+
+```text
+María, [2026.12.12 21:32]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/b5e78d3c9bb95fb362461ec8f1429bf4804ae1be19bc6100fc382a33f77721c4.png)
+
+```text
+María, [2026.12.12 21:32]
+[ Foto ]
+
+María, [2026.12.12 21:32]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/cdd77b709c76e175ddd9a68584cf967553b4f35658e41d12671a3596e12045bf.png)
+
+```text
+María, [2026.12.12 21:32]
+[ Foto ]
+
+María, [2026.12.12 21:32]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/82f451b2fdd85220eab82c20ae1366c83e0dc85f23b850f8d1bd0355a333b17f.png)
+
+```text
+Margarida, [2026.12.12 21:27]
+Olá a todos, sou a Margarida. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ricardo, [2026.12.12 21:27]
+👏👏👏
+
+barata, [2026.12.12 21:28]
+Excelente reunião! Obrigada Theodore
+
+María, [2026.12.12 21:32]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/dad34468f574c74f6cf5d2e85c0ff06846852ebca20572a9d2d9765aaaaee2a3.png)
+
+```text
+Margarida, [2026.12.12 21:26]
+[ Foto ]
+
+Margarida, [2026.12.12 21:27]
+Olá a todos, sou a Margarida. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ricardo, [2026.12.12 21:27]
+👏👏👏
+
+barata, [2026.12.12 21:28]
+Excelente reunião! Obrigada Theodore
+
+María, [2026.12.12 21:32]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/4b7758cbc77bd1c0a1b50516444c516cb1f6fded27d33d1048e7ffdbde232c2a.png)
+
+```text
+Margarida, [2026.12.12 21:26]
+[ Foto ]
+
+Margarida, [2026.12.12 21:26]
+[ Foto ]
+
+Margarida, [2026.12.12 21:27]
+Olá a todos, sou a Margarida. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ricardo, [2026.12.12 21:27]
+👏👏👏
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/c3ab0dfea952a01f2ca15a27a95c3af8af880b24dea53905f9471b3cec7ee471.png)
+
+```text
+TIMI, [2026.12.12 21:25]
+[ Vídeo ]
+
+Margarida, [2026.12.12 21:26]
+[ Foto ]
+
+Margarida, [2026.12.12 21:26]
+[ Foto ]
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/d9e6dc29fb39cc9b1ce2807849ab15b888d0c8c1b75001636b1738a6f1964309.png)
+
+```text
+Lillian, [2026.12.12 21:23]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:25]
+[ Vídeo ]
+
+Margarida, [2026.12.12 21:26]
+[ Foto ]
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/29caf4360684da89e97434b551d5d9c4b84dcf109f0558e8d9fcb5adbd189e89.png)
+
+```text
+Lillian, [2026.12.12 21:22]
+[ Vídeo ]
+
+Lillian, [2026.12.12 21:23]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:25]
+[ Vídeo ]
+
+Margarida, [2026.12.12 21:26]
+[ Foto ]
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/a6646a43ff92dc2626217f6e1f27823ac820866675c0a9f5cc9b328ff0e2243c.png)
+
+```text
+Jamily Nascimento, [2026.12.12 21:11]
+[ Foto ]
+
+cynthia, [2026.12.12 21:18]
+💪
+
+Lillian, [2026.12.12 21:22]
+[ Vídeo ]
+
+Lillian, [2026.12.12 21:23]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:25]
+[ Vídeo ]
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/d9c1a46b99020a6a96caa133e3477fe4df6653fe1b7602f3f7e1a79900cccf1d.png)
+
+```text
+Jamily Nascimento, [2026.12.12 21:11]
+[ Foto ]
+
+cynthia, [2026.12.12 21:18]
+💪
+
+Lillian, [2026.12.12 21:22]
+[ Vídeo ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/4e8b37fd99ddea612be3d9858dda5d992817a1a5f88f42f2a2390ac37b3194a8.png)
+
+```text
+Dani, [2026.12.12 21:10]
+Boa noite
+
+Jamily Nascimento, [2026.12.12 21:11]
+Ótima noite a todos. Fico feliz em compartilhar que acabei de recrutar o primeiro integrante da minha equipe e já recebi a primeira recompensa dessa jornada. Seguimos firmes no crescimento! Muito Obrigada Timi e meu Gestor James 🚀✨ ❤️
+
+Jamily Nascimento, [2026.12.12 21:11]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/7903eebf8e890733f9ed17970ba6d395b247718dc890d6f5462de9ff3e6099bd.png)
+
+```text
+Marina 🌺😘💃🏽, [2026.12.12 21:04]
+amanhã estou a fazer o mesmo 😱 sei como é
+
+Marina 🌺😘💃🏽, [2026.12.12 21:05]
+a dia  nem lembrei que feriado não se faz levantamento 🤣😨 olha só
+
+susana, [2026.12.12 21:10]
+dinheiro
+
+Dani, [2026.12.12 21:10]
+Boa noite
+
+Jamily Nascimento, [2026.12.12 21:11]
+Ótima noite a todos. Fico feliz em compartilhar que acabei de recrutar o primeiro integrante da minha equipe e já recebi a primeira recompensa dessa jornada. Seguimos firmes no crescimento! Muito Obrigada Timi e meu Gestor James 🚀✨ ❤️
+
+Jamily Nascimento, [2026.12.12 21:11]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/0599e4e1f87ebe2bd34190079e3d2225d6f679c4b9893afba6a0886993e36198.png)
+
+```text
+Rodrigo rodrigues, [2026.12.12 21:03]
+estou trabalhando tanto que nem sabia que hj era sábado
+
+oliveira, [2026.12.12 21:03]
+Boa noite
+
+maria quintinhas, [2026.12.12 21:03]
+jente a reunião  e no 068 e a gora mesmo
+
+Marina 🌺😘💃🏽, [2026.12.12 21:04]
+amanhã estou a fazer o mesmo 😱 sei como é
+
+Marina 🌺😘💃🏽, [2026.12.12 21:05]
+a dia  nem lembrei que feriado não se faz levantamento 🤣😨 olha só
+
+susana, [2026.12.12 21:10]
+dinheiro
+
+Dani, [2026.12.12 21:10]
+Boa noite
+
+Jamily Nascimento, [2026.12.12 21:11]
+Ótima noite a todos. Fico feliz em compartilhar que acabei de recrutar o primeiro integrante da minha equipe e já recebi a primeira recompensa dessa jornada. Seguimos firmes no crescimento! Muito Obrigada Timi e meu Gestor James 🚀✨ ❤️
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/a7b4a57ce43cd4c300740095fc748e4f2c9ac43c5861e6b3fa6dee428f27242d.png)
+
+```text
+Marina 🌺😘💃🏽, [2026.12.12 21:02]
+igualmente para ti kkk
+
+Rasaq, [2026.12.12 21:02]
+ola
+
+Dália Da Silva, [2026.12.12 21:02]
+[ Foto ]
+
+Rodrigo rodrigues, [2026.12.12 21:03]
+estou trabalhando tanto que nem sabia que hj era sábado
+
+oliveira, [2026.12.12 21:03]
+Boa noite
+
+maria quintinhas, [2026.12.12 21:03]
+jente a reunião  e no 068 e a gora mesmo
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/ad7a12b127103a29578fc36108dafd5a31e5a2d1512d6531c0df881ccc740d5d.png)
+
+```text
+Rodrigo rodrigues, [2026.12.12 21:01]
+péssima noite então pra vc kkkkk
+
+Rodrigo rodrigues, [2026.12.12 21:01]
+brincadeir
+
+Rodrigo rodrigues, [2026.12.12 21:01]
+rsrsrs
+
+Marina 🌺😘💃🏽, [2026.12.12 21:02]
+igualmente para ti kkk
+
+Rasaq, [2026.12.12 21:02]
+ola
+
+Dália Da Silva, [2026.12.12 21:02]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/a25d22c146f16569838805b1f5004945eb7a67ffb9dc34e5b56383a6d484aa59.png)
+
+```text
+Carlos, [2026.12.12 21:00]
+[ Foto ]
+
+Gatessa, [2026.12.12 21:00]
+Chega de tantos «boa noite», «ok», «ok»... Já nos pediram e avisaram centenas de vezes para não escrever isso.
+
+Marina 🌺😘💃🏽, [2026.12.12 21:01]
+fim semana e feriados não há códigos
+
+Rodrigo rodrigues, [2026.12.12 21:01]
+péssima noite então pra vc kkkkk
+
+Rodrigo rodrigues, [2026.12.12 21:01]
+brincadeir
+
+Rodrigo rodrigues, [2026.12.12 21:01]
+rsrsrs
+
+Marina 🌺😘💃🏽, [2026.12.12 21:02]
+igualmente para ti kkk
+
+Rasaq, [2026.12.12 21:02]
+ola
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/93fd3a333c371d1f4ea90967d2ce0406daa8f70907795d2951ed7a200804abf7.png)
+
+```text
+Lopes, [2026.12.12 20:59]
+Boa noite
+
+Rodrigo rodrigues, [2026.12.12 20:59]
+boa noite
+
+Sónia Santos, [2026.12.12 21:00]
+boa noite
+
+Carlos, [2026.12.12 21:00]
+[ Foto ]
+
+Gatessa, [2026.12.12 21:00]
+Chega de tantos «boa noite», «ok», «ok»... Já nos pediram e avisaram centenas de vezes para não escrever isso.
+
+Marina 🌺😘💃🏽, [2026.12.12 21:01]
+fim semana e feriados não há códigos
+
+Rodrigo rodrigues, [2026.12.12 21:01]
+péssima noite então pra vc kkkkk
+
+Rodrigo rodrigues, [2026.12.12 21:01]
+brincadeir
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/13a0263d73534415eb29f75bafb17f72da747a2164c134d96972d6163c5c69fb.png)
+
+```text
+Carol, [2026.12.12 20:57]
+[ Foto ]
+
+Lopes, [2026.12.12 20:59]
+Boa noite
+
+Rodrigo rodrigues, [2026.12.12 20:59]
+boa noite
+
+Sónia Santos, [2026.12.12 21:00]
+boa noite
+
+Carlos, [2026.12.12 21:00]
+[ Foto ]
+
+Gatessa, [2026.12.12 21:00]
+Chega de tantos «boa noite», «ok», «ok»... Já nos pediram e avisaram centenas de vezes para não escrever isso.
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/d2b1b55accbd3c155bb6e1a7d78b460450e3415aaa031745f7f5e4b318bbe390.png)
+
+```text
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+
+Carol, [2026.12.12 20:57]
+[ Foto ]
+
+Lopes, [2026.12.12 20:59]
+Boa noite
+
+Rodrigo rodrigues, [2026.12.12 20:59]
+boa noite
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/c67a396505918bb9ce2b98404389860b2d86295a7302e81a5a5510d7db5d5a85.png)
+
+```text
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+
+Carol, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/2ea6463952d0be683f24e27770db37cc45fa39b7d1846b6c459daca4a3e54d9e.png)
+
+```text
+Vera, [2026.12.12 20:56]
+boa noite
+
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+
+Carol, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/a05028651ad2ca78b216c43a13619271f35ba8f5ae53a4b652ab2bc763f92d78.png)
+
+```text
+Martim, [2026.12.12 20:54]
+boa note
+
+Ana Medeiros, [2026.12.12 20:54]
+👏
+
+Carolina, [2026.12.12 20:55]
+👏
+
+djalo1, [2026.12.12 20:55]
+boa noite a todos
+
+iris, [2026.12.12 20:56]
+Boa noite
+
+Vera, [2026.12.12 20:56]
+boa noite
+
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/c8dbf2667d6e64633de02be9e8dd66b3a93e71d53035ef292b60fc28146e162d.png)
+
+```text
+vieira, [2026.12.12 20:51]
+Obrigado james
+
+Jorgedias, [2026.12.12 20:53]
+boa noite
+
+maria quintinhas, [2026.12.12 20:53]
+.
+
+Martim, [2026.12.12 20:54]
+boa note
+
+Ana Medeiros, [2026.12.12 20:54]
+👏
+
+Carolina, [2026.12.12 20:55]
+👏
+
+djalo1, [2026.12.12 20:55]
+boa noite a todos
+
+iris, [2026.12.12 20:56]
+Boa noite
+
+Vera, [2026.12.12 20:56]
+boa noite
+
+António Gomes, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/e369b86ab2ce2164cc0897a6fe483f60755d07c338c2cf9a38962fe63a5f3734.png)
+
+```text
+vieira, [2026.12.12 20:51]
+[ Foto ]
+
+vieira, [2026.12.12 20:51]
+Obrigado james
+
+Jorgedias, [2026.12.12 20:53]
+boa noite
+
+maria quintinhas, [2026.12.12 20:53]
+.
+
+Martim, [2026.12.12 20:54]
+boa note
+
+Ana Medeiros, [2026.12.12 20:54]
+👏
+
+Carolina, [2026.12.12 20:55]
+👏
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/ffbc43c56e801e7d294421725d7b1c46e23a61ce4ec7e12decccfbe13a7b7f64.png)
+
+```text
+TIMI--NO.08, [2026.12.12 20:48]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+vanessa, [2026.12.12 20:51]
+👐👐
+
+vieira, [2026.12.12 20:51]
+[ Foto ]
+
+vieira, [2026.12.12 20:51]
+Obrigado james
+
+Jorgedias, [2026.12.12 20:53]
+boa noite
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/1e87e26d8629713618fbe22c1330218ef849f5073272a2347aff90163e211415.png)
+
+```text
+TIMI--NO.08, [2026.12.12 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 20:48]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+vanessa, [2026.12.12 20:51]
+👐👐
+
+vieira, [2026.12.12 20:51]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/ef619bc7ba92d998c74f0eb5a74f415ffb7aad19b748ea9869ffa46da237dead.png)
+
+```text
+AaA, [2026.12.12 20:43]
+Olá a todos, sou a AaA. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.12 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 20:48]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+vanessa, [2026.12.12 20:51]
+👐👐
+
+vieira, [2026.12.12 20:51]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/7803f9924184535e8a54c2bd0db7e60ced04058014ab3266dd115582e4e0ef4b.png)
+
+```text
+AaA, [2026.12.12 20:43]
+[ Foto ]
+
+AaA, [2026.12.12 20:43]
+Olá a todos, sou a AaA. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.12 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 20:48]
+[ Vídeo ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/4e2667f6afec3f0e313ec7a29fda5f98d57c847daca4076026501fd41eb5e6ba.png)
+
+```text
+AaA, [2026.12.12 20:42]
+[ Foto ]
+
+AaA, [2026.12.12 20:43]
+[ Foto ]
+
+AaA, [2026.12.12 20:43]
+Olá a todos, sou a AaA. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.12 20:48]
+[ Vídeo ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/ad04f6a5a8bd50bfe7f663717c2673767ae36ffd398355a7ffc517c94b71c46a.png)
+
+```text
+Nata, [2026.12.12 20:38]
+Супер
+
+AaA, [2026.12.12 20:42]
+[ Foto ]
+
+AaA, [2026.12.12 20:43]
+[ Foto ]
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/6b78671d73875d1a79d72fb072c876e479d5086755fcee1c75996c8f31d5d9ed.png)
+
+```text
+Valentyn, [2026.12.12 20:34]
+[ Foto ]
+
+Nunes, [2026.12.12 20:35]
+boa noite
+
+Marcus, [2026.12.12 20:38]
+Boa noite
+
+Nata, [2026.12.12 20:38]
+Супер
+
+AaA, [2026.12.12 20:42]
+[ Foto ]
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/8feb1138a44f48b2d8ea08c7f81b3db23ce0ea0dd07eae6fe826d82444fe45e2.png)
+
+```text
+Valentyn, [2026.12.12 20:34]
+[ Foto ]
+
+Nunes, [2026.12.12 20:35]
+boa noite
+
+Marcus, [2026.12.12 20:38]
+Boa noite
+
+Nata, [2026.12.12 20:38]
+Супер
+
+AaA, [2026.12.12 20:42]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/70c22ee99dc42407cc29fcdb01740bce4ed120702a836c383fc0e4a47edaa742.png)
+
+```text
+António Gomes, [2026.12.12 20:31]
+[ Arquivo : photo_2026-12-03_11-59-04.jpg ]
+
+Valentyn, [2026.12.12 20:34]
+[ Foto ]
+
+Nunes, [2026.12.12 20:35]
+boa noite
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/42c8bf76f69c2423b6d0de6298efef2ae2578ef1bf87f2943ab02dafcd855cf3.png)
+
+```text
+anna, [2026.12.12 20:18]
+[ Foto ]
+
+Saba, [2026.12.12 20:29]
+👏👏
+
+Luciana Rocha, [2026.12.12 20:31]
+Boa noite
+
+António Gomes, [2026.12.12 20:31]
+[ Arquivo : photo_2026-12-03_11-59-04.jpg ]
+
+Valentyn, [2026.12.12 20:34]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/397f1b44328043dc445e4a0a5b6c2f513d05a709feac64158dd01672463a5b62.png)
+
+```text
+anna, [2026.12.12 20:18]
+[ Foto ]
+
+Saba, [2026.12.12 20:29]
+👏👏
+
+Luciana Rocha, [2026.12.12 20:31]
+Boa noite
+
+António Gomes, [2026.12.12 20:31]
+[ Arquivo : photo_2026-12-03_11-59-04.jpg ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/dedbdef8903533a790fb7a0d7177e4c3bc10331ed73180f2069dd46f6f265eea.png)
+
+```text
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+
+anna, [2026.12.12 20:18]
+[ Foto ]
+
+Saba, [2026.12.12 20:29]
+👏👏
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/32a0da991997be3d6b25b6b089fd077e1dc24a29738eccedcdc815039e73c6bc.png)
+
+```text
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+
+anna, [2026.12.12 20:18]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/d3b859b2ff37ede2ad2e60ce140ef2029a40e11ce689de5b9e9043ae9d696a6b.png)
+
+```text
+João lima, [2026.12.12 20:16]
+boa noite a todos
+
+Olinda, [2026.12.12 20:16]
+boa tarde
+
+Vanda, [2026.12.12 20:18]
+Boa tarde
+
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/7090daad62d4fe0877aa5fc62233ae7b88455101eb29d3dbc796e5218108bbe3.png)
+
+```text
+Alice, [2026.12.12 20:15]
+[ Foto ]
+
+João lima, [2026.12.12 20:16]
+boa noite a todos
+
+Olinda, [2026.12.12 20:16]
+boa tarde
+
+Vanda, [2026.12.12 20:18]
+Boa tarde
+
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/b7e98bac58ad61213e0492753f75e48a2cfda6a678d843db751c79e4befff4d3.png)
+
+```text
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+
+Alice, [2026.12.12 20:15]
+[ Foto ]
+
+João lima, [2026.12.12 20:16]
+boa noite a todos
+
+Olinda, [2026.12.12 20:16]
+boa tarde
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/8c5b5f5a32a0684eb9569d1cbbac2218c6784bab777c61a276fbe563ea8a6166.png)
+
+```text
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+
+Alice, [2026.12.12 20:15]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/b2986fcc6f023b392966ecda0011cb9237123b23ae499bf496326f732e6db1c1.png)
+
+```text
+José, [2026.12.12 20:14]
+[ Foto ]
+
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+
+Alice, [2026.12.12 20:15]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/83e9bd243c129c19fa8d36862e50e2556041e9582fe9bc6e7339032388a662ca.png)
+
+```text
+José, [2026.12.12 20:14]
+[ Foto ]
+
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/7d3c49ada0834cf21b1f9265f55fb1ac5dc63c83dced1e7a12d4d83bc5c3e45f.png)
+
+```text
+José, [2026.12.12 20:14]
+[ Foto ]
+
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/e8315081763af2cd0bdbecbc7a8eaeea2f38df016b72ef31197d2fbd0e13daa9.png)
+
+```text
+Amélia, [2026.12.12 20:13]
+[ Foto ]
+
+José, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/86e6e4511af89e4661e4ca53c3948450af4ea3d4a8c9f3296c6403ab6def7698.png)
+
+```text
+Yolanda, [2026.12.12 20:09]
+boa sorte para nós 🙏
+
+Ari, [2026.12.12 20:10]
+Olá a todos, sou a Ariadne.
+
+Hoje consegui ajudar o membro da minha equipa de nível inferior, Flávio, a alcançar o nível de Elite S!
+
+💰 Consegui receber um total de 200 USDT em recompensas pela formação da equipa Elite! 💰
+
+Amélia, [2026.12.12 20:13]
+[ Foto ]
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/ddeac2813ce9a8978fbf1ac69ba18038bf39c340889bde2c549f7ced52908def.png)
+
+```text
+Victor De Avila, [2026.12.12 20:09]
+[ Foto ]
+
+Yolanda, [2026.12.12 20:09]
+boa sorte para nós 🙏
+
+Ari, [2026.12.12 20:10]
+Olá a todos, sou a Ariadne.
+
+Hoje consegui ajudar o membro da minha equipa de nível inferior, Flávio, a alcançar o nível de Elite S!
+
+💰 Consegui receber um total de 200 USDT em recompensas pela formação da equipa Elite! 💰
+
+Amélia, [2026.12.12 20:13]
+[ Foto ]
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/6091e5289c4729b20ceffee10ca951f28925b6d28ffacc2a8cca5b0de26a7039.png)
+
+```text
+Victor De Avila, [2026.12.12 20:09]
+[ Foto ]
+
+Yolanda, [2026.12.12 20:09]
+boa sorte para nós 🙏
+
+Ari, [2026.12.12 20:10]
+Olá a todos, sou a Ariadne.
+
+Hoje consegui ajudar o membro da minha equipa de nível inferior, Flávio, a alcançar o nível de Elite S!
+
+💰 Consegui receber um total de 200 USDT em recompensas pela formação da equipa Elite! 💰
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/7d76e15edfa3f44e43361ed1b0b474873157964e027bc3f7000db6d5c4789821.png)
+
+```text
+SiriusBar, [2026.12.12 20:09]
+[ Foto ]
+
+Victor De Avila, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/6c271561a870b4c453b9dba3103c92424198387b24193e6ffac7b80c729bf39a.png)
+
+```text
+nunes, [2026.12.12 20:09]
+Boa noite não a código resgate
+
+SiriusBar, [2026.12.12 20:09]
+[ Foto ]
+
+Victor De Avila, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/c813f9dc7e9cab7f51e67fd7ac14a16a09f88ce6271f234ca6c18a9288dca5b0.png)
+
+```text
+Samuel, [2026.12.12 20:08]
+Boa noite!!
+
+Yolanda, [2026.12.12 20:09]
+obrigado 🙏
+
+nunes, [2026.12.12 20:09]
+Boa noite não a código resgate
+
+SiriusBar, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/9e3349019413c1560b19f96dbdb40790cfe1a8d21799ec72c57a69e196cd83fd.png)
+
+```text
+Flor, [2026.12.12 20:08]
+[ Foto ]
+
+Samuel, [2026.12.12 20:08]
+Boa noite!!
+
+Yolanda, [2026.12.12 20:09]
+obrigado 🙏
+
+nunes, [2026.12.12 20:09]
+Boa noite não a código resgate
+
+SiriusBar, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/94b32c74d1f89d94bd6957b73477971aac3e2d709b16537cc3faa4ba362c8334.png)
+
+```text
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+
+Samuel, [2026.12.12 20:08]
+Boa noite!!
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/e300a77ec302b4261255d05edcecb4e2e36b560f39c4d17d7beb2fb963a9d936.png)
+
+```text
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/ce0e1cd536bd0c71c26dc8d1582cb8eabb8d37909dcadf949b5e6c3f11dd6d0d.png)
+
+```text
+ARL &ALA&JP, [2026.12.12 20:07]
+obrigado TIMI MALL
+
+Luciana Monteiro, [2026.12.12 20:07]
+boa noite
+
+oliveira, [2026.12.12 20:07]
+10
+
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/e87244f1150425fde51edae94abafaa68eab47b9d2054a17c21d5b11c04f37cb.png)
+
+```text
+ARL &ALA&JP, [2026.12.12 20:06]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 20:07]
+obrigado TIMI MALL
+
+Luciana Monteiro, [2026.12.12 20:07]
+boa noite
+
+oliveira, [2026.12.12 20:07]
+10
+
+A.D, [2026.12.12 20:07]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/a2ea9188dcfbc160539693ddbdb80ea90d887f65c89dd6e8c3126dedc9a41d59.png)
+
+```text
+Dionicio, [2026.12.12 20:05]
+Boa noite
+
+ARL &ALA&JP, [2026.12.12 20:06]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 20:07]
+obrigado TIMI MALL
+
+Luciana Monteiro, [2026.12.12 20:07]
+boa noite
+
+oliveira, [2026.12.12 20:07]
+10
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/e067493b393a85a76f135acb077304c1c40f3037a6b9f4e694367a93c3e4ea9e.png)
+
+```text
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+
+Dionicio, [2026.12.12 20:05]
+Boa noite
+
+ARL &ALA&JP, [2026.12.12 20:06]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/adcc80de678034acd900b290376926db18d99ac3c5999e9264109c8284b44741.png)
+
+```text
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+
+Dionicio, [2026.12.12 20:05]
+Boa noite
+
+ARL &ALA&JP, [2026.12.12 20:06]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/81eaf58a080d2cdcf8831422ac487ae6d292eaa25d031ab0220548ed9acfa8b6.png)
+
+```text
+María, [2026.12.12 20:04]
+[ Foto ]
+
+Samuel, [2026.12.12 20:04]
+obrigado Timi🙏🏻
+
+Ferreira, [2026.12.12 20:05]
+Boa noite
+
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/c2261d027d020d94c01a1ebf3d8dd205d3a5a033e26ff7e729bd6f33a3de566a.png)
+
+```text
+María, [2026.12.12 20:04]
+[ Foto ]
+
+Samuel, [2026.12.12 20:04]
+obrigado Timi🙏🏻
+
+Ferreira, [2026.12.12 20:05]
+Boa noite
+
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/80cda0a82735f89f53d371a6a9208f49ba1f5a96401b78f5c408aa356fda86f1.png)
+
+```text
+Samuel, [2026.12.12 20:04]
+[ Arquivo : IMG_20261212_165943.jpg ]
+
+Ana María, [2026.12.12 20:04]
+boa noite
+
+María, [2026.12.12 20:04]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/46508c75fa7706fd4bb663e656217c2ef732101fd04a992e8d58fb6caa848a78.png)
+
+```text
+barata, [2026.12.12 20:03]
+Boa noite
+
+Manuel 👑, [2026.12.12 20:03]
+boa noite
+
+Analia Simoes, [2026.12.12 20:04]
+Boa noite
+
+Afonso, [2026.12.12 20:04]
+boa noite
+
+Samuel, [2026.12.12 20:04]
+[ Arquivo : IMG_20261212_165943.jpg ]
+
+Ana María, [2026.12.12 20:04]
+boa noite
+
+María, [2026.12.12 20:04]
+[ Foto ]
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/b1ab5a7ee47bc3f425d59885ce265dec4bb55660ffc64fc48247f17aaf31c084.png)
+
+```text
+Santos, [2026.12.12 20:02]
+boa noite
+
+Polly, [2026.12.12 20:02]
+boa noite
+
+ana teresa, [2026.12.12 20:03]
+Boa noite
+
+Angelo, [2026.12.12 20:03]
+boa noite
+
+barata, [2026.12.12 20:03]
+Boa noite
+
+Manuel 👑, [2026.12.12 20:03]
+boa noite
+
+Analia Simoes, [2026.12.12 20:04]
+Boa noite
+
+Afonso, [2026.12.12 20:04]
+boa noite
+
+Samuel, [2026.12.12 20:04]
+[ Arquivo : IMG_20261212_165943.jpg ]
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/201f92f3f6054355fea8e0d0813e2c5e86279859588be5c3191f3c180eb7a86c.png)
+
+```text
+Neto, [2026.12.12 20:02]
+[ Foto ]
+
+Santos, [2026.12.12 20:02]
+boa noite
+
+Polly, [2026.12.12 20:02]
+boa noite
+
+ana teresa, [2026.12.12 20:03]
+Boa noite
+
+Angelo, [2026.12.12 20:03]
+boa noite
+
+barata, [2026.12.12 20:03]
+Boa noite
+
+Manuel 👑, [2026.12.12 20:03]
+boa noite
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/6fd86fd099c9b663ad6f10a651d148e88f2a67b6aa5fbf36b461c3dacf48c83c.png)
+
+```text
+Neto, [2026.12.12 20:02]
+[ Foto ]
+
+Neto, [2026.12.12 20:02]
+[ Foto ]
+
+Santos, [2026.12.12 20:02]
+boa noite
+
+Polly, [2026.12.12 20:02]
+boa noite
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/dfd7564264929d4ca49e9f32c69466c2da733c1a7e8b22d29717f82dbf8d985b.png)
+
+```text
+Neto, [2026.12.12 20:02]
+[ Foto ]
+
+Neto, [2026.12.12 20:02]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/69f4cf8a9515662d30cea3c971d7381b667e500111e5cfabdb45090b8dccdc83.png)
+
+```text
+Dolores, [2026.12.12 20:02]
+[ Foto ]
+
+Neto, [2026.12.12 20:02]
+[ Foto ]
+
+Neto, [2026.12.12 20:02]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/6dffe480ddb0ab47583fda066a3aabee70cb1161ba0815e09561973701b57506.png)
+
+```text
+Dolores, [2026.12.12 20:02]
+[ Foto ]
+
+Neto, [2026.12.12 20:02]
+[ Foto ]
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/8fcc6955e20f404c1e1cfd44fbca94f6b1233a7e3ce4a05560e1b9212d423e55.png)
+
+```text
+Barbosa, [2026.12.12 20:02]
+[ Foto ]
+
+Dolores, [2026.12.12 20:02]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/90d8f9939056110d90392bd954044229c99e680d4985bd88c9779e1e5539fa5e.png)
+
+```text
+Barbosa, [2026.12.12 20:02]
+[ Foto ]
+
+Dolores, [2026.12.12 20:02]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/811de542ffab5fbefac25ee696b01b2b36923ba501b00e320f97db0a7704f80f.png)
+
+```text
+Roberto, [2026.12.12 19:59]
+👏👏👏
+
+ARL &ALA&JP, [2026.12.12 20:00]
+👏👏
+
+Barbosa, [2026.12.12 20:01]
+Boa noite
+
+Barbosa, [2026.12.12 20:02]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/a3c9b6172a4b1d63302fa6a0df8895d00e93a846101793f472218049841108a8.png)
+
+```text
+TIMI--NO.08, [2026.12.12 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 19:58]
+🎉 As agentes Elaine e Joana, da região de Lisboa, organizaram com sucesso um encontro presencial de equipa!
+
+A comunicação cara a cara permite reforçar a confiança entre os membros, partilhar experiências e definir claramente a direção de desenvolvimento. Esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e progrida continuamente na colaboração! 🚀
+
+Roberto, [2026.12.12 19:59]
+👏👏👏
+
+ARL &ALA&JP, [2026.12.12 20:00]
+👏👏
+
+Barbosa, [2026.12.12 20:01]
+Boa noite
+
+Barbosa, [2026.12.12 20:02]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/320f02ddb0c4a5b18dd6e3197f9f188800143ef2023c5d696dfeed8848e8854f.png)
+
+```text
+Ediney007, [2026.12.12 19:53]
+boa tarde
+
+Ediney007, [2026.12.12 19:53]
+pra vocês boa noite
+
+TIMI--NO.08, [2026.12.12 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 19:58]
+🎉 As agentes Elaine e Joana, da região de Lisboa, organizaram com sucesso um encontro presencial de equipa!
+
+A comunicação cara a cara permite reforçar a confiança entre os membros, partilhar experiências e definir claramente a direção de desenvolvimento. Esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e progrida continuamente na colaboração! 🚀
+
+Roberto, [2026.12.12 19:59]
+👏👏👏
+
+ARL &ALA&JP, [2026.12.12 20:00]
+👏👏
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/0668488a9a1f648c1068a15d978466b8706f7f378aae29cee72c56a16f7869fd.png)
+
+```text
+Graciano, [2026.12.12 19:46]
+É isso mesmo nos motiva
+
+melo, [2026.12.12 19:47]
+Olá
+
+Magda, [2026.12.12 19:51]
+boa noite equipa boas compras
+
+Ediney007, [2026.12.12 19:53]
+boa tarde
+
+Ediney007, [2026.12.12 19:53]
+pra vocês boa noite
+
+TIMI--NO.08, [2026.12.12 19:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 19:58]
+🎉 As agentes Elaine e Joana, da região de Lisboa, organizaram com sucesso um encontro presencial de equipa!
+
+A comunicação cara a cara permite reforçar a confiança entre os membros, partilhar experiências e definir claramente a direção de desenvolvimento. Esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e progrida continuamente na colaboração! 🚀
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/36c298f80379da5b7a1330769ee74378a1335d76d5de1beee2510ec707ee49c3.png)
+
+```text
+María, [2026.12.12 19:40]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Nadisonc7, [2026.12.12 19:41]
+boa tarde
+
+duartejm@sapo.pt, [2026.12.12 19:46]
+Olá
+
+Graciano, [2026.12.12 19:46]
+É isso mesmo nos motiva
+
+melo, [2026.12.12 19:47]
+Olá
+
+Magda, [2026.12.12 19:51]
+boa noite equipa boas compras
+
+Ediney007, [2026.12.12 19:53]
+boa tarde
+
+Ediney007, [2026.12.12 19:53]
+pra vocês boa noite
+
+TIMI--NO.08, [2026.12.12 19:58]
+[ Vídeo ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/dedf7a98b0e32d5fa63bab3af88722c39a0b0be1caf2b619511082b7369be603.png)
+
+```text
+María, [2026.12.12 19:40]
+[ Foto ]
+
+María, [2026.12.12 19:40]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Nadisonc7, [2026.12.12 19:41]
+boa tarde
+
+duartejm@sapo.pt, [2026.12.12 19:46]
+Olá
+
+Graciano, [2026.12.12 19:46]
+É isso mesmo nos motiva
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/3d91f9de5a510c66182e0ba1f379f935bee4a4ec1d2d2af3c94eee160ecbc3c1.png)
+
+```text
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+María, [2026.12.12 19:40]
+[ Foto ]
+
+María, [2026.12.12 19:40]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/573ca247a220e1548e477c6a836c3d669a5b11b7a381729df73987e44d3f99c5.png)
+
+```text
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+María, [2026.12.12 19:40]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/8aa4977e6124152f3787f62510c4e89d1cca8e3df13c4bf42342ae51db3473ae.png)
+
+```text
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+María, [2026.12.12 19:40]
+[ Foto ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/9306266ed6bd0db89bad331e6a8d7456abc265c6d5a7934310d4419234b56700.png)
+
+```text
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/028f3cce8c8048ec1040ad3322f9c5d66c30b54b773e8269d98fa436e1d951c5.png)
+
+```text
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/2e35674dba37dac30fcf3ce76297cde5ddf993faae3255b7e4b2272aa52b73c1.png)
+
+```text
+Valquria, [2026.12.12 19:28]
+Boa tarde!
+
+frances, [2026.12.12 19:28]
+👏👏
+
+Polly, [2026.12.12 19:28]
+boa tarde
+
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/d0a8bb12abe533feaf9cee1a22131b57f08d5b47a6b4fd4abacc683b3b3222da.png)
+
+```text
+Jessica, [2026.12.12 19:27]
+Parabéns Yolanda. 
+Essa conquista tbm nos motiva a buscar nossos objetivos
+
+Valquria, [2026.12.12 19:28]
+Boa tarde!
+
+frances, [2026.12.12 19:28]
+👏👏
+
+Polly, [2026.12.12 19:28]
+boa tarde
+
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/326ecfb8516966c475a11ee393c359b8e9434cb64c70f10a3fc80e2cc6821eae.png)
+
+```text
+Yolanda, [2026.12.12 19:22]
+obrigado gestor Theodore 
+pela recompensa pela minha loja parceira
+
+Graciano, [2026.12.12 19:23]
+Meus parabéns por conseguir uma loja parceira✅
+
+Jessica, [2026.12.12 19:27]
+Parabéns Yolanda. 
+Essa conquista tbm nos motiva a buscar nossos objetivos
+
+Valquria, [2026.12.12 19:28]
+Boa tarde!
+
+frances, [2026.12.12 19:28]
+👏👏
+
+Polly, [2026.12.12 19:28]
+boa tarde
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/fd68cee7e0d714c5e26cd15b259da9128c9bb2773d1426b3439c5ea34116deb3.png)
+
+```text
+Yolanda, [2026.12.12 19:19]
+parabéns
+
+Yolanda, [2026.12.12 19:19]
+🙏
+
+Yolanda, [2026.12.12 19:22]
+[ Foto ]
+
+Jessica, [2026.12.12 19:22]
+Boa tarde tomo
+
+Yolanda, [2026.12.12 19:22]
+obrigado gestor Theodore 
+pela recompensa pela minha loja parceira
+
+Graciano, [2026.12.12 19:23]
+Meus parabéns por conseguir uma loja parceira✅
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/60b90f59ae387ab983747a255bbe7931b34570c37625e1ddd4b23ee0e1ba0cf7.png)
+
+```text
+Miguel Ferreira, [2026.12.12 19:19]
+venho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore
+
+Graciano, [2026.12.12 19:19]
+Não tem de quê! É um prazer!
+
+Yolanda, [2026.12.12 19:19]
+parabéns
+
+Yolanda, [2026.12.12 19:19]
+🙏
+
+Yolanda, [2026.12.12 19:22]
+[ Foto ]
+
+Jessica, [2026.12.12 19:22]
+Boa tarde tomo
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/07f54ad30c2cc4856e267e965af4e83af820a6f2d864d9da77bae9ee776acb4e.png)
+
+```text
+Miguel Ferreira, [2026.12.12 19:19]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.12 19:19]
+venho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore
+
+Graciano, [2026.12.12 19:19]
+Não tem de quê! É um prazer!
+
+Yolanda, [2026.12.12 19:19]
+parabéns
+
+Yolanda, [2026.12.12 19:19]
+🙏
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/c3bae41c3b92161885d47e811e1ef3e72e65067809cb12ac7e85bb48d1176b9d.png)
+
+```text
+Yolanda, [2026.12.12 19:19]
+okay 
+muito obrigado 🙏
+
+Miguel Ferreira, [2026.12.12 19:19]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.12 19:19]
+venho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore
+
+Graciano, [2026.12.12 19:19]
+Não tem de quê! É um prazer!
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/9a7f6eb8c507aafd2c346d70374e089c31283dcc4cf75c3e34a1eb49cc078a38.png)
+
+```text
+Graciano, [2026.12.12 19:18]
+Em relação ao código da sorte diário, foi enviado duas vezes hoje, a primeira vez foi as 13:00 e a segunda vez foi às 16:00 como sempre todos dias!✅
+
+coelho, [2026.12.12 19:18]
+Boa noite
+
+Yolanda, [2026.12.12 19:19]
+okay 
+muito obrigado 🙏
+
+Miguel Ferreira, [2026.12.12 19:19]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/7d87e7e4b19bd92e47d802041d3b1f9046934b68ccb942d41a920d712cce95b4.png)
+
+```text
+Yolanda, [2026.12.12 19:16]
+eu não me expliquei bem
+não e a bicicleta 
+código secreto
+
+Edneusa dos Santos, [2026.12.12 19:17]
+Pensei que era código d bicicleta
+
+Graciano, [2026.12.12 19:18]
+Em relação ao código da sorte diário, foi enviado duas vezes hoje, a primeira vez foi as 13:00 e a segunda vez foi às 16:00 como sempre todos dias!✅
+
+coelho, [2026.12.12 19:18]
+Boa noite
+
+Yolanda, [2026.12.12 19:19]
+okay 
+muito obrigado 🙏
+
+Miguel Ferreira, [2026.12.12 19:19]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/a83102bdb7cfb24c14d76a7daf3c6d21304b6082a8648d9b1c7eb14a607b4e90.png)
+
+```text
+Edneusa dos Santos, [2026.12.12 19:15]
+Código é só dias da semana , final de semana não tem
+
+Graciano, [2026.12.12 19:15]
+Hoje é sábado, pelo que aos finais de semana não é possível ligar o equipamento
+
+Yolanda, [2026.12.12 19:16]
+eu não me expliquei bem
+não e a bicicleta 
+código secreto
+
+Edneusa dos Santos, [2026.12.12 19:17]
+Pensei que era código d bicicleta
+
+Graciano, [2026.12.12 19:18]
+Em relação ao código da sorte diário, foi enviado duas vezes hoje, a primeira vez foi as 13:00 e a segunda vez foi às 16:00 como sempre todos dias!✅
+
+coelho, [2026.12.12 19:18]
+Boa noite
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/db5cbb8f9bd310916505bbc672ee7a344795e04a3c2118769921928886c483df.png)
+
+```text
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Yolanda, [2026.12.12 19:13]
+alguém sabe informar se saiu algum código as 19hrs
+
+Cido, [2026.12.12 19:15]
+não
+
+Edneusa dos Santos, [2026.12.12 19:15]
+Código é só dias da semana , final de semana não tem
+
+Graciano, [2026.12.12 19:15]
+Hoje é sábado, pelo que aos finais de semana não é possível ligar o equipamento
+
+Yolanda, [2026.12.12 19:16]
+eu não me expliquei bem
+não e a bicicleta 
+código secreto
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/c8b6cc64ebd55ccccc7512f859c0e504bfaea587ca97030dc17d7277bebc78c4.png)
+
+```text
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:13]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Yolanda, [2026.12.12 19:13]
+alguém sabe informar se saiu algum código as 19hrs
+
+Cido, [2026.12.12 19:15]
+não
+
+Edneusa dos Santos, [2026.12.12 19:15]
+Código é só dias da semana , final de semana não tem
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/59bd13b839f47d283c743deace06b9b3535686ae371e8e5b8e8070423cd41f69.png)
+
+```text
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:13]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+
+Rosa, [2026.12.12 19:13]
+[ Foto ]
+
+Yolanda, [2026.12.12 19:13]
+alguém sabe informar se saiu algum código as 19hrs
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/16446bcf8524fdcd80dcb5b6a043696696eb379ee7c0b8b7096998ed7edda452.png)
+
+```text
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:13]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/e27364a6fbbf9ca6a52ae88d970083c2ce6ffce7ca74c31fddbab59f0f7c4181.png)
+
+```text
+Elaine, [2026.12.12 19:02]
+Alexey, veja minha MSG no privado para finalizar a compra, por favor
+
+A.D, [2026.12.12 19:06]
+Exatamente é isso mesmo
+
+María, [2026.12.12 19:08]
+Aguarda com paciência
+
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/27a6aebc1801db551f86bd7cb5ac1529e5aa60b8c1c47ef9f7945be17bc7ba42.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+Graciano, [2026.12.12 19:02]
+É só aguardar o gestor Alexey vai responder a sua mensagem, ele responde a todos nós pode demorar um pouco por causa do trabalho diariamente e ajudar a equipa, também muitas mensagem a responder, Acredito que em breve vai te enviar mensagem!
+
+Elaine, [2026.12.12 19:02]
+Alexey, veja minha MSG no privado para finalizar a compra, por favor
+
+A.D, [2026.12.12 19:06]
+Exatamente é isso mesmo
+
+María, [2026.12.12 19:08]
+Aguarda com paciência
+
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/9319c243d4eeb196d935ba15eaeeac109ff9fec63e012851573f25100e47e6dc.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+Graciano, [2026.12.12 19:02]
+É só aguardar o gestor Alexey vai responder a sua mensagem, ele responde a todos nós pode demorar um pouco por causa do trabalho diariamente e ajudar a equipa, também muitas mensagem a responder, Acredito que em breve vai te enviar mensagem!
+
+Elaine, [2026.12.12 19:02]
+Alexey, veja minha MSG no privado para finalizar a compra, por favor
+
+A.D, [2026.12.12 19:06]
+Exatamente é isso mesmo
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/e355f2dee0c90f2865e03fc1588c60697e3b98ce42ab95e6c2baaec23e131bb4.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+Graciano, [2026.12.12 19:02]
+É só aguardar o gestor Alexey vai responder a sua mensagem, ele responde a todos nós pode demorar um pouco por causa do trabalho diariamente e ajudar a equipa, também muitas mensagem a responder, Acredito que em breve vai te enviar mensagem!
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/f5f35560f10cfe399da950e0f2dd24377554da554b5704305af973f6ed289923.png)
+
+```text
+Anne, [2026.12.12 18:56]
+Alexey enviei mensagem privada
+
+Dolores, [2026.12.12 18:58]
+Tem paciência para esperar Acredito que o gestor vai responder à tua mensagem em breve
+
+João Victor, [2026.12.12 18:59]
+boa tarde a todos
+
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/6c43672867fbd684c2b99e6f4955a5927c288385eb00678474485d2e48446694.png)
+
+```text
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+Quero agradecer a Timi e o meu gestor James por mais um reembolso 💚
+
+Anne, [2026.12.12 18:56]
+Alexey enviei mensagem privada
+
+Dolores, [2026.12.12 18:58]
+Tem paciência para esperar Acredito que o gestor vai responder à tua mensagem em breve
+
+João Victor, [2026.12.12 18:59]
+boa tarde a todos
+
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/666b4338f619ceb1b880058f4b4778d7560ea801e4ca9b620ff5557f897aa280.png)
+
+```text
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+Quero agradecer a Timi e o meu gestor James por mais um reembolso 💚
+
+Anne, [2026.12.12 18:56]
+Alexey enviei mensagem privada
+
+Dolores, [2026.12.12 18:58]
+Tem paciência para esperar Acredito que o gestor vai responder à tua mensagem em breve
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/ab5636c91a45d237b652420e4a5867521b9cc5d0bc71d2743ef5acba5eb4e39d.png)
+
+```text
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+Quero agradecer a Timi e o meu gestor James por mais um reembolso 💚
+
+Anne, [2026.12.12 18:56]
+Alexey enviei mensagem privada
+
+Dolores, [2026.12.12 18:58]
+Tem paciência para esperar Acredito que o gestor vai responder à tua mensagem em breve
+
+João Victor, [2026.12.12 18:59]
+boa tarde a todos
+
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/3055e2d66b464ded691c90b7e4f95c6d5242049245790cb756dae27947fcf610.png)
+
+```text
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+Quero agradecer a Timi e o meu gestor James por mais um reembolso 💚
+
+Anne, [2026.12.12 18:56]
+Alexey enviei mensagem privada
+
+Dolores, [2026.12.12 18:58]
+Tem paciência para esperar Acredito que o gestor vai responder à tua mensagem em breve
+
+João Victor, [2026.12.12 18:59]
+boa tarde a todos
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/5013585c5145f6a3c6e8d304b81a34d2e1af7c72fe81bd8de6c0deba22ff1765.png)
+
+```text
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+Quero agradecer a Timi e o meu gestor James por mais um reembolso 💚
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/a352762ea3121604e3c9f65c6ce61c71d2a0400be2914e1547c9c49676988bd6.png)
+
+```text
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Gênero da Cruz, [2026.12.12 18:52]
+boa noite
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/b962545a614db7b292c237867ae37fd156c306efce4683dd03fb151fc27bc57d.png)
+
+```text
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Gênero da Cruz, [2026.12.12 18:52]
+boa noite
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:54]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/60fc942370c116d364bb2112327b10a7299fa64a465b914c0121cf28e56a41a6.png)
+
+```text
+Flor, [2026.12.12 18:46]
+Alguém sabe onde se vai realizar esta atividade?
+
+susana, [2026.12.12 18:48]
+mortagua
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/32c6804484f6b7706cffe95b0ad80fecaa08cdab7850ea99e9913fe3f4fdd5d7.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Vídeo ]
+
+Flor, [2026.12.12 18:46]
+Alguém sabe onde se vai realizar esta atividade?
+
+susana, [2026.12.12 18:48]
+mortagua
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/62f313c8b058564524eae723b05cf1a8cdae99c706f5831e47b659e00715d983.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Vídeo ]
+
+Flor, [2026.12.12 18:46]
+Alguém sabe onde se vai realizar esta atividade?
+
+susana, [2026.12.12 18:48]
+mortagua
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/1e44adf8bdb12aa33637f91d6c308fd174377d8c7ae80d4bd8d61c4b9bf65929.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Vídeo ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/2640d91fe30ff67cdce944a5569437fb4549410bbfb076a3c327d5e517861170.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/1a3eb719a484821c6d6e8ec11ca966a8d536a51de1e077694187a63ace8a8327.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/3df7e6f78bb72034db0ff0430b02e9c6e8a13381ffa9b3cd4cfcd206d4546095.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/d4bdcb73224410b0a37fc0b71b947140bf21fe926693e8bbacd918049a0fef8a.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/1344219f2a4194c3a7662f696ef2b9137788731fa5e92289767dc3665ca6e068.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/7905a5ce6a694c9963e2776132988271af8f306448101bceb07b2ea9bb79257f.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/48475eb8c641197602ff05125d4d034f185c86dbe7e38e3f5529ae965522800f.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/f3d0c3b73a90b95ab1a7227a26c95c720a33fe0619196df0c1af63dcb40a447d.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/a21823e4e0d1b8d13fd390a40d0f6e4af52033a0ca81a25847dffcaeebf32cb0.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a21823e4e0d1b8d13fd390a40d0f6e4af52033a0ca81a25847dffcaeebf32cb0.png)
+
