@@ -4957,3 +4957,74 @@ Duarte Pereira, [2026.12.12 12:08]
 [ Foto ]
 ```
 
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/8c2fd41b1e7e71fb75fd49211c9d6c5ba91ad74b7b1da04b609919f97ea8d244.png)
+
+```text
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:08]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 29%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+```
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/d78c60bb3a58f200c3b0d24e7f99e1bd4e1082573d2947dcf31f49b8c89a41ca.png)
+
+```text
+Bia, [2026.12.12 12:08]
+[ Foto ]
+
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:08]
+[ Foto ]
+```
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/4c262e1be589383934fe40e8257085e44067e81f15b96029a66aa9f65726665c.png)
+
+```text
+Bia, [2026.12.12 12:08]
+[ Foto ]
+
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+```
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/4feb217243142ef5643ca3b5239cf14596d54251e3752794f36abd043a287650.png)
+
+```text
+Duarte, [2026.12.12 12:07]
+[ Foto ]
+
+Bia, [2026.12.12 12:08]
+[ Foto ]
+```
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/e9e7db8b34ca11d3f9a3254f5af731a7dde49178f846e972a9fd6f074bc35fca.png)
+
+```text
+Beni, [2026.12.12 12:07]
+[ Foto ]
+
+Duarte, [2026.12.12 12:07]
+[ Foto ]
+
+Bia, [2026.12.12 12:08]
+[ Foto ]
+```
+
