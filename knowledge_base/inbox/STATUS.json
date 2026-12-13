@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-13T17:02:56.273416",
+  "at": "2026-12-13T17:06:32.435877",
   "mode": "text_only",
-  "shift": "DIA12_CONTINUACAO_PESQUISA_HISTORICO",
+  "shift": "DIA12_ARRASTO_E_FOCO_CONFIRMADOS",
   "target_date": "2026-12-12",
   "collector_version": 6,
   "channels": {
@@ -14,7 +14,7 @@
       "native_blocks": 215,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR"
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_COPIAR"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -149,7 +149,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "bea5c43f61f5bbaa37e9d3ae586ebed9e87e3116b5db5bf7ec33c524a853fc72",
@@ -168,7 +168,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 521.407
+    "elapsed_seconds": 143.032
   },
   "purpose": null,
   "scope_id": null,
