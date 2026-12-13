@@ -13332,3 +13332,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3570a35566359529221100b7bdb9853421e34aaed5ada0b67e22fd021952608.png)
 [Contexto 8](../../assets/originals/e739a9d7e40d8c9078e8b48e29a83cb8af0278f34090163668249d4416d30884.png)
 
+## Bloco 507
+
+[Imagem de contexto](../../assets/originals/b23d19809213a0244319a589ff4a4b964140135733e62cfc796ae2f9225df284.png)
+
+```text
+António, [2026.12.12 10:34]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+[ Foto ]
+
+Marisa, [2026.12.12 10:34]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+O meu amigo, depois de ter concluído ontem a experiência com o dispositivo T4, pediu-me hoje para o ajudar a completar a diferença de 1.110 USDT para comprar o dispositivo T4, tornar-se parceiro TIMI e gerar rendimentos no TIMI. O meu amigo juntou-se ao TIMI sem problemas.
+
+Marisa, [2026.12.12 10:35]
+Obrigada Theodore
+
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+milenita Fernandes, [2026.12.12 10:36]
+Bom dia a todos nós
+
+António, [2026.12.12 10:37]
+[ Foto ]
+
+António, [2026.12.12 10:38]
+Olá a todos, sou o António. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Belmiro, [2026.12.12 10:47]
+[ Foto ]
+
+Belmiro, [2026.12.12 10:47]
+[ Foto ]
+
+Belmiro, [2026.12.12 10:47]
+Ontem à noite recebi 375 USDT. Hoje planeio usar estes fundos para ajudar vários colegas a participarem no período de experiência, para que sintam o rendimento diário de 30 USDT do dispositivo T4.
+
+Xinha, [2026.12.12 10:50]
+[ Foto ]
+
+Xinha, [2026.12.12 10:50]
+[ Foto ]
+
+TIMI, [2026.12.12 10:51]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e739a9d7e40d8c9078e8b48e29a83cb8af0278f34090163668249d4416d30884.png)
+[Contexto 2](../../assets/originals/3f27df5885e8a2fdc4b5940e8ce1c406ac8422c02760d83860c5c2a002485302.png)
+[Contexto 3](../../assets/originals/669ab5ec7bd91e215f3d692716dc6f6b722663b45a857c704b095d7f56e18185.png)
+[Contexto 4](../../assets/originals/980a85b7d2a2f508b1b5b6bf33ffa3c1811e51a40041ffd8f8d49991568233f9.png)
+[Contexto 5](../../assets/originals/9ec8f4b26c48e981eba34ff0ac9825ee3ed37b7878338040e6d037d9295514e7.png)
+[Contexto 6](../../assets/originals/d84676b8fabcc3e1f4ba6b32a20311abcd3decbc88b46da0f4d41ef8b90aeb13.png)
+[Contexto 7](../../assets/originals/492b7acb346df0536dd22d842fd7d58f1d3f838671a03c3fff83b464ea32a6a6.png)
+[Contexto 8](../../assets/originals/b23d19809213a0244319a589ff4a4b964140135733e62cfc796ae2f9225df284.png)
+
+## Bloco 508
+
+[Imagem de contexto](../../assets/originals/c6befa3334303edc11eff5009a208622bfb0ee83a934b2cbc7f09a213e767581.png)
+
+```text
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+Ferreira, [2026.12.12 10:20]
+[ Vídeo ]
+
+Miguel, [2026.12.12 10:21]
+[ Foto ]
+
+Miguel, [2026.12.12 10:21]
+Recebi o meu primeiro pagamento da t6
+
+deadsix227, [2026.12.12 10:27]
+bom dia
+
+TIMI, [2026.12.12 10:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+Nuno Ferreira TIMI, [2026.12.12 10:31]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+[ Foto ]
+
+António, [2026.12.12 10:34]
+[ Foto ]
+
+Marisa, [2026.12.12 10:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b23d19809213a0244319a589ff4a4b964140135733e62cfc796ae2f9225df284.png)
+[Contexto 2](../../assets/originals/942233ddae7c37b13a7a4d6de56a70568eafd29c5f349fb2badd078a7dbffe2b.png)
+[Contexto 3](../../assets/originals/7c1f76c19469956796be076c2935eaab58613e5c9d6fdbe26c1cefea30117979.png)
+[Contexto 4](../../assets/originals/8a75289aa7462dc0705c43691b24a5ef0e10982c148696f9ab25b243202e6dc7.png)
+[Contexto 5](../../assets/originals/4107c14047aae63faba4d73fcf9fffb8d34fecf87e3614f908c8904667561bc8.png)
+[Contexto 6](../../assets/originals/94993bab9fa88303d269ac98d523e447ac7f547041e722651e49aeafb7ed73e4.png)
+[Contexto 7](../../assets/originals/734ca04cbf9069ec6834bf23b404e391ed57fc87983842b9cdd0d4a269a04e77.png)
+[Contexto 8](../../assets/originals/c6befa3334303edc11eff5009a208622bfb0ee83a934b2cbc7f09a213e767581.png)
+
