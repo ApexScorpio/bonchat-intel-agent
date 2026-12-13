@@ -1,0 +1,55 @@
+{
+  "raw_text": "Benvinda, [2026.12.12 19:41]\r\n[ Foto ]\r\n\r\nBenvinda, [2026.12.12 19:41]\r\nEstá tudo pronto.\r\n\r\nCarolina, [2026.12.12 19:49]\r\n[ Foto ]",
+  "raw_sha256": "dd62fbea807e6391845d679f2f3623568494e876a30f4707c3bf0640eadb2738",
+  "native_headers": [
+    {
+      "author": "Benvinda",
+      "date": "2026-12-12",
+      "time": "19:41",
+      "offset": 0
+    },
+    {
+      "author": "Benvinda",
+      "date": "2026-12-12",
+      "time": "19:41",
+      "offset": 42
+    },
+    {
+      "author": "Carolina",
+      "date": "2026-12-12",
+      "time": "19:49",
+      "offset": 93
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    579,
+    501
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:43:38.482065",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.87379979994148,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "5fa6f4075638975fc0594461ad16a517fae44fa5eb1e0e0be669012015b6fc86",
+    "after_sha256": "5fa6f4075638975fc0594461ad16a517fae44fa5eb1e0e0be669012015b6fc86"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "0c7cce8406e750b55d50e6551abaaa2e2c7e4d0ef3c8a9027573a643be66466d",
+  "block_id": "ab126815a37d07056e9f33e50625edec19e46353dcc9f8c6a9705273ce32dcd5",
+  "original_sha256": "e5273e6494833b400f0a5ba88a5bb7647787073b69a58a135136f6bd1f0f2256",
+  "context_image": "knowledge_base/assets/originals/e5273e6494833b400f0a5ba88a5bb7647787073b69a58a135136f6bd1f0f2256.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,61 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 19:36]\r\n[ Vídeo ]\r\n\r\nmonica abreu, [2026.12.12 19:37]\r\nBoa noite acabo de enviar uma mensagem poderia de ver por favor\r\n\r\nEsdras, [2026.12.12 19:38]\r\nOlá.\r\n\r\nGuilhermina, [2026.12.12 19:39]\r\n[ Foto ]",
+  "raw_sha256": "4c85c47093ca3db8880bd301375139cde54bdb9adda66afb125c0b2934a469fe",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "19:36",
+      "offset": 0
+    },
+    {
+      "author": "monica abreu",
+      "date": "2026-12-12",
+      "time": "19:37",
+      "offset": 60
+    },
+    {
+      "author": "Esdras",
+      "date": "2026-12-12",
+      "time": "19:38",
+      "offset": 161
+    },
+    {
+      "author": "Guilhermina",
+      "date": "2026-12-12",
+      "time": "19:39",
+      "offset": 197
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    602,
+    194
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:44:32.063613",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.100650500040501,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "9b22770341f92aacfde0d062f6124d66d441347fda81c51bdaa08caabdb13731",
+    "after_sha256": "9b22770341f92aacfde0d062f6124d66d441347fda81c51bdaa08caabdb13731"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "919f6c193ddd30f6f8131200c53357498d7ac404ebd13e66633b32e2af14a3a1",
+  "block_id": "49d604382169dfee5c6fc7b441ff351c95c993ce9a5267995d4291190b90827b",
+  "original_sha256": "c1b93f2b0c18164e3a4f4537a84f05f023322adb5d2807c3c58c396ae8769a7d",
+  "context_image": "knowledge_base/assets/originals/c1b93f2b0c18164e3a4f4537a84f05f023322adb5d2807c3c58c396ae8769a7d.png",
+  "context_image_kind": "conversation_screenshot"
+}
