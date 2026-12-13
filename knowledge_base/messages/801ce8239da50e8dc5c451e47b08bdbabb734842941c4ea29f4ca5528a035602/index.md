@@ -562,3 +562,122 @@ Micaela, [2026.12.12 12:41]
 [ Foto ]
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/b12ccaf0db05efd2545b25a0c1efda60af4d55268346ababcb46ac43a86436b7.png)
+
+```text
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+
+Frank, [2026.12.12 12:14]
+é verdade vamos que vamos
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/c40dad5c729f4795359ff405198e01260031700bd50bdff37e263ffd561241af.png)
+
+```text
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+
+Frank, [2026.12.12 12:14]
+é verdade vamos que vamos
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/617ef818221cc3a5b38c18f646f8e64ef5157ebddbe05f8fd1a96396fd8f1dc9.png)
+
+```text
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/2753d95dca2753079011f9c00f1cb6e84c40d54d44fa86c641e03fd1a7030025.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/2c8054a84f262f65f5c79661ebbf45e7ab652e9e3f86e20421df60e833819c15.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/1ad9a03a31bbb5a4626bf0898846654618f8c96c0d42b5b1d53e07b8ac925751.png)
+
+```text
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/50c298c3c8f6098af7a5fbaed29b17233a88575dcaaeccdef56ce70126af7de5.png)
+
+```text
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+```
+

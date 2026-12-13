@@ -1,0 +1,44 @@
+{
+  "raw_text": "Ludovino, [2026.12.12 12:12]\r\n[ Foto ]\r\n\r\nAlexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]\r\n\r\nFrank, [2026.12.12 12:14]\r\né verdade vamos que vamos",
+  "raw_sha256": "1b385ea35691ab4c494808e438750f8d531638cce1e0ca0567ef4a12f07777d4",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 42
+    },
+    {
+      "author": "Frank",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 100
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    316
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T00:07:26.838157",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.809523799922317,
+  "clipboard_owner_pid": 39804,
+  "copy_attempts": 1,
+  "scan_key": "801ce8239da50e8dc5c451e47b08bdbabb734842941c4ea29f4ca5528a035602",
+  "frame_hash": "f1861b8859f0d008ae8c0b9abbfe4a5a004199db59f2dbfea47675ddfd8c94f0",
+  "block_id": "7a8d0bd2050b33debb4aa66c1ba269f062184cf85e2b19d800df5be5b22a33bf",
+  "original_sha256": "c40dad5c729f4795359ff405198e01260031700bd50bdff37e263ffd561241af",
+  "context_image": "knowledge_base/assets/originals/c40dad5c729f4795359ff405198e01260031700bd50bdff37e263ffd561241af.png",
+  "context_image_kind": "conversation_screenshot"
+}
