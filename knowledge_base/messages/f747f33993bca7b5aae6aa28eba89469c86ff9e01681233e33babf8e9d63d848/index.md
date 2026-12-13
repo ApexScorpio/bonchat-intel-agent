@@ -8204,3 +8204,286 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27c635e730708c4c42ed9a73d1a3bfd74b2377966fba265d3741895349a65f33.png)
 [Contexto 8](../../assets/originals/7a3ba76fb3d612ee7156462afbef72a4d134218cb2c084c15baf4ec7735beb8e.png)
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/5a58641f037c2a29513ebfcea072240424ac5fe273f17e4078b7321fa0d1e5c3.png)
+
+```text
+Rocha, [2026.12.12 13:10]
+Porque nao mandou hoje o número da sorte?
+
+mazoni, [2026.12.12 13:11]
+Obrigada Timi.49
+
+Bruno Ribeiro, [2026.12.12 13:11]
+Número da sorte de hoje:  674855
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Sandra Pereira, [2026.12.12 13:11]
+1.01
+
+Agnalda, [2026.12.12 13:11]
+0,82 obrigada
+
+carina almada, [2026.12.12 13:11]
+esgotou
+
+Rocha, [2026.12.12 13:11]
+ahh, nao aparece para mim, obrigado
+
+tinoco, [2026.12.12 13:11]
+0,71👍
+
+Bruno Ribeiro, [2026.12.12 13:11]
+👍🏻
+
+Magda, [2026.12.12 13:11]
+👍
+
+Catarina, [2026.12.12 13:11]
+[ Foto ]
+
+Catarina, [2026.12.12 13:11]
+[ Foto ]
+
+figueira, [2026.12.12 13:11]
+esgotou rapido
+
+Daniela, [2026.12.12 13:11]
+Então com esta campanha só se ganha 10 USDT e não os 56?
+
+Braz, [2026.12.12 13:11]
+0.69 
+obrigada
+
+Dida, [2026.12.12 13:11]
+Esgotado
+
+Fábio Dias, [2026.12.12 13:12]
+0.01 🤦🏻🤦🏻
+
+Rosangela, [2026.12.12 13:12]
+0.96
+
+Albertino Costa, [2026.12.12 13:12]
+boa tarde
+
+Zuleica, [2026.12.12 13:12]
+o. 55
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a3ba76fb3d612ee7156462afbef72a4d134218cb2c084c15baf4ec7735beb8e.png)
+[Contexto 2](../../assets/originals/f94d54f95b1fd2ebfc25cf46645355a442c12923239cb8c5144667b7f033d912.png)
+[Contexto 3](../../assets/originals/eb741d24db3c55f93b730295e53d2763c75f2616465e9a8a679fb83f3f1b0f83.png)
+[Contexto 4](../../assets/originals/bceeb1ceeaa02652ecb0ef99b208606cc16a0a22be1877ab7150fff841775922.png)
+[Contexto 5](../../assets/originals/b4ab44dc0578f83d84ceb5b36a40581fff2ec086569b45c2f37dd3e843f9253a.png)
+[Contexto 6](../../assets/originals/58555a497121d6070dc8e6960c9991aa9c41bae33dd094a96a987a7dd2be6aa2.png)
+[Contexto 7](../../assets/originals/f706dc5f9648eb15484d90d9d5c008c11722ef4da1498335387a0105f62ccb76.png)
+[Contexto 8](../../assets/originals/5a58641f037c2a29513ebfcea072240424ac5fe273f17e4078b7321fa0d1e5c3.png)
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/e12aabefc664f2e1ebc5b79d7c176ba9925be91286c871b023ea6788e0e382ac.png)
+
+```text
+Eduardo Pita, [2026.12.12 13:09]
+[ Foto ]
+
+Anabela, [2026.12.12 13:09]
+[ Foto ]
+
+Tiago, [2026.12.12 13:09]
+0.49
+
+Almeida, [2026.12.12 13:09]
+0.45
+
+David, [2026.12.12 13:09]
+0.07
+
+Paula Marques, [2026.12.12 13:09]
+0.24
+
+ramonsampaio, [2026.12.12 13:09]
+674855
+
+Iolanda Gomes, [2026.12.12 13:09]
+Número da sorte de hoje:  674855
+
+Ana Clara, [2026.12.12 13:09]
+0,34
+
+Telma, [2026.12.12 13:09]
+0,54 gratidão
+
+nunes, [2026.12.12 13:09]
+1.06
+
+lucy, [2026.12.12 13:09]
+0.89
+obrigada
+
+ramonsampaio, [2026.12.12 13:10]
+obrigado timi
+
+Fati, [2026.12.12 13:10]
+0,41
+
+Moura, [2026.12.12 13:10]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Maria, [2026.12.12 13:10]
+grato ,35
+
+Paula Marques, [2026.12.12 13:10]
+[ Foto ]
+
+MORETTO, [2026.12.12 13:10]
+Valeu Timiii
+
+Lopes, [2026.12.12 13:10]
+0,17 obrigada.
+
+Mónica, [2026.12.12 13:10]
+0,84
+
+Andreia Baron, [2026.12.12 13:10]
+Obrigada
+
+paka, [2026.12.12 13:10]
+resgatei 0,29
+
+Dida, [2026.12.12 13:10]
+Preparar
+
+Maria Rego, [2026.12.12 13:10]
+0.84
+
+Alexandra Salvador, [2026.12.12 13:10]
+1,13 obrigado 🙏
+
+Rocha, [2026.12.12 13:10]
+Porque nao mandou hoje o número da sorte?
+
+mazoni, [2026.12.12 13:11]
+Obrigada Timi.49
+
+Bruno Ribeiro, [2026.12.12 13:11]
+Número da sorte de hoje:  674855
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Sandra Pereira, [2026.12.12 13:11]
+1.01
+
+Agnalda, [2026.12.12 13:11]
+0,82 obrigada
+
+carina almada, [2026.12.12 13:11]
+esgotou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a58641f037c2a29513ebfcea072240424ac5fe273f17e4078b7321fa0d1e5c3.png)
+[Contexto 2](../../assets/originals/f390642eb47dc74111a3f61ead88362c536a92c62ae1a1d273c810cd3be69e3e.png)
+[Contexto 3](../../assets/originals/f58e64256f8249e78fdeac877de9120833464f60c783022be76c4f5dec01cd18.png)
+[Contexto 4](../../assets/originals/cc24754db15644beaec103acde22c50d997b17ba6428d9ca7b93b387f309f18e.png)
+[Contexto 5](../../assets/originals/909b9bd6d156478ffd67f27de5d75c4f8f4351adb4e6b1b4d7eded4d54954f8c.png)
+[Contexto 6](../../assets/originals/6d50fd142b7e111b1e35a6aa09b5e47010f0a278f96ddc7527ac3afc6ad0a012.png)
+[Contexto 7](../../assets/originals/69a9c57ad272215215f77a6f3c59c5d7e5db5d4d133b54c739f28ceb26216af8.png)
+[Contexto 8](../../assets/originals/e12aabefc664f2e1ebc5b79d7c176ba9925be91286c871b023ea6788e0e382ac.png)
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/668d96c969e2de03841dded0da0cee101d618f93c1101fc202e4d392d6e65608.png)
+
+```text
+Iolanda Gomes, [2026.12.12 13:09]
+0.14
+
+Arminda, [2026.12.12 13:09]
+Ok
+
+amaralguiamaral@gmail.com, [2026.12.12 13:09]
+0,91 
+Tks
+
+Joaquim, [2026.12.12 13:09]
+número da sorte já saiu?
+
+Sabino, [2026.12.12 13:09]
+Ok
+
+Joao Ursu, [2026.12.12 13:09]
+1
+
+Azorianguy, [2026.12.12 13:09]
+674855
+
+Gia ❤️🎶💚🎶❤️, [2026.12.12 13:09]
+674855
+
+Fevia, [2026.12.12 13:09]
+Boa tarde
+
+juh, [2026.12.12 13:09]
+0,24
+
+Elena, [2026.12.12 13:09]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 13:09]
+0.29
+
+Santos, [2026.12.12 13:09]
+0.42
+
+Lucia, [2026.12.12 13:09]
+0,64
+Obrigada
+
+penhor, [2026.12.12 13:09]
+0,59
+
+Abril, [2026.12.12 13:09]
+0.77
+
+Gia ❤️🎶💚🎶❤️, [2026.12.12 13:09]
+0.3 Obrigada Timi
+
+João Pereira, [2026.12.12 13:09]
+0.09 
+tks
+
+Alessandra, [2026.12.12 13:09]
+o,35
+
+Eduardo Pita, [2026.12.12 13:09]
+[ Foto ]
+
+Anabela, [2026.12.12 13:09]
+[ Foto ]
+
+Tiago, [2026.12.12 13:09]
+0.49
+
+Almeida, [2026.12.12 13:09]
+0.45
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e12aabefc664f2e1ebc5b79d7c176ba9925be91286c871b023ea6788e0e382ac.png)
+[Contexto 2](../../assets/originals/360e3af347a33f2aefdc8b38e1a62cfeb930c47b1b2fe9535ea75aebccc0bac3.png)
+[Contexto 3](../../assets/originals/58b3e01b73f4f97ec059c8784f02eeda23edec61d6b4de34c1138fcd87b9bf3f.png)
+[Contexto 4](../../assets/originals/05ccdfc9738185ebb0d39e9347c0f2a76937e7fae1517c5ddd5012cb57e6e8f0.png)
+[Contexto 5](../../assets/originals/a6b4a5dbc2c014cdaaf093e984497ed362fe10633f2b0121e02032564b30078c.png)
+[Contexto 6](../../assets/originals/b08e3b5698b4108f591b233eb6e53e8767545d456d905ec532fbcc2225d5283d.png)
+[Contexto 7](../../assets/originals/8ec84785488c6efeb82a6fc39f86b0ed91ccc0d1ec297fd94ea680eaf4737974.png)
+[Contexto 8](../../assets/originals/668d96c969e2de03841dded0da0cee101d618f93c1101fc202e4d392d6e65608.png)
+
