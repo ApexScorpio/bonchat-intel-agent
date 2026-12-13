@@ -1,0 +1,61 @@
+{
+  "raw_text": "Ludovino, [2026.12.12 12:12]\r\n[ Foto ]\r\n\r\nAlexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]",
+  "raw_sha256": "ea1f92349e6262c10a219f9afed5d0726e06bbdceacf303903b9b2ed15165d75",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    528
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T03:10:43.571670",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.007113500032574,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_body_except_native_clock_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "c4c6588977f3cbaa32eded01e76f102a856d69a0b3eacfec55d1b73c25bd9c39",
+    "after_sha256": "917c91ad3b553214a548b726bd24d748376091849d069de343a6291a632da49b",
+    "outside_sha256": "f88324a077cc1755313590ff8e1cbfe0f6e70ce3eb130dc80b74ceb7f560fbb0",
+    "after_outside_sha256": "f88324a077cc1755313590ff8e1cbfe0f6e70ce3eb130dc80b74ceb7f560fbb0",
+    "native_clock": {
+      "rect": [
+        199,
+        372,
+        241,
+        394
+      ],
+      "time": "12:12",
+      "original_sha256": "23ffbec9ae0b19ca96d5a2c476ddac9a2df82dd48806d2b8fde03b2b49f5b8a2"
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+  "frame_hash": "cc60910210a6e4697fc6339df7baa124e0acb06ff74a883f57714479a8c2a233",
+  "block_id": "98244d4da3093aaf661cd3965e03800cb288f726c0ff91cbe3a1ff1b85db0491",
+  "original_sha256": "d91dd86d9da5c6f034f1ea943dd5bb063d4acce65e2470ddde51fc7212959ce6",
+  "context_image": "knowledge_base/assets/originals/d91dd86d9da5c6f034f1ea943dd5bb063d4acce65e2470ddde51fc7212959ce6.png",
+  "context_image_kind": "conversation_screenshot"
+}

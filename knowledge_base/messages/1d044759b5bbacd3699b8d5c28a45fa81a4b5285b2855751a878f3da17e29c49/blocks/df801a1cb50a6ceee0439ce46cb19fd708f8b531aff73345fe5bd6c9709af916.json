@@ -1,0 +1,67 @@
+{
+  "raw_text": "Alexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]\r\n\r\nFrank, [2026.12.12 12:14]\r\né verdade vamos que vamos\r\n\r\nMicaela, [2026.12.12 12:41]\r\n[ Foto ]",
+  "raw_sha256": "e3dba057ef985f03fba8e8e04e5d57129573ae576d4219703de703ae924bcb5a",
+  "native_headers": [
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 0
+    },
+    {
+      "author": "Frank",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 58
+    },
+    {
+      "author": "Micaela",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 114
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    540,
+    416
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T03:10:04.439774",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.249336000066251,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_body_except_native_clock_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3b62cfa54cad1e788221b3ffde5a95d4d99169de2820a90b4921118a5bf70035",
+    "after_sha256": "29b79ca336f66f095b362468efaea66e5ccc906f9600887b8df2a604dd24dc35",
+    "outside_sha256": "efa1fcdeef60d8f023759307d45a6d4cab4092b87f77ad4b7024c71c3484309e",
+    "after_outside_sha256": "efa1fcdeef60d8f023759307d45a6d4cab4092b87f77ad4b7024c71c3484309e",
+    "native_clock": {
+      "rect": [
+        244,
+        260,
+        286,
+        282
+      ],
+      "time": "12:14",
+      "original_sha256": "7d30f2080ece511876fdfe7b986ce1a252af997e470361fcd6e0ff4a160c180f"
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+  "frame_hash": "e61d1ba1bcc5315008857d2f2f05a1407c68f0bd72c6084d0935cfec30d7fe2e",
+  "block_id": "df801a1cb50a6ceee0439ce46cb19fd708f8b531aff73345fe5bd6c9709af916",
+  "original_sha256": "b229b5319d3dea768ee14ec487e2a118f227b164f49c5e192ca609952d16f3c7",
+  "context_image": "knowledge_base/assets/originals/b229b5319d3dea768ee14ec487e2a118f227b164f49c5e192ca609952d16f3c7.png",
+  "context_image_kind": "conversation_screenshot"
+}

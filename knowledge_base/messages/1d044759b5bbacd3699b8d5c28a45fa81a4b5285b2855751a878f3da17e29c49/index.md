@@ -514,3 +514,75 @@ Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje
 Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/f992a4d3e2df30cdb5400ecaa831c26c654e109ffcd3386bd800fab56feb7095.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+
+Frank, [2026.12.12 12:14]
+é verdade vamos que vamos
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/b229b5319d3dea768ee14ec487e2a118f227b164f49c5e192ca609952d16f3c7.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+
+Frank, [2026.12.12 12:14]
+é verdade vamos que vamos
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/488a390f5c0892c681d5f7e995307160e2ded3a2840aeaea40351941a05c8074.png)
+
+```text
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+
+Frank, [2026.12.12 12:14]
+é verdade vamos que vamos
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/ac88812ffe31a6c10b7f604c46d7770ae6556687d35ccb1b2c8d0ebba4a11d68.png)
+
+```text
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/d91dd86d9da5c6f034f1ea943dd5bb063d4acce65e2470ddde51fc7212959ce6.png)
+
+```text
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+```
+

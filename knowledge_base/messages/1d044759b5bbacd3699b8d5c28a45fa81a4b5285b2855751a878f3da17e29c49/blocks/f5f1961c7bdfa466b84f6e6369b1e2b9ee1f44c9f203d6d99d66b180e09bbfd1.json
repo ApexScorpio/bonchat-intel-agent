@@ -1,0 +1,73 @@
+{
+  "raw_text": "Ludovino, [2026.12.12 12:12]\r\n[ Foto ]\r\n\r\nAlexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]\r\n\r\nFrank, [2026.12.12 12:14]\r\né verdade vamos que vamos\r\n\r\nMicaela, [2026.12.12 12:41]\r\n[ Foto ]",
+  "raw_sha256": "a9ee890a7e878c6f8175c750f59becd28a2c54364c504570659acd56ecc4b414",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 42
+    },
+    {
+      "author": "Frank",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 100
+    },
+    {
+      "author": "Micaela",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 156
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    168
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T03:10:19.316146",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.19590299995616,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_body_except_native_clock_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "76c669865b6067c0689a899fe5af2eb151e085413f58bb900ba2bcd194df2907",
+    "after_sha256": "42f997b7d4c552c462343619de1576a3f5464fdc2c7c4da19602fa76ad914d41",
+    "outside_sha256": "dcc7a19a3a81557f128bf385c435bf001e566cfb9334793599a392419b0e5d72",
+    "after_outside_sha256": "dcc7a19a3a81557f128bf385c435bf001e566cfb9334793599a392419b0e5d72",
+    "native_clock": {
+      "rect": [
+        244,
+        440,
+        286,
+        462
+      ],
+      "time": "12:14",
+      "original_sha256": "7d30f2080ece511876fdfe7b986ce1a252af997e470361fcd6e0ff4a160c180f"
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+  "frame_hash": "c1474d9cb4a26e42946d5eaa061e399b06fae63816c69e7b7d16a9badd95203e",
+  "block_id": "f5f1961c7bdfa466b84f6e6369b1e2b9ee1f44c9f203d6d99d66b180e09bbfd1",
+  "original_sha256": "488a390f5c0892c681d5f7e995307160e2ded3a2840aeaea40351941a05c8074",
+  "context_image": "knowledge_base/assets/originals/488a390f5c0892c681d5f7e995307160e2ded3a2840aeaea40351941a05c8074.png",
+  "context_image_kind": "conversation_screenshot"
+}
