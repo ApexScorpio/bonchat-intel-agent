@@ -12861,3 +12861,111 @@ Adalberto, [2026.12.12 12:17]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c538e92c3bb8b47fd3a7e934efff4a4460b75c9489da6a3e2766e472460e746e.png)
 
+## Bloco 499
+
+[Imagem de contexto](../../assets/originals/d43ee1b82544feb1591f74a9351c3d63273fbe89f9ab0c1fb7bc2be2dd49092d.png)
+
+```text
+Ferreira, [2026.12.12 12:10]
+[ Foto ]
+
+Ferreira, [2026.12.12 12:10]
+Vou fazer dois investimentos.
+
+Carlos, [2026.12.12 12:11]
+[ Foto ]
+
+Carlos, [2026.12.12 12:11]
+[ Foto ]
+
+Carlos, [2026.12.12 12:11]
+Consegui comprar produtos do TIMI MALL 3 vezes sem problemas. Estou muito feliz. 😊😊😊😊
+
+TIMI Mall — Administrador, [2026.12.12 12:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:12]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 29%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+MarianA, [2026.12.12 12:14]
+[ Foto ]
+
+Adalberto, [2026.12.12 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c538e92c3bb8b47fd3a7e934efff4a4460b75c9489da6a3e2766e472460e746e.png)
+[Contexto 2](../../assets/originals/0ebdd031e56b331724cc9374851b6e3765c9c3f9e1e2fde6565eae46877fd003.png)
+[Contexto 3](../../assets/originals/9eedec3e4352104226831ecb252a487ad32bc741722c39c4eb95108c21004c41.png)
+[Contexto 4](../../assets/originals/cfd3fe74f339f113315ed8d76d1274d2fe1dd25ed2cac4432fa42ab1ea10d80e.png)
+[Contexto 5](../../assets/originals/8f90359f94419ee3d5d2b96e7579b6319615bf4003a1bf9ee26bb8cca4cde5bb.png)
+[Contexto 6](../../assets/originals/24386e0ffcd449ae7a62b66c96d7801225682613367f43e8c6d861a9c6fba85d.png)
+[Contexto 7](../../assets/originals/66cfb8e258c5417477cc7ab8c3c65913db04ce4b170712eff36e30c8c5a2090d.png)
+[Contexto 8](../../assets/originals/d43ee1b82544feb1591f74a9351c3d63273fbe89f9ab0c1fb7bc2be2dd49092d.png)
+
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/4052ac45151dc497f9f5fd3ecd4a9872c577f7b4c804a397558c99c708dfabf4.png)
+
+```text
+Maria, [2026.12.12 11:38]
+[ Foto ]
+
+TIMI, [2026.12.12 11:52]
+📌📌📌 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa dentro de 10 minutos.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+João silva, [2026.12.12 11:55]
+bom dia
+
+Emanuel Bastos, [2026.12.12 11:59]
+bom dia
+
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+
+Francisco, [2026.12.12 12:08]
+[ Foto ]
+
+Francisco, [2026.12.12 12:08]
+Já estou pronto.
+
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+Ferreira, [2026.12.12 12:10]
+[ Foto ]
+
+Ferreira, [2026.12.12 12:10]
+Vou fazer dois investimentos.
+
+Carlos, [2026.12.12 12:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d43ee1b82544feb1591f74a9351c3d63273fbe89f9ab0c1fb7bc2be2dd49092d.png)
+[Contexto 2](../../assets/originals/82ebc85ece348d484cd8680a06a501944644b2d5a49ac91831f5534c6b50d6e7.png)
+[Contexto 3](../../assets/originals/fbb59e5bb8cbfd7f86f77bba1cff7800afefca95b87109cc770c0880c52d52b6.png)
+[Contexto 4](../../assets/originals/98bdf8ba13a4047bcfe47b265a2b555235e4d42f219a50c052a00b2323b1049e.png)
+[Contexto 5](../../assets/originals/4cf988287740b2dfd94321ca3797874d90d4c7b84976eca972b819abb210c07a.png)
+[Contexto 6](../../assets/originals/dfcae5d7c0b6c36a43174cfeb09fc79f03868d54637133570249881bf3afba12.png)
+[Contexto 7](../../assets/originals/4aa0738f8a79165be30b37c5c66a073c886296bdeafccaeeb3ee5ad095c50359.png)
+[Contexto 8](../../assets/originals/4052ac45151dc497f9f5fd3ecd4a9872c577f7b4c804a397558c99c708dfabf4.png)
+
