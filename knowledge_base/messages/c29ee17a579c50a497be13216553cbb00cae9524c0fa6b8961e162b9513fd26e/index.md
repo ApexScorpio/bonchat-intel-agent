@@ -2601,3 +2601,81 @@ Ferr.:, [2026.12.12 10:27]
 [ Foto ]
 ```
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/498d10f234df35641d3226ac7866bb4300a8b751877a4b4932e449aa50a71675.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:23]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+[ Foto ]
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/cb21ebe13583cb8495c8884dcf0765fd846637df2997899718a7a84c92095dd6.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:23]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/3c671cb31fa4bb00425d60d3408775b8d1ae6f0786b2246476f22d3331f74fff.png)
+
+```text
+Paula Ferreira, [2026.12.12 10:16]
+Bem merecidos…tu que estás sempre pronto ajudar a tua equipa…sempre a levar nos para o topo. Parabéns
+
+Alexandre Souza - Brasil, [2026.12.12 10:23]
+mas um levantamento com sucesso
+
+Alexandre Souza - Brasil, [2026.12.12 10:23]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/36e406d89c074c55f9e6ef367e288ae0c90de1aa4d51e53555f467cfc05ef8b3.png)
+
+```text
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+Paula Ferreira, [2026.12.12 10:16]
+Bem merecidos…tu que estás sempre pronto ajudar a tua equipa…sempre a levar nos para o topo. Parabéns
+
+Alexandre Souza - Brasil, [2026.12.12 10:23]
+mas um levantamento com sucesso
+
+Alexandre Souza - Brasil, [2026.12.12 10:23]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/c4203e058e694802990c7051377ff1333e54a44c030b90cffaed97f7d4764c00.png)
+
+```text
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+Paula Ferreira, [2026.12.12 10:16]
+Bem merecidos…tu que estás sempre pronto ajudar a tua equipa…sempre a levar nos para o topo. Parabéns
+```
+
