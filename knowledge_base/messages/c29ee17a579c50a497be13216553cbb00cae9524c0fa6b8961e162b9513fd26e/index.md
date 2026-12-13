@@ -1164,3 +1164,106 @@ TIMI, [2026.12.12 18:02]
 [ Foto ]
 ```
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/39c538f09231f96803e9c62165bb0975174ad8360c61c2342db584fa09b720ac.png)
+
+```text
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Branca Correia, [2026.12.12 17:32]
+Olá a todos, sou a Branca.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Mário, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/549ac4bc2272cf1660e985b874ce5df6a4cd792bcd00cd924c4c22c1e9bf64ce.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Branca Correia, [2026.12.12 17:32]
+Olá a todos, sou a Branca.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Mário, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/4bee8f83e17afffe352aab2904e71582717c13e52b2edcd8a2c761410c36bb63.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/d00881a976c7a5d5c32f7fc79060d2ae0232ef3943a64afe6faccf1d2b7c3199.png)
+
+```text
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/b7a92ff210c64aee7cdf6a4aa457f9e87aae2421daed86ddf9b19ec8e77827b7.png)
+
+```text
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+```
+
