@@ -9175,3 +9175,234 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06df13a56485b01e9383da409b63fa4d1aae83e9871b044f222e7722823465f4.png)
 [Contexto 8](../../assets/originals/8f132c602dc62c338fa558b435d6485980b4fc032de95d568695700df068c0b1.png)
 
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/1999bb2e11f801ff6cc21bda399715cdf5298c7f7b77e4905ceef2715c212c02.png)
+
+```text
+Laura, [2026.12.12 12:59]
+Olá
+
+Gabriela, [2026.12.12 12:59]
+Boa tarde
+
+TIMI, [2026.12.12 12:59]
+[ Foto ]
+
+TIMI, [2026.12.12 12:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 11 horas.
+
+vanessa, [2026.12.12 13:00]
+🤗🤗
+
+Rosi Soares, [2026.12.12 13:00]
+❤️❤️❤️
+
+TIMI, [2026.12.12 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+brunonettoo, [2026.12.12 13:00]
+Boa tarde
+
+TIMI, [2026.12.12 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+Carlos, [2026.12.12 13:00]
+boa tarde
+
+luis, [2026.12.12 13:00]
+boa tarde
+
+TIMI, [2026.12.12 13:01]
+Todos se lembram de quanta recompensa de convite podemos receber agora ao convidar um amigo para participar no período de experiência?
+
+Jessica, [2026.12.12 13:02]
+Sim
+
+Gustavo Gomes, [2026.12.12 13:02]
+não me recordo
+
+Dias, [2026.12.12 13:02]
+sim
+
+Nobre, [2026.12.12 13:02]
+Sim
+
+Marianne Leal, [2026.12.12 13:02]
+56?
+
+Maria, [2026.12.12 13:02]
+sim
+
+Omar, [2026.12.12 13:02]
+Sim
+
+Nadi 88, [2026.12.12 13:02]
+sim
+
+Marcia, [2026.12.12 13:02]
+ok
+
+Lets, [2026.12.12 13:02]
+10 dólares
+
+Lili, [2026.12.12 13:02]
+56
+
+TIMI, [2026.12.12 13:02]
+[ Foto ]
+
+TIMI, [2026.12.12 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.12 13:02]
+No final do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 USDT.
+
+TIMI, [2026.12.12 13:03]
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar estes fundos como desconto para comprar o dispositivo, bastando pagar a diferença.
+
+TIMI, [2026.12.12 13:03]
+Por exemplo:
+T3 no valor de 560 USDT - 190 USDT = 370 USDT.
+T4 no valor de 1300 USDT - 190 USDT = 1110 USDT.
+T5 no valor de 2700 USDT - 190 USDT = 2510 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f132c602dc62c338fa558b435d6485980b4fc032de95d568695700df068c0b1.png)
+[Contexto 2](../../assets/originals/9189e3e4acb589d13fcbecff42502ea70c26efebcdaf323df412ed8c10303f71.png)
+[Contexto 3](../../assets/originals/31a848f2122c96e99f5be629b95a2c7294c010fba8cf3bbc80a0863bdf504e68.png)
+[Contexto 4](../../assets/originals/3c75fbad358faaaa9b3b62b4cbd519d892fcf2e767e52eb85266a03069595220.png)
+[Contexto 5](../../assets/originals/a457e1b424a8b7690b3d471ede4e9e704caa89ca36c5d67f4830b383c91f6f8b.png)
+[Contexto 6](../../assets/originals/700739a33894254b4454b407143172b6ef17b9678a38fa6a8f69b6cd6b9e576a.png)
+[Contexto 7](../../assets/originals/8721259a469f490457fd2ced883499a6fbccb171c248880a7dd812c31806d240.png)
+[Contexto 8](../../assets/originals/1999bb2e11f801ff6cc21bda399715cdf5298c7f7b77e4905ceef2715c212c02.png)
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/24f4153e542e914fdbda48af4d6fa6a23d2696e79865ed67c3a1eb88e31ae49d.png)
+
+```text
+Alaide, [2026.12.12 12:46]
+[ Vídeo ]
+
+Maia, [2026.12.12 12:53]
+[ Foto ]
+
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:53]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+marie pierre, [2026.12.12 12:54]
+Bonjour 👋
+
+Maia, [2026.12.12 12:55]
+Agradeço ao meu convidante por me ter ajudado a carregar 100 USDT na minha conta TIMI, o que me permitiu concluir a experiência de 3 dias com o dispositivo T4. Depois de a experiência ter terminado ontem, pedi ao meu convidante para me ajudar a completar a diferença de 1.110 USDT para comprar o dispositivo T4 e assim me tornar oficialmente parceiro TIMI. Agradeço também ao TIMI pela oportunidade de me tornar parceiro.
+
+carina almada, [2026.12.12 12:55]
+boa tarde
+
+Adelaide, [2026.12.12 12:55]
+[ Foto ]
+
+Santiago, [2026.12.12 12:55]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Adelaide, [2026.12.12 12:57]
+Já recebi a recompensa da comissão de convite de 195 USDT. Agradeço ao meu gestor. Hoje estou a preparar-me para ajudar os 3 amigos que convidei para experimentarem o dispositivo T4 a comprar o dispositivo T4 e juntarem-se ao TIMI como parceiros.
+
+Fernando, [2026.12.12 12:57]
+Boa Tarde
+
+nunes, [2026.12.12 12:58]
+Boa tarde família timi
+
+Bia, [2026.12.12 12:58]
+Que bom, assim poderás receber mais recompensas de comissão. 👍
+
+Laura, [2026.12.12 12:59]
+Olá
+
+Gabriela, [2026.12.12 12:59]
+Boa tarde
+
+TIMI, [2026.12.12 12:59]
+[ Foto ]
+
+TIMI, [2026.12.12 12:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 11 horas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1999bb2e11f801ff6cc21bda399715cdf5298c7f7b77e4905ceef2715c212c02.png)
+[Contexto 2](../../assets/originals/1da9893abd8ded062cae72d69d8875d9db9c4f069a0a4b9b9efdd1cba439e57f.png)
+[Contexto 3](../../assets/originals/2cd52cead1401784ee596f4f51a0a9e2aa0369b7a1092446c44c09a74a0ef3be.png)
+[Contexto 4](../../assets/originals/07343471351af0d52c929a703ae9c4a93931b9b672b3677423dd1cb056633971.png)
+[Contexto 5](../../assets/originals/df4bf5e7295c3b50692f0c2724de0dba7de382f40697cb633aa58f81b1bca5ec.png)
+[Contexto 6](../../assets/originals/28f04589460ff312b5d42038d8ca26010408ff75f58a091950621f1985e81f29.png)
+[Contexto 7](../../assets/originals/0cd5330b23aa0535da6158f15c079434ca4a5f5b0ef2577c5cea91c2cc79a371.png)
+[Contexto 8](../../assets/originals/24f4153e542e914fdbda48af4d6fa6a23d2696e79865ed67c3a1eb88e31ae49d.png)
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/ee20414c9b414d410d41e24cf941859381fc2c0e055b2162f1020cb946971d07.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Luisane santos, [2026.12.12 12:39]
+Bom dia.
+
+TIMI, [2026.12.12 12:40]
+[ Foto ]
+
+TIMI, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+Rompão, [2026.12.12 12:41]
+Ola bom dia pessoal
+
+Alaide, [2026.12.12 12:46]
+Vejam, com 75 anos, sou uma agente da TIMI e quero criar minha equipe.
+
+Alaide, [2026.12.12 12:46]
+[ Vídeo ]
+
+Maia, [2026.12.12 12:53]
+[ Foto ]
+
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24f4153e542e914fdbda48af4d6fa6a23d2696e79865ed67c3a1eb88e31ae49d.png)
+[Contexto 2](../../assets/originals/134111d875b5ba50fcfd6720c79c97e7eb69b0da4ad5899ee91bb82584dff4b2.png)
+[Contexto 3](../../assets/originals/be05977708fac729f941e3fdc1347869f97a4a0c2b9acfd7f5ae42653a54de68.png)
+[Contexto 4](../../assets/originals/6cba3cd0f348c2c2e435b342795772bd71bb026a0e58f353c527d6ac7811abd3.png)
+[Contexto 5](../../assets/originals/244bda14627bc176512990f1a6b909e19bea1f3c3851dc6af0601701bbda7cad.png)
+[Contexto 6](../../assets/originals/16cb95e0317df49e8b4b4b80715696c4f1a64fda3451cbe2dfc8799bd8825efd.png)
+[Contexto 7](../../assets/originals/d38761479abd4c350dcad7cdd6dfac4f663506a7ea71e7b80a20a4582f7e7964.png)
+[Contexto 8](../../assets/originals/ee20414c9b414d410d41e24cf941859381fc2c0e055b2162f1020cb946971d07.png)
+
