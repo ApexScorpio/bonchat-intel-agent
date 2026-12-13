@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "scan_key": "931f69960e6a034253adc054fd45dd91fae48885cbaeda6f8046d232a8c4675b",
+  "channel": "Theodore.Grupo de Agentes20",
+  "target_date": "2026-12-12",
+  "scan_since": "2026-12-12",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-13T02:10:12.766788",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-12"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "131fefc1b6fa39943c116d71d6aa19443ff733b208193a0d8ca45c6c152ba91c",
+      "file": "blocks/131fefc1b6fa39943c116d71d6aa19443ff733b208193a0d8ca45c6c152ba91c.json",
+      "raw_sha256": "3fd17917d8b64719843e26ae1354adb01aa71806ca30188328b4664a2835b698",
+      "frame_hash": "cb0305c1c8bca01018f98f969bda574f2bf51dd51173f9c1fbdd733975f9eadc"
+    },
+    {
+      "block_id": "6b0dce1f316b33f27c4eea50f1f96e7a254710607582de4902b24a284922e746",
+      "file": "blocks/6b0dce1f316b33f27c4eea50f1f96e7a254710607582de4902b24a284922e746.json",
+      "raw_sha256": "3927cf112ad1460dc996a19734fd84ed0ec6969089c5f236f13b8edd94cf75b4",
+      "frame_hash": "74679ae690ffc14e529aa24e12936fa1f51a246d66df218167a6ce7b701133c0"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "cb0305c1c8bca01018f98f969bda574f2bf51dd51173f9c1fbdd733975f9eadc",
+      "original_sha256": "85ba190b0de0a1091ec51675fb241aea8c709cfa5856bc8a4069f01f7865bce8",
+      "image": "knowledge_base/assets/originals/85ba190b0de0a1091ec51675fb241aea8c709cfa5856bc8a4069f01f7865bce8.png"
+    },
+    {
+      "frame_hash": "74679ae690ffc14e529aa24e12936fa1f51a246d66df218167a6ce7b701133c0",
+      "original_sha256": "242eaa1f79903ce23b9f94b0972c3ab6a9ba92eb26fb807d41028a3a46090a3f",
+      "image": "knowledge_base/assets/originals/242eaa1f79903ce23b9f94b0972c3ab6a9ba92eb26fb807d41028a3a46090a3f.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "inherited_verified_prefix": {
+    "scan_key": "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
+    "frames": 2,
+    "resume_proof": {
+      "frame_hash": "74679ae690ffc14e529aa24e12936fa1f51a246d66df218167a6ce7b701133c0",
+      "current_from_y": 250,
+      "native_text_verified": true,
+      "pixel_overlap_verified": true,
+      "kind": "exact_original_native_view"
+    }
+  }
+}
