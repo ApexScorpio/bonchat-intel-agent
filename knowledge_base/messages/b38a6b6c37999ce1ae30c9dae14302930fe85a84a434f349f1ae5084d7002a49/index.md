@@ -304,3 +304,84 @@ Denis Cabral, [2026.12.12 23:46]
 [ Foto ]
 ```
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/b984e383688f797e0c162ae3553642e6d5d840b5907641c9ea794f57c4e55786.png)
+
+```text
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:56]
+por favor preciso que active minha conta
+
+Martfil, [2026.12.12 22:56]
+tenho só 4 minutos
+
+Tania Martins, [2026.12.12 22:56]
+procure o seu gestor Theodore
+
+Martfil, [2026.12.12 22:57]
+Ele não me responde 😭😭😭😭
+
+Martfil, [2026.12.12 22:58]
+só resta 2 minutos para mim 😭😭😭
+
+Martfil, [2026.12.12 23:00]
+Theodore por favor
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/645a9db43dd3ab8306ceaf54a7633c8a219e925bf79438fa0c069491b3eed0c1.png)
+
+```text
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:56]
+por favor preciso que active minha conta
+
+Martfil, [2026.12.12 22:56]
+tenho só 4 minutos
+
+Tania Martins, [2026.12.12 22:56]
+procure o seu gestor Theodore
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3e552b79965b40081911a38fd9a9c701596dc2aed23e97e4363b87e68faf1eec.png)
+
+```text
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/787162318b3be77a789313a5362095671709c869608f254d915e2eef33614249.png)
+
+```text
+Martfil, [2026.12.12 22:41]
+Está bem
+
+agomedes, [2026.12.12 22:53]
+ainda esta na promocao de 460 a t3 ?
+
+Tania Martins, [2026.12.12 22:54]
+hoje e o último dia
+
+agomedes, [2026.12.12 22:54]
+tem um amigo pra entrar
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+```
+
