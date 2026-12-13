@@ -10213,3 +10213,179 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/1c1b8bc4f2236a9ebd932e9978264df6007a4f84dd820e55c5bc78b70211f59b.png)
 [Contexto 9](../../assets/originals/25f3acd3792e7861244c7c6b249a6cff5f1b43a56658671af783e8c30bfd8dc0.png)
 
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/9ab4cab2a6b82fda1b8d8b5fdf0992db943a39460d71af63d79e4137b53c4fd7.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.12 11:00]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 11:01]
+e se investirem na timi mall ainda podem levar uma prendinha
+
+Man, [2026.12.12 11:03]
+Bom dia
+
+Dino Silva, [2026.12.12 11:03]
+Bom dia
+
+sandracaldas, [2026.12.12 11:04]
+Bom dia
+
+moreira, [2026.12.12 11:04]
+Mais um levantamento
+
+moreira, [2026.12.12 11:04]
+[ Foto ]
+
+TIMI, [2026.12.12 11:05]
+[ Foto ]
+
+TIMI, [2026.12.12 11:05]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 13 horas.
+
+Carla, [2026.12.12 11:06]
+😀😀😀
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI 🤑
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25f3acd3792e7861244c7c6b249a6cff5f1b43a56658671af783e8c30bfd8dc0.png)
+[Contexto 2](../../assets/originals/89a2bbbede487ff2b69fc9dfa159714962364c6799b2b21781641dee9bf6a157.png)
+[Contexto 3](../../assets/originals/8c48ea674cf431d92b1113c05fbb9bf3ba972624d8f2b1f21ef874dac3395088.png)
+[Contexto 4](../../assets/originals/2021a7176ea83dc20d0d71a518604b6ab42bd6711251d12e5e3b2dea44377efb.png)
+[Contexto 5](../../assets/originals/5d0f6167dbb8d03a362451b839420de3787d3c7fb6939cea80f201e1cbc42f8f.png)
+[Contexto 6](../../assets/originals/66ebfc02b0080d64636e84aaa939ce0d3d91ac24641ae00da24367cff162fb6e.png)
+[Contexto 7](../../assets/originals/d7282465de3a408b0dd47efc52723cb987927d382e871b3851c0389a29e4e48d.png)
+[Contexto 8](../../assets/originals/48f5086e9b05af53a353d878c7b2c0193b6d454bfe4260b9a1992022e3ff3673.png)
+[Contexto 9](../../assets/originals/9ab4cab2a6b82fda1b8d8b5fdf0992db943a39460d71af63d79e4137b53c4fd7.png)
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/613a8c13df207f7eb524d3cf3ef261f5ebd6695bb97e0d983a8af6626ae50088.png)
+
+```text
+Carlos, [2026.12.12 10:57]
+[ Foto ]
+
+Carlos, [2026.12.12 10:57]
+O carregamento das contas TIMI MALL dos membros da equipa já foi concluído. Aguardamos as 12h00 para começar a comprar.
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:57]
+Hoje é sabado podem aproveitar para visitar as lojas de formações com os vossos amigos e familiares para eles obterem a experiência de andar de bicicleta timi e ainda ficar a conhecer mais o negócio.
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:58]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:59]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:59]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:59]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 11:00]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 11:01]
+e se investirem na timi mall ainda podem levar uma prendinha
+
+Man, [2026.12.12 11:03]
+Bom dia
+
+Dino Silva, [2026.12.12 11:03]
+Bom dia
+
+sandracaldas, [2026.12.12 11:04]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ab4cab2a6b82fda1b8d8b5fdf0992db943a39460d71af63d79e4137b53c4fd7.png)
+[Contexto 2](../../assets/originals/51707da5ae68d79d1f330fe7926b39369d9edc215008db69e80b9e7892620968.png)
+[Contexto 3](../../assets/originals/1031d42457eb4e5dd315dd613830b86b8325aba795eefcb7db2e9bc52134b161.png)
+[Contexto 4](../../assets/originals/aa1c4d48e4739420a56500624ee9dd7896626481e31574cd4f1db0c62f3cae17.png)
+[Contexto 5](../../assets/originals/c4f5a966b6caa8ac61da7bf880640983ddc739f546c6b6457adcf1e94228a852.png)
+[Contexto 6](../../assets/originals/7fa6af3233f06b8efce38b2faecafa9b15f4e202c31e7801c84da939e53cd882.png)
+[Contexto 7](../../assets/originals/d77f6d5ee76a17a711b1b59702220a5b7e70ce8270291ced32c3a925323b4235.png)
+[Contexto 8](../../assets/originals/613a8c13df207f7eb524d3cf3ef261f5ebd6695bb97e0d983a8af6626ae50088.png)
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/038ea1fdabcac5c452c77b41935dd5ecb5f5bdc594eb1856df7132e4dd8cc7d7.png)
+
+```text
+Sérgio, [2026.12.12 10:42]
+[ Foto ]
+
+Sérgio, [2026.12.12 10:42]
+A conta TIMI MALL já está pronta. Assim que der 12h00, começamos a comprar. 😊
+
+Francisca, [2026.12.12 10:45]
+[ Vídeo ]
+
+Francisca, [2026.12.12 10:48]
+Ajudei o amigo a completar a diferença de 1.110 USDT para comprar o dispositivo T4 e tornar-se parceiro TIMI. O amigo ficou muito contente por finalmente se ter tornado parceiro TIMI, e eu também vou receber a recompensa da comissão de convite.
+
+Alice, [2026.12.12 10:50]
+[ Foto ]
+
+Francisca, [2026.12.12 10:51]
+[ Foto ]
+
+TIMI, [2026.12.12 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:51]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Francisca, [2026.12.12 10:51]
+Olá a todos, sou a Francisca. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+rosa, [2026.12.12 10:56]
+bom dia
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:56]
+Bom dia
+
+Carlos, [2026.12.12 10:57]
+[ Foto ]
+
+Carlos, [2026.12.12 10:57]
+O carregamento das contas TIMI MALL dos membros da equipa já foi concluído. Aguardamos as 12h00 para começar a comprar.
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:57]
+Hoje é sabado podem aproveitar para visitar as lojas de formações com os vossos amigos e familiares para eles obterem a experiência de andar de bicicleta timi e ainda ficar a conhecer mais o negócio.
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d449a005f7854fc76492b96442ce6a06406dbaa1b41d0b82c767b62adc288d3.png)
+[Contexto 2](../../assets/originals/a17e3a9f1c4a586610c76b529346824cfea6eafc8b2ede8a7f86f46329af500f.png)
+[Contexto 3](../../assets/originals/a8310647ac89fb6f29c953c36f440126bbbe332f8869bc7847b2da9ad604f1f4.png)
+[Contexto 4](../../assets/originals/33999a1e160719bef48a6596b46a85592bc9992f74e3f826431e840637c11673.png)
+[Contexto 5](../../assets/originals/76e3f934f495f61dae66deb7f525c28d43a62362d0f00e45de8bce23b1ecdf2c.png)
+[Contexto 6](../../assets/originals/15b4edf6caa7b2ec5eb7d653fab2eb97686ffa15c90cb4e0f506ce4acd4b712b.png)
+[Contexto 7](../../assets/originals/da5901017730856d35acb9f30b35aac3b4edb434f978dcf435da5c4c79c99a1a.png)
+[Contexto 8](../../assets/originals/038ea1fdabcac5c452c77b41935dd5ecb5f5bdc594eb1856df7132e4dd8cc7d7.png)
+
