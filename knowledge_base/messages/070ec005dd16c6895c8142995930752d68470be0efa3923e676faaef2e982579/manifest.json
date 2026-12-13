@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "scan_key": "070ec005dd16c6895c8142995930752d68470be0efa3923e676faaef2e982579",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "target_date": "2026-12-12",
+  "scan_since": "2026-12-12",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-13T02:11:43.169427",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-12"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "3c679eb02ecb27cf3c1ef782bfb561bca16e3165d5f66b2efb0c81d771bd445c",
+      "file": "blocks/3c679eb02ecb27cf3c1ef782bfb561bca16e3165d5f66b2efb0c81d771bd445c.json",
+      "raw_sha256": "013180d41a4d24aeae0643898d10bc5d0bbbd65c785a9c86ffe74a8f378a3ae5",
+      "frame_hash": "71688c704b7f1c145b630279d4f540702f6231a1130dbc788ade0cb1f5c0d518"
+    },
+    {
+      "block_id": "9534ba5f83020abe884983513dd0636727505f9d8290f41c5e542da7e4154939",
+      "file": "blocks/9534ba5f83020abe884983513dd0636727505f9d8290f41c5e542da7e4154939.json",
+      "raw_sha256": "8766de99050dcb19041e95be6274648b7cdeef070b793ffee8e9ec4427d7622d",
+      "frame_hash": "1b698ace31f9ef2da89df048482f4d9f846f64581091d0b2aa9e81a91d435942"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "71688c704b7f1c145b630279d4f540702f6231a1130dbc788ade0cb1f5c0d518",
+      "original_sha256": "c585ce190fec5397e02df207ed89a35164676e31f066325aca5f57436c746a9e",
+      "image": "knowledge_base/assets/originals/c585ce190fec5397e02df207ed89a35164676e31f066325aca5f57436c746a9e.png"
+    },
+    {
+      "frame_hash": "1b698ace31f9ef2da89df048482f4d9f846f64581091d0b2aa9e81a91d435942",
+      "original_sha256": "50581503e581ee88b3b9f712065daefc2a47fa9b5a278bef4afff382b0bb2746",
+      "image": "knowledge_base/assets/originals/50581503e581ee88b3b9f712065daefc2a47fa9b5a278bef4afff382b0bb2746.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "inherited_verified_prefix": {
+    "scan_key": "a684e176dd84638a02d2cb0219e2f6f1278641033c9d4dd6599d4e85fc8de3c1",
+    "frames": 1,
+    "resume_proof": {
+      "dy": 148,
+      "overlap_rows": 348,
+      "equal_fraction": 1.0,
+      "reference_from_y": 160,
+      "current_from_y": 398,
+      "native_text_verified": true,
+      "pixel_overlap_verified": true,
+      "frame_hash": "71688c704b7f1c145b630279d4f540702f6231a1130dbc788ade0cb1f5c0d518"
+    }
+  }
+}
