@@ -1,0 +1,55 @@
+{
+  "raw_text": "TIMI, [2026.12.12 10:14]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 10:15]\r\n📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.\r\n\r\nTIMI, [2026.12.12 10:19]\r\n[ Vídeo ]",
+  "raw_sha256": "bc9a0dbab783c12c0d986a12f82133fde74eebd52c627fd872d6261675d5cd9b",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "10:14",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "10:15",
+      "offset": 38
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "10:19",
+      "offset": 238
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    664,
+    289
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-13T03:44:04.846550",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.801259699976072,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "1deef99530bfe528a31215232f4c55f7c42b0e38caad397ab504c0e5d3e89cb5",
+    "after_sha256": "1deef99530bfe528a31215232f4c55f7c42b0e38caad397ab504c0e5d3e89cb5"
+  },
+  "copy_attempts": 1,
+  "scan_key": "6a81c0e9b25eec927b2dea57f81555154f3fd186865fd2ffb0c67fe1b3c892c2",
+  "frame_hash": "4fc6683168fe1b362068c91196cabf78ca1d9940b685a1d815aaf218e2ebfd75",
+  "block_id": "89ee78893e40eb11ded8b90c341a6f9722ec27799fff5b2dfb9db48fee43c3c9",
+  "original_sha256": "c8111598d9009ba08f58d6107e88fdfc0c1c58e69a6e91d0111a2f683e4c6989",
+  "context_image": "knowledge_base/assets/originals/c8111598d9009ba08f58d6107e88fdfc0c1c58e69a6e91d0111a2f683e4c6989.png",
+  "context_image_kind": "conversation_screenshot"
+}

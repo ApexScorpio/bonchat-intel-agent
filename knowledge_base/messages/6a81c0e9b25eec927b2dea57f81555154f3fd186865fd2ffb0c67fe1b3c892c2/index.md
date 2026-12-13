@@ -970,3 +970,89 @@ TIMI Administrator, [2026.12.12 11:19]
 [ Vídeo ]
 ```
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/5e7b9b5bd256c7837f606fee17529cd65220bd730bf8913fb083f579a19c06ea.png)
+
+```text
+TIMI, [2026.12.12 10:19]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:19]
+📌📌📌A excelente agente Bruna, do Brasil, partilha contigo o processo de cada levantamento de fundos da TIMI.
+
+TIMI, [2026.12.12 10:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/a1ef2e7f4f855d30671824a125b05822dbd68434ee500e4927198aabd0aed083.png)
+
+```text
+TIMI, [2026.12.12 10:14]
+[ Foto ]
+
+TIMI, [2026.12.12 10:15]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+TIMI, [2026.12.12 10:19]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:19]
+📌📌📌A excelente agente Bruna, do Brasil, partilha contigo o processo de cada levantamento de fundos da TIMI.
+
+TIMI, [2026.12.12 10:25]
+[ Vídeo ]
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/c8111598d9009ba08f58d6107e88fdfc0c1c58e69a6e91d0111a2f683e4c6989.png)
+
+```text
+TIMI, [2026.12.12 10:14]
+[ Foto ]
+
+TIMI, [2026.12.12 10:15]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+TIMI, [2026.12.12 10:19]
+[ Vídeo ]
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/ede59879849e39ce6211d4e9dd1c8b9a498414a95fdd5285350aa0d7d2a0e729.png)
+
+```text
+TIMI, [2026.12.12 13:18]
+Loja de motos NO.1141
+
+Nome: TIMI.NO.1141 JUNINHO BIKES
+
+Endereço no Google: https://maps.app.goo.gl/niUUez9THCjMkhDc8
+
+Região: Brasil
+
+TIMI, [2026.12.12 13:23]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:23]
+Empório Mineiro João e Victor
+
+Nome: Empório Mineiro João e Victor - TIMI NO.1099
+
+Endereço no Google: https://maps.app.goo.gl/1rVydcZJo6NZdSCV6
+
+Região: Brasil
+
+TIMI, [2026.12.12 13:42]
+[ Vídeo ]
+```
+
