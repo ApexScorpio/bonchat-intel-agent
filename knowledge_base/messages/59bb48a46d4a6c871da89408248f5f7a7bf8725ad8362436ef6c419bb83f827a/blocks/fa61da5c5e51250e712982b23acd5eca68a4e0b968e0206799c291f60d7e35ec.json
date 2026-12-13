@@ -1,0 +1,61 @@
+{
+  "raw_text": "António Gomes, [2026.12.12 20:31]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:31]\r\nAtenção, parceiros: a comissão dos produtos com benefícios por tempo limitado da loja TIMI não é calculada em 10%. As regras detalhadas são explicadas em pormenor em cada campanha.\r\n\r\nDaisy, [2026.12.12 20:32]\r\nOk\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:32]\r\n[ Foto ]",
+  "raw_sha256": "828162a26309b2d876cc6fdbec1581c91473950be3cc0228b1961efad51456af",
+  "native_headers": [
+    {
+      "author": "António Gomes",
+      "date": "2026-12-12",
+      "time": "20:31",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:31",
+      "offset": 47
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-12",
+      "time": "20:32",
+      "offset": 278
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:32",
+      "offset": 311
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    594,
+    484
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:09:56.468892",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.138526499969885,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "312c113f8fa669cebf4cc7cc33d80e960efa45d33caf21f55c8f8552de3e3010",
+    "after_sha256": "312c113f8fa669cebf4cc7cc33d80e960efa45d33caf21f55c8f8552de3e3010"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "4dbbf6c718136e7f08803478a953cf5119ac6fe07e3d63a8ccad71ab433373f8",
+  "block_id": "fa61da5c5e51250e712982b23acd5eca68a4e0b968e0206799c291f60d7e35ec",
+  "original_sha256": "a30d0cde88d68930416b716ef56bb5643320fae071c1e5d2f2ebfadad79ca89c",
+  "context_image": "knowledge_base/assets/originals/a30d0cde88d68930416b716ef56bb5643320fae071c1e5d2f2ebfadad79ca89c.png",
+  "context_image_kind": "conversation_screenshot"
+}

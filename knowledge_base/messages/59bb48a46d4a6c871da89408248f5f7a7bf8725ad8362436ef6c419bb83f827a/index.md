@@ -780,3 +780,66 @@ TIMI Mall — Administrador, [2026.12.12 20:32]
 [ Foto ]
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/a30d0cde88d68930416b716ef56bb5643320fae071c1e5d2f2ebfadad79ca89c.png)
+
+```text
+António Gomes, [2026.12.12 20:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:31]
+Atenção, parceiros: a comissão dos produtos com benefícios por tempo limitado da loja TIMI não é calculada em 10%. As regras detalhadas são explicadas em pormenor em cada campanha.
+
+Daisy, [2026.12.12 20:32]
+Ok
+
+TIMI Mall — Administrador, [2026.12.12 20:32]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/07a499a8a02670839750e3a142dce843ba4398bf2949c741d67ff32867298832.png)
+
+```text
+Salomao, [2026.12.12 20:29]
+podes confirmar
+
+António Gomes, [2026.12.12 20:30]
+@TIMI Mall — Administrador um parceiro da minha equipa investiu 600 e porque recebi 30 de comissão em vez de 60 visto que a comissão é 10%?
+
+António Gomes, [2026.12.12 20:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:31]
+Atenção, parceiros: a comissão dos produtos com benefícios por tempo limitado da loja TIMI não é calculada em 10%. As regras detalhadas são explicadas em pormenor em cada campanha.
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/4ec02421135a583690052f5ed9278a41629326ef379de072c77586923d21a0b9.png)
+
+```text
+António Gomes, [2026.12.12 20:29]
+😮
+
+Salomao, [2026.12.12 20:29]
+está campanha provavelmente devido ao juros alto que o investidor ganha o premio não foi 10% e sim os 20Usdt
+
+Hugo Valério Assistente, [2026.12.12 20:29]
+@TIMI Mall — Administrador um parceiro da minha equipa investiu 600 e porque recebi 30 de comissão em vez de 60 visto que a comissão é 10%?
+
+Beatriz, [2026.12.12 20:29]
+As vagas de hoje já terminaram?
+
+Salomao, [2026.12.12 20:29]
+podes confirmar
+
+António Gomes, [2026.12.12 20:30]
+@TIMI Mall — Administrador um parceiro da minha equipa investiu 600 e porque recebi 30 de comissão em vez de 60 visto que a comissão é 10%?
+
+António Gomes, [2026.12.12 20:31]
+[ Foto ]
+```
+
