@@ -1,0 +1,86 @@
+{
+  "raw_text": "Gustavo Gomes, [2026.12.12 21:03]\r\nkkkk\r\n\r\nCarlos Sampaio, [2026.12.12 21:03]\r\n😅😅😅\r\n\r\nRick, [2026.12.12 21:03]\r\n😂😂\r\n\r\nCosta, [2026.12.12 21:03]\r\nBoa noite\r\n\r\nRegina Marcelo, [2026.12.12 21:03]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 21:03]\r\n😂😂😂\r\n\r\nAlis, [2026.12.12 21:03]\r\n😂😂\r\n\r\nIuliana Sacara, [2026.12.12 21:03]\r\nboa noite",
+  "raw_sha256": "2d9443689b8bbd64cfeaf3e238a21dc42b3dc4aca70d3c2a553dbd59ca7c7615",
+  "native_headers": [
+    {
+      "author": "Gustavo Gomes",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "Carlos Sampaio",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 43
+    },
+    {
+      "author": "Rick",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 86
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 118
+    },
+    {
+      "author": "Regina Marcelo",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 158
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 206
+    },
+    {
+      "author": "Alis",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 241
+    },
+    {
+      "author": "Iuliana Sacara",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 273
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    552,
+    128
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:04:14.959978",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.278885500039905,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "2f49fde650e6d07384ca88e160717fee77b9ced094009fe826d63a94a5c33a38",
+    "after_sha256": "2f49fde650e6d07384ca88e160717fee77b9ced094009fe826d63a94a5c33a38"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "0ade83c5412e29c1055d1e7a01dbbfe8d8c6d8c2fdde33f256c37225f11808cc",
+  "block_id": "e48da99ebb4c91262dfd7589f49169f60756462e0b4e9ed5acba2d1ed0e475db",
+  "original_sha256": "f22a05c01553a847f9bc90ba10d99702bbb23c29e37c0c7fdae84a6d3ce58637",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/f22a05c01553a847f9bc90ba10d99702bbb23c29e37c0c7fdae84a6d3ce58637.png",
+  "context_image_kind": "conversation_screenshot"
+}

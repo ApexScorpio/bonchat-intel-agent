@@ -1,0 +1,62 @@
+{
+  "raw_text": "TIMI, [2026.12.12 15:09]\r\n📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 9 horas.\r\n\r\nJoão Batista, [2026.12.12 15:14]\r\n[ Foto ]\r\n\r\nJoão Batista, [2026.12.12 15:14]\r\nRecebimento loja parceira, Obriga ao meu gestor Theodore\r\n\r\nTIMI, [2026.12.12 15:18]\r\n[ Foto ]",
+  "raw_sha256": "39aeb6ccdc182318473698cc727813eab96a9f39125ecf55211bd6e480352e13",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:09",
+      "offset": 0
+    },
+    {
+      "author": "João Batista",
+      "date": "2026-12-12",
+      "time": "15:14",
+      "offset": 199
+    },
+    {
+      "author": "João Batista",
+      "date": "2026-12-12",
+      "time": "15:14",
+      "offset": 245
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:18",
+      "offset": 339
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    144
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:22:56.713191",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.009213800076395,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "32c1e7185d6050ef1cc6d93e0b73ebd31270e62c2277d3f962710dc4e5f6641c",
+    "after_sha256": "32c1e7185d6050ef1cc6d93e0b73ebd31270e62c2277d3f962710dc4e5f6641c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "4e6cdb57dfb8734c4a9f1b40d588eed7455ee10f52a19faa0ca379ffd4b8b52b",
+  "block_id": "4bb6569b13fd8daf1ba1a5c9a48cf4fd4f5bafb8429b4310edf5b0c0e34b7538",
+  "original_sha256": "7e04f76b30aba7d0b06a868d33c51954a37df040f5a3204a7deea8ac2bc11ca3",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/7e04f76b30aba7d0b06a868d33c51954a37df040f5a3204a7deea8ac2bc11ca3.png",
+  "context_image_kind": "conversation_screenshot"
+}

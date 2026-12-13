@@ -1,0 +1,56 @@
+{
+  "raw_text": "Luise, [2026.12.12 14:18]\r\nequipa animada no encontro de apresentação da Timi. Obrigada Theodore por proporcionar esse encontro\r\n\r\nDelfim, [2026.12.12 14:23]\r\n[ Foto ]\r\n\r\nDelfim, [2026.12.12 14:23]\r\n[ Foto ]",
+  "raw_sha256": "a5bf6dcf14be9d327eeddfd803151b9ec93f1e31b9a992777120738b4e7e9c7d",
+  "native_headers": [
+    {
+      "author": "Luise",
+      "date": "2026-12-12",
+      "time": "14:18",
+      "offset": 0
+    },
+    {
+      "author": "Delfim",
+      "date": "2026-12-12",
+      "time": "14:23",
+      "offset": 131
+    },
+    {
+      "author": "Delfim",
+      "date": "2026-12-12",
+      "time": "14:23",
+      "offset": 171
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    583,
+    176
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:29:38.701548",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.958724099909887,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "4a5283846dd7287b354d12ef8566284cd8e6ea34c2e2ed91b2f110c902079d70",
+    "after_sha256": "4a5283846dd7287b354d12ef8566284cd8e6ea34c2e2ed91b2f110c902079d70"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "43d32772d06d0dbdcd7101af00911e4640720a79571cab38e2174f10ab0f3fa4",
+  "block_id": "604b901072fd9368b70cd3a67fe172eccea7e373d104c02234d12ab967ce0027",
+  "original_sha256": "55bcfcb0e7828317a3a9c4813da79ef9b3477317e0572b2b86243fb41dc41612",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/55bcfcb0e7828317a3a9c4813da79ef9b3477317e0572b2b86243fb41dc41612.png",
+  "context_image_kind": "conversation_screenshot"
+}

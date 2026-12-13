@@ -1,0 +1,74 @@
+{
+  "raw_text": "Sandra, [2026.12.12 15:32]\r\n[ Foto ]\r\n\r\ndiego, [2026.12.12 15:35]\r\nboa tarde timi\r\n\r\ndiego, [2026.12.12 15:35]\r\nparabéns\r\n\r\nSandra, [2026.12.12 15:36]\r\nObrigado ☺️\r\n\r\nTIMI, [2026.12.12 15:38]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 15:38]\r\n🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!\r\n\r\nEsperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.",
+  "raw_sha256": "96dedd37c15919fb696a763394438d0e7cfa1471d62ef10c21afa51eb3fc141d",
+  "native_headers": [
+    {
+      "author": "Sandra",
+      "date": "2026-12-12",
+      "time": "15:32",
+      "offset": 0
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-12",
+      "time": "15:35",
+      "offset": 40
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-12",
+      "time": "15:35",
+      "offset": 85
+    },
+    {
+      "author": "Sandra",
+      "date": "2026-12-12",
+      "time": "15:36",
+      "offset": 124
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:38",
+      "offset": 167
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:38",
+      "offset": 206
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    574,
+    182
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:43:10.727065",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.830171100096777,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3a860e4bbe660524031bbf67e491576726feb8d350179e22e069558abd1d05c3",
+    "after_sha256": "3a860e4bbe660524031bbf67e491576726feb8d350179e22e069558abd1d05c3"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "77ee4c7f2e2ba2eaa10c7bae2365bb6a9f947a17b817855ce2f8f13d718dd6d5",
+  "block_id": "fe13449fafbf347d53f960de5271579ec878887c6bc7868e308236aafb388f74",
+  "original_sha256": "1b82f1a94b5c4e1c1c95b46763119e67f2f1ce25963fa8a04c8630433366522f",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/1b82f1a94b5c4e1c1c95b46763119e67f2f1ce25963fa8a04c8630433366522f.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,74 @@
+{
+  "raw_text": "Tania Martins, [2026.12.12 21:04]\r\n[ Foto ]\r\n\r\nF.lopes, [2026.12.12 21:04]\r\nboa noite\r\n\r\nVanessa Cardoso, [2026.12.12 21:04]\r\nboa noite\r\n\r\nSílvia Diogo, [2026.12.12 21:04]\r\n😂😂😂\r\n\r\nLigia, [2026.12.12 21:04]\r\nboa noite pessoal\r\n\r\nPedro Azevedo, [2026.12.12 21:04]\r\n[ Foto ]",
+  "raw_sha256": "c4dceb14bdd8af59700cdc352c3ca827edf42163c33f06f75e79c42c4b502a8a",
+  "native_headers": [
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 0
+    },
+    {
+      "author": "F.lopes",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 47
+    },
+    {
+      "author": "Vanessa Cardoso",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 89
+    },
+    {
+      "author": "Sílvia Diogo",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 139
+    },
+    {
+      "author": "Ligia",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 180
+    },
+    {
+      "author": "Pedro Azevedo",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 228
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    275
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:01:18.939298",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.211510800058022,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "8102be55661c3681e0f977f3bfd737f350d8e2c9f01d46c1a41f7c1b74b2b367",
+    "after_sha256": "8102be55661c3681e0f977f3bfd737f350d8e2c9f01d46c1a41f7c1b74b2b367"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "0a91c6e66630fd42cd22dc8ad8f9030ad11d02eddd1afa9d2ae2b7f9f2801cf6",
+  "block_id": "e7cb3dfb5f93ef91aae6d72b56693cedf1ace98f5665377332e493cf854fdf76",
+  "original_sha256": "ef258b95e3532d63ca58e842556e5dd49e207e83af19d21a5c3ae511a78d9987",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/ef258b95e3532d63ca58e842556e5dd49e207e83af19d21a5c3ae511a78d9987.png",
+  "context_image_kind": "conversation_screenshot"
+}

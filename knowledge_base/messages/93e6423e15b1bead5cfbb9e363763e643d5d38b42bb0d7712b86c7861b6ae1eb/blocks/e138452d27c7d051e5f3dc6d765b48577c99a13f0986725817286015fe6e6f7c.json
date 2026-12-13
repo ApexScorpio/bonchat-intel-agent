@@ -1,0 +1,62 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 12:40]\r\n📢 TIMI MALL | Aviso de produto por tempo limitado\r\n\r\nAs vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!\r\n\r\nOs parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).\r\n\r\nDado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.\r\n\r\nAline, [2026.12.12 12:40]\r\n[ Vídeo ]\r\n\r\nAline, [2026.12.12 12:41]\r\n[ Foto ]\r\n\r\nBia, [2026.12.12 12:50]\r\n[ Vídeo ]",
+  "raw_sha256": "46f4ae417f4c10d9f65eca04e336171b2b77836eccd12e722fb594d6e1b3025b",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:40",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:40",
+      "offset": 529
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 569
+    },
+    {
+      "author": "Bia",
+      "date": "2026-12-12",
+      "time": "12:50",
+      "offset": 608
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    172
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:38:32.427585",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.31064060004428,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "88dfda6821689e37f5bed4889fb50379b895fb6ad4a8b10cb59ede225dca4c81",
+    "after_sha256": "88dfda6821689e37f5bed4889fb50379b895fb6ad4a8b10cb59ede225dca4c81"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "93268e2879ed19371a0d4eb35b7fb04b49b8cca81b122f374f90437799ff0bfe",
+  "block_id": "e138452d27c7d051e5f3dc6d765b48577c99a13f0986725817286015fe6e6f7c",
+  "original_sha256": "e0bb7b09b52fc15b52cd3b6e5550c61921953bda806750c50e0d7be6fdca0dde",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/e0bb7b09b52fc15b52cd3b6e5550c61921953bda806750c50e0d7be6fdca0dde.png",
+  "context_image_kind": "conversation_screenshot"
+}

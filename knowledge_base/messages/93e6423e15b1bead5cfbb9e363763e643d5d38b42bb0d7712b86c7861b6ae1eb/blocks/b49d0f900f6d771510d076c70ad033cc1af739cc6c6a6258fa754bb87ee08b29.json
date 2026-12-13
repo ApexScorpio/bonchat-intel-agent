@@ -1,0 +1,50 @@
+{
+  "raw_text": "Delfim, [2026.12.12 14:23]\r\n[ Foto ]\r\n\r\nDelfim, [2026.12.12 14:23]\r\n[ Foto ]",
+  "raw_sha256": "c8a0749ab00cb65c544a071fab53183409157303c6ed93cda4088c4346882423",
+  "native_headers": [
+    {
+      "author": "Delfim",
+      "date": "2026-12-12",
+      "time": "14:23",
+      "offset": 0
+    },
+    {
+      "author": "Delfim",
+      "date": "2026-12-12",
+      "time": "14:23",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    609,
+    122
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:29:08.847102",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.578790300060064,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3f2058d0d40e48f4e0e04ec5eeea31a6b9a40b9f390668ffd41eb98bf1451ab9",
+    "after_sha256": "3f2058d0d40e48f4e0e04ec5eeea31a6b9a40b9f390668ffd41eb98bf1451ab9"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "a9829cd3d140a705032c4b70ee0121a643c03ecca429800639f88266489837e3",
+  "block_id": "b49d0f900f6d771510d076c70ad033cc1af739cc6c6a6258fa754bb87ee08b29",
+  "original_sha256": "cb7a8abb2703d4eed3c6a2e4c5032d322509f6df596ce5b86effb0a4e815d923",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/cb7a8abb2703d4eed3c6a2e4c5032d322509f6df596ce5b86effb0a4e815d923.png",
+  "context_image_kind": "conversation_screenshot"
+}

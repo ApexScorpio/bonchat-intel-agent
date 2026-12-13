@@ -1,0 +1,56 @@
+{
+  "raw_text": "Dani, [2026.12.12 21:10]\r\nBoa noite\r\n\r\nSalomé, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nJacyra Sebastião, [2026.12.12 21:10]\r\n[ Foto ]",
+  "raw_sha256": "6cc836fa59a710c3bd04846c79a16ff4843f040f69e9b473a3b3a394fd647afe",
+  "native_headers": [
+    {
+      "author": "Dani",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Salomé",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 39
+    },
+    {
+      "author": "Jacyra Sebastião",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 79
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    560,
+    130
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:43:12.117639",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.98814250016585,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "95267a9adfe881f563ccf49ca1f8147eef02acb506f4f7fc5e17712b0593ede5",
+    "after_sha256": "95267a9adfe881f563ccf49ca1f8147eef02acb506f4f7fc5e17712b0593ede5"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "3f05e6c8eedf1b8ea00b8ff1566dde8ca377c57357547a99cab6238aaea616a7",
+  "block_id": "d66a15144ac4d9f8f59d7e8bd123167731a3ef0f9483e268ec0fc8a658bb638a",
+  "original_sha256": "2b8e0bf980d1a70ccec9ee716e20cdd78eab4ef94f909639808124931010398f",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/2b8e0bf980d1a70ccec9ee716e20cdd78eab4ef94f909639808124931010398f.png",
+  "context_image_kind": "conversation_screenshot"
+}

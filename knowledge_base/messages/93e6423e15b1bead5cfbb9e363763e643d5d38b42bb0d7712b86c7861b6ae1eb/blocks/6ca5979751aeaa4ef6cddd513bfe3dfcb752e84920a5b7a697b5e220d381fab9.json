@@ -1,0 +1,56 @@
+{
+  "raw_text": "Moura, [2026.12.12 13:10]\r\n[ Arquivo : VID-20261212-WA0002.mp4 ]\r\n\r\nNatalya 🌺, [2026.12.12 13:27]\r\n[ Foto ]\r\n\r\nNatalya 🌺, [2026.12.12 13:27]\r\n[ Foto ]",
+  "raw_sha256": "05277430bfda61873ce9df1a2c65eb171e5cd7264163d7159a5b4550d9bb4e3c",
+  "native_headers": [
+    {
+      "author": "Moura",
+      "date": "2026-12-12",
+      "time": "13:10",
+      "offset": 0
+    },
+    {
+      "author": "Natalya 🌺",
+      "date": "2026-12-12",
+      "time": "13:27",
+      "offset": 68
+    },
+    {
+      "author": "Natalya 🌺",
+      "date": "2026-12-12",
+      "time": "13:27",
+      "offset": 111
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    625,
+    113
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:33:50.808848",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.737674799980596,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "5a6ed6754addea1ab9b14c41736f1294ab05263c5c19d5b96adc95b214bc0dfc",
+    "after_sha256": "5a6ed6754addea1ab9b14c41736f1294ab05263c5c19d5b96adc95b214bc0dfc"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "a713b0afdb6d75f1ccf31b6b26b8c031e96a5b1c44eb3e5930dd70e18b04e56e",
+  "block_id": "6ca5979751aeaa4ef6cddd513bfe3dfcb752e84920a5b7a697b5e220d381fab9",
+  "original_sha256": "511857f542f84288dc4811840e4047cd972eb6c00c6d351aec2715d4bc333fe9",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/511857f542f84288dc4811840e4047cd972eb6c00c6d351aec2715d4bc333fe9.png",
+  "context_image_kind": "conversation_screenshot"
+}

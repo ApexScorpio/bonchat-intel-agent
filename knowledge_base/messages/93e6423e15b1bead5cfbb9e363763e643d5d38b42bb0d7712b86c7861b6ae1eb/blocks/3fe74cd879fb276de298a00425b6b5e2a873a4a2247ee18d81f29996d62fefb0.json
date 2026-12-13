@@ -1,0 +1,56 @@
+{
+  "raw_text": "Ricardo Santos, [2026.12.12 12:32]\r\n[ Foto ]\r\n\r\nJosephine Finney, [2026.12.12 12:34]\r\nPorque é que não consigo fazer a compra?\r\n\r\nAline, [2026.12.12 12:38]\r\n[ Foto ]",
+  "raw_sha256": "e0a01eef25e2f1a55b1ec7a5859be58aec1c5102f47f730d777e015cf37cf317",
+  "native_headers": [
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-12",
+      "time": "12:32",
+      "offset": 0
+    },
+    {
+      "author": "Josephine Finney",
+      "date": "2026-12-12",
+      "time": "12:34",
+      "offset": 48
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:38",
+      "offset": 130
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    664,
+    512
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:40:40.951553",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.8044235000852495,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "bf464dedf5191accf9bdf544dddc0e2684b38641ae1e61099b30527c000debc7",
+    "after_sha256": "bf464dedf5191accf9bdf544dddc0e2684b38641ae1e61099b30527c000debc7"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "28fe22d83c54a6c707ef75c1fce59313b078bd7b6ed3b53f9b7fc27333f8a75d",
+  "block_id": "3fe74cd879fb276de298a00425b6b5e2a873a4a2247ee18d81f29996d62fefb0",
+  "original_sha256": "081b99de8dae426b6e67db2519cb52242e30490eba04f7472e34d5bbd265d25d",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/081b99de8dae426b6e67db2519cb52242e30490eba04f7472e34d5bbd265d25d.png",
+  "context_image_kind": "conversation_screenshot"
+}

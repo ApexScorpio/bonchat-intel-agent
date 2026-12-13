@@ -1,0 +1,56 @@
+{
+  "raw_text": "TIMI, [2026.12.12 15:09]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 15:09]\r\n📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 9 horas.\r\n\r\nJoão Batista, [2026.12.12 15:14]\r\n[ Foto ]",
+  "raw_sha256": "eb04516a73a9b42881a43a9b6f463b182826b6d2dc513f40419a720e5ab508ec",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:09",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:09",
+      "offset": 38
+    },
+    {
+      "author": "João Batista",
+      "date": "2026-12-12",
+      "time": "15:14",
+      "offset": 237
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    719,
+    517
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:23:32.737858",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.574941199971363,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "eb27891914090bdd5d891d08bb718b2ee3948110dffe9e7b336275a6a019947c",
+    "after_sha256": "eb27891914090bdd5d891d08bb718b2ee3948110dffe9e7b336275a6a019947c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "763f58c407d562152975395fd821c1bd08b808f52a08cdcd774757fae63e8e92",
+  "block_id": "915b10df3d3302ccda3ff7fad86ef068c762c1762d539b3e0e0351f9f6267122",
+  "original_sha256": "0193613910a70920e8866cb403cdda5e22451e1cafaf5a9b92a040494e92b07f",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/0193613910a70920e8866cb403cdda5e22451e1cafaf5a9b92a040494e92b07f.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,74 @@
+{
+  "raw_text": "mimi, [2026.12.12 21:11]\r\nMoneyyy money 💸💸\r\n\r\nSandra Silva, [2026.12.12 21:11]\r\nSurpresa especial\r\n\r\nmimi, [2026.12.12 21:11]\r\ndinheiro\r\n\r\nTaylor, [2026.12.12 21:11]\r\nDinheiro\r\n\r\nAline, [2026.12.12 21:11]\r\nFoi só tiro pra todo o lado\r\n\r\nMarcia, [2026.12.12 21:11]\r\n[ Foto ]",
+  "raw_sha256": "89db91f7761fa7de6f156667685135e14950204e73cecbbb76481121542643f7",
+  "native_headers": [
+    {
+      "author": "mimi",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 0
+    },
+    {
+      "author": "Sandra Silva",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 46
+    },
+    {
+      "author": "mimi",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 101
+    },
+    {
+      "author": "Taylor",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 139
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 179
+    },
+    {
+      "author": "Marcia",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 237
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    578,
+    150
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:40:10.044165",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.13736360007897,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "46051a0addc17606b5ed08d274d027c46f0f0dc057c9111621f6661d426d223f",
+    "after_sha256": "46051a0addc17606b5ed08d274d027c46f0f0dc057c9111621f6661d426d223f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "11e6281d371e5393dff01fbe304c5da90fd1d4ce36b6fd9ae14f08b9da60e37b",
+  "block_id": "9af6726633b272dc99bbcebbc4fcb251be4bf52824cd737eb1e937e974559291",
+  "original_sha256": "3037a7a1f0510975bffad3ac6e29a861485ce24b8a46fcc9470e7a41d2ee7a52",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/3037a7a1f0510975bffad3ac6e29a861485ce24b8a46fcc9470e7a41d2ee7a52.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,56 @@
+{
+  "raw_text": "Constança, [2026.12.12 20:03]\r\n[ Foto ]\r\n\r\nConstança, [2026.12.12 20:03]\r\n[ Foto ]\r\n\r\nConstança, [2026.12.12 20:03]\r\n[ Foto ]",
+  "raw_sha256": "23794ebe55de6f17c2b36ddf2cecd8588715accfa49cf497961187d36a49a9ed",
+  "native_headers": [
+    {
+      "author": "Constança",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 0
+    },
+    {
+      "author": "Constança",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 43
+    },
+    {
+      "author": "Constança",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 86
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    499,
+    186
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:20:18.307335",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9516408999916166,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e009f0b8273e11d9fd5ca3375a680bfce18501540c523b8eb1a64dd1186d989d",
+    "after_sha256": "e009f0b8273e11d9fd5ca3375a680bfce18501540c523b8eb1a64dd1186d989d"
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "9f66164e88c6a44888404c77fd32d8db93244caba7342b41cae15c9a07747cbf",
+  "block_id": "b4f5c88594a0da6ac346ffb30f04ed2865b35f7e787fe29fe65b8105db3b5067",
+  "original_sha256": "e98f5bd9616ab3710ac6700cb5b393c770f63277e3e634a33f805bcbff0dbffe",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/e98f5bd9616ab3710ac6700cb5b393c770f63277e3e634a33f805bcbff0dbffe.png",
+  "context_image_kind": "conversation_screenshot"
+}

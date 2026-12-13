@@ -1,0 +1,105 @@
+{
+  "raw_text": "Dionicio, [2026.12.12 21:04]\r\nboa noite\r\n\r\nJuliana, [2026.12.12 21:04]\r\n[ Foto ]\r\n\r\nIwurgue, [2026.12.12 21:04]\r\nboa noite timi\r\n\r\nVide, [2026.12.12 21:04]\r\nboa noite\r\n\r\nLiliana, [2026.12.12 21:04]\r\n[ Foto ]",
+  "raw_sha256": "18100d503edb6c6b3f925e1d9e7aae3e71946ffd73a26c4fe16960d6686277ad",
+  "native_headers": [
+    {
+      "author": "Dionicio",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 0
+    },
+    {
+      "author": "Juliana",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 43
+    },
+    {
+      "author": "Iwurgue",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 84
+    },
+    {
+      "author": "Vide",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 131
+    },
+    {
+      "author": "Liliana",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 170
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    144
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:00:21.430355",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.77954400004819,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "stationary_native_text_with_image_motion_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "74be40d9f1623ef69f9d44fc3babd666634e7f946527b6b31e1527a02a76e36b",
+    "after_sha256": "1c9df14910d7790853d2c487541b06ff8358f7d09528af8ffcbcf6cbeba6f839",
+    "outside_sha256": "ce3920ed9de8f75fe6f64b0dbcc77a957ae6bb2bf51d45350d2b9a76677c98d6",
+    "after_outside_sha256": "ce3920ed9de8f75fe6f64b0dbcc77a957ae6bb2bf51d45350d2b9a76677c98d6",
+    "image_motion": {
+      "body_rect": [
+        85,
+        120,
+        650,
+        630
+      ],
+      "media_rect": [
+        58,
+        568,
+        208,
+        656
+      ],
+      "original_body_sha256": "74be40d9f1623ef69f9d44fc3babd666634e7f946527b6b31e1527a02a76e36b",
+      "original_media_sha256": "555472356e74ac8f75f4cb5743fd7ba66e25a203127aa29e1dc7495b73779b31",
+      "outside_sha256": "ce3920ed9de8f75fe6f64b0dbcc77a957ae6bb2bf51d45350d2b9a76677c98d6",
+      "samples": [
+        {
+          "body_sha256": "744f378b483b0912e3eea8692c422dccdbe6558161bfcbda135e21b0567f8386",
+          "media_sha256": "ebe9544aafcfbccc62778e9a7b7b44588c6acbe08904c80df9c2a8f39bf45c19",
+          "outside_sha256": "ce3920ed9de8f75fe6f64b0dbcc77a957ae6bb2bf51d45350d2b9a76677c98d6"
+        },
+        {
+          "body_sha256": "60022f0d10bc51208ba9b18213b75bd0233a48a650a9ef86fa5337752158ff6f",
+          "media_sha256": "26ca79d1b579d99e45870d4f2f98205d53bb42259862c0fb6cab01daf9f706d0",
+          "outside_sha256": "ce3920ed9de8f75fe6f64b0dbcc77a957ae6bb2bf51d45350d2b9a76677c98d6"
+        },
+        {
+          "body_sha256": "74be40d9f1623ef69f9d44fc3babd666634e7f946527b6b31e1527a02a76e36b",
+          "media_sha256": "555472356e74ac8f75f4cb5743fd7ba66e25a203127aa29e1dc7495b73779b31",
+          "outside_sha256": "ce3920ed9de8f75fe6f64b0dbcc77a957ae6bb2bf51d45350d2b9a76677c98d6"
+        }
+      ],
+      "observed_changed_pixels": 12522
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+  "frame_hash": "8a3b85c7cf7637d79ff5939351c5ab56ccc5e74543eb1a4f49ca1690ee7f6cce",
+  "block_id": "1db61f74524ecbe35c7d7858eb05364bcb0f4e6e5b21814bfdf3022b687bb895",
+  "original_sha256": "e4ffda77146e2b74559aa682fe790e96b597593a3659ba812f8330c199617254",
+  "inherited_from_scan": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "context_image": "knowledge_base/assets/originals/e4ffda77146e2b74559aa682fe790e96b597593a3659ba812f8330c199617254.png",
+  "context_image_kind": "conversation_screenshot"
+}
