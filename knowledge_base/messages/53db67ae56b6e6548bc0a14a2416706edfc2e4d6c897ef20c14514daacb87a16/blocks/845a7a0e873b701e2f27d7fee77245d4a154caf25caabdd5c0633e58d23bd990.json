@@ -1,0 +1,67 @@
+{
+  "raw_text": "mimi, [2026.12.12 21:04]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 21:04]\r\nEnvia este GIF aos vossos membros L1 e às pessoas que vos convidaram, e depois partilhem a captura de ecrã no grupo.\r\n\r\nAntonio, [2026.12.12 21:04]\r\nHey\r\n\r\nAngela Sousa, [2026.12.12 21:04]\r\n[ Foto ]\r\n\r\nTania Martins, [2026.12.12 21:05]\r\nok",
+  "raw_sha256": "1fef5d5dd63fa9002f0670523c0e59e820a202d14467dedac2c785d22485f0ed",
+  "native_headers": [
+    {
+      "author": "mimi",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 38
+    },
+    {
+      "author": "Antonio",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 188
+    },
+    {
+      "author": "Angela Sousa",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 224
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:05",
+      "offset": 270
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    697,
+    433
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:58:48.682500",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.922188499942422,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "8977757d3fcf91f025ae635bbf5b76386de9507c4ba7b06d934346cc84c7a30a",
+    "after_sha256": "8977757d3fcf91f025ae635bbf5b76386de9507c4ba7b06d934346cc84c7a30a"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "03dcb53a197e8c8b29e229a16836df34098ac73174fabbd06d1e5d78aad19134",
+  "block_id": "845a7a0e873b701e2f27d7fee77245d4a154caf25caabdd5c0633e58d23bd990",
+  "original_sha256": "a09ccb9dd6478b10effcd6032bfb26860f725be5b7a7c41d5bcc5635a7e90996",
+  "context_image": "knowledge_base/assets/originals/a09ccb9dd6478b10effcd6032bfb26860f725be5b7a7c41d5bcc5635a7e90996.png",
+  "context_image_kind": "conversation_screenshot"
+}

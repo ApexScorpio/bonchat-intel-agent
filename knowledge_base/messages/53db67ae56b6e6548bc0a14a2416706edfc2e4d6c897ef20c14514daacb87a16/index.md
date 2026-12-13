@@ -6394,3 +6394,81 @@ mimi, [2026.12.12 21:05]
 [ Foto ]
 ```
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/a09ccb9dd6478b10effcd6032bfb26860f725be5b7a7c41d5bcc5635a7e90996.png)
+
+```text
+mimi, [2026.12.12 21:04]
+[ Foto ]
+
+Theodore, [2026.12.12 21:04]
+Envia este GIF aos vossos membros L1 e às pessoas que vos convidaram, e depois partilhem a captura de ecrã no grupo.
+
+Antonio, [2026.12.12 21:04]
+Hey
+
+Angela Sousa, [2026.12.12 21:04]
+[ Foto ]
+
+Tania Martins, [2026.12.12 21:05]
+ok
+```
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/da0cd07ee1f011f034d957b01df345f278c60818721059d8ec6565eacab33828.png)
+
+```text
+Theodore, [2026.12.12 21:04]
+[ Foto ]
+
+mimi, [2026.12.12 21:04]
+[ Foto ]
+
+Theodore, [2026.12.12 21:04]
+Envia este GIF aos vossos membros L1 e às pessoas que vos convidaram, e depois partilhem a captura de ecrã no grupo.
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/5242c747469a8801302cc8a4e7b339be7b36e5414b2825f537940246d7a7f91d.png)
+
+```text
+Aline, [2026.12.12 21:04]
+[ Foto ]
+
+Suzi, [2026.12.12 21:04]
+boa noite
+
+mimi, [2026.12.12 21:04]
+❤️🍀
+
+Theodore, [2026.12.12 21:04]
+[ Foto ]
+
+mimi, [2026.12.12 21:04]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/6b42f45b1b2b136789c4f539c3b7736c8a26818e56ab3b59a33a473dd3918272.png)
+
+```text
+Aline, [2026.12.12 21:04]
+[ Foto ]
+
+Suzi, [2026.12.12 21:04]
+boa noite
+
+mimi, [2026.12.12 21:04]
+❤️🍀
+
+Theodore, [2026.12.12 21:04]
+[ Foto ]
+
+mimi, [2026.12.12 21:04]
+[ Foto ]
+```
+
