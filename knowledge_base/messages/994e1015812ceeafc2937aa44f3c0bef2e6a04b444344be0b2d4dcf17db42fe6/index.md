@@ -4453,3 +4453,105 @@ Theodore, [2026.12.12 21:15]
 Espero que cada parceiro crie um bom hábito: antes de participar em qualquer atividade de recompensa, conhecer primeiro as regras, definir um plano de acordo com a sua situação real, não seguir a multidão cegamente e não assumir investimentos além das suas capacidades apenas por causa das recompensas.
 ```
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/2fa0e84b501eb3784ea41dccb4a0715aed5ed190f85ff8280298d47e5ca5d36b.png)
+
+```text
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+
+mimi, [2026.12.12 21:11]
+Surpresa especial🍀🍀🍀🍀🌱🌱🌱
+
+Theodore, [2026.12.12 21:11]
+Parece que todos preferem um pouco mais de dinheiro em espécie.
+
+Theodore, [2026.12.12 21:11]
+Também gosto de dinheiro em espécie.😄
+
+Theodore, [2026.12.12 21:12]
+Sempre acreditei que uma recompensa não é apenas uma surpresa, mas também o reconhecimento do esforço.
+
+Theodore, [2026.12.12 21:12]
+O significado de uma recompensa não é apenas receber um presente; mais importante ainda é fazer-nos ver que o nosso esforço deu resultados.
+
+Theodore, [2026.12.12 21:13]
+Por isso, todos devem vir ativamente ter comigo para definir objetivos.
+
+Theodore, [2026.12.12 21:13]
+Podes dizer-me diretamente o que queres, e depois eu ajudo-te a definir objetivos e ajudo-te a cumpri-los juntos.
+
+Theodore, [2026.12.12 21:13]
+Quando cumprimos um objetivo, melhoramos as nossas capacidades ou ajudamos os novos membros a resolver problemas, tudo isto são progressos que merecem ser reconhecidos.
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/ce7ddb3e67f8bd4b6bf96f6c06ee5e5ecd86901457116616e25d8fb67cf317ce.png)
+
+```text
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+
+mimi, [2026.12.12 21:11]
+Surpresa especial🍀🍀🍀🍀🌱🌱🌱
+
+Theodore, [2026.12.12 21:11]
+Parece que todos preferem um pouco mais de dinheiro em espécie.
+
+Theodore, [2026.12.12 21:11]
+Também gosto de dinheiro em espécie.😄
+
+Theodore, [2026.12.12 21:12]
+Sempre acreditei que uma recompensa não é apenas uma surpresa, mas também o reconhecimento do esforço.
+
+Theodore, [2026.12.12 21:12]
+O significado de uma recompensa não é apenas receber um presente; mais importante ainda é fazer-nos ver que o nosso esforço deu resultados.
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/956667c759f8f7c2fd2c0feb7ea48e0bd44742cbdb0122a6be70dce911b11a63.png)
+
+```text
+Aline, [2026.12.12 21:11]
+Foi só tiro pra todo o lado
+
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+
+mimi, [2026.12.12 21:11]
+Surpresa especial🍀🍀🍀🍀🌱🌱🌱
+
+Theodore, [2026.12.12 21:11]
+Parece que todos preferem um pouco mais de dinheiro em espécie.
+
+Theodore, [2026.12.12 21:11]
+Também gosto de dinheiro em espécie.😄
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/3037a7a1f0510975bffad3ac6e29a861485ce24b8a46fcc9470e7a41d2ee7a52.png)
+
+```text
+mimi, [2026.12.12 21:11]
+Moneyyy money 💸💸
+
+Sandra Silva, [2026.12.12 21:11]
+Surpresa especial
+
+mimi, [2026.12.12 21:11]
+dinheiro
+
+Taylor, [2026.12.12 21:11]
+Dinheiro
+
+Aline, [2026.12.12 21:11]
+Foi só tiro pra todo o lado
+
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+```
+
