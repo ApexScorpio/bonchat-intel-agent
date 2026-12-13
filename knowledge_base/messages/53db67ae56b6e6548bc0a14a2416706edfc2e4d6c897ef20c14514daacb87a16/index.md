@@ -10914,3 +10914,81 @@ Cleitin, [2026.12.12 15:31]
 [ Foto ]
 ```
 
+## Bloco 400
+
+[Imagem de contexto](../../assets/originals/daa4d4f94dd401882276b356c9c74be1939f8fd79cdda421e38f134e02c5e329.png)
+
+```text
+Tomás, [2026.12.12 15:21]
+[ Foto ]
+
+Tomás, [2026.12.12 15:23]
+Convidei um familiar para experimentar o dispositivo T4 durante 3 dias. Depois disso, ajudei-o a completar a diferença de 1.110 USDT para comprar o mesmo dispositivo T4, tornando-se parceiro TIMI e gerando rendimentos no TIMI. E eu também recebo a recompensa da comissão de convite.
+
+Tomás, [2026.12.12 15:27]
+[ Foto ]
+
+Tomás, [2026.12.12 15:29]
+Olá a todos, sou o Tomás. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Cleitin, [2026.12.12 15:31]
+[ Foto ]
+```
+
+## Bloco 401
+
+[Imagem de contexto](../../assets/originals/39e666cb98848ecb8f3e96b4de5e14225785a15c48a90a685a97ad0762b9ee32.png)
+
+```text
+Tomás, [2026.12.12 15:21]
+[ Foto ]
+
+Tomás, [2026.12.12 15:23]
+Convidei um familiar para experimentar o dispositivo T4 durante 3 dias. Depois disso, ajudei-o a completar a diferença de 1.110 USDT para comprar o mesmo dispositivo T4, tornando-se parceiro TIMI e gerando rendimentos no TIMI. E eu também recebo a recompensa da comissão de convite.
+
+Tomás, [2026.12.12 15:27]
+[ Foto ]
+
+Tomás, [2026.12.12 15:29]
+Olá a todos, sou o Tomás. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 402
+
+[Imagem de contexto](../../assets/originals/5d8175092518fbc2aac832502135a70c64084a69a479451d966118fc45e39723.png)
+
+```text
+Tomás, [2026.12.12 15:21]
+[ Foto ]
+
+Tomás, [2026.12.12 15:21]
+[ Foto ]
+
+Tomás, [2026.12.12 15:23]
+Convidei um familiar para experimentar o dispositivo T4 durante 3 dias. Depois disso, ajudei-o a completar a diferença de 1.110 USDT para comprar o mesmo dispositivo T4, tornando-se parceiro TIMI e gerando rendimentos no TIMI. E eu também recebo a recompensa da comissão de convite.
+```
+
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/1a04fb9f9037ae26299f0acefbc59514eeca211b5e4dff8659c65415fbcbbd18.png)
+
+```text
+Tomás, [2026.12.12 15:21]
+[ Foto ]
+
+Tomás, [2026.12.12 15:21]
+[ Foto ]
+```
+
