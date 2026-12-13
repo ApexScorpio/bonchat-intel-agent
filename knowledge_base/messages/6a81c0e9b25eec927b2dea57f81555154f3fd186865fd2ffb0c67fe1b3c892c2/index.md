@@ -670,3 +670,80 @@ TIMI, [2026.12.12 13:43]
 🔥 🔥 🔥 Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
 ```
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/4ec8b003168863f27bd3c186b6fbf8d02cfe2989b039ac3ea69e7c84c4ffc570.png)
+
+```text
+TIMI, [2026.12.12 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:18]
+Loja de motos NO.1141
+
+Nome: TIMI.NO.1141 JUNINHO BIKES
+
+Endereço no Google: https://maps.app.goo.gl/niUUez9THCjMkhDc8
+
+Região: Brasil
+
+TIMI, [2026.12.12 13:23]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:23]
+Empório Mineiro João e Victor
+
+Nome: Empório Mineiro João e Victor - TIMI NO.1099
+
+Endereço no Google: https://maps.app.goo.gl/1rVydcZJo6NZdSCV6
+
+Região: Brasil
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/cc3f53e6174dac6c78b9f07b96d1c285cec02be9541d7c895dd56218d7beb89c.png)
+
+```text
+TIMI--NO.08, [2026.12.12 13:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 13:17]
+Parabéns à Alaide, parceira da equipa do Alexey! A idade nunca é um obstáculo para perseguir objetivos desde que haja confiança e ação, há sempre novas oportunidades. Basta continuares a dar um passo de cada vez e de certeza que vais conseguir construir a tua própria equipa aos poucos. Força ❤️
+
+TIMI, [2026.12.12 13:18]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:18]
+Loja de motos NO.1141
+
+Nome: TIMI.NO.1141 JUNINHO BIKES
+
+Endereço no Google: https://maps.app.goo.gl/niUUez9THCjMkhDc8
+
+Região: Brasil
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/c5bffb26e76944c22c770e9cd2af5702d1d9f64f4776aa8c1b113af4ad9f16a9.png)
+
+```text
+TIMI--NO.08, [2026.12.12 12:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 12:29]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+TIMI--NO.08, [2026.12.12 13:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 13:17]
+Parabéns à Alaide, parceira da equipa do Alexey! A idade nunca é um obstáculo para perseguir objetivos desde que haja confiança e ação, há sempre novas oportunidades. Basta continuares a dar um passo de cada vez e de certeza que vais conseguir construir a tua própria equipa aos poucos. Força ❤️
+
+TIMI, [2026.12.12 13:18]
+[ Vídeo ]
+```
+
