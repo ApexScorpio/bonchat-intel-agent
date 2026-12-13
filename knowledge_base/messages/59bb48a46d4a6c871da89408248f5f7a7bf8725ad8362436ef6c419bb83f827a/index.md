@@ -2887,3 +2887,121 @@ Alex Novais, [2026.12.12 17:15]
 🥹😂
 ```
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/5b9dbf299ed72f3233b5febfe2e25addd0d1d7346b4eae54895620e77a49d86b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 16:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 16:57]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/b70edd2c3cc2b741b16f0513867a43260338b62e0815f7a59376052e6238183b.png)
+
+```text
+Vailavai, [2026.12.12 15:53]
+So eles podem apagar os cod ou carteiras e depois introdizem  um codigo novo
+
+Aline, [2026.12.12 15:54]
+Ok, muito obrigada pela a ajuda 🙏
+
+Vailavai, [2026.12.12 15:57]
+De nada estamos todos aqui para nos ajudarmos uns aos outros, disponha
+
+TIMI Mall — Administrador, [2026.12.12 16:57]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/85966c76294f0e4a17228634b13b7d094c15aebe0de64f4068192f39f44f9d29.png)
+
+```text
+Vailavai, [2026.12.12 15:51]
+E entao qual foi o problema ?
+
+Vailavai, [2026.12.12 15:52]
+Pergunta a um gesyor para ajudar uma vez que sao eles que podem manubrar as plataformas
+
+Vailavai, [2026.12.12 15:53]
+So eles podem apagar os cod ou carteiras e depois introdizem  um codigo novo
+
+Aline, [2026.12.12 15:54]
+Ok, muito obrigada pela a ajuda 🙏
+
+Vailavai, [2026.12.12 15:57]
+De nada estamos todos aqui para nos ajudarmos uns aos outros, disponha
+
+TIMI Mall — Administrador, [2026.12.12 16:57]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/51a35dceaf9f39191a05462ccd4121c07761c54f5cd863e2398b5f6ad81d945c.png)
+
+```text
+Vailavai, [2026.12.12 15:49]
+so na hora em wue estiver o pacote disponivel para aquisicao
+
+lopes, [2026.12.12 15:50]
+obrigado amigo por toda ajuda Alice já resolveu esta senhora é incrível dsc ter te incomodado e ter ficado nervoso eu isto dos codigos tenho um pouco de receio
+
+Aline, [2026.12.12 15:51]
+Certo. Será às 20h. Mas se a senha 123456 não der, como fazer?
+Não posso deixar o senhor sair daqui da loja, com dúvidas.
+
+Vailavai, [2026.12.12 15:51]
+E entao qual foi o problema ?
+
+Vailavai, [2026.12.12 15:52]
+Pergunta a um gesyor para ajudar uma vez que sao eles que podem manubrar as plataformas
+
+Vailavai, [2026.12.12 15:53]
+So eles podem apagar os cod ou carteiras e depois introdizem  um codigo novo
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/d39a2526041b93d565e67d95829c67251a5431849bb4200b35e64c27412c2fb7.png)
+
+```text
+Aline, [2026.12.12 15:47]
+O senhor não lembra qual é a senha
+
+Vailavai, [2026.12.12 15:48]
+experimente 123456
+
+Aline, [2026.12.12 15:48]
+Mas só se pode experimentar às 20h, certo?
+
+Aline, [2026.12.12 15:48]
+É o que tenho lido por aqui. Ou ele pode comprar agora?
+
+Vailavai, [2026.12.12 15:49]
+so na hora em wue estiver o pacote disponivel para aquisicao
+
+lopes, [2026.12.12 15:50]
+obrigado amigo por toda ajuda Alice já resolveu esta senhora é incrível dsc ter te incomodado e ter ficado nervoso eu isto dos codigos tenho um pouco de receio
+
+Aline, [2026.12.12 15:51]
+Certo. Será às 20h. Mas se a senha 123456 não der, como fazer?
+Não posso deixar o senhor sair daqui da loja, com dúvidas.
+```
+
