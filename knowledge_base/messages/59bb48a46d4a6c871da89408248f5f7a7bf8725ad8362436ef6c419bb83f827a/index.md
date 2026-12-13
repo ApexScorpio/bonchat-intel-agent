@@ -415,3 +415,83 @@ Laura, [2026.12.12 21:22]
 [ Foto ]
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/8e76900618980aac6dc28ce34708d04147f4775d7d492968bf9fafbdaf963d36.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:21]
+Agradeço a tua sugestão; vou submeter a tua mensagem à empresa.
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Todos os dias, quando a compra abre, haverá certamente muitas pessoas. Se preparares fundos suficientes com antecedência, não será mais fácil comprar quando chegar a hora?
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Laura, [2026.12.12 21:22]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/6848696a9dbaff000205b9ed296e04cee1143e40305cbdb97d4c812341b4c843.png)
+
+```text
+Victor De Avila, [2026.12.12 21:20]
+Meio-dia horário de Portugal ou do Brasil??
+
+TIMI Mall — Administrador, [2026.12.12 21:20]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 21:21]
+Agradeço a tua sugestão; vou submeter a tua mensagem à empresa.
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Todos os dias, quando a compra abre, haverá certamente muitas pessoas. Se preparares fundos suficientes com antecedência, não será mais fácil comprar quando chegar a hora?
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/02efd4b510a47c39362fb56ec1eb12c8c2986f6ed0fdf03eb9d9098bb01da1b0.png)
+
+```text
+Teresa, [2026.12.12 21:19]
+[ Foto ]
+
+Teresa, [2026.12.12 21:20]
+Já carreguei a conta TIMI MALL do meu familiar. ☺️
+
+Victor De Avila, [2026.12.12 21:20]
+Meio-dia horário de Portugal ou do Brasil??
+
+TIMI Mall — Administrador, [2026.12.12 21:20]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 21:21]
+Agradeço a tua sugestão; vou submeter a tua mensagem à empresa.
+```
+

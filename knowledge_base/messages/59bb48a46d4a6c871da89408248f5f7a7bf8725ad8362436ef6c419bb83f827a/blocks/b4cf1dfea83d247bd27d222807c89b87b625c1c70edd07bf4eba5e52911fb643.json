@@ -1,0 +1,67 @@
+{
+  "raw_text": "Teresa, [2026.12.12 21:19]\r\n[ Foto ]\r\n\r\nTeresa, [2026.12.12 21:20]\r\nJá carreguei a conta TIMI MALL do meu familiar. ☺️\r\n\r\nVictor De Avila, [2026.12.12 21:20]\r\nMeio-dia horário de Portugal ou do Brasil??\r\n\r\nTIMI Mall — Administrador, [2026.12.12 21:20]\r\n[ Vídeo ]\r\n\r\nTIMI Mall — Administrador, [2026.12.12 21:21]\r\nAgradeço a tua sugestão; vou submeter a tua mensagem à empresa.",
+  "raw_sha256": "fb4184e367c7f50d7792400bd36ca3b766885e938e21fc4a7efcded575a18825",
+  "native_headers": [
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 0
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "21:20",
+      "offset": 40
+    },
+    {
+      "author": "Victor De Avila",
+      "date": "2026-12-12",
+      "time": "21:20",
+      "offset": 122
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "21:20",
+      "offset": 206
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "21:21",
+      "offset": 266
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    683,
+    400
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:04:50.022181",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 10.715595500078052,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "e85d1914e76334d8390f7df55cabdfbd5f38e8344b0914c70149cc833c5c5c30",
+    "after_sha256": "e85d1914e76334d8390f7df55cabdfbd5f38e8344b0914c70149cc833c5c5c30"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "7ddce03bec010ef95ab0aa9e048a6bb0506c771ec8bc21ddebb1e9c580d92d0b",
+  "block_id": "b4cf1dfea83d247bd27d222807c89b87b625c1c70edd07bf4eba5e52911fb643",
+  "original_sha256": "02efd4b510a47c39362fb56ec1eb12c8c2986f6ed0fdf03eb9d9098bb01da1b0",
+  "context_image": "knowledge_base/assets/originals/02efd4b510a47c39362fb56ec1eb12c8c2986f6ed0fdf03eb9d9098bb01da1b0.png",
+  "context_image_kind": "conversation_screenshot"
+}
