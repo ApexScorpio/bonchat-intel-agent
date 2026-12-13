@@ -3554,3 +3554,144 @@ Vailavai, [2026.12.12 15:19]
 [ Foto ]
 ```
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/d4645b03379f6acb4be7dbee5e90a14857529a49966971af2838c4d21169b1ab.png)
+
+```text
+lopes, [2026.12.12 15:15]
+o meu nao apareceu nada disso pk eu tenho password key de segurança é por impressao digital
+
+Vailavai, [2026.12.12 15:15]
+se nao destes autorizacao nao ; mas se fizeres passo a passo direitinho nao perdes nada
+
+lopes, [2026.12.12 15:16]
+entao pk que ainda nao entrou se fiz tudo como te disse acima
+
+Vailavai, [2026.12.12 15:17]
+fizeste bem, mas recebestes os cod de autorizares e de reconhacimento do email
+
+lopes, [2026.12.12 15:18]
+vou ver no mail espera
+
+Vailavai, [2026.12.12 15:18]
+ja verificasye que o dinheiro saiu da conta
+
+Vailavai, [2026.12.12 15:19]
+[ Foto ]
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/63a39af165fa8cef65f1afebed718d6b435086e16e67d8bfd411fa3dd24b5844.png)
+
+```text
+Vailavai, [2026.12.12 15:14]
+Sim copias o cpdigo da pasta a depositar e colas no levantar do okx . e esperas por uns codigos de verificacao introduzes e depois aparece outro cod de identificao de email e pronto ja esta
+
+lopes, [2026.12.12 15:14]
+como tu fazes não é 
+recarregar
+depois o valor 
+a rede polygon
+e depois aquele codigo que da na timi mall 
+passamos para a okx e vamos levantar certo?
+
+lopes, [2026.12.12 15:15]
+o meu nao apareceu nada disso pk eu tenho password key de segurança é por impressao digital
+
+Vailavai, [2026.12.12 15:15]
+se nao destes autorizacao nao ; mas se fizeres passo a passo direitinho nao perdes nada
+
+lopes, [2026.12.12 15:16]
+entao pk que ainda nao entrou se fiz tudo como te disse acima
+
+Vailavai, [2026.12.12 15:17]
+fizeste bem, mas recebestes os cod de autorizares e de reconhacimento do email
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/0cd16c802575a9e53819004c3a4355eaae3282c240432df2dddb3d0d14193c94.png)
+
+```text
+Vailavai, [2026.12.12 15:11]
+Depois de fazeres a transferencia do okx , abres a timi mall e observa se ja entrou geralmente o meu entra logo
+
+lopes, [2026.12.12 15:12]
+eu tenho um receio destes codigos não percebo muito disto
+
+lopes, [2026.12.12 15:13]
+na minha ainda nao entrou .
+mas achas que se fizer algo mal o dinheiro pode se perder ?
+
+Vailavai, [2026.12.12 15:14]
+Sim copias o cpdigo da pasta a depositar e colas no levantar do okx . e esperas por uns codigos de verificacao introduzes e depois aparece outro cod de identificao de email e pronto ja esta
+
+lopes, [2026.12.12 15:14]
+como tu fazes não é 
+recarregar
+depois o valor 
+a rede polygon
+e depois aquele codigo que da na timi mall 
+passamos para a okx e vamos levantar certo?
+
+lopes, [2026.12.12 15:15]
+o meu nao apareceu nada disso pk eu tenho password key de segurança é por impressao digital
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/6019482af399796c272aa99f6dd8af87a98f03c3e47a44060b7cf2a55233baed.png)
+
+```text
+Vailavai, [2026.12.12 15:09]
+Demora uns 2 minutos nem isso  é instantaneo
+
+lopes, [2026.12.12 15:10]
+estranho o meu já passou 5 minutos e ainda nao entrou
+
+lopes, [2026.12.12 15:11]
+acho que fiz tudo bem temos de copiar aquele codigo para a okx certo?
+
+Vailavai, [2026.12.12 15:11]
+Depois de fazeres a transferencia do okx , abres a timi mall e observa se ja entrou geralmente o meu entra logo
+
+lopes, [2026.12.12 15:12]
+eu tenho um receio destes codigos não percebo muito disto
+
+lopes, [2026.12.12 15:13]
+na minha ainda nao entrou .
+mas achas que se fizer algo mal o dinheiro pode se perder ?
+
+Vailavai, [2026.12.12 15:14]
+Sim copias o cpdigo da pasta a depositar e colas no levantar do okx . e esperas por uns codigos de verificacao introduzes e depois aparece outro cod de identificao de email e pronto ja esta
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/ec96ff7f86ca78e675530ef07b628c125795a1fc97cd695fc21f20eb2c5af42b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 14:53]
+[ Vídeo ]
+
+lopes, [2026.12.12 15:07]
+boa tarde
+
+lopes, [2026.12.12 15:08]
+eu transferi agora os 600 dolares da okx para a TIMI MALL alguem pode me dizer quanto tempo demora o dinheiro a entrar na TIMI MALL obrigado
+
+Vailavai, [2026.12.12 15:09]
+Demora uns 2 minutos nem isso  é instantaneo
+
+lopes, [2026.12.12 15:10]
+estranho o meu já passou 5 minutos e ainda nao entrou
+
+lopes, [2026.12.12 15:11]
+acho que fiz tudo bem temos de copiar aquele codigo para a okx certo?
+
+Vailavai, [2026.12.12 15:11]
+Depois de fazeres a transferencia do okx , abres a timi mall e observa se ja entrou geralmente o meu entra logo
+```
+
