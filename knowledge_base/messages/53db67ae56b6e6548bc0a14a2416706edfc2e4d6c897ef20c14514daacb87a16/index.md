@@ -6880,3 +6880,120 @@ Iuliana Sacara, [2026.12.12 21:03]
 boa noite
 ```
 
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/e4e37c463e3b415a531cea9aedbe7775141cb436d31e7e6bf6a640a30a5c40f1.png)
+
+```text
+Sandra Silva, [2026.12.12 21:03]
+😂😂
+
+Gustavo Gomes, [2026.12.12 21:03]
+kkkk
+
+Carlos Sampaio, [2026.12.12 21:03]
+😅😅😅
+
+Rick, [2026.12.12 21:03]
+😂😂
+
+Costa, [2026.12.12 21:03]
+Boa noite
+
+Regina Marcelo, [2026.12.12 21:03]
+[ Foto ]
+
+Carlos, [2026.12.12 21:03]
+😂😂😂
+
+Alis, [2026.12.12 21:03]
+😂😂
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/e7ce95d1ff4707dc84ec98a32e7fd88c83e24c15fe5b634b5b9bc51bf0cdb1e6.png)
+
+```text
+Patricia, [2026.12.12 21:03]
+😂
+
+Aline, [2026.12.12 21:03]
+Boa noite
+
+Jorgedias, [2026.12.12 21:03]
+😎
+
+Sandra Silva, [2026.12.12 21:03]
+😂😂
+
+Gustavo Gomes, [2026.12.12 21:03]
+kkkk
+
+Carlos Sampaio, [2026.12.12 21:03]
+😅😅😅
+
+Rick, [2026.12.12 21:03]
+😂😂
+
+Costa, [2026.12.12 21:03]
+Boa noite
+
+Regina Marcelo, [2026.12.12 21:03]
+[ Foto ]
+```
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/a2dc2478489175d08f7d4765dcdc05528ec0f124592e92b0d189d09cc9def7f7.png)
+
+```text
+Jacyra Sebastião, [2026.12.12 21:03]
+😂😂😂😂😂 cliente Vip
+
+Theodore, [2026.12.12 21:03]
+Quem não participar, deem-lhe um tiro.
+
+Patricia, [2026.12.12 21:03]
+😂
+
+Aline, [2026.12.12 21:03]
+Boa noite
+
+Jorgedias, [2026.12.12 21:03]
+😎
+
+Sandra Silva, [2026.12.12 21:03]
+😂😂
+
+Gustavo Gomes, [2026.12.12 21:03]
+kkkk
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/c21a9f0679ca1415bbc72af4245d684b19efe79c9a6a6a3cbfd86b2efa4b228d.png)
+
+```text
+Sílvia Diogo, [2026.12.12 21:02]
+Está complicado de  perceber que só assim o Theodore consegue ver se estão muitos ou poucos parceiros a participar.
+
+maria quintinhas, [2026.12.12 21:02]
+ok
+
+Theodore, [2026.12.12 21:02]
+[ Foto ]
+
+Jacyra Sebastião, [2026.12.12 21:03]
+😂😂😂😂😂 cliente Vip
+
+Theodore, [2026.12.12 21:03]
+Quem não participar, deem-lhe um tiro.
+
+Patricia, [2026.12.12 21:03]
+😂
+
+Aline, [2026.12.12 21:03]
+Boa noite
+```
+
