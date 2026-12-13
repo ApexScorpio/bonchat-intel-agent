@@ -6256,3 +6256,301 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9ea98da2601dbe9d5f5d5eefbfb9a20357042a087a20665bd5bbed8b7645423e.png)
 [Contexto 8](../../assets/originals/4d35651452bebfa2c9e899685d9d864f21dd6cb85193ebb919237a97b95b2558.png)
 
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/1ab3bba370c7972e76a65d7ba2747fb5d5c3162159b1a01390265b6d796b41ee.png)
+
+```text
+Sónia Leal assistente, [2026.12.12 16:04]
+Agente nível 1 t6 e investimento na TIMI Mall
+
+mariocosta, [2026.12.12 16:04]
+Muito importantes!
+
+Marques, [2026.12.12 16:04]
+gsim
+
+Dani, [2026.12.12 16:04]
+sim
+
+quaresma, [2026.12.12 16:04]
+sim
+
+Lubov, [2026.12.12 16:04]
+sim
+
+Claudio Borges, [2026.12.12 16:04]
+sim
+
+Markinho, [2026.12.12 16:04]
+Ser agente nível 1 
+Ter equipamento T6
+E investir na timi mall
+
+Infinity, [2026.12.12 16:04]
+Concluir os 3 passos: 
+
+1.Ser promovido a agente de nível 1. 
+
+2.O nível do dispositivo ser T6. 
+
+3.Comprar produtos promocionais na TIMI MALL.
+
+Jadhy, [2026.12.12 16:04]
+agente
+t6
+timi mall
+
+TIMI, [2026.12.12 16:04]
+Cumprir 3 passos:
+
+1.Ser promovido a agente de nível 1.
+
+2.Ter um dispositivo de nível T6.
+
+3.Comprar produtos promocionais na TIMI MALL.
+
+TIMI, [2026.12.12 16:04]
+Ao cumprires estes 3 passos, o teu rendimento mensal na empresa TIMI atingirá certamente 2500 euros.
+
+TIMI, [2026.12.12 16:05]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:05]
+Este parceiro ganhou 2330 USDT num dia na empresa TIMI.
+
+TIMI, [2026.12.12 16:05]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:06]
+Este parceiro brasileiro obteve um rendimento de 11000 USDT numa semana na TIMI.
+
+TIMI, [2026.12.12 16:07]
+Pergunto a todos os parceiros: em Portugal, que trabalho permite ganhar 2330 USDT = 2158 EUR num dia?
+
+TIMI, [2026.12.12 16:07]
+Em Portugal, que trabalho podemos fazer para ganhar 11000 USDT = 10192 EUR numa semana?
+
+Iolanda V., [2026.12.12 16:07]
+não
+
+Dias, [2026.12.12 16:07]
+nenhum
+
+Tavares, [2026.12.12 16:07]
+só poucos políticos
+
+melo, [2026.12.12 16:07]
+nao
+
+Hermes, [2026.12.12 16:07]
+Nenhum
+
+Infinity, [2026.12.12 16:07]
+Em Portugal, só se for um jogador de futebol ou um empresário de muito, muito sucesso
+
+Daisy, [2026.12.12 16:07]
+Não
+
+Marta, [2026.12.12 16:07]
+Não tem
+
+Teixeira, [2026.12.12 16:07]
+nenhum
+
+OtaciliaSilva, [2026.12.12 16:07]
+Nenhum
+
+Almeida, [2026.12.12 16:07]
+não e facil
+
+Graciano, [2026.12.12 16:07]
+Não há
+
+Sónia Leal assistente, [2026.12.12 16:07]
+Só na TIMI
+
+Joyce, [2026.12.12 16:07]
+Nenhum
+
+Diogo Figueiredo, [2026.12.12 16:08]
+nenhum🤣
+
+Fernandes, [2026.12.12 16:08]
+não
+
+Jesus, [2026.12.12 16:08]
+não
+
+Alex Tavares, [2026.12.12 16:08]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d35651452bebfa2c9e899685d9d864f21dd6cb85193ebb919237a97b95b2558.png)
+[Contexto 2](../../assets/originals/18affb345c7dab76e04c1f93c06774807a59fbcdaf0e06fda6733308df3c1907.png)
+[Contexto 3](../../assets/originals/9ac3de236daf683336e6e862eec6f383b248ae047914097a01a9620f0f004950.png)
+[Contexto 4](../../assets/originals/c264e61227ae5d6d0e01f88d406ee5b9b06d5d1a3692adcd1048eb0d5ff34d17.png)
+[Contexto 5](../../assets/originals/98f7e0a695ed8161e08a500f57eea05c14969dc9f0709d31dff1952d07c54a08.png)
+[Contexto 6](../../assets/originals/6ddc7dd5eab8554ef6907f9baabcc75275f44090be9108125dd90a1ccf03c8c7.png)
+[Contexto 7](../../assets/originals/b5798c95df7fb99f54b2c28bffd87ad7b9c921998d13e0df28e75e0d958c491b.png)
+[Contexto 8](../../assets/originals/1ab3bba370c7972e76a65d7ba2747fb5d5c3162159b1a01390265b6d796b41ee.png)
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/04f91968769dacfa6970e2515c1ea2ad24f71e1db9a86d194ae53ca832143430.png)
+
+```text
+Marta, [2026.12.12 16:04]
+Sim
+
+Rafa, [2026.12.12 16:04]
+sim
+
+diogo, [2026.12.12 16:04]
+Agente nível 1
+Timi Mall
+Bicicleta T6
+
+Ediney007, [2026.12.12 16:04]
+sim
+
+Laura, [2026.12.12 16:04]
+sim
+
+RRego, [2026.12.12 16:04]
+sim
+
+Silva, [2026.12.12 16:04]
+sim
+
+Ana Cunha, [2026.12.12 16:04]
+sim
+
+Natali, [2026.12.12 16:04]
+sim
+
+Nisio Fênix, [2026.12.12 16:04]
+Sim
+
+Mateus, [2026.12.12 16:04]
+sim
+
+Jadhy, [2026.12.12 16:04]
+sim
+
+Beatriz Teixeira, [2026.12.12 16:04]
+Sim
+
+Patinhas, [2026.12.12 16:04]
+sim
+
+MarDa, [2026.12.12 16:04]
+sim
+
+Araújo, [2026.12.12 16:04]
+sim
+
+Antonio Jimenez, [2026.12.12 16:04]
+sim
+
+Mily, [2026.12.12 16:04]
+Sim
+
+Gustavo Gomes, [2026.12.12 16:04]
+sim
+
+ANGELINA GOMEZ, [2026.12.12 16:04]
+Sim
+
+Teixeira, [2026.12.12 16:04]
+Sim
+
+Ana Clara, [2026.12.12 16:04]
+sim
+
+timiser, [2026.12.12 16:04]
+sim
+
+Livia, [2026.12.12 16:04]
+sim
+
+Maria, [2026.12.12 16:04]
+sim
+
+Joyce, [2026.12.12 16:04]
+Sim
+
+OLIM, [2026.12.12 16:04]
+sim
+
+Hernani, [2026.12.12 16:04]
+sim
+
+lucas, [2026.12.12 16:04]
+sim
+
+Jefferson, [2026.12.12 16:04]
+sim
+
+RenanSilva, [2026.12.12 16:04]
+sim
+
+Ruben Silva, [2026.12.12 16:04]
+123
+
+Ale, [2026.12.12 16:04]
+Sim
+
+Tavares, [2026.12.12 16:04]
+sim ainda está no pensamento
+
+Mary B., [2026.12.12 16:04]
+ser agente1 comprarbt 6 e productos mall
+
+Sónia Leal assistente, [2026.12.12 16:04]
+Agente nível 1 t6 e investimento na TIMI Mall
+
+mariocosta, [2026.12.12 16:04]
+Muito importantes!
+
+Marques, [2026.12.12 16:04]
+gsim
+
+Dani, [2026.12.12 16:04]
+sim
+
+quaresma, [2026.12.12 16:04]
+sim
+
+Lubov, [2026.12.12 16:04]
+sim
+
+Claudio Borges, [2026.12.12 16:04]
+sim
+
+Markinho, [2026.12.12 16:04]
+Ser agente nível 1 
+Ter equipamento T6
+E investir na timi mall
+
+Infinity, [2026.12.12 16:04]
+Concluir os 3 passos: 
+
+1.Ser promovido a agente de nível 1. 
+
+2.O nível do dispositivo ser T6. 
+
+3.Comprar produtos promocionais na TIMI MALL.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ab3bba370c7972e76a65d7ba2747fb5d5c3162159b1a01390265b6d796b41ee.png)
+[Contexto 2](../../assets/originals/3a0b15b4d1e770eb0d95618038b466a8c1b1440b1a2a3ef9eabf8fb476cc3538.png)
+[Contexto 3](../../assets/originals/d7603142f47a3798aa41a40e06a184678c00448c16659ecfff3bc0fccf2f16f5.png)
+[Contexto 4](../../assets/originals/e81793bbed84cde1289e592fb25db19379bc5b7ee16c918e3099eb35e5739997.png)
+[Contexto 5](../../assets/originals/7899a4449c44ee529f8c6a82438d32ecf93a059d3501935c9ae5b85634a5f6c4.png)
+[Contexto 6](../../assets/originals/e5481d026980adf5e6994f78a27867afb33407a20a2664a88ff24aec933c4d3c.png)
+[Contexto 7](../../assets/originals/cc569094ed848676fafdd40cf53f2c0e23b6117ae87e4f6f359bcb93e127ce81.png)
+[Contexto 8](../../assets/originals/04f91968769dacfa6970e2515c1ea2ad24f71e1db9a86d194ae53ca832143430.png)
+
