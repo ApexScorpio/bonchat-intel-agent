@@ -2679,3 +2679,84 @@ Paula Ferreira, [2026.12.12 10:16]
 Bem merecidos…tu que estás sempre pronto ajudar a tua equipa…sempre a levar nos para o topo. Parabéns
 ```
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/9901a16a2ec8906414bb9d48ab67862d7ce37f0e37148029e30703b58ae7912d.png)
+
+```text
+António Gomes, [2026.12.12 10:07]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/97fc6e5718c10c7cffdb473fb938ec93231ccda8645dcd797323d05d61d7d35a.png)
+
+```text
+António Gomes, [2026.12.12 10:07]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/b02225af50bf6f1f51eff93616a0bf2ee2943ce86886c42d2666563010a30460.png)
+
+```text
+Nuno Rebelo, [2026.12.12 09:58]
+Para próxima vez terei mais cuidado e  atenção ao partilhar e ver bem o grupo para não mandar imagens que não sejam as minhas, isto era para ser partilhado com Theodore não neste grupo, mais uma vez peço desculpa pelo meu lapso e erro liliana ✨️🙏🏼🙏🏼
+
+Edite, [2026.12.12 10:02]
+bom dia para todos 🌞
+
+Douglas Camilo, [2026.12.12 10:06]
+Bom dia a todos 🙏🏻🙏🏻
+
+António Gomes, [2026.12.12 10:07]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/0c2b9c4a3477cf68b1ccea426b150ca2df4478a8d8e27733d5cfcf4f2e10b018.png)
+
+```text
+Nuno Rebelo, [2026.12.12 09:52]
+os outros são o meu e o do meu filho
+
+Nuno Rebelo, [2026.12.12 09:58]
+Para próxima vez terei mais cuidado e  atenção ao partilhar e ver bem o grupo para não mandar imagens que não sejam as minhas, isto era para ser partilhado com Theodore não neste grupo, mais uma vez peço desculpa pelo meu lapso e erro liliana ✨️🙏🏼🙏🏼
+
+Edite, [2026.12.12 10:02]
+bom dia para todos 🌞
+
+Douglas Camilo, [2026.12.12 10:06]
+Bom dia a todos 🙏🏻🙏🏻
+
+António Gomes, [2026.12.12 10:07]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/4a872c80a169a51d25617e669cd390123453c2aba8f8b93a6038018018f4455c.png)
+
+```text
+Da Silva, [2026.12.12 09:52]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 09:52]
+os outros são o meu e o do meu filho
+
+Nuno Rebelo, [2026.12.12 09:58]
+Para próxima vez terei mais cuidado e  atenção ao partilhar e ver bem o grupo para não mandar imagens que não sejam as minhas, isto era para ser partilhado com Theodore não neste grupo, mais uma vez peço desculpa pelo meu lapso e erro liliana ✨️🙏🏼🙏🏼
+
+Edite, [2026.12.12 10:02]
+bom dia para todos 🌞
+```
+
