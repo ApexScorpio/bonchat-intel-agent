@@ -2511,3 +2511,93 @@ TIMI, [2026.12.12 10:51]
 Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
 ```
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/5303ab07b912af370582d26190db96e7650ac4c08d5a867195e1d2fe755784bf.png)
+
+```text
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:35]
+Tranquilo, é so para nao induzir oa outros em erro.
+
+Nuno Rebelo, [2026.12.12 10:36]
+🙏🏼🙏🏼🙏🏼✨️
+
+TIMI, [2026.12.12 10:51]
+[ Vídeo ]
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/d6dd726c064d294fb1dbd18f1dbeef6a5ce1de9f2fb8cde740c4a4e3abf86c12.png)
+
+```text
+TIMI, [2026.12.12 10:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/d88c65a70f5cefd4c49835e81677cdb1536ba5d07ba169f6a9b09fd7433f8dbe.png)
+
+```text
+Ferr.:, [2026.12.12 10:27]
+[ Foto ]
+
+TIMI, [2026.12.12 10:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/6301aa64aca1b967a420c2c0e48c616737d03a652cbef11099edad9d706f955f.png)
+
+```text
+Ferr.:, [2026.12.12 10:27]
+[ Foto ]
+
+TIMI, [2026.12.12 10:30]
+[ Vídeo ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/14f2538be63238703a7eb76b4989b5eb87cd31384d15dab88b04c00e1c89a78b.png)
+
+```text
+Ferr.:, [2026.12.12 10:27]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+[ Foto ]
+```
+
