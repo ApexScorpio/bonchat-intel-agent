@@ -184,3 +184,52 @@ Se também quiseres organizar um encontro ou precisares de apoio para atividades
 Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/19518a492f3c6cb7df60e1f456292d6e012a0b47a3f642463aecb76d8c1bf30c.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Fernando Sá, [2026.12.12 23:47]
+bao noite
+
+Theodore, [2026.12.13 00:01]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/2272c15cece298a05f01fa37ede6d258c64bf132f26f13371f845fe243f7a9be.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Fernando Sá, [2026.12.12 23:47]
+bao noite
+
+Theodore, [2026.12.13 00:01]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/d675344176f4e217d48049edbb01ffbd0a3551cea1a279a9c932e35ca4b262a1.png)
+
+```text
+Denis Cabral, [2026.12.12 23:42]
+assim como eu e vc, tem sim, muita gente
+que gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
