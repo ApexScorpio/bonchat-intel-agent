@@ -4063,3 +4063,156 @@ Theodore, [2026.12.12 21:18]
 [ Foto ]
 ```
 
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/d4319a8166ef5dda031bbdf6950458cf55c22b6ef2936d37a99f69539d979bcb.png)
+
+```text
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Olga, [2026.12.12 21:18]
+iPhone 18
+
+Eva Horta, [2026.12.12 21:18]
+casa
+
+Gicu, [2026.12.12 21:18]
+formar equipa
+
+carolina, [2026.12.12 21:18]
+Casa
+
+Sónia Santos, [2026.12.12 21:18]
+um carro.
+
+Costa, [2026.12.12 21:18]
+carro
+
+Pedro Azevedo, [2026.12.12 21:18]
+tesla
+
+Antonio, [2026.12.12 21:18]
+Casa
+
+Agnalda, [2026.12.12 21:18]
+casa
+
+Elizângela 0linda, [2026.12.12 21:18]
+casa 🏡
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/2bdc51081625d430109332bce2ebae36c7f90fa7e71ad4fe007ca4cefd97068f.png)
+
+```text
+Iuliana Sacara, [2026.12.12 21:18]
+casa
+
+Sílvia Diogo, [2026.12.12 21:18]
+comprar um carro
+
+Ana María, [2026.12.12 21:18]
+casa
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Olga, [2026.12.12 21:18]
+iPhone 18
+
+Eva Horta, [2026.12.12 21:18]
+casa
+
+Gicu, [2026.12.12 21:18]
+formar equipa
+
+carolina, [2026.12.12 21:18]
+Casa
+
+Sónia Santos, [2026.12.12 21:18]
+um carro.
+
+Costa, [2026.12.12 21:18]
+carro
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/b66126309c69acdcbce4e6e7de2116d471cd65e18c7d5f5b19f30200e2e5a411.png)
+
+```text
+Marco, [2026.12.12 21:18]
+comprar uma casa
+
+luiza, [2026.12.12 21:18]
+comprar um apartamento
+
+Braz, [2026.12.12 21:18]
+casa
+
+Iwurgue, [2026.12.12 21:18]
+carro
+
+Iuliana Sacara, [2026.12.12 21:18]
+casa
+
+Sílvia Diogo, [2026.12.12 21:18]
+comprar um carro
+
+Ana María, [2026.12.12 21:18]
+casa
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Olga, [2026.12.12 21:18]
+iPhone 18
+
+Eva Horta, [2026.12.12 21:18]
+casa
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/440ce56900e3dc8ac3da8d46685ef74548a7965c8cbd21f43898a0517453a897.png)
+
+```text
+Arlinda, [2026.12.12 21:18]
+comprar uma casa
+
+Salomé, [2026.12.12 21:18]
+Casa 🏡
+
+Mendes, [2026.12.12 21:18]
+casa
+
+YARA VARELA, [2026.12.12 21:18]
+um carro
+
+Marco, [2026.12.12 21:18]
+comprar uma casa
+
+luiza, [2026.12.12 21:18]
+comprar um apartamento
+
+Braz, [2026.12.12 21:18]
+casa
+
+Iwurgue, [2026.12.12 21:18]
+carro
+
+Iuliana Sacara, [2026.12.12 21:18]
+casa
+
+Sílvia Diogo, [2026.12.12 21:18]
+comprar um carro
+
+Ana María, [2026.12.12 21:18]
+casa
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+```
+
