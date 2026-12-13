@@ -1,0 +1,61 @@
+{
+  "raw_text": "Bia, [2026.12.12 19:02]\r\n[ Foto ]\r\n\r\nBia, [2026.12.12 19:03]\r\nJá carreguei a conta TIMI MALL do meu colega.\r\n\r\nGraciano, [2026.12.12 19:05]\r\nColega poderia me dizer qual é a essa carteira de Cripto, é a OKX?\r\n\r\nBruno, [2026.12.12 19:07]\r\n[ Foto ]",
+  "raw_sha256": "13c8284d10e66d40238f8189fc6b91105e327ddeba534926e87c633699edccc2",
+  "native_headers": [
+    {
+      "author": "Bia",
+      "date": "2026-12-12",
+      "time": "19:02",
+      "offset": 0
+    },
+    {
+      "author": "Bia",
+      "date": "2026-12-12",
+      "time": "19:03",
+      "offset": 37
+    },
+    {
+      "author": "Graciano",
+      "date": "2026-12-12",
+      "time": "19:05",
+      "offset": 111
+    },
+    {
+      "author": "Bruno",
+      "date": "2026-12-12",
+      "time": "19:07",
+      "offset": 211
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    666,
+    224
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:46:31.741479",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9135547999758273,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "589ebaefec3fbf6f79d573535840300801cecced8f06cf78e50cf88fcf7eede9",
+    "after_sha256": "589ebaefec3fbf6f79d573535840300801cecced8f06cf78e50cf88fcf7eede9"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "c44833ecba37810acc0fa664f61e86cffc5a4c018c772ed361bb8218b75e2ba5",
+  "block_id": "ea5ae711e4000b5e5af9e55294b2bf415f10ce7e99e6f77333b027d2793d2669",
+  "original_sha256": "488c88558b7fe2c461933425e039dbb5213d4cfccad836cf62398c892fdbe41c",
+  "context_image": "knowledge_base/assets/originals/488c88558b7fe2c461933425e039dbb5213d4cfccad836cf62398c892fdbe41c.png",
+  "context_image_kind": "conversation_screenshot"
+}

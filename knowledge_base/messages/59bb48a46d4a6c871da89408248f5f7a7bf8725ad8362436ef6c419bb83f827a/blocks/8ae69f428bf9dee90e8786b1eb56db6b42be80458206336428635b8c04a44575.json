@@ -1,0 +1,49 @@
+{
+  "raw_text": "Bruno, [2026.12.12 19:07]\r\n[ Foto ]\r\n\r\nJacyra Sebastião, [2026.12.12 19:09]\r\n[ Foto ]",
+  "raw_sha256": "468524a05555a6c2182f747a02db4eeb709abbe01898df7d4b77bb357e94558e",
+  "native_headers": [
+    {
+      "author": "Bruno",
+      "date": "2026-12-12",
+      "time": "19:07",
+      "offset": 0
+    },
+    {
+      "author": "Jacyra Sebastião",
+      "date": "2026-12-12",
+      "time": "19:09",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    664,
+    534
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:46:20.233461",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.126816499978304,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "6e73db4283df099bc885ac2efd2d75b8ec3bac8168773bf05f8a8618ddf75ddb",
+    "after_sha256": "6e73db4283df099bc885ac2efd2d75b8ec3bac8168773bf05f8a8618ddf75ddb"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "73b796795eb59f1ff9d6ecb98620dad4dcd9088ced42666ef64547bd213d761d",
+  "block_id": "8ae69f428bf9dee90e8786b1eb56db6b42be80458206336428635b8c04a44575",
+  "original_sha256": "1f80f82257571923e3f9c7c5bda4d0eb9ad10302abdb20128a9ef327037f809c",
+  "context_image": "knowledge_base/assets/originals/1f80f82257571923e3f9c7c5bda4d0eb9ad10302abdb20128a9ef327037f809c.png",
+  "context_image_kind": "conversation_screenshot"
+}
