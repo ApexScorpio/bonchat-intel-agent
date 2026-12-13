@@ -1,0 +1,79 @@
+{
+  "raw_text": "Elysouza, [2026.12.12 15:46]\r\nboa  tarde  aqui está  o meu investimento\r\n\r\nVailavai, [2026.12.12 15:46]\r\nNao esquecer a senha de transicao .essa que ja deve saber isto é foi aquela senha que ao fazer o 1 carregamento utilizou\r\n\r\nVailavai, [2026.12.12 15:47]\r\nMas este foi no do periodo do meio dia  certo ,\r\n\r\nAline, [2026.12.12 15:47]\r\nO senhor não lembra qual é a senha\r\n\r\nVailavai, [2026.12.12 15:48]\r\nexperimente 123456\r\n\r\nAline, [2026.12.12 15:48]\r\nMas só se pode experimentar às 20h, certo?\r\n\r\nAline, [2026.12.12 15:48]\r\nÉ o que tenho lido por aqui. Ou ele pode comprar agora?",
+  "raw_sha256": "ba61bd96f5fae994115767a0126a0a8c3dbe4efa3a57424abe1a88f078857445",
+  "native_headers": [
+    {
+      "author": "Elysouza",
+      "date": "2026-12-12",
+      "time": "15:46",
+      "offset": 0
+    },
+    {
+      "author": "Vailavai",
+      "date": "2026-12-12",
+      "time": "15:46",
+      "offset": 75
+    },
+    {
+      "author": "Vailavai",
+      "date": "2026-12-12",
+      "time": "15:47",
+      "offset": 229
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "15:47",
+      "offset": 310
+    },
+    {
+      "author": "Vailavai",
+      "date": "2026-12-12",
+      "time": "15:48",
+      "offset": 375
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "15:48",
+      "offset": 427
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "15:48",
+      "offset": 500
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    667,
+    198
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:54:27.001656",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.550710299983621,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "ce46aad674f74cf3e648c40e8a9210575737c9caaf3b5141256380a924dc1fc9",
+    "after_sha256": "ce46aad674f74cf3e648c40e8a9210575737c9caaf3b5141256380a924dc1fc9"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "6531cd0b48028e58ab0b481268bbe956d13704605eab7f344b21b59228834601",
+  "block_id": "63955e95960e71d672d29dcc92d458cf03ec34d8b6a32f6c741aaf9ed5e3f400",
+  "original_sha256": "b84828e753fbe1eb4d19f955442724eba36a26e2fa822c0dd70b6609b7ad4606",
+  "context_image": "knowledge_base/assets/originals/b84828e753fbe1eb4d19f955442724eba36a26e2fa822c0dd70b6609b7ad4606.png",
+  "context_image_kind": "conversation_screenshot"
+}

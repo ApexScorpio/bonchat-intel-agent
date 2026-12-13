@@ -3005,3 +3005,104 @@ Certo. Será às 20h. Mas se a senha 123456 não der, como fazer?
 Não posso deixar o senhor sair daqui da loja, com dúvidas.
 ```
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/b84828e753fbe1eb4d19f955442724eba36a26e2fa822c0dd70b6609b7ad4606.png)
+
+```text
+Elysouza, [2026.12.12 15:46]
+boa  tarde  aqui está  o meu investimento
+
+Vailavai, [2026.12.12 15:46]
+Nao esquecer a senha de transicao .essa que ja deve saber isto é foi aquela senha que ao fazer o 1 carregamento utilizou
+
+Vailavai, [2026.12.12 15:47]
+Mas este foi no do periodo do meio dia  certo ,
+
+Aline, [2026.12.12 15:47]
+O senhor não lembra qual é a senha
+
+Vailavai, [2026.12.12 15:48]
+experimente 123456
+
+Aline, [2026.12.12 15:48]
+Mas só se pode experimentar às 20h, certo?
+
+Aline, [2026.12.12 15:48]
+É o que tenho lido por aqui. Ou ele pode comprar agora?
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/18fe6151f9bb3a205d4bc1b34934c0b3a8ec587c61f6c816d585ea64a481f887.png)
+
+```text
+Elysouza, [2026.12.12 15:46]
+[ Foto ]
+
+Elysouza, [2026.12.12 15:46]
+boa  tarde  aqui está  o meu investimento
+
+Vailavai, [2026.12.12 15:46]
+Nao esquecer a senha de transicao .essa que ja deve saber isto é foi aquela senha que ao fazer o 1 carregamento utilizou
+
+Vailavai, [2026.12.12 15:47]
+Mas este foi no do periodo do meio dia  certo ,
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/27015ad6c82873a7400ebbbe3966cfa84be77216c4c966b69c9e1c06d4a1e908.png)
+
+```text
+Vailavai, [2026.12.12 15:44]
+Se tem tudo preparado agora quando for a hora de abertura faz a compra e fica registado
+
+Vailavai, [2026.12.12 15:44]
+É so carregar no investir agora
+
+Elysouza, [2026.12.12 15:46]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/68c420345c84fe0a5709a2f8b96aa03d39f74efda94d19adf8aa6f66ab96e87c.png)
+
+```text
+Aline, [2026.12.12 15:38]
+[ Foto ]
+
+Aline, [2026.12.12 15:42]
+@TIMI Mall — Administrador preciso de ajuda por favor
+
+Vailavai, [2026.12.12 15:44]
+Se tem tudo preparado agora quando for a hora de abertura faz a compra e fica registado
+
+Vailavai, [2026.12.12 15:44]
+É so carregar no investir agora
+
+Elysouza, [2026.12.12 15:46]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/dcb12767e1d68ec9be72996e8fb95ed57e6b81c4677109667a805f41b8826ef0.png)
+
+```text
+Aline, [2026.12.12 15:38]
+Preciso de ajuda por favor.
+Estou na loja a ajudar um parceiro, já carreguei a conta TIMI MALL dele e às 20h, ele vai fazer a compra do pacote.
+Ele não lembra qual é a senha
+
+Aline, [2026.12.12 15:38]
+[ Foto ]
+
+Aline, [2026.12.12 15:42]
+@TIMI Mall — Administrador preciso de ajuda por favor
+
+Vailavai, [2026.12.12 15:44]
+Se tem tudo preparado agora quando for a hora de abertura faz a compra e fica registado
+```
+
