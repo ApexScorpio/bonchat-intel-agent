@@ -5077,3 +5077,96 @@ Aline, [2026.12.12 21:10]
 [ Foto ]
 ```
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/4759bcc76be6e95fd92146565f81683e5846f76606de9ede01c4d031e2218c8d.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+mimi, [2026.12.12 21:10]
+Moneyyyyy moneyyy🥷🏽💸💸💸💸🤑🤑
+
+Denis Cabral, [2026.12.12 21:10]
+A recompensa em dinheiro "ti dá asas"
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/79d518c8fc5e62a00e3e879fe941bfcdd3f3fe0d1811e6b282c6c1058a22ee7a.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+mimi, [2026.12.12 21:10]
+Moneyyyyy moneyyy🥷🏽💸💸💸💸🤑🤑
+
+Denis Cabral, [2026.12.12 21:10]
+A recompensa em dinheiro "ti dá asas"
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/fe2937a14f963d0ecdbc7292f05903957bc1ed7ae2cb811b73c4093470ea845e.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+C Abreu, [2026.12.12 21:09]
+viagem
+
+Elizângela 0linda, [2026.12.12 21:09]
+boa noite
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/aa8ae816aa8c0bf0f4db5e9a83106da3b6b32bee37acc076b73fbff2fb8b63dd.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+C Abreu, [2026.12.12 21:09]
+viagem
+
+Elizângela 0linda, [2026.12.12 21:09]
+boa noite
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/13d60c9beb5e2e5b4bb38e18a4a2fb8214e2d7d9101bb15a2b430ad62460ece3.png)
+
+```text
+Abreu, [2026.12.12 21:09]
+surpresa especial
+
+MORETTO, [2026.12.12 21:09]
+Um PS5
+
+correia, [2026.12.12 21:09]
+100USDT
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+C Abreu, [2026.12.12 21:09]
+viagem
+```
+
