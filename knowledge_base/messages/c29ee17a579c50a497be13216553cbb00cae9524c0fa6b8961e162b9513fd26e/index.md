@@ -1879,3 +1879,115 @@ Aline, [2026.12.12 13:03]
 ❤️✨🙌
 ```
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/4507bee811fb02f47866fd3356c5310d225c91261c91793a9dc8f7d3936b31fd.png)
+
+```text
+Santiago, [2026.12.12 12:55]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Liliana_Leal 🥰❤️, [2026.12.12 12:59]
+Lundas e maravilhosas como sempre, adorei o video, ja vou partilhar
+
+Liliana_Leal 🥰❤️, [2026.12.12 12:59]
+Lindas*
+
+Osvaldo Neto, [2026.12.12 13:02]
+[ Foto ]
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/c5348ce2fbce95c03278eeae9318e738dc06f80c0db5cf0917dc27557088624d.png)
+
+```text
+Santiago, [2026.12.12 12:55]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Liliana_Leal 🥰❤️, [2026.12.12 12:59]
+Lundas e maravilhosas como sempre, adorei o video, ja vou partilhar
+
+Liliana_Leal 🥰❤️, [2026.12.12 12:59]
+Lindas*
+
+Osvaldo Neto, [2026.12.12 13:02]
+[ Foto ]
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/9c1576b980274db985c9610cafe34f8a5edc2e4838e3d133d942434aed2e24e8.png)
+
+```text
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:53]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Santiago, [2026.12.12 12:55]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Liliana_Leal 🥰❤️, [2026.12.12 12:59]
+Lundas e maravilhosas como sempre, adorei o video, ja vou partilhar
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/bdb6fddec7dc467418d43d7bf5302d59c12ad71d08e92afb7bc8986b5fbef4a6.png)
+
+```text
+Tania Martins, [2026.12.12 12:50]
+👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼🍀 fantástico Aline vou partilhar o teu vídeo ❤️🥳
+
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:53]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Santiago, [2026.12.12 12:55]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/143cdf5f8701d093d876d786e38a0ffb7c20eb08f415666f9caee289c385fb6e.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+Tania Martins, [2026.12.12 12:50]
+👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼🍀 fantástico Aline vou partilhar o teu vídeo ❤️🥳
+
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:53]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+```
+
