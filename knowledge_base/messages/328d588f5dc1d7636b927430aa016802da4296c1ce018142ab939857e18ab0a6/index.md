@@ -12969,3 +12969,121 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4aa0738f8a79165be30b37c5c66a073c886296bdeafccaeeb3ee5ad095c50359.png)
 [Contexto 8](../../assets/originals/4052ac45151dc497f9f5fd3ecd4a9872c577f7b4c804a397558c99c708dfabf4.png)
 
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/3dcb09d606f27e99986e95fa6530d1cb68b92e05c55d2fcd1c7529c71a24bebf.png)
+
+```text
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+📌📌📌Por favor, todos os parceiros verifiquem as vossas contas e confirmem se receberam os fundos ontem à noite. Se já chegaram, partilhem uma captura de ecrã no grupo, para que mais parceiros possam testemunhar em conjunto a chegada real dos fundos. Agradecemos a colaboração de todos!
+
+Carlos, [2026.12.12 11:36]
+[ Foto ]
+
+Carlos, [2026.12.12 11:36]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.12 11:36]
+[ Foto ]
+
+TIMI, [2026.12.12 11:36]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+Maria, [2026.12.12 11:38]
+[ Foto ]
+
+TIMI, [2026.12.12 11:52]
+📌📌📌 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa dentro de 10 minutos.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+João silva, [2026.12.12 11:55]
+bom dia
+
+Emanuel Bastos, [2026.12.12 11:59]
+bom dia
+
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4052ac45151dc497f9f5fd3ecd4a9872c577f7b4c804a397558c99c708dfabf4.png)
+[Contexto 2](../../assets/originals/2ef324eebf1bd143956df866019eaf114c7daad185b751853651322c498249f5.png)
+[Contexto 3](../../assets/originals/844da45536bcddb59992821cc04e05e4383d185baeec0be2fe4457d57615ba5e.png)
+[Contexto 4](../../assets/originals/9dd5b1dd1f07ee59d9cd6be58850cfa3798bd4a995f9a91d394bccbc81084199.png)
+[Contexto 5](../../assets/originals/bb50cdd810deeb80c1eb09a03d6450537f3b248135507f233a34d61df04b3725.png)
+[Contexto 6](../../assets/originals/e61629964d3410d0ee105ce7343226b85d550dde1cb5622346617ade1cb77371.png)
+[Contexto 7](../../assets/originals/fa76dcf20dfbedeb5a8616fa9f48fa7e4f264f7297f44c8b9d7a54e4e49291fc.png)
+[Contexto 8](../../assets/originals/3dcb09d606f27e99986e95fa6530d1cb68b92e05c55d2fcd1c7529c71a24bebf.png)
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/2a5ca139fb9bf75d4d7bd8fd3e10e9f4a65fe61fb11e94aecff1aee720e6e702.png)
+
+```text
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+
+TIMI, [2026.12.12 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:30]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+Carlos, [2026.12.12 11:31]
+[ Foto ]
+
+Carlos, [2026.12.12 11:32]
+Convidei um colega para experimentar o dispositivo T4 durante 3 dias. No fim, ele pediu-me para o ajudar a comprar o dispositivo T5, mas não tinha USDT suficiente. Emprestei-lhe 1.000 USDT para comprar o dispositivo T5 e, por isso, também recebi 405 USDT de recompensa pela comissão de convite.
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+📌📌📌Por favor, todos os parceiros verifiquem as vossas contas e confirmem se receberam os fundos ontem à noite. Se já chegaram, partilhem uma captura de ecrã no grupo, para que mais parceiros possam testemunhar em conjunto a chegada real dos fundos. Agradecemos a colaboração de todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dcb09d606f27e99986e95fa6530d1cb68b92e05c55d2fcd1c7529c71a24bebf.png)
+[Contexto 2](../../assets/originals/bed0de3332c03b86574d46e81951fc020845dcc3c4f8ca280fb97d210fb07805.png)
+[Contexto 3](../../assets/originals/0d8498050756fdd1e1393099e607e342b85ae6ce04440e0ea39eb44af8f84702.png)
+[Contexto 4](../../assets/originals/1e9ce0b643438644fd9419e90ed1ea7aa3d050420f1c0fb3186e0839217c6727.png)
+[Contexto 5](../../assets/originals/f50da84ac269acd7967c055aea8bda4a10a846f544dec41c64d189c44b50dd5b.png)
+[Contexto 6](../../assets/originals/4db8f2f37b1b129317834ba5e576570e483379cc5de6157225dd0a4895c32760.png)
+[Contexto 7](../../assets/originals/d4b65318b247e7f35a2a6301ab59eabde2c6d979f70a4c571667af3f22fc3db4.png)
+[Contexto 8](../../assets/originals/2a5ca139fb9bf75d4d7bd8fd3e10e9f4a65fe61fb11e94aecff1aee720e6e702.png)
+
