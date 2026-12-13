@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:54:58.840827",
+  "at": "2026-12-13T03:08:35.771359",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -52,18 +52,13 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
+      "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
       "frames": 19,
-      "native_blocks": 18,
+      "native_blocks": 19,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf/index.md",
-      "remote_commit": "56a0c555086802091951092634220e23a251fe4c"
+      "native_text_complete": false
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -157,27 +152,21 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "bea5c43f61f5bbaa37e9d3ae586ebed9e87e3116b5db5bf7ec33c524a853fc72",
     "e2ce84c364af56a1ea987f83be6cdcbcfda21feb34fa3bf6aa79cc907b51f803",
-    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4",
-    "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
-    "45e942afcf9a70b670207fe1fef4cd0ef97bf3cfbd377f3f7767528f5609ab68",
-    "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
-    "ccdd584510fce66956b34f98d80bff04600614316d9dd84bf2afa15bb1d66a8e",
-    "22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c",
-    "b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49"
+    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 28,
-    "native_copy_seconds": 305.295,
-    "reused_frames": 2,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 9.829,
+    "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 719.344
+    "elapsed_seconds": 33.234
   },
   "purpose": null,
   "scope_id": null,
@@ -1109,6 +1098,12 @@
       "captured_at": "2026-12-13T02:10:12.766788"
     },
     {
+      "scan_key": "ccdd584510fce66956b34f98d80bff04600614316d9dd84bf2afa15bb1d66a8e",
+      "channel": "TIMI Mall",
+      "frames": 5,
+      "captured_at": "2026-12-13T02:10:55.702009"
+    },
+    {
       "scan_key": "a684e176dd84638a02d2cb0219e2f6f1278641033c9d4dd6599d4e85fc8de3c1",
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 2,
@@ -1173,7 +1168,42 @@
       "channel": "TIMI-68",
       "frames": 2,
       "captured_at": "2026-12-13T02:36:12.967998"
+    },
+    {
+      "scan_key": "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
+      "channel": "Parceiro sénior.",
+      "frames": 19,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "45e942afcf9a70b670207fe1fef4cd0ef97bf3cfbd377f3f7767528f5609ab68",
+      "channel": "TIMI-NeWs",
+      "frames": 7,
+      "captured_at": "2026-12-13T02:09:27.968770"
+    },
+    {
+      "scan_key": "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 4,
+      "captured_at": "2026-12-13T02:10:12.766788"
+    },
+    {
+      "scan_key": "22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 5,
+      "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49",
+      "channel": "TIMI-68",
+      "frames": 7,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+      "channel": "Parceiro sénior.",
+      "frames": 19,
+      "captured_at": "2026-12-13T02:07:22.183863"
     }
-  ],
-  "latest_native_commit": "57836089ea99b87617bc56470e4aaf906ec7e7ad"
+  ]
 }

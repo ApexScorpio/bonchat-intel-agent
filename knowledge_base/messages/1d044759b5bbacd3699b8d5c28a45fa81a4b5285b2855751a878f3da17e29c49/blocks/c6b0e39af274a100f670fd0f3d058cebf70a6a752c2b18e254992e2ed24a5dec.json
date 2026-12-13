@@ -1,0 +1,62 @@
+{
+  "raw_text": "Osvaldo Neto, [2026.12.12 13:03]\r\n[ Foto ]\r\n\r\nOsvaldo Neto, [2026.12.12 13:03]\r\nmais uma retirada recebida\r\n\r\nMoura, [2026.12.12 13:08]\r\n[ Arquivo : VID-20261212-WA0002.mp4 ]\r\n\r\nEsteves, [2026.12.12 14:15]\r\n[ Foto ]",
+  "raw_sha256": "b7c5044d0fc087e6687b96c1b8ae8a28e1c0a3df1f712968f45facc0f36b7c62",
+  "native_headers": [
+    {
+      "author": "Osvaldo Neto",
+      "date": "2026-12-12",
+      "time": "13:03",
+      "offset": 0
+    },
+    {
+      "author": "Osvaldo Neto",
+      "date": "2026-12-12",
+      "time": "13:03",
+      "offset": 46
+    },
+    {
+      "author": "Moura",
+      "date": "2026-12-12",
+      "time": "13:08",
+      "offset": 110
+    },
+    {
+      "author": "Esteves",
+      "date": "2026-12-12",
+      "time": "14:15",
+      "offset": 178
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    616,
+    254
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T02:44:51.667466",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.630518899997696,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "d1595a277cfd84708ec2a9b4622e28aa6b0fdfca53e2c68c13018ed9829cb4dd",
+    "after_sha256": "d1595a277cfd84708ec2a9b4622e28aa6b0fdfca53e2c68c13018ed9829cb4dd"
+  },
+  "copy_attempts": 1,
+  "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+  "frame_hash": "bc7db7a5c5f9ec61ff799a74f83dddf452a436223cceb00cbcf7d8e5c281aa66",
+  "block_id": "c6b0e39af274a100f670fd0f3d058cebf70a6a752c2b18e254992e2ed24a5dec",
+  "original_sha256": "0739ebb6855839d510e22dc4bcfca202aecc18db27beffdbb0a7d3fd65300c58",
+  "inherited_from_scan": "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
+  "context_image": "knowledge_base/assets/originals/0739ebb6855839d510e22dc4bcfca202aecc18db27beffdbb0a7d3fd65300c58.png",
+  "context_image_kind": "conversation_screenshot"
+}
