@@ -1,0 +1,55 @@
+{
+  "raw_text": "Cleitin, [2026.12.12 15:32]\r\n[ Foto ]\r\n\r\nCleitin, [2026.12.12 15:33]\r\nGanhei ontem na rifa 200 USDT recebidos com sucesso\r\n\r\nTIMI, [2026.12.12 15:38]\r\n[ Vídeo ]",
+  "raw_sha256": "c1fc36d0172f53b827a2bb19002d345bbfcef59e44460e486cb067964ca3e982",
+  "native_headers": [
+    {
+      "author": "Cleitin",
+      "date": "2026-12-12",
+      "time": "15:32",
+      "offset": 0
+    },
+    {
+      "author": "Cleitin",
+      "date": "2026-12-12",
+      "time": "15:33",
+      "offset": 41
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:38",
+      "offset": 125
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    690,
+    594
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:33:22.403476",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.5797925000078976,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "828c9a455a7a5d32f0a26dfe284b8344b15f40dec5af2131dd73e17b222a57ef",
+    "after_sha256": "828c9a455a7a5d32f0a26dfe284b8344b15f40dec5af2131dd73e17b222a57ef"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "d61b284c791e80b173d03a030e00cf833909549e6d6cf8904c1e5d74d8e44cee",
+  "block_id": "d7ecad57687a54c2f749b3698406ecb4cee7f7e46ab83576d43fe5e7e0566d83",
+  "original_sha256": "aade968c8d98095a442bbc8b1500e03a05afb761293573ead30bf877bd41c8f8",
+  "context_image": "knowledge_base/assets/originals/aade968c8d98095a442bbc8b1500e03a05afb761293573ead30bf877bd41c8f8.png",
+  "context_image_kind": "conversation_screenshot"
+}

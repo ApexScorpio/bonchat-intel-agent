@@ -1414,3 +1414,105 @@ svitlana, [2026.12.12 15:42]
 [ Foto ]
 ```
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/bbbbc785e657790b71fd8e206c7cea1b01c4b133dc68c2e6caa78e73fdaa2de7.png)
+
+```text
+Cleitin, [2026.12.12 15:32]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+TIMI, [2026.12.12 15:38]
+[ Vídeo ]
+
+TIMI, [2026.12.12 15:38]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+svitlana, [2026.12.12 15:42]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/aade968c8d98095a442bbc8b1500e03a05afb761293573ead30bf877bd41c8f8.png)
+
+```text
+Cleitin, [2026.12.12 15:32]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+TIMI, [2026.12.12 15:38]
+[ Vídeo ]
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/285fcb1a278140d3f8d40825026fb1ba64770187abb34f26e69599204f56fd0e.png)
+
+```text
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+
+TIMI, [2026.12.12 15:18]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+Cleitin, [2026.12.12 15:32]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/89b687d91d8a770f64272a8c1abeb9c25c5f35aaa4c34237fb3a38f391402779.png)
+
+```text
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+
+TIMI, [2026.12.12 15:18]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+Cleitin, [2026.12.12 15:32]
+[ Foto ]
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/f31fdaf31df0b66cc30c4fcbedd3c43fff73838eee6b3c275c189225e8c02aa4.png)
+
+```text
+zuleica, [2026.12.12 14:46]
+Olá a todos! Sou a Zuleica.
+
+Ontem consegui recrutar 3 novos membros para a minha equipa e fui promovida a S Elite Júnior.
+
+Comissões de recrutamento: 168 USDT\
+Recompensa pela promoção a agente júnior: 80 USDT\
+Recompensa de S Elite Júnior: 150 USDT
+
+💰 Total de recompensas desta vez: 398 USDT!
+
+Agradeço ao gerente Alexei! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Arnaldo, [2026.12.12 15:06]
+Boa tarde
+
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+
+TIMI, [2026.12.12 15:18]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+```
+
