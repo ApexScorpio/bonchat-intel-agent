@@ -930,3 +930,66 @@ Cola, [2026.12.12 20:28]
 Ficam na nossa cabeça toda hora para investir e quando decidimos investir é isso, valha meu deus . Isso não faz sentido nenhum .
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/020fec02d467673e2b519ec2a797f9fe1dfc2d6a12fdea17a168932c9234acbc.png)
+
+```text
+miss, [2026.12.12 20:23]
+[ Foto ]
+
+Lourenço, [2026.12.12 20:23]
+Estou muito triste: acabei de depositar os fundos e agora descobri que não posso comprar.
+
+Miquelina, [2026.12.12 20:24]
+Já tinha os fundos preparados, mas agora mesmo recebi um telefonema e, quando voltei, já não conseguia comprar. Também estou muito triste.
+
+cynthia, [2026.12.12 20:24]
+Porque ?
+
+cynthia, [2026.12.12 20:25]
+Foi muito rápido mesmo
+
+TIMI Mall — Administrador, [2026.12.12 20:25]
+Por favor, não te preocupes. As vagas de hoje já terminaram; podes esperar pelo período de amanhã, das 12h00 às 13h00, para participares na compra.
+
+TIMI Mall — Administrador, [2026.12.12 20:26]
+Por favor, não se preocupem. Todas as noites, a esta hora, há muitos parceiros online, por isso tenho sempre lembrado a todos que devem estar atentos ao horário. Mas não se preocupem: os parceiros que hoje não conseguiram comprar podem continuar a tentar amanhã ao meio-dia, às 12h00.
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/53b8eeeca2efbf26dfbe40f938146ad863fe8629e9f641f5bd694f3b3252fbeb.png)
+
+```text
+miss, [2026.12.12 20:23]
+[ Foto ]
+
+Lourenço, [2026.12.12 20:23]
+Estou muito triste: acabei de depositar os fundos e agora descobri que não posso comprar.
+
+Miquelina, [2026.12.12 20:24]
+Já tinha os fundos preparados, mas agora mesmo recebi um telefonema e, quando voltei, já não conseguia comprar. Também estou muito triste.
+
+cynthia, [2026.12.12 20:24]
+Porque ?
+
+cynthia, [2026.12.12 20:25]
+Foi muito rápido mesmo
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/38ecb12059adc6d5ed42fac0f596fcddc86e7321e828052265a65c974ccae314.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:22]
+Atenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.
+
+TIMI Mall — Administrador, [2026.12.12 20:22]
+Atenção: as vagas desta ronda de compras já esgotaram. Podes esperar por amanhã, das 12h00 às 13h00, para participares na compra.
+
+miss, [2026.12.12 20:23]
+[ Foto ]
+```
+
