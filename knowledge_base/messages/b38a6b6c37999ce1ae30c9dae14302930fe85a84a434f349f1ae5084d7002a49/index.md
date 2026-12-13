@@ -463,3 +463,81 @@ silva, [2026.12.12 22:34]
 Boa noite
 ```
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/cefea45476f5346c35e486d6b8005632363ba747c175e466bf5afabac01b9feb.png)
+
+```text
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/25962d6ef878e392850eb69a6acba5255e3537d6a5fc09ce96a2dabb99e94a99.png)
+
+```text
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Angela Sousa, [2026.12.12 22:06]
+Eu convidei 2 pessoas mas só podem terça feira já não vai ter mais a promoção
+
+Rosangela, [2026.12.12 22:07]
+verdade
+
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/05aa5bf88bf6f8271fc92c9e88897a88751d3074cbb8699c32383afef12bc3d6.png)
+
+```text
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Angela Sousa, [2026.12.12 22:06]
+Eu convidei 2 pessoas mas só podem terça feira já não vai ter mais a promoção
+
+Rosangela, [2026.12.12 22:07]
+verdade
+
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/4bab2ba49e1199806a266e9cb6effb8c9746763a4b512133f46662a1eb39ae16.png)
+
+```text
+Martfil, [2026.12.12 22:00]
+até antes das 00:00 ainda posso depositar na promoção ?
+
+Martfil, [2026.12.12 22:01]
+por favor quero saber
+
+Sílvia Diogo, [2026.12.12 22:02]
+sim até às 23h59 ainda pode convidar para participar na experiência
+
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+```
+
