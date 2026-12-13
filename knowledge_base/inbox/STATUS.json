@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T17:02:48.674043",
+  "at": "2026-12-13T17:02:56.273416",
   "mode": "text_only",
   "shift": "DIA12_CONTINUACAO_PESQUISA_HISTORICO",
   "target_date": "2026-12-12",
@@ -149,7 +149,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "bea5c43f61f5bbaa37e9d3ae586ebed9e87e3116b5db5bf7ec33c524a853fc72",
@@ -168,7 +168,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 513.813
+    "elapsed_seconds": 521.407
   },
   "purpose": null,
   "scope_id": null,
