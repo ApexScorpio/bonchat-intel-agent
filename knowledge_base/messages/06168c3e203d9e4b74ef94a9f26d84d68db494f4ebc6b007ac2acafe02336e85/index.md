@@ -2906,3 +2906,93 @@ TIMI--NO.08, [2026.12.12 19:58]
 [ Vídeo ]
 ```
 
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/dedf7a98b0e32d5fa63bab3af88722c39a0b0be1caf2b619511082b7369be603.png)
+
+```text
+María, [2026.12.12 19:40]
+[ Foto ]
+
+María, [2026.12.12 19:40]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Nadisonc7, [2026.12.12 19:41]
+boa tarde
+
+duartejm@sapo.pt, [2026.12.12 19:46]
+Olá
+
+Graciano, [2026.12.12 19:46]
+É isso mesmo nos motiva
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/3d91f9de5a510c66182e0ba1f379f935bee4a4ec1d2d2af3c94eee160ecbc3c1.png)
+
+```text
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+María, [2026.12.12 19:40]
+[ Foto ]
+
+María, [2026.12.12 19:40]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/573ca247a220e1548e477c6a836c3d669a5b11b7a381729df73987e44d3f99c5.png)
+
+```text
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+María, [2026.12.12 19:40]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/8aa4977e6124152f3787f62510c4e89d1cca8e3df13c4bf42342ae51db3473ae.png)
+
+```text
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+María, [2026.12.12 19:40]
+[ Foto ]
+```
+
