@@ -5431,3 +5431,210 @@ Lopes, [2026.12.12 21:09]
 surpresa especial
 ```
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/70fce22815027ea2fcb5105a246338b511278939880c47d7fdc93c2dbb457c9f.png)
+
+```text
+Ricardo, [2026.12.12 21:09]
+Iphone
+
+Carolina, [2026.12.12 21:09]
+dinheiro
+
+Liliana, [2026.12.12 21:09]
+dinheiro💵🤣
+
+Braz, [2026.12.12 21:09]
+dinheiro
+
+Raiane Schlickmann, [2026.12.12 21:09]
+surpresa especial
+
+ANGELINA GOMEZ, [2026.12.12 21:09]
+iPhone 18
+
+Catarina, [2026.12.12 21:09]
+um tablet
+
+Cristina, [2026.12.12 21:09]
+dinheiro
+
+Angela Sousa, [2026.12.12 21:09]
+Dinheiro
+
+Natalya 🌺, [2026.12.12 21:09]
+dinheiro para T5
+
+Aline, [2026.12.12 21:09]
+Dinheiro
+```
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/f195040cedbada5ba10c86e3904f82a29967053c081c458dd9d3688f2a5d6a47.png)
+
+```text
+joao pedro, [2026.12.12 21:09]
+dinheiro
+
+Cido, [2026.12.12 21:09]
+dinheiro
+
+Ana Mar, [2026.12.12 21:09]
+surpresa
+
+Marcia, [2026.12.12 21:09]
+dinheiro
+
+Marlon Domingues, [2026.12.12 21:09]
+viagem
+
+Eva Horta, [2026.12.12 21:09]
+dinheiro
+
+Bruna, [2026.12.12 21:09]
+Dinheiro
+
+Ricardo, [2026.12.12 21:09]
+Iphone
+
+Carolina, [2026.12.12 21:09]
+dinheiro
+
+Liliana, [2026.12.12 21:09]
+dinheiro💵🤣
+
+Braz, [2026.12.12 21:09]
+dinheiro
+
+Raiane Schlickmann, [2026.12.12 21:09]
+surpresa especial
+```
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/9ac73f847e9329f97a55e4cfbc3641f322feee2bc206535c4c277ced1a36f7b3.png)
+
+```text
+Manuel Duarte, [2026.12.12 21:09]
+dinheiro
+
+Diego Lopes, [2026.12.12 21:09]
+dinheiro
+
+Isabelly, [2026.12.12 21:09]
+Dinheiro
+
+Pedro Azevedo, [2026.12.12 21:09]
+um pc
+
+Rick, [2026.12.12 21:09]
+dinheiro
+
+eunice, [2026.12.12 21:09]
+Telefone
+
+joao pedro, [2026.12.12 21:09]
+dinheiro
+
+Cido, [2026.12.12 21:09]
+dinheiro
+
+Ana Mar, [2026.12.12 21:09]
+surpresa
+
+Marcia, [2026.12.12 21:09]
+dinheiro
+
+Marlon Domingues, [2026.12.12 21:09]
+viagem
+
+Eva Horta, [2026.12.12 21:09]
+dinheiro
+```
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/a5fcaf73dece21e1c12c5608f73cf163ac03712bb3d350d617c0a46b8ccc818f.png)
+
+```text
+Sílvia Diogo, [2026.12.12 21:09]
+dinheiro
+
+Olinda, [2026.12.12 21:09]
+telemóvel
+
+Said Ali, [2026.12.12 21:09]
+Recompensa em dinheiro 😊
+
+Xiomara, [2026.12.12 21:09]
+sorpresa especial
+
+Lucília, [2026.12.12 21:09]
+dinheiro
+
+maria, [2026.12.12 21:09]
+iPhone 18
+
+Manuel Duarte, [2026.12.12 21:09]
+dinheiro
+
+Diego Lopes, [2026.12.12 21:09]
+dinheiro
+
+Isabelly, [2026.12.12 21:09]
+Dinheiro
+
+Pedro Azevedo, [2026.12.12 21:09]
+um pc
+
+Rick, [2026.12.12 21:09]
+dinheiro
+
+eunice, [2026.12.12 21:09]
+Telefone
+```
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/03654dfb06c7b7ea1a68f1223107ae157d41bf1be3406ca3087653260adc1e9a.png)
+
+```text
+Ediney007, [2026.12.12 21:09]
+dinheiro 💶
+
+RBP, [2026.12.12 21:09]
+Viagem
+
+Adriano, [2026.12.12 21:09]
+dinheiro
+
+Noleto, [2026.12.12 21:09]
+Dinheiro
+
+MORETTO, [2026.12.12 21:09]
+Tem PS5 tb?
+
+Laura, [2026.12.12 21:09]
+uma surpresa
+
+Sílvia Diogo, [2026.12.12 21:09]
+dinheiro
+
+Olinda, [2026.12.12 21:09]
+telemóvel
+
+Said Ali, [2026.12.12 21:09]
+Recompensa em dinheiro 😊
+
+Xiomara, [2026.12.12 21:09]
+sorpresa especial
+
+Lucília, [2026.12.12 21:09]
+dinheiro
+
+maria, [2026.12.12 21:09]
+iPhone 18
+```
+

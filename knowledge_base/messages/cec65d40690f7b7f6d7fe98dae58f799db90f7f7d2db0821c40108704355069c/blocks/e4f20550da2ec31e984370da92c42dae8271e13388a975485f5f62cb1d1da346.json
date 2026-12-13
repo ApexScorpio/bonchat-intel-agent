@@ -1,0 +1,109 @@
+{
+  "raw_text": "Manuel Duarte, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nDiego Lopes, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nIsabelly, [2026.12.12 21:09]\r\nDinheiro\r\n\r\nPedro Azevedo, [2026.12.12 21:09]\r\num pc\r\n\r\nRick, [2026.12.12 21:09]\r\ndinheiro\r\n\r\neunice, [2026.12.12 21:09]\r\nTelefone\r\n\r\njoao pedro, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nCido, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nAna Mar, [2026.12.12 21:09]\r\nsurpresa\r\n\r\nMarcia, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nMarlon Domingues, [2026.12.12 21:09]\r\nviagem\r\n\r\nEva Horta, [2026.12.12 21:09]\r\ndinheiro",
+  "raw_sha256": "72f462f32dd65aa11d6ddce043b9ef41cf1bed6a17ea9a739bc6f5b6b582a09c",
+  "native_headers": [
+    {
+      "author": "Manuel Duarte",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 0
+    },
+    {
+      "author": "Diego Lopes",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 47
+    },
+    {
+      "author": "Isabelly",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 92
+    },
+    {
+      "author": "Pedro Azevedo",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 134
+    },
+    {
+      "author": "Rick",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 178
+    },
+    {
+      "author": "eunice",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 216
+    },
+    {
+      "author": "joao pedro",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 256
+    },
+    {
+      "author": "Cido",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 300
+    },
+    {
+      "author": "Ana Mar",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 338
+    },
+    {
+      "author": "Marcia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 379
+    },
+    {
+      "author": "Marlon Domingues",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 419
+    },
+    {
+      "author": "Eva Horta",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 467
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    559,
+    140
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:39:36.157011",
+  "selected_messages": 12,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.114611599827185,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "7434e3313820910451247cdb061862f5d0e7cb867e6fa2d03bb32371b23cab7d",
+    "after_sha256": "7434e3313820910451247cdb061862f5d0e7cb867e6fa2d03bb32371b23cab7d"
+  },
+  "copy_attempts": 1,
+  "scan_key": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "frame_hash": "b9e3459cfb9ca6544a75c0a0311ca8aa92e5d7b94f1823afeade9c2fe59987dc",
+  "block_id": "e4f20550da2ec31e984370da92c42dae8271e13388a975485f5f62cb1d1da346",
+  "original_sha256": "9ac73f847e9329f97a55e4cfbc3641f322feee2bc206535c4c277ced1a36f7b3",
+  "context_image": "knowledge_base/assets/originals/9ac73f847e9329f97a55e4cfbc3641f322feee2bc206535c4c277ced1a36f7b3.png",
+  "context_image_kind": "conversation_screenshot"
+}
