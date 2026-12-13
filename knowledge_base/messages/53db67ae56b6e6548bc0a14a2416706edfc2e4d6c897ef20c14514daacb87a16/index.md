@@ -6106,3 +6106,57 @@ Theodore, [2026.12.12 21:07]
 [ Foto ]
 ```
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/94f8b32bf57977f41b35405c22518c94fbdb01c5a675c5ce6c7b4e7f4a8e5dd2.png)
+
+```text
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/4e43497db1ed52278ba6a488d9402962e3970770d546375c3a8354f1b725a63f.png)
+
+```text
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/b2bc4b8a08aa9d192610269a8a9965a266d265fccdf3109b2138e05098bb5521.png)
+
+```text
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/f0f040da7a6d185784ae5c3df92911a9b28f9c50d2fa65faad65cf06d6ef5e0a.png)
+
+```text
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+
+Theodore, [2026.12.12 21:07]
+[ Foto ]
+```
+
