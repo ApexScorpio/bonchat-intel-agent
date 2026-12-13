@@ -7550,3 +7550,197 @@ TIMI Mall — Administrador, [2026.12.12 14:52]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/69b3ea4da78001ae2cbe653aaeb0b5fd19858e5710ca4b0d5e289a1b585a2105.png)
 
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/3c3e46dd8a25b17d6287d2b62eca3454219a7092fd77c4b4c024e693c3fabe43.png)
+
+```text
+Bia, [2026.12.12 14:30]
+Estes parceiros TIMI são todos excelentes e usaram os seus pontos para trocar pelas prendas de que gostavam.
+
+Tomás, [2026.12.12 14:33]
+Isso é excelente! Se conseguires mesmo fechar o acordo, não é só ganhar 3 pontos, a empresa certamente também dará uma recompensa extra.
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+Maia, [2026.12.12 14:41]
+Faz todo o sentido. Quando vi pela primeira vez "abaixo de 30 pontos a empresa rescinde o contrato diretamente", pensei que fosse só para assustar, mas agora que vocês explicaram, percebo que a empresa está apenas a filtrar os parceiros que realmente querem trabalhar.
+
+Carlos, [2026.12.12 14:44]
+[ Foto ]
+
+Carlos, [2026.12.12 14:44]
+[ Foto ]
+
+Carlos, [2026.12.12 14:45]
+Já ajudei o amigo que concluiu a experiência com o dispositivo T4 a completar a diferença de 1.110 USDT e a adquirir o equipamento com sucesso. Esse amigo é agora oficialmente um parceiro TIMI e já começou a gerar rendimentos.
+
+Rui Couto, [2026.12.12 14:47]
+👏👏👏👏👏👏👏👏
+
+Maia, [2026.12.12 14:48]
+Também estou a preparar-me para convidar o meu bom amigo a juntar-se ao TIMI e tornar-se parceiro TIMI. Já o convidei para experimentar o dispositivo T4 durante 3 dias e a experiência terminou. Falta apenas um passo para ele se tornar parceiro TIMI.
+
+Carlos, [2026.12.12 14:50]
+[ Foto ]
+
+Carlos, [2026.12.12 14:52]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69b3ea4da78001ae2cbe653aaeb0b5fd19858e5710ca4b0d5e289a1b585a2105.png)
+[Contexto 2](../../assets/originals/7b8679b18c8b2c68b7e95cb652c4781c9042affb58552545ddfe8109ba282e44.png)
+[Contexto 3](../../assets/originals/31952d1613deec3984b35b3c56e5f7c547b3c7f769c22526798b10ba9533bbfe.png)
+[Contexto 4](../../assets/originals/3ef18828e47eb914d8189d1b8b18c26eab245d4ade26f5ef42b0c44ce7f705d7.png)
+[Contexto 5](../../assets/originals/b63ab299d745ce1e213fa76b772e08e2fa584639ef616dea51b79bc844410d8d.png)
+[Contexto 6](../../assets/originals/43e2ccd77c2729929145e5c763e14756143d985b7373ab4cb48623933a8bb92f.png)
+[Contexto 7](../../assets/originals/24587af3018cb319d74084b9854ffb637103cfb0c29dd275c301f8d5da9db0bb.png)
+[Contexto 8](../../assets/originals/3c3e46dd8a25b17d6287d2b62eca3454219a7092fd77c4b4c024e693c3fabe43.png)
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/818e3c592ec81c72cb858eb1eea792919a81c1df4ffb8c7542d1d6589982b782.png)
+
+```text
+Carlos, [2026.12.12 14:23]
+[ Foto ]
+
+Carlos, [2026.12.12 14:23]
+Por exemplo
+Ao atingir 100 pontos você pode resgatar 1 vez o prêmio número 1 e os pontos não diminuem
+Ao atingir 150 pontos você pode resgatar 1 vez o prêmio número 2 e os pontos não diminuem
+Ao atingir 200 pontos você pode resgatar 1 vez o prêmio número 3 e os pontos não diminuem
+Ao atingir 300 pontos você pode resgatar 1 vez o prêmio número 4 e os pontos não diminuem
+Ao atingir 500 pontos você pode resgatar 1 vez o prêmio número 5 e os pontos não diminuem
+Ao atingir 800 pontos você pode resgatar 1 vez o prêmio número 6 e os pontos não diminuem
+Ao atingir 1000 pontos você pode resgatar 1 vez o prêmio número 7 e os pontos não diminuem
+Ao atingir 1200 pontos você pode resgatar 1 vez o prêmio número 8 e os pontos não diminuem
+
+Carlos, [2026.12.12 14:24]
+Os parceiros podem guardar o conteúdo da imagem, pois vai ajudar-vos a trocar pontos por prendas melhores e de que mais gostem.
+
+Julinha Mata, [2026.12.12 14:24]
+Na minha opinião, estes pontos são mais como um benefício para nós, parceiros, que nos permite obter mais vantagens no TIMI.
+
+vanderley, [2026.12.12 14:25]
+Alexey pode me responder no privado
+
+Maia, [2026.12.12 14:25]
+Que bom, eu gosto disto. 👏👏👏👏👏👏👏👏
+
+Kamila, [2026.12.12 14:27]
+Bom dia
+
+Julinha Mata, [2026.12.12 14:27]
+Olhem para o ponto 7, parceiros: ajudar a equipa a fechar uma parceria com uma nova loja ainda dá mais 3 pontos.
+
+HCosta, [2026.12.12 14:28]
+Deve ser só para alguns, tal como o valor do resgate
+
+Bia, [2026.12.12 14:29]
+[ Foto ]
+
+Bia, [2026.12.12 14:29]
+[ Foto ]
+
+Bia, [2026.12.12 14:30]
+[ Vídeo ]
+
+Bia, [2026.12.12 14:30]
+Estes parceiros TIMI são todos excelentes e usaram os seus pontos para trocar pelas prendas de que gostavam.
+
+Tomás, [2026.12.12 14:33]
+Isso é excelente! Se conseguires mesmo fechar o acordo, não é só ganhar 3 pontos, a empresa certamente também dará uma recompensa extra.
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+Maia, [2026.12.12 14:41]
+Faz todo o sentido. Quando vi pela primeira vez "abaixo de 30 pontos a empresa rescinde o contrato diretamente", pensei que fosse só para assustar, mas agora que vocês explicaram, percebo que a empresa está apenas a filtrar os parceiros que realmente querem trabalhar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c3e46dd8a25b17d6287d2b62eca3454219a7092fd77c4b4c024e693c3fabe43.png)
+[Contexto 2](../../assets/originals/9e97a562ea30cb1b595f5110262868b00cd69d2c9e97d0f1ac1a2151b10e3986.png)
+[Contexto 3](../../assets/originals/e1dc637ccebc697adaef46ebd2b395a48dea8e54053d95d43b62ab8c61b4675b.png)
+[Contexto 4](../../assets/originals/485b66a8fefe812edbc359eeeaf4e91dae1b1f639a830379a238c3bfd76f0a4d.png)
+[Contexto 5](../../assets/originals/a90c4f794712e23b66234d2a17f2cb60d7913e1e6ffa4d551d43b48eae8eb45e.png)
+[Contexto 6](../../assets/originals/a6f6b69fa812af8a89798c662836d2962ec46d18eabd1e95d9913a81749cc84d.png)
+[Contexto 7](../../assets/originals/95704909810027ee6ba5b2c66e0a02c6e6245eb95c578cdf2e273fe37c058158.png)
+[Contexto 8](../../assets/originals/818e3c592ec81c72cb858eb1eea792919a81c1df4ffb8c7542d1d6589982b782.png)
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/ff25b2859b711c2069bd441967044de35b1cc0781af69a713eba82081fc5840e.png)
+
+```text
+vanderley, [2026.12.12 14:20]
+Me responde no privado
+
+Adelaide, [2026.12.12 14:21]
+[ Foto ]
+
+Adelaide, [2026.12.12 14:21]
+[ Foto ]
+
+Micaela Meireles, [2026.12.12 14:21]
+@vanderley entra em contacto em privado
+
+Adelaide, [2026.12.12 14:21]
+[ Vídeo ]
+
+Adelaide, [2026.12.12 14:22]
+Este parceiro excelente usou os pontos para trocar por prendas de que gostava.
+
+Carlos, [2026.12.12 14:23]
+[ Foto ]
+
+Carlos, [2026.12.12 14:23]
+Por exemplo
+Ao atingir 100 pontos você pode resgatar 1 vez o prêmio número 1 e os pontos não diminuem
+Ao atingir 150 pontos você pode resgatar 1 vez o prêmio número 2 e os pontos não diminuem
+Ao atingir 200 pontos você pode resgatar 1 vez o prêmio número 3 e os pontos não diminuem
+Ao atingir 300 pontos você pode resgatar 1 vez o prêmio número 4 e os pontos não diminuem
+Ao atingir 500 pontos você pode resgatar 1 vez o prêmio número 5 e os pontos não diminuem
+Ao atingir 800 pontos você pode resgatar 1 vez o prêmio número 6 e os pontos não diminuem
+Ao atingir 1000 pontos você pode resgatar 1 vez o prêmio número 7 e os pontos não diminuem
+Ao atingir 1200 pontos você pode resgatar 1 vez o prêmio número 8 e os pontos não diminuem
+
+Carlos, [2026.12.12 14:24]
+Os parceiros podem guardar o conteúdo da imagem, pois vai ajudar-vos a trocar pontos por prendas melhores e de que mais gostem.
+
+Julinha Mata, [2026.12.12 14:24]
+Na minha opinião, estes pontos são mais como um benefício para nós, parceiros, que nos permite obter mais vantagens no TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/818e3c592ec81c72cb858eb1eea792919a81c1df4ffb8c7542d1d6589982b782.png)
+[Contexto 2](../../assets/originals/e3dd4ae4f50638941ba09a61b9aac3f84c10c8532532e63af9e96f68eef1bc78.png)
+[Contexto 3](../../assets/originals/5698974adc7348d1e853da8107db4f1969f898779ae3f5a5938a0c615fb80348.png)
+[Contexto 4](../../assets/originals/562de0e9adbab4fc0a4c00e194c6518ea8f02ae370e93ef3e3028d457726a1ad.png)
+[Contexto 5](../../assets/originals/9bd955d2d2967b285cf85c80a1db03971fe8ab72b659c9ca4cc6d20fa1f43f42.png)
+[Contexto 6](../../assets/originals/4285d5a5ed8bd229920359660f7c67dab924494892d7ac7ac1b4863683461475.png)
+[Contexto 7](../../assets/originals/e13afd00b7bc2e23c5e17e5bdd3ed5ae7f2518ab0774f72b0b815173dfa2c5eb.png)
+[Contexto 8](../../assets/originals/ff25b2859b711c2069bd441967044de35b1cc0781af69a713eba82081fc5840e.png)
+
