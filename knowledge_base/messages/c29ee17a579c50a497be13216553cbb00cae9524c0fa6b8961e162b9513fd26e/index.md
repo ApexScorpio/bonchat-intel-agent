@@ -47,3 +47,60 @@ Hoje ajudei com sucesso um membro da equipa a recrutar um parceiro dentro dos 15
 Obrigado ao Alexey por todo o apoio e ajuda! E cumpri o trabalho seguindo o método de acompanhamento e transmissão de conhecimentos! 💪
 ```
 
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/f85c7003de77b5fdd392d1b97bebfbb409bd32ee9c79cd0549e62906bd638c6d.png)
+
+```text
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Ana Carolina, [2026.12.12 23:13]
+[ Arquivo : VID-20261212-WA0076.mp4 ]
+
+Ana Carolina, [2026.12.12 23:13]
+obrigado ao meu gestor James e a Timi por todo apoio 💚🚀
+
+Nuno Ferreira, [2026.12.12 23:14]
+[ Vídeo ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/2d3d52270e0d52ee2c56b259053a9bf07be8f401ff2890383887414a1a46a013.png)
+
+```text
+Fernando, [2026.12.12 22:45]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Ana Carolina, [2026.12.12 23:13]
+[ Arquivo : VID-20261212-WA0076.mp4 ]
+
+Ana Carolina, [2026.12.12 23:13]
+obrigado ao meu gestor James e a Timi por todo apoio 💚🚀
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/2088d05f75d284f8d09d11a54e7a5abe1c0f1a1c5e727634708ce8d37c35a189.png)
+
+```text
+Fernando, [2026.12.12 22:45]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+```
+
