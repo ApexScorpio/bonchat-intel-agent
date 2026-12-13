@@ -205,3 +205,57 @@ Alice, [2026.12.12 22:43]
 [ Foto ]
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/413830e7c8a9303c4690cdc9c3122a526c24f2dd050a76624d80ebd9ed1e8fd3.png)
+
+```text
+vania, [2026.12.12 22:32]
+[ Foto ]
+
+vania, [2026.12.12 22:32]
+mais um equipamento comprado.
+
+silva, [2026.12.12 22:33]
+Boa noite
+
+Gabriel, [2026.12.12 22:37]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3e3cb4362ae92f076ea5c416e06a2c6ab19f2b31d40e74c16a6c3861ed5c7bb2.png)
+
+```text
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+
+Benedita, [2026.12.12 22:19]
+A conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.
+
+vania, [2026.12.12 22:32]
+[ Foto ]
+
+vania, [2026.12.12 22:32]
+mais um equipamento comprado.
+
+silva, [2026.12.12 22:33]
+Boa noite
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c0a78b791d4c5f26bea7856f59741a11b2b5cdfac7446efb318c25f3f4cc8a71.png)
+
+```text
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+
+Benedita, [2026.12.12 22:19]
+A conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.
+
+vania, [2026.12.12 22:32]
+[ Foto ]
+```
+
