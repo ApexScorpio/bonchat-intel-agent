@@ -200,3 +200,157 @@ Rodrigo Carvalho, [2026.12.12 20:29]
 [ Foto ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/4488bb6966de28a80f9e2baddf1b25944361e390ccefe7ba5f262bc613c67226.png)
+
+```text
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+
+Morais.H, [2026.12.12 15:41]
+Mais um levantamento recebido com sucesso 🎉💰
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/b3e1f9b725fad56e821bd23063784a2230d42279540918f6dfad93c6878d0091.png)
+
+```text
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3e9cc5ce77ca40c5f8a0392a588781ea5515f615ff523068120ad30b90c10d14.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/1bf8c11e09c6e23705c1a8a33dac6df9eabde1ddfc1cb8ec39aa24cf7d2ae274.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/d0edbc061b5e17efdb9408caeadc48e98ac72b70fa8c859a66c3788f6fcf70c1.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/d572105e0d77658aa815a31b87b4f1394be7e9a0a4c31f8afde02bd3605660f6.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/a71485453a5cb6fff45d494e19e7195c41e235a48516cd618e368b798f748b3b.png)
+
+```text
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/c49b23ce0aecd193ac074d2de80d154fecc3b79451772a572d48a8a311b108ff.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+
+Theodore, [2026.12.12 12:48]
+Contagem decrescente final! A atividade de experiência T4 de três dias por 100 dólares está quase a terminar — a oportunidade entra na fase final! Peço a todos que aproveitem o tempo que resta, conheçam atempadamente as regras da atividade e façam os vossos preparativos, para não perderem esta oportunidade de experiência!
+
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+```
+
