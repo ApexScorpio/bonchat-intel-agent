@@ -7330,3 +7330,196 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3a5c50688cf418b244c3970d5585ca2156131600c0fdbcbe4888122c6f6c4942.png)
 [Contexto 8](../../assets/originals/a4ac56083026b8df4611bbbff204d2a9c212caaac76faba9f69eba21b39ec796.png)
 
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/3ec9bcc0129ea8a77a781244f16c187e382d9c66cbdf0d2bcff0a23b94f7d3b4.png)
+
+```text
+Loureiro, [2026.12.12 15:17]
+Boa tarde
+
+herrera, [2026.12.12 15:18]
+hola buenas tarde a todos .
+
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+
+TIMI, [2026.12.12 15:18]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+Carlos, [2026.12.12 15:19]
+Eu também já ajudei antecipadamente alguns parceiros da equipa a carregar as contas TIMI MALL. Assim que chegar a hora, começamos a comprar os produtos do TIMI MALL.
+
+Tomás, [2026.12.12 15:20]
+[ Foto ]
+
+Tomás, [2026.12.12 15:20]
+[ Foto ]
+
+Sol, [2026.12.12 15:21]
+[ Foto ]
+
+Tomás, [2026.12.12 15:23]
+Convidei um familiar para experimentar o dispositivo T4 durante 3 dias. Depois disso, ajudei-o a completar a diferença de 1.110 USDT para comprar o mesmo dispositivo T4, tornando-se parceiro TIMI e gerando rendimentos no TIMI. E eu também recebo a recompensa da comissão de convite.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4ac56083026b8df4611bbbff204d2a9c212caaac76faba9f69eba21b39ec796.png)
+[Contexto 2](../../assets/originals/4618338d00dae9e86347b96e0f49b501e10f521544da9805a546bd3351ad15bc.png)
+[Contexto 3](../../assets/originals/e7e2502817e29515c9874ffb1e0d6ebfbbe52e668b7ef4ca80028f62b39ebe0f.png)
+[Contexto 4](../../assets/originals/7aaa4f7543ce5f7565fb0913e8449d951b4ab03f79298d356f5828a146897388.png)
+[Contexto 5](../../assets/originals/8aee6867a444c002bc22e7a62ed21410e7f5c58b328339b0598867a120801974.png)
+[Contexto 6](../../assets/originals/1a227d3ca504e5f272dba39ddf452eb5232e494690b3fbdb379c0ec3c7294477.png)
+[Contexto 7](../../assets/originals/2a65c7c0ca92b000c9aa8386148891c8ae903131d4c2e42e6dd6eed955213bdf.png)
+[Contexto 8](../../assets/originals/3ec9bcc0129ea8a77a781244f16c187e382d9c66cbdf0d2bcff0a23b94f7d3b4.png)
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/c7fceeab300d5aa5c8ca966106adf41ac4487c4e12f034cd4a698b9cc50566b6.png)
+
+```text
+Maia, [2026.12.12 14:48]
+Também estou a preparar-me para convidar o meu bom amigo a juntar-se ao TIMI e tornar-se parceiro TIMI. Já o convidei para experimentar o dispositivo T4 durante 3 dias e a experiência terminou. Falta apenas um passo para ele se tornar parceiro TIMI.
+
+Carlos, [2026.12.12 14:50]
+[ Foto ]
+
+Carlos, [2026.12.12 14:52]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+melo, [2026.12.12 14:55]
+Olá a todos, sou o Ricardo. Acabei de convidar o meu 2° parceiro para se juntar á nossa TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT+10 USDT do Convite.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à grande timi 🙏
+
+Adelaide, [2026.12.12 14:57]
+👍👍👍👍
+
+Brenda, [2026.12.12 15:00]
+boa tarde
+
+Catarina, [2026.12.12 15:08]
+Consegui convidar com sucesso 1 amigo para experimentar o dispositivo T4 durante 3 dias.
+
+Francisca, [2026.12.12 15:09]
+Boa tarde
+
+TIMI, [2026.12.12 15:09]
+[ Foto ]
+
+TIMI, [2026.12.12 15:09]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 9 horas.
+
+carlos bastos, [2026.12.12 15:14]
+Boa noite! Já arrancou a mais recente promoção de produtos por tempo limitado da TIMI MALL, o ciclo do produto é de apenas 15 dias e cada parceiro pode comprar no máximo 3 vezes. Já deste uma vista de olhos nesta campanha?
+
+carlos bastos, [2026.12.12 15:16]
+Mais uma oportunidade que a nossa chefia nós dá .💪🏼
+
+Carlos, [2026.12.12 15:17]
+Agora já não é possível comprar. Às 20h00 já se pode comprar esse produto. Ainda há alguns parceiros na equipa que não conseguiram comprar.
+
+Loureiro, [2026.12.12 15:17]
+Boa tarde
+
+herrera, [2026.12.12 15:18]
+hola buenas tarde a todos .
+
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+
+TIMI, [2026.12.12 15:18]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ec9bcc0129ea8a77a781244f16c187e382d9c66cbdf0d2bcff0a23b94f7d3b4.png)
+[Contexto 2](../../assets/originals/b2f0e5d467d54ce9c011c94c8672bec21937dcaa37769a9f5e5d947fb0a00cb5.png)
+[Contexto 3](../../assets/originals/e3db190cd9733d14d260a2a21c6f10c0bb032d590bb3b8c8b611448153734737.png)
+[Contexto 4](../../assets/originals/f3b236a89f6f64138cbef5ac3e0b9f4d5df8545c1cc514d89734f3977e85fee4.png)
+[Contexto 5](../../assets/originals/1c48e4ac652110d79f1c6cbdd5cf3c98a5417d6e85ccbe265d565d23cf168e1d.png)
+[Contexto 6](../../assets/originals/8f8f8b1dd890a61853e2f496ce4881fe769fa2bd7faff7b6968ed0a424769b34.png)
+[Contexto 7](../../assets/originals/fd0491b8e7117a0a695f0015d66c11e8ca5fc3fbf6fbcf89a9fa81b0d2727270.png)
+[Contexto 8](../../assets/originals/c7fceeab300d5aa5c8ca966106adf41ac4487c4e12f034cd4a698b9cc50566b6.png)
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/0221d525625a870126ed9eb098239ffef9050e19df66fb87a474991febd2607c.png)
+
+```text
+Bia, [2026.12.12 14:30]
+Estes parceiros TIMI são todos excelentes e usaram os seus pontos para trocar pelas prendas de que gostavam.
+
+Tomás, [2026.12.12 14:33]
+Isso é excelente! Se conseguires mesmo fechar o acordo, não é só ganhar 3 pontos, a empresa certamente também dará uma recompensa extra.
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+Maia, [2026.12.12 14:41]
+Faz todo o sentido. Quando vi pela primeira vez "abaixo de 30 pontos a empresa rescinde o contrato diretamente", pensei que fosse só para assustar, mas agora que vocês explicaram, percebo que a empresa está apenas a filtrar os parceiros que realmente querem trabalhar.
+
+Carlos, [2026.12.12 14:44]
+[ Foto ]
+
+Carlos, [2026.12.12 14:44]
+[ Foto ]
+
+Carlos, [2026.12.12 14:45]
+Já ajudei o amigo que concluiu a experiência com o dispositivo T4 a completar a diferença de 1.110 USDT e a adquirir o equipamento com sucesso. Esse amigo é agora oficialmente um parceiro TIMI e já começou a gerar rendimentos.
+
+Rui Couto, [2026.12.12 14:47]
+👏👏👏👏👏👏👏👏
+
+Maia, [2026.12.12 14:48]
+Também estou a preparar-me para convidar o meu bom amigo a juntar-se ao TIMI e tornar-se parceiro TIMI. Já o convidei para experimentar o dispositivo T4 durante 3 dias e a experiência terminou. Falta apenas um passo para ele se tornar parceiro TIMI.
+
+Carlos, [2026.12.12 14:50]
+[ Foto ]
+
+Carlos, [2026.12.12 14:52]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7fceeab300d5aa5c8ca966106adf41ac4487c4e12f034cd4a698b9cc50566b6.png)
+[Contexto 2](../../assets/originals/8fefec9d32e22c2e301609f09284731258f22c7bcf007f98d2dc2ed6f1522f6f.png)
+[Contexto 3](../../assets/originals/a155163bfbbf0748721baca764f9f6f0405889ddab93ea7d20f83a70b31a3416.png)
+[Contexto 4](../../assets/originals/0802f7722a06404ae487c1b059e8468108839b843338e0881e018f646a03d145.png)
+[Contexto 5](../../assets/originals/88a261069c20aedaecbcb394fcb855b3908b5ba2a2e34d3d7aff7b65a6727c38.png)
+[Contexto 6](../../assets/originals/7761e54cfadd4ca40014bd9a4b87dd7d85eb32fc352c62a5f91fb2a899364dbf.png)
+[Contexto 7](../../assets/originals/44d0f3bb8661444ca7e3bf67c5e8fbf78a4ceabc2f20d8721b0cdf51b8e9779a.png)
+[Contexto 8](../../assets/originals/0221d525625a870126ed9eb098239ffef9050e19df66fb87a474991febd2607c.png)
+
