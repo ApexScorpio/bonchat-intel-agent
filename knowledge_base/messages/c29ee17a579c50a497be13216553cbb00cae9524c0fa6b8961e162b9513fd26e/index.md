@@ -1267,3 +1267,25 @@ TIMI, [2026.12.12 16:44]
 [ Foto ]
 ```
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/11b0cb166c3aaeb5cb6e16795b870bcf7eb2e9572765e9e55dbcaff95340d2a2.png)
+
+```text
+TIMI, [2026.12.12 16:20]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+```
+
