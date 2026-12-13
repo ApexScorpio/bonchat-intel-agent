@@ -902,3 +902,71 @@ Endereço no Google: https://maps.app.goo.gl/FmV147suUGrQoaDR6
 Região: Brasil
 ```
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d48c2a047da744e852828943478c4c5c6d0d9949b74a476a5315d76579eca1cb.png)
+
+```text
+TIMI Administrator, [2026.12.12 11:19]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+TIMI, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:20]
+Milena Mendes, manicure e pedicure
+
+Nome: Milena Mendes, manicure e pedicure/TIMI1054
+
+Endereço no Google: https://maps.app.goo.gl/ruouBWhw6ndJdgMAA
+
+Região: Brasil
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/5a251298240214b67da15885e4fb733fa96dc6c5fbe546d617f5464305f8a067.png)
+
+```text
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+TIMI Administrator, [2026.12.12 11:19]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+TIMI, [2026.12.12 11:20]
+[ Vídeo ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/1535d2fb7d293c56bfd2f018a23a5e18670f18b49fab053870a175b9cf349e46.png)
+
+```text
+TIMI, [2026.12.12 10:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+TIMI Administrator, [2026.12.12 11:19]
+[ Vídeo ]
+```
+
