@@ -3084,3 +3084,78 @@ Rhayssa, [2026.12.12 00:31]
 [ Foto ]
 ```
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/15e9d434075312e2e6bc903561ac9ed1ec269983c42c91174b2e238cc8ed8011.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino, [2026.12.12 00:16]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.12 00:26]
+como conseguiu ter tres saques no mesmo dia?
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/0173486e64528159144246670aa06f9b81ba9a544a6c75fd3fa02b7fe32e6481.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+
+Quintino, [2026.12.12 00:16]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/a967f55be4a93dc38e1fa0da3d2cfd75e852e10f45aa01c5a5269aa5b6479df5.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+obrigado Theodore por mais 3 levantamentos feitos com sucesso 💫🙏🏼✨️🤗😍
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/20ebeee470459cd0ccd8e6132a1c6cf56c37fdeca561c9af81ae3aa292795b95.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/29b5867949bd9e4c72a9ee4ea498398fc1cb6a6a664f07f044d8c444e9f17869.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
