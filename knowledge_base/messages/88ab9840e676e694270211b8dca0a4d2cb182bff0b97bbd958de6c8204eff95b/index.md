@@ -6593,3 +6593,295 @@ sim
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/742a67ea19f7f39573c41266941fcb5cee9e7652e2dd5f3c18092719ba7a3418.png)
 
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/5217d68f47ef839d7e999f6cab84e49484dd16795a57aeebb846fffff33e5fee.png)
+
+```text
+Marianne Leal, [2026.12.12 16:02]
+É difícil
+
+Beatriz Teixeira, [2026.12.12 16:02]
+Não
+
+TIMI, [2026.12.12 16:03]
+Na verdade, para melhorar a situação económica, além de organizar bem as despesas, também se pode aprender novas competências e explorar oportunidades de rendimento extra.
+
+TIMI, [2026.12.12 16:03]
+Por exemplo, reservar 30 a 60 minutos por dia para contactar proativamente o gestor, participar nas reuniões de equipa, aprender sobre os produtos e as regras do negócio, e melhorar gradualmente as próprias capacidades de comunicação e de gestão de equipa.
+
+TIMI, [2026.12.12 16:03]
+No desenvolvimento da TIMI, alguns parceiros definem 2500 euros por mês como o seu objetivo de rendimento.
+
+TIMI, [2026.12.12 16:03]
+Todos se lembram dos três passos que o diretor-geral vos disse?
+
+Neca, [2026.12.12 16:04]
+sim
+
+Alves, [2026.12.12 16:04]
+sim
+
+Daisy, [2026.12.12 16:04]
+Sim
+
+Sol, [2026.12.12 16:04]
+sim
+
+Iolanda V., [2026.12.12 16:04]
+sim
+
+Quibela, [2026.12.12 16:04]
+Sim
+
+gilliardsoares, [2026.12.12 16:04]
+sim
+
+Dias, [2026.12.12 16:04]
+sim
+
+Dinis, [2026.12.12 16:04]
+sim
+
+marie pierre, [2026.12.12 16:04]
+Oui
+
+Jesus, [2026.12.12 16:04]
+sim
+
+Nadia, [2026.12.12 16:04]
+sim
+
+Infinity, [2026.12.12 16:04]
+sim
+
+Micaela Meireles, [2026.12.12 16:04]
+sim
+
+Ana Silva, [2026.12.12 16:04]
+sim
+
+Lisley Silva, [2026.12.12 16:04]
+Sim
+
+Dangelo, [2026.12.12 16:04]
+sim
+
+mazoni, [2026.12.12 16:04]
+Sim
+
+steve, [2026.12.12 16:04]
+SIM
+
+Fernandes, [2026.12.12 16:04]
+sim
+
+jorgefig, [2026.12.12 16:04]
+sim
+
+Marta, [2026.12.12 16:04]
+Sim
+
+Rafa, [2026.12.12 16:04]
+sim
+
+diogo, [2026.12.12 16:04]
+Agente nível 1
+Timi Mall
+Bicicleta T6
+
+Ediney007, [2026.12.12 16:04]
+sim
+
+Laura, [2026.12.12 16:04]
+sim
+
+RRego, [2026.12.12 16:04]
+sim
+
+Silva, [2026.12.12 16:04]
+sim
+
+Ana Cunha, [2026.12.12 16:04]
+sim
+
+Natali, [2026.12.12 16:04]
+sim
+
+Nisio Fênix, [2026.12.12 16:04]
+Sim
+
+Mateus, [2026.12.12 16:04]
+sim
+
+Jadhy, [2026.12.12 16:04]
+sim
+
+Beatriz Teixeira, [2026.12.12 16:04]
+Sim
+
+Patinhas, [2026.12.12 16:04]
+sim
+
+MarDa, [2026.12.12 16:04]
+sim
+
+Araújo, [2026.12.12 16:04]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/742a67ea19f7f39573c41266941fcb5cee9e7652e2dd5f3c18092719ba7a3418.png)
+[Contexto 2](../../assets/originals/30d196168a224e9f6977a7ba4547ffdde3a3c3eaeb658a86f04f8ade6816619d.png)
+[Contexto 3](../../assets/originals/f0a2e3525b424afa92e6733d9e85df8f1f5cd50e123b3239cb3840e45b59c426.png)
+[Contexto 4](../../assets/originals/f00050d057f6ffc9273e10fe69ec7c4b91d86fc8a522d704c6c31c5cd766a9a7.png)
+[Contexto 5](../../assets/originals/d11deff22e29e8071a2342cf53978401dd6d1fcf34b31a9a384ac636ffe26182.png)
+[Contexto 6](../../assets/originals/ed17e824808e0e2a6a69ea82ded3f117d342aa7dd2dc49585cd7480c5ad42b04.png)
+[Contexto 7](../../assets/originals/099131734ab14b373b60257152aad5e6e49894eee302ed2335461d440d2df277.png)
+[Contexto 8](../../assets/originals/5217d68f47ef839d7e999f6cab84e49484dd16795a57aeebb846fffff33e5fee.png)
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/8cbf43f0bbeac9a94bf0bf006793fbd427c5bf531f4905d7a5e580c2725977e0.png)
+
+```text
+marie pierre, [2026.12.12 16:02]
+Non
+
+mariocosta, [2026.12.12 16:02]
+É difícil
+
+Beatriz, [2026.12.12 16:02]
+Não
+
+Teixeira, [2026.12.12 16:02]
+nao
+
+juh, [2026.12.12 16:02]
+não
+
+Ana Clara, [2026.12.12 16:02]
+não
+
+Iolanda V., [2026.12.12 16:02]
+não é fácil
+
+Bertha Perez Machiz, [2026.12.12 16:02]
+nao
+
+Fernandes, [2026.12.12 16:02]
+Não
+
+timiser, [2026.12.12 16:02]
+nao
+
+Fernandes, [2026.12.12 16:02]
+não
+
+Hernani, [2026.12.12 16:02]
+não
+
+Sónia Leal assistente, [2026.12.12 16:02]
+Não
+
+Ediney007, [2026.12.12 16:02]
+não
+
+Scila, [2026.12.12 16:02]
+Não
+
+ANGELINA GOMEZ, [2026.12.12 16:02]
+Não
+
+Misael Machado, [2026.12.12 16:02]
+Nao
+
+figueira, [2026.12.12 16:02]
+nao
+
+Alex Tavares, [2026.12.12 16:02]
+não
+
+Nadi 88, [2026.12.12 16:02]
+não
+
+Dangelo, [2026.12.12 16:02]
+não é facil
+
+Maria, [2026.12.12 16:02]
+nada
+
+Quibela, [2026.12.12 16:02]
+Não
+
+Dani, [2026.12.12 16:02]
+não é fácil
+
+Ana Cunha, [2026.12.12 16:02]
+E difícil
+
+Alexandre Souza - Brasil, [2026.12.12 16:02]
+não
+
+Sol, [2026.12.12 16:02]
+não
+
+MarDa, [2026.12.12 16:02]
+nao
+
+Gustavo Gomes, [2026.12.12 16:02]
+quero uma renda passiva
+
+OLIM, [2026.12.12 16:02]
+nao
+
+Joyce, [2026.12.12 16:02]
+Não
+
+Jefferson, [2026.12.12 16:02]
+Precisamos nos esforçar para melhorar sempre
+
+Antonio Jimenez, [2026.12.12 16:02]
+ñao
+
+Mungongo, [2026.12.12 16:02]
+Não parece ser
+
+figueira, [2026.12.12 16:02]
+nao é fácil
+
+Marianne Leal, [2026.12.12 16:02]
+É difícil
+
+Beatriz Teixeira, [2026.12.12 16:02]
+Não
+
+TIMI, [2026.12.12 16:03]
+Na verdade, para melhorar a situação económica, além de organizar bem as despesas, também se pode aprender novas competências e explorar oportunidades de rendimento extra.
+
+TIMI, [2026.12.12 16:03]
+Por exemplo, reservar 30 a 60 minutos por dia para contactar proativamente o gestor, participar nas reuniões de equipa, aprender sobre os produtos e as regras do negócio, e melhorar gradualmente as próprias capacidades de comunicação e de gestão de equipa.
+
+TIMI, [2026.12.12 16:03]
+No desenvolvimento da TIMI, alguns parceiros definem 2500 euros por mês como o seu objetivo de rendimento.
+
+TIMI, [2026.12.12 16:03]
+Todos se lembram dos três passos que o diretor-geral vos disse?
+
+Neca, [2026.12.12 16:04]
+sim
+
+Alves, [2026.12.12 16:04]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c4f604779f566c3dd702c89f5e53fc2c724bca31447da4333aba82b3d952b26.png)
+[Contexto 2](../../assets/originals/9a84af499dd8926b9a2b03b1b64321767570f2d5dd6e5407d171ceea7afa4c95.png)
+[Contexto 3](../../assets/originals/3978a34704957b0b7cbb5101a2cbdfbc126ee6673ee0c29ee9f0c33d8e5d40cc.png)
+[Contexto 4](../../assets/originals/a7f031c55ce184768d11a5c1ec5f9ec62d8ea10712000ac404423980b165cec1.png)
+[Contexto 5](../../assets/originals/6516da816b3a14639f4b9bca90a68dcc6434bea0fc6bbecf0571f2236020ebff.png)
+[Contexto 6](../../assets/originals/1e3b01ed26e86b27e8e1da65f2ac073e7824176d9dbf44dec38f435e16af0499.png)
+[Contexto 7](../../assets/originals/bf55c46790d217d316f82e52370db3ae03b1abe7e790f0db42abce48244421fc.png)
+[Contexto 8](../../assets/originals/8cbf43f0bbeac9a94bf0bf006793fbd427c5bf531f4905d7a5e580c2725977e0.png)
+
