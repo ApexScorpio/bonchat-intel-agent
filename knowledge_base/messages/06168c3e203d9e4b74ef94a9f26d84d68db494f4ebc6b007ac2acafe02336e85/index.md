@@ -1101,3 +1101,126 @@ Teresa, [2026.12.12 21:55]
 [ Foto ]
 ```
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/3c2cd85f75522c0da7e308121848284b8faad053af92dbb4ad13ca9f5bfe3df0.png)
+
+```text
+Elton, [2026.12.12 21:47]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.12 21:50]
+A imagem apresenta uma recompensa de 100 USDT para novos parceiros além da experiência com o equipamento T4 e um rendimento diário de 30 USDT Durante os 3 dias o rendimento totaliza 90 USDT
+
+miss, [2026.12.12 21:52]
+Então fazendo as contas 100 USDT mais 90 USDT dá um total de 190 USDT Mas na imagem também aparece o valor de 1200 USDT Qual é a relação entre estes dois valores?
+
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/6d3e03bf9fa99ba841e877906d6cafca5681b7257b712c3dd2d91b4c3496134f.png)
+
+```text
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Elton, [2026.12.12 21:47]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.12 21:50]
+A imagem apresenta uma recompensa de 100 USDT para novos parceiros além da experiência com o equipamento T4 e um rendimento diário de 30 USDT Durante os 3 dias o rendimento totaliza 90 USDT
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/ea9cae018b554f33987ab264e053a3fb45a59bacd056fffb0e960912e85b72e4.png)
+
+```text
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Elton, [2026.12.12 21:47]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/0aa67f04fd333113e5e7fb11ebba408566422af9c88111db2946c24fcb6565f8.png)
+
+```text
+Mariama, [2026.12.12 21:45]
+Boa noite
+
+Guilherme, [2026.12.12 21:46]
+bo noite
+
+miss, [2026.12.12 21:46]
+Tenho curiosidade em saber que recompensas podem receber os novos parceiros ao participar Na imagem diz que cada novo parceiro pode receber até 1200 USDT Como é composto esse valor?
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/7158f6c35e9aa69dbaa28666af399b0fe95b2ab90222196da2578975e15599ff.png)
+
+```text
+Hugo, [2026.12.12 21:43]
+Boa noite
+
+A.D, [2026.12.12 21:44]
+Também vi A atividade destina-se principalmente a permitir que os novos parceiros experimentem o equipamento T4 durante 3 dias mas antes de participar é importante conhecer bem todas as condições
+
+Mariama, [2026.12.12 21:45]
+Boa noite
+
+Guilherme, [2026.12.12 21:46]
+bo noite
+
+miss, [2026.12.12 21:46]
+Tenho curiosidade em saber que recompensas podem receber os novos parceiros ao participar Na imagem diz que cada novo parceiro pode receber até 1200 USDT Como é composto esse valor?
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+```
+
