@@ -2375,3 +2375,90 @@ Adelaide, [2026.12.12 18:56]
 [ Foto ]
 ```
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/90b77eaf5ba4d11ba1557a768b53ad31e3c5f7d2a7ae916a81316cb228c79be0.png)
+
+```text
+Carlos, [2026.12.12 18:43]
+[ Foto ]
+
+Carlos, [2026.12.12 18:43]
+Os novos membros que se juntaram à equipa já têm as contas carregadas e estão prontos para começar a comprar assim que chegar a hora.
+
+TIMI Mall — Administrador, [2026.12.12 18:45]
+[ Vídeo ]
+
+Balde, [2026.12.12 18:53]
+Vai ter código de resgate
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/a1a5c29c3462f6ec61c11d8356378830f1a3b900cfe321818896e422f79ad236.png)
+
+```text
+Sofia, [2026.12.12 18:33]
+[ Foto ]
+
+Sofia, [2026.12.12 18:33]
+A conta TIMI MALL do meu amigo também já foi carregada.
+
+Carlos, [2026.12.12 18:43]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/9f7c58fc3fee6dd7a0eeff47e7f8ea12d9a935a1fa517458b8ddd9de5845f043.png)
+
+```text
+Matilde, [2026.12.12 18:30]
+meu primeiro saque na TIMI MALL foi um sucesso
+
+Sofia, [2026.12.12 18:33]
+[ Foto ]
+
+Sofia, [2026.12.12 18:33]
+A conta TIMI MALL do meu amigo também já foi carregada.
+
+Carlos, [2026.12.12 18:43]
+[ Foto ]
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/85dff419bc4fca3e22e2b477e596c1f3d12f16a7cef36fa252334b5cd405391e.png)
+
+```text
+Matilde, [2026.12.12 18:30]
+[ Foto ]
+
+Matilde, [2026.12.12 18:30]
+meu primeiro saque na TIMI MALL foi um sucesso
+
+Sofia, [2026.12.12 18:33]
+[ Foto ]
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/a546c4fa7d0e766efe07ce36e086a5d2d3b64519add1bd83f2754e4496083531.png)
+
+```text
+Daniel, [2026.12.12 18:21]
+[ Foto ]
+
+Daniel, [2026.12.12 18:22]
+Está tudo pronto. As compras de produtos no TIMI MALL começam às 20h00.
+
+Matilde, [2026.12.12 18:30]
+[ Foto ]
+
+Matilde, [2026.12.12 18:30]
+meu primeiro saque na TIMI MALL foi um sucesso
+
+Sofia, [2026.12.12 18:33]
+[ Foto ]
+```
+
