@@ -640,3 +640,78 @@ Ludovino, [2026.12.12 12:12]
 [ Foto ]
 ```
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/2f2bed7db4ea927d4809a6d377fa461aa54f5208d39600b8ab5be06d53d3c5f3.png)
+
+```text
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/1ec09ffd04b9cd7a5d15280ac927630ab8f38663beda9a8e96a965e5e28a2121.png)
+
+```text
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/e2fc954eff50b2cc9c000eaf3e4d2f4d0c360c1cbdb690a4d3e6ac2255b55f3e.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+```
+
