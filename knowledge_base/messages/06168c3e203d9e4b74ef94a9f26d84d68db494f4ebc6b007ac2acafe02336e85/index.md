@@ -3375,3 +3375,105 @@ TIMI, [2026.12.12 19:13]
 🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
 ```
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/e27364a6fbbf9ca6a52ae88d970083c2ce6ffce7ca74c31fddbab59f0f7c4181.png)
+
+```text
+Elaine, [2026.12.12 19:02]
+Alexey, veja minha MSG no privado para finalizar a compra, por favor
+
+A.D, [2026.12.12 19:06]
+Exatamente é isso mesmo
+
+María, [2026.12.12 19:08]
+Aguarda com paciência
+
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+TIMI, [2026.12.12 19:13]
+[ Vídeo ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/27a6aebc1801db551f86bd7cb5ac1529e5aa60b8c1c47ef9f7945be17bc7ba42.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+Graciano, [2026.12.12 19:02]
+É só aguardar o gestor Alexey vai responder a sua mensagem, ele responde a todos nós pode demorar um pouco por causa do trabalho diariamente e ajudar a equipa, também muitas mensagem a responder, Acredito que em breve vai te enviar mensagem!
+
+Elaine, [2026.12.12 19:02]
+Alexey, veja minha MSG no privado para finalizar a compra, por favor
+
+A.D, [2026.12.12 19:06]
+Exatamente é isso mesmo
+
+María, [2026.12.12 19:08]
+Aguarda com paciência
+
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/9319c243d4eeb196d935ba15eaeeac109ff9fec63e012851573f25100e47e6dc.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+Graciano, [2026.12.12 19:02]
+É só aguardar o gestor Alexey vai responder a sua mensagem, ele responde a todos nós pode demorar um pouco por causa do trabalho diariamente e ajudar a equipa, também muitas mensagem a responder, Acredito que em breve vai te enviar mensagem!
+
+Elaine, [2026.12.12 19:02]
+Alexey, veja minha MSG no privado para finalizar a compra, por favor
+
+A.D, [2026.12.12 19:06]
+Exatamente é isso mesmo
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/e355f2dee0c90f2865e03fc1588c60697e3b98ce42ab95e6c2baaec23e131bb4.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+Graciano, [2026.12.12 19:02]
+É só aguardar o gestor Alexey vai responder a sua mensagem, ele responde a todos nós pode demorar um pouco por causa do trabalho diariamente e ajudar a equipa, também muitas mensagem a responder, Acredito que em breve vai te enviar mensagem!
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/f5f35560f10cfe399da950e0f2dd24377554da554b5704305af973f6ed289923.png)
+
+```text
+Anne, [2026.12.12 18:56]
+Alexey enviei mensagem privada
+
+Dolores, [2026.12.12 18:58]
+Tem paciência para esperar Acredito que o gestor vai responder à tua mensagem em breve
+
+João Victor, [2026.12.12 18:59]
+boa tarde a todos
+
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+```
+
