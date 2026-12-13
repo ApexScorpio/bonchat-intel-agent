@@ -1,0 +1,55 @@
+{
+  "raw_text": "svitlana, [2026.12.12 11:36]\r\n[ Foto ]\r\n\r\nMaria, [2026.12.12 11:38]\r\n[ Foto ]\r\n\r\nPaulo formiga, [2026.12.12 11:40]\r\nisto tem aplicaçao para o telemovel",
+  "raw_sha256": "4a83953a4f67d4b7da66fa74bf86913823143393ebc8a6f6f1ff346faed1753d",
+  "native_headers": [
+    {
+      "author": "svitlana",
+      "date": "2026-12-12",
+      "time": "11:36",
+      "offset": 0
+    },
+    {
+      "author": "Maria",
+      "date": "2026-12-12",
+      "time": "11:38",
+      "offset": 42
+    },
+    {
+      "author": "Paulo formiga",
+      "date": "2026-12-12",
+      "time": "11:40",
+      "offset": 81
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    615,
+    360
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:23:37.163659",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.3903431999497116,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "6a4047bf07982e0a6bc58a895496cb88650a91ac79194d001e1aab06e9b3841a",
+    "after_sha256": "6a4047bf07982e0a6bc58a895496cb88650a91ac79194d001e1aab06e9b3841a"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "913b41dc07fcc4e2982f85baeddbb4c397e1a7601970dd69cd64275e4d19ab53",
+  "block_id": "2e4834e1cf497b3bb28867deb50bac4fb926a5b0decec0fb3b420eb28aeb1dff",
+  "original_sha256": "20da14be716ca3a0942bcb1d0cca700351b243a830563020ed77c21d45931069",
+  "context_image": "knowledge_base/assets/originals/20da14be716ca3a0942bcb1d0cca700351b243a830563020ed77c21d45931069.png",
+  "context_image_kind": "conversation_screenshot"
+}

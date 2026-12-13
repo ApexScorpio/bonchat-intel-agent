@@ -5534,3 +5534,78 @@ Ana, [2026.12.12 11:44]
 Já preparei fundos suficientes; hoje quero comprar os produtos com benefícios três vezes.
 ```
 
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/c64964485b05e11b5a5abe9eba292272cc1070f77bd379607df04e6f4cbcd5ef.png)
+
+```text
+Maria, [2026.12.12 11:38]
+[ Foto ]
+
+Paulo formiga, [2026.12.12 11:40]
+isto tem aplicaçao para o telemovel
+
+Lopez, [2026.12.12 11:42]
+Sim tem
+
+Ana, [2026.12.12 11:44]
+[ Foto ]
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/20da14be716ca3a0942bcb1d0cca700351b243a830563020ed77c21d45931069.png)
+
+```text
+svitlana, [2026.12.12 11:36]
+[ Foto ]
+
+Maria, [2026.12.12 11:38]
+[ Foto ]
+
+Paulo formiga, [2026.12.12 11:40]
+isto tem aplicaçao para o telemovel
+```
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/0e2204433c726c15e21941ca61c13085c74ad3bce362d9e8d13abb0130eec5cb.png)
+
+```text
+Francisca, [2026.12.12 11:34]
+[ Foto ]
+
+svitlana, [2026.12.12 11:36]
+[ Foto ]
+
+Maria, [2026.12.12 11:38]
+[ Foto ]
+```
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/3ba03f7d71a04339dfb873a15ba04bde40b404aece22a954a2bc6e2318014ae7.png)
+
+```text
+Francisca, [2026.12.12 11:34]
+[ Foto ]
+
+svitlana, [2026.12.12 11:36]
+[ Foto ]
+```
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/a511d9f2f901dfe3738fbda8e37ef15d1a943ba3f99828669b4a13fa166091ff.png)
+
+```text
+Ana Luzio, [2026.12.12 11:31]
+[ Foto ]
+
+Ana Luzio, [2026.12.12 11:32]
+Consegui comprar com a ajuda financeira do meu upline Tomás Casal. Obrigado Tomás, obrigado Theodore e obrigado TIMI
+
+Francisca, [2026.12.12 11:34]
+[ Foto ]
+```
+
