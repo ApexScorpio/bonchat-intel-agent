@@ -191,3 +191,49 @@ Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
 Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e0fe1d0ec18a50450fa688e3d14daf09a9ec5a948c4b7fca5b07b955d7566180.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.12 23:06]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/e2d029385537aa75e5be899dcc2e02fa8a3490ab94349c87e587aeb3d6917df9.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+🎉 🎉 🎉 Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à TIMI?
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
