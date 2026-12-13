@@ -12381,3 +12381,101 @@ TIMI Mall — Administrador, [2026.12.12 12:40]
 [ Foto ]
 ```
 
+## Bloco 470
+
+[Imagem de contexto](../../assets/originals/27ade46d1a7fb90a41325530339577351a0fe7ace5600521e30c3344de83364c.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 471
+
+[Imagem de contexto](../../assets/originals/bf1019217778bdf2245f778987d236283c49010f36775c1d66fd89105f766631.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 472
+
+[Imagem de contexto](../../assets/originals/0fea89f25d9a24765a76685cf288aa88964001e8793c93c1ea34b16b4a513605.png)
+
+```text
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Josephine Finney, [2026.12.12 12:34]
+Porque é que não consigo fazer a compra?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+```
+
+## Bloco 473
+
+[Imagem de contexto](../../assets/originals/081b99de8dae426b6e67db2519cb52242e30490eba04f7472e34d5bbd265d25d.png)
+
+```text
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Josephine Finney, [2026.12.12 12:34]
+Porque é que não consigo fazer a compra?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 474
+
+[Imagem de contexto](../../assets/originals/7cd0049216049d2bc9a5c3563a79cdd8780bbc767e9739d082be87b08f605173.png)
+
+```text
+TIMI, [2026.12.12 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:31]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Josephine Finney, [2026.12.12 12:34]
+Porque é que não consigo fazer a compra?
+```
+
