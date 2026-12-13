@@ -1360,3 +1360,62 @@ TIMI, [2026.12.12 10:35]
 👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
 ```
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/0c20d0d2f039e94f696deaee9abbb3e6322c1203bd4efefb0a6a4e0b5dacdfa0.png)
+
+```text
+TIMI, [2026.12.12 10:15]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+TIMI, [2026.12.12 10:19]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:19]
+📌📌📌A excelente agente Bruna, do Brasil, partilha contigo o processo de cada levantamento de fundos da TIMI.
+
+TIMI, [2026.12.12 10:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/a7b2a169568c2337aaed309bde6f62ca231b17266265c8e30ac09181ebc7389a.png)
+
+```text
+TIMI, [2026.12.12 10:14]
+[ Foto ]
+
+TIMI, [2026.12.12 10:15]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+TIMI, [2026.12.12 10:19]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:19]
+📌📌📌A excelente agente Bruna, do Brasil, partilha contigo o processo de cada levantamento de fundos da TIMI.
+
+TIMI, [2026.12.12 10:25]
+[ Vídeo ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/092b7727225f69e7a86821e352c0341f35bf9df757a0e7476149881c763c3e77.png)
+
+```text
+TIMI, [2026.12.11 22:54]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+TIMI, [2026.12.12 10:14]
+[ Foto ]
+
+TIMI, [2026.12.12 10:15]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+```
+
