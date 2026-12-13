@@ -1935,3 +1935,126 @@ Ligia, [2026.12.12 21:31]
 o meu objectivo  é subir para T4
 ```
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/64508bf51839692509b97b20184117d24289a8b2e38d9ff39115bfc174d5c33f.png)
+
+```text
+Silvia Marjineanu, [2026.12.12 21:30]
+o meu para subir para T5
+
+Ion Ursu, [2026.12.12 21:30]
+ajente  6
+
+Ediney007, [2026.12.12 21:31]
+espera que vai sair
+
+Aliona, [2026.12.12 21:31]
+O meu objetivo conseguir subir pára T5
+
+Ana Silva, [2026.12.12 21:31]
+agente nível 2 e ter o T5 e depois T6
+
+Dias, [2026.12.12 21:31]
+o meu objetivo é cumprir e subir até T6
+
+Cunha, [2026.12.12 21:31]
+Terminar pagar casa
+
+flavio, [2026.12.12 21:31]
+o meu subir para t5
+
+Eva Horta, [2026.12.12 21:31]
+ajente  agente
+
+Joao Ursu, [2026.12.12 21:31]
+T. 7
+
+Cido, [2026.12.12 21:31]
+o meu e subir para t 5
+
+Denis Cabral, [2026.12.12 21:31]
+[ Foto ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/13aecd762d2c31e80e0afad0e1eea79aeb97a9202fad376156b045a8d1a5a45b.png)
+
+```text
+Marques, [2026.12.12 21:30]
+o meu  objectivo  é  conseguir  a minha  equipa, para poder avançar mais
+
+Jorgedias, [2026.12.12 21:30]
+o meu objetivo é lançar a minha empresa e com a ajuda da Timi, e do meu trabalho árduo, comprar a minha casa
+
+Lena Reis, [2026.12.12 21:30]
+ser agente junior
+
+Simão, [2026.12.12 21:30]
+e código
+
+Borralho, [2026.12.12 21:30]
+Boa noite
+
+Silvia Marjineanu, [2026.12.12 21:30]
+o meu para subir para T5
+
+Ion Ursu, [2026.12.12 21:30]
+ajente  6
+
+Ediney007, [2026.12.12 21:31]
+espera que vai sair
+
+Aliona, [2026.12.12 21:31]
+O meu objetivo conseguir subir pára T5
+
+Ana Silva, [2026.12.12 21:31]
+agente nível 2 e ter o T5 e depois T6
+
+Dias, [2026.12.12 21:31]
+o meu objetivo é cumprir e subir até T6
+
+Cunha, [2026.12.12 21:31]
+Terminar pagar casa
+
+flavio, [2026.12.12 21:31]
+o meu subir para t5
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/1dc2fe092a64672989c06cc31463819abf65fb5b59145a0f2af5f47369c0be51.png)
+
+```text
+mimi, [2026.12.12 21:30]
+Awwww🥰🤗🍀
+
+Cido, [2026.12.12 21:30]
+kkkk
+
+Irailde, [2026.12.12 21:30]
+O meu objetivo é subir para agente nivel 2 e passar para a T6
+
+Marcia, [2026.12.12 21:30]
+😭😭
+
+Marques, [2026.12.12 21:30]
+o meu  objectivo  é  conseguir  a minha  equipa, para poder avançar mais
+
+Jorgedias, [2026.12.12 21:30]
+o meu objetivo é lançar a minha empresa e com a ajuda da Timi, e do meu trabalho árduo, comprar a minha casa
+
+Lena Reis, [2026.12.12 21:30]
+ser agente junior
+
+Simão, [2026.12.12 21:30]
+e código
+
+Borralho, [2026.12.12 21:30]
+Boa noite
+
+Silvia Marjineanu, [2026.12.12 21:30]
+o meu para subir para T5
+```
+
