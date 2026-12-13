@@ -1,0 +1,61 @@
+{
+  "raw_text": "Euclides, [2026.12.12 12:40]\r\n[ Foto ]\r\n\r\nMadalena, [2026.12.12 12:42]\r\nFoi um erro meu, porque ainda estava a trabalhar. Esta noite tenho mesmo de esperar com antecedência.\r\n\r\nAline, [2026.12.12 12:42]\r\n[ Vídeo ]\r\n\r\nMicaela, [2026.12.12 12:45]\r\n[ Foto ]",
+  "raw_sha256": "9690f3ffe29e981e75d1163074a77d2beea344704b311d56efcf2d1add743124",
+  "native_headers": [
+    {
+      "author": "Euclides",
+      "date": "2026-12-12",
+      "time": "12:40",
+      "offset": 0
+    },
+    {
+      "author": "Madalena",
+      "date": "2026-12-12",
+      "time": "12:42",
+      "offset": 42
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:42",
+      "offset": 177
+    },
+    {
+      "author": "Micaela",
+      "date": "2026-12-12",
+      "time": "12:45",
+      "offset": 217
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    711,
+    333
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:04:54.942616",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.890338799916208,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "cff809e89d6502735ed17e370636535b37ae470393ea2bf17dea73039326dab1",
+    "after_sha256": "cff809e89d6502735ed17e370636535b37ae470393ea2bf17dea73039326dab1"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "47e6a557560c88ba7f431b1393b20dc244467a3469a93fc65ab5cc9fbbc9d008",
+  "block_id": "4eb20b00cb286ce72693d71e570b40c6304d5271303091e3354e2ff6401355bb",
+  "original_sha256": "e178e6a0f70120c4d0a2681c18305fc5524ca8c033b600d1e7cacf981837af2f",
+  "context_image": "knowledge_base/assets/originals/e178e6a0f70120c4d0a2681c18305fc5524ca8c033b600d1e7cacf981837af2f.png",
+  "context_image_kind": "conversation_screenshot"
+}

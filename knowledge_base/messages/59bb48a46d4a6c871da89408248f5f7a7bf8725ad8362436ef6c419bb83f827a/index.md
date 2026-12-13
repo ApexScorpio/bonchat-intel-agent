@@ -4004,3 +4004,99 @@ Elias, [2026.12.12 13:11]
 [ Foto ]
 ```
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/bf34cf7439ddcdfa8e2fcb6687f4366e580a3bd22dc5ba6e9a38bfae3a015019.png)
+
+```text
+Micaela, [2026.12.12 12:45]
+[ Foto ]
+
+Esteves, [2026.12.12 12:56]
+já não existe a promoção de boas vindas
+
+Rui Carapinha, [2026.12.12 12:58]
+boas, hoje já esgotou?
+
+Delfim, [2026.12.12 12:59]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+```
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/024e01710ee1e5eaf93fffd390012818c06e9d587bc30d7a42631ad4bd1bad52.png)
+
+```text
+Aline, [2026.12.12 12:42]
+[ Vídeo ]
+
+Micaela, [2026.12.12 12:45]
+[ Foto ]
+
+Esteves, [2026.12.12 12:56]
+já não existe a promoção de boas vindas
+
+Rui Carapinha, [2026.12.12 12:58]
+boas, hoje já esgotou?
+```
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/e178e6a0f70120c4d0a2681c18305fc5524ca8c033b600d1e7cacf981837af2f.png)
+
+```text
+Euclides, [2026.12.12 12:40]
+[ Foto ]
+
+Madalena, [2026.12.12 12:42]
+Foi um erro meu, porque ainda estava a trabalhar. Esta noite tenho mesmo de esperar com antecedência.
+
+Aline, [2026.12.12 12:42]
+[ Vídeo ]
+
+Micaela, [2026.12.12 12:45]
+[ Foto ]
+```
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/ba2d0954eac291c78477f20700655c4036fb6c99c5cbf21a30c76c1929fe6664.png)
+
+```text
+Euclides, [2026.12.12 12:40]
+[ Foto ]
+
+Madalena, [2026.12.12 12:42]
+Foi um erro meu, porque ainda estava a trabalhar. Esta noite tenho mesmo de esperar com antecedência.
+
+Aline, [2026.12.12 12:42]
+[ Vídeo ]
+```
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/63bcbddf9723ca629f210245233747cdaca8592a0ffa8e6e9adae2c1181db6b3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:39]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Euclides, [2026.12.12 12:40]
+[ Foto ]
+```
+
