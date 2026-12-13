@@ -1297,3 +1297,61 @@ Lillian, [2026.12.12 20:14]
 [ Foto ]
 ```
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/39143d84d23ff004b39a9b4b80685c7e96e70ced81d3148e7785f02b9f564295.png)
+
+```text
+José, [2026.12.12 20:14]
+[ Foto ]
+
+Lillian, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/4e84a07c3a1f7229d9ec931f1bdbb0e0a5c613f8c8cd70b77d578b9c91d701a8.png)
+
+```text
+Amélia, [2026.12.12 20:13]
+[ Foto ]
+
+José, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/c497cc067d58f9e2609608861581bdc39f820bab9ea5929d6ff51f48b615cd8f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:11]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 59%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Amélia, [2026.12.12 20:13]
+[ Foto ]
+
+José, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/8f44556e19594373f72815646173eaca36a9b3ce558db5f506b7375a36aa0be4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 20:11]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 59%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Amélia, [2026.12.12 20:13]
+[ Foto ]
+```
+
