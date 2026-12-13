@@ -2258,3 +2258,120 @@ Bruno, [2026.12.12 19:07]
 [ Foto ]
 ```
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/ce130cd7cd243e83a07e485b98da994a2ab59a01049c865345c234ef28d4aa5b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 18:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Bia, [2026.12.12 19:02]
+[ Foto ]
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/0a9f60817c6577f9327b6425ce368234d9ef3ceb424341c110f2526f2b11122e.png)
+
+```text
+Monica ld, [2026.12.12 18:58]
+Muito obrigado 🙏 ela já falou comigo
+
+Monica ld, [2026.12.12 18:58]
+🤣🤣
+
+TIMI Mall — Administrador, [2026.12.12 18:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Bia, [2026.12.12 19:02]
+[ Foto ]
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/926be3cbbc98aff7352d12e85cfa3b304564f6a83aa183dd7b4882cfe7c32d3c.png)
+
+```text
+Adelaide, [2026.12.12 18:56]
+[ Foto ]
+
+Monica ld, [2026.12.12 18:58]
+Muito obrigado 🙏 ela já falou comigo
+
+Monica ld, [2026.12.12 18:58]
+🤣🤣
+
+TIMI Mall — Administrador, [2026.12.12 18:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/98f6d2e0f5e613b0e5dd9651605b76aaa2f6d531b5329cf1eb6ce817327f9413.png)
+
+```text
+Balde, [2026.12.12 18:53]
+Vai ter código de resgate
+
+santos, [2026.12.12 18:54]
+não consigo tirar captura de ecra
+
+Adelaide, [2026.12.12 18:56]
+[ Foto ]
+
+Monica ld, [2026.12.12 18:58]
+Muito obrigado 🙏 ela já falou comigo
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/957dd747eedcd5cc695d4aa682c0ee76124d2b7b53797d87bf5d09bd5e96fcb7.png)
+
+```text
+Carlos, [2026.12.12 18:43]
+[ Foto ]
+
+Carlos, [2026.12.12 18:43]
+Os novos membros que se juntaram à equipa já têm as contas carregadas e estão prontos para começar a comprar assim que chegar a hora.
+
+TIMI Mall — Administrador, [2026.12.12 18:45]
+[ Vídeo ]
+
+Balde, [2026.12.12 18:53]
+Vai ter código de resgate
+
+santos, [2026.12.12 18:54]
+não consigo tirar captura de ecra
+
+Adelaide, [2026.12.12 18:56]
+[ Foto ]
+```
+
