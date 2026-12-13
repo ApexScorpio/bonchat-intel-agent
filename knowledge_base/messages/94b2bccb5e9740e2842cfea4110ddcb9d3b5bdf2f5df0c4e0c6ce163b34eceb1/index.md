@@ -3068,3 +3068,147 @@ Theodore, [2026.12.12 21:23]
 Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
 ```
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/5289910d1c5928e5cba28ba4fe299619c710a48b9d65a109951b8267e1d99e26.png)
+
+```text
+Dias, [2026.12.12 21:20]
+poder crescer e desenvolver mais
+
+seven, [2026.12.12 21:21]
+primeiro tenho que formar a minha equipa
+
+isaias, [2026.12.12 21:21]
+🏡🏠
+
+Carlos Sampaio, [2026.12.12 21:21]
+Formar uma equipe bem estruturada
+
+Jacyra Sebastião, [2026.12.12 21:21]
+Meu Deujuuuuu
+
+Nuno Soares, [2026.12.12 21:21]
+boa noite
+
+Dias, [2026.12.12 21:21]
+kkkk
+
+Theodore, [2026.12.12 21:21]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:21]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:22]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/8288134ecd07451e0dc9d7e289459ef0467d57b2fc9116198eb6387d94ec1752.png)
+
+```text
+Marlon Domingues, [2026.12.12 21:20]
+passar a ser um agente
+
+Dias, [2026.12.12 21:20]
+poder conhecer mais
+
+maria quintinhas, [2026.12.12 21:20]
+tenho a casa so falta faser obras de raiz
+
+Angela Sousa, [2026.12.12 21:20]
+Eu tamb quero condições pra formar minha equipe só tenho 1
+
+FabioPires, [2026.12.12 21:20]
+Boa noite
+
+Dias, [2026.12.12 21:20]
+poder crescer e desenvolver mais
+
+seven, [2026.12.12 21:21]
+primeiro tenho que formar a minha equipa
+
+isaias, [2026.12.12 21:21]
+🏡🏠
+
+Carlos Sampaio, [2026.12.12 21:21]
+Formar uma equipe bem estruturada
+
+Jacyra Sebastião, [2026.12.12 21:21]
+Meu Deujuuuuu
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/ec5cebbb3c2ec4df458386751bc34b338e72b9f99aff3c3efe148c28351e3393.png)
+
+```text
+Arsénia Brandão, [2026.12.12 21:20]
+formar a minha equipa ter um rendimento estável
+
+Bruno Ferreira, [2026.12.12 21:20]
+ola presente ao conaegui agora
+
+Aliona, [2026.12.12 21:20]
+Boa noite pessoal e Theodore
+
+Rosamila, [2026.12.12 21:20]
+👏💪
+
+Salomé, [2026.12.12 21:20]
+🩷
+
+Marlon Domingues, [2026.12.12 21:20]
+passar a ser um agente
+
+Dias, [2026.12.12 21:20]
+poder conhecer mais
+
+maria quintinhas, [2026.12.12 21:20]
+tenho a casa so falta faser obras de raiz
+
+Angela Sousa, [2026.12.12 21:20]
+Eu tamb quero condições pra formar minha equipe só tenho 1
+
+FabioPires, [2026.12.12 21:20]
+Boa noite
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/5909d5ae0e80a4c6905c6e1294d0d3c2ab4b28e0875fa22fdcdce43dae10a4db.png)
+
+```text
+Suely Domingues, [2026.12.12 21:19]
+Meu objetivo no momento é formar minha equipe,pois só tenho 1 membro preciso de mais 4 membros, depois um telemóvel
+
+Marques, [2026.12.12 21:19]
+ter saúde, para poder conquistar  o resto  que me faz falta,
+
+Marta Domingos, [2026.12.12 21:19]
+Boas a todos
+
+Isabelly, [2026.12.12 21:20]
+Casa
+
+Liliana, [2026.12.12 21:20]
+Ter um objetivo ainda maior.
+
+Arsénia Brandão, [2026.12.12 21:20]
+formar a minha equipa ter um rendimento estável
+
+Bruno Ferreira, [2026.12.12 21:20]
+ola presente ao conaegui agora
+
+Aliona, [2026.12.12 21:20]
+Boa noite pessoal e Theodore
+
+Rosamila, [2026.12.12 21:20]
+👏💪
+
+Salomé, [2026.12.12 21:20]
+🩷
+```
+
