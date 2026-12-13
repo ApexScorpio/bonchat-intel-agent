@@ -9406,3 +9406,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d38761479abd4c350dcad7cdd6dfac4f663506a7ea71e7b80a20a4582f7e7964.png)
 [Contexto 8](../../assets/originals/ee20414c9b414d410d41e24cf941859381fc2c0e055b2162f1020cb946971d07.png)
 
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/d953773ae6852e3da12bc37b7da41b19879ae2f662d03e74be1cdd5b1e269fac.png)
+
+```text
+barata, [2026.12.12 12:30]
+Bommm diaaa
+
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Luisane santos, [2026.12.12 12:39]
+Bom dia.
+
+TIMI, [2026.12.12 12:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee20414c9b414d410d41e24cf941859381fc2c0e055b2162f1020cb946971d07.png)
+[Contexto 2](../../assets/originals/3607812ba585b7c5c8d8b977813ac122aa88529c92cdcf767cc78917ddd71354.png)
+[Contexto 3](../../assets/originals/56e1208afe2ef3da324b20402116e9317dc779004f7099a2ca612a00c61e3c6b.png)
+[Contexto 4](../../assets/originals/5a1228bb3f315c646afa297b9506099b693a2d41da8e604c8644a458cda8e829.png)
+[Contexto 5](../../assets/originals/59f9254a05395cc501d8af2ee5677a931dc1b7c7b8a8f0271b9e4f3e4b34b9c2.png)
+[Contexto 6](../../assets/originals/9535fd2b8d34180921abf45fa18b0a89de919959d70ca614fea8aec367460f51.png)
+[Contexto 7](../../assets/originals/199d0d59ee4caab3af374aa11f4a42f3c8f9306520a69c58f74afde485564851.png)
+[Contexto 8](../../assets/originals/d953773ae6852e3da12bc37b7da41b19879ae2f662d03e74be1cdd5b1e269fac.png)
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/0ec4a04a2a8b499125903e011decc164df0a7b2e6781ab247c12e3e73d67e45e.png)
+
+```text
+Adelaide, [2026.12.12 12:26]
+[ Foto ]
+
+Tiago, [2026.12.12 12:29]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Emanuel Q, [2026.12.12 12:30]
+Bom dia família TIMI
+
+barata, [2026.12.12 12:30]
+Bommm diaaa
+
+Ricardo Santos, [2026.12.12 12:32]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d953773ae6852e3da12bc37b7da41b19879ae2f662d03e74be1cdd5b1e269fac.png)
+[Contexto 2](../../assets/originals/25437d3294b3feaa71fdb8d033c72fa2271332ed5d7d64c113fa9e1f3c6c7868.png)
+[Contexto 3](../../assets/originals/cdebfdb9ee95937a0487dc1eb11a3a356f16d33bec0a8d19da92ba00f90e7239.png)
+[Contexto 4](../../assets/originals/a2f09e9fc74841385fdd0220fdbd279d5711d6edf70d8641c4d7f9582e6e9113.png)
+[Contexto 5](../../assets/originals/6bb8eaa05c9954f3aa421de6be09386f02edb5eb907f349581803e37c6477640.png)
+[Contexto 6](../../assets/originals/cbe798ffe5df5058452e17e764b796f25eedbbed9b036643ad864780fb0bec9b.png)
+[Contexto 7](../../assets/originals/f5addcab9c676df7046d19a4909a3cc177a3e6b84464a6e53c8e8a01715d4afa.png)
+[Contexto 8](../../assets/originals/0ec4a04a2a8b499125903e011decc164df0a7b2e6781ab247c12e3e73d67e45e.png)
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/57d0d45ecc9b2f84fa6fb801833b3e72edd263fa24cfbc3115cf4651d7680a60.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:17]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 58%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Inês, [2026.12.12 12:22]
+[ Foto ]
+
+lucy, [2026.12.12 12:23]
+Bom fim de semana a todos...
+Hoje vim partilhar com vocês o presente que comprei com os meus pontos
+Atingi os 150 pontos, lembrando que os pontos não significa só a compra de presentes mas sim o nosso compromisso na empresa lembrando que começamos todos com 70 pontos.
+Estou muito feliz com o meu empenho na Empresa
+
+lucy, [2026.12.12 12:23]
+[ Vídeo ]
+
+Ricardo Santos, [2026.12.12 12:25]
+[ Foto ]
+
+Adelaide, [2026.12.12 12:26]
+[ Foto ]
+
+Tiago, [2026.12.12 12:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2cd96278a2b55dd758277a47c29745ca3658f2f8aa0842b3ea42f53d4f7debc3.png)
+[Contexto 2](../../assets/originals/1b807a8eda1aff98907172dc2412ba61dbcf87ce0bbd24acca0fba5f9177686c.png)
+[Contexto 3](../../assets/originals/ab893ae4834e142276a6760b5c04856206217fd9a6bcfc9481bc5c888b21a642.png)
+[Contexto 4](../../assets/originals/a64bb17f856e8230a152d27ff78a11c3cb28690b191a3cca5eacd9ce9f872fd3.png)
+[Contexto 5](../../assets/originals/2e2ef2317b27a6fe55943f19c4fdc2612f7f0802a1606160f99c2351d48ec022.png)
+[Contexto 6](../../assets/originals/ecf489abfeb81022e16a5c913083caef20c28d00dfeb728bc899184247bee091.png)
+[Contexto 7](../../assets/originals/2d481d24785e715dd962e23afc44c34ee7aa89fe5b4b3b324a83e49c1aaab5a8.png)
+[Contexto 8](../../assets/originals/57d0d45ecc9b2f84fa6fb801833b3e72edd263fa24cfbc3115cf4651d7680a60.png)
+
