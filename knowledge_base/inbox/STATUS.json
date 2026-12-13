@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T14:47:20.541086",
+  "at": "2026-12-13T14:53:16.825560",
   "mode": "text_only",
   "shift": "DIA12_LOTES_SEM_CORTE_HORARIO",
   "target_date": "2026-12-12",
@@ -141,10 +141,10 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "erro ValueError",
       "read_complete": false,
-      "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
-      "frames": 498,
+      "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+      "frames": 215,
       "native_blocks": 497,
       "native_error_count": 0,
       "native_text_complete": false,
@@ -171,7 +171,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 122.89
+    "elapsed_seconds": 479.172
   },
   "purpose": null,
   "scope_id": null,
@@ -1286,6 +1286,12 @@
       "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
       "channel": "TIMI-68",
       "frames": 498,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+      "channel": "TIMI-68",
+      "frames": 215,
       "captured_at": "2026-12-13T02:50:32.890874"
     }
   ]
