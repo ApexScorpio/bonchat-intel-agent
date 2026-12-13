@@ -233,3 +233,86 @@ Morais.H, [2026.12.12 15:41]
 [ Foto ]
 ```
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3eebbc5b7fd6afd20614c7e951dbf6cb435dc399e7fc1c8782dd6372ad381cec.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/93db91e6ad8d40a2fc7ddba11e460367bfaf648a2411703355b5133e0a5eb762.png)
+
+```text
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/14fa072a14142bf113d4db18d868049636cfa74f212c85819a08a38f7358280e.png)
+
+```text
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/939346bca7c7c155f0b7a93fa147fbf86e724cb5fdbe1b10bffaa6361e5e4c20.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+
+Theodore, [2026.12.12 12:48]
+Contagem decrescente final! A atividade de experiência T4 de três dias por 100 dólares está quase a terminar — a oportunidade entra na fase final! Peço a todos que aproveitem o tempo que resta, conheçam atempadamente as regras da atividade e façam os vossos preparativos, para não perderem esta oportunidade de experiência!
+
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
