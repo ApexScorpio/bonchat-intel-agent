@@ -1,0 +1,55 @@
+{
+  "raw_text": "Fabinhosp, [2026.12.11 23:36]\r\n[ Foto ]\r\n\r\nFabinhosp, [2026.12.11 23:37]\r\nObrigado TIMImais um depósito recebido 😎\r\n\r\nQuintino, [2026.12.12 00:08]\r\n[ Foto ]",
+  "raw_sha256": "3967d5b39397ec18593e379b9eb6a9f39cb77d831bc1ae92e61b48323dc0eae6",
+  "native_headers": [
+    {
+      "author": "Fabinhosp",
+      "date": "2026-12-11",
+      "time": "23:36",
+      "offset": 0
+    },
+    {
+      "author": "Fabinhosp",
+      "date": "2026-12-11",
+      "time": "23:37",
+      "offset": 43
+    },
+    {
+      "author": "Quintino",
+      "date": "2026-12-12",
+      "time": "00:08",
+      "offset": 118
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    661,
+    349
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:55:07.907492",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.076109200017527,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "7bca9cf7871c7849a1f5f4769e71c16d1a3d7216825302b28d96493784d09ec4",
+    "after_sha256": "7bca9cf7871c7849a1f5f4769e71c16d1a3d7216825302b28d96493784d09ec4"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "d4b42eba632b99c8e32d7139cf4596d338100f7d8b681baa69b669f19f6ddcae",
+  "block_id": "72a476f7607df2d0fbf685edac360dc7c226e1f5f4681b6ea7f1aa5509aff974",
+  "original_sha256": "ce34545e5e1d20b16dc87e3dd5f369a92dd93674bff14d0f404be469f837def9",
+  "context_image": "knowledge_base/assets/originals/ce34545e5e1d20b16dc87e3dd5f369a92dd93674bff14d0f404be469f837def9.png",
+  "context_image_kind": "conversation_screenshot"
+}
