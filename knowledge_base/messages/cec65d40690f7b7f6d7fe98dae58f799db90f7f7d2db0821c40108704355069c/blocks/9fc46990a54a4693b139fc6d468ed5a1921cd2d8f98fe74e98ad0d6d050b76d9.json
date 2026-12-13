@@ -1,0 +1,80 @@
+{
+  "raw_text": "Cido, [2026.12.12 21:31]\r\no meu e subir para t 5\r\n\r\nDenis Cabral, [2026.12.12 21:31]\r\n[ Foto ]\r\n\r\nLigia, [2026.12.12 21:31]\r\no meu objectivo  é subir para T4\r\n\r\nLenaMoreira, [2026.12.12 21:31]\r\no meu objectivo é aprender mais com a timi conseguir meter pessoal e subir para a t4\r\n\r\narmelys, [2026.12.12 21:31]\r\nAgente nível 1 comprar um carro\r\n\r\nAndrei Marjineanu, [2026.12.12 21:31]\r\nT5\r\n\r\nPreciosa Correia, [2026.12.12 21:31]\r\nnão vi nenhum informação que havia código",
+  "raw_sha256": "1aa2353c64b9b49bd50c219b1fca5649883fd5d0492eb5f4f810be8746f975b8",
+  "native_headers": [
+    {
+      "author": "Cido",
+      "date": "2026-12-12",
+      "time": "21:31",
+      "offset": 0
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "21:31",
+      "offset": 52
+    },
+    {
+      "author": "Ligia",
+      "date": "2026-12-12",
+      "time": "21:31",
+      "offset": 98
+    },
+    {
+      "author": "LenaMoreira",
+      "date": "2026-12-12",
+      "time": "21:31",
+      "offset": 161
+    },
+    {
+      "author": "armelys",
+      "date": "2026-12-12",
+      "time": "21:31",
+      "offset": 282
+    },
+    {
+      "author": "Andrei Marjineanu",
+      "date": "2026-12-12",
+      "time": "21:31",
+      "offset": 346
+    },
+    {
+      "author": "Preciosa Correia",
+      "date": "2026-12-12",
+      "time": "21:31",
+      "offset": 391
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    630,
+    146
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:54:36.372250",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.579621500102803,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "76c065b805191401bdbf4355933283d657d021d58eea938946c487c6a2bd3de0",
+    "after_sha256": "76c065b805191401bdbf4355933283d657d021d58eea938946c487c6a2bd3de0"
+  },
+  "copy_attempts": 1,
+  "scan_key": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "frame_hash": "b935b8ce5836f4abc5f792d6f23040f1ce5595635b2b004eaa271c1a1e53f35e",
+  "block_id": "9fc46990a54a4693b139fc6d468ed5a1921cd2d8f98fe74e98ad0d6d050b76d9",
+  "original_sha256": "b08c2b1c404e7370a8f47dfb8dafda4b8933d5c8e45a35c1153caf3289c62ddb",
+  "inherited_from_scan": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+  "context_image": "knowledge_base/assets/originals/b08c2b1c404e7370a8f47dfb8dafda4b8933d5c8e45a35c1153caf3289c62ddb.png",
+  "context_image_kind": "conversation_screenshot"
+}

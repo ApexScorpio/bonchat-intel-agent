@@ -1,0 +1,68 @@
+{
+  "raw_text": "Jacyra Sebastião, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nGicu, [2026.12.12 21:10]\r\ndinheiro\r\n\r\nIrailde, [2026.12.12 21:10]\r\nrecompensa em dinheiro\r\n\r\nNilza Batista, [2026.12.12 21:10]\r\nsurpresa especial\r\n\r\nLiliana, [2026.12.12 21:10]\r\n[ Foto ]",
+  "raw_sha256": "cb2bb2a217598f10499a1c5138347176f627a6aa4f9bcaf6fed38fa08e1cff84",
+  "native_headers": [
+    {
+      "author": "Jacyra Sebastião",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Gicu",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 50
+    },
+    {
+      "author": "Irailde",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 88
+    },
+    {
+      "author": "Nilza Batista",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 143
+    },
+    {
+      "author": "Liliana",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 199
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    573,
+    130
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:42:57.522592",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.809816900175065,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "dc5c29221ef5ea67342356c98bfb7818703def0cc90026e3f417898d632b0a82",
+    "after_sha256": "dc5c29221ef5ea67342356c98bfb7818703def0cc90026e3f417898d632b0a82"
+  },
+  "copy_attempts": 1,
+  "scan_key": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "frame_hash": "5be5fee8b3fd451c09909a348f74053d5ad1415b4f46e14c886e220e2f01de54",
+  "block_id": "5e08d04664bfd5baefef69afa54e7c5c21ff2459d794ced07c2574c2956e9e2e",
+  "original_sha256": "75ecbf3ef8530d09cdf8fe47c2fa8bbf40945bf07c98f8340a3fbf87cb7e775b",
+  "inherited_from_scan": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+  "context_image": "knowledge_base/assets/originals/75ecbf3ef8530d09cdf8fe47c2fa8bbf40945bf07c98f8340a3fbf87cb7e775b.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,5433 @@
+# TIMI-68
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/19518a492f3c6cb7df60e1f456292d6e012a0b47a3f642463aecb76d8c1bf30c.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Fernando Sá, [2026.12.12 23:47]
+bao noite
+
+Theodore, [2026.12.13 00:01]
+[ Foto ]
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/2272c15cece298a05f01fa37ede6d258c64bf132f26f13371f845fe243f7a9be.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Fernando Sá, [2026.12.12 23:47]
+bao noite
+
+Theodore, [2026.12.13 00:01]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/d675344176f4e217d48049edbb01ffbd0a3551cea1a279a9c932e35ca4b262a1.png)
+
+```text
+Denis Cabral, [2026.12.12 23:42]
+assim como eu e vc, tem sim, muita gente
+que gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/2f065e37ce58ca04bafdb7a48e853d7e91cf964ff747d1e1124a1681a274529a.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Fernando Sá, [2026.12.12 23:47]
+bao noite
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/9ab542c68b25c2cc6f0f25daa12347ee8a90f904b959539a9f6ce787536da643.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/830bf882baf75386108e88970f0196555bb867348342a0ac9034d073d0252f3b.png)
+
+```text
+Martfil, [2026.12.12 23:00]
+Theodore por favor
+
+Denis Cabral, [2026.12.12 23:42]
+assim como eu e vc, tem sim, muita gente
+que gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/1561a2e26ffe695bd6ecc857a9dc8b1ac60b881b2c4fb9cbf8304d5356101b41.png)
+
+```text
+Martfil, [2026.12.12 22:56]
+tenho só 4 minutos
+
+Tania Martins, [2026.12.12 22:56]
+procure o seu gestor Theodore
+
+Martfil, [2026.12.12 22:57]
+Ele não me responde 😭😭😭😭
+
+Martfil, [2026.12.12 22:58]
+só resta 2 minutos para mim 😭😭😭
+
+Martfil, [2026.12.12 23:00]
+Theodore por favor
+
+Denis Cabral, [2026.12.12 23:42]
+assim como eu e vc, tem sim, muita gente
+que gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/b984e383688f797e0c162ae3553642e6d5d840b5907641c9ea794f57c4e55786.png)
+
+```text
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:56]
+por favor preciso que active minha conta
+
+Martfil, [2026.12.12 22:56]
+tenho só 4 minutos
+
+Tania Martins, [2026.12.12 22:56]
+procure o seu gestor Theodore
+
+Martfil, [2026.12.12 22:57]
+Ele não me responde 😭😭😭😭
+
+Martfil, [2026.12.12 22:58]
+só resta 2 minutos para mim 😭😭😭
+
+Martfil, [2026.12.12 23:00]
+Theodore por favor
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/645a9db43dd3ab8306ceaf54a7633c8a219e925bf79438fa0c069491b3eed0c1.png)
+
+```text
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:56]
+por favor preciso que active minha conta
+
+Martfil, [2026.12.12 22:56]
+tenho só 4 minutos
+
+Tania Martins, [2026.12.12 22:56]
+procure o seu gestor Theodore
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/3e552b79965b40081911a38fd9a9c701596dc2aed23e97e4363b87e68faf1eec.png)
+
+```text
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/787162318b3be77a789313a5362095671709c869608f254d915e2eef33614249.png)
+
+```text
+Martfil, [2026.12.12 22:41]
+Está bem
+
+agomedes, [2026.12.12 22:53]
+ainda esta na promocao de 460 a t3 ?
+
+Tania Martins, [2026.12.12 22:54]
+hoje e o último dia
+
+agomedes, [2026.12.12 22:54]
+tem um amigo pra entrar
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/468d0a4144bde04dec0d42a4c18455b59e64ed851d771c85d5a45a8cb1feb0b2.png)
+
+```text
+Martfil, [2026.12.12 22:27]
+theodore por favor responde minha mensagem no privado
+
+silva, [2026.12.12 22:34]
+Boa noite
+
+MORETTO, [2026.12.12 22:39]
+eu mesmo sempre uso essa Martfill...mas assim eu moro no Brasil, num sei se há alguma diferença caso vc seja de Portugal
+
+Martfil, [2026.12.12 22:41]
+Está bem
+
+agomedes, [2026.12.12 22:53]
+ainda esta na promocao de 460 a t3 ?
+
+Tania Martins, [2026.12.12 22:54]
+hoje e o último dia
+
+agomedes, [2026.12.12 22:54]
+tem um amigo pra entrar
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f8fb2fe38ebb4ffd2557a96b62eafdcba8621e5f8cd6177f107d8f86aaaaa6b2.png)
+
+```text
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+posso usar essa rede para carregar ? 👆👆👆👆
+
+Martfil, [2026.12.12 22:27]
+theodore por favor responde minha mensagem no privado
+
+silva, [2026.12.12 22:34]
+Boa noite
+
+MORETTO, [2026.12.12 22:39]
+eu mesmo sempre uso essa Martfill...mas assim eu moro no Brasil, num sei se há alguma diferença caso vc seja de Portugal
+
+Martfil, [2026.12.12 22:41]
+Está bem
+
+agomedes, [2026.12.12 22:53]
+ainda esta na promocao de 460 a t3 ?
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/5d3ab385daed637f9975dd206136e308f692a3d629d9325526ac6d89278f9259.png)
+
+```text
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+posso usar essa rede para carregar ? 👆👆👆👆
+
+Martfil, [2026.12.12 22:27]
+theodore por favor responde minha mensagem no privado
+
+silva, [2026.12.12 22:34]
+Boa noite
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/cefea45476f5346c35e486d6b8005632363ba747c175e466bf5afabac01b9feb.png)
+
+```text
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/25962d6ef878e392850eb69a6acba5255e3537d6a5fc09ce96a2dabb99e94a99.png)
+
+```text
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Angela Sousa, [2026.12.12 22:06]
+Eu convidei 2 pessoas mas só podem terça feira já não vai ter mais a promoção
+
+Rosangela, [2026.12.12 22:07]
+verdade
+
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/05aa5bf88bf6f8271fc92c9e88897a88751d3074cbb8699c32383afef12bc3d6.png)
+
+```text
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Angela Sousa, [2026.12.12 22:06]
+Eu convidei 2 pessoas mas só podem terça feira já não vai ter mais a promoção
+
+Rosangela, [2026.12.12 22:07]
+verdade
+
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/4bab2ba49e1199806a266e9cb6effb8c9746763a4b512133f46662a1eb39ae16.png)
+
+```text
+Martfil, [2026.12.12 22:00]
+até antes das 00:00 ainda posso depositar na promoção ?
+
+Martfil, [2026.12.12 22:01]
+por favor quero saber
+
+Sílvia Diogo, [2026.12.12 22:02]
+sim até às 23h59 ainda pode convidar para participar na experiência
+
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/ca6c2628ad11f58227425f9068e4fcd87010a44e72d54357a42fa9f04009bf81.png)
+
+```text
+MORETTO, [2026.12.12 22:00]
+Ummmm....eu imaginei que pra ter o T5 vc ja tivesse que estar com uma euipe ja...
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Martfil, [2026.12.12 22:00]
+até antes das 00:00 ainda posso depositar na promoção ?
+
+Martfil, [2026.12.12 22:01]
+por favor quero saber
+
+Sílvia Diogo, [2026.12.12 22:02]
+sim até às 23h59 ainda pode convidar para participar na experiência
+
+Tiago, [2026.12.12 22:06]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/e53c3dfe300181ebb54f8038e30acf3c9b618c81c24663e799afd50f2704c225.png)
+
+```text
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+MORETTO, [2026.12.12 22:00]
+Ummmm....eu imaginei que pra ter o T5 vc ja tivesse que estar com uma euipe ja...
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Martfil, [2026.12.12 22:00]
+até antes das 00:00 ainda posso depositar na promoção ?
+
+Martfil, [2026.12.12 22:01]
+por favor quero saber
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/3abed7d742b96f95adc0026703c4b7c7c6a781ac11c7d1b89e0d5e904310e328.png)
+
+```text
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+MORETTO, [2026.12.12 22:00]
+Ummmm....eu imaginei que pra ter o T5 vc ja tivesse que estar com uma euipe ja...
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/eaeaf9f954380ea62927564d72079429f8fe65f8c51e0383014e8861d0766d11.png)
+
+```text
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/3754dc103720395835b68eecf6f370697e714884d247f902e6ffc21fb6848de5.png)
+
+```text
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/aa74adc249918a68f403f6c0c21bcb7455140b1be867ae559075a996b7dfd0c9.png)
+
+```text
+Cardoso, [2026.12.12 21:56]
+muito bom trabalho!
+é esse o espírito
+
+Cardoso, [2026.12.12 21:57]
+boa noite a todos
+
+MORETTO, [2026.12.12 21:58]
+Oi Teresa vc ja é agente nível 1?
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/67365e545f53237de61fbd53c0d664ab86e71c3049eccc6a9f946c13748dc693.png)
+
+```text
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Silvia Marjineanu, [2026.12.12 21:56]
+👏
+
+Cardoso, [2026.12.12 21:56]
+muito bom trabalho!
+é esse o espírito
+
+Cardoso, [2026.12.12 21:57]
+boa noite a todos
+
+MORETTO, [2026.12.12 21:58]
+Oi Teresa vc ja é agente nível 1?
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/edb6c352d4d38f6b7eb54d4e3b040d85103264401d7517966645a874bf508ff9.png)
+
+```text
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Silvia Marjineanu, [2026.12.12 21:56]
+👏
+
+Cardoso, [2026.12.12 21:56]
+muito bom trabalho!
+é esse o espírito
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/57ecfb254d4ca313fec7948da5782f5cd6222d0fdee244857eeae6fe20de60bb.png)
+
+```text
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/a141296b3bcf25bc868f64a7be741a0787bce8ad6f7dd11dcb188f9c531523b0.png)
+
+```text
+Silvia Marjineanu, [2026.12.12 21:54]
+[ Foto ]
+
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/07a0d3363cbeacfc2d82d4f78aa9c6c21df616ff1c9e8be106f48cefa8b2f546.png)
+
+```text
+jorge ssntos, [2026.12.12 21:51]
+boa noite
+
+Fernando, [2026.12.12 21:52]
+Boa noite, parceiros.
+
+Silvia Marjineanu, [2026.12.12 21:54]
+[ Foto ]
+
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/a7b1a34731c56b39fd9b3beb8401d03d335b374c49899031eb1c8bfff41a1697.png)
+
+```text
+Sílvia Diogo, [2026.12.12 21:47]
+Em princípio o Theodore foi tratar de assuntos back Office, ele agora e pelo que tenho reparado está até tarde por aqui.
+
+seven, [2026.12.12 21:47]
+amanhã já há recompensas.aguardem
+
+MORETTO, [2026.12.12 21:51]
+Verdade....as vezes ele vem enviar mensagem pra mim ja é mais de meia noite ja rs
+
+jorge ssntos, [2026.12.12 21:51]
+boa noite
+
+Fernando, [2026.12.12 21:52]
+Boa noite, parceiros.
+
+Silvia Marjineanu, [2026.12.12 21:54]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/45f6643dd360d61794e483601bd07bd0f5aadeb064ff55726eb335eab6d16303.png)
+
+```text
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Dora, [2026.12.12 21:47]
+[ Arquivo : VID-20261212-WA0177.mp4 ]
+
+Sílvia Diogo, [2026.12.12 21:47]
+Em princípio o Theodore foi tratar de assuntos back Office, ele agora e pelo que tenho reparado está até tarde por aqui.
+
+seven, [2026.12.12 21:47]
+amanhã já há recompensas.aguardem
+
+MORETTO, [2026.12.12 21:51]
+Verdade....as vezes ele vem enviar mensagem pra mim ja é mais de meia noite ja rs
+
+jorge ssntos, [2026.12.12 21:51]
+boa noite
+
+Fernando, [2026.12.12 21:52]
+Boa noite, parceiros.
+
+Silvia Marjineanu, [2026.12.12 21:54]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/c48a25fbdc86f30d85027bf31ca8adf7959a9318fb539234240c54695623fd58.png)
+
+```text
+maria quintinhas, [2026.12.12 21:46]
+o theodore esta cansado foi dormir fes ele muito bem
+
+seven, [2026.12.12 21:46]
+boa noite a todos.ate amanhã
+
+Guilherme, [2026.12.12 21:47]
+boa noite
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Dora, [2026.12.12 21:47]
+[ Arquivo : VID-20261212-WA0177.mp4 ]
+
+Sílvia Diogo, [2026.12.12 21:47]
+Em princípio o Theodore foi tratar de assuntos back Office, ele agora e pelo que tenho reparado está até tarde por aqui.
+
+seven, [2026.12.12 21:47]
+amanhã já há recompensas.aguardem
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/9eb994d67129b5e0fe21c3b34999c033aae8f4a5ea7482a34b7f1887d987ef4d.png)
+
+```text
+Lana, [2026.12.12 21:44]
+🤣
+
+Tiago, [2026.12.12 21:44]
+😅
+
+Aline, [2026.12.12 21:44]
+Pois...
+
+maria quintinhas, [2026.12.12 21:46]
+o theodore esta cansado foi dormir fes ele muito bem
+
+seven, [2026.12.12 21:46]
+boa noite a todos.ate amanhã
+
+Guilherme, [2026.12.12 21:47]
+boa noite
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/b66b3f44c8b3feee3fece5871ed4212438fd1a390063d1cc416edbfc944a5514.png)
+
+```text
+Oliveira, [2026.12.12 21:43]
+Boa noite
+
+barata, [2026.12.12 21:43]
+Eu aos 67 anos e continuar a aprender ! Crescer e conquistar um futuro + confortável 🥰🥰🥰🙏🙏
+
+Lana, [2026.12.12 21:43]
+👍
+
+seven, [2026.12.12 21:43]
+eu tenho sorte não compro bacalhau ninguém gosta
+
+Lana, [2026.12.12 21:44]
+🤣
+
+Tiago, [2026.12.12 21:44]
+😅
+
+Aline, [2026.12.12 21:44]
+Pois...
+
+maria quintinhas, [2026.12.12 21:46]
+o theodore esta cansado foi dormir fes ele muito bem
+
+seven, [2026.12.12 21:46]
+boa noite a todos.ate amanhã
+
+Guilherme, [2026.12.12 21:47]
+boa noite
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/f4c1c03be6bc8e71c92cb338fd85562d07e885280595b5520bfc749c7aed2eb2.png)
+
+```text
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.12 21:42]
+o meu objetivo está semana é poder comprar o Bacalhau 🤣🤣🤣🤣🤣 que está a preço de ouro
+
+maria quintinhas, [2026.12.12 21:43]
+😂😂😂😂😂
+
+Oliveira, [2026.12.12 21:43]
+Boa noite
+
+barata, [2026.12.12 21:43]
+Eu aos 67 anos e continuar a aprender ! Crescer e conquistar um futuro + confortável 🥰🥰🥰🙏🙏
+
+Lana, [2026.12.12 21:43]
+👍
+
+seven, [2026.12.12 21:43]
+eu tenho sorte não compro bacalhau ninguém gosta
+
+Lana, [2026.12.12 21:44]
+🤣
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/36c9357bbd2bdd3710aa49c87b387c77fc33d0c4eb8ee0550318bf17fb9938c2.png)
+
+```text
+maria quintinhas, [2026.12.12 21:42]
+se o meu objetivo  ficase resolvido aqui era bom muito bom
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.12 21:42]
+o meu objetivo está semana é poder comprar o Bacalhau 🤣🤣🤣🤣🤣 que está a preço de ouro
+
+maria quintinhas, [2026.12.12 21:43]
+😂😂😂😂😂
+
+Oliveira, [2026.12.12 21:43]
+Boa noite
+
+barata, [2026.12.12 21:43]
+Eu aos 67 anos e continuar a aprender ! Crescer e conquistar um futuro + confortável 🥰🥰🥰🙏🙏
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/b2cc401a74ba9cd8c7194ed1302f235c5603884c504879ba7a73c053717a7026.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:41]
+esse é o objetivo dessas pessoas! é lamentável mas é real
+
+isaias, [2026.12.12 21:41]
+abrir uma loja 4s na minha localidade
+
+Sílvia Diogo, [2026.12.12 21:42]
+eu disse os meus e acho que mais uns poucos também o fizeram ... de resto nem vou comentar
+
+Tiago, [2026.12.12 21:42]
+meu objetivo é conseguir se tornar um agente
+
+maria quintinhas, [2026.12.12 21:42]
+se o meu objetivo  ficase resolvido aqui era bom muito bom
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/3f9ee4e09346925d8ebab5866d0db210e2a2138f85b731ebcfaa51e7426956bb.png)
+
+```text
+barata, [2026.12.12 21:41]
+😍
+
+Dangelo, [2026.12.12 21:41]
+Exatamente 👏🏻👏🏻
+
+Edgar, [2026.12.12 21:41]
+subir para t4
+
+Vanessa Cardoso, [2026.12.12 21:41]
+esse é o objetivo dessas pessoas! é lamentável mas é real
+
+isaias, [2026.12.12 21:41]
+abrir uma loja 4s na minha localidade
+
+Sílvia Diogo, [2026.12.12 21:42]
+eu disse os meus e acho que mais uns poucos também o fizeram ... de resto nem vou comentar
+
+Tiago, [2026.12.12 21:42]
+meu objetivo é conseguir se tornar um agente
+
+maria quintinhas, [2026.12.12 21:42]
+se o meu objetivo  ficase resolvido aqui era bom muito bom
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/cdedbf475a388eeacb58e97384a0ff4a7ecb4e8cca341b0a3579361a52911c98.png)
+
+```text
+barata, [2026.12.12 21:40]
+Ótimo domingo para todos nós 🥰🙏🙏
+
+Carlos, [2026.12.12 21:40]
+❤️
+
+Aline, [2026.12.12 21:41]
+Theodore disse: falem dos vossos objetivos.
+Depois de uma reunião super interativa, dinâmica e enriquecedora.
+Os comentários : pontos e código de resgate...
+E os objectivos, onde estão?
+
+barata, [2026.12.12 21:41]
+😍
+
+Dangelo, [2026.12.12 21:41]
+Exatamente 👏🏻👏🏻
+
+Edgar, [2026.12.12 21:41]
+subir para t4
+
+Vanessa Cardoso, [2026.12.12 21:41]
+esse é o objetivo dessas pessoas! é lamentável mas é real
+
+isaias, [2026.12.12 21:41]
+abrir uma loja 4s na minha localidade
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/d9a23392dbad463f64b9cea32290eca8f6e6e7c8f558999c1efa396e4d613ae8.png)
+
+```text
+Carlos, [2026.12.12 21:39]
+👍
+
+Sílvia Diogo, [2026.12.12 21:39]
+Vamos lá aproveitar as últimas horas 👆👆👆
+
+barata, [2026.12.12 21:40]
+Até bjus🥰🥰🥰
+
+Vanessa Cardoso, [2026.12.12 21:40]
+tenham um bom descanso 😘
+
+Gustavo Gomes, [2026.12.12 21:40]
+estamos todos aqui por um objetivo comum... crescimento da TIMI e crescimento financeiro ... se a senha é de cêntimos ...se ganhamos pontos ... isso não importa ... o que importa e conseguir manter uma renda sólida ... e todos nós nos ajudarmos mantendo a empresa crescendo... prq se nos não fizermos por onde a empresa não se mantém ... atenção
+
+barata, [2026.12.12 21:40]
+Ótimo domingo para todos nós 🥰🙏🙏
+
+Carlos, [2026.12.12 21:40]
+❤️
+
+Aline, [2026.12.12 21:41]
+Theodore disse: falem dos vossos objetivos.
+Depois de uma reunião super interativa, dinâmica e enriquecedora.
+Os comentários : pontos e código de resgate...
+E os objectivos, onde estão?
+
+barata, [2026.12.12 21:41]
+😍
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/fbaf67f753bc098619058601b4efb2111f7f02613bf67184b5fab5232fa00424.png)
+
+```text
+Sílvia Diogo, [2026.12.12 21:39]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+Aliona, [2026.12.12 21:39]
+Obrigada pessoal foi também pára cama, até amanhã beijinhos
+
+Lana, [2026.12.12 21:39]
+👍
+
+Carlos, [2026.12.12 21:39]
+👍
+
+Sílvia Diogo, [2026.12.12 21:39]
+Vamos lá aproveitar as últimas horas 👆👆👆
+
+barata, [2026.12.12 21:40]
+Até bjus🥰🥰🥰
+
+Vanessa Cardoso, [2026.12.12 21:40]
+tenham um bom descanso 😘
+
+Gustavo Gomes, [2026.12.12 21:40]
+estamos todos aqui por um objetivo comum... crescimento da TIMI e crescimento financeiro ... se a senha é de cêntimos ...se ganhamos pontos ... isso não importa ... o que importa e conseguir manter uma renda sólida ... e todos nós nos ajudarmos mantendo a empresa crescendo... prq se nos não fizermos por onde a empresa não se mantém ... atenção
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/56a8fcb54feef2d373de70924cdda652e1fbfd0f98a7776c7bebb9309d19bd1b.png)
+
+```text
+Sílvia Diogo, [2026.12.12 21:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.12 21:39]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+Aliona, [2026.12.12 21:39]
+Obrigada pessoal foi também pára cama, até amanhã beijinhos
+
+Lana, [2026.12.12 21:39]
+👍
+
+Carlos, [2026.12.12 21:39]
+👍
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/1298dd65144590d0f00eba73b0f3694918eb1b9d406ad238671e9abc06bc4087.png)
+
+```text
+Andrea Bispo, [2026.12.12 21:39]
+[ Foto ]
+
+Pedro Azevedo, [2026.12.12 21:39]
+🤣🤣🤣
+
+Vanessa Cardoso, [2026.12.12 21:39]
+não não é, só perguntam pelo código credo
+
+Sílvia Diogo, [2026.12.12 21:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.12 21:39]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/43e2f1c1bc0e12e23e53ca155d4240cb797e9707538c7fd88ece18a4dba36b9e.png)
+
+```text
+Andrea Bispo, [2026.12.12 21:39]
+[ Foto ]
+
+Pedro Azevedo, [2026.12.12 21:39]
+🤣🤣🤣
+
+Vanessa Cardoso, [2026.12.12 21:39]
+não não é, só perguntam pelo código credo
+
+Sílvia Diogo, [2026.12.12 21:39]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/7e30af18f7595f9a08eab984b04aa9826ffd8b4e81524a38eb4b9c73201359fa.png)
+
+```text
+seven, [2026.12.12 21:38]
+hoje não há recompensa.pessoal
+
+Vanessa Cardoso, [2026.12.12 21:38]
+e horrível ler
+
+cintia cortes, [2026.12.12 21:39]
+🤦🏽‍♀️🤦🏽‍♀️
+
+Andrea Bispo, [2026.12.12 21:39]
+[ Foto ]
+
+Pedro Azevedo, [2026.12.12 21:39]
+🤣🤣🤣
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/564de0dd31fe206f23749a4eaacde0ab2f13956b4cd321e1305f379999fb3dc4.png)
+
+```text
+Arlinda, [2026.12.12 21:38]
+kkkkkk
+
+Marcia, [2026.12.12 21:38]
+Obrigada boa noite
+
+Lana, [2026.12.12 21:38]
+🤣
+
+Gênero da Cruz, [2026.12.12 21:38]
+😂
+
+seven, [2026.12.12 21:38]
+hoje não há recompensa.pessoal
+
+Vanessa Cardoso, [2026.12.12 21:38]
+e horrível ler
+
+cintia cortes, [2026.12.12 21:39]
+🤦🏽‍♀️🤦🏽‍♀️
+
+Andrea Bispo, [2026.12.12 21:39]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/c8be03ec03e21ddd11dc5a5d5522e9588802022b733e5feb1c22c36aec0cb30b.png)
+
+```text
+Guilherme silva, [2026.12.12 21:38]
+😳
+
+Jacyra Sebastião, [2026.12.12 21:38]
+Eu também, adoro pontos 
+😂😂
+
+Denis Cabral, [2026.12.12 21:38]
+engano seu... 🤔
+
+Arlinda, [2026.12.12 21:38]
+kkkkkk
+
+Marcia, [2026.12.12 21:38]
+Obrigada boa noite
+
+Lana, [2026.12.12 21:38]
+🤣
+
+Gênero da Cruz, [2026.12.12 21:38]
+😂
+
+seven, [2026.12.12 21:38]
+hoje não há recompensa.pessoal
+
+Vanessa Cardoso, [2026.12.12 21:38]
+e horrível ler
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/d166c75862c50a3491fab339f8c9eca8a3b44c046065465a0d91ab220bb61118.png)
+
+```text
+Carlos, [2026.12.12 21:38]
+😂
+
+barata, [2026.12.12 21:38]
+Limão ! Eu estou cá para aprender e crescer
+
+thiagopetrucci, [2026.12.12 21:38]
+theodore e gente, boa, jaja ele.manda
+
+seven, [2026.12.12 21:38]
+vês como sabes.o povo mata se por cêntimos
+
+Guilherme silva, [2026.12.12 21:38]
+😳
+
+Jacyra Sebastião, [2026.12.12 21:38]
+Eu também, adoro pontos 
+😂😂
+
+Denis Cabral, [2026.12.12 21:38]
+engano seu... 🤔
+
+Arlinda, [2026.12.12 21:38]
+kkkkkk
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/7e41e34a9bfdcc43e8a6ddbd2ab4105ba00e0bbf7d1949e4183684f264e48dc9.png)
+
+```text
+maria quintinhas, [2026.12.12 21:38]
+theodore ja foi dormir
+
+Marcia, [2026.12.12 21:38]
+prefiro pontos tbem 😂😂
+
+Pedro Azevedo, [2026.12.12 21:38]
+🎅
+
+Carlos Sampaio, [2026.12.12 21:38]
+Volte aqui homem kkk
+
+Gicu, [2026.12.12 21:38]
+tambem
+
+Carlos, [2026.12.12 21:38]
+😂
+
+barata, [2026.12.12 21:38]
+Limão ! Eu estou cá para aprender e crescer
+
+thiagopetrucci, [2026.12.12 21:38]
+theodore e gente, boa, jaja ele.manda
+
+seven, [2026.12.12 21:38]
+vês como sabes.o povo mata se por cêntimos
+
+Guilherme silva, [2026.12.12 21:38]
+😳
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/c7c4e5975e98f7a1e85f646732ae288050c2afbf8293e30658be9fd20728305a.png)
+
+```text
+barata, [2026.12.12 21:37]
+Vamos ficar cá ‘ olhando para as mãos do Theodore!!!🚘🥰🥰🥰🥰
+
+Carlos Sampaio, [2026.12.12 21:37]
+Povo tá mau acostumado kkk
+
+Vanessa Cardoso, [2026.12.12 21:37]
+afinal está tudo aqui só pela recompensa e não para aprender
+
+Ediney007, [2026.12.12 21:37]
+quando a código ele fala
+
+Silvia Marjineanu, [2026.12.12 21:37]
+prefiro pontos😄
+
+barata, [2026.12.12 21:37]
+Estamos sim kkkkk
+
+maria quintinhas, [2026.12.12 21:38]
+theodore ja foi dormir
+
+Marcia, [2026.12.12 21:38]
+prefiro pontos tbem 😂😂
+
+Pedro Azevedo, [2026.12.12 21:38]
+🎅
+
+Carlos Sampaio, [2026.12.12 21:38]
+Volte aqui homem kkk
+
+Gicu, [2026.12.12 21:38]
+tambem
+```
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/0929c3953eb78c5fae4b07082f421a33af1165fc3fffb8f91e2c2a9c5b344cb1.png)
+
+```text
+Lana, [2026.12.12 21:37]
+🤣
+
+Marlon Domingues, [2026.12.12 21:37]
+tchau obrigado a todos
+
+maria quintinhas, [2026.12.12 21:37]
+kkk
+
+Carlos, [2026.12.12 21:37]
+👍
+
+Ion Ursu, [2026.12.12 21:37]
+já  foi
+
+barata, [2026.12.12 21:37]
+Vamos ficar cá ‘ olhando para as mãos do Theodore!!!🚘🥰🥰🥰🥰
+
+Carlos Sampaio, [2026.12.12 21:37]
+Povo tá mau acostumado kkk
+
+Vanessa Cardoso, [2026.12.12 21:37]
+afinal está tudo aqui só pela recompensa e não para aprender
+
+Ediney007, [2026.12.12 21:37]
+quando a código ele fala
+
+Silvia Marjineanu, [2026.12.12 21:37]
+prefiro pontos😄
+
+barata, [2026.12.12 21:37]
+Estamos sim kkkkk
+```
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/27a58a54509968c41a10a5b7f56e5d4fbb2f8ab76df8ff6e51d6cd9c66b30ba8.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:36]
+só querem o código de recompensa
+
+Ana Paula, [2026.12.12 21:36]
+kkkkkkkk
+
+Vanessa Cardoso, [2026.12.12 21:36]
+hoje não há
+
+seven, [2026.12.12 21:36]
+recompensa de centimos?
+
+Lana, [2026.12.12 21:37]
+🤣
+
+Marlon Domingues, [2026.12.12 21:37]
+tchau obrigado a todos
+
+maria quintinhas, [2026.12.12 21:37]
+kkk
+
+Carlos, [2026.12.12 21:37]
+👍
+
+Ion Ursu, [2026.12.12 21:37]
+já  foi
+```
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/0d2bc136d55734ded1a9461ac5b5af9ed266e2f41e0069279140b2582083bd1e.png)
+
+```text
+Aline, [2026.12.12 21:35]
+Código para o dispositivo andar?
+
+mimi, [2026.12.12 21:36]
+🤗❤️😘
+
+JE Castanheira, [2026.12.12 21:36]
+Meu objetivo é poder conhecer outros locais, outras cidades, outros países e continentes.  Ter a liberdade de conhecer mais. Ter a liberdade para ajudar outras pessoas a ter liberdade.
+
+Carlos, [2026.12.12 21:36]
+OHHHHH CÓDIGO POR FAVOR 😅😅😅😂😂😂😂
+
+Vanessa Cardoso, [2026.12.12 21:36]
+só querem o código de recompensa
+
+Ana Paula, [2026.12.12 21:36]
+kkkkkkkk
+
+Vanessa Cardoso, [2026.12.12 21:36]
+hoje não há
+
+seven, [2026.12.12 21:36]
+recompensa de centimos?
+
+Lana, [2026.12.12 21:37]
+🤣
+```
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/d859c6b7d44738c067305f61a91d7cc5b82d03f52f8b95ec823c32f4044c609c.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:35]
+❤️🫰
+
+Borralho, [2026.12.12 21:35]
+Viagem
+
+thiagopetrucci, [2026.12.12 21:35]
+obrigado Theodore, agora fecha com  chave de ouro mandando aquele codiguim maroto 😃😃
+
+mimi, [2026.12.12 21:35]
+❤️
+
+Aline, [2026.12.12 21:35]
+Código para o dispositivo andar?
+
+mimi, [2026.12.12 21:36]
+🤗❤️😘
+
+JE Castanheira, [2026.12.12 21:36]
+Meu objetivo é poder conhecer outros locais, outras cidades, outros países e continentes.  Ter a liberdade de conhecer mais. Ter a liberdade para ajudar outras pessoas a ter liberdade.
+
+Carlos, [2026.12.12 21:36]
+OHHHHH CÓDIGO POR FAVOR 😅😅😅😂😂😂😂
+```
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/15e4102e3bdad98b704834d4f3f0899b9757a77de4c81e9affd7f7ec1504ab84.png)
+
+```text
+Palma, [2026.12.12 21:34]
+Obrigado Theodore
+
+Ediney007, [2026.12.12 21:35]
+e isso mesmo
+
+Aline, [2026.12.12 21:35]
+Pronto, hoje estou emotiva 🥹
+
+Tatarovska, [2026.12.12 21:35]
+boa noite
+
+Micaela.Costa, [2026.12.12 21:35]
+crescer na empresa
+
+Vanessa Cardoso, [2026.12.12 21:35]
+❤️🫰
+
+Borralho, [2026.12.12 21:35]
+Viagem
+
+thiagopetrucci, [2026.12.12 21:35]
+obrigado Theodore, agora fecha com  chave de ouro mandando aquele codiguim maroto 😃😃
+
+mimi, [2026.12.12 21:35]
+❤️
+
+Aline, [2026.12.12 21:35]
+Código para o dispositivo andar?
+```
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/82209c6ca9f8bcb96973e3248f832040ad0883d644ad6b65219195019ce0a58b.png)
+
+```text
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+Aliona, [2026.12.12 21:34]
+O Theodore não falo nada dê código oji, não é todos dias não é pessoal? principalo que temos reunião pára aprender às coisas
+
+Palma, [2026.12.12 21:34]
+Obrigado Theodore
+
+Ediney007, [2026.12.12 21:35]
+e isso mesmo
+
+Aline, [2026.12.12 21:35]
+Pronto, hoje estou emotiva 🥹
+
+Tatarovska, [2026.12.12 21:35]
+boa noite
+
+Micaela.Costa, [2026.12.12 21:35]
+crescer na empresa
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/339bf7c84f9680c1c5b5edbd15d60e4cb9267edf514c064da6d73028d897864f.png)
+
+```text
+Alessandra, [2026.12.12 21:34]
+a brincar
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+Aliona, [2026.12.12 21:34]
+O Theodore não falo nada dê código oji, não é todos dias não é pessoal? principalo que temos reunião pára aprender às coisas
+
+Palma, [2026.12.12 21:34]
+Obrigado Theodore
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/c961737529438da1941ee92221518523d59f8be10c8630b3725970db7bd6c97c.png)
+
+```text
+Aline, [2026.12.12 21:34]
+O meu objectivo é crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+Continuar a poder ajudar parceiros na loja, sentir que sou útil e valeu cada passo dado nestes 1 ano de compromisso, crescimento, dedicação, reconhecimento...
+Olhar para trás, parece um filme, quantas fazes já passamos, tantas mudanças tivemos, e aqui continuo....
+Entrei a ganhar 1,80 USDT, hoje ganho 78...Nunca duvidei, sempre quis mais e não baixei os braços.
+Posso não ter tido a rapidez de crescimento que alguns tiveram, mas tenho orgulho da minha tragétoria.
+O meu objetivo não é ganhar nada, é crescer, é fazer por merecer.
+Passar a agente nível 3 é o próximo passo. Estou longe, mas nunca vou deixar de tentar.
+
+Ana Paula, [2026.12.12 21:34]
+meu objetivo é ter minha equipe
+
+Alessandra, [2026.12.12 21:34]
+a brincar
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+```
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/8a31f11c67d05db43bc4eaedae38e5ee781f4121152d9ffcaeb39aec7aad4d4d.png)
+
+```text
+isaias, [2026.12.12 21:33]
+t4
+
+António Matias, [2026.12.12 21:34]
+T5
+
+Carlos, [2026.12.12 21:34]
+iPhone 18 para Angelina
+
+Aline, [2026.12.12 21:34]
+O meu objectivo é crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+Continuar a poder ajudar parceiros na loja, sentir que sou útil e valeu cada passo dado nestes 1 ano de compromisso, crescimento, dedicação, reconhecimento...
+Olhar para trás, parece um filme, quantas fazes já passamos, tantas mudanças tivemos, e aqui continuo....
+Entrei a ganhar 1,80 USDT, hoje ganho 78...Nunca duvidei, sempre quis mais e não baixei os braços.
+Posso não ter tido a rapidez de crescimento que alguns tiveram, mas tenho orgulho da minha tragétoria.
+O meu objetivo não é ganhar nada, é crescer, é fazer por merecer.
+Passar a agente nível 3 é o próximo passo. Estou longe, mas nunca vou deixar de tentar.
+
+Ana Paula, [2026.12.12 21:34]
+meu objetivo é ter minha equipe
+
+Alessandra, [2026.12.12 21:34]
+a brincar
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/a0dc0393e4a4b12ba11e8ace50c03a719e83593f68af61b2553c223851d0ad55.png)
+
+```text
+Elizângela 0linda, [2026.12.12 21:32]
+eu quero T4
+
+Carlos, [2026.12.12 21:33]
+👍
+
+Marlon Domingues, [2026.12.12 21:33]
+😳
+
+isaias, [2026.12.12 21:33]
+t4
+
+António Matias, [2026.12.12 21:34]
+T5
+
+Carlos, [2026.12.12 21:34]
+iPhone 18 para Angelina
+
+Aline, [2026.12.12 21:34]
+O meu objectivo é crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+Continuar a poder ajudar parceiros na loja, sentir que sou útil e valeu cada passo dado nestes 1 ano de compromisso, crescimento, dedicação, reconhecimento...
+Olhar para trás, parece um filme, quantas fazes já passamos, tantas mudanças tivemos, e aqui continuo....
+Entrei a ganhar 1,80 USDT, hoje ganho 78...Nunca duvidei, sempre quis mais e não baixei os braços.
+Posso não ter tido a rapidez de crescimento que alguns tiveram, mas tenho orgulho da minha tragétoria.
+O meu objetivo não é ganhar nada, é crescer, é fazer por merecer.
+Passar a agente nível 3 é o próximo passo. Estou longe, mas nunca vou deixar de tentar.
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/9b622da360c4dbf5d0bbb8fdbfc152495c3e712947095e139ff3934853bf57a4.png)
+
+```text
+Rick, [2026.12.12 21:32]
+subir para agente nível 2
+
+Dália Da Silva, [2026.12.12 21:32]
+Constituir minha equipa
+
+Lana, [2026.12.12 21:32]
+🤣
+
+Gicu, [2026.12.12 21:32]
+T5
+
+ANGELINA GOMEZ, [2026.12.12 21:32]
+Agente 1 y T6
+
+Alessandra, [2026.12.12 21:32]
+deve ser código surpresa
+
+Elizângela 0linda, [2026.12.12 21:32]
+eu quero T4
+
+Carlos, [2026.12.12 21:33]
+👍
+
+Marlon Domingues, [2026.12.12 21:33]
+😳
+
+isaias, [2026.12.12 21:33]
+t4
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/aaf54eb9f51ee252c3cb41710dd3f5bc15368490172a118355970a3581028dd0.png)
+
+```text
+Jhonatan, [2026.12.12 21:32]
+subir para agente nível 2
+
+sandro, [2026.12.12 21:32]
+t11
+
+Natalya 🌺, [2026.12.12 21:32]
+O meu é subir para T5 e agente 1
+
+Marlon Domingues, [2026.12.12 21:32]
+acho que hj não vai haver código pq o Theodore não disse nada no fim da reunião
+
+Elena Marjineanu, [2026.12.12 21:32]
+T5
+
+Rick, [2026.12.12 21:32]
+subir para agente nível 2
+
+Dália Da Silva, [2026.12.12 21:32]
+Constituir minha equipa
+
+Lana, [2026.12.12 21:32]
+🤣
+
+Gicu, [2026.12.12 21:32]
+T5
+
+ANGELINA GOMEZ, [2026.12.12 21:32]
+Agente 1 y T6
+
+Alessandra, [2026.12.12 21:32]
+deve ser código surpresa
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/00544d5049d21065139b57442e70ab71ba05f23a5c0b1371a6b01302473938a6.png)
+
+```text
+Stianeth, [2026.12.12 21:31]
+agora é subir para t4
+
+Suely Domingues, [2026.12.12 21:31]
+Queria muito que os agentes me ajudassem  a forma minha equipe pois só tenho 1 membro.
+
+Angela Sousa, [2026.12.12 21:31]
+T5
+
+VivianaSilva, [2026.12.12 21:32]
+boa noite
+
+Tatyna, [2026.12.12 21:32]
+T 6
+
+maria quintinhas, [2026.12.12 21:32]
+eu quero subir agente n 10 🤣🤣🤣🤣🤣
+
+Jhonatan, [2026.12.12 21:32]
+subir para agente nível 2
+
+sandro, [2026.12.12 21:32]
+t11
+
+Natalya 🌺, [2026.12.12 21:32]
+O meu é subir para T5 e agente 1
+
+Marlon Domingues, [2026.12.12 21:32]
+acho que hj não vai haver código pq o Theodore não disse nada no fim da reunião
+
+Elena Marjineanu, [2026.12.12 21:32]
+T5
+
+Rick, [2026.12.12 21:32]
+subir para agente nível 2
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/7934c543a11edfe01f4dfd5ce844f5484ec5c5aea26a921c9ca8e06e44210faf.png)
+
+```text
+Ligia, [2026.12.12 21:31]
+o meu objectivo  é subir para T4
+
+LenaMoreira, [2026.12.12 21:31]
+o meu objectivo é aprender mais com a timi conseguir meter pessoal e subir para a t4
+
+armelys, [2026.12.12 21:31]
+Agente nível 1 comprar um carro
+
+Andrei Marjineanu, [2026.12.12 21:31]
+T5
+
+Preciosa Correia, [2026.12.12 21:31]
+não vi nenhum informação que havia código
+
+Stianeth, [2026.12.12 21:31]
+agora é subir para t4
+
+Suely Domingues, [2026.12.12 21:31]
+Queria muito que os agentes me ajudassem  a forma minha equipe pois só tenho 1 membro.
+
+Angela Sousa, [2026.12.12 21:31]
+T5
+
+VivianaSilva, [2026.12.12 21:32]
+boa noite
+
+Tatyna, [2026.12.12 21:32]
+T 6
+
+maria quintinhas, [2026.12.12 21:32]
+eu quero subir agente n 10 🤣🤣🤣🤣🤣
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/b08c2b1c404e7370a8f47dfb8dafda4b8933d5c8e45a35c1153caf3289c62ddb.png)
+
+```text
+Cido, [2026.12.12 21:31]
+o meu e subir para t 5
+
+Denis Cabral, [2026.12.12 21:31]
+[ Foto ]
+
+Ligia, [2026.12.12 21:31]
+o meu objectivo  é subir para T4
+
+LenaMoreira, [2026.12.12 21:31]
+o meu objectivo é aprender mais com a timi conseguir meter pessoal e subir para a t4
+
+armelys, [2026.12.12 21:31]
+Agente nível 1 comprar um carro
+
+Andrei Marjineanu, [2026.12.12 21:31]
+T5
+
+Preciosa Correia, [2026.12.12 21:31]
+não vi nenhum informação que havia código
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/1c994ba9e65fbb99cd89d5b2021ebb3a5a042f9efe7d5d68d69101c2825bbb25.png)
+
+```text
+Dias, [2026.12.12 21:31]
+o meu objetivo é cumprir e subir até T6
+
+Cunha, [2026.12.12 21:31]
+Terminar pagar casa
+
+flavio, [2026.12.12 21:31]
+o meu subir para t5
+
+Eva Horta, [2026.12.12 21:31]
+ajente  agente
+
+Joao Ursu, [2026.12.12 21:31]
+T. 7
+
+Cido, [2026.12.12 21:31]
+o meu e subir para t 5
+
+Denis Cabral, [2026.12.12 21:31]
+[ Foto ]
+
+Ligia, [2026.12.12 21:31]
+o meu objectivo  é subir para T4
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/64508bf51839692509b97b20184117d24289a8b2e38d9ff39115bfc174d5c33f.png)
+
+```text
+Silvia Marjineanu, [2026.12.12 21:30]
+o meu para subir para T5
+
+Ion Ursu, [2026.12.12 21:30]
+ajente  6
+
+Ediney007, [2026.12.12 21:31]
+espera que vai sair
+
+Aliona, [2026.12.12 21:31]
+O meu objetivo conseguir subir pára T5
+
+Ana Silva, [2026.12.12 21:31]
+agente nível 2 e ter o T5 e depois T6
+
+Dias, [2026.12.12 21:31]
+o meu objetivo é cumprir e subir até T6
+
+Cunha, [2026.12.12 21:31]
+Terminar pagar casa
+
+flavio, [2026.12.12 21:31]
+o meu subir para t5
+
+Eva Horta, [2026.12.12 21:31]
+ajente  agente
+
+Joao Ursu, [2026.12.12 21:31]
+T. 7
+
+Cido, [2026.12.12 21:31]
+o meu e subir para t 5
+
+Denis Cabral, [2026.12.12 21:31]
+[ Foto ]
+```
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/13aecd762d2c31e80e0afad0e1eea79aeb97a9202fad376156b045a8d1a5a45b.png)
+
+```text
+Marques, [2026.12.12 21:30]
+o meu  objectivo  é  conseguir  a minha  equipa, para poder avançar mais
+
+Jorgedias, [2026.12.12 21:30]
+o meu objetivo é lançar a minha empresa e com a ajuda da Timi, e do meu trabalho árduo, comprar a minha casa
+
+Lena Reis, [2026.12.12 21:30]
+ser agente junior
+
+Simão, [2026.12.12 21:30]
+e código
+
+Borralho, [2026.12.12 21:30]
+Boa noite
+
+Silvia Marjineanu, [2026.12.12 21:30]
+o meu para subir para T5
+
+Ion Ursu, [2026.12.12 21:30]
+ajente  6
+
+Ediney007, [2026.12.12 21:31]
+espera que vai sair
+
+Aliona, [2026.12.12 21:31]
+O meu objetivo conseguir subir pára T5
+
+Ana Silva, [2026.12.12 21:31]
+agente nível 2 e ter o T5 e depois T6
+
+Dias, [2026.12.12 21:31]
+o meu objetivo é cumprir e subir até T6
+
+Cunha, [2026.12.12 21:31]
+Terminar pagar casa
+
+flavio, [2026.12.12 21:31]
+o meu subir para t5
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/1dc2fe092a64672989c06cc31463819abf65fb5b59145a0f2af5f47369c0be51.png)
+
+```text
+mimi, [2026.12.12 21:30]
+Awwww🥰🤗🍀
+
+Cido, [2026.12.12 21:30]
+kkkk
+
+Irailde, [2026.12.12 21:30]
+O meu objetivo é subir para agente nivel 2 e passar para a T6
+
+Marcia, [2026.12.12 21:30]
+😭😭
+
+Marques, [2026.12.12 21:30]
+o meu  objectivo  é  conseguir  a minha  equipa, para poder avançar mais
+
+Jorgedias, [2026.12.12 21:30]
+o meu objetivo é lançar a minha empresa e com a ajuda da Timi, e do meu trabalho árduo, comprar a minha casa
+
+Lena Reis, [2026.12.12 21:30]
+ser agente junior
+
+Simão, [2026.12.12 21:30]
+e código
+
+Borralho, [2026.12.12 21:30]
+Boa noite
+
+Silvia Marjineanu, [2026.12.12 21:30]
+o meu para subir para T5
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/65499bcf2a6f1262bf1897e23c1d2573b2983a380f6d5376878b8fe406dae013.png)
+
+```text
+Theodore, [2026.12.12 21:29]
+Mais uma vez, quero lembrar a todos uma informação importante: a atividade de experiência T4 de três dias por 100 dólares entra hoje no último dia — faltam apenas algumas horas para terminar!
+
+Os parceiros interessados em participar devem aproveitar o tempo para conhecer as regras da atividade.
+
+mimi, [2026.12.12 21:29]
+Keep Going you can do it 🤗❤️🥰
+
+seven, [2026.12.12 21:29]
+o meu objectivo é ser secretária do theodore.😅😅😅
+
+mimi, [2026.12.12 21:30]
+Awwww🥰🤗🍀
+
+Cido, [2026.12.12 21:30]
+kkkk
+
+Irailde, [2026.12.12 21:30]
+O meu objetivo é subir para agente nivel 2 e passar para a T6
+
+Marcia, [2026.12.12 21:30]
+😭😭
+
+Marques, [2026.12.12 21:30]
+o meu  objectivo  é  conseguir  a minha  equipa, para poder avançar mais
+```
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/c648ea274f86fde19223361b67705796df9d5cc72f34f4eda309ca579b14f2a7.png)
+
+```text
+Carlos, [2026.12.12 21:29]
+Theodore solta o número por favor
+
+Rosangela, [2026.12.12 21:29]
+minha meta é me tornar agente nivel1
+
+Sandra sousa, [2026.12.12 21:29]
+viajar
+
+Eva Horta, [2026.12.12 21:29]
+so quero trabalhar para subir a nível 3 ai ja ganho para  juntar para  uma casinha  isto viver numa caravana  não e a mesma coisa mas melhor que  ficar na rua
+
+Sónia Santos, [2026.12.12 21:29]
+o meu carro esta velho. preciso comprar 1
+
+Theodore, [2026.12.12 21:29]
+Mais uma vez, quero lembrar a todos uma informação importante: a atividade de experiência T4 de três dias por 100 dólares entra hoje no último dia — faltam apenas algumas horas para terminar!
+
+Os parceiros interessados em participar devem aproveitar o tempo para conhecer as regras da atividade.
+
+mimi, [2026.12.12 21:29]
+Keep Going you can do it 🤗❤️🥰
+
+seven, [2026.12.12 21:29]
+o meu objectivo é ser secretária do theodore.😅😅😅
+
+mimi, [2026.12.12 21:30]
+Awwww🥰🤗🍀
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/fc8f85462ed957a3c43a2c7056acbb5fe8c3ac67f6cd158460af05f0c8c4d775.png)
+
+```text
+Rosamila, [2026.12.12 21:29]
+ajudar os meus agentes nível 1 chegar a nível 2
+
+Alis, [2026.12.12 21:29]
+Quero levar meus filhos a conhecer a neve🙏🙏🙏
+
+Agnalda, [2026.12.12 21:29]
+O meu objetivo atual é ajudar a todos os meus L1 a tornarem - se agentes de nível 1
+
+Lopes, [2026.12.12 21:29]
+Boa noite obrigada
+
+Miguel, [2026.12.12 21:29]
+Obrigado boa noite
+
+Carlos, [2026.12.12 21:29]
+Theodore solta o número por favor
+
+Rosangela, [2026.12.12 21:29]
+minha meta é me tornar agente nivel1
+
+Sandra sousa, [2026.12.12 21:29]
+viajar
+
+Eva Horta, [2026.12.12 21:29]
+so quero trabalhar para subir a nível 3 ai ja ganho para  juntar para  uma casinha  isto viver numa caravana  não e a mesma coisa mas melhor que  ficar na rua
+
+Sónia Santos, [2026.12.12 21:29]
+o meu carro esta velho. preciso comprar 1
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/5195f0f0f969ba0c1542fdfe11d54fa2f66d4f7be28db5d280f64977c1aeff6b.png)
+
+```text
+Olga, [2026.12.12 21:29]
+😂😂😂
+
+Albertino Costa, [2026.12.12 21:29]
+Obrigado Theodore pela reunião,e um voto de sucesso sempre.
+
+GABRI, [2026.12.12 21:29]
+👍👍
+
+Jacyra Sebastião, [2026.12.12 21:29]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+kaue, [2026.12.12 21:29]
+Vamos alcançar as metas para lucrar e o theodore pagar o jantar
+
+Rosamila, [2026.12.12 21:29]
+ajudar os meus agentes nível 1 chegar a nível 2
+
+Alis, [2026.12.12 21:29]
+Quero levar meus filhos a conhecer a neve🙏🙏🙏
+
+Agnalda, [2026.12.12 21:29]
+O meu objetivo atual é ajudar a todos os meus L1 a tornarem - se agentes de nível 1
+
+Lopes, [2026.12.12 21:29]
+Boa noite obrigada
+
+Miguel, [2026.12.12 21:29]
+Obrigado boa noite
+```
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/f39dc21fa9a90e905a1382d93a258d9138d355655c1a939f452b7e7b051ff83b.png)
+
+```text
+MORETTO, [2026.12.12 21:28]
+valeu Theodore
+
+Alexandra Salvador, [2026.12.12 21:28]
+Obrigado pela reunião Theodore,  muito instrutiva
+
+Said Ali, [2026.12.12 21:29]
+Obrigada Theodore ☺️
+
+Sílvia Diogo, [2026.12.12 21:29]
+chegar a Agente Júnior e posteriormente a agente nível 1...depois é continuar a ajudar a equipa a crescer .... para assim crescermos todos juntos
+
+Olga, [2026.12.12 21:29]
+😂😂😂
+
+Albertino Costa, [2026.12.12 21:29]
+Obrigado Theodore pela reunião,e um voto de sucesso sempre.
+
+GABRI, [2026.12.12 21:29]
+👍👍
+
+Jacyra Sebastião, [2026.12.12 21:29]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+kaue, [2026.12.12 21:29]
+Vamos alcançar as metas para lucrar e o theodore pagar o jantar
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/8b936b0aefc81c4e4fc9b15cb52a674018e703dc4c1c16ab6693e87765751199.png)
+
+```text
+Iuliana Sacara, [2026.12.12 21:28]
+obrigada
+
+Ricardo, [2026.12.12 21:28]
+Obrigado
+
+Maura C, [2026.12.12 21:28]
+👍🏼
+
+Daisy, [2026.12.12 21:28]
+Obrigada pela reunião
+
+Preciosa Correia, [2026.12.12 21:28]
+continuar a fazer crescer a equipa ajudar um parceiro a se tornar agente nível 1 e eu subir a agente nível 2
+
+JE Castanheira, [2026.12.12 21:28]
+Obrigado Theodore 👏👏👏
+
+MORETTO, [2026.12.12 21:28]
+valeu Theodore
+
+Alexandra Salvador, [2026.12.12 21:28]
+Obrigado pela reunião Theodore,  muito instrutiva
+
+Said Ali, [2026.12.12 21:29]
+Obrigada Theodore ☺️
+
+Sílvia Diogo, [2026.12.12 21:29]
+chegar a Agente Júnior e posteriormente a agente nível 1...depois é continuar a ajudar a equipa a crescer .... para assim crescermos todos juntos
+
+Olga, [2026.12.12 21:29]
+😂😂😂
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/dd218f6c19205a72ebe94a57863f3ef1e04f473a995e78fe6c358b2d75405b9c.png)
+
+```text
+Nilza Batista, [2026.12.12 21:28]
+obrigada boa noite
+
+Rosangela, [2026.12.12 21:28]
+obrigado
+
+Ediney007, [2026.12.12 21:28]
+muito boa
+
+Angela Sousa, [2026.12.12 21:28]
+Boa reunião
+
+Juliana, [2026.12.12 21:28]
+Obrigada, Theodore! 
+tenho sonho de conhecer a Áustria e espero concretizar em 2027 😍
+
+Iuliana Sacara, [2026.12.12 21:28]
+obrigada
+
+Ricardo, [2026.12.12 21:28]
+Obrigado
+
+Maura C, [2026.12.12 21:28]
+👍🏼
+
+Daisy, [2026.12.12 21:28]
+Obrigada pela reunião
+
+Preciosa Correia, [2026.12.12 21:28]
+continuar a fazer crescer a equipa ajudar um parceiro a se tornar agente nível 1 e eu subir a agente nível 2
+
+JE Castanheira, [2026.12.12 21:28]
+Obrigado Theodore 👏👏👏
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/03d05a45ffca4e241bc702ac8926a66b49e5ed08facc96b797b29f65d480e260.png)
+
+```text
+Denis Cabral, [2026.12.12 21:28]
+Perfeito! 🙌
+
+risi loja, [2026.12.12 21:28]
+Boa reunião
+
+João Victor, [2026.12.12 21:28]
+Obrigado
+
+Alis, [2026.12.12 21:28]
+Obrigada e boa noite
+
+Diogo maia, [2026.12.12 21:28]
+Boa noite
+
+Suzi, [2026.12.12 21:28]
+okay
+
+carlos bastos, [2026.12.12 21:28]
+obrigado 👍🏼
+
+Nilza Batista, [2026.12.12 21:28]
+obrigada boa noite
+
+Rosangela, [2026.12.12 21:28]
+obrigado
+
+Ediney007, [2026.12.12 21:28]
+muito boa
+
+Angela Sousa, [2026.12.12 21:28]
+Boa reunião
+
+Juliana, [2026.12.12 21:28]
+Obrigada, Theodore! 
+tenho sonho de conhecer a Áustria e espero concretizar em 2027 😍
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/52b8372cc26e262a04d513c22efb76daa191cb139584e52f15674b13f7ebb26c.png)
+
+```text
+Jorgedias, [2026.12.12 21:28]
+obrigado pela reunião Theodore!
+
+Sandra sousa, [2026.12.12 21:28]
+obrigado e boa noite a todos
+
+Theodore, [2026.12.12 21:28]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 21:28]
+Perfeito! 🙌
+
+risi loja, [2026.12.12 21:28]
+Boa reunião
+
+João Victor, [2026.12.12 21:28]
+Obrigado
+
+Alis, [2026.12.12 21:28]
+Obrigada e boa noite
+
+Diogo maia, [2026.12.12 21:28]
+Boa noite
+
+Suzi, [2026.12.12 21:28]
+okay
+
+carlos bastos, [2026.12.12 21:28]
+obrigado 👍🏼
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/d291e9876c8e7f16e06bee735f2bc526d6d7007a5ca68cc78a752d0158053b45.png)
+
+```text
+Ana Silva, [2026.12.12 21:28]
+boa!💪👏
+
+Cunha, [2026.12.12 21:28]
+Fantástico
+
+Aliona, [2026.12.12 21:28]
+Obrigada Theodore pêlo reunião
+
+Salomé, [2026.12.12 21:28]
+obrigada ☺️☺️🙏
+
+maria, [2026.12.12 21:28]
+boa a todos . obrigada pela reunião
+
+Jorgedias, [2026.12.12 21:28]
+obrigado pela reunião Theodore!
+
+Sandra sousa, [2026.12.12 21:28]
+obrigado e boa noite a todos
+
+Theodore, [2026.12.12 21:28]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 21:28]
+Perfeito! 🙌
+```
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/76f3532788cdf350fe8be615e5b7ef19b68bb1119de91e16c26250c85c418795.png)
+
+```text
+seven, [2026.12.12 21:28]
+obrigada theodore.ate amanhã pessoal
+
+Dulce, [2026.12.12 21:28]
+Ajudar a equipa a crescer.
+
+Olinda, [2026.12.12 21:28]
+Obrigada Sr Theodore, boa noite
+
+joao pedro, [2026.12.12 21:28]
+obrigado
+
+Arsénia Brandão, [2026.12.12 21:28]
+💪💪
+
+Ana Silva, [2026.12.12 21:28]
+boa!💪👏
+
+Cunha, [2026.12.12 21:28]
+Fantástico
+
+Aliona, [2026.12.12 21:28]
+Obrigada Theodore pêlo reunião
+
+Salomé, [2026.12.12 21:28]
+obrigada ☺️☺️🙏
+
+maria, [2026.12.12 21:28]
+boa a todos . obrigada pela reunião
+
+Jorgedias, [2026.12.12 21:28]
+obrigado pela reunião Theodore!
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/87e3378d050025b7e867e269325426073377e8af0ad4abed9f57a24c00d77623.png)
+
+```text
+Sónia Santos, [2026.12.12 21:28]
+obrigada Theodore
+
+Pedro Azevedo, [2026.12.12 21:28]
+chegar a agente nv1 novamente 😅😅😅
+
+Andrea Bispo, [2026.12.12 21:28]
+🙏
+
+Adriano, [2026.12.12 21:28]
+obrigado
+
+mimi, [2026.12.12 21:28]
+Garcias Manger🥷🏽
+
+Paulo Ramalho, [2026.12.12 21:28]
+ajudar a equipa
+
+seven, [2026.12.12 21:28]
+obrigada theodore.ate amanhã pessoal
+
+Dulce, [2026.12.12 21:28]
+Ajudar a equipa a crescer.
+
+Olinda, [2026.12.12 21:28]
+Obrigada Sr Theodore, boa noite
+
+joao pedro, [2026.12.12 21:28]
+obrigado
+
+Arsénia Brandão, [2026.12.12 21:28]
+💪💪
+
+Ana Silva, [2026.12.12 21:28]
+boa!💪👏
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/ab5ac79e8352c7b80b6eda0047cd7dfb6222687546124e33f9b84bdba81501d9.png)
+
+```text
+Antonio, [2026.12.12 21:28]
+Obrigado
+
+Tavares Lourenço, [2026.12.12 21:28]
+Obrigada
+
+Ilto, [2026.12.12 21:28]
+obrigado
+
+serrano, [2026.12.12 21:28]
+Obrigado
+
+Vânia, [2026.12.12 21:28]
+Quero me tornar agente
+
+Fabiana, [2026.12.12 21:28]
+ter uma equipa...
+
+Max, [2026.12.12 21:28]
+agente nível 1
+
+Sónia Santos, [2026.12.12 21:28]
+obrigada Theodore
+
+Pedro Azevedo, [2026.12.12 21:28]
+chegar a agente nv1 novamente 😅😅😅
+
+Andrea Bispo, [2026.12.12 21:28]
+🙏
+
+Adriano, [2026.12.12 21:28]
+obrigado
+
+mimi, [2026.12.12 21:28]
+Garcias Manger🥷🏽
+
+Paulo Ramalho, [2026.12.12 21:28]
+ajudar a equipa
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/9a357801ea257086e07e5dead80175554f83caf472eef663cd19aee39570a721.png)
+
+```text
+Tatyna, [2026.12.12 21:28]
+ok  obrigado
+
+OC, [2026.12.12 21:28]
+Obrigado 🙏
+
+sandro, [2026.12.12 21:28]
+ok
+
+Ana María, [2026.12.12 21:28]
+obrigado
+
+Marta Domingos, [2026.12.12 21:28]
+formar e subir
+
+Ana Mar, [2026.12.12 21:28]
+obrigada
+
+Antonio, [2026.12.12 21:28]
+Obrigado
+
+Tavares Lourenço, [2026.12.12 21:28]
+Obrigada
+
+Ilto, [2026.12.12 21:28]
+obrigado
+
+serrano, [2026.12.12 21:28]
+Obrigado
+
+Vânia, [2026.12.12 21:28]
+Quero me tornar agente
+
+Fabiana, [2026.12.12 21:28]
+ter uma equipa...
+
+Max, [2026.12.12 21:28]
+agente nível 1
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/3c514610e2403aaa6306696cdeda20ec3677f023a4ba6d628f3eb118f65cf694.png)
+
+```text
+Cunha, [2026.12.12 21:28]
+Muito bem. obrigado
+
+Snejana, [2026.12.12 21:28]
+Bom
+
+Regina Marcelo, [2026.12.12 21:28]
+obrigada
+
+Rosário Matoso, [2026.12.12 21:28]
+🫡
+
+Joao Ursu, [2026.12.12 21:28]
+💪💪💪
+
+Elena Sirbu, [2026.12.12 21:28]
+obrigada
+
+Tatyna, [2026.12.12 21:28]
+ok  obrigado
+
+OC, [2026.12.12 21:28]
+Obrigado 🙏
+
+sandro, [2026.12.12 21:28]
+ok
+
+Ana María, [2026.12.12 21:28]
+obrigado
+
+Marta Domingos, [2026.12.12 21:28]
+formar e subir
+
+Ana Mar, [2026.12.12 21:28]
+obrigada
+
+Antonio, [2026.12.12 21:28]
+Obrigado
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/bda4cb914b0dbc42279a02a61fecb5bc6161965661bb94d0b65bff0030215da3.png)
+
+```text
+Olga, [2026.12.12 21:27]
+Obrigada pela reunião
+
+Marco, [2026.12.12 21:27]
+Obrigado Theodore 🙏🙏
+
+Bruno Ferreira, [2026.12.12 21:28]
+formar a equipa e subir
+
+Daisy, [2026.12.12 21:28]
+Ajudar os membros também a se tornarem agentes 👮
+
+Suely Domingues, [2026.12.12 21:28]
+ok
+
+Neuza Alexandra, [2026.12.12 21:28]
+Muito bom
+
+Cunha, [2026.12.12 21:28]
+Muito bem. obrigado
+
+Snejana, [2026.12.12 21:28]
+Bom
+
+Regina Marcelo, [2026.12.12 21:28]
+obrigada
+
+Rosário Matoso, [2026.12.12 21:28]
+🫡
+
+Joao Ursu, [2026.12.12 21:28]
+💪💪💪
+
+Elena Sirbu, [2026.12.12 21:28]
+obrigada
+
+Tatyna, [2026.12.12 21:28]
+ok  obrigado
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/11b9e52f1bc095b490d4486944d8c4994343bcc3387ca6acc9dc03c2ba13f8fd.png)
+
+```text
+Marques, [2026.12.12 21:27]
+obrigado
+
+maria quintinhas, [2026.12.12 21:27]
+obrigada theodore pela reunião
+
+Dani, [2026.12.12 21:27]
+obrigado pela reunião
+
+moreira, [2026.12.12 21:27]
+Obrigado pela reunião Theodore
+
+Miguel, [2026.12.12 21:27]
+👍
+
+carla, [2026.12.12 21:27]
+Agente
+
+Olga, [2026.12.12 21:27]
+Obrigada pela reunião
+
+Marco, [2026.12.12 21:27]
+Obrigado Theodore 🙏🙏
+
+Bruno Ferreira, [2026.12.12 21:28]
+formar a equipa e subir
+
+Daisy, [2026.12.12 21:28]
+Ajudar os membros também a se tornarem agentes 👮
+
+Suely Domingues, [2026.12.12 21:28]
+ok
+
+Neuza Alexandra, [2026.12.12 21:28]
+Muito bom
+
+Cunha, [2026.12.12 21:28]
+Muito bem. obrigado
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/931047c33f314cb87c40ae42d9120d2d3008b8b6754f7f9a711fdaa628521bc5.png)
+
+```text
+Dangelo, [2026.12.12 21:27]
+Ok ! obrigado
+
+Alexandra Salvador, [2026.12.12 21:27]
+ok
+
+Ediney007, [2026.12.12 21:27]
+sjm
+
+Gicu, [2026.12.12 21:27]
+ok
+
+mimi, [2026.12.12 21:27]
+Okayyy
+
+Diego Lopes, [2026.12.12 21:27]
+OK
+
+Marques, [2026.12.12 21:27]
+obrigado
+
+maria quintinhas, [2026.12.12 21:27]
+obrigada theodore pela reunião
+
+Dani, [2026.12.12 21:27]
+obrigado pela reunião
+
+moreira, [2026.12.12 21:27]
+Obrigado pela reunião Theodore
+
+Miguel, [2026.12.12 21:27]
+👍
+
+carla, [2026.12.12 21:27]
+Agente
+
+Olga, [2026.12.12 21:27]
+Obrigada pela reunião
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/f2f00a510607a0477e5b9ab89fc09fbb3e72ae5db0322ae3abf11d01aaa909c5.png)
+
+```text
+António Matias, [2026.12.12 21:27]
+obrigado
+
+raphiki, [2026.12.12 21:27]
+Obrigado pela reunião
+
+Aliona, [2026.12.12 21:27]
+OK
+
+Braz, [2026.12.12 21:27]
+ok
+
+Ion Ursu, [2026.12.12 21:27]
+top
+
+catia, [2026.12.12 21:27]
+obrigado Theodore
+
+Dangelo, [2026.12.12 21:27]
+Ok ! obrigado
+
+Alexandra Salvador, [2026.12.12 21:27]
+ok
+
+Ediney007, [2026.12.12 21:27]
+sjm
+
+Gicu, [2026.12.12 21:27]
+ok
+
+mimi, [2026.12.12 21:27]
+Okayyy
+
+Diego Lopes, [2026.12.12 21:27]
+OK
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/4d31f3d8948a02854cdb5e95d5d83779a3c9376ae3c016446819a99dedfc60d4.png)
+
+```text
+Natalya 🌺, [2026.12.12 21:27]
+ok
+
+Gonçalo, [2026.12.12 21:27]
+cadê o código?
+
+Dias, [2026.12.12 21:27]
+ok
+
+F.lopes, [2026.12.12 21:27]
+ok
+
+Ligia, [2026.12.12 21:27]
+Obrigado Theodore pela reunião
+
+Elena Marjineanu, [2026.12.12 21:27]
+ok
+
+António Matias, [2026.12.12 21:27]
+obrigado
+
+raphiki, [2026.12.12 21:27]
+Obrigado pela reunião
+
+Aliona, [2026.12.12 21:27]
+OK
+
+Braz, [2026.12.12 21:27]
+ok
+
+Ion Ursu, [2026.12.12 21:27]
+top
+
+catia, [2026.12.12 21:27]
+obrigado Theodore
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/80943a765134d952c54b0562fd97f37f76f446c6a0ee10c5752b7df6bd1a4674.png)
+
+```text
+Mendes, [2026.12.12 21:27]
+Obrigada
+
+pedro, [2026.12.12 21:27]
+Thx
+
+Kaka, [2026.12.12 21:27]
+obrigada
+
+Marques, [2026.12.12 21:27]
+fixe
+
+Sérgio Manuel, [2026.12.12 21:27]
+obrigado
+
+Suely Domingues, [2026.12.12 21:27]
+Obrigado Theodore reunião incrível
+
+Natalya 🌺, [2026.12.12 21:27]
+ok
+
+Gonçalo, [2026.12.12 21:27]
+cadê o código?
+
+Dias, [2026.12.12 21:27]
+ok
+
+F.lopes, [2026.12.12 21:27]
+ok
+
+Ligia, [2026.12.12 21:27]
+Obrigado Theodore pela reunião
+
+Elena Marjineanu, [2026.12.12 21:27]
+ok
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/84b88335adeb937cd21543a06e4d7c032b653d36cda75f33c92a54017b247e90.png)
+
+```text
+maria, [2026.12.12 21:27]
+top
+
+Jacyra Sebastião, [2026.12.12 21:27]
+Obrigada
+
+Nuno Soares, [2026.12.12 21:27]
+ok
+
+Jesselainy Quaresma, [2026.12.12 21:27]
+ok
+
+barata, [2026.12.12 21:27]
+Obrigada Theodore
+
+Dulce, [2026.12.12 21:27]
+Obrigada
+
+Marcia, [2026.12.12 21:27]
+Ajudar a equipa crescer
+
+Mendes, [2026.12.12 21:27]
+Obrigada
+
+pedro, [2026.12.12 21:27]
+Thx
+
+Kaka, [2026.12.12 21:27]
+obrigada
+
+Marques, [2026.12.12 21:27]
+fixe
+
+Sérgio Manuel, [2026.12.12 21:27]
+obrigado
+
+Suely Domingues, [2026.12.12 21:27]
+Obrigado Theodore reunião incrível
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/53a2653b667a7ed1a3afa908cf0f0531b6461f4873ce5288b8aac7c2c045fa3d.png)
+
+```text
+Edgar, [2026.12.12 21:27]
+boa noite a todos
+
+Costa, [2026.12.12 21:27]
+Obrigado Theodore
+
+Elizângela 0linda, [2026.12.12 21:27]
+ok
+
+Sandra Silva, [2026.12.12 21:27]
+Obrigada
+
+Gênero da Cruz, [2026.12.12 21:27]
+ok
+
+Silvia Marjineanu, [2026.12.12 21:27]
+ok
+
+maria, [2026.12.12 21:27]
+top
+
+Jacyra Sebastião, [2026.12.12 21:27]
+Obrigada
+
+Nuno Soares, [2026.12.12 21:27]
+ok
+
+Jesselainy Quaresma, [2026.12.12 21:27]
+ok
+
+barata, [2026.12.12 21:27]
+Obrigada Theodore
+
+Dulce, [2026.12.12 21:27]
+Obrigada
+
+Marcia, [2026.12.12 21:27]
+Ajudar a equipa crescer
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/b89df2a3a8f8507f93e917a2b4898d448ec98e1771d9fcb6b0a8c031d378ff51.png)
+
+```text
+Joel ferros, [2026.12.12 21:27]
+ok
+
+Tiago, [2026.12.12 21:27]
+ok
+
+Lana, [2026.12.12 21:27]
+Muito bom
+
+Cláudia, [2026.12.12 21:27]
+ok
+
+Gustavo Gomes, [2026.12.12 21:27]
+quero ser agente júnior ainda este mes
+
+leo mendes, [2026.12.12 21:27]
+obrigado theodore ☺️☺️
+
+Edgar, [2026.12.12 21:27]
+boa noite a todos
+
+Costa, [2026.12.12 21:27]
+Obrigado Theodore
+
+Elizângela 0linda, [2026.12.12 21:27]
+ok
+
+Sandra Silva, [2026.12.12 21:27]
+Obrigada
+
+Gênero da Cruz, [2026.12.12 21:27]
+ok
+
+Silvia Marjineanu, [2026.12.12 21:27]
+ok
+
+maria, [2026.12.12 21:27]
+top
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/4ca041d5e51e2d03ee8cbc7f1e50352663a1f0cca6e899e722dc155de2bf222e.png)
+
+```text
+Iwurgue, [2026.12.12 21:27]
+obrigado
+
+Vanessa Cardoso, [2026.12.12 21:27]
+obrigada 😃
+
+Andrei Marjineanu, [2026.12.12 21:27]
+ok
+
+YARA VARELA, [2026.12.12 21:27]
+ok
+
+Jacqueline, [2026.12.12 21:27]
+Agente nível 1 para já 💪🏽💪🏽💪🏽😍
+
+Sónia Santos, [2026.12.12 21:27]
+ok
+
+Joel ferros, [2026.12.12 21:27]
+ok
+
+Tiago, [2026.12.12 21:27]
+ok
+
+Lana, [2026.12.12 21:27]
+Muito bom
+
+Cláudia, [2026.12.12 21:27]
+ok
+
+Gustavo Gomes, [2026.12.12 21:27]
+quero ser agente júnior ainda este mes
+
+leo mendes, [2026.12.12 21:27]
+obrigado theodore ☺️☺️
+
+Edgar, [2026.12.12 21:27]
+boa noite a todos
+```
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/23d740431f401812ffb9321b264b7878dd4497da76634c7d8acf1888567bcbde.png)
+
+```text
+Tomás, [2026.12.12 21:27]
+top
+
+Tati, [2026.12.12 21:27]
+ok
+
+Marlon Domingues, [2026.12.12 21:27]
+ok
+
+leo mendes, [2026.12.12 21:27]
+ok
+
+carla, [2026.12.12 21:27]
+Obrigada
+
+Ligia, [2026.12.12 21:27]
+ok
+
+Iwurgue, [2026.12.12 21:27]
+obrigado
+
+Vanessa Cardoso, [2026.12.12 21:27]
+obrigada 😃
+
+Andrei Marjineanu, [2026.12.12 21:27]
+ok
+
+YARA VARELA, [2026.12.12 21:27]
+ok
+
+Jacqueline, [2026.12.12 21:27]
+Agente nível 1 para já 💪🏽💪🏽💪🏽😍
+
+Sónia Santos, [2026.12.12 21:27]
+ok
+
+Joel ferros, [2026.12.12 21:27]
+ok
+```
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/6fa9582df210c26c056ec9b3a8d94638ec626d3843669f110897dee1e881e8d3.png)
+
+```text
+Theodore, [2026.12.12 21:25]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Theodore, [2026.12.12 21:26]
+A interação de hoje fica por aqui. Podem dizer os vossos objetivos no grupo e depois vamos concretizá-los juntos.
+
+Theodore, [2026.12.12 21:26]
+[ Foto ]
+
+maria quintinhas, [2026.12.12 21:27]
+ok
+
+Tomás, [2026.12.12 21:27]
+top
+
+Tati, [2026.12.12 21:27]
+ok
+
+Marlon Domingues, [2026.12.12 21:27]
+ok
+
+leo mendes, [2026.12.12 21:27]
+ok
+
+carla, [2026.12.12 21:27]
+Obrigada
+
+Ligia, [2026.12.12 21:27]
+ok
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/d910a566c9f8cdf5bc9f5d8ed1d3b86fe9e68c4c7dbab4f507b12ce832a97f89.png)
+
+```text
+Theodore, [2026.12.12 21:24]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:24]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:25]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:25]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Theodore, [2026.12.12 21:26]
+A interação de hoje fica por aqui. Podem dizer os vossos objetivos no grupo e depois vamos concretizá-los juntos.
+
+Theodore, [2026.12.12 21:26]
+[ Foto ]
+
+maria quintinhas, [2026.12.12 21:27]
+ok
+
+Tomás, [2026.12.12 21:27]
+top
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/c6c2138cd3de0c915b61a585d488ded89e60a7eab020b74cfd418d80adf62939.png)
+
+```text
+Theodore, [2026.12.12 21:23]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:23]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:23]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:24]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:24]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:25]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:25]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Theodore, [2026.12.12 21:26]
+A interação de hoje fica por aqui. Podem dizer os vossos objetivos no grupo e depois vamos concretizá-los juntos.
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/3fa091e084fa0b67d1b07f083a7ec99ffc190bb7ca06f0dd422bd8c39c5fd497.png)
+
+```text
+Dias, [2026.12.12 21:21]
+kkkk
+
+Theodore, [2026.12.12 21:21]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:21]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:22]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:23]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:23]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:23]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/5289910d1c5928e5cba28ba4fe299619c710a48b9d65a109951b8267e1d99e26.png)
+
+```text
+Dias, [2026.12.12 21:20]
+poder crescer e desenvolver mais
+
+seven, [2026.12.12 21:21]
+primeiro tenho que formar a minha equipa
+
+isaias, [2026.12.12 21:21]
+🏡🏠
+
+Carlos Sampaio, [2026.12.12 21:21]
+Formar uma equipe bem estruturada
+
+Jacyra Sebastião, [2026.12.12 21:21]
+Meu Deujuuuuu
+
+Nuno Soares, [2026.12.12 21:21]
+boa noite
+
+Dias, [2026.12.12 21:21]
+kkkk
+
+Theodore, [2026.12.12 21:21]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:21]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:22]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+```
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/8288134ecd07451e0dc9d7e289459ef0467d57b2fc9116198eb6387d94ec1752.png)
+
+```text
+Marlon Domingues, [2026.12.12 21:20]
+passar a ser um agente
+
+Dias, [2026.12.12 21:20]
+poder conhecer mais
+
+maria quintinhas, [2026.12.12 21:20]
+tenho a casa so falta faser obras de raiz
+
+Angela Sousa, [2026.12.12 21:20]
+Eu tamb quero condições pra formar minha equipe só tenho 1
+
+FabioPires, [2026.12.12 21:20]
+Boa noite
+
+Dias, [2026.12.12 21:20]
+poder crescer e desenvolver mais
+
+seven, [2026.12.12 21:21]
+primeiro tenho que formar a minha equipa
+
+isaias, [2026.12.12 21:21]
+🏡🏠
+
+Carlos Sampaio, [2026.12.12 21:21]
+Formar uma equipe bem estruturada
+
+Jacyra Sebastião, [2026.12.12 21:21]
+Meu Deujuuuuu
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/ec5cebbb3c2ec4df458386751bc34b338e72b9f99aff3c3efe148c28351e3393.png)
+
+```text
+Arsénia Brandão, [2026.12.12 21:20]
+formar a minha equipa ter um rendimento estável
+
+Bruno Ferreira, [2026.12.12 21:20]
+ola presente ao conaegui agora
+
+Aliona, [2026.12.12 21:20]
+Boa noite pessoal e Theodore
+
+Rosamila, [2026.12.12 21:20]
+👏💪
+
+Salomé, [2026.12.12 21:20]
+🩷
+
+Marlon Domingues, [2026.12.12 21:20]
+passar a ser um agente
+
+Dias, [2026.12.12 21:20]
+poder conhecer mais
+
+maria quintinhas, [2026.12.12 21:20]
+tenho a casa so falta faser obras de raiz
+
+Angela Sousa, [2026.12.12 21:20]
+Eu tamb quero condições pra formar minha equipe só tenho 1
+
+FabioPires, [2026.12.12 21:20]
+Boa noite
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/5909d5ae0e80a4c6905c6e1294d0d3c2ab4b28e0875fa22fdcdce43dae10a4db.png)
+
+```text
+Suely Domingues, [2026.12.12 21:19]
+Meu objetivo no momento é formar minha equipe,pois só tenho 1 membro preciso de mais 4 membros, depois um telemóvel
+
+Marques, [2026.12.12 21:19]
+ter saúde, para poder conquistar  o resto  que me faz falta,
+
+Marta Domingos, [2026.12.12 21:19]
+Boas a todos
+
+Isabelly, [2026.12.12 21:20]
+Casa
+
+Liliana, [2026.12.12 21:20]
+Ter um objetivo ainda maior.
+
+Arsénia Brandão, [2026.12.12 21:20]
+formar a minha equipa ter um rendimento estável
+
+Bruno Ferreira, [2026.12.12 21:20]
+ola presente ao conaegui agora
+
+Aliona, [2026.12.12 21:20]
+Boa noite pessoal e Theodore
+
+Rosamila, [2026.12.12 21:20]
+👏💪
+
+Salomé, [2026.12.12 21:20]
+🩷
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/eefa71411afee6620e9292d457df9a3d612b5422e57b14ca4b59760c9a300670.png)
+
+```text
+Dias, [2026.12.12 21:19]
+carro
+
+Neuza Alexandra, [2026.12.12 21:19]
+e ajudar os meus parceiros a subirem ate a t5
+
+Rosamila, [2026.12.12 21:19]
+subir o nível de agente
+
+mimi, [2026.12.12 21:19]
+Money money 🥷🏽💸
+
+Salomé, [2026.12.12 21:19]
+🩷🩷
+
+Nilza Batista, [2026.12.12 21:19]
+uma casa
+
+Suely Domingues, [2026.12.12 21:19]
+Meu objetivo no momento é formar minha equipe,pois só tenho 1 membro preciso de mais 4 membros, depois um telemóvel
+
+Marques, [2026.12.12 21:19]
+ter saúde, para poder conquistar  o resto  que me faz falta,
+
+Marta Domingos, [2026.12.12 21:19]
+Boas a todos
+
+Isabelly, [2026.12.12 21:20]
+Casa
+
+Liliana, [2026.12.12 21:20]
+Ter um objetivo ainda maior.
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/8087c8b7c29f481e28620ddb4aa93979e5d2b4911eab042d730d6186a4a3a7fa.png)
+
+```text
+Aline, [2026.12.12 21:19]
+Crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+
+Regina Marcelo, [2026.12.12 21:19]
+formar uma equipa
+
+mimi, [2026.12.12 21:19]
+Money 💸
+
+David, [2026.12.12 21:19]
+casa🏛️
+
+seven, [2026.12.12 21:19]
+imagina se eu consegui se com a timi ganhar e ganhar muito dinheiro.conseguia comprar mais facilmente esses bens materiais. tlm carro.joias.......
+
+Dias, [2026.12.12 21:19]
+carro
+
+Neuza Alexandra, [2026.12.12 21:19]
+e ajudar os meus parceiros a subirem ate a t5
+
+Rosamila, [2026.12.12 21:19]
+subir o nível de agente
+
+mimi, [2026.12.12 21:19]
+Money money 🥷🏽💸
+
+Salomé, [2026.12.12 21:19]
+🩷🩷
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/4d3960951f839861228d9a187eaffb2461f9722c51a2a4912831a998d04eef8b.png)
+
+```text
+moreira, [2026.12.12 21:19]
+Um iPhone novo e um IPad
+
+borges, [2026.12.12 21:19]
+Imóvel
+
+Guilherme silva, [2026.12.12 21:19]
+casa
+
+Simão, [2026.12.12 21:19]
+um objetivo maior
+
+Ana B. Coelho, [2026.12.12 21:19]
+Objetivo maior
+
+Raiane Schlickmann, [2026.12.12 21:19]
+uma casa
+
+Aline, [2026.12.12 21:19]
+Crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+
+Regina Marcelo, [2026.12.12 21:19]
+formar uma equipa
+
+mimi, [2026.12.12 21:19]
+Money 💸
+
+David, [2026.12.12 21:19]
+casa🏛️
+
+seven, [2026.12.12 21:19]
+imagina se eu consegui se com a timi ganhar e ganhar muito dinheiro.conseguia comprar mais facilmente esses bens materiais. tlm carro.joias.......
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/60285849c7cb7acfd1ec2029ac9005913397bc9dd28546b8a03c5d39149da1e5.png)
+
+```text
+Ligia, [2026.12.12 21:19]
+dar uma vida  melhor  por meus  filhos
+
+Jacyra Sebastião, [2026.12.12 21:19]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+Lucília, [2026.12.12 21:19]
+acabar as obras da minha casa
+
+maria quintinhas, [2026.12.12 21:19]
+obras de melhora
+
+Xiomara, [2026.12.12 21:19]
+aumentar mis rendimiento para poder hacer viajes
+
+Aliona, [2026.12.12 21:19]
+Comprar casa é ajudar á família
+
+moreira, [2026.12.12 21:19]
+Um iPhone novo e um IPad
+
+borges, [2026.12.12 21:19]
+Imóvel
+
+Guilherme silva, [2026.12.12 21:19]
+casa
+
+Simão, [2026.12.12 21:19]
+um objetivo maior
+
+Ana B. Coelho, [2026.12.12 21:19]
+Objetivo maior
+
+Raiane Schlickmann, [2026.12.12 21:19]
+uma casa
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/bba689bc99935dc4e7df833b6c6fe263e3d200f5a190a8fb19131d8cc549117b.png)
+
+```text
+monteiro dos reis, [2026.12.12 21:19]
+estabilidade financeiro
+
+sandro, [2026.12.12 21:19]
+ajudar a família
+
+Ilto, [2026.12.12 21:19]
+casa
+
+eunice, [2026.12.12 21:19]
+Objetivo ainda maior
+
+Elena Sirbu, [2026.12.12 21:19]
+equipa
+
+Ana Silva, [2026.12.12 21:19]
+um objetivo maior
+
+Ligia, [2026.12.12 21:19]
+dar uma vida  melhor  por meus  filhos
+
+Jacyra Sebastião, [2026.12.12 21:19]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+Lucília, [2026.12.12 21:19]
+acabar as obras da minha casa
+
+maria quintinhas, [2026.12.12 21:19]
+obras de melhora
+
+Xiomara, [2026.12.12 21:19]
+aumentar mis rendimiento para poder hacer viajes
+
+Aliona, [2026.12.12 21:19]
+Comprar casa é ajudar á família
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/0990b8d20b4282d3165a01bf7799f0cc78994f35ac8b428d16e0b4160b9c8c15.png)
+
+```text
+Andrei Marjineanu, [2026.12.12 21:18]
+agente2
+
+F.lopes, [2026.12.12 21:18]
+casa
+
+Vide, [2026.12.12 21:18]
+viagem
+
+Dani, [2026.12.12 21:19]
+carro
+
+Paulo Ramalho, [2026.12.12 21:19]
+carro
+
+Ana Mar, [2026.12.12 21:19]
+equipa
+
+monteiro dos reis, [2026.12.12 21:19]
+estabilidade financeiro
+
+sandro, [2026.12.12 21:19]
+ajudar a família
+
+Ilto, [2026.12.12 21:19]
+casa
+
+eunice, [2026.12.12 21:19]
+Objetivo ainda maior
+
+Elena Sirbu, [2026.12.12 21:19]
+equipa
+
+Ana Silva, [2026.12.12 21:19]
+um objetivo maior
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/39311ff0e249cc6e32147a78b3b4269a5a65b28b0a02785460f33eb027777068.png)
+
+```text
+Juliana, [2026.12.12 21:18]
+tornar-me agente nivel 2 e ajudar mais 1 membro a subir a nivel 1
+
+Irailde, [2026.12.12 21:18]
+Pagar o meu carro.
+
+Arsénia Brandão, [2026.12.12 21:18]
+uma renda estável
+
+Rosário Matoso, [2026.12.12 21:18]
+comprar um telemóvel ou um carro, o meu telemóvel partiu se e o meu carro está muito velho😊
+
+barata, [2026.12.12 21:18]
+Aprender , compartilhar! E up grade da t4😍
+
+Andrei Marjineanu, [2026.12.12 21:18]
+agente2
+
+F.lopes, [2026.12.12 21:18]
+casa
+
+Vide, [2026.12.12 21:18]
+viagem
+
+Dani, [2026.12.12 21:19]
+carro
+
+Paulo Ramalho, [2026.12.12 21:19]
+carro
+
+Ana Mar, [2026.12.12 21:19]
+equipa
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/7cf67d970f1efa85431135dafee530b80a21a49cad0c32c083066645105a1706.png)
+
+```text
+Sónia Santos, [2026.12.12 21:18]
+e ajudar os meus parceiros a subirem ate a t5
+
+maria quintinhas, [2026.12.12 21:18]
+tenho um objetivo maior e remodelar a casa  que estou pra constroir
+
+LenaMoreira, [2026.12.12 21:18]
+comprar casa
+
+correia, [2026.12.12 21:18]
+Remodelar a minha nova casa
+
+Denis Cabral, [2026.12.12 21:18]
+Meu carrinho está cada vez mais perto com a TIMI
+
+Alexandre, [2026.12.12 21:18]
+carro
+
+Juliana, [2026.12.12 21:18]
+tornar-me agente nivel 2 e ajudar mais 1 membro a subir a nivel 1
+
+Irailde, [2026.12.12 21:18]
+Pagar o meu carro.
+
+Arsénia Brandão, [2026.12.12 21:18]
+uma renda estável
+
+Rosário Matoso, [2026.12.12 21:18]
+comprar um telemóvel ou um carro, o meu telemóvel partiu se e o meu carro está muito velho😊
+
+barata, [2026.12.12 21:18]
+Aprender , compartilhar! E up grade da t4😍
+```
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/dffb5c70e21885cbabca7c9e8fd8d17f2c4a3bc5da2c28102cbddf45ebd60701.png)
+
+```text
+Ramos, [2026.12.12 21:18]
+um carro
+
+Lena Reis, [2026.12.12 21:18]
+viajar
+
+Gênero da Cruz, [2026.12.12 21:18]
+carro
+
+OC, [2026.12.12 21:18]
+Para já queria colocar o meu primeiro membro de equipa e tornar-me agente. E sim um carro mais tarde porque estou mesmo a precisar
+
+Gouveia, [2026.12.12 21:18]
+Casa
+
+Silvia Marjineanu, [2026.12.12 21:18]
+agente3
+
+Sónia Santos, [2026.12.12 21:18]
+e ajudar os meus parceiros a subirem ate a t5
+
+maria quintinhas, [2026.12.12 21:18]
+tenho um objetivo maior e remodelar a casa  que estou pra constroir
+
+LenaMoreira, [2026.12.12 21:18]
+comprar casa
+
+correia, [2026.12.12 21:18]
+Remodelar a minha nova casa
+
+Denis Cabral, [2026.12.12 21:18]
+Meu carrinho está cada vez mais perto com a TIMI
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/97a9e8041f07de98a882c411907cc9b95e285fc0e8dd4b94b68448a1c550dbcd.png)
+
+```text
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Ana, [2026.12.12 21:18]
+Carro e casa
+
+cintia cortes, [2026.12.12 21:18]
+Um objetivo maior, comprar minha casa própria 🙏🏽
+
+Ramos, [2026.12.12 21:18]
+um carro
+
+Lena Reis, [2026.12.12 21:18]
+viajar
+
+Gênero da Cruz, [2026.12.12 21:18]
+carro
+
+OC, [2026.12.12 21:18]
+Para já queria colocar o meu primeiro membro de equipa e tornar-me agente. E sim um carro mais tarde porque estou mesmo a precisar
+
+Gouveia, [2026.12.12 21:18]
+Casa
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/b802e2f92cc6b2dcd27202807d23ce58100a1d7df755a86d03126e0e57a54bec.png)
+
+```text
+Theodore, [2026.12.12 21:18]
+👍
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Ana, [2026.12.12 21:18]
+Carro e casa
+
+cintia cortes, [2026.12.12 21:18]
+Um objetivo maior, comprar minha casa própria 🙏🏽
+
+Ramos, [2026.12.12 21:18]
+um carro
+
+Lena Reis, [2026.12.12 21:18]
+viajar
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/133b38e9b3128010ea7e6ac0de62c477c9765fcea09cefa5f3b0c1d770183d99.png)
+
+```text
+Carlos Sampaio, [2026.12.12 21:18]
+Me tornar agente 1
+
+Gonçalo, [2026.12.12 21:18]
+dar a volta ao mundo...
+
+Vânia, [2026.12.12 21:18]
+🏠 casa
+
+Theodore, [2026.12.12 21:18]
+👍
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+```
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/781e9b576ea3153478c868abb31af8026f07bf021f4c18a70af5db9d49b6cf72.png)
+
+```text
+Olinda, [2026.12.12 21:18]
+jóia
+
+Dennis Adones, [2026.12.12 21:18]
+Casa
+
+Albertino Costa, [2026.12.12 21:18]
+casa
+
+Laura, [2026.12.12 21:18]
+iPhone
+
+Carlos Sampaio, [2026.12.12 21:18]
+Me tornar agente 1
+
+Gonçalo, [2026.12.12 21:18]
+dar a volta ao mundo...
+
+Vânia, [2026.12.12 21:18]
+🏠 casa
+
+Theodore, [2026.12.12 21:18]
+👍
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/ed2c4f14f2a4f5d1443bedfe014aa6a7b38eea08c7a4f0beacdb863d05ada390.png)
+
+```text
+Gustavo Gomes, [2026.12.12 21:18]
+estabilidade financeira
+
+alan, [2026.12.12 21:18]
+quero um computador novo
+
+Sérgio Manuel, [2026.12.12 21:18]
+comprar um barco
+
+Richar, [2026.12.12 21:18]
+chegar a ser agente e ter um equipamento t6
+
+Olinda, [2026.12.12 21:18]
+jóia
+
+Dennis Adones, [2026.12.12 21:18]
+Casa
+
+Albertino Costa, [2026.12.12 21:18]
+casa
+
+Laura, [2026.12.12 21:18]
+iPhone
+
+Carlos Sampaio, [2026.12.12 21:18]
+Me tornar agente 1
+
+Gonçalo, [2026.12.12 21:18]
+dar a volta ao mundo...
+
+Vânia, [2026.12.12 21:18]
+🏠 casa
+
+Theodore, [2026.12.12 21:18]
+👍
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/fdfc0a2c38cb682947134b6af456c841c79186ea92ab126581451c25bfbdd3ba.png)
+
+```text
+Manuel Duarte, [2026.12.12 21:18]
+casa
+
+Elena Marjineanu, [2026.12.12 21:18]
+equipa
+
+Paul, [2026.12.12 21:18]
+Casa 🏡
+
+Albertino Costa, [2026.12.12 21:18]
+casal
+
+Diego Lopes, [2026.12.12 21:18]
+casa
+
+Marcia, [2026.12.12 21:18]
+Ajudar meus L1 serem agente nivel 1
+
+Gustavo Gomes, [2026.12.12 21:18]
+estabilidade financeira
+
+alan, [2026.12.12 21:18]
+quero um computador novo
+
+Sérgio Manuel, [2026.12.12 21:18]
+comprar um barco
+
+Richar, [2026.12.12 21:18]
+chegar a ser agente e ter um equipamento t6
+
+Olinda, [2026.12.12 21:18]
+jóia
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/e5f30340b687cde78b5010a4874c97c2080d880da5628368dcbcc3ba821a41c2.png)
+
+```text
+Igor, [2026.12.12 21:18]
+casa
+
+ANGELINA GOMEZ, [2026.12.12 21:18]
+Carro nuevo
+
+Patrício, [2026.12.12 21:18]
+Casa
+
+Suzi, [2026.12.12 21:18]
+casa
+
+vera, [2026.12.12 21:18]
+dinheiro
+
+maria, [2026.12.12 21:18]
+iPhone 18
+
+Manuel Duarte, [2026.12.12 21:18]
+casa
+
+Elena Marjineanu, [2026.12.12 21:18]
+equipa
+
+Paul, [2026.12.12 21:18]
+Casa 🏡
+
+Albertino Costa, [2026.12.12 21:18]
+casal
+
+Diego Lopes, [2026.12.12 21:18]
+casa
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/12461493338b65dc67c555590624cabc849f925fb5836c5ec1609bff6363f65e.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:18]
+ter dinheiro para comprar coisas para as minhas filhas
+
+serrano, [2026.12.12 21:18]
+casa
+
+Ana Petrucci, [2026.12.12 21:18]
+viagens
+
+carla, [2026.12.12 21:18]
+Comprar uma casa
+
+Cido, [2026.12.12 21:18]
+eu quero pagar umas contas
+
+Natalya 🌺, [2026.12.12 21:18]
+um carro
+
+Igor, [2026.12.12 21:18]
+casa
+
+ANGELINA GOMEZ, [2026.12.12 21:18]
+Carro nuevo
+
+Patrício, [2026.12.12 21:18]
+Casa
+
+Suzi, [2026.12.12 21:18]
+casa
+
+vera, [2026.12.12 21:18]
+dinheiro
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/23f7f3334560a671e06baba94c963e15ae6ea69e628c0ea25e8cb0643bf8a016.png)
+
+```text
+Tatyna, [2026.12.12 21:18]
+casa
+
+Patricia, [2026.12.12 21:18]
+Casa
+
+kaue, [2026.12.12 21:18]
+Casa na praia
+
+Noleto, [2026.12.12 21:18]
+Ter uma renda estável
+
+João Victor, [2026.12.12 21:18]
+Agente nv 1
+
+Said Ali, [2026.12.12 21:18]
+Carro 😊
+
+Vanessa Cardoso, [2026.12.12 21:18]
+ter dinheiro para comprar coisas para as minhas filhas
+
+serrano, [2026.12.12 21:18]
+casa
+
+Ana Petrucci, [2026.12.12 21:18]
+viagens
+
+carla, [2026.12.12 21:18]
+Comprar uma casa
+
+Cido, [2026.12.12 21:18]
+eu quero pagar umas contas
+```
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/93ad20de54adc021d8e943a6ffe88893410ae938e8f8f1e3fd9e7693949da76e.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:18]
+ter dinheiro para comprar coisas para as minhas filhas
+
+serrano, [2026.12.12 21:18]
+casa
+
+Ana Petrucci, [2026.12.12 21:18]
+viagens
+
+carla, [2026.12.12 21:18]
+Comprar uma casa
+
+Cido, [2026.12.12 21:18]
+eu quero pagar umas contas
+
+Natalya 🌺, [2026.12.12 21:18]
+um carro
+
+Igor, [2026.12.12 21:18]
+casa
+
+ANGELINA GOMEZ, [2026.12.12 21:18]
+Carro nuevo
+
+Patrício, [2026.12.12 21:18]
+Casa
+
+Suzi, [2026.12.12 21:18]
+casa
+
+vera, [2026.12.12 21:18]
+dinheiro
+```
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/03b2575ea3d0763db59c28405cc239dfa54823ef7392c57c09c35a12ad9e1950.png)
+
+```text
+Tatyna, [2026.12.12 21:18]
+casa
+
+Patricia, [2026.12.12 21:18]
+Casa
+
+kaue, [2026.12.12 21:18]
+Casa na praia
+
+Noleto, [2026.12.12 21:18]
+Ter uma renda estável
+
+João Victor, [2026.12.12 21:18]
+Agente nv 1
+
+Said Ali, [2026.12.12 21:18]
+Carro 😊
+
+Vanessa Cardoso, [2026.12.12 21:18]
+ter dinheiro para comprar coisas para as minhas filhas
+
+serrano, [2026.12.12 21:18]
+casa
+
+Ana Petrucci, [2026.12.12 21:18]
+viagens
+
+carla, [2026.12.12 21:18]
+Comprar uma casa
+
+Cido, [2026.12.12 21:18]
+eu quero pagar umas contas
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/c3334f40fe789a7e912236c37a6075092ddc02b6b1c08e931897e8bf30acc0d3.png)
+
+```text
+Max, [2026.12.12 21:18]
+comprar apartamento
+
+Theodore, [2026.12.12 21:18]
+[ Foto ]
+
+Bruna, [2026.12.12 21:18]
+Carro
+
+Rick, [2026.12.12 21:18]
+quero conseguir fazer um curso de tatuagem
+
+Sandra sousa, [2026.12.12 21:18]
+casa
+
+Tatyna, [2026.12.12 21:18]
+casa
+
+Patricia, [2026.12.12 21:18]
+Casa
+
+kaue, [2026.12.12 21:18]
+Casa na praia
+
+Noleto, [2026.12.12 21:18]
+Ter uma renda estável
+
+João Victor, [2026.12.12 21:18]
+Agente nv 1
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/daca4646bd6723d7352a577c17f86c07ca9d29d24ea80600050be644aeb83443.png)
+
+```text
+Pedro Azevedo, [2026.12.12 21:18]
+tesla
+
+Antonio, [2026.12.12 21:18]
+Casa
+
+Agnalda, [2026.12.12 21:18]
+casa
+
+Elizângela 0linda, [2026.12.12 21:18]
+casa 🏡
+
+Max, [2026.12.12 21:18]
+comprar apartamento
+
+Theodore, [2026.12.12 21:18]
+[ Foto ]
+
+Bruna, [2026.12.12 21:18]
+Carro
+
+Rick, [2026.12.12 21:18]
+quero conseguir fazer um curso de tatuagem
+
+Sandra sousa, [2026.12.12 21:18]
+casa
+
+Tatyna, [2026.12.12 21:18]
+casa
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/573dc3b9e98f8aaa6688346171ecefe2c645f5bf5876649513929eb8304fc90b.png)
+
+```text
+Gicu, [2026.12.12 21:18]
+formar equipa
+
+carolina, [2026.12.12 21:18]
+Casa
+
+Sónia Santos, [2026.12.12 21:18]
+um carro.
+
+Costa, [2026.12.12 21:18]
+carro
+
+Pedro Azevedo, [2026.12.12 21:18]
+tesla
+
+Antonio, [2026.12.12 21:18]
+Casa
+
+Agnalda, [2026.12.12 21:18]
+casa
+
+Elizângela 0linda, [2026.12.12 21:18]
+casa 🏡
+
+Max, [2026.12.12 21:18]
+comprar apartamento
+
+Theodore, [2026.12.12 21:18]
+[ Foto ]
+```
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/d4319a8166ef5dda031bbdf6950458cf55c22b6ef2936d37a99f69539d979bcb.png)
+
+```text
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Olga, [2026.12.12 21:18]
+iPhone 18
+
+Eva Horta, [2026.12.12 21:18]
+casa
+
+Gicu, [2026.12.12 21:18]
+formar equipa
+
+carolina, [2026.12.12 21:18]
+Casa
+
+Sónia Santos, [2026.12.12 21:18]
+um carro.
+
+Costa, [2026.12.12 21:18]
+carro
+
+Pedro Azevedo, [2026.12.12 21:18]
+tesla
+
+Antonio, [2026.12.12 21:18]
+Casa
+
+Agnalda, [2026.12.12 21:18]
+casa
+
+Elizângela 0linda, [2026.12.12 21:18]
+casa 🏡
+```
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/2bdc51081625d430109332bce2ebae36c7f90fa7e71ad4fe007ca4cefd97068f.png)
+
+```text
+Iuliana Sacara, [2026.12.12 21:18]
+casa
+
+Sílvia Diogo, [2026.12.12 21:18]
+comprar um carro
+
+Ana María, [2026.12.12 21:18]
+casa
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Olga, [2026.12.12 21:18]
+iPhone 18
+
+Eva Horta, [2026.12.12 21:18]
+casa
+
+Gicu, [2026.12.12 21:18]
+formar equipa
+
+carolina, [2026.12.12 21:18]
+Casa
+
+Sónia Santos, [2026.12.12 21:18]
+um carro.
+
+Costa, [2026.12.12 21:18]
+carro
+```
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/b66126309c69acdcbce4e6e7de2116d471cd65e18c7d5f5b19f30200e2e5a411.png)
+
+```text
+Marco, [2026.12.12 21:18]
+comprar uma casa
+
+luiza, [2026.12.12 21:18]
+comprar um apartamento
+
+Braz, [2026.12.12 21:18]
+casa
+
+Iwurgue, [2026.12.12 21:18]
+carro
+
+Iuliana Sacara, [2026.12.12 21:18]
+casa
+
+Sílvia Diogo, [2026.12.12 21:18]
+comprar um carro
+
+Ana María, [2026.12.12 21:18]
+casa
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Olga, [2026.12.12 21:18]
+iPhone 18
+
+Eva Horta, [2026.12.12 21:18]
+casa
+```
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/440ce56900e3dc8ac3da8d46685ef74548a7965c8cbd21f43898a0517453a897.png)
+
+```text
+Arlinda, [2026.12.12 21:18]
+comprar uma casa
+
+Salomé, [2026.12.12 21:18]
+Casa 🏡
+
+Mendes, [2026.12.12 21:18]
+casa
+
+YARA VARELA, [2026.12.12 21:18]
+um carro
+
+Marco, [2026.12.12 21:18]
+comprar uma casa
+
+luiza, [2026.12.12 21:18]
+comprar um apartamento
+
+Braz, [2026.12.12 21:18]
+casa
+
+Iwurgue, [2026.12.12 21:18]
+carro
+
+Iuliana Sacara, [2026.12.12 21:18]
+casa
+
+Sílvia Diogo, [2026.12.12 21:18]
+comprar um carro
+
+Ana María, [2026.12.12 21:18]
+casa
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+```
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/eabb10073e0a173c069e0b5fcfdf84eddfffd22eca40a6fbffb0fdd9a29e45bb.png)
+
+```text
+Sandra Silva, [2026.12.12 21:18]
+Carro
+
+RBP, [2026.12.12 21:18]
+Viagens
+
+catia, [2026.12.12 21:18]
+carro
+
+Angela Sousa, [2026.12.12 21:18]
+Uma casa
+
+Arlinda, [2026.12.12 21:18]
+comprar uma casa
+
+Salomé, [2026.12.12 21:18]
+Casa 🏡
+
+Mendes, [2026.12.12 21:18]
+casa
+
+YARA VARELA, [2026.12.12 21:18]
+um carro
+
+Marco, [2026.12.12 21:18]
+comprar uma casa
+
+luiza, [2026.12.12 21:18]
+comprar um apartamento
+
+Braz, [2026.12.12 21:18]
+casa
+
+Iwurgue, [2026.12.12 21:18]
+carro
+```
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/230534e4187e7ed40b84fdbb1fc82edc703ca9ad287970f39880bcc856c3c4ca.png)
+
+```text
+Dennis Adones, [2026.12.12 21:18]
+Tornar agente nível 1
+
+Kaka, [2026.12.12 21:18]
+carro
+
+Jorgedias, [2026.12.12 21:18]
+comprar casa
+
+Carlos, [2026.12.12 21:18]
+comprar uma casa
+
+Marisa, [2026.12.12 21:18]
+BMW X5
+
+Edgar, [2026.12.12 21:18]
+casa
+
+Sandra Silva, [2026.12.12 21:18]
+Carro
+
+RBP, [2026.12.12 21:18]
+Viagens
+
+catia, [2026.12.12 21:18]
+carro
+
+Angela Sousa, [2026.12.12 21:18]
+Uma casa
+
+Arlinda, [2026.12.12 21:18]
+comprar uma casa
+```
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/f10a37439f5be8bf654dc4de2330ad1627307b5c334562f33e60123b7b94867e.png)
+
+```text
+Theodore, [2026.12.12 21:16]
+Se tiveres um mês, qual é o objetivo que mais gostarias de cumprir?
+
+Theodore, [2026.12.12 21:17]
+É comprar um iPhone 18, ou um carro, ou comprar as tuas joias de ouro preferidas, ou tens um objetivo ainda maior?
+
+Theodore, [2026.12.12 21:17]
+Podem dizer os vossos objetivos no grupo.
+
+Ediney007, [2026.12.12 21:18]
+carro
+
+Alis, [2026.12.12 21:18]
+Um carro
+
+Daisy, [2026.12.12 21:18]
+Casa
+
+Dennis Adones, [2026.12.12 21:18]
+Tornar agente nível 1
+
+Kaka, [2026.12.12 21:18]
+carro
+
+Jorgedias, [2026.12.12 21:18]
+comprar casa
+
+Carlos, [2026.12.12 21:18]
+comprar uma casa
+
+Marisa, [2026.12.12 21:18]
+BMW X5
+```
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/8ccc5f78c0d9737466d1fc17db9f9a285dc414d09e81063777bc582fcd4018be.png)
+
+```text
+Theodore, [2026.12.12 21:15]
+[ Foto ]
+
+Theodore, [2026.12.12 21:16]
+A seguir, vamos falar sobre o futuro.
+
+Theodore, [2026.12.12 21:16]
+Se tiveres um mês, qual é o objetivo que mais gostarias de cumprir?
+
+Theodore, [2026.12.12 21:17]
+É comprar um iPhone 18, ou um carro, ou comprar as tuas joias de ouro preferidas, ou tens um objetivo ainda maior?
+
+Theodore, [2026.12.12 21:17]
+Podem dizer os vossos objetivos no grupo.
+
+Ediney007, [2026.12.12 21:18]
+carro
+
+Alis, [2026.12.12 21:18]
+Um carro
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/b7f26ede6ab99f3718b3e7955f302a83ab6316238d26b018b8c66fad043c4d95.png)
+
+```text
+Theodore, [2026.12.12 21:15]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.12 21:15]
+[ Foto ]
+
+Theodore, [2026.12.12 21:16]
+A seguir, vamos falar sobre o futuro.
+
+Theodore, [2026.12.12 21:16]
+Se tiveres um mês, qual é o objetivo que mais gostarias de cumprir?
+
+Theodore, [2026.12.12 21:17]
+É comprar um iPhone 18, ou um carro, ou comprar as tuas joias de ouro preferidas, ou tens um objetivo ainda maior?
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/0dcf2a338e47c8efd52c2e8193b5d3fcc906ff2b6a4432f37af2798914ce16d3.png)
+
+```text
+Theodore, [2026.12.12 21:14]
+Como responsável da equipa, o que tenho de fazer não é apenas dizer-vos que recompensas existem, mas também ajudar os membros a compreender as condições concretas, a forma de as cumprir e os requisitos associados.
+
+Theodore, [2026.12.12 21:15]
+Espero que cada parceiro crie um bom hábito: antes de participar em qualquer atividade de recompensa, conhecer primeiro as regras, definir um plano de acordo com a sua situação real, não seguir a multidão cegamente e não assumir investimentos além das suas capacidades apenas por causa das recompensas.
+
+Theodore, [2026.12.12 21:15]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.12 21:15]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/dd422977733421842788dbe80f765f21a807a11384d964f41dc549dfae3bf864.png)
+
+```text
+Theodore, [2026.12.12 21:13]
+Quando cumprimos um objetivo, melhoramos as nossas capacidades ou ajudamos os novos membros a resolver problemas, tudo isto são progressos que merecem ser reconhecidos.
+
+Theodore, [2026.12.12 21:14]
+A equipa tem diferentes planos de recompensa, e cada recompensa tem as suas próprias condições de participação e regras.
+
+Theodore, [2026.12.12 21:14]
+Como responsável da equipa, o que tenho de fazer não é apenas dizer-vos que recompensas existem, mas também ajudar os membros a compreender as condições concretas, a forma de as cumprir e os requisitos associados.
+
+Theodore, [2026.12.12 21:15]
+Espero que cada parceiro crie um bom hábito: antes de participar em qualquer atividade de recompensa, conhecer primeiro as regras, definir um plano de acordo com a sua situação real, não seguir a multidão cegamente e não assumir investimentos além das suas capacidades apenas por causa das recompensas.
+
+Theodore, [2026.12.12 21:15]
+[ Arquivo : TIMI 9.pdf ]
+
+Theodore, [2026.12.12 21:15]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/98c8ccdd85e3903d18f3313473ef5ed34947b2cfaca581fc14d452fc0e0d6c56.png)
+
+```text
+Theodore, [2026.12.12 21:12]
+O significado de uma recompensa não é apenas receber um presente; mais importante ainda é fazer-nos ver que o nosso esforço deu resultados.
+
+Theodore, [2026.12.12 21:13]
+Por isso, todos devem vir ativamente ter comigo para definir objetivos.
+
+Theodore, [2026.12.12 21:13]
+Podes dizer-me diretamente o que queres, e depois eu ajudo-te a definir objetivos e ajudo-te a cumpri-los juntos.
+
+Theodore, [2026.12.12 21:13]
+Quando cumprimos um objetivo, melhoramos as nossas capacidades ou ajudamos os novos membros a resolver problemas, tudo isto são progressos que merecem ser reconhecidos.
+
+Theodore, [2026.12.12 21:14]
+A equipa tem diferentes planos de recompensa, e cada recompensa tem as suas próprias condições de participação e regras.
+
+Theodore, [2026.12.12 21:14]
+Como responsável da equipa, o que tenho de fazer não é apenas dizer-vos que recompensas existem, mas também ajudar os membros a compreender as condições concretas, a forma de as cumprir e os requisitos associados.
+
+Theodore, [2026.12.12 21:15]
+Espero que cada parceiro crie um bom hábito: antes de participar em qualquer atividade de recompensa, conhecer primeiro as regras, definir um plano de acordo com a sua situação real, não seguir a multidão cegamente e não assumir investimentos além das suas capacidades apenas por causa das recompensas.
+```
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/2fa0e84b501eb3784ea41dccb4a0715aed5ed190f85ff8280298d47e5ca5d36b.png)
+
+```text
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+
+mimi, [2026.12.12 21:11]
+Surpresa especial🍀🍀🍀🍀🌱🌱🌱
+
+Theodore, [2026.12.12 21:11]
+Parece que todos preferem um pouco mais de dinheiro em espécie.
+
+Theodore, [2026.12.12 21:11]
+Também gosto de dinheiro em espécie.😄
+
+Theodore, [2026.12.12 21:12]
+Sempre acreditei que uma recompensa não é apenas uma surpresa, mas também o reconhecimento do esforço.
+
+Theodore, [2026.12.12 21:12]
+O significado de uma recompensa não é apenas receber um presente; mais importante ainda é fazer-nos ver que o nosso esforço deu resultados.
+
+Theodore, [2026.12.12 21:13]
+Por isso, todos devem vir ativamente ter comigo para definir objetivos.
+
+Theodore, [2026.12.12 21:13]
+Podes dizer-me diretamente o que queres, e depois eu ajudo-te a definir objetivos e ajudo-te a cumpri-los juntos.
+
+Theodore, [2026.12.12 21:13]
+Quando cumprimos um objetivo, melhoramos as nossas capacidades ou ajudamos os novos membros a resolver problemas, tudo isto são progressos que merecem ser reconhecidos.
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/ce7ddb3e67f8bd4b6bf96f6c06ee5e5ecd86901457116616e25d8fb67cf317ce.png)
+
+```text
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+
+mimi, [2026.12.12 21:11]
+Surpresa especial🍀🍀🍀🍀🌱🌱🌱
+
+Theodore, [2026.12.12 21:11]
+Parece que todos preferem um pouco mais de dinheiro em espécie.
+
+Theodore, [2026.12.12 21:11]
+Também gosto de dinheiro em espécie.😄
+
+Theodore, [2026.12.12 21:12]
+Sempre acreditei que uma recompensa não é apenas uma surpresa, mas também o reconhecimento do esforço.
+
+Theodore, [2026.12.12 21:12]
+O significado de uma recompensa não é apenas receber um presente; mais importante ainda é fazer-nos ver que o nosso esforço deu resultados.
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/956667c759f8f7c2fd2c0feb7ea48e0bd44742cbdb0122a6be70dce911b11a63.png)
+
+```text
+Aline, [2026.12.12 21:11]
+Foi só tiro pra todo o lado
+
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+
+mimi, [2026.12.12 21:11]
+Surpresa especial🍀🍀🍀🍀🌱🌱🌱
+
+Theodore, [2026.12.12 21:11]
+Parece que todos preferem um pouco mais de dinheiro em espécie.
+
+Theodore, [2026.12.12 21:11]
+Também gosto de dinheiro em espécie.😄
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/3037a7a1f0510975bffad3ac6e29a861485ce24b8a46fcc9470e7a41d2ee7a52.png)
+
+```text
+mimi, [2026.12.12 21:11]
+Moneyyy money 💸💸
+
+Sandra Silva, [2026.12.12 21:11]
+Surpresa especial
+
+mimi, [2026.12.12 21:11]
+dinheiro
+
+Taylor, [2026.12.12 21:11]
+Dinheiro
+
+Aline, [2026.12.12 21:11]
+Foi só tiro pra todo o lado
+
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/6c275b101d30fa8846a5d7cd0a056a923ecce1b0ba2076a1c72caf849ea932de.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Simão, [2026.12.12 21:10]
+dinheiro
+
+Fernanda, [2026.12.12 21:10]
+dinheiro
+
+mimi, [2026.12.12 21:11]
+Moneyyy money 💸💸
+
+Sandra Silva, [2026.12.12 21:11]
+Surpresa especial
+
+mimi, [2026.12.12 21:11]
+dinheiro
+
+Taylor, [2026.12.12 21:11]
+Dinheiro
+
+Aline, [2026.12.12 21:11]
+Foi só tiro pra todo o lado
+
+Marcia, [2026.12.12 21:11]
+[ Foto ]
+```
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/4054ca4d2a4050fd1a2cb9822cb8cc71fd7d390540722483d16d094288a6f125.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Simão, [2026.12.12 21:10]
+dinheiro
+
+Fernanda, [2026.12.12 21:10]
+dinheiro
+
+mimi, [2026.12.12 21:11]
+Moneyyy money 💸💸
+
+Sandra Silva, [2026.12.12 21:11]
+Surpresa especial
+
+mimi, [2026.12.12 21:11]
+dinheiro
+
+Taylor, [2026.12.12 21:11]
+Dinheiro
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/d6ab6993e7a07ab05cc22ae5177da3827baff3feb04179a2e54b959beacb5dfd.png)
+
+```text
+Ana Silva, [2026.12.12 21:10]
+dinheiro
+
+Gouveia, [2026.12.12 21:10]
+Dinheiro
+
+Antonio, [2026.12.12 21:10]
+Money
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Simão, [2026.12.12 21:10]
+dinheiro
+
+Fernanda, [2026.12.12 21:10]
+dinheiro
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/54bf9330e267098396a271a8ce9c0a53a99d3b3d836155f25253c5599a4653fe.png)
+
+```text
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+
+Ana Silva, [2026.12.12 21:10]
+dinheiro
+
+Gouveia, [2026.12.12 21:10]
+Dinheiro
+
+Antonio, [2026.12.12 21:10]
+Money
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/565c05681fddeee935236eeb11c0f754287aeb7d8e10cb1c591b8e69fefe9859.png)
+
+```text
+Sónia Santos, [2026.12.12 21:10]
+surpresa
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+
+Ana Silva, [2026.12.12 21:10]
+dinheiro
+
+Gouveia, [2026.12.12 21:10]
+Dinheiro
+
+Antonio, [2026.12.12 21:10]
+Money
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/8de87b0126420262437630f1979d4a8f2bc8ea0504d231316b7139228b84183d.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Regina Marcelo, [2026.12.12 21:10]
+dinheiro
+
+cintia cortes, [2026.12.12 21:10]
+😄
+
+Sónia Santos, [2026.12.12 21:10]
+surpresa
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/fc4bd057fca61f936a429cf467eb0143359edfdcf50c0601eb9da61809a6511c.png)
+
+```text
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Regina Marcelo, [2026.12.12 21:10]
+dinheiro
+
+cintia cortes, [2026.12.12 21:10]
+😄
+
+Sónia Santos, [2026.12.12 21:10]
+surpresa
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/88eedb6413b5bb6646896286f04d0d3d700c31015b0efe1da83cf47451c36d95.png)
+
+```text
+Gicu, [2026.12.12 21:10]
+dinheiro
+
+Irailde, [2026.12.12 21:10]
+recompensa em dinheiro
+
+Nilza Batista, [2026.12.12 21:10]
+surpresa especial
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+
+Regina Marcelo, [2026.12.12 21:10]
+dinheiro
+
+cintia cortes, [2026.12.12 21:10]
+😄
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/9de6bf6c07613d3705bfaa3654aba8fd06c5bf83d28a5300a47b6b404fc9c387.png)
+
+```text
+Jacyra Sebastião, [2026.12.12 21:10]
+[ Foto ]
+
+Gicu, [2026.12.12 21:10]
+dinheiro
+
+Irailde, [2026.12.12 21:10]
+recompensa em dinheiro
+
+Nilza Batista, [2026.12.12 21:10]
+surpresa especial
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/75ecbf3ef8530d09cdf8fe47c2fa8bbf40945bf07c98f8340a3fbf87cb7e775b.png)
+
+```text
+Jacyra Sebastião, [2026.12.12 21:10]
+[ Foto ]
+
+Gicu, [2026.12.12 21:10]
+dinheiro
+
+Irailde, [2026.12.12 21:10]
+recompensa em dinheiro
+
+Nilza Batista, [2026.12.12 21:10]
+surpresa especial
+
+Liliana, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/2b8e0bf980d1a70ccec9ee716e20cdd78eab4ef94f909639808124931010398f.png)
+
+```text
+Dani, [2026.12.12 21:10]
+Boa noite
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+
+Jacyra Sebastião, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/276fa1bd294bc9abf8a44d37492e75cecd1566a0c563416ca4a8dded81b6f4c5.png)
+
+```text
+Tania Martins, [2026.12.12 21:10]
+[ Foto ]
+
+Kaka, [2026.12.12 21:10]
+boa noite
+
+Dani, [2026.12.12 21:10]
+Boa noite
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+
+Jacyra Sebastião, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/3cb157728bb4d33bd4cecf15c951b23c31767994efcbabd8b4fce78cbc09edd4.png)
+
+```text
+Tania Martins, [2026.12.12 21:10]
+[ Foto ]
+
+Kaka, [2026.12.12 21:10]
+boa noite
+
+Dani, [2026.12.12 21:10]
+Boa noite
+
+Salomé, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/584d2bade03564b44af5cb9df05b1f9057ab28b6f799dd6aa43e75bdca7d8aef.png)
+
+```text
+Theodore, [2026.12.12 21:10]
+Fizeste um ótimo trabalho.
+
+Elizângela 0linda, [2026.12.12 21:10]
+dinheiro
+
+Elena Marjineanu, [2026.12.12 21:10]
+surpresa
+
+Marlon Domingues, [2026.12.12 21:10]
+🤣🤣
+
+Tania Martins, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/9ffa37dbd7855eee7b0fc016f921eb1aa0ccb70d3c94fdf5dfd30b6bcb53161c.png)
+
+```text
+Agnalda, [2026.12.12 21:10]
+❤️❤️❤️❤️
+
+maria quintinhas, [2026.12.12 21:10]
+eu cria o telemovel o meu tem o visor rachado
+
+Theodore, [2026.12.12 21:10]
+Fizeste um ótimo trabalho.
+
+Elizângela 0linda, [2026.12.12 21:10]
+dinheiro
+
+Elena Marjineanu, [2026.12.12 21:10]
+surpresa
+
+Marlon Domingues, [2026.12.12 21:10]
+🤣🤣
+
+Tania Martins, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/8bff6bac331864ac109c01c9c801b1bfe9a00a254e540235414c12aca66c8923.png)
+
+```text
+Tania Martins, [2026.12.12 21:10]
+YES PODE SER ESSE PRA MIM 🤣
+
+Mendes, [2026.12.12 21:10]
+um surpresa especial
+
+lopes, [2026.12.12 21:10]
+Dinheiro
+
+Agnalda, [2026.12.12 21:10]
+❤️❤️❤️❤️
+
+maria quintinhas, [2026.12.12 21:10]
+eu cria o telemovel o meu tem o visor rachado
+
+Theodore, [2026.12.12 21:10]
+Fizeste um ótimo trabalho.
+
+Elizângela 0linda, [2026.12.12 21:10]
+dinheiro
+
+Elena Marjineanu, [2026.12.12 21:10]
+surpresa
+
+Marlon Domingues, [2026.12.12 21:10]
+🤣🤣
+```
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/c28076c07ebd4ef890a95cbad34b1048f5d1472e1df73c6b12f7bef17f5e3e35.png)
+
+```text
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Paul, [2026.12.12 21:10]
+Telemóvel
+
+Duarte, [2026.12.12 21:10]
+💰
+
+Tania Martins, [2026.12.12 21:10]
+YES PODE SER ESSE PRA MIM 🤣
+
+Mendes, [2026.12.12 21:10]
+um surpresa especial
+
+lopes, [2026.12.12 21:10]
+Dinheiro
+
+Agnalda, [2026.12.12 21:10]
+❤️❤️❤️❤️
+```
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/84949aa9d6d2877968c768d9c382bc83178f4323f141f906ab6d7955838b3bfb.png)
+
+```text
+Theodore, [2026.12.12 21:10]
+👍👍
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Paul, [2026.12.12 21:10]
+Telemóvel
+
+Duarte, [2026.12.12 21:10]
+💰
+
+Tania Martins, [2026.12.12 21:10]
+YES PODE SER ESSE PRA MIM 🤣
+```
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/3343094c00d3a738457ef263f89cb4b187ba29bbc806b5d87c3a914ac9feea40.png)
+
+```text
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Ligia, [2026.12.12 21:10]
+surpresa especial
+
+pedro, [2026.12.12 21:10]
+Iphone
+
+Theodore, [2026.12.12 21:10]
+👍👍
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/a233b1c02ec407cac50940b9e02df683b1ef7f6fb00bc32f957bb0343695929d.png)
+
+```text
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Ligia, [2026.12.12 21:10]
+surpresa especial
+
+pedro, [2026.12.12 21:10]
+Iphone
+
+Theodore, [2026.12.12 21:10]
+👍👍
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/fbd9f70b1ab9a19b3b4068913f18ad8bfc19c38f55065b4b5a20c10ee775c146.png)
+
+```text
+Andrei Marjineanu, [2026.12.12 21:10]
+dinheiro
+
+Miguel, [2026.12.12 21:10]
+Dinheiro
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Ligia, [2026.12.12 21:10]
+surpresa especial
+
+pedro, [2026.12.12 21:10]
+Iphone
+```
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/698656b8154216f8cb1cf5f098d96c533df7c223599965d55e1e922a6054aeed.png)
+
+```text
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.12 21:10]
+dinheiro
+
+Miguel, [2026.12.12 21:10]
+Dinheiro
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/987f49987023e750c463ebf70df518244177bb97bd306bd30068ccd1ba9d219d.png)
+
+```text
+Denis Cabral, [2026.12.12 21:10]
+A recompensa em dinheiro "ti dá asas"
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.12 21:10]
+dinheiro
+
+Miguel, [2026.12.12 21:10]
+Dinheiro
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/4759bcc76be6e95fd92146565f81683e5846f76606de9ede01c4d031e2218c8d.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+mimi, [2026.12.12 21:10]
+Moneyyyyy moneyyy🥷🏽💸💸💸💸🤑🤑
+
+Denis Cabral, [2026.12.12 21:10]
+A recompensa em dinheiro "ti dá asas"
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/79d518c8fc5e62a00e3e879fe941bfcdd3f3fe0d1811e6b282c6c1058a22ee7a.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+mimi, [2026.12.12 21:10]
+Moneyyyyy moneyyy🥷🏽💸💸💸💸🤑🤑
+
+Denis Cabral, [2026.12.12 21:10]
+A recompensa em dinheiro "ti dá asas"
+
+Aline, [2026.12.12 21:10]
+[ Foto ]
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/fe2937a14f963d0ecdbc7292f05903957bc1ed7ae2cb811b73c4093470ea845e.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+C Abreu, [2026.12.12 21:09]
+viagem
+
+Elizângela 0linda, [2026.12.12 21:09]
+boa noite
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/aa8ae816aa8c0bf0f4db5e9a83106da3b6b32bee37acc076b73fbff2fb8b63dd.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+C Abreu, [2026.12.12 21:09]
+viagem
+
+Elizângela 0linda, [2026.12.12 21:09]
+boa noite
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/13d60c9beb5e2e5b4bb38e18a4a2fb8214e2d7d9101bb15a2b430ad62460ece3.png)
+
+```text
+Abreu, [2026.12.12 21:09]
+surpresa especial
+
+MORETTO, [2026.12.12 21:09]
+Um PS5
+
+correia, [2026.12.12 21:09]
+100USDT
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+C Abreu, [2026.12.12 21:09]
+viagem
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/5c1ff60c196441fea98402e52d6b7798811b8430da82559fe06c7c229bdfed55.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+Abreu, [2026.12.12 21:09]
+surpresa especial
+
+MORETTO, [2026.12.12 21:09]
+Um PS5
+
+correia, [2026.12.12 21:09]
+100USDT
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/db4fc1c81dce8bd5ad06bc4d7ab5bd3a802636b29b8c9e5ad6d2719b73613b56.png)
+
+```text
+Ana Petrucci, [2026.12.12 21:09]
+dinheiro
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+Abreu, [2026.12.12 21:09]
+surpresa especial
+
+MORETTO, [2026.12.12 21:09]
+Um PS5
+
+correia, [2026.12.12 21:09]
+100USDT
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/dcd8b839b9e7a9d440d83015c0f01dba8e35b7eff0090f1cd8faaf31cd1ac6a5.png)
+
+```text
+Theodore, [2026.12.12 21:09]
+[ Foto ]
+
+Vide, [2026.12.12 21:09]
+recompensa em dinheiro
+
+seven, [2026.12.12 21:09]
+dinheiro
+
+Sandra, [2026.12.12 21:09]
+surpresa especial
+
+Ana Petrucci, [2026.12.12 21:09]
+dinheiro
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/64a7556ccb06ce05bd5fb34bad8bf9df0b409d139ff4ede5f1c6e74a1f0971b2.png)
+
+```text
+OC, [2026.12.12 21:09]
+T6
+
+Ana María, [2026.12.12 21:09]
+dinheiro
+
+Alexandre, [2026.12.12 21:09]
+dinheiro
+
+Theodore, [2026.12.12 21:09]
+[ Foto ]
+
+Vide, [2026.12.12 21:09]
+recompensa em dinheiro
+
+seven, [2026.12.12 21:09]
+dinheiro
+
+Sandra, [2026.12.12 21:09]
+surpresa especial
+
+Ana Petrucci, [2026.12.12 21:09]
+dinheiro
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/099b2ec84c83bc5abca244647a079d52435308a1a470d0a4f37f0ecb78f00ce8.png)
+
+```text
+Preciosa Correia, [2026.12.12 21:09]
+dinheiro
+
+kaue, [2026.12.12 21:09]
+iPhone
+
+Suzi, [2026.12.12 21:09]
+dinheiro
+
+Iuliana Sacara, [2026.12.12 21:09]
+dinheiro
+
+OC, [2026.12.12 21:09]
+T6
+
+Ana María, [2026.12.12 21:09]
+dinheiro
+
+Alexandre, [2026.12.12 21:09]
+dinheiro
+
+Theodore, [2026.12.12 21:09]
+[ Foto ]
+
+Vide, [2026.12.12 21:09]
+recompensa em dinheiro
+
+seven, [2026.12.12 21:09]
+dinheiro
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/0f106659fd2843ec20a492f49636831ffbb77b5dfdce7cd67afaec125f038a8a.png)
+
+```text
+Silvia Marjineanu, [2026.12.12 21:09]
+surpresa
+
+Iwurgue, [2026.12.12 21:09]
+surpresa
+
+Leonor, [2026.12.12 21:09]
+Dinheiro
+
+Lopes, [2026.12.12 21:09]
+surpresa especial
+
+Preciosa Correia, [2026.12.12 21:09]
+dinheiro
+
+kaue, [2026.12.12 21:09]
+iPhone
+
+Suzi, [2026.12.12 21:09]
+dinheiro
+
+Iuliana Sacara, [2026.12.12 21:09]
+dinheiro
+
+OC, [2026.12.12 21:09]
+T6
+
+Ana María, [2026.12.12 21:09]
+dinheiro
+
+Alexandre, [2026.12.12 21:09]
+dinheiro
+
+Theodore, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/55db7eab249478990161a8f42cc05e88bd26cf3b06c285afd4b89f3853fc7e93.png)
+
+```text
+Rick, [2026.12.12 20:55]
+boa noite
+
+Miguel, [2026.12.12 20:55]
+Boa noite
+
+silvia marcelino, [2026.12.12 20:55]
+Boa noite
+
+iris, [2026.12.12 20:56]
+Boa noite
+
+Silvia Marjineanu, [2026.12.12 21:09]
+surpresa
+
+Iwurgue, [2026.12.12 21:09]
+surpresa
+
+Leonor, [2026.12.12 21:09]
+Dinheiro
+
+Lopes, [2026.12.12 21:09]
+surpresa especial
+
+Preciosa Correia, [2026.12.12 21:09]
+dinheiro
+
+kaue, [2026.12.12 21:09]
+iPhone
+
+Suzi, [2026.12.12 21:09]
+dinheiro
+
+Iuliana Sacara, [2026.12.12 21:09]
+dinheiro
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/1b5537d11f0bfb66026a4c869fa32edba25fc8879e0ececd0dc960b6f668f262.png)
+
+```text
+Catarina, [2026.12.12 21:09]
+um tablet
+
+Cristina, [2026.12.12 21:09]
+dinheiro
+
+Angela Sousa, [2026.12.12 21:09]
+Dinheiro
+
+Natalya 🌺, [2026.12.12 21:09]
+dinheiro para T5
+
+Aline, [2026.12.12 21:09]
+Dinheiro
+
+alan, [2026.12.12 21:09]
+telemovel
+
+Patrício, [2026.12.12 21:09]
+Dinheiro
+
+Silvia Marjineanu, [2026.12.12 21:09]
+surpresa
+
+Iwurgue, [2026.12.12 21:09]
+surpresa
+
+Leonor, [2026.12.12 21:09]
+Dinheiro
+
+Lopes, [2026.12.12 21:09]
+surpresa especial
+```
+

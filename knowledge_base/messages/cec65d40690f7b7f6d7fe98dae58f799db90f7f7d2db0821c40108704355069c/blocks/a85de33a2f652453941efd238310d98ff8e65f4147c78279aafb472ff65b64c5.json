@@ -1,0 +1,68 @@
+{
+  "raw_text": "Tiago, [2026.12.12 22:06]\r\n[ Foto ]\r\n\r\nTiago, [2026.12.12 22:06]\r\nA pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.\r\n\r\nAngela Sousa, [2026.12.12 22:06]\r\nEu convidei 2 pessoas mas só podem terça feira já não vai ter mais a promoção\r\n\r\nRosangela, [2026.12.12 22:07]\r\nverdade\r\n\r\nAna Costa, [2026.12.12 22:13]\r\n[ Foto ]",
+  "raw_sha256": "d89d94cc4fb917a60be487866939b410b0a22cfa0503d6ff6caa1cfff7b4d5f0",
+  "native_headers": [
+    {
+      "author": "Tiago",
+      "date": "2026-12-12",
+      "time": "22:06",
+      "offset": 0
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-12",
+      "time": "22:06",
+      "offset": 39
+    },
+    {
+      "author": "Angela Sousa",
+      "date": "2026-12-12",
+      "time": "22:06",
+      "offset": 172
+    },
+    {
+      "author": "Rosangela",
+      "date": "2026-12-12",
+      "time": "22:07",
+      "offset": 287
+    },
+    {
+      "author": "Ana Costa",
+      "date": "2026-12-12",
+      "time": "22:13",
+      "offset": 329
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    719,
+    480
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:36:24.198152",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.298916999949142,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "40fc6320ee9b58964dff8edec96e9fd92288681ffe5404129f506aa5f5d461f9",
+    "after_sha256": "40fc6320ee9b58964dff8edec96e9fd92288681ffe5404129f506aa5f5d461f9"
+  },
+  "copy_attempts": 1,
+  "scan_key": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "frame_hash": "cb86bfee054848ffa0bcb6581728c944f721e3aafd6a1e9e77dce790ab5769e0",
+  "block_id": "a85de33a2f652453941efd238310d98ff8e65f4147c78279aafb472ff65b64c5",
+  "original_sha256": "05aa5bf88bf6f8271fc92c9e88897a88751d3074cbb8699c32383afef12bc3d6",
+  "inherited_from_scan": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+  "context_image": "knowledge_base/assets/originals/05aa5bf88bf6f8271fc92c9e88897a88751d3074cbb8699c32383afef12bc3d6.png",
+  "context_image_kind": "conversation_screenshot"
+}

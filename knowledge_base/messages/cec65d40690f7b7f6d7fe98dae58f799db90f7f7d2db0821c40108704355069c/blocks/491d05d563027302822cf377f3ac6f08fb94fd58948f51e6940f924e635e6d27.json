@@ -1,0 +1,110 @@
+{
+  "raw_text": "Sandra Silva, [2026.12.12 21:18]\r\nCarro\r\n\r\nRBP, [2026.12.12 21:18]\r\nViagens\r\n\r\ncatia, [2026.12.12 21:18]\r\ncarro\r\n\r\nAngela Sousa, [2026.12.12 21:18]\r\nUma casa\r\n\r\nArlinda, [2026.12.12 21:18]\r\ncomprar uma casa\r\n\r\nSalomé, [2026.12.12 21:18]\r\nCasa 🏡\r\n\r\nMendes, [2026.12.12 21:18]\r\ncasa\r\n\r\nYARA VARELA, [2026.12.12 21:18]\r\num carro\r\n\r\nMarco, [2026.12.12 21:18]\r\ncomprar uma casa\r\n\r\nluiza, [2026.12.12 21:18]\r\ncomprar um apartamento\r\n\r\nBraz, [2026.12.12 21:18]\r\ncasa\r\n\r\nIwurgue, [2026.12.12 21:18]\r\ncarro",
+  "raw_sha256": "5a407243674215b14f692ef5793003d60e4aadf69247ee8d778e0daa92d794b1",
+  "native_headers": [
+    {
+      "author": "Sandra Silva",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 0
+    },
+    {
+      "author": "RBP",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 43
+    },
+    {
+      "author": "catia",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 79
+    },
+    {
+      "author": "Angela Sousa",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 115
+    },
+    {
+      "author": "Arlinda",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 161
+    },
+    {
+      "author": "Salomé",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 210
+    },
+    {
+      "author": "Mendes",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 248
+    },
+    {
+      "author": "YARA VARELA",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 284
+    },
+    {
+      "author": "Marco",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 329
+    },
+    {
+      "author": "luiza",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 376
+    },
+    {
+      "author": "Braz",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 429
+    },
+    {
+      "author": "Iwurgue",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 463
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    545,
+    110
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:37:09.679547",
+  "selected_messages": 12,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.418448899872601,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "2b19e978d88ae7df5bded9dc9fa832dac0c9770d8811e4f0e67cd7121cebaef8",
+    "after_sha256": "2b19e978d88ae7df5bded9dc9fa832dac0c9770d8811e4f0e67cd7121cebaef8"
+  },
+  "copy_attempts": 1,
+  "scan_key": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "frame_hash": "a30b2325d6809458dfa878c0098ad0e48cee83bbe46d17821a40169bddd9d33e",
+  "block_id": "491d05d563027302822cf377f3ac6f08fb94fd58948f51e6940f924e635e6d27",
+  "original_sha256": "eabb10073e0a173c069e0b5fcfdf84eddfffd22eca40a6fbffb0fdd9a29e45bb",
+  "inherited_from_scan": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+  "context_image": "knowledge_base/assets/originals/eabb10073e0a173c069e0b5fcfdf84eddfffd22eca40a6fbffb0fdd9a29e45bb.png",
+  "context_image_kind": "conversation_screenshot"
+}
