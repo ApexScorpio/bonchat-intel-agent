@@ -2187,3 +2187,87 @@ anna, [2026.12.12 20:18]
 [ Foto ]
 ```
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/d3b859b2ff37ede2ad2e60ce140ef2029a40e11ce689de5b9e9043ae9d696a6b.png)
+
+```text
+João lima, [2026.12.12 20:16]
+boa noite a todos
+
+Olinda, [2026.12.12 20:16]
+boa tarde
+
+Vanda, [2026.12.12 20:18]
+Boa tarde
+
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/7090daad62d4fe0877aa5fc62233ae7b88455101eb29d3dbc796e5218108bbe3.png)
+
+```text
+Alice, [2026.12.12 20:15]
+[ Foto ]
+
+João lima, [2026.12.12 20:16]
+boa noite a todos
+
+Olinda, [2026.12.12 20:16]
+boa tarde
+
+Vanda, [2026.12.12 20:18]
+Boa tarde
+
+Hernâni, [2026.12.12 20:18]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/b7e98bac58ad61213e0492753f75e48a2cfda6a678d843db751c79e4befff4d3.png)
+
+```text
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+
+Alice, [2026.12.12 20:15]
+[ Foto ]
+
+João lima, [2026.12.12 20:16]
+boa noite a todos
+
+Olinda, [2026.12.12 20:16]
+boa tarde
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/8c5b5f5a32a0684eb9569d1cbbac2218c6784bab777c61a276fbe563ea8a6166.png)
+
+```text
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+
+Alice, [2026.12.12 20:15]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/b2986fcc6f023b392966ecda0011cb9237123b23ae499bf496326f732e6db1c1.png)
+
+```text
+José, [2026.12.12 20:14]
+[ Foto ]
+
+teixeira, [2026.12.12 20:14]
+[ Foto ]
+
+Alice, [2026.12.12 20:15]
+[ Foto ]
+```
+

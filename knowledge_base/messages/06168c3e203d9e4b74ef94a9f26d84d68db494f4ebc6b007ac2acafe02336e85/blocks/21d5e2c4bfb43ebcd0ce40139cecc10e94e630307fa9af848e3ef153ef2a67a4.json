@@ -1,0 +1,61 @@
+{
+  "raw_text": "teixeira, [2026.12.12 20:14]\r\n[ Foto ]\r\n\r\nAlice, [2026.12.12 20:15]\r\n[ Foto ]\r\n\r\nJoão lima, [2026.12.12 20:16]\r\nboa noite a todos\r\n\r\nOlinda, [2026.12.12 20:16]\r\nboa tarde",
+  "raw_sha256": "dd10dcf597e13274aedc468a6a5c4e45a2cb72b10e1e2066d23808d74a0508ea",
+  "native_headers": [
+    {
+      "author": "teixeira",
+      "date": "2026-12-12",
+      "time": "20:14",
+      "offset": 0
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-12",
+      "time": "20:15",
+      "offset": 42
+    },
+    {
+      "author": "João lima",
+      "date": "2026-12-12",
+      "time": "20:16",
+      "offset": 81
+    },
+    {
+      "author": "Olinda",
+      "date": "2026-12-12",
+      "time": "20:16",
+      "offset": 133
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    669,
+    228
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-13T11:16:05.117621",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.299349500099197,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e6e0375692479472d551b30264fd5c4f91562fecaec305ba906959ebea6843b2",
+    "after_sha256": "e6e0375692479472d551b30264fd5c4f91562fecaec305ba906959ebea6843b2"
+  },
+  "copy_attempts": 1,
+  "scan_key": "06168c3e203d9e4b74ef94a9f26d84d68db494f4ebc6b007ac2acafe02336e85",
+  "frame_hash": "e7083562305bbfc225906ee18d37e0900f73889d59feb87f82faa888791657f3",
+  "block_id": "21d5e2c4bfb43ebcd0ce40139cecc10e94e630307fa9af848e3ef153ef2a67a4",
+  "original_sha256": "b7e98bac58ad61213e0492753f75e48a2cfda6a678d843db751c79e4befff4d3",
+  "context_image": "knowledge_base/assets/originals/b7e98bac58ad61213e0492753f75e48a2cfda6a678d843db751c79e4befff4d3.png",
+  "context_image_kind": "conversation_screenshot"
+}
