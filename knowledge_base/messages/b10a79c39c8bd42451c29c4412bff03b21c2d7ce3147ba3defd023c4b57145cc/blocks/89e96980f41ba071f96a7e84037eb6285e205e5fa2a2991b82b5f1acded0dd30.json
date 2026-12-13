@@ -1,0 +1,62 @@
+{
+  "raw_text": "Ludovino, [2026.12.12 12:12]\r\n[ Foto ]\r\n\r\nAlexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]",
+  "raw_sha256": "ea1f92349e6262c10a219f9afed5d0726e06bbdceacf303903b9b2ed15165d75",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    348
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T03:10:31.260406",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.904808800201863,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_body_except_native_clock_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "78b470f7a2e4687544c0b72c4f1b38b4c52bdc523bd39cc41c605283bc6bd9ff",
+    "after_sha256": "5ddfc2dc6fa4926038dc00acb36986aff46b50815a789365ca258b449228ce34",
+    "outside_sha256": "a6fd1a5608c0afea7eb614c71db621029ea1eebcc885c19091325f0b96fb8eb4",
+    "after_outside_sha256": "a6fd1a5608c0afea7eb614c71db621029ea1eebcc885c19091325f0b96fb8eb4",
+    "native_clock": {
+      "rect": [
+        199,
+        192,
+        241,
+        214
+      ],
+      "time": "12:12",
+      "original_sha256": "23ffbec9ae0b19ca96d5a2c476ddac9a2df82dd48806d2b8fde03b2b49f5b8a2"
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
+  "frame_hash": "8132ee5d4128e44e2cf462c957bdf5cc604579fdc416f99f6cb90245caf67ed4",
+  "block_id": "89e96980f41ba071f96a7e84037eb6285e205e5fa2a2991b82b5f1acded0dd30",
+  "original_sha256": "ac88812ffe31a6c10b7f604c46d7770ae6556687d35ccb1b2c8d0ebba4a11d68",
+  "inherited_from_scan": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+  "context_image": "knowledge_base/assets/originals/ac88812ffe31a6c10b7f604c46d7770ae6556687d35ccb1b2c8d0ebba4a11d68.png",
+  "context_image_kind": "conversation_screenshot"
+}

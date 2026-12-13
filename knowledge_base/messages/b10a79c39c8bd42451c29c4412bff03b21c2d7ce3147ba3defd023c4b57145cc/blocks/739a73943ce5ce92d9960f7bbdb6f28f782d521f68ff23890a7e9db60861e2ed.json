@@ -1,0 +1,55 @@
+{
+  "raw_text": "Ludovino, [2026.12.12 12:12]\r\n[ Foto ]\r\n\r\nAlexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]\r\n\r\nFrank, [2026.12.12 12:14]\r\né verdade vamos que vamos",
+  "raw_sha256": "1b385ea35691ab4c494808e438750f8d531638cce1e0ca0567ef4a12f07777d4",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 42
+    },
+    {
+      "author": "Frank",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 100
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    284
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T03:21:13.654021",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.704215200152248,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "13bdb888a63947a50db9ad8553e8c080d37b98ee7387bc19a6dfcc50eb5a4e25",
+    "after_sha256": "13bdb888a63947a50db9ad8553e8c080d37b98ee7387bc19a6dfcc50eb5a4e25"
+  },
+  "copy_attempts": 1,
+  "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
+  "frame_hash": "2d02d09753d9434f261d4abfa588cc3ac4017d0b2ebe67458abbc941c19a9389",
+  "block_id": "739a73943ce5ce92d9960f7bbdb6f28f782d521f68ff23890a7e9db60861e2ed",
+  "original_sha256": "175daa4b0b2cdfa6bd617cc600484fbc3cdaed317bc38118e663026a3d97c2bc",
+  "context_image": "knowledge_base/assets/originals/175daa4b0b2cdfa6bd617cc600484fbc3cdaed317bc38118e663026a3d97c2bc.png",
+  "context_image_kind": "conversation_screenshot"
+}

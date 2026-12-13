@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T03:13:32.818610",
+  "at": "2026-12-13T03:21:16.596114",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -52,14 +52,13 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+      "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
       "frames": 30,
-      "native_blocks": 29,
+      "native_blocks": 30,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "native_text_complete": false
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -155,11 +154,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 15,
-    "native_copy_seconds": 153.313,
-    "reused_frames": 1,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 9.516,
+    "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 330.281
+    "elapsed_seconds": 140.765
   },
   "purpose": null,
   "scope_id": null,
@@ -1209,7 +1208,12 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 2,
       "captured_at": "2026-12-13T02:10:12.766788"
+    },
+    {
+      "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
+      "channel": "Parceiro sénior.",
+      "frames": 30,
+      "captured_at": "2026-12-13T02:07:22.183863"
     }
-  ],
-  "latest_native_commit": "6f7878c92733feaf4dd904e86c0d363b22a01a28"
+  ]
 }
