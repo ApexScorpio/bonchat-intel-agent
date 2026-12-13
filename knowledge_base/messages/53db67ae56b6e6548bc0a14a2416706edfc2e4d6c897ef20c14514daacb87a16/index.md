@@ -11064,3 +11064,87 @@ TIMI, [2026.12.12 15:18]
 [ Foto ]
 ```
 
+## Bloco 408
+
+[Imagem de contexto](../../assets/originals/74683455961b612b56793c745b0fa538871cdd002a9c66f8875de5ab10940a5b.png)
+
+```text
+TIMI, [2026.12.12 15:09]
+[ Foto ]
+
+TIMI, [2026.12.12 15:09]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 9 horas.
+
+João Batista, [2026.12.12 15:14]
+[ Foto ]
+
+João Batista, [2026.12.12 15:14]
+Recebimento loja parceira, Obriga ao meu gestor Theodore
+
+TIMI, [2026.12.12 15:18]
+[ Foto ]
+```
+
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/0193613910a70920e8866cb403cdda5e22451e1cafaf5a9b92a040494e92b07f.png)
+
+```text
+TIMI, [2026.12.12 15:09]
+[ Foto ]
+
+TIMI, [2026.12.12 15:09]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 9 horas.
+
+João Batista, [2026.12.12 15:14]
+[ Foto ]
+```
+
+## Bloco 410
+
+[Imagem de contexto](../../assets/originals/556aed4f10621e2923c90f6a50bb4e7b9c3c7b676e8c6488a5f9ac2fd9ace5d0.png)
+
+```text
+Gualter, [2026.12.12 15:01]
+O meu colega concluiu o período de experiência. Convidei 2 colegas para se juntarem à minha equipa e emprestei-lhes 300 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Bruno por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+
+TIMI, [2026.12.12 15:09]
+[ Foto ]
+
+TIMI, [2026.12.12 15:09]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 9 horas.
+```
+
+## Bloco 411
+
+[Imagem de contexto](../../assets/originals/fc81b2b7f5e629ce5a3ca2f031a5384fb0f7a16b7fe67f002db59961fff9232b.png)
+
+```text
+Gualter, [2026.12.12 15:00]
+[ Foto ]
+
+Gualter, [2026.12.12 15:01]
+O meu colega concluiu o período de experiência. Convidei 2 colegas para se juntarem à minha equipa e emprestei-lhes 300 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Bruno por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+
+TIMI, [2026.12.12 15:09]
+[ Foto ]
+```
+

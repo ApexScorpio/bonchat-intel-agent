@@ -1,0 +1,67 @@
+{
+  "raw_text": "TIMI, [2026.12.12 15:09]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 15:09]\r\n📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 9 horas.\r\n\r\nJoão Batista, [2026.12.12 15:14]\r\n[ Foto ]\r\n\r\nJoão Batista, [2026.12.12 15:14]\r\nRecebimento loja parceira, Obriga ao meu gestor Theodore\r\n\r\nTIMI, [2026.12.12 15:18]\r\n[ Foto ]",
+  "raw_sha256": "6b092684c5e489eb61765833b3730ae8e76308f73a25b61bd6e8536f63aa5492",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:09",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:09",
+      "offset": 38
+    },
+    {
+      "author": "João Batista",
+      "date": "2026-12-12",
+      "time": "15:14",
+      "offset": 237
+    },
+    {
+      "author": "João Batista",
+      "date": "2026-12-12",
+      "time": "15:14",
+      "offset": 283
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:18",
+      "offset": 377
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    719,
+    277
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:23:15.698008",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.64070860017091,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "82611c183ced489ded4dd25aa1aa5cfe0541e7b9a88fd749b2bf455e048d0071",
+    "after_sha256": "82611c183ced489ded4dd25aa1aa5cfe0541e7b9a88fd749b2bf455e048d0071"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "6e6b479627c081cfa7dcf648622ee4c1cf6ee12962f22986804b268aa5858c44",
+  "block_id": "cee69e292544e638c113f010aeb7539e823050d03b7cd787d177d6227953fd86",
+  "original_sha256": "74683455961b612b56793c745b0fa538871cdd002a9c66f8875de5ab10940a5b",
+  "context_image": "knowledge_base/assets/originals/74683455961b612b56793c745b0fa538871cdd002a9c66f8875de5ab10940a5b.png",
+  "context_image_kind": "conversation_screenshot"
+}
