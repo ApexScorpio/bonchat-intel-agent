@@ -4278,3 +4278,111 @@ José Gonçalves, [2026.12.12 12:38]
 Eu tinha tudo preparado mas devo ter esquecido da senha de transação e não consegui comprar. Já informei o Alexey. Estou à espera que me resolvam este problema
 ```
 
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/3355b1683fc2f4c3a507f0c6740d0dcfb0f682c0c256839f635d036bbcbc6582.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:37]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+Madalena, [2026.12.12 12:37]
+Preciso de ajuda.
+
+Antonio Pedro, [2026.12.12 12:38]
+bom dia
+
+Antonio Pedro, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/641b61e8422b1ff6851cadfcb66bc5e66aff5dc256fb2348f3326ebdc9752066.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:37]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+Madalena, [2026.12.12 12:37]
+Preciso de ajuda.
+```
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/fa135c031a64960428ab188bf23433f9d4ef493288018ca61946dc78d51b07b5.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:36]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+Sofia, [2026.12.12 12:36]
+Ainda há 1 membro da minha equipa que também não conseguiu comprar.
+
+TIMI Mall — Administrador, [2026.12.12 12:36]
+[ Foto ]
+```
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/caa629634bc5229d618e8472f2829d3c639ce07f05c232a13a91a04650982a86.png)
+
+```text
+Bia, [2026.12.12 12:34]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+Ajudei os membros da equipa a comprar produtos do TIMI MALL 3 vezes.
+
+Catarina, [2026.12.12 12:34]
+Já não consigo comprar?
+
+TIMI Mall — Administrador, [2026.12.12 12:36]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+Sofia, [2026.12.12 12:36]
+Ainda há 1 membro da minha equipa que também não conseguiu comprar.
+
+TIMI Mall — Administrador, [2026.12.12 12:36]
+[ Foto ]
+```
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/d3224895a1ad56cffcf387541b03bf4b294730ed25f200cd25a4ecd2fc6f4f1a.png)
+
+```text
+Margarida, [2026.12.12 12:32]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+Ajudei os membros da equipa a comprar produtos do TIMI MALL 3 vezes.
+
+Catarina, [2026.12.12 12:34]
+Já não consigo comprar?
+
+TIMI Mall — Administrador, [2026.12.12 12:36]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+```
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/c209faddc450b3a5ec6de2ae87d4a206e903ebd1432731c81230f0322d211b4a.png)
+
+```text
+Margarida, [2026.12.12 12:32]
+[ Foto ]
+
+Bia, [2026.12.12 12:34]
+[ Foto ]
+```
+
