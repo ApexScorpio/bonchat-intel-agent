@@ -1632,3 +1632,93 @@ Palma, [2026.12.12 21:34]
 Obrigado Theodore
 ```
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/c961737529438da1941ee92221518523d59f8be10c8630b3725970db7bd6c97c.png)
+
+```text
+Aline, [2026.12.12 21:34]
+O meu objectivo é crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+Continuar a poder ajudar parceiros na loja, sentir que sou útil e valeu cada passo dado nestes 1 ano de compromisso, crescimento, dedicação, reconhecimento...
+Olhar para trás, parece um filme, quantas fazes já passamos, tantas mudanças tivemos, e aqui continuo....
+Entrei a ganhar 1,80 USDT, hoje ganho 78...Nunca duvidei, sempre quis mais e não baixei os braços.
+Posso não ter tido a rapidez de crescimento que alguns tiveram, mas tenho orgulho da minha tragétoria.
+O meu objetivo não é ganhar nada, é crescer, é fazer por merecer.
+Passar a agente nível 3 é o próximo passo. Estou longe, mas nunca vou deixar de tentar.
+
+Ana Paula, [2026.12.12 21:34]
+meu objetivo é ter minha equipe
+
+Alessandra, [2026.12.12 21:34]
+a brincar
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/8a31f11c67d05db43bc4eaedae38e5ee781f4121152d9ffcaeb39aec7aad4d4d.png)
+
+```text
+isaias, [2026.12.12 21:33]
+t4
+
+António Matias, [2026.12.12 21:34]
+T5
+
+Carlos, [2026.12.12 21:34]
+iPhone 18 para Angelina
+
+Aline, [2026.12.12 21:34]
+O meu objectivo é crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+Continuar a poder ajudar parceiros na loja, sentir que sou útil e valeu cada passo dado nestes 1 ano de compromisso, crescimento, dedicação, reconhecimento...
+Olhar para trás, parece um filme, quantas fazes já passamos, tantas mudanças tivemos, e aqui continuo....
+Entrei a ganhar 1,80 USDT, hoje ganho 78...Nunca duvidei, sempre quis mais e não baixei os braços.
+Posso não ter tido a rapidez de crescimento que alguns tiveram, mas tenho orgulho da minha tragétoria.
+O meu objetivo não é ganhar nada, é crescer, é fazer por merecer.
+Passar a agente nível 3 é o próximo passo. Estou longe, mas nunca vou deixar de tentar.
+
+Ana Paula, [2026.12.12 21:34]
+meu objetivo é ter minha equipe
+
+Alessandra, [2026.12.12 21:34]
+a brincar
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+```
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/a0dc0393e4a4b12ba11e8ace50c03a719e83593f68af61b2553c223851d0ad55.png)
+
+```text
+Elizângela 0linda, [2026.12.12 21:32]
+eu quero T4
+
+Carlos, [2026.12.12 21:33]
+👍
+
+Marlon Domingues, [2026.12.12 21:33]
+😳
+
+isaias, [2026.12.12 21:33]
+t4
+
+António Matias, [2026.12.12 21:34]
+T5
+
+Carlos, [2026.12.12 21:34]
+iPhone 18 para Angelina
+
+Aline, [2026.12.12 21:34]
+O meu objectivo é crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+Continuar a poder ajudar parceiros na loja, sentir que sou útil e valeu cada passo dado nestes 1 ano de compromisso, crescimento, dedicação, reconhecimento...
+Olhar para trás, parece um filme, quantas fazes já passamos, tantas mudanças tivemos, e aqui continuo....
+Entrei a ganhar 1,80 USDT, hoje ganho 78...Nunca duvidei, sempre quis mais e não baixei os braços.
+Posso não ter tido a rapidez de crescimento que alguns tiveram, mas tenho orgulho da minha tragétoria.
+O meu objetivo não é ganhar nada, é crescer, é fazer por merecer.
+Passar a agente nível 3 é o próximo passo. Estou longe, mas nunca vou deixar de tentar.
+```
+
