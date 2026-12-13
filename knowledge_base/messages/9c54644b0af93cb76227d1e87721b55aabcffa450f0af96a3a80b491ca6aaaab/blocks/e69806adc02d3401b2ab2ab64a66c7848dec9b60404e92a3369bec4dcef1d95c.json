@@ -1,0 +1,98 @@
+{
+  "raw_text": "Adalberto, [2026.12.12 12:17]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 12:29]\r\n[ Foto ]\r\n\r\nAline, [2026.12.12 12:38]\r\n[ Foto ]\r\n\r\nAline, [2026.12.12 12:38]\r\n1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!\r\nObrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.\r\nÉ só mais um, dos muitos levantamentos.\r\nEste, vai proporcionar um Natal feliz para aqueles que mais amo.\r\nObrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.\r\nEu, decidi construir, e tu? Estás à espera de quê?",
+  "raw_sha256": "8db781611416c1f846030bf3c7ed5d27e50a02f664f58700403083062e858b6e",
+  "native_headers": [
+    {
+      "author": "Adalberto",
+      "date": "2026-12-12",
+      "time": "12:17",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 43
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:38",
+      "offset": 85
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:38",
+      "offset": 124
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    580,
+    222
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-13T04:48:58.311954",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.49207210005261,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "stationary_native_text_with_image_motion_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "50e272cb8066db7719518d3c03be35dbff1ba0c83cc32c70172d3f644898715c",
+    "after_sha256": "d0f242b4c1e7605923c1b22cf184aee6367502772751193cb22f6d89ec8acfbc",
+    "outside_sha256": "5cb4a1eb0ecb98b25b8000d862bd5dcf09646d6adf8533058a67e29200bb666e",
+    "after_outside_sha256": "5cb4a1eb0ecb98b25b8000d862bd5dcf09646d6adf8533058a67e29200bb666e",
+    "image_motion": {
+      "body_rect": [
+        85,
+        120,
+        650,
+        682
+      ],
+      "media_rect": [
+        58,
+        101,
+        206,
+        213
+      ],
+      "original_body_sha256": "50e272cb8066db7719518d3c03be35dbff1ba0c83cc32c70172d3f644898715c",
+      "original_media_sha256": "edca6124829fb36ec59a2783c4319477312253991fc26fc9aa335cd6517f2c42",
+      "outside_sha256": "5cb4a1eb0ecb98b25b8000d862bd5dcf09646d6adf8533058a67e29200bb666e",
+      "samples": [
+        {
+          "body_sha256": "d0f242b4c1e7605923c1b22cf184aee6367502772751193cb22f6d89ec8acfbc",
+          "media_sha256": "6dcc5bc462a10a08b3cec47375497d829026af1a2fb7bbb1e39be062d5a9efbc",
+          "outside_sha256": "5cb4a1eb0ecb98b25b8000d862bd5dcf09646d6adf8533058a67e29200bb666e"
+        },
+        {
+          "body_sha256": "d3366fed48251219ec0beb46c8ebf94fa7258dfa8da4c1393c6d7bff5e3d9d20",
+          "media_sha256": "67f3bc339100111dcd681c421d8dd9d0d284ae6bf3058ff53f3b09ed1ab66121",
+          "outside_sha256": "5cb4a1eb0ecb98b25b8000d862bd5dcf09646d6adf8533058a67e29200bb666e"
+        },
+        {
+          "body_sha256": "50e272cb8066db7719518d3c03be35dbff1ba0c83cc32c70172d3f644898715c",
+          "media_sha256": "edca6124829fb36ec59a2783c4319477312253991fc26fc9aa335cd6517f2c42",
+          "outside_sha256": "5cb4a1eb0ecb98b25b8000d862bd5dcf09646d6adf8533058a67e29200bb666e"
+        }
+      ],
+      "observed_changed_pixels": 16306
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "9c54644b0af93cb76227d1e87721b55aabcffa450f0af96a3a80b491ca6aaaab",
+  "frame_hash": "ac3f9d6bccb06d5abfae76b4a2f0e71104514093ac001243b5a5979b40d5329d",
+  "block_id": "e69806adc02d3401b2ab2ab64a66c7848dec9b60404e92a3369bec4dcef1d95c",
+  "original_sha256": "c7ab49ecc23119e2a00e24ba8002b462946bbb2a0cc579b32126d808b5ec4882",
+  "context_image": "knowledge_base/assets/originals/c7ab49ecc23119e2a00e24ba8002b462946bbb2a0cc579b32126d808b5ec4882.png",
+  "context_image_kind": "conversation_screenshot"
+}

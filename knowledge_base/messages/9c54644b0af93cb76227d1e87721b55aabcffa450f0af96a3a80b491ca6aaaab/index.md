@@ -1,0 +1,503 @@
+# Theodore.Grupo de Agentes20
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/85ba190b0de0a1091ec51675fb241aea8c709cfa5856bc8a4069f01f7865bce8.png)
+
+```text
+Rhayssa, [2026.12.12 21:54]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:54]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Solange, [2026.12.12 21:59]
+É gratificante termos um gestor com uma preocupação legítima com sua equipe . 
+Obrigado caro gestor e tenha certeza que sua equipe reconhece seu esforço .
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/242eaa1f79903ce23b9f94b0972c3ab6a9ba92eb26fb807d41028a3a46090a3f.png)
+
+```text
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 21:43]
+Obrigado Theodore por sempre pensar em nós e querer nos ajudar 🤝🏻
+
+Aline, [2026.12.12 21:46]
+Obrigada líder! 🤝🏆
+
+Daisy, [2026.12.12 21:49]
+Boa noite
+
+Rhayssa, [2026.12.12 21:54]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/025a1f824d10ab9ac73f4d2eb9f28887eeeb29712492d6c483b278ac003b45ae.png)
+
+```text
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 21:43]
+Obrigado Theodore por sempre pensar em nós e querer nos ajudar 🤝🏻
+
+Aline, [2026.12.12 21:46]
+Obrigada líder! 🤝🏆
+
+Daisy, [2026.12.12 21:49]
+Boa noite
+
+Rhayssa, [2026.12.12 21:54]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/4cb68c4611830017680ef28442fcf12681bf8dedcc20294df5e9fb38ebd2a6f9.png)
+
+```text
+Theodore, [2026.12.12 21:27]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:27]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/7240ad78bdb99f1fc67cabf8a6c173753c5bac7f021e1ae47f63294e5fe7d7e1.png)
+
+```text
+Theodore, [2026.12.12 21:27]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:27]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:27]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:27]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:27]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/f196ad94108d09b76def767d9bab228efe1c2bd105384b964a60f3c8afaeb289.png)
+
+```text
+Theodore, [2026.12.12 21:27]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:27]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:27]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:27]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:27]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:27]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:27]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/111d25c630d0aee0d7aeda8daaa7538b516b06ed600a4331e60ddef7c0c7d6bd.png)
+
+```text
+Rodrigo Carvalho, [2026.12.12 20:29]
+[ Foto ]
+
+Theodore, [2026.12.12 21:27]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:27]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:27]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:27]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:27]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/ef0bf48e03be0a4806609a3f318826d4b98b01a14c6b57b35d1ea61d0965b3e4.png)
+
+```text
+Morais.H, [2026.12.12 15:41]
+Mais um levantamento recebido com sucesso 🎉💰
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Filipa pires, [2026.12.12 19:56]
+boa noite a todos
+
+Rodrigo Carvalho, [2026.12.12 20:29]
+[ Foto ]
+
+Theodore, [2026.12.12 21:27]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:27]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:27]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/932bdbfb7d0d1593dd2282c9bec4dc8db7315d220dd83ceb4119ed3f7d3818e7.png)
+
+```text
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+
+Morais.H, [2026.12.12 15:41]
+Mais um levantamento recebido com sucesso 🎉💰
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Filipa pires, [2026.12.12 19:56]
+boa noite a todos
+
+Rodrigo Carvalho, [2026.12.12 20:29]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/6ced33a51bcd730170dc56010fc2f4e725d6f878007c99cc8d782504e8bce228.png)
+
+```text
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+
+Morais.H, [2026.12.12 15:41]
+Mais um levantamento recebido com sucesso 🎉💰
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/e4ce416b44d6e4b6ff130f180f6bb12b648123df328ee92c7d489fd2521e03cb.png)
+
+```text
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+
+Cleitin, [2026.12.12 15:33]
+Ganhei ontem na rifa 200 USDT recebidos com sucesso
+
+Morais.H, [2026.12.12 15:41]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3eebbc5b7fd6afd20614c7e951dbf6cb435dc399e7fc1c8782dd6372ad381cec.png)
+
+```text
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+Cleitin, [2026.12.12 15:33]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/93db91e6ad8d40a2fc7ddba11e460367bfaf648a2411703355b5133e0a5eb762.png)
+
+```text
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.12 13:03]
+mais uma retirada recebida
+
+Moura, [2026.12.12 13:08]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/14fa072a14142bf113d4db18d868049636cfa74f212c85819a08a38f7358280e.png)
+
+```text
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+
+Osvaldo Neto, [2026.12.12 13:03]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/939346bca7c7c155f0b7a93fa147fbf86e724cb5fdbe1b10bffaa6361e5e4c20.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+
+Theodore, [2026.12.12 12:48]
+Contagem decrescente final! A atividade de experiência T4 de três dias por 100 dólares está quase a terminar — a oportunidade entra na fase final! Peço a todos que aproveitem o tempo que resta, conheçam atempadamente as regras da atividade e façam os vossos preparativos, para não perderem esta oportunidade de experiência!
+
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/a49100b160f8a2d992cc51028d2694fba3251e90bedbda80b0bf13a2140ab4e7.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+
+Theodore, [2026.12.12 12:48]
+Contagem decrescente final! A atividade de experiência T4 de três dias por 100 dólares está quase a terminar — a oportunidade entra na fase final! Peço a todos que aproveitem o tempo que resta, conheçam atempadamente as regras da atividade e façam os vossos preparativos, para não perderem esta oportunidade de experiência!
+
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/fb4c6f19e100b50c60199334a023aa5bbbd650273d154a842f1a43b2c6483588.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/e962ff0f341c1dcfb8c28f24841b9ad706ed82604fdd6207eade89342eb5f284.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/793dca245544505bc54b61924cf12b561fa6c06c29daaa89cbd664aeb2456d86.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/0d0ca0a2123d1ca3fc67444164b271b64549dcda28f28a4cc5daefadc5a1b011.png)
+
+```text
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/968d8ce3041354c9c54f1543db93dc12d3c3992470d6f3597809a7e91ebb9441.png)
+
+```text
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/9299de756158e9589ee91099cb0644386e631b2f7902afc506ddf6e86f802bb6.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/712a314c48f680295a87a38550014628734acc6f83b21cc0061a6498fdda288e.png)
+
+```text
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/62a612935c2ff2db21268e6bcc140eb6bbbae1e6a6dea111838e58d1375fe6dd.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/c7ab49ecc23119e2a00e24ba8002b462946bbb2a0cc579b32126d808b5ec4882.png)
+
+```text
+Adalberto, [2026.12.12 12:17]
+[ Foto ]
+
+Theodore, [2026.12.12 12:29]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+```
+

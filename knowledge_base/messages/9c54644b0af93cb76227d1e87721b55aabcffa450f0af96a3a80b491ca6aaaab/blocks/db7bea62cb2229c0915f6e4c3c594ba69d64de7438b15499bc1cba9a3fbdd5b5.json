@@ -1,0 +1,56 @@
+{
+  "raw_text": "Aline, [2026.12.12 12:41]\r\n[ Foto ]\r\n\r\nJE Castanheira, [2026.12.12 12:47]\r\n[ Foto ]\r\n\r\nJE Castanheira, [2026.12.12 12:47]\r\n[ Foto ]",
+  "raw_sha256": "7499e47f010d756674134e9c697595feadd2eddbd2f98cd6ae29163abc49ca4d",
+  "native_headers": [
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 0
+    },
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-12",
+      "time": "12:47",
+      "offset": 39
+    },
+    {
+      "author": "JE Castanheira",
+      "date": "2026-12-12",
+      "time": "12:47",
+      "offset": 87
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    674,
+    325
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-13T04:23:43.839572",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.324760699877515,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "86bff8706bef476ff650a00645dca034e78a54ac45707353ceaa1f999a7dc6fe",
+    "after_sha256": "86bff8706bef476ff650a00645dca034e78a54ac45707353ceaa1f999a7dc6fe"
+  },
+  "copy_attempts": 1,
+  "scan_key": "9c54644b0af93cb76227d1e87721b55aabcffa450f0af96a3a80b491ca6aaaab",
+  "frame_hash": "53613bfd955d068d7dc3372ecab5fd63973bd7717f0e2020f80ec735e559f687",
+  "block_id": "db7bea62cb2229c0915f6e4c3c594ba69d64de7438b15499bc1cba9a3fbdd5b5",
+  "original_sha256": "e962ff0f341c1dcfb8c28f24841b9ad706ed82604fdd6207eade89342eb5f284",
+  "inherited_from_scan": "d0aaf1da1839e716efac26b151c4bdaf01e4812a54afeb2aee6c25da7d0945af",
+  "context_image": "knowledge_base/assets/originals/e962ff0f341c1dcfb8c28f24841b9ad706ed82604fdd6207eade89342eb5f284.png",
+  "context_image_kind": "conversation_screenshot"
+}
