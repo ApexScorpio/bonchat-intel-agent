@@ -1,0 +1,67 @@
+{
+  "raw_text": "Tania Martins, [2026.12.12 21:04]\r\n[ Foto ]\r\n\r\nF.lopes, [2026.12.12 21:04]\r\nboa noite\r\n\r\nVanessa Cardoso, [2026.12.12 21:04]\r\nboa noite\r\n\r\nSílvia Diogo, [2026.12.12 21:04]\r\n😂😂😂\r\n\r\nLigia, [2026.12.12 21:04]\r\nboa noite pessoal",
+  "raw_sha256": "f55a0bff777013f6a9e935cd8fac7484967656d0290756ed2d4f2ca0ec214860",
+  "native_headers": [
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 0
+    },
+    {
+      "author": "F.lopes",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 47
+    },
+    {
+      "author": "Vanessa Cardoso",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 89
+    },
+    {
+      "author": "Sílvia Diogo",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 139
+    },
+    {
+      "author": "Ligia",
+      "date": "2026-12-12",
+      "time": "21:04",
+      "offset": 180
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    515
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:01:32.727968",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.614990499801934,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "8065c819f327fa4fc6db06a06c362112fd94fe375001aed0a8cd32e9c3b0ec27",
+    "after_sha256": "8065c819f327fa4fc6db06a06c362112fd94fe375001aed0a8cd32e9c3b0ec27"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "cef582a5d07fa928269603a1b64721e3509211bfebaa13050c2b018a896e469a",
+  "block_id": "67bfca2de8eeb74a862b860cec8ad0ec576067eb17067cda1e1638e6f361f13d",
+  "original_sha256": "a322099e89e42e9e6cefea7b8a1ae63278f1b483cadd30fe7addd1b9cd92ffec",
+  "context_image": "knowledge_base/assets/originals/a322099e89e42e9e6cefea7b8a1ae63278f1b483cadd30fe7addd1b9cd92ffec.png",
+  "context_image_kind": "conversation_screenshot"
+}
