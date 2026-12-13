@@ -1,0 +1,61 @@
+{
+  "raw_text": "Neca, [2026.12.12 17:52]\r\nsim\r\n\r\nGuiomar Paiva, [2026.12.12 17:52]\r\n[ Foto ]\r\n\r\nNeto, [2026.12.12 17:54]\r\nah sim, obrigado\r\n\r\nCátia, [2026.12.12 18:06]\r\n[ Foto ]",
+  "raw_sha256": "9ac7ef36a3e2fa9de992c1be7624d2eee1305af2e673ec42ea625f5a1c557fe5",
+  "native_headers": [
+    {
+      "author": "Neca",
+      "date": "2026-12-12",
+      "time": "17:52",
+      "offset": 0
+    },
+    {
+      "author": "Guiomar Paiva",
+      "date": "2026-12-12",
+      "time": "17:52",
+      "offset": 33
+    },
+    {
+      "author": "Neto",
+      "date": "2026-12-12",
+      "time": "17:54",
+      "offset": 80
+    },
+    {
+      "author": "Cátia",
+      "date": "2026-12-12",
+      "time": "18:06",
+      "offset": 126
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    580,
+    264
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:50:27.792103",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.8257667999714613,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "dcc725250536716eca63a3a9664e2a71debb8678d53c66d0766500d298c7f0f3",
+    "after_sha256": "dcc725250536716eca63a3a9664e2a71debb8678d53c66d0766500d298c7f0f3"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "61e3b6a307c7f2d48793f0f4655871639ea471baf71f620bb6aca7b43798d8e9",
+  "block_id": "173e2b4607ea53c6deaa9bc61c5b85ec0724a3e6c13f5b9c04d90c03b6c9cedd",
+  "original_sha256": "e8d2eabd89916edaeaca6db2aa12437a2a41b8608167befac71cabc4f9b5e823",
+  "context_image": "knowledge_base/assets/originals/e8d2eabd89916edaeaca6db2aa12437a2a41b8608167befac71cabc4f9b5e823.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -2565,3 +2565,107 @@ Miquelina, [2026.12.12 18:15]
 [ Foto ]
 ```
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/5d5a91312cbf674031bd3215adb6c1c1d5ed617797e28533093cb3ee09282ff4.png)
+
+```text
+Cátia, [2026.12.12 18:06]
+[ Foto ]
+
+Gusttavo, [2026.12.12 18:08]
+Boa tarde
+
+TIMI Mall — Administrador, [2026.12.12 18:09]
+🚀🚀🚀Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/398ba3515395a6d6f9b58eec114ba46bec225ea2d919239459e81497da2df6b8.png)
+
+```text
+Guiomar Paiva, [2026.12.12 17:52]
+[ Foto ]
+
+Neto, [2026.12.12 17:54]
+ah sim, obrigado
+
+Cátia, [2026.12.12 18:06]
+[ Foto ]
+```
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/e8d2eabd89916edaeaca6db2aa12437a2a41b8608167befac71cabc4f9b5e823.png)
+
+```text
+Neca, [2026.12.12 17:52]
+sim
+
+Guiomar Paiva, [2026.12.12 17:52]
+[ Foto ]
+
+Neto, [2026.12.12 17:54]
+ah sim, obrigado
+
+Cátia, [2026.12.12 18:06]
+[ Foto ]
+```
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/6281dbe587dced4ca3179eaf54d2fb9d2452d82a0652e03aa8969730118d82d9.png)
+
+```text
+Samuel, [2026.12.12 17:46]
+[ Vídeo ]
+
+Neto, [2026.12.12 17:46]
+posso comprar duas vezes no mesmo horário?
+
+vania reis, [2026.12.12 17:47]
+Boa noite
+
+Neca, [2026.12.12 17:52]
+sim
+
+Guiomar Paiva, [2026.12.12 17:52]
+[ Foto ]
+```
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/37dc6c23220ba87bec00fcbe5f865bd9f4ece5db43ec218add96c0cee57b36f2.png)
+
+```text
+Alzira, [2026.12.12 17:44]
+[ Foto ]
+
+Samuel, [2026.12.12 17:46]
+[ Vídeo ]
+
+Neto, [2026.12.12 17:46]
+posso comprar duas vezes no mesmo horário?
+
+vania reis, [2026.12.12 17:47]
+Boa noite
+
+Neca, [2026.12.12 17:52]
+sim
+```
+
