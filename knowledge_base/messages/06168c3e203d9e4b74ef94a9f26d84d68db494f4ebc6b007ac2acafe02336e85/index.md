@@ -3195,3 +3195,94 @@ Yolanda, [2026.12.12 19:19]
 🙏
 ```
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/c3bae41c3b92161885d47e811e1ef3e72e65067809cb12ac7e85bb48d1176b9d.png)
+
+```text
+Yolanda, [2026.12.12 19:19]
+okay 
+muito obrigado 🙏
+
+Miguel Ferreira, [2026.12.12 19:19]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.12 19:19]
+venho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore
+
+Graciano, [2026.12.12 19:19]
+Não tem de quê! É um prazer!
+```
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/9a7f6eb8c507aafd2c346d70374e089c31283dcc4cf75c3e34a1eb49cc078a38.png)
+
+```text
+Graciano, [2026.12.12 19:18]
+Em relação ao código da sorte diário, foi enviado duas vezes hoje, a primeira vez foi as 13:00 e a segunda vez foi às 16:00 como sempre todos dias!✅
+
+coelho, [2026.12.12 19:18]
+Boa noite
+
+Yolanda, [2026.12.12 19:19]
+okay 
+muito obrigado 🙏
+
+Miguel Ferreira, [2026.12.12 19:19]
+[ Foto ]
+```
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/7d87e7e4b19bd92e47d802041d3b1f9046934b68ccb942d41a920d712cce95b4.png)
+
+```text
+Yolanda, [2026.12.12 19:16]
+eu não me expliquei bem
+não e a bicicleta 
+código secreto
+
+Edneusa dos Santos, [2026.12.12 19:17]
+Pensei que era código d bicicleta
+
+Graciano, [2026.12.12 19:18]
+Em relação ao código da sorte diário, foi enviado duas vezes hoje, a primeira vez foi as 13:00 e a segunda vez foi às 16:00 como sempre todos dias!✅
+
+coelho, [2026.12.12 19:18]
+Boa noite
+
+Yolanda, [2026.12.12 19:19]
+okay 
+muito obrigado 🙏
+
+Miguel Ferreira, [2026.12.12 19:19]
+[ Foto ]
+```
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/a83102bdb7cfb24c14d76a7daf3c6d21304b6082a8648d9b1c7eb14a607b4e90.png)
+
+```text
+Edneusa dos Santos, [2026.12.12 19:15]
+Código é só dias da semana , final de semana não tem
+
+Graciano, [2026.12.12 19:15]
+Hoje é sábado, pelo que aos finais de semana não é possível ligar o equipamento
+
+Yolanda, [2026.12.12 19:16]
+eu não me expliquei bem
+não e a bicicleta 
+código secreto
+
+Edneusa dos Santos, [2026.12.12 19:17]
+Pensei que era código d bicicleta
+
+Graciano, [2026.12.12 19:18]
+Em relação ao código da sorte diário, foi enviado duas vezes hoje, a primeira vez foi as 13:00 e a segunda vez foi às 16:00 como sempre todos dias!✅
+
+coelho, [2026.12.12 19:18]
+Boa noite
+```
+
