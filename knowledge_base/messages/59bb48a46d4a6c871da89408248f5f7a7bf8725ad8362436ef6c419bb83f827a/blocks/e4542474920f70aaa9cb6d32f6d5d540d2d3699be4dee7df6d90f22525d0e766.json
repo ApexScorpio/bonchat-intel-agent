@@ -1,0 +1,67 @@
+{
+  "raw_text": "Gil, [2026.12.12 10:32]\r\npronto para comprar\r\n\r\nMarisa, [2026.12.12 10:34]\r\n[ Foto ]\r\n\r\nMarisa, [2026.12.12 10:34]\r\nMais uma retirada com sucesso. Obrigada Theodore\r\n\r\nAcácio, [2026.12.12 10:38]\r\nOs meus fundos já estão prontos. Podem ajudar-me a comprar primeiro?\r\n\r\nTIMI Mall — Administrador, [2026.12.12 10:41]\r\n📌📌📌 Atenção, parceiros: horários de compra dos produtos com benefícios da loja TIMI de hoje.\r\n\r\nHora de Portugal:\r\nTarde:\r\n12h00 às 13h00\r\nNoite:\r\n20h00 às 21h00\r\n\r\nTendo como referência a hora de Belém, Brasil (-3 GMT), os horários das compras por tempo limitado são:\r\nHora do Brasil\r\nManhã:\r\n9h00 às 10h00\r\nTarde:\r\n17h00 às 18h00\r\n\r\nPor favor, preparem os fundos com antecedência, para poderem fazer as compras com maior facilidade.",
+  "raw_sha256": "b75e56c342575e6e7625ef8c78e3cdb0dc8226390419532bc99dd476c1abec00",
+  "native_headers": [
+    {
+      "author": "Gil",
+      "date": "2026-12-12",
+      "time": "10:32",
+      "offset": 0
+    },
+    {
+      "author": "Marisa",
+      "date": "2026-12-12",
+      "time": "10:34",
+      "offset": 48
+    },
+    {
+      "author": "Marisa",
+      "date": "2026-12-12",
+      "time": "10:34",
+      "offset": 88
+    },
+    {
+      "author": "Acácio",
+      "date": "2026-12-12",
+      "time": "10:38",
+      "offset": 168
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "10:41",
+      "offset": 268
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    714,
+    210
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:29:34.311397",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.977089000167325,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "70d27a50d90b1964c9eaa5a78c16af09a56abcd7ab6c92a18922ec66a3fdf700",
+    "after_sha256": "70d27a50d90b1964c9eaa5a78c16af09a56abcd7ab6c92a18922ec66a3fdf700"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "b8a542562f665ddcec661d9649a526276c272c48873b692ce8976afc55271bda",
+  "block_id": "e4542474920f70aaa9cb6d32f6d5d540d2d3699be4dee7df6d90f22525d0e766",
+  "original_sha256": "9c4bb73d0e555ec73b9506e459fb35415b7f06b4797f49be776ed8322c295e88",
+  "context_image": "knowledge_base/assets/originals/9c4bb73d0e555ec73b9506e459fb35415b7f06b4797f49be776ed8322c295e88.png",
+  "context_image_kind": "conversation_screenshot"
+}

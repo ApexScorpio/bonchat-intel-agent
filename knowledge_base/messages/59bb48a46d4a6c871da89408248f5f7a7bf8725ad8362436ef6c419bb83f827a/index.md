@@ -5960,3 +5960,129 @@ Alice, [2026.12.12 10:50]
 [ Foto ]
 ```
 
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/aed252d08da1e38c1c5f4b735a7bba1e964c3705c9a9703c5e9c6dd3c222ba3f.png)
+
+```text
+Acácio, [2026.12.12 10:42]
+[ Foto ]
+
+Acácio, [2026.12.12 10:42]
+Os meus fundos já estão prontos; quero comprar os produtos com benefícios duas vezes.
+
+Alice, [2026.12.12 10:50]
+[ Foto ]
+```
+
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/1022f8536aceb0f377f7d837c888e7007849866516d91dbd871b3b9f41768a62.png)
+
+```text
+Sérgio, [2026.12.12 10:41]
+[ Foto ]
+
+Sérgio, [2026.12.12 10:42]
+A conta TIMI MALL já está pronta. Assim que der 12h00, começamos a comprar. 😊
+
+Acácio, [2026.12.12 10:42]
+[ Foto ]
+```
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/1e6123e509678bbd2c52cc6a62bb5abfe574685547226309b43786b97a5bcda2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 10:41]
+📌📌📌 Atenção, parceiros: horários de compra dos produtos com benefícios da loja TIMI de hoje.
+
+Hora de Portugal:
+Tarde:
+12h00 às 13h00
+Noite:
+20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), os horários das compras por tempo limitado são:
+Hora do Brasil
+Manhã:
+9h00 às 10h00
+Tarde:
+17h00 às 18h00
+
+Por favor, preparem os fundos com antecedência, para poderem fazer as compras com maior facilidade.
+
+Sérgio, [2026.12.12 10:41]
+[ Foto ]
+
+Sérgio, [2026.12.12 10:42]
+A conta TIMI MALL já está pronta. Assim que der 12h00, começamos a comprar. 😊
+
+Acácio, [2026.12.12 10:42]
+[ Foto ]
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/34c3c029dd4199a005a5bce1dfd3175635f0f7da116754520961ce3dafa76843.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 10:41]
+📌📌📌 Atenção, parceiros: horários de compra dos produtos com benefícios da loja TIMI de hoje.
+
+Hora de Portugal:
+Tarde:
+12h00 às 13h00
+Noite:
+20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), os horários das compras por tempo limitado são:
+Hora do Brasil
+Manhã:
+9h00 às 10h00
+Tarde:
+17h00 às 18h00
+
+Por favor, preparem os fundos com antecedência, para poderem fazer as compras com maior facilidade.
+
+Sérgio, [2026.12.12 10:41]
+[ Foto ]
+```
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/9c4bb73d0e555ec73b9506e459fb35415b7f06b4797f49be776ed8322c295e88.png)
+
+```text
+Gil, [2026.12.12 10:32]
+pronto para comprar
+
+Marisa, [2026.12.12 10:34]
+[ Foto ]
+
+Marisa, [2026.12.12 10:34]
+Mais uma retirada com sucesso. Obrigada Theodore
+
+Acácio, [2026.12.12 10:38]
+Os meus fundos já estão prontos. Podem ajudar-me a comprar primeiro?
+
+TIMI Mall — Administrador, [2026.12.12 10:41]
+📌📌📌 Atenção, parceiros: horários de compra dos produtos com benefícios da loja TIMI de hoje.
+
+Hora de Portugal:
+Tarde:
+12h00 às 13h00
+Noite:
+20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), os horários das compras por tempo limitado são:
+Hora do Brasil
+Manhã:
+9h00 às 10h00
+Tarde:
+17h00 às 18h00
+
+Por favor, preparem os fundos com antecedência, para poderem fazer as compras com maior facilidade.
+```
+

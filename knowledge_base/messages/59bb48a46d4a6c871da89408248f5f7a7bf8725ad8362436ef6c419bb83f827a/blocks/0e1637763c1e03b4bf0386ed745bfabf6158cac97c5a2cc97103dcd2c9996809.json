@@ -1,0 +1,55 @@
+{
+  "raw_text": "Acácio, [2026.12.12 10:42]\r\n[ Foto ]\r\n\r\nAcácio, [2026.12.12 10:42]\r\nOs meus fundos já estão prontos; quero comprar os produtos com benefícios duas vezes.\r\n\r\nAlice, [2026.12.12 10:50]\r\n[ Foto ]",
+  "raw_sha256": "c890c04bb6370c3e11f515cdb819bb9542500fd726025f5140a94d160b4d77da",
+  "native_headers": [
+    {
+      "author": "Acácio",
+      "date": "2026-12-12",
+      "time": "10:42",
+      "offset": 0
+    },
+    {
+      "author": "Acácio",
+      "date": "2026-12-12",
+      "time": "10:42",
+      "offset": 40
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-12",
+      "time": "10:50",
+      "offset": 157
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    589,
+    202
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:28:47.322576",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.606170100159943,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "0b2ca6ed138d492d97f8c0ac25e9026742e1a2f7141d5c781d0582e7cf178bb6",
+    "after_sha256": "0b2ca6ed138d492d97f8c0ac25e9026742e1a2f7141d5c781d0582e7cf178bb6"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "520d481cd0d9019efc62e43c5a79ad67f85e56aa4a442d0938053a03e1133778",
+  "block_id": "0e1637763c1e03b4bf0386ed745bfabf6158cac97c5a2cc97103dcd2c9996809",
+  "original_sha256": "aed252d08da1e38c1c5f4b735a7bba1e964c3705c9a9703c5e9c6dd3c222ba3f",
+  "context_image": "knowledge_base/assets/originals/aed252d08da1e38c1c5f4b735a7bba1e964c3705c9a9703c5e9c6dd3c222ba3f.png",
+  "context_image_kind": "conversation_screenshot"
+}
