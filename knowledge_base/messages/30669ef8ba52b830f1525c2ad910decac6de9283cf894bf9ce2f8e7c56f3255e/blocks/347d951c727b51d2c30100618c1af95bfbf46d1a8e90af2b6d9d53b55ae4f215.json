@@ -1,0 +1,104 @@
+{
+  "raw_text": "Theodore, [2026.12.12 21:08]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 21:08]\r\nVou primeiro fazer-vos uma pergunta.\r\n\r\nTheodore, [2026.12.12 21:08]\r\nSe agora pudessem escolher uma recompensa, o que gostariam mais de receber? Uma recompensa em dinheiro, um telemóvel, uma oportunidade de viagem ou uma surpresa especial?\r\n\r\nCátia, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nVanessa Cardoso, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nArsénia Brandão, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nCarlos Sampaio, [2026.12.12 21:09]\r\nDINHEIROOOOO\r\n\r\nMax, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nPatricia, [2026.12.12 21:09]\r\nDinheiro\r\n\r\nGustavo Gomes, [2026.12.12 21:09]\r\numa T6\r\n\r\nDaisy, [2026.12.12 21:09]\r\nViagem",
+  "raw_sha256": "315ab6bd639e34aefc850d3c04e45999b8b43411b21e30576e9a9ad8d9c606f0",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 42
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 112
+    },
+    {
+      "author": "Cátia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 316
+    },
+    {
+      "author": "Vanessa Cardoso",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 355
+    },
+    {
+      "author": "Arsénia Brandão",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 404
+    },
+    {
+      "author": "Carlos Sampaio",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 453
+    },
+    {
+      "author": "Max",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 505
+    },
+    {
+      "author": "Patricia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 542
+    },
+    {
+      "author": "Gustavo Gomes",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 584
+    },
+    {
+      "author": "Daisy",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 629
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    633,
+    176
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:42:07.344669",
+  "selected_messages": 11,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.121110599953681,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3c2481b4446e599bcbbc0ce7f67435036b44ede9c904dad3ec16047a704a1f64",
+    "after_sha256": "3c2481b4446e599bcbbc0ce7f67435036b44ede9c904dad3ec16047a704a1f64"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "fd622675beb93f97ee247d708abaadb0d464733e902f38929225501357430055",
+  "block_id": "347d951c727b51d2c30100618c1af95bfbf46d1a8e90af2b6d9d53b55ae4f215",
+  "original_sha256": "93a3b7cb2e00018f62495f60d0d1b724beb7d257770b31f40ea330a73e76a628",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/93a3b7cb2e00018f62495f60d0d1b724beb7d257770b31f40ea330a73e76a628.png",
+  "context_image_kind": "conversation_screenshot"
+}

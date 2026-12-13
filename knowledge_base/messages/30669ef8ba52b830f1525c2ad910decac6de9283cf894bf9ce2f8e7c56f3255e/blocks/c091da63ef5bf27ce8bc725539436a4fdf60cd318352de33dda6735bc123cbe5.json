@@ -1,0 +1,56 @@
+{
+  "raw_text": "Cleitin, [2026.12.12 15:31]\r\n[ Foto ]\r\n\r\nCleitin, [2026.12.12 15:31]\r\nGanhei ontem na rifa 200 USDT recebidos com sucesso\r\n\r\nSandra, [2026.12.12 15:32]\r\n[ Foto ]",
+  "raw_sha256": "d7b85ca30e737756a7ca745ff2970b02d662de3406d01d4d3cb63ffa629e0ee3",
+  "native_headers": [
+    {
+      "author": "Cleitin",
+      "date": "2026-12-12",
+      "time": "15:31",
+      "offset": 0
+    },
+    {
+      "author": "Cleitin",
+      "date": "2026-12-12",
+      "time": "15:31",
+      "offset": 41
+    },
+    {
+      "author": "Sandra",
+      "date": "2026-12-12",
+      "time": "15:32",
+      "offset": 125
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    690,
+    402
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:43:54.743477",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.950213999953121,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "c9c6bf63b4364fab9d415bc86b6896f62c983bf285260997d9ba360ad660b392",
+    "after_sha256": "c9c6bf63b4364fab9d415bc86b6896f62c983bf285260997d9ba360ad660b392"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "11d3f2e52910a67453f8939cdb2f6f7779bc5a0d30d1b35fc6f645ac3a70e648",
+  "block_id": "c091da63ef5bf27ce8bc725539436a4fdf60cd318352de33dda6735bc123cbe5",
+  "original_sha256": "e2242188c564fa2daa927d28876372763d1e4a408aa2b691f064c8dfb190f3dd",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/e2242188c564fa2daa927d28876372763d1e4a408aa2b691f064c8dfb190f3dd.png",
+  "context_image_kind": "conversation_screenshot"
+}

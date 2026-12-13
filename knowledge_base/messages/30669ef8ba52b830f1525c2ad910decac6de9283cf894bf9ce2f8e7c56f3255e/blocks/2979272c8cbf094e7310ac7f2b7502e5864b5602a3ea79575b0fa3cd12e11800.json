@@ -1,0 +1,68 @@
+{
+  "raw_text": "Theodore, [2026.12.12 21:10]\r\nFizeste um ótimo trabalho.\r\n\r\nElizângela 0linda, [2026.12.12 21:10]\r\ndinheiro\r\n\r\nElena Marjineanu, [2026.12.12 21:10]\r\nsurpresa\r\n\r\nMarlon Domingues, [2026.12.12 21:10]\r\n🤣🤣\r\n\r\nTania Martins, [2026.12.12 21:10]\r\n[ Foto ]",
+  "raw_sha256": "2e0e7c960fb2a83d4875da37109209d5671ca9a22a7f76146bfdbd4ddcff9783",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Elizângela 0linda",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 60
+    },
+    {
+      "author": "Elena Marjineanu",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 111
+    },
+    {
+      "author": "Marlon Domingues",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 161
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 205
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    552,
+    139
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:44:13.942094",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.85682739992626,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "c4339d0a412695d59c7c9370d310070931f3abcf65a93e3715f8e65dc51c88bc",
+    "after_sha256": "c4339d0a412695d59c7c9370d310070931f3abcf65a93e3715f8e65dc51c88bc"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "3a04ccceaf955e16db1e16d95cc3da712ac0d8ddd40c1285571d5d03e74b580f",
+  "block_id": "2979272c8cbf094e7310ac7f2b7502e5864b5602a3ea79575b0fa3cd12e11800",
+  "original_sha256": "584d2bade03564b44af5cb9df05b1f9057ab28b6f799dd6aa43e75bdca7d8aef",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/584d2bade03564b44af5cb9df05b1f9057ab28b6f799dd6aa43e75bdca7d8aef.png",
+  "context_image_kind": "conversation_screenshot"
+}

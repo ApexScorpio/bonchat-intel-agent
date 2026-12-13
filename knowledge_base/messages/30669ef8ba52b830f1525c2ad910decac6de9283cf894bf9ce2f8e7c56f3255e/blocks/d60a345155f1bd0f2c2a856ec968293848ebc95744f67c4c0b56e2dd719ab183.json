@@ -1,0 +1,56 @@
+{
+  "raw_text": "TIMI, [2026.12.12 16:02]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 16:02]\r\nA agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.\r\n\r\nTIMI, [2026.12.12 16:05]\r\n[ Foto ]",
+  "raw_sha256": "c4046e68dd82b2ca5f6b892e6ae7aa08a3f36ba7978e0be3dcabe841ab3b11c5",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "16:02",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "16:02",
+      "offset": 39
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "16:05",
+      "offset": 264
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    647,
+    112
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:39:45.204395",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.7123811999335885,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "0780ce16ce7a61e5b847233f932570d65b1633b7704d6b5dc7bcd144e4c1992a",
+    "after_sha256": "0780ce16ce7a61e5b847233f932570d65b1633b7704d6b5dc7bcd144e4c1992a"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "7b36db8883a96bb671df17853f59f652ca0cb0f441203b8b5153bd821d37da54",
+  "block_id": "d60a345155f1bd0f2c2a856ec968293848ebc95744f67c4c0b56e2dd719ab183",
+  "original_sha256": "c882b4841817dcd55ea9747035b94c654b99951b4a861fe9e9287cbf8636a61f",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/c882b4841817dcd55ea9747035b94c654b99951b4a861fe9e9287cbf8636a61f.png",
+  "context_image_kind": "conversation_screenshot"
+}

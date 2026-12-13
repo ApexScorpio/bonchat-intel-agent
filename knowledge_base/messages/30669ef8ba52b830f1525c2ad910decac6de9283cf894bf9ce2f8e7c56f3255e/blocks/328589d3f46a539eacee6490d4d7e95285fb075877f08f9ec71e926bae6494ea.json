@@ -1,0 +1,62 @@
+{
+  "raw_text": "SiriusBar, [2026.12.12 19:55]\r\n[ Foto ]\r\n\r\nSiriusBar, [2026.12.12 19:55]\r\nUma pequena publicidade pode trazer alguns interessados...\r\n\r\nTIMI Mall — Administrador, [2026.12.12 19:55]\r\n🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 5 minutos! 🎁\r\n\r\nHora de Portugal:\r\n⏰20h00 às 21h00\r\n\r\nTendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:\r\nHora do Brasil\r\n⏰17h00 às 18h00\r\n\r\nPor favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:00]\r\n🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começou oficialmente! 🎁\r\n\r\nHora de Portugal:\r\n⏰20h00 às 21h00\r\n\r\nTendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:\r\nHora do Brasil\r\n⏰17h00 às 18h00",
+  "raw_sha256": "7d4a37f2f631ac09fc6ebc97319318398f9e24c19d44f7e8a04047eb29ae9ef2",
+  "native_headers": [
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "19:55",
+      "offset": 0
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "19:55",
+      "offset": 43
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "19:55",
+      "offset": 136
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "offset": 727
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    253
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:21:51.320869",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.221192399971187,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "fc5e5b4d9c2a902a897707b569d9749148a8fde3482517a04b1e1ecd5eb2d068",
+    "after_sha256": "fc5e5b4d9c2a902a897707b569d9749148a8fde3482517a04b1e1ecd5eb2d068"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "81a109a8532b8ae4356cdbd4af71264f1cbcafd2cde42d515e9a13887bba0ec4",
+  "block_id": "328589d3f46a539eacee6490d4d7e95285fb075877f08f9ec71e926bae6494ea",
+  "original_sha256": "8e530f4a85fc489990be9f52af1c04fe69941d1b58f6cab31c3eb56c153c5acf",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/8e530f4a85fc489990be9f52af1c04fe69941d1b58f6cab31c3eb56c153c5acf.png",
+  "context_image_kind": "conversation_screenshot"
+}

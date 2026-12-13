@@ -1,0 +1,123 @@
+{
+  "raw_text": "Sandra Silva, [2026.12.12 21:03]\r\n😂😂\r\n\r\nGustavo Gomes, [2026.12.12 21:03]\r\nkkkk\r\n\r\nCarlos Sampaio, [2026.12.12 21:03]\r\n😅😅😅\r\n\r\nRick, [2026.12.12 21:03]\r\n😂😂\r\n\r\nCosta, [2026.12.12 21:03]\r\nBoa noite\r\n\r\nRegina Marcelo, [2026.12.12 21:03]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 21:03]\r\n😂😂😂\r\n\r\nAlis, [2026.12.12 21:03]\r\n😂😂",
+  "raw_sha256": "139980a583a35139daee89870609468c3ea52188133e4135cd05dbe12bd2ec7c",
+  "native_headers": [
+    {
+      "author": "Sandra Silva",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "Gustavo Gomes",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 40
+    },
+    {
+      "author": "Carlos Sampaio",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 83
+    },
+    {
+      "author": "Rick",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 126
+    },
+    {
+      "author": "Costa",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 158
+    },
+    {
+      "author": "Regina Marcelo",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 198
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 246
+    },
+    {
+      "author": "Alis",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 281
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    552,
+    188
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:04:33.800638",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.0475852999370545,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "stationary_native_text_with_image_motion_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "b94c6640ef5a268fe8f5aa9f2b1209d2d429a9de722eddfea5fa52b1a327b592",
+    "after_sha256": "8c683e70cea275fd6ce406cf105101917d32c712824c291a9a09114f3eb7a2e6",
+    "outside_sha256": "a7079d4c6eb3ba1b80a46b6a9cf28624448a14d0fd9157c059e2f3d8164acd48",
+    "after_outside_sha256": "a7079d4c6eb3ba1b80a46b6a9cf28624448a14d0fd9157c059e2f3d8164acd48",
+    "image_motion": {
+      "body_rect": [
+        85,
+        120,
+        650,
+        630
+      ],
+      "media_rect": [
+        58,
+        347,
+        208,
+        489
+      ],
+      "original_body_sha256": "b94c6640ef5a268fe8f5aa9f2b1209d2d429a9de722eddfea5fa52b1a327b592",
+      "original_media_sha256": "bf9404601643080a20e6899207ad25f7a95fe25aac12ec564eda2e221226b0ad",
+      "outside_sha256": "a7079d4c6eb3ba1b80a46b6a9cf28624448a14d0fd9157c059e2f3d8164acd48",
+      "samples": [
+        {
+          "body_sha256": "2075e6bba1de584d8595a1c0f698c85fd039367e292cb2c348b9b387a5b73093",
+          "media_sha256": "b9f576981477fb571c725f9000401fa135a792ab15094032ecbb424353b1f7c9",
+          "outside_sha256": "a7079d4c6eb3ba1b80a46b6a9cf28624448a14d0fd9157c059e2f3d8164acd48"
+        },
+        {
+          "body_sha256": "64dbf3e340ecc0a768f3b60383f295b82e7bca377221a8b719750d2f1593cf2a",
+          "media_sha256": "773c81df6b8b587c061bbe7ffac5e01b1098040d549f3fdab94619602e2f853b",
+          "outside_sha256": "a7079d4c6eb3ba1b80a46b6a9cf28624448a14d0fd9157c059e2f3d8164acd48"
+        },
+        {
+          "body_sha256": "b94c6640ef5a268fe8f5aa9f2b1209d2d429a9de722eddfea5fa52b1a327b592",
+          "media_sha256": "bf9404601643080a20e6899207ad25f7a95fe25aac12ec564eda2e221226b0ad",
+          "outside_sha256": "a7079d4c6eb3ba1b80a46b6a9cf28624448a14d0fd9157c059e2f3d8164acd48"
+        }
+      ],
+      "observed_changed_pixels": 18677
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "708aab6ec9eabb5b63951542f5bb5d2a1b00370017694a6175a2a6c4577cf0db",
+  "block_id": "64b52a7eb45f3ae6edfb2559c8f031f12ee7fafc41b7d84a428c4aa015220db6",
+  "original_sha256": "e4e37c463e3b415a531cea9aedbe7775141cb436d31e7e6bf6a640a30a5c40f1",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/e4e37c463e3b415a531cea9aedbe7775141cb436d31e7e6bf6a640a30a5c40f1.png",
+  "context_image_kind": "conversation_screenshot"
+}

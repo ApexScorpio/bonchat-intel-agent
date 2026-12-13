@@ -1,0 +1,56 @@
+{
+  "raw_text": "Cátia, [2026.12.12 18:07]\r\n[ Foto ]\r\n\r\nGusttavo, [2026.12.12 18:08]\r\nBoa tarde\r\n\r\nMikail, [2026.12.12 18:08]\r\n[ Foto ]",
+  "raw_sha256": "2edeaefb4986976d829aef2400d24d310ec039b72a51c7334ede75cc40ca5248",
+  "native_headers": [
+    {
+      "author": "Cátia",
+      "date": "2026-12-12",
+      "time": "18:07",
+      "offset": 0
+    },
+    {
+      "author": "Gusttavo",
+      "date": "2026-12-12",
+      "time": "18:08",
+      "offset": 39
+    },
+    {
+      "author": "Mikail",
+      "date": "2026-12-12",
+      "time": "18:08",
+      "offset": 82
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    329
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:31:25.007850",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.7997063000220805,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "73f484c654cccd635fced766355b6d9844fc575cd224082b1b20ac3f8992f8a5",
+    "after_sha256": "73f484c654cccd635fced766355b6d9844fc575cd224082b1b20ac3f8992f8a5"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "4cc1e05afc1fa165048f2e3f508de16aa521071b91f285c5f0a0e689b00ca804",
+  "block_id": "bc1a1ddca799b1afd771d85465b73e1df55a014986069136bd24b07890cc355e",
+  "original_sha256": "3b41a63a9992fa311495f85cd2eaaeb2eed6af3092ae25bab1427a64a2b4ab63",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/3b41a63a9992fa311495f85cd2eaaeb2eed6af3092ae25bab1427a64a2b4ab63.png",
+  "context_image_kind": "conversation_screenshot"
+}

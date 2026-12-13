@@ -1,0 +1,80 @@
+{
+  "raw_text": "Aline, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nPaul, [2026.12.12 21:10]\r\nTelemóvel\r\n\r\nDuarte, [2026.12.12 21:10]\r\n💰\r\n\r\nTania Martins, [2026.12.12 21:10]\r\nYES PODE SER ESSE PRA MIM 🤣\r\n\r\nMendes, [2026.12.12 21:10]\r\num surpresa especial\r\n\r\nlopes, [2026.12.12 21:10]\r\nDinheiro\r\n\r\nAgnalda, [2026.12.12 21:10]\r\n❤️❤️❤️❤️",
+  "raw_sha256": "2237e965075dd630db93fe402f639c4531bc052998adb6acba4145f90bf087f0",
+  "native_headers": [
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Paul",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 39
+    },
+    {
+      "author": "Duarte",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 78
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 111
+    },
+    {
+      "author": "Mendes",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 177
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 229
+    },
+    {
+      "author": "Agnalda",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 268
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    557,
+    366
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:45:20.358070",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.529422099934891,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "f7085d475a5a1145a0ea25c74e9c4c2642da0309a57c49a678197d2000157a43",
+    "after_sha256": "f7085d475a5a1145a0ea25c74e9c4c2642da0309a57c49a678197d2000157a43"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "de9474495fab1ec31a8732fc32d7297943a0698e888588590dd4e11579cc90cd",
+  "block_id": "205f574d476564852bfeb40b7ca86589f76e4ab36ce919b1ce3284d06d76c10f",
+  "original_sha256": "c28076c07ebd4ef890a95cbad34b1048f5d1472e1df73c6b12f7bef17f5e3e35",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/c28076c07ebd4ef890a95cbad34b1048f5d1472e1df73c6b12f7bef17f5e3e35.png",
+  "context_image_kind": "conversation_screenshot"
+}

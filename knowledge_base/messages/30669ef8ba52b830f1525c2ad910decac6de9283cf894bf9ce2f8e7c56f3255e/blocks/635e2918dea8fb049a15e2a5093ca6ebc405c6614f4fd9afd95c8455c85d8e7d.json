@@ -1,0 +1,68 @@
+{
+  "raw_text": "Cleitin, [2026.12.12 15:31]\r\n[ Foto ]\r\n\r\nCleitin, [2026.12.12 15:31]\r\nGanhei ontem na rifa 200 USDT recebidos com sucesso\r\n\r\nSandra, [2026.12.12 15:32]\r\n[ Foto ]\r\n\r\ndiego, [2026.12.12 15:35]\r\nboa tarde timi\r\n\r\ndiego, [2026.12.12 15:35]\r\nparabéns",
+  "raw_sha256": "ac3a73215002b8a02f3b81fccb67a028f6be4e2cf1d61a47d2f485021112c738",
+  "native_headers": [
+    {
+      "author": "Cleitin",
+      "date": "2026-12-12",
+      "time": "15:31",
+      "offset": 0
+    },
+    {
+      "author": "Cleitin",
+      "date": "2026-12-12",
+      "time": "15:31",
+      "offset": 41
+    },
+    {
+      "author": "Sandra",
+      "date": "2026-12-12",
+      "time": "15:32",
+      "offset": 125
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-12",
+      "time": "15:35",
+      "offset": 165
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-12",
+      "time": "15:35",
+      "offset": 210
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    690,
+    162
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:43:40.415697",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.781209999928251,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "f021740998d3c92b03c02a52ec6a270edf285049da14256b6a40cdf058be2f07",
+    "after_sha256": "f021740998d3c92b03c02a52ec6a270edf285049da14256b6a40cdf058be2f07"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "11c0de51506858cd6a4ab50a25c21081bc4aae36a3057deb2ad61626ca29dda3",
+  "block_id": "635e2918dea8fb049a15e2a5093ca6ebc405c6614f4fd9afd95c8455c85d8e7d",
+  "original_sha256": "3e572d23db72b0528b20360f958383322702268230834de910a9956785a250e6",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/3e572d23db72b0528b20360f958383322702268230834de910a9956785a250e6.png",
+  "context_image_kind": "conversation_screenshot"
+}

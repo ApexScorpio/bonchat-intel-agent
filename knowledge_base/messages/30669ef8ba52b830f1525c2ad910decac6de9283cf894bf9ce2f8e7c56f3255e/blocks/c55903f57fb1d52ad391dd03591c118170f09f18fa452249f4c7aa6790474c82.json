@@ -1,0 +1,56 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 12:12]\r\n⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 29%.\r\n\r\nAs vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!\r\n\r\nMarianA, [2026.12.12 12:14]\r\n[ Foto ]\r\n\r\nAdalberto, [2026.12.12 12:17]\r\n[ Foto ]",
+  "raw_sha256": "c55606261752af9532e60c39468fd3d6cf9e114549efa81cc710d0805b365669",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "MarianA",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 342
+    },
+    {
+      "author": "Adalberto",
+      "date": "2026-12-12",
+      "time": "12:17",
+      "offset": 383
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    534,
+    203
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:46:07.971479",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.8979843000415713,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "68c560023d5060a1b9fedf4552e0d26cf03ee7578182ffbf9fa74ae19da60b6e",
+    "after_sha256": "68c560023d5060a1b9fedf4552e0d26cf03ee7578182ffbf9fa74ae19da60b6e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "237859598190b7a1fdfc6cb50808aa8ebc6b7557f69fe2b95d6c780755408576",
+  "block_id": "c55903f57fb1d52ad391dd03591c118170f09f18fa452249f4c7aa6790474c82",
+  "original_sha256": "54fa92cb743b094726db8c21aeae781fd9d456377bb1ff110fb9f188705bbffd",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/54fa92cb743b094726db8c21aeae781fd9d456377bb1ff110fb9f188705bbffd.png",
+  "context_image_kind": "conversation_screenshot"
+}

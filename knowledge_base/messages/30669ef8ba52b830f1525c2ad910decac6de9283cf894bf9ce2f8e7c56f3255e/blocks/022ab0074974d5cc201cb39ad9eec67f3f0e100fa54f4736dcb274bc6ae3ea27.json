@@ -1,0 +1,80 @@
+{
+  "raw_text": "Theodore, [2026.12.12 21:15]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 21:16]\r\nA seguir, vamos falar sobre o futuro.\r\n\r\nTheodore, [2026.12.12 21:16]\r\nSe tiveres um mês, qual é o objetivo que mais gostarias de cumprir?\r\n\r\nTheodore, [2026.12.12 21:17]\r\nÉ comprar um iPhone 18, ou um carro, ou comprar as tuas joias de ouro preferidas, ou tens um objetivo ainda maior?\r\n\r\nTheodore, [2026.12.12 21:17]\r\nPodem dizer os vossos objetivos no grupo.\r\n\r\nEdiney007, [2026.12.12 21:18]\r\ncarro\r\n\r\nAlis, [2026.12.12 21:18]\r\nUm carro",
+  "raw_sha256": "8e89d84cb2921bc7543d9b738deaf26692da5abfea92a11bad530d40452c4acb",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:15",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:16",
+      "offset": 42
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:16",
+      "offset": 113
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:17",
+      "offset": 214
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:17",
+      "offset": 362
+    },
+    {
+      "author": "Ediney007",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 437
+    },
+    {
+      "author": "Alis",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 477
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    635,
+    375
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:37:58.992541",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.684970799833536,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "b09a847827c06f8a8963307c1762dc3c4aa7b4f66edfd361c067e54bf5fe3c35",
+    "after_sha256": "b09a847827c06f8a8963307c1762dc3c4aa7b4f66edfd361c067e54bf5fe3c35"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "ed11a2601f71d5e9b89e0dcce1fc08d2425ae2e68e67f33d6da10655ecc7fd06",
+  "block_id": "022ab0074974d5cc201cb39ad9eec67f3f0e100fa54f4736dcb274bc6ae3ea27",
+  "original_sha256": "8ccc5f78c0d9737466d1fc17db9f9a285dc414d09e81063777bc582fcd4018be",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/8ccc5f78c0d9737466d1fc17db9f9a285dc414d09e81063777bc582fcd4018be.png",
+  "context_image_kind": "conversation_screenshot"
+}

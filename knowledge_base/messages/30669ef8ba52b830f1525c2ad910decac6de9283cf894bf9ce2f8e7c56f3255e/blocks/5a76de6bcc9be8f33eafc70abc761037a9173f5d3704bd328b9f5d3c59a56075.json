@@ -1,0 +1,56 @@
+{
+  "raw_text": "TIMI, [2026.12.12 15:18]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 15:18]\r\n🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!\r\n\r\nO jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀\r\n\r\nTomás, [2026.12.12 15:21]\r\n[ Foto ]",
+  "raw_sha256": "a24803dd3c0a6c9a4638d485b0851fed922215af398be87669992c54e73f0d49",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:18",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:18",
+      "offset": 38
+    },
+    {
+      "author": "Tomás",
+      "date": "2026-12-12",
+      "time": "15:21",
+      "offset": 500
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    419
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:22:25.090146",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.392476599896327,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "bb96315addcfce3936d40f26a29a0efea49c6d1b28da1427ab212423edc684ad",
+    "after_sha256": "bb96315addcfce3936d40f26a29a0efea49c6d1b28da1427ab212423edc684ad"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "5c925dd60341987eee7e6e33202fc7554c38399d0c85a59d984ea30d09e74c66",
+  "block_id": "5a76de6bcc9be8f33eafc70abc761037a9173f5d3704bd328b9f5d3c59a56075",
+  "original_sha256": "9c815773012f81533d7a899fe2fd152f05efd7bd05b47fcd61535220bafc5dac",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/9c815773012f81533d7a899fe2fd152f05efd7bd05b47fcd61535220bafc5dac.png",
+  "context_image_kind": "conversation_screenshot"
+}

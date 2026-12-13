@@ -1,0 +1,56 @@
+{
+  "raw_text": "Walcenyr Trindade, [2026.12.12 12:19]\r\n[ Foto ]\r\n\r\nWalcenyr Trindade, [2026.12.12 12:20]\r\nNum futuro bem próximo, teremos as bicicletas TIMI !\r\n\r\nRicardo Santos, [2026.12.12 12:25]\r\n[ Foto ]",
+  "raw_sha256": "4cc5f00ff15e41fcd25f9caaa846a6125849a45bfb737f1970296998d8d40f89",
+  "native_headers": [
+    {
+      "author": "Walcenyr Trindade",
+      "date": "2026-12-12",
+      "time": "12:19",
+      "offset": 0
+    },
+    {
+      "author": "Walcenyr Trindade",
+      "date": "2026-12-12",
+      "time": "12:20",
+      "offset": 51
+    },
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "offset": 146
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    681,
+    459
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:44:25.869612",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.912175599951297,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "5a988921f05eac102165015f11274c45e6a9f49db89b3a6740d80d9aa1cfe764",
+    "after_sha256": "5a988921f05eac102165015f11274c45e6a9f49db89b3a6740d80d9aa1cfe764"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "db4ddf33a747fd046deee3dcc63c2828b5779e9b20e6a3622781d0615e40647e",
+  "block_id": "06740a1adf607466ccba13e93d4e02cf3894d0dc5ede50b74d9e83548c155ac6",
+  "original_sha256": "0d50f5fcb20b0eb2dafbeaf08678b8c12c56b3e2db4b0346d127e450877858f2",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/0d50f5fcb20b0eb2dafbeaf08678b8c12c56b3e2db4b0346d127e450877858f2.png",
+  "context_image_kind": "conversation_screenshot"
+}

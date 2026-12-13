@@ -1,0 +1,80 @@
+{
+  "raw_text": "Theodore, [2026.12.12 21:08]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 21:08]\r\nVou primeiro fazer-vos uma pergunta.\r\n\r\nTheodore, [2026.12.12 21:08]\r\nSe agora pudessem escolher uma recompensa, o que gostariam mais de receber? Uma recompensa em dinheiro, um telemóvel, uma oportunidade de viagem ou uma surpresa especial?\r\n\r\nCátia, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nVanessa Cardoso, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nArsénia Brandão, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nCarlos Sampaio, [2026.12.12 21:09]\r\nDINHEIROOOOO",
+  "raw_sha256": "33b4eeeaabe4f0a1bdf683356ef652b823b6bff15f4b5354e492cf324271816d",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 42
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 112
+    },
+    {
+      "author": "Cátia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 316
+    },
+    {
+      "author": "Vanessa Cardoso",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 355
+    },
+    {
+      "author": "Arsénia Brandão",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 404
+    },
+    {
+      "author": "Carlos Sampaio",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 453
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    633,
+    416
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:42:23.779237",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.436268999939784,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "f7f080ee0f08e51cb71c6c7ec551999f4673c820cdfacb64c57b3708cf476e02",
+    "after_sha256": "f7f080ee0f08e51cb71c6c7ec551999f4673c820cdfacb64c57b3708cf476e02"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "7f1367a5820e765eb4412fc4fe813e24459cc155bd5c6b98551d9a0cf1128fd4",
+  "block_id": "5a17ec7e89a060de17f22ec0ae39ed3dedacd7d6e3e1562c2844d35136e670a7",
+  "original_sha256": "5918a4b8b8e12e113926d68aa29e926183275072c0edf5363197fa4ce9a5b6dd",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/5918a4b8b8e12e113926d68aa29e926183275072c0edf5363197fa4ce9a5b6dd.png",
+  "context_image_kind": "conversation_screenshot"
+}

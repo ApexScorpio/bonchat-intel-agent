@@ -1,0 +1,68 @@
+{
+  "raw_text": "maria, [2026.12.12 21:05]\r\nboa noite\r\n\r\njoao pedro, [2026.12.12 21:05]\r\nboa noite\r\n\r\nbarata, [2026.12.12 21:05]\r\nEm\r\nPortugual tá frio querido!!!kkk já já todos estariam cá\r\n\r\nEdiney007, [2026.12.12 21:05]\r\neu amo o frio\r\n\r\nTania Martins, [2026.12.12 21:05]\r\n[ Foto ]",
+  "raw_sha256": "4a1be24d183d98bbb7e186bb4777f9b89508156a109d177b4b788f6adc801a03",
+  "native_headers": [
+    {
+      "author": "maria",
+      "date": "2026-12-12",
+      "time": "21:05",
+      "offset": 0
+    },
+    {
+      "author": "joao pedro",
+      "date": "2026-12-12",
+      "time": "21:05",
+      "offset": 40
+    },
+    {
+      "author": "barata",
+      "date": "2026-12-12",
+      "time": "21:05",
+      "offset": 85
+    },
+    {
+      "author": "Ediney007",
+      "date": "2026-12-12",
+      "time": "21:05",
+      "offset": 176
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:05",
+      "offset": 224
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    549,
+    146
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:57:42.152637",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.439449500059709,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "0da960c38e8714f73f3eef29acc37309081c695ce9617377308d466766622283",
+    "after_sha256": "0da960c38e8714f73f3eef29acc37309081c695ce9617377308d466766622283"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "5937284773aaaeea4370005a41ba2ffa7517b17d06e518d27c91babfe04d6e77",
+  "block_id": "a84329afcd169949405581dea4329e231af227f60a4ae641c83b7f63f39d9a7d",
+  "original_sha256": "de01ed5f4b87c4a829052b9f4824efd6ef8378e6200d2c086fb98b84e18e4ba2",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/de01ed5f4b87c4a829052b9f4824efd6ef8378e6200d2c086fb98b84e18e4ba2.png",
+  "context_image_kind": "conversation_screenshot"
+}

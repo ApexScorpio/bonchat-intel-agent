@@ -1,0 +1,62 @@
+{
+  "raw_text": "Bia, [2026.12.12 12:50]\r\n[ Vídeo ]\r\n\r\nTania Martins, [2026.12.12 12:51]\r\n👏🏼👏🏼👏🏼👏🏼\r\n\r\nMaia, [2026.12.12 12:53]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 12:53]\r\n[ Vídeo ]",
+  "raw_sha256": "5d0d2292769017ffdf3a1845494eefb311ec5da63177a1127da6ec75c4b2a372",
+  "native_headers": [
+    {
+      "author": "Bia",
+      "date": "2026-12-12",
+      "time": "12:50",
+      "offset": 0
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "12:51",
+      "offset": 38
+    },
+    {
+      "author": "Maia",
+      "date": "2026-12-12",
+      "time": "12:53",
+      "offset": 85
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:53",
+      "offset": 123
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    538,
+    218
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:37:46.790039",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.676294199889526,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "df105fbb722807e3f8abec2ef1bbd9c41523d6efe80a3a968f3446c3dcd63b4c",
+    "after_sha256": "df105fbb722807e3f8abec2ef1bbd9c41523d6efe80a3a968f3446c3dcd63b4c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "2595459da30607d030c948b06be5278c5c9c0f0ebb5736d43f89929a5f722394",
+  "block_id": "9136287a9da7a5de28e10838cf7021eb6d3facfd7ed98b34256cde6108dab935",
+  "original_sha256": "2950f41665c25b3488c06da2a04b87834d0c8a4d81448c40e43db9e22f146c8c",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/2950f41665c25b3488c06da2a04b87834d0c8a4d81448c40e43db9e22f146c8c.png",
+  "context_image_kind": "conversation_screenshot"
+}

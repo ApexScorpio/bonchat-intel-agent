@@ -1,0 +1,56 @@
+{
+  "raw_text": "Gênero da Cruz, [2026.12.12 17:51]\r\n[ Foto ]\r\n\r\nGuiomar Paiva, [2026.12.12 17:53]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 17:53]\r\n[ Vídeo ]",
+  "raw_sha256": "483eda26425905168a38d3a0b642404ca312fb9a4b1aeb6d1441f141da50b0c1",
+  "native_headers": [
+    {
+      "author": "Gênero da Cruz",
+      "date": "2026-12-12",
+      "time": "17:51",
+      "offset": 0
+    },
+    {
+      "author": "Guiomar Paiva",
+      "date": "2026-12-12",
+      "time": "17:53",
+      "offset": 48
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "17:53",
+      "offset": 95
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    585,
+    318
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:33:09.532916",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.800661699846387,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "fc0e4494353e30c12f35e8efc3f5bfaedc4ff8d3a373db2f75fd4d8be1e1aef4",
+    "after_sha256": "fc0e4494353e30c12f35e8efc3f5bfaedc4ff8d3a373db2f75fd4d8be1e1aef4"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "64c23c96337440f829c15dfb6fa7e6967063f91751226b8895053209ff463b86",
+  "block_id": "394a1c696e6e9652d62a691506c24450aae8694f503fbd000f59ca644737234e",
+  "original_sha256": "5088ef348f9202aee0b38a15402006fbb68c0ddbcee4b8a589e9c1246df7bfb6",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/5088ef348f9202aee0b38a15402006fbb68c0ddbcee4b8a589e9c1246df7bfb6.png",
+  "context_image_kind": "conversation_screenshot"
+}

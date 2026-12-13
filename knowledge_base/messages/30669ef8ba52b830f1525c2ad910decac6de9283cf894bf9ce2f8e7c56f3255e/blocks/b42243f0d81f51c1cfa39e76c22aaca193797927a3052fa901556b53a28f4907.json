@@ -1,0 +1,62 @@
+{
+  "raw_text": "Bob, [2026.12.12 14:11]\r\n👏Cada viagem merece cuidado.\r\n\r\n🛡A segurança começa antes da partida.\r\n\r\n🛡Protege-te e usa sempre o capacete.\r\n\r\n🌟Um pequeno gesto também pode fazer uma grande diferença.\r\n\r\nLuise, [2026.12.12 14:18]\r\n[ Arquivo : 20261210_212815.mp4 ]\r\n\r\nLuise, [2026.12.12 14:18]\r\nequipa animada no encontro de apresentação da Timi. Obrigada Theodore por proporcionar esse encontro\r\n\r\nDelfim, [2026.12.12 14:23]\r\n[ Foto ]",
+  "raw_sha256": "d70905858a7fa76ed738bd0d6fc60ee8dc9ce4ba7ba573fe9f5bb4f8ebc5ff52",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-12",
+      "time": "14:11",
+      "offset": 0
+    },
+    {
+      "author": "Luise",
+      "date": "2026-12-12",
+      "time": "14:18",
+      "offset": 199
+    },
+    {
+      "author": "Luise",
+      "date": "2026-12-12",
+      "time": "14:18",
+      "offset": 263
+    },
+    {
+      "author": "Delfim",
+      "date": "2026-12-12",
+      "time": "14:23",
+      "offset": 394
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    621,
+    214
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:29:55.508762",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.944271299988031,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "d384197db4a65d45fa7d202e177ad3f3f6c3d6e6a461e2aa1f2235b74807daec",
+    "after_sha256": "d384197db4a65d45fa7d202e177ad3f3f6c3d6e6a461e2aa1f2235b74807daec"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "c663f80d4240092f3400d58591e75a6f107b0ccec3303523579c890b5725c319",
+  "block_id": "b42243f0d81f51c1cfa39e76c22aaca193797927a3052fa901556b53a28f4907",
+  "original_sha256": "a13432e2c17bcdef3c68356b5e044ead1a4e17f49d9c6df7932a5e62859bc5e0",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/a13432e2c17bcdef3c68356b5e044ead1a4e17f49d9c6df7932a5e62859bc5e0.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,62 @@
+{
+  "raw_text": "Emanuel Q, [2026.12.12 12:30]\r\nBom dia família TIMI\r\n\r\nTIMI, [2026.12.12 12:31]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 12:31]\r\n🎉 Uma partilha, duas alegrias!\r\n\r\nNo dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!\r\n\r\nRicardo Santos, [2026.12.12 12:32]\r\n[ Foto ]",
+  "raw_sha256": "ed55ff2382caddaae7471e738d0c1a8c5f4dfeb5786f0f54d1a58effee0cf0a0",
+  "native_headers": [
+    {
+      "author": "Emanuel Q",
+      "date": "2026-12-12",
+      "time": "12:30",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:31",
+      "offset": 55
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:31",
+      "offset": 94
+    },
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-12",
+      "time": "12:32",
+      "offset": 294
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    593,
+    206
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:41:10.961388",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.039182099979371,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "6972534fbe319b4ca5b689520463e36b7726aeabe69ed2027becc5fc5bfce6e1",
+    "after_sha256": "6972534fbe319b4ca5b689520463e36b7726aeabe69ed2027becc5fc5bfce6e1"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "f24a27f6903b3a42b47587783020cf93a2e30fddbe05d00450b550a4a615258a",
+  "block_id": "536538c4fa69f70c27ff5ca0c84aed259a43e027603738baaf0fd36dcd8a1885",
+  "original_sha256": "7f3dd81cac6d3da363f7a5a42106e46682dce3136f789263b9085f640fece18a",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/7f3dd81cac6d3da363f7a5a42106e46682dce3136f789263b9085f640fece18a.png",
+  "context_image_kind": "conversation_screenshot"
+}

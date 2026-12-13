@@ -1,0 +1,110 @@
+{
+  "raw_text": "joao pedro, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nCido, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nAna Mar, [2026.12.12 21:09]\r\nsurpresa\r\n\r\nMarcia, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nMarlon Domingues, [2026.12.12 21:09]\r\nviagem\r\n\r\nEva Horta, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nBruna, [2026.12.12 21:09]\r\nDinheiro\r\n\r\nRicardo, [2026.12.12 21:09]\r\nIphone\r\n\r\nCarolina, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nLiliana, [2026.12.12 21:09]\r\ndinheiro💵🤣\r\n\r\nBraz, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nRaiane Schlickmann, [2026.12.12 21:09]\r\nsurpresa especial",
+  "raw_sha256": "1e3e6a37e5eda507ec06a1adb17ce9e030688d2a035ed139117fe6622bbe50e2",
+  "native_headers": [
+    {
+      "author": "joao pedro",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 0
+    },
+    {
+      "author": "Cido",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 44
+    },
+    {
+      "author": "Ana Mar",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 82
+    },
+    {
+      "author": "Marcia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 123
+    },
+    {
+      "author": "Marlon Domingues",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 163
+    },
+    {
+      "author": "Eva Horta",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 211
+    },
+    {
+      "author": "Bruna",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 254
+    },
+    {
+      "author": "Ricardo",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 293
+    },
+    {
+      "author": "Carolina",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 332
+    },
+    {
+      "author": "Liliana",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 374
+    },
+    {
+      "author": "Braz",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 417
+    },
+    {
+      "author": "Raiane Schlickmann",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 455
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    135
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:39:23.156557",
+  "selected_messages": 12,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.558193200035021,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "f498626ce477a6a7bdad3ec334c8e998ba82f82f85bbf63903284635d63026d3",
+    "after_sha256": "f498626ce477a6a7bdad3ec334c8e998ba82f82f85bbf63903284635d63026d3"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "4e9341ed140d91396cbc6a593675dcfe740f2a695987eb2f7039587059ab9966",
+  "block_id": "d178f2dc11e899560ce31753f35bf20153042fb7cd7ac80e74eb1ca8d3e67adb",
+  "original_sha256": "f195040cedbada5ba10c86e3904f82a29967053c081c458dd9d3688f2a5d6a47",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/f195040cedbada5ba10c86e3904f82a29967053c081c458dd9d3688f2a5d6a47.png",
+  "context_image_kind": "conversation_screenshot"
+}

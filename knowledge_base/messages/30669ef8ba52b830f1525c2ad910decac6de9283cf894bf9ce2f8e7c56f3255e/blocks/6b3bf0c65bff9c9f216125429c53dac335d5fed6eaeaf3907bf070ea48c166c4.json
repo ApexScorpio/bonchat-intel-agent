@@ -1,0 +1,68 @@
+{
+  "raw_text": "Theodore, [2026.12.12 21:08]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 21:08]\r\nVou primeiro fazer-vos uma pergunta.\r\n\r\nTheodore, [2026.12.12 21:08]\r\nSe agora pudessem escolher uma recompensa, o que gostariam mais de receber? Uma recompensa em dinheiro, um telemóvel, uma oportunidade de viagem ou uma surpresa especial?\r\n\r\nCátia, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nVanessa Cardoso, [2026.12.12 21:09]\r\ndinheiro",
+  "raw_sha256": "271876c3aff006d605c3de445cef07b41afc17d92aa2410d37f43248ffbe7a42",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 42
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:08",
+      "offset": 112
+    },
+    {
+      "author": "Cátia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 316
+    },
+    {
+      "author": "Vanessa Cardoso",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 355
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    641,
+    529
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:51:03.517432",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.171199899865314,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "96a46304014eb885e282fc3b99670cbc67d650ed9f63e72787247440c337f616",
+    "after_sha256": "96a46304014eb885e282fc3b99670cbc67d650ed9f63e72787247440c337f616"
+  },
+  "copy_attempts": 1,
+  "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+  "frame_hash": "7b29543d793933fa25fecddea5efd9aa344169d6186bfa48bcb3063890c49231",
+  "block_id": "6b3bf0c65bff9c9f216125429c53dac335d5fed6eaeaf3907bf070ea48c166c4",
+  "original_sha256": "b5e54dae030acd5a22009ccd0f0d12e58ebd247859da0a07e89a95d38c7f4d57",
+  "inherited_from_scan": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "context_image": "knowledge_base/assets/originals/b5e54dae030acd5a22009ccd0f0d12e58ebd247859da0a07e89a95d38c7f4d57.png",
+  "context_image_kind": "conversation_screenshot"
+}
