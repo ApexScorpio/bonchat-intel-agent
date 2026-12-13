@@ -1839,3 +1839,99 @@ Rick, [2026.12.12 21:32]
 subir para agente nível 2
 ```
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/7934c543a11edfe01f4dfd5ce844f5484ec5c5aea26a921c9ca8e06e44210faf.png)
+
+```text
+Ligia, [2026.12.12 21:31]
+o meu objectivo  é subir para T4
+
+LenaMoreira, [2026.12.12 21:31]
+o meu objectivo é aprender mais com a timi conseguir meter pessoal e subir para a t4
+
+armelys, [2026.12.12 21:31]
+Agente nível 1 comprar um carro
+
+Andrei Marjineanu, [2026.12.12 21:31]
+T5
+
+Preciosa Correia, [2026.12.12 21:31]
+não vi nenhum informação que havia código
+
+Stianeth, [2026.12.12 21:31]
+agora é subir para t4
+
+Suely Domingues, [2026.12.12 21:31]
+Queria muito que os agentes me ajudassem  a forma minha equipe pois só tenho 1 membro.
+
+Angela Sousa, [2026.12.12 21:31]
+T5
+
+VivianaSilva, [2026.12.12 21:32]
+boa noite
+
+Tatyna, [2026.12.12 21:32]
+T 6
+
+maria quintinhas, [2026.12.12 21:32]
+eu quero subir agente n 10 🤣🤣🤣🤣🤣
+```
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/b08c2b1c404e7370a8f47dfb8dafda4b8933d5c8e45a35c1153caf3289c62ddb.png)
+
+```text
+Cido, [2026.12.12 21:31]
+o meu e subir para t 5
+
+Denis Cabral, [2026.12.12 21:31]
+[ Foto ]
+
+Ligia, [2026.12.12 21:31]
+o meu objectivo  é subir para T4
+
+LenaMoreira, [2026.12.12 21:31]
+o meu objectivo é aprender mais com a timi conseguir meter pessoal e subir para a t4
+
+armelys, [2026.12.12 21:31]
+Agente nível 1 comprar um carro
+
+Andrei Marjineanu, [2026.12.12 21:31]
+T5
+
+Preciosa Correia, [2026.12.12 21:31]
+não vi nenhum informação que havia código
+```
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/1c994ba9e65fbb99cd89d5b2021ebb3a5a042f9efe7d5d68d69101c2825bbb25.png)
+
+```text
+Dias, [2026.12.12 21:31]
+o meu objetivo é cumprir e subir até T6
+
+Cunha, [2026.12.12 21:31]
+Terminar pagar casa
+
+flavio, [2026.12.12 21:31]
+o meu subir para t5
+
+Eva Horta, [2026.12.12 21:31]
+ajente  agente
+
+Joao Ursu, [2026.12.12 21:31]
+T. 7
+
+Cido, [2026.12.12 21:31]
+o meu e subir para t 5
+
+Denis Cabral, [2026.12.12 21:31]
+[ Foto ]
+
+Ligia, [2026.12.12 21:31]
+o meu objectivo  é subir para T4
+```
+
