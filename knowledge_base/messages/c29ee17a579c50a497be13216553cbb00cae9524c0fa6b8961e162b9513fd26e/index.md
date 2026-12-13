@@ -318,3 +318,103 @@ Fernando, [2026.12.12 22:40]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/dcc733cabd7bc306f2c5aa0ea64c232b2fbdb0202d0dccfac01ceb1ed65e2b74.png)
+
+```text
+joao Dakosta, [2026.12.12 22:17]
+[ Foto ]
+
+zuleica, [2026.12.12 22:24]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+
+Mário, [2026.12.12 22:37]
+Olá a todos, sou o Mário.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/855598c63ce46b841dafc43ca85491efda0f91d6ae658f8fe2a750a9c846a7b0.png)
+
+```text
+joao Dakosta, [2026.12.12 22:17]
+[ Foto ]
+
+zuleica, [2026.12.12 22:24]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/e6f88c2ca872f040e3fed59c9bd7a8020125beb309b57a3bd35269ba83b3307a.png)
+
+```text
+Almeida, [2026.12.12 21:51]
+🤩🤩
+
+joao Dakosta, [2026.12.12 22:17]
+Quando se tem uma base de formação temos recompensas adicionais por cada atividade efetuada dentro da base. Temos também sempre brindes para quem nos convida, para quem agenda formações, para quem vem adquirir os equipamentos. Vem e aproveita todas as oportunidades de ganhar mais algum. Todos os USDT contam.
+
+joao Dakosta, [2026.12.12 22:17]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/9f11b4b3f2aa9ceb2a1c265d530836302feec154c7d6d94d18734b01b5fe4585.png)
+
+```text
+Elton, [2026.12.12 21:48]
+Olá a todos! Sou a Elton.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Almeida, [2026.12.12 21:51]
+🤩🤩
+
+joao Dakosta, [2026.12.12 22:17]
+Quando se tem uma base de formação temos recompensas adicionais por cada atividade efetuada dentro da base. Temos também sempre brindes para quem nos convida, para quem agenda formações, para quem vem adquirir os equipamentos. Vem e aproveita todas as oportunidades de ganhar mais algum. Todos os USDT contam.
+
+joao Dakosta, [2026.12.12 22:17]
+[ Foto ]
+```
+
