@@ -501,3 +501,63 @@ Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós const
 Eu, decidi construir, e tu? Estás à espera de quê?
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/2a6f78d2e8c8018b3655f3c69a705dd1e33e7fc82cc04b309cafe26bb2f217da.png)
+
+```text
+Adalberto, [2026.12.12 12:17]
+[ Foto ]
+
+Theodore, [2026.12.12 12:29]
+[ Foto ]
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/dc1e39244d11a2cb389589c00f93f3aaf62c4467089929dba04b028f4349f2e4.png)
+
+```text
+Adalberto, [2026.12.12 12:10]
+[ Foto ]
+
+Adalberto, [2026.12.12 12:17]
+[ Foto ]
+
+Theodore, [2026.12.12 12:29]
+[ Foto ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/11a8bf64f055a4185b1b0f9917860e4dc12031fe42f95b17651b1e17eccc6513.png)
+
+```text
+Nuno Rebelo, [2026.12.12 12:09]
+ok
+
+Adalberto, [2026.12.12 12:10]
+[ Foto ]
+
+Adalberto, [2026.12.12 12:17]
+[ Foto ]
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/dcdeb7b59123478d85b4db8551f2005f65340b2a2e27dd1395120d80c8507063.png)
+
+```text
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 12:09]
+ok
+
+Adalberto, [2026.12.12 12:10]
+[ Foto ]
+```
+
