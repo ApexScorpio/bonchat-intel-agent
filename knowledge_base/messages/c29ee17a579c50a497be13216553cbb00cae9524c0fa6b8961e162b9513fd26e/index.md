@@ -755,3 +755,76 @@ TIMI, [2026.12.12 18:59]
 [ Foto ]
 ```
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/d0dc36c9f6c5d5bec5d803647f8128e06e7e4328c28e01989d80929d8c9a5d62.png)
+
+```text
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Ana Carolina, [2026.12.12 18:55]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:55]
+[ Foto ]
+```
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/584dd4f9af5e40d9295ad1051ed19c7f2ca333911b6f14b386b020f987342b5f.png)
+
+```text
+TIMI, [2026.12.12 18:48]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:48]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Ana Carolina, [2026.12.12 18:55]
+[ Foto ]
+
+Ana Carolina, [2026.12.12 18:55]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/051bc1640369f825c6bc608bb66d66b3176fbef61ae3d36d736a8bcc71a371e5.png)
+
+```text
+Rose e Rodrigo, [2026.12.12 18:37]
+Olá a todos, sou a Rose.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigada ao meu convidador Frederico e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+TIMI, [2026.12.12 18:48]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:48]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Ana Carolina, [2026.12.12 18:55]
+[ Foto ]
+```
+
