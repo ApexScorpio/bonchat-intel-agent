@@ -1,0 +1,55 @@
+{
+  "raw_text": "Osvaldo Neto, [2026.12.12 13:02]\r\n[ Foto ]\r\n\r\nOsvaldo Neto, [2026.12.12 13:03]\r\nmais uma retirada recebida\r\n\r\nAline, [2026.12.12 13:03]\r\n❤️✨🙌",
+  "raw_sha256": "328495efca286602c9042d347f98adf747af2ddb87cb7c78ffd5e3d6af40430a",
+  "native_headers": [
+    {
+      "author": "Osvaldo Neto",
+      "date": "2026-12-12",
+      "time": "13:02",
+      "offset": 0
+    },
+    {
+      "author": "Osvaldo Neto",
+      "date": "2026-12-12",
+      "time": "13:03",
+      "offset": 46
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "13:03",
+      "offset": 110
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    672,
+    200
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:37:12.633490",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.3543469000142068,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "30c8b978fd67d3a708d32465b7f9f34d0bcc587b33b45d6cec0a33090a02db6c",
+    "after_sha256": "30c8b978fd67d3a708d32465b7f9f34d0bcc587b33b45d6cec0a33090a02db6c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "7673f3b91c661a7e485a6f4d595d5985236ed42b95fdba5d8628c714abda906b",
+  "block_id": "d72ba5c95812afaef34d1398a8bdecd4eab408aa18ad643581cbd6f822bb53ea",
+  "original_sha256": "9969516ca0977155e7086faa8ac328dec9283ee51463ba3300550cc7c4617ce9",
+  "context_image": "knowledge_base/assets/originals/9969516ca0977155e7086faa8ac328dec9283ee51463ba3300550cc7c4617ce9.png",
+  "context_image_kind": "conversation_screenshot"
+}
