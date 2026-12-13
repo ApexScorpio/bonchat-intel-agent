@@ -130,3 +130,63 @@ TIMI Mall — Administrador, [2026.12.12 23:08]
 🌟Um pequeno gesto também pode fazer uma grande diferença.
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/82d802daa64291e57944bc3a1a84ae29ad36f6db294f323590abbef2b19c5a4e.png)
+
+```text
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+mais um a render.
+
+Maria, [2026.12.12 22:51]
+[ Foto ]
+
+juliana, [2026.12.12 22:53]
+👏👏👏👏👏👏
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/aeb6077fa2c3fbe7a446b7ea693a122b4b3feaa80eabb60afcd6fa4de7a2a95f.png)
+
+```text
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+mais um a render.
+
+Maria, [2026.12.12 22:51]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/40b300f711cff6a1c45e7cf219ffd2115bcf2b81940d404cdf6859967b09b423.png)
+
+```text
+Alice, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b16f99ee8733fc40c20dcac2bf023ab86c81fe3ad94e9e60a2c59297d70bc7a9.png)
+
+```text
+Gabriel, [2026.12.12 22:37]
+[ Foto ]
+
+Alice, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+```
+
