@@ -1,0 +1,73 @@
+{
+  "raw_text": "lopes, [2026.12.12 15:24]\r\n[ Foto ]\r\n\r\nlopes, [2026.12.12 15:25]\r\ne depois copie este numero\r\n\r\nlopes, [2026.12.12 15:25]\r\n0x2bCA100A1664B1e0863dB8dE16E7B2ab3e7ab7F1\r\n\r\nlopes, [2026.12.12 15:25]\r\nachei estranho pk esse numero nunca é igual vai variando sempre\r\n\r\nlopes, [2026.12.12 15:26]\r\no que fiz mal amigo para nao ter entrado o dinheiro\r\n\r\nlopes, [2026.12.12 15:26]\r\n[ Foto ]",
+  "raw_sha256": "048f33a0d83cb2de69054ede0ec5e73fd3a09a24cee0e2965fcce821bc5f8a83",
+  "native_headers": [
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:24",
+      "offset": 0
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:25",
+      "offset": 39
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:25",
+      "offset": 96
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:25",
+      "offset": 169
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:26",
+      "offset": 263
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:26",
+      "offset": 345
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    609,
+    397
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:58:01.351654",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.504551600199193,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "2f0c5c8984ea78e21b0f501dea9c67eab3f443a7fc8a7f24f0340a165fc6dd1c",
+    "after_sha256": "2f0c5c8984ea78e21b0f501dea9c67eab3f443a7fc8a7f24f0340a165fc6dd1c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "7ea4140959b06476a94774fb5d3e91f5e2cebde66723f0af9729084b31453d7e",
+  "block_id": "62fb9218c7868fc8567f3defe0740e1adc596fff708f5a69cd76272afccced1e",
+  "original_sha256": "8be45aa95e5b33e66da376627b8dd52ac53dd850e3ed111b20d6196ad06a1d05",
+  "context_image": "knowledge_base/assets/originals/8be45aa95e5b33e66da376627b8dd52ac53dd850e3ed111b20d6196ad06a1d05.png",
+  "context_image_kind": "conversation_screenshot"
+}

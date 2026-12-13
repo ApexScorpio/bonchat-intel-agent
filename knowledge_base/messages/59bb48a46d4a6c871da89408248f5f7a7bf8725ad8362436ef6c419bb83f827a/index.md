@@ -3347,3 +3347,114 @@ lopes, [2026.12.12 15:29]
 fiz isso tudo que tu disses te vou fazer um video para tu veres
 ```
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/352ea6499241098cd90141d06e7b00917653d8d0f9f05a3afc871d011fc88224.png)
+
+```text
+lopes, [2026.12.12 15:25]
+0x2bCA100A1664B1e0863dB8dE16E7B2ab3e7ab7F1
+
+lopes, [2026.12.12 15:25]
+achei estranho pk esse numero nunca é igual vai variando sempre
+
+lopes, [2026.12.12 15:26]
+o que fiz mal amigo para nao ter entrado o dinheiro
+
+lopes, [2026.12.12 15:26]
+[ Foto ]
+
+lopes, [2026.12.12 15:27]
+tas a ver depois copiei o codigo para a OKX nao comsigo entender pk os 500 usdc não entraram
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/8be45aa95e5b33e66da376627b8dd52ac53dd850e3ed111b20d6196ad06a1d05.png)
+
+```text
+lopes, [2026.12.12 15:24]
+[ Foto ]
+
+lopes, [2026.12.12 15:25]
+e depois copie este numero
+
+lopes, [2026.12.12 15:25]
+0x2bCA100A1664B1e0863dB8dE16E7B2ab3e7ab7F1
+
+lopes, [2026.12.12 15:25]
+achei estranho pk esse numero nunca é igual vai variando sempre
+
+lopes, [2026.12.12 15:26]
+o que fiz mal amigo para nao ter entrado o dinheiro
+
+lopes, [2026.12.12 15:26]
+[ Foto ]
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/6c89afbbb89ed7a97e095efbaa0da5736e6fd0ec712dda17d4d2167b9d37c0de.png)
+
+```text
+lopes, [2026.12.12 15:23]
+ja entrei e sai da conta e nao está la os 500 usdc
+
+lopes, [2026.12.12 15:24]
+fiz assim
+
+lopes, [2026.12.12 15:24]
+[ Foto ]
+
+lopes, [2026.12.12 15:25]
+e depois copie este numero
+
+lopes, [2026.12.12 15:25]
+0x2bCA100A1664B1e0863dB8dE16E7B2ab3e7ab7F1
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/03a5915c74701c2146930e0ac708f32bd856c73495aaed3bd1a1c3347571d73d.png)
+
+```text
+lopes, [2026.12.12 15:22]
+[ Foto ]
+
+lopes, [2026.12.12 15:22]
+não está
+
+Vailavai, [2026.12.12 15:22]
+o processo é o mesmo como quando abriste essa conta
+
+lopes, [2026.12.12 15:23]
+ja entrei e sai da conta e nao está la os 500 usdc
+
+lopes, [2026.12.12 15:24]
+fiz assim
+
+lopes, [2026.12.12 15:24]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/179ad3a9930ce0eaaa51e7aebbf19b7e193f8a6b46984a90346c670c4b6e62b7.png)
+
+```text
+lopes, [2026.12.12 15:22]
+[ Foto ]
+
+lopes, [2026.12.12 15:22]
+não está
+
+Vailavai, [2026.12.12 15:22]
+o processo é o mesmo como quando abriste essa conta
+
+lopes, [2026.12.12 15:23]
+ja entrei e sai da conta e nao está la os 500 usdc
+
+lopes, [2026.12.12 15:24]
+fiz assim
+```
+

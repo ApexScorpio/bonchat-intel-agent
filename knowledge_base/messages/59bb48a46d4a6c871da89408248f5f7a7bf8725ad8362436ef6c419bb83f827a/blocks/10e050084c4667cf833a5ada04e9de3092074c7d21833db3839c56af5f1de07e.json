@@ -1,0 +1,67 @@
+{
+  "raw_text": "lopes, [2026.12.12 15:22]\r\n[ Foto ]\r\n\r\nlopes, [2026.12.12 15:22]\r\nnão está\r\n\r\nVailavai, [2026.12.12 15:22]\r\no processo é o mesmo como quando abriste essa conta\r\n\r\nlopes, [2026.12.12 15:23]\r\nja entrei e sai da conta e nao está la os 500 usdc\r\n\r\nlopes, [2026.12.12 15:24]\r\nfiz assim",
+  "raw_sha256": "4b3bf76db4fc1ef4d19a92332d6bcd25924643481b0236a5b369c8229f912a28",
+  "native_headers": [
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:22",
+      "offset": 0
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:22",
+      "offset": 39
+    },
+    {
+      "author": "Vailavai",
+      "date": "2026-12-12",
+      "time": "15:22",
+      "offset": 78
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:23",
+      "offset": 163
+    },
+    {
+      "author": "lopes",
+      "date": "2026-12-12",
+      "time": "15:24",
+      "offset": 244
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    609,
+    192
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:58:38.202894",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.1290414000395685,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "43ef00949f09a91806fdaaea0383e2f6a79863bb15a2f90a1912e8554f147c25",
+    "after_sha256": "43ef00949f09a91806fdaaea0383e2f6a79863bb15a2f90a1912e8554f147c25"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "d40cdc6ce4258d8d900486e579b9c20fcca13f5e1c37457c86ab882da9df4a4d",
+  "block_id": "10e050084c4667cf833a5ada04e9de3092074c7d21833db3839c56af5f1de07e",
+  "original_sha256": "179ad3a9930ce0eaaa51e7aebbf19b7e193f8a6b46984a90346c670c4b6e62b7",
+  "context_image": "knowledge_base/assets/originals/179ad3a9930ce0eaaa51e7aebbf19b7e193f8a6b46984a90346c670c4b6e62b7.png",
+  "context_image_kind": "conversation_screenshot"
+}
