@@ -1,0 +1,55 @@
+{
+  "raw_text": "Rita, [2026.12.12 11:46]\r\n[ Foto ]\r\n\r\nRita, [2026.12.12 11:46]\r\nPronto para comprar 2 vezes\r\n\r\nSofia, [2026.12.12 11:48]\r\n[ Foto ]",
+  "raw_sha256": "5d1dfb843196a9ce020b932b116ffc9cb382d5adf50f3eacd7efc97191391793",
+  "native_headers": [
+    {
+      "author": "Rita",
+      "date": "2026-12-12",
+      "time": "11:46",
+      "offset": 0
+    },
+    {
+      "author": "Rita",
+      "date": "2026-12-12",
+      "time": "11:46",
+      "offset": 38
+    },
+    {
+      "author": "Sofia",
+      "date": "2026-12-12",
+      "time": "11:48",
+      "offset": 95
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    616,
+    387
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:22:38.425247",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4229546000715345,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "4abeb0cf87bdde98c2f2db5f60ebd0bf9450d52b7cf012afbc8c1c30a498c19e",
+    "after_sha256": "4abeb0cf87bdde98c2f2db5f60ebd0bf9450d52b7cf012afbc8c1c30a498c19e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "304df897a6883ac88b61c22d08a8ed0583b48fe7f99eaefdc1428c82aea0680f",
+  "block_id": "331d7d458016e68a868a9dc8192d64e76b0fd8503583e6f75b1fe1c0caf9f698",
+  "original_sha256": "88d07d83d4a3b6842cdd3abb994bb2476210ce259b058890b13e977b5f74154f",
+  "context_image": "knowledge_base/assets/originals/88d07d83d4a3b6842cdd3abb994bb2476210ce259b058890b13e977b5f74154f.png",
+  "context_image_kind": "conversation_screenshot"
+}

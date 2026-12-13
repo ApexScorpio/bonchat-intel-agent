@@ -5424,3 +5424,113 @@ Tarde:
 Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
 ```
 
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/ba7284382f3a002efb5a629e382d73ef6adb0fc259808dca3150f5b62ccc93a1.png)
+
+```text
+Sofia, [2026.12.12 11:48]
+[ Foto ]
+
+Teresa, [2026.12.12 11:49]
+[ Foto ]
+
+Teresa, [2026.12.12 11:49]
+Aguardo com expectativa o início do período de compras.
+
+TIMI Mall — Administrador, [2026.12.12 11:51]
+📌📌📌 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa dentro de 10 minutos.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/2bb71a4d3472f7f26de975a280e8acb003889ba21197c4cdfed68ad5c67c26f6.png)
+
+```text
+Sofia, [2026.12.12 11:48]
+[ Foto ]
+
+Teresa, [2026.12.12 11:49]
+[ Foto ]
+```
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/88d07d83d4a3b6842cdd3abb994bb2476210ce259b058890b13e977b5f74154f.png)
+
+```text
+Rita, [2026.12.12 11:46]
+[ Foto ]
+
+Rita, [2026.12.12 11:46]
+Pronto para comprar 2 vezes
+
+Sofia, [2026.12.12 11:48]
+[ Foto ]
+```
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/dd7897457fb95dc5d937b827383e906667eb7eac5507ca6faf680e89b774d6f6.png)
+
+```text
+Ana, [2026.12.12 11:44]
+Já preparei fundos suficientes; hoje quero comprar os produtos com benefícios três vezes.
+
+Rita, [2026.12.12 11:46]
+[ Foto ]
+
+Rita, [2026.12.12 11:46]
+Pronto para comprar 2 vezes
+
+Sofia, [2026.12.12 11:48]
+[ Foto ]
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/4503388f39fbfb21e0856a820a0df99d9dd2c72c19ad19f6ada210e41ebec148.png)
+
+```text
+Ana, [2026.12.12 11:44]
+[ Foto ]
+
+Ana, [2026.12.12 11:44]
+Já preparei fundos suficientes; hoje quero comprar os produtos com benefícios três vezes.
+
+Rita, [2026.12.12 11:46]
+[ Foto ]
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/49ede5407d6ef058050a15ae79565611e71785f177008b0fd093461e7329604d.png)
+
+```text
+Paulo formiga, [2026.12.12 11:40]
+isto tem aplicaçao para o telemovel
+
+Lopez, [2026.12.12 11:42]
+Sim tem
+
+Ana, [2026.12.12 11:44]
+[ Foto ]
+
+Ana, [2026.12.12 11:44]
+Já preparei fundos suficientes; hoje quero comprar os produtos com benefícios três vezes.
+```
+
