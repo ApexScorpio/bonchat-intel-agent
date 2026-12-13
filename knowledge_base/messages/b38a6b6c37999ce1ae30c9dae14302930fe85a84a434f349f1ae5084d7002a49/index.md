@@ -2271,3 +2271,122 @@ Olga, [2026.12.12 21:29]
 😂😂😂
 ```
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/dd218f6c19205a72ebe94a57863f3ef1e04f473a995e78fe6c358b2d75405b9c.png)
+
+```text
+Nilza Batista, [2026.12.12 21:28]
+obrigada boa noite
+
+Rosangela, [2026.12.12 21:28]
+obrigado
+
+Ediney007, [2026.12.12 21:28]
+muito boa
+
+Angela Sousa, [2026.12.12 21:28]
+Boa reunião
+
+Juliana, [2026.12.12 21:28]
+Obrigada, Theodore! 
+tenho sonho de conhecer a Áustria e espero concretizar em 2027 😍
+
+Iuliana Sacara, [2026.12.12 21:28]
+obrigada
+
+Ricardo, [2026.12.12 21:28]
+Obrigado
+
+Maura C, [2026.12.12 21:28]
+👍🏼
+
+Daisy, [2026.12.12 21:28]
+Obrigada pela reunião
+
+Preciosa Correia, [2026.12.12 21:28]
+continuar a fazer crescer a equipa ajudar um parceiro a se tornar agente nível 1 e eu subir a agente nível 2
+
+JE Castanheira, [2026.12.12 21:28]
+Obrigado Theodore 👏👏👏
+```
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/03d05a45ffca4e241bc702ac8926a66b49e5ed08facc96b797b29f65d480e260.png)
+
+```text
+Denis Cabral, [2026.12.12 21:28]
+Perfeito! 🙌
+
+risi loja, [2026.12.12 21:28]
+Boa reunião
+
+João Victor, [2026.12.12 21:28]
+Obrigado
+
+Alis, [2026.12.12 21:28]
+Obrigada e boa noite
+
+Diogo maia, [2026.12.12 21:28]
+Boa noite
+
+Suzi, [2026.12.12 21:28]
+okay
+
+carlos bastos, [2026.12.12 21:28]
+obrigado 👍🏼
+
+Nilza Batista, [2026.12.12 21:28]
+obrigada boa noite
+
+Rosangela, [2026.12.12 21:28]
+obrigado
+
+Ediney007, [2026.12.12 21:28]
+muito boa
+
+Angela Sousa, [2026.12.12 21:28]
+Boa reunião
+
+Juliana, [2026.12.12 21:28]
+Obrigada, Theodore! 
+tenho sonho de conhecer a Áustria e espero concretizar em 2027 😍
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/52b8372cc26e262a04d513c22efb76daa191cb139584e52f15674b13f7ebb26c.png)
+
+```text
+Jorgedias, [2026.12.12 21:28]
+obrigado pela reunião Theodore!
+
+Sandra sousa, [2026.12.12 21:28]
+obrigado e boa noite a todos
+
+Theodore, [2026.12.12 21:28]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 21:28]
+Perfeito! 🙌
+
+risi loja, [2026.12.12 21:28]
+Boa reunião
+
+João Victor, [2026.12.12 21:28]
+Obrigado
+
+Alis, [2026.12.12 21:28]
+Obrigada e boa noite
+
+Diogo maia, [2026.12.12 21:28]
+Boa noite
+
+Suzi, [2026.12.12 21:28]
+okay
+
+carlos bastos, [2026.12.12 21:28]
+obrigado 👍🏼
+```
+
