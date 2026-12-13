@@ -3212,3 +3212,160 @@ Salomé, [2026.12.12 21:20]
 🩷
 ```
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/eefa71411afee6620e9292d457df9a3d612b5422e57b14ca4b59760c9a300670.png)
+
+```text
+Dias, [2026.12.12 21:19]
+carro
+
+Neuza Alexandra, [2026.12.12 21:19]
+e ajudar os meus parceiros a subirem ate a t5
+
+Rosamila, [2026.12.12 21:19]
+subir o nível de agente
+
+mimi, [2026.12.12 21:19]
+Money money 🥷🏽💸
+
+Salomé, [2026.12.12 21:19]
+🩷🩷
+
+Nilza Batista, [2026.12.12 21:19]
+uma casa
+
+Suely Domingues, [2026.12.12 21:19]
+Meu objetivo no momento é formar minha equipe,pois só tenho 1 membro preciso de mais 4 membros, depois um telemóvel
+
+Marques, [2026.12.12 21:19]
+ter saúde, para poder conquistar  o resto  que me faz falta,
+
+Marta Domingos, [2026.12.12 21:19]
+Boas a todos
+
+Isabelly, [2026.12.12 21:20]
+Casa
+
+Liliana, [2026.12.12 21:20]
+Ter um objetivo ainda maior.
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/8087c8b7c29f481e28620ddb4aa93979e5d2b4911eab042d730d6186a4a3a7fa.png)
+
+```text
+Aline, [2026.12.12 21:19]
+Crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+
+Regina Marcelo, [2026.12.12 21:19]
+formar uma equipa
+
+mimi, [2026.12.12 21:19]
+Money 💸
+
+David, [2026.12.12 21:19]
+casa🏛️
+
+seven, [2026.12.12 21:19]
+imagina se eu consegui se com a timi ganhar e ganhar muito dinheiro.conseguia comprar mais facilmente esses bens materiais. tlm carro.joias.......
+
+Dias, [2026.12.12 21:19]
+carro
+
+Neuza Alexandra, [2026.12.12 21:19]
+e ajudar os meus parceiros a subirem ate a t5
+
+Rosamila, [2026.12.12 21:19]
+subir o nível de agente
+
+mimi, [2026.12.12 21:19]
+Money money 🥷🏽💸
+
+Salomé, [2026.12.12 21:19]
+🩷🩷
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/4d3960951f839861228d9a187eaffb2461f9722c51a2a4912831a998d04eef8b.png)
+
+```text
+moreira, [2026.12.12 21:19]
+Um iPhone novo e um IPad
+
+borges, [2026.12.12 21:19]
+Imóvel
+
+Guilherme silva, [2026.12.12 21:19]
+casa
+
+Simão, [2026.12.12 21:19]
+um objetivo maior
+
+Ana B. Coelho, [2026.12.12 21:19]
+Objetivo maior
+
+Raiane Schlickmann, [2026.12.12 21:19]
+uma casa
+
+Aline, [2026.12.12 21:19]
+Crescer na empresa. Dar tudo de mim, trabalhar, crescer, ganhar dinheiro através do meu esforço e reconhecimento.
+
+Regina Marcelo, [2026.12.12 21:19]
+formar uma equipa
+
+mimi, [2026.12.12 21:19]
+Money 💸
+
+David, [2026.12.12 21:19]
+casa🏛️
+
+seven, [2026.12.12 21:19]
+imagina se eu consegui se com a timi ganhar e ganhar muito dinheiro.conseguia comprar mais facilmente esses bens materiais. tlm carro.joias.......
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/60285849c7cb7acfd1ec2029ac9005913397bc9dd28546b8a03c5d39149da1e5.png)
+
+```text
+Ligia, [2026.12.12 21:19]
+dar uma vida  melhor  por meus  filhos
+
+Jacyra Sebastião, [2026.12.12 21:19]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+Lucília, [2026.12.12 21:19]
+acabar as obras da minha casa
+
+maria quintinhas, [2026.12.12 21:19]
+obras de melhora
+
+Xiomara, [2026.12.12 21:19]
+aumentar mis rendimiento para poder hacer viajes
+
+Aliona, [2026.12.12 21:19]
+Comprar casa é ajudar á família
+
+moreira, [2026.12.12 21:19]
+Um iPhone novo e um IPad
+
+borges, [2026.12.12 21:19]
+Imóvel
+
+Guilherme silva, [2026.12.12 21:19]
+casa
+
+Simão, [2026.12.12 21:19]
+um objetivo maior
+
+Ana B. Coelho, [2026.12.12 21:19]
+Objetivo maior
+
+Raiane Schlickmann, [2026.12.12 21:19]
+uma casa
+```
+
