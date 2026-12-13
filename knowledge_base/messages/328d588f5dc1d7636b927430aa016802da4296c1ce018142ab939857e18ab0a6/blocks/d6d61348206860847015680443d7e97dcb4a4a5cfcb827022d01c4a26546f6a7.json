@@ -1,0 +1,56 @@
+{
+  "raw_text": "Adelaide, [2026.12.12 12:27]\r\n[ Foto ]\r\n\r\nTiago, [2026.12.12 12:29]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.12 12:29]\r\n[ Foto ]",
+  "raw_sha256": "32e06e394bdb509fe930d38e7acf65310fe97e7e0a0263af882edf7b9f783fe3",
+  "native_headers": [
+    {
+      "author": "Adelaide",
+      "date": "2026-12-12",
+      "time": "12:27",
+      "offset": 0
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 42
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 81
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    187
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:43:11.867773",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.58048120001331,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "319f5075afcc8f291bbda4ac9c15addbfdf8e26f83c37a6fe76385fd8308d8a7",
+    "after_sha256": "319f5075afcc8f291bbda4ac9c15addbfdf8e26f83c37a6fe76385fd8308d8a7"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "3436b965fb2d79186f222522d22de2a01e462490aef475125fb6e7bad55f5fd1",
+  "block_id": "d6d61348206860847015680443d7e97dcb4a4a5cfcb827022d01c4a26546f6a7",
+  "original_sha256": "021a181317aad8fbb7a9b4b844edc42fdf2f7c1ae037709b823225b2ebf3287d",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/021a181317aad8fbb7a9b4b844edc42fdf2f7c1ae037709b823225b2ebf3287d.png",
+  "context_image_kind": "conversation_screenshot"
+}

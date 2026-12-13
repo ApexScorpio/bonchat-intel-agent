@@ -1,0 +1,56 @@
+{
+  "raw_text": "Silvia Marjineanu, [2026.12.12 21:54]\r\n[ Foto ]\r\n\r\nTeresa, [2026.12.12 21:55]\r\n[ Foto ]\r\n\r\nRhayssa, [2026.12.12 21:55]\r\n[ Foto ]",
+  "raw_sha256": "1cac88dc4d61224b3a10c796c419e8bda5c09f7fc47b5a11138aae2f30d83d80",
+  "native_headers": [
+    {
+      "author": "Silvia Marjineanu",
+      "date": "2026-12-12",
+      "time": "21:54",
+      "offset": 0
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "21:55",
+      "offset": 51
+    },
+    {
+      "author": "Rhayssa",
+      "date": "2026-12-12",
+      "time": "21:55",
+      "offset": 91
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    343
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:40:06.697854",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.904075200203806,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "27bfe47e406d27a3cf2dfec5cdbdbb2b10699a6f0ca94905473202389319c29d",
+    "after_sha256": "27bfe47e406d27a3cf2dfec5cdbdbb2b10699a6f0ca94905473202389319c29d"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "7291fa0ef92216fccfc610857fe310eeacd04d0650e16aa4444878a13cf68081",
+  "block_id": "48516208eebbe9dfee995e219f675bd91665ac5216d39f7ef2c1d1f87e5fd289",
+  "original_sha256": "a141296b3bcf25bc868f64a7be741a0787bce8ad6f7dd11dcb188f9c531523b0",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/a141296b3bcf25bc868f64a7be741a0787bce8ad6f7dd11dcb188f9c531523b0.png",
+  "context_image_kind": "conversation_screenshot"
+}

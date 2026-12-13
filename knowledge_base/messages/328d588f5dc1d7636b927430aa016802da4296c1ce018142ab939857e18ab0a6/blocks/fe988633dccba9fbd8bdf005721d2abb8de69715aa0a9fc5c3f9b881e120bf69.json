@@ -1,0 +1,68 @@
+{
+  "raw_text": "Tania Martins, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nKaka, [2026.12.12 21:10]\r\nboa noite\r\n\r\nDani, [2026.12.12 21:10]\r\nBoa noite\r\n\r\nSalomé, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nJacyra Sebastião, [2026.12.12 21:10]\r\n[ Foto ]",
+  "raw_sha256": "b87d3fb4bb638149af3acdc208582f55589664f9410522635994704d62e3dbae",
+  "native_headers": [
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Kaka",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 47
+    },
+    {
+      "author": "Dani",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 86
+    },
+    {
+      "author": "Salomé",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 125
+    },
+    {
+      "author": "Jacyra Sebastião",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 165
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    559,
+    311
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:43:28.355164",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.405004600062966,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "7f8914e1b24f7806b85a00555574411f49b19749af4e2a05b281fd542b3620bd",
+    "after_sha256": "7f8914e1b24f7806b85a00555574411f49b19749af4e2a05b281fd542b3620bd"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "f766484e94835b5a7202f23ebfafc97eaf9fef30cd81b7b71ac7ded7b1c81361",
+  "block_id": "fe988633dccba9fbd8bdf005721d2abb8de69715aa0a9fc5c3f9b881e120bf69",
+  "original_sha256": "276fa1bd294bc9abf8a44d37492e75cecd1566a0c563416ca4a8dded81b6f4c5",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/276fa1bd294bc9abf8a44d37492e75cecd1566a0c563416ca4a8dded81b6f4c5.png",
+  "context_image_kind": "conversation_screenshot"
+}

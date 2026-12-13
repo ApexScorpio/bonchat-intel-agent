@@ -1,0 +1,110 @@
+{
+  "raw_text": "Fábio, [2026.12.12 21:09]\r\nrecompensa em dinheiro!\r\n\r\ncarolina, [2026.12.12 21:09]\r\nSurpresa especial\r\n\r\nEva Horta, [2026.12.12 21:09]\r\nd\r\n\r\nF.lopes, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nRichar, [2026.12.12 21:09]\r\nsurpresa\r\n\r\ncarla, [2026.12.12 21:09]\r\nDinheiro\r\n\r\nAntónio Matias, [2026.12.12 21:09]\r\nsurpresa especial\r\n\r\ncorreia, [2026.12.12 21:09]\r\n10usdt\r\n\r\nOlga, [2026.12.12 21:09]\r\ntelemóvel\r\n\r\nAfonso, [2026.12.12 21:09]\r\nviagem\r\n\r\nElena Sirbu, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nJacyra Sebastião, [2026.12.12 21:09]\r\nUma oportunidade de viagem",
+  "raw_sha256": "e332e77c6554af475715cecff756b2bfb1c260c0e2f28b8652154d5df089d878",
+  "native_headers": [
+    {
+      "author": "Fábio",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 0
+    },
+    {
+      "author": "carolina",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 54
+    },
+    {
+      "author": "Eva Horta",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 105
+    },
+    {
+      "author": "F.lopes",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 141
+    },
+    {
+      "author": "Richar",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 182
+    },
+    {
+      "author": "carla",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 222
+    },
+    {
+      "author": "António Matias",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 261
+    },
+    {
+      "author": "correia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 318
+    },
+    {
+      "author": "Olga",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 357
+    },
+    {
+      "author": "Afonso",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 396
+    },
+    {
+      "author": "Elena Sirbu",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 434
+    },
+    {
+      "author": "Jacyra Sebastião",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 479
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    597,
+    105
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:40:30.884399",
+  "selected_messages": 12,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.480486699845642,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "5197483eab961551becffa5a04ebadd27ebdb792b61deb4738ddb84ddc631636",
+    "after_sha256": "5197483eab961551becffa5a04ebadd27ebdb792b61deb4738ddb84ddc631636"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "4964bb30e5f1878f456c9376fbcfc84a411dcb25f47d98727dab0b1e390f31bc",
+  "block_id": "fde66592bff0a54aa6812d6f4a1af9f450bd072ef85edb34c8b5353f8129fb39",
+  "original_sha256": "1d588ac22a9336b150375b9c145d6bf8e8b037a9c895223f90f71a7d158f13ba",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/1d588ac22a9336b150375b9c145d6bf8e8b037a9c895223f90f71a7d158f13ba.png",
+  "context_image_kind": "conversation_screenshot"
+}

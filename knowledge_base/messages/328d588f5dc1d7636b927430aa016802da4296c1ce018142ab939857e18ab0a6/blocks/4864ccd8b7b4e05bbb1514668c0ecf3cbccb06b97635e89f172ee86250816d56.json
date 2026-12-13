@@ -1,0 +1,56 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 20:11]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.12 20:11]\r\n⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 59%.\r\n\r\nAs vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!\r\n\r\nFrancisco, [2026.12.12 20:17]\r\n[ Foto ]",
+  "raw_sha256": "7057db76c5622b0232d992182520fe701b61b12f1e1d3144ab8383c44e4378fa",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:11",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:11",
+      "offset": 59
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-12",
+      "time": "20:17",
+      "offset": 401
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    714,
+    392
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:18:15.962949",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.972611900186166,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e9d364d449a3af046d0c3063b430d765136fea97cd10baee2d0997386c8540c8",
+    "after_sha256": "e9d364d449a3af046d0c3063b430d765136fea97cd10baee2d0997386c8540c8"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "2094ddfdc2ee205defa68a17e6a90e1616d0d642d5af4b84b265e78264cd4534",
+  "block_id": "4864ccd8b7b4e05bbb1514668c0ecf3cbccb06b97635e89f172ee86250816d56",
+  "original_sha256": "2cdbb1bb097659e3c9dcd202bea6378fa72f3df21bce1adaadfeae24e8778f97",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/2cdbb1bb097659e3c9dcd202bea6378fa72f3df21bce1adaadfeae24e8778f97.png",
+  "context_image_kind": "conversation_screenshot"
+}

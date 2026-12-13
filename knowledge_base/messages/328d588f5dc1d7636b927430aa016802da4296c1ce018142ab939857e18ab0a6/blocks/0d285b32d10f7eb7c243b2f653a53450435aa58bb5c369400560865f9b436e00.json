@@ -1,0 +1,68 @@
+{
+  "raw_text": "Cipriano, [2026.12.12 17:32]\r\n[ Foto ]\r\n\r\nCipriano, [2026.12.12 17:32]\r\nAo meio-dia não estava preparado com antecedência, mas agora já está tudo pronto! É só esperar que abra à noite para comprar logo \r\ndesta vez consigo comprar de certeza💪\r\n\r\nrenato, [2026.12.12 17:37]\r\n[ Vídeo ]\r\n\r\nrenato, [2026.12.12 17:37]\r\nConsegui o meu 1 parceiro hoje, obrigado a equipa TIMI\r\n\r\nTIMI, [2026.12.12 17:42]\r\n[ Vídeo ]",
+  "raw_sha256": "581aa3e9fe77f5c227ae7561a7ae6440d5fec61e7948c60c42a4cc9a407018ec",
+  "native_headers": [
+    {
+      "author": "Cipriano",
+      "date": "2026-12-12",
+      "time": "17:32",
+      "offset": 0
+    },
+    {
+      "author": "Cipriano",
+      "date": "2026-12-12",
+      "time": "17:32",
+      "offset": 42
+    },
+    {
+      "author": "renato",
+      "date": "2026-12-12",
+      "time": "17:37",
+      "offset": 245
+    },
+    {
+      "author": "renato",
+      "date": "2026-12-12",
+      "time": "17:37",
+      "offset": 286
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "17:42",
+      "offset": 372
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    724,
+    361
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:34:29.265689",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.1730074000079185,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3ba488931b94d52c9d7a72aaa1edb38635b51c98f16f6da1a9a788a9522445d2",
+    "after_sha256": "3ba488931b94d52c9d7a72aaa1edb38635b51c98f16f6da1a9a788a9522445d2"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "258c4e5a676e1904d3605f6183bbfe98a98abdf0cbf987d95e1c497154b3e16f",
+  "block_id": "0d285b32d10f7eb7c243b2f653a53450435aa58bb5c369400560865f9b436e00",
+  "original_sha256": "b8d73d098d0fb6169d01bf8d1563900f69b101f0efe688092c72e6f451f92fd8",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/b8d73d098d0fb6169d01bf8d1563900f69b101f0efe688092c72e6f451f92fd8.png",
+  "context_image_kind": "conversation_screenshot"
+}

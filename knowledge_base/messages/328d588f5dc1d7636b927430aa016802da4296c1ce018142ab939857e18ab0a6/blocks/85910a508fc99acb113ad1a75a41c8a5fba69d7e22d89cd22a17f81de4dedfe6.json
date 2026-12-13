@@ -1,0 +1,50 @@
+{
+  "raw_text": "Adelaide, [2026.12.12 12:27]\r\n[ Foto ]\r\n\r\nTiago, [2026.12.12 12:29]\r\n[ Foto ]",
+  "raw_sha256": "562cbdc9aa731e6900b66f9f1fe7fb07d5fb93e9fde016037763c5e1d9d8c7e1",
+  "native_headers": [
+    {
+      "author": "Adelaide",
+      "date": "2026-12-12",
+      "time": "12:27",
+      "offset": 0
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    493,
+    426
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:43:26.459506",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.097548400051892,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "511715a842c4aa1d1c652c82d8a933fbd1d4269ae684cad90bca1c815ab67675",
+    "after_sha256": "511715a842c4aa1d1c652c82d8a933fbd1d4269ae684cad90bca1c815ab67675"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "3d6dc2319f089c9313002ff7b344789deff3b6c5a34cb4b029347eecd4172778",
+  "block_id": "85910a508fc99acb113ad1a75a41c8a5fba69d7e22d89cd22a17f81de4dedfe6",
+  "original_sha256": "270af8a2fa4da792215791b5ba36bd0e1940c487af8864fc580d6b07606421c6",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/270af8a2fa4da792215791b5ba36bd0e1940c487af8864fc580d6b07606421c6.png",
+  "context_image_kind": "conversation_screenshot"
+}

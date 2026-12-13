@@ -1,0 +1,56 @@
+{
+  "raw_text": "Carlos, [2026.12.12 17:24]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 17:24]\r\nOlá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.\r\n\r\nNível de entrada do novo membro: 2700 USDT (T5)\r\nObtido desta vez: 405 USDT de comissão de recrutamento\r\n\r\nRendimento de hoje até agora: 405 USDT\r\nAgradeço ao meu gestor e agradeço à empresa TIMI.\r\n\r\nCipriano, [2026.12.12 17:32]\r\n[ Foto ]",
+  "raw_sha256": "0a478564200549917781498e8db540e26c03a2d4537408fde4df058d5a42a092",
+  "native_headers": [
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "17:24",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "17:24",
+      "offset": 40
+    },
+    {
+      "author": "Cipriano",
+      "date": "2026-12-12",
+      "time": "17:32",
+      "offset": 422
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    701,
+    197
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:34:55.333448",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.6582350998651236,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3d6c6c9d171d2e6ecd250637333a79717e76d67e1ef9da85d61de0e2e110794a",
+    "after_sha256": "3d6c6c9d171d2e6ecd250637333a79717e76d67e1ef9da85d61de0e2e110794a"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "67eba887ba795e9f4c6a35baf66c57fd814395e38969d2a029d93d9593730a3c",
+  "block_id": "793af5704cc46657f3a33468c4900c33d92b58b461ed374295b45829519149f9",
+  "original_sha256": "e1bbd3859a326fd9b4f0121952971048ed18d077507827f9893ffe002987da15",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/e1bbd3859a326fd9b4f0121952971048ed18d077507827f9893ffe002987da15.png",
+  "context_image_kind": "conversation_screenshot"
+}

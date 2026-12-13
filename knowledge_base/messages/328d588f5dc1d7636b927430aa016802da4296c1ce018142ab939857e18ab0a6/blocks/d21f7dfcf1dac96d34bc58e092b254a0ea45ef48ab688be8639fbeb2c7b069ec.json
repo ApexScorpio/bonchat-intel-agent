@@ -1,0 +1,62 @@
+{
+  "raw_text": "TIMI, [2026.12.12 12:31]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 12:31]\r\n🎉 Uma partilha, duas alegrias!\r\n\r\nNo dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!\r\n\r\nRicardo Santos, [2026.12.12 12:32]\r\n[ Foto ]\r\n\r\nJosephine Finney, [2026.12.12 12:34]\r\nPorque é que não consigo fazer a compra?",
+  "raw_sha256": "bdbce2daababc95829c5301d5145acb49aadb7c808ce06e9346f8c7a1fab95bc",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:31",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:31",
+      "offset": 39
+    },
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-12",
+      "time": "12:32",
+      "offset": 239
+    },
+    {
+      "author": "Josephine Finney",
+      "date": "2026-12-12",
+      "time": "12:34",
+      "offset": 287
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    613,
+    192
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:40:54.217622",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.4045098999049515,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "98d5abadbbfa7545173daf87126336cde90b70107b987065872c4961492d1a30",
+    "after_sha256": "98d5abadbbfa7545173daf87126336cde90b70107b987065872c4961492d1a30"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "f0621df91d4000a8798f6dac9e6b3d8fd888128a77c5b4a0d30e55f7dcb385af",
+  "block_id": "d21f7dfcf1dac96d34bc58e092b254a0ea45ef48ab688be8639fbeb2c7b069ec",
+  "original_sha256": "7cd0049216049d2bc9a5c3563a79cdd8780bbc767e9739d082be87b08f605173",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/7cd0049216049d2bc9a5c3563a79cdd8780bbc767e9739d082be87b08f605173.png",
+  "context_image_kind": "conversation_screenshot"
+}

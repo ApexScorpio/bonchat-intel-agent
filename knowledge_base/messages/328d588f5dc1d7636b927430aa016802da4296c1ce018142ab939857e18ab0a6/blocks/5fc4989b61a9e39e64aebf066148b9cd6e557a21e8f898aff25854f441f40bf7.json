@@ -1,0 +1,99 @@
+{
+  "raw_text": "maria quintinhas, [2026.12.12 20:59]\r\npresente pra reunião\r\n\r\nMarlon Domingues, [2026.12.12 20:59]\r\npresente para reunião\r\n\r\nElena Marjineanu, [2026.12.12 20:59]\r\n[ Foto ]\r\n\r\nSamara 🦋, [2026.12.12 20:59]\r\n[ Foto ]",
+  "raw_sha256": "2bb356c28feff9a62a0eb702d6cd06dd2fb17bb48e60e4ecf8da174151197046",
+  "native_headers": [
+    {
+      "author": "maria quintinhas",
+      "date": "2026-12-12",
+      "time": "20:59",
+      "offset": 0
+    },
+    {
+      "author": "Marlon Domingues",
+      "date": "2026-12-12",
+      "time": "20:59",
+      "offset": 62
+    },
+    {
+      "author": "Elena Marjineanu",
+      "date": "2026-12-12",
+      "time": "20:59",
+      "offset": 125
+    },
+    {
+      "author": "Samara 🦋",
+      "date": "2026-12-12",
+      "time": "20:59",
+      "offset": 175
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    596,
+    158
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:11:02.423756",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.03337650001049,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "stationary_native_text_with_image_motion_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "96519b80b329e112f4b6d420f16c54c2a3e0f49449aa5051b41fc3bdadee05e7",
+    "after_sha256": "53ef7d10eb1e6d3db7ec60bf42365195d65a71d9a740bc6798f32c5cf9333cb2",
+    "outside_sha256": "7f01db439da8b2ee166a86e355a4c516636e54e60e628e248437462dbf052056",
+    "after_outside_sha256": "7f01db439da8b2ee166a86e355a4c516636e54e60e628e248437462dbf052056",
+    "image_motion": {
+      "body_rect": [
+        85,
+        120,
+        650,
+        630
+      ],
+      "media_rect": [
+        58,
+        95,
+        208,
+        237
+      ],
+      "original_body_sha256": "96519b80b329e112f4b6d420f16c54c2a3e0f49449aa5051b41fc3bdadee05e7",
+      "original_media_sha256": "6fb5419e766992ad4d7ccdc12bcb41b9909f69ddb3efe92606b013e46dba4e92",
+      "outside_sha256": "7f01db439da8b2ee166a86e355a4c516636e54e60e628e248437462dbf052056",
+      "samples": [
+        {
+          "body_sha256": "7bb2ffe0b8cfd741feea85d984533e933d9a10e8379e55f540fafd9c7490b02e",
+          "media_sha256": "2e9908eebbd10673af1d643cae01da4638c6a535901d49ab9b9fc50cd407f968",
+          "outside_sha256": "7f01db439da8b2ee166a86e355a4c516636e54e60e628e248437462dbf052056"
+        },
+        {
+          "body_sha256": "8abf56166a09e781500eeacc293f945f6d36795b42a30ee774b8d4e173dc08e1",
+          "media_sha256": "06595000ebcbc0ed7ce70cbba3aad972914cd13173fc3f21392e9d1b79ff1a81",
+          "outside_sha256": "7f01db439da8b2ee166a86e355a4c516636e54e60e628e248437462dbf052056"
+        },
+        {
+          "body_sha256": "96519b80b329e112f4b6d420f16c54c2a3e0f49449aa5051b41fc3bdadee05e7",
+          "media_sha256": "6fb5419e766992ad4d7ccdc12bcb41b9909f69ddb3efe92606b013e46dba4e92",
+          "outside_sha256": "7f01db439da8b2ee166a86e355a4c516636e54e60e628e248437462dbf052056"
+        }
+      ],
+      "observed_changed_pixels": 20015
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "273ed21c694fc6cf5b18832b71f529172798713f8c83b1ff56be9fa62c67f2cd",
+  "block_id": "5fc4989b61a9e39e64aebf066148b9cd6e557a21e8f898aff25854f441f40bf7",
+  "original_sha256": "29f66c366d272bfbed072bd3964507337e511d75e4651c6b6192c3b5c7bafb0d",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/29f66c366d272bfbed072bd3964507337e511d75e4651c6b6192c3b5c7bafb0d.png",
+  "context_image_kind": "conversation_screenshot"
+}

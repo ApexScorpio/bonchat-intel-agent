@@ -1,0 +1,62 @@
+{
+  "raw_text": "Denis Cabral, [2026.12.12 23:46]\r\n[ Foto ]\r\n\r\nDenis Cabral, [2026.12.12 23:46]\r\n[ Foto ]\r\n\r\nFernando Sá, [2026.12.12 23:47]\r\nbao noite\r\n\r\nTheodore, [2026.12.13 00:01]\r\n[ Foto ]",
+  "raw_sha256": "97590e1e7332c0a5fc3ad3941ba39f95b62d23ed929c09486e8422139910b99a",
+  "native_headers": [
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "23:46",
+      "offset": 0
+    },
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "23:46",
+      "offset": 46
+    },
+    {
+      "author": "Fernando Sá",
+      "date": "2026-12-12",
+      "time": "23:47",
+      "offset": 92
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-13",
+      "time": "00:01",
+      "offset": 138
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    318
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:31:16.557588",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.948348399950191,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "d2753ddce0b3ca928a47c5c308ce208fd27533f787b1f2f25a910d5cbb0f1534",
+    "after_sha256": "d2753ddce0b3ca928a47c5c308ce208fd27533f787b1f2f25a910d5cbb0f1534"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "6a4f7858782bc2a4410cf8510ae1497d0c687cf81b9b2dfb7309e5e04017d886",
+  "block_id": "95d4e40cdd09c21a63ac5655bdd45feeb2e4ee23e0f50522a5fab378a36f49ba",
+  "original_sha256": "2272c15cece298a05f01fa37ede6d258c64bf132f26f13371f845fe243f7a9be",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/2272c15cece298a05f01fa37ede6d258c64bf132f26f13371f845fe243f7a9be.png",
+  "context_image_kind": "conversation_screenshot"
+}

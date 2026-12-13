@@ -1,0 +1,68 @@
+{
+  "raw_text": "Theodore, [2026.12.12 21:15]\r\n[ Arquivo : TIMI 9.pdf ]\r\n\r\nTheodore, [2026.12.12 21:15]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 21:16]\r\nA seguir, vamos falar sobre o futuro.\r\n\r\nTheodore, [2026.12.12 21:16]\r\nSe tiveres um mês, qual é o objetivo que mais gostarias de cumprir?\r\n\r\nTheodore, [2026.12.12 21:17]\r\nÉ comprar um iPhone 18, ou um carro, ou comprar as tuas joias de ouro preferidas, ou tens um objetivo ainda maior?",
+  "raw_sha256": "7abbdf5a13cd9d36511f54baeb9ca9d8cc56a9ec96823bcd55e2fea45d7553ab",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:15",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:15",
+      "offset": 58
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:16",
+      "offset": 100
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:16",
+      "offset": 171
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:17",
+      "offset": 272
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    663,
+    186
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:38:17.904893",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.444054099963978,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "58953cdcc0bb487d092bdd87405e9d727e2e65b58ac45742a9977ec7069e0282",
+    "after_sha256": "58953cdcc0bb487d092bdd87405e9d727e2e65b58ac45742a9977ec7069e0282"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "1a36182d64ee33138e7fdfdc92ca4750597044d76118b3572380591dd4c75319",
+  "block_id": "8f653080b2be87de7469ce4f4a791c49a5643692262c4eb004eea78ec6859a40",
+  "original_sha256": "b7f26ede6ab99f3718b3e7955f302a83ab6316238d26b018b8c66fad043c4d95",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/b7f26ede6ab99f3718b3e7955f302a83ab6316238d26b018b8c66fad043c4d95.png",
+  "context_image_kind": "conversation_screenshot"
+}

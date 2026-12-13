@@ -1,0 +1,110 @@
+{
+  "raw_text": "Andrei Marjineanu, [2026.12.12 21:18]\r\nagente2\r\n\r\nF.lopes, [2026.12.12 21:18]\r\ncasa\r\n\r\nVide, [2026.12.12 21:18]\r\nviagem\r\n\r\nDani, [2026.12.12 21:19]\r\ncarro\r\n\r\nPaulo Ramalho, [2026.12.12 21:19]\r\ncarro\r\n\r\nAna Mar, [2026.12.12 21:19]\r\nequipa\r\n\r\nmonteiro dos reis, [2026.12.12 21:19]\r\nestabilidade financeiro\r\n\r\nsandro, [2026.12.12 21:19]\r\najudar a família\r\n\r\nIlto, [2026.12.12 21:19]\r\ncasa\r\n\r\neunice, [2026.12.12 21:19]\r\nObjetivo ainda maior\r\n\r\nElena Sirbu, [2026.12.12 21:19]\r\nequipa\r\n\r\nAna Silva, [2026.12.12 21:19]\r\num objetivo maior",
+  "raw_sha256": "b04f8c3ec53f0899cd8f545af42be24c5f69175cefebffd35332ef5b820337dc",
+  "native_headers": [
+    {
+      "author": "Andrei Marjineanu",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 0
+    },
+    {
+      "author": "F.lopes",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 50
+    },
+    {
+      "author": "Vide",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 87
+    },
+    {
+      "author": "Dani",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 123
+    },
+    {
+      "author": "Paulo Ramalho",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 158
+    },
+    {
+      "author": "Ana Mar",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 202
+    },
+    {
+      "author": "monteiro dos reis",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 241
+    },
+    {
+      "author": "sandro",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 307
+    },
+    {
+      "author": "Ilto",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 355
+    },
+    {
+      "author": "eunice",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 389
+    },
+    {
+      "author": "Elena Sirbu",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 441
+    },
+    {
+      "author": "Ana Silva",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 484
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    535,
+    155
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:07:10.614974",
+  "selected_messages": 12,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.842126699863002,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "0e362104151e7032f9e49c1e564faa4b5bb73e3c73e8fcf764eca4b352d505bc",
+    "after_sha256": "0e362104151e7032f9e49c1e564faa4b5bb73e3c73e8fcf764eca4b352d505bc"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "94f2403afe61d19a147e7d7c2281fb774add69eae33a054843cda5e599ea9f54",
+  "block_id": "002f0f68a23acc0d9615dbeebec8b77513272dcb9f06b309c4b3ce5617405d49",
+  "original_sha256": "0990b8d20b4282d3165a01bf7799f0cc78994f35ac8b428d16e0b4160b9c8c15",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/0990b8d20b4282d3165a01bf7799f0cc78994f35ac8b428d16e0b4160b9c8c15.png",
+  "context_image_kind": "conversation_screenshot"
+}

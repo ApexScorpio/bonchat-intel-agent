@@ -1,0 +1,80 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 20:00]\r\n🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começou oficialmente! 🎁\r\n\r\nHora de Portugal:\r\n⏰20h00 às 21h00\r\n\r\nTendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:\r\nHora do Brasil\r\n⏰17h00 às 18h00\r\n\r\nSiriusBar, [2026.12.12 20:03]\r\n[ Foto ]\r\n\r\nSantos, [2026.12.12 20:03]\r\nboa noite\r\n\r\nSiriusBar, [2026.12.12 20:03]\r\nInvestimento concluído\r\n\r\nConstança, [2026.12.12 20:03]\r\n[ Foto ]",
+  "raw_sha256": "a28351f908d1a3f6b3c788c2df65a9d10f273f7f892682d300882d3ed64502af",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "offset": 0
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 320
+    },
+    {
+      "author": "Santos",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 363
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 404
+    },
+    {
+      "author": "Constança",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 461
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    604,
+    172
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:21:09.929483",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.700521600199863,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_body_except_native_clock_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3826d48a9b80515af9bc3a94d204ce3e5985701956cfd513a831f123b70ea615",
+    "after_sha256": "0c609e0a42b6e4af12f00097a5198108732748274831a9156d661bc997b3af91",
+    "outside_sha256": "df1934128a76979bd482fb294aaaae1d4a4ebfcf98291baf9cfacffde332d340",
+    "after_outside_sha256": "df1934128a76979bd482fb294aaaae1d4a4ebfcf98291baf9cfacffde332d340",
+    "native_clock": {
+      "rect": [
+        196,
+        445,
+        238,
+        467
+      ],
+      "time": "20:03",
+      "original_sha256": "d754dccbcdf9732f1fa90b68e815dce5190becd776c80122f36f3d0f4502511f"
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "657fa031880c9cd7be71f137554b435e7a73406e0a2d337274f5189466ae1d44",
+  "block_id": "53642435951ecfcd50d81314005da8d756248dc33d12768f2e1929266c75284b",
+  "original_sha256": "e8d2f2fc6f93b6e3752c494b7e5ccab05578b7b64d26cfdff43c19f89229d2b2",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/e8d2f2fc6f93b6e3752c494b7e5ccab05578b7b64d26cfdff43c19f89229d2b2.png",
+  "context_image_kind": "conversation_screenshot"
+}

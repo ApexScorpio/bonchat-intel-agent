@@ -1,0 +1,62 @@
+{
+  "raw_text": "Bob, [2026.12.12 14:10]\r\n📢 TIMI MALL | Aviso de produto por tempo limitado\r\n\r\nAs vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!\r\n\r\nOs parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).\r\n\r\nDado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.\r\n\r\nBob, [2026.12.12 14:11]\r\nAs vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.\r\n\r\nBob, [2026.12.12 14:11]\r\n👏Cada viagem merece cuidado.\r\n\r\n🛡A segurança começa antes da partida.\r\n\r\n🛡Protege-te e usa sempre o capacete.\r\n\r\n🌟Um pequeno gesto também pode fazer uma grande diferença.\r\n\r\nLuise, [2026.12.12 14:18]\r\n[ Arquivo : 20261210_212815.mp4 ]",
+  "raw_sha256": "6e873c0823b9b1f10f87b6da1bf5c5de2584296e3cd3ee7726f63d29e652e7db",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-12",
+      "time": "14:10",
+      "offset": 0
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-12",
+      "time": "14:11",
+      "offset": 507
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-12",
+      "time": "14:11",
+      "offset": 871
+    },
+    {
+      "author": "Luise",
+      "date": "2026-12-12",
+      "time": "14:18",
+      "offset": 1070
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    725,
+    363
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:30:20.632780",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.574949000030756,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "24bdbba1f6aad95455f467c0cc9a71ab225575052a069ccd5eaf1853c3dcd99c",
+    "after_sha256": "24bdbba1f6aad95455f467c0cc9a71ab225575052a069ccd5eaf1853c3dcd99c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "7b4c5b1e538416803dc545d10b240e27a7fee12e1be8b329032b0e1a2c2c1720",
+  "block_id": "2fae2ca16da140d3a6e1548c42600444ee1de397fd9413b455df3bd65486caec",
+  "original_sha256": "e1d049a481be4b6e1d378d25938afaab604766064309f699f7ce755137c86868",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/e1d049a481be4b6e1d378d25938afaab604766064309f699f7ce755137c86868.png",
+  "context_image_kind": "conversation_screenshot"
+}

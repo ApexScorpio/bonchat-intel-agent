@@ -1,0 +1,50 @@
+{
+  "raw_text": "Natalya 🌺, [2026.12.12 13:27]\r\n[ Foto ]\r\n\r\nNatalya 🌺, [2026.12.12 13:27]\r\n[ Foto ]",
+  "raw_sha256": "f18e3a14466a4cc48d90e2da52e0ae5d740f6c0df7c49ffb0906467dd2acd6bf",
+  "native_headers": [
+    {
+      "author": "Natalya 🌺",
+      "date": "2026-12-12",
+      "time": "13:27",
+      "offset": 0
+    },
+    {
+      "author": "Natalya 🌺",
+      "date": "2026-12-12",
+      "time": "13:27",
+      "offset": 43
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    617,
+    422
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:33:35.823052",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.0943227999378,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "9f99a938fd7c634dc3e5a6ece98596319b2fb8cef4407c8135de2ba58843d273",
+    "after_sha256": "9f99a938fd7c634dc3e5a6ece98596319b2fb8cef4407c8135de2ba58843d273"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "fdf1b4136dbdfe2982777ac1e221ccf44d6f9cd1ce38ebd97743df409b19b6da",
+  "block_id": "af68e4611c471c0ffe5232b88ed66c00b1aa73a2a0b8da83eefde25943bbfb4d",
+  "original_sha256": "2292ecb37bfe676f5886f64bd56d3760f5915af77507b7949a1f5d382fc9e36d",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/2292ecb37bfe676f5886f64bd56d3760f5915af77507b7949a1f5d382fc9e36d.png",
+  "context_image_kind": "conversation_screenshot"
+}

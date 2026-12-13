@@ -1,0 +1,56 @@
+{
+  "raw_text": "TIMI, [2026.12.12 13:52]\r\n👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.\r\n\r\nCarlos, [2026.12.12 13:54]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 13:54]\r\n[ Foto ]",
+  "raw_sha256": "766475470b82ace8fc0c8cd788cbd02913b34f6de01ab5bdc34130d4e7bdc26b",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "13:52",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "13:54",
+      "offset": 178
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "13:54",
+      "offset": 218
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    700,
+    125
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:32:10.764602",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.44597309990786,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "d41d131edcb17762bb8e68a0e8fc8c993df7dd97716611b3499ae58ce1b8f268",
+    "after_sha256": "d41d131edcb17762bb8e68a0e8fc8c993df7dd97716611b3499ae58ce1b8f268"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "56004ab91cd46b498951b35165adff25b939239cc60e44807aa4472a69b3b569",
+  "block_id": "14adc23a979923956f39cd8addbd305ad1986ad34093b5b17a03f44303421973",
+  "original_sha256": "0fe2daa73c365a090b77fba6ba964a0775df669a273ddde6eb27ef7182db0585",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/0fe2daa73c365a090b77fba6ba964a0775df669a273ddde6eb27ef7182db0585.png",
+  "context_image_kind": "conversation_screenshot"
+}

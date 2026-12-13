@@ -1,0 +1,74 @@
+{
+  "raw_text": "Dias, [2026.12.12 20:27]\r\nboa noite\r\n\r\nJoel ferros, [2026.12.12 20:29]\r\nboa noite\r\n\r\nTatyna, [2026.12.12 20:31]\r\nboa noite\r\n\r\nMaria Anjos, [2026.12.12 20:34]\r\nboa noite\r\n\r\nMarcus, [2026.12.12 20:38]\r\nBoa noite\r\n\r\nAaA, [2026.12.12 20:42]\r\n[ Foto ]",
+  "raw_sha256": "07e288ae69f92b6cbd25ff068ed52158c4d5ae9a4ad2a120717f3d0d8a6baa52",
+  "native_headers": [
+    {
+      "author": "Dias",
+      "date": "2026-12-12",
+      "time": "20:27",
+      "offset": 0
+    },
+    {
+      "author": "Joel ferros",
+      "date": "2026-12-12",
+      "time": "20:29",
+      "offset": 39
+    },
+    {
+      "author": "Tatyna",
+      "date": "2026-12-12",
+      "time": "20:31",
+      "offset": 85
+    },
+    {
+      "author": "Maria Anjos",
+      "date": "2026-12-12",
+      "time": "20:34",
+      "offset": 126
+    },
+    {
+      "author": "Marcus",
+      "date": "2026-12-12",
+      "time": "20:38",
+      "offset": 172
+    },
+    {
+      "author": "AaA",
+      "date": "2026-12-12",
+      "time": "20:42",
+      "offset": 213
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    562,
+    155
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:15:57.939264",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.679949999786913,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "a4efe4d79ea797b1ff70f3a35f0784a677fadd6c094f34089b943442bc26243f",
+    "after_sha256": "a4efe4d79ea797b1ff70f3a35f0784a677fadd6c094f34089b943442bc26243f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "303b4646d0c32bf5474cac758a3dcc02da02cf867055888fba74b8c6c2090075",
+  "block_id": "a9cf0c2fe41c10f65bdcfe40d0be96ada194000ba3d4a1ab017aadf8b934f092",
+  "original_sha256": "56d397549bb004da89eb90f54299ffff5604633142745f827e1c198c2b635b8a",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/56d397549bb004da89eb90f54299ffff5604633142745f827e1c198c2b635b8a.png",
+  "context_image_kind": "conversation_screenshot"
+}

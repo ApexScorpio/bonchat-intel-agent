@@ -1,0 +1,56 @@
+{
+  "raw_text": "Carlos, [2026.12.12 18:43]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 18:43]\r\nOs novos membros que se juntaram à equipa já têm as contas carregadas e estão prontos para começar a comprar assim que chegar a hora.\r\n\r\nBob, [2026.12.12 18:46]\r\n📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.\r\n\r\nConsultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center",
+  "raw_sha256": "b4ff2f1d8e40a154beccc33cb614879055b9a17a66c9018d692ae97d9455a5a4",
+  "native_headers": [
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "18:43",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "18:43",
+      "offset": 40
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-12",
+      "time": "18:46",
+      "offset": 205
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    707,
+    495
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:28:54.994088",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.534948599990457,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "4bb433090434370857bf723a778280d24a9f55b50152591b2419d33fcc31cf0c",
+    "after_sha256": "4bb433090434370857bf723a778280d24a9f55b50152591b2419d33fcc31cf0c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "f9e4e6eea860289b85d139c76c82d071c5568f950abfad705e9a3d0539be41e5",
+  "block_id": "7ecc72f54a5a98771c3cfad1dce8e4d2123c411984bf74f11f16e270d85447bb",
+  "original_sha256": "56050cd55b957b6897d873e929c9e8a2866728ecc5a5134b2af9d7fe9d1a7ace",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/56050cd55b957b6897d873e929c9e8a2866728ecc5a5134b2af9d7fe9d1a7ace.png",
+  "context_image_kind": "conversation_screenshot"
+}

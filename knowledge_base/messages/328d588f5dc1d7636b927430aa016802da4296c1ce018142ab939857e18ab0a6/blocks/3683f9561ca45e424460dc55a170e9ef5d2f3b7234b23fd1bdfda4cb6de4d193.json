@@ -1,0 +1,62 @@
+{
+  "raw_text": "Cátia, [2026.12.12 17:20]\r\n[ Foto ]\r\n\r\nCátia, [2026.12.12 17:21]\r\nAgradeço ao meu convidante pela ajuda: após eu ter concluído a experiência com o dispositivo T4, emprestou-me 1.000 USDT para eu comprar o dispositivo T5, tornar-me parceiro TIMI e gerar rendimentos no TIMI.\r\n\r\nCarlos, [2026.12.12 17:24]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 17:24]\r\nOlá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.\r\n\r\nNível de entrada do novo membro: 2700 USDT (T5)\r\nObtido desta vez: 405 USDT de comissão de recrutamento\r\n\r\nRendimento de hoje até agora: 405 USDT\r\nAgradeço ao meu gestor e agradeço à empresa TIMI.",
+  "raw_sha256": "0a33f0464eabbd5b64543381536f2654e03b327eb6ff427d4ab7e1046f73ab13",
+  "native_headers": [
+    {
+      "author": "Cátia",
+      "date": "2026-12-12",
+      "time": "17:20",
+      "offset": 0
+    },
+    {
+      "author": "Cátia",
+      "date": "2026-12-12",
+      "time": "17:21",
+      "offset": 39
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "17:24",
+      "offset": 277
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "17:24",
+      "offset": 317
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    716,
+    442
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:35:24.871914",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.607615299988538,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "fd485e9f3875793b620f2d4f3338ac40aca23326b1f119340d2304a693db3cf0",
+    "after_sha256": "fd485e9f3875793b620f2d4f3338ac40aca23326b1f119340d2304a693db3cf0"
+  },
+  "copy_attempts": 1,
+  "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+  "frame_hash": "3492992adc56742f28790f4b5be9f2a9086b2abde7b51a078f0a3cd01b70649e",
+  "block_id": "3683f9561ca45e424460dc55a170e9ef5d2f3b7234b23fd1bdfda4cb6de4d193",
+  "original_sha256": "d1ca711f0f1da8e2988463499a01b4aff03e804e1cc31511fce3d3c46183de34",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/d1ca711f0f1da8e2988463499a01b4aff03e804e1cc31511fce3d3c46183de34.png",
+  "context_image_kind": "conversation_screenshot"
+}
