@@ -1,0 +1,67 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.12 12:29]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.12 12:29]\r\n⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.\r\n\r\nAs vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!\r\n\r\nCarlos, [2026.12.12 12:30]\r\n[ Foto ]",
+  "raw_sha256": "b9385494c304b3032130981df42e5e05fd50ecbdc18c748244c5b8d2ee9ed2fe",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 59
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "12:30",
+      "offset": 401
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    714,
+    322
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:42:32.399231",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.7851176001131535,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_body_except_native_clock_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "c0e04eb2dfec19cd4f83d4c16e66a2dba9030d41171dda02597a42753f2eb064",
+    "after_sha256": "dc7d427af06e116fa68d6a2a9cf44d7ca580fdc28b7ee30a58ee2fb2791b92fb",
+    "outside_sha256": "6721002f7d32cec83c4aaf6284d2f16eacd07a89ac85ec96930116c242356295",
+    "after_outside_sha256": "6721002f7d32cec83c4aaf6284d2f16eacd07a89ac85ec96930116c242356295",
+    "native_clock": {
+      "rect": [
+        231,
+        167,
+        273,
+        189
+      ],
+      "time": "12:29",
+      "original_sha256": "c381425838579342d4d297e3ddd5980cdce9a02a0f57758d2375b4057c4da9c1"
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "e1ed997f59a18f8875956732c28686369b8cb487dec97fa2aecd45ad3bc0c2a1",
+  "block_id": "1c9b498f9464711865607fd87ad8841cc2ca8a4251f3ae5bd8b7aa067ce71b95",
+  "original_sha256": "50972271bfe87bffde5e362ec46105667993f828b71bce8f57ed0c3c7ebf4edd",
+  "context_image": "knowledge_base/assets/originals/50972271bfe87bffde5e362ec46105667993f828b71bce8f57ed0c3c7ebf4edd.png",
+  "context_image_kind": "conversation_screenshot"
+}

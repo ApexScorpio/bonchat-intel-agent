@@ -12566,3 +12566,98 @@ Carlos, [2026.12.12 12:30]
 [ Foto ]
 ```
 
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/825f0a6fa2f26afe19366a0744f2c675c3c256933a7c3ecfb086dd416216630e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+```
+
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/49606404092a98dc548a3b605e01a6e3fa299445d14c2db43f6a203aee30436b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+```
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/50972271bfe87bffde5e362ec46105667993f828b71bce8f57ed0c3c7ebf4edd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+```
+
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/b29891f78b3787fb08c97ae5a1221f6d407a0d130b9634fcef9226b9911d1f24.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.12 12:30]
+[ Foto ]
+```
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/7362978c8ea1a6cd66d95cbc5c831df1eaba50a78f60d08637e88cea059c01b8.png)
+
+```text
+Tiago, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+```
+
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/021a181317aad8fbb7a9b4b844edc42fdf2f7c1ae037709b823225b2ebf3287d.png)
+
+```text
+Adelaide, [2026.12.12 12:27]
+[ Foto ]
+
+Tiago, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+```
+
