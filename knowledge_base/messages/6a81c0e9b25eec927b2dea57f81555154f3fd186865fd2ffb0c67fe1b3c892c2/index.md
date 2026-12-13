@@ -409,3 +409,60 @@ TIMI, [2026.12.12 16:20]
 [ Vídeo ]
 ```
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/55ddd7dee76790dbf1afc932fe5899a205c7c70387ae1729e0b7ae760f08a821.png)
+
+```text
+TIMI Administrator, [2026.12.12 15:31]
+[ Foto ]
+
+TIMI Administrator, [2026.12.12 15:31]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/be9a2b97034dbbef87a5c8c639732bad0910855513c1390720b945b9b120f8f8.png)
+
+```text
+TIMI, [2026.12.12 15:17]
+[ Foto ]
+
+TIMI, [2026.12.12 15:18]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI Administrator, [2026.12.12 15:31]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f271bac81660763aab4cac51d801922361bbdc11f2f0d498610e0b21929e67be.png)
+
+```text
+TIMI, [2026.12.12 15:17]
+[ Foto ]
+
+TIMI, [2026.12.12 15:18]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI Administrator, [2026.12.12 15:31]
+[ Foto ]
+```
+
