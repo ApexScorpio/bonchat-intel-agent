@@ -1,0 +1,49 @@
+{
+  "raw_text": "gkajx, [2026.12.12 19:54]\r\n[ Foto ]\r\n\r\nSiriusBar, [2026.12.12 19:55]\r\n[ Foto ]",
+  "raw_sha256": "a0edb0a6984476630367a0ac034a31f7c7fc1e2dd4fcaa7578f3066a8a6ed7f7",
+  "native_headers": [
+    {
+      "author": "gkajx",
+      "date": "2026-12-12",
+      "time": "19:54",
+      "offset": 0
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "19:55",
+      "offset": 39
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    116
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:22:35.758380",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.5295945999678224,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "c9fd9edcbf90f6ccd8a3cd20304ac697bd0af38b2dceea424c465d872bf6e8d1",
+    "after_sha256": "c9fd9edcbf90f6ccd8a3cd20304ac697bd0af38b2dceea424c465d872bf6e8d1"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "6be4758e17771a30d66ee312db6ece56edeb190b4fd2d8be3ae13e2705c37677",
+  "block_id": "ecc38ce89e1ba206b93c1736714b557a680cda3ff09125e6bf454dea6dd5dfca",
+  "original_sha256": "f99a138bf61ef51b954cb7c3c5a73c7777bd5456dcd6030ac40aeb716402c80f",
+  "context_image": "knowledge_base/assets/originals/f99a138bf61ef51b954cb7c3c5a73c7777bd5456dcd6030ac40aeb716402c80f.png",
+  "context_image_kind": "conversation_screenshot"
+}
