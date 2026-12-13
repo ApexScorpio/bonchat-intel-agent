@@ -11148,3 +11148,123 @@ TIMI, [2026.12.12 15:09]
 [ Foto ]
 ```
 
+## Bloco 412
+
+[Imagem de contexto](../../assets/originals/6d45a031c2a3deda1a330786476de8e64c6a45ceb9c08fb6819686990b255523.png)
+
+```text
+Gualter, [2026.12.12 15:00]
+[ Foto ]
+
+Gualter, [2026.12.12 15:01]
+O meu colega concluiu o período de experiência. Convidei 2 colegas para se juntarem à minha equipa e emprestei-lhes 300 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Bruno por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 413
+
+[Imagem de contexto](../../assets/originals/81b9d11a8949db556df695017ae1884c160fe1cdbe82e308e1ae70f96545a2e3.png)
+
+```text
+Carlos, [2026.12.12 14:52]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agoraOlá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Brenda, [2026.12.12 15:00]
+boa tarde
+
+Gualter, [2026.12.12 15:00]
+[ Foto ]
+
+Gualter, [2026.12.12 15:01]
+O meu colega concluiu o período de experiência. Convidei 2 colegas para se juntarem à minha equipa e emprestei-lhes 300 USDT; eles escolheram o dispositivo T4. Assim, a minha equipa já tem 3 membros com dispositivo T4 ou superior, e posso solicitar ao gestor o recebimento de 50% da recompensa de elite.
+
+Nível de entrada dos novos membros: 1300 USDT (T4) + 1300 USDT (T4)
+Recompensa de recrutamento: 195 USDT + 195 USDT
+Bónus de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Rendimento acumulado hoje: 970 USDT
+
+Agradeço ao meu amigo Bruno por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+## Bloco 414
+
+[Imagem de contexto](../../assets/originals/5a031463f6855076a6e46aa1a72c520b99e274b18f88bae4c7f023550a1d7e46.png)
+
+```text
+Carlos, [2026.12.12 14:52]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agoraOlá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Brenda, [2026.12.12 15:00]
+boa tarde
+
+Gualter, [2026.12.12 15:00]
+[ Foto ]
+```
+
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/71922c95d240cb02309b7b989b29afc2ab73db91f0d6a94aa36403d7956313c1.png)
+
+```text
+Carlos, [2026.12.12 14:46]
+Já ajudei o amigo que concluiu a experiência com o dispositivo T4 a completar a diferença de 1.110 USDT e a adquirir o equipamento com sucesso. Esse amigo é agora oficialmente um parceiro TIMI e já começou a gerar rendimentos.
+
+Carlos, [2026.12.12 14:51]
+[ Foto ]
+
+Carlos, [2026.12.12 14:52]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agoraOlá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Brenda, [2026.12.12 15:00]
+boa tarde
+
+Gualter, [2026.12.12 15:00]
+[ Foto ]
+```
+
