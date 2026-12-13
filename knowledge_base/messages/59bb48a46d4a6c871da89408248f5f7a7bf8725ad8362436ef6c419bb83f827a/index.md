@@ -2767,3 +2767,123 @@ TIMI Mall — Administrador, [2026.12.12 17:35]
 [ Vídeo ]
 ```
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/7ee217c03d3205822f16b00474510e798d9eb0e7e5a74f2a57d74cdf0718df5e.png)
+
+```text
+Alzira, [2026.12.12 17:29]
+[ Foto ]
+
+Alzira, [2026.12.12 17:30]
+Assim que der as 20h00, estou pronto para comprar. Está tudo preparado.
+
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+```
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/6291e194baae071c739dcf26ed005f7284bcbdcf3faa83a0e97f1f353a254f1f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 17:27]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Alzira, [2026.12.12 17:29]
+[ Foto ]
+
+Alzira, [2026.12.12 17:30]
+Assim que der as 20h00, estou pronto para comprar. Está tudo preparado.
+
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/0b6bc7760454a7eaad3d47f0af649b5ee77d6f60948694c5bba5546d6399039b.png)
+
+```text
+Alex Novais, [2026.12.12 17:15]
+🥹😂
+
+Vailavai, [2026.12.12 17:18]
+ja agora me podes dizer qual foi o problema , assim que ouver outro problema identico eu possa ter mais um elemento par poder apoiar sff
+
+TIMI Mall — Administrador, [2026.12.12 17:27]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Alzira, [2026.12.12 17:29]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/a1ab048d612758adfd7c29fdb3a492f8e0dd07b581cfa9e85592c4db99f76d1f.png)
+
+```text
+Alex Novais, [2026.12.12 17:10]
+Agora entrou
+
+Monica ld, [2026.12.12 17:14]
+Alguém tem o mesmo problema que eu ?
+Eu mando mensagem Alice e ela não vê as minhas mensagens 
+Já estou nisto dês do dia 7/12
+
+Alex Novais, [2026.12.12 17:14]
+Ela sempre me responde
+
+Alex Novais, [2026.12.12 17:15]
+Será que maltratou ela? Ela deve ter ficado triste
+
+Alex Novais, [2026.12.12 17:15]
+🥹😂
+
+Vailavai, [2026.12.12 17:18]
+ja agora me podes dizer qual foi o problema , assim que ouver outro problema identico eu possa ter mais um elemento par poder apoiar sff
+
+TIMI Mall — Administrador, [2026.12.12 17:27]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Alzira, [2026.12.12 17:29]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/2d2b87dde701189e75ba54bf8e1180883f2c4f3391c69e58856cbf7e55734688.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 16:57]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Alex Novais, [2026.12.12 17:10]
+Agora entrou
+
+Monica ld, [2026.12.12 17:14]
+Alguém tem o mesmo problema que eu ?
+Eu mando mensagem Alice e ela não vê as minhas mensagens 
+Já estou nisto dês do dia 7/12
+
+Alex Novais, [2026.12.12 17:14]
+Ela sempre me responde
+
+Alex Novais, [2026.12.12 17:15]
+Será que maltratou ela? Ela deve ter ficado triste
+
+Alex Novais, [2026.12.12 17:15]
+🥹😂
+```
+
