@@ -1,0 +1,79 @@
+{
+  "raw_text": "Natalie, [2026.12.12 21:10]\r\nO importante é não esperar que o período de compra comece para só depois fazer o carregamento.\r\n\r\nDiogo, [2026.12.12 21:10]\r\nFoi exatamente por isso que me dei mal, é muito frustrante.\r\n\r\nSofia, [2026.12.12 21:11]\r\nNão fiques demasiado triste por não teres conseguido apanhar. Fica atento aos próximos avisos.\r\n\r\nMargarida, [2026.12.12 21:11]\r\nEste tipo de atividade com tempo limitado exige realmente um planeamento antecipado.\r\n\r\nLillian, [2026.12.12 21:12]\r\nDa próxima vez, confirma primeiro o método de carregamento e as regras de compra, não deixes para a última hora. 😊\r\n\r\nTIMI Mall — Administrador, [2026.12.12 21:13]\r\nVolto a lembrar todos os parceiros: preparem antecipadamente os fundos na vossa conta, porque há apenas 400 vagas por dia — 200 ao meio-dia e 200 à tarde. Quando as vagas esgotarem, termina. Acredito que amanhã a compra poderá ser ainda mais rápida do que hoje. Os parceiros que já concluíram a compra devem lembrar-se de partilhar esta informação com os membros da vossa equipa, para os ajudar a preparar os fundos com antecedência.\r\n\r\nDiogo, [2026.12.12 21:13]\r\nDesta vez foi uma lição, espero que da próxima vez corra melhor.",
+  "raw_sha256": "3dbcf6a5df2b868e79da39269cd6dec411b964e0dfc645ff7c7e59bfada72fea",
+  "native_headers": [
+    {
+      "author": "Natalie",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Diogo",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 127
+    },
+    {
+      "author": "Sofia",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 217
+    },
+    {
+      "author": "Margarida",
+      "date": "2026-12-12",
+      "time": "21:11",
+      "offset": 342
+    },
+    {
+      "author": "Lillian",
+      "date": "2026-12-12",
+      "time": "21:12",
+      "offset": 461
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "21:13",
+      "offset": 608
+    },
+    {
+      "author": "Diogo",
+      "date": "2026-12-12",
+      "time": "21:13",
+      "offset": 1092
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    200
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:06:17.304219",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.539316500071436,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "a39d61a5c19126b64300c9ab879bac69b3d65d1bd22d04832c3fadfa912d34bd",
+    "after_sha256": "a39d61a5c19126b64300c9ab879bac69b3d65d1bd22d04832c3fadfa912d34bd"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "3c580d7360e839a793e2f2d0b7fad3842e5a5de4809f6b7e7552a2144a5db744",
+  "block_id": "327e7279c670eddd1c969da24056bf910659b65dcf4b1094cbbf731c66dd4c0d",
+  "original_sha256": "837d4f0f4bea0134c0bed6b5a474bb33e1e64ef697eb63d6b3102e685883e7df",
+  "context_image": "knowledge_base/assets/originals/837d4f0f4bea0134c0bed6b5a474bb33e1e64ef697eb63d6b3102e685883e7df.png",
+  "context_image_kind": "conversation_screenshot"
+}

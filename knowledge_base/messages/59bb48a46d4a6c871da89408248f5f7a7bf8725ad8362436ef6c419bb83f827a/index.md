@@ -558,3 +558,87 @@ Benedita, [2026.12.12 21:17]
 O carregamento antecipado significa necessariamente que se garante a obtenção do direito de compra?
 ```
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/837d4f0f4bea0134c0bed6b5a474bb33e1e64ef697eb63d6b3102e685883e7df.png)
+
+```text
+Natalie, [2026.12.12 21:10]
+O importante é não esperar que o período de compra comece para só depois fazer o carregamento.
+
+Diogo, [2026.12.12 21:10]
+Foi exatamente por isso que me dei mal, é muito frustrante.
+
+Sofia, [2026.12.12 21:11]
+Não fiques demasiado triste por não teres conseguido apanhar. Fica atento aos próximos avisos.
+
+Margarida, [2026.12.12 21:11]
+Este tipo de atividade com tempo limitado exige realmente um planeamento antecipado.
+
+Lillian, [2026.12.12 21:12]
+Da próxima vez, confirma primeiro o método de carregamento e as regras de compra, não deixes para a última hora. 😊
+
+TIMI Mall — Administrador, [2026.12.12 21:13]
+Volto a lembrar todos os parceiros: preparem antecipadamente os fundos na vossa conta, porque há apenas 400 vagas por dia — 200 ao meio-dia e 200 à tarde. Quando as vagas esgotarem, termina. Acredito que amanhã a compra poderá ser ainda mais rápida do que hoje. Os parceiros que já concluíram a compra devem lembrar-se de partilhar esta informação com os membros da vossa equipa, para os ajudar a preparar os fundos com antecedência.
+
+Diogo, [2026.12.12 21:13]
+Desta vez foi uma lição, espero que da próxima vez corra melhor.
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/865608a0d9ba92e7650798f19daee971093fdec8ad801ccc4290c0113217d231.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:07]
+Compreendo muito bem o que sentes. Sugiro que deposites os fundos mais cedo na tua conta da loja TIMI; assim, quando a compra abrir amanhã ao meio-dia, às 12h00, será muito mais fácil.
+
+Teresa, [2026.12.12 21:08]
+As vagas são limitadas, por isso é que é preciso perceber bem as regras com antecedência.
+
+Margarida, [2026.12.12 21:09]
+Desta vez foi mesmo uma pena, mas os preparativos têm de ser feitos com antecedência.
+
+TIMI Mall — Administrador, [2026.12.12 21:09]
+Por isso, agora podes depositar os fundos na tua conta; amanhã será muito mais fácil comprar os produtos com benefícios.
+
+Natalie, [2026.12.12 21:10]
+O importante é não esperar que o período de compra comece para só depois fazer o carregamento.
+
+Diogo, [2026.12.12 21:10]
+Foi exatamente por isso que me dei mal, é muito frustrante.
+
+Sofia, [2026.12.12 21:11]
+Não fiques demasiado triste por não teres conseguido apanhar. Fica atento aos próximos avisos.
+
+Margarida, [2026.12.12 21:11]
+Este tipo de atividade com tempo limitado exige realmente um planeamento antecipado.
+```
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/ec209396c1ae4c415ba38c96d3cc6f005743ed26a0fe848fd3e6fa8aaed754ec.png)
+
+```text
+Sofia, [2026.12.12 21:05]
+Desta vez foi realmente uma pena, mas é preciso preparar tudo com antecedência.
+
+TIMI Mall — Administrador, [2026.12.12 21:06]
+Por favor, não fiques triste. Agora deposita fundos suficientes na tua conta da loja TIMI e acompanha as informações do grupo; amanhã ao meio-dia, às 12h00, poderás continuar a participar na compra.
+
+Diogo, [2026.12.12 21:06]
+Estou mesmo arrependido agora. Se soubesse, tinha preparado e carregado a conta TIMI MALL logo esta manhã.
+
+TIMI Mall — Administrador, [2026.12.12 21:07]
+Compreendo muito bem o que sentes. Sugiro que deposites os fundos mais cedo na tua conta da loja TIMI; assim, quando a compra abrir amanhã ao meio-dia, às 12h00, será muito mais fácil.
+
+Teresa, [2026.12.12 21:08]
+As vagas são limitadas, por isso é que é preciso perceber bem as regras com antecedência.
+
+Margarida, [2026.12.12 21:09]
+Desta vez foi mesmo uma pena, mas os preparativos têm de ser feitos com antecedência.
+
+TIMI Mall — Administrador, [2026.12.12 21:09]
+Por isso, agora podes depositar os fundos na tua conta; amanhã será muito mais fácil comprar os produtos com benefícios.
+```
+
