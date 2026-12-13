@@ -1,0 +1,67 @@
+{
+  "raw_text": "Diogo, [2026.12.12 21:13]\r\nDesta vez foi uma lição, espero que da próxima vez corra melhor.\r\n\r\nTIMI Mall — Administrador, [2026.12.12 21:14]\r\n[ Vídeo ]\r\n\r\nConstança, [2026.12.12 21:15]\r\nEsperemos que aumentem as vagas mais tarde, para reduzir o desapontamento de quem não conseguiu comprar.\r\n\r\nBenedita, [2026.12.12 21:17]\r\nO carregamento antecipado significa necessariamente que se garante a obtenção do direito de compra?\r\n\r\nTeresa, [2026.12.12 21:19]\r\n[ Foto ]",
+  "raw_sha256": "f7f2f47dfbcec5875c5bde4e671e8e46120d7431c4f6b94fc5619111005646ff",
+  "native_headers": [
+    {
+      "author": "Diogo",
+      "date": "2026-12-12",
+      "time": "21:13",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "21:14",
+      "offset": 95
+    },
+    {
+      "author": "Constança",
+      "date": "2026-12-12",
+      "time": "21:15",
+      "offset": 155
+    },
+    {
+      "author": "Benedita",
+      "date": "2026-12-12",
+      "time": "21:17",
+      "offset": 294
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "21:19",
+      "offset": 427
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    661,
+    250
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:05:33.113526",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.40304690017365,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "d35d64075bdc06a7d76b39be7a35b98ea421581e50c1e9064c4881e49ac70be1",
+    "after_sha256": "d35d64075bdc06a7d76b39be7a35b98ea421581e50c1e9064c4881e49ac70be1"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "50457e3ca46dc8f78906ed827f6e53f1f6387f00762ce32e727bec1137725858",
+  "block_id": "c3e5d14f9ae9f0c2afe686e6b367e5739e05176977161b5355d67922cda47470",
+  "original_sha256": "3bdbd2eefd81f97b453fdaee01dfbfee5ee5c17244042c3aa904e40ec4339b6a",
+  "context_image": "knowledge_base/assets/originals/3bdbd2eefd81f97b453fdaee01dfbfee5ee5c17244042c3aa904e40ec4339b6a.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -495,3 +495,66 @@ TIMI Mall — Administrador, [2026.12.12 21:21]
 Agradeço a tua sugestão; vou submeter a tua mensagem à empresa.
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/5e6acbc4fbf68d4d1693973b0e0f935217e81dfa2b22eb16f871eda45d9646f6.png)
+
+```text
+Benedita, [2026.12.12 21:17]
+O carregamento antecipado significa necessariamente que se garante a obtenção do direito de compra?
+
+Teresa, [2026.12.12 21:19]
+[ Foto ]
+
+Teresa, [2026.12.12 21:20]
+Já carreguei a conta TIMI MALL do meu familiar. ☺️
+
+Victor De Avila, [2026.12.12 21:20]
+Meio-dia horário de Portugal ou do Brasil??
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/3bdbd2eefd81f97b453fdaee01dfbfee5ee5c17244042c3aa904e40ec4339b6a.png)
+
+```text
+Diogo, [2026.12.12 21:13]
+Desta vez foi uma lição, espero que da próxima vez corra melhor.
+
+TIMI Mall — Administrador, [2026.12.12 21:14]
+[ Vídeo ]
+
+Constança, [2026.12.12 21:15]
+Esperemos que aumentem as vagas mais tarde, para reduzir o desapontamento de quem não conseguiu comprar.
+
+Benedita, [2026.12.12 21:17]
+O carregamento antecipado significa necessariamente que se garante a obtenção do direito de compra?
+
+Teresa, [2026.12.12 21:19]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/8bf10158d3b7ada8261bcc7d3314c6ceac7f5d873e3f34c3f923ae37894bd867.png)
+
+```text
+Lillian, [2026.12.12 21:12]
+Da próxima vez, confirma primeiro o método de carregamento e as regras de compra, não deixes para a última hora. 😊
+
+TIMI Mall — Administrador, [2026.12.12 21:13]
+Volto a lembrar todos os parceiros: preparem antecipadamente os fundos na vossa conta, porque há apenas 400 vagas por dia — 200 ao meio-dia e 200 à tarde. Quando as vagas esgotarem, termina. Acredito que amanhã a compra poderá ser ainda mais rápida do que hoje. Os parceiros que já concluíram a compra devem lembrar-se de partilhar esta informação com os membros da vossa equipa, para os ajudar a preparar os fundos com antecedência.
+
+Diogo, [2026.12.12 21:13]
+Desta vez foi uma lição, espero que da próxima vez corra melhor.
+
+TIMI Mall — Administrador, [2026.12.12 21:14]
+[ Vídeo ]
+
+Constança, [2026.12.12 21:15]
+Esperemos que aumentem as vagas mais tarde, para reduzir o desapontamento de quem não conseguiu comprar.
+
+Benedita, [2026.12.12 21:17]
+O carregamento antecipado significa necessariamente que se garante a obtenção do direito de compra?
+```
+
