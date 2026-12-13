@@ -21,7 +21,7 @@
     ]
   },
   "source": "bonchat_native_copy",
-  "native_text_complete": true,
+  "native_text_complete": false,
   "complete": false,
   "native_message_copy_complete": false,
   "blocks": [
@@ -37,10 +37,25 @@
       "frame_hash": "cb0305c1c8bca01018f98f969bda574f2bf51dd51173f9c1fbdd733975f9eadc",
       "original_sha256": "85ba190b0de0a1091ec51675fb241aea8c709cfa5856bc8a4069f01f7865bce8",
       "image": "knowledge_base/assets/originals/85ba190b0de0a1091ec51675fb241aea8c709cfa5856bc8a4069f01f7865bce8.png"
+    },
+    {
+      "frame_hash": "89926200596141a51aea64d2931cde76af13af70adfd5438ec0ad175787ca5ca",
+      "original_sha256": "b778cba02fd269141e9ff7e41d443f51b2cfed8efc414c8d60471a81c07c76ed",
+      "image": "knowledge_base/assets/originals/b778cba02fd269141e9ff7e41d443f51b2cfed8efc414c8d60471a81c07c76ed.png"
     }
   ],
-  "missing_native_frames": [],
-  "incomplete_native_frames": [],
+  "missing_native_frames": [
+    "89926200596141a51aea64d2931cde76af13af70adfd5438ec0ad175787ca5ca"
+  ],
+  "incomplete_native_frames": [
+    "89926200596141a51aea64d2931cde76af13af70adfd5438ec0ad175787ca5ca"
+  ],
   "copy_confirmations": [],
-  "native_errors": []
+  "native_errors": [
+    {
+      "frame_hash": "89926200596141a51aea64d2931cde76af13af70adfd5438ec0ad175787ca5ca",
+      "error_type": "RuntimeError",
+      "reason": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+    }
+  ]
 }
