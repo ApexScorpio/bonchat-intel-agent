@@ -104,3 +104,72 @@ Fernando, [2026.12.12 22:45]
 [ Vídeo ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/c1647d0105010e5d670422b4cd311c04a26b8008d30e265cd6706d4a55d829a3.png)
+
+```text
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/2e70115d51c27f5bb3396edfc6b8d783c37adb061924f3c5ed43c5baf0a63f1d.png)
+
+```text
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+Gratidão a todos 🙏🙏🙏
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e59127ec6da300f6c231fc61e65aeee9c311ae87b40066c0514c58c83eaf888d.png)
+
+```text
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+Gratidão a todos 🙏🙏🙏
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/a3f3ddd078826ada60f82d9f5b3842447f3bd6d5e3db5ad918e065e1b557e526.png)
+
+```text
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+```
+

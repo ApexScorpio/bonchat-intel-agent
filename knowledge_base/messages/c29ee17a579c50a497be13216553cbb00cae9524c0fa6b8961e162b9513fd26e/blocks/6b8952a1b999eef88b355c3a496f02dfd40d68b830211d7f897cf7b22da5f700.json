@@ -1,0 +1,61 @@
+{
+  "raw_text": "Fernando, [2026.12.12 22:45]\r\n[ Vídeo ]\r\n\r\nFernando, [2026.12.12 22:45]\r\nGratidão a todos 🙏🙏🙏\r\n\r\nFernando, [2026.12.12 22:45]\r\n[ Vídeo ]\r\n\r\nFernando, [2026.12.12 22:45]\r\n[ Foto ]",
+  "raw_sha256": "8757731ca3a08f10931a0e63080d2dce147df02f8bc6067832ffb13c2a30f0a4",
+  "native_headers": [
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 0
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 43
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 97
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 140
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    184
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T04:30:11.512054",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.658207500120625,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e91ae052e2d7506908956e828a2fa046bc71b7bf146ad856e6b714ce6a0bff39",
+    "after_sha256": "e91ae052e2d7506908956e828a2fa046bc71b7bf146ad856e6b714ce6a0bff39"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "132b591233e2902dc7aa84b6ff248402e71aa21a3885a7f92e9ad70340e70556",
+  "block_id": "6b8952a1b999eef88b355c3a496f02dfd40d68b830211d7f897cf7b22da5f700",
+  "original_sha256": "2e70115d51c27f5bb3396edfc6b8d783c37adb061924f3c5ed43c5baf0a63f1d",
+  "context_image": "knowledge_base/assets/originals/2e70115d51c27f5bb3396edfc6b8d783c37adb061924f3c5ed43c5baf0a63f1d.png",
+  "context_image_kind": "conversation_screenshot"
+}

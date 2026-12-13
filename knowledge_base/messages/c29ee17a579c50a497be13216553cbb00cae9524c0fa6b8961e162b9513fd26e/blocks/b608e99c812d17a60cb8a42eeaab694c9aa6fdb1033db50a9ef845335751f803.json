@@ -1,0 +1,67 @@
+{
+  "raw_text": "Fernando, [2026.12.12 22:44]\r\n[ Foto ]\r\n\r\nFernando, [2026.12.12 22:45]\r\n[ Vídeo ]\r\n\r\nFernando, [2026.12.12 22:45]\r\n[ Vídeo ]\r\n\r\nFernando, [2026.12.12 22:45]\r\nGratidão a todos 🙏🙏🙏\r\n\r\nFernando, [2026.12.12 22:45]\r\n[ Vídeo ]",
+  "raw_sha256": "6baa5f7d18b7414c167d22c81e98a6ce2dc1ffacd619fa3d80fb0fda8bb9921c",
+  "native_headers": [
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:44",
+      "offset": 0
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 42
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 85
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 128
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 182
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    256
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T04:30:30.986004",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.667945799883455,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "846a18b6849c5a206426cdd13808cb4b2cc94dbf6ca6506f5e9122e23b0dbbcd",
+    "after_sha256": "846a18b6849c5a206426cdd13808cb4b2cc94dbf6ca6506f5e9122e23b0dbbcd"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "3ac19ebc57a9bd43869d272e2a9fee7174f1c4b7b086a5759f568b9e8c0b0172",
+  "block_id": "b608e99c812d17a60cb8a42eeaab694c9aa6fdb1033db50a9ef845335751f803",
+  "original_sha256": "e59127ec6da300f6c231fc61e65aeee9c311ae87b40066c0514c58c83eaf888d",
+  "context_image": "knowledge_base/assets/originals/e59127ec6da300f6c231fc61e65aeee9c311ae87b40066c0514c58c83eaf888d.png",
+  "context_image_kind": "conversation_screenshot"
+}
