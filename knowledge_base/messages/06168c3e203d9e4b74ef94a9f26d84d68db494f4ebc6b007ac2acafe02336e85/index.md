@@ -1047,3 +1047,57 @@ TIMI, [2026.12.12 21:59]
 [ Vídeo ]
 ```
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/75a78d107635659478aef774698591d3b26a574d89cf67ece704a51438929327.png)
+
+```text
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Francisco, [2026.12.12 21:57]
+Não existe qualquer relação entre os dois valores No período de experiência anterior da TIMI só podias experimentar o equipamento T1 e ganhar 5 USDT por dia Agora ao carregares 100 USDT podes experimentar o equipamento T4 durante 3 dias e ganhar 30 USDT por cada ativação totalizando 90 USDT nos três dias Somando os 100 USDT carregados na tua conta o total será de 190 USDT
+```
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/461699a5f03739c6571803d711f9c899e7946ce190ae7bdfc4f0caa116dd3964.png)
+
+```text
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/c49414d0e6879e57564c9c1a2697a3c78f9bbba68e5e9d0cdea024d3c6783ebb.png)
+
+```text
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+```
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/2d946b001c7ce0820287866036e96adbbc2cdafe9c34632db52d2270cf5ecd82.png)
+
+```text
+Francisco, [2026.12.12 21:50]
+A imagem apresenta uma recompensa de 100 USDT para novos parceiros além da experiência com o equipamento T4 e um rendimento diário de 30 USDT Durante os 3 dias o rendimento totaliza 90 USDT
+
+miss, [2026.12.12 21:52]
+Então fazendo as contas 100 USDT mais 90 USDT dá um total de 190 USDT Mas na imagem também aparece o valor de 1200 USDT Qual é a relação entre estes dois valores?
+
+Teresa, [2026.12.12 21:55]
+[ Foto ]
+```
+
