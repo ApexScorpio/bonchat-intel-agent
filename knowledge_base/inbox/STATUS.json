@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T03:25:35.686331",
+  "at": "2026-12-13T03:26:28.293167",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -51,14 +51,19 @@
       "remote_commit": "d44f631417c08fd8821b50ae7282d4d44e7df9f0"
     },
     "Parceiro sénior.": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; mensagem anterior ao dia pedido confirmada por copia nativa",
+      "group_header_verified": true,
       "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
-      "frames": 42,
-      "native_blocks": 42,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "frames": 44,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 441.375,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc/index.md",
+      "remote_commit": "502a19db9286988c0a8d160b310342d971bcf116"
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -149,16 +154,17 @@
   "scans": [
     "bea5c43f61f5bbaa37e9d3ae586ebed9e87e3116b5db5bf7ec33c524a853fc72",
     "e2ce84c364af56a1ea987f83be6cdcbcfda21feb34fa3bf6aa79cc907b51f803",
-    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4"
+    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4",
+    "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 13,
-    "native_copy_seconds": 127.717,
+    "native_copy_calls": 15,
+    "native_copy_seconds": 146.295,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 399.843
+    "elapsed_seconds": 452.453
   },
   "purpose": null,
   "scope_id": null,
@@ -1208,13 +1214,7 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 2,
       "captured_at": "2026-12-13T02:10:12.766788"
-    },
-    {
-      "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
-      "channel": "Parceiro sénior.",
-      "frames": 42,
-      "captured_at": "2026-12-13T02:07:22.183863"
     }
   ],
-  "latest_native_commit": "4c9388875c9c312346a75d5f0b567657bc6be170"
+  "latest_native_commit": "502a19db9286988c0a8d160b310342d971bcf116"
 }
