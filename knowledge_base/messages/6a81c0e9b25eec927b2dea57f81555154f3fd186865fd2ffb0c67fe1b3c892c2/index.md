@@ -207,3 +207,67 @@ Hora do Brasil
 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
 ```
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/005399d3b6355e1d23808051433d9d622bc7993d64e85f427a7640b44a495981.png)
+
+```text
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.12 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:46]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/e2c53e48283de3c6c088e2e0e8e2ab672fd98081a5431925ab63c88705214fb2.png)
+
+```text
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/4348997513866e608d2ec60e2ddc1527248eb97eb51b0816490ce9cf3b3ee026.png)
+
+```text
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+```
+
