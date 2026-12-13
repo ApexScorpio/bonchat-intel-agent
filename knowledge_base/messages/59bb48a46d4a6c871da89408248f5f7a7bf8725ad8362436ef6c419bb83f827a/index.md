@@ -4554,3 +4554,84 @@ Ana, [2026.12.12 12:26]
 [ Foto ]
 ```
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/bc8a4fd8cc2b25a638f60db06784c3642d6872bb018aabf52ab958234e25cdda.png)
+
+```text
+Carla, [2026.12.12 12:24]
+[ Foto ]
+
+Ricardo Santos, [2026.12.12 12:25]
+[ Foto ]
+
+Ana, [2026.12.12 12:26]
+[ Foto ]
+```
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/fc5f5880642601902a2c72c01eb62114cd8f89f204b727967b9d925ab34c0798.png)
+
+```text
+Carla, [2026.12.12 12:24]
+[ Foto ]
+
+Ricardo Santos, [2026.12.12 12:25]
+[ Foto ]
+```
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/f26e25b9904d51c9b470caf7c47cc7ef3438abefff95a4a6507075daac8a46c4.png)
+
+```text
+Inês, [2026.12.12 12:22]
+[ Foto ]
+
+Carla, [2026.12.12 12:24]
+[ Foto ]
+```
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/7e79b617a1f41a91998fcb3211d35882a13c9bfca7903f87f12eb11da479820b.png)
+
+```text
+Idalina, [2026.12.12 12:22]
+[ Foto ]
+
+Inês, [2026.12.12 12:22]
+[ Foto ]
+
+Carla, [2026.12.12 12:24]
+[ Foto ]
+```
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/5c614c05703b90e14d2ac37c309450773aaac4d8df19c3f37178a17994047b6e.png)
+
+```text
+Nata, [2026.12.12 12:19]
+[ Foto ]
+
+Idalina, [2026.12.12 12:22]
+[ Foto ]
+
+Inês, [2026.12.12 12:22]
+[ Foto ]
+```
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/fa98ae4c35010e7ecea066bc61708e7a845492e5d3168bd782b2774a98015e8e.png)
+
+```text
+Nata, [2026.12.12 12:19]
+[ Foto ]
+
+Idalina, [2026.12.12 12:22]
+[ Foto ]
+```
+
