@@ -1,0 +1,61 @@
+{
+  "raw_text": "Delfim, [2026.12.12 12:59]\r\n📢 TIMI MALL | Aviso de produto por tempo limitado\r\n\r\nAs vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!\r\n\r\nOs parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).\r\n\r\nDado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.\r\n\r\nJuliana Fernandes, [2026.12.12 13:04]\r\nBom dia\r\n\r\nLeandro, [2026.12.12 13:05]\r\nBom dia\r\n\r\nElias, [2026.12.12 13:11]\r\n[ Foto ]",
+  "raw_sha256": "2df61fd28eb85a6427bd5b1782a73ae1216d05ad23dfb84a6e029f41b30936a5",
+  "native_headers": [
+    {
+      "author": "Delfim",
+      "date": "2026-12-12",
+      "time": "12:59",
+      "offset": 0
+    },
+    {
+      "author": "Juliana Fernandes",
+      "date": "2026-12-12",
+      "time": "13:04",
+      "offset": 510
+    },
+    {
+      "author": "Leandro",
+      "date": "2026-12-12",
+      "time": "13:05",
+      "offset": 560
+    },
+    {
+      "author": "Elias",
+      "date": "2026-12-12",
+      "time": "13:11",
+      "offset": 600
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    324
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:04:02.563239",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.866444199811667,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "53f01280bafda5b13d8c4ca9b6acdd97460c433f9b807aab0aae1f9fa6577dba",
+    "after_sha256": "53f01280bafda5b13d8c4ca9b6acdd97460c433f9b807aab0aae1f9fa6577dba"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "2b8ea119de927a83b711948f14a6bdca9f2159529b869dfa3d5c65d771f8e64e",
+  "block_id": "361e3e53c287b71ba38f341a5722fb05821fb6b89c241726d3f12a4796240119",
+  "original_sha256": "d566705e27e02dda58f922b278d4d9e347311a40884491c7d9e04661cc7e48d8",
+  "context_image": "knowledge_base/assets/originals/d566705e27e02dda58f922b278d4d9e347311a40884491c7d9e04661cc7e48d8.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -3893,3 +3893,114 @@ TIMI Mall — Administrador, [2026.12.12 13:55]
 [ Vídeo ]
 ```
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/b03952387e9eb334aec4a00f6bc646390dee81c64c6fecf8281d81155c2787cd.png)
+
+```text
+Pedro Morais, [2026.12.12 13:22]
+[ Foto ]
+
+BERALDO, [2026.12.12 13:46]
+Alexey ajuda aqui ...eu ti enviei um mensagem no privado.
+
+Andre Oliveira, [2026.12.12 13:49]
+[ Foto ]
+```
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/0466deb212505bc06c4c4bfe291d3855d369c3c1297448de555101719d04c526.png)
+
+```text
+Elias, [2026.12.12 13:11]
+[ Foto ]
+
+Pedro Morais, [2026.12.12 13:22]
+[ Foto ]
+```
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/9c881e96135a3dc20a7994599c1f7b1105a7945314fba69502d58f3c06f0237e.png)
+
+```text
+Elias, [2026.12.12 13:11]
+[ Foto ]
+
+Elias, [2026.12.12 13:11]
+Já recebi o meu primeiro investimento...💰😊👍 obrigada Timi Mall
+
+Elias, [2026.12.12 13:11]
+[ Foto ]
+
+Pedro Morais, [2026.12.12 13:22]
+[ Foto ]
+```
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/ff5203beb97ae261a0997c5517e2d460e62da6ba24df7612cc51e18a0cb65fa3.png)
+
+```text
+Elias, [2026.12.12 13:11]
+[ Foto ]
+
+Elias, [2026.12.12 13:11]
+Já recebi o meu primeiro investimento...💰😊👍 obrigada Timi Mall
+
+Elias, [2026.12.12 13:11]
+[ Foto ]
+```
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/d566705e27e02dda58f922b278d4d9e347311a40884491c7d9e04661cc7e48d8.png)
+
+```text
+Delfim, [2026.12.12 12:59]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Juliana Fernandes, [2026.12.12 13:04]
+Bom dia
+
+Leandro, [2026.12.12 13:05]
+Bom dia
+
+Elias, [2026.12.12 13:11]
+[ Foto ]
+```
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/d83192cab6c1b2019b527c1895fe934945ef3a54b85854a82cb9573160a6e2cc.png)
+
+```text
+Rui Carapinha, [2026.12.12 12:58]
+boas, hoje já esgotou?
+
+Delfim, [2026.12.12 12:59]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Juliana Fernandes, [2026.12.12 13:04]
+Bom dia
+
+Leandro, [2026.12.12 13:05]
+Bom dia
+
+Elias, [2026.12.12 13:11]
+[ Foto ]
+```
+
