@@ -8,23 +8,34 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": null,
   "scope_id": null,
-  "read_complete": false,
-  "full_calendar_day_complete": false,
+  "read_complete": true,
+  "full_calendar_day_complete": true,
   "captured_at": "2026-12-13T02:05:28.993764",
   "coverage": {
-    "complete": false,
-    "reason": "leitura interrompida",
-    "hashes": [],
+    "complete": true,
+    "reason": "dia completo; mensagem anterior ao dia pedido confirmada por copia nativa",
+    "hashes": [
+      "f71fd9edd4ad84e8f8591a6e8e0f9e7907762980ed0664ffc1221afd23f4b94c"
+    ],
     "continuity_confirmed_pairs": 0,
     "native_dates": [
       "2026-12-08",
       "2026-12-12"
-    ]
+    ],
+    "text_source": "bonchat_native_copy",
+    "daily_boundary": {
+      "target_date": "2026-12-12",
+      "boundary_date": "2026-12-08",
+      "boundary_time": "01:45",
+      "boundary_author": "Rui Santos",
+      "raw_sha256": "a23811e1123e017b9de491719cdd050b3e14e560afe74c25f1af653ee8806e00",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
-  "native_message_copy_complete": false,
+  "complete": true,
+  "native_message_copy_complete": true,
   "blocks": [
     {
       "block_id": "2469fde82cb57e48107298ef4103c7f9a942917905ed23ab3d674a840eabe475",
