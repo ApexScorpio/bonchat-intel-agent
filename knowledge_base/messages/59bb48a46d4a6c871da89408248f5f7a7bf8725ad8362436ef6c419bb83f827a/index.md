@@ -1246,3 +1246,54 @@ Hernâni, [2026.12.12 20:15]
 [ Foto ]
 ```
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/a67656d06d35d496a4343f0a6809d9c680099597fe311f0595f41c9f06ead8ff.png)
+
+```text
+Filipa, [2026.12.12 20:14]
+[ Foto ]
+
+Hernâni, [2026.12.12 20:15]
+[ Foto ]
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/2d78606a241caa4e752d5fcad9cd31e06d56dc5e7f4156280c5c2553bf090b06.png)
+
+```text
+Lillian, [2026.12.12 20:14]
+[ Foto ]
+
+Filipa, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/fcd392ca44eee06496cf3f8560390b23f4f1ba7f7ba64a70bc00ed05930ae55a.png)
+
+```text
+Lillian, [2026.12.12 20:14]
+[ Foto ]
+
+Lillian, [2026.12.12 20:14]
+[ Foto ]
+```
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/72737979760709dba85829e035d4dee67668e2af3c8f0a48485b4d6f429b48d7.png)
+
+```text
+José, [2026.12.12 20:14]
+[ Foto ]
+
+Lillian, [2026.12.12 20:14]
+[ Foto ]
+
+Lillian, [2026.12.12 20:14]
+[ Foto ]
+```
+
