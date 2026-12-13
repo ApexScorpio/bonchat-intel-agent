@@ -1,0 +1,44 @@
+{
+  "raw_text": "Micaela, [2026.12.12 12:41]\r\n[ Foto ]\r\n\r\nAline, [2026.12.12 12:41]\r\n[ Vídeo ]\r\n\r\nAline, [2026.12.12 12:41]\r\n[ Foto ]",
+  "raw_sha256": "789181270656ab05fbc1116cb49d5bfab2c7a606ccd9a4bb2c7217c495ba35dc",
+  "native_headers": [
+    {
+      "author": "Micaela",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 41
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 81
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    240
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-13T00:22:32.049440",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 2.8678666999330744,
+  "clipboard_owner_pid": 39804,
+  "copy_attempts": 1,
+  "scan_key": "09ed9aa3d71ec76993f17a48ac56fe15dda64a9d0a3505789ac28842f47c729f",
+  "frame_hash": "4cce46d6f5f5832728107e5b9b845f2bc501ae965ec6a3887a6bbc4cc462d7a5",
+  "block_id": "54ad140339b458213ff5026b7c6d572acc8b23014d5102ad2fa9d13cd8a33396",
+  "original_sha256": "6131c210355755042ff0a00ee6af611c021140f7766fbdb92f1fdab10927dc48",
+  "context_image": "knowledge_base/assets/originals/6131c210355755042ff0a00ee6af611c021140f7766fbdb92f1fdab10927dc48.png",
+  "context_image_kind": "conversation_screenshot"
+}

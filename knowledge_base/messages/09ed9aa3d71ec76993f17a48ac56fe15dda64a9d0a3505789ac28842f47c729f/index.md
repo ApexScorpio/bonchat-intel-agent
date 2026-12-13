@@ -354,3 +354,145 @@ Osvaldo Neto, [2026.12.12 13:03]
 [ Foto ]
 ```
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1fd08da1992c2c3012812f4baaf41410be62e73db8cbf290ac8b80436c85c85a.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+
+Theodore, [2026.12.12 12:48]
+Contagem decrescente final! A atividade de experiência T4 de três dias por 100 dólares está quase a terminar — a oportunidade entra na fase final! Peço a todos que aproveitem o tempo que resta, conheçam atempadamente as regras da atividade e façam os vossos preparativos, para não perderem esta oportunidade de experiência!
+
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/c2e5aa1e19353ea95573cd41595acd9e93e452828082422fcddcc24dbe8f6665.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/992742c44e47a72cddfd8392c4a926629326d00227b5c38a0e6c46f7b4dbd340.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/83a28bdb5da681e63b34af9f1645297974fe5907da85432337e15cf4626d619c.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/6131c210355755042ff0a00ee6af611c021140f7766fbdb92f1fdab10927dc48.png)
+
+```text
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/6c90353c837f46250a52427a04c416719aacf666ddbea785196e4cb36964d50f.png)
+
+```text
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/66e6d28d31223d86df96cb6350f28bae37affc3969a94a48722b865cc81726b3.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/8ddcbcdb067047787e5797f32574065eecca8590e8c64a3330dfcd9eb0e4f61a.png)
+
+```text
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
