@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:18:40.412059",
+  "at": "2026-12-13T02:18:59.702235",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -59,7 +59,11 @@
       "native_blocks": 6,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/bfd41fbf8d123706a16cd81a834aa8dee366bf98bd45dec2a3e9e04f409d4318/index.md",
+      "remote_commit": "d20c86994e51ed3153f0296b123e8342354fdbc2"
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -134,7 +138,8 @@
   "scans": [
     "bea5c43f61f5bbaa37e9d3ae586ebed9e87e3116b5db5bf7ec33c524a853fc72",
     "e2ce84c364af56a1ea987f83be6cdcbcfda21feb34fa3bf6aa79cc907b51f803",
-    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4"
+    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4",
+    "bfd41fbf8d123706a16cd81a834aa8dee366bf98bd45dec2a3e9e04f409d4318"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -143,7 +148,7 @@
     "native_copy_seconds": 91.328,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 391.5
+    "elapsed_seconds": 410.781
   },
   "purpose": null,
   "scope_id": null,
@@ -1087,12 +1092,6 @@
       "captured_at": "2026-12-13T02:11:43.169427"
     },
     {
-      "scan_key": "bfd41fbf8d123706a16cd81a834aa8dee366bf98bd45dec2a3e9e04f409d4318",
-      "channel": "Parceiro sénior.",
-      "frames": 7,
-      "captured_at": "2026-12-13T02:07:22.183863"
-    },
-    {
       "scan_key": "070ec005dd16c6895c8142995930752d68470be0efa3923e676faaef2e982579",
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 3,
@@ -1111,5 +1110,5 @@
       "captured_at": "2026-12-13T02:18:13.207291"
     }
   ],
-  "latest_native_commit": "bd9eb881c61ba7a2d8851156db848479ee05e471"
+  "latest_native_commit": "d20c86994e51ed3153f0296b123e8342354fdbc2"
 }
