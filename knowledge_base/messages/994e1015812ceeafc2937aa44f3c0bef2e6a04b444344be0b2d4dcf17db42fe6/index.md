@@ -5170,3 +5170,141 @@ C Abreu, [2026.12.12 21:09]
 viagem
 ```
 
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/5c1ff60c196441fea98402e52d6b7798811b8430da82559fe06c7c229bdfed55.png)
+
+```text
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+Abreu, [2026.12.12 21:09]
+surpresa especial
+
+MORETTO, [2026.12.12 21:09]
+Um PS5
+
+correia, [2026.12.12 21:09]
+100USDT
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/db4fc1c81dce8bd5ad06bc4d7ab5bd3a802636b29b8c9e5ad6d2719b73613b56.png)
+
+```text
+Ana Petrucci, [2026.12.12 21:09]
+dinheiro
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+
+Abreu, [2026.12.12 21:09]
+surpresa especial
+
+MORETTO, [2026.12.12 21:09]
+Um PS5
+
+correia, [2026.12.12 21:09]
+100USDT
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/dcd8b839b9e7a9d440d83015c0f01dba8e35b7eff0090f1cd8faaf31cd1ac6a5.png)
+
+```text
+Theodore, [2026.12.12 21:09]
+[ Foto ]
+
+Vide, [2026.12.12 21:09]
+recompensa em dinheiro
+
+seven, [2026.12.12 21:09]
+dinheiro
+
+Sandra, [2026.12.12 21:09]
+surpresa especial
+
+Ana Petrucci, [2026.12.12 21:09]
+dinheiro
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/64a7556ccb06ce05bd5fb34bad8bf9df0b409d139ff4ede5f1c6e74a1f0971b2.png)
+
+```text
+OC, [2026.12.12 21:09]
+T6
+
+Ana María, [2026.12.12 21:09]
+dinheiro
+
+Alexandre, [2026.12.12 21:09]
+dinheiro
+
+Theodore, [2026.12.12 21:09]
+[ Foto ]
+
+Vide, [2026.12.12 21:09]
+recompensa em dinheiro
+
+seven, [2026.12.12 21:09]
+dinheiro
+
+Sandra, [2026.12.12 21:09]
+surpresa especial
+
+Ana Petrucci, [2026.12.12 21:09]
+dinheiro
+
+Aline, [2026.12.12 21:09]
+[ Foto ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/099b2ec84c83bc5abca244647a079d52435308a1a470d0a4f37f0ecb78f00ce8.png)
+
+```text
+Preciosa Correia, [2026.12.12 21:09]
+dinheiro
+
+kaue, [2026.12.12 21:09]
+iPhone
+
+Suzi, [2026.12.12 21:09]
+dinheiro
+
+Iuliana Sacara, [2026.12.12 21:09]
+dinheiro
+
+OC, [2026.12.12 21:09]
+T6
+
+Ana María, [2026.12.12 21:09]
+dinheiro
+
+Alexandre, [2026.12.12 21:09]
+dinheiro
+
+Theodore, [2026.12.12 21:09]
+[ Foto ]
+
+Vide, [2026.12.12 21:09]
+recompensa em dinheiro
+
+seven, [2026.12.12 21:09]
+dinheiro
+```
+
