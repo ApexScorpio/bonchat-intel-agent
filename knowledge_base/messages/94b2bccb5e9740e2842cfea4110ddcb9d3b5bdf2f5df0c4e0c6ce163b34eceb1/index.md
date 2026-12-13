@@ -2243,3 +2243,174 @@ Denis Cabral, [2026.12.12 21:28]
 Perfeito! 🙌
 ```
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/76f3532788cdf350fe8be615e5b7ef19b68bb1119de91e16c26250c85c418795.png)
+
+```text
+seven, [2026.12.12 21:28]
+obrigada theodore.ate amanhã pessoal
+
+Dulce, [2026.12.12 21:28]
+Ajudar a equipa a crescer.
+
+Olinda, [2026.12.12 21:28]
+Obrigada Sr Theodore, boa noite
+
+joao pedro, [2026.12.12 21:28]
+obrigado
+
+Arsénia Brandão, [2026.12.12 21:28]
+💪💪
+
+Ana Silva, [2026.12.12 21:28]
+boa!💪👏
+
+Cunha, [2026.12.12 21:28]
+Fantástico
+
+Aliona, [2026.12.12 21:28]
+Obrigada Theodore pêlo reunião
+
+Salomé, [2026.12.12 21:28]
+obrigada ☺️☺️🙏
+
+maria, [2026.12.12 21:28]
+boa a todos . obrigada pela reunião
+
+Jorgedias, [2026.12.12 21:28]
+obrigado pela reunião Theodore!
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/87e3378d050025b7e867e269325426073377e8af0ad4abed9f57a24c00d77623.png)
+
+```text
+Sónia Santos, [2026.12.12 21:28]
+obrigada Theodore
+
+Pedro Azevedo, [2026.12.12 21:28]
+chegar a agente nv1 novamente 😅😅😅
+
+Andrea Bispo, [2026.12.12 21:28]
+🙏
+
+Adriano, [2026.12.12 21:28]
+obrigado
+
+mimi, [2026.12.12 21:28]
+Garcias Manger🥷🏽
+
+Paulo Ramalho, [2026.12.12 21:28]
+ajudar a equipa
+
+seven, [2026.12.12 21:28]
+obrigada theodore.ate amanhã pessoal
+
+Dulce, [2026.12.12 21:28]
+Ajudar a equipa a crescer.
+
+Olinda, [2026.12.12 21:28]
+Obrigada Sr Theodore, boa noite
+
+joao pedro, [2026.12.12 21:28]
+obrigado
+
+Arsénia Brandão, [2026.12.12 21:28]
+💪💪
+
+Ana Silva, [2026.12.12 21:28]
+boa!💪👏
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/ab5ac79e8352c7b80b6eda0047cd7dfb6222687546124e33f9b84bdba81501d9.png)
+
+```text
+Antonio, [2026.12.12 21:28]
+Obrigado
+
+Tavares Lourenço, [2026.12.12 21:28]
+Obrigada
+
+Ilto, [2026.12.12 21:28]
+obrigado
+
+serrano, [2026.12.12 21:28]
+Obrigado
+
+Vânia, [2026.12.12 21:28]
+Quero me tornar agente
+
+Fabiana, [2026.12.12 21:28]
+ter uma equipa...
+
+Max, [2026.12.12 21:28]
+agente nível 1
+
+Sónia Santos, [2026.12.12 21:28]
+obrigada Theodore
+
+Pedro Azevedo, [2026.12.12 21:28]
+chegar a agente nv1 novamente 😅😅😅
+
+Andrea Bispo, [2026.12.12 21:28]
+🙏
+
+Adriano, [2026.12.12 21:28]
+obrigado
+
+mimi, [2026.12.12 21:28]
+Garcias Manger🥷🏽
+
+Paulo Ramalho, [2026.12.12 21:28]
+ajudar a equipa
+```
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/9a357801ea257086e07e5dead80175554f83caf472eef663cd19aee39570a721.png)
+
+```text
+Tatyna, [2026.12.12 21:28]
+ok  obrigado
+
+OC, [2026.12.12 21:28]
+Obrigado 🙏
+
+sandro, [2026.12.12 21:28]
+ok
+
+Ana María, [2026.12.12 21:28]
+obrigado
+
+Marta Domingos, [2026.12.12 21:28]
+formar e subir
+
+Ana Mar, [2026.12.12 21:28]
+obrigada
+
+Antonio, [2026.12.12 21:28]
+Obrigado
+
+Tavares Lourenço, [2026.12.12 21:28]
+Obrigada
+
+Ilto, [2026.12.12 21:28]
+obrigado
+
+serrano, [2026.12.12 21:28]
+Obrigado
+
+Vânia, [2026.12.12 21:28]
+Quero me tornar agente
+
+Fabiana, [2026.12.12 21:28]
+ter uma equipa...
+
+Max, [2026.12.12 21:28]
+agente nível 1
+```
+
