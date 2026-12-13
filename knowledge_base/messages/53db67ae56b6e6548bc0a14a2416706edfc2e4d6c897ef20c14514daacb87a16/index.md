@@ -12283,3 +12283,101 @@ Bia, [2026.12.12 12:50]
 [ Vídeo ]
 ```
 
+## Bloco 465
+
+[Imagem de contexto](../../assets/originals/8aecdd939bb355c8a0a0d81fab1cb2d0d91d76dc8f23c7eb6d5081c3ae027cd7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:40]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Aline, [2026.12.12 12:40]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 466
+
+[Imagem de contexto](../../assets/originals/8c5da587820e0f012cda0bc02c048e1121cc3642296f6809590a7346dbaa79f3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:40]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Aline, [2026.12.12 12:40]
+[ Vídeo ]
+```
+
+## Bloco 467
+
+[Imagem de contexto](../../assets/originals/225623d74a5a780860be2672eaeccb06b7ec3eb73f488740ac44cbafc0102ac6.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:40]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+```
+
+## Bloco 468
+
+[Imagem de contexto](../../assets/originals/f4bec38efd1b0470cfb3a04e654301626dfeceb051300c16d16725246c254df8.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:40]
+[ Foto ]
+```
+
+## Bloco 469
+
+[Imagem de contexto](../../assets/originals/1b6a812051528df52317e08e3a210d1d35cbb0497ee63d4118cc81a43bda9463.png)
+
+```text
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:40]
+[ Foto ]
+```
+
