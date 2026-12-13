@@ -1,0 +1,61 @@
+{
+  "raw_text": "António Gomes, [2026.12.12 10:14]\r\n[ Foto ]\r\n\r\nDenise, [2026.12.12 10:17]\r\nbom dia\r\n\r\nTIMI Mall — Administrador, [2026.12.12 10:21]\r\n[ Vídeo ]\r\n\r\nGil, [2026.12.12 10:32]\r\n[ Foto ]",
+  "raw_sha256": "48dedb0a9a775a8e84923687aad70f1cd6a76b1137674bf0534a54dad83faaa8",
+  "native_headers": [
+    {
+      "author": "António Gomes",
+      "date": "2026-12-12",
+      "time": "10:14",
+      "offset": 0
+    },
+    {
+      "author": "Denise",
+      "date": "2026-12-12",
+      "time": "10:17",
+      "offset": 47
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "10:21",
+      "offset": 86
+    },
+    {
+      "author": "Gil",
+      "date": "2026-12-12",
+      "time": "10:32",
+      "offset": 146
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    543,
+    397
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:30:14.111901",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.799945600097999,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "4abbf86957bdfb5f3a857aa37e6f547d128a572dae52293143feaaaced324efe",
+    "after_sha256": "4abbf86957bdfb5f3a857aa37e6f547d128a572dae52293143feaaaced324efe"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "41f2d9c7399e1c5abd8b2cbfcb86947d6583a1d78fabe87c77040089e7447eff",
+  "block_id": "dfcdd90a3e4800a4eaf85c3af04f5699e8867ee72353d2568e51d11d183d241e",
+  "original_sha256": "f5eb725495a7237e5ec3fa3061197d1951c439f2541882f871b83430531f5689",
+  "context_image": "knowledge_base/assets/originals/f5eb725495a7237e5ec3fa3061197d1951c439f2541882f871b83430531f5689.png",
+  "context_image_kind": "conversation_screenshot"
+}

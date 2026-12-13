@@ -6086,3 +6086,111 @@ Tarde:
 Por favor, preparem os fundos com antecedência, para poderem fazer as compras com maior facilidade.
 ```
 
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/f457a7db2a1d227486cc9d90a6c3934093058c6b6b90e88adff66667f0279b69.png)
+
+```text
+Gil, [2026.12.12 10:32]
+[ Foto ]
+
+Gil, [2026.12.12 10:32]
+pronto para comprar
+
+Marisa, [2026.12.12 10:34]
+[ Foto ]
+
+Marisa, [2026.12.12 10:34]
+Mais uma retirada com sucesso. Obrigada Theodore
+
+Acácio, [2026.12.12 10:38]
+Os meus fundos já estão prontos. Podem ajudar-me a comprar primeiro?
+
+TIMI Mall — Administrador, [2026.12.12 10:41]
+📌📌📌 Atenção, parceiros: horários de compra dos produtos com benefícios da loja TIMI de hoje.
+
+Hora de Portugal:
+Tarde:
+12h00 às 13h00
+Noite:
+20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), os horários das compras por tempo limitado são:
+Hora do Brasil
+Manhã:
+9h00 às 10h00
+Tarde:
+17h00 às 18h00
+
+Por favor, preparem os fundos com antecedência, para poderem fazer as compras com maior facilidade.
+```
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/dca8d4d25734bf34bd4f4ab213bd7306c0a108b5f13277ae01626cf606c7365d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 10:21]
+[ Vídeo ]
+
+Gil, [2026.12.12 10:32]
+[ Foto ]
+
+Gil, [2026.12.12 10:32]
+pronto para comprar
+
+Marisa, [2026.12.12 10:34]
+[ Foto ]
+```
+
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/f5eb725495a7237e5ec3fa3061197d1951c439f2541882f871b83430531f5689.png)
+
+```text
+António Gomes, [2026.12.12 10:14]
+[ Foto ]
+
+Denise, [2026.12.12 10:17]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.12 10:21]
+[ Vídeo ]
+
+Gil, [2026.12.12 10:32]
+[ Foto ]
+```
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/6919f3404e9a269b81f6e622b8bf283fa1cba2565eb1d84d2e2ae79056127f4d.png)
+
+```text
+Nuno Rebelo, [2026.12.12 10:12]
+olá Timi's 💫😊✨️
+
+António Gomes, [2026.12.12 10:14]
+[ Foto ]
+
+Denise, [2026.12.12 10:17]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.12 10:21]
+[ Vídeo ]
+```
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/960068971de4164fa95e0fdedc4f31c664fa2eb6301ff2a884269f678d0e575c.png)
+
+```text
+Matilde, [2026.12.12 10:11]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 10:12]
+olá Timi's 💫😊✨️
+
+António Gomes, [2026.12.12 10:14]
+[ Foto ]
+```
+
