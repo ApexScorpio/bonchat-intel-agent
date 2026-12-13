@@ -11345,3 +11345,105 @@ Carlos, [2026.12.12 14:46]
 [ Foto ]
 ```
 
+## Bloco 420
+
+[Imagem de contexto](../../assets/originals/b690b841f1db5a6770ddc19f67b290cb9cdf60b4844822e338072d2e4915c364.png)
+
+```text
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+Carlos, [2026.12.12 14:46]
+[ Foto ]
+```
+
+## Bloco 421
+
+[Imagem de contexto](../../assets/originals/495fe2e032e257abfbea5d6de438e0bdc0a521d407b1ccf659e3fb9d516b1983.png)
+
+```text
+JE Castanheira, [2026.12.12 14:24]
+ÚLTIMO DIA – EXPERIÊNCIA DE EQUIPA T4 DE 100 USDC!
+
+Hoje é a última oportunidade para aproveitar esta campanha especial da TIMI!
+
+Com apenas 100 USDC, os novos parceiros podem experimentar o equipamento T4 durante 3 dias, com uma geração diária anunciada de 30 USDC. No final da experiência, o valor previsto será de 190 USDC.
+
+Esta é uma excelente oportunidade para convidares novos parceiros, apresentares a TIMI e ajudares a tua equipa a crescer!
+
+Não deixes para amanhã o que podes fazer hoje. Aproveita esta campanha, partilha com os teus contactos e vamos crescer juntos!
+
+A campanha termina hoje, 12 de dezembro, ao final do dia!
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+Carlos, [2026.12.12 14:46]
+[ Foto ]
+```
+
+## Bloco 422
+
+[Imagem de contexto](../../assets/originals/3c3d30b61019c9c42914733d7dd21228d4ac78c6eaf1daae5f1a3153890df93c.png)
+
+```text
+JE Castanheira, [2026.12.12 14:24]
+ÚLTIMO DIA – EXPERIÊNCIA DE EQUIPA T4 DE 100 USDC!
+
+Hoje é a última oportunidade para aproveitar esta campanha especial da TIMI!
+
+Com apenas 100 USDC, os novos parceiros podem experimentar o equipamento T4 durante 3 dias, com uma geração diária anunciada de 30 USDC. No final da experiência, o valor previsto será de 190 USDC.
+
+Esta é uma excelente oportunidade para convidares novos parceiros, apresentares a TIMI e ajudares a tua equipa a crescer!
+
+Não deixes para amanhã o que podes fazer hoje. Aproveita esta campanha, partilha com os teus contactos e vamos crescer juntos!
+
+A campanha termina hoje, 12 de dezembro, ao final do dia!
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:34]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+```
+
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/bceb65d3a7d9041a189ef96ea60dcabc4fd93d1a4142a4c537a9bdbb909d07d8.png)
+
+```text
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+
+Delfim, [2026.12.12 14:23]
+Olá a todos, ontem à noite recebi 777 USDC. Hoje planeio ajudar 7 amigos a participarem no período de experiência. Não me preocupo se eles vão ou não juntar-se à TIMI, mas quero primeiro que conheçam a TIMI. Acredito que, com a minha ajuda e a do gestor, eles acabarão por se juntar à minha equipa; assim poderei ser promovido a Elite SS e receber a recompensa de 1000 USDT.
+
+JE Castanheira, [2026.12.12 14:24]
+ÚLTIMO DIA – EXPERIÊNCIA DE EQUIPA T4 DE 100 USDC!
+
+Hoje é a última oportunidade para aproveitar esta campanha especial da TIMI!
+
+Com apenas 100 USDC, os novos parceiros podem experimentar o equipamento T4 durante 3 dias, com uma geração diária anunciada de 30 USDC. No final da experiência, o valor previsto será de 190 USDC.
+
+Esta é uma excelente oportunidade para convidares novos parceiros, apresentares a TIMI e ajudares a tua equipa a crescer!
+
+Não deixes para amanhã o que podes fazer hoje. Aproveita esta campanha, partilha com os teus contactos e vamos crescer juntos!
+
+A campanha termina hoje, 12 de dezembro, ao final do dia!
+
+TIMI, [2026.12.12 14:34]
+[ Vídeo ]
+```
+
