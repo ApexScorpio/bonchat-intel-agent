@@ -1,19 +1,24 @@
 {
-  "at": "2026-12-13T00:00:25.420167",
+  "at": "2026-12-13T00:00:42.449086",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
   "collector_version": 5,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "reason": "leitura em curso",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; mensagem anterior ao dia pedido confirmada por copia nativa",
+      "group_header_verified": true,
       "scan_key": "3dac395fe04230f6e3289f58122e77f56901fa954a2934c2ff5f9ca5fb6fdc48",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 21.969,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/3dac395fe04230f6e3289f58122e77f56901fa954a2934c2ff5f9ca5fb6fdc48/index.md",
+      "remote_commit": "f6ae150c5e24af4ab40f76c42505f08a44dfa314"
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -55,7 +60,9 @@
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [],
+  "scans": [
+    "3dac395fe04230f6e3289f58122e77f56901fa954a2934c2ff5f9ca5fb6fdc48"
+  ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
@@ -63,7 +70,7 @@
     "native_copy_seconds": 5.625,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 22.094
+    "elapsed_seconds": 39.125
   },
   "purpose": null,
   "scope_id": null,
@@ -963,12 +970,7 @@
       "channel": "TIMI--NO.08",
       "frames": 228,
       "captured_at": "2026-12-12T09:18:16.289898"
-    },
-    {
-      "scan_key": "3dac395fe04230f6e3289f58122e77f56901fa954a2934c2ff5f9ca5fb6fdc48",
-      "channel": "Grupo de Recompensas por Objetivos 1",
-      "frames": 1,
-      "captured_at": "2026-12-13T00:00:18.281495"
     }
-  ]
+  ],
+  "latest_native_commit": "f6ae150c5e24af4ab40f76c42505f08a44dfa314"
 }
