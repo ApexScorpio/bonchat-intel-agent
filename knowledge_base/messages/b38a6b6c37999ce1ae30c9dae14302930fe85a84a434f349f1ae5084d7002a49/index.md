@@ -645,3 +645,90 @@ TIMI, [2026.12.12 22:00]
 [ Foto ]
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/3754dc103720395835b68eecf6f370697e714884d247f902e6ffc21fb6848de5.png)
+
+```text
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/aa74adc249918a68f403f6c0c21bcb7455140b1be867ae559075a996b7dfd0c9.png)
+
+```text
+Cardoso, [2026.12.12 21:56]
+muito bom trabalho!
+é esse o espírito
+
+Cardoso, [2026.12.12 21:57]
+boa noite a todos
+
+MORETTO, [2026.12.12 21:58]
+Oi Teresa vc ja é agente nível 1?
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/67365e545f53237de61fbd53c0d664ab86e71c3049eccc6a9f946c13748dc693.png)
+
+```text
+Rhayssa, [2026.12.12 21:55]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:55]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Silvia Marjineanu, [2026.12.12 21:56]
+👏
+
+Cardoso, [2026.12.12 21:56]
+muito bom trabalho!
+é esse o espírito
+
+Cardoso, [2026.12.12 21:57]
+boa noite a todos
+
+MORETTO, [2026.12.12 21:58]
+Oi Teresa vc ja é agente nível 1?
+
+Teresa, [2026.12.12 21:58]
+O meu amigo concluiu a experiência com o dispositivo T4 e eu emprestei-lhe 1.000 USDT para comprar o dispositivo T5, juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+TIMI, [2026.12.12 21:59]
+[ Vídeo ]
+```
+
