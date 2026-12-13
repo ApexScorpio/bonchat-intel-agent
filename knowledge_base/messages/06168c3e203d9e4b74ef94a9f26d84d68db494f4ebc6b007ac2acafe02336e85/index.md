@@ -774,3 +774,99 @@ TIMI, [2026.12.12 22:10]
 [ Foto ]
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/6214bf575f816712b2735de07a2581fa5596ac12fec5cb7718d39c30a27277ff.png)
+
+```text
+Ray, [2026.12.12 22:04]
+[ Foto ]
+
+miss, [2026.12.12 22:04]
+O rendimento diário de 30 USDT é fixo ou é necessário realizar outras operações para o obter?
+
+A.D, [2026.12.12 22:07]
+Sim exatamente Todos os dias às 11 horas deves ir ao grupo 08 para obter o código e depois podes ativar o equipamento para gerar rendimentos Cada ativação do equipamento gera 30 USDT
+
+Mendonça, [2026.12.12 22:08]
+Sim
+
+miss, [2026.12.12 22:09]
+Então depois de terminar o período de experiência os novos parceiros podem decidir por si próprios o que fazer a seguir sem terem obrigatoriamente de se tornar parceiros oficiais?
+
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/ac39b307b4d4181fd30cde155a74b6959614b429fb8dfb6ee30a01342c1f6f25.png)
+
+```text
+Ray, [2026.12.12 22:04]
+[ Foto ]
+
+miss, [2026.12.12 22:04]
+O rendimento diário de 30 USDT é fixo ou é necessário realizar outras operações para o obter?
+
+A.D, [2026.12.12 22:07]
+Sim exatamente Todos os dias às 11 horas deves ir ao grupo 08 para obter o código e depois podes ativar o equipamento para gerar rendimentos Cada ativação do equipamento gera 30 USDT
+
+Mendonça, [2026.12.12 22:08]
+Sim
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/ecd6cfd7435736101abafb2d145dcae0598ffcfeed911c6ce94031665901f390.png)
+
+```text
+Ray, [2026.12.12 22:03]
+Olá a todos, sou o Ray e hoje consegui recrutar com sucesso o meu primeiro novo membro para se juntar a TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+
+Comissão de Recrutamento: 56 USDT 
+Recompensa do Gestor: 50 USDT
+Ganho desta vez: 106 USDT
+
+Agradeço a minha convidante Larissa, ao meu Gestor James Vick e à empresa TIMI.
+
+Ray, [2026.12.12 22:04]
+[ Foto ]
+
+miss, [2026.12.12 22:04]
+O rendimento diário de 30 USDT é fixo ou é necessário realizar outras operações para o obter?
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/3d604203c0b57d58ee620e758f9e81b887ac456edb79e7b168af8e78232a508d.png)
+
+```text
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.12 22:03]
+A imagem mostra que o equipamento disponibilizado para esta experiência é o T4 com uma duração de 3 dias
+
+Ray, [2026.12.12 22:03]
+Olá a todos, sou o Ray e hoje consegui recrutar com sucesso o meu primeiro novo membro para se juntar a TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+
+Comissão de Recrutamento: 56 USDT 
+Recompensa do Gestor: 50 USDT
+Ganho desta vez: 106 USDT
+
+Agradeço a minha convidante Larissa, ao meu Gestor James Vick e à empresa TIMI.
+
+Ray, [2026.12.12 22:04]
+[ Foto ]
+```
+
