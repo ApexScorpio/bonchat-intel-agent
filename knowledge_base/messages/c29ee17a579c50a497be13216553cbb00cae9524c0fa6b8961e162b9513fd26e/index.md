@@ -224,3 +224,97 @@ Fernando, [2026.12.12 22:44]
 [ Foto ]
 ```
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/c8679eb8a58bf49d96a66555c07b5283fdd2cd8ad10255b0f3f9235a12c5258b.png)
+
+```text
+Fernando, [2026.12.12 22:40]
+[ Foto ]
+
+Fernando, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/0c7fa4d65e21cf70ed48beaab7e8187a720401a64e21b43ef7a861d880e3d08b.png)
+
+```text
+Mário, [2026.12.12 22:37]
+Olá a todos, sou o Mário.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Fernando, [2026.12.12 22:40]
+[ Foto ]
+
+Fernando, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/19361e1b9abe6bb6b5055c84b05fe631fb9441ccdbb6423a5d8fa2923dd19319.png)
+
+```text
+Mário, [2026.12.12 22:37]
+Olá a todos, sou o Mário.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Fernando, [2026.12.12 22:40]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3eefce82433853d4c192d72305a694af35854c387ee5cc6c52213b7b027c6a6e.png)
+
+```text
+zuleica, [2026.12.12 22:24]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+
+Mário, [2026.12.12 22:37]
+Olá a todos, sou o Mário.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Fernando, [2026.12.12 22:40]
+[ Foto ]
+```
+
