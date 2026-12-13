@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "scan_key": "22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "target_date": "2026-12-12",
+  "scan_since": "2026-12-12",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-13T02:11:43.169427",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura interrompida",
+    "hashes": [],
+    "continuity_confirmed_pairs": 0,
+    "native_dates": [
+      "2026-12-12"
+    ]
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "3c679eb02ecb27cf3c1ef782bfb561bca16e3165d5f66b2efb0c81d771bd445c",
+      "file": "blocks/3c679eb02ecb27cf3c1ef782bfb561bca16e3165d5f66b2efb0c81d771bd445c.json",
+      "raw_sha256": "013180d41a4d24aeae0643898d10bc5d0bbbd65c785a9c86ffe74a8f378a3ae5",
+      "frame_hash": "71688c704b7f1c145b630279d4f540702f6231a1130dbc788ade0cb1f5c0d518"
+    },
+    {
+      "block_id": "9534ba5f83020abe884983513dd0636727505f9d8290f41c5e542da7e4154939",
+      "file": "blocks/9534ba5f83020abe884983513dd0636727505f9d8290f41c5e542da7e4154939.json",
+      "raw_sha256": "8766de99050dcb19041e95be6274648b7cdeef070b793ffee8e9ec4427d7622d",
+      "frame_hash": "1b698ace31f9ef2da89df048482f4d9f846f64581091d0b2aa9e81a91d435942"
+    },
+    {
+      "block_id": "cf217b2e79071000d802a679305daa2b6baa74b7b0e9e75e2ed933b41c9fe792",
+      "file": "blocks/cf217b2e79071000d802a679305daa2b6baa74b7b0e9e75e2ed933b41c9fe792.json",
+      "raw_sha256": "bcb924aabdc3ebebe9069b2a05f5493019c3b91d67abb8bd13422cf0760c56a9",
+      "frame_hash": "0c959ea0dc825f091c7a9aa5305699d4899ddb38e81f393d52ef7361b3e1b9d0"
+    },
+    {
+      "block_id": "aae5858966fdbcc3365f58ebbbada49475f80a1193948b7407a78be00dc4fd7c",
+      "file": "blocks/aae5858966fdbcc3365f58ebbbada49475f80a1193948b7407a78be00dc4fd7c.json",
+      "raw_sha256": "002ddbbd168f59d160e570108c3437b8d64b7b40dd69bd0ce457393821d890bd",
+      "frame_hash": "af964faeba8d4c029dd4d77d188a777f2915e00e3dbf4beaaffa55af017b134d"
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "71688c704b7f1c145b630279d4f540702f6231a1130dbc788ade0cb1f5c0d518",
+      "original_sha256": "c585ce190fec5397e02df207ed89a35164676e31f066325aca5f57436c746a9e",
+      "image": "knowledge_base/assets/originals/c585ce190fec5397e02df207ed89a35164676e31f066325aca5f57436c746a9e.png"
+    },
+    {
+      "frame_hash": "1b698ace31f9ef2da89df048482f4d9f846f64581091d0b2aa9e81a91d435942",
+      "original_sha256": "50581503e581ee88b3b9f712065daefc2a47fa9b5a278bef4afff382b0bb2746",
+      "image": "knowledge_base/assets/originals/50581503e581ee88b3b9f712065daefc2a47fa9b5a278bef4afff382b0bb2746.png"
+    },
+    {
+      "frame_hash": "0c959ea0dc825f091c7a9aa5305699d4899ddb38e81f393d52ef7361b3e1b9d0",
+      "original_sha256": "2863c6199ab2b847793326263ef95b928ab80b65f560cc792ff06f5d548ea99d",
+      "image": "knowledge_base/assets/originals/2863c6199ab2b847793326263ef95b928ab80b65f560cc792ff06f5d548ea99d.png"
+    },
+    {
+      "frame_hash": "af964faeba8d4c029dd4d77d188a777f2915e00e3dbf4beaaffa55af017b134d",
+      "original_sha256": "cb0d8eba7f9b54793d5d98d4d23e817b36acc75d7834df92ece51f8fde9d73b7",
+      "image": "knowledge_base/assets/originals/cb0d8eba7f9b54793d5d98d4d23e817b36acc75d7834df92ece51f8fde9d73b7.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "inherited_verified_prefix": {
+    "scan_key": "f30e35599dfddc1e015f66fab8da9f9a99da538954aa7e164e014056c0f2e827",
+    "frames": 3,
+    "resume_proof": {
+      "dy": 180,
+      "overlap_rows": 316,
+      "equal_fraction": 1.0,
+      "reference_from_y": 160,
+      "current_from_y": 430,
+      "native_text_verified": true,
+      "pixel_overlap_verified": true,
+      "frame_hash": "0c959ea0dc825f091c7a9aa5305699d4899ddb38e81f393d52ef7361b3e1b9d0"
+    }
+  }
+}
