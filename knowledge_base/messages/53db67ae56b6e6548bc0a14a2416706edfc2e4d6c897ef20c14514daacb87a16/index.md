@@ -8608,3 +8608,72 @@ Ferreira, [2026.12.12 20:04]
 Boa noite
 ```
 
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/ce59f633e5cb559952123a60017946980024c78988130b89a6e17bf9e3d76efc.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+```
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/15c986b1c8a048dfe4ccc9a3919cf5a220fa833ca77d62644af69f0323b45cfc.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+```
+
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/e98f5bd9616ab3710ac6700cb5b393c770f63277e3e634a33f805bcbff0dbffe.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+```
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/73ca894ff07d3d0de58568b46a28ba011cf83e8e1c231d9c8655971cae7036ea.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+```
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/6be319835ed569edbe76805cdc95e2c6ede8ba224ba976c772b29e9471c205cb.png)
+
+```text
+Santos, [2026.12.12 20:03]
+boa noite
+
+SiriusBar, [2026.12.12 20:03]
+Investimento concluído
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+```
+
