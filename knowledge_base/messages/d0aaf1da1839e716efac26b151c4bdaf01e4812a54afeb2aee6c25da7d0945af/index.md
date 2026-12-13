@@ -316,3 +316,83 @@ Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje
 Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/a49100b160f8a2d992cc51028d2694fba3251e90bedbda80b0bf13a2140ab4e7.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+
+Theodore, [2026.12.12 12:48]
+Contagem decrescente final! A atividade de experiência T4 de três dias por 100 dólares está quase a terminar — a oportunidade entra na fase final! Peço a todos que aproveitem o tempo que resta, conheçam atempadamente as regras da atividade e façam os vossos preparativos, para não perderem esta oportunidade de experiência!
+
+Santiago, [2026.12.12 12:56]
+Olá a todos,   para quem não me conhece eu sou o  Agente Santiago e venho hoje aqui explicar -vos como se podem habilitar a ganhar um número para o grande sorteio de agentes Elite da Timi.  Esse sorteio se realiza todos os dias 1, 11 e 21 de cada mês no grupo de Agentes de Elite, sempre após a reunião com o nosso estimado e ilustre Diretor Jonathan. Agora como podemos ganhar esses números que são sorteados. Passo a explicar as 3 formas possíveis:                         
+ 1ª -Ajudar os membros da equipa a serem promovidos a agentes: recebes 1 número da sorte para o sorteio. 
+2ª -A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+3ª - Seres promovido a um nível de agente superior : recebes 1 número para o sorteio. 
+Exemplo: ao seres promovido a agente junior,recebes 1 número para o sorteio : ao seres promovido a agente de nível 1  recebes um número para o sorteio.
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/fb4c6f19e100b50c60199334a023aa5bbbd650273d154a842f1a43b2c6483588.png)
+
+```text
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+A noite passada recebi 765€ de uma retirada que fiz da TIMI.
+
+Desde abril, todas as minhas retiradas têm sido realizadas sem qualquer problema, o que reforça a minha confiança e vontade de continuar a crescer neste projeto.
+
+Vou continuar a apoiar a minha equipa, ajudando cada elemento a evoluir e a aproveitar as oportunidades disponíveis. Vou também utilizar parte destes fundos para aproveitar a campanha de experiência T4 de 100 USDC.
+
+Na TIMI, acredito no verdadeiro espírito do ganha-ganha: quando ajudo a minha equipa a crescer, todos beneficiamos.
+
+O meu crescimento não se faz sozinho. Crescemos juntos!
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/e962ff0f341c1dcfb8c28f24841b9ad706ed82604fdd6207eade89342eb5f284.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/793dca245544505bc54b61924cf12b561fa6c06c29daaa89cbd664aeb2456d86.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+
+JE Castanheira, [2026.12.12 12:47]
+[ Foto ]
+```
+
