@@ -258,3 +258,93 @@ TIMI, [2026.12.12 23:04]
 [ Vídeo ]
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/8d1fdf6b4f67b576926128ec5a1afdaf19fda0a7e4d9eac3de9be487d2215caa.png)
+
+```text
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:03]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Na reunião, o Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a sua vida.
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+🎉 🎉 🎉 Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à TIMI?
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/71f897dccb29566ff0213ba09a5b38009fb8804eaddb69ff7d9abe2d88def165.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:03]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Na reunião, o Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a sua vida.
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/093d4bb3d1f2c4ec08ddfb55d863d2f5ce58a86e4a761437608d056cc967c0cd.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+
+TIMI, [2026.12.12 23:02]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:03]
+🎉🎉🎉O parceiro Wando, da equipa do gestor Alexey, organizou uma reunião de equipa. Na reunião, o Wando partilhou com todos que o objetivo de se juntar à TIMI é ganhar dinheiro para melhorar a sua vida.
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/30c20095a88ee46803823a82ee1f2a438ea4d2418e7ffae54eab535a3631272a.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+
+TIMI, [2026.12.12 23:02]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/65531661001559f15e46cf2c9f58b6002aff6305dd227d28d5186a381b6b488c.png)
+
+```text
+TIMI, [2026.12.12 23:02]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+🎉🎉🎉Que tipo de garantias te pode trazer juntar-te à TIMI?
+
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+```
+
