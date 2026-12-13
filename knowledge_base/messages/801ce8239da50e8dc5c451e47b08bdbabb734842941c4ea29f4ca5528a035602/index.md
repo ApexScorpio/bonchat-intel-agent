@@ -681,3 +681,200 @@ Nuno Ferreira TIMI, [2026.12.12 10:32]
 [ Foto ]
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/d0bc67621756c12ef55796bdc35ead78d59f2bcccd9271bf34b69708d34c8fd3.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/5e116fb6bad074e7ed87b7d307b22fb03484a183f9ba1e625ec44454bab2428a.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/87894e4115d6378f00e6270918d2d79a18ae2d05fc68e38137f16e42a64ad1f4.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+mas um levantamento com sucesso
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/00c745542460ec7e49a0646f597cd50d23dd8aaeafeb69e4f7a6313865ca434d.png)
+
+```text
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+mas um levantamento com sucesso
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c53247e6af733b2a7b506b840b41e509cf5300e0e87b817b116d5b3d6a99f535.png)
+
+```text
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+mas um levantamento com sucesso
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/c4deeda9df5199cb6e8674199185ee3847936241bdcd3776405ade1468b16eba.png)
+
+```text
+Theodore, [2026.12.12 00:04]
+[ Foto ]
+
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+mas um levantamento com sucesso
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/c0848d695a5bc1347600b3502c7133caea7e1b1258e72601763714fc2f9cea64.png)
+
+```text
+Theodore, [2026.12.12 00:04]
+[ Foto ]
+
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/40990463237bd146db76837e6a3c66e2d61018a88245e583a9fff2fd27a1c11e.png)
+
+```text
+Theodore, [2026.12.12 00:04]
+[ Foto ]
+
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+```
+
