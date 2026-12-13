@@ -101,3 +101,81 @@ Bruno, [2026.12.12 21:42]
 [ Foto ]
 ```
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/f196ad94108d09b76def767d9bab228efe1c2bd105384b964a60f3c8afaeb289.png)
+
+```text
+Theodore, [2026.12.12 21:27]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:27]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:27]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:27]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:27]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:27]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:27]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/111d25c630d0aee0d7aeda8daaa7538b516b06ed600a4331e60ddef7c0c7d6bd.png)
+
+```text
+Rodrigo Carvalho, [2026.12.12 20:29]
+[ Foto ]
+
+Theodore, [2026.12.12 21:27]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:27]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:27]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:27]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:27]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/ef0bf48e03be0a4806609a3f318826d4b98b01a14c6b57b35d1ea61d0965b3e4.png)
+
+```text
+Morais.H, [2026.12.12 15:41]
+Mais um levantamento recebido com sucesso 🎉💰
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Filipa pires, [2026.12.12 19:56]
+boa noite a todos
+
+Rodrigo Carvalho, [2026.12.12 20:29]
+[ Foto ]
+
+Theodore, [2026.12.12 21:27]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:27]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:27]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+```
+

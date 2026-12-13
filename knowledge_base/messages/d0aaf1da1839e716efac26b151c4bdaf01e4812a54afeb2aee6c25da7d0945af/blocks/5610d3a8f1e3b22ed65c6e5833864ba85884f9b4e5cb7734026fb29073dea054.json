@@ -1,0 +1,116 @@
+{
+  "raw_text": "Morais.H, [2026.12.12 15:41]\r\nMais um levantamento recebido com sucesso 🎉💰\r\n\r\nTheodore, [2026.12.12 19:40]\r\nO período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.\r\n\r\nFilipa pires, [2026.12.12 19:56]\r\nboa noite a todos\r\n\r\nRodrigo Carvalho, [2026.12.12 20:29]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 21:27]\r\nParece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.\r\n\r\nTheodore, [2026.12.12 21:27]\r\nNa verdade, conheço bem a situação de cada parceiro da nossa equipa.\r\n\r\nTheodore, [2026.12.12 21:27]\r\nOutras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.",
+  "raw_sha256": "18e88dc06ecd0b22c24a26671bc879751d9cd12b82b3073d447f10613ccaa73d",
+  "native_headers": [
+    {
+      "author": "Morais.H",
+      "date": "2026-12-12",
+      "time": "15:41",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "19:40",
+      "offset": 78
+    },
+    {
+      "author": "Filipa pires",
+      "date": "2026-12-12",
+      "time": "19:56",
+      "offset": 448
+    },
+    {
+      "author": "Rodrigo Carvalho",
+      "date": "2026-12-12",
+      "time": "20:29",
+      "offset": 503
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:27",
+      "offset": 553
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:27",
+      "offset": 731
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:27",
+      "offset": 833
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    215
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-13T04:20:38.533257",
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.149066100129858,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "stationary_native_text_with_image_motion_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "531918e43ce1d6a2f87c1c88076b8d921482746551883a468e2b8bcf23775ba7",
+    "after_sha256": "310dcafe762fc2d035a9a402164859f2a4caee91abf1d8687c33c0a57282f889",
+    "outside_sha256": "c3d7123da913d8d0450c196cc64c4108d8edb43d2fee2bb3682f86a8442486f2",
+    "after_outside_sha256": "c3d7123da913d8d0450c196cc64c4108d8edb43d2fee2bb3682f86a8442486f2",
+    "image_motion": {
+      "body_rect": [
+        85,
+        120,
+        650,
+        682
+      ],
+      "media_rect": [
+        65,
+        373,
+        215,
+        491
+      ],
+      "original_body_sha256": "531918e43ce1d6a2f87c1c88076b8d921482746551883a468e2b8bcf23775ba7",
+      "original_media_sha256": "cf961abc45aefcbc9768d7826cf674548234043b59d4e0201dcc75fdf5328df8",
+      "outside_sha256": "c3d7123da913d8d0450c196cc64c4108d8edb43d2fee2bb3682f86a8442486f2",
+      "samples": [
+        {
+          "body_sha256": "310dcafe762fc2d035a9a402164859f2a4caee91abf1d8687c33c0a57282f889",
+          "media_sha256": "d134d1c7de04ef47f6a3ca21f5c86c6e56c1ce0f8ac6aa802950c630f9d088bc",
+          "outside_sha256": "c3d7123da913d8d0450c196cc64c4108d8edb43d2fee2bb3682f86a8442486f2"
+        },
+        {
+          "body_sha256": "edc065d7424430dd7a2bdcb67d1e1b4f56720ecc6c14a1433b91af92c38fc086",
+          "media_sha256": "411fc8b1a26024ef6869ba6c1ccb3cba154a3c293421c25335a494ae38c88a3e",
+          "outside_sha256": "c3d7123da913d8d0450c196cc64c4108d8edb43d2fee2bb3682f86a8442486f2"
+        },
+        {
+          "body_sha256": "531918e43ce1d6a2f87c1c88076b8d921482746551883a468e2b8bcf23775ba7",
+          "media_sha256": "cf961abc45aefcbc9768d7826cf674548234043b59d4e0201dcc75fdf5328df8",
+          "outside_sha256": "c3d7123da913d8d0450c196cc64c4108d8edb43d2fee2bb3682f86a8442486f2"
+        }
+      ],
+      "observed_changed_pixels": 13647
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "d0aaf1da1839e716efac26b151c4bdaf01e4812a54afeb2aee6c25da7d0945af",
+  "frame_hash": "5d8bca678b7f57ce6fe57a4e611c7c694b05f321429e49c5061c290301ee5c62",
+  "block_id": "5610d3a8f1e3b22ed65c6e5833864ba85884f9b4e5cb7734026fb29073dea054",
+  "original_sha256": "ef0bf48e03be0a4806609a3f318826d4b98b01a14c6b57b35d1ea61d0965b3e4",
+  "context_image": "knowledge_base/assets/originals/ef0bf48e03be0a4806609a3f318826d4b98b01a14c6b57b35d1ea61d0965b3e4.png",
+  "context_image_kind": "conversation_screenshot"
+}
