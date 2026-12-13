@@ -3232,3 +3232,118 @@ lopes, [2026.12.12 15:36]
 [ Foto ]
 ```
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/1c59c3f637c39d1714d846def24c115f8ae54de864b09ed3612c0b1974f54c4b.png)
+
+```text
+TIMI Administrator, [2026.12.12 15:32]
+[ Foto ]
+
+TIMI Administrator, [2026.12.12 15:32]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+lopes, [2026.12.12 15:32]
+eu carreguei mas o dinheiro nao apareceu ?
+
+lopes, [2026.12.12 15:34]
+pode ver ai no video acima fiz tudo corretamente já seria o meu terceiro investimento na TIMI MALL  faço sempre o mesmo processo não sei porque o dinheiro não entrou eu queria para tentar comprar as sapatilhas
+
+lopes, [2026.12.12 15:35]
+alguem pode ajudar me a resolver isto
+```
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/8da6eaae5d59cf85ab0ffb428d9fbdff4cb975b20c0077907a8c9e4a26dcf674.png)
+
+```text
+TIMI Administrator, [2026.12.12 15:32]
+[ Foto ]
+
+TIMI Administrator, [2026.12.12 15:32]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/5eaa19d306ec58c19cd181f8d0f12a43276617b40f0e247d572b84f6d1e2f32d.png)
+
+```text
+lopes, [2026.12.12 15:29]
+fiz isso tudo que tu disses te vou fazer um video para tu veres
+
+Vailavai, [2026.12.12 15:31]
+Tem calma
+
+lopes, [2026.12.12 15:31]
+[ Arquivo : Screen_Recording_20261212_153046_OKX.mp4 ]
+
+TIMI Administrator, [2026.12.12 15:32]
+[ Foto ]
+```
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/a6c87fbd1c1bd6ef36789257842e3b43af90a4708d59f67479a689a1fb7f90f1.png)
+
+```text
+lopes, [2026.12.12 15:27]
+tas a ver depois copiei o codigo para a OKX nao comsigo entender pk os 500 usdc não entraram
+
+Vailavai, [2026.12.12 15:28]
+abriste a mall fizeste recarregar puseste a quantidade disseste polingdepois apareceute um cod de carteira depois copias te e abriste o okx e depois no okx fizeste o levantamento apareceute um lugar para colares o endereco e depois de colares fizeste ok e depois aparece os codigos de dares autorizacao .a seguir ves no mall e uns segundos esya na tua carteira. Tem calma
+
+lopes, [2026.12.12 15:29]
+fiz isso tudo que tu disses te vou fazer um video para tu veres
+
+Vailavai, [2026.12.12 15:31]
+Tem calma
+
+lopes, [2026.12.12 15:31]
+[ Arquivo : Screen_Recording_20261212_153046_OKX.mp4 ]
+
+TIMI Administrator, [2026.12.12 15:32]
+[ Foto ]
+```
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/83ddf14b0a55b20b880af2f2ee3fa1fcaacd4c799fb3249de50492e0f49bdda3.png)
+
+```text
+lopes, [2026.12.12 15:26]
+[ Foto ]
+
+lopes, [2026.12.12 15:27]
+tas a ver depois copiei o codigo para a OKX nao comsigo entender pk os 500 usdc não entraram
+
+Vailavai, [2026.12.12 15:28]
+abriste a mall fizeste recarregar puseste a quantidade disseste polingdepois apareceute um cod de carteira depois copias te e abriste o okx e depois no okx fizeste o levantamento apareceute um lugar para colares o endereco e depois de colares fizeste ok e depois aparece os codigos de dares autorizacao .a seguir ves no mall e uns segundos esya na tua carteira. Tem calma
+
+lopes, [2026.12.12 15:29]
+fiz isso tudo que tu disses te vou fazer um video para tu veres
+```
+
