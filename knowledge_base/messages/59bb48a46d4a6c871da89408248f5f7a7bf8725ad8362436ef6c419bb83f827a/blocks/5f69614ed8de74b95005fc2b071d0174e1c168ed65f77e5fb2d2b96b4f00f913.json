@@ -1,0 +1,73 @@
+{
+  "raw_text": "Neto, [2026.12.12 17:37]\r\n[ Foto ]\r\n\r\nNeto, [2026.12.12 17:37]\r\naguardando o horário\r\n\r\nluis, [2026.12.12 17:39]\r\n💪\r\n\r\nluis, [2026.12.12 17:40]\r\ntbm estou me organizando pra comprar tbm.\r\n\r\nOlga Dias, [2026.12.12 17:42]\r\nmais 1 novo parceiro\r\n\r\nAlzira, [2026.12.12 17:44]\r\n[ Foto ]",
+  "raw_sha256": "a0cf03bd23efcbd37b4ee3207ce36c2401d6e409240559ae7b930d51efa921ef",
+  "native_headers": [
+    {
+      "author": "Neto",
+      "date": "2026-12-12",
+      "time": "17:37",
+      "offset": 0
+    },
+    {
+      "author": "Neto",
+      "date": "2026-12-12",
+      "time": "17:37",
+      "offset": 38
+    },
+    {
+      "author": "luis",
+      "date": "2026-12-12",
+      "time": "17:39",
+      "offset": 88
+    },
+    {
+      "author": "luis",
+      "date": "2026-12-12",
+      "time": "17:40",
+      "offset": 119
+    },
+    {
+      "author": "Olga Dias",
+      "date": "2026-12-12",
+      "time": "17:42",
+      "offset": 190
+    },
+    {
+      "author": "Alzira",
+      "date": "2026-12-12",
+      "time": "17:44",
+      "offset": 245
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    597,
+    360
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:51:20.432194",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.437723899958655,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "c02888e74c2d0c40fce5d569677acb4eced777fbd1138a9179acbd70866eb5f6",
+    "after_sha256": "c02888e74c2d0c40fce5d569677acb4eced777fbd1138a9179acbd70866eb5f6"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "d834d1f1bd0fcd4a77fd877b1d579185b7922235743c2b1537084dce5fa8fa89",
+  "block_id": "5f69614ed8de74b95005fc2b071d0174e1c168ed65f77e5fb2d2b96b4f00f913",
+  "original_sha256": "27d530bbe48c541e7bb6fa48b63b6a8496ac583039e1a100198f8dee244e366f",
+  "context_image": "knowledge_base/assets/originals/27d530bbe48c541e7bb6fa48b63b6a8496ac583039e1a100198f8dee244e366f.png",
+  "context_image_kind": "conversation_screenshot"
+}

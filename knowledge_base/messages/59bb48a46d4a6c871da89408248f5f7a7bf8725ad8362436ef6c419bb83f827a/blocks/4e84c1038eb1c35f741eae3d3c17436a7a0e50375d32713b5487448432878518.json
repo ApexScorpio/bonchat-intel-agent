@@ -1,0 +1,67 @@
+{
+  "raw_text": "luis, [2026.12.12 17:39]\r\n💪\r\n\r\nluis, [2026.12.12 17:40]\r\ntbm estou me organizando pra comprar tbm.\r\n\r\nOlga Dias, [2026.12.12 17:42]\r\nmais 1 novo parceiro\r\n\r\nAlzira, [2026.12.12 17:44]\r\n[ Foto ]\r\n\r\nSamuel, [2026.12.12 17:46]\r\n[ Vídeo ]",
+  "raw_sha256": "3c5122c15d86824939c6eb12d2a96f1aca18bbd98f6fbaaab46ef1c6dd1fa173",
+  "native_headers": [
+    {
+      "author": "luis",
+      "date": "2026-12-12",
+      "time": "17:39",
+      "offset": 0
+    },
+    {
+      "author": "luis",
+      "date": "2026-12-12",
+      "time": "17:40",
+      "offset": 31
+    },
+    {
+      "author": "Olga Dias",
+      "date": "2026-12-12",
+      "time": "17:42",
+      "offset": 102
+    },
+    {
+      "author": "Alzira",
+      "date": "2026-12-12",
+      "time": "17:44",
+      "offset": 157
+    },
+    {
+      "author": "Samuel",
+      "date": "2026-12-12",
+      "time": "17:46",
+      "offset": 197
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    660,
+    225
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:51:08.256609",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.205766299972311,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "00c34c7343cddf9a94b8a76f28e586e106dd94dbde8dd5d16df5436803a68b33",
+    "after_sha256": "00c34c7343cddf9a94b8a76f28e586e106dd94dbde8dd5d16df5436803a68b33"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "0f73a4ba6323a9372a8257afb1a9152646bf37f95a2c909141a23cbbbcce028d",
+  "block_id": "4e84c1038eb1c35f741eae3d3c17436a7a0e50375d32713b5487448432878518",
+  "original_sha256": "21d3993729d20667bb6e51a39ad7af7f152d33638ab68e816f67e3fc8ed49ca3",
+  "context_image": "knowledge_base/assets/originals/21d3993729d20667bb6e51a39ad7af7f152d33638ab68e816f67e3fc8ed49ca3.png",
+  "context_image_kind": "conversation_screenshot"
+}

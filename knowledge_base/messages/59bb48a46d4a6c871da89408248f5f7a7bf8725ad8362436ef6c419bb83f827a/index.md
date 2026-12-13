@@ -2669,3 +2669,101 @@ Neca, [2026.12.12 17:52]
 sim
 ```
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/21d3993729d20667bb6e51a39ad7af7f152d33638ab68e816f67e3fc8ed49ca3.png)
+
+```text
+luis, [2026.12.12 17:39]
+💪
+
+luis, [2026.12.12 17:40]
+tbm estou me organizando pra comprar tbm.
+
+Olga Dias, [2026.12.12 17:42]
+mais 1 novo parceiro
+
+Alzira, [2026.12.12 17:44]
+[ Foto ]
+
+Samuel, [2026.12.12 17:46]
+[ Vídeo ]
+```
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/27d530bbe48c541e7bb6fa48b63b6a8496ac583039e1a100198f8dee244e366f.png)
+
+```text
+Neto, [2026.12.12 17:37]
+[ Foto ]
+
+Neto, [2026.12.12 17:37]
+aguardando o horário
+
+luis, [2026.12.12 17:39]
+💪
+
+luis, [2026.12.12 17:40]
+tbm estou me organizando pra comprar tbm.
+
+Olga Dias, [2026.12.12 17:42]
+mais 1 novo parceiro
+
+Alzira, [2026.12.12 17:44]
+[ Foto ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/5b7adff7f2f5e84eacc6d3d2a4d9c20d90cc48321d855414a15cd0232c32e023.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 17:35]
+[ Vídeo ]
+
+Neto, [2026.12.12 17:37]
+[ Foto ]
+
+Neto, [2026.12.12 17:37]
+aguardando o horário
+
+luis, [2026.12.12 17:39]
+💪
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/0bb6bc1f3b6df4c13cbc056080cc833c1f923f80ccaaf70f5b5f507a83d10244.png)
+
+```text
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+
+Cipriano, [2026.12.12 17:32]
+Ao meio-dia não estava preparado com antecedência, mas agora já está tudo pronto! É só esperar que abra à noite para comprar logo 
+desta vez consigo comprar de certeza💪
+
+TIMI Mall — Administrador, [2026.12.12 17:35]
+[ Vídeo ]
+
+Neto, [2026.12.12 17:37]
+[ Foto ]
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/b180833a14fa959c24f570f03bb10d5b8aa3b0d74e0d72d3a825e16d04dd5ddb.png)
+
+```text
+Cipriano, [2026.12.12 17:32]
+[ Foto ]
+
+Cipriano, [2026.12.12 17:32]
+Ao meio-dia não estava preparado com antecedência, mas agora já está tudo pronto! É só esperar que abra à noite para comprar logo 
+desta vez consigo comprar de certeza💪
+
+TIMI Mall — Administrador, [2026.12.12 17:35]
+[ Vídeo ]
+```
+
