@@ -7942,3 +7942,265 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7d815c486802aaaaa97ab6a25d2505a31916355796144f1f44a2e0550236227d.png)
 [Contexto 8](../../assets/originals/0c5847c149b5c3bf89c6237120e048768ef4b0a3d0a41dc017d4aad75418b4d4.png)
 
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/0435d1138fcf3b3e4f223bd8c3032fa50cef758ff2207cd6f90518f8f6f4493e.png)
+
+```text
+Daniel Moura, [2026.12.12 13:25]
+[ Foto ]
+
+Daniel Moura, [2026.12.12 13:25]
+A Timi realmente construí sonhos
+
+Carlos, [2026.12.12 13:26]
+Não precisas de te preocupar. Da próxima vez, basta lembrares-te de preparar tudo com antecedência. 😊
+
+Carlos, [2026.12.12 13:27]
+Estou a pensar convidar hoje novamente amigos para participarem na experiência de 3 dias com o dispositivo T4, porque depois de hoje já termina, por isso tenho de me apressar a organizar tudo.
+
+Farias, [2026.12.12 13:31]
+Bom dia! Eu faço parte da equipe do James Vick  e tenho uma equipe em Belém do Pará, que conta com mais 100 pessoas, eu fico muito feliz, por encontrar outros conterrâneos. Qual  é o seu gestor?
+
+Diana, [2026.12.12 13:31]
+É verdade, temos de nos apressar a convidar amigos para participarem na experiência de 3 dias com o dispositivo T4, porque não há muitas oportunidades como esta. Temos de aproveitar a oportunidade.
+
+Farias, [2026.12.12 13:33]
+Parabéns pela reunião, vamos levar a TIMI, para todo o estado do Pára!💪🏽💸🚀🙏🏾
+
+Sofia, [2026.12.12 13:35]
+[ Foto ]
+
+Sofia, [2026.12.12 13:36]
+Ajudei o amigo a comprar o dispositivo T4: como ele já tinha experimentado o dispositivo T4 durante 3 dias, bastou completar a diferença para poder comprar o dispositivo T4 e tornar-se parceiro TIMI.
+
+Sofia, [2026.12.12 13:37]
+[ Foto ]
+
+Sofia, [2026.12.12 13:38]
+Olá a todos, sou a Sofia. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+Obtido desta vez: 195 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+RosaneCordeiro, [2026.12.12 13:41]
+Bom dia
+
+Carlos, [2026.12.12 13:41]
+[ Vídeo ]
+
+Carlos, [2026.12.12 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:44]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:44]
+🔥 🔥 🔥 Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Marco, [2026.12.12 13:44]
+parabéns Aline 👏👏👏👏👏
+
+Vitorino, [2026.12.12 13:47]
+boa trde Alexey privado por favor
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3500a1d904f073140b1fc2c02ca9ea55da1208976b6e60600a077f9065106c96.png)
+[Contexto 2](../../assets/originals/6169b4967a7b1c8eea0eab8cf7dfeb007bdf9661f0b32c1059e0b6ad3b8bd007.png)
+[Contexto 3](../../assets/originals/a5961d0133fbb807b15c6e1fcf57fa850f27292e4eb1f4d41b0525b55998e374.png)
+[Contexto 4](../../assets/originals/b57863bd0000b1b9c42ceba1d3d781bfe5f06a66a586c689809bfb86dea787c6.png)
+[Contexto 5](../../assets/originals/f65d13ac441bacce55c20aa1f76386a46d3640ddbadca42bedcec5452bc9eabc.png)
+[Contexto 6](../../assets/originals/7a0b31d8c172b1862817fa7a9f6aeb1dc220336223e5385cb1602845cc6bce89.png)
+[Contexto 7](../../assets/originals/cd72dfa4c94047fa63cd214b694a75ee71d93a634fb58c28ed2872f13329fcf6.png)
+[Contexto 8](../../assets/originals/0435d1138fcf3b3e4f223bd8c3032fa50cef758ff2207cd6f90518f8f6f4493e.png)
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/27051d612a8c8e8b7f4213cb1afcdc6b4915ba97adad1ccf40e1c9119987d526.png)
+
+```text
+Godinho, [2026.12.12 13:13]
+[ Foto ]
+
+L.KNeves, [2026.12.12 13:14]
+obrigado
+
+zuleica, [2026.12.12 13:14]
+😳
+
+Catarina, [2026.12.12 13:14]
+[ Foto ]
+
+Lisa, [2026.12.12 13:15]
+Esgotado
+
+Vailavai, [2026.12.12 13:15]
+Sim e depois podes lhe dar o teu convit  timi mall para ele poder participar na compra do equipamento
+
+Daniel, [2026.12.12 13:15]
+0.02obrigadinho!
+
+Daniel, [2026.12.12 13:15]
+Timi
+
+Laura, [2026.12.12 13:16]
+0,48
+
+ARL &ALA&JP, [2026.12.12 13:16]
+[ Foto ]
+
+RenanSilva, [2026.12.12 13:16]
+.53
+
+ARL &ALA&JP, [2026.12.12 13:16]
+0.80 
+obrigado timi
+
+Ray, [2026.12.12 13:17]
+obrigado
+
+Ciso, [2026.12.12 13:22]
+Boa tarde
+
+Catarina, [2026.12.12 13:22]
+Olá a todos, sou a Catarina. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Almeida, [2026.12.12 13:23]
+0,43 
+obrigada
+
+Irene, [2026.12.12 13:24]
+Não consegui resgatar hoje, não fui a tempo
+
+Daniel Moura, [2026.12.12 13:25]
+[ Foto ]
+
+Daniel Moura, [2026.12.12 13:25]
+A Timi realmente construí sonhos
+
+Carlos, [2026.12.12 13:26]
+Não precisas de te preocupar. Da próxima vez, basta lembrares-te de preparar tudo com antecedência. 😊
+
+Carlos, [2026.12.12 13:27]
+Estou a pensar convidar hoje novamente amigos para participarem na experiência de 3 dias com o dispositivo T4, porque depois de hoje já termina, por isso tenho de me apressar a organizar tudo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0435d1138fcf3b3e4f223bd8c3032fa50cef758ff2207cd6f90518f8f6f4493e.png)
+[Contexto 2](../../assets/originals/3c9ee8971c1b698fc642b81663aa46333a54e7473f14c7dd3ec0ce71258736a3.png)
+[Contexto 3](../../assets/originals/a4bb13e111ac1c6e90932583743812a3dc566a276a564cd27b911bbf802466d9.png)
+[Contexto 4](../../assets/originals/5b70f1fdf14ecc925252f301629362e6f0d7c4b801f990960ac0f57da95b248b.png)
+[Contexto 5](../../assets/originals/aa37828173ab39f03c29bb62f7a82b2533a856f7c4dffdf2092975423d85c62b.png)
+[Contexto 6](../../assets/originals/51737fd05dd44c1958b43ca924a617da48883c317c150cf986668788f9a398ef.png)
+[Contexto 7](../../assets/originals/cb22021b478f439c5fe869ba283c66654641a69f8956a33ec957b121ec3ced91.png)
+[Contexto 8](../../assets/originals/27051d612a8c8e8b7f4213cb1afcdc6b4915ba97adad1ccf40e1c9119987d526.png)
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/7a3ba76fb3d612ee7156462afbef72a4d134218cb2c084c15baf4ec7735beb8e.png)
+
+```text
+Catarina, [2026.12.12 13:11]
+[ Foto ]
+
+figueira, [2026.12.12 13:11]
+esgotou rapido
+
+Daniela, [2026.12.12 13:11]
+Então com esta campanha só se ganha 10 USDT e não os 56?
+
+Braz, [2026.12.12 13:11]
+0.69 
+obrigada
+
+Dida, [2026.12.12 13:11]
+Esgotado
+
+Fábio Dias, [2026.12.12 13:12]
+0.01 🤦🏻🤦🏻
+
+Rosangela, [2026.12.12 13:12]
+0.96
+
+Albertino Costa, [2026.12.12 13:12]
+boa tarde
+
+Zuleica, [2026.12.12 13:12]
+o. 55
+
+Maria Esteves, [2026.12.12 13:12]
+Esgotado
+
+Marcelino, [2026.12.12 13:12]
+0.47 obrigado
+
+vanessa, [2026.12.12 13:12]
+já
+
+Zelinha, [2026.12.12 13:12]
+Esgotado
+
+Ale, [2026.12.12 13:12]
+Kkkkk muito rápido
+
+Vailavai, [2026.12.12 13:12]
+parabens ganhaste 10usdt
+
+Luziene Araújo, [2026.12.12 13:12]
+Bom dia
+
+Alicia, [2026.12.12 13:13]
+Obrigada
+
+Catarina, [2026.12.12 13:13]
+Ajudei o amigo que convidei para experimentar o dispositivo T4 a comprar o dispositivo T4, para ele se juntar ao TIMI, tornar-se parceiro oficial TIMI e gerar rendimentos no TIMI. Depois de o amigo completar a diferença de 1.110 USDT, poderá ter o dispositivo T4 e gerar rendimentos no TIMI.
+
+HCosta, [2026.12.12 13:13]
+Nem 2 minutos e já está esgotado
+
+Vailavai, [2026.12.12 13:13]
+Diz la numero da sorte 55
+
+Godinho, [2026.12.12 13:13]
+[ Foto ]
+
+L.KNeves, [2026.12.12 13:14]
+obrigado
+
+zuleica, [2026.12.12 13:14]
+😳
+
+Catarina, [2026.12.12 13:14]
+[ Foto ]
+
+Lisa, [2026.12.12 13:15]
+Esgotado
+
+Vailavai, [2026.12.12 13:15]
+Sim e depois podes lhe dar o teu convit  timi mall para ele poder participar na compra do equipamento
+
+Daniel, [2026.12.12 13:15]
+0.02obrigadinho!
+
+Daniel, [2026.12.12 13:15]
+Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27051d612a8c8e8b7f4213cb1afcdc6b4915ba97adad1ccf40e1c9119987d526.png)
+[Contexto 2](../../assets/originals/fe17f4b881c74e5f7464bdf9a1d494c1caa28074a79f367c5e7627e78b6c5514.png)
+[Contexto 3](../../assets/originals/9206180a891b4e2722fa63961c3692a0d63d5df06b6d96707efd471cb1470326.png)
+[Contexto 4](../../assets/originals/0d97825772890fa0aea67a87f92e91b18da2de23f4f35c65e8228fac4e593a8d.png)
+[Contexto 5](../../assets/originals/8ba6ded3808e9a062cd39c33ebe2c8e8b756b71e3fc5e176fc12eb41e7c76822.png)
+[Contexto 6](../../assets/originals/de80539cc23ef816b69824c0d50745f617482eba3fc288f4972932bd3a4254c6.png)
+[Contexto 7](../../assets/originals/27c635e730708c4c42ed9a73d1a3bfd74b2377966fba265d3741895349a65f33.png)
+[Contexto 8](../../assets/originals/7a3ba76fb3d612ee7156462afbef72a4d134218cb2c084c15baf4ec7735beb8e.png)
+
