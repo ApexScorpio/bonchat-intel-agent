@@ -233,3 +233,74 @@ Denis Cabral, [2026.12.12 23:46]
 [ Foto ]
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/2f065e37ce58ca04bafdb7a48e853d7e91cf964ff747d1e1124a1681a274529a.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Fernando Sá, [2026.12.12 23:47]
+bao noite
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/9ab542c68b25c2cc6f0f25daa12347ee8a90f904b959539a9f6ce787536da643.png)
+
+```text
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/830bf882baf75386108e88970f0196555bb867348342a0ac9034d073d0252f3b.png)
+
+```text
+Martfil, [2026.12.12 23:00]
+Theodore por favor
+
+Denis Cabral, [2026.12.12 23:42]
+assim como eu e vc, tem sim, muita gente
+que gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/1561a2e26ffe695bd6ecc857a9dc8b1ac60b881b2c4fb9cbf8304d5356101b41.png)
+
+```text
+Martfil, [2026.12.12 22:56]
+tenho só 4 minutos
+
+Tania Martins, [2026.12.12 22:56]
+procure o seu gestor Theodore
+
+Martfil, [2026.12.12 22:57]
+Ele não me responde 😭😭😭😭
+
+Martfil, [2026.12.12 22:58]
+só resta 2 minutos para mim 😭😭😭
+
+Martfil, [2026.12.12 23:00]
+Theodore por favor
+
+Denis Cabral, [2026.12.12 23:42]
+assim como eu e vc, tem sim, muita gente
+que gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+```
+
