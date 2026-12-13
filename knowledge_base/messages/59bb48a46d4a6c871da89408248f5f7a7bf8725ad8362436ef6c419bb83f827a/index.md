@@ -5705,3 +5705,111 @@ Estou a poucos dias e fui indicado por Paulo Bica e Helio Placido. Gestor Theodo
 Saúde física e financeira, é o caminho para o sucesso. Boas 🎉🎉  💶 💰
 ```
 
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/148d47630f6404aa1dcd6c3da1dc19e02fe4c217d9465e6abe0a9d03778efc75.png)
+
+```text
+Carlos, [2026.12.12 11:16]
+[ Foto ]
+
+Carlos, [2026.12.12 11:16]
+As contas TIMI MALL dos membros da equipa já estão prontas e os USDT também já foram carregados. Assim que der 12h00, começamos a comprar os produtos do TIMI MALL. ☺️☺️👏👏👏
+
+Gênero da Cruz, [2026.12.12 11:17]
+bom dia pessoal Timi
+
+TIMI Administrator, [2026.12.12 11:20]
+[ Vídeo ]
+```
+
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/d9c722f9ed2e4bfaeb6f0ea21f2b98b53647770dcb88b487a7559a78b0e632b4.png)
+
+```text
+Carlos, [2026.12.12 11:16]
+[ Foto ]
+
+Carlos, [2026.12.12 11:16]
+[ Foto ]
+```
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/d4ed01df5f671a09df38224adaea06c4b62f37cde84ed0ec413c48b0e1ab0840.png)
+
+```text
+Carla, [2026.12.12 11:16]
+Já compreendi. Estou em contacto com o assistente do gestor e vou agora preparar o depósito de fundos suficientes.
+
+Carlos, [2026.12.12 11:16]
+[ Foto ]
+
+Carlos, [2026.12.12 11:16]
+[ Foto ]
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/ac1133d1b260b2ef0dae15e63c77eeb7bae059e3ac3c186a16649ecbe0dded15.png)
+
+```text
+Carla, [2026.12.12 11:14]
+Bom dia. Como tenho 138 USD de saldo de bónus na carteira da TIMI Mall, só preciso de depositar mais 462 USDT para poder comprar as sapatilhas, certo?
+
+TIMI Mall — Administrador, [2026.12.12 11:15]
+Sim.
+
+TIMI Mall — Administrador, [2026.12.12 11:16]
+Se planeias comprar produtos com benefícios, agora já podes depositar fundos suficientes, para evitar perder o horário de compra.
+
+Carla, [2026.12.12 11:16]
+Já compreendi. Estou em contacto com o assistente do gestor e vou agora preparar o depósito de fundos suficientes.
+
+Carlos, [2026.12.12 11:16]
+[ Foto ]
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/b6d7c1624bd07259242052f8cfceb105361fdfdc7395a328d2bdc2b69902868e.png)
+
+```text
+Maria, [2026.12.12 11:12]
+[ Foto ]
+
+Idalina, [2026.12.12 11:12]
+O meu recomendante já me ajudou a preparar os fundos; espero que hoje consiga comprar os produtos com benefícios sem problemas.
+
+Carla, [2026.12.12 11:14]
+Bom dia. Como tenho 138 USD de saldo de bónus na carteira da TIMI Mall, só preciso de depositar mais 462 USDT para poder comprar as sapatilhas, certo?
+
+TIMI Mall — Administrador, [2026.12.12 11:15]
+Sim.
+
+TIMI Mall — Administrador, [2026.12.12 11:16]
+Se planeias comprar produtos com benefícios, agora já podes depositar fundos suficientes, para evitar perder o horário de compra.
+
+Carla, [2026.12.12 11:16]
+Já compreendi. Estou em contacto com o assistente do gestor e vou agora preparar o depósito de fundos suficientes.
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/e1fb6cb62c9c2679aede2e493f2888d30b346f00f0afe88b09c85006989306a9.png)
+
+```text
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+
+Maria, [2026.12.12 11:12]
+[ Foto ]
+
+Idalina, [2026.12.12 11:12]
+O meu recomendante já me ajudou a preparar os fundos; espero que hoje consiga comprar os produtos com benefícios sem problemas.
+
+Carla, [2026.12.12 11:14]
+Bom dia. Como tenho 138 USD de saldo de bónus na carteira da TIMI Mall, só preciso de depositar mais 462 USDT para poder comprar as sapatilhas, certo?
+```
+

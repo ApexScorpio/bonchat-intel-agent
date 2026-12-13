@@ -1,0 +1,67 @@
+{
+  "raw_text": "Carla, [2026.12.12 11:14]\r\nBom dia. Como tenho 138 USD de saldo de bónus na carteira da TIMI Mall, só preciso de depositar mais 462 USDT para poder comprar as sapatilhas, certo?\r\n\r\nTIMI Mall — Administrador, [2026.12.12 11:15]\r\nSim.\r\n\r\nTIMI Mall — Administrador, [2026.12.12 11:16]\r\nSe planeias comprar produtos com benefícios, agora já podes depositar fundos suficientes, para evitar perder o horário de compra.\r\n\r\nCarla, [2026.12.12 11:16]\r\nJá compreendi. Estou em contacto com o assistente do gestor e vou agora preparar o depósito de fundos suficientes.\r\n\r\nCarlos, [2026.12.12 11:16]\r\n[ Foto ]",
+  "raw_sha256": "2f2dea482e270e105aa9ae29e4f8f73f37d368550e3b69e7d858247281711572",
+  "native_headers": [
+    {
+      "author": "Carla",
+      "date": "2026-12-12",
+      "time": "11:14",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "11:15",
+      "offset": 181
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "11:16",
+      "offset": 236
+    },
+    {
+      "author": "Carla",
+      "date": "2026-12-12",
+      "time": "11:16",
+      "offset": 416
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "11:16",
+      "offset": 561
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    540,
+    254
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:26:05.346377",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.019383399980143,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "2f02b642a72e31fedf38763ac6755ddfe9b1d078cd5fa5fb871494369ced0484",
+    "after_sha256": "2f02b642a72e31fedf38763ac6755ddfe9b1d078cd5fa5fb871494369ced0484"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "a44df01b3e705647e77cc1e8eecfdb60c862c92df9c9918740c6782877232b3f",
+  "block_id": "8d2e15b99c0b9ef38560aac1cda12fbfff8c60a3636bdde2464a6c1b2f5c8434",
+  "original_sha256": "ac1133d1b260b2ef0dae15e63c77eeb7bae059e3ac3c186a16649ecbe0dded15",
+  "context_image": "knowledge_base/assets/originals/ac1133d1b260b2ef0dae15e63c77eeb7bae059e3ac3c186a16649ecbe0dded15.png",
+  "context_image_kind": "conversation_screenshot"
+}

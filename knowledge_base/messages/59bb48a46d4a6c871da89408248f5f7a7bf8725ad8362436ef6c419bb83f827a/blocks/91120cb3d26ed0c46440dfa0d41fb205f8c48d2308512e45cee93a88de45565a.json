@@ -1,0 +1,55 @@
+{
+  "raw_text": "Carla, [2026.12.12 11:16]\r\nJá compreendi. Estou em contacto com o assistente do gestor e vou agora preparar o depósito de fundos suficientes.\r\n\r\nCarlos, [2026.12.12 11:16]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 11:16]\r\n[ Foto ]",
+  "raw_sha256": "6040fcbc69dc19637ee0ea4a63007aed771a7d6a4f90961559082c7fa93d914e",
+  "native_headers": [
+    {
+      "author": "Carla",
+      "date": "2026-12-12",
+      "time": "11:16",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "11:16",
+      "offset": 145
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "11:16",
+      "offset": 185
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    714,
+    202
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:25:53.404711",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4992257999256253,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "45c9762889e89d4429d288e0a9a36ef0d9f9737a84b53336e1624afbf491ccdf",
+    "after_sha256": "45c9762889e89d4429d288e0a9a36ef0d9f9737a84b53336e1624afbf491ccdf"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "e6f0bb157e29bcd0314e0e10fb01da32821694e9d01f56c691fbed2e03013ddf",
+  "block_id": "91120cb3d26ed0c46440dfa0d41fb205f8c48d2308512e45cee93a88de45565a",
+  "original_sha256": "d4ed01df5f671a09df38224adaea06c4b62f37cde84ed0ec413c48b0e1ab0840",
+  "context_image": "knowledge_base/assets/originals/d4ed01df5f671a09df38224adaea06c4b62f37cde84ed0ec413c48b0e1ab0840.png",
+  "context_image_kind": "conversation_screenshot"
+}
