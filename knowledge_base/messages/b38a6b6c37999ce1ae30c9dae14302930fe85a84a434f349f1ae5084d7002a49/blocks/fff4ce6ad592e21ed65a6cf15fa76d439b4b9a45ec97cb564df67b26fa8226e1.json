@@ -1,0 +1,55 @@
+{
+  "raw_text": "Theodore, [2026.12.13 00:05]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.13 00:05]\r\n📢 TIMI MALL | Aviso de compras por tempo limitado\r\nAtenção, parceiros!\r\n\r\nEsta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):\r\nDe 11 a 15 de dezembro\r\n☀️ Ao meio-dia: 12h00—13h00\r\n🌙 À noite: 20h00—21h00\r\n\r\nCada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!\r\n\r\nO primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.\r\n\r\nPor favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!\r\n\r\nTheodore, [2026.12.13 00:06]\r\nEsta é a minha assistente Millie, se tiveres alguma dúvida sobre a TIMI MALL ou precisares de alguma ajuda, podes contactá-la. Este é o cartão pessoal dela no Bonchat",
+  "raw_sha256": "eaadf2d43c09b02e7990c0cee3261f8ff13cc5128154bf7427d38462815a7b99",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-13",
+      "time": "00:05",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-13",
+      "time": "00:05",
+      "offset": 42
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-13",
+      "time": "00:06",
+      "offset": 610
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    702,
+    223
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T02:50:42.550705",
+  "selected_messages": 4,
+  "header_count_matches_selection": false,
+  "elapsed_seconds": 7.788455199915916,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "89a98bdc3df37996ea67e4ba882598d9fabc09a345291beb59f40445431a2dd1",
+    "after_sha256": "89a98bdc3df37996ea67e4ba882598d9fabc09a345291beb59f40445431a2dd1"
+  },
+  "copy_attempts": 1,
+  "scan_key": "b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49",
+  "frame_hash": "2a0faccb433ec659f7427897b48927d0ed7cce31585d11fa87884e10274b6881",
+  "block_id": "fff4ce6ad592e21ed65a6cf15fa76d439b4b9a45ec97cb564df67b26fa8226e1",
+  "original_sha256": "bbe02e915f42ab5a637a7fce56f28377daa41d4d2b16130c20480b2fc5209eb1",
+  "context_image": "knowledge_base/assets/originals/bbe02e915f42ab5a637a7fce56f28377daa41d4d2b16130c20480b2fc5209eb1.png",
+  "context_image_kind": "conversation_screenshot"
+}
