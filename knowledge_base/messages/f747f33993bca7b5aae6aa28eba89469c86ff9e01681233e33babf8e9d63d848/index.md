@@ -9865,3 +9865,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/abd99ecde81f1814e5c7afc5d6eef8d28deef77e215f56be206ae413fd5b81f0.png)
 [Contexto 8](../../assets/originals/ca46e631fed786140d712a2c20aa5d1a6736c53ba8207b6badc277be79b5383e.png)
 
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/6566c3bf874f50b276715591552e8c1d65300551c03dfce07143c4c4207d46dd.png)
+
+```text
+TIMI, [2026.12.12 11:37]
+[ Foto ]
+
+TIMI, [2026.12.12 11:37]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+Maria, [2026.12.12 11:38]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 11:41]
+bom dia a todos.
+ontem teve a primeira reunião da TIMI em Belém do Pará. 
+parabéns para o Wellington e Rafael Reis os líderes da TIMI aqui em Belém do Pará pela reunião e pela coordenação. Obrigado por me adicionar a seleta equipe TIMI.
+JUNTOS SOMOS MAIS FORTES
+
+ARL &ALA&JP, [2026.12.12 11:41]
+[ Vídeo ]
+
+ARL &ALA&JP, [2026.12.12 11:41]
+[ Vídeo ]
+
+Luís, [2026.12.12 11:45]
+[ Vídeo ]
+
+Luís, [2026.12.12 11:45]
+mais um levantamento recebido. obrigado Timi
+
+ramonsampaio, [2026.12.12 11:46]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.12 11:47]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.12 11:47]
+bom dia a todos.
+ontem teve a primeira reunião da TIMI em Belém do Pará. 
+parabéns para o Wellington e Rafael Reis os líderes da TIMI aqui em Belém do Pará pela reunião e pela coordenação. Obrigado por me adicionar a seleta equipe TIMI.
+JUNTOS SOMOS MAIS FORTES
+
+Sofia, [2026.12.12 11:48]
+[ Foto ]
+
+MJSilva, [2026.12.12 11:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca46e631fed786140d712a2c20aa5d1a6736c53ba8207b6badc277be79b5383e.png)
+[Contexto 2](../../assets/originals/9aaf7d607700769aee687889c517221f37a55c4f27f06a3ec729ed073cc17d65.png)
+[Contexto 3](../../assets/originals/da38448078b45434903fc7248887f72c005dcee55ef98cd031cd014af21fc8ef.png)
+[Contexto 4](../../assets/originals/a33e37be1961f1d506c1a6c3ca4088f6e3e880cd3035b53b6c4029326ac80c94.png)
+[Contexto 5](../../assets/originals/a5062e66ef0fdd75d0ca40200fc60de07683107ed47a4f99d4cfb1bfd1ff4384.png)
+[Contexto 6](../../assets/originals/1e71b141aa44970a6495a4c3369e3c24e7be5d47955b086516fa179449c08b6f.png)
+[Contexto 7](../../assets/originals/fc5392e94cdda86b37e01700d68701b69492d7462d5c80128dfe05fd7cc98661.png)
+[Contexto 8](../../assets/originals/6566c3bf874f50b276715591552e8c1d65300551c03dfce07143c4c4207d46dd.png)
+
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/5aba3b395a953d76cb5c18413a6085ae0396859039aee427f3a8509b8fe76e1f.png)
+
+```text
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+📌📌📌Por favor, todos os parceiros verifiquem as vossas contas e confirmem se receberam os fundos ontem à noite. Se já chegaram, partilhem uma captura de ecrã no grupo, para que mais parceiros possam testemunhar em conjunto a chegada real dos fundos. Agradecemos a colaboração de todos!
+
+Ailine, [2026.12.12 11:35]
+qual o condigo de hoje
+
+Junior, [2026.12.12 11:36]
+sábado e domingo e feriado nao tem condigo de acesso
+
+Carlos, [2026.12.12 11:36]
+[ Foto ]
+
+Carlos, [2026.12.12 11:36]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI, [2026.12.12 11:37]
+[ Foto ]
+
+TIMI, [2026.12.12 11:37]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+Maria, [2026.12.12 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6566c3bf874f50b276715591552e8c1d65300551c03dfce07143c4c4207d46dd.png)
+[Contexto 2](../../assets/originals/07c6ef6ddf341251eb7cb4930f2842a05ca8927e635671b5b02c048093f11302.png)
+[Contexto 3](../../assets/originals/0c83f78702027d3824a446dec7c18aca13028d34316242231475257f386bbaef.png)
+[Contexto 4](../../assets/originals/aa20c538b8e0822f411853ce213b310076a6e40893f61fc0e4ed2fe494c6e4c5.png)
+[Contexto 5](../../assets/originals/68d556bafb5e82b242238b64f7fefade1cccc4382a505d70d77663dc8c0b4c1f.png)
+[Contexto 6](../../assets/originals/ca17f5a8b3fb12d906c0af22fcefb5fd8c1733d3583fa11c0e2a57e36049eab0.png)
+[Contexto 7](../../assets/originals/038eb58ff5118edae9042a7fc6de6c1461a755769c59e73bf767440b5c8949f1.png)
+[Contexto 8](../../assets/originals/5aba3b395a953d76cb5c18413a6085ae0396859039aee427f3a8509b8fe76e1f.png)
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/05b9e44ef8d30a45ea82e850a23bfff10a770576d8bf8c34c7f6cec85cc2a700.png)
+
+```text
+TIMI, [2026.12.12 11:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:30]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+Andrade, [2026.12.12 11:30]
+Muito obrigado pela informação. Seria possível enviar-me o folheto que apresentou?
+
+Carlos, [2026.12.12 11:31]
+[ Foto ]
+
+Carlos, [2026.12.12 11:32]
+Convidei um colega para experimentar o dispositivo T4 durante 3 dias. No fim, ele pediu-me para o ajudar a comprar o dispositivo T5, mas não tinha USDT suficiente. Emprestei-lhe 1.000 USDT para comprar o dispositivo T5 e, por isso, também recebi 405 USDT de recompensa pela comissão de convite.
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+
+TIMI, [2026.12.12 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5aba3b395a953d76cb5c18413a6085ae0396859039aee427f3a8509b8fe76e1f.png)
+[Contexto 2](../../assets/originals/1933ad7189613b4bd2d49f74c21f9a17b0d1629aed8eb688865f41abd617f0da.png)
+[Contexto 3](../../assets/originals/e7ab18263f5a672e5e37aeb6a21aff279853de038865968622fe4208ec48e77b.png)
+[Contexto 4](../../assets/originals/f4146e6b0873353a8d28e24e79af038077ba069b21b2e59c521b4bf7aa3ef6df.png)
+[Contexto 5](../../assets/originals/3ec77afa812ac32535c77275a9396cfe8b39b6a53b65c2c364e648ed9e2cc6bd.png)
+[Contexto 6](../../assets/originals/0ae60dcd143b43a958dd2f25800c889795d287e1a6b239c06794e5c86ed45191.png)
+[Contexto 7](../../assets/originals/a5f83d91debf5466b72d789f8529d5d9b31792456a82594a50c866d302e14a65.png)
+[Contexto 8](../../assets/originals/05b9e44ef8d30a45ea82e850a23bfff10a770576d8bf8c34c7f6cec85cc2a700.png)
+
