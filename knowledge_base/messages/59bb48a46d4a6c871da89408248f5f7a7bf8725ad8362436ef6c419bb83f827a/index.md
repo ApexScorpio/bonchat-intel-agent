@@ -1607,3 +1607,33 @@ Francisco, [2026.12.12 20:05]
 [ Foto ]
 ```
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/bb10758db84ebe6b0cc674a62e0890176593ebe886ed73a7168b1290642d93cf.png)
+
+```text
+Vasyl, [2026.12.12 20:04]
+[ Foto ]
+
+María, [2026.12.12 20:04]
+[ Foto ]
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/1f8de10634276a29dc297d8e52f851725f627c7b4ce142f3746ab685014a5af1.png)
+
+```text
+monica abreu, [2026.12.12 20:03]
+[ Foto ]
+
+monica abreu, [2026.12.12 20:04]
+Preciso de ajuda porque diz que a senha da compra não é correta
+
+Vasyl, [2026.12.12 20:04]
+[ Foto ]
+
+María, [2026.12.12 20:04]
+[ Foto ]
+```
+

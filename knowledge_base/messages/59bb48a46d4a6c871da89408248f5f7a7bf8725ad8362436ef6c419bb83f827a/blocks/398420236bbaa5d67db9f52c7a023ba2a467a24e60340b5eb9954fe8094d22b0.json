@@ -1,0 +1,61 @@
+{
+  "raw_text": "monica abreu, [2026.12.12 20:03]\r\n[ Foto ]\r\n\r\nmonica abreu, [2026.12.12 20:04]\r\nPreciso de ajuda porque diz que a senha da compra não é correta\r\n\r\nVasyl, [2026.12.12 20:04]\r\n[ Foto ]\r\n\r\nMaría, [2026.12.12 20:04]\r\n[ Foto ]",
+  "raw_sha256": "053ab2abad621db83eb9f4855970256f4ca19c443e524f43527e1fbe98f70790",
+  "native_headers": [
+    {
+      "author": "monica abreu",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 0
+    },
+    {
+      "author": "monica abreu",
+      "date": "2026-12-12",
+      "time": "20:04",
+      "offset": 46
+    },
+    {
+      "author": "Vasyl",
+      "date": "2026-12-12",
+      "time": "20:04",
+      "offset": 147
+    },
+    {
+      "author": "María",
+      "date": "2026-12-12",
+      "time": "20:04",
+      "offset": 186
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    580,
+    265
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:28:29.590300",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.479159399867058,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "9bb6f6a4578044f54720d9be20abadcdb4673c07083bbb0156c1f540c7f2fb3a",
+    "after_sha256": "9bb6f6a4578044f54720d9be20abadcdb4673c07083bbb0156c1f540c7f2fb3a"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "6ee5c661527875f3fb2e67e9ff975f618a3fb02b5b42df325ac9fd54cff2532d",
+  "block_id": "398420236bbaa5d67db9f52c7a023ba2a467a24e60340b5eb9954fe8094d22b0",
+  "original_sha256": "1f8de10634276a29dc297d8e52f851725f627c7b4ce142f3746ab685014a5af1",
+  "context_image": "knowledge_base/assets/originals/1f8de10634276a29dc297d8e52f851725f627c7b4ce142f3746ab685014a5af1.png",
+  "context_image_kind": "conversation_screenshot"
+}

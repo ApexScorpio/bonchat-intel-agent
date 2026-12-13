@@ -1,10 +1,20 @@
 {
-  "at": "2026-12-13T05:59:59.368102",
+  "at": "2026-12-13T08:28:31.542825",
   "mode": "text_only",
-  "shift": "FECHO DIARIO (00:00)",
+  "shift": "RECUPERACAO DIA 12 - PERCURSO COMPLETO",
   "target_date": "2026-12-12",
   "collector_version": 6,
   "channels": {
+    "TIMI Mall": {
+      "complete": false,
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+      "frames": 89,
+      "native_blocks": 89,
+      "native_error_count": 0,
+      "native_text_complete": false
+    },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
       "read_complete": true,
@@ -95,17 +105,6 @@
       "archive": "knowledge_base/messages/9c54644b0af93cb76227d1e87721b55aabcffa450f0af96a3a80b491ca6aaaab/index.md",
       "remote_commit": "efe59b694e4ee6a5ac15ca468cfff43212af99f3"
     },
-    "TIMI Mall": {
-      "complete": false,
-      "reason": "erro RuntimeError",
-      "read_complete": false,
-      "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
-      "frames": 88,
-      "native_blocks": 88,
-      "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SELECTION_RESET_NOT_CONFIRMED"
-    },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
       "reason": "erro RuntimeError",
@@ -119,7 +118,7 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "leitura em curso",
+      "reason": "prazo diario atingido (2026-12-13T06:00:00); cobertura incompleta preservada",
       "read_complete": false,
       "scan_key": "b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49",
       "frames": 86,
@@ -161,11 +160,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 185,
-    "native_copy_seconds": 2278.277,
-    "reused_frames": 2,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 5.281,
+    "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4575.469
+    "elapsed_seconds": 221.343
   },
   "purpose": null,
   "scope_id": null,
@@ -1255,9 +1254,8 @@
     {
       "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
       "channel": "TIMI Mall",
-      "frames": 88,
+      "frames": 89,
       "captured_at": "2026-12-13T02:10:55.702009"
     }
-  ],
-  "latest_native_commit": "3acf57f96d114dbc980aaa092eea95fd89341802"
+  ]
 }
