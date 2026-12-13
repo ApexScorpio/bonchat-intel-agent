@@ -9158,3 +9158,123 @@ Rosa, [2026.12.12 19:13]
 [ Foto ]
 ```
 
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/dd890dee8357576b87e2a3d0269af3f641ebd423e2f0bf1abed654233baabfbe.png)
+
+```text
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+Constança, [2026.12.12 19:12]
+[ Foto ]
+```
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/15f5c08e30f40a4831b19b9a32c4da6180fba4397adb962c5cbf710d242a74c3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 18:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+
+Constança, [2026.12.12 19:12]
+[ Foto ]
+```
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/679c65deb9437f06b68bf3f9dac21c1a34aff2d4534d6ff5bcb098563961f6da.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+TIMI Mall — Administrador, [2026.12.12 18:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+
+Rosa, [2026.12.12 19:10]
+O meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.
+```
+
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/a8bbb105b26ec4f97f11b96a4e4dc3b92b8901111b92b75e789bc6ab8dab259c.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+TIMI Mall — Administrador, [2026.12.12 18:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Rosa, [2026.12.12 19:08]
+[ Vídeo ]
+```
+
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/496f30e13cf5d1ae67e729441cb5a82450bccc5dc1a55cef5784ec3e37e7d07c.png)
+
+```text
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 5 horas.
+
+TIMI Mall — Administrador, [2026.12.12 18:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+

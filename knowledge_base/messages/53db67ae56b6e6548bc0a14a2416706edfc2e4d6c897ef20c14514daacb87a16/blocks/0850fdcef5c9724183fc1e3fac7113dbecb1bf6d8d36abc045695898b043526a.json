@@ -1,0 +1,55 @@
+{
+  "raw_text": "Rosa, [2026.12.12 19:08]\r\n[ Vídeo ]\r\n\r\nRosa, [2026.12.12 19:10]\r\nO meu bom amigo, após concluir a experiência de 3 dias com o dispositivo T4, pediu-me para o ajudar a adiantar a compra do dispositivo T5, porque ainda não tinha recebido o salário. Eu ajudei-o a completar a diferença, comprei o dispositivo T5 sem problemas e fiz com que ele se tornasse oficialmente parceiro TIMI.\r\n\r\nConstança, [2026.12.12 19:12]\r\n[ Foto ]",
+  "raw_sha256": "6d953e70787aa6aa027f68e29916992744ac9a16c18910b85064dd8b701ec35c",
+  "native_headers": [
+    {
+      "author": "Rosa",
+      "date": "2026-12-12",
+      "time": "19:08",
+      "offset": 0
+    },
+    {
+      "author": "Rosa",
+      "date": "2026-12-12",
+      "time": "19:10",
+      "offset": 39
+    },
+    {
+      "author": "Constança",
+      "date": "2026-12-12",
+      "time": "19:12",
+      "offset": 384
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    715,
+    204
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:25:32.536935",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.435899599920958,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "612eeab54a99e3c6d0b9e6f7ead8b8cb6dc3cf47f60c7449f0ca8183899ba39c",
+    "after_sha256": "612eeab54a99e3c6d0b9e6f7ead8b8cb6dc3cf47f60c7449f0ca8183899ba39c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "5dd7dd820fe02329440c816a9554b0e1b2fdec344a87ce418f601b278cc8d102",
+  "block_id": "0850fdcef5c9724183fc1e3fac7113dbecb1bf6d8d36abc045695898b043526a",
+  "original_sha256": "dd890dee8357576b87e2a3d0269af3f641ebd423e2f0bf1abed654233baabfbe",
+  "context_image": "knowledge_base/assets/originals/dd890dee8357576b87e2a3d0269af3f641ebd423e2f0bf1abed654233baabfbe.png",
+  "context_image_kind": "conversation_screenshot"
+}
