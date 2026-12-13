@@ -1,0 +1,55 @@
+{
+  "raw_text": "Ludovino, [2026.12.12 12:10]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 12:11]\r\nConsegui comprar produtos do TIMI MALL 3 vezes sem problemas. Estou muito feliz. 😊😊😊😊\r\n\r\nMatias, [2026.12.12 12:13]\r\n[ Foto ]",
+  "raw_sha256": "2fa4495951e702725e6fc8d4fa7d9062105b36b98318eccf505d4b4d9886c1fc",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:10",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "12:11",
+      "offset": 42
+    },
+    {
+      "author": "Matias",
+      "date": "2026-12-12",
+      "time": "12:13",
+      "offset": 159
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    672,
+    577
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:15:15.433343",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.5691241999156773,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "af2702216935ee34714a001008757a6468f81eb641923d20a7408e5db6a43487",
+    "after_sha256": "af2702216935ee34714a001008757a6468f81eb641923d20a7408e5db6a43487"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "8f331e4803b80ff01903dcac14d4964b865fb2e301dda7f8fb83c3aae38db1f9",
+  "block_id": "e52b0bac7400ce2fe8afb53c9e373cf7726e54f4c7ecc3f470b220ebfaafa41e",
+  "original_sha256": "c8d2cbbae46a4527363be80b2fd4ad8f051cfd3ea81352aa6d15e0f280538139",
+  "context_image": "knowledge_base/assets/originals/c8d2cbbae46a4527363be80b2fd4ad8f051cfd3ea81352aa6d15e0f280538139.png",
+  "context_image_kind": "conversation_screenshot"
+}
