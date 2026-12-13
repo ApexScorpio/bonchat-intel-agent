@@ -3930,3 +3930,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/536f487c5300028d242296bc04167ee892a5d5e21e8f2d4d30638ea8d671e125.png)
 [Contexto 8](../../assets/originals/ad32e8bc7eb7e07931013f8ac84e77f5dfa7f8d58d5c1fbb7c8c841cbc5b4e8d.png)
 
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/1332158945ab3f15da119ab0fae7af26c64341f51974df1820275333a65ced1b.png)
+
+```text
+TIMI--NO.08, [2026.12.12 18:17]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 18:17]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 18:18]
+[ Foto ]
+
+Flor, [2026.12.12 18:18]
+Depois desta conversa fiquei com os objetivos mais claros A minha equipa já tem 4 membros e falta apenas mais um para atingir os 5 exigidos para o nível 1 Vou confirmar os requisitos e ajudar todos a conhecer melhor as regras para alcançar a promoção e continuar a crescer em equipa
+
+Daniel, [2026.12.12 18:23]
+[ Foto ]
+
+Daniel, [2026.12.12 18:23]
+Está tudo pronto. As compras de produtos no TIMI MALL começam às 20h00.
+
+Dolores, [2026.12.12 18:23]
+Se houver alguma coisa que não compreendas podes perguntar Estamos todos aqui para te ajudar
+
+Rosi Soares, [2026.12.12 18:23]
+obrigada
+
+TIMI--NO.08, [2026.12.12 18:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 18:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad32e8bc7eb7e07931013f8ac84e77f5dfa7f8d58d5c1fbb7c8c841cbc5b4e8d.png)
+[Contexto 2](../../assets/originals/d83348466f576cfe3eb3babb770e8388e2840e64a94c7af63e57c78b8bc7dd56.png)
+[Contexto 3](../../assets/originals/d58fbd337648f3aa1d071396b08402aae965b090b11fa49b0098c3fb90ab2a49.png)
+[Contexto 4](../../assets/originals/070126a5899e87b5cba121779fa61d404b6532056ec3bcb7f997153e818efe32.png)
+[Contexto 5](../../assets/originals/9e2d613076434fc9fe222ba00096f6b0b10b445a5d286b130355129e5d2c8371.png)
+[Contexto 6](../../assets/originals/0bf410572c5322f88a452b830b7b41f8e3ab516d3cf63ade67dd07400d3f7f35.png)
+[Contexto 7](../../assets/originals/f7dfed68f34e3c894f4d9cbd3221bc11494284a58049f2e3eabe6fa174cfc2cf.png)
+[Contexto 8](../../assets/originals/1332158945ab3f15da119ab0fae7af26c64341f51974df1820275333a65ced1b.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/92f00acf99d00d5d14cabdce51584ba64d9a22f2f05df08ad4eb17bfef782dbc.png)
+
+```text
+TIMI, [2026.12.12 18:02]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 6 horas.
+
+Dolores, [2026.12.12 18:06]
+Sim essa é também uma das principais diferenças entre um agente e um parceiro comum Os agentes têm mais responsabilidades na gestão da equipa e na formação dos membros
+
+Gusttavo, [2026.12.12 18:08]
+Boa tarde
+
+Matilde, [2026.12.12 18:08]
+[ Vídeo ]
+
+Flor, [2026.12.12 18:09]
+Então neste momento devo primeiro ajudar os 4 membros atuais a compreender as regras e ao mesmo tempo procurar novos membros adequados em vez de me concentrar apenas em aumentar o número de pessoas na equipa?
+
+Francisco, [2026.12.12 18:09]
+[ Foto ]
+
+Francisco, [2026.12.12 18:09]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Matilde, [2026.12.12 18:11]
+Convidei um amigo para participar na experiência com o dispositivo T4. No fim, ele pediu-me para o ajudar a comprar o dispositivo T4, completando a diferença de 1.110 USDT. Assim, conseguiu ter o dispositivo T4 sem problemas, tornou-se parceiro TIMI e começou a gerar rendimentos no TIMI.
+
+María, [2026.12.12 18:12]
+Procura conhecer melhor as dificuldades dos membros partilha experiências de formação e ajudaos a compreender os requisitos do nível L1 Se tiverem dúvidas podem consultar o gestor a qualquer momento
+
+Matilde, [2026.12.12 18:13]
+[ Foto ]
+
+Matilde, [2026.12.12 18:13]
+Olá a todos, sou a Balbina. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Dolores, [2026.12.12 18:15]
+Além disso depois de alcançares o nível 1 de agente não deves deixar de aprender e desenvolver a equipa Podes formar gradualmente membros com capacidade e preparar-te para futuras promoções a níveis superiores
+
+TIMI--NO.08, [2026.12.12 18:17]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 18:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd988c8ffa8ac14fa8d5010b4cf6ee0f4ecedb35132226d4601adbfa652fb645.png)
+[Contexto 2](../../assets/originals/980a28d4ae23d19920352b7cda0970a491f71ee171f457248e0bbb4b1410218d.png)
+[Contexto 3](../../assets/originals/708f72554177f39e30949c116bba292bfd0952a6f6befd99f62814651daf7c3e.png)
+[Contexto 4](../../assets/originals/a0dcc68edd63a320ce8e3dbace711f68e17a9fff440b731c9cdffd7b1819c55e.png)
+[Contexto 5](../../assets/originals/93ee06cf3f599f85be89657c57713a52f8124552654c86807baadc2493e6d882.png)
+[Contexto 6](../../assets/originals/0d5d1ccb0e104b02243acf7cb35f7d46b4bbe48f275c98e5e2919d841306056a.png)
+[Contexto 7](../../assets/originals/27fe0250c6fce9edb97bbca41b4af173e862a363062a6954d42522ca011148cd.png)
+[Contexto 8](../../assets/originals/92f00acf99d00d5d14cabdce51584ba64d9a22f2f05df08ad4eb17bfef782dbc.png)
+
