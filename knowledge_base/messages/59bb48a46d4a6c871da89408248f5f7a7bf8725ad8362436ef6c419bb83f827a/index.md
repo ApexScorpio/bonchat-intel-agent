@@ -2462,3 +2462,106 @@ Sofia, [2026.12.12 18:33]
 [ Foto ]
 ```
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/c771ac4f9aec4d5015756a523611e68ca953c3bb53937f46ae2a06d47dbb0ff8.png)
+
+```text
+Daniel, [2026.12.12 18:21]
+[ Foto ]
+
+Daniel, [2026.12.12 18:22]
+Está tudo pronto. As compras de produtos no TIMI MALL começam às 20h00.
+
+Matilde, [2026.12.12 18:30]
+[ Foto ]
+```
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/bbddfa8c8f6397d3794574b4667d600fcd562b0ca0e40bb733f92a109d1b41d2.png)
+
+```text
+Miquelina, [2026.12.12 18:15]
+[ Foto ]
+
+Miquelina, [2026.12.12 18:15]
+Acabei de pedir ao meu recomendante para me ajudar a depositar 1800 USDT; esta noite vou certamente conseguir comprar os produtos com benefícios.
+
+Daniel, [2026.12.12 18:21]
+[ Foto ]
+```
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/a3326cff4579489f46a07136ac04604ee8fbc03da756a4c104dcb08ece4466ab.png)
+
+```text
+Miquelina, [2026.12.12 18:15]
+[ Foto ]
+
+Miquelina, [2026.12.12 18:15]
+Acabei de pedir ao meu recomendante para me ajudar a depositar 1800 USDT; esta noite vou certamente conseguir comprar os produtos com benefícios.
+
+Daniel, [2026.12.12 18:21]
+[ Foto ]
+```
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/4a54d26b6aaac63e593ae648be49057b5b885a96763d7da3b967df1d5d0f9c46.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 18:09]
+🚀🚀🚀Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Miquelina, [2026.12.12 18:15]
+[ Foto ]
+```
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/b2def364b2c61c6fc6aa18ac2b3a601a7ac57d638a9d3f59de5692be404d4567.png)
+
+```text
+Cátia, [2026.12.12 18:06]
+[ Foto ]
+
+Gusttavo, [2026.12.12 18:08]
+Boa tarde
+
+TIMI Mall — Administrador, [2026.12.12 18:09]
+🚀🚀🚀Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Miquelina, [2026.12.12 18:15]
+[ Foto ]
+```
+

@@ -1,0 +1,55 @@
+{
+  "raw_text": "Miquelina, [2026.12.12 18:15]\r\n[ Foto ]\r\n\r\nMiquelina, [2026.12.12 18:15]\r\nAcabei de pedir ao meu recomendante para me ajudar a depositar 1800 USDT; esta noite vou certamente conseguir comprar os produtos com benefícios.\r\n\r\nDaniel, [2026.12.12 18:21]\r\n[ Foto ]",
+  "raw_sha256": "e149932f8c3d79cc1a7ea7491ada03d563853e7a29e46338346e9d2c02a89cfb",
+  "native_headers": [
+    {
+      "author": "Miquelina",
+      "date": "2026-12-12",
+      "time": "18:15",
+      "offset": 0
+    },
+    {
+      "author": "Miquelina",
+      "date": "2026-12-12",
+      "time": "18:15",
+      "offset": 43
+    },
+    {
+      "author": "Daniel",
+      "date": "2026-12-12",
+      "time": "18:21",
+      "offset": 223
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    570,
+    205
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:49:30.061378",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.366736799944192,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "b9baff4f463f9d673365dab98fd6973d8f94e8be075d54b6ca8777e0da34fd7f",
+    "after_sha256": "b9baff4f463f9d673365dab98fd6973d8f94e8be075d54b6ca8777e0da34fd7f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "44d7a44900c7185ee7b1ff5684a8960479b01c078450f984095dc83f3a333570",
+  "block_id": "dfba5c1f4971f6825045eccd0cfd9a67951a4c30e761a87177bacc1a62059cde",
+  "original_sha256": "a3326cff4579489f46a07136ac04604ee8fbc03da756a4c104dcb08ece4466ab",
+  "context_image": "knowledge_base/assets/originals/a3326cff4579489f46a07136ac04604ee8fbc03da756a4c104dcb08ece4466ab.png",
+  "context_image_kind": "conversation_screenshot"
+}
