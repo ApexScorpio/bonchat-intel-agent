@@ -382,3 +382,23 @@ TIMI, [2026.12.12 16:44]
 Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/94c2c75f6b83a60744acd7d45ca5b57bbb202d9a4f2470a43f2050dbdb28a897.png)
+
+```text
+TIMI, [2026.12.11 22:53]
+[ Vídeo ]
+
+TIMI, [2026.12.11 22:54]
+🌟🌟🌟Partilha de parceiros TIMI: quais são as vantagens dos produtos com benefícios da loja TIMI.
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+```
+
