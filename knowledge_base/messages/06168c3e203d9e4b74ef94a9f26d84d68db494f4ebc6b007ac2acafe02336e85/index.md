@@ -552,3 +552,137 @@ María, [2026.12.12 22:27]
 Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
 ```
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/0b9eb44070a7cdde6e874c45751bca204f8cb4ead3eac09a489473239e53448a.png)
+
+```text
+zuleica, [2026.12.12 22:25]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+
+miss, [2026.12.12 22:26]
+Muito obrigado pela tua ajuda Agora já compreendi
+
+María, [2026.12.12 22:27]
+[ Foto ]
+```
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/d77a68d448ca2494e453a71a14a7b46d0738c01564bb4e43e3456b751deb44d6.png)
+
+```text
+Francisco, [2026.12.12 22:24]
+Claro cada pessoa tem uma situação financeira e necessidades diferentes É melhor conhecer bem todas as condições antes de decidir e não criar pressão financeira para participar na atividade ou atualizar o equipamento
+
+zuleica, [2026.12.12 22:25]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+
+miss, [2026.12.12 22:26]
+Muito obrigado pela tua ajuda Agora já compreendi
+
+María, [2026.12.12 22:27]
+[ Foto ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/3a91987f233cdd9f2fbc364129c2a709ab7bee874c4499298da032c44822ee88.png)
+
+```text
+A.D, [2026.12.12 22:18]
+Para comprar o equipamento T4 é necessário acrescentar mais 1110 USDT de diferença
+
+miss, [2026.12.12 22:21]
+Nunca prestei muita atenção a estas informações porque quando entrei já comprei diretamente um equipamento T4
+
+Vanda, [2026.12.12 22:21]
+ok
+
+Francisco, [2026.12.12 22:24]
+Claro cada pessoa tem uma situação financeira e necessidades diferentes É melhor conhecer bem todas as condições antes de decidir e não criar pressão financeira para participar na atividade ou atualizar o equipamento
+
+zuleica, [2026.12.12 22:25]
+Olá a todos! Sou a Zuleica.
+
+Antes tinha 3 membros na minha equipa e hoje recrutei mais 2, conseguindo assim tornar-me Agente de Nível 1 e Elite S Júnior.
+
+Comissão de recrutamento: 112 USDT
+Recompensa pela promoção a Agente de Nível 1: 120 USDT
+Recompensa Elite S Júnior: 150 USDT
+
+ Total das recompensas desta vez: 382 USDT!
+
+Obrigada ao gerente Alexey! Vou continuar a esforçar-me e a liderar a minha equipa para crescermos juntos!
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/52f8b6b50977888d39c1d2bf5a4c260968656a865da4476595ddf237342b72e0.png)
+
+```text
+Francisco, [2026.12.12 22:13]
+Sim existem duas opções A primeira é solicitar o levantamento dos 190 USDT da conta A segunda é tornarse parceiro oficial e utilizar o saldo disponível para comprar um equipamento T3 ou superior pagando a diferença necessária
+
+miss, [2026.12.12 22:16]
+Se escolheres comprar o equipamento T3 a imagem indica que terás de acrescentar mais 370 USDT E quanto terás de acrescentar para comprar o equipamento T4?
+
+Preet, [2026.12.12 22:18]
+Boa notie
+
+Preet, [2026.12.12 22:18]
+Noite
+
+A.D, [2026.12.12 22:18]
+Para comprar o equipamento T4 é necessário acrescentar mais 1110 USDT de diferença
+
+miss, [2026.12.12 22:21]
+Nunca prestei muita atenção a estas informações porque quando entrei já comprei diretamente um equipamento T4
+
+Vanda, [2026.12.12 22:21]
+ok
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/58b09b5dc4b921533b4cad8b91ae9ec6b1a07cfd88e97b1489d534a84ec939cb.png)
+
+```text
+María, [2026.12.12 22:11]
+[ Foto ]
+
+María, [2026.12.12 22:11]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Francisco, [2026.12.12 22:13]
+Sim existem duas opções A primeira é solicitar o levantamento dos 190 USDT da conta A segunda é tornarse parceiro oficial e utilizar o saldo disponível para comprar um equipamento T3 ou superior pagando a diferença necessária
+
+miss, [2026.12.12 22:16]
+Se escolheres comprar o equipamento T3 a imagem indica que terás de acrescentar mais 370 USDT E quanto terás de acrescentar para comprar o equipamento T4?
+
+Preet, [2026.12.12 22:18]
+Boa notie
+```
+
