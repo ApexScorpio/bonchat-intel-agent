@@ -4765,3 +4765,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/03a52ed4eff0b1adb19a6a8b16b04a0c4e3df65cffcb72c3957416c8147cd5ff.png)
 [Contexto 8](../../assets/originals/cf47ba9530e1e0b1d2dedd6f15dd443a64db8a7310abadf01f29ffdb7b556a8e.png)
 
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/5b033d43266f543874f27afa99cf637d49623f4b37a9121acfcee2a0d575cf66.png)
+
+```text
+costa, [2026.12.12 16:20]
+[ Foto ]
+
+Vanda, [2026.12.12 16:21]
+esgotado
+
+María, [2026.12.12 16:23]
+Da próxima vez podes chegar mais cedo assim não vais perder a oportunidade
+
+Francisco, [2026.12.12 16:25]
+[ Foto ]
+
+Francisco, [2026.12.12 16:25]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+nuno, [2026.12.12 16:26]
+esgotado
+
+Rosi Soares, [2026.12.12 16:27]
+alguém tem o link da live do Gustavo? Por favor.
+
+María, [2026.12.12 16:28]
+@Rosi Soares Não te preocupes acho que o Gustavo não vai fazer uma transmissão em direto hoje se houver alguma transmissão o administrador vai avisarnos
+
+Carol, [2026.12.12 16:30]
+Já é a segunda live que ele falta. Espero que esteja tudo bem com ele e os mais próximos!
+
+María, [2026.12.12 16:31]
+Sim espero que esteja tudo bem com ele
+
+Flor, [2026.12.12 16:33]
+Foi tão rápido que ainda nem tive tempo de participar e já tinha acabado
+
+Goncalo Fernandes, [2026.12.12 16:33]
+Quando é a próxima live ?
+
+Sol, [2026.12.12 16:34]
+https://youtube.com/live/FDQX2pcnPCM?t=1051&is=TSSm8s4Mngc_Kpzm
+
+María, [2026.12.12 16:34]
+Vamos aguardar pacientemente pelo aviso do administrador
+
+Francisco, [2026.12.12 16:35]
+Por isso da próxima vez podes chegar mais cedo assim não vais perder a oportunidade
+
+Infinity, [2026.12.12 16:35]
+[ Foto ]
+
+Goncalo Fernandes, [2026.12.12 16:35]
+Era para ser a que horas?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf47ba9530e1e0b1d2dedd6f15dd443a64db8a7310abadf01f29ffdb7b556a8e.png)
+[Contexto 2](../../assets/originals/0700ff513037ad782326fa1463da5a411cc3fe3aefa4f50a075d21f80f711645.png)
+[Contexto 3](../../assets/originals/57108370e29f8bcfcbe36cf814012d76f266f454b80f6b2098b13f466841f3c5.png)
+[Contexto 4](../../assets/originals/50225566a93accd37c595c89b67e4d10c59f01f36e009fd6f1e9f7b1ac951a67.png)
+[Contexto 5](../../assets/originals/05b1d9d4a8b7bf1cde96f7fae207bb38e466b72d176f7fea35fe16386f1be550.png)
+[Contexto 6](../../assets/originals/b5b778b814a8831e1567789046f04bef66071e73abd30df056293736fc00db61.png)
+[Contexto 7](../../assets/originals/9e7b6cbbf85ed7c7160b3546ee1a255b02d0759a09e91987637fca03b1ef6f3d.png)
+[Contexto 8](../../assets/originals/5b033d43266f543874f27afa99cf637d49623f4b37a9121acfcee2a0d575cf66.png)
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/8d78292f7cf1a22705277de0e9a66c5518d1f453643630b0e7132c1f11dd6309.png)
+
+```text
+lorena, [2026.12.12 16:19]
+[ Foto ]
+
+María, [2026.12.12 16:19]
+Havia tantas pessoas a participar que esgotou muito rapidamente
+
+Rúben Almeida, [2026.12.12 16:19]
+esgotado
+
+Suelen, [2026.12.12 16:19]
+a gerencia poderia deixar mais uns 90 segundos ou 2 minutos pô
+
+Suelen, [2026.12.12 16:20]
+muito rápido
+
+Ana Mafalda, [2026.12.12 16:20]
+também não consegui
+
+Vailavai, [2026.12.12 16:20]
+manda um printebpara o teu gestor e ele te recompensa
+
+Ana Mafalda, [2026.12.12 16:20]
+esgotou muito rápido
+
+tinoco, [2026.12.12 16:20]
+[ Foto ]
+
+Suelen, [2026.12.12 16:20]
+meus subordinados ninguém conseguiu
+
+tinoco, [2026.12.12 16:20]
+Obrigado
+
+Adriano, [2026.12.12 16:20]
+nem eu
+
+isabela, [2026.12.12 16:20]
+Também não consegui 😥
+
+Suelen, [2026.12.12 16:20]
+dia de semana o tempo é maior
+
+TIMI, [2026.12.12 16:20]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:20]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+
+Rosangela, [2026.12.12 16:20]
+nem eu
+
+costa, [2026.12.12 16:20]
+[ Foto ]
+
+Vanda, [2026.12.12 16:21]
+esgotado
+
+María, [2026.12.12 16:23]
+Da próxima vez podes chegar mais cedo assim não vais perder a oportunidade
+
+Francisco, [2026.12.12 16:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b033d43266f543874f27afa99cf637d49623f4b37a9121acfcee2a0d575cf66.png)
+[Contexto 2](../../assets/originals/d66bd2bd5d730a7e1abf2c3d09ef976e38ba2b775116e161ba7f10d7b55208a3.png)
+[Contexto 3](../../assets/originals/2791f48559c2c65c8c2ecb458e9068eafbbebb004d19c68764ae6eabd8180cd5.png)
+[Contexto 4](../../assets/originals/97fa15cec38decd447bd3553168827d0e9598b3db461ce4e310559b68eed727d.png)
+[Contexto 5](../../assets/originals/11096d1a36f4a170132ef1102d6eebf627b9c9d211e298016f516a6297932406.png)
+[Contexto 6](../../assets/originals/e4f060ce909813c03d6b110f45d1b85d79079f1e4fb20545525b23f1a5234d42.png)
+[Contexto 7](../../assets/originals/21f8ca4598d98867074d232c43e5f0aba9bcaa5fd296bae31c34bf6d6f78ba0e.png)
+[Contexto 8](../../assets/originals/8d78292f7cf1a22705277de0e9a66c5518d1f453643630b0e7132c1f11dd6309.png)
+
