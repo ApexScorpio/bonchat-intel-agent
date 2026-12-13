@@ -1449,3 +1449,99 @@ barata, [2026.12.12 21:37]
 Estamos sim kkkkk
 ```
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/27a58a54509968c41a10a5b7f56e5d4fbb2f8ab76df8ff6e51d6cd9c66b30ba8.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:36]
+só querem o código de recompensa
+
+Ana Paula, [2026.12.12 21:36]
+kkkkkkkk
+
+Vanessa Cardoso, [2026.12.12 21:36]
+hoje não há
+
+seven, [2026.12.12 21:36]
+recompensa de centimos?
+
+Lana, [2026.12.12 21:37]
+🤣
+
+Marlon Domingues, [2026.12.12 21:37]
+tchau obrigado a todos
+
+maria quintinhas, [2026.12.12 21:37]
+kkk
+
+Carlos, [2026.12.12 21:37]
+👍
+
+Ion Ursu, [2026.12.12 21:37]
+já  foi
+```
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/0d2bc136d55734ded1a9461ac5b5af9ed266e2f41e0069279140b2582083bd1e.png)
+
+```text
+Aline, [2026.12.12 21:35]
+Código para o dispositivo andar?
+
+mimi, [2026.12.12 21:36]
+🤗❤️😘
+
+JE Castanheira, [2026.12.12 21:36]
+Meu objetivo é poder conhecer outros locais, outras cidades, outros países e continentes.  Ter a liberdade de conhecer mais. Ter a liberdade para ajudar outras pessoas a ter liberdade.
+
+Carlos, [2026.12.12 21:36]
+OHHHHH CÓDIGO POR FAVOR 😅😅😅😂😂😂😂
+
+Vanessa Cardoso, [2026.12.12 21:36]
+só querem o código de recompensa
+
+Ana Paula, [2026.12.12 21:36]
+kkkkkkkk
+
+Vanessa Cardoso, [2026.12.12 21:36]
+hoje não há
+
+seven, [2026.12.12 21:36]
+recompensa de centimos?
+
+Lana, [2026.12.12 21:37]
+🤣
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/d859c6b7d44738c067305f61a91d7cc5b82d03f52f8b95ec823c32f4044c609c.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:35]
+❤️🫰
+
+Borralho, [2026.12.12 21:35]
+Viagem
+
+thiagopetrucci, [2026.12.12 21:35]
+obrigado Theodore, agora fecha com  chave de ouro mandando aquele codiguim maroto 😃😃
+
+mimi, [2026.12.12 21:35]
+❤️
+
+Aline, [2026.12.12 21:35]
+Código para o dispositivo andar?
+
+mimi, [2026.12.12 21:36]
+🤗❤️😘
+
+JE Castanheira, [2026.12.12 21:36]
+Meu objetivo é poder conhecer outros locais, outras cidades, outros países e continentes.  Ter a liberdade de conhecer mais. Ter a liberdade para ajudar outras pessoas a ter liberdade.
+
+Carlos, [2026.12.12 21:36]
+OHHHHH CÓDIGO POR FAVOR 😅😅😅😂😂😂😂
+```
+
