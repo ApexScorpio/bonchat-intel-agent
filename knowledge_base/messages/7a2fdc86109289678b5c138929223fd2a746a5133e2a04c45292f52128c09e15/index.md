@@ -5715,3 +5715,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dc67f4c57e8dc872c197305de3e73fe33c4b8ba8ab508e0321b59efbb81526af.png)
 [Contexto 8](../../assets/originals/bbe1d3dd44933f7116c3898f8aa967f1c5e6b02ff915caf801781e7951287dd4.png)
 
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/90d5af5c66cdd2ac3997846e7b73259165fd9c0d55804d1b51e83a53e9f7312a.png)
+
+```text
+TIMI, [2026.12.12 16:11]
+Sugiro que agora já preparem fundos suficientes na conta da loja TIMI; às 20h00 poderão participar na compra. Lembro a todos os parceiros que, todas as noites das 20h00 às 22h00, há muitos parceiros online; espero que não percam o horário de compra.
+
+TIMI, [2026.12.12 16:11]
+Os parceiros que já conseguiram comprar podem partilhar estas informações com os membros da vossa equipa ou com os amigos que vos rodeiam; ao ajudar os membros da equipa a comprar, também podem receber recompensas.
+
+TIMI, [2026.12.12 16:12]
+Todos precisam de compreender: não é só por teres dinheiro que podes comprar os produtos da loja TIMI; tens de ser parceiro oficial da TIMI para poderes usufruir deste benefício.
+
+Neves, [2026.12.12 16:12]
+ok
+
+Dias, [2026.12.12 16:12]
+ok
+
+Gloria, [2026.12.12 16:12]
+ok
+
+Nuno Cruz, [2026.12.12 16:12]
+ok
+
+Marta, [2026.12.12 16:12]
+Ok
+
+MayaCesar, [2026.12.12 16:12]
+ok
+
+mazoni, [2026.12.12 16:12]
+Ok
+
+ekira, [2026.12.12 16:12]
+Ok
+
+rayane, [2026.12.12 16:12]
+ok
+
+Elly, [2026.12.12 16:12]
+ok
+
+Beatriz, [2026.12.12 16:12]
+Ok
+
+steve, [2026.12.12 16:12]
+Ok
+
+paka, [2026.12.12 16:12]
+ok
+
+Jessica, [2026.12.12 16:12]
+Ok
+
+yasmin, [2026.12.12 16:12]
+Ok
+
+Dangelo, [2026.12.12 16:12]
+Ok
+
+Joyce, [2026.12.12 16:12]
+Ok
+
+Lavres, [2026.12.12 16:12]
+ok
+
+Eduardo Pita, [2026.12.12 16:12]
+ok
+
+Tiago, [2026.12.12 16:12]
+ok
+
+RenanSilva, [2026.12.12 16:12]
+e tendi
+
+quaresma, [2026.12.12 16:12]
+ok
+
+Nadi 88, [2026.12.12 16:12]
+ok
+
+Paulo, [2026.12.12 16:12]
+ok
+
+Silva, [2026.12.12 16:12]
+ok
+
+Paulo Vitor, [2026.12.12 16:12]
+ok
+
+Ana Cunha, [2026.12.12 16:12]
+ok
+
+Rafaela, [2026.12.12 16:12]
+Ok
+
+Marilia, [2026.12.12 16:12]
+Certo
+
+marie pierre, [2026.12.12 16:12]
+Ok
+
+Cristiane, [2026.12.12 16:12]
+Ok
+
+nathy, [2026.12.12 16:12]
+ok
+
+Iolanda V., [2026.12.12 16:12]
+certo
+
+Jesus, [2026.12.12 16:12]
+ok
+
+Anna, [2026.12.12 16:12]
+ok
+
+barata, [2026.12.12 16:12]
+Ok
+
+Vieira, [2026.12.12 16:12]
+ok
+
+nunes, [2026.12.12 16:12]
+Ok
+
+Fernanda, [2026.12.12 16:12]
+ok
+
+ricardo, [2026.12.12 16:12]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbe1d3dd44933f7116c3898f8aa967f1c5e6b02ff915caf801781e7951287dd4.png)
+[Contexto 2](../../assets/originals/6445a6d36301f831a191c6d2b8cfe7b31b85a1554a27db2bc2d5306908f7c58f.png)
+[Contexto 3](../../assets/originals/3b0306f973722ae260e2506beaaff02c230db2f79967ab18a9ebfb8b6f65523a.png)
+[Contexto 4](../../assets/originals/d242a4e8f04afb7235ebf9db1073a78ae439dadb318eb6d74f53ce1de9973e58.png)
+[Contexto 5](../../assets/originals/abdc9a63fdcb9ec7eaf8728d9461eef02978698cf8200419025abbeca6e88b43.png)
+[Contexto 6](../../assets/originals/ca729ed716918679b74d258d18d367ad6d6dbb3c9bc476032f6a9c3e22d1bac0.png)
+[Contexto 7](../../assets/originals/141a57f34dbe754f7b4ffbe58b67e9033e61cb185f554e7d62084b231cc82154.png)
+[Contexto 8](../../assets/originals/90d5af5c66cdd2ac3997846e7b73259165fd9c0d55804d1b51e83a53e9f7312a.png)
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/b2e97640b30cd733f36f70331ceb19d44bbed18d83178b95b14913fd889dad81.png)
+
+```text
+Vailavai, [2026.12.12 16:08]
+empresaris sim
+
+Nahara, [2026.12.12 16:08]
+não
+
+ekira, [2026.12.12 16:08]
+Não
+
+MarDa, [2026.12.12 16:08]
+nenhum
+
+costa, [2026.12.12 16:08]
+Não
+
+Nahara, [2026.12.12 16:08]
+não
+
+Gouveia, [2026.12.12 16:08]
+não
+
+Infinity, [2026.12.12 16:08]
+É uma triste realidade, mas em Portugal. Só 2%
+
+TIMI, [2026.12.12 16:08]
+Espero que todos não se limitem a entrar no grupo todos os dias para ver as mensagens, mas que consigam realmente reservar algum tempo para aprender e melhorar. Ao mesmo tempo, também podem aprender com estes parceiros excelentes e ajudar-se a ganhar mais recompensas.
+
+TIMI, [2026.12.12 16:09]
+Por fim, lembro a todos duas informações importantes.
+
+TIMI, [2026.12.12 16:09]
+[ Foto ]
+
+TIMI, [2026.12.12 16:09]
+A campanha de convidar novos amigos para experimentarem o dispositivo T4 termina dentro de 8 horas.
+
+TIMI, [2026.12.12 16:09]
+O novo amigo pode ganhar 90 USDT ao concluir o período de experiência de 3 dias.
+
+Quando esta campanha terminar, volta-se à regra de convidar novos amigos para participarem no período de experiência e ganhar 5 USDT por dia.
+
+TIMI, [2026.12.12 16:10]
+Segunda notícia:
+os produtos com benefícios da loja TIMI que ficaram disponíveis hoje ao meio-dia esgotaram muito rapidamente, e muitos parceiros enviaram mensagens no grupo a dizer que ainda não tinham conseguido comprar.
+
+TIMI, [2026.12.12 16:10]
+Por isso quero lembrar a todos: há apenas 400 vagas por dia, 200 ao meio-dia e 200 à noite; depois de esgotarem, só se pode esperar pelo dia seguinte.
+
+TIMI, [2026.12.12 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:11]
+Investe 600 USDT e, ao fim de 15 dias, poderás levantar o capital de 600 USDT + 208 USDT de rendimento, num total de 808 USDT.
+
+TIMI, [2026.12.12 16:11]
+Sugiro que agora já preparem fundos suficientes na conta da loja TIMI; às 20h00 poderão participar na compra. Lembro a todos os parceiros que, todas as noites das 20h00 às 22h00, há muitos parceiros online; espero que não percam o horário de compra.
+
+TIMI, [2026.12.12 16:11]
+Os parceiros que já conseguiram comprar podem partilhar estas informações com os membros da vossa equipa ou com os amigos que vos rodeiam; ao ajudar os membros da equipa a comprar, também podem receber recompensas.
+
+TIMI, [2026.12.12 16:12]
+Todos precisam de compreender: não é só por teres dinheiro que podes comprar os produtos da loja TIMI; tens de ser parceiro oficial da TIMI para poderes usufruir deste benefício.
+
+Neves, [2026.12.12 16:12]
+ok
+
+Dias, [2026.12.12 16:12]
+ok
+
+Gloria, [2026.12.12 16:12]
+ok
+
+Nuno Cruz, [2026.12.12 16:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/036422466c905eff06c7756ce6c72c75f4931801d68bd396f4eaf05edec9920f.png)
+[Contexto 2](../../assets/originals/1e6041e31a8ac7c4a3b6c7b9b18a081c345ec383fd2cb5246d7e8eec8cd3f515.png)
+[Contexto 3](../../assets/originals/5d0823fa5b851b670e4634fec31ba3ebac02782c25b2501f90e5356609294ef1.png)
+[Contexto 4](../../assets/originals/49e8a0862f34be063551c154b3fb16e5ce121c477fcf1635531b136b53d9c7d3.png)
+[Contexto 5](../../assets/originals/4b26ff5d61cd61957a5a78ebbc89c8d64068588c2a48d1cdad7e4de779816d03.png)
+[Contexto 6](../../assets/originals/cadfe76e7ac089cce19b87fb367b3635ac9922f11d7f3d60881cba3b9589c1d8.png)
+[Contexto 7](../../assets/originals/5634a4b743758acd6ed277673600aa78ca646e5ce49fc52f7fb3e7bdcf3aeb34.png)
+[Contexto 8](../../assets/originals/b2e97640b30cd733f36f70331ceb19d44bbed18d83178b95b14913fd889dad81.png)
+
