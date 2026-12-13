@@ -8487,3 +8487,439 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8ec84785488c6efeb82a6fc39f86b0ed91ccc0d1ec297fd94ea680eaf4737974.png)
 [Contexto 8](../../assets/originals/668d96c969e2de03841dded0da0cee101d618f93c1101fc202e4d392d6e65608.png)
 
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/b630160332166139261a80c68e1a6ac3d8ff4be2cc52dba6c93b0e369924050e.png)
+
+```text
+OLIM, [2026.12.12 13:08]
+sim
+
+Elly, [2026.12.12 13:08]
+ok
+
+Mel07, [2026.12.12 13:08]
+ok
+
+António Gomes, [2026.12.12 13:08]
+OK
+
+Eduardo Pita, [2026.12.12 13:08]
+ok
+
+Telma, [2026.12.12 13:08]
+ok
+
+Liliana_Leal 🥰❤️, [2026.12.12 13:08]
+eu pedi para porem o alarme uns minutos antes
+
+Almeida, [2026.12.12 13:08]
+ok
+
+Dias, [2026.12.12 13:08]
+feito
+
+jhenifer, [2026.12.12 13:08]
+Ok
+
+Rosi Soares, [2026.12.12 13:08]
+ok
+
+Patrícia, [2026.12.12 13:08]
+ok
+
+Diogo Rocha, [2026.12.12 13:08]
+👍
+
+TIMI, [2026.12.12 13:08]
+Número da sorte de hoje:  674855
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Bernardo, [2026.12.12 13:08]
+já entrei
+
+Zuleica, [2026.12.12 13:08]
+ok
+
+Maria, [2026.12.12 13:08]
+👍
+
+nathy, [2026.12.12 13:08]
+ok
+
+Lopes, [2026.12.12 13:08]
+ok
+
+Alessandra, [2026.12.12 13:08]
+ok
+
+Ray, [2026.12.12 13:08]
+este horário e de Portugal, ok?
+
+vanessa, [2026.12.12 13:08]
+🤗
+
+Maria Rego, [2026.12.12 13:08]
+certo
+
+Anna, [2026.12.12 13:08]
+ok
+
+Rosa, [2026.12.12 13:08]
+Ok
+
+TIMI, [2026.12.12 13:08]
+Número da sorte de hoje:  674855
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+brunonettoo, [2026.12.12 13:09]
+1
+
+Di@n@ Ferreir@💖, [2026.12.12 13:09]
+sim
+
+Iolanda Gomes, [2026.12.12 13:09]
+0.14
+
+Arminda, [2026.12.12 13:09]
+Ok
+
+amaralguiamaral@gmail.com, [2026.12.12 13:09]
+0,91 
+Tks
+
+Joaquim, [2026.12.12 13:09]
+número da sorte já saiu?
+
+Sabino, [2026.12.12 13:09]
+Ok
+
+Joao Ursu, [2026.12.12 13:09]
+1
+
+Azorianguy, [2026.12.12 13:09]
+674855
+
+Gia ❤️🎶💚🎶❤️, [2026.12.12 13:09]
+674855
+
+Fevia, [2026.12.12 13:09]
+Boa tarde
+
+juh, [2026.12.12 13:09]
+0,24
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/668d96c969e2de03841dded0da0cee101d618f93c1101fc202e4d392d6e65608.png)
+[Contexto 2](../../assets/originals/0711a56e8469ba357cb1c4f0a43cea03c76dad6aae1b92a10f94e45376edd108.png)
+[Contexto 3](../../assets/originals/3a472f43089e3842253dc06015d2fe776bfb6740c3222419db51d9f3f80087c0.png)
+[Contexto 4](../../assets/originals/b95a2bd1b2c836303edd5e59b34b056de26b12af3fadcedb1ca8bb3e57f5ddb1.png)
+[Contexto 5](../../assets/originals/52ed861cae265ead12092318cbfaf0a48aa8192873d7de3cf471d6124395b5ef.png)
+[Contexto 6](../../assets/originals/b8d081fa7229ac586abbde15c92c18709793a8be7be25a961684a19f1cf9a913.png)
+[Contexto 7](../../assets/originals/38f4231b6cc56103e18c5de20269cd93ec0b400bb3fae963b53db25b8a2bc207.png)
+[Contexto 8](../../assets/originals/b630160332166139261a80c68e1a6ac3d8ff4be2cc52dba6c93b0e369924050e.png)
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/ab27d00541757ee77202e968d495651bdc42da77a2d113b0a446f2a64b03b306.png)
+
+```text
+TIMI, [2026.12.12 13:08]
+Peço também a todos os parceiros que lembrem atempadamente os membros da vossa equipa e registem bem estes dois horários: 12h00 ao meio-dia e 20h00 à noite.
+
+Micaela Meireles, [2026.12.12 13:08]
+ok
+
+Rodrigues, [2026.12.12 13:08]
+Ok
+
+wesley wallas silva, [2026.12.12 13:08]
+Ok
+
+K Ferreira, [2026.12.12 13:08]
+Certo
+
+Ana Clara, [2026.12.12 13:08]
+ok
+
+Carlos Sampaio, [2026.12.12 13:08]
+Sim
+
+mazoni, [2026.12.12 13:08]
+Ok
+
+Iolanda Gomes, [2026.12.12 13:08]
+ok
+
+Barbosa, [2026.12.12 13:08]
+Ok
+
+Alexandra Salvador, [2026.12.12 13:08]
+ok
+
+Manuel 👑, [2026.12.12 13:08]
+ok
+
+Luciane, [2026.12.12 13:08]
+Ok
+
+Di@n@ Ferreir@💖, [2026.12.12 13:08]
+ok
+
+Tiago Oliveira, [2026.12.12 13:08]
+certo
+
+Mirik, [2026.12.12 13:08]
+ok
+
+Marcia, [2026.12.12 13:08]
+sim
+
+Camila, [2026.12.12 13:08]
+Ok
+
+Yama, [2026.12.12 13:08]
+ok
+
+clara, [2026.12.12 13:08]
+ok
+
+juh, [2026.12.12 13:08]
+ok
+
+Mungongo, [2026.12.12 13:08]
+Está bem
+
+Joaquim, [2026.12.12 13:08]
+ok
+
+Jadhy, [2026.12.12 13:08]
+blza
+
+Agnalda, [2026.12.12 13:08]
+ok
+
+Araújo, [2026.12.12 13:08]
+sim
+
+Cido, [2026.12.12 13:08]
+ok
+
+paka, [2026.12.12 13:08]
+certo
+
+Tiago Vila Nova, [2026.12.12 13:08]
+ótimo
+
+TIMI, [2026.12.12 13:08]
+Número da sorte de hoje:  674855
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Diane, [2026.12.12 13:08]
+Ok
+
+nunes, [2026.12.12 13:08]
+Ok
+
+Nghabo, [2026.12.12 13:08]
+cool
+
+OLIM, [2026.12.12 13:08]
+sim
+
+Elly, [2026.12.12 13:08]
+ok
+
+Mel07, [2026.12.12 13:08]
+ok
+
+António Gomes, [2026.12.12 13:08]
+OK
+
+Eduardo Pita, [2026.12.12 13:08]
+ok
+
+Telma, [2026.12.12 13:08]
+ok
+
+Liliana_Leal 🥰❤️, [2026.12.12 13:08]
+eu pedi para porem o alarme uns minutos antes
+
+Almeida, [2026.12.12 13:08]
+ok
+
+Dias, [2026.12.12 13:08]
+feito
+
+jhenifer, [2026.12.12 13:08]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b630160332166139261a80c68e1a6ac3d8ff4be2cc52dba6c93b0e369924050e.png)
+[Contexto 2](../../assets/originals/df3f1fd124e1ea56907ce01cdb5257c132deb379154ef0dd2034e5a5a98c7ebc.png)
+[Contexto 3](../../assets/originals/f8c67256bbe938eabdedc5cb310608e562d79fd0b000821fb909f2ca87fe9af7.png)
+[Contexto 4](../../assets/originals/63922b09938b70ff17839e0efde36cca31d597566486ae598a0f1a548100515c.png)
+[Contexto 5](../../assets/originals/372e914526b402bcd28c0f920f2baa0ee1d0d0990aee3946049aaf404b442556.png)
+[Contexto 6](../../assets/originals/9390f4b0232fb22d8c1027ce9f029eaa5b09911ff6d0a9d976e622de7ace7f6f.png)
+[Contexto 7](../../assets/originals/c0aacf203a806b840d6bd9ff254c02c14deeb130cbb9277c08a6919852f577c0.png)
+[Contexto 8](../../assets/originals/ab27d00541757ee77202e968d495651bdc42da77a2d113b0a446f2a64b03b306.png)
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/ef19f3c62de82cb4406f22362c3460fb5b592ba5c8a4ed33825c5acd159ad28e.png)
+
+```text
+Zuleica, [2026.12.12 13:07]
+A primeira
+
+Carlos, [2026.12.12 13:07]
+1
+
+Lara Carmo, [2026.12.12 13:07]
+Preparar com antecedência
+
+Everton Aguiar, [2026.12.12 13:07]
+1
+
+Ray, [2026.12.12 13:07]
+com antecedência
+
+Maria, [2026.12.12 13:07]
+1
+
+Diane, [2026.12.12 13:07]
+1
+
+Di@n@ Ferreir@💖, [2026.12.12 13:07]
+1
+
+Jadhy, [2026.12.12 13:07]
+1
+
+Arlinda, [2026.12.12 13:07]
+1
+
+Azorianguy, [2026.12.12 13:07]
+reparar
+
+juh, [2026.12.12 13:07]
+1
+
+Jamily Nascimento, [2026.12.12 13:07]
+se preparar
+
+Manuel 👑, [2026.12.12 13:07]
+2
+
+Tiago Vila Nova, [2026.12.12 13:07]
+1
+
+K Ferreira, [2026.12.12 13:07]
+1
+
+penhor, [2026.12.12 13:07]
+1
+
+Mary B., [2026.12.12 13:07]
+vou preparar con antecedencia
+
+Erica e Ralf, [2026.12.12 13:07]
+1
+
+Manuel 👑, [2026.12.12 13:07]
+1
+
+mazoni, [2026.12.12 13:07]
+1
+
+Nadi 88, [2026.12.12 13:07]
+1
+
+Telma, [2026.12.12 13:07]
+1
+
+Rita, [2026.12.12 13:07]
+1
+
+Mungongo, [2026.12.12 13:07]
+1
+
+OLIM, [2026.12.12 13:07]
+1
+
+ana clara, [2026.12.12 13:07]
+1
+
+Marcelino, [2026.12.12 13:07]
+preparar-me
+
+jhenifer, [2026.12.12 13:07]
+1
+
+Anabela, [2026.12.12 13:07]
+1
+
+Ricardo, [2026.12.12 13:07]
+1
+
+Maura C, [2026.12.12 13:07]
+1
+
+TIMI, [2026.12.12 13:07]
+❤️❤️❤️❤️
+
+TIMI, [2026.12.12 13:08]
+Como há apenas 200 vagas por sessão, sugere-se que preparem os fundos com antecedência e confirmem bem o horário de participação; não esperem que a compra comece para só então se prepararem à pressa.
+
+TIMI, [2026.12.12 13:08]
+Peço também a todos os parceiros que lembrem atempadamente os membros da vossa equipa e registem bem estes dois horários: 12h00 ao meio-dia e 20h00 à noite.
+
+Micaela Meireles, [2026.12.12 13:08]
+ok
+
+Rodrigues, [2026.12.12 13:08]
+Ok
+
+wesley wallas silva, [2026.12.12 13:08]
+Ok
+
+K Ferreira, [2026.12.12 13:08]
+Certo
+
+Ana Clara, [2026.12.12 13:08]
+ok
+
+Carlos Sampaio, [2026.12.12 13:08]
+Sim
+
+mazoni, [2026.12.12 13:08]
+Ok
+
+Iolanda Gomes, [2026.12.12 13:08]
+ok
+
+Barbosa, [2026.12.12 13:08]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e72aceeefc27895445f56f10521160723235bc1d413f40bc61b6113176d5a51.png)
+[Contexto 2](../../assets/originals/91d014741e34858c20db5ce57ed2363c95c6458282b601923c1da5c3177162e5.png)
+[Contexto 3](../../assets/originals/1c38d08fe4241e088719344ba9e1e156d4b2c0935adb381b95a6d3cc95c74d8c.png)
+[Contexto 4](../../assets/originals/8e517c301946d071de945b139d68559808e4242e01be39e1deca39b74d8085b4.png)
+[Contexto 5](../../assets/originals/45902b18f3ed7633f7cc82f0861ad582012d87e0e00185d0d19792637ee70e17.png)
+[Contexto 6](../../assets/originals/a85ede23421614e992dcdef28898c4d4bf92d6b79bebe8ee20cb126910fa51f5.png)
+[Contexto 7](../../assets/originals/8f059c08daa670a0cc7b3e8bcba9e4b644974bfc11766148533995ee25a92ee1.png)
+[Contexto 8](../../assets/originals/ef19f3c62de82cb4406f22362c3460fb5b592ba5c8a4ed33825c5acd159ad28e.png)
+
