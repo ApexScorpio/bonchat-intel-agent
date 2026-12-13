@@ -1,0 +1,85 @@
+{
+  "raw_text": "Miquelina, [2026.12.12 20:26]\r\nTu também não conseguiste comprar? Eu só atendi um telefonema e as vagas esgotaram logo.\r\n\r\nAntónio Gomes, [2026.12.12 20:27]\r\nQual o valor que recebemos por um membro da nossa equipa comprar o pack de 600? 10% certo? 60\r\n\r\nCola, [2026.12.12 20:28]\r\nFicam na nossa cabeça toda hora para investir e quando decidimos investir é isso, valha meu deus . Isso não faz sentido nenhum .\r\n\r\nSalomao, [2026.12.12 20:28]\r\nnão, o premio\r\n\r\nSalomao, [2026.12.12 20:28]\r\nsupostamente o valor de 20\r\n\r\nAntónio Gomes, [2026.12.12 20:28]\r\n10% de 600 = 60\r\n\r\nSalomao, [2026.12.12 20:28]\r\nnas outras campanhas é sim o equivalente a 10%\r\n\r\nAntónio Gomes, [2026.12.12 20:29]\r\nE nesta, nao?",
+  "raw_sha256": "711f1d986dce0d5bac4868c1aef34907e25048300e73b26e28f9bd8807b68523",
+  "native_headers": [
+    {
+      "author": "Miquelina",
+      "date": "2026-12-12",
+      "time": "20:26",
+      "offset": 0
+    },
+    {
+      "author": "António Gomes",
+      "date": "2026-12-12",
+      "time": "20:27",
+      "offset": 123
+    },
+    {
+      "author": "Cola",
+      "date": "2026-12-12",
+      "time": "20:28",
+      "offset": 255
+    },
+    {
+      "author": "Salomao",
+      "date": "2026-12-12",
+      "time": "20:28",
+      "offset": 413
+    },
+    {
+      "author": "Salomao",
+      "date": "2026-12-12",
+      "time": "20:28",
+      "offset": 459
+    },
+    {
+      "author": "António Gomes",
+      "date": "2026-12-12",
+      "time": "20:28",
+      "offset": 518
+    },
+    {
+      "author": "Salomao",
+      "date": "2026-12-12",
+      "time": "20:28",
+      "offset": 572
+    },
+    {
+      "author": "António Gomes",
+      "date": "2026-12-12",
+      "time": "20:29",
+      "offset": 651
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    296
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:11:25.546959",
+  "selected_messages": 8,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 11.138457000022754,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "d43fc350dc1d030c307269b7b816008030d6e5fd564a2b5e54b07e912b6e3b4e",
+    "after_sha256": "d43fc350dc1d030c307269b7b816008030d6e5fd564a2b5e54b07e912b6e3b4e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "c0145dfc53997c9920129172078651bbc66ec51689b2ed8a07cb6316eda8aec6",
+  "block_id": "15c6f1f8a19bd59994ea115973d4eec428f01c39c5dd912be75ce86b96e84cb6",
+  "original_sha256": "110e6fd4ed8f51f00d4a147baef6c492be3e2166dc74c434f8213b9db96d4916",
+  "context_image": "knowledge_base/assets/originals/110e6fd4ed8f51f00d4a147baef6c492be3e2166dc74c434f8213b9db96d4916.png",
+  "context_image_kind": "conversation_screenshot"
+}

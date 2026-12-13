@@ -843,3 +843,90 @@ António Gomes, [2026.12.12 20:31]
 [ Foto ]
 ```
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/b7a0291a1439a31073f232ce8f64c7ae56338e0b8c89d2e6cd70270cb26e473f.png)
+
+```text
+Salomao, [2026.12.12 20:28]
+não, o premio
+
+Salomao, [2026.12.12 20:28]
+supostamente o valor de 20
+
+António Gomes, [2026.12.12 20:28]
+10% de 600 = 60
+
+Salomao, [2026.12.12 20:28]
+nas outras campanhas é sim o equivalente a 10%
+
+António Gomes, [2026.12.12 20:29]
+E nesta, nao?
+
+António Gomes, [2026.12.12 20:29]
+😮
+
+Salomao, [2026.12.12 20:29]
+está campanha provavelmente devido ao juros alto que o investidor ganha o premio não foi 10% e sim os 20Usdt
+
+Hugo Valério Assistente, [2026.12.12 20:29]
+@TIMI Mall — Administrador um parceiro da minha equipa investiu 600 e porque recebi 30 de comissão em vez de 60 visto que a comissão é 10%?
+
+Beatriz, [2026.12.12 20:29]
+As vagas de hoje já terminaram?
+
+Salomao, [2026.12.12 20:29]
+podes confirmar
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/110e6fd4ed8f51f00d4a147baef6c492be3e2166dc74c434f8213b9db96d4916.png)
+
+```text
+Miquelina, [2026.12.12 20:26]
+Tu também não conseguiste comprar? Eu só atendi um telefonema e as vagas esgotaram logo.
+
+António Gomes, [2026.12.12 20:27]
+Qual o valor que recebemos por um membro da nossa equipa comprar o pack de 600? 10% certo? 60
+
+Cola, [2026.12.12 20:28]
+Ficam na nossa cabeça toda hora para investir e quando decidimos investir é isso, valha meu deus . Isso não faz sentido nenhum .
+
+Salomao, [2026.12.12 20:28]
+não, o premio
+
+Salomao, [2026.12.12 20:28]
+supostamente o valor de 20
+
+António Gomes, [2026.12.12 20:28]
+10% de 600 = 60
+
+Salomao, [2026.12.12 20:28]
+nas outras campanhas é sim o equivalente a 10%
+
+António Gomes, [2026.12.12 20:29]
+E nesta, nao?
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/fb1c3586b73e56ddb70df4cc6deb46ff08070d8272acb7d536ffb286fe786fed.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 20:25]
+Por favor, não te preocupes. As vagas de hoje já terminaram; podes esperar pelo período de amanhã, das 12h00 às 13h00, para participares na compra.
+
+TIMI Mall — Administrador, [2026.12.12 20:26]
+Por favor, não se preocupem. Todas as noites, a esta hora, há muitos parceiros online, por isso tenho sempre lembrado a todos que devem estar atentos ao horário. Mas não se preocupem: os parceiros que hoje não conseguiram comprar podem continuar a tentar amanhã ao meio-dia, às 12h00.
+
+Miquelina, [2026.12.12 20:26]
+Tu também não conseguiste comprar? Eu só atendi um telefonema e as vagas esgotaram logo.
+
+António Gomes, [2026.12.12 20:27]
+Qual o valor que recebemos por um membro da nossa equipa comprar o pack de 600? 10% certo? 60
+
+Cola, [2026.12.12 20:28]
+Ficam na nossa cabeça toda hora para investir e quando decidimos investir é isso, valha meu deus . Isso não faz sentido nenhum .
+```
+
