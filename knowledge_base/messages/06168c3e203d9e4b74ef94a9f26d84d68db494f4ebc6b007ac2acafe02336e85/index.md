@@ -870,3 +870,95 @@ Ray, [2026.12.12 22:04]
 [ Foto ]
 ```
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/302b7dad6e41c94ed2f40ffbe1dde9b6a18106fb8a990dd6b3d64abccfeecdb6.png)
+
+```text
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.12 22:03]
+A imagem mostra que o equipamento disponibilizado para esta experiência é o T4 com uma duração de 3 dias
+
+Ray, [2026.12.12 22:03]
+Olá a todos, sou o Ray e hoje consegui recrutar com sucesso o meu primeiro novo membro para se juntar a TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+
+Comissão de Recrutamento: 56 USDT 
+Recompensa do Gestor: 50 USDT
+Ganho desta vez: 106 USDT
+
+Agradeço a minha convidante Larissa, ao meu Gestor James Vick e à empresa TIMI.
+```
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/1623db35ac0fddc6ac39e7d306d2f6f337ab090d001c10612adc5d35ed5f8944.png)
+
+```text
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+
+Teresa, [2026.12.12 22:00]
+Olá a todos, sou a Teresa. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.12 22:03]
+A imagem mostra que o equipamento disponibilizado para esta experiência é o T4 com uma duração de 3 dias
+```
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/5ccb3505fdeaae95216f50762a0e890911a121c1895b9e12dc3b9c9a3ae113b6.png)
+
+```text
+miss, [2026.12.12 22:00]
+Percebi Então que equipamento é necessário utilizar para participar na atividade de experiência Todos os novos parceiros podem experimentar diretamente o equipamento T4?
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+
+TIMI, [2026.12.12 22:00]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 2 horas.
+```
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/be4e03f8c7012ae7f2fdb34e37bd356719bf86f042815a06ddbe2b65171babf5.png)
+
+```text
+TIMI, [2026.12.12 21:59]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Teresa, [2026.12.12 21:59]
+[ Foto ]
+
+miss, [2026.12.12 22:00]
+Percebi Então que equipamento é necessário utilizar para participar na atividade de experiência Todos os novos parceiros podem experimentar diretamente o equipamento T4?
+
+TIMI, [2026.12.12 22:00]
+[ Foto ]
+```
+
