@@ -1,0 +1,67 @@
+{
+  "raw_text": "debora, [2026.12.12 13:15]\r\nBoa tarde, quem está fazendo a experiência final de semana coloca a bicicleta pra andar ?\r\n\r\nAline, [2026.12.12 13:26]\r\nA experiência sim\r\n\r\nTIMI, [2026.12.12 13:43]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 13:44]\r\n🔥 🔥 🔥 Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.\r\n\r\nAndre Oliveira, [2026.12.12 13:49]\r\n[ Foto ]",
+  "raw_sha256": "5ea908cecfe6b7d6cca59b274cdfda5196311128e7970303f73d609e76572675",
+  "native_headers": [
+    {
+      "author": "debora",
+      "date": "2026-12-12",
+      "time": "13:15",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "13:26",
+      "offset": 121
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "13:43",
+      "offset": 169
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "13:44",
+      "offset": 208
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-12",
+      "time": "13:49",
+      "offset": 335
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    540,
+    227
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:35:54.354361",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9576208000071347,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "ae2c92b10709de866fa6daddf46931750ccdd62b1cc5cf53ef21c3daacc0deac",
+    "after_sha256": "ae2c92b10709de866fa6daddf46931750ccdd62b1cc5cf53ef21c3daacc0deac"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "5a73a40b0f8c67ca2363c279694b18ad1628cae2962581d40f68dfde2c74a267",
+  "block_id": "fdda94547760b519942c2e62fe9e0ec3cd572b2623f11ee4a2b3a2cd54d28c96",
+  "original_sha256": "d858ca69e1349de3446d3fd65cbf4d845c26e3a4d696a0fc61bea9761091d592",
+  "context_image": "knowledge_base/assets/originals/d858ca69e1349de3446d3fd65cbf4d845c26e3a4d696a0fc61bea9761091d592.png",
+  "context_image_kind": "conversation_screenshot"
+}
