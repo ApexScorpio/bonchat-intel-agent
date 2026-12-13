@@ -7744,3 +7744,201 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e13afd00b7bc2e23c5e17e5bdd3ed5ae7f2518ab0774f72b0b815173dfa2c5eb.png)
 [Contexto 8](../../assets/originals/ff25b2859b711c2069bd441967044de35b1cc0781af69a713eba82081fc5840e.png)
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/8cfaf710d89fe153b57b274e8663fc4fd1ca0f9fb277292f25717921f1cb7502.png)
+
+```text
+Sofia, [2026.12.12 14:10]
+[ Foto ]
+
+Sofia, [2026.12.12 14:10]
+Por exemplo
+Ao atingir 100 pontos você pode resgatar 1 vez o prêmio número 1 e os pontos não diminuem
+Ao atingir 150 pontos você pode resgatar 1 vez o prêmio número 2 e os pontos não diminuem
+Ao atingir 200 pontos você pode resgatar 1 vez o prêmio número 3 e os pontos não diminuem
+Ao atingir 300 pontos você pode resgatar 1 vez o prêmio número 4 e os pontos não diminuem
+Ao atingir 500 pontos você pode resgatar 1 vez o prêmio número 5 e os pontos não diminuem
+Ao atingir 800 pontos você pode resgatar 1 vez o prêmio número 6 e os pontos não diminuem
+Ao atingir 1000 pontos você pode resgatar 1 vez o prêmio número 7 e os pontos não diminuem
+Ao atingir 1200 pontos você pode resgatar 1 vez o prêmio número 8 e os pontos não diminuem
+
+Julinha Mata, [2026.12.12 14:12]
+O problema é que eu olhei para aquela tabela lá em baixo, a "Pontuação do Sistema e Proporção de Lucro": só com 70 pontos ou mais é que se recebe 100% do lucro. E se eu não tiver pontos suficientes, por exemplo, se cair para 60, então dos rendimentos que o equipamento gerar todos os dias, só recebo 70%?
+
+Luise, [2026.12.12 14:13]
+[ Foto ]
+
+Luise, [2026.12.12 14:13]
+Apresentação da Timi com amigos. foi muito gostoso além de conseguir 3 pessoas experimentarem a aplicação
+
+Bia, [2026.12.12 14:14]
+Parece que estão todos muito contentes. 😊
+
+Tomás, [2026.12.12 14:15]
+Vê a coluna de como ganhar pontos concluir os 3 dias de experiência dá 3 pontos recrutar parceiros dá 3 pontos e atualizar o equipamento também dá pontos com um bocadinho de dedicação chegar aos 70 pontos não é nada difícil
+
+Rui Couto, [2026.12.12 14:17]
+Presta mais atenção às mensagens do grupo no dia a dia. Além disso, há recompensas de sorte para receber todos os dias no grupo 08, e atualizar o equipamento também dá pontos.
+
+Maia, [2026.12.12 14:18]
+Assim, ganhar pontos torna-se muito simples, não é nada complicado.
+
+vanderley, [2026.12.12 14:19]
+Alexey pretendo sair da timi
+
+Adelaide, [2026.12.12 14:19]
+Na minha opinião, estes pontos são mais como um benefício para nós, parceiros, que nos permite obter mais vantagens no TIMI.
+
+vanderley, [2026.12.12 14:20]
+Me responde no privado
+
+Adelaide, [2026.12.12 14:21]
+[ Foto ]
+
+Adelaide, [2026.12.12 14:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f921d3e0aa69abd07dd6c20fb65fe49e57515ceb73d6ad111b752f12387dcd6.png)
+[Contexto 2](../../assets/originals/87d049055c082ca849878a676daec1444a24f434f0e566f96200aa85baa823c8.png)
+[Contexto 3](../../assets/originals/efd560113cf36de28289edf094e08104e1e02f65404fdd8ca620f1168a24f11c.png)
+[Contexto 4](../../assets/originals/245d7060f891e5b2d479b6e877cee65573269f40bcb8525239605a2df19ccab8.png)
+[Contexto 5](../../assets/originals/eb47afb1e071b63fbf913be48adf4980e73514e73822c60948c1460a4cde0738.png)
+[Contexto 6](../../assets/originals/b9323752ac04fdfcf5f5f55fd00a956f3b011ba144b5b2b2afa8c1e45e4b83a5.png)
+[Contexto 7](../../assets/originals/6d0017f37cf4973cb77876e9eb72fec3fefea90ccf6ecd487bb2e1d226f62845.png)
+[Contexto 8](../../assets/originals/8cfaf710d89fe153b57b274e8663fc4fd1ca0f9fb277292f25717921f1cb7502.png)
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/1f3f1307780ebea08f341768b89ba25d3e5dc08ede3db3365d5a33a76a6faf06.png)
+
+```text
+Carlos, [2026.12.12 13:54]
+[ Foto ]
+
+Carlos, [2026.12.12 13:55]
+Ajudei o amigo que já concluiu a experiência com o dispositivo T4 a completar a diferença de 1.110 USDT para comprar o dispositivo T4, tornando-o oficialmente parceiro TIMI para começar a gerar rendimentos.
+
+Zuleica, [2026.12.12 13:55]
+Obrigada
+
+TIMI, [2026.12.12 13:58]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:58]
+🚀🚀🚀 O agente Frederico, do Brasil, organizou com sucesso uma reunião presencial de equipa com mais de 15 participantes!
+
+As reuniões presenciais são uma forma importante de partilhar experiências e impulsionar o desenvolvimento da equipa. Esperamos que mais agentes ajam proativamente e organizem reuniões de equipa, para que mais parceiros possam participar no intercâmbio, aprender em conjunto e desenvolver-se em conjunto.
+
+Carlos, [2026.12.12 14:02]
+[ Foto ]
+
+Carlos, [2026.12.12 14:03]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Rui Couto, [2026.12.12 14:08]
+[ Foto ]
+
+Rui Couto, [2026.12.12 14:08]
+Olá a todos, acabei de ver com atenção aquele gráfico do sistema de pontos da TIMI. Isto significa que, de futuro, se não tiver pontos suficientes, já não recebo o rendimento total?
+
+Maia, [2026.12.12 14:09]
+Olha bem para a imagem, está lá escrito que "os pontos representam uma avaliação abrangente da empresa sobre ti". Desde que acompanhes a equipa e não infrinjas as regras, é muito fácil acumular pontos.
+
+Sofia, [2026.12.12 14:10]
+[ Foto ]
+
+Sofia, [2026.12.12 14:10]
+Por exemplo
+Ao atingir 100 pontos você pode resgatar 1 vez o prêmio número 1 e os pontos não diminuem
+Ao atingir 150 pontos você pode resgatar 1 vez o prêmio número 2 e os pontos não diminuem
+Ao atingir 200 pontos você pode resgatar 1 vez o prêmio número 3 e os pontos não diminuem
+Ao atingir 300 pontos você pode resgatar 1 vez o prêmio número 4 e os pontos não diminuem
+Ao atingir 500 pontos você pode resgatar 1 vez o prêmio número 5 e os pontos não diminuem
+Ao atingir 800 pontos você pode resgatar 1 vez o prêmio número 6 e os pontos não diminuem
+Ao atingir 1000 pontos você pode resgatar 1 vez o prêmio número 7 e os pontos não diminuem
+Ao atingir 1200 pontos você pode resgatar 1 vez o prêmio número 8 e os pontos não diminuem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/898e5a455e772eeba36268a24c1b1a8c205335be9936f2b01c2746bd8dc0ef7d.png)
+[Contexto 2](../../assets/originals/0a79a4e972ca40298e10546419d2520740ccc93685ddc2656c339dadf81f63e5.png)
+[Contexto 3](../../assets/originals/69e2a676e875f0ba3d4ae1ed8834a0a71504cdbcd19c5410f2c5c71f35b8041d.png)
+[Contexto 4](../../assets/originals/b6a4e8500efcdcbe5c9a02f468ac02f92989a960e00e7a48a5270c9e35ed247a.png)
+[Contexto 5](../../assets/originals/466ad22614258fc18f19869af0124fefe6434e260ce1ce03d6c566e7e37a6a56.png)
+[Contexto 6](../../assets/originals/7f153a498ef3d67eb8fe612af7948dc164b0fc2fc8ad8a95d0f8e0728e70d3ce.png)
+[Contexto 7](../../assets/originals/b1cfd4303acb34b0aa358c567f26d30f6fd9f7172f24b227717d8c1b6b06950a.png)
+[Contexto 8](../../assets/originals/422c478e42d69aa47d7caacca03faed3f8197f2e184f1dc10f35845f879f0464.png)
+[Contexto 9](../../assets/originals/1f3f1307780ebea08f341768b89ba25d3e5dc08ede3db3365d5a33a76a6faf06.png)
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/0c5847c149b5c3bf89c6237120e048768ef4b0a3d0a41dc017d4aad75418b4d4.png)
+
+```text
+Carlos, [2026.12.12 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:44]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:44]
+🔥 🔥 🔥 Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Marco, [2026.12.12 13:44]
+parabéns Aline 👏👏👏👏👏
+
+Vitorino, [2026.12.12 13:47]
+boa trde Alexey privado por favor
+obrigado
+
+Valquria, [2026.12.12 13:50]
+Bom dia
+
+Andre Oliveira, [2026.12.12 13:50]
+[ Foto ]
+
+Andre Oliveira, [2026.12.12 13:51]
+Timi Mall.
+Mais um saque
+
+TIMI, [2026.12.12 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:52]
+👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Carlos, [2026.12.12 13:53]
+[ Foto ]
+
+Carlos, [2026.12.12 13:54]
+[ Foto ]
+
+Carlos, [2026.12.12 13:55]
+Ajudei o amigo que já concluiu a experiência com o dispositivo T4 a completar a diferença de 1.110 USDT para comprar o dispositivo T4, tornando-o oficialmente parceiro TIMI para começar a gerar rendimentos.
+
+Zuleica, [2026.12.12 13:55]
+Obrigada
+
+TIMI, [2026.12.12 13:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f3f1307780ebea08f341768b89ba25d3e5dc08ede3db3365d5a33a76a6faf06.png)
+[Contexto 2](../../assets/originals/0e9c7948c7e12962f23ab9405da433f326305258c6b674d18e1142feaad75a47.png)
+[Contexto 3](../../assets/originals/f38cab8cfc9fb4a9d3ab6864eed742e2a183afcba5afb73e9b0c2ddf9a6b9f96.png)
+[Contexto 4](../../assets/originals/722b8f1d446076d62c056c48690873b427f6a1a43b76677d5f9e8499f5d9138a.png)
+[Contexto 5](../../assets/originals/27a0a31623d02d709b3d404fa34080af349bf32c1c5237fa434edd054e08ab10.png)
+[Contexto 6](../../assets/originals/56f38f3ecd5166de1dcf73184637e1325e75d4a7237538ffbd112300fc3a2d6a.png)
+[Contexto 7](../../assets/originals/7d815c486802aaaaa97ab6a25d2505a31916355796144f1f44a2e0550236227d.png)
+[Contexto 8](../../assets/originals/0c5847c149b5c3bf89c6237120e048768ef4b0a3d0a41dc017d4aad75418b4d4.png)
+
