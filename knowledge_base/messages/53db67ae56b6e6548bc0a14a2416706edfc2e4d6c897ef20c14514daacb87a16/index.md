@@ -11447,3 +11447,70 @@ TIMI, [2026.12.12 14:34]
 [ Vídeo ]
 ```
 
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/bf624ea449aecf504bb12609b3178c96d55a29921ce877cf1301a844e431fefb.png)
+
+```text
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+
+Delfim, [2026.12.12 14:23]
+Olá a todos, ontem à noite recebi 777 USDC. Hoje planeio ajudar 7 amigos a participarem no período de experiência. Não me preocupo se eles vão ou não juntar-se à TIMI, mas quero primeiro que conheçam a TIMI. Acredito que, com a minha ajuda e a do gestor, eles acabarão por se juntar à minha equipa; assim poderei ser promovido a Elite SS e receber a recompensa de 1000 USDT.
+
+JE Castanheira, [2026.12.12 14:24]
+ÚLTIMO DIA – EXPERIÊNCIA DE EQUIPA T4 DE 100 USDC!
+
+Hoje é a última oportunidade para aproveitar esta campanha especial da TIMI!
+
+Com apenas 100 USDC, os novos parceiros podem experimentar o equipamento T4 durante 3 dias, com uma geração diária anunciada de 30 USDC. No final da experiência, o valor previsto será de 190 USDC.
+
+Esta é uma excelente oportunidade para convidares novos parceiros, apresentares a TIMI e ajudares a tua equipa a crescer!
+
+Não deixes para amanhã o que podes fazer hoje. Aproveita esta campanha, partilha com os teus contactos e vamos crescer juntos!
+
+A campanha termina hoje, 12 de dezembro, ao final do dia!
+```
+
+## Bloco 425
+
+[Imagem de contexto](../../assets/originals/68e66303d51f38ad5a42065ed8b3853fcd10419372b4200277cd9b4fd0e23c49.png)
+
+```text
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+
+Delfim, [2026.12.12 14:23]
+Olá a todos, ontem à noite recebi 777 USDC. Hoje planeio ajudar 7 amigos a participarem no período de experiência. Não me preocupo se eles vão ou não juntar-se à TIMI, mas quero primeiro que conheçam a TIMI. Acredito que, com a minha ajuda e a do gestor, eles acabarão por se juntar à minha equipa; assim poderei ser promovido a Elite SS e receber a recompensa de 1000 USDT.
+```
+
+## Bloco 426
+
+[Imagem de contexto](../../assets/originals/722302da9a7d3ad0df98e90eb9d674c16de2944bb2aad6886522786229145385.png)
+
+```text
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+```
+
+## Bloco 427
+
+[Imagem de contexto](../../assets/originals/ca3e0680d13152169ca1c4a6b296f3bc7aca2b9cb0637b0b8415068d3e13d44a.png)
+
+```text
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+
+Delfim, [2026.12.12 14:23]
+[ Foto ]
+```
+
