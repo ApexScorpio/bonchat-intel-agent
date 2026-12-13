@@ -520,3 +520,156 @@ Bruno, [2026.12.12 21:43]
 [ Foto ]
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/38724811f00bc65c6079a76cd9304ec04c8ee155a85406e04212d6b1d3184076.png)
+
+```text
+lauri, [2026.12.12 20:21]
+Olá a todos, eu sou Laurinda Rodriguez 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S nível 1!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 480.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Kabi e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+pauloeduardo, [2026.12.12 20:25]
+Boa noite
+
+D. Reis, [2026.12.12 20:26]
+👍👍😎
+
+Omar, [2026.12.12 20:32]
+Parabéns
+
+ekira, [2026.12.12 21:21]
+Parabéns
+
+TIMI, [2026.12.12 21:25]
+[ Vídeo ]
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/08fa0ed2c799b4e9929c045392be6557f7f9f314101aeaa8a493dd1bb7d8b488.png)
+
+```text
+Ari, [2026.12.12 20:11]
+Olá a todos, sou a Ariadne.
+
+Hoje consegui ajudar o membro da minha equipa de nível inferior, Flávio, a alcançar o nível de Elite S!
+
+💰 Consegui receber um total de 200 USDT em recompensas pela formação da equipa Elite! 💰
+
+Leandro, [2026.12.12 20:11]
+Olá a todos, sou a Leandro.
+
+Hoje consegui ajudar o membro da minha equipa de nível inferior, Maria, a alcançar o nível de Elite S!
+
+💰 Consegui receber um total de 200 USDT em recompensas pela formação da equipa Elite! 💰
+
+lauri, [2026.12.12 20:21]
+Olá a todos, eu sou Laurinda Rodriguez 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S nível 1!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 480.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Kabi e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+pauloeduardo, [2026.12.12 20:25]
+Boa noite
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/0500dd0124cf0c9342e95839436ac6e860a47819cfaaf1c8745d739a7b59ab72.png)
+
+```text
+Gil Guimarães, [2026.12.12 19:20]
+Olá a todos, sou o Gil.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 1150 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado ao meu convidador Simone, ao agente de equipa Felipe e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Gaspar, [2026.12.12 19:20]
+😍😍😍😍👍👍👍
+
+Manuel 👑, [2026.12.12 20:05]
+boa noite
+
+Ari, [2026.12.12 20:11]
+Olá a todos, sou a Ariadne.
+
+Hoje consegui ajudar o membro da minha equipa de nível inferior, Flávio, a alcançar o nível de Elite S!
+
+💰 Consegui receber um total de 200 USDT em recompensas pela formação da equipa Elite! 💰
+
+Leandro, [2026.12.12 20:11]
+Olá a todos, sou a Leandro.
+
+Hoje consegui ajudar o membro da minha equipa de nível inferior, Maria, a alcançar o nível de Elite S!
+
+💰 Consegui receber um total de 200 USDT em recompensas pela formação da equipa Elite! 💰
+
+lauri, [2026.12.12 20:21]
+Olá a todos, eu sou Laurinda Rodriguez 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S nível 1!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite 480.
+
+💰 Total desta recompensa: 780 USDT!
+
+Agradeço ao meu convidante Kabi e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/67a9ad6a2f37eb96a41ca2e41e03ec9c14d3d30a512826877fe6c3d7eb4ef796.png)
+
+```text
+Rosi Bolinos, [2026.12.12 19:13]
+Olá boa noite
+
+Santiago, [2026.12.12 19:13]
+Boa noite a todos
+
+Gil Guimarães, [2026.12.12 19:20]
+Olá a todos, sou o Gil.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 1150 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigado ao meu convidador Simone, ao agente de equipa Felipe e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Gaspar, [2026.12.12 19:20]
+😍😍😍😍👍👍👍
+
+Manuel 👑, [2026.12.12 20:05]
+boa noite
+```
+
