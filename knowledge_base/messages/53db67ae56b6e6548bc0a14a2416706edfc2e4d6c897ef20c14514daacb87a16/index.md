@@ -7942,3 +7942,144 @@ Silvia Marjineanu, [2026.12.12 20:58]
 [ Foto ]
 ```
 
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/57abe5b46f398df845db494af395889d1152d9fa74a43ac4d02cb6fbf2935a03.png)
+
+```text
+barata, [2026.12.12 20:57]
+Boa noite
+
+Rodrigo Carvalho, [2026.12.12 20:57]
+[ Foto ]
+
+Albertino Costa, [2026.12.12 20:57]
+Boa noite
+
+Rosamila, [2026.12.12 20:57]
+Boa noite
+
+Alexandre, [2026.12.12 20:57]
+boa noite
+
+Eva Horta, [2026.12.12 20:57]
+boa noite
+
+Marlon Domingues, [2026.12.12 20:57]
+boa noite a todos
+
+Andrei Marjineanu, [2026.12.12 20:58]
+[ Foto ]
+```
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/5aa16b4aef52545290a50f4d9a3345e66862443e83caa131dba572eb68d84926.png)
+
+```text
+Laura, [2026.12.12 20:56]
+boa noite
+
+alan, [2026.12.12 20:56]
+booa noite
+
+Suely Domingues, [2026.12.12 20:56]
+Boa noite Theodore e família Timi
+
+Sandra, [2026.12.12 20:56]
+presente Olá
+
+barata, [2026.12.12 20:57]
+Boa noite
+
+Rodrigo Carvalho, [2026.12.12 20:57]
+[ Foto ]
+
+Albertino Costa, [2026.12.12 20:57]
+Boa noite
+
+Rosamila, [2026.12.12 20:57]
+Boa noite
+
+Alexandre, [2026.12.12 20:57]
+boa noite
+
+Eva Horta, [2026.12.12 20:57]
+boa noite
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/6508771d8e76c36ef9054c195d6f2f9f27125c975dc6053fad9698c89bd82217.png)
+
+```text
+Miguel, [2026.12.12 20:55]
+Boa noite
+
+silvia marcelino, [2026.12.12 20:55]
+Boa noite
+
+iris, [2026.12.12 20:56]
+Boa noite
+
+Vera, [2026.12.12 20:56]
+boa noite
+
+Laura, [2026.12.12 20:56]
+boa noite
+
+alan, [2026.12.12 20:56]
+booa noite
+
+Suely Domingues, [2026.12.12 20:56]
+Boa noite Theodore e família Timi
+
+Sandra, [2026.12.12 20:56]
+presente Olá
+
+barata, [2026.12.12 20:57]
+Boa noite
+
+Rodrigo Carvalho, [2026.12.12 20:57]
+[ Foto ]
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/cd905742bef2d56aa354c2fe9e3e259c1d08553f6c3830165499a0756fd56ca5.png)
+
+```text
+Carolina, [2026.12.12 20:55]
+boa noite
+
+Vera, [2026.12.12 20:55]
+boa noite
+
+António Matias, [2026.12.12 20:55]
+boa noite
+
+Rick, [2026.12.12 20:55]
+boa noite
+
+Miguel, [2026.12.12 20:55]
+Boa noite
+
+silvia marcelino, [2026.12.12 20:55]
+Boa noite
+
+iris, [2026.12.12 20:56]
+Boa noite
+
+Vera, [2026.12.12 20:56]
+boa noite
+
+Laura, [2026.12.12 20:56]
+boa noite
+
+alan, [2026.12.12 20:56]
+booa noite
+
+Suely Domingues, [2026.12.12 20:56]
+Boa noite Theodore e família Timi
+```
+
