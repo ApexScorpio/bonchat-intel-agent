@@ -1796,3 +1796,21 @@ Barbosa, [2026.12.12 20:01]
 [ Foto ]
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/0ee3f1b79fefba6d07714ff903b66a633cd2d172a671740d0731b5008035bb05.png)
+
+```text
+Neto, [2026.12.12 19:56]
+aguardando
+
+Carolina, [2026.12.12 20:00]
+👍
+
+Matilde, [2026.12.12 20:01]
+[ Foto ]
+
+Barbosa, [2026.12.12 20:01]
+[ Foto ]
+```
+
