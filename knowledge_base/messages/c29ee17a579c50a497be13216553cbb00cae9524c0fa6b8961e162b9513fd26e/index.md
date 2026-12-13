@@ -968,3 +968,39 @@ Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — P
 Como é que o Alfredo iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
 ```
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/72e61c1abf5e0a8b9068a5f9699ed816632de977ab6090fd18cee2ff16bf565d.png)
+
+```text
+TIMI, [2026.12.12 18:19]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+TIMI, [2026.12.12 18:28]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:28]
+Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — Partilha de crescimento pessoal e experiência do agente Alfredo!
+
+Como é que o Alfredo iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
+```
+
