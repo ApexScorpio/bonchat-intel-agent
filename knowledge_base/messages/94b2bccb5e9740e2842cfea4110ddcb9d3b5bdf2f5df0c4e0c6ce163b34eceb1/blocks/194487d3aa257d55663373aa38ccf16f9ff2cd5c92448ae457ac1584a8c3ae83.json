@@ -1,0 +1,91 @@
+{
+  "raw_text": "Olinda, [2026.12.12 21:18]\r\njóia\r\n\r\nDennis Adones, [2026.12.12 21:18]\r\nCasa\r\n\r\nAlbertino Costa, [2026.12.12 21:18]\r\ncasa\r\n\r\nLaura, [2026.12.12 21:18]\r\niPhone\r\n\r\nCarlos Sampaio, [2026.12.12 21:18]\r\nMe tornar agente 1\r\n\r\nGonçalo, [2026.12.12 21:18]\r\ndar a volta ao mundo...\r\n\r\nVânia, [2026.12.12 21:18]\r\n🏠 casa\r\n\r\nTheodore, [2026.12.12 21:18]\r\n👍\r\n\r\ncorreia, [2026.12.12 21:18]\r\n[ Foto ]",
+  "raw_sha256": "6002ae713bf6b3fac881b8d2fe3f0b8d78304ae038773ab32a0d68cd1fc225b3",
+  "native_headers": [
+    {
+      "author": "Olinda",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 0
+    },
+    {
+      "author": "Dennis Adones",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 36
+    },
+    {
+      "author": "Albertino Costa",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 79
+    },
+    {
+      "author": "Laura",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 124
+    },
+    {
+      "author": "Carlos Sampaio",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 161
+    },
+    {
+      "author": "Gonçalo",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 219
+    },
+    {
+      "author": "Vânia",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 275
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 312
+    },
+    {
+      "author": "correia",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 347
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    542,
+    162
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:09:02.445801",
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.73402089998126,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "334c3b130af14449381056118276688ecd9c317b120d4068201244869c78a57a",
+    "after_sha256": "334c3b130af14449381056118276688ecd9c317b120d4068201244869c78a57a"
+  },
+  "copy_attempts": 1,
+  "scan_key": "94b2bccb5e9740e2842cfea4110ddcb9d3b5bdf2f5df0c4e0c6ce163b34eceb1",
+  "frame_hash": "98a94828fc317f128176523b0f0eb1630f8962c39407522b49a307b2467e2c6f",
+  "block_id": "194487d3aa257d55663373aa38ccf16f9ff2cd5c92448ae457ac1584a8c3ae83",
+  "original_sha256": "781e9b576ea3153478c868abb31af8026f07bf021f4c18a70af5db9d49b6cf72",
+  "context_image": "knowledge_base/assets/originals/781e9b576ea3153478c868abb31af8026f07bf021f4c18a70af5db9d49b6cf72.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -3646,3 +3646,156 @@ correia, [2026.12.12 21:18]
 [ Foto ]
 ```
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/781e9b576ea3153478c868abb31af8026f07bf021f4c18a70af5db9d49b6cf72.png)
+
+```text
+Olinda, [2026.12.12 21:18]
+jóia
+
+Dennis Adones, [2026.12.12 21:18]
+Casa
+
+Albertino Costa, [2026.12.12 21:18]
+casa
+
+Laura, [2026.12.12 21:18]
+iPhone
+
+Carlos Sampaio, [2026.12.12 21:18]
+Me tornar agente 1
+
+Gonçalo, [2026.12.12 21:18]
+dar a volta ao mundo...
+
+Vânia, [2026.12.12 21:18]
+🏠 casa
+
+Theodore, [2026.12.12 21:18]
+👍
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+```
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/ed2c4f14f2a4f5d1443bedfe014aa6a7b38eea08c7a4f0beacdb863d05ada390.png)
+
+```text
+Gustavo Gomes, [2026.12.12 21:18]
+estabilidade financeira
+
+alan, [2026.12.12 21:18]
+quero um computador novo
+
+Sérgio Manuel, [2026.12.12 21:18]
+comprar um barco
+
+Richar, [2026.12.12 21:18]
+chegar a ser agente e ter um equipamento t6
+
+Olinda, [2026.12.12 21:18]
+jóia
+
+Dennis Adones, [2026.12.12 21:18]
+Casa
+
+Albertino Costa, [2026.12.12 21:18]
+casa
+
+Laura, [2026.12.12 21:18]
+iPhone
+
+Carlos Sampaio, [2026.12.12 21:18]
+Me tornar agente 1
+
+Gonçalo, [2026.12.12 21:18]
+dar a volta ao mundo...
+
+Vânia, [2026.12.12 21:18]
+🏠 casa
+
+Theodore, [2026.12.12 21:18]
+👍
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/fdfc0a2c38cb682947134b6af456c841c79186ea92ab126581451c25bfbdd3ba.png)
+
+```text
+Manuel Duarte, [2026.12.12 21:18]
+casa
+
+Elena Marjineanu, [2026.12.12 21:18]
+equipa
+
+Paul, [2026.12.12 21:18]
+Casa 🏡
+
+Albertino Costa, [2026.12.12 21:18]
+casal
+
+Diego Lopes, [2026.12.12 21:18]
+casa
+
+Marcia, [2026.12.12 21:18]
+Ajudar meus L1 serem agente nivel 1
+
+Gustavo Gomes, [2026.12.12 21:18]
+estabilidade financeira
+
+alan, [2026.12.12 21:18]
+quero um computador novo
+
+Sérgio Manuel, [2026.12.12 21:18]
+comprar um barco
+
+Richar, [2026.12.12 21:18]
+chegar a ser agente e ter um equipamento t6
+
+Olinda, [2026.12.12 21:18]
+jóia
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/e5f30340b687cde78b5010a4874c97c2080d880da5628368dcbcc3ba821a41c2.png)
+
+```text
+Igor, [2026.12.12 21:18]
+casa
+
+ANGELINA GOMEZ, [2026.12.12 21:18]
+Carro nuevo
+
+Patrício, [2026.12.12 21:18]
+Casa
+
+Suzi, [2026.12.12 21:18]
+casa
+
+vera, [2026.12.12 21:18]
+dinheiro
+
+maria, [2026.12.12 21:18]
+iPhone 18
+
+Manuel Duarte, [2026.12.12 21:18]
+casa
+
+Elena Marjineanu, [2026.12.12 21:18]
+equipa
+
+Paul, [2026.12.12 21:18]
+Casa 🏡
+
+Albertino Costa, [2026.12.12 21:18]
+casal
+
+Diego Lopes, [2026.12.12 21:18]
+casa
+```
+
