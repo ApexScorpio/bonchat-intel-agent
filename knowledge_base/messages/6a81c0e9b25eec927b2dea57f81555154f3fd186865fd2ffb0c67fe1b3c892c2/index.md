@@ -747,3 +747,68 @@ TIMI, [2026.12.12 13:18]
 [ Vídeo ]
 ```
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/d0d569f488231457fe845b9098584f55e679c2f18e580a135a54587036d142f6.png)
+
+```text
+TIMI, [2026.12.12 11:35]
+[ Foto ]
+
+TIMI, [2026.12.12 11:35]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+TIMI--NO.08, [2026.12.12 12:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 12:29]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+TIMI--NO.08, [2026.12.12 13:17]
+[ Vídeo ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/82f86dfb1033fe4ea3e255448b856485fbc768802fe69a9342f6ab7983fb6017.png)
+
+```text
+TIMI, [2026.12.12 11:29]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 11:35]
+[ Foto ]
+
+TIMI, [2026.12.12 11:35]
+👏👏👏Parabéns ao agente de nível 3, Samuel, por ter usado 150 pontos para trocar o presente que desejava.
+
+TIMI--NO.08, [2026.12.12 12:29]
+[ Vídeo ]
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/6f9e6c6e4e1be0c0eeb7b92cf70e32e43ab6be46699d6df3f477e82916baebfe.png)
+
+```text
+TIMI, [2026.12.12 11:21]
+Studio Raquel Torres Pro Beauty
+
+Nome: Studio Raquel Torres Pro Beauty/TIMI1000
+
+Endereço no Google: https://maps.app.goo.gl/n1vhZ3L4T3KLPwWy9
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:26]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:29]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 11:35]
+[ Foto ]
+```
+
