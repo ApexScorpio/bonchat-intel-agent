@@ -173,3 +173,54 @@ Fernando, [2026.12.12 22:45]
 [ Vídeo ]
 ```
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b00ac13c19e55d7b719c62ce10104c68803589e7616a78d9936b4b6aac942edc.png)
+
+```text
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/6aa0e93248da82f47218247c7b18197f3d3bf0707fcf679afdd7d665c5e52d31.png)
+
+```text
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/9b0d28ea086b68683bab90d14a23032fd73e88a2376322e8f247a1d953bcc82a.png)
+
+```text
+Fernando, [2026.12.12 22:43]
+[ Foto ]
+
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/14485a205f9bfd94aa0392a30ef82cf10dde95beb6d7e53872af35becd6198be.png)
+
+```text
+Fernando, [2026.12.12 22:43]
+[ Foto ]
+
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+```
+
