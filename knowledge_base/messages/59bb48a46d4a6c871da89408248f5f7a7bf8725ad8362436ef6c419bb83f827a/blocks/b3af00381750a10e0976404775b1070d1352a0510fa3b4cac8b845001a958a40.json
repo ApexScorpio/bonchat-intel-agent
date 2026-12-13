@@ -1,0 +1,55 @@
+{
+  "raw_text": "Teresa, [2026.12.12 12:04]\r\n[ Foto ]\r\n\r\nPedro, [2026.12.12 12:04]\r\nBom dia a todos hoje consegui comprar o novo equipamento TIMi Mall 👍\r\n\r\nRM, [2026.12.12 12:05]\r\n[ Foto ]",
+  "raw_sha256": "7d93144ec72a4f01a491ce672e075765653875531d4b849464234cca7ca47264",
+  "native_headers": [
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "12:04",
+      "offset": 0
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-12",
+      "time": "12:04",
+      "offset": 40
+    },
+    {
+      "author": "RM",
+      "date": "2026-12-12",
+      "time": "12:05",
+      "offset": 139
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    710,
+    366
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:18:42.365340",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.377859100000933,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "d6885d260c57fa54a1f301881a5d0f516d1acee21f364213e6245c6438280597",
+    "after_sha256": "d6885d260c57fa54a1f301881a5d0f516d1acee21f364213e6245c6438280597"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "50e62bfe7c5054bebc9c6b94f8604d21d88e612a65211d1b65bb965bf0bcb215",
+  "block_id": "b3af00381750a10e0976404775b1070d1352a0510fa3b4cac8b845001a958a40",
+  "original_sha256": "a7c39fe1a27ca40880f9c9c978a5b47961273f3a7f56b73553e6733083b179fa",
+  "context_image": "knowledge_base/assets/originals/a7c39fe1a27ca40880f9c9c978a5b47961273f3a7f56b73553e6733083b179fa.png",
+  "context_image_kind": "conversation_screenshot"
+}

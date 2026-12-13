@@ -5028,3 +5028,72 @@ Bia, [2026.12.12 12:08]
 [ Foto ]
 ```
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/674f60998700251b128d611f882cf0c22ce725a86689c78ee7277e92edafaf60.png)
+
+```text
+Beni, [2026.12.12 12:07]
+[ Foto ]
+
+Duarte, [2026.12.12 12:07]
+[ Foto ]
+```
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/e0f59f83f326540f00e151f14a7cf7fab7e2a63a3665c2691035faf9ba8a19fc.png)
+
+```text
+Sofia, [2026.12.12 12:05]
+[ Foto ]
+
+Sofia, [2026.12.12 12:06]
+3 compras concluídas com sucesso.
+
+Beni, [2026.12.12 12:07]
+[ Foto ]
+```
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/6c8431022de04489abc9077fdf377e04f0569ea16ea5c8fc8a65efa9052d81bd.png)
+
+```text
+Sofia, [2026.12.12 12:05]
+[ Foto ]
+
+Sofia, [2026.12.12 12:06]
+3 compras concluídas com sucesso.
+
+Beni, [2026.12.12 12:07]
+[ Foto ]
+```
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/d5baeb8a38a05438a727bef027d4ccd1f20f81864612f7cdfed5e63e41b28af9.png)
+
+```text
+RM, [2026.12.12 12:05]
+[ Foto ]
+
+Sofia, [2026.12.12 12:05]
+[ Foto ]
+```
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/a7c39fe1a27ca40880f9c9c978a5b47961273f3a7f56b73553e6733083b179fa.png)
+
+```text
+Teresa, [2026.12.12 12:04]
+[ Foto ]
+
+Pedro, [2026.12.12 12:04]
+Bom dia a todos hoje consegui comprar o novo equipamento TIMi Mall 👍
+
+RM, [2026.12.12 12:05]
+[ Foto ]
+```
+
