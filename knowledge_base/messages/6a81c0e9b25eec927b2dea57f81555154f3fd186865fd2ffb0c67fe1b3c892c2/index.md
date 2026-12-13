@@ -520,3 +520,70 @@ TIMI Mall — Administrador, [2026.12.12 14:52]
 [ Vídeo ]
 ```
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/a46a61d9eca256c60b5f90bd74ff14ec097c68f97432b39b8b5947cbf8f41532.png)
+
+```text
+TIMI, [2026.12.12 14:33]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+```
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/0b13fb08efe2ff3a649fb8c675b9379cb12f9d88d94f62508de1f12b51228eda.png)
+
+```text
+TIMI, [2026.12.12 13:58]
+🚀🚀🚀 O agente Frederico, do Brasil, organizou com sucesso uma reunião presencial de equipa com mais de 15 participantes!
+
+As reuniões presenciais são uma forma importante de partilhar experiências e impulsionar o desenvolvimento da equipa. Esperamos que mais agentes ajam proativamente e organizem reuniões de equipa, para que mais parceiros possam participar no intercâmbio, aprender em conjunto e desenvolver-se em conjunto.
+
+TIMI, [2026.12.12 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:33]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+```
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/a8b34150815752fe93f63ab95b7c81f2d3559efb8e076a01a610b66013a2c215.png)
+
+```text
+TIMI, [2026.12.12 13:58]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:58]
+🚀🚀🚀 O agente Frederico, do Brasil, organizou com sucesso uma reunião presencial de equipa com mais de 15 participantes!
+
+As reuniões presenciais são uma forma importante de partilhar experiências e impulsionar o desenvolvimento da equipa. Esperamos que mais agentes ajam proativamente e organizem reuniões de equipa, para que mais parceiros possam participar no intercâmbio, aprender em conjunto e desenvolver-se em conjunto.
+
+TIMI, [2026.12.12 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.12 14:33]
+🎉 A parceira Luise, da região de Portimão, organizou um jantar presencial acolhedor para a equipa, permitindo a todos, num ambiente descontraído e agradável, fortalecer os laços, criar confiança e reforçar a coesão da equipa.
+
+Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
+```
+
