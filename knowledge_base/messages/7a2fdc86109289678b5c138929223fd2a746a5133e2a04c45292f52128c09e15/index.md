@@ -5435,3 +5435,283 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7b7f8e6240d23c00db5ed9057007e8548ae367d55ace46861a235c4c9ba23b42.png)
 [Contexto 8](../../assets/originals/d4c8c6abbee9aec527561b6e4f85737ae003ada5168b1d3bfe1d23431699e084.png)
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/406fe00467e86d3c2e8accfaee4d50a42a89d9218e44d80ab8c4ccb80491b947.png)
+
+```text
+Dida, [2026.12.12 16:12]
+Ok
+
+Lubov, [2026.12.12 16:12]
+ok
+
+Rita Costa, [2026.12.12 16:12]
+Ok
+
+Cristian, [2026.12.12 16:12]
+ok!
+
+Rozelia, [2026.12.12 16:12]
+ok
+
+Zuleica, [2026.12.12 16:12]
+Está bem
+
+Alex Tavares, [2026.12.12 16:12]
+ok
+
+Ediney007, [2026.12.12 16:12]
+certo
+
+Jesselainy Quaresma, [2026.12.12 16:12]
+ok
+
+Iolanda Gomes, [2026.12.12 16:12]
+ok
+
+ARL &ALA&JP, [2026.12.12 16:12]
+sim
+
+Jamily Nascimento, [2026.12.12 16:12]
+ok entendido
+
+TIMI, [2026.12.12 16:12]
+Número da sorte de hoje:  750502
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Gouveia, [2026.12.12 16:12]
+ok
+
+Teixeira, [2026.12.12 16:12]
+ok
+
+vanessa, [2026.12.12 16:12]
+certo
+
+RRego, [2026.12.12 16:12]
+ok
+
+mariocosta, [2026.12.12 16:12]
+Entendido
+
+Hugo Costa, [2026.12.12 16:12]
+ok
+
+Nahara, [2026.12.12 16:12]
+ok
+
+Gustavo Gomes, [2026.12.12 16:12]
+trabalhando pra isso
+
+fabi, [2026.12.12 16:12]
+Ok
+
+nunes, [2026.12.12 16:12]
+Boa tarde família timi
+
+santos, [2026.12.12 16:12]
+Ok
+
+TIMI, [2026.12.12 16:12]
+Número da sorte de hoje:  750502
+
+Número da sorte especial de hoje: xx.55=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+vanessa, [2026.12.12 16:12]
+ok
+
+Almeida, [2026.12.12 16:12]
+ok
+
+Graziele, [2026.12.12 16:12]
+ok
+
+Vanda, [2026.12.12 16:13]
+entendi
+
+mimi, [2026.12.12 16:13]
+Okayyy
+
+Jessé, [2026.12.12 16:13]
+ok
+
+Manuela, [2026.12.12 16:13]
+ok
+
+Olga, [2026.12.12 16:13]
+0.67
+
+Dani, [2026.12.12 16:13]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4c8c6abbee9aec527561b6e4f85737ae003ada5168b1d3bfe1d23431699e084.png)
+[Contexto 2](../../assets/originals/4e89453a935ccbbe7b68b6be2c06b9ef400bfb869db5c671047e9a40f16f5d7d.png)
+[Contexto 3](../../assets/originals/2808a206cbb404fc36c2d3ffd3fffcb16101600222dbb706027af7d983cfa05d.png)
+[Contexto 4](../../assets/originals/820f0e486c3f33e6b88311e8cee1ccbdb36192c53b3fb10aefa8706246ca4e44.png)
+[Contexto 5](../../assets/originals/b2640af5b9e7a2220649e34f535b3ad17c92cc969834f80d3363843aa6116ec3.png)
+[Contexto 6](../../assets/originals/aa792e827c9d0328082470fe506529250e8f15f17e76739d001a98ade24cdef4.png)
+[Contexto 7](../../assets/originals/91315f716de6c1066127a743316bac48945664f5f753c9ebc00629b0aacdcf79.png)
+[Contexto 8](../../assets/originals/406fe00467e86d3c2e8accfaee4d50a42a89d9218e44d80ab8c4ccb80491b947.png)
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/bbe1d3dd44933f7116c3898f8aa967f1c5e6b02ff915caf801781e7951287dd4.png)
+
+```text
+Cristiane, [2026.12.12 16:12]
+Ok
+
+nathy, [2026.12.12 16:12]
+ok
+
+Iolanda V., [2026.12.12 16:12]
+certo
+
+Jesus, [2026.12.12 16:12]
+ok
+
+Anna, [2026.12.12 16:12]
+ok
+
+barata, [2026.12.12 16:12]
+Ok
+
+Vieira, [2026.12.12 16:12]
+ok
+
+nunes, [2026.12.12 16:12]
+Ok
+
+Fernanda, [2026.12.12 16:12]
+ok
+
+ricardo, [2026.12.12 16:12]
+Ok
+
+costa, [2026.12.12 16:12]
+Perfeito
+
+Alessandra, [2026.12.12 16:12]
+ok
+
+keliane, [2026.12.12 16:12]
+Ok
+
+Rosi Soares, [2026.12.12 16:12]
+ok
+
+Scila, [2026.12.12 16:12]
+Ok
+
+Miranda, [2026.12.12 16:12]
+Claramente
+
+Sergio Santos, [2026.12.12 16:12]
+ok
+
+Hernani, [2026.12.12 16:12]
+ok, obrigado
+
+mychel, [2026.12.12 16:12]
+Ok
+
+Fabinhosp, [2026.12.12 16:12]
+Ok
+
+Ncono, [2026.12.12 16:12]
+ok
+
+Ana Clara, [2026.12.12 16:12]
+ok
+
+Fernandes, [2026.12.12 16:12]
+ok
+
+Pereira, [2026.12.12 16:12]
+certo
+
+Cleo, [2026.12.12 16:12]
+Ok
+
+Ana Ferreira, [2026.12.12 16:12]
+certo
+
+Sol, [2026.12.12 16:12]
+valeu🙌🙌
+
+Marcia, [2026.12.12 16:12]
+ok
+
+jorgefig, [2026.12.12 16:12]
+ok
+
+Paulinha, [2026.12.12 16:12]
+ok
+
+Neto, [2026.12.12 16:12]
+ok
+
+Agnalda, [2026.12.12 16:12]
+sim
+
+Quintino, [2026.12.12 16:12]
+ok
+
+branco, [2026.12.12 16:12]
+ok
+
+Vailavai, [2026.12.12 16:12]
+ja fiz
+
+Dida, [2026.12.12 16:12]
+Ok
+
+Lubov, [2026.12.12 16:12]
+ok
+
+Rita Costa, [2026.12.12 16:12]
+Ok
+
+Cristian, [2026.12.12 16:12]
+ok!
+
+Rozelia, [2026.12.12 16:12]
+ok
+
+Zuleica, [2026.12.12 16:12]
+Está bem
+
+Alex Tavares, [2026.12.12 16:12]
+ok
+
+Ediney007, [2026.12.12 16:12]
+certo
+
+Jesselainy Quaresma, [2026.12.12 16:12]
+ok
+
+Iolanda Gomes, [2026.12.12 16:12]
+ok
+
+ARL &ALA&JP, [2026.12.12 16:12]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/406fe00467e86d3c2e8accfaee4d50a42a89d9218e44d80ab8c4ccb80491b947.png)
+[Contexto 2](../../assets/originals/a7dd1586c45d5874ee65e512155ff523eed29603c88002cce5bc4a4dede1ff56.png)
+[Contexto 3](../../assets/originals/7c0bd047cb6f2df22ddebf67027b8558ce0e818a9d09483ad8c4141a1a59b495.png)
+[Contexto 4](../../assets/originals/8792284c89879f5e18817dcb56544a8f69b42287eb5f89b4051b46b0c11e1cd8.png)
+[Contexto 5](../../assets/originals/5c474e3310f127f7cfd89af7ffd7cc6ae06ddc8d455712b940349e91aa9f5ff9.png)
+[Contexto 6](../../assets/originals/8863618c93c014277a32c95eebd63d1d954e1da627c95306e1b3d6f5fc42d46a.png)
+[Contexto 7](../../assets/originals/dc67f4c57e8dc872c197305de3e73fe33c4b8ba8ab508e0321b59efbb81526af.png)
+[Contexto 8](../../assets/originals/bbe1d3dd44933f7116c3898f8aa967f1c5e6b02ff915caf801781e7951287dd4.png)
+
