@@ -4598,3 +4598,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0eeae9d780a83fc53b29b50ad017736ed129673fd7d58edf144a72a264064a31.png)
 [Contexto 8](../../assets/originals/c24dec476c187a16666c05e781589ced633dc34335674bdeb9cb4e2aaf29f7c5.png)
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/494f30838a8273883bc05d32814ac128df494bcbe8a030db37df3fa858620c8c.png)
+
+```text
+Infinity, [2026.12.12 16:36]
+Boa tarde Gente linda.
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Carol, [2026.12.12 16:37]
+E a Aline também devia ter feito lives diárias e esta semana nem uma houve. Esperobque também esteja tudo bem com ela e a familia
+
+Francisco, [2026.12.12 16:37]
+Fazes um excelente trabalho vejo sempre que estás a lembrar todos desta questão no grupo 👏🏻👏🏻
+
+María, [2026.12.12 16:38]
+Acho que a Aline deve estar muito ocupada no centro de formação e por isso não tem tido tempo para fazer transmissões em direto
+
+TIMI--NO.08, [2026.12.12 16:40]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 16:40]
+🚀🚀🚀 O agente Frederico, do Brasil, organizou com sucesso uma reunião presencial de equipa com mais de 15 participantes!
+
+As reuniões presenciais são uma forma importante de partilhar experiências e impulsionar o desenvolvimento da equipa. Esperamos que mais agentes ajam proativamente e organizem reuniões de equipa, para que mais parceiros possam participar no intercâmbio, aprender em conjunto e desenvolver-se em conjunto.
+
+Carol, [2026.12.12 16:41]
+É possível sim
+
+Erick, [2026.12.12 16:41]
+Sim
+
+María, [2026.12.12 16:43]
+[ Foto ]
+
+María, [2026.12.12 16:44]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Gustavo Loureiro, [2026.12.12 16:44]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:45]
+[ Foto ]
+
+TIMI, [2026.12.12 16:45]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+ci, [2026.12.12 16:47]
+Boa tarde
+
+jociano lopes, [2026.12.12 16:48]
+boa tarde
+
+jociano lopes, [2026.12.12 16:48]
+top
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c24dec476c187a16666c05e781589ced633dc34335674bdeb9cb4e2aaf29f7c5.png)
+[Contexto 2](../../assets/originals/5c476527e78d211295df548b89063be6d9f2b518103d4d8b51c3124b3f0145df.png)
+[Contexto 3](../../assets/originals/c5f83d7e2243120b8a23f711e4c24467c07d43b912eeb25ff0fee5d3383e73cf.png)
+[Contexto 4](../../assets/originals/9e886b4387cbd6888e8d565fa47e788b559b0ed7d14e1df21973dff199c45f87.png)
+[Contexto 5](../../assets/originals/38b3d7231ce02626583e0f432d020454f19d513a258cea48b00d16f4bc3b5611.png)
+[Contexto 6](../../assets/originals/8ab9a6e45aeaf2a4621ebc55f9a7158c7ff9a40dc1955e5fe82bf904c9c3e97e.png)
+[Contexto 7](../../assets/originals/6468da5dcd236a00d45879c52048982db2a6a5942e2b43d190258a8fcff9e504.png)
+[Contexto 8](../../assets/originals/494f30838a8273883bc05d32814ac128df494bcbe8a030db37df3fa858620c8c.png)
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/cf47ba9530e1e0b1d2dedd6f15dd443a64db8a7310abadf01f29ffdb7b556a8e.png)
+
+```text
+Francisco, [2026.12.12 16:35]
+Por isso da próxima vez podes chegar mais cedo assim não vais perder a oportunidade
+
+Infinity, [2026.12.12 16:35]
+[ Foto ]
+
+Goncalo Fernandes, [2026.12.12 16:35]
+Era para ser a que horas?
+
+Carol, [2026.12.12 16:36]
+Devia ter começado às 16h
+
+María, [2026.12.12 16:36]
+Deveria ter sido entre as 16h e as 17h
+
+Goncalo Fernandes, [2026.12.12 16:36]
+Obrigado
+
+Infinity, [2026.12.12 16:36]
+[ Foto ]
+
+Infinity, [2026.12.12 16:36]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,88$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Infinity, [2026.12.12 16:36]
+Boa tarde Gente linda.
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Carol, [2026.12.12 16:37]
+E a Aline também devia ter feito lives diárias e esta semana nem uma houve. Esperobque também esteja tudo bem com ela e a familia
+
+Francisco, [2026.12.12 16:37]
+Fazes um excelente trabalho vejo sempre que estás a lembrar todos desta questão no grupo 👏🏻👏🏻
+
+María, [2026.12.12 16:38]
+Acho que a Aline deve estar muito ocupada no centro de formação e por isso não tem tido tempo para fazer transmissões em direto
+
+TIMI--NO.08, [2026.12.12 16:40]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/494f30838a8273883bc05d32814ac128df494bcbe8a030db37df3fa858620c8c.png)
+[Contexto 2](../../assets/originals/92121862ce9c2df3c2973983d1c2a3b0f2a97c07f2e26673c7e43286db87b186.png)
+[Contexto 3](../../assets/originals/2134df3c8691e7331289b1b1dd48d9c05a97d17fc61d638fd5769fc5e79eacfa.png)
+[Contexto 4](../../assets/originals/300ccf5eabafce0eecf7180bf635771d5833a633784127681b65c5e206bb4370.png)
+[Contexto 5](../../assets/originals/b99f7a48c4747c39d9d136128138bf920e8e59e046c6a20d67dbaf315dc2b165.png)
+[Contexto 6](../../assets/originals/b7522b199739faffa1f328e99752eeef83eac18bf1f90b552e6c57588183172c.png)
+[Contexto 7](../../assets/originals/03a52ed4eff0b1adb19a6a8b16b04a0c4e3df65cffcb72c3957416c8147cd5ff.png)
+[Contexto 8](../../assets/originals/cf47ba9530e1e0b1d2dedd6f15dd443a64db8a7310abadf01f29ffdb7b556a8e.png)
+
