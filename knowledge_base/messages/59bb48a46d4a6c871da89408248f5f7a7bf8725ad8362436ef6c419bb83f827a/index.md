@@ -244,3 +244,51 @@ silva, [2026.12.12 22:33]
 Boa noite
 ```
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c0a78b791d4c5f26bea7856f59741a11b2b5cdfac7446efb318c25f3f4cc8a71.png)
+
+```text
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+
+Benedita, [2026.12.12 22:19]
+A conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.
+
+vania, [2026.12.12 22:32]
+[ Foto ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7bd1c557375eaf59c9c998ce227f681bc8cd41c3ef3ca476c07b61240349511d.png)
+
+```text
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+
+Benedita, [2026.12.12 22:19]
+A conta TIMI MALL já está carregada. Amanhã é só comprar diretamente.
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/50c111b668a831d23e13b4c0d4276b55932c0235351e79e53953495b7cf149cf.png)
+
+```text
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+
+Tiago, [2026.12.12 22:06]
+A pessoa que me convidou já me ajudou a carregar a conta TIMI MALL. Amanhã às 12h00 já não vou falhar.
+
+Benedita, [2026.12.12 22:19]
+[ Foto ]
+```
+
