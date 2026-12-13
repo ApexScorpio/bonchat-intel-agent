@@ -1,0 +1,61 @@
+{
+  "raw_text": "Aline, [2026.12.12 12:39]\r\n[ Foto ]\r\n\r\nMadalena, [2026.12.12 12:39]\r\nJá preparei os fundos, mas quando introduzo a palavra-passe de transação não consigo concluir a operação. Porque é que isso acontece?\r\n\r\nMadalena, [2026.12.12 12:39]\r\n[ Foto ]\r\n\r\nHugo Valério Assistente, [2026.12.12 12:39]\r\nAs vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.",
+  "raw_sha256": "18e7e40e743ad477544e96ec162d850356a32a6e15aad5bec07c5f426d046e44",
+  "native_headers": [
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:39",
+      "offset": 0
+    },
+    {
+      "author": "Madalena",
+      "date": "2026-12-12",
+      "time": "12:39",
+      "offset": 39
+    },
+    {
+      "author": "Madalena",
+      "date": "2026-12-12",
+      "time": "12:39",
+      "offset": 206
+    },
+    {
+      "author": "Hugo Valério Assistente",
+      "date": "2026-12-12",
+      "time": "12:39",
+      "offset": 248
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    722,
+    284
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:06:09.784029",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.412591299973428,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "e02bdc9cc10fadc2251613469ad5994793613e66b3bef0a2425b419187cd0a06",
+    "after_sha256": "e02bdc9cc10fadc2251613469ad5994793613e66b3bef0a2425b419187cd0a06"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "02fbfd1eb0c354685e3bd2667b83398e36761e1a9cd1d1272473adeb459c7074",
+  "block_id": "0f33bc86bfb8349696f2e8d7d77ba888dc835a10999b5c991a30e81a2303fa53",
+  "original_sha256": "ead22918053042d58e1c1f9e976bc240201481cbbf35e5555052dd406de56a3c",
+  "context_image": "knowledge_base/assets/originals/ead22918053042d58e1c1f9e976bc240201481cbbf35e5555052dd406de56a3c.png",
+  "context_image_kind": "conversation_screenshot"
+}

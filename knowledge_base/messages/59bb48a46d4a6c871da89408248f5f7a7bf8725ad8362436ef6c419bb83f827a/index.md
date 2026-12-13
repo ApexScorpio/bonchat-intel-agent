@@ -4100,3 +4100,84 @@ Euclides, [2026.12.12 12:40]
 [ Foto ]
 ```
 
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/5ab3c4e78a4f22db486cf15b6262d1270abde0f7a005ffcbbb7816ded10e6149.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:39]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Euclides, [2026.12.12 12:40]
+[ Foto ]
+```
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/e4221887945d783fefcaa893fa40925f76a2327c07988bab48389fec90b6bf38.png)
+
+```text
+Hugo Valério Assistente, [2026.12.12 12:39]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+TIMI Mall — Administrador, [2026.12.12 12:39]
+[ Foto ]
+```
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/00e22e072b87b9f730ee9a04e63d0d2e9f7e2a19762adc872afdabc246ac9901.png)
+
+```text
+Madalena, [2026.12.12 12:39]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.12 12:39]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+
+TIMI Mall — Administrador, [2026.12.12 12:39]
+[ Foto ]
+```
+
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/ead22918053042d58e1c1f9e976bc240201481cbbf35e5555052dd406de56a3c.png)
+
+```text
+Aline, [2026.12.12 12:39]
+[ Foto ]
+
+Madalena, [2026.12.12 12:39]
+Já preparei os fundos, mas quando introduzo a palavra-passe de transação não consigo concluir a operação. Porque é que isso acontece?
+
+Madalena, [2026.12.12 12:39]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.12 12:39]
+As vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.
+```
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/d492ef6abafed469c6272664aa186ea0042ae36a085504f846f67beffc2c02c5.png)
+
+```text
+Aline, [2026.12.12 12:39]
+[ Foto ]
+
+Madalena, [2026.12.12 12:39]
+Já preparei os fundos, mas quando introduzo a palavra-passe de transação não consigo concluir a operação. Porque é que isso acontece?
+
+Madalena, [2026.12.12 12:39]
+[ Foto ]
+```
+

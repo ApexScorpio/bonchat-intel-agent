@@ -1,0 +1,55 @@
+{
+  "raw_text": "Madalena, [2026.12.12 12:39]\r\n[ Foto ]\r\n\r\nHugo Valério Assistente, [2026.12.12 12:39]\r\nAs vagas do meio-dia de hoje já esgotaram. Os parceiros que não conseguiram comprar devem ficar atentos e voltar a participar na compra hoje às 20h00. Podem contactar o vosso convidante ou o assistente da loja do gestor e preparar os fundos com antecedência, porque às 20h00 há muitas pessoas online; evitem perder o horário de compra.\r\n\r\nTIMI Mall — Administrador, [2026.12.12 12:39]\r\n[ Foto ]",
+  "raw_sha256": "30d42b4aed80bd591d0d9c9752964e7434332f0030009aac585cd3f17208e048",
+  "native_headers": [
+    {
+      "author": "Madalena",
+      "date": "2026-12-12",
+      "time": "12:39",
+      "offset": 0
+    },
+    {
+      "author": "Hugo Valério Assistente",
+      "date": "2026-12-12",
+      "time": "12:39",
+      "offset": 42
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:39",
+      "offset": 426
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    509
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:05:56.405387",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.7310623000375926,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "4e2a75d88a3ccedaedf70c5ea59e44d1f179b58b151fe15ea71cab595f73203e",
+    "after_sha256": "4e2a75d88a3ccedaedf70c5ea59e44d1f179b58b151fe15ea71cab595f73203e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "9a9afbc67b9406b8376a349b880859bf20d98c63757ab77be2325f7d70d75130",
+  "block_id": "a0d98d429ebf378cd96b8f5e15336673afde4fa993d7bf7086cbf3359b8266cd",
+  "original_sha256": "00e22e072b87b9f730ee9a04e63d0d2e9f7e2a19762adc872afdabc246ac9901",
+  "context_image": "knowledge_base/assets/originals/00e22e072b87b9f730ee9a04e63d0d2e9f7e2a19762adc872afdabc246ac9901.png",
+  "context_image_kind": "conversation_screenshot"
+}
