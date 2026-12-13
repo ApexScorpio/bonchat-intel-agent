@@ -8921,3 +8921,168 @@ gkajx, [2026.12.12 19:54]
 [ Foto ]
 ```
 
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/57a2da365b0307a941d2390e79ae8c641d8e08dc8d77edf3f4ed4447b1cc9401.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 19:40]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Nadisonc7, [2026.12.12 19:41]
+boa tarde
+
+Stélvio Internet, [2026.12.12 19:48]
+Ok
+
+Rosamila, [2026.12.12 19:49]
+👏👏🙏🏽
+
+TIMI Mall — Administrador, [2026.12.12 19:50]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/9a951a460430dc49500187fcf3cc2062580d0520d7c7fd86b4231c58447e3dbf.png)
+
+```text
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI Mall — Administrador, [2026.12.12 19:40]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Nadisonc7, [2026.12.12 19:41]
+boa tarde
+
+Stélvio Internet, [2026.12.12 19:48]
+Ok
+
+Rosamila, [2026.12.12 19:49]
+👏👏🙏🏽
+```
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/1595eb5334cddc4c27b0aaf51c0241145cef0ab70009972ca7e14b759dc5a4da.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 19:29]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI Mall — Administrador, [2026.12.12 19:40]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/e11b719dde0e3952d4c07f5f40eb863458f98ed7736c51a1969885160c663d2f.png)
+
+```text
+Miguel Ferreira, [2026.12.12 19:18]
+venho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore
+
+TIMI Mall — Administrador, [2026.12.12 19:29]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 19:31]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+```
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/9a3bac639455cde4781c20cb84dea23cc5d8ff862a82dbcaab5cf33ef24a916e.png)
+
+```text
+Miguel Ferreira, [2026.12.12 19:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.12 19:18]
+venho agradecer a minha agente Paula, e o líder Nuno por me ajudarem a conquistar o meu primeiro L1, obrigado TIMI e gestor Theodore
+
+TIMI Mall — Administrador, [2026.12.12 19:29]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+```
+
