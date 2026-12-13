@@ -343,3 +343,103 @@ María, [2026.12.12 21:56]
 [ Foto ]
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/852694883073a0539aa457b44d69a1de45a62a129bebbef13827d6cb6f9ee655.png)
+
+```text
+Laura, [2026.12.12 21:22]
+[ Foto ]
+
+Laura, [2026.12.12 21:23]
+Está tudo pronto. Preparamo-nos para comprar os produtos do TIMI MALL amanhã.
+
+Simone, [2026.12.12 21:28]
+boa noite, preciso de suporte de vcs.
+não consegui recarregar o valor
+
+Simone, [2026.12.12 21:29]
+minha conta é okx
+
+TIMI Mall — Administrador, [2026.12.12 21:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Simone, [2026.12.12 21:32]
+obrigada
+
+TIMI Mall — Administrador, [2026.12.12 21:37]
+[ Vídeo ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/165c860d923a1461c687c0e2b57a922fb37f94724f7912215800b283759cd605.png)
+
+```text
+Laura, [2026.12.12 21:22]
+[ Foto ]
+
+Laura, [2026.12.12 21:23]
+Está tudo pronto. Preparamo-nos para comprar os produtos do TIMI MALL amanhã.
+
+Simone, [2026.12.12 21:28]
+boa noite, preciso de suporte de vcs.
+não consegui recarregar o valor
+
+Simone, [2026.12.12 21:29]
+minha conta é okx
+
+TIMI Mall — Administrador, [2026.12.12 21:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b4ac41c2878481192563f8b9a3f94535e6fde326dfcb3124fe1eeb37a9579bbb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Laura, [2026.12.12 21:22]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/8e76900618980aac6dc28ce34708d04147f4775d7d492968bf9fafbdaf963d36.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:21]
+Agradeço a tua sugestão; vou submeter a tua mensagem à empresa.
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Todos os dias, quando a compra abre, haverá certamente muitas pessoas. Se preparares fundos suficientes com antecedência, não será mais fácil comprar quando chegar a hora?
+
+TIMI Mall — Administrador, [2026.12.12 21:22]
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Laura, [2026.12.12 21:22]
+[ Foto ]
+```
+
