@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:53:54.241905",
+  "at": "2026-12-13T02:54:14.219546",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -104,7 +104,11 @@
       "native_blocks": 3,
       "native_error_count": 1,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/ccdd584510fce66956b34f98d80bff04600614316d9dd84bf2afa15bb1d66a8e/index.md",
+      "remote_commit": "1497d93edffee918944957844ca65a3beee26e90"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -153,7 +157,8 @@
     "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4",
     "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
     "45e942afcf9a70b670207fe1fef4cd0ef97bf3cfbd377f3f7767528f5609ab68",
-    "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf"
+    "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
+    "ccdd584510fce66956b34f98d80bff04600614316d9dd84bf2afa15bb1d66a8e"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -162,7 +167,7 @@
     "native_copy_seconds": 305.295,
     "reused_frames": 2,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 654.75
+    "elapsed_seconds": 674.719
   },
   "purpose": null,
   "scope_id": null,
@@ -1094,12 +1099,6 @@
       "captured_at": "2026-12-13T02:10:12.766788"
     },
     {
-      "scan_key": "ccdd584510fce66956b34f98d80bff04600614316d9dd84bf2afa15bb1d66a8e",
-      "channel": "TIMI Mall",
-      "frames": 5,
-      "captured_at": "2026-12-13T02:10:55.702009"
-    },
-    {
       "scan_key": "a684e176dd84638a02d2cb0219e2f6f1278641033c9d4dd6599d4e85fc8de3c1",
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 2,
@@ -1178,5 +1177,5 @@
       "captured_at": "2026-12-13T02:50:32.890874"
     }
   ],
-  "latest_native_commit": "a1adb61eb59c81dcc440a9334c89f9112d3020c5"
+  "latest_native_commit": "1497d93edffee918944957844ca65a3beee26e90"
 }
