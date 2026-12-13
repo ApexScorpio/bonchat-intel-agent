@@ -1335,3 +1335,117 @@ Arlinda, [2026.12.12 21:38]
 kkkkkk
 ```
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/7e41e34a9bfdcc43e8a6ddbd2ab4105ba00e0bbf7d1949e4183684f264e48dc9.png)
+
+```text
+maria quintinhas, [2026.12.12 21:38]
+theodore ja foi dormir
+
+Marcia, [2026.12.12 21:38]
+prefiro pontos tbem 😂😂
+
+Pedro Azevedo, [2026.12.12 21:38]
+🎅
+
+Carlos Sampaio, [2026.12.12 21:38]
+Volte aqui homem kkk
+
+Gicu, [2026.12.12 21:38]
+tambem
+
+Carlos, [2026.12.12 21:38]
+😂
+
+barata, [2026.12.12 21:38]
+Limão ! Eu estou cá para aprender e crescer
+
+thiagopetrucci, [2026.12.12 21:38]
+theodore e gente, boa, jaja ele.manda
+
+seven, [2026.12.12 21:38]
+vês como sabes.o povo mata se por cêntimos
+
+Guilherme silva, [2026.12.12 21:38]
+😳
+```
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/c7c4e5975e98f7a1e85f646732ae288050c2afbf8293e30658be9fd20728305a.png)
+
+```text
+barata, [2026.12.12 21:37]
+Vamos ficar cá ‘ olhando para as mãos do Theodore!!!🚘🥰🥰🥰🥰
+
+Carlos Sampaio, [2026.12.12 21:37]
+Povo tá mau acostumado kkk
+
+Vanessa Cardoso, [2026.12.12 21:37]
+afinal está tudo aqui só pela recompensa e não para aprender
+
+Ediney007, [2026.12.12 21:37]
+quando a código ele fala
+
+Silvia Marjineanu, [2026.12.12 21:37]
+prefiro pontos😄
+
+barata, [2026.12.12 21:37]
+Estamos sim kkkkk
+
+maria quintinhas, [2026.12.12 21:38]
+theodore ja foi dormir
+
+Marcia, [2026.12.12 21:38]
+prefiro pontos tbem 😂😂
+
+Pedro Azevedo, [2026.12.12 21:38]
+🎅
+
+Carlos Sampaio, [2026.12.12 21:38]
+Volte aqui homem kkk
+
+Gicu, [2026.12.12 21:38]
+tambem
+```
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/0929c3953eb78c5fae4b07082f421a33af1165fc3fffb8f91e2c2a9c5b344cb1.png)
+
+```text
+Lana, [2026.12.12 21:37]
+🤣
+
+Marlon Domingues, [2026.12.12 21:37]
+tchau obrigado a todos
+
+maria quintinhas, [2026.12.12 21:37]
+kkk
+
+Carlos, [2026.12.12 21:37]
+👍
+
+Ion Ursu, [2026.12.12 21:37]
+já  foi
+
+barata, [2026.12.12 21:37]
+Vamos ficar cá ‘ olhando para as mãos do Theodore!!!🚘🥰🥰🥰🥰
+
+Carlos Sampaio, [2026.12.12 21:37]
+Povo tá mau acostumado kkk
+
+Vanessa Cardoso, [2026.12.12 21:37]
+afinal está tudo aqui só pela recompensa e não para aprender
+
+Ediney007, [2026.12.12 21:37]
+quando a código ele fala
+
+Silvia Marjineanu, [2026.12.12 21:37]
+prefiro pontos😄
+
+barata, [2026.12.12 21:37]
+Estamos sim kkkkk
+```
+
