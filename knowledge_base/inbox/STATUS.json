@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:05:03.348754",
+  "at": "2026-12-13T02:05:39.174668",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -22,7 +22,13 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura em curso",
+      "read_complete": false,
+      "scan_key": "e2ce84c364af56a1ea987f83be6cdcbcfda21feb34fa3bf6aa79cc907b51f803",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -66,11 +72,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 8.063,
+    "native_copy_calls": 2,
+    "native_copy_seconds": 16.532,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 37.078
+    "elapsed_seconds": 72.906
   },
   "purpose": null,
   "scope_id": null,
@@ -982,6 +988,12 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 26,
       "captured_at": "2026-12-13T00:19:37.815508"
+    },
+    {
+      "scan_key": "e2ce84c364af56a1ea987f83be6cdcbcfda21feb34fa3bf6aa79cc907b51f803",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-13T02:05:28.993764"
     }
   ],
   "latest_native_commit": "d91de162dc24729a6734803cddcde8f841eef0dc"
