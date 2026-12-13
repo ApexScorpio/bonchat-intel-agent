@@ -10389,3 +10389,190 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/da5901017730856d35acb9f30b35aac3b4edb434f978dcf435da5c4c79c99a1a.png)
 [Contexto 8](../../assets/originals/038ea1fdabcac5c452c77b41935dd5ecb5f5bdc594eb1856df7132e4dd8cc7d7.png)
 
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/27195b680158524d5cc793f95275fd1072833deea473af39bea9ab9a26d0514a.png)
+
+```text
+António, [2026.12.12 10:30]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.12 10:31]
+[ Foto ]
+
+António, [2026.12.12 10:32]
+O meu amigo, depois de ter concluído ontem a experiência com o dispositivo T4, pediu-me hoje para o ajudar a completar a diferença de 1.110 USDT para comprar o dispositivo T4, tornar-se parceiro TIMI e gerar rendimentos no TIMI. O meu amigo juntou-se ao TIMI sem problemas.
+
+Marisa, [2026.12.12 10:35]
+[ Foto ]
+
+Marisa, [2026.12.12 10:35]
+Obrigada Theodore
+
+TIMI, [2026.12.12 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+António, [2026.12.12 10:37]
+[ Foto ]
+
+António, [2026.12.12 10:38]
+Olá a todos, sou o António. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sérgio, [2026.12.12 10:42]
+[ Foto ]
+
+Sérgio, [2026.12.12 10:42]
+A conta TIMI MALL já está pronta. Assim que der 12h00, começamos a comprar. 😊
+
+Francisca, [2026.12.12 10:45]
+[ Vídeo ]
+
+Francisca, [2026.12.12 10:48]
+Ajudei o amigo a completar a diferença de 1.110 USDT para comprar o dispositivo T4 e tornar-se parceiro TIMI. O amigo ficou muito contente por finalmente se ter tornado parceiro TIMI, e eu também vou receber a recompensa da comissão de convite.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/038ea1fdabcac5c452c77b41935dd5ecb5f5bdc594eb1856df7132e4dd8cc7d7.png)
+[Contexto 2](../../assets/originals/5cab2561c5249d01d9e9ac26e3bc157e91bb22131d8c984d3ec08c77cfaf026d.png)
+[Contexto 3](../../assets/originals/a3fe6658840f1fd9268bc2c64e5039082c8d706b310742522259fdf418d5260b.png)
+[Contexto 4](../../assets/originals/77e91d8da3e3b175f095faafd84a0723e9856732fe7b24d4324b5ad52bd321cd.png)
+[Contexto 5](../../assets/originals/f3208d318786da2dcba25146ae17ed4a22c3169805af52205117af37885edfce.png)
+[Contexto 6](../../assets/originals/58e66637f92c5ee3c8095415c96d1ceb6d4f5e02e1c385c7788907d330ae0d72.png)
+[Contexto 7](../../assets/originals/3f4da89ea035cd6dc848a5e9d4bcf3781aedc9cf6f22f7708e090947cb147b44.png)
+[Contexto 8](../../assets/originals/902f4d98ec3c10f7a9517a5bd7bcccf793a98a16be11612a925426fb3683cef3.png)
+[Contexto 9](../../assets/originals/27195b680158524d5cc793f95275fd1072833deea473af39bea9ab9a26d0514a.png)
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/12435f4946e17b3eb6ba89fbafeaab3a3b89e338bc1df1122ea42d1e70d95b89.png)
+
+```text
+Irlla Magalhães, [2026.12.12 10:16]
+[ Foto ]
+
+Denise, [2026.12.12 10:16]
+ok
+
+Bia, [2026.12.12 10:18]
+[ Vídeo ]
+
+Albino, [2026.12.12 10:23]
+Ontem recebi o meu investimento na TiMi MALL 
+Obrigada Equipa Timi
+
+deadsix227, [2026.12.12 10:26]
+bom dia tim9
+
+Ferr.:, [2026.12.12 10:26]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+TIMI, [2026.12.12 10:30]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:30]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+António, [2026.12.12 10:30]
+[ Foto ]
+
+António, [2026.12.12 10:30]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.12 10:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79e40ae999776620bd5494207031ec91d0e9ca6ec84bc9ec6cbe90aa8916c495.png)
+[Contexto 2](../../assets/originals/4a3b334c8e7dc4291cebf31d689c59876e29fc62f025f5387d5ac5221ce3079d.png)
+[Contexto 3](../../assets/originals/1297b8622dee07532e9df4a893d09871f8fa483e2bca613060f21a0774c91b9f.png)
+[Contexto 4](../../assets/originals/0f7ca26b6267a02e78257cf1e363021269f70e6c57fcd3e868bb844024f0d4a6.png)
+[Contexto 5](../../assets/originals/d313068d0f4e88837cc79d9950bb765aff1ded9f00d3437dbbf8d1f368d15aff.png)
+[Contexto 6](../../assets/originals/8f1035b09555813b95235661708a3d450c0956c7a4045752fbc6c66a0c1a3e2f.png)
+[Contexto 7](../../assets/originals/0e2bf0dbdeab139ce5e2bbcbbae49bfd9e2934ba55d390a5191c97ed116a2146.png)
+[Contexto 8](../../assets/originals/12435f4946e17b3eb6ba89fbafeaab3a3b89e338bc1df1122ea42d1e70d95b89.png)
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/365079b4c791c3d079a782df6a9a8bc004464ffdce03f1198046907249f69c57.png)
+
+```text
+TIMI, [2026.12.11 23:11]
+[ Foto ]
+
+TIMI, [2026.12.11 23:11]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+TIMI, [2026.12.12 10:01]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 10:11]
+olá Timi's 💫😊✨️
+
+António Gomes, [2026.12.12 10:14]
+[ Foto ]
+
+Carlos, [2026.12.12 10:15]
+[ Vídeo ]
+
+Beto, [2026.12.12 10:15]
+Bom dia a todos
+
+Irlla Magalhães, [2026.12.12 10:16]
+[ Foto ]
+
+Denise, [2026.12.12 10:16]
+ok
+
+Bia, [2026.12.12 10:18]
+[ Vídeo ]
+
+Albino, [2026.12.12 10:23]
+Ontem recebi o meu investimento na TiMi MALL 
+Obrigada Equipa Timi
+
+deadsix227, [2026.12.12 10:26]
+bom dia tim9
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b83de13eca1aaf50fdb476ca71cb2fa0dc0051e03d5bbb0f825c964791f2a94d.png)
+[Contexto 2](../../assets/originals/a7eff3f2b95a78a5e28181504486b6844f275b77cb5dec21978b4d7cf37d0ed1.png)
+[Contexto 3](../../assets/originals/97826e14e1dfdcc3ad7fa4be149cc9effba074356ef393db5a6fabdf533da632.png)
+[Contexto 4](../../assets/originals/dd9055904c946f80947c4550a2a9313dbe95aef5265514327e18801ae95395c2.png)
+[Contexto 5](../../assets/originals/a5965faf6c2c99c7998b833fdfbfcee4092767ec09d6d6e7a7d9e4165215305b.png)
+[Contexto 6](../../assets/originals/8b705dc2a7a883786222413761b423549580d0a0e3fd7345276a7334d66d2c46.png)
+[Contexto 7](../../assets/originals/ce8b5e0e72ec6df2110ff78b5cfad6371a0e28cbc8c20751ae27e3b4df28df4b.png)
+[Contexto 8](../../assets/originals/365079b4c791c3d079a782df6a9a8bc004464ffdce03f1198046907249f69c57.png)
+
