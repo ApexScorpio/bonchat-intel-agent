@@ -1,0 +1,67 @@
+{
+  "raw_text": "Carlos, [2026.12.12 10:56]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 10:56]\r\nO carregamento das contas TIMI MALL dos membros da equipa já foi concluído. Aguardamos as 12h00 para começar a comprar.\r\n\r\nmagno, [2026.12.12 11:03]\r\nO seu amigo concluiu a compra de um dispositivo T3 e a sua comissão de 56 USDT será depositada na sua conta TIMI. Após receber a recompensa, envie uma captura de ecrã para o nosso grupo.\r\n\r\nmagno, [2026.12.12 11:06]\r\nvaleu pelo apoio James\r\n\r\nIdalina, [2026.12.12 11:11]\r\n[ Foto ]",
+  "raw_sha256": "feccde5adc04aeb4154a4253959a3db82484b9a2b22e713b64a7bfb78d8bd312",
+  "native_headers": [
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "10:56",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "10:56",
+      "offset": 40
+    },
+    {
+      "author": "magno",
+      "date": "2026-12-12",
+      "time": "11:03",
+      "offset": 191
+    },
+    {
+      "author": "magno",
+      "date": "2026-12-12",
+      "time": "11:06",
+      "offset": 408
+    },
+    {
+      "author": "Idalina",
+      "date": "2026-12-12",
+      "time": "11:11",
+      "offset": 461
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    362
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:27:59.072777",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.2960661998949945,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "60288e2a02be7e0d2a5bb5215bbed0082d174a3b93e60b4eeb75b05daadafd72",
+    "after_sha256": "60288e2a02be7e0d2a5bb5215bbed0082d174a3b93e60b4eeb75b05daadafd72"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "0397a9918fe36e04303eac7de084e6cd40b1488ee7053e493f26042112f9f31f",
+  "block_id": "261af5e3c0ec42dbd38883a5ce3659ffde7decb20f3885fe923600c24ded1e90",
+  "original_sha256": "e7b76d9144ac335fe7496f6eac67c6d8644853d316cf605bcfc03e69bd1243c5",
+  "context_image": "knowledge_base/assets/originals/e7b76d9144ac335fe7496f6eac67c6d8644853d316cf605bcfc03e69bd1243c5.png",
+  "context_image_kind": "conversation_screenshot"
+}
