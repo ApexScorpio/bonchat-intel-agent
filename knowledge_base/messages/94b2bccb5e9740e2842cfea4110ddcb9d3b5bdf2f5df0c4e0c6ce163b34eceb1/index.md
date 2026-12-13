@@ -2414,3 +2414,183 @@ Max, [2026.12.12 21:28]
 agente nível 1
 ```
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/3c514610e2403aaa6306696cdeda20ec3677f023a4ba6d628f3eb118f65cf694.png)
+
+```text
+Cunha, [2026.12.12 21:28]
+Muito bem. obrigado
+
+Snejana, [2026.12.12 21:28]
+Bom
+
+Regina Marcelo, [2026.12.12 21:28]
+obrigada
+
+Rosário Matoso, [2026.12.12 21:28]
+🫡
+
+Joao Ursu, [2026.12.12 21:28]
+💪💪💪
+
+Elena Sirbu, [2026.12.12 21:28]
+obrigada
+
+Tatyna, [2026.12.12 21:28]
+ok  obrigado
+
+OC, [2026.12.12 21:28]
+Obrigado 🙏
+
+sandro, [2026.12.12 21:28]
+ok
+
+Ana María, [2026.12.12 21:28]
+obrigado
+
+Marta Domingos, [2026.12.12 21:28]
+formar e subir
+
+Ana Mar, [2026.12.12 21:28]
+obrigada
+
+Antonio, [2026.12.12 21:28]
+Obrigado
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/bda4cb914b0dbc42279a02a61fecb5bc6161965661bb94d0b65bff0030215da3.png)
+
+```text
+Olga, [2026.12.12 21:27]
+Obrigada pela reunião
+
+Marco, [2026.12.12 21:27]
+Obrigado Theodore 🙏🙏
+
+Bruno Ferreira, [2026.12.12 21:28]
+formar a equipa e subir
+
+Daisy, [2026.12.12 21:28]
+Ajudar os membros também a se tornarem agentes 👮
+
+Suely Domingues, [2026.12.12 21:28]
+ok
+
+Neuza Alexandra, [2026.12.12 21:28]
+Muito bom
+
+Cunha, [2026.12.12 21:28]
+Muito bem. obrigado
+
+Snejana, [2026.12.12 21:28]
+Bom
+
+Regina Marcelo, [2026.12.12 21:28]
+obrigada
+
+Rosário Matoso, [2026.12.12 21:28]
+🫡
+
+Joao Ursu, [2026.12.12 21:28]
+💪💪💪
+
+Elena Sirbu, [2026.12.12 21:28]
+obrigada
+
+Tatyna, [2026.12.12 21:28]
+ok  obrigado
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/11b9e52f1bc095b490d4486944d8c4994343bcc3387ca6acc9dc03c2ba13f8fd.png)
+
+```text
+Marques, [2026.12.12 21:27]
+obrigado
+
+maria quintinhas, [2026.12.12 21:27]
+obrigada theodore pela reunião
+
+Dani, [2026.12.12 21:27]
+obrigado pela reunião
+
+moreira, [2026.12.12 21:27]
+Obrigado pela reunião Theodore
+
+Miguel, [2026.12.12 21:27]
+👍
+
+carla, [2026.12.12 21:27]
+Agente
+
+Olga, [2026.12.12 21:27]
+Obrigada pela reunião
+
+Marco, [2026.12.12 21:27]
+Obrigado Theodore 🙏🙏
+
+Bruno Ferreira, [2026.12.12 21:28]
+formar a equipa e subir
+
+Daisy, [2026.12.12 21:28]
+Ajudar os membros também a se tornarem agentes 👮
+
+Suely Domingues, [2026.12.12 21:28]
+ok
+
+Neuza Alexandra, [2026.12.12 21:28]
+Muito bom
+
+Cunha, [2026.12.12 21:28]
+Muito bem. obrigado
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/931047c33f314cb87c40ae42d9120d2d3008b8b6754f7f9a711fdaa628521bc5.png)
+
+```text
+Dangelo, [2026.12.12 21:27]
+Ok ! obrigado
+
+Alexandra Salvador, [2026.12.12 21:27]
+ok
+
+Ediney007, [2026.12.12 21:27]
+sjm
+
+Gicu, [2026.12.12 21:27]
+ok
+
+mimi, [2026.12.12 21:27]
+Okayyy
+
+Diego Lopes, [2026.12.12 21:27]
+OK
+
+Marques, [2026.12.12 21:27]
+obrigado
+
+maria quintinhas, [2026.12.12 21:27]
+obrigada theodore pela reunião
+
+Dani, [2026.12.12 21:27]
+obrigado pela reunião
+
+moreira, [2026.12.12 21:27]
+Obrigado pela reunião Theodore
+
+Miguel, [2026.12.12 21:27]
+👍
+
+carla, [2026.12.12 21:27]
+Agente
+
+Olga, [2026.12.12 21:27]
+Obrigada pela reunião
+```
+
