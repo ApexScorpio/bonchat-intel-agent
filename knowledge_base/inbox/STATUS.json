@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:22:16.868327",
+  "at": "2026-12-13T02:22:41.669797",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -63,14 +63,13 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
       "scan_key": "fe860dd2205503967d2157ccb2200278fa564207a93ec11e3223fef7b3fd4ca9",
       "frames": 2,
       "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "native_error_count": 1,
+      "native_text_complete": false
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -153,9 +152,9 @@
   "performance": {
     "native_copy_calls": 4,
     "native_copy_seconds": 51.641,
-    "reused_frames": 0,
+    "reused_frames": 1,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 84.406
+    "elapsed_seconds": 109.203
   },
   "purpose": null,
   "scope_id": null,
