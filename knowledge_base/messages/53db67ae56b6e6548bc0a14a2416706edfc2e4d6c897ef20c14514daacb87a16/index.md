@@ -12208,3 +12208,78 @@ TIMI, [2026.12.12 12:53]
 Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
 ```
 
+## Bloco 461
+
+[Imagem de contexto](../../assets/originals/2950f41665c25b3488c06da2a04b87834d0c8a4d81448c40e43db9e22f146c8c.png)
+
+```text
+Bia, [2026.12.12 12:50]
+[ Vídeo ]
+
+Tania Martins, [2026.12.12 12:51]
+👏🏼👏🏼👏🏼👏🏼
+
+Maia, [2026.12.12 12:53]
+[ Foto ]
+
+TIMI, [2026.12.12 12:53]
+[ Vídeo ]
+```
+
+## Bloco 462
+
+[Imagem de contexto](../../assets/originals/598478764019081d68b8fb1610dab65225c13c1c9b4b987e2aece17803fc9bb0.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+Bia, [2026.12.12 12:50]
+[ Vídeo ]
+
+Tania Martins, [2026.12.12 12:51]
+👏🏼👏🏼👏🏼👏🏼
+
+Maia, [2026.12.12 12:53]
+[ Foto ]
+```
+
+## Bloco 463
+
+[Imagem de contexto](../../assets/originals/fcb2fd272d70f2a39551096c3f9574e1be792cf973a124f33efa63e403c8d344.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+Bia, [2026.12.12 12:50]
+[ Vídeo ]
+
+Tania Martins, [2026.12.12 12:51]
+👏🏼👏🏼👏🏼👏🏼
+```
+
+## Bloco 464
+
+[Imagem de contexto](../../assets/originals/e0bb7b09b52fc15b52cd3b6e5550c61921953bda806750c50e0d7be6fdca0dde.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Aline, [2026.12.12 12:40]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+Bia, [2026.12.12 12:50]
+[ Vídeo ]
+```
+
