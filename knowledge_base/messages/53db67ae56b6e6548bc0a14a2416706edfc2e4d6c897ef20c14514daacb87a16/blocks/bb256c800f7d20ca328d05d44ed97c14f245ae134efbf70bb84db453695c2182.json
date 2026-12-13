@@ -1,0 +1,104 @@
+{
+  "raw_text": "Iuliana Sacara, [2026.12.12 21:03]\r\nboa noite\r\n\r\ncorreia, [2026.12.12 21:03]\r\n[ Foto ]\r\n\r\nTania Martins, [2026.12.12 21:03]\r\nhahahahahaha\r\n\r\nSílvia Diogo, [2026.12.12 21:03]\r\nmuito frio por aqui\r\n\r\nAline, [2026.12.12 21:03]\r\n[ Foto ]",
+  "raw_sha256": "0588c0e901a91f77ea7cd54bc4020f55d7988e7adf4784907f8d937ee41d25a2",
+  "native_headers": [
+    {
+      "author": "Iuliana Sacara",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 0
+    },
+    {
+      "author": "correia",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 49
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 90
+    },
+    {
+      "author": "Sílvia Diogo",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 141
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:03",
+      "offset": 198
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    125
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:03:00.998729",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.442556799855083,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "stationary_native_text_with_image_motion_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "4bc43175d32688307db13fb7797c9e54ee4da3234679aa44e8783ab9570de7d2",
+    "after_sha256": "1b95adacd630d52471844b82567b2a0e4ecd59abd74d21abb421c7feba4690a8",
+    "outside_sha256": "a3b5884990116970e6c5b7426040ce36adae678170d3a1b593b639e12a59e478",
+    "after_outside_sha256": "a3b5884990116970e6c5b7426040ce36adae678170d3a1b593b639e12a59e478",
+    "image_motion": {
+      "body_rect": [
+        85,
+        120,
+        650,
+        630
+      ],
+      "media_rect": [
+        58,
+        61,
+        208,
+        211
+      ],
+      "original_body_sha256": "4bc43175d32688307db13fb7797c9e54ee4da3234679aa44e8783ab9570de7d2",
+      "original_media_sha256": "ece1249525de5e4ad71856954fd4f2ee9261439b93751d01eb98588b758e037c",
+      "outside_sha256": "a3b5884990116970e6c5b7426040ce36adae678170d3a1b593b639e12a59e478",
+      "samples": [
+        {
+          "body_sha256": "8d2bd965d355b6fcc77b8429c1b8eff7a36b4248cb228d97151a58ed0204e462",
+          "media_sha256": "044e8854a1f7b4a21f35dbe024275b465e41e272691e5a529a0b05cf9fb74bb3",
+          "outside_sha256": "a3b5884990116970e6c5b7426040ce36adae678170d3a1b593b639e12a59e478"
+        },
+        {
+          "body_sha256": "ae7e67b4bfe229823810d3f118ce8a0dff1ac77ec12992ca3f61c66753ec9575",
+          "media_sha256": "f5d658fb25927be250ea019705f841a88cd13d721a9625e1b5563b83e2ce03e3",
+          "outside_sha256": "a3b5884990116970e6c5b7426040ce36adae678170d3a1b593b639e12a59e478"
+        },
+        {
+          "body_sha256": "4bc43175d32688307db13fb7797c9e54ee4da3234679aa44e8783ab9570de7d2",
+          "media_sha256": "ece1249525de5e4ad71856954fd4f2ee9261439b93751d01eb98588b758e037c",
+          "outside_sha256": "a3b5884990116970e6c5b7426040ce36adae678170d3a1b593b639e12a59e478"
+        }
+      ],
+      "observed_changed_pixels": 16413
+    }
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "9bf2c8dad99140911813a7754ce95f4461c21085b09573b253552b1a2376ca9d",
+  "block_id": "bb256c800f7d20ca328d05d44ed97c14f245ae134efbf70bb84db453695c2182",
+  "original_sha256": "4ccfddb50af1cf17fbc9571bf02a6c52e5916ac58b010e648794fb2228a6e491",
+  "context_image": "knowledge_base/assets/originals/4ccfddb50af1cf17fbc9571bf02a6c52e5916ac58b010e648794fb2228a6e491.png",
+  "context_image_kind": "conversation_screenshot"
+}
