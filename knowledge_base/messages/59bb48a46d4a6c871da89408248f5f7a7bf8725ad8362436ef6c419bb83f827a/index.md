@@ -3695,3 +3695,117 @@ Vailavai, [2026.12.12 15:11]
 Depois de fazeres a transferencia do okx , abres a timi mall e observa se ja entrou geralmente o meu entra logo
 ```
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/e516c31cbe970d1badfd39e1482433da766e96932ed4de9dafb52050cc17d460.png)
+
+```text
+LuizJunior, [2026.12.12 14:47]
+3 produtos comprados
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:53]
+[ Vídeo ]
+
+lopes, [2026.12.12 15:07]
+boa tarde
+
+lopes, [2026.12.12 15:08]
+eu transferi agora os 600 dolares da okx para a TIMI MALL alguem pode me dizer quanto tempo demora o dinheiro a entrar na TIMI MALL obrigado
+
+Vailavai, [2026.12.12 15:09]
+Demora uns 2 minutos nem isso  é instantaneo
+```
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/3f774efa7e91d991862c7daa92056ef19553013b75a97394c0b86aa70b5e90e7.png)
+
+```text
+Gualter, [2026.12.12 14:37]
+Acabei de ajudar o membro da minha equipa a depositar fundos suficientes; ele vai comprar 2 vezes os produtos da loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.12 14:41]
+[ Vídeo ]
+
+LuizJunior, [2026.12.12 14:47]
+[ Arquivo : Screenshot_20261212_091436_Chrome.jpg ]
+
+LuizJunior, [2026.12.12 14:47]
+3 produtos comprados
+
+TIMI Mall — Administrador, [2026.12.12 14:52]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 14:53]
+[ Vídeo ]
+```
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/bb107a600e637b211cadd09c8e7f4f885e43fafe47173648cf3ae57e4e58d32f.png)
+
+```text
+Gualter, [2026.12.12 14:37]
+[ Foto ]
+
+Gualter, [2026.12.12 14:37]
+Acabei de ajudar o membro da minha equipa a depositar fundos suficientes; ele vai comprar 2 vezes os produtos da loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.12 14:41]
+[ Vídeo ]
+
+LuizJunior, [2026.12.12 14:47]
+[ Arquivo : Screenshot_20261212_091436_Chrome.jpg ]
+
+LuizJunior, [2026.12.12 14:47]
+3 produtos comprados
+```
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/eda6779f2198a128c6b3bc01f4286bac83faeebccd8b42a71e888ef9d60d0153.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 14:04]
+[ Vídeo ]
+
+BERALDO, [2026.12.12 14:27]
+Alexey podes me dar uma ajuada aqui no privado.
+
+TIMI Mall — Administrador, [2026.12.12 14:35]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Gualter, [2026.12.12 14:37]
+[ Foto ]
+
+Gualter, [2026.12.12 14:37]
+Acabei de ajudar o membro da minha equipa a depositar fundos suficientes; ele vai comprar 2 vezes os produtos da loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.12 14:41]
+[ Vídeo ]
+```
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/449afd7bba3f2007d79a2e0259a1f370d225e1717f41bc624fa8eb5c33616d2b.png)
+
+```text
+Cardoso, [2026.12.12 14:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 14:04]
+[ Vídeo ]
+
+BERALDO, [2026.12.12 14:27]
+Alexey podes me dar uma ajuada aqui no privado.
+
+TIMI Mall — Administrador, [2026.12.12 14:35]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Gualter, [2026.12.12 14:37]
+[ Foto ]
+```
+
