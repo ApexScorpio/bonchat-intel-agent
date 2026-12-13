@@ -2996,3 +2996,106 @@ María, [2026.12.12 19:40]
 [ Foto ]
 ```
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/9306266ed6bd0db89bad331e6a8d7456abc265c6d5a7934310d4419234b56700.png)
+
+```text
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+TIMI, [2026.12.12 19:31]
+[ Vídeo ]
+```
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/028f3cce8c8048ec1040ad3322f9c5d66c30b54b773e8269d98fa436e1d951c5.png)
+
+```text
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/2e35674dba37dac30fcf3ce76297cde5ddf993faae3255b7e4b2272aa52b73c1.png)
+
+```text
+Valquria, [2026.12.12 19:28]
+Boa tarde!
+
+frances, [2026.12.12 19:28]
+👏👏
+
+Polly, [2026.12.12 19:28]
+boa tarde
+
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.12 19:29]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+```
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/d0a8bb12abe533feaf9cee1a22131b57f08d5b47a6b4fd4abacc683b3b3222da.png)
+
+```text
+Jessica, [2026.12.12 19:27]
+Parabéns Yolanda. 
+Essa conquista tbm nos motiva a buscar nossos objetivos
+
+Valquria, [2026.12.12 19:28]
+Boa tarde!
+
+frances, [2026.12.12 19:28]
+👏👏
+
+Polly, [2026.12.12 19:28]
+boa tarde
+
+TIMI--NO.08, [2026.12.12 19:29]
+[ Foto ]
+```
+
