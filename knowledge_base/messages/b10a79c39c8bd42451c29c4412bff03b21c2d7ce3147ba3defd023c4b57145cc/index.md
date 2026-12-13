@@ -715,3 +715,88 @@ Nuno Ferreira TIMI, [2026.12.12 10:32]
 [ Foto ]
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/e6a517a71c5d2292dad275fe08f6ddc0e9ca642ea93b07ad7bdbe5c50e732c4e.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/3a116e520d46325817c03382a6909ea29804ed586104cd3366b97c8ca380ac03.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/6f42a1014c9199c46526f7f580aac7e6e28dbab379d8feb26656d62fbdb2d412.png)
+
+```text
+Theodore, [2026.12.12 00:04]
+Caros parceiros, todos os presentes são líderes de equipa; não devemos apenas preocupar-nos com o nosso próprio desenvolvimento, mas também dinamizar ativamente o crescimento da equipa.
+
+Para que os membros da equipa ajam com empenho, primeiro temos de dar nós próprios o exemplo.
+
+A campanha de benefícios de Natal por tempo limitado da MALL já começou, com uma duração de apenas 15 dias. Espero que todos os líderes conheçam primeiro as regras da campanha e participem ativamente.
+
+O horário de abertura diário é das 12:00 às 13:00 e das 20:00 às 21:00, hora de Portugal.
+
+Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o valor da compra e estarem prontos para a compra relâmpago, para não perderem o horário!
+
+Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+mas um levantamento com sucesso
+
+Alexandre Souza - Brasil, [2026.12.12 10:22]
+[ Foto ]
+
+Ferr.:, [2026.12.12 10:27]
+🌿☀️ Bom dia, família TIMI ! E um feliz e abençoado sábado a todos! 🙏
+Hoje é dia de trabalhar, falar, divulgar, apresentar e cadastrar!
+Vamos para o campo com energia, determinação e confiança. Afinal, grandes resultados começam com pequenas atitudes, consistência e dedicação diária.
+Não basta conhecer o projeto, é preciso falar dele, mostrar as oportunidades e levar conhecimento a mais pessoas!
+🚀 Vamos juntos, com foco, união e atitude!
+
+TIMI : VOCÊ TUDO A VER! 🌍🔥
+
+A.:F.: 🌿
+
+Avante, sempre! 💪
+```
+
