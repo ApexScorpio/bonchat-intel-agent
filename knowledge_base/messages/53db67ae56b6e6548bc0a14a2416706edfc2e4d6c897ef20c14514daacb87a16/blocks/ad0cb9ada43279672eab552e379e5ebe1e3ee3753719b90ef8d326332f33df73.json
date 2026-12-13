@@ -1,0 +1,104 @@
+{
+  "raw_text": "Dennis Adones, [2026.12.12 21:18]\r\nTornar agente nível 1\r\n\r\nKaka, [2026.12.12 21:18]\r\ncarro\r\n\r\nJorgedias, [2026.12.12 21:18]\r\ncomprar casa\r\n\r\nCarlos, [2026.12.12 21:18]\r\ncomprar uma casa\r\n\r\nMarisa, [2026.12.12 21:18]\r\nBMW X5\r\n\r\nEdgar, [2026.12.12 21:18]\r\ncasa\r\n\r\nSandra Silva, [2026.12.12 21:18]\r\nCarro\r\n\r\nRBP, [2026.12.12 21:18]\r\nViagens\r\n\r\ncatia, [2026.12.12 21:18]\r\ncarro\r\n\r\nAngela Sousa, [2026.12.12 21:18]\r\nUma casa\r\n\r\nArlinda, [2026.12.12 21:18]\r\ncomprar uma casa",
+  "raw_sha256": "5df0f21ae1d9dd4183f4d29dc0f75754b33c22da0543e5b252e64a16c7c0df9f",
+  "native_headers": [
+    {
+      "author": "Dennis Adones",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 0
+    },
+    {
+      "author": "Kaka",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 60
+    },
+    {
+      "author": "Jorgedias",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 95
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 142
+    },
+    {
+      "author": "Marisa",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 190
+    },
+    {
+      "author": "Edgar",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 228
+    },
+    {
+      "author": "Sandra Silva",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 263
+    },
+    {
+      "author": "RBP",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 306
+    },
+    {
+      "author": "catia",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 342
+    },
+    {
+      "author": "Angela Sousa",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 378
+    },
+    {
+      "author": "Arlinda",
+      "date": "2026-12-12",
+      "time": "21:18",
+      "offset": 424
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    594,
+    116
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:37:25.876245",
+  "selected_messages": 11,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.0648668999783695,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "294784592ceadc6ddec66433c76e5b81c58d160a02ce17a85de3ff05d8298192",
+    "after_sha256": "294784592ceadc6ddec66433c76e5b81c58d160a02ce17a85de3ff05d8298192"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "1158267fc62b3eac215b80522a908954d34acb84847d42be86d385915f8feaae",
+  "block_id": "ad0cb9ada43279672eab552e379e5ebe1e3ee3753719b90ef8d326332f33df73",
+  "original_sha256": "230534e4187e7ed40b84fdbb1fc82edc703ca9ad287970f39880bcc856c3c4ca",
+  "inherited_from_scan": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "context_image": "knowledge_base/assets/originals/230534e4187e7ed40b84fdbb1fc82edc703ca9ad287970f39880bcc856c3c4ca.png",
+  "context_image_kind": "conversation_screenshot"
+}

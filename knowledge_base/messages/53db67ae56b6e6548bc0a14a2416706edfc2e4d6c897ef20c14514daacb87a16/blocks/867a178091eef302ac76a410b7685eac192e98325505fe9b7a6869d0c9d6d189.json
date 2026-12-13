@@ -1,0 +1,68 @@
+{
+  "raw_text": "Salomé, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nAna Silva, [2026.12.12 21:10]\r\ndinheiro\r\n\r\nGouveia, [2026.12.12 21:10]\r\nDinheiro\r\n\r\nAntonio, [2026.12.12 21:10]\r\nMoney\r\n\r\nLiliana, [2026.12.12 21:10]\r\n[ Foto ]",
+  "raw_sha256": "d3284df1ade3174127a649e3b3d238d0b850da22bb680784d489522871d4080f",
+  "native_headers": [
+    {
+      "author": "Salomé",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Ana Silva",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 40
+    },
+    {
+      "author": "Gouveia",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 83
+    },
+    {
+      "author": "Antonio",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 124
+    },
+    {
+      "author": "Liliana",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 162
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    553,
+    329
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:41:21.838210",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.558907099999487,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "123f717690739868ef6b2c0de9d5e68f87008fd31141d9e3a7e86e5ecac777fa",
+    "after_sha256": "123f717690739868ef6b2c0de9d5e68f87008fd31141d9e3a7e86e5ecac777fa"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "9f8eb70e3ccd851e5934b40e0463e4e67cd69e4234141bc61c392f735041b650",
+  "block_id": "867a178091eef302ac76a410b7685eac192e98325505fe9b7a6869d0c9d6d189",
+  "original_sha256": "54bf9330e267098396a271a8ce9c0a53a99d3b3d836155f25253c5599a4653fe",
+  "inherited_from_scan": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "context_image": "knowledge_base/assets/originals/54bf9330e267098396a271a8ce9c0a53a99d3b3d836155f25253c5599a4653fe.png",
+  "context_image_kind": "conversation_screenshot"
+}

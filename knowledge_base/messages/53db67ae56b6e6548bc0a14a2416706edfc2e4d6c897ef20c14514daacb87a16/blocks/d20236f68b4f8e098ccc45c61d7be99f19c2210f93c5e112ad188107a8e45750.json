@@ -1,0 +1,56 @@
+{
+  "raw_text": "Denis Cabral, [2026.12.12 23:46]\r\n[ Foto ]\r\n\r\nFernando Sá, [2026.12.12 23:47]\r\nbao noite\r\n\r\nTheodore, [2026.12.13 00:01]\r\n[ Foto ]",
+  "raw_sha256": "b75d3f5856b915e94107fb660ee199a9421b75c36e9b22da437972ab0954fa18",
+  "native_headers": [
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "23:46",
+      "offset": 0
+    },
+    {
+      "author": "Fernando Sá",
+      "date": "2026-12-12",
+      "time": "23:47",
+      "offset": 46
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-13",
+      "time": "00:01",
+      "offset": 92
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    555,
+    303
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:30:54.177468",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.368546700105071,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "c0dac94d0e68122dc666e55b6a06f785279f78047c2ef9b9f5c9237e0d507580",
+    "after_sha256": "c0dac94d0e68122dc666e55b6a06f785279f78047c2ef9b9f5c9237e0d507580"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "1726d424ce22294f992ac97c8de275ba8b1f29c27373f6eee0946149e627bb90",
+  "block_id": "d20236f68b4f8e098ccc45c61d7be99f19c2210f93c5e112ad188107a8e45750",
+  "original_sha256": "19518a492f3c6cb7df60e1f456292d6e012a0b47a3f642463aecb76d8c1bf30c",
+  "inherited_from_scan": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "context_image": "knowledge_base/assets/originals/19518a492f3c6cb7df60e1f456292d6e012a0b47a3f642463aecb76d8c1bf30c.png",
+  "context_image_kind": "conversation_screenshot"
+}

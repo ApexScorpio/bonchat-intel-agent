@@ -1,0 +1,68 @@
+{
+  "raw_text": "Denis Cabral, [2026.12.12 21:10]\r\nA recompensa em dinheiro \"ti dá asas\"\r\n\r\nAline, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nAndrei Marjineanu, [2026.12.12 21:10]\r\ndinheiro\r\n\r\nMiguel, [2026.12.12 21:10]\r\nDinheiro\r\n\r\nAline, [2026.12.12 21:10]\r\n[ Foto ]",
+  "raw_sha256": "d17e0373bdebfc384b32f4c2aa3931f78714c0ca5087366ed5b0c5157a43c5bc",
+  "native_headers": [
+    {
+      "author": "Denis Cabral",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 75
+    },
+    {
+      "author": "Andrei Marjineanu",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 114
+    },
+    {
+      "author": "Miguel",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 165
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 205
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    635,
+    122
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:47:00.646105",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.053109799977392,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "4be17caba15d86dae203e5e05c178e6e1ace71ccbe6cd383d53120102ebe4dda",
+    "after_sha256": "4be17caba15d86dae203e5e05c178e6e1ace71ccbe6cd383d53120102ebe4dda"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "76395e59ef229aa830cc76fcadaa2e6f38afef828195e8409250f0905896ae17",
+  "block_id": "dace7ee879754de1c8e5102dbfd50843b9d4659b2a559719f99ea826a57ccf73",
+  "original_sha256": "987f49987023e750c463ebf70df518244177bb97bd306bd30068ccd1ba9d219d",
+  "inherited_from_scan": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+  "context_image": "knowledge_base/assets/originals/987f49987023e750c463ebf70df518244177bb97bd306bd30068ccd1ba9d219d.png",
+  "context_image_kind": "conversation_screenshot"
+}
