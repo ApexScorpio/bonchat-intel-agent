@@ -13,7 +13,7 @@
   "captured_at": "2026-12-13T02:11:43.169427",
   "coverage": {
     "complete": false,
-    "reason": "leitura interrompida",
+    "reason": "erro RuntimeError",
     "hashes": [],
     "continuity_confirmed_pairs": 10,
     "native_dates": [
