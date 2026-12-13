@@ -686,3 +686,91 @@ Preet, [2026.12.12 22:18]
 Boa notie
 ```
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/1540ca82efc3e3657d0919d6206d3b462c06c165dc0fed01136698fe55ff7bfe.png)
+
+```text
+María, [2026.12.12 22:11]
+[ Foto ]
+
+María, [2026.12.12 22:11]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Francisco, [2026.12.12 22:13]
+Sim existem duas opções A primeira é solicitar o levantamento dos 190 USDT da conta A segunda é tornarse parceiro oficial e utilizar o saldo disponível para comprar um equipamento T3 ou superior pagando a diferença necessária
+```
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/7a384dbbd22a875073cf04fa34d8f06fe9b41afa056047d0d6d24221ab5600a6.png)
+
+```text
+TIMI, [2026.12.12 22:10]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+María, [2026.12.12 22:11]
+[ Foto ]
+
+María, [2026.12.12 22:11]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/b0547344604efd56be08e2fffcf7fb32ed9c99c96a5f8295da67588bc4e8aafb.png)
+
+```text
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+
+TIMI, [2026.12.12 22:10]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+
+María, [2026.12.12 22:11]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/451d62b25e84e1b9cdd03a75f73a2e9eb57b21768b8ffb04c7c485466f970319.png)
+
+```text
+miss, [2026.12.12 22:09]
+Então depois de terminar o período de experiência os novos parceiros podem decidir por si próprios o que fazer a seguir sem terem obrigatoriamente de se tornar parceiros oficiais?
+
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+
+TIMI, [2026.12.12 22:10]
+👏👏👏A parceira Madalena e os membros da equipa realizaram uma atividade de demonstração das bicicletas partilhadas da TIMI na região de Mortágua! 👏
+
+Através da demonstração no local, mais residentes locais puderam conhecer de perto os produtos da TIMI e sentir a conveniência e o encanto das bicicletas partilhadas!
+```
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/4ff704e2aa492c9a6f55640b1532ed87282c93879144879cc806ea89cd823482.png)
+
+```text
+A.D, [2026.12.12 22:07]
+Sim exatamente Todos os dias às 11 horas deves ir ao grupo 08 para obter o código e depois podes ativar o equipamento para gerar rendimentos Cada ativação do equipamento gera 30 USDT
+
+Mendonça, [2026.12.12 22:08]
+Sim
+
+miss, [2026.12.12 22:09]
+Então depois de terminar o período de experiência os novos parceiros podem decidir por si próprios o que fazer a seguir sem terem obrigatoriamente de se tornar parceiros oficiais?
+
+TIMI, [2026.12.12 22:10]
+[ Foto ]
+```
+
