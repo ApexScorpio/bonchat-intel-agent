@@ -587,3 +587,86 @@ TIMI, [2026.12.12 14:33]
 Esperamos que mais parceiros organizem ativamente encontros de equipa, promovam o intercâmbio e a cooperação entre os membros, unam a força da equipa e impulsionem em conjunto o desenvolvimento da equipa! 🚀
 ```
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/230100e16dcbaa5b2aaa3db1ad72cf426596c78e7377660c0b8d77eb1393317e.png)
+
+```text
+TIMI, [2026.12.12 13:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:52]
+👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.12 13:58]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:58]
+🚀🚀🚀 O agente Frederico, do Brasil, organizou com sucesso uma reunião presencial de equipa com mais de 15 participantes!
+
+As reuniões presenciais são uma forma importante de partilhar experiências e impulsionar o desenvolvimento da equipa. Esperamos que mais agentes ajam proativamente e organizem reuniões de equipa, para que mais parceiros possam participar no intercâmbio, aprender em conjunto e desenvolver-se em conjunto.
+```
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/90d90e6ff67ad29b03b5c607793c9af9521cfff3aecf506a5e7b177431b93b56.png)
+
+```text
+TIMI, [2026.12.12 13:23]
+Empório Mineiro João e Victor
+
+Nome: Empório Mineiro João e Victor - TIMI NO.1099
+
+Endereço no Google: https://maps.app.goo.gl/1rVydcZJo6NZdSCV6
+
+Região: Brasil
+
+TIMI, [2026.12.12 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:43]
+🔥 🔥 🔥 Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+TIMI, [2026.12.12 13:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:52]
+👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.12 13:58]
+[ Vídeo ]
+```
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/6635b1fcf9ce8262c2d55595f0f8d9d9e982ef301b5d84d64be5885ac4d4b62f.png)
+
+```text
+TIMI, [2026.12.12 13:18]
+Loja de motos NO.1141
+
+Nome: TIMI.NO.1141 JUNINHO BIKES
+
+Endereço no Google: https://maps.app.goo.gl/niUUez9THCjMkhDc8
+
+Região: Brasil
+
+TIMI, [2026.12.12 13:23]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:23]
+Empório Mineiro João e Victor
+
+Nome: Empório Mineiro João e Victor - TIMI NO.1099
+
+Endereço no Google: https://maps.app.goo.gl/1rVydcZJo6NZdSCV6
+
+Região: Brasil
+
+TIMI, [2026.12.12 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.12 13:43]
+🔥 🔥 🔥 Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+```
+
