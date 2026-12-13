@@ -5638,3 +5638,207 @@ maria, [2026.12.12 21:09]
 iPhone 18
 ```
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/dfc518aed8f8495b0ddc7b7ef8bbcc56dd2581429ecc0bc141b1a773eeff0113.png)
+
+```text
+António Matias, [2026.12.12 21:09]
+surpresa especial
+
+correia, [2026.12.12 21:09]
+10usdt
+
+Olga, [2026.12.12 21:09]
+telemóvel
+
+Afonso, [2026.12.12 21:09]
+viagem
+
+Elena Sirbu, [2026.12.12 21:09]
+dinheiro
+
+Jacyra Sebastião, [2026.12.12 21:09]
+Uma oportunidade de viagem
+
+Ediney007, [2026.12.12 21:09]
+dinheiro 💶
+
+RBP, [2026.12.12 21:09]
+Viagem
+
+Adriano, [2026.12.12 21:09]
+dinheiro
+
+Noleto, [2026.12.12 21:09]
+Dinheiro
+
+MORETTO, [2026.12.12 21:09]
+Tem PS5 tb?
+
+Laura, [2026.12.12 21:09]
+uma surpresa
+```
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/1d588ac22a9336b150375b9c145d6bf8e8b037a9c895223f90f71a7d158f13ba.png)
+
+```text
+Fábio, [2026.12.12 21:09]
+recompensa em dinheiro!
+
+carolina, [2026.12.12 21:09]
+Surpresa especial
+
+Eva Horta, [2026.12.12 21:09]
+d
+
+F.lopes, [2026.12.12 21:09]
+dinheiro
+
+Richar, [2026.12.12 21:09]
+surpresa
+
+carla, [2026.12.12 21:09]
+Dinheiro
+
+António Matias, [2026.12.12 21:09]
+surpresa especial
+
+correia, [2026.12.12 21:09]
+10usdt
+
+Olga, [2026.12.12 21:09]
+telemóvel
+
+Afonso, [2026.12.12 21:09]
+viagem
+
+Elena Sirbu, [2026.12.12 21:09]
+dinheiro
+
+Jacyra Sebastião, [2026.12.12 21:09]
+Uma oportunidade de viagem
+```
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/4e767fdc2854c1a436fde40b1f4b77932d3258a62461892f295374d310b8240d.png)
+
+```text
+monteiro dos reis, [2026.12.12 21:09]
+sorpresa especial
+
+Sérgio Manuel, [2026.12.12 21:09]
+dinheiro
+
+thiagopetrucci, [2026.12.12 21:09]
+dinheiro
+
+Costa, [2026.12.12 21:09]
+Um Telemóvel
+
+cintia cortes, [2026.12.12 21:09]
+Dinheiro
+
+Dennis Adones, [2026.12.12 21:09]
+Dinheiro
+
+Fábio, [2026.12.12 21:09]
+recompensa em dinheiro!
+
+carolina, [2026.12.12 21:09]
+Surpresa especial
+
+Eva Horta, [2026.12.12 21:09]
+d
+
+F.lopes, [2026.12.12 21:09]
+dinheiro
+
+Richar, [2026.12.12 21:09]
+surpresa
+
+carla, [2026.12.12 21:09]
+Dinheiro
+```
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/03eb8d7658526ce9b65d4d7083b41b652f973a3f253375fe0bc293d12c91d137.png)
+
+```text
+Tania Martins, [2026.12.12 21:09]
+Xiaomi 18 pro max 🤣
+
+YARA VARELA, [2026.12.12 21:09]
+dinheiro
+
+Agnalda, [2026.12.12 21:09]
+dinheiro
+
+Albertino Costa, [2026.12.12 21:09]
+dinheiro
+
+Paulo Ramalho, [2026.12.12 21:09]
+dinheiro e uma viagem
+
+barata, [2026.12.12 21:09]
+Viagem
+
+monteiro dos reis, [2026.12.12 21:09]
+sorpresa especial
+
+Sérgio Manuel, [2026.12.12 21:09]
+dinheiro
+
+thiagopetrucci, [2026.12.12 21:09]
+dinheiro
+
+Costa, [2026.12.12 21:09]
+Um Telemóvel
+
+cintia cortes, [2026.12.12 21:09]
+Dinheiro
+```
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/5b22a5b91866f401c9065d4db9d7e4e006689a6d517dc6a56372b203de7a9cd6.png)
+
+```text
+Alessandra, [2026.12.12 21:09]
+dinheiro
+
+Vânia, [2026.12.12 21:09]
+um telemóvel
+
+Rosamila, [2026.12.12 21:09]
+dinheiro
+
+Marco, [2026.12.12 21:09]
+recompensa em dinheiro
+
+Rosário Matoso, [2026.12.12 21:09]
+telemóvel
+
+Salomé, [2026.12.12 21:09]
+dinheiro
+
+Tania Martins, [2026.12.12 21:09]
+Xiaomi 18 pro max 🤣
+
+YARA VARELA, [2026.12.12 21:09]
+dinheiro
+
+Agnalda, [2026.12.12 21:09]
+dinheiro
+
+Albertino Costa, [2026.12.12 21:09]
+dinheiro
+
+Paulo Ramalho, [2026.12.12 21:09]
+dinheiro e uma viagem
+```
+
