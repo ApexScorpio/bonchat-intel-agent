@@ -1,0 +1,55 @@
+{
+  "raw_text": "A.D, [2026.12.12 20:07]\r\n[ Foto ]\r\n\r\nSiriusBar, [2026.12.12 20:07]\r\nNão terá alterado a pass para uma outra??\r\n\r\nFlor, [2026.12.12 20:08]\r\n[ Foto ]",
+  "raw_sha256": "f1769b29b0bff26c3c4f1e3246f1515ef06233ff2685b152a5553bf0bba761be",
+  "native_headers": [
+    {
+      "author": "A.D",
+      "date": "2026-12-12",
+      "time": "20:07",
+      "offset": 0
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "20:07",
+      "offset": 37
+    },
+    {
+      "author": "Flor",
+      "date": "2026-12-12",
+      "time": "20:08",
+      "offset": 113
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    567,
+    514
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T05:23:40.164870",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.281993499957025,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "2f7c9e4d5221ea2ac90f006c69801080bd4218b304f62b5e059a00a043df656c",
+    "after_sha256": "2f7c9e4d5221ea2ac90f006c69801080bd4218b304f62b5e059a00a043df656c"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "49b9633e9f5fea0c0e68b3d0f769f93b3fa03d01bce7ce2e95f9067c15b4899d",
+  "block_id": "ff64cc0e4e32a333a78384d6168c6e4a9eab55c26244fb01938c3852ce70ceb4",
+  "original_sha256": "df3019223b8235700e32666ab4e79c7b3df92bd6f0f14e1fdad2ff63f7ad53b8",
+  "context_image": "knowledge_base/assets/originals/df3019223b8235700e32666ab4e79c7b3df92bd6f0f14e1fdad2ff63f7ad53b8.png",
+  "context_image_kind": "conversation_screenshot"
+}

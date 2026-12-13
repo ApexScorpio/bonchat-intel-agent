@@ -1396,3 +1396,66 @@ Teresa, [2026.12.12 20:09]
 [ Foto ]
 ```
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/12c21a38265104795738f1dcdb8ee20f78ae8ae7bf6b96c732160b658511de87.png)
+
+```text
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+SiriusBar, [2026.12.12 20:07]
+Não terá alterado a pass para uma outra??
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+```
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/2d57bd586ec2f064e8e46c98542ea6ffa4efd49566d64268a80f626cab83e4be.png)
+
+```text
+SiriusBar, [2026.12.12 20:07]
+Não terá alterado a pass para uma outra??
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+
+Teresa, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/6e19a96ab5729fd930704cf3924d52559522a1dfe80ef6aa33212e9860e1a6c7.png)
+
+```text
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+SiriusBar, [2026.12.12 20:07]
+Não terá alterado a pass para uma outra??
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+
+Teresa, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/df3019223b8235700e32666ab4e79c7b3df92bd6f0f14e1fdad2ff63f7ad53b8.png)
+
+```text
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+SiriusBar, [2026.12.12 20:07]
+Não terá alterado a pass para uma outra??
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+```
+
