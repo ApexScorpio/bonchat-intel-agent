@@ -8923,3 +8923,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8f059c08daa670a0cc7b3e8bcba9e4b644974bfc11766148533995ee25a92ee1.png)
 [Contexto 8](../../assets/originals/ef19f3c62de82cb4406f22362c3460fb5b592ba5c8a4ed33825c5acd159ad28e.png)
 
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/39735c31c2e74007547ed98a51f73146b9973b65109dc3c53888a80b790de5e6.png)
+
+```text
+António Gomes, [2026.12.12 13:07]
+1
+
+Carlos Sampaio, [2026.12.12 13:07]
+Preparar
+
+Tiago Oliveira, [2026.12.12 13:07]
+a primeira
+
+Manuel 👑, [2026.12.12 13:07]
+yo
+
+soares, [2026.12.12 13:07]
+Com antecedência
+
+Fernandes, [2026.12.12 13:07]
+Preparar
+
+Neves, [2026.12.12 13:07]
+1
+
+Lets, [2026.12.12 13:07]
+preparar
+
+Elly, [2026.12.12 13:07]
+1
+
+Gia ❤️🎶💚🎶❤️, [2026.12.12 13:07]
+antecedência
+
+Luciane, [2026.12.12 13:07]
+1
+
+Dias, [2026.12.12 13:07]
+1
+
+Vailavai, [2026.12.12 13:07]
+primeira
+
+Gabriel, [2026.12.12 13:07]
+Preparar
+
+Ana Clara, [2026.12.12 13:07]
+preparar com antecedência
+
+Kelly Melo, [2026.12.12 13:07]
+Primeira
+
+Hélder, [2026.12.12 13:07]
+Antecedência
+
+Hugo T., [2026.12.12 13:07]
+preparar
+
+Lu, [2026.12.12 13:07]
+1
+
+Rosi Soares, [2026.12.12 13:07]
+1
+
+Iolanda V., [2026.12.12 13:07]
+preparar
+
+Nelson Rodrigues, [2026.12.12 13:07]
+1
+
+Antonio Jimenez, [2026.12.12 13:07]
+1
+
+Maria, [2026.12.12 13:07]
+p1
+
+Moura, [2026.12.12 13:07]
+[ Arquivo : VID-20261212-WA0002.mp4 ]
+
+paka, [2026.12.12 13:07]
+1
+
+Marilda, [2026.12.12 13:07]
+1
+
+Patrícia, [2026.12.12 13:07]
+1
+
+Dennis Adones, [2026.12.12 13:07]
+1
+
+Luciano, [2026.12.12 13:07]
+1
+
+Anderson Felipe, [2026.12.12 13:07]
+1
+
+Camila, [2026.12.12 13:07]
+1
+
+OtaciliaSilva, [2026.12.12 13:07]
+1
+
+Marcia, [2026.12.12 13:07]
+aprimeira
+
+Araújo, [2026.12.12 13:07]
+1
+
+Zuleica, [2026.12.12 13:07]
+A primeira
+
+Carlos, [2026.12.12 13:07]
+1
+
+Lara Carmo, [2026.12.12 13:07]
+Preparar com antecedência
+
+Everton Aguiar, [2026.12.12 13:07]
+1
+
+Ray, [2026.12.12 13:07]
+com antecedência
+
+Maria, [2026.12.12 13:07]
+1
+
+Diane, [2026.12.12 13:07]
+1
+
+Di@n@ Ferreir@💖, [2026.12.12 13:07]
+1
+
+Jadhy, [2026.12.12 13:07]
+1
+
+Arlinda, [2026.12.12 13:07]
+1
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f4309a96801f6cb48d85bc05789f5270cbb07ddc1acb8e2a9f033f1ad82bbc9.png)
+[Contexto 2](../../assets/originals/b08fac6468b0bc060f0cf9f694f395f03d94104faa06129e20657e6726997929.png)
+[Contexto 3](../../assets/originals/ab7422d09811e6e6df4965b3b00611bafca3ba2ab9b71c094e94ba5f9bf46103.png)
+[Contexto 4](../../assets/originals/0e38a7efb5d52b683f74b878132d7ff5182d9b85717905c7dccf9ce361422353.png)
+[Contexto 5](../../assets/originals/c993cd0b5130fa4ad58ead79f9569e30b76c4bd3f3bf6ea84f54e6433fb33e7e.png)
+[Contexto 6](../../assets/originals/0906bd73963cd58e501eafe346f90ff97760bf32acfe6033fba0fb912b5786c3.png)
+[Contexto 7](../../assets/originals/6ee999a0c802a7c8f4dd0ff32b78e53bb1d660fa2491c23acfb278ad0a0ab741.png)
+[Contexto 8](../../assets/originals/39735c31c2e74007547ed98a51f73146b9973b65109dc3c53888a80b790de5e6.png)
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/8f132c602dc62c338fa558b435d6485980b4fc032de95d568695700df068c0b1.png)
+
+```text
+TIMI, [2026.12.12 13:02]
+[ Foto ]
+
+TIMI, [2026.12.12 13:02]
+Quando convidamos um novo amigo para participar no período de experiência, podes receber uma recompensa de convite de 10 USDT. O novo amigo só precisa de depositar 100 USDT para receber um dispositivo T4 e, ao concluir o período de experiência de 3 dias, pode ganhar 90 USDT.
+
+TIMI, [2026.12.12 13:02]
+No final do período de experiência, podemos ajudar o novo amigo a levantar os fundos, 190 USDT.
+
+TIMI, [2026.12.12 13:03]
+Se o novo amigo estiver disposto a juntar-se à tua equipa, pode usar estes fundos como desconto para comprar o dispositivo, bastando pagar a diferença.
+
+TIMI, [2026.12.12 13:03]
+Por exemplo:
+T3 no valor de 560 USDT - 190 USDT = 370 USDT.
+T4 no valor de 1300 USDT - 190 USDT = 1110 USDT.
+T5 no valor de 2700 USDT - 190 USDT = 2510 USDT.
+
+TIMI, [2026.12.12 13:04]
+Quando o nosso novo amigo participa no período de experiência, podes receber uma recompensa de convite de 10 USDT.
+
+TIMI, [2026.12.12 13:04]
+Atenção, parceiros: a campanha de convidar amigos para experimentarem o dispositivo T4 termina dentro de 11 horas. Os parceiros que ainda não agiram devem aproveitar a oportunidade, ajudando os amigos a ganhar rendimento e, ao mesmo tempo, ajudando-se a si próprios a ganhar recompensas.
+
+TIMI, [2026.12.12 13:04]
+Agora vou apresentar em destaque a campanha de compras por tempo limitado das sapatilhas de ciclismo profissionais em fibra de carbono com fecho da TIMI MALL!
+
+TIMI, [2026.12.12 13:05]
+[ Foto ]
+
+TIMI, [2026.12.12 13:05]
+Esta campanha decorre de 11 a 15 de dezembro, com dois períodos de compra por dia, ambos na hora local de Portugal:
+
+TIMI, [2026.12.12 13:05]
+☀️ Sessão do meio-dia: 12h00—13h00
+🌙 Sessão da noite: 20h00—21h00
+
+TIMI, [2026.12.12 13:05]
+Duas sessões por dia, com uma hora de duração cada.
+
+TIMI, [2026.12.12 13:06]
+Aqui é preciso lembrar especialmente a todos: nesta campanha há apenas 200 vagas por sessão de compra, uma quantidade muito limitada!
+
+TIMI, [2026.12.12 13:06]
+Se as 200 vagas forem todas preenchidas antecipadamente, esta sessão de compra termina imediatamente; se a hora de compra terminar primeiro, mesmo que as vagas não tenham sido todas preenchidas, esta sessão também será encerrada.
+
+TIMI, [2026.12.12 13:06]
+Ou seja, quer as vagas se esgotem, quer o tempo termine, assim que qualquer uma destas condições se verificar, a sessão de compra termina antecipadamente ou à hora prevista!
+
+TIMI, [2026.12.12 13:06]
+Se já estiveres pronto para participar na compra, escolhes preparar-te com antecedência ou agir só no último momento? Qual destas formas acham mais segura?
+
+António Gomes, [2026.12.12 13:07]
+1
+
+Carlos Sampaio, [2026.12.12 13:07]
+Preparar
+
+Tiago Oliveira, [2026.12.12 13:07]
+a primeira
+
+Manuel 👑, [2026.12.12 13:07]
+yo
+
+soares, [2026.12.12 13:07]
+Com antecedência
+
+Fernandes, [2026.12.12 13:07]
+Preparar
+
+Neves, [2026.12.12 13:07]
+1
+
+Lets, [2026.12.12 13:07]
+preparar
+
+Elly, [2026.12.12 13:07]
+1
+
+Gia ❤️🎶💚🎶❤️, [2026.12.12 13:07]
+antecedência
+
+Luciane, [2026.12.12 13:07]
+1
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85e362ec626f853b926362b2f4a36122049f36502548a2b8c8e562de4c46af90.png)
+[Contexto 2](../../assets/originals/c38d2eede65b2ffe2f43e2378f7a10e4ee6b15ba049dc54522341bb6e85678f3.png)
+[Contexto 3](../../assets/originals/0326a363d1688864964cd8d37315a54762c461cd8ad94c478f8755391aa03a48.png)
+[Contexto 4](../../assets/originals/22ca98511bf67cc22e36660d93bd43014f00ae2aab06de0e411d4d09171a0cc3.png)
+[Contexto 5](../../assets/originals/64534af880f32e6869f68b36251b1c91c25c9b52806e96826ee822e2ecb78e73.png)
+[Contexto 6](../../assets/originals/c1d30bbe6f408b6c1a40eae1be3877b1bd4198861cb2467c3c199d02b6729b29.png)
+[Contexto 7](../../assets/originals/06df13a56485b01e9383da409b63fa4d1aae83e9871b044f222e7722823465f4.png)
+[Contexto 8](../../assets/originals/8f132c602dc62c338fa558b435d6485980b4fc032de95d568695700df068c0b1.png)
+
