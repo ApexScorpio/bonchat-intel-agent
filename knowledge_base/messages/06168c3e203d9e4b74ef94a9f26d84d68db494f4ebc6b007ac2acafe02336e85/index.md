@@ -3648,3 +3648,84 @@ TIMI, [2026.12.12 18:49]
 Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
 ```
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/32c6804484f6b7706cffe95b0ad80fecaa08cdab7850ea99e9913fe3f4fdd5d7.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Vídeo ]
+
+Flor, [2026.12.12 18:46]
+Alguém sabe onde se vai realizar esta atividade?
+
+susana, [2026.12.12 18:48]
+mortagua
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+```
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/62f313c8b058564524eae723b05cf1a8cdae99c706f5831e47b659e00715d983.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Vídeo ]
+
+Flor, [2026.12.12 18:46]
+Alguém sabe onde se vai realizar esta atividade?
+
+susana, [2026.12.12 18:48]
+mortagua
+```
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/1e44adf8bdb12aa33637f91d6c308fd174377d8c7ae80d4bd8d61c4b9bf65929.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Vídeo ]
+```
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/2640d91fe30ff67cdce944a5569437fb4549410bbfb076a3c327d5e517861170.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/1a3eb719a484821c6d6e8ec11ca966a8d536a51de1e077694187a63ace8a8327.png)
+
+```text
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
