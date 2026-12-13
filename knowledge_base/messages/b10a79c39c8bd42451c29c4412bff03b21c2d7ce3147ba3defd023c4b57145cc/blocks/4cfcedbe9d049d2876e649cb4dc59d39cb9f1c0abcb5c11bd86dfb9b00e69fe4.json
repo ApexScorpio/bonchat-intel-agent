@@ -1,0 +1,49 @@
+{
+  "raw_text": "Ludovino, [2026.12.12 12:12]\r\n[ Foto ]\r\n\r\nAlexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]",
+  "raw_sha256": "ea1f92349e6262c10a219f9afed5d0726e06bbdceacf303903b9b2ed15165d75",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 0
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    464
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T03:21:33.506817",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 5.969367500161752,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "98b198c0990a27d270b652c0ee0e126888fe871730defcaf0b63302357306f28",
+    "after_sha256": "98b198c0990a27d270b652c0ee0e126888fe871730defcaf0b63302357306f28"
+  },
+  "copy_attempts": 1,
+  "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
+  "frame_hash": "d27a0b4b50a51e8742d8350129b820f55e868f8caa73553ee2d21c26b36b7741",
+  "block_id": "4cfcedbe9d049d2876e649cb4dc59d39cb9f1c0abcb5c11bd86dfb9b00e69fe4",
+  "original_sha256": "6c119054bfdc8fc525e777967101b2a0cabc5cf54f5ba9cab22a65337c09e172",
+  "context_image": "knowledge_base/assets/originals/6c119054bfdc8fc525e777967101b2a0cabc5cf54f5ba9cab22a65337c09e172.png",
+  "context_image_kind": "conversation_screenshot"
+}

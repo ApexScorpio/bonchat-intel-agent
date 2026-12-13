@@ -601,3 +601,42 @@ Frank, [2026.12.12 12:14]
 é verdade vamos que vamos
 ```
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/6c119054bfdc8fc525e777967101b2a0cabc5cf54f5ba9cab22a65337c09e172.png)
+
+```text
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+```
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/b9c7a5bc75ee46e72cb867186b50cfcde9b802e15cfed01514b38e76cd9e471a.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.12 12:14]
+[ Foto ]
+```
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/ddd23cd861a8c44c68a0724c48d1f928debbae685ff0c111a38d94f7117ca82b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.12 10:32]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:12]
+[ Foto ]
+```
+

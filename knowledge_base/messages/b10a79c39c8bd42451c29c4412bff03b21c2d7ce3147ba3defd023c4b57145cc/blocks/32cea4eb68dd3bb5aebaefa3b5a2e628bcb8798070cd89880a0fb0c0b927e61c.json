@@ -1,0 +1,55 @@
+{
+  "raw_text": "Nuno Ferreira TIMI, [2026.12.12 10:32]\r\n[ Foto ]\r\n\r\nLudovino, [2026.12.12 12:12]\r\n[ Foto ]\r\n\r\nAlexandre Souza - Brasil, [2026.12.12 12:14]\r\n[ Foto ]",
+  "raw_sha256": "cb014c960d3a11e377a38c654ecdb25dd37f93461c03d0eff6edd918c1f74847",
+  "native_headers": [
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-12",
+      "time": "10:32",
+      "offset": 0
+    },
+    {
+      "author": "Ludovino",
+      "date": "2026-12-12",
+      "time": "12:12",
+      "offset": 52
+    },
+    {
+      "author": "Alexandre Souza - Brasil",
+      "date": "2026-12-12",
+      "time": "12:14",
+      "offset": 94
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    597,
+    217
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-13T03:21:54.814241",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.279971999814734,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "adbb31dcebbd74fcd236767c799ea73f97a6b3a0afa38a9ace358d7420cbf038",
+    "after_sha256": "adbb31dcebbd74fcd236767c799ea73f97a6b3a0afa38a9ace358d7420cbf038"
+  },
+  "copy_attempts": 1,
+  "scan_key": "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
+  "frame_hash": "8de4f08fca8e8845d0793178851e9a9f09946a8b09baf7d74af9535f5748fcc3",
+  "block_id": "32cea4eb68dd3bb5aebaefa3b5a2e628bcb8798070cd89880a0fb0c0b927e61c",
+  "original_sha256": "b9c7a5bc75ee46e72cb867186b50cfcde9b802e15cfed01514b38e76cd9e471a",
+  "context_image": "knowledge_base/assets/originals/b9c7a5bc75ee46e72cb867186b50cfcde9b802e15cfed01514b38e76cd9e471a.png",
+  "context_image_kind": "conversation_screenshot"
+}
