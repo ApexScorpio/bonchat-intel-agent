@@ -271,3 +271,62 @@ TIMI, [2026.12.12 17:00]
 Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
 ```
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/24b5ca02f63ce0d08df64ac59a85516923641b13bbee0f514726eab87b5fa22c.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/69ca52463ddd7a60a0ebec2a02a0bed4761ecf23cc5538cb707c41aedd00c947.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/09ad4fccdfcc570629a1002bd7f2c0d0da959c6e90b4bb30cd5e2948349d8c42.png)
+
+```text
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+```
+
