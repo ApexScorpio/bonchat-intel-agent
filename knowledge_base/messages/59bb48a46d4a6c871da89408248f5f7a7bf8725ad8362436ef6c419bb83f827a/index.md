@@ -5609,3 +5609,99 @@ Francisca, [2026.12.12 11:34]
 [ Foto ]
 ```
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/7a0d87c7f3539001f57acc568417f84e8b1c31b176a4c97e3ee5b32e9161df06.png)
+
+```text
+Ana Luzio, [2026.12.12 11:31]
+[ Foto ]
+
+Ana Luzio, [2026.12.12 11:32]
+Consegui comprar com a ajuda financeira do meu upline Tomás Casal. Obrigado Tomás, obrigado Theodore e obrigado TIMI
+
+Francisca, [2026.12.12 11:34]
+[ Foto ]
+```
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/d410389a39c0767dd9b53826c587484989976a0b1c0bf0a0aa914547f1a36daf.png)
+
+```text
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+
+Ana Luzio, [2026.12.12 11:31]
+[ Foto ]
+```
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/f969bd4613a2f6c1cc7bcdcf5571f4af807c31dd3cc50c672d9cdf1d4d4397ab.png)
+
+```text
+Daniel, [2026.12.12 11:21]
+Olá a todos TIMI! Meu nome é Daniel.
+Estou a poucos dias e fui indicado por Paulo Bica e Helio Placido. Gestor Theodore. Tenho estado a observar e aprender como funciona, Bonchat/ TIMI. Tem sido uma experiência agradável e agradeço às informações, para trabalhar com mais conhecimento. 
+Saúde física e financeira, é o caminho para o sucesso. Boas 🎉🎉  💶 💰
+
+Claret, [2026.12.12 11:25]
+já lê envie al privado Mille por favor quando poderes obrigado
+
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+
+Ana Luzio, [2026.12.12 11:31]
+[ Foto ]
+```
+
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/b2ebfb7529bdee3bec0a7a10dc4f10dd907c9acd5289ac2cfe4fc62004300e0b.png)
+
+```text
+TIMI Administrator, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+Daniel, [2026.12.12 11:21]
+Olá a todos TIMI! Meu nome é Daniel.
+Estou a poucos dias e fui indicado por Paulo Bica e Helio Placido. Gestor Theodore. Tenho estado a observar e aprender como funciona, Bonchat/ TIMI. Tem sido uma experiência agradável e agradeço às informações, para trabalhar com mais conhecimento. 
+Saúde física e financeira, é o caminho para o sucesso. Boas 🎉🎉  💶 💰
+
+Claret, [2026.12.12 11:25]
+já lê envie al privado Mille por favor quando poderes obrigado
+
+Leonardo, [2026.12.12 11:28]
+[ Foto ]
+```
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/0c19dab6e4a80db790cc9f20329674aa8e20f02aac19b9d9c4de6f82ef44fdcd.png)
+
+```text
+Carlos, [2026.12.12 11:16]
+[ Foto ]
+
+Carlos, [2026.12.12 11:16]
+As contas TIMI MALL dos membros da equipa já estão prontas e os USDT também já foram carregados. Assim que der 12h00, começamos a comprar os produtos do TIMI MALL. ☺️☺️👏👏👏
+
+Gênero da Cruz, [2026.12.12 11:17]
+bom dia pessoal Timi
+
+TIMI Administrator, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.12 11:20]
+Parceiros de excelência partilham as suas impressões sobre a segurança dos levantamentos após aderirem à empresa!❤️
+
+Daniel, [2026.12.12 11:21]
+Olá a todos TIMI! Meu nome é Daniel.
+Estou a poucos dias e fui indicado por Paulo Bica e Helio Placido. Gestor Theodore. Tenho estado a observar e aprender como funciona, Bonchat/ TIMI. Tem sido uma experiência agradável e agradeço às informações, para trabalhar com mais conhecimento. 
+Saúde física e financeira, é o caminho para o sucesso. Boas 🎉🎉  💶 💰
+```
+

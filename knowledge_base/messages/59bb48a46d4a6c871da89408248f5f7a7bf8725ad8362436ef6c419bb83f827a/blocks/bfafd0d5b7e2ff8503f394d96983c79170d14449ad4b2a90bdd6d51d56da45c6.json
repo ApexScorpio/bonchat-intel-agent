@@ -1,0 +1,49 @@
+{
+  "raw_text": "Leonardo, [2026.12.12 11:28]\r\n[ Foto ]\r\n\r\nAna Luzio, [2026.12.12 11:31]\r\n[ Foto ]",
+  "raw_sha256": "03422a894e147588437a26e16ae07a959f08b201b597c3931bbd117639b4d6cc",
+  "native_headers": [
+    {
+      "author": "Leonardo",
+      "date": "2026-12-12",
+      "time": "11:28",
+      "offset": 0
+    },
+    {
+      "author": "Ana Luzio",
+      "date": "2026-12-12",
+      "time": "11:31",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    596,
+    443
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:24:38.993320",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.089269099989906,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "13a938495ac191a19c55db6bbe50a46f08ba948c1571148c058e0ee790d67347",
+    "after_sha256": "13a938495ac191a19c55db6bbe50a46f08ba948c1571148c058e0ee790d67347"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "52177f04c624c6b900139352356cccbfebd391b44ea6b6057d3c84a5454c1584",
+  "block_id": "bfafd0d5b7e2ff8503f394d96983c79170d14449ad4b2a90bdd6d51d56da45c6",
+  "original_sha256": "d410389a39c0767dd9b53826c587484989976a0b1c0bf0a0aa914547f1a36daf",
+  "context_image": "knowledge_base/assets/originals/d410389a39c0767dd9b53826c587484989976a0b1c0bf0a0aa914547f1a36daf.png",
+  "context_image_kind": "conversation_screenshot"
+}
