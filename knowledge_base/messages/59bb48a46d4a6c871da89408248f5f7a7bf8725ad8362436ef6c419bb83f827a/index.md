@@ -292,3 +292,54 @@ Benedita, [2026.12.12 22:19]
 [ Foto ]
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/fada84b0323be6f700a60357682abffbf2e76475cecef960b63de9c7815dc710.png)
+
+```text
+María, [2026.12.12 21:56]
+[ Foto ]
+
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3dfbf91f095b4f6df798265b1a7ff8a87d53d65955104cc3929c065dd1f9d6e0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:37]
+[ Vídeo ]
+
+Victor De Avila, [2026.12.12 21:46]
+Obrigado pela resposta! Vou me organizar para amanhã 😉
+
+María, [2026.12.12 21:56]
+[ Foto ]
+
+Tiago, [2026.12.12 22:05]
+[ Foto ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/4acbb3937fd0eab4396827128e0fa7a20b8e1faa3c9bb67e3fdf5a039a204f2e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 21:30]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Simone, [2026.12.12 21:32]
+obrigada
+
+TIMI Mall — Administrador, [2026.12.12 21:37]
+[ Vídeo ]
+
+Victor De Avila, [2026.12.12 21:46]
+Obrigado pela resposta! Vou me organizar para amanhã 😉
+
+María, [2026.12.12 21:56]
+[ Foto ]
+```
+
