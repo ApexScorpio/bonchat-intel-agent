@@ -1,0 +1,67 @@
+{
+  "raw_text": "Pedro Morais, [2026.12.12 13:22]\r\n[ Foto ]\r\n\r\nBERALDO, [2026.12.12 13:46]\r\nAlexey ajuda aqui ...eu ti enviei um mensagem no privado.\r\n\r\nAndre Oliveira, [2026.12.12 13:49]\r\n[ Foto ]\r\n\r\nAndre Oliveira, [2026.12.12 13:49]\r\nmais um saque\r\n\r\nTIMI Mall — Administrador, [2026.12.12 13:55]\r\n[ Vídeo ]",
+  "raw_sha256": "57e819feb349d4cec7f6824f8eb90d6fc77ea8a409081b6a03066fcb644eb591",
+  "native_headers": [
+    {
+      "author": "Pedro Morais",
+      "date": "2026-12-12",
+      "time": "13:22",
+      "offset": 0
+    },
+    {
+      "author": "BERALDO",
+      "date": "2026-12-12",
+      "time": "13:46",
+      "offset": 46
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-12",
+      "time": "13:49",
+      "offset": 136
+    },
+    {
+      "author": "Andre Oliveira",
+      "date": "2026-12-12",
+      "time": "13:49",
+      "offset": 184
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "13:55",
+      "offset": 237
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    710,
+    301
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:03:03.867414",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.1072346000000834,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "c4c2daa343b3cb3f97f52ac34042a0bffaad0ecca77302bd1b253c462d809551",
+    "after_sha256": "c4c2daa343b3cb3f97f52ac34042a0bffaad0ecca77302bd1b253c462d809551"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "0694d403d96edf95a84f8d5dec70de650ea8a98de9e875d1c961a495c67da660",
+  "block_id": "a0707bb4632baee70cf0229a947dc12de3bc6b76005a175138a525fadf07d633",
+  "original_sha256": "98e2a515c19d2b44765d5180bab769fbef7139b294558409a820ff26cc1e523e",
+  "context_image": "knowledge_base/assets/originals/98e2a515c19d2b44765d5180bab769fbef7139b294558409a820ff26cc1e523e.png",
+  "context_image_kind": "conversation_screenshot"
+}
