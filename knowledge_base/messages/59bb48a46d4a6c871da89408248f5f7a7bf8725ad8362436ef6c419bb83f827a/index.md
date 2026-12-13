@@ -3106,3 +3106,129 @@ Vailavai, [2026.12.12 15:44]
 Se tem tudo preparado agora quando for a hora de abertura faz a compra e fica registado
 ```
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/e86584c6f45be48c0abba2a8d97ec50589dab476a6baca4198c84e72635d1935.png)
+
+```text
+lopes, [2026.12.12 15:38]
+o Alexey não está muito na TIMI MALL quem está mais é Alice ela é impecável já escrevi só que ainda nao deve ter visto
+
+lopes, [2026.12.12 15:38]
+obrigado
+
+Vailavai, [2026.12.12 15:38]
+Porque todas as informacoes que eu te dei  é aquilo que eu costumo fazer e esta sempre operacional . mas deves ter calma
+
+Aline, [2026.12.12 15:38]
+Preciso de ajuda por favor.
+Estou na loja a ajudar um parceiro, já carreguei a conta TIMI MALL dele e às 20h, ele vai fazer a compra do pacote.
+Ele não lembra qual é a senha
+
+Aline, [2026.12.12 15:38]
+[ Foto ]
+```
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/5b379246c4b816ac412abbb699b149ba6363c25573cbbd6cc98e08ed6bb09c99.png)
+
+```text
+Vailavai, [2026.12.12 15:36]
+Sim tenta mandar msg ao teu gestor se for o Alexey ou outro
+
+TIMI Mall — Administrador, [2026.12.12 15:37]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+lopes, [2026.12.12 15:38]
+o Alexey não está muito na TIMI MALL quem está mais é Alice ela é impecável já escrevi só que ainda nao deve ter visto
+
+lopes, [2026.12.12 15:38]
+obrigado
+
+Vailavai, [2026.12.12 15:38]
+Porque todas as informacoes que eu te dei  é aquilo que eu costumo fazer e esta sempre operacional . mas deves ter calma
+
+Aline, [2026.12.12 15:38]
+Preciso de ajuda por favor.
+Estou na loja a ajudar um parceiro, já carreguei a conta TIMI MALL dele e às 20h, ele vai fazer a compra do pacote.
+Ele não lembra qual é a senha
+```
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/5f257505204adaeb06f5edf95788e93219fcab08bc60a9461df041b3e3ba7f80.png)
+
+```text
+lopes, [2026.12.12 15:36]
+[ Foto ]
+
+lopes, [2026.12.12 15:36]
+a comprovar a transferência dos 500 usdc para a TIMI MALL
+
+Vailavai, [2026.12.12 15:36]
+Sim tenta mandar msg ao teu gestor se for o Alexey ou outro
+
+TIMI Mall — Administrador, [2026.12.12 15:37]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+lopes, [2026.12.12 15:38]
+o Alexey não está muito na TIMI MALL quem está mais é Alice ela é impecável já escrevi só que ainda nao deve ter visto
+```
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/0c589cb20d2b6446c2542555a56ee68d8f8dbc3dd043fd0ca1f8c6929557d0bd.png)
+
+```text
+lopes, [2026.12.12 15:35]
+alguem pode ajudar me a resolver isto
+
+lopes, [2026.12.12 15:36]
+tenho o mail com o codigo para a TIMI MALL
+
+lopes, [2026.12.12 15:36]
+[ Foto ]
+
+lopes, [2026.12.12 15:36]
+a comprovar a transferência dos 500 usdc para a TIMI MALL
+
+Vailavai, [2026.12.12 15:36]
+Sim tenta mandar msg ao teu gestor se for o Alexey ou outro
+```
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/a803ca4c71886e53277ab0d70d71acf44e00629638d21425c4969b01fd273e5f.png)
+
+```text
+TIMI Administrator, [2026.12.12 15:32]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+lopes, [2026.12.12 15:32]
+eu carreguei mas o dinheiro nao apareceu ?
+
+lopes, [2026.12.12 15:34]
+pode ver ai no video acima fiz tudo corretamente já seria o meu terceiro investimento na TIMI MALL  faço sempre o mesmo processo não sei porque o dinheiro não entrou eu queria para tentar comprar as sapatilhas
+
+lopes, [2026.12.12 15:35]
+alguem pode ajudar me a resolver isto
+
+lopes, [2026.12.12 15:36]
+tenho o mail com o codigo para a TIMI MALL
+
+lopes, [2026.12.12 15:36]
+[ Foto ]
+```
+
