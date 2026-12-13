@@ -348,3 +348,110 @@ TIMI, [2026.12.12 23:02]
 [ Foto ]
 ```
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/bc11800d5a0e94d0f50b5dae473e5d8d4aeb0721d4a7a53c48c64a2ad026a069.png)
+
+```text
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+❗️Se trabalhares 20 dias, o que podes obter?
+👏A Leila ganhou um telemóvel iPhone 18 na TIMI em 20 dias.
+
+TIMI, [2026.12.12 23:02]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+🎉🎉🎉Que tipo de garantias te pode trazer juntar-te à TIMI?
+
+TIMI, [2026.12.12 23:02]
+[ Foto ]
+```
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b15e485a06263af537fed39c64e74d3a7f195060c54ef4715ffd285d9979f33b.png)
+
+```text
+TIMI, [2026.12.12 23:01]
+👏👏👏Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite.
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:02]
+❗️Se trabalhares 20 dias, o que podes obter?
+👏A Leila ganhou um telemóvel iPhone 18 na TIMI em 20 dias.
+
+TIMI, [2026.12.12 23:02]
+[ Vídeo ]
+```
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/3f733e5b355e4ef72c7a6699b4d525ae793b0b9d7c7afa526ce3116e31a16475.png)
+
+```text
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:01]
+👏👏👏Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite.
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+```
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/9337a30783db74aa0c4004e69481f0429a5286d4f9fba0020a39105d255375e7.png)
+
+```text
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+🎉🎉🎉Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:01]
+👏👏👏Parabéns ao parceiro João por ter ganho um iPhone 18 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite.
+📅 Nos dias 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham o prémio que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Cartão de experiência do dispositivo T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+```
+
