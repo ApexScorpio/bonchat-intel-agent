@@ -1547,3 +1547,63 @@ cynthia, [2026.12.12 20:05]
 [ Foto ]
 ```
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/c34093a0203fe127f2d9fea23add98b69fed5a6b0d7b062677058a3581dac694.png)
+
+```text
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 20:05]
+[ Foto ]
+
+cynthia, [2026.12.12 20:05]
+[ Foto ]
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/6ee3b155ebf58276217760aea41f98eb87e19e9f8426a24b588bc4f80d33e37a.png)
+
+```text
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 20:05]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/87cd8eb7bbb5540d0b80634159faf96c52d3143aa5c7a7fc212accb27008c25f.png)
+
+```text
+María, [2026.12.12 20:04]
+[ Foto ]
+
+Ferreira, [2026.12.12 20:05]
+Boa noite
+
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/1963b6db2920916e3ff6ed414217fad80468e1367861cd0a23cda2dd7df2568d.png)
+
+```text
+Vasyl, [2026.12.12 20:04]
+[ Foto ]
+
+María, [2026.12.12 20:04]
+[ Foto ]
+
+Ferreira, [2026.12.12 20:05]
+Boa noite
+
+Francisco, [2026.12.12 20:05]
+[ Foto ]
+```
+
