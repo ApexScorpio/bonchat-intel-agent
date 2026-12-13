@@ -1,0 +1,61 @@
+{
+  "raw_text": "Pedro, [2026.12.12 12:04]\r\n[ Foto ]\r\n\r\nTeresa, [2026.12.12 12:04]\r\n[ Foto ]\r\n\r\nPedro, [2026.12.12 12:04]\r\nBom dia a todos hoje consegui comprar o novo equipamento TIMi Mall 👍\r\n\r\nRM, [2026.12.12 12:05]\r\n[ Foto ]",
+  "raw_sha256": "447b9ccac92931f460c9ffae91be39b15246ecec699e44a766744b885e32921d",
+  "native_headers": [
+    {
+      "author": "Pedro",
+      "date": "2026-12-12",
+      "time": "12:04",
+      "offset": 0
+    },
+    {
+      "author": "Teresa",
+      "date": "2026-12-12",
+      "time": "12:04",
+      "offset": 39
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-12",
+      "time": "12:04",
+      "offset": 79
+    },
+    {
+      "author": "RM",
+      "date": "2026-12-12",
+      "time": "12:05",
+      "offset": 178
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    670,
+    238
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:18:54.803021",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.0947041001636535,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "0549665c362538be26b60e312060cea93d6287f1f33b29f3bbbba3978219353e",
+    "after_sha256": "0549665c362538be26b60e312060cea93d6287f1f33b29f3bbbba3978219353e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "40540f9a9305946becddbac677c38a5992873540804fe5597e2e253b638b41bb",
+  "block_id": "37ee145cfeb442394fc58314b64feea5bf56081c6a0b49c84324cfe96a2da56e",
+  "original_sha256": "248c06ccd6a88abf3da9e1663912da2ec621360abd2264d2473c73564327cb2a",
+  "context_image": "knowledge_base/assets/originals/248c06ccd6a88abf3da9e1663912da2ec621360abd2264d2473c73564327cb2a.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -5097,3 +5097,93 @@ RM, [2026.12.12 12:05]
 [ Foto ]
 ```
 
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/248c06ccd6a88abf3da9e1663912da2ec621360abd2264d2473c73564327cb2a.png)
+
+```text
+Pedro, [2026.12.12 12:04]
+[ Foto ]
+
+Teresa, [2026.12.12 12:04]
+[ Foto ]
+
+Pedro, [2026.12.12 12:04]
+Bom dia a todos hoje consegui comprar o novo equipamento TIMi Mall 👍
+
+RM, [2026.12.12 12:05]
+[ Foto ]
+```
+
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/8c642d224bdbb9b8aa5638c84bc78c0b0d1a6114da9aebd90a2aac1107685896.png)
+
+```text
+Pedro, [2026.12.12 12:04]
+[ Foto ]
+
+Teresa, [2026.12.12 12:04]
+[ Foto ]
+```
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/ed90e41461f610321221078101c19276772631b9d32db215d5340d803bff44d1.png)
+
+```text
+azarela, [2026.12.12 12:02]
+[ Foto ]
+
+Elena, [2026.12.12 12:02]
+👌
+
+Pedro, [2026.12.12 12:04]
+[ Foto ]
+```
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/5a731aef1ffa7430f07c93475880df1e2ec4b711dc39c1f31718b248a2745d78.png)
+
+```text
+azarela, [2026.12.12 12:02]
+[ Foto ]
+
+Elena, [2026.12.12 12:02]
+👌
+
+Pedro, [2026.12.12 12:04]
+[ Foto ]
+```
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/93c5294857dcd65978641a54990321bb9ec1c123fd4f137d7f598ad0bdd6d5e7.png)
+
+```text
+Rita, [2026.12.12 12:02]
+[ Foto ]
+
+azarela, [2026.12.12 12:02]
+[ Foto ]
+```
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/3e042e1f6c0719a700c2d41b185d71ee26b5c8d615c0bfe43f8d714c44cc557a.png)
+
+```text
+Elena, [2026.12.12 12:02]
+[ Foto ]
+
+António, [2026.12.12 12:02]
+Comprei com sucesso produtos do TIMI MALL duas vezes.
+
+Rita, [2026.12.12 12:02]
+[ Foto ]
+
+azarela, [2026.12.12 12:02]
+[ Foto ]
+```
+
