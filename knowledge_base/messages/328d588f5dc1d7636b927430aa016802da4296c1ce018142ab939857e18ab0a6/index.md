@@ -13454,3 +13454,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/734ca04cbf9069ec6834bf23b404e391ed57fc87983842b9cdd0d4a269a04e77.png)
 [Contexto 8](../../assets/originals/c6befa3334303edc11eff5009a208622bfb0ee83a934b2cbc7f09a213e767581.png)
 
+## Bloco 509
+
+[Imagem de contexto](../../assets/originals/9d52bf72bb073dd55bcf222d2a0dbdeb48f40b2cafa9d37f8ccadfe0a733860b.png)
+
+```text
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+
+Theodore, [2026.12.12 00:03]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+[ Vídeo ]
+
+Theodore, [2026.12.12 00:06]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+Amanhã, o primeiro período de compra é: meio-dia, 12h00—13h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Theodore, [2026.12.12 00:06]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Nuno Rebelo, [2026.12.12 10:12]
+olá Timi's 💫😊✨️
+
+TIMI, [2026.12.12 10:16]
+[ Foto ]
+
+TIMI, [2026.12.12 10:16]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 14 horas.
+
+Ferreira, [2026.12.12 10:20]
+[ Vídeo ]
+
+Miguel, [2026.12.12 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6befa3334303edc11eff5009a208622bfb0ee83a934b2cbc7f09a213e767581.png)
+[Contexto 2](../../assets/originals/41e93849867ab09fbf1e05e7bca75aff589fe5b8015c99ac56aadae5f5ab4a9d.png)
+[Contexto 3](../../assets/originals/32b176dc665815e8deb72534b51650e6b23aedaf0060f38604272854ed649cc9.png)
+[Contexto 4](../../assets/originals/146c8b1abb73d170eb49736d546056d996be489d6c71414653e210b307386170.png)
+[Contexto 5](../../assets/originals/59011eb5d50e413b84931666c6c3d90cb2da3f0952e6a0ced168d1af369ae797.png)
+[Contexto 6](../../assets/originals/b1fbdb63dbcd758b56753cb1ea3cda2e9b84c4858851f0504eab880279e9ba95.png)
+[Contexto 7](../../assets/originals/04ddc4ecc02a17f3a6b0b0891315862050dbacf079d8de9c53fab8b08399138c.png)
+[Contexto 8](../../assets/originals/9d52bf72bb073dd55bcf222d2a0dbdeb48f40b2cafa9d37f8ccadfe0a733860b.png)
+
+## Bloco 510
+
+[Imagem de contexto](../../assets/originals/bfea26df43a3145d66fb06b517d416ee69e3192101418832efa4b4b389776e2b.png)
+
+```text
+Denis Cabral, [2026.12.11 23:24]
+[ Foto ]
+
+Ferr.:, [2026.12.11 23:41]
+Quero agradece ao meu gestor Theodore pelo o número da sorte de hoje , já está na minha conta TIMI os 50 USDT isto é seriedade comprometimento  … empresa TIMI maravilhosa gestor nota 10000””% 
+
+
+
+Obs: O número da sorte desta vez é o 68 no final do prémio; o parceiro premiado receberá de mim, a título pessoal, 50 dólares para despesas de spa, pagos em dinheiro a título de reembolso.
+21:32
+
+Nota 10000”% parabéns mesmo
+
+Ferr.:, [2026.12.11 23:41]
+[ Foto ]
+
+renato, [2026.12.11 23:44]
+[ Foto ]
+
+renato, [2026.12.11 23:45]
+Levantei a 1x e caiu dinheiro, obrigada theodoro
+
+Sergio, [2026.12.11 23:46]
+Fiz o primeiro levantamento hoje. Muito grato a TIMI, obrigado theodore
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.12 00:02]
+[ Foto ]
+
+Theodore, [2026.12.12 00:03]
+🎉🎉🎉 Atenção, pessoal: falta apenas 1 dia para esta campanha de convite de novos amigos para experimentarem o dispositivo T4!
+
+Basta pagar 100 USDT para experimentar o dispositivo T4 durante 3 dias e ainda receber 90 USDT de rendimento.
+
+Após o período de experiência, podes escolher livremente:
+✅ Solicitar diretamente o levantamento do saldo da conta de 190 USDT;
+✅ Ou usar o saldo da conta para pagar a diferença e comprar um dispositivo de nível T3 ou superior, tornando-te oficialmente parceiro da TIMI.
+
+A oportunidade é rara, aproveita o último dia! Ajuda os teus amigos a ganhar rendimento e, ao mesmo tempo, ganha tu também a recompensa. Vamos a isso!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9579d93d34090eed1e9b4e1612397b53220d9e00751572ce494c6ccec9884fda.png)
+[Contexto 2](../../assets/originals/182d684817c5f26db54d8042260f55a7c3f4795859f5a832e5124a21c90f67de.png)
+[Contexto 3](../../assets/originals/97f8ca23394e15ce3c3b49ad0855c0d52c1bd32b61f8740f7c9633e593c08496.png)
+[Contexto 4](../../assets/originals/b650af41e61b22d50cf92049839d9b79c1d9dc7a723fc17002db0f14616efc75.png)
+[Contexto 5](../../assets/originals/96bb4f706e268754f5f2c6aec8b6faa5ef4040ac4fec4e48efda9d14780d7f35.png)
+[Contexto 6](../../assets/originals/11efadbbb69bb5db0c1994d8d9327fe9cacfeedfb4efbfe81c8acb16dcb2bb71.png)
+[Contexto 7](../../assets/originals/3133d558c20bbc8cb936cd59cded5788b5a2e86194f6be22dc4525a4b3da685f.png)
+[Contexto 8](../../assets/originals/bfea26df43a3145d66fb06b517d416ee69e3192101418832efa4b4b389776e2b.png)
+
