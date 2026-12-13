@@ -455,3 +455,84 @@ Em cada edição, há parceiros que ganham o prémio que desejam;
 Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/551552d2e1d39225fb9296a0bfcbcb69f63f979d11bde93c1011b3bbf23cb9b5.png)
+
+```text
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+👏👏👏 A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+🎉🎉🎉Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+TIMI, [2026.12.12 23:01]
+[ Vídeo ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/667dbb9b4c619b4a13710ea2cca6f37f61110ddd73a693b86bce99bb64f18e9e.png)
+
+```text
+María, [2026.12.12 22:27]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Francisco, [2026.12.12 22:29]
+Não tens de agradecer Ficamos muito felizes por poder ajudarte
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:00]
+👏👏👏 A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/5d4d140a76cb824a784af5cf15a10b1de759ddb435f7883fd7ddc4845fb57c29.png)
+
+```text
+María, [2026.12.12 22:27]
+[ Foto ]
+
+María, [2026.12.12 22:27]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Francisco, [2026.12.12 22:29]
+Não tens de agradecer Ficamos muito felizes por poder ajudarte
+
+TIMI, [2026.12.12 23:00]
+[ Vídeo ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/908dd085decc1af543b03fecdc0192083f3a23d2e19d6809aab3a313f86a0a20.png)
+
+```text
+miss, [2026.12.12 22:26]
+Muito obrigado pela tua ajuda Agora já compreendi
+
+María, [2026.12.12 22:27]
+[ Foto ]
+
+María, [2026.12.12 22:27]
+🎊 🎊 Paguem 100 USDT para experimentar o dispositivo T4 durante 3 dias e ganhem 90 USDT de rendimento.
+Após o período de experiência, podem escolher livremente: levantar os fundos ou juntar-se à nossa equipa.
+
+Francisco, [2026.12.12 22:29]
+Não tens de agradecer Ficamos muito felizes por poder ajudarte
+```
+
