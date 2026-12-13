@@ -3532,3 +3532,117 @@ barata, [2026.12.12 21:18]
 Aprender , compartilhar! E up grade da t4😍
 ```
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/dffb5c70e21885cbabca7c9e8fd8d17f2c4a3bc5da2c28102cbddf45ebd60701.png)
+
+```text
+Ramos, [2026.12.12 21:18]
+um carro
+
+Lena Reis, [2026.12.12 21:18]
+viajar
+
+Gênero da Cruz, [2026.12.12 21:18]
+carro
+
+OC, [2026.12.12 21:18]
+Para já queria colocar o meu primeiro membro de equipa e tornar-me agente. E sim um carro mais tarde porque estou mesmo a precisar
+
+Gouveia, [2026.12.12 21:18]
+Casa
+
+Silvia Marjineanu, [2026.12.12 21:18]
+agente3
+
+Sónia Santos, [2026.12.12 21:18]
+e ajudar os meus parceiros a subirem ate a t5
+
+maria quintinhas, [2026.12.12 21:18]
+tenho um objetivo maior e remodelar a casa  que estou pra constroir
+
+LenaMoreira, [2026.12.12 21:18]
+comprar casa
+
+correia, [2026.12.12 21:18]
+Remodelar a minha nova casa
+
+Denis Cabral, [2026.12.12 21:18]
+Meu carrinho está cada vez mais perto com a TIMI
+```
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/97a9e8041f07de98a882c411907cc9b95e285fc0e8dd4b94b68448a1c550dbcd.png)
+
+```text
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Ana, [2026.12.12 21:18]
+Carro e casa
+
+cintia cortes, [2026.12.12 21:18]
+Um objetivo maior, comprar minha casa própria 🙏🏽
+
+Ramos, [2026.12.12 21:18]
+um carro
+
+Lena Reis, [2026.12.12 21:18]
+viajar
+
+Gênero da Cruz, [2026.12.12 21:18]
+carro
+
+OC, [2026.12.12 21:18]
+Para já queria colocar o meu primeiro membro de equipa e tornar-me agente. E sim um carro mais tarde porque estou mesmo a precisar
+
+Gouveia, [2026.12.12 21:18]
+Casa
+```
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/b802e2f92cc6b2dcd27202807d23ce58100a1d7df755a86d03126e0e57a54bec.png)
+
+```text
+Theodore, [2026.12.12 21:18]
+👍
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+
+Ana, [2026.12.12 21:18]
+Carro e casa
+
+cintia cortes, [2026.12.12 21:18]
+Um objetivo maior, comprar minha casa própria 🙏🏽
+
+Ramos, [2026.12.12 21:18]
+um carro
+
+Lena Reis, [2026.12.12 21:18]
+viajar
+```
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/133b38e9b3128010ea7e6ac0de62c477c9765fcea09cefa5f3b0c1d770183d99.png)
+
+```text
+Carlos Sampaio, [2026.12.12 21:18]
+Me tornar agente 1
+
+Gonçalo, [2026.12.12 21:18]
+dar a volta ao mundo...
+
+Vânia, [2026.12.12 21:18]
+🏠 casa
+
+Theodore, [2026.12.12 21:18]
+👍
+
+correia, [2026.12.12 21:18]
+[ Foto ]
+```
+
