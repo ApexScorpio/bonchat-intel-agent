@@ -1,0 +1,68 @@
+{
+  "raw_text": "Martfil, [2026.12.12 22:41]\r\nEstá bem\r\n\r\nagomedes, [2026.12.12 22:53]\r\nainda esta na promocao de 460 a t3 ?\r\n\r\nTania Martins, [2026.12.12 22:54]\r\nhoje e o último dia\r\n\r\nagomedes, [2026.12.12 22:54]\r\ntem um amigo pra entrar\r\n\r\nMartfil, [2026.12.12 22:55]\r\n[ Foto ]",
+  "raw_sha256": "f1d9376ed4d04bf525e47c9ca17c8ec441c50501264efc2afe000e5e38e50ac0",
+  "native_headers": [
+    {
+      "author": "Martfil",
+      "date": "2026-12-12",
+      "time": "22:41",
+      "offset": 0
+    },
+    {
+      "author": "agomedes",
+      "date": "2026-12-12",
+      "time": "22:53",
+      "offset": 41
+    },
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "22:54",
+      "offset": 111
+    },
+    {
+      "author": "agomedes",
+      "date": "2026-12-12",
+      "time": "22:54",
+      "offset": 169
+    },
+    {
+      "author": "Martfil",
+      "date": "2026-12-12",
+      "time": "22:55",
+      "offset": 226
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    649,
+    182
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T05:34:15.114680",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 9.609572199871764,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "f1c7b5fdca25bb69e8a141b900ab0303284cd4dae1b98a329dab575a49adce33",
+    "after_sha256": "f1c7b5fdca25bb69e8a141b900ab0303284cd4dae1b98a329dab575a49adce33"
+  },
+  "copy_attempts": 1,
+  "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+  "frame_hash": "7472133f2e443bde3bb14c17138d2914bbb9b070ba8abf76940fd354436d6e78",
+  "block_id": "2177caaf038e4f31a418def2dacdb922b42ff5a42891b1efd571ed1f42c08527",
+  "original_sha256": "787162318b3be77a789313a5362095671709c869608f254d915e2eef33614249",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/787162318b3be77a789313a5362095671709c869608f254d915e2eef33614249.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,68 @@
+{
+  "raw_text": "Abreu, [2026.12.12 21:09]\r\nsurpresa especial\r\n\r\nMORETTO, [2026.12.12 21:09]\r\nUm PS5\r\n\r\ncorreia, [2026.12.12 21:09]\r\n100USDT\r\n\r\nAline, [2026.12.12 21:09]\r\n[ Foto ]\r\n\r\nC Abreu, [2026.12.12 21:09]\r\nviagem",
+  "raw_sha256": "1daa7dc3f3c28b0104c62e717fd56bbaa0f7ea7b0455ce2e95537bd4c31f2e81",
+  "native_headers": [
+    {
+      "author": "Abreu",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 0
+    },
+    {
+      "author": "MORETTO",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 48
+    },
+    {
+      "author": "correia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 87
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 127
+    },
+    {
+      "author": "C Abreu",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 166
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    574,
+    111
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:48:12.008892",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.604948499938473,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "4a70f7a16744fcd71661d406c703efcdfa1581d55dff20ee9c34cdb770826e11",
+    "after_sha256": "4a70f7a16744fcd71661d406c703efcdfa1581d55dff20ee9c34cdb770826e11"
+  },
+  "copy_attempts": 1,
+  "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+  "frame_hash": "bda462c665297f48ada61ab123098b9b543ea9a282017d0d4f4c806a85dfea96",
+  "block_id": "4cb2d0d0058ef9fa69659b5e559d3eb83c629bdd1b4c9e1876296a185582d277",
+  "original_sha256": "13d60c9beb5e2e5b4bb38e18a4a2fb8214e2d7d9101bb15a2b430ad62460ece3",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/13d60c9beb5e2e5b4bb38e18a4a2fb8214e2d7d9101bb15a2b430ad62460ece3.png",
+  "context_image_kind": "conversation_screenshot"
+}

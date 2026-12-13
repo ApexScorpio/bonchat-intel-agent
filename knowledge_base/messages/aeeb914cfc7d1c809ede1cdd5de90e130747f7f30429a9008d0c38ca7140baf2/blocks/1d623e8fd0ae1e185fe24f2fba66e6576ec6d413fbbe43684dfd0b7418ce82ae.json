@@ -1,0 +1,104 @@
+{
+  "raw_text": "Ricardo, [2026.12.12 21:09]\r\nIphone\r\n\r\nCarolina, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nLiliana, [2026.12.12 21:09]\r\ndinheiro💵🤣\r\n\r\nBraz, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nRaiane Schlickmann, [2026.12.12 21:09]\r\nsurpresa especial\r\n\r\nANGELINA GOMEZ, [2026.12.12 21:09]\r\niPhone 18\r\n\r\nCatarina, [2026.12.12 21:09]\r\num tablet\r\n\r\nCristina, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nAngela Sousa, [2026.12.12 21:09]\r\nDinheiro\r\n\r\nNatalya 🌺, [2026.12.12 21:09]\r\ndinheiro para T5\r\n\r\nAline, [2026.12.12 21:09]\r\nDinheiro",
+  "raw_sha256": "36b36379cb2400e34ac6cd1d8225c8a868292601425c6372452ed906014c52e0",
+  "native_headers": [
+    {
+      "author": "Ricardo",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 0
+    },
+    {
+      "author": "Carolina",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 39
+    },
+    {
+      "author": "Liliana",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 81
+    },
+    {
+      "author": "Braz",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 124
+    },
+    {
+      "author": "Raiane Schlickmann",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 162
+    },
+    {
+      "author": "ANGELINA GOMEZ",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 223
+    },
+    {
+      "author": "Catarina",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 272
+    },
+    {
+      "author": "Cristina",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 315
+    },
+    {
+      "author": "Angela Sousa",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 357
+    },
+    {
+      "author": "Natalya 🌺",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 403
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 454
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    556,
+    128
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T11:39:09.198402",
+  "selected_messages": 11,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.823969299905002,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "14130f93d04452ffa5cbf4d7b7f31fabd3dba708e0c73acd00d23dc2413978a5",
+    "after_sha256": "14130f93d04452ffa5cbf4d7b7f31fabd3dba708e0c73acd00d23dc2413978a5"
+  },
+  "copy_attempts": 1,
+  "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+  "frame_hash": "b510bab237504e43fa1ec8673972d97510f96b74f9e190bf7dec92a19f7ca7df",
+  "block_id": "1d623e8fd0ae1e185fe24f2fba66e6576ec6d413fbbe43684dfd0b7418ce82ae",
+  "original_sha256": "70fce22815027ea2fcb5105a246338b511278939880c47d7fdc93c2dbb457c9f",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/70fce22815027ea2fcb5105a246338b511278939880c47d7fdc93c2dbb457c9f.png",
+  "context_image_kind": "conversation_screenshot"
+}

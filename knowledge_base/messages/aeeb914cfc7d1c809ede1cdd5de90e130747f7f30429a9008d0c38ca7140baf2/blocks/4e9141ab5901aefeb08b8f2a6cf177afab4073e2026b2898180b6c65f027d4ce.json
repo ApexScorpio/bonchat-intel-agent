@@ -1,0 +1,74 @@
+{
+  "raw_text": "Ana Petrucci, [2026.12.12 21:09]\r\ndinheiro\r\n\r\nAline, [2026.12.12 21:09]\r\n[ Foto ]\r\n\r\nAbreu, [2026.12.12 21:09]\r\nsurpresa especial\r\n\r\nMORETTO, [2026.12.12 21:09]\r\nUm PS5\r\n\r\ncorreia, [2026.12.12 21:09]\r\n100USDT\r\n\r\nAline, [2026.12.12 21:09]\r\n[ Foto ]",
+  "raw_sha256": "e340650d3b88cca87464205f6b1318e66520fe2ae4d0d41df07ddd205d242d93",
+  "native_headers": [
+    {
+      "author": "Ana Petrucci",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 46
+    },
+    {
+      "author": "Abreu",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 85
+    },
+    {
+      "author": "MORETTO",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 133
+    },
+    {
+      "author": "correia",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 172
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "21:09",
+      "offset": 212
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    601,
+    163
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:48:40.733278",
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.677391699980944,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "eb004e0b411905d2cfaa2ce049cc2428020c8c4652aa821ecf15315973ba135f",
+    "after_sha256": "eb004e0b411905d2cfaa2ce049cc2428020c8c4652aa821ecf15315973ba135f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+  "frame_hash": "3a3e4894fc911039f8f8bbb8d46a44284cafdc9f6e185ed579e89fad7d9b6e01",
+  "block_id": "4e9141ab5901aefeb08b8f2a6cf177afab4073e2026b2898180b6c65f027d4ce",
+  "original_sha256": "db4fc1c81dce8bd5ad06bc4d7ab5bd3a802636b29b8c9e5ad6d2719b73613b56",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/db4fc1c81dce8bd5ad06bc4d7ab5bd3a802636b29b8c9e5ad6d2719b73613b56.png",
+  "context_image_kind": "conversation_screenshot"
+}

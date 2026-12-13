@@ -1,0 +1,62 @@
+{
+  "raw_text": "Tania Martins, [2026.12.12 21:10]\r\n[ Foto ]\r\n\r\nKaka, [2026.12.12 21:10]\r\nboa noite\r\n\r\nDani, [2026.12.12 21:10]\r\nBoa noite\r\n\r\nSalomé, [2026.12.12 21:10]\r\n[ Foto ]",
+  "raw_sha256": "1898faf9fa42960eb146b868d2b7689b4fb159520daf3aaf3052eacfd97d8bcb",
+  "native_headers": [
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 0
+    },
+    {
+      "author": "Kaka",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 47
+    },
+    {
+      "author": "Dani",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 86
+    },
+    {
+      "author": "Salomé",
+      "date": "2026-12-12",
+      "time": "21:10",
+      "offset": 125
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    600,
+    122
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T10:43:49.595705",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.037036000052467,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e548f53cd4f0b95b294f43e122309cea502b8f5be6e7535dcaf9ebc7eaf0c6f3",
+    "after_sha256": "e548f53cd4f0b95b294f43e122309cea502b8f5be6e7535dcaf9ebc7eaf0c6f3"
+  },
+  "copy_attempts": 1,
+  "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+  "frame_hash": "6e51ab5c9857ba8c939659367e3b54baaaeb20577aba1c547c4fa35e234278b6",
+  "block_id": "8208104decd685a793ad10e96bda405632829eabe12c35a99ba363091d1272ca",
+  "original_sha256": "3cb157728bb4d33bd4cecf15c951b23c31767994efcbabd8b4fce78cbc09edd4",
+  "inherited_from_scan": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "context_image": "knowledge_base/assets/originals/3cb157728bb4d33bd4cecf15c951b23c31767994efcbabd8b4fce78cbc09edd4.png",
+  "context_image_kind": "conversation_screenshot"
+}
