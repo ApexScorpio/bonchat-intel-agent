@@ -1,0 +1,61 @@
+{
+  "raw_text": "Nuno Ferreira TIMI, [2026.12.12 08:12]\r\n[ Foto ]\r\n\r\nmachado, [2026.12.12 08:15]\r\nBom dia , o meu primeiro salário obrigada Alexey\r\n\r\nmachado, [2026.12.12 08:15]\r\n[ Foto ]\r\n\r\nGil, [2026.12.12 08:44]\r\n[ Foto ]",
+  "raw_sha256": "70a5c7df0d31e5becf345eaffc0ab851f75a2406e2a648d2303a61e73b07c25d",
+  "native_headers": [
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-12",
+      "time": "08:12",
+      "offset": 0
+    },
+    {
+      "author": "machado",
+      "date": "2026-12-12",
+      "time": "08:15",
+      "offset": 52
+    },
+    {
+      "author": "machado",
+      "date": "2026-12-12",
+      "time": "08:15",
+      "offset": 133
+    },
+    {
+      "author": "Gil",
+      "date": "2026-12-12",
+      "time": "08:44",
+      "offset": 174
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    688,
+    218
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:49:32.917590",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9136235998012125,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "589eeae10a59066b4023e8c2c38026e145731449245313b8bd6c5fad54a0e9ac",
+    "after_sha256": "589eeae10a59066b4023e8c2c38026e145731449245313b8bd6c5fad54a0e9ac"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "0bf9b32ad480932239f9d2a4bdc85c8ee89d5b67781f8db345c93c8e072cba56",
+  "block_id": "3b0c9ab023a95f28f8082ad59285bdc0e0fc17f0d5db60717e1b8a61379ee271",
+  "original_sha256": "a4c6c085480c6af6b1fd88f38454ee4cef069837c5fe8bda0c8c6b476e91f1aa",
+  "context_image": "knowledge_base/assets/originals/a4c6c085480c6af6b1fd88f38454ee4cef069837c5fe8bda0c8c6b476e91f1aa.png",
+  "context_image_kind": "conversation_screenshot"
+}
