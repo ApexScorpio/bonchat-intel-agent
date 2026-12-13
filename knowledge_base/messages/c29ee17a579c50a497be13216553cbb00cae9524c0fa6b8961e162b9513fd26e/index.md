@@ -1991,3 +1991,114 @@ TIMI, [2026.12.12 12:53]
 Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
 ```
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/a76af5711c4b8ad7d544cf336da18dd02c12c7fbd6fb8761b0c52c008353b801.png)
+
+```text
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+
+Tania Martins, [2026.12.12 12:50]
+👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼🍀 fantástico Aline vou partilhar o teu vídeo ❤️🥳
+```
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/0a7d5f574502d5057c6ccd25ed35f907189f5716759cafce7a01e63f388acb3f.png)
+
+```text
+Hugo Valério Assistente, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/3338c692da7e5cfdd741a33e364dd7f7c7126e99f765174153be87e52a65364d.png)
+
+```text
+Hugo Valério Assistente, [2026.12.12 12:40]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/2ae8e6c4dd4de5fcb8b3630f4930fcefb786aa26f038dd0c1f44b09c29647bb7.png)
+
+```text
+Hugo Valério Assistente, [2026.12.12 12:40]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+```
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/835d78446b78597089d58423d843c48d178d98a3429bd61691daf2a58058fcc3.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.12 12:40]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.12 12:40]
+📢 TIMI MALL | Aviso de produto por tempo limitado
+
+As vagas de compra de hoje, entre as 12h00 e as 13h00, estão completamente esgotadas!
+
+Os parceiros que não conseguiram efetuar a compra devem estar atentos à nova abertura da atividade de produtos hoje às 20h00 (hora local de Portugal).
+
+Dado que a quantidade de produtos é limitada, recomendamos que efetuem o carregamento com antecedência e se preparem para participar na compra, de modo a não perderem a oportunidade.
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/c6e231d706fe032180f4bf00e4ce0a6493ef06901ca1e5aab78be6013e6cee54.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.12 12:40]
+[ Foto ]
+```
+
