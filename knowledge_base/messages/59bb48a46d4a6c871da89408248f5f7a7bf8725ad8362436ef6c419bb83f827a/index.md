@@ -4477,3 +4477,80 @@ Carlos, [2026.12.12 12:29]
 [ Foto ]
 ```
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/677873fb7a2db4342a2165528e5fc402eba717da16b69faa042811a6370e12da.png)
+
+```text
+Tiago, [2026.12.12 12:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+```
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/eb27a86dc124f40ee410cadc356005bd235b56f482514dc08733eb667aa99d3a.png)
+
+```text
+Tiago, [2026.12.12 12:28]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:29]
+[ Foto ]
+```
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/3c64bb2231b1b967aad92ddc88041a13a7ba4ea1363adf97fcd5e419e2361da4.png)
+
+```text
+Adelaide, [2026.12.12 12:26]
+[ Foto ]
+
+Tiago, [2026.12.12 12:28]
+[ Foto ]
+```
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/b362b5a9f15c9c07e0326155c9818c6efb2583aeb427976a04f91d1902b6e1b7.png)
+
+```text
+Adelaide, [2026.12.12 12:26]
+[ Foto ]
+
+Tiago, [2026.12.12 12:28]
+[ Foto ]
+```
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/5a886ea97572424d02d08c9e76c677215d339814274a65d88da2afd24a48872b.png)
+
+```text
+Ana, [2026.12.12 12:26]
+[ Foto ]
+
+Adelaide, [2026.12.12 12:26]
+[ Foto ]
+```
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/484353a510a3e4f6a86184943ee3926a8e435bd29b89bf3329a92a100f4b7312.png)
+
+```text
+Ricardo Santos, [2026.12.12 12:25]
+[ Foto ]
+
+Ana, [2026.12.12 12:26]
+[ Foto ]
+```
+

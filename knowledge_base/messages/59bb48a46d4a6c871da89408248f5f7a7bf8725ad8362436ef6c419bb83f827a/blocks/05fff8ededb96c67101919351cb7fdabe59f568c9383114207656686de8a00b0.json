@@ -1,0 +1,49 @@
+{
+  "raw_text": "Ricardo Santos, [2026.12.12 12:25]\r\n[ Foto ]\r\n\r\nAna, [2026.12.12 12:26]\r\n[ Foto ]",
+  "raw_sha256": "0a0477673de1a78ca51380ac598010fd285dd3e1ab2de0396999b74ecadd97e7",
+  "native_headers": [
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "offset": 0
+    },
+    {
+      "author": "Ana",
+      "date": "2026-12-12",
+      "time": "12:26",
+      "offset": 48
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    470
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:10:53.863107",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.0607715998776257,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "cbaafac59804200978cc8e1711de4cd1721970fc2785f8b1c406201fc47fbe43",
+    "after_sha256": "cbaafac59804200978cc8e1711de4cd1721970fc2785f8b1c406201fc47fbe43"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "4814e4d6840017f864474553a9c86cd856bfaf7cca0ce2def6854b29a8f01164",
+  "block_id": "05fff8ededb96c67101919351cb7fdabe59f568c9383114207656686de8a00b0",
+  "original_sha256": "484353a510a3e4f6a86184943ee3926a8e435bd29b89bf3329a92a100f4b7312",
+  "context_image": "knowledge_base/assets/originals/484353a510a3e4f6a86184943ee3926a8e435bd29b89bf3329a92a100f4b7312.png",
+  "context_image_kind": "conversation_screenshot"
+}

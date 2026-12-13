@@ -1,0 +1,55 @@
+{
+  "raw_text": "Tiago, [2026.12.12 12:28]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.12 12:29]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.12 12:29]\r\n⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 80%.\r\n\r\nAs vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!",
+  "raw_sha256": "ea45cdebbcbc5a0bf3a0b744e1cefa8ea28a312f782123b89bbb2f13fc3c7985",
+  "native_headers": [
+    {
+      "author": "Tiago",
+      "date": "2026-12-12",
+      "time": "12:28",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 39
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 98
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    254
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:09:58.462796",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.6541317999362946,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "5bfa460876d95b210f531f869e05456971a0ca6b421e595123e7dade16e15e7e",
+    "after_sha256": "5bfa460876d95b210f531f869e05456971a0ca6b421e595123e7dade16e15e7e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "d8e55dd3c8e94d3dfbfd4f4ed84e42fb1283f8f558a6a21d6f799f9abe1c4789",
+  "block_id": "a836120287f3b93a63f8e1e10d0ccb756f81ef55d499616972481e3ce4777efd",
+  "original_sha256": "677873fb7a2db4342a2165528e5fc402eba717da16b69faa042811a6370e12da",
+  "context_image": "knowledge_base/assets/originals/677873fb7a2db4342a2165528e5fc402eba717da16b69faa042811a6370e12da.png",
+  "context_image_kind": "conversation_screenshot"
+}
