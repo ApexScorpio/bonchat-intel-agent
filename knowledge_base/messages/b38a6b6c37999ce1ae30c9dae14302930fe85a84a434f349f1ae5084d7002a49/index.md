@@ -385,3 +385,81 @@ Martfil, [2026.12.12 22:55]
 [ Foto ]
 ```
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/468d0a4144bde04dec0d42a4c18455b59e64ed851d771c85d5a45a8cb1feb0b2.png)
+
+```text
+Martfil, [2026.12.12 22:27]
+theodore por favor responde minha mensagem no privado
+
+silva, [2026.12.12 22:34]
+Boa noite
+
+MORETTO, [2026.12.12 22:39]
+eu mesmo sempre uso essa Martfill...mas assim eu moro no Brasil, num sei se há alguma diferença caso vc seja de Portugal
+
+Martfil, [2026.12.12 22:41]
+Está bem
+
+agomedes, [2026.12.12 22:53]
+ainda esta na promocao de 460 a t3 ?
+
+Tania Martins, [2026.12.12 22:54]
+hoje e o último dia
+
+agomedes, [2026.12.12 22:54]
+tem um amigo pra entrar
+
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+```
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/f8fb2fe38ebb4ffd2557a96b62eafdcba8621e5f8cd6177f107d8f86aaaaa6b2.png)
+
+```text
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+posso usar essa rede para carregar ? 👆👆👆👆
+
+Martfil, [2026.12.12 22:27]
+theodore por favor responde minha mensagem no privado
+
+silva, [2026.12.12 22:34]
+Boa noite
+
+MORETTO, [2026.12.12 22:39]
+eu mesmo sempre uso essa Martfill...mas assim eu moro no Brasil, num sei se há alguma diferença caso vc seja de Portugal
+
+Martfil, [2026.12.12 22:41]
+Está bem
+
+agomedes, [2026.12.12 22:53]
+ainda esta na promocao de 460 a t3 ?
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/5d3ab385daed637f9975dd206136e308f692a3d629d9325526ac6d89278f9259.png)
+
+```text
+Ana Costa, [2026.12.12 22:13]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+[ Foto ]
+
+Martfil, [2026.12.12 22:19]
+posso usar essa rede para carregar ? 👆👆👆👆
+
+Martfil, [2026.12.12 22:27]
+theodore por favor responde minha mensagem no privado
+
+silva, [2026.12.12 22:34]
+Boa noite
+```
+
