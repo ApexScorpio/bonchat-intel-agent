@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T08:40:51.277305",
+  "at": "2026-12-13T08:41:07.036513",
   "mode": "text_only",
   "shift": "RECUPERACAO DIA 12 - PERCURSO COMPLETO",
   "target_date": "2026-12-12",
@@ -117,8 +117,12 @@
       "frames": 52,
       "native_blocks": 52,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR"
+      "native_text_complete": true,
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e/index.md",
+      "remote_commit": "71cf96cf0be49695d4653152040389c140fc99fb"
     },
     "TIMI-68": {
       "complete": false,
@@ -161,7 +165,8 @@
     "b10a79c39c8bd42451c29c4412bff03b21c2d7ce3147ba3defd023c4b57145cc",
     "6a81c0e9b25eec927b2dea57f81555154f3fd186865fd2ffb0c67fe1b3c892c2",
     "9c54644b0af93cb76227d1e87721b55aabcffa450f0af96a3a80b491ca6aaaab",
-    "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a"
+    "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+    "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -170,7 +175,7 @@
     "native_copy_seconds": 140.984,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 961.078
+    "elapsed_seconds": 976.843
   },
   "purpose": null,
   "scope_id": null,
@@ -1250,13 +1255,7 @@
       "channel": "TIMI Mall",
       "frames": 25,
       "captured_at": "2026-12-13T02:10:55.702009"
-    },
-    {
-      "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
-      "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 52,
-      "captured_at": "2026-12-13T02:11:43.169427"
     }
   ],
-  "latest_native_commit": "7f03ac52e21387b22b70662483bd9fec1f69f753"
+  "latest_native_commit": "71cf96cf0be49695d4653152040389c140fc99fb"
 }
