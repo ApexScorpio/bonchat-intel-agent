@@ -6194,3 +6194,45 @@ António Gomes, [2026.12.12 10:14]
 [ Foto ]
 ```
 
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/9a3909b13b21720014de1a3751a78c15fef5f0b659f707acf941d163bb10e1b4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 10:01]
+[ Foto ]
+
+Matilde, [2026.12.12 10:11]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 10:12]
+olá Timi's 💫😊✨️
+```
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/672712a95d33f62f2e49aa4ff8c44df385dc65465a14762b0cdc3b8f5118f81f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.11 23:37]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+TIMI Mall — Administrador, [2026.12.12 10:01]
+[ Foto ]
+
+Matilde, [2026.12.12 10:11]
+[ Foto ]
+```
+
