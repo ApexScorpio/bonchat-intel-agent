@@ -3159,3 +3159,54 @@ Nuno Rebelo, [2026.12.12 00:13]
 [ Foto ]
 ```
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/7e20b07fbd5d3c22c2ce0856e6610719386a48a71a04fb3ac8a77ab3bdabe29e.png)
+
+```text
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:13]
+[ Foto ]
+```
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/fe2d44b6e2b711352c6dcab34f25a4250ea3137337099ab2162abcb5441bb4ec.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/e494b9d7aaf22e82a41a02b426083378ad9fd9cc24d65e03946ce6856dfcba4a.png)
+
+```text
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.12 00:12]
+[ Foto ]
+```
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/104cf4b3ed8e764d867a95b76ad7f287283da27897552ae3c90a2a042ade44cd.png)
+
+```text
+Quintino, [2026.12.12 00:08]
+[ Foto ]
+
+Quintino, [2026.12.12 00:08]
+Obrigado James pelo saque bem sucedido.
+
+Micaela, [2026.12.12 00:10]
+[ Foto ]
+```
+
