@@ -1,0 +1,49 @@
+{
+  "raw_text": "Carlos, [2026.12.12 12:10]\r\n[ Foto ]\r\n\r\nCarlos, [2026.12.12 12:10]\r\n[ Foto ]",
+  "raw_sha256": "db09aa1ce3739c95e0e8fed4014e65c8c639fca5cffbe1eebfce193d6a8fc178",
+  "native_headers": [
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "12:10",
+      "offset": 0
+    },
+    {
+      "author": "Carlos",
+      "date": "2026-12-12",
+      "time": "12:10",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    603,
+    192
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T09:15:55.103229",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.4056470999494195,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "57674fca3c919e3895514d0a1980df1d9ab9a3362f8a5221605cf374019aa97d",
+    "after_sha256": "57674fca3c919e3895514d0a1980df1d9ab9a3362f8a5221605cf374019aa97d"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "b9d4637fd3cdc588449794b6308f73e1453d7133c876dc84d6af91d654e87298",
+  "block_id": "1bcd0cae823aa32359a8001a2e3faf1fa49955db9bdfbbb5fe37972faddae273",
+  "original_sha256": "76a6a8061de8bdc839f11305ce4d7bc69f3a25dfc0f9b5e231c3c3a976953e02",
+  "context_image": "knowledge_base/assets/originals/76a6a8061de8bdc839f11305ce4d7bc69f3a25dfc0f9b5e231c3c3a976953e02.png",
+  "context_image_kind": "conversation_screenshot"
+}

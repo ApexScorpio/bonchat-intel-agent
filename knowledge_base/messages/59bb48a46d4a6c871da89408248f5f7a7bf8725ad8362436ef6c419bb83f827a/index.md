@@ -4884,3 +4884,76 @@ Ludovino, [2026.12.12 12:10]
 [ Foto ]
 ```
 
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/74b116e57a2de05acda9f9c53f1800bc48791ecdca935ab3c088111354abc1fa.png)
+
+```text
+Carlos, [2026.12.12 12:10]
+[ Foto ]
+
+Carlos, [2026.12.12 12:10]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:10]
+[ Foto ]
+```
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/76a6a8061de8bdc839f11305ce4d7bc69f3a25dfc0f9b5e231c3c3a976953e02.png)
+
+```text
+Carlos, [2026.12.12 12:10]
+[ Foto ]
+
+Carlos, [2026.12.12 12:10]
+[ Foto ]
+```
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/828bcb5eaba4f9614b40eb4943556c4b0fcb65b870885094ab41c2337cb5495b.png)
+
+```text
+Duarte Pereira, [2026.12.12 12:08]
+[ Foto ]
+
+Carlos, [2026.12.12 12:10]
+[ Foto ]
+```
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/106678589aa5517baf8b91ad12b056e6cd360e51ed3f00a16a8d504c370d51de.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:08]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 29%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Duarte Pereira, [2026.12.12 12:08]
+[ Foto ]
+
+Carlos, [2026.12.12 12:10]
+[ Foto ]
+```
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/ecc913f918e25550c6c60a2c1ed24548e1feb03b1f41530f70bcc30a46d22957.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:08]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 29%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Duarte Pereira, [2026.12.12 12:08]
+[ Foto ]
+```
+
