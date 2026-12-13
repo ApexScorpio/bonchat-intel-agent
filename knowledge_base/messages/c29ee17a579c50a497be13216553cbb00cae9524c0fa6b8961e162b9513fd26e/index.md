@@ -2304,3 +2304,93 @@ Atingi os 150 pontos, lembrando que os pontos não significa só a compra de pre
 Estou muito feliz com o meu empenho na Empresa
 ```
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/908c54acc8a43042a3763acc4ed256d70702315e0efb984b4b805cc79ebc3341.png)
+
+```text
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:13]
+[ Foto ]
+```
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/ded62e57218d3e37d530f5051a9798960815421935ad7d69df1ae1ba023318a1.png)
+
+```text
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:13]
+[ Foto ]
+```
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/55037d5d10010ca03846d68eca8c9f805bc7c420b4a001a1217d80bf61545cb7.png)
+
+```text
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/ac41487e14af0880f0f85371d190811b27e7932178e3c7e874a7056db38a3f70.png)
+
+```text
+TIMI, [2026.12.12 11:29]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:30]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/378f363f981dec5d99b406ae0c6cd8eac5d55ad79cc342453c0ce6b081064757.png)
+
+```text
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+
+TIMI, [2026.12.12 11:29]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:30]
+👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.
+
+Marreiro, [2026.12.12 12:05]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/d7e22f6419ce3d57566ad63bb145ef838d64a941da119664c0a6068563f81e14.png)
+
+```text
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI 🤑
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+
+TIMI, [2026.12.12 11:29]
+[ Vídeo ]
+```
+

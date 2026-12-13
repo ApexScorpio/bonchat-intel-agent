@@ -1,0 +1,55 @@
+{
+  "raw_text": "TIMI, [2026.12.12 11:29]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 11:30]\r\n👏👏👏A agente Branca, da equipa do gestor Theodore, partilha que, depois de se juntar à TIMI, recebeu uma honra enorme.\r\n\r\nMarreiro, [2026.12.12 12:05]\r\n[ Foto ]",
+  "raw_sha256": "82d7b722899cfb2b61fa55801648c7bcc3f1056e040e128bf4b7f935b50659e6",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:29",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "11:30",
+      "offset": 39
+    },
+    {
+      "author": "Marreiro",
+      "date": "2026-12-12",
+      "time": "12:05",
+      "offset": 186
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    722,
+    284
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:42:29.011251",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.3476338998880237,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "25db39c06459f48437f85ab0b8293970b707877c2110ff755aa12f7d8ee19f83",
+    "after_sha256": "25db39c06459f48437f85ab0b8293970b707877c2110ff755aa12f7d8ee19f83"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "2976b904175eeec5a2a678e695d927bcce6bd4a365c15fd029f6a3b7799e656b",
+  "block_id": "8eed72651d434b8eb761bdbb9545112f4bc11a99c211032ed44e87b60f3f887d",
+  "original_sha256": "ac41487e14af0880f0f85371d190811b27e7932178e3c7e874a7056db38a3f70",
+  "context_image": "knowledge_base/assets/originals/ac41487e14af0880f0f85371d190811b27e7932178e3c7e874a7056db38a3f70.png",
+  "context_image_kind": "conversation_screenshot"
+}
