@@ -6105,3 +6105,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/003abfada40839463b4f50ee9701df669c5ec2cf3466c8a04f875a3178f5e63c.png)
 [Contexto 8](../../assets/originals/c992e9741cfc5d2ac62b7d01f1e1249861a9018c5987b28981e1f734d6a14d72.png)
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/4d35651452bebfa2c9e899685d9d864f21dd6cb85193ebb919237a97b95b2558.png)
+
+```text
+Teixeira, [2026.12.12 16:07]
+nenhum
+
+OtaciliaSilva, [2026.12.12 16:07]
+Nenhum
+
+Almeida, [2026.12.12 16:07]
+não e facil
+
+Graciano, [2026.12.12 16:07]
+Não há
+
+Sónia Leal assistente, [2026.12.12 16:07]
+Só na TIMI
+
+Joyce, [2026.12.12 16:07]
+Nenhum
+
+Diogo Figueiredo, [2026.12.12 16:08]
+nenhum🤣
+
+Fernandes, [2026.12.12 16:08]
+não
+
+Jesus, [2026.12.12 16:08]
+não
+
+Alex Tavares, [2026.12.12 16:08]
+não
+
+Cido, [2026.12.12 16:08]
+não
+
+Ana Silva, [2026.12.12 16:08]
+nenhum
+
+mazoni, [2026.12.12 16:08]
+Nenhum
+
+Mungongo, [2026.12.12 16:08]
+Nem já
+
+Marilia, [2026.12.12 16:08]
+Não
+
+Fernanda, [2026.12.12 16:08]
+nenhum
+
+Vailavai, [2026.12.12 16:08]
+ninguem acho eu
+
+Ediney007, [2026.12.12 16:08]
+não
+
+Lubov, [2026.12.12 16:08]
+não
+
+Hernani, [2026.12.12 16:08]
+acho que nenhum ou poucos
+
+RenanSilva, [2026.12.12 16:08]
+poucos
+
+rayane, [2026.12.12 16:08]
+nao
+
+MayaCesar, [2026.12.12 16:08]
+myito difici
+
+Julio, [2026.12.12 16:08]
+ainda não vi
+
+quaresma, [2026.12.12 16:08]
+nao e facil nao
+
+barata, [2026.12.12 16:08]
+Nao
+
+Nadi 88, [2026.12.12 16:08]
+não
+
+Nata, [2026.12.12 16:08]
+por ano
+
+Jessica, [2026.12.12 16:08]
+Não
+
+Carlos Sampaio, [2026.12.12 16:08]
+Nao
+
+Laura, [2026.12.12 16:08]
+nenhum
+
+Mily, [2026.12.12 16:08]
+Não
+
+Elly, [2026.12.12 16:08]
+olá
+
+timiser, [2026.12.12 16:08]
+nenhum
+
+Infinity, [2026.12.12 16:08]
+Penso que não estará nenhum jogador de futebol aqui
+
+Maria Rego, [2026.12.12 16:08]
+não
+
+Araújo, [2026.12.12 16:08]
+não é fácil
+
+Gustavo Gomes, [2026.12.12 16:08]
+difícil conseguir
+
+Pires, [2026.12.12 16:08]
+Não é fácil mas é possível
+
+Ana Cunha, [2026.12.12 16:08]
+É muito difícil
+
+santos, [2026.12.12 16:08]
+não
+
+Cristiane, [2026.12.12 16:08]
+Nenhum
+
+costa, [2026.12.12 16:08]
+Não
+
+K Ferreira, [2026.12.12 16:08]
+Difícil mesmo
+
+steve, [2026.12.12 16:08]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b83f02477768977db214669b26bbff8c19bc56dc9c7ff739c82f87bbf86a08c.png)
+[Contexto 2](../../assets/originals/9b9845626f55252ae593a3ec0851b8ac01c05151f353a7e1b39a14f9adae7f3f.png)
+[Contexto 3](../../assets/originals/57460ca3483fa172b14a2ecb39f9d62083631b1b3eaaa8eddc1056dde7dc3070.png)
+[Contexto 4](../../assets/originals/283c6df8b95838fac9d6e26da2a90f4578c496d19062cbdb86906383f963a4dd.png)
+[Contexto 5](../../assets/originals/7f6bcf4d46b24f2fbf71b77c4beb00eb237b5fc4f201cc37d491d21aea8193d5.png)
+[Contexto 6](../../assets/originals/5dc0d29436a73a506c74d7ebd4066f4594ef0fb8a7d70fe6bf6a5d6100d816e1.png)
+[Contexto 7](../../assets/originals/9ea98da2601dbe9d5f5d5eefbfb9a20357042a087a20665bd5bbed8b7645423e.png)
+[Contexto 8](../../assets/originals/4d35651452bebfa2c9e899685d9d864f21dd6cb85193ebb919237a97b95b2558.png)
+
