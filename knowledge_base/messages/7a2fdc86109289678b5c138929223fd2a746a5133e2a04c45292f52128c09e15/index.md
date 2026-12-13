@@ -4040,3 +4040,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27fe0250c6fce9edb97bbca41b4af173e862a363062a6954d42522ca011148cd.png)
 [Contexto 8](../../assets/originals/92f00acf99d00d5d14cabdce51584ba64d9a22f2f05df08ad4eb17bfef782dbc.png)
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/faa715d401c189e9586a75979d6cb0d79ab38306bf36a0206a2a30bd1f4f22d1.png)
+
+```text
+Dolores, [2026.12.12 17:49]
+Sim a imagem mostra que o benefício médico é de 400 USDT para agentes de nível 1 600 USDT para o nível 2 e 1000 USDT para o nível 3 Para conhecer os procedimentos de candidatura e utilização podes consultar o gestor
+
+Dolores, [2026.12.12 17:49]
+[ Foto ]
+
+Flor, [2026.12.12 17:53]
+Então se no futuro quiser passar do nível 1 para o nível 2 basta aumentar o número de membros da equipa?
+
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+Sergio_07, [2026.12.12 17:54]
+Olá a todos, sou o Sergio e hoje consegui recrutar com sucesso o meu primeiro novo membro para se juntar.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Recompensa de convite pela experiência:
+Ganho desta vez: 56 dólares de comissão de convite
+
+Agradeço ao meu convidante Volo, ao meu gestor Theodore e à empresa TIMI.
+
+Sergio_07, [2026.12.12 17:55]
+[ Foto ]
+
+María, [2026.12.12 17:55]
+Não é bem assim O número de membros da equipa é apenas um dos requisitos De acordo com a imagem um agente de nível 2 também precisa de formar 2 agentes de nível 1 enquanto um agente de nível 3 precisa de formar 2 agentes de nível 2
+
+Flor, [2026.12.12 18:02]
+Percebi Ou seja depois de se tornar agente não basta desenvolver a própria equipa também é necessário ajudar os membros a melhorar as suas capacidades e dar-lhes oportunidades de promoção
+
+TIMI, [2026.12.12 18:02]
+[ Foto ]
+
+TIMI, [2026.12.12 18:02]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 6 horas.
+
+Dolores, [2026.12.12 18:06]
+Sim essa é também uma das principais diferenças entre um agente e um parceiro comum Os agentes têm mais responsabilidades na gestão da equipa e na formação dos membros
+
+Gusttavo, [2026.12.12 18:08]
+Boa tarde
+
+Matilde, [2026.12.12 18:08]
+[ Vídeo ]
+
+Flor, [2026.12.12 18:09]
+Então neste momento devo primeiro ajudar os 4 membros atuais a compreender as regras e ao mesmo tempo procurar novos membros adequados em vez de me concentrar apenas em aumentar o número de pessoas na equipa?
+
+Francisco, [2026.12.12 18:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92f00acf99d00d5d14cabdce51584ba64d9a22f2f05df08ad4eb17bfef782dbc.png)
+[Contexto 2](../../assets/originals/04e2be1d28ca4630e18213e2f3d755b4d5ef194017ad285a5423b82689fd6d1d.png)
+[Contexto 3](../../assets/originals/ef86dcae6598f346e5b778d86e7e244bef929f78a962d8639ab75f8ae10885c0.png)
+[Contexto 4](../../assets/originals/65d0fa9a39eca0cefc3363a328b503f36d6d2ca6b6360cd4a299a0f540a80292.png)
+[Contexto 5](../../assets/originals/d77f93ba2537313c5df9a61ecd0120863e6364982a3dc0b6979d7bd07897d6ba.png)
+[Contexto 6](../../assets/originals/71dd41ace30402812c2f9195c2da30fcacb9f2b1280d835c9eb8d3967ef34306.png)
+[Contexto 7](../../assets/originals/f5804dac66409c1c90bbff259c8d09bc6669ed7a84ad86a866b0b00fb326ade4.png)
+[Contexto 8](../../assets/originals/faa715d401c189e9586a75979d6cb0d79ab38306bf36a0206a2a30bd1f4f22d1.png)
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/aa1f96d7adf3f5c8dac0226568cab9bec79fc9bf1dc6b2703d986176f445a336.png)
+
+```text
+Olga Dias, [2026.12.12 17:41]
+[ Foto ]
+
+Olga Dias, [2026.12.12 17:41]
+[ Foto ]
+
+Olga Dias, [2026.12.12 17:41]
+mais 1 novo parceiro
+
+A.D, [2026.12.12 17:42]
+Parabéns pela entrada de um novo membro na tua equipa 👏🏻👏🏻
+
+TIMI, [2026.12.12 17:42]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:42]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Angelo, [2026.12.12 17:43]
+boa tarde
+
+María, [2026.12.12 17:43]
+Sim no nível 5 há também um iPhone e nos níveis superiores existem benefícios como ouro e automóveis Cada nível tem os seus próprios requisitos e condições de atribuição
+
+barata, [2026.12.12 17:45]
+Boa tarde
+
+Flor, [2026.12.12 17:46]
+Além destas recompensas materiais também vi na tabela um subsídio médico Este benefício também varia consoante o nível do agente?
+
+nunes, [2026.12.12 17:47]
+Alô amigos bom fim de semana
+
+vania reis, [2026.12.12 17:47]
+Boa noite
+
+Graciano, [2026.12.12 17:48]
+Seja muito bem-vindo a família
+
+Dolores, [2026.12.12 17:49]
+Sim a imagem mostra que o benefício médico é de 400 USDT para agentes de nível 1 600 USDT para o nível 2 e 1000 USDT para o nível 3 Para conhecer os procedimentos de candidatura e utilização podes consultar o gestor
+
+Dolores, [2026.12.12 17:49]
+[ Foto ]
+
+Flor, [2026.12.12 17:53]
+Então se no futuro quiser passar do nível 1 para o nível 2 basta aumentar o número de membros da equipa?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/faa715d401c189e9586a75979d6cb0d79ab38306bf36a0206a2a30bd1f4f22d1.png)
+[Contexto 2](../../assets/originals/fb85fcda18a113da15c8df86d9eb2b9431bdd51777ab9998a5f939ca365493a7.png)
+[Contexto 3](../../assets/originals/3506ec1e57b74eb16c56d8d94cda6f6edb3dbbce6928e63756cb3619784a2217.png)
+[Contexto 4](../../assets/originals/ae72ea32c9bcb08ee62a95168c7546df63a151a538a599c5c102baa46a3b5092.png)
+[Contexto 5](../../assets/originals/25eb1c0cbbe9f607aa8a5d3e1393eea11ad4aafc5bc1d112972aa2efd331bdca.png)
+[Contexto 6](../../assets/originals/210b396b65ad2b34c18972ef3c9fe30a31ba623aceedf9f05bc1f0ef45668a89.png)
+[Contexto 7](../../assets/originals/7587ae28b9699f84e482badcd45dbedfba428da3f5a3a6b029547c5b64dc8a8e.png)
+[Contexto 8](../../assets/originals/aa1f96d7adf3f5c8dac0226568cab9bec79fc9bf1dc6b2703d986176f445a336.png)
+
