@@ -1722,3 +1722,120 @@ O meu objetivo não é ganhar nada, é crescer, é fazer por merecer.
 Passar a agente nível 3 é o próximo passo. Estou longe, mas nunca vou deixar de tentar.
 ```
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/9b622da360c4dbf5d0bbb8fdbfc152495c3e712947095e139ff3934853bf57a4.png)
+
+```text
+Rick, [2026.12.12 21:32]
+subir para agente nível 2
+
+Dália Da Silva, [2026.12.12 21:32]
+Constituir minha equipa
+
+Lana, [2026.12.12 21:32]
+🤣
+
+Gicu, [2026.12.12 21:32]
+T5
+
+ANGELINA GOMEZ, [2026.12.12 21:32]
+Agente 1 y T6
+
+Alessandra, [2026.12.12 21:32]
+deve ser código surpresa
+
+Elizângela 0linda, [2026.12.12 21:32]
+eu quero T4
+
+Carlos, [2026.12.12 21:33]
+👍
+
+Marlon Domingues, [2026.12.12 21:33]
+😳
+
+isaias, [2026.12.12 21:33]
+t4
+```
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/aaf54eb9f51ee252c3cb41710dd3f5bc15368490172a118355970a3581028dd0.png)
+
+```text
+Jhonatan, [2026.12.12 21:32]
+subir para agente nível 2
+
+sandro, [2026.12.12 21:32]
+t11
+
+Natalya 🌺, [2026.12.12 21:32]
+O meu é subir para T5 e agente 1
+
+Marlon Domingues, [2026.12.12 21:32]
+acho que hj não vai haver código pq o Theodore não disse nada no fim da reunião
+
+Elena Marjineanu, [2026.12.12 21:32]
+T5
+
+Rick, [2026.12.12 21:32]
+subir para agente nível 2
+
+Dália Da Silva, [2026.12.12 21:32]
+Constituir minha equipa
+
+Lana, [2026.12.12 21:32]
+🤣
+
+Gicu, [2026.12.12 21:32]
+T5
+
+ANGELINA GOMEZ, [2026.12.12 21:32]
+Agente 1 y T6
+
+Alessandra, [2026.12.12 21:32]
+deve ser código surpresa
+```
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/00544d5049d21065139b57442e70ab71ba05f23a5c0b1371a6b01302473938a6.png)
+
+```text
+Stianeth, [2026.12.12 21:31]
+agora é subir para t4
+
+Suely Domingues, [2026.12.12 21:31]
+Queria muito que os agentes me ajudassem  a forma minha equipe pois só tenho 1 membro.
+
+Angela Sousa, [2026.12.12 21:31]
+T5
+
+VivianaSilva, [2026.12.12 21:32]
+boa noite
+
+Tatyna, [2026.12.12 21:32]
+T 6
+
+maria quintinhas, [2026.12.12 21:32]
+eu quero subir agente n 10 🤣🤣🤣🤣🤣
+
+Jhonatan, [2026.12.12 21:32]
+subir para agente nível 2
+
+sandro, [2026.12.12 21:32]
+t11
+
+Natalya 🌺, [2026.12.12 21:32]
+O meu é subir para T5 e agente 1
+
+Marlon Domingues, [2026.12.12 21:32]
+acho que hj não vai haver código pq o Theodore não disse nada no fim da reunião
+
+Elena Marjineanu, [2026.12.12 21:32]
+T5
+
+Rick, [2026.12.12 21:32]
+subir para agente nível 2
+```
+
