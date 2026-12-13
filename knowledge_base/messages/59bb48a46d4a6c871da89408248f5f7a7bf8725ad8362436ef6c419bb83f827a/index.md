@@ -5813,3 +5813,66 @@ Carla, [2026.12.12 11:14]
 Bom dia. Como tenho 138 USD de saldo de bónus na carteira da TIMI Mall, só preciso de depositar mais 462 USDT para poder comprar as sapatilhas, certo?
 ```
 
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/b5e9814e6ff9d8141a13a6bf6bfc95656e953b47766f88d6708edd382b07529a.png)
+
+```text
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+
+Maria, [2026.12.12 11:12]
+[ Foto ]
+```
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/b3344d55da52bd82f8dd2d4f192d760b7c5948c39dfce9bb880591d96950651d.png)
+
+```text
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+```
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/6b4553d712577cacf45195cdb6c51be9588ede8905c6da72ecea97081c7300d8.png)
+
+```text
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+```
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/94762e4ebc1b2490a5b39ccfc209a090f2a8143bb5c138f62b6d323d7232876a.png)
+
+```text
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+```
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/701bfdd1cbe3aa96a388f40f6b941f4593c8f4e1c03d9d032f1f27a1e3e345a8.png)
+
+```text
+Idalina, [2026.12.12 11:11]
+[ Foto ]
+
+Bernardo, [2026.12.12 11:11]
+[ Foto ]
+```
+
