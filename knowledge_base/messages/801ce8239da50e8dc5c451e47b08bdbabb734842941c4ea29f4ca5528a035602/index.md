@@ -190,3 +190,129 @@ Tania Martins, [2026.12.12 20:09]
 [ Foto ]
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/a6dcc7ff27a9fe66bf668eb777be2346015f6baa0bf146dbfbacde77b6ae0c79.png)
+
+```text
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Inês Duarte, [2026.12.12 19:44]
+Ok
+
+Paula Duarte, [2026.12.12 19:46]
+Está bem
+
+Solange, [2026.12.12 19:47]
+Ok !
+
+Noleto, [2026.12.12 19:48]
+Tabom
+
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/7a28f4e81dcb9bc1272b4423a5834706ec6560b7524c1f714882ee075bea6f19.png)
+
+```text
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Inês Duarte, [2026.12.12 19:44]
+Ok
+
+Paula Duarte, [2026.12.12 19:46]
+Está bem
+
+Solange, [2026.12.12 19:47]
+Ok !
+
+Noleto, [2026.12.12 19:48]
+Tabom
+
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/8b4482f3e62ad3750446509bed51b657675ac855f83beedcb93b578a4351ef07.png)
+
+```text
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Inês Duarte, [2026.12.12 19:44]
+Ok
+
+Paula Duarte, [2026.12.12 19:46]
+Está bem
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/bfd2c091d226817058737e4b3850f0d031e0de581dcadceaab6d0b5292eafdf3.png)
+
+```text
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f044fc0fad6355860ea0301cfd9f8615f0a79fd752405c419837b598be27a768.png)
+
+```text
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+```
+
