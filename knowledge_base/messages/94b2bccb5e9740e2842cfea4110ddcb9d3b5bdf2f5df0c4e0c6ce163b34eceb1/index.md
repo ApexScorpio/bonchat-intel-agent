@@ -2945,3 +2945,99 @@ Joel ferros, [2026.12.12 21:27]
 ok
 ```
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/6fa9582df210c26c056ec9b3a8d94638ec626d3843669f110897dee1e881e8d3.png)
+
+```text
+Theodore, [2026.12.12 21:25]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Theodore, [2026.12.12 21:26]
+A interação de hoje fica por aqui. Podem dizer os vossos objetivos no grupo e depois vamos concretizá-los juntos.
+
+Theodore, [2026.12.12 21:26]
+[ Foto ]
+
+maria quintinhas, [2026.12.12 21:27]
+ok
+
+Tomás, [2026.12.12 21:27]
+top
+
+Tati, [2026.12.12 21:27]
+ok
+
+Marlon Domingues, [2026.12.12 21:27]
+ok
+
+leo mendes, [2026.12.12 21:27]
+ok
+
+carla, [2026.12.12 21:27]
+Obrigada
+
+Ligia, [2026.12.12 21:27]
+ok
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/d910a566c9f8cdf5bc9f5d8ed1d3b86fe9e68c4c7dbab4f507b12ce832a97f89.png)
+
+```text
+Theodore, [2026.12.12 21:24]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:24]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:25]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:25]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Theodore, [2026.12.12 21:26]
+A interação de hoje fica por aqui. Podem dizer os vossos objetivos no grupo e depois vamos concretizá-los juntos.
+
+Theodore, [2026.12.12 21:26]
+[ Foto ]
+
+maria quintinhas, [2026.12.12 21:27]
+ok
+
+Tomás, [2026.12.12 21:27]
+top
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/c6c2138cd3de0c915b61a585d488ded89e60a7eab020b74cfd418d80adf62939.png)
+
+```text
+Theodore, [2026.12.12 21:23]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:23]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:23]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:24]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:24]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:25]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:25]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Theodore, [2026.12.12 21:26]
+A interação de hoje fica por aqui. Podem dizer os vossos objetivos no grupo e depois vamos concretizá-los juntos.
+```
+
