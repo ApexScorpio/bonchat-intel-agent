@@ -2058,3 +2058,106 @@ Silvia Marjineanu, [2026.12.12 21:30]
 o meu para subir para T5
 ```
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/65499bcf2a6f1262bf1897e23c1d2573b2983a380f6d5376878b8fe406dae013.png)
+
+```text
+Theodore, [2026.12.12 21:29]
+Mais uma vez, quero lembrar a todos uma informação importante: a atividade de experiência T4 de três dias por 100 dólares entra hoje no último dia — faltam apenas algumas horas para terminar!
+
+Os parceiros interessados em participar devem aproveitar o tempo para conhecer as regras da atividade.
+
+mimi, [2026.12.12 21:29]
+Keep Going you can do it 🤗❤️🥰
+
+seven, [2026.12.12 21:29]
+o meu objectivo é ser secretária do theodore.😅😅😅
+
+mimi, [2026.12.12 21:30]
+Awwww🥰🤗🍀
+
+Cido, [2026.12.12 21:30]
+kkkk
+
+Irailde, [2026.12.12 21:30]
+O meu objetivo é subir para agente nivel 2 e passar para a T6
+
+Marcia, [2026.12.12 21:30]
+😭😭
+
+Marques, [2026.12.12 21:30]
+o meu  objectivo  é  conseguir  a minha  equipa, para poder avançar mais
+```
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/c648ea274f86fde19223361b67705796df9d5cc72f34f4eda309ca579b14f2a7.png)
+
+```text
+Carlos, [2026.12.12 21:29]
+Theodore solta o número por favor
+
+Rosangela, [2026.12.12 21:29]
+minha meta é me tornar agente nivel1
+
+Sandra sousa, [2026.12.12 21:29]
+viajar
+
+Eva Horta, [2026.12.12 21:29]
+so quero trabalhar para subir a nível 3 ai ja ganho para  juntar para  uma casinha  isto viver numa caravana  não e a mesma coisa mas melhor que  ficar na rua
+
+Sónia Santos, [2026.12.12 21:29]
+o meu carro esta velho. preciso comprar 1
+
+Theodore, [2026.12.12 21:29]
+Mais uma vez, quero lembrar a todos uma informação importante: a atividade de experiência T4 de três dias por 100 dólares entra hoje no último dia — faltam apenas algumas horas para terminar!
+
+Os parceiros interessados em participar devem aproveitar o tempo para conhecer as regras da atividade.
+
+mimi, [2026.12.12 21:29]
+Keep Going you can do it 🤗❤️🥰
+
+seven, [2026.12.12 21:29]
+o meu objectivo é ser secretária do theodore.😅😅😅
+
+mimi, [2026.12.12 21:30]
+Awwww🥰🤗🍀
+```
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/fc8f85462ed957a3c43a2c7056acbb5fe8c3ac67f6cd158460af05f0c8c4d775.png)
+
+```text
+Rosamila, [2026.12.12 21:29]
+ajudar os meus agentes nível 1 chegar a nível 2
+
+Alis, [2026.12.12 21:29]
+Quero levar meus filhos a conhecer a neve🙏🙏🙏
+
+Agnalda, [2026.12.12 21:29]
+O meu objetivo atual é ajudar a todos os meus L1 a tornarem - se agentes de nível 1
+
+Lopes, [2026.12.12 21:29]
+Boa noite obrigada
+
+Miguel, [2026.12.12 21:29]
+Obrigado boa noite
+
+Carlos, [2026.12.12 21:29]
+Theodore solta o número por favor
+
+Rosangela, [2026.12.12 21:29]
+minha meta é me tornar agente nivel1
+
+Sandra sousa, [2026.12.12 21:29]
+viajar
+
+Eva Horta, [2026.12.12 21:29]
+so quero trabalhar para subir a nível 3 ai ja ganho para  juntar para  uma casinha  isto viver numa caravana  não e a mesma coisa mas melhor que  ficar na rua
+
+Sónia Santos, [2026.12.12 21:29]
+o meu carro esta velho. preciso comprar 1
+```
+
