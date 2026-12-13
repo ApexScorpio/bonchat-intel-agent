@@ -4178,3 +4178,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7587ae28b9699f84e482badcd45dbedfba428da3f5a3a6b029547c5b64dc8a8e.png)
 [Contexto 8](../../assets/originals/aa1f96d7adf3f5c8dac0226568cab9bec79fc9bf1dc6b2703d986176f445a336.png)
 
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/154a9f63c6f362a0a02a5ae54d8c7a924f59feb5e5c7296c69f5ff34ec59e258.png)
+
+```text
+isabela, [2026.12.12 17:27]
+Parabéns Carlos e que venha muitas outras recompensas 👏👏👏👏
+
+Alice, [2026.12.12 17:28]
+O convidante já nos ajudou a carregar as contas TIMI MALL. Vamos comprar produtos duas vezes. 😊
+
+Dolores, [2026.12.12 17:28]
+Sim a imagem mostra que os bónus por etapas para os agentes de nível 1 são de 30 USDT 60 USDT e 90 USDT respetivamente A data e as condições de pagamento devem ser confirmadas junto do gestor
+
+Leopoldino, [2026.12.12 17:29]
+Boa tarde a todos e ótimo final de semana pra todos
+
+Ildefonso, [2026.12.12 17:31]
+bom fim de semana
+
+Branca Correia, [2026.12.12 17:32]
+Olá a todos, sou a Branca.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Mário, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+Flor, [2026.12.12 17:34]
+Pelo que vejo existem diferentes recompensas por etapas depois da promoção mas acho que primeiro devemos concentrarnos em completar o objetivo atual de reunir 5 membros
+
+Jesus, [2026.12.12 17:35]
+[ Foto ]
+
+Ferreira, [2026.12.12 17:35]
+parabéns
+
+Dolores, [2026.12.12 17:38]
+Sim exatamente primeiro vamos esforçar-nos para alcançar o nível 1 de agente
+
+Amadeu, [2026.12.12 17:40]
+boa tarde
+
+Flor, [2026.12.12 17:40]
+Também reparei que quanto mais elevado for o nível do agente mais benefícios existem Por exemplo a partir do nível 3 há um tablet e no nível 4 há também um computador portátil
+
+Olga Dias, [2026.12.12 17:41]
+[ Foto ]
+
+Olga Dias, [2026.12.12 17:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9d8b1b500ab070ac1268a485ecbf80c7c8b471a9f0c5341a878f125ef078897.png)
+[Contexto 2](../../assets/originals/2480e4d275acf4012b2ce5deceae99bb73af12a6f9705d73d51864edb59475e9.png)
+[Contexto 3](../../assets/originals/37b7e8af49e2d0a959f302827453b7b57e67048795b7e6f37cb8e5b373a8cffd.png)
+[Contexto 4](../../assets/originals/72794582fc9099ed30d3a0a8f87dd5256f0c0b480b164a64493332b3ae136379.png)
+[Contexto 5](../../assets/originals/851bc2f23a95fe14230a3e6da467f743c80d385f81c3e589fff9a32a78c20024.png)
+[Contexto 6](../../assets/originals/87c403ca0e2370e7075185eca865ebdc99051b1bb1c7c55430af845d6d825aec.png)
+[Contexto 7](../../assets/originals/80fade3c31a38b9b3c1653bac918b01791bce0c5349fa45b5a5850f7adf576a8.png)
+[Contexto 8](../../assets/originals/154a9f63c6f362a0a02a5ae54d8c7a924f59feb5e5c7296c69f5ff34ec59e258.png)
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/7f5e646c44b744cde0cb62153eeeca49d533b3320551ff8fa747fd1af372c9b1.png)
+
+```text
+Silva, [2026.12.12 17:15]
+um prêmio pelo meu membro que adicionou se amigo para a família TIMI. parabéns Wagner. seja bem vindo Isaías ao nosso time
+
+Mário, [2026.12.12 17:17]
+Olá a todos, sou o Mário.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Cátia, [2026.12.12 17:20]
+[ Foto ]
+
+Vailavai, [2026.12.12 17:21]
+nao é bonus é um salario fixado em um montante e atribuido todos os meses nos dias 1, 11, 21 de cada mes
+
+Cátia, [2026.12.12 17:22]
+Agradeço ao meu convidante pela ajuda: após eu ter concluído a experiência com o dispositivo T4, emprestou-me 1.000 USDT para eu comprar o dispositivo T5, tornar-me parceiro TIMI e gerar rendimentos no TIMI.
+
+Sol, [2026.12.12 17:22]
+Seja bem vindo a família TIMi 💚
+
+Sol, [2026.12.12 17:23]
+excelente iniciativa, isso a sensibilidade em ajudar o parceiro isso é o diferencial,a TIMi nós dá esse espírito de união,juntos podemos mais
+
+Carlos, [2026.12.12 17:24]
+[ Foto ]
+
+Carlos, [2026.12.12 17:24]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Sol, [2026.12.12 17:25]
+excelente aquisição parabéns 💚
+
+Infinity, [2026.12.12 17:26]
+Top
+Muitos Parabéns Carlos.
+👍🏻😉😘
+
+Alice, [2026.12.12 17:27]
+[ Foto ]
+
+isabela, [2026.12.12 17:27]
+Parabéns Carlos e que venha muitas outras recompensas 👏👏👏👏
+
+Alice, [2026.12.12 17:28]
+O convidante já nos ajudou a carregar as contas TIMI MALL. Vamos comprar produtos duas vezes. 😊
+
+Dolores, [2026.12.12 17:28]
+Sim a imagem mostra que os bónus por etapas para os agentes de nível 1 são de 30 USDT 60 USDT e 90 USDT respetivamente A data e as condições de pagamento devem ser confirmadas junto do gestor
+
+Leopoldino, [2026.12.12 17:29]
+Boa tarde a todos e ótimo final de semana pra todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ee87f5778ecd87c2b780427402838047a483ee4fa78d4cd52ed4f5bec3e98ce.png)
+[Contexto 2](../../assets/originals/1f5463f4bd9c2324141b90b673f1800e31a9c3a48cd80772142a5721cf1e1bab.png)
+[Contexto 3](../../assets/originals/07375eb472873e7c1511343f7b4120cfbb0cd3746fd205fc5be37ed3adde31b1.png)
+[Contexto 4](../../assets/originals/bb4f5385baf536b150bae6ee9270fbf406bd80d6f96f0d69e3ac1c6b1c52b742.png)
+[Contexto 5](../../assets/originals/f83a626a6d9f340b17eb8d3cd379ca837205d077186274f6a0a3cdc0817190d7.png)
+[Contexto 6](../../assets/originals/1aa011d61771372b6456818445fa446ccaac4ee5c4eadc32f28da9cf637b4698.png)
+[Contexto 7](../../assets/originals/68b7a5c637b993f3dc71d6b0cb8c7633a5fed70915b294b40eeea207ab648355.png)
+[Contexto 8](../../assets/originals/7f5e646c44b744cde0cb62153eeeca49d533b3320551ff8fa747fd1af372c9b1.png)
+
