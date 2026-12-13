@@ -148,3 +148,60 @@ juliana, [2026.12.12 22:53]
 👏👏👏👏👏👏
 ```
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/aeb6077fa2c3fbe7a446b7ea693a122b4b3feaa80eabb60afcd6fa4de7a2a95f.png)
+
+```text
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+mais um a render.
+
+Maria, [2026.12.12 22:51]
+[ Foto ]
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/40b300f711cff6a1c45e7cf219ffd2115bcf2b81940d404cdf6859967b09b423.png)
+
+```text
+Alice, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b16f99ee8733fc40c20dcac2bf023ab86c81fe3ad94e9e60a2c59297d70bc7a9.png)
+
+```text
+Gabriel, [2026.12.12 22:37]
+[ Foto ]
+
+Alice, [2026.12.12 22:43]
+[ Foto ]
+
+Tiago Jorge, [2026.12.12 22:43]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/e68bbdfeccf7dc58cc4891cc88cc3e531dfb4e0fb8e4d0d21e75c6c999e59508.png)
+
+```text
+silva, [2026.12.12 22:33]
+Boa noite
+
+Gabriel, [2026.12.12 22:37]
+[ Foto ]
+
+Alice, [2026.12.12 22:43]
+[ Foto ]
+```
+
