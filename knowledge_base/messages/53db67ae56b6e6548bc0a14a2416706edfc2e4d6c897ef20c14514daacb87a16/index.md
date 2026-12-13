@@ -12733,3 +12733,90 @@ Ricardo Santos, [2026.12.12 12:25]
 [ Foto ]
 ```
 
+## Bloco 491
+
+[Imagem de contexto](../../assets/originals/9724e3fafe6a1033311e6e2b245d3b366db1261b8559b3ab0ae7a3991b65ad0b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:17]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 58%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Walcenyr Trindade, [2026.12.12 12:19]
+Bom dias!
+
+Walcenyr Trindade, [2026.12.12 12:19]
+[ Foto ]
+
+Walcenyr Trindade, [2026.12.12 12:20]
+Num futuro bem próximo, teremos as bicicletas TIMI !
+
+Ricardo Santos, [2026.12.12 12:25]
+[ Foto ]
+```
+
+## Bloco 492
+
+[Imagem de contexto](../../assets/originals/d997f3498b1c6aa37be4bbdb5d28c461806b9505a4b21800d03c46a2fab43373.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:17]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 58%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Walcenyr Trindade, [2026.12.12 12:19]
+Bom dias!
+
+Walcenyr Trindade, [2026.12.12 12:19]
+[ Foto ]
+```
+
+## Bloco 493
+
+[Imagem de contexto](../../assets/originals/2f3bb47e30066e432590e1d9b3d01f67076c78df08650ad0cbb10648b23b29dd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 12:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:17]
+⏰⏰⏰Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e já foram ocupadas 58%.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo, preparar os fundos com antecedência e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Walcenyr Trindade, [2026.12.12 12:19]
+Bom dias!
+
+Walcenyr Trindade, [2026.12.12 12:19]
+[ Foto ]
+```
+
+## Bloco 494
+
+[Imagem de contexto](../../assets/originals/f58c517d7a63a9ab91003ccb694d8a6a2305340ea6ae9752dae2bfe26ad08304.png)
+
+```text
+Adalberto, [2026.12.12 12:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:17]
+[ Foto ]
+```
+
+## Bloco 495
+
+[Imagem de contexto](../../assets/originals/3da83c46c1a11fbb3f77a79ab627344b8f0195299672cbc5ab66916f6a17bb62.png)
+
+```text
+Adalberto, [2026.12.12 12:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 12:17]
+[ Foto ]
+```
+
