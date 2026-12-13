@@ -799,3 +799,87 @@ Teresa, [2026.12.12 21:55]
 [ Foto ]
 ```
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/a7b1a34731c56b39fd9b3beb8401d03d335b374c49899031eb1c8bfff41a1697.png)
+
+```text
+Sílvia Diogo, [2026.12.12 21:47]
+Em princípio o Theodore foi tratar de assuntos back Office, ele agora e pelo que tenho reparado está até tarde por aqui.
+
+seven, [2026.12.12 21:47]
+amanhã já há recompensas.aguardem
+
+MORETTO, [2026.12.12 21:51]
+Verdade....as vezes ele vem enviar mensagem pra mim ja é mais de meia noite ja rs
+
+jorge ssntos, [2026.12.12 21:51]
+boa noite
+
+Fernando, [2026.12.12 21:52]
+Boa noite, parceiros.
+
+Silvia Marjineanu, [2026.12.12 21:54]
+[ Foto ]
+```
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/45f6643dd360d61794e483601bd07bd0f5aadeb064ff55726eb335eab6d16303.png)
+
+```text
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Dora, [2026.12.12 21:47]
+[ Arquivo : VID-20261212-WA0177.mp4 ]
+
+Sílvia Diogo, [2026.12.12 21:47]
+Em princípio o Theodore foi tratar de assuntos back Office, ele agora e pelo que tenho reparado está até tarde por aqui.
+
+seven, [2026.12.12 21:47]
+amanhã já há recompensas.aguardem
+
+MORETTO, [2026.12.12 21:51]
+Verdade....as vezes ele vem enviar mensagem pra mim ja é mais de meia noite ja rs
+
+jorge ssntos, [2026.12.12 21:51]
+boa noite
+
+Fernando, [2026.12.12 21:52]
+Boa noite, parceiros.
+
+Silvia Marjineanu, [2026.12.12 21:54]
+[ Foto ]
+```
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c48a25fbdc86f30d85027bf31ca8adf7959a9318fb539234240c54695623fd58.png)
+
+```text
+maria quintinhas, [2026.12.12 21:46]
+o theodore esta cansado foi dormir fes ele muito bem
+
+seven, [2026.12.12 21:46]
+boa noite a todos.ate amanhã
+
+Guilherme, [2026.12.12 21:47]
+boa noite
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+TIMI, [2026.12.12 21:47]
+[ Vídeo ]
+
+Dora, [2026.12.12 21:47]
+[ Arquivo : VID-20261212-WA0177.mp4 ]
+
+Sílvia Diogo, [2026.12.12 21:47]
+Em princípio o Theodore foi tratar de assuntos back Office, ele agora e pelo que tenho reparado está até tarde por aqui.
+
+seven, [2026.12.12 21:47]
+amanhã já há recompensas.aguardem
+```
+
