@@ -227,3 +227,158 @@ TIMI, [2026.12.12 18:46]
 [ Vídeo ]
 ```
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b607838eef464a8cbcb05867c2367259fe71bc9870b5005cf93e8e4a97a7edd1.png)
+
+```text
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.12 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:48]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/711c7e0fe26f2834d13c90b15dc17ee113519aac82d7ae1126b12b2091ab61eb.png)
+
+```text
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.12 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:46]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:48]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/4eced232344fb31e76e0e50fb5b4787b1517314068ba9ce148a83342da53e273.png)
+
+```text
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.12 18:46]
+[ Vídeo ]
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/dae101931333b8d6a86f0316d9bd6111acaac33ff8ed45a789d4f4712e90ce8b.png)
+
+```text
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/1656009475ef2a0619b7d231afc50aa97bbc0827d6c465ca3a3f9073cc0759a4.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+```
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a6daf374da24e3678c6014579535d9eea4195f35f46a76bd63957038859cd0e5.png)
+
+```text
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+```
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/2ad5a4dcfd897044cb79880d7fc9aec3e14daf1717e8c19a7a107b7ccd6e1095.png)
+
+```text
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+```
+
