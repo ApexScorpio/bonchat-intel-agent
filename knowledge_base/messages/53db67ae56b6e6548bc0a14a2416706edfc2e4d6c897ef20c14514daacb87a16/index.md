@@ -10866,3 +10866,51 @@ Cleitin, [2026.12.12 15:31]
 [ Foto ]
 ```
 
+## Bloco 398
+
+[Imagem de contexto](../../assets/originals/135876b485e88ca9f1133598a6c2ddb6089c772b69342ba367cb575d77ed7db8.png)
+
+```text
+Tomás, [2026.12.12 15:21]
+[ Foto ]
+
+Tomás, [2026.12.12 15:23]
+Convidei um familiar para experimentar o dispositivo T4 durante 3 dias. Depois disso, ajudei-o a completar a diferença de 1.110 USDT para comprar o mesmo dispositivo T4, tornando-se parceiro TIMI e gerando rendimentos no TIMI. E eu também recebo a recompensa da comissão de convite.
+
+Tomás, [2026.12.12 15:27]
+[ Foto ]
+
+Tomás, [2026.12.12 15:29]
+Olá a todos, sou o Tomás. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+## Bloco 399
+
+[Imagem de contexto](../../assets/originals/2adeadf3629812be50db863e0e0bb7747659a9596ab4cf05ca8caec56c6dca6c.png)
+
+```text
+Tomás, [2026.12.12 15:23]
+Convidei um familiar para experimentar o dispositivo T4 durante 3 dias. Depois disso, ajudei-o a completar a diferença de 1.110 USDT para comprar o mesmo dispositivo T4, tornando-se parceiro TIMI e gerando rendimentos no TIMI. E eu também recebo a recompensa da comissão de convite.
+
+Tomás, [2026.12.12 15:27]
+[ Foto ]
+
+Tomás, [2026.12.12 15:29]
+Olá a todos, sou o Tomás. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Cleitin, [2026.12.12 15:31]
+[ Foto ]
+```
+
