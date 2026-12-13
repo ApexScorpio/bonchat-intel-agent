@@ -10214,3 +10214,113 @@ TIMI, [2026.12.12 16:49]
 [ Vídeo ]
 ```
 
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/6c2cd7e435cfc4ebc1bca754c849556b890efd52948f2b2aff8e2ee0466d8fcc.png)
+
+```text
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+
+TIMI, [2026.12.12 16:44]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+```
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/5979142017fea6ac1b2757ec8f19bbf50330d94ecf0ce3a53b9fecc01dc54022.png)
+
+```text
+santos, [2026.12.12 16:24]
+ola boa tarde Hoje, ao participarem comigo na experiência de test drive TIMI, eu já recebi a recompensa. Vocês também podem participar nesta atividade de experiência; basta convidarem 3 amigos para completarem a primeira experiência de test drive e podem receber uma recompensa de 50 USDT. Se estiverem interessados, posso ajudar-vos a saber como submeter a candidatura.
+
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.12 16:44]
+[ Foto ]
+```
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/b4e9b28ef20b7d43dff122fb659a56838e461a60d78496ffb6ab9f5a93b991a2.png)
+
+```text
+TIMI, [2026.12.12 16:20]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+
+santos, [2026.12.12 16:24]
+ola boa tarde Hoje, ao participarem comigo na experiência de test drive TIMI, eu já recebi a recompensa. Vocês também podem participar nesta atividade de experiência; basta convidarem 3 amigos para completarem a primeira experiência de test drive e podem receber uma recompensa de 50 USDT. Se estiverem interessados, posso ajudar-vos a saber como submeter a candidatura.
+
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:25]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+```
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/8e6d4f7c98766bcba604dedad99297285a87218b38bf2582a11e3af62ddf5d33.png)
+
+```text
+Stélvio Internet, [2026.12.12 16:18]
+Ok tem um amigo que vai fazer investimento
+
+TIMI, [2026.12.12 16:20]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:20]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+
+santos, [2026.12.12 16:24]
+ola boa tarde Hoje, ao participarem comigo na experiência de test drive TIMI, eu já recebi a recompensa. Vocês também podem participar nesta atividade de experiência; basta convidarem 3 amigos para completarem a primeira experiência de test drive e podem receber uma recompensa de 50 USDT. Se estiverem interessados, posso ajudar-vos a saber como submeter a candidatura.
+
+TIMI, [2026.12.12 16:25]
+[ Vídeo ]
+```
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/925037da7a984dd78265e30a84c88d8bf7601afd89e865fb11817030e510f4a4.png)
+
+```text
+Stélvio Internet, [2026.12.12 16:10]
+Será que ainda está aberto as vagas de experiência de T4
+
+Sílvia Diogo, [2026.12.12 16:11]
+até ao final do dia de hoje sim estão
+
+Stélvio Internet, [2026.12.12 16:18]
+Ok tem um amigo que vai fazer investimento
+
+TIMI, [2026.12.12 16:20]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:20]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+```
+
