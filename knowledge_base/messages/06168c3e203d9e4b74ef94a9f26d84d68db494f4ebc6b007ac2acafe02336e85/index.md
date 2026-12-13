@@ -1301,3 +1301,102 @@ Bruno, [2026.12.12 21:42]
 [ Foto ]
 ```
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/bddb73e8ecfb32934e89cf2edb4cac7d29f7f8988bf266e126b21ee0ffe85f23.png)
+
+```text
+Francisco, [2026.12.12 21:41]
+Sim a imagem mostra que a atividade decorre de 3 a 12 de dezembro e já está na contagem decrescente final Se tiveres amigos interessados é melhor que consultem primeiro todas as regras da atividade
+
+Francisco, [2026.12.12 21:41]
+[ Foto ]
+
+Infinity, [2026.12.12 21:41]
+top Francisco.
+muito bem
+```
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/4f014079c54bc722ac519c61f31e079a00dec9bc859fc87f6f703b8c126f3c3c.png)
+
+```text
+A.D, [2026.12.12 21:36]
+👏🏻👏🏻
+
+Neusa Lucia, [2026.12.12 21:36]
+Maravilhoso.Ainda aprendendo.
+
+miss, [2026.12.12 21:38]
+Hoje vi a imagem da atividade de experiência para novos parceiros publicada pelo administrador Parece que já entrou na contagem decrescente final e faltam apenas 3 horas para terminar?
+
+Francisco, [2026.12.12 21:41]
+Sim a imagem mostra que a atividade decorre de 3 a 12 de dezembro e já está na contagem decrescente final Se tiveres amigos interessados é melhor que consultem primeiro todas as regras da atividade
+
+Francisco, [2026.12.12 21:41]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/7048ca02ab2d64245e12b908814dbdd6f6b260d8bf55bbf02c6e686eb36a82a8.png)
+
+```text
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+A.D, [2026.12.12 21:36]
+👏🏻👏🏻
+
+Neusa Lucia, [2026.12.12 21:36]
+Maravilhoso.Ainda aprendendo.
+
+miss, [2026.12.12 21:38]
+Hoje vi a imagem da atividade de experiência para novos parceiros publicada pelo administrador Parece que já entrou na contagem decrescente final e faltam apenas 3 horas para terminar?
+
+Francisco, [2026.12.12 21:41]
+Sim a imagem mostra que a atividade decorre de 3 a 12 de dezembro e já está na contagem decrescente final Se tiveres amigos interessados é melhor que consultem primeiro todas as regras da atividade
+```
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/ecb62348fa76965745c063125c496f63b640eb78959be113aee98805b08758f9.png)
+
+```text
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+
+A.D, [2026.12.12 21:36]
+👏🏻👏🏻
+
+Neusa Lucia, [2026.12.12 21:36]
+Maravilhoso.Ainda aprendendo.
+
+miss, [2026.12.12 21:38]
+Hoje vi a imagem da atividade de experiência para novos parceiros publicada pelo administrador Parece que já entrou na contagem decrescente final e faltam apenas 3 horas para terminar?
+```
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/5a35bca8e12bbed39471e8d9367ccc82b8968d8cd9459d8a2f1069f49ca4cf37.png)
+
+```text
+María, [2026.12.12 21:32]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.12 21:34]
+[ Foto ]
+
+TIMI, [2026.12.12 21:34]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 3 horas.
+```
+
