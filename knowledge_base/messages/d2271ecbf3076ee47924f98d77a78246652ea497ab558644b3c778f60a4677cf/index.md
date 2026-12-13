@@ -1,0 +1,318 @@
+# Parceiro sénior.
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/600e9aaec47930f1f6efe1d8cd7e330bd4543f4f4a61aac9ec000a490787adfe.png)
+
+```text
+Theodore, [2026.12.12 21:28]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:28]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Jhonatan, [2026.12.12 21:29]
+a mais pura verdade chefe
+
+Rhayssa, [2026.12.12 21:53]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:54]
+Mais um levantamento concluído, muito obrigado Theodore!
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/81bdd7a250de28965832df9402a88117018d2af155724ace048944c6f1897ee8.png)
+
+```text
+Theodore, [2026.12.12 21:28]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:28]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:28]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Jhonatan, [2026.12.12 21:29]
+a mais pura verdade chefe
+
+Rhayssa, [2026.12.12 21:53]
+[ Foto ]
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/bb902777c2ada284c15bf6c3488fe4dd855313046576e6b9c128778117074b1a.png)
+
+```text
+Theodore, [2026.12.12 21:28]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:28]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:28]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:28]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:28]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Jhonatan, [2026.12.12 21:29]
+a mais pura verdade chefe
+
+Rhayssa, [2026.12.12 21:53]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/348b1dc7a2deb79b488495012a269dfc160935765fb7efb5b03ffad3c95705ec.png)
+
+```text
+Theodore, [2026.12.12 21:28]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:28]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:28]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:28]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:28]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:28]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:28]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/a6b1c9056a8e853dbb162ab0cfe05db251d0979efa0e81d4d7c8784a7cdc1f53.png)
+
+```text
+Theodore, [2026.12.12 21:28]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:28]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:28]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:28]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:28]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:28]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:28]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/e1f43bb0eb589adeaaaca87e53e32e99834b8588118f644293e4b43a2ebce355.png)
+
+```text
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+
+Theodore, [2026.12.12 21:28]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:28]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:28]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f3b09879dca2ea2c3d442b1f3327e70200c5c9a88bc3197ade66e700dc9981af.png)
+
+```text
+Solange, [2026.12.12 19:47]
+Ok !
+
+Noleto, [2026.12.12 19:48]
+Tabom
+
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+
+Theodore, [2026.12.12 21:28]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:28]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/84a65a44d890d92a494fe6621c76d0b31f3e709b04e0e6bb8c1f7f283c1976c4.png)
+
+```text
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Inês Duarte, [2026.12.12 19:44]
+Ok
+
+Paula Duarte, [2026.12.12 19:46]
+Está bem
+
+Solange, [2026.12.12 19:47]
+Ok !
+
+Noleto, [2026.12.12 19:48]
+Tabom
+
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/410d2d5daecadeb887543a368b0918e97b2bd078dac3f6ffc6e75a27f4b6a91f.png)
+
+```text
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Inês Duarte, [2026.12.12 19:44]
+Ok
+
+Paula Duarte, [2026.12.12 19:46]
+Está bem
+
+Solange, [2026.12.12 19:47]
+Ok !
+
+Noleto, [2026.12.12 19:48]
+Tabom
+
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/6474de302c3802b3ad24a48d142c0a508d278807f4192afe34ba48178d427690.png)
+
+```text
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Inês Duarte, [2026.12.12 19:44]
+Ok
+
+Paula Duarte, [2026.12.12 19:46]
+Está bem
+
+Solange, [2026.12.12 19:47]
+Ok !
+
+Noleto, [2026.12.12 19:48]
+Tabom
+
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+```
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/f5afd30cca1d199f1da31e7d1a27f15da67077bd4e31eab9db950037fc0170e8.png)
+
+```text
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+
+Inês Duarte, [2026.12.12 19:44]
+Ok
+
+Paula Duarte, [2026.12.12 19:46]
+Está bem
+```
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3de9bdb53a367bbc048489340cfdd6b2b6da2fdd66b0f80e7dafba6d9910b81e.png)
+
+```text
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+
+Theodore, [2026.12.12 19:40]
+O período de compra relâmpago da MALL está prestes a começar! Esta manhã, já muitos membros concluíram o carregamento de fundos, mas, devido ao número limitado de vagas, não conseguiram efetuar a compra a tempo. Peço a todos que se avisem atempadamente uns aos outros, conheçam as regras da atividade com antecedência e se preparem bem.
+```
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/7d9d146a4845e13e117bd2432fb5533cfbef57519eddfb6026de08484acd06af.png)
+
+```text
+Jhonatan, [2026.12.12 16:50]
+[ Foto ]
+
+Jhonatan, [2026.12.12 16:50]
+[ Arquivo : VID-20261212-WA0018.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+[ Arquivo : VID_20261212_161822_HDR10PLUS.mp4 ]
+
+Jhonatan, [2026.12.12 16:51]
+reunião de formação com a equipe , junto com um recrutamento novo 💪
+
+Osvaldo Neto, [2026.12.12 17:10]
+[ Vídeo ]
+```
+

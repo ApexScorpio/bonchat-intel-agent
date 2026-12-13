@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:39:15.665444",
+  "at": "2026-12-13T02:43:40.141697",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -52,18 +52,13 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura em curso",
       "read_complete": false,
-      "scan_key": "175b6b263e5ca39bb45815cc9f8e665f782c45b3af3f3413b7fb76e4c3620013",
+      "scan_key": "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
       "frames": 13,
-      "native_blocks": 12,
+      "native_blocks": 13,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/175b6b263e5ca39bb45815cc9f8e665f782c45b3af3f3413b7fb76e4c3620013/index.md",
-      "remote_commit": "3d6f6e44e7057897611ecbf5d0e968a5da354152"
+      "native_text_complete": false
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -149,26 +144,21 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "bea5c43f61f5bbaa37e9d3ae586ebed9e87e3116b5db5bf7ec33c524a853fc72",
     "e2ce84c364af56a1ea987f83be6cdcbcfda21feb34fa3bf6aa79cc907b51f803",
-    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4",
-    "175b6b263e5ca39bb45815cc9f8e665f782c45b3af3f3413b7fb76e4c3620013",
-    "7792d5995df051d54fd86bcf81f921a6bd8f2751e98a2669fe9922e584a44dd7",
-    "f30e35599dfddc1e015f66fab8da9f9a99da538954aa7e164e014056c0f2e827",
-    "83a4ae2e092b4a648b7b30320228ce2f69e8a7f9fccc18e9927070af674fd98e",
-    "c09111791b843e692a95581d98f9a65b013e430a6dced883ded97878146b3c61"
+    "5a9171867860669c90f167696e50f847ccbc0f029bedb0d338231668a3495ab4"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 12,
-    "native_copy_seconds": 152.611,
-    "reused_frames": 1,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 11.687,
+    "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 595.703
+    "elapsed_seconds": 40.64
   },
   "purpose": null,
   "scope_id": null,
@@ -1130,6 +1120,12 @@
       "captured_at": "2026-12-13T02:17:24.129270"
     },
     {
+      "scan_key": "c09111791b843e692a95581d98f9a65b013e430a6dced883ded97878146b3c61",
+      "channel": "TIMI--NO.08",
+      "frames": 5,
+      "captured_at": "2026-12-13T02:18:13.207291"
+    },
+    {
       "scan_key": "6da77f1ccb4db2aad85fdfacc5dc3d521acecc55bc08cd970876f18f0ed5f7d0",
       "channel": "Parceiro sénior.",
       "frames": 10,
@@ -1140,7 +1136,36 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 3,
       "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "175b6b263e5ca39bb45815cc9f8e665f782c45b3af3f3413b7fb76e4c3620013",
+      "channel": "Parceiro sénior.",
+      "frames": 13,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "7792d5995df051d54fd86bcf81f921a6bd8f2751e98a2669fe9922e584a44dd7",
+      "channel": "TIMI-NeWs",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:09:27.968770"
+    },
+    {
+      "scan_key": "f30e35599dfddc1e015f66fab8da9f9a99da538954aa7e164e014056c0f2e827",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 4,
+      "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "83a4ae2e092b4a648b7b30320228ce2f69e8a7f9fccc18e9927070af674fd98e",
+      "channel": "TIMI-68",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:36:12.967998"
+    },
+    {
+      "scan_key": "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
+      "channel": "Parceiro sénior.",
+      "frames": 13,
+      "captured_at": "2026-12-13T02:07:22.183863"
     }
-  ],
-  "latest_native_commit": "7041c0c18a4df5aae4dbd47169436462992f05a5"
+  ]
 }
