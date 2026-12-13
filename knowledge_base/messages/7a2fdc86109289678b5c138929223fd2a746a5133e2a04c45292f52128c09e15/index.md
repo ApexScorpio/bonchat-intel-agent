@@ -3819,3 +3819,114 @@ Mónica Amaral, [2026.12.12 18:45]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a21823e4e0d1b8d13fd390a40d0f6e4af52033a0ca81a25847dffcaeebf32cb0.png)
 
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/637b8b0cfde7a47cbc0e42263806bb6008a359d507806976a7b72dc096b02695.png)
+
+```text
+Alzira, [2026.12.12 18:31]
+[ Vídeo ]
+
+Alzira, [2026.12.12 18:32]
+Ajudei o amigo a comprar o dispositivo T4. Basta completar a diferença de 1.110 USDT para ter o dispositivo T4 e tornar-se parceiro TIMI.
+
+Francisco, [2026.12.12 18:38]
+👏🏻👏🏻
+
+María, [2026.12.12 18:39]
+[ Foto ]
+
+María, [2026.12.12 18:40]
+O período de experiência para novos membros já está na contagem decrescente
+
+Flor, [2026.12.12 18:44]
+Ontem já ajudei dois membros a ativar os seus dispositivos através do período de experiência
+
+Mónica Amaral, [2026.12.12 18:45]
+Olá parceiros mais um dia no mercadinho de Natal de mortagua
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+
+Mónica Amaral, [2026.12.12 18:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a21823e4e0d1b8d13fd390a40d0f6e4af52033a0ca81a25847dffcaeebf32cb0.png)
+[Contexto 2](../../assets/originals/2859e91d959a0914d2071e820062eba7b25c916fd3863d79f30d752c4c2bad9d.png)
+[Contexto 3](../../assets/originals/e861f0417479bd53bd1d459c93a7996d9ed41f14a439da8b073b9617e495a671.png)
+[Contexto 4](../../assets/originals/356312ab6c1b9acaf107708ac0bdfd05adaac39fa930adcee2caa2706e5ef4a5.png)
+[Contexto 5](../../assets/originals/52fa5367c751386a867f11aea8b288743f79e17fc301066de9f14f89aad60e3b.png)
+[Contexto 6](../../assets/originals/8a2c4b5880bba6fb9ac975b4b84fe171340f7090a34ddc6c115367bd3627e0ec.png)
+[Contexto 7](../../assets/originals/a40f6dc95ac76752525d06afa0c70251302c5203c93d885e93800ade4b392ead.png)
+[Contexto 8](../../assets/originals/637b8b0cfde7a47cbc0e42263806bb6008a359d507806976a7b72dc096b02695.png)
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/ad32e8bc7eb7e07931013f8ac84e77f5dfa7f8d58d5c1fbb7c8c841cbc5b4e8d.png)
+
+```text
+Daniel, [2026.12.12 18:23]
+[ Foto ]
+
+Daniel, [2026.12.12 18:23]
+Está tudo pronto. As compras de produtos no TIMI MALL começam às 20h00.
+
+Dolores, [2026.12.12 18:23]
+Se houver alguma coisa que não compreendas podes perguntar Estamos todos aqui para te ajudar
+
+Rosi Soares, [2026.12.12 18:23]
+obrigada
+
+TIMI--NO.08, [2026.12.12 18:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 18:24]
+[ Foto ]
+
+Flor, [2026.12.12 18:27]
+👏🏻👏🏻
+
+TIMI, [2026.12.12 18:28]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:28]
+Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — Partilha de crescimento pessoal e experiência do agente Alfredo!
+
+Como é que o Alfredo iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
+
+TIMI, [2026.12.12 18:28]
+[ Foto ]
+
+TIMI, [2026.12.12 18:28]
+🎊 🎊 🎊 O local do evento de lançamento de produtos da TIMI hoje está extremamente animado. Muitos parceiros enviaram fotos fantásticas das suas experiências pessoais com as bicicletas partilhadas e dos testes aos capacetes de ciclismo. Cada foto transmite o entusiasmo e a alegria de todos!
+
+❤️ Vamos continuar a partilhar os momentos fantásticos do local, transmitindo este entusiasmo e felicidade a mais parceiros!
+
+Alzira, [2026.12.12 18:31]
+[ Vídeo ]
+
+Alzira, [2026.12.12 18:32]
+Ajudei o amigo a comprar o dispositivo T4. Basta completar a diferença de 1.110 USDT para ter o dispositivo T4 e tornar-se parceiro TIMI.
+
+Francisco, [2026.12.12 18:38]
+👏🏻👏🏻
+
+María, [2026.12.12 18:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/637b8b0cfde7a47cbc0e42263806bb6008a359d507806976a7b72dc096b02695.png)
+[Contexto 2](../../assets/originals/ccdbe3f8eea1093315db8ac3e05cf0509b261d89491f35d5c38bdd7637a412ac.png)
+[Contexto 3](../../assets/originals/348338146ed3c5d9883f3b6099f1081d85300263162ad5a2e3253b9af4089910.png)
+[Contexto 4](../../assets/originals/ba1b66c64cd2f8f174dd13ba732900116ce9d01b4f3b32e242ea48cc32d4a362.png)
+[Contexto 5](../../assets/originals/5c704a0102842033cb5dcf8259457d88e30efdbe24a12ac7f5db214bd03f8ffa.png)
+[Contexto 6](../../assets/originals/0a21121cd6abea3e959a0a9fd4e682151503486bea0a46a413cec4ec27bc5ea0.png)
+[Contexto 7](../../assets/originals/536f487c5300028d242296bc04167ee892a5d5e21e8f2d4d30638ea8d671e125.png)
+[Contexto 8](../../assets/originals/ad32e8bc7eb7e07931013f8ac84e77f5dfa7f8d58d5c1fbb7c8c841cbc5b4e8d.png)
+
