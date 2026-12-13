@@ -396,3 +396,65 @@ JE Castanheira, [2026.12.12 12:47]
 [ Foto ]
 ```
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/0d0ca0a2123d1ca3fc67444164b271b64549dcda28f28a4cc5daefadc5a1b011.png)
+
+```text
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/968d8ce3041354c9c54f1543db93dc12d3c3992470d6f3597809a7e91ebb9441.png)
+
+```text
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+
+Aline, [2026.12.12 12:41]
+[ Vídeo ]
+
+Aline, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/9299de756158e9589ee91099cb0644386e631b2f7902afc506ddf6e86f802bb6.png)
+
+```text
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/712a314c48f680295a87a38550014628734acc6f83b21cc0061a6498fdda288e.png)
+
+```text
+Aline, [2026.12.12 12:38]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:38]
+[ Foto ]
+
+Micaela, [2026.12.12 12:41]
+[ Foto ]
+```
+

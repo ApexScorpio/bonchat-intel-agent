@@ -1,0 +1,55 @@
+{
+  "raw_text": "Micaela, [2026.12.12 12:41]\r\n[ Foto ]\r\n\r\nAline, [2026.12.12 12:41]\r\n[ Vídeo ]\r\n\r\nAline, [2026.12.12 12:41]\r\n[ Foto ]",
+  "raw_sha256": "789181270656ab05fbc1116cb49d5bfab2c7a606ccd9a4bb2c7217c495ba35dc",
+  "native_headers": [
+    {
+      "author": "Micaela",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 0
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 41
+    },
+    {
+      "author": "Aline",
+      "date": "2026-12-12",
+      "time": "12:41",
+      "offset": 81
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    329
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-13T04:24:24.470482",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 8.65936559997499,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "8df43dac9eaacef3543049a93853c088534a371f3426838b5466eba07bbe9323",
+    "after_sha256": "8df43dac9eaacef3543049a93853c088534a371f3426838b5466eba07bbe9323"
+  },
+  "copy_attempts": 1,
+  "scan_key": "d0aaf1da1839e716efac26b151c4bdaf01e4812a54afeb2aee6c25da7d0945af",
+  "frame_hash": "88bb62d1957484c32588adac624a7141e3e195a667e7de66b1ad113226bda1f1",
+  "block_id": "a3da3678f5d2531421467a8ab6590bc8eeca4df69d7553c04d4ec56a65799c4c",
+  "original_sha256": "0d0ca0a2123d1ca3fc67444164b271b64549dcda28f28a4cc5daefadc5a1b011",
+  "context_image": "knowledge_base/assets/originals/0d0ca0a2123d1ca3fc67444164b271b64549dcda28f28a4cc5daefadc5a1b011.png",
+  "context_image_kind": "conversation_screenshot"
+}
