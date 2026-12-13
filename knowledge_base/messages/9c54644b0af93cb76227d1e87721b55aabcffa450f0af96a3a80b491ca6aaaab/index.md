@@ -858,3 +858,15 @@ Peço a todos que lembrem antecipadamente os membros da equipa para prepararem o
 Lembrem-se todos: um líder não serve apenas para dar instruções aos outros, mas para ir à frente da equipa. Só dando o exemplo é que a equipa terá mais direção; levar todos a crescer em conjunto é o verdadeiro valor de um líder.
 ```
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/bea076ce4e18f717c358ddc80b1edaebfcebfdd6009f73285941b76e353985f3.png)
+
+```text
+Ferr.:, [2026.12.11 23:42]
+[ Foto ]
+
+Theodore, [2026.12.12 00:04]
+[ Foto ]
+```
+

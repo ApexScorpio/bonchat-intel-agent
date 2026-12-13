@@ -1,0 +1,49 @@
+{
+  "raw_text": "Ferr.:, [2026.12.11 23:42]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.12 00:04]\r\n[ Foto ]",
+  "raw_sha256": "9bcd88e46e3b58747c85758e1f5b1c60bfe118e7897da9b08957f9ac84cb45b6",
+  "native_headers": [
+    {
+      "author": "Ferr.:",
+      "date": "2026-12-11",
+      "time": "23:42",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-12",
+      "time": "00:04",
+      "offset": 40
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    702,
+    512
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-13T04:55:03.463699",
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 6.363859500037506,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "548d4ca58be65af2938c9ec14420e3c98b0106354dc1ef4ee4598421c70fe77e",
+    "after_sha256": "548d4ca58be65af2938c9ec14420e3c98b0106354dc1ef4ee4598421c70fe77e"
+  },
+  "copy_attempts": 1,
+  "scan_key": "9c54644b0af93cb76227d1e87721b55aabcffa450f0af96a3a80b491ca6aaaab",
+  "frame_hash": "7580c14f75a7e82b7b13ea929370af58a8c8cda67f6a862a164e4030a1c34d5a",
+  "block_id": "f968832de121e4d267239b1f81d5a3f88db8e7146a3ed6bf58e90e09b44bb2eb",
+  "original_sha256": "bea076ce4e18f717c358ddc80b1edaebfcebfdd6009f73285941b76e353985f3",
+  "context_image": "knowledge_base/assets/originals/bea076ce4e18f717c358ddc80b1edaebfcebfdd6009f73285941b76e353985f3.png",
+  "context_image_kind": "conversation_screenshot"
+}
