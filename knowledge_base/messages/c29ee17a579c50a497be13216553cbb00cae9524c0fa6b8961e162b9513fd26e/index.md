@@ -2394,3 +2394,120 @@ TIMI, [2026.12.12 11:29]
 [ Vídeo ]
 ```
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/28e77eb28af2b84278740d4516a2666243d4836a3ee140abe1d73b1cc8bcd3b9.png)
+
+```text
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+Mais um levantamento bem concluído obrigado Theodoro e obrigado TIMI 🤑
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/614be6ed143916ddf0eb36c320feb3a2898a521ebd10377e4a8d25bb47e7ec8b.png)
+
+```text
+Patricia A, [2026.12.12 11:08]
+Olá a todos, sou a Patricia.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigada ao meu convidador José e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+```
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/5589b5b2771c095ebffb95596605b42e8873e06157df45b2d1fd061c7ae776a5.png)
+
+```text
+TIMI, [2026.12.12 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:51]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Patricia A, [2026.12.12 11:08]
+Olá a todos, sou a Patricia.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigada ao meu convidador José e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Rodrigo Carvalho, [2026.12.12 11:10]
+[ Foto ]
+```
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/187c538f0bbca2c963f1dabbe5cd8cb5f5361c98ff7d983c57d71f686d1c34bc.png)
+
+```text
+Nuno Rebelo, [2026.12.12 10:36]
+🙏🏼🙏🏼🙏🏼✨️
+
+TIMI, [2026.12.12 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:51]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Patricia A, [2026.12.12 11:08]
+Olá a todos, sou a Patricia.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigada ao meu convidador José e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/dfb157e131ae68ed2eb08c2970a6ced4d8425fb462e6d22c00ce45228ed9f174.png)
+
+```text
+TIMI, [2026.12.12 10:35]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+Liliana_Leal 🥰❤️, [2026.12.12 10:35]
+Tranquilo, é so para nao induzir oa outros em erro.
+
+Nuno Rebelo, [2026.12.12 10:36]
+🙏🏼🙏🏼🙏🏼✨️
+
+TIMI, [2026.12.12 10:51]
+[ Vídeo ]
+
+TIMI, [2026.12.12 10:51]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+```
+
