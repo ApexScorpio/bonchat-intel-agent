@@ -4181,3 +4181,100 @@ Madalena, [2026.12.12 12:39]
 [ Foto ]
 ```
 
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/75cbfecb4822c211c74635fdbf342f8e23cca875d0f7a8f96a0a5a9fee2a46a6.png)
+
+```text
+Aline, [2026.12.12 12:39]
+[ Foto ]
+
+Aline, [2026.12.12 12:39]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:39]
+[ Foto ]
+```
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/b6e8c51754cd9a515366ce28b2eb515884d246941ed623addc26febe1b9034ed.png)
+
+```text
+Aline, [2026.12.12 12:39]
+[ Foto ]
+
+Aline, [2026.12.12 12:39]
+1 ano na TIMI, e nunca falha! Os pagamentos sempre feitos sem falhar nem 1 único dia!
+Obrigada TIMI, pela a mudança de vida que fizeste na minha vida, a nível pessoal e financeiro, e na vida da minha família.
+É só mais um, dos muitos levantamentos.
+Este, vai proporcionar um Natal feliz para aqueles que mais amo.
+Obrigada Theodore, por o apoio de sempre, por dar as ferramentas para nós construirmos o nosso futuro na TIMI.
+Eu, decidi construir, e tu? Estás à espera de quê?
+
+Aline, [2026.12.12 12:39]
+[ Foto ]
+```
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/7d1900079b0f436effcf0a1145ca614409a3c0c736aa1dd2e40f21eb8a27e881.png)
+
+```text
+José Gonçalves, [2026.12.12 12:38]
+Eu tinha tudo preparado mas devo ter esquecido da senha de transação e não consegui comprar. Já informei o Alexey. Estou à espera que me resolvam este problema
+
+Carlos, [2026.12.12 12:38]
+Então vamos esperar pelas 20h00 para ajudar os membros da equipa a comprar os produtos do TIMI MALL. ☺️
+
+TIMI Mall — Administrador, [2026.12.12 12:39]
+Por favor, diz-me qual é o teu problema; só assim te posso ajudar melhor.
+
+Aline, [2026.12.12 12:39]
+[ Foto ]
+```
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/4ada051be5359a75d3e690a6404af9413a5379dcc2acbcd8b4e9a098ebb9e4cf.png)
+
+```text
+Antonio Pedro, [2026.12.12 12:38]
+[ Foto ]
+
+José Gonçalves, [2026.12.12 12:38]
+Eu tinha tudo preparado mas devo ter esquecido da senha de transação e não consegui comprar. Já informei o Alexey. Estou à espera que me resolvam este problema
+
+Carlos, [2026.12.12 12:38]
+Então vamos esperar pelas 20h00 para ajudar os membros da equipa a comprar os produtos do TIMI MALL. ☺️
+
+TIMI Mall — Administrador, [2026.12.12 12:39]
+Por favor, diz-me qual é o teu problema; só assim te posso ajudar melhor.
+
+Aline, [2026.12.12 12:39]
+[ Foto ]
+```
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/40a76758e3744c94fb5d072d36471a91deca5b8832443d6451752d97ffc9a06f.png)
+
+```text
+Madalena, [2026.12.12 12:37]
+Preciso de ajuda.
+
+Antonio Pedro, [2026.12.12 12:38]
+bom dia
+
+Antonio Pedro, [2026.12.12 12:38]
+[ Foto ]
+
+José Gonçalves, [2026.12.12 12:38]
+Eu tinha tudo preparado mas devo ter esquecido da senha de transação e não consegui comprar. Já informei o Alexey. Estou à espera que me resolvam este problema
+```
+
