@@ -1,0 +1,260 @@
+# TIMI--NO.08
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/bac3df534f106924c6ba75340e6a8627afb804c50b76880585e3bb9beec83ec3.png)
+
+```text
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+
+TIMI, [2026.12.12 23:08]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/1e3cf357278c6f97a27a24ab65607080bc6de8527c48b3dbbfebbfa49d598f2f.png)
+
+```text
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+
+TIMI, [2026.12.12 23:08]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+```
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/7c1a5ea64c1a5f25d4b38d080c1236d148202881afaa0e6cf8bc2178396dca7b.png)
+
+```text
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:08]
+🎊🎊🎊O parceiro Erigladston, da região de Lisboa, partilha contigo se vale a pena investir nos produtos com benefícios da loja TIMI. O Erigladston já investiu um total de 9400 USDT e diz que hoje não conseguiu comprar a terceira unidade dos produtos com benefícios da loja; amanhã vai continuar a tentar comprar pela terceira vez.
+
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+```
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/90d3e5e27e29821c4a7fff203cddb3a322cf12cfcdf901c45c9da3336438d77a.png)
+
+```text
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:08]
+🎊🎊🎊O parceiro Erigladston, da região de Lisboa, partilha contigo se vale a pena investir nos produtos com benefícios da loja TIMI. O Erigladston já investiu um total de 9400 USDT e diz que hoje não conseguiu comprar a terceira unidade dos produtos com benefícios da loja; amanhã vai continuar a tentar comprar pela terceira vez.
+
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+```
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/bcb246dca6e3d51bf4bf4a948a37916076d9694a27cf18202946ece5786dcbb5.png)
+
+```text
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:08]
+🎊🎊🎊O parceiro Erigladston, da região de Lisboa, partilha contigo se vale a pena investir nos produtos com benefícios da loja TIMI. O Erigladston já investiu um total de 9400 USDT e diz que hoje não conseguiu comprar a terceira unidade dos produtos com benefícios da loja; amanhã vai continuar a tentar comprar pela terceira vez.
+```
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/7e47740e69b80a869c7e7ba6b2e7059eebdb1af8e22dc2d30894161566a940e4.png)
+
+```text
+TIMI, [2026.12.12 23:06]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+```
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/2367eb576fd1c8d6d492026166c780ecf1ecfb971f958c9c8d164e78c3c3d80b.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.12 23:06]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+```
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e0fe1d0ec18a50450fa688e3d14daf09a9ec5a948c4b7fca5b07b955d7566180.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+TIMI, [2026.12.12 23:06]
+[ Vídeo ]
+```
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/e2d029385537aa75e5be899dcc2e02fa8a3490ab94349c87e587aeb3d6917df9.png)
+
+```text
+TIMI, [2026.12.12 23:04]
+🎉 🎉 🎉 Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à TIMI?
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:05]
+🔥 Ao juntar-se à TIMI há dois meses, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência real deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+```
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/ca1bac16315f68bd24844f73ab8dbf69860203c3989ada7518c7647765e479ef.png)
+
+```text
+TIMI, [2026.12.12 23:03]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+🎉 🎉 🎉 Como receber uma recompensa de 1000 USDT de uma só vez ao juntar-se à TIMI?
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:04]
+✨✨✨O membro da equipa do gestor Alexey, Márcio, completou os 3 passos e tem um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.12 23:04]
+[ Vídeo ]
+```
+
