@@ -1,0 +1,67 @@
+{
+  "raw_text": "Sandra, [2026.12.12 15:32]\r\n[ Foto ]\r\n\r\ndiego, [2026.12.12 15:35]\r\nboa tarde timi\r\n\r\ndiego, [2026.12.12 15:35]\r\nparabéns\r\n\r\nSandra, [2026.12.12 15:36]\r\nObrigado ☺️\r\n\r\nTIMI, [2026.12.12 15:38]\r\n[ Vídeo ]",
+  "raw_sha256": "f9fe4c9b1fc622db237c4e512c34b78c8c96738279a84ff620b115a9e71df955",
+  "native_headers": [
+    {
+      "author": "Sandra",
+      "date": "2026-12-12",
+      "time": "15:32",
+      "offset": 0
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-12",
+      "time": "15:35",
+      "offset": 40
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-12",
+      "time": "15:35",
+      "offset": 85
+    },
+    {
+      "author": "Sandra",
+      "date": "2026-12-12",
+      "time": "15:36",
+      "offset": 124
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "15:38",
+      "offset": 167
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    574,
+    422
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:43:24.881391",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.3302653999999166,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "9a594751b4421dbfa621b7139acfbecaecf0602c79947ea5c059ab060d1cc90f",
+    "after_sha256": "9a594751b4421dbfa621b7139acfbecaecf0602c79947ea5c059ab060d1cc90f"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "16154a95a85a99a9e60d0686ee209d0e84fc2fbc73ca7bd16dddec14c4233577",
+  "block_id": "8d6e72ba03d4537acce534279d5721c6de2cb3c587577aa52ba862f93ca00f23",
+  "original_sha256": "2b71ebd1afb47889e123a493615c0e45dc58263c7baa6106e59347dd4d458144",
+  "context_image": "knowledge_base/assets/originals/2b71ebd1afb47889e123a493615c0e45dc58263c7baa6106e59347dd4d458144.png",
+  "context_image_kind": "conversation_screenshot"
+}
