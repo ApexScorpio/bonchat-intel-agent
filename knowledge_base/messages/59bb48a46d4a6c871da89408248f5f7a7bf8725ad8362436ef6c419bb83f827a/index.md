@@ -1841,3 +1841,138 @@ Matilde, [2026.12.12 20:01]
 [ Foto ]
 ```
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/2d13939375e55c993d09e47251d07d155f1877deb5f59043b6f15b38527782de.png)
+
+```text
+SiriusBar, [2026.12.12 19:54]
+[ Foto ]
+
+SiriusBar, [2026.12.12 19:54]
+Pronto..
+
+TIMI Mall — Administrador, [2026.12.12 19:55]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 5 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Neto, [2026.12.12 19:56]
+aguardando
+```
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/6f4e41ddbf09f0da0dd14f22a80217ee52bc69a36fee778b88bbb11fbc8f4bef.png)
+
+```text
+gkajx, [2026.12.12 19:53]
+[ Foto ]
+
+SiriusBar, [2026.12.12 19:54]
+[ Foto ]
+
+SiriusBar, [2026.12.12 19:54]
+Pronto..
+
+TIMI Mall — Administrador, [2026.12.12 19:55]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 5 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/8733de3be49f3f9a2c3e5d5f9aec9505f07850ef95abf9a6e800a85ad3aaf7c4.png)
+
+```text
+gkajx, [2026.12.12 19:53]
+[ Foto ]
+
+SiriusBar, [2026.12.12 19:54]
+[ Foto ]
+```
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/4be3360ad8f70d90b63121574b186616813a371a11c29d1d5a462476022cfa08.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 19:50]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+gkajx, [2026.12.12 19:53]
+[ Foto ]
+```
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/7c2ecbeb5f755e35e70a4d6bbd50bb30d97b761a1f26a3b4b12446ed9d8508ac.png)
+
+```text
+Carolina, [2026.12.12 19:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 19:50]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+gkajx, [2026.12.12 19:53]
+[ Foto ]
+```
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/225d8a7a526971c56fc668f188ba3aad0f13c735f18cb7856f7e966a2096328a.png)
+
+```text
+Benvinda, [2026.12.12 19:41]
+Está tudo pronto.
+
+Carolina, [2026.12.12 19:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 19:50]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
