@@ -1637,3 +1637,84 @@ María, [2026.12.12 20:04]
 [ Foto ]
 ```
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/b7d16e45093ddd3b98847e0b3f752da1a1909c9e5b7bc05cddf28fa8648e7894.png)
+
+```text
+monica abreu, [2026.12.12 20:03]
+[ Foto ]
+
+monica abreu, [2026.12.12 20:04]
+Preciso de ajuda porque diz que a senha da compra não é correta
+
+Vasyl, [2026.12.12 20:04]
+[ Foto ]
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/7d65954c1414c398477fa9e67f819a3a29b27c5c052f65c2e7e5f38963827eab.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+monica abreu, [2026.12.12 20:03]
+[ Foto ]
+```
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/74532fdc95ca6ba4980228d12d42106e7ae42db5ff778710110c14e8d3eeb1bd.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-58.jpg ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+
+monica abreu, [2026.12.12 20:03]
+[ Foto ]
+```
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/4e1e51341af9460425abfa668cd56a20cdbbc86b069f1eb68e79a16b266849ef.png)
+
+```text
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-53.jpg ]
+
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-55.jpg ]
+
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-58.jpg ]
+
+Constança, [2026.12.12 20:03]
+[ Foto ]
+```
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/f7a23e004a41f20c499f8e05a6203ce23207a3531acaf7fb9ccc1dc1f0b9e4b4.png)
+
+```text
+Neto, [2026.12.12 20:02]
+[ Foto ]
+
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-51.jpg ]
+
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-53.jpg ]
+
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-55.jpg ]
+
+Constança, [2026.12.12 20:03]
+[ Arquivo : photo_2026-12-12_20-02-58.jpg ]
+```
+

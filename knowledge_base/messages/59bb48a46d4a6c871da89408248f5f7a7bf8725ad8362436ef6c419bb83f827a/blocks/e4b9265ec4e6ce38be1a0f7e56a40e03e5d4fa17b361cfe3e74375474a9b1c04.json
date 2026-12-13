@@ -1,0 +1,55 @@
+{
+  "raw_text": "monica abreu, [2026.12.12 20:03]\r\n[ Foto ]\r\n\r\nmonica abreu, [2026.12.12 20:04]\r\nPreciso de ajuda porque diz que a senha da compra não é correta\r\n\r\nVasyl, [2026.12.12 20:04]\r\n[ Foto ]",
+  "raw_sha256": "d045e461cdb5e348050ecc66319c5dbefb213007450475877de7c01866bd86d0",
+  "native_headers": [
+    {
+      "author": "monica abreu",
+      "date": "2026-12-12",
+      "time": "20:03",
+      "offset": 0
+    },
+    {
+      "author": "monica abreu",
+      "date": "2026-12-12",
+      "time": "20:04",
+      "offset": 46
+    },
+    {
+      "author": "Vasyl",
+      "date": "2026-12-12",
+      "time": "20:04",
+      "offset": 147
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    580,
+    565
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-13T08:28:40.863040",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.60530239995569,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "16495ebaacb178514214a7bc72f13c9c8ed2417cf4ff44b6910974e9338b7fb7",
+    "after_sha256": "16495ebaacb178514214a7bc72f13c9c8ed2417cf4ff44b6910974e9338b7fb7"
+  },
+  "copy_attempts": 1,
+  "scan_key": "59bb48a46d4a6c871da89408248f5f7a7bf8725ad8362436ef6c419bb83f827a",
+  "frame_hash": "55440f068e1515abced7707813663264f27620b2dce891c9b149bdbe39cf55a5",
+  "block_id": "e4b9265ec4e6ce38be1a0f7e56a40e03e5d4fa17b361cfe3e74375474a9b1c04",
+  "original_sha256": "b7d16e45093ddd3b98847e0b3f752da1a1909c9e5b7bc05cddf28fa8648e7894",
+  "context_image": "knowledge_base/assets/originals/b7d16e45093ddd3b98847e0b3f752da1a1909c9e5b7bc05cddf28fa8648e7894.png",
+  "context_image_kind": "conversation_screenshot"
+}
