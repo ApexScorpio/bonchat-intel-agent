@@ -1004,3 +1004,163 @@ Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — P
 Como é que o Alfredo iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
 ```
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/f8cb882c99dcbfaf02ce0378f884723949ac38e76e3aaf1020323fadf913b399.png)
+
+```text
+TIMI, [2026.12.12 18:19]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/de04c033174bf09b77818997b8a00b336315db0b6c5f86857127504fac4930ec.png)
+
+```text
+TIMI, [2026.12.12 18:02]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 6 horas.
+
+TIMI, [2026.12.12 18:18]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.12 18:19]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/38e1c57dae20e6c3063688058d8d45394bf75db4dad210f97604c1b58175d270.png)
+
+```text
+TIMI, [2026.12.12 18:02]
+[ Foto ]
+
+TIMI, [2026.12.12 18:02]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 6 horas.
+
+TIMI, [2026.12.12 18:18]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.12 18:19]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/ea1b163d08e7ca9c4199414d4b271a0c8d029bc5c01093ff776056cbf36e089e.png)
+
+```text
+TIMI, [2026.12.12 18:02]
+[ Foto ]
+
+TIMI, [2026.12.12 18:02]
+📌📌📌Atenção, parceiros: convidem amigos para participarem no período de experiência e usufruírem do dispositivo T4, ganhando 90 USDT em 3 dias. Termina dentro de 6 horas.
+
+TIMI, [2026.12.12 18:18]
+[ Arquivo : Lista do sorteio da sorte.png ]
+```
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/7d76caaa1e5cca32f6598921715bb46d24347259875a785ff93d6fcba8ca72fc.png)
+
+```text
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.12 18:02]
+[ Foto ]
+```
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/17b41e4af88d61883c824a816c23b4f0b62ed8e21de73145083bcd9b87e60543.png)
+
+```text
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Branca Correia, [2026.12.12 17:32]
+Olá a todos, sou a Branca.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Mário, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+TIMI, [2026.12.12 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.12 18:02]
+[ Foto ]
+```
+
