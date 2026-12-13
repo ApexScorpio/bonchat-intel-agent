@@ -1,0 +1,61 @@
+{
+  "raw_text": "Fernando, [2026.12.12 22:45]\r\n[ Foto ]\r\n\r\nFernando, [2026.12.12 22:45]\r\n[ Vídeo ]\r\n\r\nFernando, [2026.12.12 22:45]\r\n[ Vídeo ]\r\n\r\nAna Carolina, [2026.12.12 23:13]\r\n[ Arquivo : VID-20261212-WA0076.mp4 ]",
+  "raw_sha256": "bcb924aabdc3ebebe9069b2a05f5493019c3b91d67abb8bd13422cf0760c56a9",
+  "native_headers": [
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 0
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 42
+    },
+    {
+      "author": "Fernando",
+      "date": "2026-12-12",
+      "time": "22:45",
+      "offset": 85
+    },
+    {
+      "author": "Ana Carolina",
+      "date": "2026-12-12",
+      "time": "23:13",
+      "offset": 128
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    410
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T02:35:28.374591",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 7.627278900006786,
+  "clipboard_owner_pid": 39804,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "1d4cca6813728f625d56106ca1448652a5a17fa420bc75166d5f16c8413966b3",
+    "after_sha256": "1d4cca6813728f625d56106ca1448652a5a17fa420bc75166d5f16c8413966b3"
+  },
+  "copy_attempts": 1,
+  "scan_key": "f30e35599dfddc1e015f66fab8da9f9a99da538954aa7e164e014056c0f2e827",
+  "frame_hash": "0c959ea0dc825f091c7a9aa5305699d4899ddb38e81f393d52ef7361b3e1b9d0",
+  "block_id": "cf217b2e79071000d802a679305daa2b6baa74b7b0e9e75e2ed933b41c9fe792",
+  "original_sha256": "2863c6199ab2b847793326263ef95b928ab80b65f560cc792ff06f5d548ea99d",
+  "context_image": "knowledge_base/assets/originals/2863c6199ab2b847793326263ef95b928ab80b65f560cc792ff06f5d548ea99d.png",
+  "context_image_kind": "conversation_screenshot"
+}
