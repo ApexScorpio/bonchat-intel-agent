@@ -3916,3 +3916,150 @@ vera, [2026.12.12 21:18]
 dinheiro
 ```
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/03b2575ea3d0763db59c28405cc239dfa54823ef7392c57c09c35a12ad9e1950.png)
+
+```text
+Tatyna, [2026.12.12 21:18]
+casa
+
+Patricia, [2026.12.12 21:18]
+Casa
+
+kaue, [2026.12.12 21:18]
+Casa na praia
+
+Noleto, [2026.12.12 21:18]
+Ter uma renda estável
+
+João Victor, [2026.12.12 21:18]
+Agente nv 1
+
+Said Ali, [2026.12.12 21:18]
+Carro 😊
+
+Vanessa Cardoso, [2026.12.12 21:18]
+ter dinheiro para comprar coisas para as minhas filhas
+
+serrano, [2026.12.12 21:18]
+casa
+
+Ana Petrucci, [2026.12.12 21:18]
+viagens
+
+carla, [2026.12.12 21:18]
+Comprar uma casa
+
+Cido, [2026.12.12 21:18]
+eu quero pagar umas contas
+```
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/c3334f40fe789a7e912236c37a6075092ddc02b6b1c08e931897e8bf30acc0d3.png)
+
+```text
+Max, [2026.12.12 21:18]
+comprar apartamento
+
+Theodore, [2026.12.12 21:18]
+[ Foto ]
+
+Bruna, [2026.12.12 21:18]
+Carro
+
+Rick, [2026.12.12 21:18]
+quero conseguir fazer um curso de tatuagem
+
+Sandra sousa, [2026.12.12 21:18]
+casa
+
+Tatyna, [2026.12.12 21:18]
+casa
+
+Patricia, [2026.12.12 21:18]
+Casa
+
+kaue, [2026.12.12 21:18]
+Casa na praia
+
+Noleto, [2026.12.12 21:18]
+Ter uma renda estável
+
+João Victor, [2026.12.12 21:18]
+Agente nv 1
+```
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/daca4646bd6723d7352a577c17f86c07ca9d29d24ea80600050be644aeb83443.png)
+
+```text
+Pedro Azevedo, [2026.12.12 21:18]
+tesla
+
+Antonio, [2026.12.12 21:18]
+Casa
+
+Agnalda, [2026.12.12 21:18]
+casa
+
+Elizângela 0linda, [2026.12.12 21:18]
+casa 🏡
+
+Max, [2026.12.12 21:18]
+comprar apartamento
+
+Theodore, [2026.12.12 21:18]
+[ Foto ]
+
+Bruna, [2026.12.12 21:18]
+Carro
+
+Rick, [2026.12.12 21:18]
+quero conseguir fazer um curso de tatuagem
+
+Sandra sousa, [2026.12.12 21:18]
+casa
+
+Tatyna, [2026.12.12 21:18]
+casa
+```
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/573dc3b9e98f8aaa6688346171ecefe2c645f5bf5876649513929eb8304fc90b.png)
+
+```text
+Gicu, [2026.12.12 21:18]
+formar equipa
+
+carolina, [2026.12.12 21:18]
+Casa
+
+Sónia Santos, [2026.12.12 21:18]
+um carro.
+
+Costa, [2026.12.12 21:18]
+carro
+
+Pedro Azevedo, [2026.12.12 21:18]
+tesla
+
+Antonio, [2026.12.12 21:18]
+Casa
+
+Agnalda, [2026.12.12 21:18]
+casa
+
+Elizângela 0linda, [2026.12.12 21:18]
+casa 🏡
+
+Max, [2026.12.12 21:18]
+comprar apartamento
+
+Theodore, [2026.12.12 21:18]
+[ Foto ]
+```
+
