@@ -2594,3 +2594,174 @@ Olga, [2026.12.12 21:27]
 Obrigada pela reunião
 ```
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/f2f00a510607a0477e5b9ab89fc09fbb3e72ae5db0322ae3abf11d01aaa909c5.png)
+
+```text
+António Matias, [2026.12.12 21:27]
+obrigado
+
+raphiki, [2026.12.12 21:27]
+Obrigado pela reunião
+
+Aliona, [2026.12.12 21:27]
+OK
+
+Braz, [2026.12.12 21:27]
+ok
+
+Ion Ursu, [2026.12.12 21:27]
+top
+
+catia, [2026.12.12 21:27]
+obrigado Theodore
+
+Dangelo, [2026.12.12 21:27]
+Ok ! obrigado
+
+Alexandra Salvador, [2026.12.12 21:27]
+ok
+
+Ediney007, [2026.12.12 21:27]
+sjm
+
+Gicu, [2026.12.12 21:27]
+ok
+
+mimi, [2026.12.12 21:27]
+Okayyy
+
+Diego Lopes, [2026.12.12 21:27]
+OK
+```
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/4d31f3d8948a02854cdb5e95d5d83779a3c9376ae3c016446819a99dedfc60d4.png)
+
+```text
+Natalya 🌺, [2026.12.12 21:27]
+ok
+
+Gonçalo, [2026.12.12 21:27]
+cadê o código?
+
+Dias, [2026.12.12 21:27]
+ok
+
+F.lopes, [2026.12.12 21:27]
+ok
+
+Ligia, [2026.12.12 21:27]
+Obrigado Theodore pela reunião
+
+Elena Marjineanu, [2026.12.12 21:27]
+ok
+
+António Matias, [2026.12.12 21:27]
+obrigado
+
+raphiki, [2026.12.12 21:27]
+Obrigado pela reunião
+
+Aliona, [2026.12.12 21:27]
+OK
+
+Braz, [2026.12.12 21:27]
+ok
+
+Ion Ursu, [2026.12.12 21:27]
+top
+
+catia, [2026.12.12 21:27]
+obrigado Theodore
+```
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/80943a765134d952c54b0562fd97f37f76f446c6a0ee10c5752b7df6bd1a4674.png)
+
+```text
+Mendes, [2026.12.12 21:27]
+Obrigada
+
+pedro, [2026.12.12 21:27]
+Thx
+
+Kaka, [2026.12.12 21:27]
+obrigada
+
+Marques, [2026.12.12 21:27]
+fixe
+
+Sérgio Manuel, [2026.12.12 21:27]
+obrigado
+
+Suely Domingues, [2026.12.12 21:27]
+Obrigado Theodore reunião incrível
+
+Natalya 🌺, [2026.12.12 21:27]
+ok
+
+Gonçalo, [2026.12.12 21:27]
+cadê o código?
+
+Dias, [2026.12.12 21:27]
+ok
+
+F.lopes, [2026.12.12 21:27]
+ok
+
+Ligia, [2026.12.12 21:27]
+Obrigado Theodore pela reunião
+
+Elena Marjineanu, [2026.12.12 21:27]
+ok
+```
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/84b88335adeb937cd21543a06e4d7c032b653d36cda75f33c92a54017b247e90.png)
+
+```text
+maria, [2026.12.12 21:27]
+top
+
+Jacyra Sebastião, [2026.12.12 21:27]
+Obrigada
+
+Nuno Soares, [2026.12.12 21:27]
+ok
+
+Jesselainy Quaresma, [2026.12.12 21:27]
+ok
+
+barata, [2026.12.12 21:27]
+Obrigada Theodore
+
+Dulce, [2026.12.12 21:27]
+Obrigada
+
+Marcia, [2026.12.12 21:27]
+Ajudar a equipa crescer
+
+Mendes, [2026.12.12 21:27]
+Obrigada
+
+pedro, [2026.12.12 21:27]
+Thx
+
+Kaka, [2026.12.12 21:27]
+obrigada
+
+Marques, [2026.12.12 21:27]
+fixe
+
+Sérgio Manuel, [2026.12.12 21:27]
+obrigado
+
+Suely Domingues, [2026.12.12 21:27]
+Obrigado Theodore reunião incrível
+```
+
