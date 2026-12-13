@@ -2161,3 +2161,113 @@ Sónia Santos, [2026.12.12 21:29]
 o meu carro esta velho. preciso comprar 1
 ```
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/5195f0f0f969ba0c1542fdfe11d54fa2f66d4f7be28db5d280f64977c1aeff6b.png)
+
+```text
+Olga, [2026.12.12 21:29]
+😂😂😂
+
+Albertino Costa, [2026.12.12 21:29]
+Obrigado Theodore pela reunião,e um voto de sucesso sempre.
+
+GABRI, [2026.12.12 21:29]
+👍👍
+
+Jacyra Sebastião, [2026.12.12 21:29]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+kaue, [2026.12.12 21:29]
+Vamos alcançar as metas para lucrar e o theodore pagar o jantar
+
+Rosamila, [2026.12.12 21:29]
+ajudar os meus agentes nível 1 chegar a nível 2
+
+Alis, [2026.12.12 21:29]
+Quero levar meus filhos a conhecer a neve🙏🙏🙏
+
+Agnalda, [2026.12.12 21:29]
+O meu objetivo atual é ajudar a todos os meus L1 a tornarem - se agentes de nível 1
+
+Lopes, [2026.12.12 21:29]
+Boa noite obrigada
+
+Miguel, [2026.12.12 21:29]
+Obrigado boa noite
+```
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/f39dc21fa9a90e905a1382d93a258d9138d355655c1a939f452b7e7b051ff83b.png)
+
+```text
+MORETTO, [2026.12.12 21:28]
+valeu Theodore
+
+Alexandra Salvador, [2026.12.12 21:28]
+Obrigado pela reunião Theodore,  muito instrutiva
+
+Said Ali, [2026.12.12 21:29]
+Obrigada Theodore ☺️
+
+Sílvia Diogo, [2026.12.12 21:29]
+chegar a Agente Júnior e posteriormente a agente nível 1...depois é continuar a ajudar a equipa a crescer .... para assim crescermos todos juntos
+
+Olga, [2026.12.12 21:29]
+😂😂😂
+
+Albertino Costa, [2026.12.12 21:29]
+Obrigado Theodore pela reunião,e um voto de sucesso sempre.
+
+GABRI, [2026.12.12 21:29]
+👍👍
+
+Jacyra Sebastião, [2026.12.12 21:29]
+O meu objetivo é atingir agente 👮 nível 1
+Subir para t5 e comprar uma moto para meu pai 🧑
+
+kaue, [2026.12.12 21:29]
+Vamos alcançar as metas para lucrar e o theodore pagar o jantar
+```
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/8b936b0aefc81c4e4fc9b15cb52a674018e703dc4c1c16ab6693e87765751199.png)
+
+```text
+Iuliana Sacara, [2026.12.12 21:28]
+obrigada
+
+Ricardo, [2026.12.12 21:28]
+Obrigado
+
+Maura C, [2026.12.12 21:28]
+👍🏼
+
+Daisy, [2026.12.12 21:28]
+Obrigada pela reunião
+
+Preciosa Correia, [2026.12.12 21:28]
+continuar a fazer crescer a equipa ajudar um parceiro a se tornar agente nível 1 e eu subir a agente nível 2
+
+JE Castanheira, [2026.12.12 21:28]
+Obrigado Theodore 👏👏👏
+
+MORETTO, [2026.12.12 21:28]
+valeu Theodore
+
+Alexandra Salvador, [2026.12.12 21:28]
+Obrigado pela reunião Theodore,  muito instrutiva
+
+Said Ali, [2026.12.12 21:29]
+Obrigada Theodore ☺️
+
+Sílvia Diogo, [2026.12.12 21:29]
+chegar a Agente Júnior e posteriormente a agente nível 1...depois é continuar a ajudar a equipa a crescer .... para assim crescermos todos juntos
+
+Olga, [2026.12.12 21:29]
+😂😂😂
+```
+
