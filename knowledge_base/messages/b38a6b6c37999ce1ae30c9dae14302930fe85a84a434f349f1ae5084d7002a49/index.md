@@ -979,3 +979,84 @@ Lana, [2026.12.12 21:44]
 🤣
 ```
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/36c9357bbd2bdd3710aa49c87b387c77fc33d0c4eb8ee0550318bf17fb9938c2.png)
+
+```text
+maria quintinhas, [2026.12.12 21:42]
+se o meu objetivo  ficase resolvido aqui era bom muito bom
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.12 21:42]
+o meu objetivo está semana é poder comprar o Bacalhau 🤣🤣🤣🤣🤣 que está a preço de ouro
+
+maria quintinhas, [2026.12.12 21:43]
+😂😂😂😂😂
+
+Oliveira, [2026.12.12 21:43]
+Boa noite
+
+barata, [2026.12.12 21:43]
+Eu aos 67 anos e continuar a aprender ! Crescer e conquistar um futuro + confortável 🥰🥰🥰🙏🙏
+```
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/b2cc401a74ba9cd8c7194ed1302f235c5603884c504879ba7a73c053717a7026.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:41]
+esse é o objetivo dessas pessoas! é lamentável mas é real
+
+isaias, [2026.12.12 21:41]
+abrir uma loja 4s na minha localidade
+
+Sílvia Diogo, [2026.12.12 21:42]
+eu disse os meus e acho que mais uns poucos também o fizeram ... de resto nem vou comentar
+
+Tiago, [2026.12.12 21:42]
+meu objetivo é conseguir se tornar um agente
+
+maria quintinhas, [2026.12.12 21:42]
+se o meu objetivo  ficase resolvido aqui era bom muito bom
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/3f9ee4e09346925d8ebab5866d0db210e2a2138f85b731ebcfaa51e7426956bb.png)
+
+```text
+barata, [2026.12.12 21:41]
+😍
+
+Dangelo, [2026.12.12 21:41]
+Exatamente 👏🏻👏🏻
+
+Edgar, [2026.12.12 21:41]
+subir para t4
+
+Vanessa Cardoso, [2026.12.12 21:41]
+esse é o objetivo dessas pessoas! é lamentável mas é real
+
+isaias, [2026.12.12 21:41]
+abrir uma loja 4s na minha localidade
+
+Sílvia Diogo, [2026.12.12 21:42]
+eu disse os meus e acho que mais uns poucos também o fizeram ... de resto nem vou comentar
+
+Tiago, [2026.12.12 21:42]
+meu objetivo é conseguir se tornar um agente
+
+maria quintinhas, [2026.12.12 21:42]
+se o meu objetivo  ficase resolvido aqui era bom muito bom
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+```
+
