@@ -2206,3 +2206,101 @@ Pedro, [2026.12.12 12:32]
 [ Foto ]
 ```
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/5b100f10123dc38f8949f22f2329e1841e5206f3c05b7dcaee8c921b71f850a9.png)
+
+```text
+Drica, [2026.12.12 12:25]
+[ Foto ]
+
+TIMI, [2026.12.12 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.12 12:31]
+🎉 Uma partilha, duas alegrias!
+
+No dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!
+
+Pedro, [2026.12.12 12:32]
+[ Foto ]
+```
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/1dc34d550a3a7cda855f3720010e348ba4b9ac4f84d2be765d966e182d4ed404.png)
+
+```text
+lucy, [2026.12.12 12:24]
+[ Vídeo ]
+
+Drica, [2026.12.12 12:25]
+Salário na conta. Obrigada James
+
+Drica, [2026.12.12 12:25]
+[ Foto ]
+
+TIMI, [2026.12.12 12:31]
+[ Vídeo ]
+```
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/4566a335b39a33a4887e3b7841ab1e67d21f1cba92103991195d3655816d9542.png)
+
+```text
+Ludovino, [2026.12.12 12:13]
+[ Foto ]
+
+lucy, [2026.12.12 12:24]
+Bom fim de semana a todos...
+Hoje vim partilhar com vocês o presente que comprei com os meus pontos
+Atingi os 150 pontos, lembrando que os pontos não significa só a compra de presentes mas sim o nosso compromisso na empresa lembrando que começamos todos com 70 pontos.
+Estou muito feliz com o meu empenho na Empresa
+
+lucy, [2026.12.12 12:24]
+[ Vídeo ]
+
+Drica, [2026.12.12 12:25]
+Salário na conta. Obrigada James
+
+Drica, [2026.12.12 12:25]
+[ Foto ]
+```
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/f92336ed2a6fb7355d18b7098f6a571a7e05b9aa3760aa2339b8a7906232cb5b.png)
+
+```text
+Ludovino, [2026.12.12 12:13]
+[ Foto ]
+
+lucy, [2026.12.12 12:24]
+Bom fim de semana a todos...
+Hoje vim partilhar com vocês o presente que comprei com os meus pontos
+Atingi os 150 pontos, lembrando que os pontos não significa só a compra de presentes mas sim o nosso compromisso na empresa lembrando que começamos todos com 70 pontos.
+Estou muito feliz com o meu empenho na Empresa
+
+lucy, [2026.12.12 12:24]
+[ Vídeo ]
+```
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/8003f915b028ce6afd326434b9055939d704cbe7ebb56d5f39f4cf6f96be127b.png)
+
+```text
+Marreiro, [2026.12.12 12:08]
+[ Foto ]
+
+Ludovino, [2026.12.12 12:13]
+[ Foto ]
+
+lucy, [2026.12.12 12:24]
+Bom fim de semana a todos...
+Hoje vim partilhar com vocês o presente que comprei com os meus pontos
+Atingi os 150 pontos, lembrando que os pontos não significa só a compra de presentes mas sim o nosso compromisso na empresa lembrando que começamos todos com 70 pontos.
+Estou muito feliz com o meu empenho na Empresa
+```
+

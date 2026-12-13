@@ -1,0 +1,61 @@
+{
+  "raw_text": "Drica, [2026.12.12 12:25]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 12:31]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.12 12:31]\r\n🎉 Uma partilha, duas alegrias!\r\n\r\nNo dia 7 de dezembro, este parceiro solicitou ao mesmo tempo levantamentos na TIMI e no TIMI MALL, e ambos chegaram com sucesso à conta!\r\n\r\nPedro, [2026.12.12 12:32]\r\n[ Foto ]",
+  "raw_sha256": "2d0d3aa679dc72bcde36a1583d466979a572ce3b2c4d0078e14d9e6626078031",
+  "native_headers": [
+    {
+      "author": "Drica",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:31",
+      "offset": 39
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:31",
+      "offset": 78
+    },
+    {
+      "author": "Pedro",
+      "date": "2026-12-12",
+      "time": "12:32",
+      "offset": 278
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    646,
+    374
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:40:53.857688",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.9937863999512047,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "32f669cc04c2967eb24cd0ae78ab0f1f8e15a2f7449f94e6703047d87788fc6d",
+    "after_sha256": "32f669cc04c2967eb24cd0ae78ab0f1f8e15a2f7449f94e6703047d87788fc6d"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "47042c4dd3616aeb120a40cfed0e047d6af236a027f7f3dc04d2639794ef7185",
+  "block_id": "48182b953bd849391ab85affcb200a486f9761efe7a108584391f805e61577b5",
+  "original_sha256": "5b100f10123dc38f8949f22f2329e1841e5206f3c05b7dcaee8c921b71f850a9",
+  "context_image": "knowledge_base/assets/originals/5b100f10123dc38f8949f22f2329e1841e5206f3c05b7dcaee8c921b71f850a9.png",
+  "context_image_kind": "conversation_screenshot"
+}

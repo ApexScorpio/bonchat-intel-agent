@@ -1,0 +1,61 @@
+{
+  "raw_text": "lucy, [2026.12.12 12:24]\r\n[ Vídeo ]\r\n\r\nDrica, [2026.12.12 12:25]\r\nSalário na conta. Obrigada James\r\n\r\nDrica, [2026.12.12 12:25]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.12 12:31]\r\n[ Vídeo ]",
+  "raw_sha256": "902e46d39ff355b61ed089484368d1e0946ea805fe93c4ffcf4d18af6052ad0d",
+  "native_headers": [
+    {
+      "author": "lucy",
+      "date": "2026-12-12",
+      "time": "12:24",
+      "offset": 0
+    },
+    {
+      "author": "Drica",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "offset": 39
+    },
+    {
+      "author": "Drica",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "offset": 102
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "12:31",
+      "offset": 141
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    621,
+    313
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-13T09:41:06.991165",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.690367699833587,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "9c60d80262336e8e69591d595be6e8a4a97745664d6b47df44632722a7f06d45",
+    "after_sha256": "9c60d80262336e8e69591d595be6e8a4a97745664d6b47df44632722a7f06d45"
+  },
+  "copy_attempts": 1,
+  "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
+  "frame_hash": "bc5f3c0cb92c75acf6da9e5e14a586d435e0a03d177c55ceb18717f6124e4088",
+  "block_id": "d2a11ed4c8d96c89be15091db3c56b9478f33f959f1facb0e075c776f2735c3d",
+  "original_sha256": "1dc34d550a3a7cda855f3720010e348ba4b9ac4f84d2be765d966e182d4ed404",
+  "context_image": "knowledge_base/assets/originals/1dc34d550a3a7cda855f3720010e348ba4b9ac4f84d2be765d966e182d4ed404.png",
+  "context_image_kind": "conversation_screenshot"
+}
