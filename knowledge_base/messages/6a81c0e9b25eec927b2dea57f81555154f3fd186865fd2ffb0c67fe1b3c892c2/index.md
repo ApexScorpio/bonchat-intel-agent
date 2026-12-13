@@ -812,3 +812,93 @@ TIMI, [2026.12.12 11:35]
 [ Foto ]
 ```
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/a65b09211b1f48a933db750e116e43428238c89242b5da5b4be6b714bffe32bc.png)
+
+```text
+TIMI, [2026.12.12 11:21]
+Atarah Personalizados
+
+Nome: Atarah Personalizados | TIMI NO.1064
+
+Endereço no Google: https://maps.app.goo.gl/FmV147suUGrQoaDR6
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:21]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:21]
+Studio Raquel Torres Pro Beauty
+
+Nome: Studio Raquel Torres Pro Beauty/TIMI1000
+
+Endereço no Google: https://maps.app.goo.gl/n1vhZ3L4T3KLPwWy9
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:26]
+[ Vídeo ]
+```
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/be99efba40e704033d005693ac57dbff4167137c6acb477c3a30b0a2ec012967.png)
+
+```text
+TIMI, [2026.12.12 11:21]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:21]
+Atarah Personalizados
+
+Nome: Atarah Personalizados | TIMI NO.1064
+
+Endereço no Google: https://maps.app.goo.gl/FmV147suUGrQoaDR6
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:21]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:21]
+Studio Raquel Torres Pro Beauty
+
+Nome: Studio Raquel Torres Pro Beauty/TIMI1000
+
+Endereço no Google: https://maps.app.goo.gl/n1vhZ3L4T3KLPwWy9
+
+Região: Brasil
+```
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/692f5af33c9da8f6040e0a6a41a07090a1f77a41dcd9e2937e079195f01032f9.png)
+
+```text
+TIMI, [2026.12.12 11:20]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:20]
+Milena Mendes, manicure e pedicure
+
+Nome: Milena Mendes, manicure e pedicure/TIMI1054
+
+Endereço no Google: https://maps.app.goo.gl/ruouBWhw6ndJdgMAA
+
+Região: Brasil
+
+TIMI, [2026.12.12 11:21]
+[ Vídeo ]
+
+TIMI, [2026.12.12 11:21]
+Atarah Personalizados
+
+Nome: Atarah Personalizados | TIMI NO.1064
+
+Endereço no Google: https://maps.app.goo.gl/FmV147suUGrQoaDR6
+
+Região: Brasil
+```
+
