@@ -1222,3 +1222,27 @@ Claret, [2026.12.12 20:15]
 [ Foto ]
 ```
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/93cfa8b63a821d6294436d66d2334e9093b5e8a2c7f858bf1587e161822717b9.png)
+
+```text
+Hernâni, [2026.12.12 20:15]
+[ Foto ]
+
+Alice, [2026.12.12 20:15]
+[ Foto ]
+```
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/c0cb542b199a213840f8e720a52f7e057ee5126794eac2f73d737f48108de739.png)
+
+```text
+Filipa, [2026.12.12 20:14]
+[ Foto ]
+
+Hernâni, [2026.12.12 20:15]
+[ Foto ]
+```
+
