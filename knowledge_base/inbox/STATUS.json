@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T05:28:42.897840",
+  "at": "2026-12-13T05:29:24.391325",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -108,13 +108,14 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "leitura em curso",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "c29ee17a579c50a497be13216553cbb00cae9524c0fa6b8961e162b9513fd26e",
       "frames": 40,
       "native_blocks": 40,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_COPIAR"
     },
     "TIMI-68": {
       "complete": false,
@@ -165,7 +166,7 @@
     "native_copy_seconds": 1180.453,
     "reused_frames": 2,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2699.0
+    "elapsed_seconds": 2740.484
   },
   "purpose": null,
   "scope_id": null,
