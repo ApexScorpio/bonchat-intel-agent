@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T16:59:56.059093",
+  "at": "2026-12-13T17:02:48.674043",
   "mode": "text_only",
   "shift": "DIA12_CONTINUACAO_PESQUISA_HISTORICO",
   "target_date": "2026-12-12",
@@ -145,7 +145,7 @@
       "native_blocks": 510,
       "native_error_count": 1,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_SAVED_POSITION_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR"
     }
   },
   "complete": false,
@@ -168,7 +168,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 341.188
+    "elapsed_seconds": 513.813
   },
   "purpose": null,
   "scope_id": null,
