@@ -9278,3 +9278,79 @@ Hora do Brasil
 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
 ```
 
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/50b6c0385ade98cf584341980516c614b17f2b89801f6c1d136f013e694b5ab6.png)
+
+```text
+Adelaide, [2026.12.12 18:57]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+```
+
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/3dcc79c4179a69049f9a6a96ca58e654c76e560ea8059a3c60ec765f883559b8.png)
+
+```text
+santos, [2026.12.12 18:53]
+boa noite
+
+Adelaide, [2026.12.12 18:57]
+[ Foto ]
+
+TIMI, [2026.12.12 18:59]
+[ Foto ]
+```
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/962fea0d629f6854f1d2095b0f4575253c7e5e5b5c64685640919f20f0cf0dd9.png)
+
+```text
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Gênero da Cruz, [2026.12.12 18:52]
+boa noite
+
+santos, [2026.12.12 18:53]
+boa noite
+
+Adelaide, [2026.12.12 18:57]
+[ Foto ]
+```
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/126c6596665b6e421bf45fc62c341f3af6dfb9d78cc5020b5a43fe5e10d76c23.png)
+
+```text
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 18:49]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Gênero da Cruz, [2026.12.12 18:52]
+boa noite
+
+santos, [2026.12.12 18:53]
+boa noite
+
+Adelaide, [2026.12.12 18:57]
+[ Foto ]
+```
+
