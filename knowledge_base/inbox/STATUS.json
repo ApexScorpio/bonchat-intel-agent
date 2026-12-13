@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:38:50.725949",
+  "at": "2026-12-13T02:39:07.872081",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-12",
@@ -144,7 +144,7 @@
       "draft_exported": false,
       "native_published": true,
       "archive": "knowledge_base/messages/c09111791b843e692a95581d98f9a65b013e430a6dced883ded97878146b3c61/index.md",
-      "remote_commit": "629cf99702e4764a0a9fafb63bda038dc5090c1a",
+      "remote_commit": "7041c0c18a4df5aae4dbd47169436462992f05a5",
       "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
     }
   },
@@ -158,7 +158,8 @@
     "175b6b263e5ca39bb45815cc9f8e665f782c45b3af3f3413b7fb76e4c3620013",
     "7792d5995df051d54fd86bcf81f921a6bd8f2751e98a2669fe9922e584a44dd7",
     "f30e35599dfddc1e015f66fab8da9f9a99da538954aa7e164e014056c0f2e827",
-    "83a4ae2e092b4a648b7b30320228ce2f69e8a7f9fccc18e9927070af674fd98e"
+    "83a4ae2e092b4a648b7b30320228ce2f69e8a7f9fccc18e9927070af674fd98e",
+    "c09111791b843e692a95581d98f9a65b013e430a6dced883ded97878146b3c61"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -167,7 +168,7 @@
     "native_copy_seconds": 152.611,
     "reused_frames": 1,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 570.765
+    "elapsed_seconds": 587.906
   },
   "purpose": null,
   "scope_id": null,
@@ -1129,12 +1130,6 @@
       "captured_at": "2026-12-13T02:17:24.129270"
     },
     {
-      "scan_key": "c09111791b843e692a95581d98f9a65b013e430a6dced883ded97878146b3c61",
-      "channel": "TIMI--NO.08",
-      "frames": 5,
-      "captured_at": "2026-12-13T02:18:13.207291"
-    },
-    {
       "scan_key": "6da77f1ccb4db2aad85fdfacc5dc3d521acecc55bc08cd970876f18f0ed5f7d0",
       "channel": "Parceiro sénior.",
       "frames": 10,
@@ -1147,5 +1142,5 @@
       "captured_at": "2026-12-13T02:11:43.169427"
     }
   ],
-  "latest_native_commit": "b700a181c23e4dcf3a706e730efdf773829100a9"
+  "latest_native_commit": "7041c0c18a4df5aae4dbd47169436462992f05a5"
 }
