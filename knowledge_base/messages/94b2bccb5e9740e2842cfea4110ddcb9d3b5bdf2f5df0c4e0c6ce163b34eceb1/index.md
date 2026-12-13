@@ -3041,3 +3041,30 @@ Theodore, [2026.12.12 21:26]
 A interação de hoje fica por aqui. Podem dizer os vossos objetivos no grupo e depois vamos concretizá-los juntos.
 ```
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/3fa091e084fa0b67d1b07f083a7ec99ffc190bb7ca06f0dd422bd8c39c5fd497.png)
+
+```text
+Dias, [2026.12.12 21:21]
+kkkk
+
+Theodore, [2026.12.12 21:21]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:21]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:22]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:23]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:23]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:23]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+```
+
