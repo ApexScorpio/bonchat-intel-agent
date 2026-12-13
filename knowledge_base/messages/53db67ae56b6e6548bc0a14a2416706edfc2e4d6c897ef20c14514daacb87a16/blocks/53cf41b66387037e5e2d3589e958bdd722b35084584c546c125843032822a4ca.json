@@ -1,0 +1,61 @@
+{
+  "raw_text": "Walcenyr Trindade, [2026.12.12 12:19]\r\n[ Foto ]\r\n\r\nWalcenyr Trindade, [2026.12.12 12:20]\r\nNum futuro bem próximo, teremos as bicicletas TIMI !\r\n\r\nRicardo Santos, [2026.12.12 12:25]\r\n[ Foto ]\r\n\r\nAdelaide, [2026.12.12 12:27]\r\n[ Foto ]",
+  "raw_sha256": "fdea551effcba92bea220ae7800734bf4136f20a9651ce5f490321be23544032",
+  "native_headers": [
+    {
+      "author": "Walcenyr Trindade",
+      "date": "2026-12-12",
+      "time": "12:19",
+      "offset": 0
+    },
+    {
+      "author": "Walcenyr Trindade",
+      "date": "2026-12-12",
+      "time": "12:20",
+      "offset": 51
+    },
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "offset": 146
+    },
+    {
+      "author": "Adelaide",
+      "date": "2026-12-12",
+      "time": "12:27",
+      "offset": 194
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    681,
+    219
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:44:09.183667",
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.47234550002031,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "39bed3dce2e6339a9ae703879814652de07f09a1fbd959f83af691944011bbf4",
+    "after_sha256": "39bed3dce2e6339a9ae703879814652de07f09a1fbd959f83af691944011bbf4"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "316a472f93a040f5c54d4399b12ea447898ae1d3ac886bf04689b9b5b4fc5495",
+  "block_id": "53cf41b66387037e5e2d3589e958bdd722b35084584c546c125843032822a4ca",
+  "original_sha256": "6185ff5735cab79eeac67f1cbd841e79f98f6243967d70d436ce2970a1896874",
+  "context_image": "knowledge_base/assets/originals/6185ff5735cab79eeac67f1cbd841e79f98f6243967d70d436ce2970a1896874.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,55 @@
+{
+  "raw_text": "Ricardo Santos, [2026.12.12 12:25]\r\n[ Foto ]\r\n\r\nAdelaide, [2026.12.12 12:27]\r\n[ Foto ]\r\n\r\nTiago, [2026.12.12 12:29]\r\n[ Foto ]",
+  "raw_sha256": "ff69eec170915c80fc4eee96dc3a81595aa6c7069736978a9f59243b004c560d",
+  "native_headers": [
+    {
+      "author": "Ricardo Santos",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "offset": 0
+    },
+    {
+      "author": "Adelaide",
+      "date": "2026-12-12",
+      "time": "12:27",
+      "offset": 48
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-12",
+      "time": "12:29",
+      "offset": 90
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    498,
+    238
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T13:43:40.059055",
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 3.882661599898711,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "1e9206e88833e36be7fafb864e322bea83248cf9a45aca2029bfcd86e81eae68",
+    "after_sha256": "1e9206e88833e36be7fafb864e322bea83248cf9a45aca2029bfcd86e81eae68"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "ef8633f782ef5b2a9508c635fc13234ada316803bb45555cfc2a7243e2d3c8bc",
+  "block_id": "c416d1b4ff0ff967da085895bc73d3927a3e65633c125daa8cb893b33a2a1491",
+  "original_sha256": "f2ae4e48fc94947b29eb62ef248d7d67d7a1bb64d5ad11062e15218cf3cf88cf",
+  "context_image": "knowledge_base/assets/originals/f2ae4e48fc94947b29eb62ef248d7d67d7a1bb64d5ad11062e15218cf3cf88cf.png",
+  "context_image_kind": "conversation_screenshot"
+}
