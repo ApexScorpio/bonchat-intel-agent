@@ -3799,3 +3799,81 @@ Diego Lopes, [2026.12.12 21:18]
 casa
 ```
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/12461493338b65dc67c555590624cabc849f925fb5836c5ec1609bff6363f65e.png)
+
+```text
+Vanessa Cardoso, [2026.12.12 21:18]
+ter dinheiro para comprar coisas para as minhas filhas
+
+serrano, [2026.12.12 21:18]
+casa
+
+Ana Petrucci, [2026.12.12 21:18]
+viagens
+
+carla, [2026.12.12 21:18]
+Comprar uma casa
+
+Cido, [2026.12.12 21:18]
+eu quero pagar umas contas
+
+Natalya 🌺, [2026.12.12 21:18]
+um carro
+
+Igor, [2026.12.12 21:18]
+casa
+
+ANGELINA GOMEZ, [2026.12.12 21:18]
+Carro nuevo
+
+Patrício, [2026.12.12 21:18]
+Casa
+
+Suzi, [2026.12.12 21:18]
+casa
+
+vera, [2026.12.12 21:18]
+dinheiro
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/23f7f3334560a671e06baba94c963e15ae6ea69e628c0ea25e8cb0643bf8a016.png)
+
+```text
+Tatyna, [2026.12.12 21:18]
+casa
+
+Patricia, [2026.12.12 21:18]
+Casa
+
+kaue, [2026.12.12 21:18]
+Casa na praia
+
+Noleto, [2026.12.12 21:18]
+Ter uma renda estável
+
+João Victor, [2026.12.12 21:18]
+Agente nv 1
+
+Said Ali, [2026.12.12 21:18]
+Carro 😊
+
+Vanessa Cardoso, [2026.12.12 21:18]
+ter dinheiro para comprar coisas para as minhas filhas
+
+serrano, [2026.12.12 21:18]
+casa
+
+Ana Petrucci, [2026.12.12 21:18]
+viagens
+
+carla, [2026.12.12 21:18]
+Comprar uma casa
+
+Cido, [2026.12.12 21:18]
+eu quero pagar umas contas
+```
+
