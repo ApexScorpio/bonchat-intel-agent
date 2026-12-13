@@ -2433,3 +2433,93 @@ SiriusBar, [2026.12.12 20:09]
 [ Foto ]
 ```
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/94b32c74d1f89d94bd6957b73477971aac3e2d709b16537cc3faa4ba362c8334.png)
+
+```text
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+
+Samuel, [2026.12.12 20:08]
+Boa noite!!
+```
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/e300a77ec302b4261255d05edcecb4e2e36b560f39c4d17d7beb2fb963a9d936.png)
+
+```text
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+```
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/ce0e1cd536bd0c71c26dc8d1582cb8eabb8d37909dcadf949b5e6c3f11dd6d0d.png)
+
+```text
+ARL &ALA&JP, [2026.12.12 20:07]
+obrigado TIMI MALL
+
+Luciana Monteiro, [2026.12.12 20:07]
+boa noite
+
+oliveira, [2026.12.12 20:07]
+10
+
+A.D, [2026.12.12 20:07]
+[ Foto ]
+
+Flor, [2026.12.12 20:08]
+[ Foto ]
+```
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/e87244f1150425fde51edae94abafaa68eab47b9d2054a17c21d5b11c04f37cb.png)
+
+```text
+ARL &ALA&JP, [2026.12.12 20:06]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 20:07]
+obrigado TIMI MALL
+
+Luciana Monteiro, [2026.12.12 20:07]
+boa noite
+
+oliveira, [2026.12.12 20:07]
+10
+
+A.D, [2026.12.12 20:07]
+[ Foto ]
+```
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/a2ea9188dcfbc160539693ddbdb80ea90d887f65c89dd6e8c3126dedc9a41d59.png)
+
+```text
+Dionicio, [2026.12.12 20:05]
+Boa noite
+
+ARL &ALA&JP, [2026.12.12 20:06]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.12 20:07]
+obrigado TIMI MALL
+
+Luciana Monteiro, [2026.12.12 20:07]
+boa noite
+
+oliveira, [2026.12.12 20:07]
+10
+```
+
