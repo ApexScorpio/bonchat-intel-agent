@@ -1,0 +1,67 @@
+{
+  "raw_text": "SiriusBar, [2026.12.12 15:53]\r\n[ Foto ]\r\n\r\nSiriusBar, [2026.12.12 15:53]\r\nVamos ver se hoje consigo..\r\n\r\nAdelaide, [2026.12.12 15:55]\r\n[ Foto ]\r\n\r\nAdelaide, [2026.12.12 15:56]\r\nOlá a todos, sou a Adelaide. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.\r\n\r\nNível de adesão do novo membro: 2700 USDT (T4)\r\nComissão de recrutamento obtida desta vez: 405 USDT\r\n\r\nAgradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.\r\n\r\nTIMI, [2026.12.12 16:02]\r\n[ Vídeo ]",
+  "raw_sha256": "89e1d1594c37c245498032ff6fe795c7bc3c59a1d7dbe2169fb20c7329f2a7b6",
+  "native_headers": [
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "15:53",
+      "offset": 0
+    },
+    {
+      "author": "SiriusBar",
+      "date": "2026-12-12",
+      "time": "15:53",
+      "offset": 43
+    },
+    {
+      "author": "Adelaide",
+      "date": "2026-12-12",
+      "time": "15:55",
+      "offset": 105
+    },
+    {
+      "author": "Adelaide",
+      "date": "2026-12-12",
+      "time": "15:56",
+      "offset": 147
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-12",
+      "time": "16:02",
+      "offset": 482
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    620,
+    305
+  ],
+  "copy_menu_context": "bubble",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-13T12:40:31.408428",
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "elapsed_seconds": 4.479584699962288,
+  "clipboard_owner_pid": 46648,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "767d899e259081d10cb7140636ebb81177980e39ce2228f64da4daaedca78c45",
+    "after_sha256": "767d899e259081d10cb7140636ebb81177980e39ce2228f64da4daaedca78c45"
+  },
+  "copy_attempts": 1,
+  "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+  "frame_hash": "f889241f66a6f720325091174412a9de8123731369ce989fa36635ea5842fbb2",
+  "block_id": "58981ad402a3e2e0e596ab3a56fbf790387282d43973085b0bb4d129b361e445",
+  "original_sha256": "5e8d7d6aafeb7b44a583444dfb69e5d1f15ebd0a0dafd8e65c8eb7ec8621449c",
+  "context_image": "knowledge_base/assets/originals/5e8d7d6aafeb7b44a583444dfb69e5d1f15ebd0a0dafd8e65c8eb7ec8621449c.png",
+  "context_image_kind": "conversation_screenshot"
+}
