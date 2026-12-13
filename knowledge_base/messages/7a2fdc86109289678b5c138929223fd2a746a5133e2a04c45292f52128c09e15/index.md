@@ -4456,3 +4456,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9c3ff78fe8ed1affb6745d324732c410664304a5a691969fb2fb30e3467cad3a.png)
 [Contexto 8](../../assets/originals/7ff75539e241c820634fc69a8d8d10c074788960c2a07644f74279f8fee49ccc.png)
 
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/69d659e5b7ee0281d091d79d84f56eebf629e715297b263818edc051759640a4.png)
+
+```text
+Francisco, [2026.12.12 16:54]
+[ Vídeo ]
+
+Francisco, [2026.12.12 16:54]
+[ Vídeo ]
+
+Simoes1974, [2026.12.12 16:54]
+Boa tarde.
+
+Dolores, [2026.12.12 16:54]
+Estás realmente muito perto do objetivo mas ainda tens de confirmar se estes 4 membros cumprem todos os requisitos não basta apenas ter o número total de membros na equipa
+
+Mango, [2026.12.12 16:54]
+Boa tarde
+
+María, [2026.12.12 16:56]
+Exatamente de acordo com as regras divulgadas anteriormente um agente de nível 1 precisa de 5 membros L1 que cumpram os requisitos por isso neste momento o mais importante é confirmares o nível e a elegibilidade dos membros atuais
+
+María, [2026.12.12 16:57]
+[ Foto ]
+
+Flor, [2026.12.12 16:58]
+Já comecei a verificar a situação de cada um deles Neste momento todos estão bastante empenhados Se cumprirem os requisitos só preciso de recrutar mais um membro que corresponda às condições exigidas
+
+TIMI--NO.08, [2026.12.12 16:59]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.12 16:59]
+👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+TIMI, [2026.12.12 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.12 17:00]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Ray, [2026.12.12 17:00]
+[ Foto ]
+
+Ray, [2026.12.12 17:01]
+Hoje recrutei o meu primeiro membro e ganhei 56 USDT. obg James e a TIMI
+
+Dolores, [2026.12.12 17:02]
+Sim podes começar por organizar a situação dos 4 membros atuais e depois confirmar com o gestor se todos cumprem os requisitos Assim também evitas possíveis problemas quando fizeres o pedido de promoção
+
+Flor, [2026.12.12 17:04]
+Então se conseguir reunir 5 membros L1 que cumpram os requisitos já posso candidatar-me a agente de nível 1 Depois da promoção também existem recompensas correspondentes?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ff75539e241c820634fc69a8d8d10c074788960c2a07644f74279f8fee49ccc.png)
+[Contexto 2](../../assets/originals/bd4767820c873a33363f6ee47bdc5004a1e536f738d91b91ac0857325f24f66a.png)
+[Contexto 3](../../assets/originals/9e7e5a6da01ed2c870d5fb8960c6b10d4235c75903c77439f0e591036755af68.png)
+[Contexto 4](../../assets/originals/966276eb1db766a3050dbeedbd9099eea4c911de4d967cfd102e3b960fcaefd9.png)
+[Contexto 5](../../assets/originals/aae2bb3c8897e994f97c9414cacc3fd2d7302f670a70fe6ae66ef2af743d4200.png)
+[Contexto 6](../../assets/originals/6c44f31e7d15ef13d2d82ba404b1e72ffb21323b9288598efaaf93b6aeed7051.png)
+[Contexto 7](../../assets/originals/4db807d51d9e12295a8daf128181c41a45ef2cc97562b600a048cae3cbdd3ef4.png)
+[Contexto 8](../../assets/originals/69d659e5b7ee0281d091d79d84f56eebf629e715297b263818edc051759640a4.png)
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/c24dec476c187a16666c05e781589ced633dc34335674bdeb9cb4e2aaf29f7c5.png)
+
+```text
+TIMI, [2026.12.12 16:45]
+[ Foto ]
+
+TIMI, [2026.12.12 16:45]
+🎉 O agente Flavio, da equipa do gestor Theodore na região de Portimão, organizou com sucesso um jantar de equipa, que atraiu mais de 20 amigos para participar!
+
+Através deste convívio descontraído e agradável, apresentaram a TIMI a mais amigos, aprofundaram o conhecimento mútuo e criaram mais oportunidades de intercâmbio para a expansão da equipa. Esperamos que mais parceiros organizem ativamente atividades semelhantes, para que a TIMI chegue à vida de mais pessoas! 🚀
+
+ci, [2026.12.12 16:47]
+Boa tarde
+
+jociano lopes, [2026.12.12 16:48]
+boa tarde
+
+jociano lopes, [2026.12.12 16:48]
+top
+
+María, [2026.12.12 16:48]
+[ Foto ]
+
+María, [2026.12.12 16:48]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+TIMI, [2026.12.12 16:49]
+[ Vídeo ]
+
+TIMI, [2026.12.12 16:49]
+👏👏👏Parabéns à Emanoelle por ter usado 100 pontos para trocar o presente que desejava.
+
+Esperamos ver mais parceiros a usar os pontos para trocar os presentes de que gostam.
+
+Flor, [2026.12.12 16:52]
+Tenho acompanhado as condições de promoção dos agentes ultimamente e neste momento a minha equipa já conta com 4 membros Acho que em breve conseguirei atingir o objetivo para me tornar agente de nível 1
+
+Francisco, [2026.12.12 16:54]
+[ Vídeo ]
+
+Francisco, [2026.12.12 16:54]
+[ Vídeo ]
+
+Simoes1974, [2026.12.12 16:54]
+Boa tarde.
+
+Dolores, [2026.12.12 16:54]
+Estás realmente muito perto do objetivo mas ainda tens de confirmar se estes 4 membros cumprem todos os requisitos não basta apenas ter o número total de membros na equipa
+
+Mango, [2026.12.12 16:54]
+Boa tarde
+
+María, [2026.12.12 16:56]
+Exatamente de acordo com as regras divulgadas anteriormente um agente de nível 1 precisa de 5 membros L1 que cumpram os requisitos por isso neste momento o mais importante é confirmares o nível e a elegibilidade dos membros atuais
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ff2592ace32045342334d864d39c4137c285436fbb17fdde998115089a635cb.png)
+[Contexto 2](../../assets/originals/0b22182c6f2a107aef5cc9fb72365893f68fcaf63e5372fbe1ce04af08da1bee.png)
+[Contexto 3](../../assets/originals/f95cd9adeb71a700c71c90301a387cf43d16b573243c2cf96b8de11309536848.png)
+[Contexto 4](../../assets/originals/dc56afe75b0fb8ca57f430abdf9d49163efd09edc69fe0320948b358bf23133b.png)
+[Contexto 5](../../assets/originals/80c25168363b0d85b46e33d99d0365381be45c9bbcd5c4a1a7a2851f1481d4e8.png)
+[Contexto 6](../../assets/originals/c78996343baaca7430e2d4805f13a0b97b6aa07e532517d55e3b0d5b1536d11d.png)
+[Contexto 7](../../assets/originals/0eeae9d780a83fc53b29b50ad017736ed129673fd7d58edf144a72a264064a31.png)
+[Contexto 8](../../assets/originals/c24dec476c187a16666c05e781589ced633dc34335674bdeb9cb4e2aaf29f7c5.png)
+
