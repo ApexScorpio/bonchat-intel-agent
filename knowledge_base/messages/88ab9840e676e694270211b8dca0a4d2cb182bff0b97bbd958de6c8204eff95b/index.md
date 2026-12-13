@@ -6885,3 +6885,241 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bf55c46790d217d316f82e52370db3ae03b1abe7e790f0db42abce48244421fc.png)
 [Contexto 8](../../assets/originals/8cbf43f0bbeac9a94bf0bf006793fbd427c5bf531f4905d7a5e580c2725977e0.png)
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/10fd49f9730ef20c25868a3d519f3370e466cbe712e6c82f686b3d0f8dddede7.png)
+
+```text
+Fernandes, [2026.12.12 15:58]
+Mais uma retirada com sucesso 🎉🎉🎉
+
+Fernando, [2026.12.12 15:59]
+Boa Tarde
+
+Infinity, [2026.12.12 15:59]
+[ Foto ]
+
+Infinity, [2026.12.12 15:59]
+Olá Gente linda 
+Já falta poucas horas para acabar.
+Hoje é o último dia da campanha.
+90 dólares de ganho.
+Não percas esta oportunidade, certamente não voltará mais.
+Vamos a isso.
+Todos Juntos Rumo ao topo.
+
+figueira, [2026.12.12 16:00]
+[ Foto ]
+
+TIMI, [2026.12.12 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.12 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.12 16:00]
+Hoje quero interagir convosco sobre um tema muito realista.
+
+TIMI, [2026.12.12 16:01]
+Caros parceiros, já calcularam com atenção quanto é que realmente sobra do vosso salário todos os meses?
+
+TIMI, [2026.12.12 16:01]
+Vamos dar um exemplo simples:
+Imaginemos que uma pessoa em Portugal recebe 1100 euros líquidos por mês; depois de deduzir a renda, água e eletricidade, alimentação, transportes, telefone e despesas diárias da família, talvez só reste uma parte muito pequena.
+
+TIMI, [2026.12.12 16:01]
+Se quiserem poupar 200 a 300 euros por mês, é preciso planear com muita seriedade cada despesa.
+
+TIMI, [2026.12.12 16:02]
+Todos acham que, se dependermos apenas de um salário fixo, não é fácil melhorar a vida e aumentar a poupança?
+
+Dias, [2026.12.12 16:02]
+nao
+
+Jessica, [2026.12.12 16:02]
+Não
+
+Meire, [2026.12.12 16:02]
+jamais
+
+marie pierre, [2026.12.12 16:02]
+Non
+
+mariocosta, [2026.12.12 16:02]
+É difícil
+
+Beatriz, [2026.12.12 16:02]
+Não
+
+Teixeira, [2026.12.12 16:02]
+nao
+
+juh, [2026.12.12 16:02]
+não
+
+Ana Clara, [2026.12.12 16:02]
+não
+
+Iolanda V., [2026.12.12 16:02]
+não é fácil
+
+Bertha Perez Machiz, [2026.12.12 16:02]
+nao
+
+Fernandes, [2026.12.12 16:02]
+Não
+
+timiser, [2026.12.12 16:02]
+nao
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a3cdc5c0a5e3b4f53183587f7ca2cf7dee7b1fa5cfe97af8b6580dc9aa967b3.png)
+[Contexto 2](../../assets/originals/3985648f2c3b8dfe4538cfc1c43f808b2892c92da69804096e4bb81d75a81721.png)
+[Contexto 3](../../assets/originals/485f9ddecd0727fa207ad68a8e3438965f18c9d7011e0d4d16c9d7a98768c64a.png)
+[Contexto 4](../../assets/originals/1d3f39fb1a759d7f1a9517f57809b7387a86a85b17235be90a15f98b00173535.png)
+[Contexto 5](../../assets/originals/d5dae2466af6b6b28eb3d6c3303f31279c9f43aa7deb0b2000305712e8c084d3.png)
+[Contexto 6](../../assets/originals/f0ae39f2d4f04933ebacfbcc2606daaf61a20649f4c53b92ed3a978330415f82.png)
+[Contexto 7](../../assets/originals/f4db103a0871e91e32a51012fe051d2df1494145a0aa90bba21c8ac98da04033.png)
+[Contexto 8](../../assets/originals/10fd49f9730ef20c25868a3d519f3370e466cbe712e6c82f686b3d0f8dddede7.png)
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/9f17a0da662e56a40474103ff2688268dec01f813c97ad1f96ac0b4dc42db875.png)
+
+```text
+Hugo Costa, [2026.12.12 15:48]
+[ Foto ]
+
+Adelaide, [2026.12.12 15:48]
+[ Foto ]
+
+Adelaide, [2026.12.12 15:50]
+O meu amigo concluiu a experiência com o dispositivo T4 e queria comprar o dispositivo T5, mas não tinha USDT suficiente. Emprestei 1.100 USDT ao meu amigo para que conseguisse comprar o dispositivo T5 sem problemas, tornar-se parceiro TIMI e gerar rendimentos no TIMI.
+
+Cátia, [2026.12.12 15:52]
+boa tarde 😁
+
+Natália, [2026.12.12 15:53]
+Boa tarde à todos
+
+Dani, [2026.12.12 15:54]
+Boa tarde
+
+Sol, [2026.12.12 15:54]
+Pessoal sabem me dizer se hoje tem live ?
+
+Natália, [2026.12.12 15:54]
+Atualizei minha TI02 para TI03
+
+clara, [2026.12.12 15:54]
+boa tarde
+
+Rita Guanilho, [2026.12.12 15:55]
+Boa tarde
+
+Adelaide, [2026.12.12 15:55]
+[ Foto ]
+
+Adelaide, [2026.12.12 15:56]
+Olá a todos, sou a Adelaide. Acabei de convidar um colega que concluiu o período de experiência para se juntar à empresa TIMI.
+
+Nível de adesão do novo membro: 2700 USDT (T4)
+Comissão de recrutamento obtida desta vez: 405 USDT
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Amandinha, [2026.12.12 15:56]
+Parabéns! 👏🏼👏🏼👏🏼
+
+Rosangela, [2026.12.12 15:56]
+parabéns
+
+Fernandes, [2026.12.12 15:57]
+[ Foto ]
+
+Fernandes, [2026.12.12 15:58]
+Mais uma retirada com sucesso 🎉🎉🎉
+
+Fernando, [2026.12.12 15:59]
+Boa Tarde
+
+Infinity, [2026.12.12 15:59]
+[ Foto ]
+
+Infinity, [2026.12.12 15:59]
+Olá Gente linda 
+Já falta poucas horas para acabar.
+Hoje é o último dia da campanha.
+90 dólares de ganho.
+Não percas esta oportunidade, certamente não voltará mais.
+Vamos a isso.
+Todos Juntos Rumo ao topo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10fd49f9730ef20c25868a3d519f3370e466cbe712e6c82f686b3d0f8dddede7.png)
+[Contexto 2](../../assets/originals/d01cc3e25f56ecfaebe788792790beb0e464e96754d04aa76db5f2be5867a9c6.png)
+[Contexto 3](../../assets/originals/e10d075bd564e5b85cd7602d38e7983bf366f2bebbe5afd7c4b17555151d5b4d.png)
+[Contexto 4](../../assets/originals/2a3a33850fad3848afe2625bfa7eb5973ccddfbce9a93f873f573032370d03b0.png)
+[Contexto 5](../../assets/originals/519d6427a8ea116609b17071f1d4f5de9abfca800fad0e0b420789bb366019dc.png)
+[Contexto 6](../../assets/originals/d44ac7a78055e4e765986afd0440b62a0719996f8e5d57be536226084c2199dc.png)
+[Contexto 7](../../assets/originals/9c713119fa55506574520f8623dd82b28b09c40342a8c1d313966be06313535e.png)
+[Contexto 8](../../assets/originals/9f17a0da662e56a40474103ff2688268dec01f813c97ad1f96ac0b4dc42db875.png)
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/3283e30baa154109e123200848f6d7428e0d07072d1534a7ac7108882f53b1b0.png)
+
+```text
+svitlana, [2026.12.12 15:41]
+[ Foto ]
+
+svitlana, [2026.12.12 15:42]
+Olá a todos, sou a Svitlana e hoje consegui recrutar com sucesso o meu quinto novo membro e fui promovida a agente de nível 1.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Ganho desta vez: 56 de comissão de convite
+Recompensa de promoção: 120 dólares
+Formação de equipa de elite: 300 dólares
+
+Total de hoje: 476 dólares
+
+Agradeço à minha convidante Lanoria, ao meu gestor Theodore e à empresa TIMI.
+
+Carlos, [2026.12.12 15:44]
+Que bom, o rendimento do dia foi de 476 USDT. 👏👏👏👏👏👏👏👏
+
+Maia, [2026.12.12 15:44]
+Ganhar tantos rendimentos num só dia é exatamente o retorno que eu queria neste momento. 👏👏
+
+Hugo Costa, [2026.12.12 15:48]
+Boa tarde, parceiros TIMI! 
+Hoje quero partilhar convosco a minha enorme satisfação e deixar um agradecimento especial ao nosso grande gestor Theodore e à empresa TIMI por mais um levantamento bem-sucedido! 
+Este resultado representa mais do que um simples levantamento. Representa mais uma oportunidade de ajudar alguém que está a dar os primeiros passos nesta caminhada. Vou utilizar este valor para apoiar um novo parceiro na aquisição do equipamento T3, dando-lhe o incentivo necessário durante o seu período de experiência.
+Com esta atitude de entreajuda, estarei também mais perto de conquistar o meu terceiro membro! 
+Quero deixar uma mensagem a todos: não devemos pensar apenas no nosso próprio crescimento, mas também na forma como podemos ajudar quem caminha ao nosso lado. Um parceiro que hoje precisa de apoio pode ser amanhã alguém que também estará a ajudar outros a crescer.
+Não desistam perante as dificuldades, tenham iniciativa, mantenham o compromisso e sejam persistentes nos vossos objetivos.
+O verdadeiro espírito de equipa não está apenas em alcançar resultados, mas em ajudar outros a também conseguirem alcançar os seus!
+Um passo de cada vez, uma conquista de cada vez. Juntos, somos mais fortes!
+
+Hugo Costa, [2026.12.12 15:48]
+[ Foto ]
+
+Adelaide, [2026.12.12 15:48]
+[ Foto ]
+
+Adelaide, [2026.12.12 15:50]
+O meu amigo concluiu a experiência com o dispositivo T4 e queria comprar o dispositivo T5, mas não tinha USDT suficiente. Emprestei 1.100 USDT ao meu amigo para que conseguisse comprar o dispositivo T5 sem problemas, tornar-se parceiro TIMI e gerar rendimentos no TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f17a0da662e56a40474103ff2688268dec01f813c97ad1f96ac0b4dc42db875.png)
+[Contexto 2](../../assets/originals/ac13d24638c7abb9d537e9911c5337c79a0a72f761df6f9bb50725932cd8ca45.png)
+[Contexto 3](../../assets/originals/c585f4734982678a8a35dde3e6783d296c1e6a1e5c1ff54dc5135e7b5826e943.png)
+[Contexto 4](../../assets/originals/c21d070992908c9af4bb8b83d2d6942e50f995747e4f92cb1d1c117ff77b2bb0.png)
+[Contexto 5](../../assets/originals/16c11b89e76022c94c6b0d6c77444cca0a5a677dededfc3b185939251e522500.png)
+[Contexto 6](../../assets/originals/1529a92d41f99fa369fb8bc98ec09a0bbc233f824aa7d660c24a9ec8ec38a123.png)
+[Contexto 7](../../assets/originals/3b57d1c3bf9ee3b7374be4db702ef5b57ada81dfc51651ae2cf3142d78349a8d.png)
+[Contexto 8](../../assets/originals/3283e30baa154109e123200848f6d7428e0d07072d1534a7ac7108882f53b1b0.png)
+
