@@ -1663,3 +1663,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/971a985c280dfba468f9404de2565fb123f6d06a4cd7b864392cb0de72dcbbff.png)
 [Contexto 8](../../assets/originals/f70d814f7b5cb92e347be231b6a52a1e77880696d31a62412f6ecb1d1f1e8cd0.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/6dc546b5ea583954a41ce77ad17094d8285a31c0941592bdaf6a4646c2a72d45.png)
+
+```text
+Fernando, [2026.12.12 22:44]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+Gratidão a todos 🙏🙏🙏
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Foto ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Fernando, [2026.12.12 22:45]
+[ Vídeo ]
+
+Ana Carolina, [2026.12.12 23:13]
+[ Arquivo : VID-20261212-WA0076.mp4 ]
+
+Ana Carolina, [2026.12.12 23:13]
+obrigado ao meu gestor James e a Timi por todo apoio 💚🚀
+
+Nuno Ferreira, [2026.12.12 23:14]
+[ Vídeo ]
+
+Jonathan, [2026.12.13 02:56]
+Olá a todos, sou o Jonathan
+
+Hoje ajudei com sucesso um membro da equipa a recrutar um parceiro dentro dos 15 dias para novos membros, e recebi a recompensa de apoio de 50 USDT.
+
+Obrigado ao Alexey por todo o apoio e ajuda! E cumpri o trabalho seguindo o método de acompanhamento e transmissão de conhecimentos! 💪
+
+Alex Novais, [2026.12.13 07:18]
+Bom dia
+
+Lielson Lima, [2026.12.13 09:52]
+Bom dia
+
+António Gomes, [2026.12.13 10:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 11:00]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f70d814f7b5cb92e347be231b6a52a1e77880696d31a62412f6ecb1d1f1e8cd0.png)
+[Contexto 2](../../assets/originals/c1c5916086f0ec9ba2aa6be6ac324981bf06fd515574982898a0fdc80895af2b.png)
+[Contexto 3](../../assets/originals/4d0aab7c506030db30d6dad9a97e0388d2b4fa6eb397fc2b66623041e538bc86.png)
+[Contexto 4](../../assets/originals/e7ee21fb3f7fadf2849bc1edbac714da05735b88caf41cebf3c28d3bf6e160d0.png)
+[Contexto 5](../../assets/originals/d59c6817d80720487e64cabcebaed4a725ba862b85ec4f3178d114d5f5d71707.png)
+[Contexto 6](../../assets/originals/d10422348ba967c0abb9340afe8d50d748a6c825812a2be2e6ea13add176d9d7.png)
+[Contexto 7](../../assets/originals/92cb7fe1a21690fa23b3dae5fe0a12276a9510d0a32a4cb18728b948f06b5d61.png)
+[Contexto 8](../../assets/originals/6dc546b5ea583954a41ce77ad17094d8285a31c0941592bdaf6a4646c2a72d45.png)
+
