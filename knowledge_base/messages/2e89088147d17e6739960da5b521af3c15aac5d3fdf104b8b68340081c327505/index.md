@@ -5302,3 +5302,292 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/378bed3f81cc282dfe3d6e2dbfb6f716de3b8eaaadec787757a176bfe49a7226.png)
 [Contexto 8](../../assets/originals/5cd7332894d2f3efad7385c851e12efb22f9747e69cc8f20fd4d3ffbfb5538ad.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/58f8a366a31b34cc280b5ac59b17ab3f3e33e0b2a3ad362f8e618adcf049669e.png)
+
+```text
+Esteves, [2026.12.13 16:15]
+ok
+
+Jessica, [2026.12.13 16:15]
+Ok
+
+Netinho, [2026.12.13 16:15]
+ok
+
+Ferr.:, [2026.12.13 16:15]
+Ok
+
+Marcia Prietsch, [2026.12.13 16:15]
+ok
+
+Ana Cunha, [2026.12.13 16:15]
+ok
+
+Darcylene, [2026.12.13 16:15]
+Ok
+
+Araújo, [2026.12.13 16:15]
+ok
+
+Ana Paula, [2026.12.13 16:15]
+ok
+
+Lopes, [2026.12.13 16:15]
+ok
+
+Ediney007, [2026.12.13 16:15]
+ok
+
+Machado, [2026.12.13 16:15]
+Ol
+
+marylene, [2026.12.13 16:15]
+ok
+
+Jessica, [2026.12.13 16:15]
+Ok
+
+Telma Queiroz, [2026.12.13 16:15]
+Ok
+
+Ruan, [2026.12.13 16:15]
+👍
+
+Lavres, [2026.12.13 16:15]
+ok
+
+costa, [2026.12.13 16:15]
+Tbm
+
+Simone, [2026.12.13 16:15]
+ok
+
+Almeida, [2026.12.13 16:15]
+ok
+
+Hernani, [2026.12.13 16:15]
+ok
+
+Jesus, [2026.12.13 16:15]
+certo
+
+vanessa, [2026.12.13 16:15]
+ok
+
+Elizabete, [2026.12.13 16:15]
+certo
+
+carina almada, [2026.12.13 16:15]
+ok
+
+Camila, [2026.12.13 16:15]
+Ok
+
+Andreia B., [2026.12.13 16:15]
+ok
+
+barata, [2026.12.13 16:15]
+Sim
+
+Telmo, [2026.12.13 16:15]
+[ Foto ]
+
+Jessé, [2026.12.13 16:15]
+ok
+
+Vailavai, [2026.12.13 16:15]
+certo
+
+Machado, [2026.12.13 16:15]
+Ok
+
+Iolanda V., [2026.12.13 16:15]
+claro
+
+Olga, [2026.12.13 16:15]
+ok
+
+joão miguel, [2026.12.13 16:15]
+ok.
+
+Joelma, [2026.12.13 16:15]
+certo
+
+Joyce, [2026.12.13 16:15]
+Ok
+
+Lucas, [2026.12.13 16:15]
+ok
+
+Edgar Afonso, [2026.12.13 16:15]
+ok
+
+Adriano, [2026.12.13 16:15]
+sim
+
+Wilson, [2026.12.13 16:15]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cd7332894d2f3efad7385c851e12efb22f9747e69cc8f20fd4d3ffbfb5538ad.png)
+[Contexto 2](../../assets/originals/8081bb8a6923381355cc763fe8072f339e8af10188ffac70df99f214e2d79441.png)
+[Contexto 3](../../assets/originals/a4495a91e7fd48d0c2f770fb3f29f3fc0c01688abfd4858662f4d1aada82b113.png)
+[Contexto 4](../../assets/originals/58f9f08bd3feafe8fc8d98f96ee9af0b2b1a5b13a4ae5aa931b01313ecb6507b.png)
+[Contexto 5](../../assets/originals/e715d783d20ed5412fadfc628fc3353726f3df21b4650a6b60463e752de860ad.png)
+[Contexto 6](../../assets/originals/cb58df540e0898260e7602cd51a384d5018cb7b5cc03e31cdcf9e9865ed3a3d9.png)
+[Contexto 7](../../assets/originals/6253e52bb9c1d40aecd907d8fb111d8b345098df9dae837273c622b28edc003d.png)
+[Contexto 8](../../assets/originals/58f8a366a31b34cc280b5ac59b17ab3f3e33e0b2a3ad362f8e618adcf049669e.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/16ac05ee0b5d5048c5c5002bf329eaf86a75f1e6800d0690783847d3a6acec10.png)
+
+```text
+Tino Andwadi, [2026.12.13 16:13]
+MALL
+
+Fortunato, [2026.12.13 16:13]
+sempre a ganhar para sempre com a TIMI!
+
+Esteves, [2026.12.13 16:13]
+já investi em vários produtos
+
+Jôsy, [2026.12.13 16:13]
+nunca perdi
+
+Angela Sousa, [2026.12.13 16:13]
+Não
+
+Ferr.:, [2026.12.13 16:13]
+Só ganhos um show
+
+Wilson, [2026.12.13 16:13]
+Já adquiri produtos mal
+
+A.moreno, [2026.12.13 16:14]
+sempre a inventir
+
+TIMI, [2026.12.13 16:14]
+Uma vez que ninguém teve perdas, podem agora preparar os vossos fundos com tranquilidade para participarem na compra dos produtos promocionais hoje às 20h.
+
+Existem apenas 200 vagas disponíveis, por isso, aproveitem esta oportunidade!
+
+Se participarem hoje com 600 USDT e, ao fim de 15 dias, não receberem os 808 USDT anunciados, venham informar-me no grupo e eu comprometo-me a compensar-vos com 808 USDT.
+
+Todos podem guardar uma captura de ecrã desta mensagem, para que fique como comprovativo e registo desta promessa.
+
+TIMI, [2026.12.13 16:14]
+Após o fim da interação, todos podem clicar no link para entrar na sala de transmissão em direto, assistir à live e receber recompensas em USDT através do resgate de números da sorte!
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+wilma, [2026.12.13 16:15]
+Ok
+
+Victória Alves ✨, [2026.12.13 16:15]
+ok
+
+Dias, [2026.12.13 16:15]
+ok
+
+lauri, [2026.12.13 16:15]
+ok
+
+Rodrigues, [2026.12.13 16:15]
+Ok
+
+Ana Clara, [2026.12.13 16:15]
+ok
+
+Pedro Tiago, [2026.12.13 16:15]
+certo
+
+Semedo, [2026.12.13 16:15]
+ok
+
+Sandra de Sá Pereira, [2026.12.13 16:15]
+Ok
+
+Micaela Meireles, [2026.12.13 16:15]
+ok
+
+Sónia, [2026.12.13 16:15]
+ok
+
+marie pierre, [2026.12.13 16:15]
+Ok
+
+Beatriz, [2026.12.13 16:15]
+Ok
+
+Iolanda Gomes, [2026.12.13 16:15]
+ok
+
+paka, [2026.12.13 16:15]
+ok
+
+Niine, [2026.12.13 16:15]
+ok
+
+Tiago Vila Nova, [2026.12.13 16:15]
+perfeito
+
+Gustavo Gomes, [2026.12.13 16:15]
+ok
+
+Bernardino, [2026.12.13 16:15]
+ok
+
+Tiago, [2026.12.13 16:15]
+ok
+
+Esteves, [2026.12.13 16:15]
+ok
+
+Jessica, [2026.12.13 16:15]
+Ok
+
+Netinho, [2026.12.13 16:15]
+ok
+
+Ferr.:, [2026.12.13 16:15]
+Ok
+
+Marcia Prietsch, [2026.12.13 16:15]
+ok
+
+Ana Cunha, [2026.12.13 16:15]
+ok
+
+Darcylene, [2026.12.13 16:15]
+Ok
+
+Araújo, [2026.12.13 16:15]
+ok
+
+Ana Paula, [2026.12.13 16:15]
+ok
+
+Lopes, [2026.12.13 16:15]
+ok
+
+Ediney007, [2026.12.13 16:15]
+ok
+
+Machado, [2026.12.13 16:15]
+Ol
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58f8a366a31b34cc280b5ac59b17ab3f3e33e0b2a3ad362f8e618adcf049669e.png)
+[Contexto 2](../../assets/originals/393e1bd83f71f281a3fa8e40b7bfda6279632d14aec2829df20c675dd7f030f7.png)
+[Contexto 3](../../assets/originals/6f390fe97495af1c93b1b4e11f57fd2bb2a896d94859b0c9bf1b6ac52c6d2512.png)
+[Contexto 4](../../assets/originals/ae06c6f0372bd4d6668ea70bd00ef3bed1507d9e12e85e0be91fee7caa670c33.png)
+[Contexto 5](../../assets/originals/1a0ae159a662f8d026befe8fdc196e7ac745d73d280ef45c4dfa963d6a06cbc6.png)
+[Contexto 6](../../assets/originals/a330f47fe234e6d340b913e98fd67d8f275fc3751c0530c81aa06c179d1d504b.png)
+[Contexto 7](../../assets/originals/19a055deedda8a6e95cc6dd3dc7497da7ee60317d6ac8c187a51e614da227bf5.png)
+[Contexto 8](../../assets/originals/16ac05ee0b5d5048c5c5002bf329eaf86a75f1e6800d0690783847d3a6acec10.png)
+
