@@ -3667,3 +3667,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/daceec3fc0ae52930e76e845104f0c14782222f542a8ae9f22d72fbbb31bc4a4.png)
 [Contexto 8](../../assets/originals/9fd8cb7d6765a95110a9b78d280e34e4a3d219be3ddf418b7b6fa0bafcfad24d.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/aee01ad71bc2f11861806fa78be499abf07f2966f87a981fd9a9142d55d97f2f.png)
+
+```text
+Martim, [2026.12.13 17:26]
+Parece realmente interessante Então se quisermos encontrar estabelecimentos parceiros por onde devemos começar? Basta encontrar uma loja e convidar diretamente o proprietário para colaborar?
+
+Sandra, [2026.12.13 17:30]
+Podemos começar pelos estabelecimentos que conhecemos na nossa zona como lojas de conveniência restaurantes e salões de beleza Devemos conhecer a sua atividade e vontade de colaborar antes de avaliar se são adequados para uma parceria
+
+Jesus, [2026.12.13 17:30]
+obrigado Timi! juntos a crescer!
+
+Raquel Raimundo, [2026.12.13 17:31]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:31]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:31]
+[ Vídeo ]
+
+Miguel, [2026.12.13 17:32]
+Exatamente Podemos começar por conhecer os proprietários através de uma conversa natural e perceber as suas necessidades comerciais Não devemos falar apenas das recompensas desde o início pois a parceria deve ser vantajosa para ambas as partes
+
+Jesuine, [2026.12.13 17:32]
+Está mesmo fantástico Raquel 👏🏻👏🏻
+
+Ângelo, [2026.12.13 17:33]
+👏🏻👏🏻
+
+Raquel Raimundo, [2026.12.13 17:34]
+[ Vídeo ]
+
+Alex Novais, [2026.12.13 17:34]
+[ Foto ]
+
+Alex Novais, [2026.12.13 17:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9fd8cb7d6765a95110a9b78d280e34e4a3d219be3ddf418b7b6fa0bafcfad24d.png)
+[Contexto 2](../../assets/originals/889f2bf199f9ad670a81b4bd6f5965fbf0c74a4bf8eed0dc0f05654808a907d6.png)
+[Contexto 3](../../assets/originals/0b44802b92b72c2c1b32d95deb62902d725e5325cb9fa27bb4761a22e74da2d8.png)
+[Contexto 4](../../assets/originals/dec403eaaa46563768ecca47f8aefc17df5e956e6caf52889da8603b1fb0a92a.png)
+[Contexto 5](../../assets/originals/83b39b147459b4e86f90fc41175f8d11e50debf4bd89d697246ef8e332444f87.png)
+[Contexto 6](../../assets/originals/1edf2ecb45c780d851508eb15e0fb26585dfb044519209a2d32e14a3aff3914c.png)
+[Contexto 7](../../assets/originals/4947acb83db3ceb0569320bebe4f09e223ae89a60c4e45e7f066d0c4d1016d7e.png)
+[Contexto 8](../../assets/originals/aee01ad71bc2f11861806fa78be499abf07f2966f87a981fd9a9142d55d97f2f.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/1dfc05eec83c6633393b8d68e80b3a661193fb1099e5e2c137284e7b72e3a13a.png)
+
+```text
+Martim, [2026.12.13 17:17]
+Porque é que a empresa dá tanta importância ao desenvolvimento de estabelecimentos parceiros? Já existem campanhas publicitárias na internet e na televisão porque continua a ser necessário procurar novos comerciantes para estabelecer parcerias?
+
+Sol, [2026.12.13 17:18]
+[ Foto ]
+
+Sol, [2026.12.13 17:18]
+obg Gustavo pela live e informações 💚💚
+
+João Victor, [2026.12.13 17:18]
+boa tarde a todos!!!!
+
+edmar, [2026.12.13 17:19]
+tirei mais algumas dúvidas na live de Gustavo
+
+edmar, [2026.12.13 17:19]
+obrigado
+
+edmar, [2026.12.13 17:19]
+valeu
+
+edmar, [2026.12.13 17:20]
+Gustavo
+
+Sandra, [2026.12.13 17:20]
+Porque a divulgação online e offline consegue chegar a diferentes públicos Os estabelecimentos parceiros permitem que a marca esteja presente em locais familiares para os moradores como lojas bairros e zonas comerciais Assim as pessoas também têm a oportunidade de conhecer a TIMI durante as suas atividades diárias
+
+juh, [2026.12.13 17:20]
+[ Foto ]
+
+Sol, [2026.12.13 17:20]
+Exatamente isso querida 💚
+
+MORETTO, [2026.12.13 17:23]
+👍👍👍
+
+Miguel, [2026.12.13 17:23]
+Além disso os estabelecimentos parceiros também aumentam a visibilidade da marca a nível local Se existirem comerciantes parceiros em diferentes cidades a divulgação da marca deixa de estar limitada a uma única região o que também contribui para o desenvolvimento do mercado a longo prazo
+
+Martim, [2026.12.13 17:26]
+Parece realmente interessante Então se quisermos encontrar estabelecimentos parceiros por onde devemos começar? Basta encontrar uma loja e convidar diretamente o proprietário para colaborar?
+
+Sandra, [2026.12.13 17:30]
+Podemos começar pelos estabelecimentos que conhecemos na nossa zona como lojas de conveniência restaurantes e salões de beleza Devemos conhecer a sua atividade e vontade de colaborar antes de avaliar se são adequados para uma parceria
+
+Jesus, [2026.12.13 17:30]
+obrigado Timi! juntos a crescer!
+
+Raquel Raimundo, [2026.12.13 17:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aee01ad71bc2f11861806fa78be499abf07f2966f87a981fd9a9142d55d97f2f.png)
+[Contexto 2](../../assets/originals/b1ba6d7f69ec19f1f8d3b83388a13c1c97175d2b593e4500c94cf486f71058d1.png)
+[Contexto 3](../../assets/originals/8cbcecd7cf553cc5e261ed1d6441dbc4398aa80ce6b63f7990a63ec62e725cfc.png)
+[Contexto 4](../../assets/originals/0c3a40936eb15dd1bb10125d13912b899b07b5cfa0dedc2a60cce1f61e17bff1.png)
+[Contexto 5](../../assets/originals/c9a4f556b77392e2b1fb69120c7bf4e12b70dd7e1ac514fad55d06ce79db01f1.png)
+[Contexto 6](../../assets/originals/f76be822b1a4d551d0c5e7ff0568e70a8ebf6f40dfec4495b57dffb12367c6b5.png)
+[Contexto 7](../../assets/originals/4e1aea839ffbb529bf826edae9d85614f7fab867655b82659ff178f0790a278c.png)
+[Contexto 8](../../assets/originals/1dfc05eec83c6633393b8d68e80b3a661193fb1099e5e2c137284e7b72e3a13a.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/f8efa4d95ccc8b7655f2aa5292d628549f5ff1f9c9cd30474bf805a25c677793.png)
+
+```text
+Sandra, [2026.12.13 17:09]
+Atualmente a TIMI já conta com mais de 1100 estabelecimentos parceiros em Portugal distribuídos por diferentes cidades e regiões Este número é bastante significativo e demonstra que cada vez mais comerciantes locais estão a conhecer e a estabelecer contacto com a TIMI
+
+Carlos, [2026.12.13 17:09]
+O amigo conseguiu comprar o dispositivo T4 juntou-se ao TIMI e tornou-se parceiro TIMI
+
+António Gomes, [2026.12.13 17:10]
+[ Foto ]
+
+Sandra, [2026.12.13 17:11]
+[ Vídeo ]
+
+Sandra, [2026.12.13 17:11]
+[ Foto ]
+
+Sandra, [2026.12.13 17:11]
+[ Foto ]
+
+Miguel, [2026.12.13 17:13]
+Mais de 1100 estabelecimentos parceiros é realmente surpreendente Penso que estas parcerias não representam apenas um aumento no número de lojas mas também permitem que mais pessoas conheçam a marca TIMI no seu dia a dia
+
+Carlos, [2026.12.13 17:14]
+[ Foto ]
+
+Carlos, [2026.12.13 17:15]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Martim, [2026.12.13 17:17]
+Porque é que a empresa dá tanta importância ao desenvolvimento de estabelecimentos parceiros? Já existem campanhas publicitárias na internet e na televisão porque continua a ser necessário procurar novos comerciantes para estabelecer parcerias?
+
+Sol, [2026.12.13 17:18]
+[ Foto ]
+
+Sol, [2026.12.13 17:18]
+obg Gustavo pela live e informações 💚💚
+
+João Victor, [2026.12.13 17:18]
+boa tarde a todos!!!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1dfc05eec83c6633393b8d68e80b3a661193fb1099e5e2c137284e7b72e3a13a.png)
+[Contexto 2](../../assets/originals/698b46c588ebc8c729f37c55c9c203cd99d39bfa43d32ec3e009118b64be7d61.png)
+[Contexto 3](../../assets/originals/48518e3610291c3b6baf84ca626728ddbe8e7cfacd7c0880cba76ae59cd34996.png)
+[Contexto 4](../../assets/originals/aa03d6d0014431d0f7a693ad263e7292438f13422adec5ef62f98dbbcf8e3ef2.png)
+[Contexto 5](../../assets/originals/34dfe718097957e88d366aedccbef8de7b1de72b6bed6691ebc62a2c7d87b1a1.png)
+[Contexto 6](../../assets/originals/047aa3e6ba2cd94e78a70be34281c09cfe17cae8c34a8058f1007ebfb7335e08.png)
+[Contexto 7](../../assets/originals/b58731cd20a0df7caf571430edaec64a02fddb2be4f5bf931e3a7c6e9caf155d.png)
+[Contexto 8](../../assets/originals/f8efa4d95ccc8b7655f2aa5292d628549f5ff1f9c9cd30474bf805a25c677793.png)
+
