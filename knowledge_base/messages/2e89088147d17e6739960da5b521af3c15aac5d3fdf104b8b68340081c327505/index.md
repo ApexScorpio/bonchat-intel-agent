@@ -5086,3 +5086,219 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1aab472924624a42ec4b8b6f7c5bb4da4a6e4debe7fd548378c97f0d2fa27724.png)
 [Contexto 8](../../assets/originals/10065ad602035163c7801326cd71efd45053742afba7d2d14997a6b0db2cda83.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/a159dd6f04fb58e89f15d2e19e13cc8e0ee1962b75d882843c5d7e8d206fa1be.png)
+
+```text
+nathy, [2026.12.13 16:15]
+ok
+
+MayaCesar, [2026.12.13 16:15]
+ok
+
+Nuno Vieira, [2026.12.13 16:15]
+👍
+
+Fernandes, [2026.12.13 16:15]
+ok
+
+paka, [2026.12.13 16:15]
+ok
+
+Jossh', [2026.12.13 16:15]
+[ Foto ]
+
+Sâmara, [2026.12.13 16:15]
+ok
+
+nikolly, [2026.12.13 16:15]
+ok
+
+natalia, [2026.12.13 16:15]
+Ok
+
+Miranda, [2026.12.13 16:15]
+Ok.
+
+Fabíola Mourão, [2026.12.13 16:15]
+Ok
+
+Joao, [2026.12.13 16:15]
+Oi
+
+Vinícius galletti, [2026.12.13 16:15]
+ok
+
+Angela Sousa, [2026.12.13 16:15]
+Ok
+
+Lucília, [2026.12.13 16:15]
+👍
+
+Dayanne H Silva, [2026.12.13 16:15]
+Ok
+
+Marcus, [2026.12.13 16:15]
+👍🏽👍🏽
+
+TIMI, [2026.12.13 16:15]
+Número da sorte de hoje:  658389
+
+Número da sorte especial de hoje: xx.43=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+RenanSilva, [2026.12.13 16:15]
+ok
+
+Selma Paz, [2026.12.13 16:15]
+Como eu participo da Live???
+
+Correia, [2026.12.13 16:15]
+tá bem
+
+mazoni, [2026.12.13 16:15]
+Ok
+
+Dânea, [2026.12.13 16:15]
+Ok
+
+Godinho, [2026.12.13 16:15]
+[ Foto ]
+
+Gouveia, [2026.12.13 16:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10065ad602035163c7801326cd71efd45053742afba7d2d14997a6b0db2cda83.png)
+[Contexto 2](../../assets/originals/c4cf114cd3b9440596b58ed9086bbbe319af9e2bf585d938cacfa1316a7ffd56.png)
+[Contexto 3](../../assets/originals/7d0f6d557365fb868ccb14f6b57412e50444aa79ee3a3cfe3fa4935da3a1f3ec.png)
+[Contexto 4](../../assets/originals/345d8f765338d7ed035aecf17ace75e47687918ad30d8933c44e07049567aed3.png)
+[Contexto 5](../../assets/originals/a3ce7bd9c8791d03cf297f1651b1eb15ffe77ab49d7fb85bebc842f65cc39cab.png)
+[Contexto 6](../../assets/originals/ece04b4dca3e9d60071993a8a1be175da878457316afe8470c2869acaed2fde6.png)
+[Contexto 7](../../assets/originals/e37565096966d07113c776939dcf113b812b5707bad5133e8fa6ddf9cfa253c3.png)
+[Contexto 8](../../assets/originals/a159dd6f04fb58e89f15d2e19e13cc8e0ee1962b75d882843c5d7e8d206fa1be.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/5cd7332894d2f3efad7385c851e12efb22f9747e69cc8f20fd4d3ffbfb5538ad.png)
+
+```text
+Vailavai, [2026.12.13 16:15]
+certo
+
+Machado, [2026.12.13 16:15]
+Ok
+
+Iolanda V., [2026.12.13 16:15]
+claro
+
+Olga, [2026.12.13 16:15]
+ok
+
+joão miguel, [2026.12.13 16:15]
+ok.
+
+Joelma, [2026.12.13 16:15]
+certo
+
+Joyce, [2026.12.13 16:15]
+Ok
+
+Lucas, [2026.12.13 16:15]
+ok
+
+Edgar Afonso, [2026.12.13 16:15]
+ok
+
+Adriano, [2026.12.13 16:15]
+sim
+
+Wilson, [2026.12.13 16:15]
+Ok
+
+jhenifer, [2026.12.13 16:15]
+Ok
+
+Alcilene Pinho, [2026.12.13 16:15]
+ok
+
+Nadi 88, [2026.12.13 16:15]
+ok
+
+Tomás, [2026.12.13 16:15]
+ok
+
+Sol, [2026.12.13 16:15]
+ok
+
+Galyna, [2026.12.13 16:15]
+[ Foto ]
+
+Mily, [2026.12.13 16:15]
+Ok
+
+Edmar, [2026.12.13 16:15]
+Ok
+
+Marcus, [2026.12.13 16:15]
+ok
+
+Jadhy, [2026.12.13 16:15]
+ok
+
+marcelo galletti, [2026.12.13 16:15]
+Ok
+
+CordeiroElizeu, [2026.12.13 16:15]
+ok
+
+Zuleica, [2026.12.13 16:15]
+ok
+
+Marcus, [2026.12.13 16:15]
+Ok
+
+viegas, [2026.12.13 16:15]
+Ok
+
+Marcus, [2026.12.13 16:15]
+Ok
+
+Elis, [2026.12.13 16:15]
+Ok
+
+Frank, [2026.12.13 16:15]
+ok
+
+nathy, [2026.12.13 16:15]
+ok
+
+MayaCesar, [2026.12.13 16:15]
+ok
+
+Nuno Vieira, [2026.12.13 16:15]
+👍
+
+Fernandes, [2026.12.13 16:15]
+ok
+
+paka, [2026.12.13 16:15]
+ok
+
+Jossh', [2026.12.13 16:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a159dd6f04fb58e89f15d2e19e13cc8e0ee1962b75d882843c5d7e8d206fa1be.png)
+[Contexto 2](../../assets/originals/3c094f50574de772ab78b294e6002d90c6fbd10aed40c75e5d868f5fc4dea612.png)
+[Contexto 3](../../assets/originals/92c8c291060cbada702baa810feb2e5d25419af4cc08e75bf271f457cfce8708.png)
+[Contexto 4](../../assets/originals/fb22c01e359393446e1f164270b448bb12691099ebf8b15e22ea0d4fc8a59150.png)
+[Contexto 5](../../assets/originals/a94cea6bb80ff63a89ca3ea53e307817cfa3f3f169d37e78f8377342a3756680.png)
+[Contexto 6](../../assets/originals/9d8026f7bf665dc56744a3b9dd561ea63905a00c120a69e238a208236ab97bc2.png)
+[Contexto 7](../../assets/originals/378bed3f81cc282dfe3d6e2dbfb6f716de3b8eaaadec787757a176bfe49a7226.png)
+[Contexto 8](../../assets/originals/5cd7332894d2f3efad7385c851e12efb22f9747e69cc8f20fd4d3ffbfb5538ad.png)
+
