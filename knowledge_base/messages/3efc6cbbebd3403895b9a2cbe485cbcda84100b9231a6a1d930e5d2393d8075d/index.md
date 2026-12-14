@@ -626,3 +626,254 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/114945b2f678518682e84882d2e73c012ee3d3773fc63e0fcc8945c740271597.png)
 [Contexto 8](../../assets/originals/a2ca748e57d86607333ba9ba801a56870a9033f39621648a2e551ddb946ede5d.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/681ce30b025744de436ee2ffe99ba0a9ba69db3972ae05d766a9793631590383.png)
+
+```text
+Agnalda, [2026.12.13 21:19]
+Parabéns 👏🏾
+
+Márcia Pereira, [2026.12.13 21:19]
+Preciso que esperem um pouco sfv
+
+Márcia Pereira, [2026.12.13 21:20]
+Tenho duas pessoas com o número timi0039 mas já vi que é um Santos e outro é o Ilto estou averiguar quem mandou primeiro atenção
+
+Márcia Pereira, [2026.12.13 21:21]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.13 21:25]
+O ILTO afinal é que ganhou o primeiro prémio de 100 usdt foi o primeiro a dizer timi039, o santos mandou também ao mesmo horário 21:07 mas o primeiro comentário foi do ILTO
+
+Márcia Pereira, [2026.12.13 21:25]
+ILTO e Santos são a mesma pessoa ?
+
+YARA VARELA, [2026.12.13 21:26]
+Parabéns Ilto
+
+Alice, [2026.12.13 21:26]
+Parabéns  Ilto
+
+Odália, [2026.12.13 21:26]
+Parabéns
+
+Sara Santos, [2026.12.13 21:26]
+Timi0065
+
+Paulo, [2026.12.13 21:26]
+Parabéns Ilto
+
+Carlos Brandão, [2026.12.13 21:26]
+Ele chama-se Ilto Santos
+
+Samuel, [2026.12.13 21:26]
+viu ela nao mandou esse é do 84, achas que estou a brincar pa ? estas a prestar atenção ?!
+
+Márcia Pereira, [2026.12.13 21:26]
+Ah ok eu a pensar que eram pessoas diferentes
+
+Daisy, [2026.12.13 21:26]
+Sim, Márcia. Inicialmente ele tinha nome santos no BonChat, mas alterou para Ilto
+
+Fernanda, [2026.12.13 21:26]
+parabens ilto do santos
+
+Márcia Pereira, [2026.12.13 21:26]
+Então prontos resolvido
+
+Carlos Brandão, [2026.12.13 21:26]
+Parabéns companheiro 💪💪💪💪
+
+Agnalda, [2026.12.13 21:27]
+Parabéns Ilto
+
+Boy on Fleek, [2026.12.13 21:27]
+😂😂😂
+
+Alis, [2026.12.13 21:27]
+Também tem o 039
+
+Márcia Pereira, [2026.12.13 21:27]
+Que se passa ?
+
+Alexandre Souza - Brasil, [2026.12.13 21:27]
+Parabens
+
+Laura, [2026.12.13 21:27]
+Parabéns Ilto
+
+Michele, [2026.12.13 21:27]
+Parabéns I
+
+Adaisa, [2026.12.13 21:27]
+parabéns Ilto
+
+Ligia, [2026.12.13 21:27]
+Parabéns Ilto
+
+Miguel, [2026.12.13 21:27]
+Parabéns
+
+Samuel, [2026.12.13 21:27]
+Parabéns Ilto
+
+Dália Da Silva, [2026.12.13 21:27]
+Parabéns aos vencedores
+
+Welington, [2026.12.13 21:27]
+Parabéns
+
+Hugo, [2026.12.13 21:27]
+Parabéns
+
+Cristina, [2026.12.13 21:27]
+Parabéns Ilto
+
+Max, [2026.12.13 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2ca748e57d86607333ba9ba801a56870a9033f39621648a2e551ddb946ede5d.png)
+[Contexto 2](../../assets/originals/2d6664b3bac06fa0845dc76cbf61a661adcfa6bcb629e06797ee8ff75a8a17e3.png)
+[Contexto 3](../../assets/originals/d70966b67718f78343e77b475fd74add4a3d74231e540957f72432d7579646a2.png)
+[Contexto 4](../../assets/originals/817992133b70d508d7432b731d0577eb5374b3e9fed4ee585339c68026790fad.png)
+[Contexto 5](../../assets/originals/577f8be02e9d097e2da8c03c02200df41f6c5afa5c1eee18dc7e4cdffe05ed58.png)
+[Contexto 6](../../assets/originals/70085c3d0cb0660dd34d8bc8fbf7e798841c1b5577d7c42b5cc473bf944496cc.png)
+[Contexto 7](../../assets/originals/5811c866b66eb8afb2996e81c4b4be3329e288ed36e2fc56b4b77f1b7f4db0ed.png)
+[Contexto 8](../../assets/originals/681ce30b025744de436ee2ffe99ba0a9ba69db3972ae05d766a9793631590383.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/4fc7b61f4392d574d5984e9067aeb981fa7cb97335970a4aa7601e2cc89aae59.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.13 21:17]
+do 39
+
+Jorgedias, [2026.12.13 21:17]
+parabéns
+
+Costa, [2026.12.13 21:17]
+parabéns 👏👏👏
+
+Gustavo, [2026.12.13 21:17]
+Parabéns
+
+Marco, [2026.12.13 21:17]
+parabéns
+
+Alessandra, [2026.12.13 21:17]
+pois
+
+Patinhas, [2026.12.13 21:17]
+parabéns
+
+Ilto, [2026.12.13 21:17]
+TIMI 039 presente
+
+Olinda, [2026.12.13 21:17]
+parabéns
+
+Rosangela, [2026.12.13 21:18]
+não mostrou a roleta?
+
+Carlos, [2026.12.13 21:18]
+a ruleta não vi
+
+Said Ali, [2026.12.13 21:18]
+Parabéns 🙋🎉
+
+Alessandra, [2026.12.13 21:18]
+também nao vi
+
+Cristina, [2026.12.13 21:18]
+o video da roleta, nao mostrou
+
+Daisy, [2026.12.13 21:18]
+Parabéns Ilto
+
+Welington, [2026.12.13 21:18]
+mostra o video que saiu o 39
+
+maria quintinhas, [2026.12.13 21:18]
+parabens
+
+Nuno Soares, [2026.12.13 21:18]
+parabéns
+
+Gustavo Gomes, [2026.12.13 21:18]
+mostrou sim
+
+Márcia Pereira, [2026.12.13 21:18]
+Desculpem pensei que tivesse enviado
+
+Albertino Costa, [2026.12.13 21:18]
+Parabéns Ilto
+
+Daisy, [2026.12.13 21:18]
+🥳🥳
+
+Gustavo Gomes, [2026.12.13 21:18]
+VCS é que não estão atentos
+
+Rosamila, [2026.12.13 21:19]
+parabéns 👏🏽👏🏽
+
+Alice, [2026.12.13 21:19]
+falta  a confirmação da  roleta
+
+Márcia Pereira, [2026.12.13 21:19]
+Parabéns Santos ganhas te o primeiro prémio de 100 usdt
+
+Laura, [2026.12.13 21:19]
+parabéns
+
+Gustavo Gomes, [2026.12.13 21:19]
+aqui
+
+Dulce, [2026.12.13 21:19]
+Parabéns !
+
+maria quintinhas, [2026.12.13 21:19]
+Parabéns  aus vencedores
+
+Jorgedias, [2026.12.13 21:19]
+parabéns
+
+Agnalda, [2026.12.13 21:19]
+Parabéns 👏🏾
+
+Márcia Pereira, [2026.12.13 21:19]
+Preciso que esperem um pouco sfv
+
+Márcia Pereira, [2026.12.13 21:20]
+Tenho duas pessoas com o número timi0039 mas já vi que é um Santos e outro é o Ilto estou averiguar quem mandou primeiro atenção
+
+Márcia Pereira, [2026.12.13 21:21]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.13 21:25]
+O ILTO afinal é que ganhou o primeiro prémio de 100 usdt foi o primeiro a dizer timi039, o santos mandou também ao mesmo horário 21:07 mas o primeiro comentário foi do ILTO
+
+Márcia Pereira, [2026.12.13 21:25]
+ILTO e Santos são a mesma pessoa ?
+
+YARA VARELA, [2026.12.13 21:26]
+Parabéns Ilto
+
+Alice, [2026.12.13 21:26]
+Parabéns  Ilto
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/681ce30b025744de436ee2ffe99ba0a9ba69db3972ae05d766a9793631590383.png)
+[Contexto 2](../../assets/originals/93e1027156b1beb2f3601fe5077c7ea4dd47cce6e2c08780c03c4a545cc86108.png)
+[Contexto 3](../../assets/originals/d7bfb944a90f8419e07feb6b0d4a92f602e21d52e48632cb4d824db4088da413.png)
+[Contexto 4](../../assets/originals/f52552c13e0aa8ee2b364ef52e079443ab23c57c9532db69d2bba5b7c69a6afc.png)
+[Contexto 5](../../assets/originals/8706a74cad25b7a169c3ebbd809c998eb12f7ee75919721f52664f3faee465d7.png)
+[Contexto 6](../../assets/originals/4fdfb0efb34479abce6d6bd56cdb697a8b4035258d1e8a5ba023989612baafa4.png)
+[Contexto 7](../../assets/originals/5e7864d530822f8430511ea6852f5fd9abf781a691ef279d636ea188dc811331.png)
+[Contexto 8](../../assets/originals/4fc7b61f4392d574d5984e9067aeb981fa7cb97335970a4aa7601e2cc89aae59.png)
+
