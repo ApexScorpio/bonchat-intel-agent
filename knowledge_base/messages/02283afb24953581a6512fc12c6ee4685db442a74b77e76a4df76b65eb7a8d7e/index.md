@@ -8444,3 +8444,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/23906bcb13dc2195821821acdd31425a11e755c98752d189082ccc596c785aa6.png)
 [Contexto 8](../../assets/originals/5aab7f4bd653599b176bafd097cd3f29040d6643d1fe9109b614eae807f4a599.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/0e5c0632c243fe0ae3fd18a798ecf04773791a5e76cd7da38712e6da17a723e9.png)
+
+```text
+Jesuine, [2026.12.13 14:01]
+Exatamente e estes painéis publicitários costumam ser colocados em locais de grande visibilidade por onde passam pessoas diferentes todos os dias aumentando assim continuamente a exposição da marca
+
+Sandra Filipa, [2026.12.13 14:01]
+[ Vídeo ]
+
+Sandra Filipa, [2026.12.13 14:03]
+O meu amigo já concluiu a experiência com o dispositivo T4 e, como hoje tem tempo, pediu-me para o ajudar a juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+Emília, [2026.12.13 14:04]
+Isso significa que a publicidade exterior não serve apenas para fazer com que mais pessoas conheçam a TIMI mas também para criar uma impressão mais forte e duradoura da marca?
+
+Sérgio, [2026.12.13 14:08]
+Sim a divulgação de uma marca não se faz apenas através de um único anúncio Quando as pessoas veem repetidamente a mesma marca em diferentes locais é naturalmente mais fácil de a memorizar
+
+Jesuine, [2026.12.13 14:11]
+Também tenho essa impressão Às vezes quando passamos de carro por determinados locais vemos frequentemente anúncios da mesma marca e com o tempo acabamos por ficar com essa marca na memória É esse o efeito da divulgação contínua
+
+Pri, [2026.12.13 14:13]
+[ Foto ]
+
+Pri, [2026.12.13 14:14]
+obrigada pela comissão James
+
+Emília, [2026.12.13 14:15]
+Então o local apresentado na fotografia também deve ter sido escolhido cuidadosamente porque nem todos os locais são adequados para instalar grandes painéis publicitários
+
+Sérgio, [2026.12.13 14:16]
+[ Foto ]
+
+Sérgio, [2026.12.13 14:17]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 14:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5aab7f4bd653599b176bafd097cd3f29040d6643d1fe9109b614eae807f4a599.png)
+[Contexto 2](../../assets/originals/8e9e8c04344fbe8be1b98da807195138af2c3acadfade5a5a74350ba9b88e851.png)
+[Contexto 3](../../assets/originals/4f2ece54fbd6b4f3d500edc0b0be73343a0b45d3b01a5a50e6088b7bd61f3568.png)
+[Contexto 4](../../assets/originals/16aa62e160eae90527eeb3bce74cf93088a7fb4d56e9126c3635af6699b07d55.png)
+[Contexto 5](../../assets/originals/4d80779944447fc0135fdd5472899723954708abe72d1f817d370153621074ed.png)
+[Contexto 6](../../assets/originals/a247336826fd4b9ac9dc9d00dfde5f7c01af2a6bd10b5bd9ab7342d51bff9354.png)
+[Contexto 7](../../assets/originals/863762948394ecdaed2d16e64dbad2760bebc4697d42b72b3d6d4cf70583741b.png)
+[Contexto 8](../../assets/originals/0e5c0632c243fe0ae3fd18a798ecf04773791a5e76cd7da38712e6da17a723e9.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/567634dfae3bc770d0a10732c31ad0b19c0c280237e3b8d45ce285a710467cfd.png)
+
+```text
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:52]
+📌📌📌Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+
+Emília, [2026.12.13 13:53]
+Gostava de perguntar porque é que a empresa coloca painéis publicitários em locais ao ar livre como este se já existem anúncios na internet e na televisão?
+
+Léu, [2026.12.13 13:53]
+[ Foto ]
+
+Léu, [2026.12.13 13:54]
+obrigado Jemes e Time 🙏
+
+Selma Paz, [2026.12.13 13:55]
+No porto chegará quando as bicicletas??
+
+Quaresma, [2026.12.13 13:56]
+Olá a todos, eu sou o Flávio 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido á Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 970 USDT!
+
+Agradeço ao meu convidante Adelino e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Sérgio, [2026.12.13 13:57]
+Porque diferentes formas de divulgação chegam a públicos diferentes A publicidade na internet chega principalmente às pessoas através dos telemóveis e computadores enquanto a publicidade exterior permite que pessoas que não acompanham habitualmente as informações online também tenham a oportunidade de conhecer a TIMI
+
+Jesuine, [2026.12.13 14:01]
+Exatamente e estes painéis publicitários costumam ser colocados em locais de grande visibilidade por onde passam pessoas diferentes todos os dias aumentando assim continuamente a exposição da marca
+
+Sandra Filipa, [2026.12.13 14:01]
+[ Vídeo ]
+
+Sandra Filipa, [2026.12.13 14:03]
+O meu amigo já concluiu a experiência com o dispositivo T4 e, como hoje tem tempo, pediu-me para o ajudar a juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+Emília, [2026.12.13 14:04]
+Isso significa que a publicidade exterior não serve apenas para fazer com que mais pessoas conheçam a TIMI mas também para criar uma impressão mais forte e duradoura da marca?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a311caf396df27c43dd6f8e5f55519775eafdea7c6a157ab32dcec78f4be0b3.png)
+[Contexto 2](../../assets/originals/16165d39a91145f32ad667d218a6c8ba8120f97e92be26bb0ab1ea62feca7d08.png)
+[Contexto 3](../../assets/originals/b26f68186103e09a2b3e88375a949e4eff493be6468872d32705fbb01e5827bf.png)
+[Contexto 4](../../assets/originals/2e8dd9ed8f319680be26dd7cae6e7f45d5f61732da3290418021f5100854054a.png)
+[Contexto 5](../../assets/originals/dd1b8f5e9926d82265bd20c5fbfff8e0634e401d701a6d19efce11a9911e21b3.png)
+[Contexto 6](../../assets/originals/ebcd45d21e158ab1bdafa3982cc38b6acf9b1e7b36dfb4b871d70cb1c2654298.png)
+[Contexto 7](../../assets/originals/024fafb642efbbe31ae2aeacf7970e898b709608f4f4c14b4dc9181a59095b39.png)
+[Contexto 8](../../assets/originals/567634dfae3bc770d0a10732c31ad0b19c0c280237e3b8d45ce285a710467cfd.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/248645ae6c3ee8a2319b711cc6e357b3bd68068a86421e448f1a78438813550e.png)
+
+```text
+Micaela Meireles, [2026.12.13 13:49]
+ok na boa
+
+Brenda, [2026.12.13 13:51]
+bom dia
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/567634dfae3bc770d0a10732c31ad0b19c0c280237e3b8d45ce285a710467cfd.png)
+[Contexto 2](../../assets/originals/044c45eedd41fc17d9db01f2a32820cbc074cb9fce3bfa1af533a45b294e3421.png)
+[Contexto 3](../../assets/originals/c90c25e2d5796562449dfc240f4bfecc829b7a7dc38e7fed5e1c79b1ccca58ee.png)
+[Contexto 4](../../assets/originals/837cb4e3eb13b2ddab4a84c26a0b29371655b23eda417befcf1310d161b829fc.png)
+[Contexto 5](../../assets/originals/6bd2a32c7a6705aac3dbbf20a97ecd4825927a76c2deda176d28a98936d52d78.png)
+[Contexto 6](../../assets/originals/89b08a1c18ccd2cc1277f1733b81d8f91987cfe28f5d643b86993b058eef3384.png)
+[Contexto 7](../../assets/originals/e088e0136039f71654d1d6ba7c12b7d3a6bf8d61a66511d698c01e8e11321031.png)
+[Contexto 8](../../assets/originals/248645ae6c3ee8a2319b711cc6e357b3bd68068a86421e448f1a78438813550e.png)
+
