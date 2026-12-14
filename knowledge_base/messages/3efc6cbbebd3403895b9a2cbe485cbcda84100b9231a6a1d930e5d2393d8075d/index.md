@@ -4239,3 +4239,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/84b1bf1aad67991a4ebe23ff56dab10b47f03e7f4161e451463b4f8eaf77878c.png)
 [Contexto 8](../../assets/originals/1e4a15af1027951c78fe067ec8f878ef6144e4c86a679d207af69b19e046a33f.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/8733918573ae7263e6245a97358f4306bc51fd6f242c0e8bebb2a73ddddfb8d7.png)
+
+```text
+TIMI, [2026.12.13 17:39]
+📢 3.º Evento de Lançamento de Produtos da TIMI | Arranque grandioso!
+
+📅 Data do evento: 29 de novembro
+📍 Local do evento: Vilar Oporto Hotel
+
+🌟 O 3.º Evento de Lançamento de Produtos da TIMI é muito aguardado, e mais de 1200 parceiros, vindos de diferentes cidades e regiões, já se dirigiram sucessivamente ao Porto para participarem em conjunto nesta grande celebração!
+
+O entusiasmo e a expectativa que se reúnem de todos os lugares vão acender em conjunto o ambiente fantástico do local do evento!
+
+Adelaide, [2026.12.13 17:40]
+Ajudei o amigo a comprar o dispositivo T4 para ele se juntar ao TIMI e tornar-se parceiro TIMI.
+
+Adelaide, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e4a15af1027951c78fe067ec8f878ef6144e4c86a679d207af69b19e046a33f.png)
+[Contexto 2](../../assets/originals/33997b4a4053e8406b1ba2facfd3cef2688f27a7968f486755b418968d8de237.png)
+[Contexto 3](../../assets/originals/76f8c1b1d85cc68ef5b4a827e28ebf87874d2fb7cb3e5ef240e0d8fffd9bde08.png)
+[Contexto 4](../../assets/originals/f6bfc29e1561077ebc782e3d3e8c3de910ae1a9a34e2dc3ec3baa95bee5c0709.png)
+[Contexto 5](../../assets/originals/5f3f32fa02e8e5e12a7fd48050794a07fe6d351ff644dfa4b5214b08cd4ebf9f.png)
+[Contexto 6](../../assets/originals/50781ceb1a109755b1ebae1fc5a20031a5f9a3bef2ee943c26579be982878567.png)
+[Contexto 7](../../assets/originals/5dd7e26d2d616554c4c29a2e0a10692503139c8653cc8dc3f10da50fb17d60f7.png)
+[Contexto 8](../../assets/originals/8733918573ae7263e6245a97358f4306bc51fd6f242c0e8bebb2a73ddddfb8d7.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/0bf01cf61ec07832ba065f820940430cf876e9ca4522dd6c61e4290bd9d86a4c.png)
+
+```text
+Carlos, [2026.12.13 17:14]
+[ Foto ]
+
+Júlio, [2026.12.13 17:35]
+[ Foto ]
+
+Júlio, [2026.12.13 17:35]
+Convidei 1 amigo para se juntar à minha equipa, emprestei-lhe 500 USDT, ele escolheu o dispositivo T5, assim a minha equipa já tem 3 membros com dispositivos T4 ou superior, e posso solicitar ao gestor o recebimento do prémio Elite de 50%.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Recompensa de recrutamento: 405 USDT
+Recompensa de promoção: 80 USDT
+Recompensa Elite SS de 50%: 500 USDT
+
+Receita acumulada de hoje: 985 USDT
+
+Agradeço ao meu amigo Bruno por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+
+Adelaide, [2026.12.13 17:39]
+[ Foto ]
+
+TIMI, [2026.12.13 17:39]
+[ Foto ]
+
+TIMI, [2026.12.13 17:39]
+[ Foto ]
+
+TIMI, [2026.12.13 17:39]
+📢 3.º Evento de Lançamento de Produtos da TIMI | Arranque grandioso!
+
+📅 Data do evento: 29 de novembro
+📍 Local do evento: Vilar Oporto Hotel
+
+🌟 O 3.º Evento de Lançamento de Produtos da TIMI é muito aguardado, e mais de 1200 parceiros, vindos de diferentes cidades e regiões, já se dirigiram sucessivamente ao Porto para participarem em conjunto nesta grande celebração!
+
+O entusiasmo e a expectativa que se reúnem de todos os lugares vão acender em conjunto o ambiente fantástico do local do evento!
+
+Adelaide, [2026.12.13 17:40]
+Ajudei o amigo a comprar o dispositivo T4 para ele se juntar ao TIMI e tornar-se parceiro TIMI.
+
+Adelaide, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8733918573ae7263e6245a97358f4306bc51fd6f242c0e8bebb2a73ddddfb8d7.png)
+[Contexto 2](../../assets/originals/c12a669b57922fa5f16fed560c07e8e0a256ec8da69553e4d7c7d914d098b980.png)
+[Contexto 3](../../assets/originals/67469af88286234a9a0ec57eaddc0567274ab9bd81e463a752955b1b27b36ddf.png)
+[Contexto 4](../../assets/originals/8fa0593589cb6ce5ab92965e4506c40d34dc570f860fa1179934c5e42d3f1470.png)
+[Contexto 5](../../assets/originals/62daaac40d174263c3756db1f72efe8f788c94ef84cbdcf1ba346367c2ef23d4.png)
+[Contexto 6](../../assets/originals/fa7b2887be7906e18b8750571c9c7af85377629f46a548d99df1ca5085680021.png)
+[Contexto 7](../../assets/originals/c93825c30ecb222f5a15efbe3c8b6e4db259fd1450e7ed6a0b3f7be62a3cf7e2.png)
+[Contexto 8](../../assets/originals/0bf01cf61ec07832ba065f820940430cf876e9ca4522dd6c61e4290bd9d86a4c.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/8f74902301472fbd3220cccfdd696496cf7092f93d008569ed5920ef5cbc3588.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Bob, [2026.12.13 17:09]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Bob, [2026.12.13 17:09]
+📌📌📌Todos podem levar os amigos que vos rodeiam ao Centro de Experiência TIMI para conhecerem as informações sobre as bicicletas partilhadas. Além disso, o Centro de Experiência tem muitas atividades interessantes e presentes, e todos podem participar.
+
+Consultem o link dos Centros de Experiência TIMI: https://tinyurl.com/TIMI-Experience-Center
+
+Bob, [2026.12.13 17:11]
+🚀🚀🚀 Atenção, parceiros: horário da próxima ronda de compras dos produtos com benefícios da loja TIMI! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Carlos, [2026.12.13 17:14]
+[ Foto ]
+
+Júlio, [2026.12.13 17:35]
+[ Foto ]
+
+Júlio, [2026.12.13 17:35]
+Convidei 1 amigo para se juntar à minha equipa, emprestei-lhe 500 USDT, ele escolheu o dispositivo T5, assim a minha equipa já tem 3 membros com dispositivos T4 ou superior, e posso solicitar ao gestor o recebimento do prémio Elite de 50%.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Recompensa de recrutamento: 405 USDT
+Recompensa de promoção: 80 USDT
+Recompensa Elite SS de 50%: 500 USDT
+
+Receita acumulada de hoje: 985 USDT
+
+Agradeço ao meu amigo Bruno por me ter convidado a juntar-me à TIMI para ganhar dinheiro; agradeço ao meu gestor Theodore pela ajuda que me deu; e agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bf01cf61ec07832ba065f820940430cf876e9ca4522dd6c61e4290bd9d86a4c.png)
+[Contexto 2](../../assets/originals/7281a77a0da3ad4266bf4e6d53db1a65b5d2e5fd2853f9f4aa3c99dbdb8d1fe7.png)
+[Contexto 3](../../assets/originals/c2ba30f385ae17b17249c2c6f73f466e53b7a257b55b374990c5c2a2b9994169.png)
+[Contexto 4](../../assets/originals/8bb256ce86f8adb7d01304f26b74e173698b306362d51217d6f3ee2ad0fadb91.png)
+[Contexto 5](../../assets/originals/1b9c09ceb64d8e293dba2fe8b4509e09a3302b9a85b9d948e75ee235e69c025b.png)
+[Contexto 6](../../assets/originals/06062f2dcdd7a3d610fc0cf9aeee4dd24702b8d3adaaf88fa596800d2bbaa330.png)
+[Contexto 7](../../assets/originals/f0f4ed5aa83d6cfbb0fff18e01e27809d7cc9de54dda22c12680796900d75f70.png)
+[Contexto 8](../../assets/originals/9c1a7b375e87ee59586a18635a0587f19e676df63de96ea3e09eed585b3b08b9.png)
+[Contexto 9](../../assets/originals/8f74902301472fbd3220cccfdd696496cf7092f93d008569ed5920ef5cbc3588.png)
+
