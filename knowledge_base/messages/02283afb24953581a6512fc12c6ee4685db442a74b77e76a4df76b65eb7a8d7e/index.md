@@ -11662,3 +11662,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b00de1a97faf31fd2b64e4a1ec0dfcdc9ac546befb2acfe0fbb66aab4bdecd14.png)
 [Contexto 8](../../assets/originals/2b89ccc17d7302401f763bd26cf69e0966096709def2e3a56cc0ec0bd3216128.png)
 
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/27ad9ec6c18a8508007f8f65352a14ebe072da0b55fe738b7cca8c9c17fd4f9a.png)
+
+```text
+Jesuine, [2026.12.13 10:51]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.13 10:53]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 10:53]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 10:53]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 10:54]
+[ Foto ]
+
+Toni, [2026.12.13 10:57]
+Ao fim de semana a código de resgate?
+
+Santos, [2026.12.13 10:57]
+sim
+
+Toni, [2026.12.13 10:58]
+Obrigado
+
+Gabriel, [2026.12.13 10:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b89ccc17d7302401f763bd26cf69e0966096709def2e3a56cc0ec0bd3216128.png)
+[Contexto 2](../../assets/originals/851dbb5ae1f254fb00074abc515401bf0ff352be9c80ff105d98aa7fdf966849.png)
+[Contexto 3](../../assets/originals/0338d92344aca05bb619241d4f39feecde587c31dffb77b06b4dd7880773a00c.png)
+[Contexto 4](../../assets/originals/f67e051048b10be569007f971b0629f53f9779f96fd6efb59d31fa11c47cb3cc.png)
+[Contexto 5](../../assets/originals/922252db50bd5e8159c354db7fd7ca959c2c6965bd3aa492b24c0277c603f18f.png)
+[Contexto 6](../../assets/originals/c44aca75906ed3e6a9945c2188ee369baf10c5c100931162aa6f82e888bf6c7e.png)
+[Contexto 7](../../assets/originals/425af658c088ae8ca934e11f792b2f5ff9604403ff0e6c23c435a2c12207947f.png)
+[Contexto 8](../../assets/originals/27ad9ec6c18a8508007f8f65352a14ebe072da0b55fe738b7cca8c9c17fd4f9a.png)
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/b536ed6783dad2bd4a03ba0903ade07f40a5c12f38b7d61b2ace9b8c349f8c52.png)
+
+```text
+Leonor, [2026.12.13 10:38]
+Ajudei o amigo a comprar o dispositivo T4. Ele ficou muito contente por finalmente se ter tornado parceiro TIMI.
+
+nunes, [2026.12.13 10:39]
+incrível mesmo
+
+Denis Cabral, [2026.12.13 10:42]
+🙏
+
+Leonor, [2026.12.13 10:43]
+[ Foto ]
+
+Leonor, [2026.12.13 10:45]
+Olá a todos, sou a Leonor. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Denis Cabral, [2026.12.13 10:46]
+Bom dia família TIMI‼️
+Domingo abençoado‼️
+
+TIMI--NO.08, [2026.12.13 10:49]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 10:49]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Di@n@ Ferreir@💖, [2026.12.13 10:49]
+Bom dia😊
+
+Rui, [2026.12.13 10:50]
+Bom dia
+
+Jesuine, [2026.12.13 10:51]
+[ Foto ]
+
+Jesuine, [2026.12.13 10:51]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.13 10:53]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 10:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d0109b6848bcb9b99725f0aed2dc4ea1b6cb481d57571923b9fc89501370e13.png)
+[Contexto 2](../../assets/originals/8e42107c4365bf4941382253f7838ad1cb71f59b989a6fcb08770da8e2222077.png)
+[Contexto 3](../../assets/originals/8a0d26d8a8ff403e3a7b39db3f843413efd6a734d979ad56b9509e036b43e582.png)
+[Contexto 4](../../assets/originals/a90b4f4a04b20548daca180178e3ca8d2b064294e21f3819a71e1d98619c703a.png)
+[Contexto 5](../../assets/originals/e792f4877ad35347cc01ab6e23ae95a02c1cfba451a0711dc5d7132ffb80548a.png)
+[Contexto 6](../../assets/originals/cba6b5725b3bea32840ed86ce3f87e167780fcb0040c17802e478d36a3f11c82.png)
+[Contexto 7](../../assets/originals/b683f709a01fbebd09b3c686d4d4bc84dbd569c3638467d0476238b64ebcf18e.png)
+[Contexto 8](../../assets/originals/b536ed6783dad2bd4a03ba0903ade07f40a5c12f38b7d61b2ace9b8c349f8c52.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/f092db50c9371f373195cd500bcb0ffff5ff6775d71761abbb09ef35a5300c33.png)
+
+```text
+TIMI--NO.08, [2026.12.13 10:31]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+Emília, [2026.12.13 10:33]
+Excelente parabéns à Teresa por ter recebido um prémio tão generoso 👍🏻👍🏻
+
+nunes, [2026.12.13 10:34]
+parabéns  assim é que é
+
+nunes, [2026.12.13 10:34]
+bom domingo família TIMI
+
+Leonor, [2026.12.13 10:36]
+[ Foto ]
+
+Leonor, [2026.12.13 10:36]
+[ Foto ]
+
+Jesuine, [2026.12.13 10:36]
+Sim é verdade já vi muitos colegas ajudarem os membros das suas equipas a alcançar o nível de agente S e a receberem bons prémios
+
+Meury, [2026.12.13 10:37]
+[ Foto ]
+
+Leonor, [2026.12.13 10:38]
+Ajudei o amigo a comprar o dispositivo T4. Ele ficou muito contente por finalmente se ter tornado parceiro TIMI.
+
+nunes, [2026.12.13 10:39]
+incrível mesmo
+
+Denis Cabral, [2026.12.13 10:42]
+🙏
+
+Leonor, [2026.12.13 10:43]
+[ Foto ]
+
+Leonor, [2026.12.13 10:45]
+Olá a todos, sou a Leonor. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Denis Cabral, [2026.12.13 10:46]
+Bom dia família TIMI‼️
+Domingo abençoado‼️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/083a8c551eba4c4e44791993d1145dd93e9691c4e8e2299b9ceb0864ae96ade2.png)
+[Contexto 2](../../assets/originals/3f81331e02c15bc2565183cc8542a322d6c16a6941e94abb473058a137a56ac2.png)
+[Contexto 3](../../assets/originals/424a97173273652a88ed4e764d0c77ca64b25414dafa61917a9503f2e7de1f60.png)
+[Contexto 4](../../assets/originals/150f3cfcac6a5bd2a5720e2e6d93c1268831ffa9ff2f17cd3cc36a455d70b58a.png)
+[Contexto 5](../../assets/originals/0bf99ca0484de80afa97ca2caa5751eb42e5b5e17f56846f3f68c2461368f2fa.png)
+[Contexto 6](../../assets/originals/a525ba5d68c21c4af9bb21fa3252df967acc593545d306e88c846a2446283ab2.png)
+[Contexto 7](../../assets/originals/6a97f6c93e737c3ab2420670ebdf8cb557ab8957d32079ae3d8b459f9910d83a.png)
+[Contexto 8](../../assets/originals/f092db50c9371f373195cd500bcb0ffff5ff6775d71761abbb09ef35a5300c33.png)
+
