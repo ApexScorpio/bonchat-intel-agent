@@ -1512,3 +1512,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3f870c87bcefe836c2dcb7434ca6dc3834f0b234186837e965a62ce909122c8.png)
 [Contexto 8](../../assets/originals/eac50a3a88f5d2df520dc9392706ad6b58a94e165705a91f01211d7080968e9a.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/9562efb9cd520fee4448278b687883c7ba558d6c5d3a70c0e1495edafaf24c3d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.12 23:09]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+TIMI Mall — Administrador, [2026.12.13 10:01]
+[ Foto ]
+
+Amílcar, [2026.12.13 10:10]
+Preciso de ajuda: esqueci-me da minha palavra-passe de transação. O que devo fazer agora?
+
+TIMI Mall — Administrador, [2026.12.13 10:12]
+Já ajudei a notificar o assistente da loja do teu gestor; agora já podes contactá-lo, e ele ajudar-te-á a resolver o problema. Resolve isto o quanto antes para evitares perder o horário de compra dos produtos com benefícios às 12h00.
+
+TIMI Mall — Administrador, [2026.12.13 10:16]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Amílcar, [2026.12.13 10:23]
+Agradeço a tua ajuda; já resolvi a minha palavra-passe de transação. Podes enviar-me os passos para comprar os produtos com benefícios? Tenho receio de não conseguir fazer a compra às 12h00.
+
+Amílcar, [2026.12.13 10:25]
+[ Foto ]
+
+Amílcar, [2026.12.13 10:25]
+Já depositei 1800 USDT e estou à espera das 12h00 para participar na compra.
+
+Emília, [2026.12.13 10:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eac50a3a88f5d2df520dc9392706ad6b58a94e165705a91f01211d7080968e9a.png)
+[Contexto 2](../../assets/originals/1131967f558a596b051b85ab56ea874f18cc6727cadf62ec9ba94b639245d4aa.png)
+[Contexto 3](../../assets/originals/045a7c15dd071470cc0b3d4e59043bb57c054c4912fad40046c4f698a4e0e40b.png)
+[Contexto 4](../../assets/originals/fd59fbed87d7d935445c351d7302fa29837be5a372c3cb98bf65bc32c2a5c052.png)
+[Contexto 5](../../assets/originals/1049529c6f38ba72cde85ea2b9cb24ee55e3cebf11c9cf26d6dd29730ff4e9a0.png)
+[Contexto 6](../../assets/originals/6e7c2717f8a7889c0439a8a5c8a2c51ae7f1a9a60804601b95c5cba283f9bc32.png)
+[Contexto 7](../../assets/originals/6c9f12460f369013e9acdaa4e25d9dd647ae5e3dc06e92f7acff7efa294f9d30.png)
+[Contexto 8](../../assets/originals/9562efb9cd520fee4448278b687883c7ba558d6c5d3a70c0e1495edafaf24c3d.png)
+
