@@ -3402,3 +3402,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d70f48b006efe91b686fc7ada6741a8f3f76b8c2c1bef206eca178c954b28eda.png)
 [Contexto 8](../../assets/originals/b4ba69aea61e9e7730e6de3e57a902759221a5db39b129edfeb5e44f96d616cb.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/c864cf3548b203d4ef8bf07daf08b0d3bb5505d3a14d45e66a4f6464526f4aa8.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4ba69aea61e9e7730e6de3e57a902759221a5db39b129edfeb5e44f96d616cb.png)
+[Contexto 2](../../assets/originals/366c1e076e076a1dab9d04fd7306f7cb058ff96ad439db1423ecfe1c632e1fb1.png)
+[Contexto 3](../../assets/originals/3663f6bf1284246e0e180be8b15a604f9512c58d235589db794ca028bedea9d9.png)
+[Contexto 4](../../assets/originals/16e566d90d998845b341e7deb1e80b2100f3b65dc1571c00d28983a8c2f840b0.png)
+[Contexto 5](../../assets/originals/543c02413cb48c727e56c4c9bd97b46be1e1c5010595c735c4edc4e9bfd58ff8.png)
+[Contexto 6](../../assets/originals/3587b4844be1189ac10ee9512e8dc31b13b37002a584202fca10e71e4f5956d1.png)
+[Contexto 7](../../assets/originals/bd26729cd002b84e4e8f615c1a329b1beb3fa1343ed31f98242df259b3462e29.png)
+[Contexto 8](../../assets/originals/c864cf3548b203d4ef8bf07daf08b0d3bb5505d3a14d45e66a4f6464526f4aa8.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/3f442e52247903135f516e3c8ffb413c2d56ea97acc8805f5940d709e3b8eb01.png)
+
+```text
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+Adelaide, [2026.12.13 17:46]
+Olá a todos, sou a Adelaide. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sandra, [2026.12.13 17:46]
+Reunir primeiro os dados básicos do estabelecimento e o interesse do proprietário em colaborar Depois contactar o gerente para confirmar as condições da parceria e o processo de candidatura
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c864cf3548b203d4ef8bf07daf08b0d3bb5505d3a14d45e66a4f6464526f4aa8.png)
+[Contexto 2](../../assets/originals/ee94c1f193d0f2788551bd4e4d1b214c805fcfbbddb30f271f6e47043a7d1fb5.png)
+[Contexto 3](../../assets/originals/3d0f5c50776575aee11713e0eadbe9914c300ac5bd887b7e98acf86f28dc5fd4.png)
+[Contexto 4](../../assets/originals/610a4e727262529a6978617386195b12d15e5def95b4d3a61522bf66c0ab52eb.png)
+[Contexto 5](../../assets/originals/6b2da3653dfe75cfdb32fc63c83c040b0eec5ec466883e271a22fb751185cf81.png)
+[Contexto 6](../../assets/originals/857cd8aa46ab351f2829d30188d13649bbb2e50ea827716b02983a896755b1cb.png)
+[Contexto 7](../../assets/originals/715bc3a21a91ec602e4e19cec724f0e9aff5212229356eab4712513b0ed3dd56.png)
+[Contexto 8](../../assets/originals/3f442e52247903135f516e3c8ffb413c2d56ea97acc8805f5940d709e3b8eb01.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/d569516a35e87317e6638d43e94bda4d688994efb4c932e6afc9f806844f8de9.png)
+
+```text
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f442e52247903135f516e3c8ffb413c2d56ea97acc8805f5940d709e3b8eb01.png)
+[Contexto 2](../../assets/originals/f436114112c232016ffe52544324911999a7ef8a802707937288cccb81b2ced7.png)
+[Contexto 3](../../assets/originals/532176e29115eda5278b0e64d4dd63ee89d1d9945cadc18f4c8344e9f958ff00.png)
+[Contexto 4](../../assets/originals/7ab86aee09c0185cbd5d074de98b46a7cfe7c47dd79790f9e7b4a13418b2dac8.png)
+[Contexto 5](../../assets/originals/4b0d6c6e0557b408693d34729ea927ed886da0521d99f6fa9b4317f49eaec357.png)
+[Contexto 6](../../assets/originals/613344fee361e4c3feb57c8bc73406d2a05be18414006e9e6a52441a40884f37.png)
+[Contexto 7](../../assets/originals/14d8b4daa97a2070c01874d2a8efcf80e572388400ccebcf8e19c286de49252e.png)
+[Contexto 8](../../assets/originals/d569516a35e87317e6638d43e94bda4d688994efb4c932e6afc9f806844f8de9.png)
+
