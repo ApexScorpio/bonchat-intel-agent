@@ -10634,3 +10634,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/831f8690a67368ffe739b5d8ce729e590eb39ebe0ba9a7167aa839357b2b7deb.png)
 [Contexto 8](../../assets/originals/6c4736b50a237dc9b9651572ce61b46d9236a0ae8373ac658ff4f52dd4ada6f1.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/06d33d33ea35edb66848bc324faefa1094f9daf5cc10d1e0e2a4ce36ac4ce20f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 12:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 93% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Bernardo, [2026.12.13 12:39]
+Obrigado James por tudo ajuda prestada neste tempo que estou a trabalhar na Timi. 
+Obrigado de coração
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c4736b50a237dc9b9651572ce61b46d9236a0ae8373ac658ff4f52dd4ada6f1.png)
+[Contexto 2](../../assets/originals/f487f0c8701184c3107eeacbcd548103d9fbb163b3b8f0c0ab9529617c2bf608.png)
+[Contexto 3](../../assets/originals/3e1240b15cfc78e4e7fee97547e6746c5d177455041d481f3e0bb2329e9227cc.png)
+[Contexto 4](../../assets/originals/4d9c448397f68102b66922f393d2ab5ed9aa719fd41760749b92285b45a566c1.png)
+[Contexto 5](../../assets/originals/23f71bb00ae00cd82c2702c13cb8af9bf59a647147474a85bc98bf7806e13d82.png)
+[Contexto 6](../../assets/originals/a7fc4e65726859a51e329510d7d09d10ae9a8e8de4f49ef3389513fbb559ed96.png)
+[Contexto 7](../../assets/originals/8ca4dbdf47c82748d96e27104ea185f235b985564baa4e187762e51cb4b4e37b.png)
+[Contexto 8](../../assets/originals/06d33d33ea35edb66848bc324faefa1094f9daf5cc10d1e0e2a4ce36ac4ce20f.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/1a365349e8b1c50fb9e9c2e891b27ca0c7eb6b2ea70d9e91bb4dbc8f2ff43fd1.png)
+
+```text
+machado, [2026.12.13 12:37]
+Bom dia , hoje ajudei um do meus L1 a recrutar para a sua equipa e ganhei 39 USDT 
+Obrigado Alexey
+
+Carlos, [2026.12.13 12:37]
+[ Foto ]
+
+Sérgio, [2026.12.13 12:37]
+[ Foto ]
+
+Sérgio, [2026.12.13 12:38]
+Ajudar os membros da minha equipa a realizar duas compras
+
+Gomes Sanca, [2026.12.13 12:38]
+Boa tarde
+
+Bernardo, [2026.12.13 12:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 93% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Bernardo, [2026.12.13 12:39]
+Obrigado James por tudo ajuda prestada neste tempo que estou a trabalhar na Timi. 
+Obrigado de coração
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06d33d33ea35edb66848bc324faefa1094f9daf5cc10d1e0e2a4ce36ac4ce20f.png)
+[Contexto 2](../../assets/originals/5000d3f0570d06309820bf71b407358507dbfe27d11d1b6be801dfd30f116b25.png)
+[Contexto 3](../../assets/originals/0afc347a24f8897aa6265dfeafcf47b5acb83fdc9f2025db33ab0474c1ce5312.png)
+[Contexto 4](../../assets/originals/75cb852183bd55c546e82da10249256d2d599a4ef7282daa9f497a2400de4fba.png)
+[Contexto 5](../../assets/originals/e6f4d66cb660028ff4d8e03c4e173465da1617baf99c37e2cde268f8f629e325.png)
+[Contexto 6](../../assets/originals/a15d9f04a50afe3ab39661ca42a2275d276756b3fdcdf1684eeaf6c94caeb5ef.png)
+[Contexto 7](../../assets/originals/53f55fdccc91c95cfc8f48c570e177d0baceb0a5251ddc35120fb8c6cb49a6a9.png)
+[Contexto 8](../../assets/originals/1a365349e8b1c50fb9e9c2e891b27ca0c7eb6b2ea70d9e91bb4dbc8f2ff43fd1.png)
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/d17f1873235bbe0f71849553905596106b2b11febd0511c5202454a8afc3a09e.png)
+
+```text
+Miguel Ferreira, [2026.12.13 12:35]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:35]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:35]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:35]
+[ Foto ]
+
+Gustavo Gomes, [2026.12.13 12:36]
+ótimo domingo a todos
+
+Gustavo Gomes, [2026.12.13 12:36]
+bom trabalho
+
+machado, [2026.12.13 12:37]
+Bom dia , hoje ajudei um do meus L1 a recrutar para a sua equipa e ganhei 39 USDT 
+Obrigado Alexey
+
+Carlos, [2026.12.13 12:37]
+[ Foto ]
+
+Sérgio, [2026.12.13 12:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bad40db167dc7caa1e68d8dc77b8ec2507f3a0971b1f771b6d9967a5fc1fb8eb.png)
+[Contexto 2](../../assets/originals/236c83272f4b2e38e631ff46bbe794f3530dab0b7b25e0981054ea147a044838.png)
+[Contexto 3](../../assets/originals/f86d9080360a8aca36e2b6a2ef331b648c8eb86e3f9f4c408f5f7de3f72a6e7f.png)
+[Contexto 4](../../assets/originals/0d7766c5f8158d951411fa0b3895b335616bb9a38717effd0d52bfdfa0d0c98c.png)
+[Contexto 5](../../assets/originals/c010983bdaad049b82f8387b9b36d3f77ed85698e3b5926e993ecabb75dadbf7.png)
+[Contexto 6](../../assets/originals/d4d642c61080de18e14922ab17b6e5850ff4d0a75ed4308044280f14bb317bbd.png)
+[Contexto 7](../../assets/originals/079573cdf0ff5b8012fa316d2b538881ec9de42fe20e0c5e971128701bce43c3.png)
+[Contexto 8](../../assets/originals/d17f1873235bbe0f71849553905596106b2b11febd0511c5202454a8afc3a09e.png)
+
