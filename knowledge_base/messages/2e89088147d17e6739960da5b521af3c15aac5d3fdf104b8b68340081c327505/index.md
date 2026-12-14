@@ -4412,3 +4412,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/54d1e0c69b1c6fb31fa1df856f1f4f9ef1ea4b1b3048f9ee6b30bb5430109747.png)
 [Contexto 8](../../assets/originals/a8fb827e30a0f556d5cc183464852f6ac0de9ef46ae8c4a6631ee0b0d3c43b31.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/a2302e83a5caf2f0e272e68c6c5c80b2c178296803abf5623058376280028188.png)
+
+```text
+Sandra, [2026.12.13 16:23]
+[ Foto ]
+
+Joana, [2026.12.13 16:23]
+Obrigada
+
+edmar, [2026.12.13 16:23]
+Após o fim da interação, todos podem clicar no link para entrar na sala de transmissão em direto, assistir à live e receber recompensas em USDT através do resgate de números da sorte!
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+Infinity, [2026.12.13 16:23]
+Boa Carla
+111 é o número dos Anjos.
+Se fizeste alguma pergunta hoje ao universo a mesma tem como resposta: Sim
+Sabias disso?
+
+edmar, [2026.12.13 16:24]
+ai pessoal
+
+Esteves, [2026.12.13 16:24]
+Após o fim da interação, todos podem clicar no link para entrar na sala de transmissão em direto, assistir à live e receber recompensas em USDT através do resgate de números da sorte!
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+Infinity, [2026.12.13 16:24]
+[ Foto ]
+
+Infinity, [2026.12.13 16:24]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,63$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+edmar, [2026.12.13 16:24]
+ai pessoal☝️☝️☝️
+
+edmar, [2026.12.13 16:24]
+link
+
+Esteves, [2026.12.13 16:24]
+De nada querida 🙂
+
+Esteves, [2026.12.13 16:25]
+Após o fim da interação, todos podem clicar no link para entrar na sala de transmissão em direto, assistir à live e receber recompensas em USDT através do resgate de números da sorte!
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+Esteves, [2026.12.13 16:25]
+Live no YouTube
+
+Infinity, [2026.12.13 16:26]
+Boa tarde Gente linda.
+Agora foi o 0.43
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Infinity, [2026.12.13 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8fb827e30a0f556d5cc183464852f6ac0de9ef46ae8c4a6631ee0b0d3c43b31.png)
+[Contexto 2](../../assets/originals/a65121ebdc122fa4bf3d3364d4a43427ab53e9380472013c1ca6c24cc5a1bc2a.png)
+[Contexto 3](../../assets/originals/0099e69ac0a6483f6c4d2074073a22adc602b50f1f683f9118bbfabcc8c7f760.png)
+[Contexto 4](../../assets/originals/113e5745eff78972b9aa1fe76b2de2ad5f90cbebb43ba4d606db58b410305178.png)
+[Contexto 5](../../assets/originals/03cd6f816bc59fa80b4bfffc0683c359b064ea00e344cc06e33cea08afbea7e0.png)
+[Contexto 6](../../assets/originals/8db742caf984bbf29d69cb7bcd82cd52f0f1359d29d5fa3d678159f82cafac14.png)
+[Contexto 7](../../assets/originals/8d6086834bc596612294abd0acb11c5a831c3b8266bf92f452e05f9d313d8721.png)
+[Contexto 8](../../assets/originals/a2302e83a5caf2f0e272e68c6c5c80b2c178296803abf5623058376280028188.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/370101e70048fe6ec3887fa4db025198e0b5f085be199789708d99927481d110.png)
+
+```text
+Joana, [2026.12.13 16:22]
+1.1 obrigada TIMI
+
+edmar, [2026.12.13 16:22]
+estou lá YouTube
+
+TIMI, [2026.12.13 16:22]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+Joana, [2026.12.13 16:22]
+Qual o link
+
+Esteves, [2026.12.13 16:23]
+[ Foto ]
+
+Miguel, [2026.12.13 16:23]
+[ Foto ]
+
+Esteves, [2026.12.13 16:23]
+Após o fim da interação, todos podem clicar no link para entrar na sala de transmissão em direto, assistir à live e receber recompensas em USDT através do resgate de números da sorte!
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+Sandra, [2026.12.13 16:23]
+[ Foto ]
+
+Joana, [2026.12.13 16:23]
+Obrigada
+
+edmar, [2026.12.13 16:23]
+Após o fim da interação, todos podem clicar no link para entrar na sala de transmissão em direto, assistir à live e receber recompensas em USDT através do resgate de números da sorte!
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+Infinity, [2026.12.13 16:23]
+Boa Carla
+111 é o número dos Anjos.
+Se fizeste alguma pergunta hoje ao universo a mesma tem como resposta: Sim
+Sabias disso?
+
+edmar, [2026.12.13 16:24]
+ai pessoal
+
+Esteves, [2026.12.13 16:24]
+Após o fim da interação, todos podem clicar no link para entrar na sala de transmissão em direto, assistir à live e receber recompensas em USDT através do resgate de números da sorte!
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2302e83a5caf2f0e272e68c6c5c80b2c178296803abf5623058376280028188.png)
+[Contexto 2](../../assets/originals/0ca14d8b17002f6b424d6a2967f703f6d9704356ffe4e1cc14b9d0c24ae5705c.png)
+[Contexto 3](../../assets/originals/a7f9a9560d895b6f80d970b4eca5fddf32c5adb1095c8ebde67690e949d751fc.png)
+[Contexto 4](../../assets/originals/ef876fd24ba639de1f29bd738c49e9a15371b2ecf30d109c88829254e2aff9d3.png)
+[Contexto 5](../../assets/originals/7d05e46fc2a85de0c38badd8c85bb8bef4c8a57297434bf5a349ab972fe5c596.png)
+[Contexto 6](../../assets/originals/19b9de8c7d76b0f89f5a181a7b6be430fb165690aacae21f83dc288c271b071e.png)
+[Contexto 7](../../assets/originals/308e9235cb70c9abf6e6759671a61f93f7d99c80311afb63df7ee29afa83f899.png)
+[Contexto 8](../../assets/originals/370101e70048fe6ec3887fa4db025198e0b5f085be199789708d99927481d110.png)
+
