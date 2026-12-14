@@ -4766,3 +4766,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e65fb21b91a8cc5d0a912a8b797c082e13b3e60998351bd38afe942d4514b1d.png)
 [Contexto 8](../../assets/originals/a157ad0ba6390a4544e85c4017b630cf250565132c6a7a492178a6f4a5e2e91a.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/7750978e121ffd72d22369e5587190474306d5886fce54dfecfd41fd6c50132b.png)
+
+```text
+Frank, [2026.12.13 16:17]
+[ Foto ]
+
+paka, [2026.12.13 16:17]
+resgatei 0,59
+
+vanessa, [2026.12.13 16:17]
+esgotado
+
+OLIM, [2026.12.13 16:17]
+[ Foto ]
+
+Graciano, [2026.12.13 16:17]
+0.55
+
+Gouveia, [2026.12.13 16:17]
+1,07
+
+carla, [2026.12.13 16:17]
+1.11 obrigada
+
+Rompão, [2026.12.13 16:17]
+Qual è o codigo
+
+Narciso, [2026.12.13 16:17]
+1,05 obrigado
+
+MORETTO, [2026.12.13 16:17]
+Valeu TIMIII
+
+Azorianguy, [2026.12.13 16:17]
+esgotado
+
+carina almada, [2026.12.13 16:17]
+0.71
+
+Kiko, [2026.12.13 16:17]
+Já
+
+Eduardo, [2026.12.13 16:17]
+0,05
+
+Silva, [2026.12.13 16:17]
+esgotado
+
+Kiko, [2026.12.13 16:17]
+Muito rápido
+
+Nadi 88, [2026.12.13 16:17]
+código usado
+
+Santos, [2026.12.13 16:17]
+0.97
+
+Lucília, [2026.12.13 16:17]
+[ Foto ]
+
+Sol, [2026.12.13 16:17]
+esgotado mais valeu 💚
+
+Correia, [2026.12.13 16:17]
+[ Foto ]
+
+Miranda, [2026.12.13 16:17]
+0.58 obrigado.
+
+Sol, [2026.12.13 16:17]
+bora pra live 💚
+
+costa, [2026.12.13 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a157ad0ba6390a4544e85c4017b630cf250565132c6a7a492178a6f4a5e2e91a.png)
+[Contexto 2](../../assets/originals/7841ed9776d1c6e86961a20e9a5cec41911a894caf4ef1c08884e810b3503408.png)
+[Contexto 3](../../assets/originals/79943c7b45ec9dc9396392d9cb7f2e47d1fc83b6f34c928ce2b3f9464f3fbbda.png)
+[Contexto 4](../../assets/originals/c4d723de87a2a332b1930fcb9bf2de4b9caf5d42cfccb7796da80ecf8322dca0.png)
+[Contexto 5](../../assets/originals/2ee00917d19045223d048b8a058501df419bdaa5509f1d35a31a828a374ad9cb.png)
+[Contexto 6](../../assets/originals/f02a9cb2777b3a9852dcc10a120545205b9b4e2848d43ea3c51880dba8b25758.png)
+[Contexto 7](../../assets/originals/a93e7ed94e306143ea862444bc6fc08e8a8676bd1a553cd4d0633a9024aa24bd.png)
+[Contexto 8](../../assets/originals/7750978e121ffd72d22369e5587190474306d5886fce54dfecfd41fd6c50132b.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/d981c138b40523350cdf426e1640fefbdd76bc5c0c3b575a7a6c5b2d3d02742c.png)
+
+```text
+Antonio Jimenez, [2026.12.13 16:16]
+0,52 obrigado
+
+ramonsampaio, [2026.12.13 16:16]
+obrigado timi
+
+Sandra de Sá Pereira, [2026.12.13 16:16]
+0,93
+
+viegas, [2026.12.13 16:16]
+[ Foto ]
+
+TIMI, [2026.12.13 16:16]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:16]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Dayanne H Silva, [2026.12.13 16:16]
+obrigado !
+
+Galyna, [2026.12.13 16:16]
+parabens!!
+
+jociano lopes, [2026.12.13 16:17]
+[ Foto ]
+
+Lilian, [2026.12.13 16:17]
+0.48
+
+Douglas, [2026.12.13 16:17]
+0,97
+
+Jessica, [2026.12.13 16:17]
+0.31
+
+Laura, [2026.12.13 16:17]
+1,26
+
+barata, [2026.12.13 16:17]
+1,3 obrigada
+
+Frank, [2026.12.13 16:17]
+[ Foto ]
+
+paka, [2026.12.13 16:17]
+resgatei 0,59
+
+vanessa, [2026.12.13 16:17]
+esgotado
+
+OLIM, [2026.12.13 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7750978e121ffd72d22369e5587190474306d5886fce54dfecfd41fd6c50132b.png)
+[Contexto 2](../../assets/originals/969446d3eb64d8d68fdfe1a3500e136d88592f3e7e22d478d5d08d61ec3c4004.png)
+[Contexto 3](../../assets/originals/973a0b626cf22fa3b7ed36e77bd07e44a594843da811e7324e4e402277ceac7f.png)
+[Contexto 4](../../assets/originals/21e59b6079ea446ab1a2c2f22ed4f72e44d49cd8ff678687f551791996d5a54b.png)
+[Contexto 5](../../assets/originals/b0032fdfafefcc29c87c0db31a4a9e2b92f38fd50e928f9dd942462e8e30d9f5.png)
+[Contexto 6](../../assets/originals/ccff1a0eeb3e0c7cfe06320197dee230556ba4d77c9eedf58e5b6441624b15f8.png)
+[Contexto 7](../../assets/originals/27c12d363462dbdb39faf40131caf787a78f78ffde27493aee9b9aecfaf5b422.png)
+[Contexto 8](../../assets/originals/d981c138b40523350cdf426e1640fefbdd76bc5c0c3b575a7a6c5b2d3d02742c.png)
+
