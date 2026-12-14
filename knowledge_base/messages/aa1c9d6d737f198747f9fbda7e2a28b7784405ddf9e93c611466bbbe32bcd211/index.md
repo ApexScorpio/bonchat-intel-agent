@@ -3210,3 +3210,195 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/732a0704251d741970e3e4e64dc71ec832a6ccb9f06e679b233de76765ad0f1c.png)
 [Contexto 8](../../assets/originals/783f29d7ff2f15c0d93f666bac65075d1dcf69b031882207285823368c8ed681.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/bbe71a0822ac0a436b243ef4f371baf6fe43fe624427fd3e584779b32aaf9027.png)
+
+```text
+Martim, [2026.12.13 17:53]
+Também ouvi dizer que os proprietários dos estabelecimentos parceiros recebem alguns benefícios Quais são exatamente essas vantagens?
+
+Juninho, [2026.12.13 17:54]
+boa noite
+
+penhor, [2026.12.13 17:54]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:55]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:55]
+Convidei o Fernando para falar um pouco do financiamento KLARNA 🤝
+
+Raquel Raimundo, [2026.12.13 17:55]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:56]
+Convidei o Fernando para falar um pouco do financiamento KLARNA 🤝
+
+Juninho, [2026.12.13 17:56]
+boa noite
+
+Sandra, [2026.12.13 17:58]
+De acordo com as informações partilhadas anteriormente os proprietários dos estabelecimentos parceiros que cumpram os requisitos podem receber um equipamento T2 e dois meses de rendimentos Este é também um apoio que a empresa pretende oferecer aos comerciantes através desta parceria
+
+Sol, [2026.12.13 17:59]
+💚💚💚💚💚
+
+Miguel, [2026.12.13 18:01]
+Além destes benefícios os comerciantes também podem aumentar a visibilidade dos seus estabelecimentos através dos canais de divulgação da TIMI por exemplo ao completar as informações da sua loja para que mais pessoas conheçam a sua localização e atividade comercial
+
+Albertino Costa, [2026.12.13 18:05]
+boa noite equipa
+
+Martim, [2026.12.13 18:05]
+Lembrome de que também foi mencionado o Google Maps Será que podemos ajudar os estabelecimentos parceiros a adicionar as suas informações na plataforma?
+
+oliveira, [2026.12.13 18:06]
+Boa tarde
+
+Jesuine, [2026.12.13 18:08]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 18:08]
+[ Vídeo ]
+
+juliana, [2026.12.13 18:09]
+👏👏👏👏👏
+
+Sandra, [2026.12.13 18:09]
+Podemos ajudar os comerciantes a atualizar as informações das suas lojas no Google Maps para facilitar a localização pelos clientes sempre com dados verdadeiros e o consentimento dos proprietários
+
+TIMI Mall — Administrador, [2026.12.13 18:09]
+🚀🚀🚀 Atenção, parceiros: faltam 2 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Miguel, [2026.12.13 18:11]
+Penso que isto é especialmente útil para os pequenos comerciantes Algumas lojas já existem há muitos anos mas têm pouca visibilidade online Completar as informações no Google Maps pode facilitar a localização dos estabelecimentos pelos clientes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/783f29d7ff2f15c0d93f666bac65075d1dcf69b031882207285823368c8ed681.png)
+[Contexto 2](../../assets/originals/96acb09af209fe3c3aebd32cbedcd4942d40b6c8b2e0471dcc55f3466a987b3e.png)
+[Contexto 3](../../assets/originals/ecc2db1ca14e8d09222337d46354db142512bd29ad4720ffcfd758ef66ab43e9.png)
+[Contexto 4](../../assets/originals/a81cfd36662ac07fb8ded0e73605197305f45ba9c33fdd6d146c6f6544c63ca5.png)
+[Contexto 5](../../assets/originals/ff507417bd894b8c31793e850cf1006e2c53b23d319282e89b49669f2c6221f0.png)
+[Contexto 6](../../assets/originals/ba68d32c69903c5d49b26867878b2168099b32fd8b1fd15d1619e4d612af07e9.png)
+[Contexto 7](../../assets/originals/0b8cf07c88ba48fae3ab4221f338f5f8ca8d3fd7c406896430ecb29a53821862.png)
+[Contexto 8](../../assets/originals/bbe71a0822ac0a436b243ef4f371baf6fe43fe624427fd3e584779b32aaf9027.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/4c79d66ea76dae8eac70867e009b2bb5f9e960cdb08141f72e4ac0626e796828.png)
+
+```text
+penhor, [2026.12.13 17:51]
+[ Foto ]
+
+penhor, [2026.12.13 17:51]
+[ Foto ]
+
+penhor, [2026.12.13 17:51]
+[ Foto ]
+
+penhor, [2026.12.13 17:51]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:51]
+Muito obrigado
+
+penhor, [2026.12.13 17:51]
+[ Vídeo ]
+
+penhor, [2026.12.13 17:52]
+[ Vídeo ]
+
+penhor, [2026.12.13 17:53]
+[ Vídeo ]
+
+Tatyna, [2026.12.13 17:53]
+boa noite
+
+Martim, [2026.12.13 17:53]
+Também ouvi dizer que os proprietários dos estabelecimentos parceiros recebem alguns benefícios Quais são exatamente essas vantagens?
+
+Juninho, [2026.12.13 17:54]
+boa noite
+
+penhor, [2026.12.13 17:54]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:55]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:55]
+Convidei o Fernando para falar um pouco do financiamento KLARNA 🤝
+
+Raquel Raimundo, [2026.12.13 17:55]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbe71a0822ac0a436b243ef4f371baf6fe43fe624427fd3e584779b32aaf9027.png)
+[Contexto 2](../../assets/originals/10d47ffc2df7d3ba705b77cc0719bf5fd858a67e6b6d6bb711368a2ba58465d7.png)
+[Contexto 3](../../assets/originals/eddacf2d3a22010062f143cc52ab46eaf2e073131ec99ade895bc42193d3aece.png)
+[Contexto 4](../../assets/originals/f878a87b091448a5d2fa830f1cbfbd225919aed94021c587282e36438e720131.png)
+[Contexto 5](../../assets/originals/370c5c33c2e5aa2add7d60c9f77bddfb541fcd02b9b90fc191ddd79be2baa022.png)
+[Contexto 6](../../assets/originals/8757d9baf9ec9804b293a85f209db0faf2778241138339da50d7c8bfba82d415.png)
+[Contexto 7](../../assets/originals/8e0f3055e5bea6b771ba9fe63d1f2c6b534cd7c941f13d942438e80fff5ee2e3.png)
+[Contexto 8](../../assets/originals/4c79d66ea76dae8eac70867e009b2bb5f9e960cdb08141f72e4ac0626e796828.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/b4ba69aea61e9e7730e6de3e57a902759221a5db39b129edfeb5e44f96d616cb.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:48]
+[ Foto ]
+
+Miguel, [2026.12.13 17:49]
+É importante confirmar o verdadeiro interesse do comerciante e não registar lojas apenas para atingir metas As parcerias devem ser genuínas e vantajosas para ambas as partes
+
+penhor, [2026.12.13 17:50]
+Hoje convidei meus amigos para experimentar a bicicleta Timi
+
+Ângelo, [2026.12.13 17:50]
+É fantástico ver que todos os dias os colegas organizam atividades em diferentes regiões
+
+penhor, [2026.12.13 17:51]
+[ Foto ]
+
+penhor, [2026.12.13 17:51]
+[ Foto ]
+
+penhor, [2026.12.13 17:51]
+[ Foto ]
+
+penhor, [2026.12.13 17:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c79d66ea76dae8eac70867e009b2bb5f9e960cdb08141f72e4ac0626e796828.png)
+[Contexto 2](../../assets/originals/524aa90c059f7a80c051d23d2ec30621e1469c570cc5aaecbdd259e391418203.png)
+[Contexto 3](../../assets/originals/9fc83c59b4a3cc03c4863732e6ccf7c4c6dd765f4b741b9eb78e71c7a5eca8fe.png)
+[Contexto 4](../../assets/originals/18b633b39e8e3f69aac558a2bd1b9ce74fd0bb63af48f7fbf61e328531ef8a0f.png)
+[Contexto 5](../../assets/originals/54c1eb0030853b5096718f8328f08d293dd16660a55a921bfa7b2adee7f8ea11.png)
+[Contexto 6](../../assets/originals/e0dfaae6ca25c51819ad4b00ec386a4ec61795b2b050b0ef622c4c70879f5feb.png)
+[Contexto 7](../../assets/originals/d70f48b006efe91b686fc7ada6741a8f3f76b8c2c1bef206eca178c954b28eda.png)
+[Contexto 8](../../assets/originals/b4ba69aea61e9e7730e6de3e57a902759221a5db39b129edfeb5e44f96d616cb.png)
+
