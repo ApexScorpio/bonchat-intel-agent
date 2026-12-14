@@ -2990,3 +2990,223 @@ O sucesso na TIMI depende da participação ativa, responsabilidade, colaboraç�
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5d2b5ec36e55df23aff2993cd196db47628a5303839deacc2b02e7fbb712c83f.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/4554520a7f4510798ae66b759ec3bb5adb79f14dba49ffb36273562bc8880d15.png)
+
+```text
+Elsa, [2026.12.13 18:44]
+[ Vídeo ]
+
+Elsa, [2026.12.13 18:44]
+[ Foto ]
+
+Simão, [2026.12.13 18:45]
+[ Foto ]
+
+Rui Couto, [2026.12.13 18:47]
+[ Foto ]
+
+Rui Couto, [2026.12.13 18:48]
+O meu amigo não tinha fundos suficientes para comprar o dispositivo T5, por isso emprestei-lhe 900 USDT para o ajudar a comprá-lo sem problemas, tornando-se oficialmente parceiro TIMI.
+
+Sebastião, [2026.12.13 18:50]
+Olá a todos, sou o Sebastião.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidante Thiago, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Sol, [2026.12.13 18:53]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d2b5ec36e55df23aff2993cd196db47628a5303839deacc2b02e7fbb712c83f.png)
+[Contexto 2](../../assets/originals/763add99141c9510787def23e620403d12809a74dfa553b09f979ae260f71883.png)
+[Contexto 3](../../assets/originals/4a7b71fdd35d07a76cb5224363f399f0c5ec030c7b69e638188e52d674658a38.png)
+[Contexto 4](../../assets/originals/974effda5dc6597687b9e68d55cf97bb5c7baac8f0532ded9f53ba303cad0a65.png)
+[Contexto 5](../../assets/originals/d682fad6d2c1dc749f6c486f7278649241733120c6be5b9a310b07b5415542cd.png)
+[Contexto 6](../../assets/originals/c402e7db05bc1d2eb345271e82c56e1d55cac5152bd06b6673a8e4fae214395f.png)
+[Contexto 7](../../assets/originals/a6ba0aadf1be24fc59f0e007ab1c82c3da37b5a74882c3043a709fcc9e9a75ec.png)
+[Contexto 8](../../assets/originals/4554520a7f4510798ae66b759ec3bb5adb79f14dba49ffb36273562bc8880d15.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/89847af1c3473e15c3883f2502015d958cebceeed426eabe14075a813cd8910a.png)
+
+```text
+Julinha Mata, [2026.12.13 18:14]
+[ Foto ]
+
+Julinha Mata, [2026.12.13 18:16]
+Emprestei 1.200 USDT ao meu colega para comprar o dispositivo T5. O colega ficou muito contente, e eu também vou receber a recompensa da comissão de convite.
+
+Gustavo Loureiro, [2026.12.13 18:16]
+Eu que agradeço a você e a todos os demais que participaram da live! Foi muito bom contar com a presença e a participação de vocês. Obrigado pelo carinho e pela interação! 💚💚
+
+Julinha Mata, [2026.12.13 18:17]
+[ Foto ]
+
+Martim, [2026.12.13 18:18]
+Existem também recompensas adicionais por encontrar estabelecimentos parceiros? Lembrome de ter visto uma imagem com os prémios que pareciam depender do número de lojas encontradas
+
+Julinha Mata, [2026.12.13 18:22]
+Olá a todos, sou a Julinha Mata. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Sandra, [2026.12.13 18:23]
+Sim de acordo com as regras de recompensa é possível receber 100 USDT por cada estabelecimento parceiro aprovado e 1000 USDT por dez estabelecimentos No entanto é importante confirmar previamente com o gerente as condições de registo e candidatura
+
+ana julia, [2026.12.13 18:23]
+Boa tarde
+
+Eugerio, [2026.12.13 18:23]
+Boa noite
+
+Miguel, [2026.12.13 18:25]
+No entanto penso que não devemos focar-nos apenas nos valores das recompensas O mais importante é encontrar comerciantes realmente adequados à parceria pois sem conhecer as suas necessidades será difícil manter uma colaboração estável a longo prazo
+
+Martim, [2026.12.13 18:29]
+Percebi Além dos estabelecimentos parceiros também gostaria de saber quais são os centros de formação e lojas de experiência da TIMI Os novos membros que quiserem conhecer tudo presencialmente onde se podem dirigir?
+
+Sandra, [2026.12.13 18:32]
+Atualmente existem vários espaços de apoio presencial como o centro de formação de Sintra com Aline e o de São João da Madeira com Liliana Leal A loja de experiência 4S em Lisboa também estava em fase de preparação e remodelação
+
+Miguel, [2026.12.13 18:37]
+Se tiverem dúvidas sobre equipamentos ou processos de parceria os novos membros podem contactar o gerente para saber qual é o centro de formação mais próximo e os horários de atendimento Assim poderão esclarecer as suas dúvidas presencialmente
+
+Martim, [2026.12.13 18:42]
+Depois desta conversa fiquei a compreender melhor o desenvolvimento das parcerias da TIMI Vou prestar mais atenção aos comerciantes da minha zona e procurar oportunidades de colaboração Espero assim contribuir para o crescimento da equipa
+
+Elsa, [2026.12.13 18:44]
+[ Vídeo ]
+
+Elsa, [2026.12.13 18:44]
+[ Foto ]
+
+Simão, [2026.12.13 18:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4554520a7f4510798ae66b759ec3bb5adb79f14dba49ffb36273562bc8880d15.png)
+[Contexto 2](../../assets/originals/dab505892ae49b81b15be9b7b8fcfb7608106adfe208354b12ca524db8696057.png)
+[Contexto 3](../../assets/originals/5ae49c55c9ea173166a615ca6a4ba58276fdc410fdf73ee47e8d3832860cc196.png)
+[Contexto 4](../../assets/originals/e304bb5fc9ab380a959de763d996d56fe8a79cce8e1bed44d2f8db4eb15ce501.png)
+[Contexto 5](../../assets/originals/5969604946b9c1e967299ae76d835e4b1c6a974f2b3139878caf0b3cb96499e1.png)
+[Contexto 6](../../assets/originals/9ff003f0a783ff24dd2307cff8cd40fa2f4ce095b73dfe43c5be41856cf7a373.png)
+[Contexto 7](../../assets/originals/2a4a8895363141e21879a0be9d84748f0c5f4905cedffdd37698f64600af782d.png)
+[Contexto 8](../../assets/originals/89847af1c3473e15c3883f2502015d958cebceeed426eabe14075a813cd8910a.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/783f29d7ff2f15c0d93f666bac65075d1dcf69b031882207285823368c8ed681.png)
+
+```text
+Sandra, [2026.12.13 18:09]
+Podemos ajudar os comerciantes a atualizar as informações das suas lojas no Google Maps para facilitar a localização pelos clientes sempre com dados verdadeiros e o consentimento dos proprietários
+
+TIMI Mall — Administrador, [2026.12.13 18:09]
+🚀🚀🚀 Atenção, parceiros: faltam 2 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Miguel, [2026.12.13 18:11]
+Penso que isto é especialmente útil para os pequenos comerciantes Algumas lojas já existem há muitos anos mas têm pouca visibilidade online Completar as informações no Google Maps pode facilitar a localização dos estabelecimentos pelos clientes
+
+Jesuine, [2026.12.13 18:13]
+[ Foto ]
+
+carla, [2026.12.13 18:13]
+Sim, já sabia! Por isso é que entrei na TIMI 🙏
+
+Julinha Mata, [2026.12.13 18:14]
+[ Foto ]
+
+Julinha Mata, [2026.12.13 18:14]
+[ Foto ]
+
+Julinha Mata, [2026.12.13 18:16]
+Emprestei 1.200 USDT ao meu colega para comprar o dispositivo T5. O colega ficou muito contente, e eu também vou receber a recompensa da comissão de convite.
+
+Gustavo Loureiro, [2026.12.13 18:16]
+Eu que agradeço a você e a todos os demais que participaram da live! Foi muito bom contar com a presença e a participação de vocês. Obrigado pelo carinho e pela interação! 💚💚
+
+Julinha Mata, [2026.12.13 18:17]
+[ Foto ]
+
+Martim, [2026.12.13 18:18]
+Existem também recompensas adicionais por encontrar estabelecimentos parceiros? Lembrome de ter visto uma imagem com os prémios que pareciam depender do número de lojas encontradas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89847af1c3473e15c3883f2502015d958cebceeed426eabe14075a813cd8910a.png)
+[Contexto 2](../../assets/originals/4ed557f2add10b06b27f2a1b603fc4eb257f8d806b6e1aed4d3cfa3b4582f848.png)
+[Contexto 3](../../assets/originals/cbb6212b66acb960c44798dbb30f1aa8a1b7ae5735e66673e295d83ddba6727a.png)
+[Contexto 4](../../assets/originals/189615a9e9985c432768df961e5e82efd0f50f91161bf5270673374ea2e5be1b.png)
+[Contexto 5](../../assets/originals/8bd14652dabab5011791fb8f1499fa447621670b63a76c9e93c1ad8fd1597ed3.png)
+[Contexto 6](../../assets/originals/3c5aca0b5e7e0c9a91582654982fe1caaae543775fb825de3e12f0868534ff2c.png)
+[Contexto 7](../../assets/originals/732a0704251d741970e3e4e64dc71ec832a6ccb9f06e679b233de76765ad0f1c.png)
+[Contexto 8](../../assets/originals/783f29d7ff2f15c0d93f666bac65075d1dcf69b031882207285823368c8ed681.png)
+
