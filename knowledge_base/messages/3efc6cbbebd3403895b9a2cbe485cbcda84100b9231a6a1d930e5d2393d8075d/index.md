@@ -6169,3 +6169,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95a88fe1976a8c7490e4f5fe5933a60c6d517b18086b08e944bc9fca56b369bf.png)
 [Contexto 8](../../assets/originals/8f173507370a55e4976c47d31dc190ae6120212f83cc1fbbdb3665f0ceff89eb.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/1efd3273cefbb6a31aff7580fdcb9c8e54078d3f9d085fc3b6121e893ec91b0b.png)
+
+```text
+Stélvio Internet, [2026.12.13 11:18]
+T3 ainda está 510 USD?
+
+Stélvio Internet, [2026.12.13 11:19]
+[ Foto ]
+
+Stélvio Internet, [2026.12.13 11:19]
+Será que é a tabela original, peguei no grupo anterior no canal de informação
+
+Martfil, [2026.12.13 11:20]
+Bro isso foi em outubro e já terminou a promoção faz tempo
+
+Stélvio Internet, [2026.12.13 11:21]
+por isso estou perguntar bro
+
+Martfil, [2026.12.13 11:24]
+tranquilo, voltou no preço original
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f173507370a55e4976c47d31dc190ae6120212f83cc1fbbdb3665f0ceff89eb.png)
+[Contexto 2](../../assets/originals/4d4da78b0d3b8f42ce21d2cf59ebee7b610ef08f2f4982f3330dd616a4ec364d.png)
+[Contexto 3](../../assets/originals/45bbe478bee6a7cb1edde208ed114350cdf3cc1c416c4c2963d3a90c014bc665.png)
+[Contexto 4](../../assets/originals/542ec683822fd1e278bd2c1344d9daa2d527b86514145d8e4c611572a7d9c8d8.png)
+[Contexto 5](../../assets/originals/878a418f7211fcb5c4d0518e985268f2d640fb270d1657f39b47b45f454adf2d.png)
+[Contexto 6](../../assets/originals/57d0d0db4d1b617a7eb6e40e302b5bdbad7f8aa9fc3600c10937436b6a304034.png)
+[Contexto 7](../../assets/originals/e7e9f67e45162dd054621173e1544aae06a24fef76a4f83ddae15cd1757044be.png)
+[Contexto 8](../../assets/originals/1efd3273cefbb6a31aff7580fdcb9c8e54078d3f9d085fc3b6121e893ec91b0b.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/03e1456903b5df4adbb1cb3361c680ed50a9686cda658fd5876d8cf11b73e6c6.png)
+
+```text
+Denis Cabral, [2026.12.13 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.13 11:14]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+Stélvio Internet, [2026.12.13 11:17]
+Será que o T3 na plataforma Timi ainda está 510 USD?
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+
+TIMI, [2026.12.13 11:17]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Stélvio Internet, [2026.12.13 11:17]
+[ Foto ]
+
+Martfil, [2026.12.13 11:17]
+560usdt
+
+Stélvio Internet, [2026.12.13 11:18]
+T3 ainda está 510 USD?
+
+Stélvio Internet, [2026.12.13 11:19]
+[ Foto ]
+
+Stélvio Internet, [2026.12.13 11:19]
+Será que é a tabela original, peguei no grupo anterior no canal de informação
+
+Martfil, [2026.12.13 11:20]
+Bro isso foi em outubro e já terminou a promoção faz tempo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1efd3273cefbb6a31aff7580fdcb9c8e54078d3f9d085fc3b6121e893ec91b0b.png)
+[Contexto 2](../../assets/originals/48e6111785d305aaa166c8ec7264a41a132521020ce5dae846b4efb5f68280ef.png)
+[Contexto 3](../../assets/originals/ac394319ff3d17750d188c24d5038f55d5d5be0666f8686af7d1d6b6948f45bb.png)
+[Contexto 4](../../assets/originals/8d9c179c61ce2abf468372dc41139f3b51891d33a265d0c6099a3365665b00da.png)
+[Contexto 5](../../assets/originals/b832653f8480f0520458d212a46c9724d76489d7f3189396b17db70f4dee9903.png)
+[Contexto 6](../../assets/originals/ecb48840225c04d4b2d2f244d55289bd47a935e76fd0555ef31f8f9eafdd19e9.png)
+[Contexto 7](../../assets/originals/fb564f482c62c9ea62a357655e3d02514208dc717e732081eac3d11edc1d0e47.png)
+[Contexto 8](../../assets/originals/03e1456903b5df4adbb1cb3361c680ed50a9686cda658fd5876d8cf11b73e6c6.png)
+
