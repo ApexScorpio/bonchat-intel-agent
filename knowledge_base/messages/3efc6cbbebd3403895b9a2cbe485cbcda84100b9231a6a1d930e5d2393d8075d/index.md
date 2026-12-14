@@ -3951,3 +3951,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/337531d1ac01fabec06fc492257e1f1b333b4402de5171b8d908ae215da4df0a.png)
 [Contexto 8](../../assets/originals/3bc13b08ed3f689fa5d8d8163f0dc7ba2996746acd69ada6f90087e4cfb53e0f.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d9fec63dfc893ad540923e27060090f5e4d963faa10ee0bb7e3da558ab96e5c7.png)
+
+```text
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+1 formação Timi em Alvor ! obrigado aos participantes
+
+Miguel Lima, [2026.12.13 18:04]
+sempre a melhorar, conhecimento faz falta! próxima janeiro /Carteiras virtuais, Bond chat e novos envestimentos
+
+Albertino Costa, [2026.12.13 18:06]
+Boa noite
+
+Raiane Schlickmann, [2026.12.13 18:08]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.13 18:08]
+boa noite hoje comprei o prêmio de 100 Usdt da roda da sorte do dia 06/12. obrigada Timi, obrigada Theodore
+
+TIMI Mall — Administrador, [2026.12.13 18:09]
+🚀🚀🚀 Atenção, parceiros: faltam 2 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Andreia Lima, [2026.12.13 18:11]
+Boa noite TIMI
+
+Laureano, [2026.12.13 18:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bc13b08ed3f689fa5d8d8163f0dc7ba2996746acd69ada6f90087e4cfb53e0f.png)
+[Contexto 2](../../assets/originals/09bd958821b9e14892519470bccbb39eb86aae5bfd0d855013990292dac4ae33.png)
+[Contexto 3](../../assets/originals/2b2d7c04e9d3a25788f6dc6a6d7f01c813796769846e7e8dad09facaeb510dfa.png)
+[Contexto 4](../../assets/originals/9a5d9e8261c153bd1e22d78b8d7ca56f20375e3c9f8b1e52ac7b6aa879c951bc.png)
+[Contexto 5](../../assets/originals/be0e9dac3ea23285aa7be9944e746d9695def472e9001c98cb266bd947263383.png)
+[Contexto 6](../../assets/originals/57204077f3ed176f9d53701abe2f852b1352ad5dd23fb5fa325fe0b0f9dc44f1.png)
+[Contexto 7](../../assets/originals/f54121a89aadc7fbd85c9605d7aa30bcac56195b39bec43b21acc4345f043b63.png)
+[Contexto 8](../../assets/originals/d9fec63dfc893ad540923e27060090f5e4d963faa10ee0bb7e3da558ab96e5c7.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/152ee6f51699083893d807ac989cba18542f48e1abbdeec423ee89bf7d381a52.png)
+
+```text
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51445d0a56c7811cc46c21861031a177b69874e7cfbb21184d9e4c0601466eda.png)
+[Contexto 2](../../assets/originals/a8b6530e454ef701961797d99aa4cc540e1507ae6ade8c408adb34bb84fb0dfb.png)
+[Contexto 3](../../assets/originals/f5cb9c5aefee2f7669770c7011bd36bef3fcdb1f7cc39083cf4d1173d9b632bc.png)
+[Contexto 4](../../assets/originals/fb856704d900a6374ceebb8ddc98c17c75d83c028b7237a48036678afed99b26.png)
+[Contexto 5](../../assets/originals/569df3be31909f9e8c12d0a6b297fea3b4cf341f86f56d2f9f2cfe3091529335.png)
+[Contexto 6](../../assets/originals/4801a86c50fea337625ee26aa7c3e7e0aed761e8e3927d7ebb55a21cd3761b86.png)
+[Contexto 7](../../assets/originals/aec2e671b2523910437d719cb42a309610fd511a5d919c345a14395b8035b3f8.png)
+[Contexto 8](../../assets/originals/152ee6f51699083893d807ac989cba18542f48e1abbdeec423ee89bf7d381a52.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/a35ab61f41c82ebdd5681f703c9045d68240d6148b995d7cbffeeb006d2b5406.png)
+
+```text
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+
+Miguel Lima, [2026.12.13 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/152ee6f51699083893d807ac989cba18542f48e1abbdeec423ee89bf7d381a52.png)
+[Contexto 2](../../assets/originals/beed7f170647fa9a5ec75a33fe45e0a05c915063e8a9df71f68be4256b15f310.png)
+[Contexto 3](../../assets/originals/1950862eae331d1ee7d040c1e94f97e215dee28f0c8a432ad3e0ef7652b8a4d1.png)
+[Contexto 4](../../assets/originals/f9cc1700b8e6d02c8a2bab149cf52a193c24585a3986dd6e379fe490eda09562.png)
+[Contexto 5](../../assets/originals/edf040f879776a2adb618bd1bec7b8a2aab9ea45d80bce1cd748632b0ec5a2e4.png)
+[Contexto 6](../../assets/originals/c6110fe623e7f3af54a84e2b6a07a0b5578d51b33eb011715543f4f483edcbb0.png)
+[Contexto 7](../../assets/originals/ed8b3d2e246a82a3c6391cd0987927a66f714f6675d546de5475000ddab3d27d.png)
+[Contexto 8](../../assets/originals/a35ab61f41c82ebdd5681f703c9045d68240d6148b995d7cbffeeb006d2b5406.png)
+
