@@ -9198,3 +9198,194 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7affbf91aa2302a5271e2c8bf2555a905582ed1d6b0cff440f0460b057dd0e05.png)
 [Contexto 8](../../assets/originals/03595acc00b1d78643bec53c6fcbc64268e9f3bd7e264282cc2baf7dc2ada17f.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/eb6d31c5ae7d6561d05faf190e74bbd1b0272b12e05c945702170f2d3891914f.png)
+
+```text
+Dida, [2026.12.13 13:13]
+0.35
+
+Ruben Silva, [2026.12.13 13:13]
+Parabéns
+
+Josefina, [2026.12.13 13:13]
+Ok
+
+fofa, [2026.12.13 13:13]
+Ok
+
+Esteves, [2026.12.13 13:13]
+,88
+
+nunes, [2026.12.13 13:14]
+obrigado pela recompensa 🙏🏻
+
+Lora, [2026.12.13 13:14]
+valeu
+
+Lu, [2026.12.13 13:14]
+0,55
+
+juh, [2026.12.13 13:14]
+0,32
+
+Ludovino, [2026.12.13 13:14]
+Esgotados
+
+Angela Sousa, [2026.12.13 13:14]
+0,44
+
+Isabelly, [2026.12.13 13:14]
+[ Foto ]
+
+Luiza, [2026.12.13 13:14]
+0,03
+
+Angelo, [2026.12.13 13:14]
+18
+
+marylene, [2026.12.13 13:14]
+[ Foto ]
+
+paka, [2026.12.13 13:14]
+Aiiii quém será o vencedor dos 10 usdt de hoje com termino do número 43
+
+barata, [2026.12.13 13:14]
+Ok 0,54 obrigada
+
+Nataliya, [2026.12.13 13:14]
+esgotado
+
+rayane, [2026.12.13 13:14]
+obrigada
+
+Bruno Cardoso, [2026.12.13 13:14]
+[ Foto ]
+
+Maria, [2026.12.13 13:14]
+obrigada ,0.89
+
+jociano lopes, [2026.12.13 13:14]
+obrigado
+
+Gia ❤️🎶💚🎶❤️, [2026.12.13 13:14]
+0,47 obrigada Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/382b54ab8612163459f457477319eb779f95e520dcefea8a0d45b768ef4f3aa1.png)
+[Contexto 2](../../assets/originals/0c8f131c09c37df7ea9c0888092e262f164a98966659da23ca62a709e074d7e9.png)
+[Contexto 3](../../assets/originals/3689ebeca870b2ae4c4fcafb26dd28abdb65829b8b06d748391197e8d47f0a30.png)
+[Contexto 4](../../assets/originals/f2790b25ded62056fb13efe396b174cc60384381116de243153cfce921d84515.png)
+[Contexto 5](../../assets/originals/620b31a3f0326537c6af305652582615edbdd03ae69c76da005a72eb3d21740b.png)
+[Contexto 6](../../assets/originals/82235db899b67311fd0032c722225932d563c8d33101f777cca7cc42225bbe4a.png)
+[Contexto 7](../../assets/originals/75808cc32a115d0a030ded92c7712701efd3eff9882e16a55a16dd481ddf4644.png)
+[Contexto 8](../../assets/originals/eb6d31c5ae7d6561d05faf190e74bbd1b0272b12e05c945702170f2d3891914f.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/739b4f7ce1b2272aee932d469b071a44a813f40c3b4d2050d3033590b7f025f8.png)
+
+```text
+ramonsampaio, [2026.12.13 13:13]
+obrigado timi
+
+marinho, [2026.12.13 13:13]
+[ Foto ]
+
+Ruben Silva, [2026.12.13 13:13]
+0,01 obrigado
+
+oksana, [2026.12.13 13:13]
+ok
+
+Tiago, [2026.12.13 13:13]
+obrigado
+
+Ana Cunha, [2026.12.13 13:13]
+Obrigada 0 7
+
+Santos, [2026.12.13 13:13]
+0.60
+
+penhor, [2026.12.13 13:13]
+0,23 obrigada
+
+Fernandes, [2026.12.13 13:13]
+obrigada timi
+
+ARL &ALA&JP, [2026.12.13 13:13]
+[ Foto ]
+
+Abril, [2026.12.13 13:13]
+0.23
+
+Ineida, [2026.12.13 13:13]
+Obrigada 1,04
+
+Vera Garrido, [2026.12.13 13:13]
+0.13
+
+Eunice, [2026.12.13 13:13]
+ok
+
+paka, [2026.12.13 13:13]
+resgatei 0,73 obrigado
+
+ARL &ALA&JP, [2026.12.13 13:13]
+0,32
+
+MORETTO, [2026.12.13 13:13]
+Valeu TIMIiii
+
+Martins, [2026.12.13 13:13]
+Ok
+
+Leonardo, [2026.12.13 13:13]
+No travessão
+
+Araújo, [2026.12.13 13:13]
+grato. 69
+
+Dida, [2026.12.13 13:13]
+0.35
+
+Ruben Silva, [2026.12.13 13:13]
+Parabéns
+
+Josefina, [2026.12.13 13:13]
+Ok
+
+fofa, [2026.12.13 13:13]
+Ok
+
+Esteves, [2026.12.13 13:13]
+,88
+
+nunes, [2026.12.13 13:14]
+obrigado pela recompensa 🙏🏻
+
+Lora, [2026.12.13 13:14]
+valeu
+
+Lu, [2026.12.13 13:14]
+0,55
+
+juh, [2026.12.13 13:14]
+0,32
+
+Ludovino, [2026.12.13 13:14]
+Esgotados
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb6d31c5ae7d6561d05faf190e74bbd1b0272b12e05c945702170f2d3891914f.png)
+[Contexto 2](../../assets/originals/82d14cfc4230dad530d7312fb0846320376130cf2a7755d8fb39c243123279e2.png)
+[Contexto 3](../../assets/originals/ebdbfff5c19c9aa6281abcebcaaff9fc88181882e55f60379daf4d54d6c1ef23.png)
+[Contexto 4](../../assets/originals/e730d4e6835ed48ebc212e845939254350907ac34653018e019ba0a529042266.png)
+[Contexto 5](../../assets/originals/818e7fab8a64620b176129f19d6706fbec60774ad456bf24e8d5a205d1ca89dd.png)
+[Contexto 6](../../assets/originals/d03b74c8d9b07711ce23d0f5b5e2aa6e5031c15d213d5166936df9b6b97ead97.png)
+[Contexto 7](../../assets/originals/2993b4f0f27ab4c82ef47bbb53140def0dc8e331519b36fef4d2af03a5f755ce.png)
+[Contexto 8](../../assets/originals/739b4f7ce1b2272aee932d469b071a44a813f40c3b4d2050d3033590b7f025f8.png)
+
