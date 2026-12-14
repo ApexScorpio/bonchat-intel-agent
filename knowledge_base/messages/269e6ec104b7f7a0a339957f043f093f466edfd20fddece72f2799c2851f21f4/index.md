@@ -330,3 +330,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a0708b8cf49e644dd828acea7d512ee0d083f9d6710246d25163a03e26e32c47.png)
 [Contexto 8](../../assets/originals/a3cd82e5ff9595bcd3db2592865a7c866661090395642e69103a2f6789339cf8.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/df3834d23b15b751bce1aea6cd813ca50f156536afc075da6587d4074f07971c.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d4ddf7bc658767f80e7d6a779238604fe6ae7decd11ce80230dfd9e18cef4de.png)
+[Contexto 2](../../assets/originals/28e0a9a667ff232097241d2b437b32b79f3e68c1112f5c661a44e4e0fea15cdd.png)
+[Contexto 3](../../assets/originals/74e755c4e793be8682d29e79f920c553f4ffd1b05f8ca7d4f0f6a3a35e7b4174.png)
+[Contexto 4](../../assets/originals/ae55f6abd6cab7513c4c2891922aec7c6713f463f0f14ce9a6fae2d848dbf1cb.png)
+[Contexto 5](../../assets/originals/fa01cf549319fb90a6ede0465ff8fc97dbf087353f21e661e2aada3bf1097e87.png)
+[Contexto 6](../../assets/originals/76051da73a18f759b6fa38fb63d058a9858eeff0c8b4f987d0533bc5839b9278.png)
+[Contexto 7](../../assets/originals/71ec13732c309b8c3c5b9ec2a39641bf8d91c593cfecef8eaf468fda50f6b91f.png)
+[Contexto 8](../../assets/originals/df3834d23b15b751bce1aea6cd813ca50f156536afc075da6587d4074f07971c.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9fc248ee30975ce661ea71fdf233763b53e27e5b963e845cc77ce5523f171ef5.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df3834d23b15b751bce1aea6cd813ca50f156536afc075da6587d4074f07971c.png)
+[Contexto 2](../../assets/originals/25ec82beb5b1cba7baf5415c2a79b616be26d27b5a0ee1bc8dc120c28d3104e3.png)
+[Contexto 3](../../assets/originals/ad460e27b57c07f38b2cc45296edd0edb029989f42f9a1f8421171f6e615d5ad.png)
+[Contexto 4](../../assets/originals/fdb5526160d365973826415062ecf7e3c1407eb25a8d0191af00c21178135bbb.png)
+[Contexto 5](../../assets/originals/a348b7d75d6de8bf0ced3af35a19e3c147b067be16a3f6148346603f043077ec.png)
+[Contexto 6](../../assets/originals/8ecb973c76182f066bb9f5c95e5bf2b634827b54b34832c0ce52d45d14157343.png)
+[Contexto 7](../../assets/originals/7e1846f63a7cb158fd6afb114f129672af5a3e51730a2bd344d897dd8b49b7ba.png)
+[Contexto 8](../../assets/originals/9fc248ee30975ce661ea71fdf233763b53e27e5b963e845cc77ce5523f171ef5.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/ca914440390066f35622f0f224b29309a29d1c9fdfe3a31dfb49439038a71dd7.png)
+
+```text
+Boni, [2026.12.13 13:40]
+[ Foto ]
+
+Boni, [2026.12.13 13:40]
+Vamos Timi!
+Ajudei meu L1 realizar seu primeiro recrutamento, estou muito feliz da minha equipe estar se desenvolvendo.
+Recebi bonus👆🏾
+
+Claudilene, [2026.12.13 14:13]
+👏
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a3d7a536f5692ef73edf95dd1a88110a4c26b0ded6230470d66022a6fb7f7f7.png)
+[Contexto 2](../../assets/originals/451285f90560ebe74804e719ed6924f8ef17264ad35e800ca32f09cf3cba926f.png)
+[Contexto 3](../../assets/originals/876270ffa767c52c23019508172d1e71deaec51b60e9ee52f453ad6ca9980d88.png)
+[Contexto 4](../../assets/originals/1d9f3cac75328765385c558192c532231a26f8fba0a951164c03de852173cb83.png)
+[Contexto 5](../../assets/originals/3d04973a37a827dd170bc0d4fdb2883ad3b4d604b6306e251dbe79d12116a5f4.png)
+[Contexto 6](../../assets/originals/3d6389395b6a0fecdc6eb4c0e0e22c546ebada5e05a16059462defa9acb77d62.png)
+[Contexto 7](../../assets/originals/fecc5a979279c2d042190a27b3e52904e519dca99ebbf99f20fb461690a58b4a.png)
+[Contexto 8](../../assets/originals/ca914440390066f35622f0f224b29309a29d1c9fdfe3a31dfb49439038a71dd7.png)
+
