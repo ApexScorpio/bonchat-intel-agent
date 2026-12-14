@@ -204,3 +204,229 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/96ff11b64a6176e116068f8a08c6f0c0effe00f9fba26d755ba96801e5105ed0.png)
 [Contexto 8](../../assets/originals/a9ef23c083211990421de8b7dab22e5ee8114acdb360d41c9cef94b5d1cea993.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/3acdb15285de203f1607696c44d3bb394f7bc436e925821a2f670f1e9e664834.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9ef23c083211990421de8b7dab22e5ee8114acdb360d41c9cef94b5d1cea993.png)
+[Contexto 2](../../assets/originals/b89f70e611b23f45fd75c249e3c37ac0df554b50032b6d604dc3780379257676.png)
+[Contexto 3](../../assets/originals/7fa10af529efdb9fadb6570b4abd692085594778fb57e19918eec4d7b4753148.png)
+[Contexto 4](../../assets/originals/f3ef345bfd58f6485dfe39bf589d1682214ce9ed6f6e7812dff720d01526e3cd.png)
+[Contexto 5](../../assets/originals/b8801bed128f84a8732da644ffcbfe281915e76ce1cd97eec7222f004c88a9c7.png)
+[Contexto 6](../../assets/originals/af508b5c327b5fb2f39799e57cc802092f97eac4658a7102c45a1e4a92253616.png)
+[Contexto 7](../../assets/originals/b43e0d1081d8d26271b86e80ad2e8f2f47f97f0ca8ec9a40e47b2edc63a6ca25.png)
+[Contexto 8](../../assets/originals/3acdb15285de203f1607696c44d3bb394f7bc436e925821a2f670f1e9e664834.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/46917f2fd1bea585fbc18facbc29f78f012802137fc6945bccce38fb4230411c.png)
+
+```text
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Raquel Raimundo, [2026.12.13 20:50]
+Uhullll foi um prazer brindar com você e sua esposa essa virada de nível meu amigo 🤝🚀💰
+Você merece muito 👏🏽👏🏽👏🏽👏🏽👏🏽
+
+Andrea, [2026.12.13 20:53]
+Olá a todos! Sou a Andrea.
+
+Hoje, consegui ajudar o meu colega de equipa Emília a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Fernando, [2026.12.13 21:06]
+Obrigado a todos pelas felicitações! 😎
+
+Fernando, [2026.12.13 21:06]
+❤️
+
+Felipe TIMI 🇧🇷, [2026.12.13 21:18]
+Parabéns meu amigo!
+
+Felipe TIMI 🇧🇷, [2026.12.13 21:18]
+Sinto que faço parte dessa conquista também
+
+Infante, [2026.12.13 21:19]
+Muitos parabéns, o limite é o céu.
+
+sandra, [2026.12.13 21:36]
+Parabens
+
+Lazara Duarte, [2026.12.13 21:36]
+Parabéns Fernando. O céu é o limite 🚀🚀
+
+Diego, [2026.12.13 21:40]
+O homem é brabo, sempre a crescer. 
+Parabéns Fernando🎉🎉🎉🎉
+
+Esteves, [2026.12.13 21:41]
+parabéns Fernando
+
+Emanoelle, [2026.12.13 21:44]
+Parabéns 🎉🎉👏🙏🙏🤑🎁
+
+Rafael Reis, [2026.12.13 21:44]
+parabéns, Fernando
+
+António, [2026.12.13 21:48]
+[ Foto ]
+
+Tanabe, [2026.12.13 21:49]
+Uma máquina parabéns
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/806fb8d94b651e3dd7a2da44514a0981de66886312da3e17aed00f682f54e0ee.png)
+[Contexto 2](../../assets/originals/2e07692fc809a9f0889c6490320337cdcbbd04abb9a9f7d3bd32fcff01c69504.png)
+[Contexto 3](../../assets/originals/9771acbd09684a65aca506121c5fa66262cf35093b2be77d58f052a488f67067.png)
+[Contexto 4](../../assets/originals/b00fb43fc5ff594444f54854fadf9a950b88980face648b81188926d5577b3f5.png)
+[Contexto 5](../../assets/originals/b5ada6951c36b798e09633617e979a4f85ffb19875bbc829c2ec128c867b3b5c.png)
+[Contexto 6](../../assets/originals/a6ccabd9f0b5fcf806daf56789d935a7e769fb738d4bcd279892ab5a6340f449.png)
+[Contexto 7](../../assets/originals/c44f0591a7b54ba1b23a9370047f6e1203748c9f2f74915e70ff5dbda4cce429.png)
+[Contexto 8](../../assets/originals/46917f2fd1bea585fbc18facbc29f78f012802137fc6945bccce38fb4230411c.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/760e54350bae11d06fa167280f8ab3aa7e3b6511f8634dc302e2dd74f65f2a50.png)
+
+```text
+Fernando, [2026.12.13 20:03]
+[ Foto ]
+
+Rosamila, [2026.12.13 20:08]
+parabéns 👏🏽👏🏽
+
+Ilto, [2026.12.13 20:08]
+Parabéns  fico feliz por ti
+
+monteiro dos reis, [2026.12.13 20:08]
+👏
+
+Nuno Ferreira TIMI, [2026.12.13 20:08]
+Muito sucesso parabéns
+
+joao Dakosta, [2026.12.13 20:09]
+👏👏👏👏👏
+
+Elsa, [2026.12.13 20:11]
+Parabéns senhor Fernando
+
+Fernando, [2026.12.13 20:14]
+Gratidão
+
+Fernando, [2026.12.13 20:15]
+Obrigado Sra. Elsa
+
+Fernando, [2026.12.13 20:15]
+😎👍👍
+
+Marco, [2026.12.13 20:18]
+parabéns Fernando
+
+Lilia, [2026.12.13 20:19]
+Parabéns 👍🙏🏼
+
+RBP, [2026.12.13 20:19]
+Parabéns 💫💫💫
+
+Carlos, [2026.12.13 20:23]
+parabéns meu amigo
+Deus Abençoe sua vida
+
+Elaine, [2026.12.13 20:27]
+Fernando, grande notícia!!! Parabéns! VC é o cara!!! bjnhos
+
+Joana Victória💎, [2026.12.13 20:32]
+Parabéns  Fernando. 
+🌟🌟🌟🌟🌟
+
+Carlos Samuel de Sousa, [2026.12.13 20:33]
+PARABÉNS Fernando
+
+FabioPires, [2026.12.13 20:40]
+Boa noite
+
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Raquel Raimundo, [2026.12.13 20:50]
+Uhullll foi um prazer brindar com você e sua esposa essa virada de nível meu amigo 🤝🚀💰
+Você merece muito 👏🏽👏🏽👏🏽👏🏽👏🏽
+
+Andrea, [2026.12.13 20:53]
+Olá a todos! Sou a Andrea.
+
+Hoje, consegui ajudar o meu colega de equipa Emília a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Fernando, [2026.12.13 21:06]
+Obrigado a todos pelas felicitações! 😎
+
+Fernando, [2026.12.13 21:06]
+❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46917f2fd1bea585fbc18facbc29f78f012802137fc6945bccce38fb4230411c.png)
+[Contexto 2](../../assets/originals/c77b22b624a2980e0422d93aba675623bc25502ce9e0d1462b94c7e1ca892d34.png)
+[Contexto 3](../../assets/originals/4233638b6bf0b58782dc4145bebf3510b19da135b0b3878e017c7129e8ccae3e.png)
+[Contexto 4](../../assets/originals/b23f679c3081a0dbb4fd09c26d87a2d4dc28ced5b8b16a849347a27c6061e3fc.png)
+[Contexto 5](../../assets/originals/f3dd4cb1fe512eb868bc06305a0bea0d11d8aa401ec074562a64d96156e996c6.png)
+[Contexto 6](../../assets/originals/88b29d83dd0f561989fabbea97b7b08e3c154c2a48a7d5f691f713218a35c506.png)
+[Contexto 7](../../assets/originals/585aad55ecec98f89281a1346f7282fd0f34e2d5185b139a1cc6c9a2ff6d989b.png)
+[Contexto 8](../../assets/originals/371fabe36c8bb50e86ad18cdf9b7421253eb7c2417a8798c9d646a30ba510bbe.png)
+[Contexto 9](../../assets/originals/760e54350bae11d06fa167280f8ab3aa7e3b6511f8634dc302e2dd74f65f2a50.png)
+
