@@ -7919,3 +7919,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c0024190ad733f60a0c624b42a0f9897d6c2d548657a90b99673d7119a71084e.png)
 [Contexto 8](../../assets/originals/19aa1aefa3f7a2c71d53898048ac6cb5c650e9395f8a9ea1a2f8d2af8c769b1a.png)
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/e6e2fb78a350a1fc1553d19533f177fe28ab61d5c577c79f5d7f9e8f6715dd46.png)
+
+```text
+Alex Novais, [2026.12.13 15:14]
+[ Foto ]
+
+Alex Novais, [2026.12.13 15:14]
+[ Foto ]
+
+Emília, [2026.12.13 15:15]
+Depois de ouvir o que vocês disseram também fiquei com vontade de procurar locais semelhantes perto de mim Se encontrar algum local adequado posso tirar fotografias organizar as informações e depois enviá-las para avaliação
+
+keli Benevides, [2026.12.13 15:18]
+[ Vídeo ]
+
+Sérgio, [2026.12.13 15:18]
+Acho que é uma boa ideia mas não precisamos de procurar locais ao acaso apenas para cumprir uma tarefa O mais importante é encontrar espaços que sejam realmente adequados para divulgar a marca
+
+Leo, [2026.12.13 15:20]
+Boa tarde Timi!
+
+Jesuine, [2026.12.13 15:20]
+Sim a divulgação da marca precisa da participação de todos mas cada passo deve ser realizado de acordo com as condições reais Primeiro devemos avaliar o local e depois contactar o gerente para confirmar os detalhes Assim todo o processo será mais simples e organizado
+
+Alex Novais, [2026.12.13 15:21]
+[ Foto ]
+
+Nunes, [2026.12.13 15:23]
+[ Foto ]
+
+Nunes, [2026.12.13 15:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af9d163171c5b9a70840fbb92c6573f1822866b2be79f30228cc611e77bac80f.png)
+[Contexto 2](../../assets/originals/9f59777f4e9f30db66971e475449974ec61266dacc8c7b5838d9e2bd07125f9e.png)
+[Contexto 3](../../assets/originals/6071adab2dab7f2c5ed67aa7b1cdc9b3e9fa26d78c8a6e101ffaca172a4d8b56.png)
+[Contexto 4](../../assets/originals/baac09ef29e2b9781a3585200198917fbe0f5be1bf435f27e6a1fcd42d7b68ea.png)
+[Contexto 5](../../assets/originals/0720560fcc4ee623fc79ac59b4415a0989f92554717cf8347ca5915b2cc11c8c.png)
+[Contexto 6](../../assets/originals/272ccc2c20003e68fde5ee2d4bf2c4dec46137a2c1d19f4875372269a1549a8e.png)
+[Contexto 7](../../assets/originals/c5580f97c0df5311dc04d1003478775bb4404cd8c9ace9a3c643950b2458459f.png)
+[Contexto 8](../../assets/originals/e6e2fb78a350a1fc1553d19533f177fe28ab61d5c577c79f5d7f9e8f6715dd46.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/7f44c1b4d7ff2a1c14577d1976e8671a442b43b1bae69c17027871e6a3da7569.png)
+
+```text
+Emília, [2026.12.13 15:04]
+Também reparei que há um código QR na fotografia Será que foi colocado para que as pessoas interessadas possam digitalizálo diretamente e obter mais informações?
+
+Hernâni, [2026.12.13 15:07]
+[ Foto ]
+
+Hernâni, [2026.12.13 15:08]
+Obrigado Alexey!!
+
+Sérgio, [2026.12.13 15:08]
+Parece ser essa a ideia O código QR pode servir como uma forma de conhecer melhor a marca mas antes de ser utilizado também é necessário confirmar se o link está a funcionar corretamente e se as informações são precisas
+
+mariocosta, [2026.12.13 15:10]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 15:13]
+Penso que seria melhor combinar a divulgação online com a publicidade exterior Os anúncios físicos ajudam a dar mais visibilidade à marca enquanto os canais online permitem que as pessoas interessadas obtenham mais informações
+
+Alex Novais, [2026.12.13 15:14]
+[ Foto ]
+
+Alex Novais, [2026.12.13 15:14]
+[ Foto ]
+
+Alex Novais, [2026.12.13 15:14]
+[ Foto ]
+
+Emília, [2026.12.13 15:15]
+Depois de ouvir o que vocês disseram também fiquei com vontade de procurar locais semelhantes perto de mim Se encontrar algum local adequado posso tirar fotografias organizar as informações e depois enviá-las para avaliação
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c24647eee292a25627c1afc4c7b2a09856c3c331ebd255057818cea0ef4bd5b.png)
+[Contexto 2](../../assets/originals/c83cfa7d15a39e26eae18d365a3a5eb8bd4f2419ce0ca41e117608a2a7dd0c5f.png)
+[Contexto 3](../../assets/originals/a8184c55f99d1e1e465b225ff4afc1c88109cc0aa9d5a59e143b22c054dd09e0.png)
+[Contexto 4](../../assets/originals/63253e96c1a81c01db3690cbc7333bd40a7533be2bece259ddbdde7faf1099cf.png)
+[Contexto 5](../../assets/originals/8028502c69f1be7e7618e69e0019580417875e5d46a1dbf4b9a1a3f0492d9e89.png)
+[Contexto 6](../../assets/originals/437e0d9f7fca6d29dea884fea8d70ed85fd783ab240187e5c7c4f2c842b1788e.png)
+[Contexto 7](../../assets/originals/b09feae182012fd28a6213c76bf710af4d133b73d6885c36912834dfacd939cd.png)
+[Contexto 8](../../assets/originals/7f44c1b4d7ff2a1c14577d1976e8671a442b43b1bae69c17027871e6a3da7569.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/e572da96da2642034fceace56ea959360b61138199b3fbc7cabf63cb81f1b9b4.png)
+
+```text
+Carlos, [2026.12.13 14:54]
+[ Foto ]
+
+Carlos, [2026.12.13 14:54]
+[ Foto ]
+
+Carlos, [2026.12.13 14:57]
+Ajudei o amigo a comprar o dispositivo T4 e ele tornou-se parceiro TIMI.
+
+Jesuine, [2026.12.13 14:58]
+Além disso o conteúdo publicitário deve ser claro e simples para que as pessoas que passam por lá consigam identificar rapidamente a marca TIMI sem necessidade de incluir demasiado texto complexo
+
+Carlos, [2026.12.13 15:00]
+[ Foto ]
+
+Carlos, [2026.12.13 15:01]
+Olá a todos, sou o Carlos. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Paula, [2026.12.13 15:02]
+[ Foto ]
+
+Paula, [2026.12.13 15:02]
+recompensas por ser agente júnior 🥳 obrigada James e TIMI 🙏
+
+Semedo, [2026.12.13 15:03]
+Boa tarde
+
+Emília, [2026.12.13 15:04]
+Também reparei que há um código QR na fotografia Será que foi colocado para que as pessoas interessadas possam digitalizálo diretamente e obter mais informações?
+
+Hernâni, [2026.12.13 15:07]
+[ Foto ]
+
+Hernâni, [2026.12.13 15:08]
+Obrigado Alexey!!
+
+Sérgio, [2026.12.13 15:08]
+Parece ser essa a ideia O código QR pode servir como uma forma de conhecer melhor a marca mas antes de ser utilizado também é necessário confirmar se o link está a funcionar corretamente e se as informações são precisas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f44c1b4d7ff2a1c14577d1976e8671a442b43b1bae69c17027871e6a3da7569.png)
+[Contexto 2](../../assets/originals/4263a87ad1477e3e20fd211d7ac89a06cddc5d53cad7dc1a5ef47fd937aac1f2.png)
+[Contexto 3](../../assets/originals/9799b1c4ace9ecb6ff824f2a76d326a585894f6b3ee7bd0425e97c5097907f4d.png)
+[Contexto 4](../../assets/originals/634d4d682659ea4d1c3c5576df7b06b8df57623de107ef0f6a250a8d181a39bb.png)
+[Contexto 5](../../assets/originals/4e6ce9b5175fe88d9bc74580db1175b2cc1149057523e7a6ab5aaf0c54df3351.png)
+[Contexto 6](../../assets/originals/c8fc3960e71d1c1aa45f645d53760ee9e40615f047f1e2a28731aa243d5014f6.png)
+[Contexto 7](../../assets/originals/a52c7075b726a50291fc5b211205db15f50d18c67855d7d3d094742f2eb34628.png)
+[Contexto 8](../../assets/originals/67b69f9e5598321ccfae2f512ccd99703f6ec79a6f179eca43d8cdef7d0ce7c1.png)
+[Contexto 9](../../assets/originals/e572da96da2642034fceace56ea959360b61138199b3fbc7cabf63cb81f1b9b4.png)
+
