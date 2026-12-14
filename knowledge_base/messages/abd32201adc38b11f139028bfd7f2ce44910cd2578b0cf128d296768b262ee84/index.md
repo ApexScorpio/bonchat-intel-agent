@@ -923,3 +923,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f0b44206e895dce0b8921f29b3ab8849467b4d1d5e287bbbca7b0b6b1a30e054.png)
 [Contexto 8](../../assets/originals/a13d635cb0a300af6564de7d9144664d8771e27399c2e536e781ca3aaff93673.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/29b835c27b22a05a0398970343e8245ee8c73277547ae67dbe339368db7094f4.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Miguel, [2026.12.13 21:24]
+Sim todos temos muitas coisas para fazer diariamente mas por mais ocupados que estejamos devemos reservar 20 a 30 minutos para acompanhar o grupo e assim aprender mais
+
+miranda jr, [2026.12.13 21:25]
+Boa tarde
+
+nunes, [2026.12.13 21:25]
+excelentes notícias
+
+Telmó, [2026.12.13 21:26]
+@Fatima Carvalho Onde foi organizada esta atividade?
+
+Ângelo, [2026.12.13 21:28]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Telmó, [2026.12.13 21:29]
+👏🏻👏🏻
+
+Bonfim, [2026.12.13 21:29]
+um dia também iremos chegar nesse nivel,junto iremos com tudo,mesmo com as dificuldades não iremos baixar as cabeças.💪 Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a13d635cb0a300af6564de7d9144664d8771e27399c2e536e781ca3aaff93673.png)
+[Contexto 2](../../assets/originals/487542c6d477056f42d5ad3aeed96de15c9779f11b1dee5ed1086921fe82a7f3.png)
+[Contexto 3](../../assets/originals/65d8afa985360b8bdc6cc2d8f21285b99405a86afd4d5fbda945e751b8c09f02.png)
+[Contexto 4](../../assets/originals/75ba92ddf34fd346e5a3b7f9a58e92cb33779869ac3e3de5a6fc24179edd14ef.png)
+[Contexto 5](../../assets/originals/4ce53c32f807038ad52803f7e566e4c29b983373e0806205d8efebd286a8a4a3.png)
+[Contexto 6](../../assets/originals/255cd29f191e3f8fe3258f4fe5034440d07394cd7dc46621ae918ded59557336.png)
+[Contexto 7](../../assets/originals/67f62066aca7582f0063c1845d6536f5cb0c3e047b3e9a4eaf60c195489699e3.png)
+[Contexto 8](../../assets/originals/29b835c27b22a05a0398970343e8245ee8c73277547ae67dbe339368db7094f4.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/472e0c0744de03948a274bc6cc9ac9899cd820186c7b71b8cb6e8eeaabbafac0.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Miguel, [2026.12.13 21:24]
+Sim todos temos muitas coisas para fazer diariamente mas por mais ocupados que estejamos devemos reservar 20 a 30 minutos para acompanhar o grupo e assim aprender mais
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29b835c27b22a05a0398970343e8245ee8c73277547ae67dbe339368db7094f4.png)
+[Contexto 2](../../assets/originals/67c70ebbb15751de2606086e8c09863f9517d9496a47e122653f49131711c9f1.png)
+[Contexto 3](../../assets/originals/ef5cb86712c2f3c9139a5a0aa1762f4f5f1677cfec8fb7d685cd13924bbe88da.png)
+[Contexto 4](../../assets/originals/105fa872a2a8711e18fbf22734772076f34d207baf077b16cb1ad7f9c32f4e46.png)
+[Contexto 5](../../assets/originals/2d0eff71f41183ef854e54ce9cb3b7ee7ae30de70142e89a1388cdf78e08a3f1.png)
+[Contexto 6](../../assets/originals/2e8e5ad8ae76021f64afe61293246f9d14a3cb3bd1ee8082af658d400a25827c.png)
+[Contexto 7](../../assets/originals/78eed5a792f31458a6f31da926f767f8c80e8f48167dd0a8e3fef101ea6e5dac.png)
+[Contexto 8](../../assets/originals/472e0c0744de03948a274bc6cc9ac9899cd820186c7b71b8cb6e8eeaabbafac0.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b83b57d469eec025914420d018f760f89b1b9c02691c8c218fb4737db09e276c.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Sol, [2026.12.13 21:24]
+Seja bem vinda 💚💚
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35cc4fe0725d478fab7ef283827a7a5af68cc429d97b2352d402ed8c40c9caff.png)
+[Contexto 2](../../assets/originals/1b0a964593cc7bcffd4740a060373d726a64563372898ee28772573ae165369c.png)
+[Contexto 3](../../assets/originals/072ef0ae1bebb2d87c8e78a8ef20dcfe814d16379f2429085fa94cc67606bd1b.png)
+[Contexto 4](../../assets/originals/7d48abaa9777b3ec23b81ff02d733be4caa9f3de6dfd7261f8939bb63f2fee10.png)
+[Contexto 5](../../assets/originals/3cfd085c05961c4317c73031ca604c31e3cfd013dbe21078c3f495e632a4b1ad.png)
+[Contexto 6](../../assets/originals/98f89fb7e18bbdb132f75684fb8eff70dde8d92d5b274d5a0de9aca00c3f1cf6.png)
+[Contexto 7](../../assets/originals/2cd2fdf221e9206fb5abf1b672a2bb92463433b11ee58c5a3f4e8e9cce2cfff0.png)
+[Contexto 8](../../assets/originals/b83b57d469eec025914420d018f760f89b1b9c02691c8c218fb4737db09e276c.png)
+
