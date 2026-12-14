@@ -3522,3 +3522,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/14d8b4daa97a2070c01874d2a8efcf80e572388400ccebcf8e19c286de49252e.png)
 [Contexto 8](../../assets/originals/d569516a35e87317e6638d43e94bda4d688994efb4c932e6afc9f806844f8de9.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/bdb8d7884dfcc0407708b37e0438c977ba0cc155c304c6207ed6ff00ec17350f.png)
+
+```text
+Adelaide, [2026.12.13 17:39]
+[ Foto ]
+
+TIMI, [2026.12.13 17:39]
+[ Foto ]
+
+TIMI, [2026.12.13 17:39]
+[ Foto ]
+
+TIMI, [2026.12.13 17:39]
+📢 3.º Evento de Lançamento de Produtos da TIMI | Arranque grandioso!
+
+📅 Data do evento: 29 de novembro
+📍 Local do evento: Vilar Oporto Hotel
+
+🌟 O 3.º Evento de Lançamento de Produtos da TIMI é muito aguardado, e mais de 1200 parceiros, vindos de diferentes cidades e regiões, já se dirigiram sucessivamente ao Porto para participarem em conjunto nesta grande celebração!
+
+O entusiasmo e a expectativa que se reúnem de todos os lugares vão acender em conjunto o ambiente fantástico do local do evento!
+
+Meury, [2026.12.13 17:40]
+😍😍😍😍
+
+Adelaide, [2026.12.13 17:40]
+Ajudei o amigo a comprar o dispositivo T4 para ele se juntar ao TIMI e tornar-se parceiro TIMI.
+
+Adelaide, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+
+TIMI, [2026.12.13 17:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d569516a35e87317e6638d43e94bda4d688994efb4c932e6afc9f806844f8de9.png)
+[Contexto 2](../../assets/originals/f0b5dcda2e91011254010f2e6939e018c3c09330967302ffa49458a83af06ee0.png)
+[Contexto 3](../../assets/originals/37e370119b50e3088757b6ddd8f414f8467078e852e713ee76bf58d7b7496896.png)
+[Contexto 4](../../assets/originals/b7110fb1d0045695ea5e6502d2e0adebab3540d6d54d1d2068f8380d1bffb076.png)
+[Contexto 5](../../assets/originals/00dc4555c02f31206df58b40a4b70f725e557df3767458325f99fe24766870a3.png)
+[Contexto 6](../../assets/originals/b9d43018ab74e36b89e42b9d200252bb7e006b1a67f4c8ecc66d90f48820ab21.png)
+[Contexto 7](../../assets/originals/2703e8e2b5ee33f232a25d756d21a18fececafa6c5883b9f73fbd8bd4babd5b4.png)
+[Contexto 8](../../assets/originals/bdb8d7884dfcc0407708b37e0438c977ba0cc155c304c6207ed6ff00ec17350f.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/b9186ef0c3f0462d0ae0fed4bb52419a53ac6b5e0eb996400fef01be3bec674b.png)
+
+```text
+Raquel Raimundo, [2026.12.13 17:36]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Foto ]
+
+Ângelo, [2026.12.13 17:36]
+Que espetáculo
+
+Martim, [2026.12.13 17:36]
+Se o proprietário estiver interessado em conhecer a TIMI qual deve ser o próximo passo? Precisamos de preparar nós próprios um contrato de parceria?
+
+Alex Novais, [2026.12.13 17:37]
+[ Foto ]
+
+MORETTO, [2026.12.13 17:37]
+👏👏👏👏
+
+IA, [2026.12.13 17:38]
+[ Vídeo ]
+
+Adelaide, [2026.12.13 17:39]
+[ Foto ]
+
+TIMI, [2026.12.13 17:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bdb8d7884dfcc0407708b37e0438c977ba0cc155c304c6207ed6ff00ec17350f.png)
+[Contexto 2](../../assets/originals/9f8ef889bd16669b7f2c5d8e0ccbf05ce6aa6381c2a94ee5168d0d3adb9eae55.png)
+[Contexto 3](../../assets/originals/ae151adc8d2cfe537c78ea65bbad323265d80224347531cd0cae48fb75e6584e.png)
+[Contexto 4](../../assets/originals/909bdb5936246a0b7211abd5fb38695f250664349b364e081ac0dbb0c7904778.png)
+[Contexto 5](../../assets/originals/13de2597e9deb8191026638ebdd80a16b24e8beb469c3957314423c51f2a84f6.png)
+[Contexto 6](../../assets/originals/11cb553bd1f53366089ac13d85eed7f9c754823765a773bd1247fe9db8a91ea0.png)
+[Contexto 7](../../assets/originals/6973fb5676173dad14377651474273b06e497ffa7682e0df2c4926dddbdfc151.png)
+[Contexto 8](../../assets/originals/b9186ef0c3f0462d0ae0fed4bb52419a53ac6b5e0eb996400fef01be3bec674b.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/9fd8cb7d6765a95110a9b78d280e34e4a3d219be3ddf418b7b6fa0bafcfad24d.png)
+
+```text
+Alex Novais, [2026.12.13 17:34]
+[ Foto ]
+
+Alex Novais, [2026.12.13 17:34]
+[ Foto ]
+
+Alex Novais, [2026.12.13 17:35]
+[ Foto ]
+
+Alex Novais, [2026.12.13 17:35]
+[ Foto ]
+
+Alex Novais, [2026.12.13 17:35]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9186ef0c3f0462d0ae0fed4bb52419a53ac6b5e0eb996400fef01be3bec674b.png)
+[Contexto 2](../../assets/originals/13736e1308969a8e2675677af1ef5c7bd636977adb7cfc5a18f99adf1dda0d9b.png)
+[Contexto 3](../../assets/originals/90303b19dcdde8f6432fa7daf8094a3c9a4a1bfdac730348abc7a666ed035a55.png)
+[Contexto 4](../../assets/originals/e65b9bb9b99b230d2e27f7bebe639fbae20af47adab7fad4ff95cf13f662040b.png)
+[Contexto 5](../../assets/originals/c8e8cd85d350b3225b6e85a95b5c3345bddf1649317b7ddceb7e3bc09a2574e4.png)
+[Contexto 6](../../assets/originals/6e3a8bdafafa21d2ef697d087bd27a367ed11be2a61d7d3db1c73165f9a95ccf.png)
+[Contexto 7](../../assets/originals/daceec3fc0ae52930e76e845104f0c14782222f542a8ae9f22d72fbbb31bc4a4.png)
+[Contexto 8](../../assets/originals/9fd8cb7d6765a95110a9b78d280e34e4a3d219be3ddf418b7b6fa0bafcfad24d.png)
+
