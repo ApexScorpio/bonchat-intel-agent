@@ -1,0 +1,2213 @@
+# TIMI--NO.08
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/c5a93a6a87d2a3ae8baeae11f551d964498263246145b89bad667c920f6a6b8d.png)
+
+```text
+TIMI, [2026.12.14 00:08]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5a93a6a87d2a3ae8baeae11f551d964498263246145b89bad667c920f6a6b8d.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/76c0ccd336a553b41455e0aab97f26b94f132d24dc39ac209679bb0d83bc8dbf.png)
+
+```text
+TIMI, [2026.12.13 22:49]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.13 22:49]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:49]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+TIMI, [2026.12.13 22:50]
+[ Foto ]
+
+TIMI, [2026.12.13 22:51]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+Atenção, parceiros!
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+TIMI, [2026.12.14 00:07]
+[ Foto ]
+
+TIMI, [2026.12.14 00:08]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5a93a6a87d2a3ae8baeae11f551d964498263246145b89bad667c920f6a6b8d.png)
+[Contexto 2](../../assets/originals/7c59949bcfd9f89ae3bea647d89dd4c0f13ac93b55a8ed1a3cf614819d589ea9.png)
+[Contexto 3](../../assets/originals/1b44d6f8440cff32253240c02d74d8ef96eabe0303c6ed2624b74c7b1fdb1d40.png)
+[Contexto 4](../../assets/originals/0575fe69d48c2b510306f5d8fbde46d559b4a57b3326bf4a7a8e3c4bfc36619b.png)
+[Contexto 5](../../assets/originals/61356cc8cb15fcb69cdf9da33b3487e333fb5d8d326deb8f9b24c40588d19a12.png)
+[Contexto 6](../../assets/originals/e2586a0c182ccdf90fa10223f8885e3084985b220d77f352826f68897690bdf3.png)
+[Contexto 7](../../assets/originals/0970f1a85c798dd4c823e5e420ee159aab7c479fe540e1edbedf1ca027ff0da5.png)
+[Contexto 8](../../assets/originals/76c0ccd336a553b41455e0aab97f26b94f132d24dc39ac209679bb0d83bc8dbf.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/da80f6981c9e3df6ce453128746d3814181f48c4af6822a3bd4da7039e997313.png)
+
+```text
+TIMI, [2026.12.13 22:45]
+[ Foto ]
+
+TIMI, [2026.12.13 22:45]
+👏O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação presencial durante o jantar, muitos parceiros decidiram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam ativamente, unam esforços e colaborem, fortalecendo continuamente a equipa e criando juntos um futuro melhor!
+
+TIMI, [2026.12.13 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:46]
+🎉🎉🎉Este vídeo vai mostrar-lhe: como obter um rendimento de 2500 euros por mês ao juntar-se à TIMI? E que benefícios a empresa TIMI lhe pode trazer.
+
+Recomendamos que todos assistam atentamente ao vídeo completo para compreenderem o modo de funcionamento concreto. Só com uma compreensão plena poderão fazer a melhor escolha para vocês próprios!
+
+TIMI, [2026.12.13 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:47]
+🎉Como receber de uma só vez um prémio de 1000 USDT ao juntar-se à TIMI?
+
+Podem ver o conteúdo do vídeo: será que nos é útil?
+
+TIMI, [2026.12.13 22:47]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:47]
+🌟🌟A agente Gisele partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+TIMI, [2026.12.13 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:48]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.13 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:49]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.13 22:49]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:49]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76c0ccd336a553b41455e0aab97f26b94f132d24dc39ac209679bb0d83bc8dbf.png)
+[Contexto 2](../../assets/originals/cc4bcf07738ec05475781b8457163f7491af643096e99c25b6052c674144e461.png)
+[Contexto 3](../../assets/originals/07df8a47a607457d925afeb7bcc0f1ab48c9eb4f79d4382bedf85ead0b9c6f1c.png)
+[Contexto 4](../../assets/originals/c158e822ab28089ef5f611170334ee7371bfa1455c9d9eef82b87281702f0abd.png)
+[Contexto 5](../../assets/originals/2531d29742e273cf36f5241d6532d101843f3077436c1d5854fa4948468ce629.png)
+[Contexto 6](../../assets/originals/e5ccb239d8914e77d9adaa63e5abfd35484fcccfa18bcd1e2f78cb5067b91229.png)
+[Contexto 7](../../assets/originals/ccea4089651e7ae8f501e46f9f50d2ae897bd29fdea5e329bef9f28ac008f630.png)
+[Contexto 8](../../assets/originals/da80f6981c9e3df6ce453128746d3814181f48c4af6822a3bd4da7039e997313.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/01df4d117f1e9a5ea88d28eb7c3b389270f6b8954253ca07580160d1058869cb.png)
+
+```text
+Jesuine, [2026.12.13 22:27]
+Os Agentes de Nível 5 precisam de ter uma equipa com 700 membros O prémio de promoção é de 1600 USDT e a recompensa inclui um iPhone
+
+Meury, [2026.12.13 22:28]
+😳
+
+Telmó, [2026.12.13 22:30]
+Muito obrigado pela tua explicação Acho que agora já consegui compreender melhor 😊
+
+TIMI, [2026.12.13 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:41]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+
+TIMI, [2026.12.13 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:42]
+🚀🚀🚀Juntei-me há 27 dias e fui promovido a agente. Hoje recebi o meu salário pela primeira vez e fiz o upgrade para o dispositivo T5. O objetivo é ser promovido a um nível de agente superior.
+
+TIMI, [2026.12.13 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:42]
+🎉 🎉 🎉 Um parceiro da equipa do Alexey completou o desafio e fez a equipa crescer de 35 para 70 pessoas. Depois de atingir o objetivo, o Alexey recompensou-o com um iPhone 18.
+
+Esperamos que todos possam aprender com ele, definir os seus próprios planos de desafio e ganhar os prémios de que gostam.
+
+TIMI, [2026.12.13 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:43]
+🌟🌟🌟A Thaís, agente de nível 2 do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, completou hoje o desafio de equipa: a equipa cresceu de 20 para 50 pessoas. O desafio foi concluído com sucesso e recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+TIMI, [2026.12.13 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:44]
+🛡🛡🛡Que garantias pode usufruir ao juntar-se à TIMI?
+
+TIMI, [2026.12.13 22:45]
+[ Foto ]
+
+TIMI, [2026.12.13 22:45]
+👏O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação presencial durante o jantar, muitos parceiros decidiram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam ativamente, unam esforços e colaborem, fortalecendo continuamente a equipa e criando juntos um futuro melhor!
+
+TIMI, [2026.12.13 22:45]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da80f6981c9e3df6ce453128746d3814181f48c4af6822a3bd4da7039e997313.png)
+[Contexto 2](../../assets/originals/77932fed61a834af1e8d2fa7dda6e8291de4d7501e7b7209791d9536833d1a28.png)
+[Contexto 3](../../assets/originals/f438474e0b7eb2ea3522af2adf8c4abe9d42697e55545a94ba19c69a7f0958dd.png)
+[Contexto 4](../../assets/originals/8c90cf18276a9393b29c3065fcbf3bb5eebd4f39c1ea5eab6658199b4b9ee3bf.png)
+[Contexto 5](../../assets/originals/224c5e8e0cc2605faccfb5700c55c1216ef59998f70739afa676c555d51b4c9f.png)
+[Contexto 6](../../assets/originals/595244b76ad60941dba1d2ed11b184d00707d83ee34f0bf4b9bf35503b0ebb64.png)
+[Contexto 7](../../assets/originals/df5b8b7f3a661fb7eb013df8b2575a6b315f7dd5a7cd3b056423593cf16ae854.png)
+[Contexto 8](../../assets/originals/01df4d117f1e9a5ea88d28eb7c3b389270f6b8954253ca07580160d1058869cb.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/d85c192697735f5dfa1e58270fb8578524efa2da9fe1e731895ae0d6a254d7d5.png)
+
+```text
+Lillian, [2026.12.13 22:15]
+Consegui convidar com sucesso o amigo e o familiar para o TIMI, e eles compraram o dispositivo T5, tornando-se parceiros TIMI e gerando rendimentos no TIMI. 👏👏👏👏👏
+
+Telmó, [2026.12.13 22:15]
+O Agente de Nível 4 precisa de formar 2 Agentes de Nível 3? Vi que a recompensa correspondente é um computador portátil
+
+Lillian, [2026.12.13 22:16]
+[ Foto ]
+
+Lillian, [2026.12.13 22:17]
+Olá a todos, sou a Lillian. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Sandra, [2026.12.13 22:18]
+[ Vídeo ]
+
+Sandra, [2026.12.13 22:18]
+[ Vídeo ]
+
+Ângelo, [2026.12.13 22:20]
+Exatamente Os Agentes de Nível 4 precisam de formar 2 Agentes de Nível 3 O prémio de promoção é de 800 USDT e recebem também um computador portátil como recompensa
+
+Noleto, [2026.12.13 22:22]
+Olá a todos, eu sou ( Wandeson sobrinho noleto )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Luísa Hernandez ) a ser promovido a Elite ( agente Júnior )!
+
+💰 Recebi com sucesso (100) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+verogarcias, [2026.12.13 22:24]
+Muito bom 90 usdt
+
+Telmó, [2026.12.13 22:24]
+E quanto ao Agente de Nível 5? Pela imagem parece que já não é necessário formar agentes de níveis inferiores para alcançar este nível
+
+Selma Paz, [2026.12.13 22:25]
+Muito boa  suas perguntas👏
+
+TIMI, [2026.12.13 22:25]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:25]
+🎉 Parabéns ao Fernando, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Cada promoção é o testemunho do esforço e da dedicação, e também um passo importante rumo a uma nova etapa. Esperamos que o Fernando continue a manter uma atitude proativa e empreendedora, assuma um papel de liderança, ajude mais parceiros a aprender e a crescer, e fortaleça a equipa!
+
+Esperamos também que os outros parceiros sigam o exemplo do Fernando, ajam ativamente, se aperfeiçoem constantemente e procurem alcançar novas conquistas o mais breve possível! 👏
+
+Meury, [2026.12.13 22:26]
+😍
+
+Jesuine, [2026.12.13 22:27]
+Os Agentes de Nível 5 precisam de ter uma equipa com 700 membros O prémio de promoção é de 1600 USDT e a recompensa inclui um iPhone
+
+Meury, [2026.12.13 22:28]
+😳
+
+Telmó, [2026.12.13 22:30]
+Muito obrigado pela tua explicação Acho que agora já consegui compreender melhor 😊
+
+TIMI, [2026.12.13 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:41]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01df4d117f1e9a5ea88d28eb7c3b389270f6b8954253ca07580160d1058869cb.png)
+[Contexto 2](../../assets/originals/f8b992e0900857d9254955990093328588f2c19e9909ce04a398ae19354aa837.png)
+[Contexto 3](../../assets/originals/6c6b9081741fc592171b3a132b2d4ef7a633cb5718e3c52cd6b1527d7faa59fc.png)
+[Contexto 4](../../assets/originals/5cf464357eb7cb49dd9b5c315bba3bdaf3ac905348c5468d586b0045879a8b64.png)
+[Contexto 5](../../assets/originals/08a6bcc9ce439da986f81c8925dbcd8c1adb350e3f641309bfdf2d7f70df2bbb.png)
+[Contexto 6](../../assets/originals/e865212d445e7f5ac5c5f15408f539fb888cf4b641d420b1bef530ba03564aa4.png)
+[Contexto 7](../../assets/originals/b69a992ddc5f4de7a6f4a17f7ee66829873dfe94004fb6fa852297ab8c4fbfc0.png)
+[Contexto 8](../../assets/originals/d85c192697735f5dfa1e58270fb8578524efa2da9fe1e731895ae0d6a254d7d5.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/e881cba74cfeb08650e46da739214118334f8122c1923f85e12475922f44be99.png)
+
+```text
+Paula Nunes, [2026.12.13 22:12]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+Nosso Almoço foi patrocinado pelo nosso gestor THEODORO!
+
+Junior Almeida, [2026.12.13 22:13]
+Agradeço demais o que ele tem feito por nós!
+
+Lillian, [2026.12.13 22:13]
+[ Foto ]
+
+Lillian, [2026.12.13 22:15]
+Consegui convidar com sucesso o amigo e o familiar para o TIMI, e eles compraram o dispositivo T5, tornando-se parceiros TIMI e gerando rendimentos no TIMI. 👏👏👏👏👏
+
+Telmó, [2026.12.13 22:15]
+O Agente de Nível 4 precisa de formar 2 Agentes de Nível 3? Vi que a recompensa correspondente é um computador portátil
+
+Lillian, [2026.12.13 22:16]
+[ Foto ]
+
+Lillian, [2026.12.13 22:17]
+Olá a todos, sou a Lillian. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Sandra, [2026.12.13 22:18]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d85c192697735f5dfa1e58270fb8578524efa2da9fe1e731895ae0d6a254d7d5.png)
+[Contexto 2](../../assets/originals/90bdc4e7f4518978bdef7754e84c51df2f5d6d3792ce83ad52bf10390b1d56d6.png)
+[Contexto 3](../../assets/originals/fc3f99ba4c724788b5c99fd19a3b018ab46d2ecd45f414751c8c36d9c15d395e.png)
+[Contexto 4](../../assets/originals/5031a17f4f2becdf171061f3266cd3e064c532a222adaf757abbe59449063f48.png)
+[Contexto 5](../../assets/originals/54a1087cfce5610c613da3f535d48b6219e0770cfd7e6142692c8dd0f32ec645.png)
+[Contexto 6](../../assets/originals/c1507557e4add7b7ccd059abafb5ece99a3db40555d3fb08dc0121cf39dcd4dc.png)
+[Contexto 7](../../assets/originals/8987efed1c4cf1d5112ab4604525b596b75da7e5fe6e9f3b1c0e902b2bf9b9af.png)
+[Contexto 8](../../assets/originals/e881cba74cfeb08650e46da739214118334f8122c1923f85e12475922f44be99.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/13fbbfec13dbc2f639094ee87bbfc44137a9c93f5c4327be26f481ad4c1097c8.png)
+
+```text
+Jesuine, [2026.12.13 21:56]
+Os Agentes de Nível 2 precisam de formar 2 Agentes de Nível 1 O prémio de promoção é de 200 USDT e os prémios por etapas são de 60 120 e 180 USDT
+
+Telmó, [2026.12.13 22:00]
+Parece que depois de se tornar agente não basta desenvolver a própria equipa Também é necessário ajudar os membros de níveis inferiores a progredir na carreira
+
+Selma Paz, [2026.12.13 22:00]
+Obrigadíssima Miguel🤝
+
+Miguel, [2026.12.13 22:02]
+Ficamos muito felizes por poder ajudar todos os membros
+
+Ângelo, [2026.12.13 22:02]
+Sim Não devemos focar-nos apenas no número de membros da equipa É igualmente importante formar bons agentes de níveis inferiores e ajudálos a progredir
+
+Selma Paz, [2026.12.13 22:04]
+Muito interessante essa interação,afinal somos todos parceiros e família🙏👏🤝
+
+vania reis, [2026.12.13 22:05]
+[ Vídeo ]
+
+Miguel, [2026.12.13 22:05]
+É verdade Aqui todos devemos ajudar nos uns aos outros
+
+Joao, [2026.12.13 22:05]
+👌
+
+deadsix227, [2026.12.13 22:05]
+bom dia timo
+
+Telmó, [2026.12.13 22:08]
+Quais são os requisitos para se tornar Agente de Nível 3? Vi que também existe uma recompensa de um tablet na imagem
+
+Amélia, [2026.12.13 22:11]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.13 22:11]
+precisa desenvolver suas equipas e eles precisam desenvolver as equipas deles e assim sucessivamente
+
+Jesuine, [2026.12.13 22:11]
+Os Agentes de Nível 3 precisam de formar 2 Agentes de Nível 2 O prémio de promoção é de 400 USDT e recebem também um tablet como recompensa
+
+Paula Nunes, [2026.12.13 22:12]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e881cba74cfeb08650e46da739214118334f8122c1923f85e12475922f44be99.png)
+[Contexto 2](../../assets/originals/bd818aa8319635b0fc64b2fd9638a2dac4865be87a2dafb669178bd504655e52.png)
+[Contexto 3](../../assets/originals/18aefec878aa827df650f215339ff3394a7ca915d4eac9e397cd83e6cb68b04a.png)
+[Contexto 4](../../assets/originals/bc5173a7bde10e95b719a53688440fb0d482cb81a156b25453ec62a4c7ed2674.png)
+[Contexto 5](../../assets/originals/bd9acbd47f927ad633dc4d808900ada1e6c99a58bbe93145b03a9fa6b3dd3847.png)
+[Contexto 6](../../assets/originals/b8d9f2248c9a31685456dadf2d0c0a0e6c5b1d02a520a02528e1b9a9d7251ae6.png)
+[Contexto 7](../../assets/originals/1b43c520b3498bb3f257adb5461703fbb5232f99b32c9424d6f747b869cff159.png)
+[Contexto 8](../../assets/originals/13fbbfec13dbc2f639094ee87bbfc44137a9c93f5c4327be26f481ad4c1097c8.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/8f4874721d326c7f8e308b04d9b1d926805ac2fb6884aeb34889fd025db594b7.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Selma Paz, [2026.12.13 21:55]
+Obrigada Pedro
+
+Miguel, [2026.12.13 21:56]
+Sim Se convidares agora 5 pessoas a comprar equipamentos T3 poderás tornar-te Agente de Nível 1 e receber mais de 700 USDT em recompensas Se convidares 5 pessoas a comprar equipamentos T4 o valor máximo das recompensas poderá ultrapassar os 2000 USDT
+
+Miguel, [2026.12.13 21:56]
+[ Foto ]
+
+Jesuine, [2026.12.13 21:56]
+Os Agentes de Nível 2 precisam de formar 2 Agentes de Nível 1 O prémio de promoção é de 200 USDT e os prémios por etapas são de 60 120 e 180 USDT
+
+Telmó, [2026.12.13 22:00]
+Parece que depois de se tornar agente não basta desenvolver a própria equipa Também é necessário ajudar os membros de níveis inferiores a progredir na carreira
+
+Selma Paz, [2026.12.13 22:00]
+Obrigadíssima Miguel🤝
+
+Miguel, [2026.12.13 22:02]
+Ficamos muito felizes por poder ajudar todos os membros
+
+Ângelo, [2026.12.13 22:02]
+Sim Não devemos focar-nos apenas no número de membros da equipa É igualmente importante formar bons agentes de níveis inferiores e ajudálos a progredir
+
+Selma Paz, [2026.12.13 22:04]
+Muito interessante essa interação,afinal somos todos parceiros e família🙏👏🤝
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13fbbfec13dbc2f639094ee87bbfc44137a9c93f5c4327be26f481ad4c1097c8.png)
+[Contexto 2](../../assets/originals/b4b361a0f703f60441cb4c4950001fc66de670a6df428d1b264b9802d2a1d6cd.png)
+[Contexto 3](../../assets/originals/426ad19c424dd465dda8ef66c6ef1f76639085274189844fea2c30c21b9c3f12.png)
+[Contexto 4](../../assets/originals/8971c75d9e2c4d47816a072ebecbcc7e12dabfa9a58cc3a1e0e83a92a23adb75.png)
+[Contexto 5](../../assets/originals/8ad2b77140c713c0f2396c2690498e9734a7c7e74dba09308af9d5a54da1f3b6.png)
+[Contexto 6](../../assets/originals/137bea1c57c736f2457b7696f0a12e39bbe9e72be4845fa69754d2e16bc5d43c.png)
+[Contexto 7](../../assets/originals/056b2a5d488c05a30289011a6ba319ae92cabc24fd9838387621149b6d0ce052.png)
+[Contexto 8](../../assets/originals/8f4874721d326c7f8e308b04d9b1d926805ac2fb6884aeb34889fd025db594b7.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b752ee40f5435c9cdc2ddaf2e14659d903a892d6d16f4bccf5ce86bae59aaeae.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b58cebeb578908e1f2397d788fd3797cc84ee462dfceb304f5bcd0bf1e232bad.png)
+[Contexto 2](../../assets/originals/62c945424c65b8b641339fc33ad97b16df427af3d474d22f36a076a32c825509.png)
+[Contexto 3](../../assets/originals/45781e13a92e0d97e8ccd1119d4863210f87ce98ae5c87048a3a8c6dea321c9a.png)
+[Contexto 4](../../assets/originals/41cbd4b38a3716b6c7a740fdf09d4540949eb786b2ad4156c4ce41e87a6588b3.png)
+[Contexto 5](../../assets/originals/6bcffe8f20257cad37a1d71d186bd45d6d679f78e1c98dd590a23d5b01226876.png)
+[Contexto 6](../../assets/originals/6d4df686064d08cf810dc5fb2a8d5d597ce1bb9b659d7315ede3cc25d61e1bd0.png)
+[Contexto 7](../../assets/originals/ac0baa93d3d8905faa062ed5e5681aa0766bf0dd14844d0d5188a7aa648d3058.png)
+[Contexto 8](../../assets/originals/b752ee40f5435c9cdc2ddaf2e14659d903a892d6d16f4bccf5ce86bae59aaeae.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b963141eaed549fabdda8ee6e7324a71a66942d604aba8eb6937de48fa964859.png)
+
+```text
+Victor De Avila, [2026.12.13 21:53]
+[ Foto ]
+
+Pedrosuker, [2026.12.13 21:54]
+sim
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b752ee40f5435c9cdc2ddaf2e14659d903a892d6d16f4bccf5ce86bae59aaeae.png)
+[Contexto 2](../../assets/originals/24094492cd521f6aa2c07bae2f1ede519ad08c4fb17db2b9204823ecb0fcc930.png)
+[Contexto 3](../../assets/originals/fda60f3103d06c8ac14b86a1b477fd00f62446b8c623ae4c8c3104f4019b980d.png)
+[Contexto 4](../../assets/originals/6158e4dd5201dc5a4e4346d0e8d0aa01c49d5bdbd56ae6a3ddb643ae0587a1b9.png)
+[Contexto 5](../../assets/originals/e9f3a28820f13dddd867700f0a13d79423a4149a189491d0b97da5e15b20c228.png)
+[Contexto 6](../../assets/originals/88de8cab9aed9164bdbd482777064042da1358d66454252ae2ebbfe7ec236b9e.png)
+[Contexto 7](../../assets/originals/177cc6487a9b2b317a2237d7d2c2ddf4db6035243e503f39d672be48e451c9d4.png)
+[Contexto 8](../../assets/originals/2f24c268192b2b9c57e630e16b1171c81f58f136cc3d2f5bba50d113ddc2c274.png)
+[Contexto 9](../../assets/originals/b963141eaed549fabdda8ee6e7324a71a66942d604aba8eb6937de48fa964859.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/995f9fcb4779725a7616a32b84bd9635cf7e10d429b2b215e6f62e3c9db0f840.png)
+
+```text
+Jesuine, [2026.12.13 21:43]
+Exatamente Os Agentes de Nível 1 precisam de recrutar 5 membros L1 que cumpram os requisitos e recebem um prémio de promoção de 120 USDT
+
+Catarina, [2026.12.13 21:43]
+Finalmente ajudei o meu amigo a comprar o dispositivo T4, tornando-se parceiro TIMI e começando a gerar rendimentos no TIMI.
+
+Catarina, [2026.12.13 21:44]
+[ Foto ]
+
+Selma Paz, [2026.12.13 21:45]
+Agente superiores são os agentes a partir do nível 1 certo?
+
+Catarina, [2026.12.13 21:45]
+Olá a todos, sou a Catarina. Acabei de convidar uma amiga que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miguel, [2026.12.13 21:46]
+Sim
+
+Selma Paz, [2026.12.13 21:46]
+Obrigada👏
+
+Telmó, [2026.12.13 21:47]
+Então além do prémio de promoção existem outros rendimentos depois de se tornar agente?
+
+António, [2026.12.13 21:47]
+[ Foto ]
+
+Jessica, [2026.12.13 21:48]
+Boa noite a todos
+
+Jesuine, [2026.12.13 21:50]
+Sim A imagem também indica uma remuneração fixa de 39 USDT para os agentes nos dias 1 11 e 21 de cada mês
+
+ARL &ALA&JP, [2026.12.13 21:51]
+boa noite, TIMI
+
+Odália, [2026.12.13 21:51]
+Olá boa noite
+
+Leo Olive, [2026.12.13 21:51]
+show
+
+Telmó, [2026.12.13 21:52]
+Quais são os requisitos para continuar a progredir e tornar-se Agente de Nível 2?
+
+Selma Paz, [2026.12.13 21:53]
+Imagina que entrei agora e estou com a t3 .. se eu resgatar 5 passos já, passo para agente nivel1?
+
+Victor De Avila, [2026.12.13 21:53]
+[ Foto ]
+
+Pedrosuker, [2026.12.13 21:54]
+sim
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b963141eaed549fabdda8ee6e7324a71a66942d604aba8eb6937de48fa964859.png)
+[Contexto 2](../../assets/originals/99ca6c9b088b2c4800810f88d803c7c3bcd746f3ba68db1f38eaec661e91f3f5.png)
+[Contexto 3](../../assets/originals/1fdb90a34f5e9e86d7990b82e55a409c3e57f33cc9f2461483e18924daf5e1ef.png)
+[Contexto 4](../../assets/originals/2d1d4e791672cb5a5c15d19ad65e33f53734e64cf1fcba8f40232be1367a6664.png)
+[Contexto 5](../../assets/originals/9a29f4eca15855c607133cda22c7c3f9899cd6967a24c83cf1ec351c04be97fe.png)
+[Contexto 6](../../assets/originals/d7be5e474a0b27f01de35c7ba9ea39dce1f1927b1e111304788803afac774cf4.png)
+[Contexto 7](../../assets/originals/f8c5a3b8144ee28cdeeb413d47306ec182fbe4ef59e5ee76bf409216d7bc5ae0.png)
+[Contexto 8](../../assets/originals/995f9fcb4779725a7616a32b84bd9635cf7e10d429b2b215e6f62e3c9db0f840.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/f6376f41f0f0462fc58699e8d8e8d8f07710ac84b4e688eeb4a173585953e95a.png)
+
+```text
+Selma Paz, [2026.12.13 21:36]
+Quais as vantagens do agente nível 1?
+
+Jesuine, [2026.12.13 21:36]
+Primeiro é preciso formar a tua própria equipa Ao recrutares 3 membros L1 que cumpram os requisitos podes candidatar-te a Agente Inicial com um prémio de promoção de 80 USDT
+
+priscila, [2026.12.13 21:36]
+Alguém pode enviar a foto dos valores das bicicletas
+
+Sandra, [2026.12.13 21:37]
+[ Foto ]
+
+Miguel, [2026.12.13 21:39]
+Os Agentes de Nível 1 recebem uma remuneração fixa de 30 USDT nos dias 1 11 e 21 de cada mês
+
+Selma Paz, [2026.12.13 21:40]
+Muito obrigada Miguel
+
+Telmó, [2026.12.13 21:40]
+Qual é a diferença entre Agente Inicial e Agente de Nível 1? É necessário continuar a recrutar mais membros?
+
+Miguel, [2026.12.13 21:41]
+Não tens de quê Ficamos muito felizes por poder ajudar todos
+
+Esteves, [2026.12.13 21:41]
+sim agente junior não tem salário fixo, e agentes superiores sim
+
+Catarina, [2026.12.13 21:42]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 21:43]
+[ Foto ]
+
+Jesuine, [2026.12.13 21:43]
+Exatamente Os Agentes de Nível 1 precisam de recrutar 5 membros L1 que cumpram os requisitos e recebem um prémio de promoção de 120 USDT
+
+Catarina, [2026.12.13 21:43]
+Finalmente ajudei o meu amigo a comprar o dispositivo T4, tornando-se parceiro TIMI e começando a gerar rendimentos no TIMI.
+
+Catarina, [2026.12.13 21:44]
+[ Foto ]
+
+Selma Paz, [2026.12.13 21:45]
+Agente superiores são os agentes a partir do nível 1 certo?
+
+Catarina, [2026.12.13 21:45]
+Olá a todos, sou a Catarina. Acabei de convidar uma amiga que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miguel, [2026.12.13 21:46]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/995f9fcb4779725a7616a32b84bd9635cf7e10d429b2b215e6f62e3c9db0f840.png)
+[Contexto 2](../../assets/originals/ab63def4b73954f1cd9f115f80b60ac1c304a6a29bc849ac5c1aeb238440cd1c.png)
+[Contexto 3](../../assets/originals/73f40a5a85cbe0df9358a6d2e4b79c38dad192190d6b4e377671e6fa854ebdfe.png)
+[Contexto 4](../../assets/originals/3de32d85ca061960105a0253305a6e9dca211856e9bdf81b550a50084e85b9f5.png)
+[Contexto 5](../../assets/originals/af92253386b6f433415c955682b72ea442f64f1ae02abbfb7cad96048720fcb9.png)
+[Contexto 6](../../assets/originals/6fcf4643c98b9580e56f328d17a0afac61d282d7512ea48f2265cde6f3a02775.png)
+[Contexto 7](../../assets/originals/9b67b2372977f597de597d36d55063e6c431d3887d788dc6775d64180e776ed3.png)
+[Contexto 8](../../assets/originals/f6376f41f0f0462fc58699e8d8e8d8f07710ac84b4e688eeb4a173585953e95a.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/a13d635cb0a300af6564de7d9144664d8771e27399c2e536e781ca3aaff93673.png)
+
+```text
+Ângelo, [2026.12.13 21:28]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Telmó, [2026.12.13 21:29]
+👏🏻👏🏻
+
+Bonfim, [2026.12.13 21:29]
+um dia também iremos chegar nesse nivel,junto iremos com tudo,mesmo com as dificuldades não iremos baixar as cabeças.💪 Timi
+
+souza, [2026.12.13 21:30]
+Oii
+
+Sol, [2026.12.13 21:30]
+É isso vamos ao rumo do sucesso e da liberdade financeira avancemos com a TIMi 💚
+
+VivianaSilva, [2026.12.13 21:30]
+boa noite
+
+Cão, [2026.12.13 21:31]
+Boa noite
+
+Elly, [2026.12.13 21:31]
+olá
+
+Joaosousa, [2026.12.13 21:32]
+Boa noite
+
+TIMI--NO.08, [2026.12.13 21:34]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 21:34]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Telmó, [2026.12.13 21:35]
+Como é que um membro comum pode tornar-se agente?
+
+Thais, [2026.12.13 21:36]
+ao recrutar 5 pessoas se torna agente nível 1
+
+priscila, [2026.12.13 21:36]
+Boa noite
+
+Selma Paz, [2026.12.13 21:36]
+Quais as vantagens do agente nível 1?
+
+Jesuine, [2026.12.13 21:36]
+Primeiro é preciso formar a tua própria equipa Ao recrutares 3 membros L1 que cumpram os requisitos podes candidatar-te a Agente Inicial com um prémio de promoção de 80 USDT
+
+priscila, [2026.12.13 21:36]
+Alguém pode enviar a foto dos valores das bicicletas
+
+Sandra, [2026.12.13 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6376f41f0f0462fc58699e8d8e8d8f07710ac84b4e688eeb4a173585953e95a.png)
+[Contexto 2](../../assets/originals/1f2790a69e70a47f08ed1e1f7a7caf5c10660f7c6ae7f4e5c0f816e80f236851.png)
+[Contexto 3](../../assets/originals/3bab9db4a11a1084dc0264b64e251503fedccfba8fcfd44660744ba886582afc.png)
+[Contexto 4](../../assets/originals/41e6cf450efc385f8603075de4c00d120e731b76e91586849201c2b1a31df9e8.png)
+[Contexto 5](../../assets/originals/788083559b9a22a31afbfc654eb77562ac56f5cf9e8e517dfe461410df978b50.png)
+[Contexto 6](../../assets/originals/864a20a3aa189e95e73677e529705c6429e23be60a32cd29596990984e80bb25.png)
+[Contexto 7](../../assets/originals/f0b44206e895dce0b8921f29b3ab8849467b4d1d5e287bbbca7b0b6b1a30e054.png)
+[Contexto 8](../../assets/originals/a13d635cb0a300af6564de7d9144664d8771e27399c2e536e781ca3aaff93673.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/29b835c27b22a05a0398970343e8245ee8c73277547ae67dbe339368db7094f4.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Miguel, [2026.12.13 21:24]
+Sim todos temos muitas coisas para fazer diariamente mas por mais ocupados que estejamos devemos reservar 20 a 30 minutos para acompanhar o grupo e assim aprender mais
+
+miranda jr, [2026.12.13 21:25]
+Boa tarde
+
+nunes, [2026.12.13 21:25]
+excelentes notícias
+
+Telmó, [2026.12.13 21:26]
+@Fatima Carvalho Onde foi organizada esta atividade?
+
+Ângelo, [2026.12.13 21:28]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Telmó, [2026.12.13 21:29]
+👏🏻👏🏻
+
+Bonfim, [2026.12.13 21:29]
+um dia também iremos chegar nesse nivel,junto iremos com tudo,mesmo com as dificuldades não iremos baixar as cabeças.💪 Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a13d635cb0a300af6564de7d9144664d8771e27399c2e536e781ca3aaff93673.png)
+[Contexto 2](../../assets/originals/487542c6d477056f42d5ad3aeed96de15c9779f11b1dee5ed1086921fe82a7f3.png)
+[Contexto 3](../../assets/originals/65d8afa985360b8bdc6cc2d8f21285b99405a86afd4d5fbda945e751b8c09f02.png)
+[Contexto 4](../../assets/originals/75ba92ddf34fd346e5a3b7f9a58e92cb33779869ac3e3de5a6fc24179edd14ef.png)
+[Contexto 5](../../assets/originals/4ce53c32f807038ad52803f7e566e4c29b983373e0806205d8efebd286a8a4a3.png)
+[Contexto 6](../../assets/originals/255cd29f191e3f8fe3258f4fe5034440d07394cd7dc46621ae918ded59557336.png)
+[Contexto 7](../../assets/originals/67f62066aca7582f0063c1845d6536f5cb0c3e047b3e9a4eaf60c195489699e3.png)
+[Contexto 8](../../assets/originals/29b835c27b22a05a0398970343e8245ee8c73277547ae67dbe339368db7094f4.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/472e0c0744de03948a274bc6cc9ac9899cd820186c7b71b8cb6e8eeaabbafac0.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Miguel, [2026.12.13 21:24]
+Sim todos temos muitas coisas para fazer diariamente mas por mais ocupados que estejamos devemos reservar 20 a 30 minutos para acompanhar o grupo e assim aprender mais
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29b835c27b22a05a0398970343e8245ee8c73277547ae67dbe339368db7094f4.png)
+[Contexto 2](../../assets/originals/67c70ebbb15751de2606086e8c09863f9517d9496a47e122653f49131711c9f1.png)
+[Contexto 3](../../assets/originals/ef5cb86712c2f3c9139a5a0aa1762f4f5f1677cfec8fb7d685cd13924bbe88da.png)
+[Contexto 4](../../assets/originals/105fa872a2a8711e18fbf22734772076f34d207baf077b16cb1ad7f9c32f4e46.png)
+[Contexto 5](../../assets/originals/2d0eff71f41183ef854e54ce9cb3b7ee7ae30de70142e89a1388cdf78e08a3f1.png)
+[Contexto 6](../../assets/originals/2e8e5ad8ae76021f64afe61293246f9d14a3cb3bd1ee8082af658d400a25827c.png)
+[Contexto 7](../../assets/originals/78eed5a792f31458a6f31da926f767f8c80e8f48167dd0a8e3fef101ea6e5dac.png)
+[Contexto 8](../../assets/originals/472e0c0744de03948a274bc6cc9ac9899cd820186c7b71b8cb6e8eeaabbafac0.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b83b57d469eec025914420d018f760f89b1b9c02691c8c218fb4737db09e276c.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Sol, [2026.12.13 21:24]
+Seja bem vinda 💚💚
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35cc4fe0725d478fab7ef283827a7a5af68cc429d97b2352d402ed8c40c9caff.png)
+[Contexto 2](../../assets/originals/1b0a964593cc7bcffd4740a060373d726a64563372898ee28772573ae165369c.png)
+[Contexto 3](../../assets/originals/072ef0ae1bebb2d87c8e78a8ef20dcfe814d16379f2429085fa94cc67606bd1b.png)
+[Contexto 4](../../assets/originals/7d48abaa9777b3ec23b81ff02d733be4caa9f3de6dfd7261f8939bb63f2fee10.png)
+[Contexto 5](../../assets/originals/3cfd085c05961c4317c73031ca604c31e3cfd013dbe21078c3f495e632a4b1ad.png)
+[Contexto 6](../../assets/originals/98f89fb7e18bbdb132f75684fb8eff70dde8d92d5b274d5a0de9aca00c3f1cf6.png)
+[Contexto 7](../../assets/originals/2cd2fdf221e9206fb5abf1b672a2bb92463433b11ee58c5a3f4e8e9cce2cfff0.png)
+[Contexto 8](../../assets/originals/b83b57d469eec025914420d018f760f89b1b9c02691c8c218fb4737db09e276c.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/4b58d7354d7144d9c0195cf799056891b58227644acc8527453fcfeed6b01d4d.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Hugo Costa, [2026.12.13 21:23]
+obrigado
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad07a9407bc25d2645660122b1428ac461e7dc1ae120faf3579bcde6e1375746.png)
+[Contexto 2](../../assets/originals/4f6c2946e57319c48d76ae82587049f31ace450827360209b4ea33e670262b1c.png)
+[Contexto 3](../../assets/originals/6571d420353b6ec7c048822358843d04c3a4f9585fc408331126481b2227c9d9.png)
+[Contexto 4](../../assets/originals/e84b670a565048ba988b6a3ff54056cfff208db2e29d0a7f037582ad921dd444.png)
+[Contexto 5](../../assets/originals/425fad46bdd414197888d2bd313f68b1cf379f2ebf7bf379039b37c90807f703.png)
+[Contexto 6](../../assets/originals/a2657fc6e08157b89559228a3dfa57ef5e6cc7adc7100a94c53f2b92ea81fbc4.png)
+[Contexto 7](../../assets/originals/cb2d50dc5e27fc857b8675d5c2ad35d62b66282476920599fe0cdfe624b79918.png)
+[Contexto 8](../../assets/originals/4b58d7354d7144d9c0195cf799056891b58227644acc8527453fcfeed6b01d4d.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/b99e87fc5e82ff740fff232daf461f07f89b3c33d6797a1bbba986f25afe14c9.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b58d7354d7144d9c0195cf799056891b58227644acc8527453fcfeed6b01d4d.png)
+[Contexto 2](../../assets/originals/8cb65bbd1481127d37a9def391b5ae7563f21b885d1dca6c5cda25160c3bf17e.png)
+[Contexto 3](../../assets/originals/ce5c51ec1d4626cfdcc2af4ecaf428f9a3979354af96ca1c76e0b4e6baa9d869.png)
+[Contexto 4](../../assets/originals/2f866c4bc2b75566565b0f4cccb033bd92885e72cd0387bf5ae6e3164fe6674f.png)
+[Contexto 5](../../assets/originals/8bc65404470fa7b35645f8d822814cd5829c88a7d8f863faef7c41fa857ad4e1.png)
+[Contexto 6](../../assets/originals/5bbf7f54afa533f588f0ee28ef5756cd2ccce42a2fec2ed268228c663af466e0.png)
+[Contexto 7](../../assets/originals/1707b3b3727eb5fd3ca162bff3f0e93f725b5c9a133d9b809e85a24f9be6ed53.png)
+[Contexto 8](../../assets/originals/b99e87fc5e82ff740fff232daf461f07f89b3c33d6797a1bbba986f25afe14c9.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/69c5d4fb1ccfc3fee8b8a46020e05f21d7b04006c67a41a05d7ddb5cff2ce812.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b99e87fc5e82ff740fff232daf461f07f89b3c33d6797a1bbba986f25afe14c9.png)
+[Contexto 2](../../assets/originals/90ea0f4aa69a00ba19165214fbebfa607d489b82377d8f9806489ed5163dca7d.png)
+[Contexto 3](../../assets/originals/e4b015dfb1a05f75ac78706b0ddad6a5f91316deb27431adc03fb146d8209bd1.png)
+[Contexto 4](../../assets/originals/3a1983d025af5b12e721b95237a7e5751a353c463aeecd4d320b6b0c73976d61.png)
+[Contexto 5](../../assets/originals/0c96d0ba8ec7ff2c38fa104afc9f9fb820236e5c96d43bab62ac39cd2bebc0e0.png)
+[Contexto 6](../../assets/originals/4e64c931257dd52fcd7505821c962d82b06851a1e809b5f8980631ff9b19a38d.png)
+[Contexto 7](../../assets/originals/1bfcc77093b90a523023a770b0d92bf023bba331cfcde366f9d61ffe19a2d193.png)
+[Contexto 8](../../assets/originals/69c5d4fb1ccfc3fee8b8a46020e05f21d7b04006c67a41a05d7ddb5cff2ce812.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/774de0a8bd63aa64106c92ab57b15556dccd4e48c95d9af2575d894d5d0f4261.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69c5d4fb1ccfc3fee8b8a46020e05f21d7b04006c67a41a05d7ddb5cff2ce812.png)
+[Contexto 2](../../assets/originals/4c39f19529253034bb067fc8e58ceb99e5896ad5001907ecbef61cbb34315751.png)
+[Contexto 3](../../assets/originals/94d25a75bae09095149a3b643c673792091c105b9a3e8e8cd8ab98cba5045ce1.png)
+[Contexto 4](../../assets/originals/07f03c0699bf983750720363436cc7d03cef9034a9702f57e6f708f383ce4a56.png)
+[Contexto 5](../../assets/originals/fc3a1db59b6523e2b8c89bf54670d887d6a8094983b967ef5b928f6176f1e6bb.png)
+[Contexto 6](../../assets/originals/3417c262134c8942b6a61d01001e56aff191e612fdc886e457a56aae8e457919.png)
+[Contexto 7](../../assets/originals/98a882468a792e47eaf73a9c8169b285b117266c82935c3584b77814d0f49da8.png)
+[Contexto 8](../../assets/originals/774de0a8bd63aa64106c92ab57b15556dccd4e48c95d9af2575d894d5d0f4261.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/17809c851bf14f89a307f3ddc3ee7c060314b3e9a92d222e8d01c326064b0922.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/774de0a8bd63aa64106c92ab57b15556dccd4e48c95d9af2575d894d5d0f4261.png)
+[Contexto 2](../../assets/originals/4ab28275356f8ce071dfe07917b8034f6efebff37c7a24c5edfbfccd49d1abb3.png)
+[Contexto 3](../../assets/originals/69d8b6c1b075651ad613aa74cf5440bc2dabf0b144df4b94f758241372d32e91.png)
+[Contexto 4](../../assets/originals/eb8df45f8f9d3fefc38b1760ac7d5fbd957e17de4b409534dbe809ad18e7507c.png)
+[Contexto 5](../../assets/originals/06e9cf1796dcf8891caf2c6d5060981ef982ea8ba4894f6bf928d51020d4df1f.png)
+[Contexto 6](../../assets/originals/b2cd6311eb0f26e0f7426a9d2df6bce82a5f6792314b22e5bd6922d5ad6c295a.png)
+[Contexto 7](../../assets/originals/88e4f3db209432cac1ada14ee666fd8bd17a61adb8cbffe8e0068a9595c3b2a8.png)
+[Contexto 8](../../assets/originals/17809c851bf14f89a307f3ddc3ee7c060314b3e9a92d222e8d01c326064b0922.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/7d026f52ea8515e6fecf8482a3edfb784c05ecb0cdef801a749122f503487446.png)
+
+```text
+TIMI--NO.08, [2026.12.13 21:10]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Hugo Costa, [2026.12.13 21:11]
+Hoje foi um dia muito especial para mim! 🙏
+Com a ajuda e o apoio do grande líder Hugo Valério, conseguimos concretizar a compra do equipamento T3 para uma nova parceira da minha equipa. Uma conquista que me deixa muito feliz e orgulhoso!
+Este passo permitiu-me alcançar também um novo objetivo: tornei-me Agente Júnior! 
+Quero deixar um agradecimento muito especial ao Hugo Valério e ao meu gestor Theodore, pela disponibilidade, orientação, confiança e apoio que me têm dado ao longo deste percurso. Cada palavra de incentivo e cada ajuda foram importantes para chegar até aqui.
+Sei que este é apenas o início de um caminho com novos desafios e responsabilidades. Vou continuar a trabalhar, a aprender, a apoiar os meus parceiros e a fazer crescer a equipa.
+Acredito que, com dedicação, união, confiança e atitude, conseguimos alcançar os nossos objetivos!
+Hoje dei mais um passo em frente. Amanhã quero dar muitos mais!
+
+Ângelo, [2026.12.13 21:13]
+Parabéns à tua equipa pela entrada de um novo membro
+
+Sandra, [2026.12.13 21:15]
+Excelente Parabéns pela tua primeira venda 👍🏻👍🏻
+
+Francisco, [2026.12.13 21:19]
+[ Foto ]
+
+Francisco, [2026.12.13 21:20]
+Já ajudei os membros da minha equipa a concluir o carregamento Agora só falta esperar que as compras abram amanhã para poderem comprar
+
+Peixoto, [2026.12.13 21:20]
+boa noite
+
+PROSPERA, [2026.12.13 21:20]
+Estou com muita conta trabalhar e cheia de expectativas pro novo tempo que será oportuno demais para quem
+Vir conosco.
+
+PROSPERA, [2026.12.13 21:21]
+Parceria que dá muito certo
+
+Jorge Freitas, [2026.12.13 21:21]
+Boa noite
+
+gabi, [2026.12.13 21:22]
+Boa noite
+
+Hugo Costa, [2026.12.13 21:23]
+obrigado
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17809c851bf14f89a307f3ddc3ee7c060314b3e9a92d222e8d01c326064b0922.png)
+[Contexto 2](../../assets/originals/5a44429608473d08ebda967716aa25ad8d833dd31197530256a5f8590ba47b8c.png)
+[Contexto 3](../../assets/originals/e0a821fed93727cb09951b77c88da092efbba4d62c2447d8a4c925703221b051.png)
+[Contexto 4](../../assets/originals/f8897a17c58e7f9792e44d0237e99b6bb60df5d7cb56546ffb6908a04a9c86b5.png)
+[Contexto 5](../../assets/originals/c8643b6f668255d3dddb7f3a970aaa2c35824340c94560cd66e16ac2028ea095.png)
+[Contexto 6](../../assets/originals/ae8f188b2b124c72a3a476e057bb96df53183f3052c2e33342b46f6c1468ab0b.png)
+[Contexto 7](../../assets/originals/c805ac6a083493045d833f026cf3e48f94e78cbe8b2cbe26b85845b1ca561d3b.png)
+[Contexto 8](../../assets/originals/7d026f52ea8515e6fecf8482a3edfb784c05ecb0cdef801a749122f503487446.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/d58db14d7b9b8805f404e7e2990c52b6eaf9cb57f19af990a68b662f7282eeb7.png)
+
+```text
+Solange, [2026.12.13 21:03]
+Sábados , domingos e feriados às bicicletas não rodam .
+
+silva, [2026.12.13 21:03]
+Boa noite
+
+Maia, [2026.12.13 21:03]
+Olá a todos, sou a Maia. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ediney007, [2026.12.13 21:03]
+boa noite
+
+PROSPERA, [2026.12.13 21:04]
+Boa noite
+
+PROSPERA, [2026.12.13 21:05]
+Feliz de estar aqui com vcs
+
+FerMatos, [2026.12.13 21:05]
+Boa noite James 🤗
+
+Econgo, [2026.12.13 21:06]
+não consigo abrir o aplicativo da timi
+
+Dezirre, [2026.12.13 21:07]
+Boa noite! Pessoal,
+
+Cida, [2026.12.13 21:07]
+Boa noite
+
+Surian, [2026.12.13 21:08]
+Boa noite
+
+Santana, [2026.12.13 21:08]
+boa noite família timi
+
+Ale, [2026.12.13 21:08]
+Boa noite
+
+Vady, [2026.12.13 21:08]
+Boa noite
+
+PROSPERA, [2026.12.13 21:09]
+Boa noite
+
+Gelson, [2026.12.13 21:09]
+Boa noite
+
+Lana, [2026.12.13 21:09]
+TIMi016
+
+Lopes, [2026.12.13 21:09]
+Boa noite
+
+Snejana, [2026.12.13 21:10]
+Timi052
+
+keli Benevides, [2026.12.13 21:10]
+[ Foto ]
+
+keli Benevides, [2026.12.13 21:10]
+Nossa equipe de milhões 😍🙏
+
+TIMI--NO.08, [2026.12.13 21:10]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 21:10]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Hugo Costa, [2026.12.13 21:11]
+Hoje foi um dia muito especial para mim! 🙏
+Com a ajuda e o apoio do grande líder Hugo Valério, conseguimos concretizar a compra do equipamento T3 para uma nova parceira da minha equipa. Uma conquista que me deixa muito feliz e orgulhoso!
+Este passo permitiu-me alcançar também um novo objetivo: tornei-me Agente Júnior! 
+Quero deixar um agradecimento muito especial ao Hugo Valério e ao meu gestor Theodore, pela disponibilidade, orientação, confiança e apoio que me têm dado ao longo deste percurso. Cada palavra de incentivo e cada ajuda foram importantes para chegar até aqui.
+Sei que este é apenas o início de um caminho com novos desafios e responsabilidades. Vou continuar a trabalhar, a aprender, a apoiar os meus parceiros e a fazer crescer a equipa.
+Acredito que, com dedicação, união, confiança e atitude, conseguimos alcançar os nossos objetivos!
+Hoje dei mais um passo em frente. Amanhã quero dar muitos mais!
+
+Ângelo, [2026.12.13 21:13]
+Parabéns à tua equipa pela entrada de um novo membro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bcab92cc64570a25fcbd030d37fefb1890e52ffb982a9b70f55924b8c9df373f.png)
+[Contexto 2](../../assets/originals/53645ad7d90c56b655cea80a307149450d6ee3b1ba6998a7dbfde58412b62a1a.png)
+[Contexto 3](../../assets/originals/7bfd2a7aee968848a3773b313d19e5322e772e09fc1a6b8338a63d6c82243eb0.png)
+[Contexto 4](../../assets/originals/5123f297f1085485d2ebae731235300f88d7e3d7b0cde457b9f324e9f398046a.png)
+[Contexto 5](../../assets/originals/bbf4b603cd51487e7765876ec132e12864baaf3b0fb16203409197a43cc91d61.png)
+[Contexto 6](../../assets/originals/807775e4c937335b272de73a6da3ff132db2ecbee1b46f04858930fa457268e4.png)
+[Contexto 7](../../assets/originals/4225286365077c5aa2054c3c428f0f3d1076841b7ba9ae1a10f315eae53a94c9.png)
+[Contexto 8](../../assets/originals/d58db14d7b9b8805f404e7e2990c52b6eaf9cb57f19af990a68b662f7282eeb7.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/7c4f25bd570ea1424b3c7b58647673746818f80aecc1aa464b5b787eebfc6b98.png)
+
+```text
+Sandra, [2026.12.13 20:58]
+[ Foto ]
+
+Mel07, [2026.12.13 20:58]
+boa noite
+
+Bonfim, [2026.12.13 20:59]
+hoje não hávera código da noite
+
+Maria Ferreira, [2026.12.13 20:59]
+Boa noite.
+
+Selma Paz, [2026.12.13 21:00]
+Esta perguntando ou afirmando?
+
+Sara, [2026.12.13 21:00]
+Boa noite
+
+Mylla, [2026.12.13 21:00]
+boas
+
+Maia, [2026.12.13 21:00]
+[ Foto ]
+
+Joel ferros, [2026.12.13 21:00]
+Boa noite
+
+Sonia, [2026.12.13 21:00]
+Boa noite.
+
+Fernando, [2026.12.13 21:00]
+Boa noite
+
+João Batista, [2026.12.13 21:01]
+Presente
+
+Nelson Ramos, [2026.12.13 21:01]
+boa noite
+
+monteiro dos reis, [2026.12.13 21:01]
+boa noite
+
+Bonfim, [2026.12.13 21:01]
+perguntando,mas faltava interrogação
+
+Samuel, [2026.12.13 21:01]
+boa noite
+
+Maia, [2026.12.13 21:01]
+Depois de o meu amigo concluir a experiência, ajudei-o a juntar-se ao TIMI e a tornar-se parceiro TIMI.
+
+Selma Paz, [2026.12.13 21:02]
+Ah sim, no grupo 13 vai haver.. pra bicicleta hj não.. segunda a sexta só
+
+Maia, [2026.12.13 21:02]
+[ Foto ]
+
+Sónia Santos, [2026.12.13 21:03]
+boa noite
+
+Solange, [2026.12.13 21:03]
+Sábados , domingos e feriados às bicicletas não rodam .
+
+silva, [2026.12.13 21:03]
+Boa noite
+
+Maia, [2026.12.13 21:03]
+Olá a todos, sou a Maia. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ediney007, [2026.12.13 21:03]
+boa noite
+
+PROSPERA, [2026.12.13 21:04]
+Boa noite
+
+PROSPERA, [2026.12.13 21:05]
+Feliz de estar aqui com vcs
+
+FerMatos, [2026.12.13 21:05]
+Boa noite James 🤗
+
+Econgo, [2026.12.13 21:06]
+não consigo abrir o aplicativo da timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d58db14d7b9b8805f404e7e2990c52b6eaf9cb57f19af990a68b662f7282eeb7.png)
+[Contexto 2](../../assets/originals/9e3a932c56275655bec81141969c3f58dfadfa7065b81c2b88bf57ed0eb1b71d.png)
+[Contexto 3](../../assets/originals/c2155b62a84e20082930548c8aeb4181e12f96150c6add699ea0abfd8dcad88d.png)
+[Contexto 4](../../assets/originals/f38a93b2a83886c508e3f2a0c0be6acb57e7440e476088c32d0f58506aa38c87.png)
+[Contexto 5](../../assets/originals/78cc11369f98c634bf0223490ca8dd8c43887cca9f61553d164b05d178c58edd.png)
+[Contexto 6](../../assets/originals/44719116149d52cb84b917683cdef00eeb56ebd50e322b31bdef4589d87e6a85.png)
+[Contexto 7](../../assets/originals/a99dcfcc839b484e7ed11d427901cdb39219684c87c1a7cfc430c03d90a6c8d4.png)
+[Contexto 8](../../assets/originals/49cdbc88624ac4dd1fc1db4ecfa93ddb94c630347754a45db40ff397d64ddfa6.png)
+[Contexto 9](../../assets/originals/7c4f25bd570ea1424b3c7b58647673746818f80aecc1aa464b5b787eebfc6b98.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/3e64d693b36fc99ae7fdb9aea1da765397bff0e4aa84b6095ff423acabdcfe56.png)
+
+```text
+Jorgedias, [2026.12.13 20:54]
+boa noite
+
+Solange, [2026.12.13 20:54]
+já cá estou 👍
+
+Jesuine, [2026.12.13 20:55]
+[ Foto ]
+
+Jesuine, [2026.12.13 20:55]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Sara Santos, [2026.12.13 20:55]
+Boa noite a todos
+
+maria, [2026.12.13 20:56]
+boa noite
+
+Jeanette, [2026.12.13 20:56]
+Boas noites
+
+Leonardo, [2026.12.13 20:56]
+boa noite
+
+Victor De Avila, [2026.12.13 20:57]
+[ Foto ]
+
+Bonfim, [2026.12.13 20:57]
+olá Boa noite a todos
+
+Yuliia, [2026.12.13 20:57]
+[ Foto ]
+
+Francisca, [2026.12.13 20:57]
+boa tarde
+
+conceição Portugal, [2026.12.13 20:57]
+boa noite
+
+Dino Silva, [2026.12.13 20:58]
+Boa noite
+
+Sandra, [2026.12.13 20:58]
+[ Foto ]
+
+Mel07, [2026.12.13 20:58]
+boa noite
+
+Bonfim, [2026.12.13 20:59]
+hoje não hávera código da noite
+
+Maria Ferreira, [2026.12.13 20:59]
+Boa noite.
+
+Selma Paz, [2026.12.13 21:00]
+Esta perguntando ou afirmando?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f3aac4b89c71e122bbb1e188fa6855a01a73d68758669cbbecd79a9fa5f2744.png)
+[Contexto 2](../../assets/originals/dc23ffd3f7edb82034a6cb199522d8bb9382759750fd009f6cd8e37a6269a9cf.png)
+[Contexto 3](../../assets/originals/c4cf91322b9b352b858c7b2c372673df10429e5334b9b026913ae614633c8c57.png)
+[Contexto 4](../../assets/originals/311e3eb985ef1dedcfbdf4661de8f371a7baff44ad04faac68c54d2114fb4121.png)
+[Contexto 5](../../assets/originals/ca28db43aace7f2271e9c6f441c0f4b835f08bfa50f825f02a2e7c752a425b9b.png)
+[Contexto 6](../../assets/originals/ed489ec4df9beaaa9cd7433161f2719042c5ef4b67276b42eb817fc47d16134c.png)
+[Contexto 7](../../assets/originals/ab9d29d6ef5b4f7aa7f7a7dc6d86ed51ed4d8141ac056d6e248a0789503e056a.png)
+[Contexto 8](../../assets/originals/3e64d693b36fc99ae7fdb9aea1da765397bff0e4aa84b6095ff423acabdcfe56.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/4ca92e25e27ebb56446308f9199f71e1bc32371cc56ea4263774108a420e9221.png)
+
+```text
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Sue, [2026.12.13 20:42]
+@Miguel
+
+Miguel, [2026.12.13 20:43]
+Boa noite
+
+kerollen Ramos, [2026.12.13 20:44]
+Boa noite
+
+Guilherme, [2026.12.13 20:48]
+boa noite
+
+TIMI--NO.08, [2026.12.13 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 20:48]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Infinity, [2026.12.13 20:50]
+[ Foto ]
+
+Infinity, [2026.12.13 20:50]
+Boa tarde gente linda 
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Ângelo, [2026.12.13 20:52]
+[ Vídeo ]
+
+Helena, [2026.12.13 20:53]
+boa noite família timi
+
+Ângelo, [2026.12.13 20:53]
+[ Vídeo ]
+
+Andrea, [2026.12.13 20:53]
+Olá a todos! Sou a Andrea.
+
+Hoje, consegui ajudar o meu colega de equipa Emília a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Jorgedias, [2026.12.13 20:54]
+boa noite
+
+Solange, [2026.12.13 20:54]
+já cá estou 👍
+
+Jesuine, [2026.12.13 20:55]
+[ Foto ]
+
+Jesuine, [2026.12.13 20:55]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e64d693b36fc99ae7fdb9aea1da765397bff0e4aa84b6095ff423acabdcfe56.png)
+[Contexto 2](../../assets/originals/d1cd1f929dcb945973bb875bddd07d58be15542318d384424fd6222025cb4350.png)
+[Contexto 3](../../assets/originals/018026298ba6653de0cf5f9d1ea800a8a5fd4db3839e6198340aa0c6e483f3b1.png)
+[Contexto 4](../../assets/originals/f6ea3cd702d01b79f23c90e1db609d927e431cc8ffa57752d8a8ea3f84153c2f.png)
+[Contexto 5](../../assets/originals/89f328f7614fa0491937454f0f513483711d38ef108bc3d2b17ede557324add4.png)
+[Contexto 6](../../assets/originals/0e1f4d7c7dddf68908ad154524e050961a9be4ab43024d24ecd2b6d33bd47394.png)
+[Contexto 7](../../assets/originals/e7be86fd54274154f6cb73920afd2969307ed79888c9674088c27ee928f14512.png)
+[Contexto 8](../../assets/originals/4ca92e25e27ebb56446308f9199f71e1bc32371cc56ea4263774108a420e9221.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/7522f50f910280580e1d96a74f559ec4f82d849c18e782dd272babe7510db8cc.png)
+
+```text
+Fernandes, [2026.12.13 20:26]
+[ Foto ]
+
+Soares, [2026.12.13 20:28]
+Olá,alguém sabe me dizer se haverá reunião hoje?
+
+Carla, [2026.12.13 20:28]
+Olá também não sei se vai haver reunião
+
+Fabiano, [2026.12.13 20:29]
+sim as 18:00 se eu não me engano
+
+Fabiano, [2026.12.13 20:29]
+horário do Brasil
+
+Sol, [2026.12.13 20:32]
+tb gostaria de saber 🤔
+
+Sol, [2026.12.13 20:32]
+onde ?
+
+Miguel, [2026.12.13 20:33]
+Quanto às reuniões devemos consultar o gerente porque há muitos membros no grupo que pertencem a gerentes diferentes e por isso os horários das reuniões não são iguais
+
+Ronaldo, [2026.12.13 20:33]
+Tá certo
+
+TIMI--NO.08, [2026.12.13 20:33]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 20:33]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+genisvaldo_mdl💪, [2026.12.13 20:36]
+[ Foto ]
+
+FabioPires, [2026.12.13 20:40]
+Boa noite
+
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Sue, [2026.12.13 20:42]
+@Miguel
+
+Miguel, [2026.12.13 20:43]
+Boa noite
+
+kerollen Ramos, [2026.12.13 20:44]
+Boa noite
+
+Guilherme, [2026.12.13 20:48]
+boa noite
+
+TIMI--NO.08, [2026.12.13 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 20:48]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ca92e25e27ebb56446308f9199f71e1bc32371cc56ea4263774108a420e9221.png)
+[Contexto 2](../../assets/originals/55d8ba9b01b8699dcfc9fe8cf79cae7e42418d5dbe92113461000ca2c14c17b8.png)
+[Contexto 3](../../assets/originals/4ec5406c5fd213d7d4758a696bd632a52adbe98ecdaa72959e8c28faacb02b1c.png)
+[Contexto 4](../../assets/originals/e19b5d9763724b692f2c285bbad0ccf93e8074861dbf5dc28178ef85215b2f57.png)
+[Contexto 5](../../assets/originals/d5a63e28a21ec74afaaa25da637f440ab8a018f7c20031ab035aa65dc49b9380.png)
+[Contexto 6](../../assets/originals/9c0028df3fca8a98d00fdf143299ef57cdeea406e40dc857650baad6e73260ab.png)
+[Contexto 7](../../assets/originals/96bb5ba6f17d3499dea20b762db47d55e33b7f749595377dfae6921e7140f2c1.png)
+[Contexto 8](../../assets/originals/7522f50f910280580e1d96a74f559ec4f82d849c18e782dd272babe7510db8cc.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/03dcdaea1ae6c70b2d3d06565e4f29830d2249a69f25d33a2bb43f495719eeb2.png)
+
+```text
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+Timi💪💪
+
+Galvão, [2026.12.13 20:17]
+[ Foto ]
+
+Rosana Sousa, [2026.12.13 20:19]
+[ Foto ]
+
+barata, [2026.12.13 20:21]
+Boa noite
+
+Victor De Avila, [2026.12.13 20:21]
+O que são esses outros que você comprou? Qual o rendimento esperado?
+
+Fernandes, [2026.12.13 20:26]
+Olá, boa noite a todos hoje investir no Timi Mall e agradeço muito o gesto Theodore me ajudar e me orientar.
+
+Samuel, [2026.12.13 20:26]
+Bia noite
+
+Fernandes, [2026.12.13 20:26]
+[ Foto ]
+
+Soares, [2026.12.13 20:28]
+Olá,alguém sabe me dizer se haverá reunião hoje?
+
+Carla, [2026.12.13 20:28]
+Olá também não sei se vai haver reunião
+
+Fabiano, [2026.12.13 20:29]
+sim as 18:00 se eu não me engano
+
+Fabiano, [2026.12.13 20:29]
+horário do Brasil
+
+Sol, [2026.12.13 20:32]
+tb gostaria de saber 🤔
+
+Sol, [2026.12.13 20:32]
+onde ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7522f50f910280580e1d96a74f559ec4f82d849c18e782dd272babe7510db8cc.png)
+[Contexto 2](../../assets/originals/e1ed2ea86631ca0f0f319c0686fee324fb8558db67e0cd055deec453e3bb02bf.png)
+[Contexto 3](../../assets/originals/3bb81ecf02e1c435fcf4d6a2241eb136fc6201231e0057e40c3fc2692789ed18.png)
+[Contexto 4](../../assets/originals/6e9a8a3651472858dc34fe0fe117ea1ccc6f1f135b782ae3bfec1324ce69cf4c.png)
+[Contexto 5](../../assets/originals/a869a15102f5f5f48f82521590ce89892e3fb4b06617a779238ea3df714c3c6d.png)
+[Contexto 6](../../assets/originals/54da532aaf96225e09ca8dfb94b665f0ea37f9a992caf1c6bce8aa3f6041da2f.png)
+[Contexto 7](../../assets/originals/2d3f5f1a49db14fd3c27d1161f9330fcb22c67d39e95c671e82fa8369a3d22fe.png)
+[Contexto 8](../../assets/originals/03dcdaea1ae6c70b2d3d06565e4f29830d2249a69f25d33a2bb43f495719eeb2.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/c935b9990e25302c5c61f563d0e31d0e25d50cff3f07718353d859eb1eb509b3.png)
+
+```text
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+Timi💪💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f08543f1366a60e2c96fefa737437597acd399bef1d57ce936b0fffeb2f22d5.png)
+[Contexto 2](../../assets/originals/a00e92cee5ab1216da5366c32814133a3b929e991f2b0fa0ca54aea678d9822d.png)
+[Contexto 3](../../assets/originals/8dc10de90658ab624c7c226f60edba10d37b9cdadc72563514cc4cd61f53c171.png)
+[Contexto 4](../../assets/originals/1204f9c5262561b738c7db66af15c53f6924d8647b6c7821f3ff820058ac3436.png)
+[Contexto 5](../../assets/originals/e434ae5416f3d3c0341e76f63883b017946974af97a18abf77d9e23725d91316.png)
+[Contexto 6](../../assets/originals/a9edd462c4f28f8881ab8ab365a09562df7b275273fe0999c6d332369800967b.png)
+[Contexto 7](../../assets/originals/05cadbc44b1931e9403ace745186e3e41f39041bd0bf58a812f368ebf76109bc.png)
+[Contexto 8](../../assets/originals/c935b9990e25302c5c61f563d0e31d0e25d50cff3f07718353d859eb1eb509b3.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/3ddbffd63694609a8ebc411712452ab97d082bb15f252b4549759727b2741366.png)
+
+```text
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fcf3d90bebb5ba3c1465ed4972681586111f3b3040ac43bfb9c3c23804d49fd.png)
+[Contexto 2](../../assets/originals/9bc87df6f4ffbff9a588ddb6a884e612e3d917b259ddc99ae9cec402511db5bc.png)
+[Contexto 3](../../assets/originals/bed8c59154bff22bbc854aa8ddf1f1f9984b00780744d8cbf22238f96dcaf922.png)
+[Contexto 4](../../assets/originals/e9e01467689da07646963fcc59c1fddc39adbeaaa912014caa99fef1a89e880e.png)
+[Contexto 5](../../assets/originals/ad3c97a293ba48cd5e08559c14f4e8165e94ba2927471db07cb6ba79c6b18085.png)
+[Contexto 6](../../assets/originals/33106c539d76ad079d69b427608682f5f9ae800d39f2ca370f0c7f7c5063bee4.png)
+[Contexto 7](../../assets/originals/bc7a9190213efbcef7de84e2fa37427275c7104d149604459437a4731aa9da5d.png)
+[Contexto 8](../../assets/originals/3ddbffd63694609a8ebc411712452ab97d082bb15f252b4549759727b2741366.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/629eed6a6c9c4b3cc5ddf7c9f45ba20f971c25006386a1b0845c7867d1d0fc73.png)
+
+```text
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab7e4d8121825c92381e9ae11629d03a89075adbdce0bbace094c871e54df75d.png)
+[Contexto 2](../../assets/originals/3d335c2f1e42e7a5e70882b9aada6fb7876cd88b2eb068763497c982f443a77d.png)
+[Contexto 3](../../assets/originals/393c82a7842d9d3545004f97def88e47989a609100795b8272d654dcb4f48c0c.png)
+[Contexto 4](../../assets/originals/6629c7cff487e2712c2b89ff7dde552da78292d1392abc3569544057054cb3fb.png)
+[Contexto 5](../../assets/originals/1425c577e79ece8140a24de2eae9cf74a0e26e2666b5cec3c6fd743e6b0e7091.png)
+[Contexto 6](../../assets/originals/0a161e0812831a1dcfd7d4cff61e12455f8d5998ca38d09a5b54ea5c274e43cc.png)
+[Contexto 7](../../assets/originals/166bbf2090e5dc9a22e1d6bcc090ba27fb36e11e7af23b08201e1142963c44f0.png)
+[Contexto 8](../../assets/originals/629eed6a6c9c4b3cc5ddf7c9f45ba20f971c25006386a1b0845c7867d1d0fc73.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/46ac0272f4f90d25a7290afbfba5825b4d5eed7e72b2984f5103cdef3728a67f.png)
+
+```text
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df76bf583cc39141cc7d3e769cf9be1ebd2725ee3b6d0d1a25317852d5518727.png)
+[Contexto 2](../../assets/originals/a511e3b89ad434df8b095374c430cf3cd6384e85f75407ec06701d12d605f860.png)
+[Contexto 3](../../assets/originals/5e9d5b7e3b01fc208d86317ea04156b573fad7c625cbea9f839882dcdfc42148.png)
+[Contexto 4](../../assets/originals/60c80b918f55e2878db45049b39348d1ef4b9f2f8843f6b65f6803d7226714c6.png)
+[Contexto 5](../../assets/originals/ef17e6941feaecc65e546c0df95f7797a0863beb6596dc7ff20a9d2b59821753.png)
+[Contexto 6](../../assets/originals/c9eadbe053728d6e55de56bf4b9f0e71a3c8f8d16a0e38d0ab53c1ac5daeadfb.png)
+[Contexto 7](../../assets/originals/54596c8b07386b9efc1a84e262bd916a2e70754cfb8d2d71d1ca8e2aa6e857dc.png)
+[Contexto 8](../../assets/originals/46ac0272f4f90d25a7290afbfba5825b4d5eed7e72b2984f5103cdef3728a67f.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/08709aed28047db799552375b4536720c391dc88a31902733a5386ebf6b52c6c.png)
+
+```text
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46ac0272f4f90d25a7290afbfba5825b4d5eed7e72b2984f5103cdef3728a67f.png)
+[Contexto 2](../../assets/originals/7414b39c8922053c2fd6cd0c31033aa939832a3f03e897cea4b1bca013fbce42.png)
+[Contexto 3](../../assets/originals/fef7eab868de96cfadcbc8d41bea4115399b987391f7774a141683e8e5105d34.png)
+[Contexto 4](../../assets/originals/20a0808c88f56326de6d8917ccf2081758c895562e09cd66685c76673adaeec8.png)
+[Contexto 5](../../assets/originals/e16872491f9c6cd8110bf84d434df11ce48ea8b53f5f21e4db2b6841a31540b5.png)
+[Contexto 6](../../assets/originals/3f676cb3968daf4ab64619085b83838ef7e7ca53954ca2278783b6bc99b9b3b0.png)
+[Contexto 7](../../assets/originals/79a2ec71ac7f8a5f3f6856732e638e8131e6323ebb377f33fd8f592559cb7ba4.png)
+[Contexto 8](../../assets/originals/08709aed28047db799552375b4536720c391dc88a31902733a5386ebf6b52c6c.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/9e136d0512d11a0ec33830d3180e05e9539522228c6f95d2cc4084df7c785516.png)
+
+```text
+Lopo, [2026.12.13 20:14]
+[ Foto ]
+
+maria quintinhas, [2026.12.13 20:14]
+.
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08709aed28047db799552375b4536720c391dc88a31902733a5386ebf6b52c6c.png)
+[Contexto 2](../../assets/originals/191f5af990acc79fc2f752223caff6dac5d2d13af2e47330594386a0ca99076a.png)
+[Contexto 3](../../assets/originals/7530359377d2a345c3fa5f44a1fb7679b4fa3818f6ab14b2cc7b91d898a2e5cc.png)
+[Contexto 4](../../assets/originals/ebd1f88fb2ae4f4bd3523d829ba81d0b57e12dec5dd09a41ba8aad9bc454f1bb.png)
+[Contexto 5](../../assets/originals/cb9099f610741b899f3501f5a5eccc0021231a837b33f0f8f2cba07987e29449.png)
+[Contexto 6](../../assets/originals/5dcd50f5d6001c3b0f859e3da69c7e017a1060a89a8385df966f69b07ccb44bf.png)
+[Contexto 7](../../assets/originals/6cb14d62714c5c8679d32df556e8ab13cb8c76679565e0ffcb5584118f6a5ac5.png)
+[Contexto 8](../../assets/originals/9e136d0512d11a0ec33830d3180e05e9539522228c6f95d2cc4084df7c785516.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/bda2854bf089b6d018e8ce189490cc1337deb07f50babaae44acf2f0393f650a.png)
+
+```text
+Emilia Verão, [2026.12.13 20:10]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Alexandre, [2026.12.13 20:10]
+[ Foto ]
+
+Dani, [2026.12.13 20:11]
+Boa noite
+
+Bacari, [2026.12.13 20:13]
+[ Foto ]
+
+Bacari, [2026.12.13 20:13]
+Boas noites para todos eu só venho cá para agradecer TIMi e principalmente James e tudos parceiro de TIMI eu recebi o meu primeiro transferência muito obrigado
+
+Filipa, [2026.12.13 20:13]
+[ Foto ]
+
+Lopo, [2026.12.13 20:14]
+[ Foto ]
+
+maria quintinhas, [2026.12.13 20:14]
+.
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e136d0512d11a0ec33830d3180e05e9539522228c6f95d2cc4084df7c785516.png)
+[Contexto 2](../../assets/originals/cdf6d891d49cb5dd8f355bfb7c177102eb8817401a74b236e534ad69bbc0e499.png)
+[Contexto 3](../../assets/originals/1520faec8deac77257243d77d65f346b8f2f1e89172a56358e37c6add9eef419.png)
+[Contexto 4](../../assets/originals/aedd2a63bff7564fbed08b0f0af16ed66e67864dfc7cdbb1674b8301eb4159c5.png)
+[Contexto 5](../../assets/originals/16decf07d10e063c1c36074eedc9059dbe2f064afdae11d31d258f9202c0bf45.png)
+[Contexto 6](../../assets/originals/c561c2c6956d605b8ce08493c4c3d92d3669f10c79464d8c5b0f8c1a53e0b100.png)
+[Contexto 7](../../assets/originals/ed5df6b40e383c63fa54d77ffa84887ce18fe0225161efcdb31899b71fbada8b.png)
+[Contexto 8](../../assets/originals/bda2854bf089b6d018e8ce189490cc1337deb07f50babaae44acf2f0393f650a.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/9adb17418a879554f1dcb76c5bac9afb251c723aa3733eb438de7c27cb70c3d3.png)
+
+```text
+Simão, [2026.12.13 20:06]
+[ Foto ]
+
+Miguel, [2026.12.13 20:07]
+[ Foto ]
+
+Bacari, [2026.12.13 20:07]
+Boa noite para todos principalmente James muito obrigado James eu consegui receber meu primeiro transferência
+
+fofa, [2026.12.13 20:07]
+Boa
+Noite
+
+fofa, [2026.12.13 20:07]
+Código
+
+Carla Loth, [2026.12.13 20:08]
+Não código ao final de semana.
+
+fofa, [2026.12.13 20:09]
+Ham ok
+
+vania reis, [2026.12.13 20:09]
+[ Foto ]
+
+vania reis, [2026.12.13 20:09]
+Só a cara da felicidade
+
+Emilia Verão, [2026.12.13 20:10]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Alexandre, [2026.12.13 20:10]
+[ Foto ]
+
+Dani, [2026.12.13 20:11]
+Boa noite
+
+Bacari, [2026.12.13 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bda2854bf089b6d018e8ce189490cc1337deb07f50babaae44acf2f0393f650a.png)
+[Contexto 2](../../assets/originals/ff87a933f40febfb5454398323d45105a6ccedf4a6aa5d33b97f0616fd819f91.png)
+[Contexto 3](../../assets/originals/de8697c3789fb1e4fdac5a113e31a00ee45ac21f7818e11aabbd6235d7952081.png)
+[Contexto 4](../../assets/originals/5a72e399606a72fb5e92380e5989d768008025d1f2989914182e9591124f5377.png)
+[Contexto 5](../../assets/originals/b878e679cad125337f734ff8577a9770a6a919198706e7c0240b1f312c852341.png)
+[Contexto 6](../../assets/originals/f52ebc70902a96aacf0139d45b3f5bb289dfcb7b81645d9a55749db36d56d1dc.png)
+[Contexto 7](../../assets/originals/852648607f26e664d80c3ba3f181cf146ac8f25f301f2ff4f73625791fabee55.png)
+[Contexto 8](../../assets/originals/9adb17418a879554f1dcb76c5bac9afb251c723aa3733eb438de7c27cb70c3d3.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/12446df64003a8ef580553aa0b9a6cd5f8ec255f9581e3d42a232798b352fd01.png)
+
+```text
+Sandra, [2026.12.13 20:05]
+[ Foto ]
+
+Vanda, [2026.12.13 20:05]
+bo noite
+
+Simão, [2026.12.13 20:06]
+[ Foto ]
+
+Miguel, [2026.12.13 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12446df64003a8ef580553aa0b9a6cd5f8ec255f9581e3d42a232798b352fd01.png)
+
