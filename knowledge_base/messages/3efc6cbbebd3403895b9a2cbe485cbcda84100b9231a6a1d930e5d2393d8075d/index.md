@@ -5815,3 +5815,178 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd349ef46fec68599b6e54c3d4a447d0ad1b3279f5b4f4a512f9dbd425b55bd4.png)
 [Contexto 8](../../assets/originals/499648659c52a20fdf6f650266d543b4e1facabfb97b50b675cf99b9a85ecd2f.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/b49c1053db70285a001e029400ebffb4fbf9360c4d577d31ec0cad860fad29b4.png)
+
+```text
+Denis Cabral, [2026.12.13 11:41]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:41]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:41]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:41]
+📌📌📌Através deste vídeo, podes conhecer de forma abrangente os antecedentes de desenvolvimento da TIMI, o modelo de operação dos dispositivos partilhados, os tipos de dispositivos, o mecanismo de rendimentos e as oportunidades de desenvolvimento para os parceiros.
+
+Recomendamos que todos assistam com atenção e conheçam bem cada etapa, especialmente como os dispositivos funcionam, como os rendimentos são calculados e as regras específicas de participação.
+
+TIMI Mall — Administrador, [2026.12.13 11:42]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+diego, [2026.12.13 11:51]
+boa tarde timi
+
+diego, [2026.12.13 11:52]
+Que incrível
+
+TIMI Mall — Administrador, [2026.12.13 11:52]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Stélvio Internet, [2026.12.13 11:53]
+Será que o gestor Theodor está online?
+
+Avelina Cobn8, [2026.12.13 11:55]
+bom dia a todos, bom domingo
+
+Nadisonc7, [2026.12.13 11:56]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.13 11:57]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 3 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.13 12:00]
+📌📌📌 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começou oficialmente! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+📌📌📌Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Adjaksom, [2026.12.13 12:03]
+Bom dia
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/499648659c52a20fdf6f650266d543b4e1facabfb97b50b675cf99b9a85ecd2f.png)
+[Contexto 2](../../assets/originals/b57fe898d69f9abe909f103f23ce7bad1c5178c948c0fcfc539d253ccb19150b.png)
+[Contexto 3](../../assets/originals/c44e965503dddbd855f31883770a7e356a9bc63cd6aed2f75d5325f603400f15.png)
+[Contexto 4](../../assets/originals/359656d553c406ef1be2793faa3d69f11b453f8e46f647ad7948fa66a7aed8ff.png)
+[Contexto 5](../../assets/originals/d9aad1539a6380c7dc14fa1b94e83d5dcb943caeb20ff223faa2bf2546ffc249.png)
+[Contexto 6](../../assets/originals/ee20bfd42abc85fb0a89185a94ab44cb3328b4521a8209a2121cc192b07058c8.png)
+[Contexto 7](../../assets/originals/07316efe782675bace16eeb9a9b8b859e9c9b0fcccccd0d0a0e07a277760d38a.png)
+[Contexto 8](../../assets/originals/b49c1053db70285a001e029400ebffb4fbf9360c4d577d31ec0cad860fad29b4.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/286f8d49adb722eab11a1908c1d7d682adafacc3431f05d5558f3f7ec9a5e729.png)
+
+```text
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Foto ]
+
+Miguel Libanio, [2026.12.13 11:31]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+Carla, [2026.12.13 11:35]
+[ Foto ]
+
+Carla, [2026.12.13 11:35]
+O meu recomendante acabou de me ajudar a depositar fundos suficientes; aguardo com expectativa que o horário de compra comece o quanto antes.
+
+Denis Cabral, [2026.12.13 11:40]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:40]
+🎊🎊🎊Este vídeo regista os momentos fantásticos do evento de lançamento de produtos da TIMI, realizado no dia 29 de novembro no Vilar Oporto Hotel, no Porto. Cada imagem testemunha o nosso encontro, o intercâmbio e o crescimento conjunto, e merece ser guardada e revista por todos.
+
+🎉🎉🎉Todos os parceiros são bem-vindos a descarregar e guardar este vídeo precioso, e também podem partilhá-lo com amigos e familiares, para que mais pessoas conheçam a TIMI e sintam o entusiasmo e o brilho do evento.
+
+Denis Cabral, [2026.12.13 11:41]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:41]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:41]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:41]
+📌📌📌Através deste vídeo, podes conhecer de forma abrangente os antecedentes de desenvolvimento da TIMI, o modelo de operação dos dispositivos partilhados, os tipos de dispositivos, o mecanismo de rendimentos e as oportunidades de desenvolvimento para os parceiros.
+
+Recomendamos que todos assistam com atenção e conheçam bem cada etapa, especialmente como os dispositivos funcionam, como os rendimentos são calculados e as regras específicas de participação.
+
+TIMI Mall — Administrador, [2026.12.13 11:42]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b49c1053db70285a001e029400ebffb4fbf9360c4d577d31ec0cad860fad29b4.png)
+[Contexto 2](../../assets/originals/7e947ec508a0bd0b4c0a097a043444b478f48850a8fb90eaaa06204000da9c95.png)
+[Contexto 3](../../assets/originals/f0628e3e5c1029db5273566a4ab3492d25b1bcbaee76f7d0e5667804e4596b6f.png)
+[Contexto 4](../../assets/originals/8d2a0d0e7a2d556bd55272ba3801034904136d02ff56fded3d29543917918b8e.png)
+[Contexto 5](../../assets/originals/db0115f724112c656e193f6d9f2d18b7ef8f6b844216b20e5bccc9a7e6292ca2.png)
+[Contexto 6](../../assets/originals/d8a4217f5d0d9c9716c11dc7a4f40c84639130b804a1b8a5fe0bc1a600e3fba9.png)
+[Contexto 7](../../assets/originals/55c333a3430db45732477de59195e7098d46f107651012f3789bd44c9235d0b6.png)
+[Contexto 8](../../assets/originals/286f8d49adb722eab11a1908c1d7d682adafacc3431f05d5558f3f7ec9a5e729.png)
+
