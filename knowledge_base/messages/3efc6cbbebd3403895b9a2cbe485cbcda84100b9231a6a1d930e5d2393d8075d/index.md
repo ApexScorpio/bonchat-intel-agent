@@ -6296,3 +6296,194 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fb564f482c62c9ea62a357655e3d02514208dc717e732081eac3d11edc1d0e47.png)
 [Contexto 8](../../assets/originals/03e1456903b5df4adbb1cb3361c680ed50a9686cda658fd5876d8cf11b73e6c6.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/8922df36b1d285412efbbf7e418c70390afb96afc02b9fa3bf5c9fa9f77b19f2.png)
+
+```text
+carla, [2026.12.13 10:57]
+Até estive presente no invento no Porto
+
+carla, [2026.12.13 11:00]
+Uma equipa sempre unida com muita força! Juntos seremos mais fortes 🚴‍♀️
+
+Guilherme, [2026.12.13 11:11]
+bom dia
+
+Denis Cabral, [2026.12.13 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.13 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.13 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.13 11:14]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.13 11:14]
+🚴 TIMI Mobilidade Partilhada — o mercado continua a avançar!
+
+À medida que a TIMI continua a impulsionar o desenvolvimento do setor da mobilidade partilhada, os nossos produtos estão a receber cada vez mais atenção. As bicicletas partilhadas não só tornam as deslocações diárias, as compras e os trajetos curtos mais práticos, como também mostram ainda mais o enorme potencial de crescimento do mercado.
+
+O desenvolvimento do mercado depende do esforço conjunto de cada parceiro. Encorajamos todos a conhecerem melhor os nossos produtos, a acompanharem de perto a dinâmica do mercado, a aproveitarem cada oportunidade de crescimento e a avançarem de forma firme, lado a lado com a equipa!
+
+🤝 Vamos unir esforços e acompanhar juntos o percurso da TIMI no mercado português!
+
+Denis Cabral, [2026.12.13 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.13 11:14]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+Stélvio Internet, [2026.12.13 11:17]
+Será que o T3 na plataforma Timi ainda está 510 USD?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03e1456903b5df4adbb1cb3361c680ed50a9686cda658fd5876d8cf11b73e6c6.png)
+[Contexto 2](../../assets/originals/8e39fdc66b839a32495184411e86667f434c269dac366493907c83f8e2fbfae0.png)
+[Contexto 3](../../assets/originals/4a03b6d25cc9b18cbd33109a9968e5b1ee3ccca62e39f43ea32d5c6982bc91c0.png)
+[Contexto 4](../../assets/originals/0a0cfda8721f3f6c8c9a097d7b0be47f56552fb955621fa57bfc82e64e27b99e.png)
+[Contexto 5](../../assets/originals/0a7951387ecb53036dc138418e600075161b0d3d59b9258a19cd8692440300bb.png)
+[Contexto 6](../../assets/originals/88daecfce840759919ce5ebc5b89a6119a0e4fc9602814e0003e139e7af4d260.png)
+[Contexto 7](../../assets/originals/96d13f2349ffce05af4d999d83646a53975035305c885447f39dfb0a890faa31.png)
+[Contexto 8](../../assets/originals/8922df36b1d285412efbbf7e418c70390afb96afc02b9fa3bf5c9fa9f77b19f2.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/2db1cf30ef8dec1d76ac9009d9a47e2bba7b9a2856431834833419821fc25115.png)
+
+```text
+Aline, [2026.12.13 10:52]
+Muito bom 👏👏👏
+Uma equipa que tem equipa, mas que não faz parte dela. Espetacular. 👏
+
+Nuno Ferreira TIMI, [2026.12.13 10:54]
+Não percebi a questão mas em particular podemos falar dela
+
+carla, [2026.12.13 10:56]
+Eu faço parte da equipe do Nuno Ferreira e Paula Ferreira, com o gestor Theodore 🚴‍♀️💪
+
+carla, [2026.12.13 10:57]
+[ Foto ]
+
+carla, [2026.12.13 10:57]
+[ Foto ]
+
+carla, [2026.12.13 10:57]
+[ Foto ]
+
+carla, [2026.12.13 10:57]
+[ Foto ]
+
+carla, [2026.12.13 10:57]
+Até estive presente no invento no Porto
+
+carla, [2026.12.13 11:00]
+Uma equipa sempre unida com muita força! Juntos seremos mais fortes 🚴‍♀️
+
+Guilherme, [2026.12.13 11:11]
+bom dia
+
+Denis Cabral, [2026.12.13 11:14]
+[ Foto ]
+
+Denis Cabral, [2026.12.13 11:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8922df36b1d285412efbbf7e418c70390afb96afc02b9fa3bf5c9fa9f77b19f2.png)
+[Contexto 2](../../assets/originals/e3ddf81dc4ffc68b3112d531b13741cbb9d0523f07fb25ba52aa0aa4fe6a7fe8.png)
+[Contexto 3](../../assets/originals/3cb8078af823dd68c7e984f55eab121720f52ef88fbfa7069a2373275265f783.png)
+[Contexto 4](../../assets/originals/40bd76e3cc9b0a65a213e844547a2eb0e5f57afc8402b30c4140434399cb4263.png)
+[Contexto 5](../../assets/originals/3a3c3fa2859233f7b44ed5299a63d51aaa268218c609cdaa7d0a729920a37f98.png)
+[Contexto 6](../../assets/originals/d3d8cc2fba52078d48d45a7db7b9e13b3a6f1ed540f69d79367bb2d735194c13.png)
+[Contexto 7](../../assets/originals/642fa5d9119ae4f3b524c97f6c790aba29466238d66ee8c8fd1fd0fbfc236ce5.png)
+[Contexto 8](../../assets/originals/2db1cf30ef8dec1d76ac9009d9a47e2bba7b9a2856431834833419821fc25115.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a5830b52e03e19a58f8b8677c82255a121cda0d10937108b3834bf4811afe0a8.png)
+
+```text
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.13 10:16]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI--NO.08, [2026.12.13 10:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 10:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 10:17]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+Martfil, [2026.12.13 10:20]
+bom dia família timi ✅
+
+Amílcar, [2026.12.13 10:34]
+[ Foto ]
+
+Amílcar, [2026.12.13 10:34]
+Já depositei 1800 USDT e estou à espera das 12h00 para participar na compra.
+
+Denis Cabral, [2026.12.13 10:46]
+Bom dia família TIMI‼️
+Domingo abençoado‼️
+
+Aline, [2026.12.13 10:52]
+Muito bom 👏👏👏
+Uma equipa que tem equipa, mas que não faz parte dela. Espetacular. 👏
+
+Nuno Ferreira TIMI, [2026.12.13 10:54]
+Não percebi a questão mas em particular podemos falar dela
+
+carla, [2026.12.13 10:56]
+Eu faço parte da equipe do Nuno Ferreira e Paula Ferreira, com o gestor Theodore 🚴‍♀️💪
+
+carla, [2026.12.13 10:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2db1cf30ef8dec1d76ac9009d9a47e2bba7b9a2856431834833419821fc25115.png)
+[Contexto 2](../../assets/originals/29d662b52021f0f31a73d1358f1fb2697df80ad147c005f9fbf1a53602360129.png)
+[Contexto 3](../../assets/originals/fad698aba8332afa44cb1d8959b0f87ae84304696645847ae4ce501283cfdf24.png)
+[Contexto 4](../../assets/originals/5a1fa37b1193ddad9c28391209209b9fbf515e39754052d2dcdcf86dad510442.png)
+[Contexto 5](../../assets/originals/a8f00b8e1bd529394966584e6b8eaab8f41211ce2dc2a704215c825c12adf90a.png)
+[Contexto 6](../../assets/originals/7f7982117b5994f3278d736fda8d9d48c55f4c3c73add42aac5a8649532c6d1e.png)
+[Contexto 7](../../assets/originals/40c0c537fb0a92ca48a0f804fcb777bd3f25cf80fe90f03d028883496324f69f.png)
+[Contexto 8](../../assets/originals/a5830b52e03e19a58f8b8677c82255a121cda0d10937108b3834bf4811afe0a8.png)
+
