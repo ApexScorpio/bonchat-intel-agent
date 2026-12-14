@@ -1465,3 +1465,303 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5424f8ca03206ad7dbee3fe20da30cf6af2f606b337bcd92b1c7784e1bbbae10.png)
 [Contexto 8](../../assets/originals/173e4429974263a2419378bde3b0c856e247c6bf7958e1141e65bfdff798878c.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/7d9b04be1a1eecf3fc4572cef4c6e7fc2778301806042bc83054f72beccd3484.png)
+
+```text
+seven, [2026.12.13 21:08]
+timi 018
+
+Omar, [2026.12.13 21:08]
+TIMI 62
+
+Adaisa, [2026.12.13 21:08]
+boa noite
+
+AntonioBarreto, [2026.12.13 21:08]
+Timi11
+
+Rafaela, [2026.12.13 21:08]
+TIMI094
+
+luiza, [2026.12.13 21:08]
+TIMI034
+
+Sandra, [2026.12.13 21:08]
+eu pedi primeiro o 075
+
+Xiomara, [2026.12.13 21:08]
+TIMI062
+
+Miguel Ferreira, [2026.12.13 21:08]
+timi 084
+
+maria, [2026.12.13 21:09]
+TIMIO78
+
+João Batista, [2026.12.13 21:09]
+TIMI069 já é meu
+
+Arsénia Brandão, [2026.12.13 21:09]
+timi034
+
+Fernando, [2026.12.13 21:09]
+Timi 033
+
+Vady, [2026.12.13 21:09]
+Timi 037
+
+Leonor, [2026.12.13 21:09]
+timi021
+
+Zuleica, [2026.12.13 21:09]
+Timi 035
+
+Armando, [2026.12.13 21:09]
+TIMI 93
+
+Preciosa Correia, [2026.12.13 21:09]
+timi100
+
+Adriano, [2026.12.13 21:09]
+timi028
+
+Manuel Duarte, [2026.12.13 21:09]
+Timi100
+
+Sónia Santos, [2026.12.13 21:09]
+timi 50
+
+Boy on Fleek, [2026.12.13 21:09]
+TIMI085
+
+Furtado, [2026.12.13 21:09]
+timmi007
+
+Richar, [2026.12.13 21:09]
+timi022
+
+Olga, [2026.12.13 21:09]
+e meu
+
+Manuel Duarte, [2026.12.13 21:09]
+Timi032
+
+Omar, [2026.12.13 21:09]
+TIMI 62
+
+Paula Afonso, [2026.12.13 21:09]
+timi2
+
+Sonia, [2026.12.13 21:09]
+TIMI099
+
+Sílvia Diogo, [2026.12.13 21:09]
+vocês não lêem o que a Márcia escreveu.
+os números são para escrever tal e qual ela escreveu no exemplo
+
+YARA VARELA, [2026.12.13 21:09]
+TIMI072
+
+Dulce, [2026.12.13 21:09]
+Timi 71
+
+maria quintinhas, [2026.12.13 21:09]
+timi048
+
+NENA, [2026.12.13 21:09]
+timo0089
+
+silva, [2026.12.13 21:09]
+Timi 041
+
+Adaisa, [2026.12.13 21:09]
+timi086
+
+Ion Ursu, [2026.12.13 21:09]
+0075
+
+Albertino Costa, [2026.12.13 21:09]
+TIMI 075
+
+Leonor, [2026.12.13 21:09]
+TIMI66
+
+Dulce, [2026.12.13 21:09]
+Timi071
+
+barata, [2026.12.13 21:09]
+Olá boa noite
+
+Dani, [2026.12.13 21:10]
+é meu
+
+Preciosa Correia, [2026.12.13 21:10]
+timi018
+
+pereira, [2026.12.13 21:10]
+TIMI003
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85379b8e5f963088d955e5b4e83ecd84092b6fda2a86484f5b886e12f0fe4e2f.png)
+[Contexto 2](../../assets/originals/8dc637ed5678290808cad0ab2130d86f5120479f8b84d9ad2c5eb3774b6dffb9.png)
+[Contexto 3](../../assets/originals/841a562e86b052b65898041eb5e261887314e0538e8c0838676dfaf0de6a7477.png)
+[Contexto 4](../../assets/originals/388d00436f1efb0d3a46d4630e895b62c9a6e4775ed45081d25b21fa0156445e.png)
+[Contexto 5](../../assets/originals/e7eb3c00e9e66be5bd19894497ebc918e3181eafc1d7df472a8d0ed0ca45a4f8.png)
+[Contexto 6](../../assets/originals/b144eb99c66d688dafccf0db0f2a99d0154043b5477a4158f8c762826d5ed5db.png)
+[Contexto 7](../../assets/originals/80698a01df43bb2ca08de964b63915c402dd9f33cf6f8dbd1e3a39306556555a.png)
+[Contexto 8](../../assets/originals/7d9b04be1a1eecf3fc4572cef4c6e7fc2778301806042bc83054f72beccd3484.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/c6d541bbebab441097a17b3e7bedc2068e2f9e2e5443636b4cf9077867853c61.png)
+
+```text
+Xiomara, [2026.12.13 21:08]
+boa noite
+
+Costa, [2026.12.13 21:08]
+Já foi escolhido
+
+Denis Cabral, [2026.12.13 21:08]
+TIMI002
+
+RBP, [2026.12.13 21:08]
+TIMI077
+
+Angela Sousa, [2026.12.13 21:08]
+096
+
+Ligia, [2026.12.13 21:08]
+timi 046
+
+Alis, [2026.12.13 21:08]
+TIMI 047
+
+Juliana, [2026.12.13 21:08]
+TIMI007
+
+Elizângela 0linda, [2026.12.13 21:08]
+sim
+
+cynara, [2026.12.13 21:08]
+timi 99
+
+Sílvia Diogo, [2026.12.13 21:08]
+Revejam como é para escrever o número se não não é válido.
+
+Ketiene, [2026.12.13 21:08]
+TIMI035
+
+Paula Silva, [2026.12.13 21:08]
+timi065
+
+Carla, [2026.12.13 21:08]
+já escolhi esse número
+
+Alice, [2026.12.13 21:08]
+Timi027
+
+luiza, [2026.12.13 21:08]
+TIMI09
+
+RBP, [2026.12.13 21:08]
+TIMI005
+
+Carla Góis, [2026.12.13 21:08]
+TIMI078
+
+Sandra, [2026.12.13 21:08]
+075 é meu
+
+maria quintinhas, [2026.12.13 21:08]
+outra psoa pos primeiro o 068
+
+Vady, [2026.12.13 21:08]
+Feliz domingo
+
+cala gamito, [2026.12.13 21:08]
+timmi99
+
+Irailde, [2026.12.13 21:08]
+timi001
+
+seven, [2026.12.13 21:08]
+boa noite pessoal
+
+Gouveia, [2026.12.13 21:08]
+Esse já foi escolhido por mim
+
+Dayellen, [2026.12.13 21:08]
+TIMI001
+
+João Batista, [2026.12.13 21:08]
+TIMI069
+
+Miguel Libanio, [2026.12.13 21:08]
+TIMI23
+
+Calebe, [2026.12.13 21:08]
+timi001
+
+silva, [2026.12.13 21:08]
+Timi41
+
+Alexandra Salvador, [2026.12.13 21:08]
+TIMI 03
+
+lopes, [2026.12.13 21:08]
+Timi69
+
+maria quintinhas, [2026.12.13 21:08]
+eu pus o 048
+
+seven, [2026.12.13 21:08]
+timi 018
+
+Omar, [2026.12.13 21:08]
+TIMI 62
+
+Adaisa, [2026.12.13 21:08]
+boa noite
+
+AntonioBarreto, [2026.12.13 21:08]
+Timi11
+
+Rafaela, [2026.12.13 21:08]
+TIMI094
+
+luiza, [2026.12.13 21:08]
+TIMI034
+
+Sandra, [2026.12.13 21:08]
+eu pedi primeiro o 075
+
+Xiomara, [2026.12.13 21:08]
+TIMI062
+
+Miguel Ferreira, [2026.12.13 21:08]
+timi 084
+
+maria, [2026.12.13 21:09]
+TIMIO78
+
+João Batista, [2026.12.13 21:09]
+TIMI069 já é meu
+
+Arsénia Brandão, [2026.12.13 21:09]
+timi034
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fbb014ce5c0c4b9a46e9fdde96eb12ce8d2b0635eff9cbc014aa34c04e1dfed6.png)
+[Contexto 2](../../assets/originals/2bdc043954a8603259108a0ebdd506486d513508eae2f65e77569d854b1e2a6c.png)
+[Contexto 3](../../assets/originals/493f491014fbbac110a023c97fcce9c88c59efb1a7a22240748b5be2d1efff4c.png)
+[Contexto 4](../../assets/originals/69bfc33d34e19eebeeab81a6ef7b60be395c067fbc426e81410c1dc5daba1002.png)
+[Contexto 5](../../assets/originals/3a65ea2adeecbc6798e5e0d17d33f07a9883153ab52eb8b86d69286451a30de4.png)
+[Contexto 6](../../assets/originals/38c8f7adc6234941e9db5dd9aa0d27332b78f4aa0b5d9159d7844cce85b4d071.png)
+[Contexto 7](../../assets/originals/0b05d36998ba4fe8cb07e0a53579fec8d12f3043f61568a074535f5c0945f7e5.png)
+[Contexto 8](../../assets/originals/c6d541bbebab441097a17b3e7bedc2068e2f9e2e5443636b4cf9077867853c61.png)
+
