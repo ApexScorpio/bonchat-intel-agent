@@ -1629,3 +1629,256 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ab9d29d6ef5b4f7aa7f7a7dc6d86ed51ed4d8141ac056d6e248a0789503e056a.png)
 [Contexto 8](../../assets/originals/3e64d693b36fc99ae7fdb9aea1da765397bff0e4aa84b6095ff423acabdcfe56.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/4ca92e25e27ebb56446308f9199f71e1bc32371cc56ea4263774108a420e9221.png)
+
+```text
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Sue, [2026.12.13 20:42]
+@Miguel
+
+Miguel, [2026.12.13 20:43]
+Boa noite
+
+kerollen Ramos, [2026.12.13 20:44]
+Boa noite
+
+Guilherme, [2026.12.13 20:48]
+boa noite
+
+TIMI--NO.08, [2026.12.13 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 20:48]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+Infinity, [2026.12.13 20:50]
+[ Foto ]
+
+Infinity, [2026.12.13 20:50]
+Boa tarde gente linda 
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Ângelo, [2026.12.13 20:52]
+[ Vídeo ]
+
+Helena, [2026.12.13 20:53]
+boa noite família timi
+
+Ângelo, [2026.12.13 20:53]
+[ Vídeo ]
+
+Andrea, [2026.12.13 20:53]
+Olá a todos! Sou a Andrea.
+
+Hoje, consegui ajudar o meu colega de equipa Emília a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Jorgedias, [2026.12.13 20:54]
+boa noite
+
+Solange, [2026.12.13 20:54]
+já cá estou 👍
+
+Jesuine, [2026.12.13 20:55]
+[ Foto ]
+
+Jesuine, [2026.12.13 20:55]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e64d693b36fc99ae7fdb9aea1da765397bff0e4aa84b6095ff423acabdcfe56.png)
+[Contexto 2](../../assets/originals/d1cd1f929dcb945973bb875bddd07d58be15542318d384424fd6222025cb4350.png)
+[Contexto 3](../../assets/originals/018026298ba6653de0cf5f9d1ea800a8a5fd4db3839e6198340aa0c6e483f3b1.png)
+[Contexto 4](../../assets/originals/f6ea3cd702d01b79f23c90e1db609d927e431cc8ffa57752d8a8ea3f84153c2f.png)
+[Contexto 5](../../assets/originals/89f328f7614fa0491937454f0f513483711d38ef108bc3d2b17ede557324add4.png)
+[Contexto 6](../../assets/originals/0e1f4d7c7dddf68908ad154524e050961a9be4ab43024d24ecd2b6d33bd47394.png)
+[Contexto 7](../../assets/originals/e7be86fd54274154f6cb73920afd2969307ed79888c9674088c27ee928f14512.png)
+[Contexto 8](../../assets/originals/4ca92e25e27ebb56446308f9199f71e1bc32371cc56ea4263774108a420e9221.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7522f50f910280580e1d96a74f559ec4f82d849c18e782dd272babe7510db8cc.png)
+
+```text
+Fernandes, [2026.12.13 20:26]
+[ Foto ]
+
+Soares, [2026.12.13 20:28]
+Olá,alguém sabe me dizer se haverá reunião hoje?
+
+Carla, [2026.12.13 20:28]
+Olá também não sei se vai haver reunião
+
+Fabiano, [2026.12.13 20:29]
+sim as 18:00 se eu não me engano
+
+Fabiano, [2026.12.13 20:29]
+horário do Brasil
+
+Sol, [2026.12.13 20:32]
+tb gostaria de saber 🤔
+
+Sol, [2026.12.13 20:32]
+onde ?
+
+Miguel, [2026.12.13 20:33]
+Quanto às reuniões devemos consultar o gerente porque há muitos membros no grupo que pertencem a gerentes diferentes e por isso os horários das reuniões não são iguais
+
+Ronaldo, [2026.12.13 20:33]
+Tá certo
+
+TIMI--NO.08, [2026.12.13 20:33]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 20:33]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+genisvaldo_mdl💪, [2026.12.13 20:36]
+[ Foto ]
+
+FabioPires, [2026.12.13 20:40]
+Boa noite
+
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Sue, [2026.12.13 20:42]
+@Miguel
+
+Miguel, [2026.12.13 20:43]
+Boa noite
+
+kerollen Ramos, [2026.12.13 20:44]
+Boa noite
+
+Guilherme, [2026.12.13 20:48]
+boa noite
+
+TIMI--NO.08, [2026.12.13 20:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 20:48]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ca92e25e27ebb56446308f9199f71e1bc32371cc56ea4263774108a420e9221.png)
+[Contexto 2](../../assets/originals/55d8ba9b01b8699dcfc9fe8cf79cae7e42418d5dbe92113461000ca2c14c17b8.png)
+[Contexto 3](../../assets/originals/4ec5406c5fd213d7d4758a696bd632a52adbe98ecdaa72959e8c28faacb02b1c.png)
+[Contexto 4](../../assets/originals/e19b5d9763724b692f2c285bbad0ccf93e8074861dbf5dc28178ef85215b2f57.png)
+[Contexto 5](../../assets/originals/d5a63e28a21ec74afaaa25da637f440ab8a018f7c20031ab035aa65dc49b9380.png)
+[Contexto 6](../../assets/originals/9c0028df3fca8a98d00fdf143299ef57cdeea406e40dc857650baad6e73260ab.png)
+[Contexto 7](../../assets/originals/96bb5ba6f17d3499dea20b762db47d55e33b7f749595377dfae6921e7140f2c1.png)
+[Contexto 8](../../assets/originals/7522f50f910280580e1d96a74f559ec4f82d849c18e782dd272babe7510db8cc.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/03dcdaea1ae6c70b2d3d06565e4f29830d2249a69f25d33a2bb43f495719eeb2.png)
+
+```text
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+
+Almas, [2026.12.13 20:16]
+Timi💪💪
+
+Galvão, [2026.12.13 20:17]
+[ Foto ]
+
+Rosana Sousa, [2026.12.13 20:19]
+[ Foto ]
+
+barata, [2026.12.13 20:21]
+Boa noite
+
+Victor De Avila, [2026.12.13 20:21]
+O que são esses outros que você comprou? Qual o rendimento esperado?
+
+Fernandes, [2026.12.13 20:26]
+Olá, boa noite a todos hoje investir no Timi Mall e agradeço muito o gesto Theodore me ajudar e me orientar.
+
+Samuel, [2026.12.13 20:26]
+Bia noite
+
+Fernandes, [2026.12.13 20:26]
+[ Foto ]
+
+Soares, [2026.12.13 20:28]
+Olá,alguém sabe me dizer se haverá reunião hoje?
+
+Carla, [2026.12.13 20:28]
+Olá também não sei se vai haver reunião
+
+Fabiano, [2026.12.13 20:29]
+sim as 18:00 se eu não me engano
+
+Fabiano, [2026.12.13 20:29]
+horário do Brasil
+
+Sol, [2026.12.13 20:32]
+tb gostaria de saber 🤔
+
+Sol, [2026.12.13 20:32]
+onde ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7522f50f910280580e1d96a74f559ec4f82d849c18e782dd272babe7510db8cc.png)
+[Contexto 2](../../assets/originals/e1ed2ea86631ca0f0f319c0686fee324fb8558db67e0cd055deec453e3bb02bf.png)
+[Contexto 3](../../assets/originals/3bb81ecf02e1c435fcf4d6a2241eb136fc6201231e0057e40c3fc2692789ed18.png)
+[Contexto 4](../../assets/originals/6e9a8a3651472858dc34fe0fe117ea1ccc6f1f135b782ae3bfec1324ce69cf4c.png)
+[Contexto 5](../../assets/originals/a869a15102f5f5f48f82521590ce89892e3fb4b06617a779238ea3df714c3c6d.png)
+[Contexto 6](../../assets/originals/54da532aaf96225e09ca8dfb94b665f0ea37f9a992caf1c6bce8aa3f6041da2f.png)
+[Contexto 7](../../assets/originals/2d3f5f1a49db14fd3c27d1161f9330fcb22c67d39e95c671e82fa8369a3d22fe.png)
+[Contexto 8](../../assets/originals/03dcdaea1ae6c70b2d3d06565e4f29830d2249a69f25d33a2bb43f495719eeb2.png)
+
