@@ -3845,3 +3845,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b58731cd20a0df7caf571430edaec64a02fddb2be4f5bf931e3a7c6e9caf155d.png)
 [Contexto 8](../../assets/originals/f8efa4d95ccc8b7655f2aa5292d628549f5ff1f9c9cd30474bf805a25c677793.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/a6c60c7bbc6e7f2e57a81f07fe5cad5949d2a068d6a554c2d64b6199a9ceddf0.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Vídeo ]
+
+Carlos, [2026.12.13 17:06]
+[ Foto ]
+
+Carlos, [2026.12.13 17:06]
+[ Foto ]
+
+Martim, [2026.12.13 17:07]
+Lembrome de ter ouvido que a TIMI já tem muitos estabelecimentos parceiros em Portugal Quantos existem atualmente ao certo?
+
+Sandra, [2026.12.13 17:09]
+Atualmente a TIMI já conta com mais de 1100 estabelecimentos parceiros em Portugal distribuídos por diferentes cidades e regiões Este número é bastante significativo e demonstra que cada vez mais comerciantes locais estão a conhecer e a estabelecer contacto com a TIMI
+
+Carlos, [2026.12.13 17:09]
+O amigo conseguiu comprar o dispositivo T4 juntou-se ao TIMI e tornou-se parceiro TIMI
+
+António Gomes, [2026.12.13 17:10]
+[ Foto ]
+
+Sandra, [2026.12.13 17:11]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8efa4d95ccc8b7655f2aa5292d628549f5ff1f9c9cd30474bf805a25c677793.png)
+[Contexto 2](../../assets/originals/30d03421aba4a0b36b2e74ca973e46045a5da46263a1d6768ab09a38158758cd.png)
+[Contexto 3](../../assets/originals/b6e55eb999e2fb65d33f7b40c3d2da965531053b13d96313101442d090703868.png)
+[Contexto 4](../../assets/originals/66f41930f6e493cd96138b73f8bd4c2304d1875c2c3a4bc6158a49b5d70e99c8.png)
+[Contexto 5](../../assets/originals/2d70a6ed6c42c790978f317a2940b11ace58cfffc8443de7a10ad4a0cd3f40f7.png)
+[Contexto 6](../../assets/originals/cfb132572316ee9433696c153fc79923b7eab7e7831f15fdda423d203ec5f06c.png)
+[Contexto 7](../../assets/originals/96fc635f1078bfeaaf60ed94319bab894d3235bbfd709ac5fb51000475269f31.png)
+[Contexto 8](../../assets/originals/a6c60c7bbc6e7f2e57a81f07fe5cad5949d2a068d6a554c2d64b6199a9ceddf0.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/61fb39ec98a0e109f224ffeb67298698c452d7fc9851d640c5189e0ded299838.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6c60c7bbc6e7f2e57a81f07fe5cad5949d2a068d6a554c2d64b6199a9ceddf0.png)
+[Contexto 2](../../assets/originals/46fe1a34f0c5ed743f8ddfc4a0964ca28131d63c0d2e0f4a3356ef1af73ec8f6.png)
+[Contexto 3](../../assets/originals/e15eb56378aa87bcd6b8491d0b98f2188240fbca583c88184a1a3d891644fa9d.png)
+[Contexto 4](../../assets/originals/4861e4b1f5d1c5c1072584babfb112dc14ad618c2f479190af9e66c29fdb88a9.png)
+[Contexto 5](../../assets/originals/1c529fc9fc41dc44417028ba8aac74685fbd1f4cf8c100fe90a6754a2e471b47.png)
+[Contexto 6](../../assets/originals/70f6aaee97da56638f46aa62ed0a2a2c1ccfe3e6fc310781acdca728bc921a70.png)
+[Contexto 7](../../assets/originals/2114ce157a3d756f6a1224cc326bdffa3cfb4c0d411ea5da1cb86e625a27a4e6.png)
+[Contexto 8](../../assets/originals/61fb39ec98a0e109f224ffeb67298698c452d7fc9851d640c5189e0ded299838.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/7e1ddfe71bd1aca14053a6a11747e7f26930d15c73cef2186645f863962791b6.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5931badb044756118511776e50a3b85073293a070b3458a0c0e968bc61d7dbc7.png)
+[Contexto 2](../../assets/originals/d0a546e5e20988647d08b001fd45fe3e3980d58489e53b52b6fa726f7fc929ef.png)
+[Contexto 3](../../assets/originals/0585ae88c35bafed86732bed8b44efcb097c5309e9631e9d9aa579b4d9da7bdc.png)
+[Contexto 4](../../assets/originals/0a5c0826cd623f5c813c056a04bcf786013aef2694fe2fed780cda1acd818f54.png)
+[Contexto 5](../../assets/originals/2bd1e13388a9840ae3078e70327dc45b52237b5d7471ea9d268d66f3e1abf027.png)
+[Contexto 6](../../assets/originals/09ba5ad7091659056a64b097fce72e8491dba2d9706f8245809a683a7ff35d0f.png)
+[Contexto 7](../../assets/originals/adea1e6efe397efab9fc7ac35e41e53d9f532c9093cd6dcf885f19e3f678ef50.png)
+[Contexto 8](../../assets/originals/7e1ddfe71bd1aca14053a6a11747e7f26930d15c73cef2186645f863962791b6.png)
+
