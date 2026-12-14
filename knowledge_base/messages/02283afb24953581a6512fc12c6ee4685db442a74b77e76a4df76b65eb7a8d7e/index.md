@@ -10015,3 +10015,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/292b28c24d45f1170e01812f49c54e4d9fec08126cf67edeaff04a92a0b89a4e.png)
 [Contexto 8](../../assets/originals/abcbe27b351c0de3154627cf22b43c267fe7c2019c863e2bb7f2e8b35f121f7e.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/d3e8a48e0453128fe23a9caf25ecdf7ed8bf1c6fcbe282eb4501f06f6cfd2ce4.png)
+
+```text
+José Manuel Pedrosa Neto, [2026.12.13 13:01]
+[ Foto ]
+
+TIMI, [2026.12.13 13:01]
+Recentemente, muitos parceiros têm dúvidas sobre como ser promovidos a Elite SS e receber a recompensa de 1000 USDT, por isso hoje vou interagir convosco sobre esta informação importante. Ao mesmo tempo, espero que todos os parceiros partilhem ativamente esta informação com os membros da vossa equipa.
+
+TIMI, [2026.12.13 13:02]
+Primeiro, temos de distinguir o que é um Elite S e o que é um Elite SS.
+
+TIMI, [2026.12.13 13:02]
+Quando a tua equipa acumular 5 membros com dispositivo T3, podes ser promovido a Elite S e receber uma recompensa de 300 USDT.
+
+TIMI, [2026.12.13 13:02]
+Alguns parceiros podem pensar que não é fácil convidar 5 pessoas de uma só vez, por isso agora vou dizer-vos.
+
+TIMI, [2026.12.13 13:03]
+[ Foto ]
+
+TIMI, [2026.12.13 13:03]
+Quando acumulares 3 parceiros T3 convidados, podes solicitar ao teu gestor o recebimento de 50% da recompensa de Elite S: 150 USDT.
+
+TIMI, [2026.12.13 13:04]
+[ Foto ]
+
+TIMI, [2026.12.13 13:04]
+Quando acumulares 5 dispositivos T3, podes continuar a receber os restantes 150 USDT de recompensa; no total, 300 USDT de recompensa.
+
+TIMI, [2026.12.13 13:05]
+A informação acima é a recompensa de Elite S.
+
+TIMI, [2026.12.13 13:05]
+Quando a tua equipa acumular 5 membros com dispositivo T4 ou superior, podes ser promovido a Elite SS e receber uma recompensa de 1000 USDT.
+
+TIMI, [2026.12.13 13:06]
+[ Foto ]
+
+TIMI, [2026.12.13 13:06]
+Quando acumulares 3 membros convidados com dispositivo T4 ou superior, podes solicitar ao teu gestor o recebimento de 50% da recompensa de Elite SS: 500 USDT.
+
+TIMI, [2026.12.13 13:06]
+[ Foto ]
+
+TIMI, [2026.12.13 13:06]
+Quando acumulares 5 dispositivos T4 ou superior, podes continuar a receber os restantes 500 USDT de recompensa; no total, 1000 USDT de recompensa.
+
+TIMI, [2026.12.13 13:06]
+A informação acima é a recompensa de Elite SS.
+
+TIMI, [2026.12.13 13:06]
+Se, depois de te juntares à TIMI, o teu convidante, por motivos pessoais, não tiver tempo para te ajudar nem para se desenvolver contigo, podes aceitar a ajuda oferecida por outros membros da equipa.
+
+TIMI, [2026.12.13 13:07]
+Ou, enquanto líder de equipa, deves acompanhar atempadamente os membros da tua equipa.
+
+TIMI, [2026.12.13 13:07]
+[ Foto ]
+
+TIMI, [2026.12.13 13:08]
+Por exemplo:
+A pode ajudar E ou F; tal como no conteúdo desta imagem, se A ajudar E a ser promovido a Elite SS, E pode receber a recompensa de promoção a SS de 1000 USDT, e A pode receber a recompensa de apoio de 500 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abcbe27b351c0de3154627cf22b43c267fe7c2019c863e2bb7f2e8b35f121f7e.png)
+[Contexto 2](../../assets/originals/5581d9e5391fc0dfc9c6d5a252ce03cd194d030ceaa5f4f0e38a1f58dc823a98.png)
+[Contexto 3](../../assets/originals/27e5d27ec659514487d235a28f45d1693ae98918fa09b34b00bf295f22ae69a4.png)
+[Contexto 4](../../assets/originals/8f7314408e148f5ef4e47d5e7058ae9a9fff0b0c34fa66cc59fe0a583b316f48.png)
+[Contexto 5](../../assets/originals/e518f127b7e220ca33e63d3c92a52a31278ab374fecbf105e1b23b201f058fee.png)
+[Contexto 6](../../assets/originals/bf8be0f93f043f883174a5a27b3a6c44e522d4841720eddd8b17835bb620f9c0.png)
+[Contexto 7](../../assets/originals/f803f4141d974656fd8f95ea0a467ed234eb58bb0960e8a0ff49c49178a849ea.png)
+[Contexto 8](../../assets/originals/d3e8a48e0453128fe23a9caf25ecdf7ed8bf1c6fcbe282eb4501f06f6cfd2ce4.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/fb0858e7b283db8c236c3ff226394b667dade9638b0dfdf83ee3a6d48ede9418.png)
+
+```text
+mariocosta, [2026.12.13 13:01]
+Vamos lá!.
+
+Araújo, [2026.12.13 13:01]
+boa tarde
+
+Gomes, [2026.12.13 13:01]
+[ Foto ]
+
+Dangelo, [2026.12.13 13:01]
+Boa tarde
+
+FerMatos, [2026.12.13 13:01]
+[ Foto ]
+
+JÚLIO TIMI, [2026.12.13 13:01]
+Vamos pra cima!!! TIMI Alexey
+
+Meire, [2026.12.13 13:01]
+[ Foto ]
+
+Ricardo, [2026.12.13 13:01]
+[ Foto ]
+
+Micaela Meireles, [2026.12.13 13:01]
+[ Foto ]
+
+José Manuel Pedrosa Neto, [2026.12.13 13:01]
+[ Foto ]
+
+TIMI, [2026.12.13 13:01]
+Recentemente, muitos parceiros têm dúvidas sobre como ser promovidos a Elite SS e receber a recompensa de 1000 USDT, por isso hoje vou interagir convosco sobre esta informação importante. Ao mesmo tempo, espero que todos os parceiros partilhem ativamente esta informação com os membros da vossa equipa.
+
+TIMI, [2026.12.13 13:02]
+Primeiro, temos de distinguir o que é um Elite S e o que é um Elite SS.
+
+TIMI, [2026.12.13 13:02]
+Quando a tua equipa acumular 5 membros com dispositivo T3, podes ser promovido a Elite S e receber uma recompensa de 300 USDT.
+
+TIMI, [2026.12.13 13:02]
+Alguns parceiros podem pensar que não é fácil convidar 5 pessoas de uma só vez, por isso agora vou dizer-vos.
+
+TIMI, [2026.12.13 13:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3e8a48e0453128fe23a9caf25ecdf7ed8bf1c6fcbe282eb4501f06f6cfd2ce4.png)
+[Contexto 2](../../assets/originals/494cbbb315ee613a69d6acd4f0c6cd7036d99976d26c3ef44ad805e5f1ca895c.png)
+[Contexto 3](../../assets/originals/877fed7bd141c9a4a1182becd399f1d30bed9a8f422d69f8613e72be6dd86474.png)
+[Contexto 4](../../assets/originals/34f71a6da45309112923ca68267aaa89a90a9ec527f1bf31f9c2d3c346e0dcfd.png)
+[Contexto 5](../../assets/originals/3be691856556ce0804d56258424b1b00f34052b496a84ed202a03745f9086608.png)
+[Contexto 6](../../assets/originals/6d22e9a6fb85471b19774b552ecf0c8e2aa079bdd9e91d0c66a4c66f52494e00.png)
+[Contexto 7](../../assets/originals/bf162f1aeb72f8da29f2afd741c8ae5b3d39bc8ee28d24e2bab2291e3fe171c3.png)
+[Contexto 8](../../assets/originals/fb0858e7b283db8c236c3ff226394b667dade9638b0dfdf83ee3a6d48ede9418.png)
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/a915815d0ff14174a579f89df4324a8b3f2a410e1d0732b62f7e2eafb7940dd4.png)
+
+```text
+barata, [2026.12.13 13:01]
+Ol
+
+Micaela Meireles, [2026.12.13 13:01]
+[ Foto ]
+
+Wellington, [2026.12.13 13:01]
+ok
+
+Antonieta, [2026.12.13 13:01]
+😂😂😂
+
+Marramaque, [2026.12.13 13:01]
+[ Foto ]
+
+Infinity, [2026.12.13 13:01]
+[ Foto ]
+
+Nadi 88, [2026.12.13 13:01]
+💪💪💪
+
+Mily, [2026.12.13 13:01]
+[ Foto ]
+
+mariocosta, [2026.12.13 13:01]
+Vamos lá!.
+
+Araújo, [2026.12.13 13:01]
+boa tarde
+
+Gomes, [2026.12.13 13:01]
+[ Foto ]
+
+Dangelo, [2026.12.13 13:01]
+Boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b440bfc3b6671f09a607cef3ac8aaa0cc26fecafea73f09c90ee4dec3f1d645e.png)
+[Contexto 2](../../assets/originals/7215dce04f1dec481b191485635620a27b82e16326bec7f34c4149b161f0d8e3.png)
+[Contexto 3](../../assets/originals/2008b3be4b5ec88df74dd48f0d179dfd6c6fa7e23e17e8e7c3fd6a5f909e98f6.png)
+[Contexto 4](../../assets/originals/b43613653427c2497b983b5c4c34ba7e0742bd7ebeb0fab38c4046977463e0e8.png)
+[Contexto 5](../../assets/originals/13c25069a189aaf4857e35a381d84829d998d8ba4d52db2f0481f145035de475.png)
+[Contexto 6](../../assets/originals/156e5f578f64ee1e4254d27269931e3945394b5559e6849e57005fe488d3a75a.png)
+[Contexto 7](../../assets/originals/6d60a8bd4f02280e8efb7978914e3ee1caa292894ceab3a337973a1fd03d8674.png)
+[Contexto 8](../../assets/originals/a915815d0ff14174a579f89df4324a8b3f2a410e1d0732b62f7e2eafb7940dd4.png)
+
