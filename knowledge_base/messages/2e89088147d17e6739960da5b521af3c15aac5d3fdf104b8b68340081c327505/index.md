@@ -5591,3 +5591,314 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/19a055deedda8a6e95cc6dd3dc7497da7ee60317d6ac8c187a51e614da227bf5.png)
 [Contexto 8](../../assets/originals/16ac05ee0b5d5048c5c5002bf329eaf86a75f1e6800d0690783847d3a6acec10.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/29a68ff8edd4d75e87d977b701a9bb6c823f845133123646e2ca0c88c95fd40a.png)
+
+```text
+Omar, [2026.12.13 16:13]
+Never
+
+Luis, [2026.12.13 16:13]
+eu nao lerdi nada
+
+Suzana Dos Anjos Rodrigues, [2026.12.13 16:13]
+tudo certinho
+
+Ana, [2026.12.13 16:13]
+não
+
+L.KNeves, [2026.12.13 16:13]
+não
+
+Narciso, [2026.12.13 16:13]
+não
+
+Azorianguy, [2026.12.13 16:13]
+nao
+
+Pedro Soares, [2026.12.13 16:13]
+Tudo ok
+
+Micaela Meireles, [2026.12.13 16:13]
+nao
+
+iris, [2026.12.13 16:13]
+investi denovo
+
+joão miguel, [2026.12.13 16:13]
+não
+
+Ferr.:, [2026.12.13 16:13]
+Não
+
+Telma, [2026.12.13 16:13]
+direitinho
+
+Edgar Afonso, [2026.12.13 16:13]
+não
+
+Reji🇧🇷🌹, [2026.12.13 16:13]
+não
+
+Nascimento, [2026.12.13 16:13]
+Não
+
+David, [2026.12.13 16:13]
+não
+
+costa, [2026.12.13 16:13]
+Ninguém
+
+Araújo, [2026.12.13 16:13]
+não
+
+Tiago Vila Nova, [2026.12.13 16:13]
+todo investimento que fiz, estou a receber
+
+RICKI PIRI, [2026.12.13 16:13]
+Aqui é Sempre a Ganhar!!!
+
+Gomes, [2026.12.13 16:13]
+nao
+
+Andreia B., [2026.12.13 16:13]
+não
+
+Joyce, [2026.12.13 16:13]
+Não
+
+ismael, [2026.12.13 16:13]
+já investi 3x
+
+Helenita, [2026.12.13 16:13]
+Não
+
+barata, [2026.12.13 16:13]
+Nao
+
+Eduardo, [2026.12.13 16:13]
+Eu adquiri varios equipamentos mall. Sao top
+
+Bernardo, [2026.12.13 16:13]
+sempre bem
+
+Infinity, [2026.12.13 16:13]
+👍🏻
+
+Miranda, [2026.12.13 16:13]
+Nao
+
+Graciano, [2026.12.13 16:13]
+Nunca se perde aqui
+
+MONICA, [2026.12.13 16:13]
+Não
+
+vera, [2026.12.13 16:13]
+ainda nao
+
+Maria, [2026.12.13 16:13]
+não
+
+Tino Andwadi, [2026.12.13 16:13]
+MALL
+
+Fortunato, [2026.12.13 16:13]
+sempre a ganhar para sempre com a TIMI!
+
+Esteves, [2026.12.13 16:13]
+já investi em vários produtos
+
+Jôsy, [2026.12.13 16:13]
+nunca perdi
+
+Angela Sousa, [2026.12.13 16:13]
+Não
+
+Ferr.:, [2026.12.13 16:13]
+Só ganhos um show
+
+Wilson, [2026.12.13 16:13]
+Já adquiri produtos mal
+
+A.moreno, [2026.12.13 16:14]
+sempre a inventir
+
+TIMI, [2026.12.13 16:14]
+Uma vez que ninguém teve perdas, podem agora preparar os vossos fundos com tranquilidade para participarem na compra dos produtos promocionais hoje às 20h.
+
+Existem apenas 200 vagas disponíveis, por isso, aproveitem esta oportunidade!
+
+Se participarem hoje com 600 USDT e, ao fim de 15 dias, não receberem os 808 USDT anunciados, venham informar-me no grupo e eu comprometo-me a compensar-vos com 808 USDT.
+
+Todos podem guardar uma captura de ecrã desta mensagem, para que fique como comprovativo e registo desta promessa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16ac05ee0b5d5048c5c5002bf329eaf86a75f1e6800d0690783847d3a6acec10.png)
+[Contexto 2](../../assets/originals/93366ddfdc1c6b354cb33815cb3af10afc0aae974e9fbc5af5bd475a1cde1cef.png)
+[Contexto 3](../../assets/originals/ba555cee753407ed23a9c72d7ca4ef6c3703c41c48085609430e4c7d891cb1c7.png)
+[Contexto 4](../../assets/originals/84d45de7aa69ce85bfd7724259c09f2d956845c3ca76c1b839d288fe8e94c713.png)
+[Contexto 5](../../assets/originals/72df6da453098200e9298693721f5016de9644ad9ce7873340f10c73cd61845d.png)
+[Contexto 6](../../assets/originals/5f4a878653d6db8ee030031f921627ea4b62183613888aab8c40e52d942956a2.png)
+[Contexto 7](../../assets/originals/e161b42d0698ffc77280ce91f2f67d84ebd208ffa80a1c02dd7f21eec105bd3d.png)
+[Contexto 8](../../assets/originals/29a68ff8edd4d75e87d977b701a9bb6c823f845133123646e2ca0c88c95fd40a.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/b82174374c524957243a0b6dd4fc6e47ae5f14fd9b84dcde79c28b95762e2cce.png)
+
+```text
+Ana Ferreira, [2026.12.13 16:12]
+não
+
+Lavres, [2026.12.13 16:12]
+nao
+
+Emília, [2026.12.13 16:12]
+Não
+
+Anabela Pires, [2026.12.13 16:12]
+não
+
+Galyna, [2026.12.13 16:12]
+tudo reçebido
+
+Isa Ferreira, [2026.12.13 16:12]
+Devia ser um investimento menor para quem entrou à pouco tempo 😢
+
+Nadia, [2026.12.13 16:12]
+não
+
+Dinis, [2026.12.13 16:12]
+nao
+
+Mirik, [2026.12.13 16:12]
+não
+
+MORETTO, [2026.12.13 16:12]
+'não
+
+Wellington, [2026.12.13 16:12]
+não
+
+Dennis Adones, [2026.12.13 16:12]
+Não
+
+Marcia Prietsch, [2026.12.13 16:12]
+não
+
+Leopoldino Matranga, [2026.12.13 16:12]
+não
+
+buba, [2026.12.13 16:12]
+não
+
+Gabriel, [2026.12.13 16:12]
+Não
+
+Bruno Cardoso, [2026.12.13 16:12]
+n
+
+Infinity, [2026.12.13 16:12]
+Todos os investimentos que fiz recebi na íntegra
+
+Marilia, [2026.12.13 16:12]
+não
+
+Martins, [2026.12.13 16:12]
+Não
+
+Elisabete Fernanda, [2026.12.13 16:12]
+não
+
+tom, [2026.12.13 16:12]
+n
+
+edmar, [2026.12.13 16:12]
+nao
+
+Costa, [2026.12.13 16:12]
+nao
+
+Carlos Sampaio, [2026.12.13 16:12]
+Nao
+
+Vailavai, [2026.12.13 16:12]
+sempre certo
+
+ramonsampaio, [2026.12.13 16:12]
+n
+
+Adriano, [2026.12.13 16:12]
+não
+
+Patrícia Nogueira Timi, [2026.12.13 16:13]
+Não
+
+FSousa, [2026.12.13 16:13]
+não
+
+Cla, [2026.12.13 16:13]
+não
+
+Rafa, [2026.12.13 16:13]
+não
+
+Vjevo, [2026.12.13 16:13]
+Sempre ok
+
+Miranda, [2026.12.13 16:13]
+Não
+
+mazoni, [2026.12.13 16:13]
+Não
+
+Omar, [2026.12.13 16:13]
+Never
+
+Luis, [2026.12.13 16:13]
+eu nao lerdi nada
+
+Suzana Dos Anjos Rodrigues, [2026.12.13 16:13]
+tudo certinho
+
+Ana, [2026.12.13 16:13]
+não
+
+L.KNeves, [2026.12.13 16:13]
+não
+
+Narciso, [2026.12.13 16:13]
+não
+
+Azorianguy, [2026.12.13 16:13]
+nao
+
+Pedro Soares, [2026.12.13 16:13]
+Tudo ok
+
+Micaela Meireles, [2026.12.13 16:13]
+nao
+
+iris, [2026.12.13 16:13]
+investi denovo
+
+joão miguel, [2026.12.13 16:13]
+não
+
+Ferr.:, [2026.12.13 16:13]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29a68ff8edd4d75e87d977b701a9bb6c823f845133123646e2ca0c88c95fd40a.png)
+[Contexto 2](../../assets/originals/7803b73a18a3b972040154d51b6e5c9d96d5c5151f5cbae7497f7f6598341d67.png)
+[Contexto 3](../../assets/originals/ff8337deba1a737d80e575db14f9b660b421cef580c7cd5f91c2783d81c8a1a1.png)
+[Contexto 4](../../assets/originals/389c164aa3871ba6785f44f874bb34c4c02cda30323752c32fda3c1f9920e776.png)
+[Contexto 5](../../assets/originals/0e59010b5b6eb040a499ab88a40b10e7aa8c262908f235ebc90c3f9a953b8dc3.png)
+[Contexto 6](../../assets/originals/10f08ae4ad9cf7c90fac39a2b4ccc2e713aa720f923ae9b24884af85e86698ca.png)
+[Contexto 7](../../assets/originals/6f71742400b00b8a1c51b9c55ada638f4b586da962a974720639b4f358beb98b.png)
+[Contexto 8](../../assets/originals/b82174374c524957243a0b6dd4fc6e47ae5f14fd9b84dcde79c28b95762e2cce.png)
+
