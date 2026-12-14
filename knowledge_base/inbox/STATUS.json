@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T00:06:48.999012",
+  "at": "2026-12-14T00:06:56.463667",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -57,7 +57,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -67,7 +67,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 404.984
+    "elapsed_seconds": 412.437
   },
   "purpose": null,
   "scope_id": null,
