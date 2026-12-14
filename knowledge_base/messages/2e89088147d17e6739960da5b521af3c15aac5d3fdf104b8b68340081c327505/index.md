@@ -4240,3 +4240,175 @@ TIMI, [2026.12.13 16:46]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c2cb13e923d98383a21aff8cc25dcb6538ffca19f952f43d4f454f7181bb49ca.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/2f89c1530c8bfa9d0d617bbd2f06bf4dd9f01ba829037d5ebc5d847a850d284f.png)
+
+```text
+Ângelo, [2026.12.13 16:41]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas
+
+TIMI--NO.08, [2026.12.13 16:43]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 16:43]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI--NO.08, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2cb13e923d98383a21aff8cc25dcb6538ffca19f952f43d4f454f7181bb49ca.png)
+[Contexto 2](../../assets/originals/eba2a4120d277e1d1f094333e934554c2a5f4aac47bd8b9ed78c2a86c96a03c9.png)
+[Contexto 3](../../assets/originals/90409e2a62f0c99bf8a36c81497693037ba26ce5be1672f2d1275428ad85adc4.png)
+[Contexto 4](../../assets/originals/cd84b30793251fd0f7d18bad100f7768a6760d2e9d5aab218e32b65054653b26.png)
+[Contexto 5](../../assets/originals/8dd26741fbeeea068121a5f93387536cd9c3035dec2969ed81adec98f8ed787b.png)
+[Contexto 6](../../assets/originals/897d53118701a16ff3816bdc272265eba74209a5302456d5af6167108c3747eb.png)
+[Contexto 7](../../assets/originals/32b8e524da1cbecf414fba58cc524977adbef8692640367e9a6453d64c90dee6.png)
+[Contexto 8](../../assets/originals/2f89c1530c8bfa9d0d617bbd2f06bf4dd9f01ba829037d5ebc5d847a850d284f.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/4870ba7c1363c35a1f93553aa308fb5a554491a471481fbbf4bc5f50d79a259c.png)
+
+```text
+Ângelo, [2026.12.13 16:27]
+[ Foto ]
+
+Tiago, [2026.12.13 16:28]
+[ Vídeo ]
+
+Tiago, [2026.12.13 16:29]
+Comprei o dispositivo T4 para o meu amigo e ele juntou-se ao TIMI. Ele ficou muito contente, e eu também vou receber a recompensa da comissão de convite.
+
+Tiago, [2026.12.13 16:30]
+[ Foto ]
+
+Ricardo, [2026.12.13 16:30]
+👏👏👏
+
+marcelo vieira, [2026.12.13 16:32]
+https://vm.tiktok.com/ZG9aeGovqFjCr-4zNpu/
+
+marcelo vieira, [2026.12.13 16:33]
+Olá pessoal entrem na live para ver o nosso mercadinho de Natal
+
+Susanna, [2026.12.13 16:36]
+[ Vídeo ]
+
+Vitorino, [2026.12.13 16:37]
+boa tarde Alexey privado por favor obrigado
+
+Tiago, [2026.12.13 16:37]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Jesuine, [2026.12.13 16:39]
+Aguarda com paciência O gerente está sempre muito ocupado mas acredito que te responderá em breve
+
+Ângelo, [2026.12.13 16:41]
+[ Foto ]
+
+Ângelo, [2026.12.13 16:41]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas
+
+TIMI--NO.08, [2026.12.13 16:43]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 16:43]
+👏👏👏A agente Micaela, da região de Portimão, organizou uma reunião presencial de equipa, com mais de 20 participantes.
+
+A importância das reuniões presenciais de equipa não está apenas em permitir a todos comunicar cara a cara e partilhar experiências, mas também em ajudar os novos membros a conhecer mais rapidamente a TIMI, esclarecer dúvidas e criar confiança. Esperamos que todos organizem ativamente atividades semelhantes e levem mais parceiros a crescer em conjunto!
+
+TIMI--NO.08, [2026.12.13 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f89c1530c8bfa9d0d617bbd2f06bf4dd9f01ba829037d5ebc5d847a850d284f.png)
+[Contexto 2](../../assets/originals/5d9ab8bdbfa45520076858d01bb466fe1e5f4e004d73d1e8ed2324d4e95de608.png)
+[Contexto 3](../../assets/originals/214e2afdad693cd565a6be1dee4cdf4fd0f0f0f7438159cc68538111c6e08285.png)
+[Contexto 4](../../assets/originals/85bf62ccfffd83b3e485b29bce14fe7706a549041bdf05dbe1bc67ba1638f63f.png)
+[Contexto 5](../../assets/originals/1c778dbf942ac4205e899c89e103917ea704476836fe092b7f469e49c8fbfcbb.png)
+[Contexto 6](../../assets/originals/7f70aadc022badeb8970fd9f8e6e47f0bed59bb67639a9b6778dfb9fc78d7572.png)
+[Contexto 7](../../assets/originals/c5b37c4cdae2df4b92de4c25a0baf664a9eb82ef5d3e34fba9af666e785a5f82.png)
+[Contexto 8](../../assets/originals/4870ba7c1363c35a1f93553aa308fb5a554491a471481fbbf4bc5f50d79a259c.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/a8fb827e30a0f556d5cc183464852f6ac0de9ef46ae8c4a6631ee0b0d3c43b31.png)
+
+```text
+Infinity, [2026.12.13 16:26]
+Boa tarde Gente linda.
+Agora foi o 0.43
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Infinity, [2026.12.13 16:27]
+[ Foto ]
+
+Jessica, [2026.12.13 16:27]
+[ Foto ]
+
+Ângelo, [2026.12.13 16:27]
+[ Foto ]
+
+Tiago, [2026.12.13 16:28]
+[ Vídeo ]
+
+Tiago, [2026.12.13 16:29]
+Comprei o dispositivo T4 para o meu amigo e ele juntou-se ao TIMI. Ele ficou muito contente, e eu também vou receber a recompensa da comissão de convite.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/486a6e6134b6792c9af4b0f00f9e1497a25d621c44c8443cec80a4a77a17fe41.png)
+[Contexto 2](../../assets/originals/079930a322407891a4ada76503eaf6a3dc4c2c9ac0eb1783d56c179da06342f1.png)
+[Contexto 3](../../assets/originals/956d6dcfb30d77665b337e5fb0029fc04fcf3a609d387ccca56be40bebe2b1f0.png)
+[Contexto 4](../../assets/originals/5bfdad1f2b133e1cf2390fbcc592cf89ece512db280eb577614f507ebf63a17a.png)
+[Contexto 5](../../assets/originals/5679beeb8cdd963f621c926640ef5d1e8f9ad40b66d8605538b6bc80c0838eb0.png)
+[Contexto 6](../../assets/originals/5491988822e866e3b98a707a897ab085106b60f2893ae692de0492e6c0f6c026.png)
+[Contexto 7](../../assets/originals/54d1e0c69b1c6fb31fa1df856f1f4f9ef1ea4b1b3048f9ee6b30bb5430109747.png)
+[Contexto 8](../../assets/originals/a8fb827e30a0f556d5cc183464852f6ac0de9ef46ae8c4a6631ee0b0d3c43b31.png)
+
