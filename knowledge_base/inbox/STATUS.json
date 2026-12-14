@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T01:23:00.033195",
+  "at": "2026-12-14T01:23:18.532291",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -135,7 +135,11 @@
       "native_blocks": 47,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/af0400118ddf78a6bc8b9c07aa55d9f8825a8aa6176fd1af4224cc7f7caaf8b9/index.md",
+      "remote_commit": "11ecc2cb125c9b7fec8d3671f142ffd3f36baa53"
     }
   },
   "complete": false,
@@ -147,7 +151,8 @@
     "0919fb6edd64d1b650a1d383be54bb4b440831177acc9993fe95d76bf3e7294a",
     "a8153dc5d498a0a77cbde03aeee67a04ceb61bce7497fe03c7309824e57837d1",
     "269e6ec104b7f7a0a339957f043f093f466edfd20fddece72f2799c2851f21f4",
-    "218ea999cc98b4b86d39f8e136998a4ee01a6287afee18eaee5d345f10113a6b"
+    "218ea999cc98b4b86d39f8e136998a4ee01a6287afee18eaee5d345f10113a6b",
+    "af0400118ddf78a6bc8b9c07aa55d9f8825a8aa6176fd1af4224cc7f7caaf8b9"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -156,7 +161,7 @@
     "native_copy_seconds": 21.304,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 531.922,
+    "elapsed_seconds": 550.422,
     "native_batch_elapsed_seconds": 237.782,
     "native_batch_views": 81,
     "native_batch_messages": 149
@@ -1371,13 +1376,7 @@
       "channel": "TIMI-68",
       "frames": 1,
       "captured_at": "2026-12-14T01:15:35.517940"
-    },
-    {
-      "scan_key": "af0400118ddf78a6bc8b9c07aa55d9f8825a8aa6176fd1af4224cc7f7caaf8b9",
-      "channel": "TIMI--NO.08",
-      "frames": 334,
-      "captured_at": "2026-12-14T00:26:46.485926"
     }
   ],
-  "latest_native_commit": "9a7f5e523c6aae53cba08cbb95dbb7a91b06eea8"
+  "latest_native_commit": "11ecc2cb125c9b7fec8d3671f142ffd3f36baa53"
 }
