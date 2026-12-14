@@ -213,3 +213,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7aed1e046b3584e6f329cd277bf6b5d602b4f12e602dd6eddbaefd64fc63f5c.png)
 [Contexto 8](../../assets/originals/d9d17bbb7ed501ad8502b870b86ee9b9d1fcdeec0f898ed2303708b829c8957e.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f809dabda56f64a2adef9522e08964020c83383f0b58fd1532a368562f33a47c.png)
+
+```text
+Andreza Nascimento, [2026.12.13 21:46]
+Bom descanso a todos e parabéns aos sorteados
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9d17bbb7ed501ad8502b870b86ee9b9d1fcdeec0f898ed2303708b829c8957e.png)
+[Contexto 2](../../assets/originals/35ebcec3e2171b7c128ac9cf2d08c14398ec326019f40b88ae768678bb7478bc.png)
+[Contexto 3](../../assets/originals/57fec6ce02db88994cd4c2b5acd40fbfeb450f330ee44ba825ef230d6250d5d4.png)
+[Contexto 4](../../assets/originals/2a9cb706646a3eb6226165b640da05e3bf13716b52b6732f4a60afff36042417.png)
+[Contexto 5](../../assets/originals/d5abf2d909efa0ec902643554c02b8b3f3e78e693a491cc6e0d40d6a98d3e75c.png)
+[Contexto 6](../../assets/originals/c08fcb602fb3fd19dc454875bbcf0fa665cdd3e096dc9c5578e7e21a629bbbc1.png)
+[Contexto 7](../../assets/originals/8d08938cc814005ecf4d28138b3586a644dc0c1fe46a75ff5da7454b202cdf74.png)
+[Contexto 8](../../assets/originals/f809dabda56f64a2adef9522e08964020c83383f0b58fd1532a368562f33a47c.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/72609c181015d029cedce03ccd6dde42ed6db972f26ed5096df50fa1f64e0ff2.png)
+
+```text
+Oliveira, [2026.12.13 21:30]
+Eu
+
+Ilto, [2026.12.13 21:30]
+obrigado TIMI pela oportunidade, primeira vez a ganhar o sorteio.
+
+Sílvia Diogo, [2026.12.13 21:31]
+parabéns aos vencedores 🎉🎉🎉
+
+Nilza Batista, [2026.12.13 21:31]
+boa noite timi
+
+maria quintinhas, [2026.12.13 21:32]
+boa noite
+
+Patinhas, [2026.12.13 21:32]
+n
+boa noite
+
+Márcia Pereira, [2026.12.13 21:32]
+Mandar mensagem para o whatssap sfv 910630479 pfvr 🙏
+
+Boy on Fleek, [2026.12.13 21:32]
+Euuu 😁
+
+Márcia Pereira, [2026.12.13 21:33]
+Quem quer ser assistente mandar mensagem para o meu whatssap pfvr 🙏
+
+Denis Cabral, [2026.12.13 21:33]
+Parabébs aos sorteados! 🥳🎉🤑🤑🤑
+
+Nilza Batista, [2026.12.13 21:33]
+timi100
+
+Rosilene, [2026.12.13 21:33]
+Qual prefixo?
+
+Max, [2026.12.13 21:34]
+número de Portugal +351
+
+seven, [2026.12.13 21:34]
+eu
+
+Márcia Pereira, [2026.12.13 21:34]
+Certo
+
+Andreia Lima, [2026.12.13 21:35]
+Parabéns aos vencedores
+
+Andreia Lima, [2026.12.13 21:35]
+Boa noite
+
+Odália, [2026.12.13 21:36]
+Parabéns aos vencedores
+
+Gênero da Cruz, [2026.12.13 21:36]
+parabéns 👏👏
+
+sandra, [2026.12.13 21:36]
+Parabéns ao vendedor
+
+Reginaldo, [2026.12.13 21:41]
+Parabéns aos sorteados
+
+Catarina, [2026.12.13 21:42]
+[ Vídeo ]
+
+Catarina, [2026.12.13 21:43]
+Finalmente ajudei o meu amigo a comprar o dispositivo T4, tornando-se parceiro TIMI e começando a gerar rendimentos no TIMI.
+
+rodrigo nascimento, [2026.12.13 21:44]
+Muito parabéns aos vencedores
+
+Catarina, [2026.12.13 21:44]
+[ Foto ]
+
+Catarina, [2026.12.13 21:45]
+Olá a todos, sou a Catarina. Acabei de convidar uma amiga que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Andreza Nascimento, [2026.12.13 21:46]
+Bom descanso a todos e parabéns aos sorteados
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f809dabda56f64a2adef9522e08964020c83383f0b58fd1532a368562f33a47c.png)
+[Contexto 2](../../assets/originals/e74ab2dd06e79e926ffa01f5c8a5d1093a94020dc86593b08c734f26218865bb.png)
+[Contexto 3](../../assets/originals/1a90d9c9c7ab8630a7c44f03007922d58a152adb4bfb32cb0ba7fd20d4fb3f3f.png)
+[Contexto 4](../../assets/originals/121273d4e9abe4a32a5f87506a60d0a8be46b1f13581bdcead51b10e259bf98c.png)
+[Contexto 5](../../assets/originals/ec30315a2ddc4e7cdd199d9ab58f438c8acddb9bd1efe4bd2496df8b586c6578.png)
+[Contexto 6](../../assets/originals/9aaa90b337f1f3afdaa8be9969a73022209d52ed303277cc95a8abbaaf25d718.png)
+[Contexto 7](../../assets/originals/d8365cd3587fe9258c2ab54af69cac20961ab371174105c8aea3c6316069dc8a.png)
+[Contexto 8](../../assets/originals/72609c181015d029cedce03ccd6dde42ed6db972f26ed5096df50fa1f64e0ff2.png)
+
