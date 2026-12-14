@@ -8613,3 +8613,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e088e0136039f71654d1d6ba7c12b7d3a6bf8d61a66511d698c01e8e11321031.png)
 [Contexto 8](../../assets/originals/248645ae6c3ee8a2319b711cc6e357b3bd68068a86421e448f1a78438813550e.png)
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/26910dc93e6762820f5e6aadec3a04c5dbae8829535528f98e9b6c9585e93372.png)
+
+```text
+Jesuine, [2026.12.13 13:49]
+[ Foto ]
+
+Jesuine, [2026.12.13 13:49]
+[ Foto ]
+
+Jesuine, [2026.12.13 13:49]
+[ Foto ]
+
+Jesuine, [2026.12.13 13:49]
+[ Foto ]
+
+Micaela Meireles, [2026.12.13 13:49]
+ok na boa
+
+Brenda, [2026.12.13 13:51]
+bom dia
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/248645ae6c3ee8a2319b711cc6e357b3bd68068a86421e448f1a78438813550e.png)
+[Contexto 2](../../assets/originals/e4f23414b8b19990c74768fa45ed1fdfccad970034f6b8bf8f214fee211f342f.png)
+[Contexto 3](../../assets/originals/d1bf67e5254e4164b030ef66a70a3dcd245ff56a743559818dad513706a1228c.png)
+[Contexto 4](../../assets/originals/f50ce085cc36a7284b945810af80b6f445aa24f59adb47021f1d8da302a55bfc.png)
+[Contexto 5](../../assets/originals/fe55373dab00b1950f7f53130a4c8c6669810351ee091962b76f09778b70785b.png)
+[Contexto 6](../../assets/originals/60b35c615aa1037949b52979424e8e1fb9b082ca29043119d32bf7eed90d3739.png)
+[Contexto 7](../../assets/originals/08b4729a4792aed1ac3723a88463cc1198fbc594c58b7b12ab1e6abe001de4f7.png)
+[Contexto 8](../../assets/originals/26910dc93e6762820f5e6aadec3a04c5dbae8829535528f98e9b6c9585e93372.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/cbd64d094188e5fdc539127d413caed233e8227e9d99e804217ffe24f73a9601.png)
+
+```text
+Sandra Filipa, [2026.12.13 13:42]
+Convidei amigos para se juntarem ao TIMI e se tornarem parceiros TIMI, assim também posso receber a recompensa da comissão de convite.
+
+Sandra Filipa, [2026.12.13 13:43]
+[ Foto ]
+
+Sandra, [2026.12.13 13:43]
+Não tens de quê podes colocar qualquer dúvida que tenhas e nós estaremos disponíveis para te ajudar
+
+Micaela Meireles, [2026.12.13 13:44]
+não podias pegar na ftos dos outros tinha que ser a minha?!
+
+Sandra Filipa, [2026.12.13 13:44]
+Olá a todos, sou a Sandra Filipa. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+melo, [2026.12.13 13:45]
+[ Foto ]
+
+melo, [2026.12.13 13:45]
+e hoje foi a mim o dia do número da sorte 💪
+
+Rafael Reis, [2026.12.13 13:46]
+@melo parabéns 👏🏼
+
+Emília, [2026.12.13 13:46]
+Não eu não sabia que eras tu Em segundo lugar essa fotografia foi partilhada por outro colega e acheite muito bonita por isso guardeia
+
+Sérgio, [2026.12.13 13:46]
+É realmente bastante chamativo A primeira coisa que reparei foi o logótipo da TIMI A combinação do azul com o verde também é fácil de memorizar
+
+Jesuine, [2026.12.13 13:48]
+O que acho mais interessante é que o painel publicitário não apresenta apenas o logótipo da marca mas também imagens dos produtos e um código QR Assim as pessoas que passam por lá e ficam interessadas podem obter mais informações
+
+Jesuine, [2026.12.13 13:49]
+[ Foto ]
+
+Jesuine, [2026.12.13 13:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cde2b299fd4ef100ffe3020574521bc9548631165123210ca7186e2e6c53b490.png)
+[Contexto 2](../../assets/originals/cb126abb7b582ca6cb80ccb652467b817b673e4657f3cc196c991b3a59d532dc.png)
+[Contexto 3](../../assets/originals/a2764ef78158bc0ea2f514171518e3fd968da90068bf688120f12e554f3baaaa.png)
+[Contexto 4](../../assets/originals/97edccf5220064871775606508736e19068dd4fb82cf5bb11407bc3350a39900.png)
+[Contexto 5](../../assets/originals/7cda031814cb35df448dd2a8e88e292c97410d49fc05fc3f3c5fc87c09271ff2.png)
+[Contexto 6](../../assets/originals/0769d8f394a5d999e1571c2f5cd005e1667740400985df936da1af39439b79a0.png)
+[Contexto 7](../../assets/originals/b12854379463e49a85a47aeb02b4b677186131fd5082f065c1018a1adca507f4.png)
+[Contexto 8](../../assets/originals/cbd64d094188e5fdc539127d413caed233e8227e9d99e804217ffe24f73a9601.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/d245cf72d1ce44e4bb51fe9052b2979c633c2ca3dffb923118a000d50d2037bc.png)
+
+```text
+Boni, [2026.12.13 13:37]
+Vamos Timi!
+Ajudei meu L1 realizar seu primeiro recrutamento, estou muito feliz da minha equipe estar se desenvolvendo.
+Recebi bonus👆🏾
+
+Pandora, [2026.12.13 13:38]
+[ Arquivo : Screenshot_2026-12-13-10-15-33-032_uni.app.UNI09E60B7-edit.jpg ]
+
+MORETTO, [2026.12.13 13:38]
+👏
+
+MORETTO, [2026.12.13 13:38]
+Muito bom
+
+Jesuine, [2026.12.13 13:39]
+@Boni Parabéns 👏🏻👏🏻
+
+Selma Paz, [2026.12.13 13:39]
+E qual é qual é o número da sorte hj?
+
+Sandra Filipa, [2026.12.13 13:40]
+[ Foto ]
+
+Sandra, [2026.12.13 13:40]
+O horário do prémio da sorte já terminou agora é só aguardar com paciência pela próxima oportunidade às 16h
+
+Selma Paz, [2026.12.13 13:42]
+Obrigada Sandra.. e que sou nova aqui, muita coisa pra assimilar🙏
+
+Emília, [2026.12.13 13:42]
+[ Foto ]
+
+Emília, [2026.12.13 13:42]
+Acabei de ver esta fotografia e o painel publicitário da TIMI neste local chama bastante a atenção Há um parque de estacionamento e uma estrada nas proximidades e consegue-se vê-lo mesmo à distância Acho que esta é uma excelente forma de divulgação
+
+Sandra Filipa, [2026.12.13 13:42]
+Convidei amigos para se juntarem ao TIMI e se tornarem parceiros TIMI, assim também posso receber a recompensa da comissão de convite.
+
+Sandra Filipa, [2026.12.13 13:43]
+[ Foto ]
+
+Sandra, [2026.12.13 13:43]
+Não tens de quê podes colocar qualquer dúvida que tenhas e nós estaremos disponíveis para te ajudar
+
+Micaela Meireles, [2026.12.13 13:44]
+não podias pegar na ftos dos outros tinha que ser a minha?!
+
+Sandra Filipa, [2026.12.13 13:44]
+Olá a todos, sou a Sandra Filipa. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbd64d094188e5fdc539127d413caed233e8227e9d99e804217ffe24f73a9601.png)
+[Contexto 2](../../assets/originals/a40ff8924f112328b21f511712bcc072c365846c58a1714722b00650d1d497a6.png)
+[Contexto 3](../../assets/originals/1e9fae9b30211e6bc067467d4e87723c330d289f5b89882f6dea2dedb2eb7860.png)
+[Contexto 4](../../assets/originals/a19a4c09af198fd25cd3fd8b7e4b76f7a7752ba242dab47a04dd51b7b03ede20.png)
+[Contexto 5](../../assets/originals/31407c681815ebb0a35677360b1bdea5a39429c90e8691fcadbd4565b410e86a.png)
+[Contexto 6](../../assets/originals/b981a429450e1608ca5a7b4cb5ccf818fc3f8a548f190083cf196df487c9999e.png)
+[Contexto 7](../../assets/originals/ed2f7ca8553c6bfe982231c3542ac0cd0b0d1d83ace7c88b7dc7628bf81a842b.png)
+[Contexto 8](../../assets/originals/d245cf72d1ce44e4bb51fe9052b2979c633c2ca3dffb923118a000d50d2037bc.png)
+
