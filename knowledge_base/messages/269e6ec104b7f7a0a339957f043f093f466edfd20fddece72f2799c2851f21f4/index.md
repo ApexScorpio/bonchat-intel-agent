@@ -449,3 +449,65 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fecc5a979279c2d042190a27b3e52904e519dca99ebbf99f20fb461690a58b4a.png)
 [Contexto 8](../../assets/originals/ca914440390066f35622f0f224b29309a29d1c9fdfe3a31dfb49439038a71dd7.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/463ccbf8d838e8021d9de2cddd5869936565ae6024a062a92d70d9daec2c32f4.png)
+
+```text
+Theodore, [2026.12.12 21:27]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Bruno, [2026.12.12 21:42]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.12 21:43]
+Obrigado Theodore por sempre pensar em nós e querer nos ajudar 🤝🏻
+
+Aline, [2026.12.12 21:46]
+Obrigada líder! 🤝🏆
+
+Daisy, [2026.12.12 21:49]
+Boa noite
+
+Rhayssa, [2026.12.12 21:54]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:54]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Solange, [2026.12.12 21:59]
+É gratificante termos um gestor com uma preocupação legítima com sua equipe . 
+Obrigado caro gestor e tenha certeza que sua equipe reconhece seu esforço .
+
+RBP, [2026.12.13 12:38]
+É muito bom ver que todos os parceiros fazem os seus levantamentos sem qualquer problema, como também contam com a ajuda de um gestor pronto a dar a mão e a ter sempre uma palavra de incentivo.
+As vezes corre melhor para uns, outras vezes para outros, mas cá estamos todos na luta pela Timi, haver ajuda entre todos é o melhor caminho para o futuro.
+
+Marco, [2026.12.13 13:30]
+👏👏👏💫💫💫
+
+Boni, [2026.12.13 13:40]
+[ Foto ]
+
+Boni, [2026.12.13 13:40]
+Vamos Timi!
+Ajudei meu L1 realizar seu primeiro recrutamento, estou muito feliz da minha equipe estar se desenvolvendo.
+Recebi bonus👆🏾
+
+Claudilene, [2026.12.13 14:13]
+👏
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca914440390066f35622f0f224b29309a29d1c9fdfe3a31dfb49439038a71dd7.png)
+[Contexto 2](../../assets/originals/30c2f771815fb5cecb056f5e30093535fd66d23a2aaa9db29a6360c2c5a9c7d8.png)
+[Contexto 3](../../assets/originals/9432efec3f6e4166b6890b38c04e8c769645839533cf87168109f964fa5f06b9.png)
+[Contexto 4](../../assets/originals/1de8f5cc3d0b922a2acfd4d11ea51783affa0a57d598676deca904d2d88b8299.png)
+[Contexto 5](../../assets/originals/c84f61a9cd453942007087c86ed5a4723315fef5bb3f7f42c5989484b8e01127.png)
+[Contexto 6](../../assets/originals/ffc483e14c3e44280f84828616b292145a266ba5b6ed32abf04d33041b465b30.png)
+[Contexto 7](../../assets/originals/8b310da4837d434b66cdeb7da0200094d37b01d762a5d662bdceab6dc8e2408c.png)
+[Contexto 8](../../assets/originals/463ccbf8d838e8021d9de2cddd5869936565ae6024a062a92d70d9daec2c32f4.png)
+
