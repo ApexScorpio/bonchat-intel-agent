@@ -2211,3 +2211,219 @@ Miguel, [2026.12.13 20:07]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/12446df64003a8ef580553aa0b9a6cd5f8ec255f9581e3d42a232798b352fd01.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/e75b35c94ed85662cb6a284c20d08643bb50919e0434e9316bb0e25956c7cfdf.png)
+
+```text
+Ângelo, [2026.12.13 20:03]
+[ Foto ]
+
+Fernando, [2026.12.13 20:03]
+[ Foto ]
+
+Bacari, [2026.12.13 20:04]
+[ Foto ]
+
+Jesuine, [2026.12.13 20:05]
+[ Foto ]
+
+Sandra, [2026.12.13 20:05]
+[ Foto ]
+
+Vanda, [2026.12.13 20:05]
+bo noite
+
+Simão, [2026.12.13 20:06]
+[ Foto ]
+
+Miguel, [2026.12.13 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12446df64003a8ef580553aa0b9a6cd5f8ec255f9581e3d42a232798b352fd01.png)
+[Contexto 2](../../assets/originals/aebf20257d90c8dfd162646dbae9a09726550095d6a2d03807ff13457bf5ff7b.png)
+[Contexto 3](../../assets/originals/ed09c2673da93fc96a0e47432fea0c0853b619f25cbc623fb28cb9e87c6427ff.png)
+[Contexto 4](../../assets/originals/502669a547b79c6288ef377bb8e781b37d46b9e191bced9f8764c187398472d8.png)
+[Contexto 5](../../assets/originals/361c104af3ed7c08025b0641e256a4a104ab7cc394496a9446dc6d4c074f55c2.png)
+[Contexto 6](../../assets/originals/bd1a208933ba5b985d1d824bf33f8c3ad211650314eebd3bc5d35444d81ef8c3.png)
+[Contexto 7](../../assets/originals/384f95b95f55e8434a3038725a2dc53ce0e584a7d80533735f13fa47b890f785.png)
+[Contexto 8](../../assets/originals/e75b35c94ed85662cb6a284c20d08643bb50919e0434e9316bb0e25956c7cfdf.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/93c8bcb03519cd492846277da9fb68bfc0ada667773bb2c2fb5257d3c4186b0e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 19:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Junior Almeida, [2026.12.13 19:55]
+Sou Júnior Almeida do Espírito Santo - Brasil
+Quero compartilhar com vocês meus ganhos recentes na TIMI.
+10$ recompensa de convite, 56$ indicação direta, 80$ bônus de Agente Júnior e Bônus Adicional de Elite S de 150$
+Total ganho: 296$ dólares
+
+Junior Almeida, [2026.12.13 19:56]
+[ Vídeo ]
+
+Sandra, [2026.12.13 19:57]
+👏🏻👏🏻
+
+Pedro Bureman, [2026.12.13 19:57]
+[ Foto ]
+
+Psilva, [2026.12.13 19:57]
+Ok, vou fazer isso então amanhã. 
+porque fiz a transferência a pouco, mas cair o dinheiro amanhã. valeu pessoal.
+
+isabela, [2026.12.13 19:59]
+❤️
+
+Ângelo, [2026.12.13 19:59]
+Sempre que precisares basta partilhares aqui e todos estaremos disponíveis para te ajudar
+
+Psilva, [2026.12.13 19:59]
+Valeu!
+
+Simon Gerard, [2026.12.13 20:01]
+boa noite
+
+Gênero da Cruz, [2026.12.13 20:02]
+boa noite
+
+Pandora, [2026.12.13 20:02]
+Olá!
+
+monteiro dos reis, [2026.12.13 20:02]
+oi
+
+Ângelo, [2026.12.13 20:03]
+[ Foto ]
+
+Fernando, [2026.12.13 20:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e75b35c94ed85662cb6a284c20d08643bb50919e0434e9316bb0e25956c7cfdf.png)
+[Contexto 2](../../assets/originals/5f7760fe9f0e8d1c062b1f5cb7ae0ffde1ce0bfa587f7658c057487da1d147c9.png)
+[Contexto 3](../../assets/originals/5076d324fa69e3f18a96135f68972de8c9fb5c9dfe840798865d98f2a3978fff.png)
+[Contexto 4](../../assets/originals/2de131514e957f459b07c9bc040d76ac5326a05594fbae7388676cacb524e49d.png)
+[Contexto 5](../../assets/originals/b1a8be49929445f4ae94e329ad7650c501cd7b3159fd4ba6dc0ba38ab9dc7c49.png)
+[Contexto 6](../../assets/originals/47e68a97b395169acc72c4834c5d775e85c626c8f21033d09cfcf9b4bafb7b83.png)
+[Contexto 7](../../assets/originals/282654c75eea4ed9d2d36d54e4b05656d697c967c4dca0e907c76a08db182a30.png)
+[Contexto 8](../../assets/originals/93c8bcb03519cd492846277da9fb68bfc0ada667773bb2c2fb5257d3c4186b0e.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/06e2530f274f94b8a1788c5817646b2bdab316822d001ef93ff4162140ae2ecd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 19:40]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+flavio, [2026.12.13 19:43]
+Olá a todos! Sou o Flávio.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 382 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Ângelo, [2026.12.13 19:46]
+[ Foto ]
+
+Ângelo, [2026.12.13 19:46]
+Já concluí o carregamento para os membros da minha equipa
+
+flavio, [2026.12.13 19:47]
+sou da equipa de Londrina,me tornei agente nível 1,agradeço ao meu líder Leandro que tem me ajudado e me incentivado nessa parceria de sucesso,rumo ao extraordinário e ao James tbm por todo apoio e parceria.
+
+Jesuine, [2026.12.13 19:47]
+👏🏻👏🏻
+
+vidoi, [2026.12.13 19:48]
+Boa noite
+
+TIMI--NO.08, [2026.12.13 19:51]
+[ Arquivo : Reunião 09.12.2026-TIMI008.pdf ]
+
+TIMI--NO.08, [2026.12.13 19:51]
+📌 📌 📌 Conteúdo da reunião do diretor-geral Jonathan, realizada às 20h do dia 9 de dezembro.
+
+Pedimos a todos que façam o download, guardem e partilhem com os membros da vossa equipa, para ajudarmos todos a alcançar um rendimento superior a 2500 euros por mês.
+
+Psilva, [2026.12.13 19:53]
+esse é o ponto: como fazer a transferência da OKX para a timi:!?
+
+vania reis, [2026.12.13 19:53]
+[ Vídeo ]
+
+vania reis, [2026.12.13 19:53]
+[ Vídeo ]
+
+Ângelo, [2026.12.13 19:54]
+Primeiro precisas de transferir os fundos para a tua conta OKX e depois partilhar uma captura de ecrã para que todos te possamos ajudar
+
+TIMI Mall — Administrador, [2026.12.13 19:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Junior Almeida, [2026.12.13 19:55]
+Sou Júnior Almeida do Espírito Santo - Brasil
+Quero compartilhar com vocês meus ganhos recentes na TIMI.
+10$ recompensa de convite, 56$ indicação direta, 80$ bônus de Agente Júnior e Bônus Adicional de Elite S de 150$
+Total ganho: 296$ dólares
+
+Junior Almeida, [2026.12.13 19:56]
+[ Vídeo ]
+
+Sandra, [2026.12.13 19:57]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93c8bcb03519cd492846277da9fb68bfc0ada667773bb2c2fb5257d3c4186b0e.png)
+[Contexto 2](../../assets/originals/90bc6a8ac41028d5a1b24e5dd29d70469b945619ea25bb2b02c4f440396abc18.png)
+[Contexto 3](../../assets/originals/d8a4e639ccbf573c3a8d4869c1bfdfe1202c280a16d2d5608d2487cff337ad68.png)
+[Contexto 4](../../assets/originals/3132c2b670998760cb4f152cdce24520e018373629d4a3989ab68c8e0c22d830.png)
+[Contexto 5](../../assets/originals/97b35701329ca6b890913bc8c253d3a5a6bcc77fe736ef965514cc41f1a05d0c.png)
+[Contexto 6](../../assets/originals/0de4b05d3c9eff536a784a20584a0f419eb53602137cce9beba8a6706b2aa6d1.png)
+[Contexto 7](../../assets/originals/348d97bf988c4af13393b0021253fcf70fba0bff27df6214c28543ad7254b2bd.png)
+[Contexto 8](../../assets/originals/06e2530f274f94b8a1788c5817646b2bdab316822d001ef93ff4162140ae2ecd.png)
+
