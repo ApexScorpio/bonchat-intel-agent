@@ -1063,3 +1063,201 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c6c04069ac53c46a8ff65e7fbc428d0d7f98b9e6831db04818362bdc974ebe52.png)
 [Contexto 8](../../assets/originals/ce3f45388e5cfc774362641c47b4451fd48595e944b14c0d9328f47208db390a.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/395d473ce81786b5324970bf3cd8bd428700330bea2083afdf3e870467d6294e.png)
+
+```text
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce3f45388e5cfc774362641c47b4451fd48595e944b14c0d9328f47208db390a.png)
+[Contexto 2](../../assets/originals/2f4c6c6f7a843010e70dfc394e075b8468349a499b32b7a10af5ee8799096f60.png)
+[Contexto 3](../../assets/originals/5b2f921512f5103db07af04998bf88f1265261fdeb60656aaddf27616dff2568.png)
+[Contexto 4](../../assets/originals/4da00a3e19618c80ade79542da9b56e095e4a676733540dafd795092411044a5.png)
+[Contexto 5](../../assets/originals/0bc881d6ede88a5aee2e24154da72d3b58a51233570037e125db6bc5fb0a7bec.png)
+[Contexto 6](../../assets/originals/4c53ae8c0c602e30c703b52595bbac62f0870fed1e2cd96a5c0a951874bdbcb5.png)
+[Contexto 7](../../assets/originals/5adc7a7d42f6ade84e2bc6a7419a5626b853d0a0c4ca284403f083c5caa4938b.png)
+[Contexto 8](../../assets/originals/395d473ce81786b5324970bf3cd8bd428700330bea2083afdf3e870467d6294e.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/3a306c6a82c8346a5e7c5f371b043709c56afcf7fb46f24a6a0e886f3317b15c.png)
+
+```text
+TIMI, [2026.12.13 15:57]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Simone, [2026.12.13 16:11]
+Olá a todos, sou a Simone.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Marcos, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+Andrade, [2026.12.13 16:15]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:16]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:16]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.13 16:22]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+
+TIMI, [2026.12.13 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/395d473ce81786b5324970bf3cd8bd428700330bea2083afdf3e870467d6294e.png)
+[Contexto 2](../../assets/originals/def0068e7020a4fd698aa6e737f9a80c246ba6592a6084e3d9f7c58612402b60.png)
+[Contexto 3](../../assets/originals/636d75d34951d2f3bc23276c80deb8fa1c86a3ea97020f27d33be63911f70661.png)
+[Contexto 4](../../assets/originals/00f90f4b06ee0a0d8ccaecc7bff4b93c3d96fb4c09d4392d91d57c7f79203b7c.png)
+[Contexto 5](../../assets/originals/7533481e98a2977f50080ba561bdcf5c56a0ea48fa9473c7be0f3a372a37799f.png)
+[Contexto 6](../../assets/originals/ad66b2ce4a5cf3a81421408dd4cc443bcc7353877f8c3e97116eb29ec5159b9c.png)
+[Contexto 7](../../assets/originals/46fd23159dfb5c7d69f5cc9b17e22046e2d6df441261a6672178ded8d9ebc97e.png)
+[Contexto 8](../../assets/originals/3a306c6a82c8346a5e7c5f371b043709c56afcf7fb46f24a6a0e886f3317b15c.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/094e7cf7afc7e3eb1539eda94e98ea45b83991f3149f010e3fcf5fcbb8f57047.png)
+
+```text
+Leandro P, [2026.12.13 15:21]
+Olá a todos! Sou o Leandro.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Silva, [2026.12.13 15:22]
+[ Foto ]
+
+Silva, [2026.12.13 15:23]
+[ Foto ]
+
+Silva, [2026.12.13 15:23]
+Iniciando
+
+Neto, [2026.12.13 15:40]
+boa tard pessoal
+
+Leandro P, [2026.12.13 15:52]
+Leandro eu quero te parabenizar pelo quanto você tem feito por todos nós, se não fosse por você ninguém de nós estaríamos aonde estamos você abriu a porta das finanças e também a porta da sua casa para nos receber e nos guiar pelos pelo caminho que estamos indo,, só quero te agradecer de coração, que Deus derrame chuvas e bênçãos na sua vida e na vida da sua família cada dia mais prosperidade felicidade saúde paz alegria e o principal União 
+🤜🤛
+No que precisar de mim pode contar comigo!!!!!!!!!
+
+TIMI, [2026.12.13 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:57]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Simone, [2026.12.13 16:11]
+Olá a todos, sou a Simone.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Marcos, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+Andrade, [2026.12.13 16:15]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a306c6a82c8346a5e7c5f371b043709c56afcf7fb46f24a6a0e886f3317b15c.png)
+[Contexto 2](../../assets/originals/4b9190d4faf8ed1cd54aa094c37c394504bbd056bde34f62f0dae05a8ae0b638.png)
+[Contexto 3](../../assets/originals/48cfda37b8c30c154d74d2a86c6339d98fdd51e2745f2249bd06f42e4e2a5c92.png)
+[Contexto 4](../../assets/originals/ef04dd66dd7a1ecc87b1250e110c3d10b95ad516a4826c0fe92b2c259271cc2e.png)
+[Contexto 5](../../assets/originals/463d38d42040e93a4fb44b4ca7fbb786b039463e9c2527210eb6ebf12af1e702.png)
+[Contexto 6](../../assets/originals/d274fda3f2aba55bb7375fe07459c94afa133808d0cc350014f3f3811d59c2ef.png)
+[Contexto 7](../../assets/originals/1760d57f3c3e17d91fb01879008c32c219d4a0030d5ec83b265a769b54d5ce11.png)
+[Contexto 8](../../assets/originals/094e7cf7afc7e3eb1539eda94e98ea45b83991f3149f010e3fcf5fcbb8f57047.png)
+
