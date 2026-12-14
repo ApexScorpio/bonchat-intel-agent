@@ -528,3 +528,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1b43c520b3498bb3f257adb5461703fbb5232f99b32c9424d6f747b869cff159.png)
 [Contexto 8](../../assets/originals/13fbbfec13dbc2f639094ee87bbfc44137a9c93f5c4327be26f481ad4c1097c8.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/8f4874721d326c7f8e308b04d9b1d926805ac2fb6884aeb34889fd025db594b7.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Selma Paz, [2026.12.13 21:55]
+Obrigada Pedro
+
+Miguel, [2026.12.13 21:56]
+Sim Se convidares agora 5 pessoas a comprar equipamentos T3 poderás tornar-te Agente de Nível 1 e receber mais de 700 USDT em recompensas Se convidares 5 pessoas a comprar equipamentos T4 o valor máximo das recompensas poderá ultrapassar os 2000 USDT
+
+Miguel, [2026.12.13 21:56]
+[ Foto ]
+
+Jesuine, [2026.12.13 21:56]
+Os Agentes de Nível 2 precisam de formar 2 Agentes de Nível 1 O prémio de promoção é de 200 USDT e os prémios por etapas são de 60 120 e 180 USDT
+
+Telmó, [2026.12.13 22:00]
+Parece que depois de se tornar agente não basta desenvolver a própria equipa Também é necessário ajudar os membros de níveis inferiores a progredir na carreira
+
+Selma Paz, [2026.12.13 22:00]
+Obrigadíssima Miguel🤝
+
+Miguel, [2026.12.13 22:02]
+Ficamos muito felizes por poder ajudar todos os membros
+
+Ângelo, [2026.12.13 22:02]
+Sim Não devemos focar-nos apenas no número de membros da equipa É igualmente importante formar bons agentes de níveis inferiores e ajudálos a progredir
+
+Selma Paz, [2026.12.13 22:04]
+Muito interessante essa interação,afinal somos todos parceiros e família🙏👏🤝
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13fbbfec13dbc2f639094ee87bbfc44137a9c93f5c4327be26f481ad4c1097c8.png)
+[Contexto 2](../../assets/originals/b4b361a0f703f60441cb4c4950001fc66de670a6df428d1b264b9802d2a1d6cd.png)
+[Contexto 3](../../assets/originals/426ad19c424dd465dda8ef66c6ef1f76639085274189844fea2c30c21b9c3f12.png)
+[Contexto 4](../../assets/originals/8971c75d9e2c4d47816a072ebecbcc7e12dabfa9a58cc3a1e0e83a92a23adb75.png)
+[Contexto 5](../../assets/originals/8ad2b77140c713c0f2396c2690498e9734a7c7e74dba09308af9d5a54da1f3b6.png)
+[Contexto 6](../../assets/originals/137bea1c57c736f2457b7696f0a12e39bbe9e72be4845fa69754d2e16bc5d43c.png)
+[Contexto 7](../../assets/originals/056b2a5d488c05a30289011a6ba319ae92cabc24fd9838387621149b6d0ce052.png)
+[Contexto 8](../../assets/originals/8f4874721d326c7f8e308b04d9b1d926805ac2fb6884aeb34889fd025db594b7.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b752ee40f5435c9cdc2ddaf2e14659d903a892d6d16f4bccf5ce86bae59aaeae.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b58cebeb578908e1f2397d788fd3797cc84ee462dfceb304f5bcd0bf1e232bad.png)
+[Contexto 2](../../assets/originals/62c945424c65b8b641339fc33ad97b16df427af3d474d22f36a076a32c825509.png)
+[Contexto 3](../../assets/originals/45781e13a92e0d97e8ccd1119d4863210f87ce98ae5c87048a3a8c6dea321c9a.png)
+[Contexto 4](../../assets/originals/41cbd4b38a3716b6c7a740fdf09d4540949eb786b2ad4156c4ce41e87a6588b3.png)
+[Contexto 5](../../assets/originals/6bcffe8f20257cad37a1d71d186bd45d6d679f78e1c98dd590a23d5b01226876.png)
+[Contexto 6](../../assets/originals/6d4df686064d08cf810dc5fb2a8d5d597ce1bb9b659d7315ede3cc25d61e1bd0.png)
+[Contexto 7](../../assets/originals/ac0baa93d3d8905faa062ed5e5681aa0766bf0dd14844d0d5188a7aa648d3058.png)
+[Contexto 8](../../assets/originals/b752ee40f5435c9cdc2ddaf2e14659d903a892d6d16f4bccf5ce86bae59aaeae.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/b963141eaed549fabdda8ee6e7324a71a66942d604aba8eb6937de48fa964859.png)
+
+```text
+Victor De Avila, [2026.12.13 21:53]
+[ Foto ]
+
+Pedrosuker, [2026.12.13 21:54]
+sim
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b752ee40f5435c9cdc2ddaf2e14659d903a892d6d16f4bccf5ce86bae59aaeae.png)
+[Contexto 2](../../assets/originals/24094492cd521f6aa2c07bae2f1ede519ad08c4fb17db2b9204823ecb0fcc930.png)
+[Contexto 3](../../assets/originals/fda60f3103d06c8ac14b86a1b477fd00f62446b8c623ae4c8c3104f4019b980d.png)
+[Contexto 4](../../assets/originals/6158e4dd5201dc5a4e4346d0e8d0aa01c49d5bdbd56ae6a3ddb643ae0587a1b9.png)
+[Contexto 5](../../assets/originals/e9f3a28820f13dddd867700f0a13d79423a4149a189491d0b97da5e15b20c228.png)
+[Contexto 6](../../assets/originals/88de8cab9aed9164bdbd482777064042da1358d66454252ae2ebbfe7ec236b9e.png)
+[Contexto 7](../../assets/originals/177cc6487a9b2b317a2237d7d2c2ddf4db6035243e503f39d672be48e451c9d4.png)
+[Contexto 8](../../assets/originals/2f24c268192b2b9c57e630e16b1171c81f58f136cc3d2f5bba50d113ddc2c274.png)
+[Contexto 9](../../assets/originals/b963141eaed549fabdda8ee6e7324a71a66942d604aba8eb6937de48fa964859.png)
+
