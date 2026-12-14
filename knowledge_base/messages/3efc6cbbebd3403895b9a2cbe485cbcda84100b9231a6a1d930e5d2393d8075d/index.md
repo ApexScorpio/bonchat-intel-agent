@@ -5415,3 +5415,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/746c7738ab08e259b1c738a28fd9d42482c857dc53a795bbd7c5d70ae4232745.png)
 [Contexto 8](../../assets/originals/a67b551b904e42cee9b17718191ed2b6f29c581277adbca8b9afa3ca408365a7.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/63fcdf44c3455b74d2be4b885d421ad0281d2e68742e422767a9d70420cb4c4d.png)
+
+```text
+Miguel Ferreira, [2026.12.13 12:36]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:36]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:36]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:36]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 93% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a67b551b904e42cee9b17718191ed2b6f29c581277adbca8b9afa3ca408365a7.png)
+[Contexto 2](../../assets/originals/1c5d561df753a4ac4415cc90b77a3f6af490aff152124ffdb0ebd34d7281b692.png)
+[Contexto 3](../../assets/originals/bea79e2325459afd7d509413f1670d5edd1c7ca9a4c55ae05318d4fbe3932081.png)
+[Contexto 4](../../assets/originals/1ea3636eb6e3fba4cf8e92ee02d0defe1d9acaad368219b136d04a7c4f3c2536.png)
+[Contexto 5](../../assets/originals/766c62664491f3e0c76ee879f749e750b6f71c6a6bd882343a4b08bc5fa2b05b.png)
+[Contexto 6](../../assets/originals/f270bedf2efc85b42e659330af5d576ea48c4c34a753b69d0c3e21e539e25f1b.png)
+[Contexto 7](../../assets/originals/e58534d33545b9b2d738d55ebd84bf20cc75aa919e64e38c674e2eb3926f71bb.png)
+[Contexto 8](../../assets/originals/63fcdf44c3455b74d2be4b885d421ad0281d2e68742e422767a9d70420cb4c4d.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/c3b75d1fd98ab5bec1b89366011a874a2b1357aec3c94d8c83e718b7d94900da.png)
+
+```text
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Alyssa, [2026.12.13 12:24]
+[ Foto ]
+
+Esteves, [2026.12.13 12:25]
+bom domingo e aproveitem a companhia da família
+
+Susanna, [2026.12.13 12:30]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:36]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:36]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63fcdf44c3455b74d2be4b885d421ad0281d2e68742e422767a9d70420cb4c4d.png)
+[Contexto 2](../../assets/originals/b0168038158a9966a3588cf844921b2b1801c4aa2ca5cb9995d77c1807ef66a8.png)
+[Contexto 3](../../assets/originals/862909e745e639d6f5d4b62df12fbbb9b158e6b77c090a70fb9f6974a0ebce68.png)
+[Contexto 4](../../assets/originals/b4bafb8c66677f2e09c7ea99a9cd3524bae2c77bc228451dea61c0a71ba9e6fa.png)
+[Contexto 5](../../assets/originals/ba2a1332e6089e2335052edc391b5f5be2f6b93af8783e90ed6c40ea84a487b0.png)
+[Contexto 6](../../assets/originals/b09f77d604fe7edf9bab81930a1149aed024c2a84eb35d5208586091e66d24f6.png)
+[Contexto 7](../../assets/originals/3711807a6dc4fff391f43ce0bf9442ae8809e566261331ac2671c66675536ad4.png)
+[Contexto 8](../../assets/originals/c3b75d1fd98ab5bec1b89366011a874a2b1357aec3c94d8c83e718b7d94900da.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/1a67473bf84c0cb8128d531ef33a409bdd1e233fd1b8ae8980923f72c1be3baf.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 89% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Sandra Filipa, [2026.12.13 12:15]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3b75d1fd98ab5bec1b89366011a874a2b1357aec3c94d8c83e718b7d94900da.png)
+[Contexto 2](../../assets/originals/3dbc9444ce9c3beb7136461208e93bcf72421d213f53daa53e4b7a6a12431b64.png)
+[Contexto 3](../../assets/originals/eff242a7e50bbb2d0d8af3f66b37e7736c879c8307afc670321350eab2faf7a3.png)
+[Contexto 4](../../assets/originals/89829fe9f102660e2d55190b5eefb7633922f680fd514b1991abe8c8686218ab.png)
+[Contexto 5](../../assets/originals/a867e18f48c9dee074376489c09e58ec435a0229446225462cde4aac5165a6b7.png)
+[Contexto 6](../../assets/originals/0e828a5350c0a4ccb89ecbc3247b13f2d99cd7decaba1cbd0650975db69eed80.png)
+[Contexto 7](../../assets/originals/6afb1f7c33d1061cb6f4500ff11e37b45daa6a2431a7a159f67a37ebafad6499.png)
+[Contexto 8](../../assets/originals/1a67473bf84c0cb8128d531ef33a409bdd1e233fd1b8ae8980923f72c1be3baf.png)
+
