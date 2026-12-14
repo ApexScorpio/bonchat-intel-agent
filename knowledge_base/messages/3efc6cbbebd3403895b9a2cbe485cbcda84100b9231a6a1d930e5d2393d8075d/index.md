@@ -6677,3 +6677,27 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ea76add514e1744ca7752253457f3d4d391d50e0e63dd72215dec42937fff9d8.png)
 [Contexto 8](../../assets/originals/58f6ce9c2b7b7b1f9a383afa5b495cc300fcb4256fce2e0a500e59ae3656bad5.png)
 
+## Cartões omitidos pelo Copiar — revisão visual
+
+Estes textos foram conferidos nas imagens; não provêm do clipboard. A cópia nativa continua assinalada como incompleta.
+
+[Original](../../assets/originals/051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c.png)
+
+```text
+Theodore
+Cartão de Visita
+MALL-Millie
+u66078580
+00:44
+```
+
+[Original](../../assets/originals/b54741489c8dae930f4fcd27fd0f1682897c858e685036313392e9a7e73838a8.png)
+
+```text
+Theodore
+Cartão de Visita
+MALL-Millie
+u66078580
+00:06
+```
+

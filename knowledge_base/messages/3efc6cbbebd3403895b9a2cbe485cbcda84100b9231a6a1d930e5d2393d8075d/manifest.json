@@ -9,6 +9,7 @@
   "purpose": null,
   "scope_id": null,
   "read_complete": false,
+  "traversal_complete": true,
   "full_calendar_day_complete": false,
   "captured_at": "2026-12-14T08:58:24.911594",
   "coverage": {
@@ -4476,5 +4477,82 @@
       "copied_headers": 3,
       "acquisition_continued": true
     }
-  ]
+  ],
+  "native_count_gap_blocks": [
+    {
+      "block_id": "692bdbc1298b61689cf0debd7a0428276b40eb4a6f51e97bc7bceeb443f5b9b8",
+      "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+      "raw_sha256": "66b1f83471443753bb2f2a004e38eb5abf3688ba2c1ca16c44cc4a26a78d6bef",
+      "selected_messages": 4,
+      "copied_headers": 3
+    },
+    {
+      "block_id": "1a3caff459024a8c800af88ddeda2fd7d3c301db63e81a2198363f40fcbbf799",
+      "frame_hash": "14fa573c1571673dcfa5beb912c2d66247df94853c479cf5714081c90b1fb0ea",
+      "raw_sha256": "27ed6617fee34f7ea08b6541276bb8c564dc10da2aa6ece264e12e0981b9a7ab",
+      "selected_messages": 14,
+      "copied_headers": 13
+    },
+    {
+      "block_id": "c4bbd4fbab016dfafcee88705dbf66d8de730a83ef70384e7f58875233b8bebc",
+      "frame_hash": "07de8a02878f205ac8a77c12fdf0cfb0159e95637820c2cf7488ce1e78919c2e",
+      "raw_sha256": "cec79ca318c3374102cdd8d48795acae389647d7b311f16b05e3d5201c1b3e9b",
+      "selected_messages": 10,
+      "copied_headers": 9
+    }
+  ],
+  "native_copy_unavailable": [
+    {
+      "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+      "block_id": "692bdbc1298b61689cf0debd7a0428276b40eb4a6f51e97bc7bceeb443f5b9b8",
+      "raw_sha256": "66b1f83471443753bb2f2a004e38eb5abf3688ba2c1ca16c44cc4a26a78d6bef",
+      "original_sha256": "051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c",
+      "reviewed_item": {
+        "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+        "original_sha256": "051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c",
+        "kind": "contact_card",
+        "verified": true,
+        "author": "Theodore",
+        "date": "2026-12-14",
+        "time": "00:44",
+        "literal_text": "Theodore\nCartão de Visita\nMALL-Millie\nu66078580\n00:44"
+      },
+      "reason": "native Copy omits this visually confirmed contact card; literal card text is a separate visual review, never clipboard text"
+    },
+    {
+      "frame_hash": "14fa573c1571673dcfa5beb912c2d66247df94853c479cf5714081c90b1fb0ea",
+      "block_id": "1a3caff459024a8c800af88ddeda2fd7d3c301db63e81a2198363f40fcbbf799",
+      "raw_sha256": "27ed6617fee34f7ea08b6541276bb8c564dc10da2aa6ece264e12e0981b9a7ab",
+      "original_sha256": "be7e2f4e39fc73192991fd1d51c3dc668c7ea958a940939a137469c2c347514d",
+      "reviewed_item": {
+        "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+        "original_sha256": "051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c",
+        "kind": "contact_card",
+        "verified": true,
+        "author": "Theodore",
+        "date": "2026-12-14",
+        "time": "00:44",
+        "literal_text": "Theodore\nCartão de Visita\nMALL-Millie\nu66078580\n00:44"
+      },
+      "reason": "native Copy omits this visually confirmed contact card; literal card text is a separate visual review, never clipboard text"
+    },
+    {
+      "frame_hash": "07de8a02878f205ac8a77c12fdf0cfb0159e95637820c2cf7488ce1e78919c2e",
+      "block_id": "c4bbd4fbab016dfafcee88705dbf66d8de730a83ef70384e7f58875233b8bebc",
+      "raw_sha256": "cec79ca318c3374102cdd8d48795acae389647d7b311f16b05e3d5201c1b3e9b",
+      "original_sha256": "ae59fd23859906439f1c1c8b5246b652b76e9f3942d9a1cf046694766ef0a0f7",
+      "reviewed_item": {
+        "frame_hash": "e651250ffa2d04fccfa8fa62cf21ed787d4fd66446d36e05484a323b10044304",
+        "original_sha256": "b54741489c8dae930f4fcd27fd0f1682897c858e685036313392e9a7e73838a8",
+        "kind": "contact_card",
+        "verified": true,
+        "author": "Theodore",
+        "date": "2026-12-13",
+        "time": "00:06",
+        "literal_text": "Theodore\nCartão de Visita\nMALL-Millie\nu66078580\n00:06"
+      },
+      "reason": "native Copy omits this visually confirmed contact card; literal card text is a separate visual review, never clipboard text"
+    }
+  ],
+  "unclassified_native_gap_frames": []
 }
