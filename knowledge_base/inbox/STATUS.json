@@ -1,25 +1,10 @@
 {
-  "at": "2026-12-14T09:42:34.192887",
+  "at": "2026-12-14T10:53:47.993934",
   "mode": "text_only",
-  "shift": "RECUPERACAO DIA 13 - PREFIXO VERIFICADO",
+  "shift": "VALIDACAO DOS DEZ GRUPOS - SEM RELEITURA",
   "target_date": "2026-12-13",
   "collector_version": 6,
   "channels": {
-    "TIMI--NO.08": {
-      "complete": false,
-      "reason": "erro RuntimeError",
-      "read_complete": false,
-      "scan_key": "aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211",
-      "frames": 502,
-      "native_blocks": 71,
-      "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211/index.md",
-      "remote_commit": "2bce8f0b3cc48f0f41478a528ca298ba79de2d69"
-    },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
       "read_complete": true,
@@ -143,21 +128,112 @@
     "TIMI-68": {
       "complete": false,
       "read_complete": false,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "traversal_complete": true,
+      "reason": "dia percorrido; itens não copiáveis identificados, imagens preservadas",
       "group_header_verified": true,
       "scan_key": "3efc6cbbebd3403895b9a2cbe485cbcda84100b9231a6a1d930e5d2393d8075d",
       "frames": 611,
+      "native_copy_unavailable": [
+        {
+          "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+          "block_id": "692bdbc1298b61689cf0debd7a0428276b40eb4a6f51e97bc7bceeb443f5b9b8",
+          "raw_sha256": "66b1f83471443753bb2f2a004e38eb5abf3688ba2c1ca16c44cc4a26a78d6bef",
+          "original_sha256": "051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c",
+          "reviewed_item": {
+            "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+            "original_sha256": "051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c",
+            "kind": "contact_card",
+            "verified": true,
+            "author": "Theodore",
+            "date": "2026-12-14",
+            "time": "00:44",
+            "literal_text": "Theodore\nCartão de Visita\nMALL-Millie\nu66078580\n00:44"
+          },
+          "reason": "native Copy omits this visually confirmed contact card; literal card text is a separate visual review, never clipboard text"
+        },
+        {
+          "frame_hash": "14fa573c1571673dcfa5beb912c2d66247df94853c479cf5714081c90b1fb0ea",
+          "block_id": "1a3caff459024a8c800af88ddeda2fd7d3c301db63e81a2198363f40fcbbf799",
+          "raw_sha256": "27ed6617fee34f7ea08b6541276bb8c564dc10da2aa6ece264e12e0981b9a7ab",
+          "original_sha256": "be7e2f4e39fc73192991fd1d51c3dc668c7ea958a940939a137469c2c347514d",
+          "reviewed_item": {
+            "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+            "original_sha256": "051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c",
+            "kind": "contact_card",
+            "verified": true,
+            "author": "Theodore",
+            "date": "2026-12-14",
+            "time": "00:44",
+            "literal_text": "Theodore\nCartão de Visita\nMALL-Millie\nu66078580\n00:44"
+          },
+          "reason": "native Copy omits this visually confirmed contact card; literal card text is a separate visual review, never clipboard text"
+        },
+        {
+          "frame_hash": "07de8a02878f205ac8a77c12fdf0cfb0159e95637820c2cf7488ce1e78919c2e",
+          "block_id": "c4bbd4fbab016dfafcee88705dbf66d8de730a83ef70384e7f58875233b8bebc",
+          "raw_sha256": "cec79ca318c3374102cdd8d48795acae389647d7b311f16b05e3d5201c1b3e9b",
+          "original_sha256": "ae59fd23859906439f1c1c8b5246b652b76e9f3942d9a1cf046694766ef0a0f7",
+          "reviewed_item": {
+            "frame_hash": "e651250ffa2d04fccfa8fa62cf21ed787d4fd66446d36e05484a323b10044304",
+            "original_sha256": "b54741489c8dae930f4fcd27fd0f1682897c858e685036313392e9a7e73838a8",
+            "kind": "contact_card",
+            "verified": true,
+            "author": "Theodore",
+            "date": "2026-12-13",
+            "time": "00:06",
+            "literal_text": "Theodore\nCartão de Visita\nMALL-Millie\nu66078580\n00:06"
+          },
+          "reason": "native Copy omits this visually confirmed contact card; literal card text is a separate visual review, never clipboard text"
+        }
+      ],
+      "native_count_gap_blocks": [
+        {
+          "block_id": "692bdbc1298b61689cf0debd7a0428276b40eb4a6f51e97bc7bceeb443f5b9b8",
+          "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+          "raw_sha256": "66b1f83471443753bb2f2a004e38eb5abf3688ba2c1ca16c44cc4a26a78d6bef",
+          "selected_messages": 4,
+          "copied_headers": 3
+        },
+        {
+          "block_id": "1a3caff459024a8c800af88ddeda2fd7d3c301db63e81a2198363f40fcbbf799",
+          "frame_hash": "14fa573c1571673dcfa5beb912c2d66247df94853c479cf5714081c90b1fb0ea",
+          "raw_sha256": "27ed6617fee34f7ea08b6541276bb8c564dc10da2aa6ece264e12e0981b9a7ab",
+          "selected_messages": 14,
+          "copied_headers": 13
+        },
+        {
+          "block_id": "c4bbd4fbab016dfafcee88705dbf66d8de730a83ef70384e7f58875233b8bebc",
+          "frame_hash": "07de8a02878f205ac8a77c12fdf0cfb0159e95637820c2cf7488ce1e78919c2e",
+          "raw_sha256": "cec79ca318c3374102cdd8d48795acae389647d7b311f16b05e3d5201c1b3e9b",
+          "selected_messages": 10,
+          "copied_headers": 9
+        }
+      ],
       "draft_exported": false,
-      "boundary_review_required": false,
-      "elapsed_seconds": 2608.172,
+      "unclassified_native_gap_frames": [],
       "native_published": true,
       "native_text_complete": false,
       "archive": "knowledge_base/messages/3efc6cbbebd3403895b9a2cbe485cbcda84100b9231a6a1d930e5d2393d8075d/index.md",
-      "remote_commit": "f4f9aadceb1e3eb95a6ecdea82e5a7e7942d857c"
+      "remote_commit": "23fcfffe8ef0dfe28af47cbec5b698c556ed154f"
+    },
+    "TIMI--NO.08": {
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
+      "scan_key": "02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e",
+      "frames": 1284,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 2364.266,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e/index.md",
+      "remote_commit": "b70075b5df4f9ced219d7f91edfc14b03351d60c"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "ff801daf53009e2746e089e180bb7f9c118051d91da9a261a39bb5b303227343",
@@ -168,20 +244,17 @@
     "269e6ec104b7f7a0a339957f043f093f466edfd20fddece72f2799c2851f21f4",
     "218ea999cc98b4b86d39f8e136998a4ee01a6287afee18eaee5d345f10113a6b",
     "66b6268c288411fa224fc473c9a0145f8c354a26326a2fcdbcf8738740deb3ef",
-    "3efc6cbbebd3403895b9a2cbe485cbcda84100b9231a6a1d930e5d2393d8075d",
-    "aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211"
+    "02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e",
+    "3efc6cbbebd3403895b9a2cbe485cbcda84100b9231a6a1d930e5d2393d8075d"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 110,
-    "native_copy_seconds": 258.332,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 3307.954,
-    "native_batch_elapsed_seconds": 2936.272,
-    "native_batch_views": 869,
-    "native_batch_messages": 1740
+    "elapsed_seconds": 22.546
   },
   "purpose": null,
   "scope_id": null,
@@ -1411,7 +1484,19 @@
       "channel": "TIMI-68",
       "frames": 38,
       "captured_at": "2026-12-14T08:43:09.809301"
+    },
+    {
+      "scan_key": "aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211",
+      "channel": "TIMI--NO.08",
+      "frames": 502,
+      "captured_at": "2026-12-14T00:26:46.485926"
+    },
+    {
+      "scan_key": "2e89088147d17e6739960da5b521af3c15aac5d3fdf104b8b68340081c327505",
+      "channel": "TIMI--NO.08",
+      "frames": 687,
+      "captured_at": "2026-12-14T00:26:46.485926"
     }
   ],
-  "latest_native_commit": "2bce8f0b3cc48f0f41478a528ca298ba79de2d69"
+  "latest_native_commit": "23fcfffe8ef0dfe28af47cbec5b698c556ed154f"
 }
