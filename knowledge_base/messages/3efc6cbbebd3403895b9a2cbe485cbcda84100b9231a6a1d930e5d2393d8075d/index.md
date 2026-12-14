@@ -4705,3 +4705,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c9126ba3bb3563735e54c50d80de979797f6ce52c99eaccd83f06913e0e9744c.png)
 [Contexto 8](../../assets/originals/b12134e8e753e46112913d3263b8452b8d5b26a395027a8daec9bca0fc1d6190.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/d617fad8bf9f2037faaab34a5a6a49fb4ee888eb2684c3a66fcbdf60b4443e25.png)
+
+```text
+Adelaide, [2026.12.13 15:58]
+[ Foto ]
+
+Adelaide, [2026.12.13 15:58]
+[ Foto ]
+
+Adelaide, [2026.12.13 15:59]
+Comprei o dispositivo T5 para o meu amigo, que se juntou ao TIMI e se tornou parceiro TIMI.
+
+Adelaide, [2026.12.13 16:01]
+[ Foto ]
+
+Victor Bruno, [2026.12.13 16:01]
+Boa tarde! 
+
+Na sexta feira eu realizei a troca de 100 pontos pela TIMI. Estou muito feliz! 🎉🎉🎉
+
+Victor Bruno, [2026.12.13 16:01]
+[ Foto ]
+
+Adelaide, [2026.12.13 16:02]
+Olá a todos, sou a Adelaide. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+João silva, [2026.12.13 16:08]
+boa tarde
+
+TIMI, [2026.12.13 16:16]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:16]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Mily, [2026.12.13 16:21]
+[ Foto ]
+
+Mily, [2026.12.13 16:21]
+[ Vídeo ]
+
+Mily, [2026.12.13 16:21]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b12134e8e753e46112913d3263b8452b8d5b26a395027a8daec9bca0fc1d6190.png)
+[Contexto 2](../../assets/originals/b76fa73fbefb2d29ee0bdbbd11c408c05b8350b9309920b6648b675a3c281dd2.png)
+[Contexto 3](../../assets/originals/8fb528dac95838dbc4387d89fb29e78c9f673bfe3ee7203c61b496c5d3dbf453.png)
+[Contexto 4](../../assets/originals/b45b8c638030f10d9ec1b0a5c0e1b772d385b185ca76f924378bde7ffa3b301f.png)
+[Contexto 5](../../assets/originals/e2bddf21c55490a1dc928f2a4e4675bbe120bf9dd142adeb5000a7e4346cca48.png)
+[Contexto 6](../../assets/originals/0d80c954a1fe9f280da73962f1b2e0110c7239995a4298fcd28d900a48cbc1cb.png)
+[Contexto 7](../../assets/originals/2aecae57b9a7abb6905dd77ac9425f366813c72204ea94100b95e32de14c9ad6.png)
+[Contexto 8](../../assets/originals/d617fad8bf9f2037faaab34a5a6a49fb4ee888eb2684c3a66fcbdf60b4443e25.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/fff426765532d974f676b08e2d0879cc5a6615cdb164fe30fd83791c6dfe824c.png)
+
+```text
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+TIMI, [2026.12.13 15:53]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:53]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.13 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:57]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Adelaide, [2026.12.13 15:58]
+[ Foto ]
+
+Adelaide, [2026.12.13 15:58]
+[ Foto ]
+
+Adelaide, [2026.12.13 15:59]
+Comprei o dispositivo T5 para o meu amigo, que se juntou ao TIMI e se tornou parceiro TIMI.
+
+Adelaide, [2026.12.13 16:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d617fad8bf9f2037faaab34a5a6a49fb4ee888eb2684c3a66fcbdf60b4443e25.png)
+[Contexto 2](../../assets/originals/84b8f0ffbf7aed52d230c43a70c04ee3638e011ce7a7390dab200dd6bb91a1e4.png)
+[Contexto 3](../../assets/originals/788143e2e3b4a79c304ebc00169646f88bf58bc8a471c85d9bb57fcf29baa474.png)
+[Contexto 4](../../assets/originals/9abdbe75e53cfe4df8f41d846047fb9d2666596a0f0c7f21161e80994b7d0876.png)
+[Contexto 5](../../assets/originals/77b68257363946c8cdc4f68bb659b81a7d96b002dda73d84cf27fa2e15d74ecf.png)
+[Contexto 6](../../assets/originals/f5d6b311cfc3f9f94d623d2220af63abe0ec8a727c1f063ff9807349f62e06bf.png)
+[Contexto 7](../../assets/originals/621e1917c259211f60d476082f875c6838631d8c743b5af9b6457f537939af2c.png)
+[Contexto 8](../../assets/originals/fff426765532d974f676b08e2d0879cc5a6615cdb164fe30fd83791c6dfe824c.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/a0d456930b4ff13dc46e22bb59a3f386ab037ca317621512b2cdae6d52ca32d5.png)
+
+```text
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+TIMI, [2026.12.13 15:53]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fff426765532d974f676b08e2d0879cc5a6615cdb164fe30fd83791c6dfe824c.png)
+[Contexto 2](../../assets/originals/558d2241e234208fa8c6e79479d63f7e512857f5db9635006ca30f002ae98c07.png)
+[Contexto 3](../../assets/originals/88f9e6e97c3005242168e8d359a48c1b144c91496ba26c8764c05d1bd46785bf.png)
+[Contexto 4](../../assets/originals/a3a01c176de3ec557c098671900dccf4373bee919ada1d9a4a35e8988d41f1b0.png)
+[Contexto 5](../../assets/originals/925ab1ec72fd08e83c6cc975b3751d5a5dcc6706e85b710c76307104ae04763f.png)
+[Contexto 6](../../assets/originals/01df15a2982d6308f12479ed14e809d200599fec5d5b8848982bada78716eb31.png)
+[Contexto 7](../../assets/originals/c41d0c5b95590447568ba14eab99d63fe714ccbd47e30f2612d74008a34a9b9c.png)
+[Contexto 8](../../assets/originals/a0d456930b4ff13dc46e22bb59a3f386ab037ca317621512b2cdae6d52ca32d5.png)
+
