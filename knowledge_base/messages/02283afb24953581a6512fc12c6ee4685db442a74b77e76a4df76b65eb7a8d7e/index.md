@@ -11244,3 +11244,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a3c0a2fea022d7f0394545f8395a9ebfef9bdec9e1ece4aec7eb6369c1989a8.png)
 [Contexto 8](../../assets/originals/f874ed59d4a9391150e13e12359c2bce05d9f69461c1cc603b1db3e8399081e3.png)
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/b143df63baa3e96c3d35d58a742f24fe8bbf7cb87b3dcc8645f1ce79a14a24e0.png)
+
+```text
+Martim, [2026.12.13 11:43]
+Gostava muito de participar mas esta loja fica um pouco longe de onde estou
+
+Sérgio, [2026.12.13 11:43]
+Podes falar com o teu gerente para procurar o centro de formação mais próximo de ti
+
+Martim, [2026.12.13 11:46]
+Vou falar com ele para que seja mais fácil para mim ir aprender
+
+Sandra, [2026.12.13 11:48]
+[ Foto ]
+
+Sandra, [2026.12.13 11:48]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+vidoi, [2026.12.13 11:49]
+Bom dia
+
+TIMI--NO.08, [2026.12.13 11:49]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 11:49]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+diego, [2026.12.13 11:52]
+boa tarde timi
+
+TIMI Mall — Administrador, [2026.12.13 11:52]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+diego, [2026.12.13 11:52]
+parabéns
+
+MrPereira, [2026.12.13 11:53]
+bom dia
+
+ci, [2026.12.13 11:53]
+bom dia
+
+Nadisonc7, [2026.12.13 11:57]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.13 11:57]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 3 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f874ed59d4a9391150e13e12359c2bce05d9f69461c1cc603b1db3e8399081e3.png)
+[Contexto 2](../../assets/originals/96c4479cc83365ba4482f620c61abc349e794682cc17e6b199b3a4f43e862a98.png)
+[Contexto 3](../../assets/originals/aa83a17fab29e1ee3930fd5abb08e28fcb14b7f94b0c4e1d881ce5266a19cd93.png)
+[Contexto 4](../../assets/originals/f62101a383fdf3014215d2650b765c853aeb7117e99fa88ddb2595a0f7db358d.png)
+[Contexto 5](../../assets/originals/e87d958ee3132755f5c011e8962f37a97f52ffd1f51b18671b6d4da426dc988f.png)
+[Contexto 6](../../assets/originals/0c1842dd5987c95a86be2acb6cdb692eb2efe117913b600ebb100c050dfb2a8c.png)
+[Contexto 7](../../assets/originals/697abc51702da1b0a88b3fc2686c96d57c4d703ab559a84f315e75e45bb2ef97.png)
+[Contexto 8](../../assets/originals/b143df63baa3e96c3d35d58a742f24fe8bbf7cb87b3dcc8645f1ce79a14a24e0.png)
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/2c718127c598315a63a49d309d3972bb0fecf19e7efad298e1116a73088211c4.png)
+
+```text
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+🎉🎉🎉O parceiro Nuno, da região de Odivelas, organizou um jantar com várias pessoas. Todos se reuniram e, num ambiente descontraído e agradável, trocaram experiências e fortaleceram amizades.
+
+🚀🚀🚀Esperamos que mais parceiros participem ativamente em atividades presenciais, reforcem a comunicação e a cooperação e, de mãos dadas, criem um melhor desenvolvimento!
+
+Fernando, [2026.12.13 11:25]
+[ Foto ]
+
+Emília, [2026.12.13 11:28]
+É mesmo fantástico muito obrigado pela tua resposta
+
+Sandra, [2026.12.13 11:31]
+@Fernando Hoje também vai haver uma sessão de formação da equipa?
+
+TIMI--NO.08, [2026.12.13 11:36]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 11:36]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 11:36]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.13 11:42]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Martim, [2026.12.13 11:43]
+Gostava muito de participar mas esta loja fica um pouco longe de onde estou
+
+Sérgio, [2026.12.13 11:43]
+Podes falar com o teu gerente para procurar o centro de formação mais próximo de ti
+
+Martim, [2026.12.13 11:46]
+Vou falar com ele para que seja mais fácil para mim ir aprender
+
+Sandra, [2026.12.13 11:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b143df63baa3e96c3d35d58a742f24fe8bbf7cb87b3dcc8645f1ce79a14a24e0.png)
+[Contexto 2](../../assets/originals/788f19dade42b6b5d3cc167423b986700ce5480e5797bd09d2c32890d272b4a6.png)
+[Contexto 3](../../assets/originals/0fd2eee28de4deccd459c602fce740ebc4bc9d3c4a2854c37038521c3da988aa.png)
+[Contexto 4](../../assets/originals/e432c6187c66d93777cb4149261716c040dc4177676349932ba4096e9ebe0447.png)
+[Contexto 5](../../assets/originals/b01cd4cf4328f32f2030be485a5890aea497f553522fcad4a29926f5fd602ed2.png)
+[Contexto 6](../../assets/originals/1ebc6dbdd6a3c92a09dbf52ce260680350688f35d5be898fb9a52569be9f6e09.png)
+[Contexto 7](../../assets/originals/592800885ef04f21be9019243d1b02e5e8dec26e8836bc9a6db505a5ce2473d7.png)
+[Contexto 8](../../assets/originals/2c718127c598315a63a49d309d3972bb0fecf19e7efad298e1116a73088211c4.png)
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/a3f3f9168b417338fe70abbb2d65712298efaaeb756fe96467e10815562759ba.png)
+
+```text
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+🎉🎉🎉O parceiro Nuno, da região de Odivelas, organizou um jantar com várias pessoas. Todos se reuniram e, num ambiente descontraído e agradável, trocaram experiências e fortaleceram amizades.
+
+🚀🚀🚀Esperamos que mais parceiros participem ativamente em atividades presenciais, reforcem a comunicação e a cooperação e, de mãos dadas, criem um melhor desenvolvimento!
+
+Fernando, [2026.12.13 11:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a8bae57a4a11fb3a3a2e59b32f95215c063ee07c294c25acd1706b65964a03b.png)
+[Contexto 2](../../assets/originals/c24d3f0a4834950c354d5335b57b7e3b0cb6b926cb4caef1a0f182bfcd7ede78.png)
+[Contexto 3](../../assets/originals/2006ee1dc6bc0bfd7f3e90c7137f622ab9d886b3b3b5c2928980a29599a69d5f.png)
+[Contexto 4](../../assets/originals/15171c3ca072515393b36f454b4c0586a9fc2fd446a2e03ec2459654766e8056.png)
+[Contexto 5](../../assets/originals/ab90de6cea2655c4635af82cc32ac05b325e61d75b844242ca726868a0791b8e.png)
+[Contexto 6](../../assets/originals/a2fe4a9abbfb83b3974b92e8faa7f2207a68a7d8d31d4a7839fde0e221c8b90c.png)
+[Contexto 7](../../assets/originals/b6b34e7357f3e604cb00bb13239650d61823e047056a782a9d65814f8ccf1e7d.png)
+[Contexto 8](../../assets/originals/a3f3f9168b417338fe70abbb2d65712298efaaeb756fe96467e10815562759ba.png)
+
