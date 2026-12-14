@@ -10526,3 +10526,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8cd8118cb36845f111ba27d9c2521dbfe45bb1fb14bc8fbc102e79d4fe560c37.png)
 [Contexto 8](../../assets/originals/101f972227dca6964755a24673c58968c18aa3c39918e3ba0cfc017fdb8bab62.png)
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/ca1a17c70ed6ba04e3e1d14661f0bd1a3770c89aaf08ecbb4d595819f644a280.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/101f972227dca6964755a24673c58968c18aa3c39918e3ba0cfc017fdb8bab62.png)
+[Contexto 2](../../assets/originals/9bae8dfbbcd0fd21b4d134d66d9b4539409e2e0a539837a22246717557fc8ed1.png)
+[Contexto 3](../../assets/originals/394315161a7afc2d7b2b2c84204394dd5b2d695d9c71c9e11b2acca316a257db.png)
+[Contexto 4](../../assets/originals/09d546615c1a36cd535d5f63d7574c589a1b9ed17fd5f0c09dddc0ea62b584fe.png)
+[Contexto 5](../../assets/originals/aaa226ac6f8009e68c1f55f1542979e6b6bb5eecc5eb0afef9ba0aa5433d4bd1.png)
+[Contexto 6](../../assets/originals/cb591e9c4bb0f48e8d0d5d4b097d96df0f64c05417c09ae52de1b4635128eeb4.png)
+[Contexto 7](../../assets/originals/e1e8385051bf905f1e0dfdf338fb2420e602972a0883166a3948f516dea48f56.png)
+[Contexto 8](../../assets/originals/ca1a17c70ed6ba04e3e1d14661f0bd1a3770c89aaf08ecbb4d595819f644a280.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/ed3c0c54166063831f51ce2244f54ebfa010b26b2159ffafb6ef361ff9ab3804.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca1a17c70ed6ba04e3e1d14661f0bd1a3770c89aaf08ecbb4d595819f644a280.png)
+[Contexto 2](../../assets/originals/9a1bf458551fbd6bdbaaa9a58a7d2bfdbe6f778fbb84896c41a98fe68820391d.png)
+[Contexto 3](../../assets/originals/2e2f7be3f3ba0cbaaae923b9319f3e288b8afdc25f6e0bc0edc9b5e33071addd.png)
+[Contexto 4](../../assets/originals/256e4a31c931487e21a23fa6a2493ccc73fe8c6670dac37a3bee24b16fb75ba3.png)
+[Contexto 5](../../assets/originals/5fbdd80b9d5d7d1fd9dc6a0e2997ac8d6b22f3ee3cac746f7e2ee94174e93414.png)
+[Contexto 6](../../assets/originals/0782e4e5f136541906e8bdd669ebac38d2bc404373255666c72690623f57d6ba.png)
+[Contexto 7](../../assets/originals/83a0286725dec6134ce816779b3df6b5e19ef270fa6ca07030dd8e2ac9bf7941.png)
+[Contexto 8](../../assets/originals/ed3c0c54166063831f51ce2244f54ebfa010b26b2159ffafb6ef361ff9ab3804.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/6c4736b50a237dc9b9651572ce61b46d9236a0ae8373ac658ff4f52dd4ada6f1.png)
+
+```text
+paka, [2026.12.13 12:43]
+[ Foto ]
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+
+paka, [2026.12.13 12:43]
+[ Foto ]
+
+paka, [2026.12.13 12:43]
+Ontem tivemos uma reunião super produtivo em carnaxide no centro do Fernando.
+
+marie pierre, [2026.12.13 12:44]
+Bonjour à tous et bon dimanche 😋👋
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a3b41ea9a79803d8ea54e27e3634d6d76e7380596d5b5f9c40f0c4983691b9b.png)
+[Contexto 2](../../assets/originals/dac772b4be189991c94195809e77f9115b550345a16264a92b9f7684806b6a3c.png)
+[Contexto 3](../../assets/originals/4791791ca2e40843c7bfbe05b1aede13a98f2a4995be27456549eba58ec66b92.png)
+[Contexto 4](../../assets/originals/4c20331ee1a147510716fb60cfe7f5eb61bc748e4d8fc0b1fc0ed31947efd659.png)
+[Contexto 5](../../assets/originals/73537ece026f24b3cb34c0d4a15df385ccfe66751a5bbc592dca1cd38abc4032.png)
+[Contexto 6](../../assets/originals/4959e95176d567aaa842fbba816128dd46e8aad1ee9a634bf12afdb862d2b622.png)
+[Contexto 7](../../assets/originals/831f8690a67368ffe739b5d8ce729e590eb39ebe0ba9a7167aa839357b2b7deb.png)
+[Contexto 8](../../assets/originals/6c4736b50a237dc9b9651572ce61b46d9236a0ae8373ac658ff4f52dd4ada6f1.png)
+
