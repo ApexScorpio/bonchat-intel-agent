@@ -363,3 +363,266 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d8365cd3587fe9258c2ab54af69cac20961ab371174105c8aea3c6316069dc8a.png)
 [Contexto 8](../../assets/originals/72609c181015d029cedce03ccd6dde42ed6db972f26ed5096df50fa1f64e0ff2.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/3897bdc7a037c3cd6c2bf4a387e37b17213fe3c09efb7d5493c14d03292ea32d.png)
+
+```text
+Tiago, [2026.12.13 21:28]
+cheguei tarde
+
+Samuel, [2026.12.13 21:28]
+ok
+
+Rosangela, [2026.12.13 21:28]
+ok
+
+Nuno Soares, [2026.12.13 21:28]
+ok
+
+Patinhas, [2026.12.13 21:28]
+ok
+
+Fernanda, [2026.12.13 21:28]
+⁷ok
+ǰ⁸
+
+Laura, [2026.12.13 21:28]
+ok
+
+maria quintinhas, [2026.12.13 21:28]
+ok
+
+Adriano, [2026.12.13 21:28]
+ok
+
+Angela Sousa, [2026.12.13 21:29]
+Ok
+
+Alis, [2026.12.13 21:29]
+ok
+
+Rosilene, [2026.12.13 21:29]
+Ok
+
+jhordan, [2026.12.13 21:29]
+Obrigado
+
+ana martins, [2026.12.13 21:29]
+oki
+
+Junior Almeida, [2026.12.13 21:29]
+TIMI007
+
+Junior Almeida, [2026.12.13 21:29]
+🤣🤣🤣🤣
+
+Junior Almeida, [2026.12.13 21:29]
+Vai que ainda da tempo
+
+Martfil, [2026.12.13 21:29]
+ola
+
+Márcia Pereira, [2026.12.13 21:29]
+O prémio é em espécie significa que tem que comprar um artigo com esse valor e depois mandar foto para o Theodore do prémio e da respetiva factura
+
+Alice, [2026.12.13 21:29]
+ok
+
+Elly, [2026.12.13 21:29]
+olá
+
+Alessandra, [2026.12.13 21:29]
+kkkkkk
+
+Oliveira, [2026.12.13 21:29]
+Boa noite
+
+Max, [2026.12.13 21:29]
+obrigado
+
+Rosana Julio, [2026.12.13 21:30]
+Ok
+
+Márcia Pereira, [2026.12.13 21:30]
+Preciso de mais um assistente alguém está interessado ?? 
+
+
+Regra não pode ser agente
+
+Márcia Pereira, [2026.12.13 21:30]
+De nada 🙏
+
+Rosana Julio, [2026.12.13 21:30]
+Eu
+
+Oliveira, [2026.12.13 21:30]
+Eu
+
+Ilto, [2026.12.13 21:30]
+obrigado TIMI pela oportunidade, primeira vez a ganhar o sorteio.
+
+Sílvia Diogo, [2026.12.13 21:31]
+parabéns aos vencedores 🎉🎉🎉
+
+Nilza Batista, [2026.12.13 21:31]
+boa noite timi
+
+maria quintinhas, [2026.12.13 21:32]
+boa noite
+
+Patinhas, [2026.12.13 21:32]
+n
+boa noite
+
+Márcia Pereira, [2026.12.13 21:32]
+Mandar mensagem para o whatssap sfv 910630479 pfvr 🙏
+
+Boy on Fleek, [2026.12.13 21:32]
+Euuu 😁
+
+Márcia Pereira, [2026.12.13 21:33]
+Quem quer ser assistente mandar mensagem para o meu whatssap pfvr 🙏
+
+Denis Cabral, [2026.12.13 21:33]
+Parabébs aos sorteados! 🥳🎉🤑🤑🤑
+
+Nilza Batista, [2026.12.13 21:33]
+timi100
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72609c181015d029cedce03ccd6dde42ed6db972f26ed5096df50fa1f64e0ff2.png)
+[Contexto 2](../../assets/originals/3bac5d57ddbf606e4b395734fcfe213db4ad9e5805d5a09ef363ceb5b0fb6b83.png)
+[Contexto 3](../../assets/originals/cc4189b77af3889b2e8e75df637a939aebeff7ceec3a8be773eac6058db96032.png)
+[Contexto 4](../../assets/originals/bcd0775e8ddb4f618e0370139ff047f0093f63b5a422ad6cd6eca992b0ecd1ba.png)
+[Contexto 5](../../assets/originals/79cf08d368ad4e478ae15641be63c67b60d122c56418562a5d855605a8467998.png)
+[Contexto 6](../../assets/originals/7d252baeaa0ce7843cebc51c08752bae40a044f1942482a2b4989aec81ec1f18.png)
+[Contexto 7](../../assets/originals/610d9ddbf113a28918a1e6580471a9b295a986ffb8a66becc7dfce541f501f61.png)
+[Contexto 8](../../assets/originals/3897bdc7a037c3cd6c2bf4a387e37b17213fe3c09efb7d5493c14d03292ea32d.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/a2ca748e57d86607333ba9ba801a56870a9033f39621648a2e551ddb946ede5d.png)
+
+```text
+Adaisa, [2026.12.13 21:27]
+parabéns Ilto
+
+Ligia, [2026.12.13 21:27]
+Parabéns Ilto
+
+Miguel, [2026.12.13 21:27]
+Parabéns
+
+Samuel, [2026.12.13 21:27]
+Parabéns Ilto
+
+Dália Da Silva, [2026.12.13 21:27]
+Parabéns aos vencedores
+
+Welington, [2026.12.13 21:27]
+Parabéns
+
+Hugo, [2026.12.13 21:27]
+Parabéns
+
+Cristina, [2026.12.13 21:27]
+Parabéns Ilto
+
+Max, [2026.12.13 21:27]
+[ Foto ]
+
+barata, [2026.12.13 21:27]
+Parabéns
+
+Márcia Pereira, [2026.12.13 21:28]
+AVISEM  toda a gente para participar na reunião do grupo amanhã à noite às 21:00, sem falta  é uma reunião muito importante é preciso estar atento e estar na reunião
+
+Max, [2026.12.13 21:28]
+Marcia, o premio cai já ou tenho q pedir?
+
+Sara Santos, [2026.12.13 21:28]
+ok
+
+Junior Almeida, [2026.12.13 21:28]
+Acabou?
+
+Junior Almeida, [2026.12.13 21:28]
+Cheguei agora 😅😅😅
+
+Daisy, [2026.12.13 21:28]
+👍
+
+Agnalda, [2026.12.13 21:28]
+certo
+
+Ediney007, [2026.12.13 21:28]
+muito bom
+
+barata, [2026.12.13 21:28]
+Ok
+
+Ilto, [2026.12.13 21:28]
+ok
+
+Max, [2026.12.13 21:28]
+ok
+
+Ligia, [2026.12.13 21:28]
+ok
+
+Said Ali, [2026.12.13 21:28]
+ok🫡😊
+
+lauri, [2026.12.13 21:28]
+ok
+
+Olga, [2026.12.13 21:28]
+Ok. parabéns, obrigada, boa noite.
+
+Tiago, [2026.12.13 21:28]
+cheguei tarde
+
+Samuel, [2026.12.13 21:28]
+ok
+
+Rosangela, [2026.12.13 21:28]
+ok
+
+Nuno Soares, [2026.12.13 21:28]
+ok
+
+Patinhas, [2026.12.13 21:28]
+ok
+
+Fernanda, [2026.12.13 21:28]
+⁷ok
+ǰ⁸
+
+Laura, [2026.12.13 21:28]
+ok
+
+maria quintinhas, [2026.12.13 21:28]
+ok
+
+Adriano, [2026.12.13 21:28]
+ok
+
+Angela Sousa, [2026.12.13 21:29]
+Ok
+
+Alis, [2026.12.13 21:29]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3897bdc7a037c3cd6c2bf4a387e37b17213fe3c09efb7d5493c14d03292ea32d.png)
+[Contexto 2](../../assets/originals/6e3e426af50e5b1aade08136848bf247e24ca8e4d2f96f90aa8aa2d2a4d4cd17.png)
+[Contexto 3](../../assets/originals/7062fba95f26a5182c689eb9023bde64ffbfe3267d24d6c97fd125fd92b1c51a.png)
+[Contexto 4](../../assets/originals/9f7c1694431167eac110127a5827ad8d1f0fe0d29c52b61daa83f660cc98aff5.png)
+[Contexto 5](../../assets/originals/d5b4cfd8f8956f8e82f01d03f4555905dc66a5dccd56fa043048bfdf5ab99c14.png)
+[Contexto 6](../../assets/originals/9dfec9047e10bd959916f10ef9fd1b73f92635c1378dfe9811682dbd3f39bf5e.png)
+[Contexto 7](../../assets/originals/114945b2f678518682e84882d2e73c012ee3d3773fc63e0fcc8945c740271597.png)
+[Contexto 8](../../assets/originals/a2ca748e57d86607333ba9ba801a56870a9033f39621648a2e551ddb946ede5d.png)
+
