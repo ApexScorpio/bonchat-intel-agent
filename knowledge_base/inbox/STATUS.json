@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T00:16:43.762113",
+  "at": "2026-12-14T00:17:07.943342",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -37,7 +37,10 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
+      "scan_key": "07f7ea1b0020132adac1dd90874ed21fb0652c9598c22d0eff4a4dc818b60e2d",
+      "frames": 1
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -73,7 +76,7 @@
     "native_copy_seconds": 12.85,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 279.797,
+    "elapsed_seconds": 303.985,
     "native_batch_elapsed_seconds": 130.248,
     "native_batch_views": 41,
     "native_batch_messages": 51
@@ -1228,6 +1231,12 @@
       "channel": "TIMI-68",
       "frames": 584,
       "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "07f7ea1b0020132adac1dd90874ed21fb0652c9598c22d0eff4a4dc818b60e2d",
+      "channel": "TIMI-NeWs",
+      "frames": 1,
+      "captured_at": "2026-12-14T00:17:01.324848"
     }
   ],
   "latest_native_commit": "07314d78bdddbfe9d70c27508619f72f7c43eb70"
