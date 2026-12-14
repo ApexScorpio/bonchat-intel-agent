@@ -8072,3 +8072,126 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/67b69f9e5598321ccfae2f512ccd99703f6ec79a6f179eca43d8cdef7d0ce7c1.png)
 [Contexto 9](../../assets/originals/e572da96da2642034fceace56ea959360b61138199b3fbc7cabf63cb81f1b9b4.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/19e36cc65dd4fe0237f96d1d296bfc84775bd9f0eb339024acdc08521f98dcd7.png)
+
+```text
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:50]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:50]
+📌📌📌Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+
+Issac Velozo, [2026.12.13 14:51]
+Muito bom
+
+Man, [2026.12.13 14:51]
+Muito obrigado
+
+Vitorino, [2026.12.13 14:54]
+boa tarde Alexey privado por favor obrigado
+
+Carlos, [2026.12.13 14:54]
+[ Foto ]
+
+Carlos, [2026.12.13 14:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e572da96da2642034fceace56ea959360b61138199b3fbc7cabf63cb81f1b9b4.png)
+[Contexto 2](../../assets/originals/c65ed98da2bcd45c213854881770525f724dc56305a5d61d959be6d9e37264b4.png)
+[Contexto 3](../../assets/originals/9360ce63e702a8c53d0712ec1155787e7d8ce51a482d83ad9c834388b0eb7cb1.png)
+[Contexto 4](../../assets/originals/61843e40fa877f9880f11ca37867d9bfeb283c907625935e31f08120d37d5c67.png)
+[Contexto 5](../../assets/originals/3a0bf83e2d994b2edd495f8550e86150944f6a34c8b7d976e2add4ca8e520101.png)
+[Contexto 6](../../assets/originals/bf91423140f306491e78f3596edcd563b77d4fa833b3b3b1f0b1d544e0308337.png)
+[Contexto 7](../../assets/originals/bb2f3f71c4536fbe7f0b9753dffaecdb0e33beca8812853b967fc6f2576f6da3.png)
+[Contexto 8](../../assets/originals/19e36cc65dd4fe0237f96d1d296bfc84775bd9f0eb339024acdc08521f98dcd7.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/e97741f93cae038fd78c3aa512ec4a02f73e958e56b0581d59854cbdcfd884c4.png)
+
+```text
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Sérgio, [2026.12.13 14:49]
+Nunca imaginei que houvesse tantos aspetos a considerar Antes pensava que bastava encontrar um espaço livre para instalar um painel publicitário mas agora percebo que a avaliação prévia do local também é muito importante
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7141b0aaed21d3557686a0dc2dad57c2fafde92b3b93559b6bed6a669166de8.png)
+[Contexto 2](../../assets/originals/d2172fc510fdeec8338f81a3687cc3f0d8b0801874e970ef35f7e396ee2989a1.png)
+[Contexto 3](../../assets/originals/0d2cd8a4aa3525b403df551711ecfee5e56bd5d117f6c47b5603513bdb996c59.png)
+[Contexto 4](../../assets/originals/1b038b71492d3d45d4661b57d3f3910cba6264bc0aae7c6c50cc528fdfd62595.png)
+[Contexto 5](../../assets/originals/d5f51477cfad53d4736b8b673c299bdf01d002ba59081e2dcae9788cdf319dbd.png)
+[Contexto 6](../../assets/originals/7402a68a055979008f9f9d4d76ca04118c32cfe2030ce14e713b4ab4f0d88f70.png)
+[Contexto 7](../../assets/originals/b5b07f5bcddad054d12c12e8756c80281807106fb0561e42ee40ee1ac0d0a45b.png)
+[Contexto 8](../../assets/originals/e97741f93cae038fd78c3aa512ec4a02f73e958e56b0581d59854cbdcfd884c4.png)
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/7253208931c97cb7406116535f4e6b9656cd30787143093076481e68c4c921d7.png)
+
+```text
+Mónica Amaral, [2026.12.13 14:47]
+Olá parceiros TIMI mais um dia no nosso mercadinho de Natal com a nosssa TIMI
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ef9334174b8e56d538c7290b773612b686ab3337a7e4c6d68a3a92c301e7913.png)
+[Contexto 2](../../assets/originals/20515e0a98aa55eb035e1cc6e88aac1b83139f09a546b16316be72af94486288.png)
+[Contexto 3](../../assets/originals/ab4693bac5426dfedd1a32a4f3b1d0aaa371ecf901d3776064e2bf7cd3ff7105.png)
+[Contexto 4](../../assets/originals/7d660aad583c7ac6c5230581ee9232e2c886716251ac0ef0a7552aee0c103b88.png)
+[Contexto 5](../../assets/originals/ecd85bdf2117ee0316c34549cc7a90e25285482bad0a11d3282e7c8d1ca6c3bd.png)
+[Contexto 6](../../assets/originals/b6d813e4a9fb335feb4b13966041584481a6c431200320171b2fc95705532431.png)
+[Contexto 7](../../assets/originals/498c2e9ecf64f8470c383fd84492c2a502cc90493dd965fb63e68a78012c7265.png)
+[Contexto 8](../../assets/originals/7253208931c97cb7406116535f4e6b9656cd30787143093076481e68c4c921d7.png)
+
