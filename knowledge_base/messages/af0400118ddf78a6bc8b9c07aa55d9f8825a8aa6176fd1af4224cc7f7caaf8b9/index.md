@@ -2668,3 +2668,269 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4563ec9d0035f9f63af7e541a7bfd0bf2d145472dcfa7186e5d197aedc0e6898.png)
 [Contexto 8](../../assets/originals/a7e85415427ff212a58fe86498e9f507e32df5a5fda4c0c650e75bc283c6ed2c.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/a153a82a9aa9fa0ab60dfbe6e0f6f20653a5c19efe34c198f09c197b3dcc037a.png)
+
+```text
+Edu, [2026.12.13 19:11]
+[ Foto ]
+
+Selma Paz, [2026.12.13 19:12]
+Código??
+
+Gustavo Loureiro, [2026.12.13 19:12]
+Eu que agradeço pelo carinho e pela sua participação!  Foi muito bom ter você conosco. É sempre gratificante poder compartilhar informações e, principalmente, contar com pessoas que participam, interagem e contribuem para que esses momentos sejam cada vez melhores. Muito obrigado por estar presente! 💚👏
+
+Edu, [2026.12.13 19:13]
+Hoje recrutei o meu primeiro parceiro L1.
+Quero agradecer todo o apoio que o James e a oportunidade de fazer parte desta familia maravilhosa💚💚
+
+Yolanda, [2026.12.13 19:14]
+deves mandar uma mensagem ao teu gestor
+
+genisvaldo_mdl💪, [2026.12.13 19:14]
+A reunião de agente é agora?
+
+Psilva, [2026.12.13 19:14]
+olá parceiros, espero que estejam bem! 
+Vou dar mais um passo no projeto Timi. 
+Vou adquirir uma t5. 
+já me ajudaram dando algumas orientações que eu estava em dúvida:
+Agora preciso da ajuda de vocês para transferir da plataforma OKX para a minha conta para ter o saldo para efetuar a compra. 
+Podem me ajudar por favor?
+
+Alice, [2026.12.13 19:15]
+[ Foto ]
+
+Janaina Cordeiro, [2026.12.13 19:15]
+Boa tarde
+
+Alice, [2026.12.13 19:16]
+Também comprei o dispositivo T5 para a minha família, eles juntaram-se ao TIMI, tornaram-se parceiros TIMI e estão a gerar rendimentos no TIMI.
+
+Natália, [2026.12.13 19:16]
+Boa noite
+
+Alice, [2026.12.13 19:18]
+[ Foto ]
+
+Hernane paquete, [2026.12.13 19:18]
+Olá, a todos
+
+Carvalho, [2026.12.13 19:18]
+Boa noite
+
+Alice, [2026.12.13 19:19]
+Olá a todos, sou a Lucinda. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Simoes1974, [2026.12.13 19:19]
+Boa noite...
+
+RenanSilva, [2026.12.13 19:19]
+boa noite, aqui no Brasil, boa tarde
+
+Simoes1974, [2026.12.13 19:19]
+Boa tarde Renan
+
+Simoes1974, [2026.12.13 19:19]
+😃
+
+RenanSilva, [2026.12.13 19:20]
+😁
+
+nunes, [2026.12.13 19:20]
+parabéns
+
+nunes, [2026.12.13 19:20]
+incrível
+
+nunes, [2026.12.13 19:21]
+bom domingo a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7e85415427ff212a58fe86498e9f507e32df5a5fda4c0c650e75bc283c6ed2c.png)
+[Contexto 2](../../assets/originals/14824aad8a718b3e7c5e52d41fa04ea61784c7aa956a0e53d8a9e738182054f3.png)
+[Contexto 3](../../assets/originals/155a991ac60a92009d309ddd72e73077ecc1281cbe2c4cd53ca5f800bade8f0d.png)
+[Contexto 4](../../assets/originals/90a6450320a56a2f77a890310e4aed0cfbb0efa696cde4bc29dfc52ec1286e1e.png)
+[Contexto 5](../../assets/originals/77d9b253152f99e523597321de78bf8d43b566febceed3eec00b5f1f22fb3e08.png)
+[Contexto 6](../../assets/originals/fa1966422df22a4ae9218edaacb64c1c0b2bda7a2d1d45eba2c2df3c2132eabd.png)
+[Contexto 7](../../assets/originals/85542d28e70e9e921b0e9dd7331676f6ea849c745f57dbe8532ca922f689236f.png)
+[Contexto 8](../../assets/originals/a153a82a9aa9fa0ab60dfbe6e0f6f20653a5c19efe34c198f09c197b3dcc037a.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/34161819f05dd80222eefad431bd9d5132f1c368e01034a9de4bf25c2d68c292.png)
+
+```text
+Sandra, [2026.12.13 18:59]
+[ Foto ]
+
+Sandra, [2026.12.13 18:59]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+mary, [2026.12.13 19:02]
+Olá, boa noite.
+
+Ângelo, [2026.12.13 19:02]
+[ Foto ]
+
+Sol, [2026.12.13 19:04]
+Excelente informação querida ,por isso que estamos aqui para crescer com a TIMI 💚💚
+
+Sandra, [2026.12.13 19:04]
+😘
+
+TIMI--NO.08, [2026.12.13 19:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 19:06]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+isabela, [2026.12.13 19:06]
+Muito obrigada pela live Gustavo 🥰
+
+Jesus, [2026.12.13 19:07]
+hoje tem live
+
+isabelle, [2026.12.13 19:07]
+bonsoir
+
+Selma Paz, [2026.12.13 19:08]
+Que horas a live??
+
+Almeida ribeiro, [2026.12.13 19:10]
+Boa noite
+estou fora do país,  em Madrid, em trabalho
+peço  que a minha ausência seja  justificada 
+obrigado 
+Boa sessão 
+carlos
+
+Edu, [2026.12.13 19:11]
+[ Foto ]
+
+Selma Paz, [2026.12.13 19:12]
+Código??
+
+Gustavo Loureiro, [2026.12.13 19:12]
+Eu que agradeço pelo carinho e pela sua participação!  Foi muito bom ter você conosco. É sempre gratificante poder compartilhar informações e, principalmente, contar com pessoas que participam, interagem e contribuem para que esses momentos sejam cada vez melhores. Muito obrigado por estar presente! 💚👏
+
+Edu, [2026.12.13 19:13]
+Hoje recrutei o meu primeiro parceiro L1.
+Quero agradecer todo o apoio que o James e a oportunidade de fazer parte desta familia maravilhosa💚💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/395ba575f00a700a337a5098d37e7eaff3d04362156dcb9e10996ccb1cd303c8.png)
+[Contexto 2](../../assets/originals/a8d9d479b661b83eee41a8906b656a79247ac01f30ba66e0ebbf247e7aabd80e.png)
+[Contexto 3](../../assets/originals/9d54860181140d42494a9e4d0361b165d27ba29d85df564880962f2113749110.png)
+[Contexto 4](../../assets/originals/f14b314b7f338d4bf5110db7b71c94bb554cef69de65270c32f854482041d736.png)
+[Contexto 5](../../assets/originals/74ac5af55966c5da09bbd53f1c0f27883f4805ec865c73dd0a6b10d9d442a310.png)
+[Contexto 6](../../assets/originals/bdbb7e23feef7d5f73c50b572a078dfa8078313bfbd25cd94454052249cc865a.png)
+[Contexto 7](../../assets/originals/dd31b864592211e0b1b881dd0fbe5227570e3badc26e772036baccc77df95e55.png)
+[Contexto 8](../../assets/originals/34161819f05dd80222eefad431bd9d5132f1c368e01034a9de4bf25c2d68c292.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/30861a4870f20376813b4acfda266427bcf12fba39da330f09494dc27d89dc50.png)
+
+```text
+Sol, [2026.12.13 18:53]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+TIMI--NO.08, [2026.12.13 18:54]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 18:54]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+Joana, [2026.12.13 18:56]
+presente
+
+Sandra, [2026.12.13 18:59]
+[ Foto ]
+
+Sandra, [2026.12.13 18:59]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+mary, [2026.12.13 19:02]
+Olá, boa noite.
+
+Ângelo, [2026.12.13 19:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34161819f05dd80222eefad431bd9d5132f1c368e01034a9de4bf25c2d68c292.png)
+[Contexto 2](../../assets/originals/1cb9c23367655a7470010488a8fa73c6ab708d914f70f709338097686dc98efc.png)
+[Contexto 3](../../assets/originals/3b59bdc9243438e67b0c4b893fae7d638404a62d020b4ed5c590d06beea224ea.png)
+[Contexto 4](../../assets/originals/5506fe3a63a55f339f6ea5ac5eb43e838b4c5259b6be31c422a5f6fb587ea719.png)
+[Contexto 5](../../assets/originals/8321b21d0c7df7e186587fc55c7bd6ab7d0d4d8003d9f29a33c9c11f6a5064e2.png)
+[Contexto 6](../../assets/originals/f120dea300f7e760db27ca33c002de7ee82a429a3a3f50cc05b001777e8d663c.png)
+[Contexto 7](../../assets/originals/dc7f7db853e2b0d27dc16a02697243b62636577a60147c00704929cd10ddad48.png)
+[Contexto 8](../../assets/originals/30861a4870f20376813b4acfda266427bcf12fba39da330f09494dc27d89dc50.png)
+
