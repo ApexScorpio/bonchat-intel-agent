@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T08:06:09.552768",
+  "at": "2026-12-14T08:07:54.908537",
   "mode": "text_only",
   "shift": "RECUPERACAO DIA 13 - CORRECAO UI",
   "target_date": "2026-12-13",
@@ -82,7 +82,7 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
       "scan_key": "bd2369827deecdf82681e29b1a93874a02a2fb9cdd97c07a89fff1988e31a38a",
       "frames": 1,
@@ -120,7 +120,7 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "read_complete": false,
       "scan_key": "fe9a296622e234d3d89d06972327e57b935a5904338b1195d8c46c78a4577b85",
       "frames": 49,
@@ -135,7 +135,7 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
       "scan_key": "812c041a7771caa0a9a508b945fc729718b53773ef97111f796ef504dca09b6e",
       "frames": 1,
@@ -143,7 +143,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "ff801daf53009e2746e089e180bb7f9c118051d91da9a261a39bb5b303227343",
@@ -160,7 +160,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 76.922
+    "elapsed_seconds": 182.281
   },
   "purpose": null,
   "scope_id": null,
