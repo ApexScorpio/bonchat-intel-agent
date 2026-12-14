@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T01:15:11.748450",
+  "at": "2026-12-14T01:15:41.697228",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -122,7 +122,7 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
-      "scan_key": "70308dad014f01759daca051072ef1242a8ee9988b78a1a9a420358d38cbbeee",
+      "scan_key": "812c041a7771caa0a9a508b945fc729718b53773ef97111f796ef504dca09b6e",
       "frames": 1,
       "read_complete": false
     },
@@ -160,7 +160,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 63.641
+    "elapsed_seconds": 93.579
   },
   "purpose": null,
   "scope_id": null,
@@ -1366,6 +1366,12 @@
       "channel": "TIMI-NeWs",
       "frames": 1,
       "captured_at": "2026-12-14T01:14:26.455027"
+    },
+    {
+      "scan_key": "812c041a7771caa0a9a508b945fc729718b53773ef97111f796ef504dca09b6e",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-14T01:15:35.517940"
     }
   ]
 }
