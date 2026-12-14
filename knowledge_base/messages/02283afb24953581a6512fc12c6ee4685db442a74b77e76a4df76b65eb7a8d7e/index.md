@@ -9389,3 +9389,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2993b4f0f27ab4c82ef47bbb53140def0dc8e331519b36fef4d2af03a5f755ce.png)
 [Contexto 8](../../assets/originals/739b4f7ce1b2272aee932d469b071a44a813f40c3b4d2050d3033590b7f025f8.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/112610b09d2d45d2d68359e64d4486667836df17bb2ee7bc0099b28cddaa2574.png)
+
+```text
+TIMI, [2026.12.13 13:13]
+[ Foto ]
+
+TIMI, [2026.12.13 13:13]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+Anabela, [2026.12.13 13:13]
+[ Foto ]
+
+ramonsampaio, [2026.12.13 13:13]
+532343
+
+Lucília, [2026.12.13 13:13]
+[ Foto ]
+
+Tiago, [2026.12.13 13:13]
+0.8
+
+Fernandes, [2026.12.13 13:13]
+[ Foto ]
+
+ramonsampaio, [2026.12.13 13:13]
+obrigado timi
+
+marinho, [2026.12.13 13:13]
+[ Foto ]
+
+Ruben Silva, [2026.12.13 13:13]
+0,01 obrigado
+
+oksana, [2026.12.13 13:13]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/974b278e39e73b614cef2f718451db6ef9ed9c82448ae5a4227a094e722e817a.png)
+[Contexto 2](../../assets/originals/0001d48f6c033b1816edd9ee5b2a04fe4805d570eeda6a8f2eec0938bee84a37.png)
+[Contexto 3](../../assets/originals/bf66fc155f91eb3d33d49e52aecadd79c6554ca68cf8da264ff0cabd1caa2801.png)
+[Contexto 4](../../assets/originals/4859e253120c60041cd8d738a9187d866d85225fc7200ec7c4ace68b5ce76c95.png)
+[Contexto 5](../../assets/originals/1b21d9a28b1bd65a467d1c36464db66080a29ae22014cf1c2362116cac68e1da.png)
+[Contexto 6](../../assets/originals/8f1fa2e1a1681d2e5c06d27847eeae4deaadb11f8133a4dac905d69b804e54a1.png)
+[Contexto 7](../../assets/originals/2530318e7547b3f16c238f6670d788d245dcbdb9e8b455372e808679fd0100e7.png)
+[Contexto 8](../../assets/originals/112610b09d2d45d2d68359e64d4486667836df17bb2ee7bc0099b28cddaa2574.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/7d29bfda0f62463f6af3e97fd8615c2078133c79bdb6c3aa38c5872abe1d848f.png)
+
+```text
+nunes, [2026.12.13 13:12]
+Boa tarde família timi
+
+Jose Antonio, [2026.12.13 13:12]
+Ok
+
+paka, [2026.12.13 13:12]
+ok
+
+RenanSilva, [2026.12.13 13:12]
+ok
+
+TIMI, [2026.12.13 13:12]
+Número da sorte de hoje:  532343
+
+Número da sorte especial de hoje: xx.43=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+amaralguiamaral@gmail.com, [2026.12.13 13:12]
+1,02 tks
+
+José, [2026.12.13 13:12]
+Entendido
+
+TIMI, [2026.12.13 13:12]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:12]
+🎉 🎉 🎉 A parceira Claudilene, da região de Vila Nova de Gaia, organizou com sucesso um jantar de equipa com várias pessoas!
+
+👏Através da comunicação cara a cara durante o jantar, alguns parceiros escolheram juntar-se à TIMI no local.
+
+👏Esperamos que mais parceiros organizem ativamente atividades presenciais, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+val, [2026.12.13 13:12]
+0.83
+Obrigada.
+
+Leonardo, [2026.12.13 13:13]
+[ Foto ]
+
+TIMI, [2026.12.13 13:13]
+[ Foto ]
+
+TIMI, [2026.12.13 13:13]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+Anabela, [2026.12.13 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c745e7acb6ee3a2e589308aef5c7d749a5aad892ce10757c7537d6f8e503475.png)
+[Contexto 2](../../assets/originals/0c3f9b0f20e60e0cd54394671c9c69cf345f1a6ec07b72e162d63a13da385665.png)
+[Contexto 3](../../assets/originals/0d8c3e507d3d43afb626bb5fb76e70aa97b4f022d598439115cae67e974f5e9b.png)
+[Contexto 4](../../assets/originals/c157391138e55b44457ee81cebf1c8871d775feeaee6ebc3c5cc012ae7722448.png)
+[Contexto 5](../../assets/originals/6daa9634f7eae05d654a81719f2e53a9a7a30c90f612b555d36847489b8e72ad.png)
+[Contexto 6](../../assets/originals/7c825d2e55d9e1b6e59374372f3c7e73abf850fcee5bd3c43859faa61c239b1d.png)
+[Contexto 7](../../assets/originals/f79625df9db3cf8364e3017525b33fbdc50c382d5caa703252e05d05f1418369.png)
+[Contexto 8](../../assets/originals/7d29bfda0f62463f6af3e97fd8615c2078133c79bdb6c3aa38c5872abe1d848f.png)
+
