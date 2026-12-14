@@ -9513,3 +9513,289 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f79625df9db3cf8364e3017525b33fbdc50c382d5caa703252e05d05f1418369.png)
 [Contexto 8](../../assets/originals/7d29bfda0f62463f6af3e97fd8615c2078133c79bdb6c3aa38c5872abe1d848f.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/435d58785b43d1f481d0c530bb42e6194a62ea0bf2d546211e0459168107698d.png)
+
+```text
+Braz, [2026.12.13 13:12]
+certo
+
+Lavres, [2026.12.13 13:12]
+ok
+
+Wellington, [2026.12.13 13:12]
+ok
+
+Ricardo Pereira, [2026.12.13 13:12]
+Ok
+
+Andreia Baron, [2026.12.13 13:12]
+Ok
+
+Iolanda V., [2026.12.13 13:12]
+ok
+
+Marques, [2026.12.13 13:12]
+ok
+
+Infinity, [2026.12.13 13:12]
+Certo
+
+Joana, [2026.12.13 13:12]
+ok
+
+Araújo, [2026.12.13 13:12]
+ok
+
+Daniel, [2026.12.13 13:12]
+okay
+
+Mansata, [2026.12.13 13:12]
+ok
+
+Esteves, [2026.12.13 13:12]
+ok
+
+Joaquim, [2026.12.13 13:12]
+ok
+
+Maria, [2026.12.13 13:12]
+ok
+
+Pedro Valente, [2026.12.13 13:12]
+parem com o Ok
+
+Dangelo, [2026.12.13 13:12]
+Ok
+
+Fevia, [2026.12.13 13:12]
+Ok
+
+Nanda, [2026.12.13 13:12]
+K
+
+higor, [2026.12.13 13:12]
+Ok
+
+Sofia Pinto, [2026.12.13 13:12]
+Ok
+
+Jadhy, [2026.12.13 13:12]
+ok
+
+Carvalho, [2026.12.13 13:12]
+Ok
+
+Angela Sousa, [2026.12.13 13:12]
+Ok
+
+Ruben Silva, [2026.12.13 13:12]
+Siga
+
+diogo, [2026.12.13 13:12]
+Boa!! Bora
+
+Nanda, [2026.12.13 13:12]
+Ok
+
+TIMI, [2026.12.13 13:12]
+Número da sorte de hoje:  532343
+
+Número da sorte especial de hoje: xx.43=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Gustavo Gomes, [2026.12.13 13:12]
+ok
+
+Gabriel Freitas, [2026.12.13 13:12]
+ok
+
+Ticiane, [2026.12.13 13:12]
+ok
+
+nunes, [2026.12.13 13:12]
+Boa tarde família timi
+
+Jose Antonio, [2026.12.13 13:12]
+Ok
+
+paka, [2026.12.13 13:12]
+ok
+
+RenanSilva, [2026.12.13 13:12]
+ok
+
+TIMI, [2026.12.13 13:12]
+Número da sorte de hoje:  532343
+
+Número da sorte especial de hoje: xx.43=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d29bfda0f62463f6af3e97fd8615c2078133c79bdb6c3aa38c5872abe1d848f.png)
+[Contexto 2](../../assets/originals/2c59c18118adfe1d0882f795071f8ab155171577c93bbda7991045125d6a418b.png)
+[Contexto 3](../../assets/originals/487192fd1bed6192c38e97bcf2b103a8a88352cde042d4db5f1d04721ccbba00.png)
+[Contexto 4](../../assets/originals/f513c2302abe2ca581b2cf98f2e8747036bfc42805d9d4577169d8f22088fcca.png)
+[Contexto 5](../../assets/originals/fed51bfd0fba04b4f490e11a0affbdeb76429aa8111498a9c4a9b99ae308c352.png)
+[Contexto 6](../../assets/originals/535c6a3b2e6cd1fde490e6527aa7d4cbbdea2d6508731fa49d4ee87b213be978.png)
+[Contexto 7](../../assets/originals/4cbada9ef0bdbf36ac12855ccc3ccf63ac3160e349bf1edfe5ddae63e2014ffc.png)
+[Contexto 8](../../assets/originals/435d58785b43d1f481d0c530bb42e6194a62ea0bf2d546211e0459168107698d.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/9137d5051be6b49aa9e30d27e23822032d15b322a6e48fda57eaae1eeff942ca.png)
+
+```text
+Paulo, [2026.12.13 13:12]
+ok
+
+Alessandra, [2026.12.13 13:12]
+ok
+
+Eliana, [2026.12.13 13:12]
+ok
+
+eduardo, [2026.12.13 13:12]
+Ok
+
+Ricardo, [2026.12.13 13:12]
+Bora pra cimaa
+
+Ediney007, [2026.12.13 13:12]
+ok
+
+marinho, [2026.12.13 13:12]
+certo
+
+Nadi 88, [2026.12.13 13:12]
+ok
+
+fernando, [2026.12.13 13:12]
+Ok
+
+Paulinha, [2026.12.13 13:12]
+ok
+
+Solange de Sousa, [2026.12.13 13:12]
+Ok
+
+Maria, [2026.12.13 13:12]
+👍
+
+Hernâni, [2026.12.13 13:12]
+Ok
+
+Cristiane, [2026.12.13 13:12]
+Ok
+
+dani, [2026.12.13 13:12]
+ok
+
+Gonçalo, [2026.12.13 13:12]
+ok
+
+Anna, [2026.12.13 13:12]
+ок
+
+Anjos, [2026.12.13 13:12]
+Ok
+
+Carvalho, [2026.12.13 13:12]
+Ok
+
+Adriano, [2026.12.13 13:12]
+ok
+
+K Ferreira, [2026.12.13 13:12]
+Certo
+
+Jesus, [2026.12.13 13:12]
+ok
+
+nunes, [2026.12.13 13:12]
+bora
+
+time, [2026.12.13 13:12]
+ok
+
+Darcylene, [2026.12.13 13:12]
+Ok
+
+ricardo, [2026.12.13 13:12]
+Ok
+
+ANGELINA GOMEZ, [2026.12.13 13:12]
+Ótimo 👌
+
+Miranda, [2026.12.13 13:12]
+Ok.
+
+OLIM, [2026.12.13 13:12]
+sim
+
+Daniel, [2026.12.13 13:12]
+ok
+
+oliveira, [2026.12.13 13:12]
+Ok
+
+Rafaela, [2026.12.13 13:12]
+Ok
+
+Flora, [2026.12.13 13:12]
+ok
+
+joão miguel, [2026.12.13 13:12]
+ok
+
+Sergio Santos, [2026.12.13 13:12]
+ok
+
+Braz, [2026.12.13 13:12]
+certo
+
+Lavres, [2026.12.13 13:12]
+ok
+
+Wellington, [2026.12.13 13:12]
+ok
+
+Ricardo Pereira, [2026.12.13 13:12]
+Ok
+
+Andreia Baron, [2026.12.13 13:12]
+Ok
+
+Iolanda V., [2026.12.13 13:12]
+ok
+
+Marques, [2026.12.13 13:12]
+ok
+
+Infinity, [2026.12.13 13:12]
+Certo
+
+Joana, [2026.12.13 13:12]
+ok
+
+Araújo, [2026.12.13 13:12]
+ok
+
+Daniel, [2026.12.13 13:12]
+okay
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/435d58785b43d1f481d0c530bb42e6194a62ea0bf2d546211e0459168107698d.png)
+[Contexto 2](../../assets/originals/9d41b23008bad0d85e845170b678716213f0bc99dae78b143b5d68881e62440c.png)
+[Contexto 3](../../assets/originals/e6ceb7997fa7f264a2e2c32e57b5fcb6ecb1c7f63b3958f256a2d5a2657e0013.png)
+[Contexto 4](../../assets/originals/ba57cc1bf2800f5192b546a47e7103e115d9f301c9fe0d091cb596cab9583aed.png)
+[Contexto 5](../../assets/originals/cebed668eafbef8cfa4d70fd8bf91806cf8ee89815457534ab293a659684589d.png)
+[Contexto 6](../../assets/originals/4740525cb7cef6384d6c3bf2eea162550b1ffd7cb233c590a3636632998734de.png)
+[Contexto 7](../../assets/originals/5ad89011e10bc7a3f037f6c3355f9792dc6ce5d49a1827eed40ad92615104893.png)
+[Contexto 8](../../assets/originals/9137d5051be6b49aa9e30d27e23822032d15b322a6e48fda57eaae1eeff942ca.png)
+
