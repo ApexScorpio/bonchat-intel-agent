@@ -4882,3 +4882,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c41d0c5b95590447568ba14eab99d63fe714ccbd47e30f2612d74008a34a9b9c.png)
 [Contexto 8](../../assets/originals/a0d456930b4ff13dc46e22bb59a3f386ab037ca317621512b2cdae6d52ca32d5.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/4e0db947273daf46b7ee4c8cdf5a9f3a801caa2aed3e55296678196a8d97de03.png)
+
+```text
+Carlos, [2026.12.13 14:58]
+[ Foto ]
+
+Carlos, [2026.12.13 14:58]
+Ajudei o amigo a comprar o dispositivo T4 e ele tornou-se parceiro TIMI.
+
+Carlos, [2026.12.13 15:00]
+[ Foto ]
+
+Carlos, [2026.12.13 15:01]
+Olá a todos, sou o Carlos. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Carlos, [2026.12.13 15:40]
+[ Foto ]
+
+Carlos, [2026.12.13 15:40]
+Já está tudo pronto. Obrigado à pessoa que me convidou pela ajuda.
+
+Carolina, [2026.12.13 15:45]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+
+TIMI, [2026.12.13 15:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21ded8ea9ef6313209c3d61df349fbb698ec7dc88c1983b08b867e8e1665b5d2.png)
+[Contexto 2](../../assets/originals/236326c330e76b422efdae8ea28480ea0cfc46142929964f35e6fa262b40dd86.png)
+[Contexto 3](../../assets/originals/d7d84b51d4f7a64c8e5588435bc4c02d24340b4ae2adcd8680e07cc4a642ecfe.png)
+[Contexto 4](../../assets/originals/1dd5d10ea06a55f945f56fc698aa4a448d5c9170ef1c80e654762e71e54f5983.png)
+[Contexto 5](../../assets/originals/582eb44c748eff15b3713179c0e13e70c5b249fe77113476224122f5b3984ebd.png)
+[Contexto 6](../../assets/originals/e6d369b60c4c96b9e4d3b99b7886d72a3db5d0159c4fca0f7b856df923b62a0f.png)
+[Contexto 7](../../assets/originals/66a3340dd79c684261dfd9e9bdb670fbeb4465eaa5ccf50cf45b3f017fd7fa21.png)
+[Contexto 8](../../assets/originals/4e0db947273daf46b7ee4c8cdf5a9f3a801caa2aed3e55296678196a8d97de03.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/59ecee6688d6e23d5b961238090ca7ef894ee5193d52554174a822b85e6632c5.png)
+
+```text
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:50]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:50]
+📌📌📌Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+
+Issac Velozo, [2026.12.13 14:51]
+Quando chegar ao Brasil com certeza vou levar
+
+Carlos, [2026.12.13 14:58]
+[ Foto ]
+
+Carlos, [2026.12.13 14:58]
+[ Foto ]
+
+Carlos, [2026.12.13 14:58]
+Ajudei o amigo a comprar o dispositivo T4 e ele tornou-se parceiro TIMI.
+
+Carlos, [2026.12.13 15:00]
+[ Foto ]
+
+Carlos, [2026.12.13 15:01]
+Olá a todos, sou o Carlos. Acabei de recrutar com sucesso o primeiro novo membro T4 para se juntar ao TIMI.
+
+Obtido desta vez: 195 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Carlos, [2026.12.13 15:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e0db947273daf46b7ee4c8cdf5a9f3a801caa2aed3e55296678196a8d97de03.png)
+[Contexto 2](../../assets/originals/ea8685cc5e3a05088edd37035b76f356fec633a3fedfa3f2a229f0d244250037.png)
+[Contexto 3](../../assets/originals/54bac0b62b676cee0815bb993da7f4f31d2785257b61a44e474386328097625b.png)
+[Contexto 4](../../assets/originals/6d89c16de576ffe8a4afe9b466bc733cd8bc1b892e7a8ecb5f717b8d586c5326.png)
+[Contexto 5](../../assets/originals/e933f2840ba909d5b312c9b1eb9e32fc3c98afd55bc337d6fffbed75a3aecdd9.png)
+[Contexto 6](../../assets/originals/58bf27f9d2b9c162a7c11fc1cc8c397f27eb9889749f170fb05286ab318c30bc.png)
+[Contexto 7](../../assets/originals/4317478ad4818ce7e21e780f1eaa481aefc3993b6bf27fcb445f1ca0d925d587.png)
+[Contexto 8](../../assets/originals/59ecee6688d6e23d5b961238090ca7ef894ee5193d52554174a822b85e6632c5.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/d3ac3ed492da21bcec407bbf994ce4f71aaac57a8963d0f8817a1c0c7cc0c75d.png)
+
+```text
+Sandra Filipa, [2026.12.13 14:01]
+[ Vídeo ]
+
+Sandra Filipa, [2026.12.13 14:03]
+O meu amigo já concluiu a experiência com o dispositivo T4 e, como hoje tem tempo, pediu-me para o ajudar a juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+Xiomara, [2026.12.13 14:08]
+boa tarde
+
+Helenice, [2026.12.13 14:19]
+👏👏👏👏👏
+
+Helenice, [2026.12.13 14:19]
+Parabéns Bonifácio
+
+TIMI, [2026.12.13 14:28]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:28]
+🌟🌟🌟Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+
+Stélvio Internet, [2026.12.13 14:31]
+Não consigo falar com o gestor Theodor
+
+TIMI, [2026.12.13 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:33]
+🚀🚀🚀O parceiro Nuno, da região de Odivelas, liderou os membros da sua equipa na participação ativa numa feira local, mostrando a mais cidadãos as bicicletas partilhadas da TIMI e promovendo o conceito de mobilidade verde, ecológica e prática.
+
+Através da participação ativa em atividades presenciais, mais pessoas ficam a conhecer e a reconhecer a TIMI.
+
+Esperamos que mais parceiros ajam proativamente, se aproximem das comunidades e ampliem a influência, impulsionando em conjunto o desenvolvimento contínuo da TIMI!
+
+Stélvio Internet, [2026.12.13 14:41]
+Senhor bao tarde será que o gestor Theodor não está presente hoje cá no grupo
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Foto ]
+
+TIMI, [2026.12.13 14:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59ecee6688d6e23d5b961238090ca7ef894ee5193d52554174a822b85e6632c5.png)
+[Contexto 2](../../assets/originals/7ba132a34d865a09064bd8457d43fe70601b73601f62d9973e5029b322145d59.png)
+[Contexto 3](../../assets/originals/adb182822eb03e857554435f0e97159611c354607a3328095b991b8a3efd67ff.png)
+[Contexto 4](../../assets/originals/f0e45af805fedbca55ac5272657c60001bfee3ba64f0db44b005cc88a6349561.png)
+[Contexto 5](../../assets/originals/4e51a7cd86e1fb8d7df0a933f830e7dc98e3554d7c158cfd139a39c8835b5085.png)
+[Contexto 6](../../assets/originals/4ddb2f880d35e887cf6053fc98104b494377bffb63223697584fee17a8df141e.png)
+[Contexto 7](../../assets/originals/667e307501a625b2245115c3f43da07ec08a0da4fef2ba7d2c9cb208e5de9ecd.png)
+[Contexto 8](../../assets/originals/d3ac3ed492da21bcec407bbf994ce4f71aaac57a8963d0f8817a1c0c7cc0c75d.png)
+
