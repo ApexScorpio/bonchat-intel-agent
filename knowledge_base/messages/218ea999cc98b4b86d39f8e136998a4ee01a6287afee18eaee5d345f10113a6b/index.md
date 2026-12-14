@@ -582,3 +582,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d3680b6719ddb3667c1a19c6d0b360670f140990d8bebf7fc49c287c1fe8aee.png)
 [Contexto 8](../../assets/originals/6a4e12079c65a0634324fdef1f32626b734bdae6cf0bc1933a0d24e93ea2704e.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/cf6d68794ac7303af2c18289e4cb3d854c25eabd5b4e249f07a52309bbfc223f.png)
+
+```text
+Joana Victória💎, [2026.12.13 12:33]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 12:34]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 12:34]
+Bom dia  Parceiros TIMI 💎
+Já  fiz o investimento e o lucro será  excelente .
+
+Carlos, [2026.12.13 12:37]
+[ Foto ]
+
+Sérgio, [2026.12.13 12:38]
+[ Foto ]
+
+Sérgio, [2026.12.13 12:38]
+Ajudar os membros da minha equipa a realizar duas compras
+
+Moon Anika, [2026.12.13 12:38]
+[ Foto ]
+
+Moon Anika, [2026.12.13 12:38]
+Ajudei os membros da equipa a comprar os produtos do TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d12fd8de8b08095341a70677bfa3d8097b21fb00e175460875e3608ea34341ef.png)
+[Contexto 2](../../assets/originals/589766546e42e7cdadc4d4575a4fccb01bcafb0a323062ef8585e3cfd3aa6fcd.png)
+[Contexto 3](../../assets/originals/a4b54f2b880446b7ddf962456a434ecd8def940b46863225b47bc66d12fcf70c.png)
+[Contexto 4](../../assets/originals/01a486bc747dc741ef6a0972f887f431f488cdb8fbf33774d08c39a22be80c4a.png)
+[Contexto 5](../../assets/originals/c510ea2f64e9038e8bd69b97df04a09ff158ff35bf76d974239bf969b09cff1d.png)
+[Contexto 6](../../assets/originals/2b823ff0aaed8de08d723b9f67d65ed88c841e9bdd284e19ea2967e6d28b540f.png)
+[Contexto 7](../../assets/originals/3b612e6b4be60982041aab112fc341ecf56b7bf046d0caf2fedae26893e8f17b.png)
+[Contexto 8](../../assets/originals/cf6d68794ac7303af2c18289e4cb3d854c25eabd5b4e249f07a52309bbfc223f.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/759645e8e82cfc91a7d9a4a1b0ba012b2da4384c4bb14420eb19e1144c944d79.png)
+
+```text
+Rodrigo, [2026.12.13 12:31]
+[ Foto ]
+
+Gabriel, [2026.12.13 12:32]
+[ Foto ]
+
+paka, [2026.12.13 12:32]
+Boa tarde a todos, por favor gostaria de saber quantos dias faz um levantamento feito no dia 9 chegar na conta? é que fiz o levantamento no dia 9 até agora não cai na conta.
+
+Gonçalo, [2026.12.13 12:32]
+[ Foto ]
+
+Pedro, [2026.12.13 12:33]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 12:33]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 12:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8e2562b234a736777dd12807fa12e4469b25b7535237cdff817bdb6a3095a06.png)
+[Contexto 2](../../assets/originals/cfe1ab7ad19658d6b30a7e5c74a525fe56d80da72d4b967856bac337da9dcec8.png)
+[Contexto 3](../../assets/originals/826dccf2bd2e3198e8855a3d0c99cac6f1ab6d2e7475689f947c17110e3ee7c6.png)
+[Contexto 4](../../assets/originals/fab9a52a102380a6f02747e9e635461deae0ff4dc3405d0c352be697755e80da.png)
+[Contexto 5](../../assets/originals/63bee6a4c026617328d83481ed36152efb8ee8f2b7757a290996ba9eed53ba17.png)
+[Contexto 6](../../assets/originals/43be910a876dd5a2cbc5ffc9a9b2cf7b2a4e40e3bb0bcf2ec320396ce4cc7a7f.png)
+[Contexto 7](../../assets/originals/f4ab1c48a875ca8bce2c32730f03a80984c6578b2e3a409618b0c3c4e09fa5c1.png)
+[Contexto 8](../../assets/originals/759645e8e82cfc91a7d9a4a1b0ba012b2da4384c4bb14420eb19e1144c944d79.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/4216fa4d0436113a8d7a27af2cad75c70de0ace4d6cf3b333a2dff69b4848eaa.png)
+
+```text
+José, [2026.12.13 12:27]
+[ Foto ]
+
+Justino, [2026.12.13 12:28]
+[ Foto ]
+
+Susanna, [2026.12.13 12:29]
+[ Foto ]
+
+Man, [2026.12.13 12:30]
+Bom dia
+
+Francisco, [2026.12.13 12:30]
+[ Foto ]
+
+Duarte, [2026.12.13 12:31]
+[ Foto ]
+
+Rodrigo, [2026.12.13 12:31]
+[ Foto ]
+
+Gabriel, [2026.12.13 12:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0461476fdd03dbc8a761b4a40c800fd5300c71f0985580e1a593b9932a4492f.png)
+[Contexto 2](../../assets/originals/19f77b76edd1bce9d3a1283350a293263ca2c4e5bdf551571188e4a31324eba8.png)
+[Contexto 3](../../assets/originals/cfa1b33e111c087b2983119ab52888125fd7cf2148757ab396b143874f4fbac9.png)
+[Contexto 4](../../assets/originals/def6899318c571452d506208db9a380c4ea4fde4f03d48394c5c0bb0d2109949.png)
+[Contexto 5](../../assets/originals/a774017f89b0163c7b0f3abe784cdb3e17894f7cf1e94421fe842a1b3d327ff9.png)
+[Contexto 6](../../assets/originals/976988809a3ecb7eb04c44a27048cb80848bda902dccc41e562c6d3e5d534cda.png)
+[Contexto 7](../../assets/originals/98512c707df7f0161ece9f577bb43ca6083be962e76c3628471e63d90fa404fe.png)
+[Contexto 8](../../assets/originals/4216fa4d0436113a8d7a27af2cad75c70de0ace4d6cf3b333a2dff69b4848eaa.png)
+
