@@ -12028,3 +12028,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca10459a3a4724b6f7f21578fd2eafcc5d7a38a536e4f27a8a895efa3527251c.png)
 [Contexto 8](../../assets/originals/20d8bbd2fe3e5bcb41445a8915372d2308585bfc6d8adb571ef381b8dc2910f4.png)
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/3d27968f31e25ac5cf942a3cf9eb4261d7260c6a487bddd1bf1557bf6371b042.png)
+
+```text
+TIMI, [2026.12.13 10:01]
+[ Foto ]
+
+Sérgio, [2026.12.13 10:07]
+[ Foto ]
+
+Sérgio, [2026.12.13 10:07]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Jesuine, [2026.12.13 10:08]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 10:09]
+[ Vídeo ]
+
+Emília, [2026.12.13 10:11]
+Bom dia a todos a atividade do período de experiência para os novos membros já terminou?
+
+Jesuine, [2026.12.13 10:12]
+Sim terminou ontem depois das 22 horas
+
+carla, [2026.12.13 10:16]
+[ Foto ]
+
+carla, [2026.12.13 10:16]
+[ Foto ]
+
+carla, [2026.12.13 10:16]
+[ Foto ]
+
+carla, [2026.12.13 10:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d45bc6843c0918f33e0983ccbab461a268b3483807e6646d7f374ddb67d04c56.png)
+[Contexto 2](../../assets/originals/45fd266684e538018aa9eeaec3319a5969d9e1b711a08f567629252601d7b481.png)
+[Contexto 3](../../assets/originals/51a43b9d4dd31032b134e8dc5c9a78f7a430f18cfa44ca6e9d3c0ca70fea4c8c.png)
+[Contexto 4](../../assets/originals/b79f8bb8757a05c12e97d71f66e7c4df5d33677091a6f6e2e264fed7ae4a689b.png)
+[Contexto 5](../../assets/originals/b6807e47caa4faf64075a10b62fd94f634de8806f48792fa4d9e0dffe4955072.png)
+[Contexto 6](../../assets/originals/af701550c09d644227d069554cb71a4951b5f6960dbdb84cf9d3b70d10524cc9.png)
+[Contexto 7](../../assets/originals/efa9ad55094749d570f1b4867a3c07ca785277700ca906f9986e1d74e6f6b546.png)
+[Contexto 8](../../assets/originals/3d27968f31e25ac5cf942a3cf9eb4261d7260c6a487bddd1bf1557bf6371b042.png)
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/ce3edc9a7c7c3200888af5e575abd73603db0255f0d0e9d79cae72c66bb4d033.png)
+
+```text
+TIMI, [2026.12.12 23:07]
+🚀Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.12 23:07]
+[ Vídeo ]
+
+TIMI, [2026.12.12 23:08]
+🎊🎊🎊O parceiro Erigladston, da região de Lisboa, partilha contigo se vale a pena investir nos produtos com benefícios da loja TIMI. O Erigladston já investiu um total de 9400 USDT e diz que hoje não conseguiu comprar a terceira unidade dos produtos com benefícios da loja; amanhã vai continuar a tentar comprar pela terceira vez.
+
+TIMI, [2026.12.12 23:08]
+[ Foto ]
+
+TIMI, [2026.12.12 23:08]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+TIMI, [2026.12.13 10:01]
+[ Foto ]
+
+Sérgio, [2026.12.13 10:07]
+[ Foto ]
+
+Sérgio, [2026.12.13 10:07]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d27968f31e25ac5cf942a3cf9eb4261d7260c6a487bddd1bf1557bf6371b042.png)
+[Contexto 2](../../assets/originals/89e3f938a16d9a8a33294235b6b59af20b8e212d2d659088656242b17d5cf3f7.png)
+[Contexto 3](../../assets/originals/71c37c3ea3b68a6500247c6e3b50a2323f351089a6e0745b604336f30fe28241.png)
+[Contexto 4](../../assets/originals/cca3aaa15d6b4c807c83ec1d2e099afd97dbdc2dd378e60dfbd43be7232f6d3b.png)
+[Contexto 5](../../assets/originals/d52237495355f61cc6ab4f3fd92743d9da7c2d38a3bd6c0569499a8afdaa0025.png)
+[Contexto 6](../../assets/originals/2977463bedb424aeb7019ec60b35af6d584338f1d348df848b05556d4b06a8f5.png)
+[Contexto 7](../../assets/originals/b1c292dfd0d9da163534202259d020bba384798c75a63441930687351369ef3a.png)
+[Contexto 8](../../assets/originals/ce3edc9a7c7c3200888af5e575abd73603db0255f0d0e9d79cae72c66bb4d033.png)
+
