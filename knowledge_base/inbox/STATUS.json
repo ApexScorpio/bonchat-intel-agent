@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T00:12:25.528935",
+  "at": "2026-12-14T00:12:54.908133",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -12,7 +12,8 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -58,7 +59,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 21.578
+    "elapsed_seconds": 50.953
   },
   "purpose": null,
   "scope_id": null,
