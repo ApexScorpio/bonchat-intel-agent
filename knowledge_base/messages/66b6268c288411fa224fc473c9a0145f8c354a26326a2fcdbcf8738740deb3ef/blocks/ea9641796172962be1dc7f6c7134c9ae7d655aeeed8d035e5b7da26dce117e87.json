@@ -1,0 +1,80 @@
+{
+  "raw_text": "António Gomes, [2026.12.13 23:29]\r\n[ Foto ]\r\n\r\nElaine, [2026.12.13 23:59]\r\nEu pensando na TIMI em plena Wonderland Lisboa🌹\r\n\r\nElaine, [2026.12.13 23:59]\r\n[ Vídeo ]",
+  "raw_sha256": "e82dd230733d06727c92ba36165a52a1fa68838284ce9ade2efb4266c2105a61",
+  "native_headers": [
+    {
+      "author": "António Gomes",
+      "date": "2026-12-13",
+      "time": "23:29",
+      "offset": 0
+    },
+    {
+      "author": "Elaine",
+      "date": "2026-12-13",
+      "time": "23:59",
+      "offset": 47
+    },
+    {
+      "author": "Elaine",
+      "date": "2026-12-13",
+      "time": "23:59",
+      "offset": 126
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    685,
+    544
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-14T00:22:59.600885",
+  "clipboard_owner_pid": 33452,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 2.6950268000364304,
+      "frame_hash": "14fe575c83abe6badbbdd389ef399b3d3c2ce1ec20c08800af67de157e2c3c9a"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.515440900111571,
+  "elapsed_seconds": 5.4800913000945,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "7164c869dd5b35de6cce5374f6946b8ef0419dd99a87aa35189702bba4781515",
+    "after_sha256": "7164c869dd5b35de6cce5374f6946b8ef0419dd99a87aa35189702bba4781515"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "14fe575c83abe6badbbdd389ef399b3d3c2ce1ec20c08800af67de157e2c3c9a",
+      "original_sha256": "d0d05c15fb7b449cf27cc1144ae130c9f50fb466ebd0a549b2991a61d7248d24"
+    }
+  ],
+  "frame_hash": "14fe575c83abe6badbbdd389ef399b3d3c2ce1ec20c08800af67de157e2c3c9a",
+  "original_sha256": "d0d05c15fb7b449cf27cc1144ae130c9f50fb466ebd0a549b2991a61d7248d24",
+  "scan_key": "66b6268c288411fa224fc473c9a0145f8c354a26326a2fcdbcf8738740deb3ef",
+  "block_id": "ea9641796172962be1dc7f6c7134c9ae7d655aeeed8d035e5b7da26dce117e87",
+  "inherited_from_scan": "fe9a296622e234d3d89d06972327e57b935a5904338b1195d8c46c78a4577b85",
+  "context_images": [
+    {
+      "frame_hash": "14fe575c83abe6badbbdd389ef399b3d3c2ce1ec20c08800af67de157e2c3c9a",
+      "original_sha256": "d0d05c15fb7b449cf27cc1144ae130c9f50fb466ebd0a549b2991a61d7248d24",
+      "image": "knowledge_base/assets/originals/d0d05c15fb7b449cf27cc1144ae130c9f50fb466ebd0a549b2991a61d7248d24.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d0d05c15fb7b449cf27cc1144ae130c9f50fb466ebd0a549b2991a61d7248d24.png",
+  "context_image_kind": "conversation_screenshot"
+}
