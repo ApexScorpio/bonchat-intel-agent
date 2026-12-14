@@ -397,3 +397,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f764a3cb22c23abdf2df286f618b7ffa3a07a6c6b5b27fa9251cffaddf58bd3d.png)
 [Contexto 8](../../assets/originals/6e0f6c208182d57cd0e83288cd08c655a86f0e8b37cc6e7358551d36876c4c38.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/5638bf73f3efe370a193cfc844e7198f573e66ed33de757ea96a72ddb40ab5c2.png)
+
+```text
+Alyssa, [2026.12.13 12:58]
+[ Foto ]
+
+Alyssa, [2026.12.13 12:58]
+Já carreguei a conta TIMI MALL do novo parceiro da equipa. Está tudo pronto, senão ele volta a ficar com mau humor. 😂😂😂
+
+Sandra Filipa, [2026.12.13 13:04]
+[ Foto ]
+
+Sandra Filipa, [2026.12.13 13:05]
+Obrigado pela ajuda da pessoa que me convidou, já carregou a minha conta TIMI MALL para eu comprar à noite.
+
+Paula Marques, [2026.12.13 13:12]
+[ Foto ]
+
+João, [2026.12.13 13:12]
+[ Foto ]
+
+João, [2026.12.13 13:12]
+Estive tão ocupado que me esqueci de comprar os produtos do TIMI MALL. A minha conta TIMI MALL já estava carregada desde cedo.
+
+Alyssa, [2026.12.13 13:15]
+É verdade, quando estamos ocupados é fácil esquecermo-nos. Por isso, também estou agora a ajudar os novos membros da equipa, carregando antecipadamente as contas TIMI MALL deles, para que não haja situações em que não consigam comprar.
+
+Jose Antonio, [2026.12.13 13:17]
+[ Foto ]
+
+Gonçalves, [2026.12.13 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24dbc6ababfa2e97c75825e5ab6935ff5f8abaaaad9749d2f65d014c4308155b.png)
+[Contexto 2](../../assets/originals/dc1445fd668f524108e9d6da869d11a5f83929e58c674b6f81230568e7fa510e.png)
+[Contexto 3](../../assets/originals/333800352ba63dbd05dd4ff7888d0ee993941d7c42c56931bcfffc35dc822dbd.png)
+[Contexto 4](../../assets/originals/d787ed1887b5b6f7e268a26ce6c8df44c30d70178d4f588af76d4d680e218777.png)
+[Contexto 5](../../assets/originals/ad53e61aba36872def0630d028eba32a03726b5aab2ae3939adbaefbcf74aa4d.png)
+[Contexto 6](../../assets/originals/2ce747b851af24a6731bfe158b50f152c954c709b3341838a154bf2753382b8b.png)
+[Contexto 7](../../assets/originals/7c9fd4648c179cd72ba8e2c879840f6f32eb81d49edcd5be9dccd629f30595c3.png)
+[Contexto 8](../../assets/originals/5638bf73f3efe370a193cfc844e7198f573e66ed33de757ea96a72ddb40ab5c2.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/ecadfa07614e1ca94bfa95daf8361de6b251202181b87f2d036d0deb6675dede.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 12:50]
+🚀🚀🚀 Atenção, parceiros: horário da próxima ronda de compras dos produtos com benefícios da loja TIMI! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Filipa, [2026.12.13 12:51]
+[ Foto ]
+
+Filipa, [2026.12.13 12:51]
+Já transferi o dinheiro para o TIMI Mall
+
+Andre, [2026.12.13 12:52]
+[ Foto ]
+
+Andre, [2026.12.13 12:52]
+Preparado para as 20h
+
+Alyssa, [2026.12.13 12:52]
+Já ajudei dois membros da equipa a comprar os produtos do TIMI MALL, mas ainda há um novo parceiro que não conseguiu comprar. Ele ficou um pouco chateado e está a fazer um pouco de birra.
+
+paka, [2026.12.13 12:53]
+Até aqui ninguém pode ainda me ajudar a saber sobre a minha pergunta que coloquei aqui no grupo.
+
+TIMI Mall — Administrador, [2026.12.13 12:54]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+paka, [2026.12.13 12:55]
+Fiz o levantamento do TIMI MALL no dia 9 mais até agora os valores não caiem, gostaria de saber quanto tempo leva o dinheiro estar na conta? por favor alguém pode me ajudar a entender?
+
+Pedro Soares, [2026.12.13 12:55]
+São 72 horas, o departamento financeiro não trabalha ao fim de semana, portanto à partida na segunda feira ao fim do dia tens o dinheiro na conta
+
+paka, [2026.12.13 12:55]
+Muito obrigado
+
+paka, [2026.12.13 12:56]
+Grato pedro 👌🥳🎂
+
+Alyssa, [2026.12.13 12:58]
+[ Foto ]
+
+Alyssa, [2026.12.13 12:58]
+Já carreguei a conta TIMI MALL do novo parceiro da equipa. Está tudo pronto, senão ele volta a ficar com mau humor. 😂😂😂
+
+Sandra Filipa, [2026.12.13 13:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5638bf73f3efe370a193cfc844e7198f573e66ed33de757ea96a72ddb40ab5c2.png)
+[Contexto 2](../../assets/originals/2f165ce9e0b5f856804be63a5afc123efb9ab2f2aeb7e768896d537526bd98c7.png)
+[Contexto 3](../../assets/originals/6133b17d267eb6a23625db44f17233b05b327a2d3aac8e2b3e3986d3bee8d578.png)
+[Contexto 4](../../assets/originals/5f8df56f17e5a21c1a5df02a200609bfc83fd996304d1bb2ec74a4120543b85d.png)
+[Contexto 5](../../assets/originals/26102fa8dc7bde2044778a926c487af821ba226b900ccee579b5c864bbef3b77.png)
+[Contexto 6](../../assets/originals/2ddf9498dcf1f38940c3d2c191b244840d754262a6ba0a9fbbaa1104c29723a8.png)
+[Contexto 7](../../assets/originals/b3221fd90679e5a69c1a15bb4a1fe37b9ecf092cdea5863c26229727708c7762.png)
+[Contexto 8](../../assets/originals/ecadfa07614e1ca94bfa95daf8361de6b251202181b87f2d036d0deb6675dede.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/6a4e12079c65a0634324fdef1f32626b734bdae6cf0bc1933a0d24e93ea2704e.png)
+
+```text
+Moon Anika, [2026.12.13 12:38]
+[ Foto ]
+
+Moon Anika, [2026.12.13 12:38]
+Ajudei os membros da equipa a comprar os produtos do TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:39]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 93% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Alexandre, [2026.12.13 12:44]
+Estava ocupado e só agora terminei o trabalho que tinha em mãos assim que entrei já tinha terminado
+
+Inês, [2026.12.13 12:44]
+Hoje a compra foi realmente muito rápida, mas eu também não consegui apanhar o produto.
+
+Marcelino, [2026.12.13 12:45]
+[ Foto ]
+
+Salvador, [2026.12.13 12:45]
+Que pena perdi novamente o horário desta compra gostava de saber quando será aberta a próxima oportunidade de compra
+
+Marcelino, [2026.12.13 12:46]
+ainda está a tempo, se não estiver esgotado
+
+Moon Anika, [2026.12.13 12:48]
+Não te preocupes, às 20h00 ainda podes comprar os produtos do TIMI MALL, mas as vagas são limitadas.
+
+TIMI Mall — Administrador, [2026.12.13 12:50]
+🚀🚀🚀 Atenção, parceiros: horário da próxima ronda de compras dos produtos com benefícios da loja TIMI! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Filipa, [2026.12.13 12:51]
+[ Foto ]
+
+Filipa, [2026.12.13 12:51]
+Já transferi o dinheiro para o TIMI Mall
+
+Andre, [2026.12.13 12:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ecadfa07614e1ca94bfa95daf8361de6b251202181b87f2d036d0deb6675dede.png)
+[Contexto 2](../../assets/originals/71f0353ef8ae5d79bb779cf14972c31d0fb5cc19b3dc5beda07344adbf1fa691.png)
+[Contexto 3](../../assets/originals/d47d50252e79678ee1274f95e4c96758f8276d4a327a730047eba2d09fad6972.png)
+[Contexto 4](../../assets/originals/2aca95a66bb01a50f41f8ccd0345f658fab2c691b497ad81f643776e31ef8e3e.png)
+[Contexto 5](../../assets/originals/6675228176cc410cc2932efb260fa9554ac5f552b357a6d6177748347e91d7db.png)
+[Contexto 6](../../assets/originals/7de82f94df9507c203ba9da087588bc0fedc60ee6c1e8c9235daf6f66eccc998.png)
+[Contexto 7](../../assets/originals/6d3680b6719ddb3667c1a19c6d0b360670f140990d8bebf7fc49c287c1fe8aee.png)
+[Contexto 8](../../assets/originals/6a4e12079c65a0634324fdef1f32626b734bdae6cf0bc1933a0d24e93ea2704e.png)
+
