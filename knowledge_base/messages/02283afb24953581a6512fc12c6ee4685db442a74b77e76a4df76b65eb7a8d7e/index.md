@@ -10873,3 +10873,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5b4715bb518249cbcd13ba9cc9e04b108b40053d4ab2bb8c801be5f4f6fc9ab8.png)
 [Contexto 8](../../assets/originals/810d6d0850e6952e1388eee62c87e81357ea8fb1bb2b6a85ca22db3cb71480b7.png)
 
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/748e9e73744f9bf04636f7eeedf5b679a268e508799c3fcf4a7caa00216bc96b.png)
+
+```text
+Helena, [2026.12.13 12:17]
+[ Foto ]
+
+Callifo, [2026.12.13 12:18]
+[ Foto ]
+
+Bermudo, [2026.12.13 12:19]
+[ Foto ]
+
+Mel, [2026.12.13 12:20]
+Bom dia
+
+Telmó, [2026.12.13 12:20]
+[ Foto ]
+
+Torcato, [2026.12.13 12:21]
+[ Foto ]
+
+Vicente, [2026.12.13 12:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dacbea464169f0638f24f3c8f30ecc61d2a71a57dc56cffe790cb30bed05b0ff.png)
+[Contexto 2](../../assets/originals/3e8e4e81d24b8f2262eeb275f76a8e9d848210634a559a35bf67e07a2132470b.png)
+[Contexto 3](../../assets/originals/7e2528bcc519af7ed2804ff56a81427ff0dde11e90867107246c4e7604e36107.png)
+[Contexto 4](../../assets/originals/1ccf2f0952e6d2ddaba7f2660661aa41fa26a6909bcf55c5bdc918b4099781db.png)
+[Contexto 5](../../assets/originals/3454d6e00ed2955c35e84397642997221247b985475928b8d0f3d0832ca7d2bb.png)
+[Contexto 6](../../assets/originals/b19d1bf69f4a6ea0f92752c111ee0600023b9e122a6b40d7c7b476803729c609.png)
+[Contexto 7](../../assets/originals/93fe769f43a0f052ac26d0744928277b1c240b78569b6d71a28599f7c0522f48.png)
+[Contexto 8](../../assets/originals/748e9e73744f9bf04636f7eeedf5b679a268e508799c3fcf4a7caa00216bc96b.png)
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/f59e6de2ed3e1d56fe65a7d234e1949abfc498235112251938e891f73373fcf7.png)
+
+```text
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Helena, [2026.12.13 12:17]
+[ Foto ]
+
+Callifo, [2026.12.13 12:18]
+[ Foto ]
+
+Bermudo, [2026.12.13 12:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/748e9e73744f9bf04636f7eeedf5b679a268e508799c3fcf4a7caa00216bc96b.png)
+[Contexto 2](../../assets/originals/023742a37a504fe03285bd0e28692e3ebcab4ac2466156c72ca899df7575c776.png)
+[Contexto 3](../../assets/originals/06b6bf6c38a4bd0682a8ea6df2b00afa8a31a0c624a5627377505dbb1b41167f.png)
+[Contexto 4](../../assets/originals/26b55bbe68cf682a49bea169edf7bbf60e1f43233355864db8b51a98659c3a84.png)
+[Contexto 5](../../assets/originals/e38d55b7a84d5d920d7e3a5cdceb4524a528db157154c7594774a48323a592ad.png)
+[Contexto 6](../../assets/originals/ca108feb006ce54c0974d1521da74bdf185f1c5b8aae48a1ef2eb2ba42b70c09.png)
+[Contexto 7](../../assets/originals/3145153ab933d1648d5bfa58b676ec6f41a65ce4aa2901d4435b5f85e813ee9e.png)
+[Contexto 8](../../assets/originals/f59e6de2ed3e1d56fe65a7d234e1949abfc498235112251938e891f73373fcf7.png)
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/2bcaa7f7686056cf8dd321c75f5ae26f7984fe6ca4a996cf24a1f44bbadd2522.png)
+
+```text
+Mauro Silva, [2026.12.13 12:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 89% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Artur Semedo, [2026.12.13 12:15]
+[ Foto ]
+
+Célia, [2026.12.13 12:16]
+[ Foto ]
+
+oksana, [2026.12.13 12:16]
+Bom dimingo!
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+
+Miguel Ferreira, [2026.12.13 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13b3a7cfb61a0385bf16161016b17d762c78baf417bddddeb93bc13a7f7bd1a9.png)
+[Contexto 2](../../assets/originals/4a12dabce70eda1de723127120348cb1987254e33f7d13de3484a791c6774999.png)
+[Contexto 3](../../assets/originals/34a8d48d0fe2e501e98848fe6c50be40bd861832fbc8511144592bc55daf0055.png)
+[Contexto 4](../../assets/originals/556189d16d35255caf6cc6e6d9417358ca82b6658743e4bbe1f0066522c4a8d9.png)
+[Contexto 5](../../assets/originals/655ee35fecd98485a7d739dd104ad99fed4bc708b0728e29ffa6ec2841fb39f1.png)
+[Contexto 6](../../assets/originals/56464cf37300b6e5f7686a75112463c9d26b167e7c4d589283cc6ff4105d8c1d.png)
+[Contexto 7](../../assets/originals/53c4aa0288deb667e85a6a78a2f2fcd74af1aca5550b6cecc559c7302f3bd128.png)
+[Contexto 8](../../assets/originals/2bcaa7f7686056cf8dd321c75f5ae26f7984fe6ca4a996cf24a1f44bbadd2522.png)
+
