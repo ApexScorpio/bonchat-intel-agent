@@ -1467,3 +1467,199 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8b6f95f431c1881cab1bb7ca7bf1e19c16d7eb59d92fc9929a257cac8e1d5d3d.png)
 [Contexto 8](../../assets/originals/eade581c99e930a232d33bbd8c8852177b079c9428dd10acfdb7435ed016fa7a.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/e659ed1283c544fdcc1022ba66220c27a0674a9f023c361ec54fe66ede0c8bc3.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eade581c99e930a232d33bbd8c8852177b079c9428dd10acfdb7435ed016fa7a.png)
+[Contexto 2](../../assets/originals/016e482752ed568b438cc6f3a3d7741d051ac10711db59180bf8412be41fa40e.png)
+[Contexto 3](../../assets/originals/2fb00b2ea2f56934f8821873134984890df2ac05a6200a910025728e07995f69.png)
+[Contexto 4](../../assets/originals/518ca1655be4e38dc3291615ed2bcf6eae6bf78ad8498bef7d82fd8eb5fe4830.png)
+[Contexto 5](../../assets/originals/e3025bb5dd16a7d56e961a64d8208379d3ad802898251a0c6f395a492c0c5c0b.png)
+[Contexto 6](../../assets/originals/83eb67344e6239fa98a38f75a4b2e84016502bfd9e0b0de201a0012e27f92050.png)
+[Contexto 7](../../assets/originals/7d63749849d7a3f99228150cb00fc8bb2aa709674f880c7b20aa256c0948967c.png)
+[Contexto 8](../../assets/originals/e659ed1283c544fdcc1022ba66220c27a0674a9f023c361ec54fe66ede0c8bc3.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/8ebe5598f60645df012a07ce4ec28c948b7f9b2ebf0966a68d97a890fd9408f3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 11:52]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.13 11:57]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 3 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.13 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:06]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 33% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e659ed1283c544fdcc1022ba66220c27a0674a9f023c361ec54fe66ede0c8bc3.png)
+[Contexto 2](../../assets/originals/09597bfbc8baeb61b3a1ac2f3ff1474d163102029f70c06db209ec35ad7218d8.png)
+[Contexto 3](../../assets/originals/b808d04217db67176ad0587915275a4a1f916a0a278f0dee18ea67a089a1b40e.png)
+[Contexto 4](../../assets/originals/ce655bd317e0690e710988607a848749ff6392e3ea7a89c36922274da76d2eeb.png)
+[Contexto 5](../../assets/originals/c4dc26de935115ca615d4bcd609a4b127ddcd074db4077c2c99af748a4e885fa.png)
+[Contexto 6](../../assets/originals/c95216276f6b5154e8ed191ade9b33cbb56bd2d20d223ffe16e647e7a3d824d2.png)
+[Contexto 7](../../assets/originals/6e3ecfbc115a04ee39536c80ac039471eecdfd11d3c955b38e5b7cfa8a8f77fb.png)
+[Contexto 8](../../assets/originals/8ebe5598f60645df012a07ce4ec28c948b7f9b2ebf0966a68d97a890fd9408f3.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/f70d814f7b5cb92e347be231b6a52a1e77880696d31a62412f6ecb1d1f1e8cd0.png)
+
+```text
+Lielson Lima, [2026.12.13 09:52]
+Bom dia
+
+António Gomes, [2026.12.13 10:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 11:00]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+
+TIMI, [2026.12.13 11:17]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI Mall — Administrador, [2026.12.13 11:42]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.13 11:52]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.13 11:57]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 3 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.13 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ebe5598f60645df012a07ce4ec28c948b7f9b2ebf0966a68d97a890fd9408f3.png)
+[Contexto 2](../../assets/originals/e5240c3e19f2c56d3ad55ba2fe1a20dbf999e70595d301425271eedecfb240fb.png)
+[Contexto 3](../../assets/originals/0eb14dedec517fdf4b88ffd2dd760a6afd698fbf1107a7f209066d9b5c0d62b3.png)
+[Contexto 4](../../assets/originals/2908260c90c037081a2d3e4ccee902a632af57564f7e863cccabf175587089c9.png)
+[Contexto 5](../../assets/originals/31473ec848d046c0d9b3790a830a3e07a91039d8924e2d8e329f8126a878f887.png)
+[Contexto 6](../../assets/originals/c88e257b63e04b8d5002ff5189bbbf72ec944be92d0ef6ccfae1f20c918d5402.png)
+[Contexto 7](../../assets/originals/971a985c280dfba468f9404de2565fb123f6d06a4cd7b864392cb0de72dcbbff.png)
+[Contexto 8](../../assets/originals/f70d814f7b5cb92e347be231b6a52a1e77880696d31a62412f6ecb1d1f1e8cd0.png)
+
