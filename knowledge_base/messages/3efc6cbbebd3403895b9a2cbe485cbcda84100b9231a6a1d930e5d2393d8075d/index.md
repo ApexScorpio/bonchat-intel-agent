@@ -2388,3 +2388,481 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/37d6c2b4102dd98dbeb020404cbbf96d4e515987fc6e56c1d1e3d9f2c96f6820.png)
 [Contexto 8](../../assets/originals/24b429551b1d9e848a7e8e3072e268d869d0dfaea41179dffaca9b40641d6da5.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/3dde7ce0b8c31bcfb0cb9f965ee86003fc1c364485213c80754e8667c879a456.png)
+
+```text
+Márcia Pereira, [2026.12.13 21:06]
+TIMI001
+TIMI002
+TIMI003
+TIMI004
+TIMI005
+TIMI006
+TIMI007
+TIMI008
+TIMI009
+TIMI010
+TIMI011
+TIMI012
+TIMI013
+TIMI014
+TIMI015
+TIMI016
+TIMI017
+TIMI018
+TIMI019
+TIMI020
+TIMI021
+TIMI022
+TIMI023
+TIMI024
+TIMI025
+TIMI026
+TIMI027
+TIMI028
+TIMI029
+TIMI030
+TIMI031
+TIMI032
+TIMI033
+TIMI034
+TIMI035
+TIMI036
+TIMI037
+TIMI038
+TIMI039
+TIMI040
+TIMI041
+TIMI042
+TIMI043
+TIMI044
+TIMI045
+TIMI046
+TIMI047
+TIMI048
+TIMI049
+TIMI050
+TIMI051
+TIMI052
+TIMI053
+TIMI054
+TIMI055
+TIMI056
+TIMI057
+TIMI058
+TIMI059
+TIMI060
+TIMI061
+TIMI062
+TIMI063
+TIMI064
+TIMI065
+TIMI066
+TIMI067
+TIMI068
+TIMI069
+TIMI070
+TIMI071
+TIMI072
+TIMI073
+TIMI074
+TIMI075
+TIMI076
+TIMI077
+TIMI078
+TIMI079
+TIMI080
+TIMI081
+TIMI082
+TIMI083
+TIMI084
+TIMI085
+TIMI086
+TIMI087
+TIMI088
+TIMI089
+TIMI090
+TIMI091
+TIMI092
+TIMI093
+TIMI094
+TIMI095
+TIMI096
+TIMI097
+TIMI098
+TIMI099
+TIMI100
+
+Márcia Pereira, [2026.12.13 21:06]
+Tem que escrever conforme está aqui escrito não se esqueças. 
+Vamos a isto
+
+Márcia Pereira, [2026.12.13 21:06]
+3
+
+Márcia Pereira, [2026.12.13 21:06]
+2
+
+Márcia Pereira, [2026.12.13 21:07]
+1
+
+Alexandre Souza - Brasil, [2026.12.13 21:07]
+TIMI003
+
+Cleitin, [2026.12.13 21:07]
+TIMI013
+
+Jorgedias, [2026.12.13 21:07]
+TIMI027
+
+Laura, [2026.12.13 21:07]
+TIMI026
+
+Micaela.Costa, [2026.12.13 21:07]
+TIMI067
+
+F.lopes, [2026.12.13 21:07]
+TIMI023
+
+Daisy, [2026.12.13 21:07]
+TIMI087
+
+Michele, [2026.12.13 21:07]
+TIMI036
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24b429551b1d9e848a7e8e3072e268d869d0dfaea41179dffaca9b40641d6da5.png)
+[Contexto 2](../../assets/originals/d9393b03db837f7330c322ba3d272789c0fbec359d2287a9f8f0098c4898190c.png)
+[Contexto 3](../../assets/originals/90a12fad0f432cb2d98cdca1c67cd33a91dcfc1b982b160332eb0b5ad7575fc5.png)
+[Contexto 4](../../assets/originals/398f6030f3381883d120a9b395163e477b6e5c784b39c53e0736ab409237c48c.png)
+[Contexto 5](../../assets/originals/3b8d85b58c7bc55cf6b66e373e2d4ed663cb3b548dff1e72296b09abd2634cc0.png)
+[Contexto 6](../../assets/originals/64ce55565e1c0cdd7dd6be3553813e2986b853f5c2bd70323c1ab62cd61f9873.png)
+[Contexto 7](../../assets/originals/4619b337a03f70407f0604a857e38e0a50cf23d8fc2b9bd241346b8a0c0a173e.png)
+[Contexto 8](../../assets/originals/3dde7ce0b8c31bcfb0cb9f965ee86003fc1c364485213c80754e8667c879a456.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/7504da9e5680968bc3c2284072047b4243d9ffcbd16fb030310538110cd170b4.png)
+
+```text
+Ketiene, [2026.12.13 21:06]
+sim
+
+Alessandra, [2026.12.13 21:06]
+sim
+
+Ediney007, [2026.12.13 21:06]
+pode
+
+Fábio, [2026.12.13 21:06]
+sim
+
+Ligia, [2026.12.13 21:06]
+sim
+
+Alexandra Salvador, [2026.12.13 21:06]
+sim
+
+Sónia Santos, [2026.12.13 21:06]
+bora la
+
+João Batista, [2026.12.13 21:06]
+Sim
+
+Ilto, [2026.12.13 21:06]
+sim
+
+Márcia Pereira, [2026.12.13 21:06]
+Vou só aguardar mais um pouco para ver se chega mais pessoal
+
+Suzi, [2026.12.13 21:06]
+sim
+
+Sandra, [2026.12.13 21:06]
+sim
+
+Sara Santos, [2026.12.13 21:06]
+sim
+
+Gustavo, [2026.12.13 21:06]
+Sim
+
+luciana, [2026.12.13 21:06]
+sim
+
+Armando, [2026.12.13 21:06]
+ok
+
+Diego Lopes, [2026.12.13 21:06]
+bora!
+
+Márcia Pereira, [2026.12.13 21:06]
+Relembrado as regras do sorteio
+
+Márcia Pereira, [2026.12.13 21:06]
+TIMI001
+TIMI002
+TIMI003
+TIMI004
+TIMI005
+TIMI006
+TIMI007
+TIMI008
+TIMI009
+TIMI010
+TIMI011
+TIMI012
+TIMI013
+TIMI014
+TIMI015
+TIMI016
+TIMI017
+TIMI018
+TIMI019
+TIMI020
+TIMI021
+TIMI022
+TIMI023
+TIMI024
+TIMI025
+TIMI026
+TIMI027
+TIMI028
+TIMI029
+TIMI030
+TIMI031
+TIMI032
+TIMI033
+TIMI034
+TIMI035
+TIMI036
+TIMI037
+TIMI038
+TIMI039
+TIMI040
+TIMI041
+TIMI042
+TIMI043
+TIMI044
+TIMI045
+TIMI046
+TIMI047
+TIMI048
+TIMI049
+TIMI050
+TIMI051
+TIMI052
+TIMI053
+TIMI054
+TIMI055
+TIMI056
+TIMI057
+TIMI058
+TIMI059
+TIMI060
+TIMI061
+TIMI062
+TIMI063
+TIMI064
+TIMI065
+TIMI066
+TIMI067
+TIMI068
+TIMI069
+TIMI070
+TIMI071
+TIMI072
+TIMI073
+TIMI074
+TIMI075
+TIMI076
+TIMI077
+TIMI078
+TIMI079
+TIMI080
+TIMI081
+TIMI082
+TIMI083
+TIMI084
+TIMI085
+TIMI086
+TIMI087
+TIMI088
+TIMI089
+TIMI090
+TIMI091
+TIMI092
+TIMI093
+TIMI094
+TIMI095
+TIMI096
+TIMI097
+TIMI098
+TIMI099
+TIMI100
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dde7ce0b8c31bcfb0cb9f965ee86003fc1c364485213c80754e8667c879a456.png)
+[Contexto 2](../../assets/originals/394f10b5287410a4f817bea34f86f59df1aa3ff8ce65e4b0630f74e4e18bea6d.png)
+[Contexto 3](../../assets/originals/e9b4109b2a7310b9a22541a91781d22d8ba8f7efb80a83dd100a6b0dba7bc102.png)
+[Contexto 4](../../assets/originals/140e941eb293c1d786bf901191b58aca84160d9b486c7312c54343ff178e3dca.png)
+[Contexto 5](../../assets/originals/c3004695d326225eff67ea0adbbe917d03fb2d874fea6195309635981f85053d.png)
+[Contexto 6](../../assets/originals/6da07f6ea00abdf88ee4e48cf654d79c6aac6326f372d1d7ff63f0b20e5a21d0.png)
+[Contexto 7](../../assets/originals/edee4b4e0dd8be8134847c5653bf3af79f95622f72e60a982017866f80676073.png)
+[Contexto 8](../../assets/originals/7504da9e5680968bc3c2284072047b4243d9ffcbd16fb030310538110cd170b4.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/64e99c966e72a8bb3f6613d13122e18de91bda0440509910b91aba9c685f9ef2.png)
+
+```text
+Pedro, [2026.12.13 21:01]
+Boa noite
+
+Santiago, [2026.12.13 21:01]
+Boa noite
+
+RBP, [2026.12.13 21:01]
+Boas noites a todos
+
+Maia, [2026.12.13 21:02]
+Depois de o meu amigo concluir a experiência, ajudei-o a juntar-se ao TIMI e a tornar-se parceiro TIMI.
+
+Micaela.Costa, [2026.12.13 21:02]
+BOA NOITE MÁRCIA
+
+Marcia, [2026.12.13 21:02]
+boa noite
+
+Maia, [2026.12.13 21:02]
+[ Foto ]
+
+maria quintinhas, [2026.12.13 21:02]
+boa noite senhora marcia
+
+Agnalda, [2026.12.13 21:02]
+boa noite pessoal
+
+Nelson Ramos, [2026.12.13 21:03]
+boa noite
+
+Maia, [2026.12.13 21:03]
+Olá a todos, sou a Maia. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Albertino Costa, [2026.12.13 21:03]
+Boa noite grupo
+
+Ediney007, [2026.12.13 21:03]
+boa noite
+
+Elizângela 0linda, [2026.12.13 21:04]
+boa noite
+
+Paulo, [2026.12.13 21:04]
+Presente
+
+Carlos, [2026.12.13 21:04]
+🕙🕙🕙
+
+Nelson Ramos, [2026.12.13 21:05]
+boas
+
+ANGELINA GOMEZ, [2026.12.13 21:05]
+😎
+
+Paulo, [2026.12.13 21:05]
+Boa noite, Márcia
+
+Márcia Pereira, [2026.12.13 21:05]
+Vamos começar o sorteio pode ser ??
+
+ana martins, [2026.12.13 21:05]
+sim
+
+Carlos, [2026.12.13 21:05]
+pode
+
+Jorgedias, [2026.12.13 21:05]
+sim
+
+Daisy, [2026.12.13 21:05]
+Sim
+
+Agnalda, [2026.12.13 21:06]
+sim
+
+Costa, [2026.12.13 21:06]
+sim
+
+Boy on Fleek, [2026.12.13 21:06]
+bora
+
+Said Ali, [2026.12.13 21:06]
+sim
+
+Olga, [2026.12.13 21:06]
+sim
+
+YARA VARELA, [2026.12.13 21:06]
+sim
+
+Ketiene, [2026.12.13 21:06]
+sim
+
+Alessandra, [2026.12.13 21:06]
+sim
+
+Ediney007, [2026.12.13 21:06]
+pode
+
+Fábio, [2026.12.13 21:06]
+sim
+
+Ligia, [2026.12.13 21:06]
+sim
+
+Alexandra Salvador, [2026.12.13 21:06]
+sim
+
+Sónia Santos, [2026.12.13 21:06]
+bora la
+
+João Batista, [2026.12.13 21:06]
+Sim
+
+Ilto, [2026.12.13 21:06]
+sim
+
+Márcia Pereira, [2026.12.13 21:06]
+Vou só aguardar mais um pouco para ver se chega mais pessoal
+
+Suzi, [2026.12.13 21:06]
+sim
+
+Sandra, [2026.12.13 21:06]
+sim
+
+Sara Santos, [2026.12.13 21:06]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7504da9e5680968bc3c2284072047b4243d9ffcbd16fb030310538110cd170b4.png)
+[Contexto 2](../../assets/originals/8615fbe6129581904a606075501ba470bcf0a06b35f9bfe31ba41d8cadd9f2b3.png)
+[Contexto 3](../../assets/originals/c2d9a3339bee4a532efeca44e927892a5d3d8ec3e52c2b61e8945e0bd00e94ae.png)
+[Contexto 4](../../assets/originals/8ab9234ca3b45b73233d2dfe6a188848c465ce5e52a49858e082622d9093dbd0.png)
+[Contexto 5](../../assets/originals/d0d5cb80855a3917bf9b24cf5a56b6a36d5284dd20ce1f3401d3b61ea0a6f276.png)
+[Contexto 6](../../assets/originals/806c72f1ccbdec8d40e51236d6b5eef1ed91b27ca5a0021c81df8f2467b20673.png)
+[Contexto 7](../../assets/originals/34a740ff0673ea27dd113ff0c3870e30fc79159e65b0648f5d5c3b93c431e317.png)
+[Contexto 8](../../assets/originals/64e99c966e72a8bb3f6613d13122e18de91bda0440509910b91aba9c685f9ef2.png)
+
