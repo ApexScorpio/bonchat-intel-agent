@@ -1167,3 +1167,301 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e8f559e301565240950534dbbb40fb87d0144d90feeeb8d36f2e89bbc76a6964.png)
 [Contexto 8](../../assets/originals/458509c33ac945e10cc075433e6b71bedeeebe5840a31b71b81bd584ef8fafb8.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f5a36c83793534b9ed48f9bbe1eb0c2ae904e30ee01cbc926eaf54f6ba57923b.png)
+
+```text
+Suzi, [2026.12.13 21:11]
+Parabéns
+
+Kabi Isabel, [2026.12.13 21:11]
+TIMI098
+
+Agnalda, [2026.12.13 21:11]
+parabéns
+
+Dayellen, [2026.12.13 21:12]
+Eu
+
+Patinhas, [2026.12.13 21:12]
+parabéns
+
+maria quintinhas, [2026.12.13 21:12]
+Parabéns
+
+Andreia Lima, [2026.12.13 21:12]
+Parabéns
+
+Kabi Isabel, [2026.12.13 21:12]
+TIMI098
+
+Costa, [2026.12.13 21:12]
+parabéns
+
+Alexandre Souza - Brasil, [2026.12.13 21:12]
+parabens
+
+Jorgedias, [2026.12.13 21:12]
+parabéns
+
+Nelson Ramos, [2026.12.13 21:12]
+Parabéns
+
+Cleitin, [2026.12.13 21:12]
+parabens
+
+Alice, [2026.12.13 21:12]
+Parabéns
+
+Márcia Pereira, [2026.12.13 21:12]
+Parabéns Dani ganhas te o 3 prémio de 30 usdt
+
+Laura, [2026.12.13 21:12]
+parabens
+
+Dani, [2026.12.13 21:12]
+Obrigado
+
+Michele, [2026.12.13 21:12]
+parabens
+
+Ketiene, [2026.12.13 21:12]
+parabéns
+
+Miguel, [2026.12.13 21:12]
+parabens
+
+Samuel, [2026.12.13 21:12]
+parabens
+
+Odália, [2026.12.13 21:12]
+Parabéns
+
+Sara Santos, [2026.12.13 21:12]
+eu
+
+Welington, [2026.12.13 21:12]
+parabens
+
+Ligia, [2026.12.13 21:12]
+Parabéns
+
+Cristina, [2026.12.13 21:12]
+parabens
+
+RBP, [2026.12.13 21:12]
+Muitos parabéns
+
+Hugo, [2026.12.13 21:12]
+parabens
+
+Lana, [2026.12.13 21:12]
+TIMI052
+
+Carlos, [2026.12.13 21:13]
+👏👏👏👏👏
+
+Rosangela, [2026.12.13 21:13]
+parabéns
+
+Machado, [2026.12.13 21:13]
+parabéns 👏🏻👏🏻👏🏻
+
+Said Ali, [2026.12.13 21:13]
+Parabéns Dani🙋🎉🎉
+
+Elizângela 0linda, [2026.12.13 21:13]
+parabéns
+
+Vicente, [2026.12.13 21:13]
+Parabéns
+
+Alexandra Salvador, [2026.12.13 21:13]
+muitos parabéns 👏👏👏
+
+Alex Brandao, [2026.12.13 21:13]
+Timi077
+
+Xiomara, [2026.12.13 21:13]
+TIMI 061
+
+Dulce, [2026.12.13 21:13]
+Parabéns!
+
+Marco, [2026.12.13 21:13]
+Parabéns
+
+barata, [2026.12.13 21:13]
+🙏🙏
+
+Zuleica, [2026.12.13 21:13]
+Meus parabéns
+
+Daisy, [2026.12.13 21:13]
+Parabéns
+
+Odália, [2026.12.13 21:13]
+Timi 0045
+
+Lucia, [2026.12.13 21:13]
+Parabéns
+
+Miguel Ferreira, [2026.12.13 21:13]
+timi085
+
+Lets, [2026.12.13 21:13]
+timi048
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/458509c33ac945e10cc075433e6b71bedeeebe5840a31b71b81bd584ef8fafb8.png)
+[Contexto 2](../../assets/originals/d47308bd1862dd438aee5d39d0d7e7923a35aaca1594cdb85a06528f4e0814b7.png)
+[Contexto 3](../../assets/originals/c0e880f89461c88bcc8180fc787ffa5da5d3fdd34732971eed91211f9f7844d1.png)
+[Contexto 4](../../assets/originals/b382614469964f4e9fdddc57a00e699efad9f9f20a040936df892dfa8b731b6c.png)
+[Contexto 5](../../assets/originals/97ec316ece6b9abf1943d3e6f7f528a3db5021e4c27a0aff83e917335bca9cc6.png)
+[Contexto 6](../../assets/originals/ca7667ae09ff34437c1e4462ca2923c087b8d7bd3055b41253b307fd747b529e.png)
+[Contexto 7](../../assets/originals/94c968b8b6dd3aa267dbfd758dda2fc96191dd24ca280c12617464b270f3f08b.png)
+[Contexto 8](../../assets/originals/f5a36c83793534b9ed48f9bbe1eb0c2ae904e30ee01cbc926eaf54f6ba57923b.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/173e4429974263a2419378bde3b0c856e247c6bf7958e1141e65bfdff798878c.png)
+
+```text
+NENA, [2026.12.13 21:09]
+timo0089
+
+silva, [2026.12.13 21:09]
+Timi 041
+
+Adaisa, [2026.12.13 21:09]
+timi086
+
+Ion Ursu, [2026.12.13 21:09]
+0075
+
+Albertino Costa, [2026.12.13 21:09]
+TIMI 075
+
+Leonor, [2026.12.13 21:09]
+TIMI66
+
+Dulce, [2026.12.13 21:09]
+Timi071
+
+barata, [2026.12.13 21:09]
+Olá boa noite
+
+Dani, [2026.12.13 21:10]
+é meu
+
+Preciosa Correia, [2026.12.13 21:10]
+timi018
+
+pereira, [2026.12.13 21:10]
+TIMI003
+
+Adriano, [2026.12.13 21:10]
+TIMI028
+
+RBP, [2026.12.13 21:10]
+Finalmente disse um número que ninguém disse ao fim de 4 tentativas 😂
+Pessoal o meu é TIMI005
+
+Albertino Costa, [2026.12.13 21:10]
+TIMI 65
+
+Xiomara, [2026.12.13 21:10]
+TIMI066
+
+Gouveia, [2026.12.13 21:10]
+Timi21
+
+Paula Afonso, [2026.12.13 21:10]
+timi 4
+
+Alexandra Salvador, [2026.12.13 21:10]
+TIMI 003
+
+Fernanda, [2026.12.13 21:10]
+ja 66 e meu
+
+mota, [2026.12.13 21:10]
+Timi54
+
+Márcia Pereira, [2026.12.13 21:10]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.13 21:10]
+Timi001 
+De quem é??
+
+Dani, [2026.12.13 21:11]
+É meu
+
+Irailde, [2026.12.13 21:11]
+é meu
+
+Armando, [2026.12.13 21:11]
+TIMI 093
+
+Natalya 🌺, [2026.12.13 21:11]
+Dani
+
+mota, [2026.12.13 21:11]
+TiMi 0054
+
+Carlos, [2026.12.13 21:11]
+PARABÉNS
+
+Ludovino, [2026.12.13 21:11]
+Timi069
+
+Suzi, [2026.12.13 21:11]
+Parabéns
+
+Kabi Isabel, [2026.12.13 21:11]
+TIMI098
+
+Agnalda, [2026.12.13 21:11]
+parabéns
+
+Dayellen, [2026.12.13 21:12]
+Eu
+
+Patinhas, [2026.12.13 21:12]
+parabéns
+
+maria quintinhas, [2026.12.13 21:12]
+Parabéns
+
+Andreia Lima, [2026.12.13 21:12]
+Parabéns
+
+Kabi Isabel, [2026.12.13 21:12]
+TIMI098
+
+Costa, [2026.12.13 21:12]
+parabéns
+
+Alexandre Souza - Brasil, [2026.12.13 21:12]
+parabens
+
+Jorgedias, [2026.12.13 21:12]
+parabéns
+
+Nelson Ramos, [2026.12.13 21:12]
+Parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5a36c83793534b9ed48f9bbe1eb0c2ae904e30ee01cbc926eaf54f6ba57923b.png)
+[Contexto 2](../../assets/originals/8134ac9b6bf6f4a4421a05febc91451ca2487c901c811121850e31472c33d220.png)
+[Contexto 3](../../assets/originals/cfa77c3f78eb5f0a1ffe27ca6c0f7a7d0a74e00864d513ac2435e8247366343f.png)
+[Contexto 4](../../assets/originals/87c4de34b7bbbdfa59dd155c6b874870e83074af01e30db83f9aa58726f0935b.png)
+[Contexto 5](../../assets/originals/42c82aea8acf0406886226267dad3a19330c40b161e324221c90d9be0cf24e05.png)
+[Contexto 6](../../assets/originals/d8dd182d165291035a272270632ea9c9afed84f2176b74e1d9eaa64960f6037d.png)
+[Contexto 7](../../assets/originals/5424f8ca03206ad7dbee3fe20da30cf6af2f606b337bcd92b1c7784e1bbbae10.png)
+[Contexto 8](../../assets/originals/173e4429974263a2419378bde3b0c856e247c6bf7958e1141e65bfdff798878c.png)
+
