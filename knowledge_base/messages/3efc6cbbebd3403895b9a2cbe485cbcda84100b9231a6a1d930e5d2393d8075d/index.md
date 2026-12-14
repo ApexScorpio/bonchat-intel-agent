@@ -4538,3 +4538,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/17bab0f85041e43e7750862adf3e3b5c8519a3a356c5cc99a8be893896a77c73.png)
 [Contexto 8](../../assets/originals/6b0957e20280417b1efa2189490c4b93404da934f0144438be8883993d969d41.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/3f254866ab72634a4742557d5fb27ceee0e8d304b54e2bcbae7a6f08c9f22538.png)
+
+```text
+TIMI, [2026.12.13 16:46]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+Andréia Sousa, [2026.12.13 16:55]
+[ Vídeo ]
+
+Andréia Sousa, [2026.12.13 16:55]
+🤝 Crescer também é estar junto!
+
+A TIMI acredita que o crescimento de um projeto acontece através das pessoas, da partilha e da construção de relações.
+
+Estes encontros são muito mais do que momentos de convívio. São oportunidades para fortalecer ligações, trocar experiências, partilhar conhecimento, alinhar objetivos e criar uma visão de crescimento em conjunto.
+
+Desta vez, reunimos 28 pessoas, com a mesma vontade de aprender, evoluir e construir novas possibilidades.
+
+Porque uma empresa que investe nas pessoas está também a investir no seu futuro! 🚀
+
+TIMI: juntos crescemos mais fortes! ❤️
+
+Andréia Sousa, [2026.12.13 16:55]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74934ccfd557b524dfa36c76f49aca25105e19a6b63ae791318bd54d6c5a99ca.png)
+[Contexto 2](../../assets/originals/3c82ed0429cfe9d9e168de2da206e1a57b072839cbf155cdf7d53f7057b50f13.png)
+[Contexto 3](../../assets/originals/79f3bfa1c762805afadb7f46b286acf1aec71f624888c47ff8f1e9fa66319f0f.png)
+[Contexto 4](../../assets/originals/ead4cc316adc6ff05dd470fc4c4133c043b90970e1e81cff930540289da359e3.png)
+[Contexto 5](../../assets/originals/ccc13449ae6f1e126ee530d099509df6c6f895f7c6ac6c0a1f999aa1b79ca289.png)
+[Contexto 6](../../assets/originals/90f571fb604ebc9d5288b45e7f7bd1e9fc59a79615728ebeb586c66d308fc105.png)
+[Contexto 7](../../assets/originals/0617ba02df7b44d95bf95e69ed2a2146798abd126d876a0de7b22587ece47ede.png)
+[Contexto 8](../../assets/originals/3f254866ab72634a4742557d5fb27ceee0e8d304b54e2bcbae7a6f08c9f22538.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/451166f203693319acc83c0dbef6d234d838d229fd6d5966aef75202a1313f70.png)
+
+```text
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+Andréia Sousa, [2026.12.13 16:55]
+[ Vídeo ]
+
+Andréia Sousa, [2026.12.13 16:55]
+🤝 Crescer também é estar junto!
+
+A TIMI acredita que o crescimento de um projeto acontece através das pessoas, da partilha e da construção de relações.
+
+Estes encontros são muito mais do que momentos de convívio. São oportunidades para fortalecer ligações, trocar experiências, partilhar conhecimento, alinhar objetivos e criar uma visão de crescimento em conjunto.
+
+Desta vez, reunimos 28 pessoas, com a mesma vontade de aprender, evoluir e construir novas possibilidades.
+
+Porque uma empresa que investe nas pessoas está também a investir no seu futuro! 🚀
+
+TIMI: juntos crescemos mais fortes! ❤️
+
+Andréia Sousa, [2026.12.13 16:55]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f254866ab72634a4742557d5fb27ceee0e8d304b54e2bcbae7a6f08c9f22538.png)
+[Contexto 2](../../assets/originals/fa41aaaeb1b8dd0b938bcf71fe229378a878f9abf8bd50d6185c9ea2c4dd8a4f.png)
+[Contexto 3](../../assets/originals/bd4644f406e6dfa5d10a68e18aa675b92d991478db4caddc6f7f62750532f31d.png)
+[Contexto 4](../../assets/originals/f9b223563d8b0637ae6b2c27463728c0a2b29bc94b02883a19d32e73ddf4b2d1.png)
+[Contexto 5](../../assets/originals/0c983fab3ac9bd104a14e4753068ebfcac203ee521c4f74ad3436fcdf83b2d05.png)
+[Contexto 6](../../assets/originals/9150238bc28de7825e0ed967436068310fafbb0173fe5b255797ed215dcd6faa.png)
+[Contexto 7](../../assets/originals/2e70bc5e2a16f3f9070736b58e0ad94161b3afd0951c9398a41ef5f3346391a4.png)
+[Contexto 8](../../assets/originals/451166f203693319acc83c0dbef6d234d838d229fd6d5966aef75202a1313f70.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/b12134e8e753e46112913d3263b8452b8d5b26a395027a8daec9bca0fc1d6190.png)
+
+```text
+Mily, [2026.12.13 16:21]
+[ Foto ]
+
+Mily, [2026.12.13 16:21]
+[ Vídeo ]
+
+Mily, [2026.12.13 16:21]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:22]
+🌟🌟Parabéns à Inês pela sua promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT! 💰
+
+Tiago, [2026.12.13 16:28]
+[ Vídeo ]
+
+Tiago, [2026.12.13 16:29]
+Comprei o dispositivo T4 para o meu amigo e ele juntou-se ao TIMI. Ele ficou muito contente, e eu também vou receber a recompensa da comissão de convite.
+
+Tiago, [2026.12.13 16:30]
+[ Foto ]
+
+Tiago, [2026.12.13 16:38]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65429beaf8ed31b56aec1b3ab96a9b5e1d04542ce7f5f0539566e630d6cdd721.png)
+[Contexto 2](../../assets/originals/a8eb313ac82e7e254f0799a9d682c896dfa733ddf2dda8bc21e7538ad252bbfc.png)
+[Contexto 3](../../assets/originals/e58f806dce7ad73cc2d8d77eecda923479e6fd7d0c4675caca94c54f866d6a31.png)
+[Contexto 4](../../assets/originals/025d71d88cf7af1ce53628818c437088fde77447c0d6a161da6f95156b8a7b05.png)
+[Contexto 5](../../assets/originals/7e5dc3332386f425896f151d42f8cfb86aff0199d01719ee46506987c2280e68.png)
+[Contexto 6](../../assets/originals/ecdac9c33bde1b15711f9963cb67567e371c06badbcc0e108fd47045a6bea668.png)
+[Contexto 7](../../assets/originals/c9126ba3bb3563735e54c50d80de979797f6ce52c99eaccd83f06913e0e9744c.png)
+[Contexto 8](../../assets/originals/b12134e8e753e46112913d3263b8452b8d5b26a395027a8daec9bca0fc1d6190.png)
+
