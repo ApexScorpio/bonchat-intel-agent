@@ -5282,3 +5282,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ced3847231108556fa55fc1b3cad98ab0725635aefcfc0a008b0aec332fea839.png)
 [Contexto 8](../../assets/originals/f175e8cb58a90efde4418ffbcb2a0d3cd9f007efe94db4bea70b61f48b8ad7c3.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/1c18618787ac3f94a34e9260af1818874fa5de11746464eca1305d8b93e8f39f.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+Tivemos a visita  de uma cara conhecida em Portugal Paula Lakishmi 🙃🙃
+
+maria quintinhas, [2026.12.13 12:47]
+.
+
+TIMI, [2026.12.13 12:51]
+[ Vídeo ]
+
+TIMI, [2026.12.13 12:51]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.13 12:51]
+[ Vídeo ]
+
+TIMI, [2026.12.13 12:51]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.13 13:00]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:01]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f175e8cb58a90efde4418ffbcb2a0d3cd9f007efe94db4bea70b61f48b8ad7c3.png)
+[Contexto 2](../../assets/originals/83f5b667dcc8835bcd41653e49e519fba918bae88b51f57376017f43257cc17f.png)
+[Contexto 3](../../assets/originals/9816763e675af921bbd6fdd456a61cab2550a3459e2e1d45efec0d364535d9c2.png)
+[Contexto 4](../../assets/originals/b5057d07260520fa0ffbc142a0aeb3dc6201737fb9e04e52b1293632617b6047.png)
+[Contexto 5](../../assets/originals/69088f899e2df6bde0249744e9b8d247a5f830f6e762b04cee3f8e8300253d14.png)
+[Contexto 6](../../assets/originals/6dea6ff0dc289315346d2140b4321cc1f56980c7e368c3542f270745c1203a7f.png)
+[Contexto 7](../../assets/originals/63a33ebafbe0ed3c2c832ef0593eab7fc0554ea21be25725662537c2aab1711b.png)
+[Contexto 8](../../assets/originals/1c18618787ac3f94a34e9260af1818874fa5de11746464eca1305d8b93e8f39f.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/a73cbc909cb86a66cda2bdb594e013e0fe709a9fb9e8a64ae14b7bcaf4c667fd.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c18618787ac3f94a34e9260af1818874fa5de11746464eca1305d8b93e8f39f.png)
+[Contexto 2](../../assets/originals/f8b3820f6bbfe1798d95adf5ba2548422693dec835551c2d368d3f0c824ac4b3.png)
+[Contexto 3](../../assets/originals/28a8b725ab52093b5258333d41e71ad3db990c4d4cd96c7e950e45ce929aec53.png)
+[Contexto 4](../../assets/originals/a66eb9ad0cc9aa82ebd8c6fd4b849db2964350b146211a518dbe4029e781fed6.png)
+[Contexto 5](../../assets/originals/c75277ac41ea017eaa38919642f459eba0dea967936bdc9c4baecb9d6170b09b.png)
+[Contexto 6](../../assets/originals/22bdfc74db6c500c45db1b088acc5bf656bca5d218146d18a78c0ac279882e25.png)
+[Contexto 7](../../assets/originals/e8db73cb79a13148baa3406ca846597329682389551b9558bcac2e52433749d0.png)
+[Contexto 8](../../assets/originals/a73cbc909cb86a66cda2bdb594e013e0fe709a9fb9e8a64ae14b7bcaf4c667fd.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/a67b551b904e42cee9b17718191ed2b6f29c581277adbca8b9afa3ca408365a7.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8fc8e9622ae274201d9d9945ca3b9d50cfad2145ca5a56771c6eb4a912a3fb4.png)
+[Contexto 2](../../assets/originals/45d72afe460101c551aa05a3dd3c61ca94dd109295a326e25c75206d20960e7d.png)
+[Contexto 3](../../assets/originals/1bf7112ef0744818742c7c3ca27e2a874e55349d94055d7daddc070f17467b72.png)
+[Contexto 4](../../assets/originals/2eda4fb82dd33b8ab67c348a47898b9f45ce2389d6b5340f2e9da51f5bc1bb94.png)
+[Contexto 5](../../assets/originals/ebe03788a9f5e04561e2bc379194516b3352820017d6d0ac33e3e8b90277a1ff.png)
+[Contexto 6](../../assets/originals/04ffb4ca0bc092e730245e66e1153f15124f9a688a3cf6574703cd0daa4336ba.png)
+[Contexto 7](../../assets/originals/746c7738ab08e259b1c738a28fd9d42482c857dc53a795bbd7c5d70ae4232745.png)
+[Contexto 8](../../assets/originals/a67b551b904e42cee9b17718191ed2b6f29c581277adbca8b9afa3ca408365a7.png)
+
