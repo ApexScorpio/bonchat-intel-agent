@@ -2427,3 +2427,244 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/348d97bf988c4af13393b0021253fcf70fba0bff27df6214c28543ad7254b2bd.png)
 [Contexto 8](../../assets/originals/06e2530f274f94b8a1788c5817646b2bdab316822d001ef93ff4162140ae2ecd.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/0bdd13b0ce2a9fb3d48b5acf0968878a144134874859efa2a8dbf0c12a14c71a.png)
+
+```text
+Diana, [2026.12.13 19:33]
+[ Vídeo ]
+
+Diana, [2026.12.13 19:34]
+Convidei o meu amigo para se juntar ao TIMI. Ele comprou o dispositivo T5, e eu emprestei-lhe 800 USDT. Assim, o meu amigo conseguiu juntar-se ao TIMI sem problemas e tornou-se parceiro TIMI.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.13 19:35]
+primeiro faz a conta de quanto falta pagar para adquirir novo equipamento.  valor T5 - valor de seu actual equipamento.
+
+Fati, [2026.12.13 19:36]
+[ Foto ]
+
+Fati, [2026.12.13 19:37]
+Obrigado 🙏🏽 Alexey pelos 100 USDC pela apresentação do Test-ride
+Continuo a dar o meu melhor
+
+Ângelo, [2026.12.13 19:37]
+👏🏻👏🏻
+
+Psilva, [2026.12.13 19:37]
+Sim Gia, já fiz isso é tenho disponível.
+
+Sandra, [2026.12.13 19:38]
+Parabéns por teres recebido a recompensa de 100 USDT 👏🏻👏🏻
+
+Tanabe, [2026.12.13 19:38]
+👏👏👏👏❤️
+
+Psilva, [2026.12.13 19:38]
+obrigado família.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.13 19:39]
+agora é ir no OKS ter este valor disponível e transferir para o Timi
+
+Diana, [2026.12.13 19:39]
+[ Foto ]
+
+Diana, [2026.12.13 19:39]
+Olá a todos, sou a Diana. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.13 19:40]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+flavio, [2026.12.13 19:43]
+Olá a todos! Sou o Flávio.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 382 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Ângelo, [2026.12.13 19:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06e2530f274f94b8a1788c5817646b2bdab316822d001ef93ff4162140ae2ecd.png)
+[Contexto 2](../../assets/originals/3b345941b2198691e74edaeda2c7951a4ac208457283ea67a3ff319f6ab7e87d.png)
+[Contexto 3](../../assets/originals/89c7a99b38de2cf122c3b5b144f2c9f5af523c5cdab5df2540b43debc49d0cdb.png)
+[Contexto 4](../../assets/originals/cef022d9e357704adfde1bcd00482945672c19b4dd8e1ceff50241a67b35c356.png)
+[Contexto 5](../../assets/originals/44ec7d23aa16040e00d6be7857372a824f2aaff73964fe58b73934bff0e93c13.png)
+[Contexto 6](../../assets/originals/27d11af335f1c33c8d1a0afe214bb7a12db72b4a142a680a1395505f470773d8.png)
+[Contexto 7](../../assets/originals/980e5b029d82ff4b9d650d1ae35b72b65b9e48d73596b1d715176d12b41804bf.png)
+[Contexto 8](../../assets/originals/0bdd13b0ce2a9fb3d48b5acf0968878a144134874859efa2a8dbf0c12a14c71a.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/04278d26077b5ab9e539f190ee956a2000d6fea8fa6cf6fb4eccbd318249b649.png)
+
+```text
+Simão, [2026.12.13 19:22]
+[ Foto ]
+
+Simão, [2026.12.13 19:22]
+[ Foto ]
+
+Simão, [2026.12.13 19:24]
+Foi o meu gerente que partilhou estas informações comigo Muitos colegas estão a organizar reuniões de formação para as suas equipas e eu também estou a aprender
+
+Barbosa, [2026.12.13 19:24]
+Boa noite
+
+Jesuine, [2026.12.13 19:27]
+Na semana passada também organizei uma reunião de formação para a minha equipa com a ajuda da pessoa que me convidou e participaram cerca de 20 pessoas
+
+Psilva, [2026.12.13 19:28]
+olá parceiros, espero que estejam bem! 
+Vou dar mais um passo no projeto Timi. 
+Vou adquirir uma t5. 
+já me ajudaram dando algumas orientações que eu estava em dúvida:
+Agora preciso da ajuda de vocês para transferir da plataforma OKX para a minha conta para ter o saldo para efetuar a compra. 
+Podem me ajudar por favor?
+
+Brys177, [2026.12.13 19:28]
+Boa noitw
+
+Ângelo, [2026.12.13 19:29]
+Podes partilhar uma captura de ecrã e nós ajudaremoste
+
+Selma Paz, [2026.12.13 19:29]
+Vai ter reunião??
+
+TIMI--NO.08, [2026.12.13 19:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 19:29]
+Acumular pontos é mais do que uma conquista: é também uma pequena expectativa. ✨
+Usa os pontos que acumulaste para trocar pelos presentes de que mais gostas e transforma o teu esforço em surpresas bem visíveis!
+
+Kaisser, [2026.12.13 19:30]
+carrega TIMI
+
+Sandra, [2026.12.13 19:30]
+Não te preocupes todos te vão ajudar
+
+Joaosousa, [2026.12.13 19:32]
+Boa noite malta
+
+Diana, [2026.12.13 19:33]
+[ Vídeo ]
+
+Diana, [2026.12.13 19:34]
+Convidei o meu amigo para se juntar ao TIMI. Ele comprou o dispositivo T5, e eu emprestei-lhe 800 USDT. Assim, o meu amigo conseguiu juntar-se ao TIMI sem problemas e tornou-se parceiro TIMI.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.13 19:35]
+primeiro faz a conta de quanto falta pagar para adquirir novo equipamento.  valor T5 - valor de seu actual equipamento.
+
+Fati, [2026.12.13 19:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bdd13b0ce2a9fb3d48b5acf0968878a144134874859efa2a8dbf0c12a14c71a.png)
+[Contexto 2](../../assets/originals/3714189e0c8eef4fa81188728bcf14ab7796ea9fafbe2ef6ce7a6bed5a2ac860.png)
+[Contexto 3](../../assets/originals/7ef2c8c2bedcbf876386abafaa66aa9035840ee3a6f349d06a7daf238fad9392.png)
+[Contexto 4](../../assets/originals/7cad66ec9d7589af4217e43adac3966762aacb00d770013aa232ff50abfb1d40.png)
+[Contexto 5](../../assets/originals/cd96f8af065da3e7d06dada71cf0a6021798c6bfaf67f12c13c69bab5ee73078.png)
+[Contexto 6](../../assets/originals/e8921681a6fe421c4ed7322acf216893a0c33d26f38fa1d0707ee061ca6bd203.png)
+[Contexto 7](../../assets/originals/50c159a4f4a5b85becb741411cdbb80bc05a85f998bf0c70ef120a5b4a66266e.png)
+[Contexto 8](../../assets/originals/04278d26077b5ab9e539f190ee956a2000d6fea8fa6cf6fb4eccbd318249b649.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/a7e85415427ff212a58fe86498e9f507e32df5a5fda4c0c650e75bc283c6ed2c.png)
+
+```text
+Alice, [2026.12.13 19:19]
+Olá a todos, sou a Lucinda. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Simoes1974, [2026.12.13 19:19]
+Boa noite...
+
+RenanSilva, [2026.12.13 19:19]
+boa noite, aqui no Brasil, boa tarde
+
+Simoes1974, [2026.12.13 19:19]
+Boa tarde Renan
+
+Simoes1974, [2026.12.13 19:19]
+😃
+
+RenanSilva, [2026.12.13 19:20]
+😁
+
+nunes, [2026.12.13 19:20]
+parabéns
+
+nunes, [2026.12.13 19:20]
+incrível
+
+nunes, [2026.12.13 19:21]
+bom domingo a todos
+
+nunes, [2026.12.13 19:21]
+que venha a segunda feira
+
+TIMI--NO.08, [2026.12.13 19:21]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 19:21]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Inaldo Paquete, [2026.12.13 19:21]
+Boa noite a todos da equipe TIMI
+
+Simão, [2026.12.13 19:22]
+[ Foto ]
+
+Simão, [2026.12.13 19:22]
+[ Foto ]
+
+Simão, [2026.12.13 19:22]
+[ Foto ]
+
+Simão, [2026.12.13 19:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0062e31ffa7ab85ae3ae85606e34c3708dc39f74c3557210656e2acc89d2a713.png)
+[Contexto 2](../../assets/originals/65505f4b2c93ac94648cdbcf2d75291948f96bb7e96f33610ebdd7c5a5aa6d7f.png)
+[Contexto 3](../../assets/originals/261baeb1fee9d9cec0d8fe4d3aefb1643c5adcd301cd898ea687870841ee1aae.png)
+[Contexto 4](../../assets/originals/adcc9e5d124568753e93074c7e181a1432187ebe691ea9597cc82eb170ad2f25.png)
+[Contexto 5](../../assets/originals/a662d204c3297a8a85a8f90ac9e5828590a7e0ceb4224ff64e51472138568ccd.png)
+[Contexto 6](../../assets/originals/1bbe7b0c705e5c2fe203fd7b2c7442192bbbf4f7d1f322df030e3f28742677b7.png)
+[Contexto 7](../../assets/originals/4563ec9d0035f9f63af7e541a7bfd0bf2d145472dcfa7186e5d197aedc0e6898.png)
+[Contexto 8](../../assets/originals/a7e85415427ff212a58fe86498e9f507e32df5a5fda4c0c650e75bc283c6ed2c.png)
+
