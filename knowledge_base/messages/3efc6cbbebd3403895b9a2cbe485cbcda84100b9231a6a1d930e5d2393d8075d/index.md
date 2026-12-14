@@ -5677,3 +5677,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/85efbd3956a502d3319ebc30feefa09bb02ca618f645f10bfe7591d83067b5e8.png)
 [Contexto 8](../../assets/originals/a939d0f465ea85683358e766d0ef4ddf50a38318ca7e393d633f343212ec211e.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/6478954f9e8d005f2da06bf04f64f8108ec042e99108117ccb24b985235d8813.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.13 12:05]
+Jantar de Natal agente Nuno Ferreira gestor Theodore 💪💪💪💪
+
+TIMI Mall — Administrador, [2026.12.13 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:06]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 33% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/090ef92617994b729a4046eee504672b4a4c4e70ed711699c2d1356c5779318b.png)
+[Contexto 2](../../assets/originals/f8ce9d6dbef9fb04892b389f1ed3efb0aa97f5b76ae6d3edcfba24200749e0a6.png)
+[Contexto 3](../../assets/originals/282bb04bbf03cfc68099359532fbae543f3d260f97ab1bd0df26ed8d0d1d91b6.png)
+[Contexto 4](../../assets/originals/0709b17d963721b3b57f24b05c880b282851ec46d0f6644e8519f6df66d7a782.png)
+[Contexto 5](../../assets/originals/8d0c3102fe7b60c41788e0a985ad4c8d1ccf251b3f829aa39c54a65d7800ded5.png)
+[Contexto 6](../../assets/originals/62035b596f65e1195b0e24674c9985d24f06c03bb9e4ae17340bfc7260140499.png)
+[Contexto 7](../../assets/originals/d3b596c00b036bee7eb67ebe7d60fc4e249c230379863b9dadbc6a0acc368ba7.png)
+[Contexto 8](../../assets/originals/6478954f9e8d005f2da06bf04f64f8108ec042e99108117ccb24b985235d8813.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/c978147c9d0f6c5977cf4dca7fad2f1ec9bd69b66cb470cf461ce84b1fff30b0.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.13 12:05]
+Jantar de Natal agente Nuno Ferreira gestor Theodore 💪💪💪💪
+
+TIMI Mall — Administrador, [2026.12.13 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6478954f9e8d005f2da06bf04f64f8108ec042e99108117ccb24b985235d8813.png)
+[Contexto 2](../../assets/originals/475938d70f6309008428aaeef8442cd09108b7ae893358a4156a181dd0735e70.png)
+[Contexto 3](../../assets/originals/28e7be424c6bc8f1f5c730fc4a155a99aaa93e6a39aa83f3b68a98f4c6bd2fb6.png)
+[Contexto 4](../../assets/originals/30046b25e7f4b1bfe91c56708d790a648bf15447a209fcb177a6e3a370a72674.png)
+[Contexto 5](../../assets/originals/6c191c693f7b215de114cb44de4f82365e17c89fdf533019c6bcec3814c610df.png)
+[Contexto 6](../../assets/originals/6b4fa41c88537d2797b6874586f77d13646a2e2aeb3bf0302bb37f72f781b673.png)
+[Contexto 7](../../assets/originals/bbcb1f29c94e3834f1fa4ffb6816f09fb0399f0445f8434f4696dbe504583ed1.png)
+[Contexto 8](../../assets/originals/c978147c9d0f6c5977cf4dca7fad2f1ec9bd69b66cb470cf461ce84b1fff30b0.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/499648659c52a20fdf6f650266d543b4e1facabfb97b50b675cf99b9a85ecd2f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 12:00]
+📌📌📌 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começou oficialmente! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+📌📌📌Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Adjaksom, [2026.12.13 12:03]
+Bom dia
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/069c10a04fb5ac93d5d1645a56be94ae0579d35556430d41e3fbb788c6271a6a.png)
+[Contexto 2](../../assets/originals/f64edbcb6f550c60d18cc8f143a538677d1c1383f9a0355418d5340b058cfcf2.png)
+[Contexto 3](../../assets/originals/b2e1b4b2743539383b369abae345822fb93fb61f8b6c38bd8a0764f39b255321.png)
+[Contexto 4](../../assets/originals/95b1f188ee0e15fa7bf6b328f49c5061dff9ae3f9bdb49477a9e38cbf60454c5.png)
+[Contexto 5](../../assets/originals/618d3ef0a84a05c0591925c166160a6c773980878d0907a4b592212a62403d81.png)
+[Contexto 6](../../assets/originals/f00b2aa94791f0ab57c9756e93673bc4b5d4272981f20ae4be23b3cffc1c6bd2.png)
+[Contexto 7](../../assets/originals/dd349ef46fec68599b6e54c3d4a447d0ad1b3279f5b4f4a512f9dbd425b55bd4.png)
+[Contexto 8](../../assets/originals/499648659c52a20fdf6f650266d543b4e1facabfb97b50b675cf99b9a85ecd2f.png)
+
