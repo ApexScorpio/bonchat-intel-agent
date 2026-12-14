@@ -3150,3 +3150,229 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/195f344a8786f1398f4cfa0569755cabacbdab339757f50b576564b6d2c449cc.png)
 [Contexto 8](../../assets/originals/cb6c229a90691e2eb07e1dee6f646d086dc9a0f6309ffe119813a04871210127.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/2b74688ea0485110e2d1f90f4d68b7ebc3a146ecfa9744491e10b00c2d38c7cd.png)
+
+```text
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+A divulgar à TIMI💪💪
+
+Alexandra Salvador, [2026.12.13 20:16]
+👏👏👏
+
+Odália, [2026.12.13 20:18]
+Olá vamos divolgar  a Timi
+
+Bruna Mendes, [2026.12.13 20:28]
+Boa noite
+
+Oscar Miguel, [2026.12.13 20:28]
+boa noite
+
+Afonso, [2026.12.13 20:30]
+ola
+
+Afonso, [2026.12.13 20:30]
+boa noite
+
+SiriusBar, [2026.12.13 20:35]
+[ Foto ]
+
+SiriusBar, [2026.12.13 20:36]
+Mais um investimento efectuado..
+
+Nadia Silva, [2026.12.13 20:37]
+boa noite 🫶
+
+FabioPires, [2026.12.13 20:40]
+Boa noite
+
+Telma Queiroz, [2026.12.13 20:42]
+Boa noite!😘
+
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Miguel, [2026.12.13 20:43]
+Boa noite
+
+Micaela.Costa, [2026.12.13 20:43]
+boa noite
+
+Sónia Santos, [2026.12.13 20:44]
+boa noite
+
+Jo Rodrigues, [2026.12.13 20:44]
+Boa! parabéns Simão! 👍🏾
+
+Anabela Maria, [2026.12.13 20:44]
+Boa noite
+
+Nabiça, [2026.12.13 20:45]
+boa noite a todos.
+
+Vera, [2026.12.13 20:45]
+boa noite
+
+Santos, [2026.12.13 20:45]
+boa noite
+
+Dora, [2026.12.13 20:45]
+boa noite
+
+AntonioBarreto, [2026.12.13 20:47]
+Boa noite
+
+Oscar Miguel, [2026.12.13 20:47]
+boa noite
+
+Guilherme, [2026.12.13 20:47]
+boa noite
+
+Rosamila, [2026.12.13 20:48]
+Boa noite
+
+Odália, [2026.12.13 20:49]
+Olá boa noite a todos
+
+maria quintinhas, [2026.12.13 20:49]
+boa noite
+
+Said Ali, [2026.12.13 20:51]
+Boa noite 🙋🚴😊
+
+Tiago, [2026.12.13 20:51]
+Boa noite!
+
+Gustavo, [2026.12.13 20:51]
+Boa noite
+
+Marlon Domingues, [2026.12.13 20:51]
+boa noite a todos equipa Timi
+
+Marlon Domingues, [2026.12.13 20:52]
+bora reunião
+
+Marlon Domingues, [2026.12.13 20:52]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb6c229a90691e2eb07e1dee6f646d086dc9a0f6309ffe119813a04871210127.png)
+[Contexto 2](../../assets/originals/a99efa32d8800b94e6844fafdeb7cb19a41297614490e1565b640dceeea40ed7.png)
+[Contexto 3](../../assets/originals/de9ecc15ebe0a511128b15cc0035852248cca888f86ca6164b1b152cab5d5157.png)
+[Contexto 4](../../assets/originals/8ed0cf3d39b239d502d81da2a9369f37e18c9000e5bbff072d1390b5561c8e59.png)
+[Contexto 5](../../assets/originals/323e68dfce29c783175093c21d6aa6c5d7ec0849a3aa4796a2819795d2eb17a1.png)
+[Contexto 6](../../assets/originals/fc692577202586ab7d7841ac46bd82f37280a23840e587d2e2f24265140363a8.png)
+[Contexto 7](../../assets/originals/5f2dfc479a846831681bda87dfc3c4ac1744ec61deed74d7fbc99d941e59850d.png)
+[Contexto 8](../../assets/originals/2b74688ea0485110e2d1f90f4d68b7ebc3a146ecfa9744491e10b00c2d38c7cd.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/c52427e6e34873c2b57c7fc07e510b74277885d6a77bcb626cbf7a19a1a74efd.png)
+
+```text
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+A divulgar à TIMI💪💪
+
+Alexandra Salvador, [2026.12.13 20:16]
+👏👏👏
+
+Odália, [2026.12.13 20:18]
+Olá vamos divolgar  a Timi
+
+Bruna Mendes, [2026.12.13 20:28]
+Boa noite
+
+Oscar Miguel, [2026.12.13 20:28]
+boa noite
+
+Afonso, [2026.12.13 20:30]
+ola
+
+Afonso, [2026.12.13 20:30]
+boa noite
+
+SiriusBar, [2026.12.13 20:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b74688ea0485110e2d1f90f4d68b7ebc3a146ecfa9744491e10b00c2d38c7cd.png)
+[Contexto 2](../../assets/originals/9ea66593c7d51219e2efaf0ba9a303eb8a3173e0d0e962ec16db3c2c87260062.png)
+[Contexto 3](../../assets/originals/2883c79e7e680230b0df95680ed5a2ed8e85ece2adaf69528cd8649e6253ed31.png)
+[Contexto 4](../../assets/originals/6856672e956e22ff991d182d4910694a999d0171cc4066ac7dc2deb7c0d094f7.png)
+[Contexto 5](../../assets/originals/9830bee9680bbd62011b9ec9a322814842648bbd2a1db74af8d8afdeab7b222a.png)
+[Contexto 6](../../assets/originals/7b513dc0328216116966a6c2bfb2ad2cf2a7790c2c1cb09affa1cf77ca98db51.png)
+[Contexto 7](../../assets/originals/1410ce9f8594bdc2f451cfdc2aac9fbe22ad05f2cce6053d9eb972f1f54d499d.png)
+[Contexto 8](../../assets/originals/c52427e6e34873c2b57c7fc07e510b74277885d6a77bcb626cbf7a19a1a74efd.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/6a6c6a110a73ce878824c42c6899557da334c8e8870416e04454176d6d347880.png)
+
+```text
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c52427e6e34873c2b57c7fc07e510b74277885d6a77bcb626cbf7a19a1a74efd.png)
+[Contexto 2](../../assets/originals/60990e271eefa45ab61ccbc85ed30f8621ea2bcbf92104baba2079c9ddf4cd9b.png)
+[Contexto 3](../../assets/originals/424687c59d1137d2c3471f4c3e8d9f194afb4b9f696b0b3cf35297bedb7b1b94.png)
+[Contexto 4](../../assets/originals/abbdd7d481cb68fd9acee481f74bdbb534b232b8a09fc461afb5277de9ea5f01.png)
+[Contexto 5](../../assets/originals/65b84986ead94b0683cf3cb52e3c9573c81b995c99ed3332d61c6401f109875e.png)
+[Contexto 6](../../assets/originals/75921a26fba94ec7eb87f795594f8be75cef9f096136d1d77fcb754b15342223.png)
+[Contexto 7](../../assets/originals/3c61fdb5fc0731a0c1bad9520181eb38dc706dad397e74aa4040f3f74b868f1d.png)
+[Contexto 8](../../assets/originals/6a6c6a110a73ce878824c42c6899557da334c8e8870416e04454176d6d347880.png)
+
