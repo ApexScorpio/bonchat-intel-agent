@@ -3493,3 +3493,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd4a10246cd048e95cf36a2f112778e4f96e2a40473d697e0e860e70f0d16e21.png)
 [Contexto 8](../../assets/originals/aa48320329e389ef42276d513caa40a97d20951e4b22ee17889901bb903712f3.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/4c916ff9fd71e4afcf23ba60d282d29e0ce176631fb79f9e9387e6a0c3b4dfaf.png)
+
+```text
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa48320329e389ef42276d513caa40a97d20951e4b22ee17889901bb903712f3.png)
+[Contexto 2](../../assets/originals/7ba67522f849a4a56456a1c0e438ea411834d04e2162f472e80c8069b1e672cd.png)
+[Contexto 3](../../assets/originals/38cea93aff625a80e2be369c344633f841a8d8dde29d6a5236f1fc4078b27efc.png)
+[Contexto 4](../../assets/originals/ac99f62aacd133f1914ddd51978c6a8d73e8e116db8bbabecb6ad6dd91f86acc.png)
+[Contexto 5](../../assets/originals/92e0ae54a32c6c6186c4eb32106eff49768d75b407153d3212377228c81d252c.png)
+[Contexto 6](../../assets/originals/92d198c0b627fba2794bc50f56cb2ccaf1493d42139ceb16c4a40867c331ee65.png)
+[Contexto 7](../../assets/originals/8cc0a18bda2a815d8c86058ed48a8f19664cfd5cb63a9e0a607eecfa7c87d5a9.png)
+[Contexto 8](../../assets/originals/4c916ff9fd71e4afcf23ba60d282d29e0ce176631fb79f9e9387e6a0c3b4dfaf.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/306e5489ed06d854394b67e131079462c29ed929930c85b1409738fff9429cb2.png)
+
+```text
+Josephine Finney, [2026.12.13 20:12]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1af41b6ce91c31a1f7f626512b06f76888e6847611b0c171d17737fd8fdc29a0.png)
+[Contexto 2](../../assets/originals/5a4671e40175464121300abef1450101e80853cb1c6ac405bebda93f824d7913.png)
+[Contexto 3](../../assets/originals/0ad2a8a105bbadead411ae5c36a74ded7534171ea6ef1a7f5711bc0977c4474f.png)
+[Contexto 4](../../assets/originals/cca803f66cfc9e0bfccf58a36e8420a92f73554cc866ac9760fbdc7a65ad9210.png)
+[Contexto 5](../../assets/originals/f3be60be068a58d6fb6a0215ce80d0c334297bdb2b3b6cd5459d620a96f073d9.png)
+[Contexto 6](../../assets/originals/cab8816e5ad09ee8ebff4f9e7306335cccd5a545b68f5779f2ad67a81ee3daa6.png)
+[Contexto 7](../../assets/originals/552e228d556d298c14802fa4e42b7e06709f69d46286fb258fcd726c48f59087.png)
+[Contexto 8](../../assets/originals/306e5489ed06d854394b67e131079462c29ed929930c85b1409738fff9429cb2.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/cfe994c7b792972d919e44bc2efcbd0da7555844c5d15ddbac7ee470a76eb9af.png)
+
+```text
+Junior Almeida, [2026.12.13 19:57]
+[ Vídeo ]
+
+Junior Almeida, [2026.12.13 19:57]
+Sou Júnior Almeida do Espírito Santo - Brasil
+Quero compartilhar com vocês meus ganhos recentes na TIMI.
+10$ recompensa de convite, 56$ indicação direta, 80$ bônus de Agente Júnior e Bônus Adicional de Elite S de 150$
+Total ganho: 296$ dólares
+
+Jose, [2026.12.13 19:59]
+Olá a todos, sou José. Acabei de convidar um amigo que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor Theodore pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.13 20:01]
+🚀🚀🚀 Atenção, parceiros: boas notícias, a compra dos produtos com benefícios da loja TIMI começou oficialmente.
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+
+Simon Gerard, [2026.12.13 20:01]
+boa noite
+
+Gênero da Cruz, [2026.12.13 20:02]
+boa noite
+
+maria quintinhas, [2026.12.13 20:03]
+boa npite
+
+maria, [2026.12.13 20:04]
+boas noites
+
+Alberto, [2026.12.13 20:04]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.13 20:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 20:07]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 35% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Francisco, [2026.12.13 20:11]
+Estou a ajudar os membros da minha equipa a fazer o depósito.
+
+Dani, [2026.12.13 20:11]
+Boa noite
+
+Josephine Finney, [2026.12.13 20:12]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/306e5489ed06d854394b67e131079462c29ed929930c85b1409738fff9429cb2.png)
+[Contexto 2](../../assets/originals/9243b80837ac14f1ae0d5472c66afe55d85349a894a6f4cbc90c84ac61bbff2f.png)
+[Contexto 3](../../assets/originals/fc918f87c6c077b1e5ba7a9576b08659bf4dad66e450ef2c3c4242e9628a2413.png)
+[Contexto 4](../../assets/originals/d3b1bf7fceb71ef1a917dd4cc52a7f146d1233e94abb2ba2f65f9ba2252c91aa.png)
+[Contexto 5](../../assets/originals/db25cb36bd3ae93ab2e368a9124e07ab680ac164514905b018b610710dcd8a3e.png)
+[Contexto 6](../../assets/originals/32f8e34b513216d3f9a5723f22a05a72be58e0802c543a7818c096bdff949836.png)
+[Contexto 7](../../assets/originals/e00fd68af96271d39609f1dbb3bf83e8d6d8071535b2e24b095313f8baf1b37f.png)
+[Contexto 8](../../assets/originals/cfe994c7b792972d919e44bc2efcbd0da7555844c5d15ddbac7ee470a76eb9af.png)
+
