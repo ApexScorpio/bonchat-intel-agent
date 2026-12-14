@@ -2934,3 +2934,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dc7f7db853e2b0d27dc16a02697243b62636577a60147c00704929cd10ddad48.png)
 [Contexto 8](../../assets/originals/30861a4870f20376813b4acfda266427bcf12fba39da330f09494dc27d89dc50.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/81a76b461bd0c9db592f7114c0baf3c90ae47029e2d07798d2d6346f45fa538f.png)
+
+```text
+Elsa, [2026.12.13 18:44]
+[ Foto ]
+
+Simão, [2026.12.13 18:45]
+[ Foto ]
+
+Rui Couto, [2026.12.13 18:47]
+[ Foto ]
+
+Rui Couto, [2026.12.13 18:48]
+O meu amigo não tinha fundos suficientes para comprar o dispositivo T5, por isso emprestei-lhe 900 USDT para o ajudar a comprá-lo sem problemas, tornando-se oficialmente parceiro TIMI.
+
+Sebastião, [2026.12.13 18:50]
+Olá a todos, sou o Sebastião.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidante Thiago, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Sol, [2026.12.13 18:53]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30861a4870f20376813b4acfda266427bcf12fba39da330f09494dc27d89dc50.png)
+[Contexto 2](../../assets/originals/78becef4f61bc70e9d0c545884cbad7530055d979c6284d906a9ae7b12e403e4.png)
+[Contexto 3](../../assets/originals/b686beefd80c2da335bffdb33a2eac6e7d596eeafb81b68fcab534d6f47c4685.png)
+[Contexto 4](../../assets/originals/9f4c3d15079bdc62543bf2d61482a3ec25c9427d4f36431b3ebef9da8d40bf9f.png)
+[Contexto 5](../../assets/originals/f4ea13902ec02a22a8c3ea52279e827419d1afdcbd155aae01001273ebfbdad3.png)
+[Contexto 6](../../assets/originals/3fe2b0ff2190925c47ffafcfc7d3c72b776c6af74455b62b60dbd75791e7a582.png)
+[Contexto 7](../../assets/originals/af3ad54f7dbcf08b5ff29a19ef82902ccfcc6fb4a88ab5a44658e0063d4fbfe1.png)
+[Contexto 8](../../assets/originals/81a76b461bd0c9db592f7114c0baf3c90ae47029e2d07798d2d6346f45fa538f.png)
+
