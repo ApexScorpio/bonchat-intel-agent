@@ -187,3 +187,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/89752fb944bac0e8532138cdb3157ab3e7d1454b3e60c0e1faa72169dc55306b.png)
 [Contexto 8](../../assets/originals/bc72dbcadcabde78f1286364c153e5c9e73195fd5708cae70701271b655cd2f8.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/33b3f213b1fe7db869562876728c2e29533e9b5eb8ce193d9987aa8669003210.png)
+
+```text
+Juliana, [2026.12.13 16:02]
+[ Foto ]
+
+Juliana, [2026.12.13 16:02]
+[ Foto ]
+
+Juliana, [2026.12.13 16:02]
+[ Foto ]
+
+Juliana, [2026.12.13 16:02]
+essa semana consegui marcar algumas reuniões,  presencialmente e online. Mas foi produtivo 🙏
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc72dbcadcabde78f1286364c153e5c9e73195fd5708cae70701271b655cd2f8.png)
+[Contexto 2](../../assets/originals/e37677b106d332ac71bb2e3d9bf498e09467ef07ca1ee29ab5f9d8cf209eafa9.png)
+[Contexto 3](../../assets/originals/53473a02c529a5e0572380545146b2a99ba5b0b28bf94aff299cea96453f32ca.png)
+[Contexto 4](../../assets/originals/d2a36e675a1ca916f49406caf26ac9961696cb805736f15cca34410a5e5d6146.png)
+[Contexto 5](../../assets/originals/9777436c4a96cbd8205e5962ba921986c09940d808f4adf8ec6b64a71186ef53.png)
+[Contexto 6](../../assets/originals/723c320726b549fc4af4836f50fbe224e45aab48f250800609b6c77d2902261a.png)
+[Contexto 7](../../assets/originals/6bdc5d58a25436fc307ef7d2ff2f2d64ca476ade9f6852e33de753e4091de19b.png)
+[Contexto 8](../../assets/originals/33b3f213b1fe7db869562876728c2e29533e9b5eb8ce193d9987aa8669003210.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/055b235dfea94245aab4c1e47f82f6774b3490d79b246335cb2c9d941a0f7fee.png)
+
+```text
+Tania Martins, [2026.12.12 20:09]
+[ Foto ]
+
+Theodore, [2026.12.12 21:28]
+Parece que os objetivos de todos giram basicamente à volta de carro, casa e telemóvel — pode dizer-se que é o trio mais realista da vida adulta.
+
+Theodore, [2026.12.12 21:28]
+Na verdade, conheço bem a situação de cada parceiro da nossa equipa.
+
+Theodore, [2026.12.12 21:28]
+Outras equipas podem ter bastantes membros com uma base económica melhor, por isso avançam mais depressa. Mas a maioria dos parceiros da nossa equipa são pessoas que trabalham seriamente todos os dias e vivem do seu próprio esforço. Sei que não é fácil para todos ganhar dinheiro e também compreendo a expectativa de todos por uma vida melhor.
+
+Theodore, [2026.12.12 21:28]
+É precisamente por isso que sempre tentei fazer o meu melhor para vos conseguir mais oportunidades. A minha equipa é bastante conhecida em todo o Portugal — porque dou muitas recompensas, mais do que qualquer outro gestor.
+
+Theodore, [2026.12.12 21:28]
+Não quero que todos se limitem a trabalhar arduamente todos os dias e nunca vejam a vida a mudar.
+
+Theodore, [2026.12.12 21:28]
+Talvez não consiga mudar a vida de cada um de uma só vez, mas espero que, através do esforço conjunto da equipa, todos se aproximem passo a passo dos seus objetivos.
+
+Theodore, [2026.12.12 21:28]
+Quando chegar o dia em que conseguirem realmente, com o vosso próprio esforço, comprar o carro de que gostam, ter a vossa própria casa e dar uma vida melhor à família, isso será para mim a maior satisfação e o maior orgulho.
+
+Theodore, [2026.12.12 21:28]
+Espero que não sejamos apenas uma equipa que trabalha junta, mas sim um grupo de parceiros capazes de se apoiarem mutuamente, crescerem em conjunto e fazerem com que o futuro seja cada vez melhor.
+
+Theodore, [2026.12.12 21:28]
+Podem definir um pequeno objetivo para vocês mesmos. Quando cumprirem um objetivo intermédio, podem comprar-vos um presente de que gostem, organizar uma viagem ou desfrutar de uma boa refeição. Claro que, depois de cumprirem o objetivo, as despesas ficam por minha conta.
+
+Theodore, [2026.12.12 21:28]
+Acho que o esforço não serve apenas para o trabalho; também deve tornar a nossa vida mais plena.
+
+Jhonatan, [2026.12.12 21:29]
+a mais pura verdade chefe
+
+Rhayssa, [2026.12.12 21:53]
+[ Foto ]
+
+Rhayssa, [2026.12.12 21:54]
+Mais um levantamento concluído, muito obrigado Theodore!
+
+Tania Martins, [2026.12.13 15:32]
+fantástico 👏🏼
+
+Juliana, [2026.12.13 16:02]
+[ Foto ]
+
+Juliana, [2026.12.13 16:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f186343e63b0408674fe28e50204ca1f62c3a14eab8d3ccd6173c216320222df.png)
+[Contexto 2](../../assets/originals/67ee08f70d1652a8e2524063bad2f3d2737266586f620d0fec63322cb239b0c1.png)
+[Contexto 3](../../assets/originals/d25338144b1f446adaa43a8299a91051a8a08b691c03141f33e14a62da76c737.png)
+[Contexto 4](../../assets/originals/3e57997d8398cb97eecfa79bcb776089ecd199b0babe1d13b25424144cef34e8.png)
+[Contexto 5](../../assets/originals/ba80278cc40e1fd1a9f1c82a03e7d8ca10b0a45f9733358ae8d691295b172231.png)
+[Contexto 6](../../assets/originals/da621e4ca9db6329a5f481df8a99071ddabe0d90c69f1acc98b67b7d173822f7.png)
+[Contexto 7](../../assets/originals/ec2130b000a2a7369559f63850347f7bcb76d6f1720767f9e74101398a19602d.png)
+[Contexto 8](../../assets/originals/055b235dfea94245aab4c1e47f82f6774b3490d79b246335cb2c9d941a0f7fee.png)
+
