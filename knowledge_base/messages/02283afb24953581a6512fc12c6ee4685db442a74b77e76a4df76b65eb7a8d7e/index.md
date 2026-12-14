@@ -8786,3 +8786,216 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ed2f7ca8553c6bfe982231c3542ac0cd0b0d1d83ace7c88b7dc7628bf81a842b.png)
 [Contexto 8](../../assets/originals/d245cf72d1ce44e4bb51fe9052b2979c633c2ca3dffb923118a000d50d2037bc.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/9afc27ab0bdc303cfd553d75778c27aecde5ca619683691f431a7e3637b83be8.png)
+
+```text
+MORETTO, [2026.12.13 13:24]
+[ Foto ]
+
+Sol, [2026.12.13 13:24]
+Grande Davidson parabéns querido 💚💚💚
+
+MORETTO, [2026.12.13 13:25]
+Brigado TIMI por todos os dias nos instruir no caminho correto e de nos motivar sempre
+
+MORETTO, [2026.12.13 13:27]
+Davison....That´s the man rss
+
+Sérgio, [2026.12.13 13:27]
+[ Foto ]
+
+Sérgio, [2026.12.13 13:28]
+Também comprei o dispositivo T4 para um familiar, que se juntou ao TIMI e se tornou parceiro TIMI.
+
+Sérgio, [2026.12.13 13:29]
+[ Foto ]
+
+Sérgio, [2026.12.13 13:30]
+Olá a todos, sou o Sérgio. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+António, [2026.12.13 13:32]
+boa tarde
+
+Juliana Fernandes, [2026.12.13 13:32]
+parabéns
+
+Selma Paz, [2026.12.13 13:33]
+Obrigada por me responder Sergio.. só mais um esclarecimento: quais seriam esses fins de semana?? Porque eu não consegui ver avisos sobre.. muitíssimo obrigada pela atenção!
+
+Sérgio, [2026.12.13 13:35]
+Independentemente dos feriados ou dos fins de semana haverá sempre prémios da sorte lembrate que estão disponíveis todos os dias
+
+Boni, [2026.12.13 13:37]
+[ Foto ]
+
+Boni, [2026.12.13 13:37]
+Vamos Timi!
+Ajudei meu L1 realizar seu primeiro recrutamento, estou muito feliz da minha equipe estar se desenvolvendo.
+Recebi bonus👆🏾
+
+Pandora, [2026.12.13 13:38]
+[ Arquivo : Screenshot_2026-12-13-10-15-33-032_uni.app.UNI09E60B7-edit.jpg ]
+
+MORETTO, [2026.12.13 13:38]
+👏
+
+MORETTO, [2026.12.13 13:38]
+Muito bom
+
+Jesuine, [2026.12.13 13:39]
+@Boni Parabéns 👏🏻👏🏻
+
+Selma Paz, [2026.12.13 13:39]
+E qual é qual é o número da sorte hj?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d245cf72d1ce44e4bb51fe9052b2979c633c2ca3dffb923118a000d50d2037bc.png)
+[Contexto 2](../../assets/originals/df46d583c89ff28771a261373c952a379ae3326b7ecda05a552ad7336ebc9dbe.png)
+[Contexto 3](../../assets/originals/87bdb9f28957eecccabb6d1b8f338d8715dbb1faca81a92c39e5904cb4c28203.png)
+[Contexto 4](../../assets/originals/d7dc38423601fd23d2477d442dfad87793d0682c0e885070d4cb4356ba59d0bd.png)
+[Contexto 5](../../assets/originals/dc71ba150d96feef1ffe718971f4071fb1f37ca32f70fef9489675cb73581c58.png)
+[Contexto 6](../../assets/originals/328688736c18ecbc2a389a4db30f28605e31807db82862616b620ba05013bced.png)
+[Contexto 7](../../assets/originals/eb69a833d678e8c460a1b70b11223d699567ffe8c9049c385b27dbf4d30a1341.png)
+[Contexto 8](../../assets/originals/9afc27ab0bdc303cfd553d75778c27aecde5ca619683691f431a7e3637b83be8.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/7f71e052b19ce6ecdc3d76cab0d7ce487e2b3ee41298cb8c8f5088c887872a39.png)
+
+```text
+Infinity, [2026.12.13 13:21]
+Boa tarde gente linda.
+hoje é o 0,43
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+maria quintinhas, [2026.12.13 13:22]
+04
+
+Infinity, [2026.12.13 13:22]
+[ Foto ]
+
+Infinity, [2026.12.13 13:22]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,66$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+MORETTO, [2026.12.13 13:23]
+👏
+
+MORETTO, [2026.12.13 13:24]
+[ Foto ]
+
+Sol, [2026.12.13 13:24]
+Grande Davidson parabéns querido 💚💚💚
+
+MORETTO, [2026.12.13 13:25]
+Brigado TIMI por todos os dias nos instruir no caminho correto e de nos motivar sempre
+
+MORETTO, [2026.12.13 13:27]
+Davison....That´s the man rss
+
+Sérgio, [2026.12.13 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9afc27ab0bdc303cfd553d75778c27aecde5ca619683691f431a7e3637b83be8.png)
+[Contexto 2](../../assets/originals/8d946eb2e9c786c64ecba3ad1ab7f99d5444bcf154a98da88461f380b4eeeefa.png)
+[Contexto 3](../../assets/originals/670ac078899937ea2b2d326da66c3849df476fd7a3fbbe983d1f42e43a84ea92.png)
+[Contexto 4](../../assets/originals/cfe0e65243895809b4c6b33cbfd199f820014fb66921b9c21a9fe3d456126072.png)
+[Contexto 5](../../assets/originals/c88fd7fb0931cac534ef05a8a1d74857f5abac837d5d19b82c2ad3a69d6cff3e.png)
+[Contexto 6](../../assets/originals/aa52c47421d7ce6c6d8250434923201314cdf376d2b98edfeb360f920b8a2173.png)
+[Contexto 7](../../assets/originals/d1c1d30cbe680634a0a27821da73ab2ced5ff64344121b85cf7f6005edfcee32.png)
+[Contexto 8](../../assets/originals/7f71e052b19ce6ecdc3d76cab0d7ce487e2b3ee41298cb8c8f5088c887872a39.png)
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/cc1c643bc743dcf755bc0a44c118f459cf0bfc72cfddce82889c635e85dddc35.png)
+
+```text
+madalena rocha, [2026.12.13 13:19]
+[ Foto ]
+
+madalena rocha, [2026.12.13 13:19]
+[ Foto ]
+
+Jesuine, [2026.12.13 13:19]
+Isso é normal por isso deves entrar mais cedo para não perderes a próxima oportunidade
+
+madalena rocha, [2026.12.13 13:19]
+[ Foto ]
+
+madalena rocha, [2026.12.13 13:19]
+[ Foto ]
+
+madalena rocha, [2026.12.13 13:20]
+Ontem tivemos uma formação que resultou na compra de um t3 ao meu l1
+
+Martim, [2026.12.13 13:20]
+Esta reunião de formação da equipa está a ser organizada em casa?
+
+MORETTO, [2026.12.13 13:20]
+👏👏👏
+
+Infinity, [2026.12.13 13:21]
+Boa tarde gente linda.
+hoje é o 0,43
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0923cb2b7ac7b52d18a018c6d285f6ba73dcbda85213275b7572f4bc1c7dbc9e.png)
+[Contexto 2](../../assets/originals/a36a4721c76b1a0e4c38d0f4666018274b25bd80046be0f709f5270ad80da0d6.png)
+[Contexto 3](../../assets/originals/335ad8998633c13fcbfc0cdbc65c7538d6a11e22ba6e96cfe91ac6ed78d5274c.png)
+[Contexto 4](../../assets/originals/dfe2948b8c6f1a5f69c3a27e29c8d316228682fa4b8d8080f796a1c3c8cedf6e.png)
+[Contexto 5](../../assets/originals/dbb029dcdc00c839351710cd3d42f168f4a2e3407c8ab3e8b01da9510c45b91e.png)
+[Contexto 6](../../assets/originals/09e366bb8c7073f6a3dbe962f10a4f68ee86d44d29eed86579ef0b2b222bdb97.png)
+[Contexto 7](../../assets/originals/936472098863a2a4138784ab6a0ad1b0c0f3e0af225a954597a82d992235edf3.png)
+[Contexto 8](../../assets/originals/cc1c643bc743dcf755bc0a44c118f459cf0bfc72cfddce82889c635e85dddc35.png)
+
