@@ -1198,3 +1198,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1bfcc77093b90a523023a770b0d92bf023bba331cfcde366f9d61ffe19a2d193.png)
 [Contexto 8](../../assets/originals/69c5d4fb1ccfc3fee8b8a46020e05f21d7b04006c67a41a05d7ddb5cff2ce812.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/774de0a8bd63aa64106c92ab57b15556dccd4e48c95d9af2575d894d5d0f4261.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69c5d4fb1ccfc3fee8b8a46020e05f21d7b04006c67a41a05d7ddb5cff2ce812.png)
+[Contexto 2](../../assets/originals/4c39f19529253034bb067fc8e58ceb99e5896ad5001907ecbef61cbb34315751.png)
+[Contexto 3](../../assets/originals/94d25a75bae09095149a3b643c673792091c105b9a3e8e8cd8ab98cba5045ce1.png)
+[Contexto 4](../../assets/originals/07f03c0699bf983750720363436cc7d03cef9034a9702f57e6f708f383ce4a56.png)
+[Contexto 5](../../assets/originals/fc3a1db59b6523e2b8c89bf54670d887d6a8094983b967ef5b928f6176f1e6bb.png)
+[Contexto 6](../../assets/originals/3417c262134c8942b6a61d01001e56aff191e612fdc886e457a56aae8e457919.png)
+[Contexto 7](../../assets/originals/98a882468a792e47eaf73a9c8169b285b117266c82935c3584b77814d0f49da8.png)
+[Contexto 8](../../assets/originals/774de0a8bd63aa64106c92ab57b15556dccd4e48c95d9af2575d894d5d0f4261.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/17809c851bf14f89a307f3ddc3ee7c060314b3e9a92d222e8d01c326064b0922.png)
+
+```text
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/774de0a8bd63aa64106c92ab57b15556dccd4e48c95d9af2575d894d5d0f4261.png)
+[Contexto 2](../../assets/originals/4ab28275356f8ce071dfe07917b8034f6efebff37c7a24c5edfbfccd49d1abb3.png)
+[Contexto 3](../../assets/originals/69d8b6c1b075651ad613aa74cf5440bc2dabf0b144df4b94f758241372d32e91.png)
+[Contexto 4](../../assets/originals/eb8df45f8f9d3fefc38b1760ac7d5fbd957e17de4b409534dbe809ad18e7507c.png)
+[Contexto 5](../../assets/originals/06e9cf1796dcf8891caf2c6d5060981ef982ea8ba4894f6bf928d51020d4df1f.png)
+[Contexto 6](../../assets/originals/b2cd6311eb0f26e0f7426a9d2df6bce82a5f6792314b22e5bd6922d5ad6c295a.png)
+[Contexto 7](../../assets/originals/88e4f3db209432cac1ada14ee666fd8bd17a61adb8cbffe8e0068a9595c3b2a8.png)
+[Contexto 8](../../assets/originals/17809c851bf14f89a307f3ddc3ee7c060314b3e9a92d222e8d01c326064b0922.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/7d026f52ea8515e6fecf8482a3edfb784c05ecb0cdef801a749122f503487446.png)
+
+```text
+TIMI--NO.08, [2026.12.13 21:10]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Hugo Costa, [2026.12.13 21:11]
+Hoje foi um dia muito especial para mim! 🙏
+Com a ajuda e o apoio do grande líder Hugo Valério, conseguimos concretizar a compra do equipamento T3 para uma nova parceira da minha equipa. Uma conquista que me deixa muito feliz e orgulhoso!
+Este passo permitiu-me alcançar também um novo objetivo: tornei-me Agente Júnior! 
+Quero deixar um agradecimento muito especial ao Hugo Valério e ao meu gestor Theodore, pela disponibilidade, orientação, confiança e apoio que me têm dado ao longo deste percurso. Cada palavra de incentivo e cada ajuda foram importantes para chegar até aqui.
+Sei que este é apenas o início de um caminho com novos desafios e responsabilidades. Vou continuar a trabalhar, a aprender, a apoiar os meus parceiros e a fazer crescer a equipa.
+Acredito que, com dedicação, união, confiança e atitude, conseguimos alcançar os nossos objetivos!
+Hoje dei mais um passo em frente. Amanhã quero dar muitos mais!
+
+Ângelo, [2026.12.13 21:13]
+Parabéns à tua equipa pela entrada de um novo membro
+
+Sandra, [2026.12.13 21:15]
+Excelente Parabéns pela tua primeira venda 👍🏻👍🏻
+
+Francisco, [2026.12.13 21:19]
+[ Foto ]
+
+Francisco, [2026.12.13 21:20]
+Já ajudei os membros da minha equipa a concluir o carregamento Agora só falta esperar que as compras abram amanhã para poderem comprar
+
+Peixoto, [2026.12.13 21:20]
+boa noite
+
+PROSPERA, [2026.12.13 21:20]
+Estou com muita conta trabalhar e cheia de expectativas pro novo tempo que será oportuno demais para quem
+Vir conosco.
+
+PROSPERA, [2026.12.13 21:21]
+Parceria que dá muito certo
+
+Jorge Freitas, [2026.12.13 21:21]
+Boa noite
+
+gabi, [2026.12.13 21:22]
+Boa noite
+
+Hugo Costa, [2026.12.13 21:23]
+obrigado
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17809c851bf14f89a307f3ddc3ee7c060314b3e9a92d222e8d01c326064b0922.png)
+[Contexto 2](../../assets/originals/5a44429608473d08ebda967716aa25ad8d833dd31197530256a5f8590ba47b8c.png)
+[Contexto 3](../../assets/originals/e0a821fed93727cb09951b77c88da092efbba4d62c2447d8a4c925703221b051.png)
+[Contexto 4](../../assets/originals/f8897a17c58e7f9792e44d0237e99b6bb60df5d7cb56546ffb6908a04a9c86b5.png)
+[Contexto 5](../../assets/originals/c8643b6f668255d3dddb7f3a970aaa2c35824340c94560cd66e16ac2028ea095.png)
+[Contexto 6](../../assets/originals/ae8f188b2b124c72a3a476e057bb96df53183f3052c2e33342b46f6c1468ab0b.png)
+[Contexto 7](../../assets/originals/c805ac6a083493045d833f026cf3e48f94e78cbe8b2cbe26b85845b1ca561d3b.png)
+[Contexto 8](../../assets/originals/7d026f52ea8515e6fecf8482a3edfb784c05ecb0cdef801a749122f503487446.png)
+
