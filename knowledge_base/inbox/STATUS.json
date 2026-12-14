@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T10:53:47.993934",
+  "at": "2026-12-14T10:53:55.362181",
   "mode": "text_only",
   "shift": "VALIDACAO DOS DEZ GRUPOS - SEM RELEITURA",
   "target_date": "2026-12-13",
@@ -233,7 +233,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_published",
   "native_message_copy_complete": false,
   "scans": [
     "ff801daf53009e2746e089e180bb7f9c118051d91da9a261a39bb5b303227343",
@@ -254,7 +254,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 22.546
+    "elapsed_seconds": 29.921
   },
   "purpose": null,
   "scope_id": null,
