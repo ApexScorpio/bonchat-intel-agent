@@ -5902,3 +5902,314 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6f71742400b00b8a1c51b9c55ada638f4b586da962a974720639b4f358beb98b.png)
 [Contexto 8](../../assets/originals/b82174374c524957243a0b6dd4fc6e47ae5f14fd9b84dcde79c28b95762e2cce.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/07e53891f8dbca933f0420216c5a720ede135fb5f3408951410fdcc47c536c8f.png)
+
+```text
+Braz, [2026.12.13 16:12]
+nao
+
+Laura, [2026.12.13 16:12]
+não
+
+wilma, [2026.12.13 16:12]
+Não
+
+santos, [2026.12.13 16:12]
+não
+
+Zuleica, [2026.12.13 16:12]
+Não
+
+Jamily Nascimento, [2026.12.13 16:12]
+não, só recebi
+
+paka, [2026.12.13 16:12]
+não
+
+Joelma, [2026.12.13 16:12]
+não
+
+Mary B., [2026.12.13 16:12]
+não
+
+Antonio Pedro, [2026.12.13 16:12]
+nao
+
+juh, [2026.12.13 16:12]
+não
+
+Tiago Vila Nova, [2026.12.13 16:12]
+não
+
+Daisy, [2026.12.13 16:12]
+Já recebi
+
+Suzana Dos Anjos Rodrigues, [2026.12.13 16:12]
+não
+
+Infinity, [2026.12.13 16:12]
+Aliás eu investi recebi tudo o direitinho
+
+Almeida, [2026.12.13 16:12]
+não
+
+ana, [2026.12.13 16:12]
+não
+
+Beatriz, [2026.12.13 16:12]
+Não
+
+lorena, [2026.12.13 16:12]
+nao
+
+Marcus, [2026.12.13 16:12]
+não
+
+ismael, [2026.12.13 16:12]
+nunca tive perda
+
+Camila, [2026.12.13 16:12]
+Nao
+
+monteiro dos reis, [2026.12.13 16:12]
+não
+
+Ediney007, [2026.12.13 16:12]
+não
+
+Mily, [2026.12.13 16:12]
+Não
+
+Marcus, [2026.12.13 16:12]
+Não
+
+Juyce, [2026.12.13 16:12]
+nao
+
+J.Silvano, [2026.12.13 16:12]
+não
+
+Semedo, [2026.12.13 16:12]
+não
+
+Gaspar, [2026.12.13 16:12]
+Não
+
+ARL &ALA&JP, [2026.12.13 16:12]
+não
+
+Barros, [2026.12.13 16:12]
+não
+
+Branca Correia, [2026.12.13 16:12]
+Não
+
+Daisy, [2026.12.13 16:12]
+Não tive perda
+
+figueira, [2026.12.13 16:12]
+pelo que vejo ninguém perdeu pelo contrário todo mundo ganhou
+
+Ana Ferreira, [2026.12.13 16:12]
+não
+
+Lavres, [2026.12.13 16:12]
+nao
+
+Emília, [2026.12.13 16:12]
+Não
+
+Anabela Pires, [2026.12.13 16:12]
+não
+
+Galyna, [2026.12.13 16:12]
+tudo reçebido
+
+Isa Ferreira, [2026.12.13 16:12]
+Devia ser um investimento menor para quem entrou à pouco tempo 😢
+
+Nadia, [2026.12.13 16:12]
+não
+
+Dinis, [2026.12.13 16:12]
+nao
+
+Mirik, [2026.12.13 16:12]
+não
+
+MORETTO, [2026.12.13 16:12]
+'não
+
+Wellington, [2026.12.13 16:12]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b82174374c524957243a0b6dd4fc6e47ae5f14fd9b84dcde79c28b95762e2cce.png)
+[Contexto 2](../../assets/originals/ec9c3d45c5c01ee8119461f08bfc3be33968c590aca863d3ae91e6bac8aa7aac.png)
+[Contexto 3](../../assets/originals/6bf5cac8d5cec1b85b9b8fb5622af69780f65f7e3d223e941efd48b70028373f.png)
+[Contexto 4](../../assets/originals/24b1b0abbaa7750b89d372c1d39b103e55ce639fad234521698b2dde7bdc6a7c.png)
+[Contexto 5](../../assets/originals/15a259aa2784761d88338e625baa9f64a57611803224355ac741166681643167.png)
+[Contexto 6](../../assets/originals/abf8e145f1a0c8152aa604452684c9f2449e0fb506f9ce45273fafd2b12e6a0a.png)
+[Contexto 7](../../assets/originals/1080f5397db7d36c3b2d26a5375a51ff11700a0c0996e0c504ebfd2d1d4da8c2.png)
+[Contexto 8](../../assets/originals/07e53891f8dbca933f0420216c5a720ede135fb5f3408951410fdcc47c536c8f.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/f5d7dbfd96b0ff1908dc924be6963f33941fe0ac662df08188b5bfeb57f5de3e.png)
+
+```text
+Ray, [2026.12.13 16:12]
+perda nenhuma
+
+Sandra de Sá Pereira, [2026.12.13 16:12]
+Não
+
+Iolanda Gomes, [2026.12.13 16:12]
+não
+
+Joana Figueira, [2026.12.13 16:12]
+já recebi e nunca perdi
+
+castanheira, [2026.12.13 16:12]
+não
+
+Rosangela, [2026.12.13 16:12]
+nunca
+
+MayaCesar, [2026.12.13 16:12]
+nao
+
+Victória Alves ✨, [2026.12.13 16:12]
+não
+
+Lopez, [2026.12.13 16:12]
+Não
+
+João silva, [2026.12.13 16:12]
+não
+
+Luciane, [2026.12.13 16:12]
+Não
+
+Ana Clara, [2026.12.13 16:12]
+não
+
+Diane, [2026.12.13 16:12]
+Não
+
+Iolanda V., [2026.12.13 16:12]
+não
+
+albusportucalis, [2026.12.13 16:12]
+Zero perdas.
+
+Wilson, [2026.12.13 16:12]
+Não
+
+Daniel, [2026.12.13 16:12]
+nao
+
+vanessa, [2026.12.13 16:12]
+não
+
+Rafael Reis, [2026.12.13 16:12]
+nunca
+
+Tiago, [2026.12.13 16:12]
+não
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.13 16:12]
+Recebi e não houve perdas
+
+ekira, [2026.12.13 16:12]
+Não
+
+Gustavo Gomes, [2026.12.13 16:12]
+lembro
+
+Ana Paula, [2026.12.13 16:12]
+nao
+
+Ana Cunha, [2026.12.13 16:12]
+não
+
+Marcia, [2026.12.13 16:12]
+nao
+
+Lucília, [2026.12.13 16:12]
+não
+
+Rozelia, [2026.12.13 16:12]
+não
+
+Eliana, [2026.12.13 16:12]
+não
+
+Rosi Soares, [2026.12.13 16:12]
+não
+
+Nadi 88, [2026.12.13 16:12]
+não
+
+Fernandes, [2026.12.13 16:12]
+não
+
+Gloria, [2026.12.13 16:12]
+não
+
+RenanSilva, [2026.12.13 16:12]
+nao
+
+Jessé, [2026.12.13 16:12]
+não
+
+Pedro Tiago, [2026.12.13 16:12]
+não
+
+Braz, [2026.12.13 16:12]
+nao
+
+Laura, [2026.12.13 16:12]
+não
+
+wilma, [2026.12.13 16:12]
+Não
+
+santos, [2026.12.13 16:12]
+não
+
+Zuleica, [2026.12.13 16:12]
+Não
+
+Jamily Nascimento, [2026.12.13 16:12]
+não, só recebi
+
+paka, [2026.12.13 16:12]
+não
+
+Joelma, [2026.12.13 16:12]
+não
+
+Mary B., [2026.12.13 16:12]
+não
+
+Antonio Pedro, [2026.12.13 16:12]
+nao
+
+juh, [2026.12.13 16:12]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07e53891f8dbca933f0420216c5a720ede135fb5f3408951410fdcc47c536c8f.png)
+[Contexto 2](../../assets/originals/ccba2119ce26fc502f52edf439e0056124538fe216900a1cda59553134474049.png)
+[Contexto 3](../../assets/originals/06b61c81346bce18845db4f98bfffe94803adedba08a34c1c7801505cea84c9e.png)
+[Contexto 4](../../assets/originals/fc822ead1a42fa2f35b6640d5df37eee009aabd4e7370e65004a996c6dec3faf.png)
+[Contexto 5](../../assets/originals/10b8cd88bd2f839b3e85a0c5892d610874820dbb71074f8a2c13539c61d1b8b3.png)
+[Contexto 6](../../assets/originals/f13ab66908530ec9b3eb36e1435c7af3f4920ca3a7662beb04ae5b4fb29c8598.png)
+[Contexto 7](../../assets/originals/327bfa4197de5981fe34fd98f177f50da5e300ea28c2f36f1c6c02153e0c7771.png)
+[Contexto 8](../../assets/originals/f5d7dbfd96b0ff1908dc924be6963f33941fe0ac662df08188b5bfeb57f5de3e.png)
+
