@@ -2866,3 +2866,287 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/34a740ff0673ea27dd113ff0c3870e30fc79159e65b0648f5d5c3b93c431e317.png)
 [Contexto 8](../../assets/originals/64e99c966e72a8bb3f6613d13122e18de91bda0440509910b91aba9c685f9ef2.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/77efa43014c57d12e758dbee25c44c48224cecda2b58f39746a5d8690f0c1dcb.png)
+
+```text
+Alice, [2026.12.13 20:58]
+Boa noite
+
+João Batista, [2026.12.13 20:58]
+Presente para o sorteio
+
+Dangelo, [2026.12.13 20:58]
+Boa noiteee
+
+Irailde, [2026.12.13 20:58]
+Boa noite a todos.
+
+cintia cortes, [2026.12.13 20:59]
+Boa noite
+
+Carlos, [2026.12.13 20:59]
+boa noite
+
+Olga, [2026.12.13 20:59]
+Boa noite presente
+
+Daisy, [2026.12.13 20:59]
+👋🏻
+
+YARA VARELA, [2026.12.13 20:59]
+Boa noite
+
+João Victor, [2026.12.13 20:59]
+boa noite
+
+Odália, [2026.12.13 20:59]
+Olá pessoal da Timi
+
+luiza, [2026.12.13 21:00]
+boa noite
+
+Joel ferros, [2026.12.13 21:00]
+Boa noite
+
+Sílvia Diogo, [2026.12.13 21:00]
+boa noite!!
+
+Sónia Santos, [2026.12.13 21:00]
+presente
+
+FabioPires, [2026.12.13 21:00]
+Oi oi
+
+Alessandra, [2026.12.13 21:00]
+🙋
+
+Maia, [2026.12.13 21:00]
+[ Foto ]
+
+Lena Reis, [2026.12.13 21:00]
+boa noite
+
+Miguel Libanio, [2026.12.13 21:01]
+Boa noite
+
+Márcia Pereira, [2026.12.13 21:01]
+Boa noite equipa
+
+Carlos Brandão, [2026.12.13 21:01]
+Boa noitee
+
+maria quintinhas, [2026.12.13 21:01]
+boa noite
+
+Odália, [2026.12.13 21:01]
+[ Foto ]
+
+Costa, [2026.12.13 21:01]
+Boa noite
+
+kaue, [2026.12.13 21:01]
+Boa noite
+
+Pedro, [2026.12.13 21:01]
+Boa noite
+
+Santiago, [2026.12.13 21:01]
+Boa noite
+
+RBP, [2026.12.13 21:01]
+Boas noites a todos
+
+Maia, [2026.12.13 21:02]
+Depois de o meu amigo concluir a experiência, ajudei-o a juntar-se ao TIMI e a tornar-se parceiro TIMI.
+
+Micaela.Costa, [2026.12.13 21:02]
+BOA NOITE MÁRCIA
+
+Marcia, [2026.12.13 21:02]
+boa noite
+
+Maia, [2026.12.13 21:02]
+[ Foto ]
+
+maria quintinhas, [2026.12.13 21:02]
+boa noite senhora marcia
+
+Agnalda, [2026.12.13 21:02]
+boa noite pessoal
+
+Nelson Ramos, [2026.12.13 21:03]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64e99c966e72a8bb3f6613d13122e18de91bda0440509910b91aba9c685f9ef2.png)
+[Contexto 2](../../assets/originals/72baae70816b50b124d9ec0c197bd2a9bfc3f7446991fa7c6bbfe7c6b1ae8de7.png)
+[Contexto 3](../../assets/originals/4a1beddce39cf96718bd5062cff750a17bacf38b9664e32be83e7a6d77af9e9d.png)
+[Contexto 4](../../assets/originals/7aba6edf5c1e179b27bc013da892c566aa235aabf8e7c8306bef50325d43e9df.png)
+[Contexto 5](../../assets/originals/3bb73a1afb2bf7f1631c89fa1bc284bc3dc57a713ac5e9f7844582c03b2e3b8c.png)
+[Contexto 6](../../assets/originals/b59c25655ca331f9fae480fac768d4af68e84b06d9340d80f51cf4337649ba12.png)
+[Contexto 7](../../assets/originals/1640e833e0450de415ffac1989ae0394b2b04b2f03c7efe1e3488eef191d2a5f.png)
+[Contexto 8](../../assets/originals/77efa43014c57d12e758dbee25c44c48224cecda2b58f39746a5d8690f0c1dcb.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/cb6c229a90691e2eb07e1dee6f646d086dc9a0f6309ffe119813a04871210127.png)
+
+```text
+Dora, [2026.12.13 20:45]
+boa noite
+
+AntonioBarreto, [2026.12.13 20:47]
+Boa noite
+
+Oscar Miguel, [2026.12.13 20:47]
+boa noite
+
+Guilherme, [2026.12.13 20:47]
+boa noite
+
+Rosamila, [2026.12.13 20:48]
+Boa noite
+
+Odália, [2026.12.13 20:49]
+Olá boa noite a todos
+
+maria quintinhas, [2026.12.13 20:49]
+boa noite
+
+Said Ali, [2026.12.13 20:51]
+Boa noite 🙋🚴😊
+
+Tiago, [2026.12.13 20:51]
+Boa noite!
+
+Gustavo, [2026.12.13 20:51]
+Boa noite
+
+Marlon Domingues, [2026.12.13 20:51]
+boa noite a todos equipa Timi
+
+Marlon Domingues, [2026.12.13 20:52]
+bora reunião
+
+Marlon Domingues, [2026.12.13 20:52]
+presente
+
+susana, [2026.12.13 20:52]
+presente
+
+Marco, [2026.12.13 20:52]
+Boa noite
+
+Braz, [2026.12.13 20:52]
+boa noite
+
+luciana, [2026.12.13 20:52]
+Boa noite a todos
+
+carla, [2026.12.13 20:52]
+Presente
+
+Joao Ferreira, [2026.12.13 20:53]
+Boa noite
+
+kerollen Ramos, [2026.12.13 20:53]
+Boa noite
+
+Rosangela, [2026.12.13 20:54]
+presente
+
+Vicente, [2026.12.13 20:54]
+Boa noite pessoal
+
+Jorgedias, [2026.12.13 20:54]
+boa noite
+
+Lucia, [2026.12.13 20:54]
+Boa noite
+
+Ketiene, [2026.12.13 20:55]
+boa noite
+
+Sara Santos, [2026.12.13 20:55]
+Boa noite a todos
+
+silvia marcelino, [2026.12.13 20:55]
+Boa noite
+
+Sandra, [2026.12.13 20:56]
+boa noite presente
+
+Gustavo Gomes, [2026.12.13 20:56]
+presente para o sorteio de hoje
+
+Fernando, [2026.12.13 20:56]
+Olá para todos.
+
+maria quintinhas, [2026.12.13 20:57]
+boa noite timi
+
+Laura, [2026.12.13 20:57]
+boa noite
+
+Pedro Azevedo, [2026.12.13 20:57]
+boas pessoal
+
+Suely Domingues, [2026.12.13 20:58]
+Boa noite Márcia e família Timi
+
+Suely Domingues, [2026.12.13 20:58]
+Presente
+
+Ligia, [2026.12.13 20:58]
+boa noite pessoal
+
+Alice, [2026.12.13 20:58]
+Boa noite
+
+João Batista, [2026.12.13 20:58]
+Presente para o sorteio
+
+Dangelo, [2026.12.13 20:58]
+Boa noiteee
+
+Irailde, [2026.12.13 20:58]
+Boa noite a todos.
+
+cintia cortes, [2026.12.13 20:59]
+Boa noite
+
+Carlos, [2026.12.13 20:59]
+boa noite
+
+Olga, [2026.12.13 20:59]
+Boa noite presente
+
+Daisy, [2026.12.13 20:59]
+👋🏻
+
+YARA VARELA, [2026.12.13 20:59]
+Boa noite
+
+João Victor, [2026.12.13 20:59]
+boa noite
+
+Odália, [2026.12.13 20:59]
+Olá pessoal da Timi
+
+luiza, [2026.12.13 21:00]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77efa43014c57d12e758dbee25c44c48224cecda2b58f39746a5d8690f0c1dcb.png)
+[Contexto 2](../../assets/originals/aec71ca85f6eae668bb11c331b0cdc5a85ec2de44ef4f95da6160c7a9af195ac.png)
+[Contexto 3](../../assets/originals/f66b1c90f21f9970999fcf2b922ac7e67afdb3c5ee6d3675e59051dfb5597a32.png)
+[Contexto 4](../../assets/originals/013cb7eb9e7d549bcc0d10e44a1ee3526cbb248f89028e07e710d8652c5f6f94.png)
+[Contexto 5](../../assets/originals/cfc36940a322857771ac31a4630a34bb1d016bccb394f2cad085fc85b49b3344.png)
+[Contexto 6](../../assets/originals/46ddee40af20350beb4e485f656b53cb5bb7c9163433e37c22d3d351ed2f1d60.png)
+[Contexto 7](../../assets/originals/195f344a8786f1398f4cfa0569755cabacbdab339757f50b576564b6d2c449cc.png)
+[Contexto 8](../../assets/originals/cb6c229a90691e2eb07e1dee6f646d086dc9a0f6309ffe119813a04871210127.png)
+
