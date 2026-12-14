@@ -7117,3 +7117,285 @@ Agora, pensa um pouco: em 2025, também enfrentaste dificuldades financeiras com
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b251676fe0853f634e0576c280ec9ab1d25804205e8b851f7de7b90559e62452.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/0ee587eef2ebdb0804155ed64cdbe8f1a40aac43da072612fcc0a439faeb34b2.png)
+
+```text
+Cris, [2026.12.13 16:03]
+É muito dinheiro , dá uma ajuda extraordinária
+
+costa, [2026.12.13 16:03]
+sim
+
+carla, [2026.12.13 16:03]
+Ajuda mesmo muito
+
+Ray, [2026.12.13 16:03]
+pode sim
+
+figueira, [2026.12.13 16:03]
+claro que ajuda
+
+Andrea Bispo, [2026.12.13 16:03]
+🙏
+
+marie pierre, [2026.12.13 16:03]
+Oui
+
+965802074, [2026.12.13 16:03]
+verdade
+
+nuñez, [2026.12.13 16:03]
+sim  ayuda
+
+fernando, [2026.12.13 16:03]
+Taxa muito boa
+
+Victória Alves ✨, [2026.12.13 16:03]
+sim
+
+Eliana, [2026.12.13 16:03]
+sim
+
+mazoni, [2026.12.13 16:03]
+Ajuda
+
+OLIM, [2026.12.13 16:03]
+muito bom
+
+Gustavo Gomes, [2026.12.13 16:03]
+top
+
+diego, [2026.12.13 16:03]
+sim
+
+Ruben Silva, [2026.12.13 16:03]
+Mas muita gente não tem 600 parados para investir
+
+Angela Sousa, [2026.12.13 16:03]
+Sempre
+
+susana, [2026.12.13 16:03]
+sem dúvida
+
+Patricia A, [2026.12.13 16:03]
+ajuda muito no orçamento de uma familia
+
+Lucília, [2026.12.13 16:03]
+👍
+
+Vânia, [2026.12.13 16:03]
+sim
+
+Ines Rangel, [2026.12.13 16:03]
+top
+
+Vailavai, [2026.12.13 16:03]
+ajuda bem bom
+
+Ferr.:, [2026.12.13 16:03]
+Sim
+
+Wilson, [2026.12.13 16:03]
+Grande ajuda
+
+Sirius, [2026.12.13 16:03]
+sim
+
+Sónia Leal assistente, [2026.12.13 16:03]
+Sim
+
+Douglas, [2026.12.13 16:03]
+com certeza
+
+Dangelo, [2026.12.13 16:03]
+Ajuda muito
+
+RenanSilva, [2026.12.13 16:03]
+ajuda e muitooo
+
+Adriano, [2026.12.13 16:03]
+ajuda muito
+
+Dionisia, [2026.12.13 16:03]
+Sempre ajuda para alguma coisa
+
+jhenifer, [2026.12.13 16:03]
+Sim
+
+Sol, [2026.12.13 16:03]
+De muita ajuda
+
+TIMI, [2026.12.13 16:03]
+Todos nós, todos os dias, temos de trabalhar arduamente pela nossa vida. Quer esteja vento, chuva ou calor, temos de ir trabalhar a horas, cumprir a carga de trabalho que o patrão nos dá e, ao fim de um mês, podemos receber o salário, cerca de 1000 a 1500 euros, certo?
+
+TIMI, [2026.12.13 16:04]
+Já repararam numa coisa?
+
+Todos os dias trabalham arduamente. Alguns de vocês até têm dois ou três empregos ao mesmo tempo, mas, mesmo assim, continuam sem ter dinheiro extra disponível.
+
+Quando passam por um centro comercial e veem uma peça de roupa bonita, têm vontade de a comprar, mas sabem que não têm dinheiro suficiente na carteira e acabam por desistir da compra, mesmo gostando muito dela.
+
+TIMI, [2026.12.13 16:04]
+Quando passeias com a tua mulher e os teus filhos e passam por uma loja de brinquedos, se o teu filho quiser comprar uma bola de futebol, podes começar a preocupar-te e a pensar se o preço não será demasiado elevado.
+
+TIMI, [2026.12.13 16:04]
+Quando passas com a tua mulher e os teus filhos em frente a um restaurante de luxo, será que pensas que não tens dinheiro suficiente na carteira e, por isso, preferes não entrar?
+
+TIMI, [2026.12.13 16:05]
+Todas estas situações estão relacionadas com o facto de os teus rendimentos não serem suficientes para cobrir as despesas do dia a dia.
+
+Agora, pensa um pouco: em 2025, também enfrentaste dificuldades financeiras como estas que estás a viver atualmente?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b251676fe0853f634e0576c280ec9ab1d25804205e8b851f7de7b90559e62452.png)
+[Contexto 2](../../assets/originals/792520e9287a56d9701a9847a77debd4916da2781696279f2703c4d5b009fa5b.png)
+[Contexto 3](../../assets/originals/d8ad965f7f5ff0be2c0ac745b65dc5222b7ef6a966e1d3b6d0a933d3feda2438.png)
+[Contexto 4](../../assets/originals/2ad845817dc98f1dd70a234467d0ba84b97a759649d2d877623beb4d3d054a01.png)
+[Contexto 5](../../assets/originals/abf7bd7397bca257e45b9ed8a3b70ec19a7ef1a047968a76ec32fe196bc00948.png)
+[Contexto 6](../../assets/originals/ae3d149aab21e8b4a0a6be06066e49744c9b69396251bade6dd61df0eb7c53f1.png)
+[Contexto 7](../../assets/originals/e72410413776f8adc3652b7eab12e05d16f36c5c37ade6780bcafd0fa3427539.png)
+[Contexto 8](../../assets/originals/0ee587eef2ebdb0804155ed64cdbe8f1a40aac43da072612fcc0a439faeb34b2.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/59629f627bc1380eea0f333db03d91f61534c8cdc3c05a30a197aea14da63fc9.png)
+
+```text
+TIMI, [2026.12.13 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.13 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+Ruben Silva, [2026.12.13 16:00]
+Boas admin
+
+Dangelo, [2026.12.13 16:00]
+Boa tardee
+
+Miguel, [2026.12.13 16:00]
+Finalmente temos uma transmissão em direto 😁😁
+
+Lavres, [2026.12.13 16:00]
+boa tarde
+
+Laura, [2026.12.13 16:00]
+boa tarde
+
+TIMI, [2026.12.13 16:00]
+Hoje quero falar convosco sobre a campanha que está a decorrer na loja TIMI.
+
+TIMI, [2026.12.13 16:01]
+De acordo com as regras dos produtos com benefícios desta campanha, ao investir 600 USDT, ao fim de 15 dias poderás levantar o capital de 600 USDT e 208 USDT de rendimento, num total de 808 USDT.
+
+TIMI, [2026.12.13 16:01]
+Muitas pessoas podem pensar que 208 USDT não é muito e que não o querem.
+
+TIMI, [2026.12.13 16:01]
+Mas podem pensar: que ajuda é que 208 USDT extra pode trazer à nossa vida quotidiana?
+
+TIMI, [2026.12.13 16:02]
+Por exemplo:
+pode ajudar a cobrir as despesas com a compra de alimentos do dia a dia da família.
+pode ajudar a pagar a água, a eletricidade e os transportes.
+pode servir para comprar material escolar ou artigos de uso diário para os filhos.
+também pode ficar como reserva familiar, aliviando um pouco a pressão das despesas diárias.
+
+costa, [2026.12.13 16:02]
+boa tarde
+
+Jamily Nascimento, [2026.12.13 16:02]
+já ajuda demais
+
+Almeida, [2026.12.13 16:02]
+sem dúvida
+
+Lucas, [2026.12.13 16:02]
+boa tarde
+
+Pedro Tiago, [2026.12.13 16:02]
+muito
+
+Ana Clara, [2026.12.13 16:03]
+sim
+
+Infinity, [2026.12.13 16:03]
+Sim, ajuda. Sem dúvida.
+
+Scila, [2026.12.13 16:03]
+Demais!
+
+Rosi Soares, [2026.12.13 16:03]
+bastante
+
+Mily, [2026.12.13 16:03]
+Ajuda muito
+
+paka, [2026.12.13 16:03]
+certo
+
+CordeiroElizeu, [2026.12.13 16:03]
+muito
+
+Jessica, [2026.12.13 16:03]
+sim
+
+wilma, [2026.12.13 16:03]
+Sem dúvida
+
+Ricardo, [2026.12.13 16:03]
+sim
+
+Angela Sousa, [2026.12.13 16:03]
+Ajuda muito
+
+Schulthza Gomes, [2026.12.13 16:03]
+ajuda bastante
+
+Maria, [2026.12.13 16:03]
+ajudar muito
+
+Cris, [2026.12.13 16:03]
+É muito dinheiro , dá uma ajuda extraordinária
+
+costa, [2026.12.13 16:03]
+sim
+
+carla, [2026.12.13 16:03]
+Ajuda mesmo muito
+
+Ray, [2026.12.13 16:03]
+pode sim
+
+figueira, [2026.12.13 16:03]
+claro que ajuda
+
+Andrea Bispo, [2026.12.13 16:03]
+🙏
+
+marie pierre, [2026.12.13 16:03]
+Oui
+
+965802074, [2026.12.13 16:03]
+verdade
+
+nuñez, [2026.12.13 16:03]
+sim  ayuda
+
+fernando, [2026.12.13 16:03]
+Taxa muito boa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/857635504a77090d5b7b18b94b3b0aee22cfb24da8578eb8434d26aa475b5acb.png)
+[Contexto 2](../../assets/originals/a060cef6d9387b8ea145657cce05d803208e8ff45588b57bffa16c4ddcbc9183.png)
+[Contexto 3](../../assets/originals/d7c7e3f223834c28520e851939f82f2e99d99599381b27cbd07fe76bb9802989.png)
+[Contexto 4](../../assets/originals/fe15b62f3e95ad8a3340b5bc81980ab907f4d8d6c1a45a2627ce5d896c24c42a.png)
+[Contexto 5](../../assets/originals/2b62b13df387a018e356bf283d0197e626f56ae969fc11cbe7b4f11cfe8bcff3.png)
+[Contexto 6](../../assets/originals/2692be8ea11095ab76d09417059648d24bea3e2bd3e7fd0b4130e2f86874a817.png)
+[Contexto 7](../../assets/originals/baff887a98478acede63c01983d3ae01a1a6ec71980fbf5d6a9d5edecd5d3466.png)
+[Contexto 8](../../assets/originals/59629f627bc1380eea0f333db03d91f61534c8cdc3c05a30a197aea14da63fc9.png)
+
