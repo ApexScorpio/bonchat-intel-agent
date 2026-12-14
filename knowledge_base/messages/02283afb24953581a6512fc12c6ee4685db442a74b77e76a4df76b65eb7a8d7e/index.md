@@ -11850,3 +11850,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a97f6c93e737c3ab2420670ebdf8cb557ab8957d32079ae3d8b459f9910d83a.png)
 [Contexto 8](../../assets/originals/f092db50c9371f373195cd500bcb0ffff5ff6775d71761abbb09ef35a5300c33.png)
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/9d6740c7a6b4ba3d3af0c1fcc98aaa904f1470c586036d4f6149e9b8b4551dfb.png)
+
+```text
+Ângelo, [2026.12.13 10:26]
+O evento terminou depois da meianoite na noite passada
+
+Martim, [2026.12.13 10:27]
+[ Foto ]
+
+Sérgio, [2026.12.13 10:28]
+[ Foto ]
+
+Emília, [2026.12.13 10:29]
+Obrigado pela tua resposta agora já compreendi
+
+Ângelo, [2026.12.13 10:31]
+Não tens de quê ficamos muito felizes por poder ajudar a todos
+
+Victor De Avila, [2026.12.13 10:31]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 10:31]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 10:31]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+Emília, [2026.12.13 10:33]
+Excelente parabéns à Teresa por ter recebido um prémio tão generoso 👍🏻👍🏻
+
+nunes, [2026.12.13 10:34]
+parabéns  assim é que é
+
+nunes, [2026.12.13 10:34]
+bom domingo família TIMI
+
+Leonor, [2026.12.13 10:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f092db50c9371f373195cd500bcb0ffff5ff6775d71761abbb09ef35a5300c33.png)
+[Contexto 2](../../assets/originals/c58028f7f868be0667f4de5694c0ed7047aa216cf41ed3da9d688bfc1131b487.png)
+[Contexto 3](../../assets/originals/df0746399daf92b632d28020d11eb9dca2f13bb4e39134d34300d3aee15161ff.png)
+[Contexto 4](../../assets/originals/36b42b05412b4a507dbe612f5ff4fd1553f3285a8871cade550efec38e09fc25.png)
+[Contexto 5](../../assets/originals/de682a8eda47ae60ff55e487f626238f0331cc36444ce2083735d378a2fc9b1f.png)
+[Contexto 6](../../assets/originals/2c769bf385b77507094a8dcc7625d2c307e425c258644bac8892afc0cc9d449a.png)
+[Contexto 7](../../assets/originals/90abf0186ceca19ba24248fe4dbb433d6d59974a302e523ebefe1f72976537ec.png)
+[Contexto 8](../../assets/originals/9d6740c7a6b4ba3d3af0c1fcc98aaa904f1470c586036d4f6149e9b8b4551dfb.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/f48e8aa148da9bedd18e9d1f9b5b0bc6e1973554a6bd381c483a7f4946a32373.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 10:16]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Emília, [2026.12.13 10:16]
+É mesmo uma pena eu ainda estava a pensar convidar um amigo para participar no período de experiência de três dias da TIMI hoje mas ontem estive bastante ocupado e não acompanhei muito o grupo
+
+carla, [2026.12.13 10:16]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 10:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 10:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 10:17]
+📌📌📌Partilha de um excelente parceiro: como é a sensação de cada levantamento de fundos depois de se juntar à TIMI.
+
+Esperamos que mais parceiros, depois de receberem os fundos, possam partilhar as vossas ideias.
+
+carla, [2026.12.13 10:17]
+[ Vídeo ]
+
+Ângelo, [2026.12.13 10:18]
+@carla Parece muito bom 👏🏻👏🏻
+
+Sandra, [2026.12.13 10:19]
+Não te preocupes podes falar com o teu gerente e ver o que ele te diz
+
+Emília, [2026.12.13 10:22]
+Muito obrigado pela tua resposta eu estava a pensar convidar alguém hoje para participar no período de experiência de três dias e depois quando recebesse o pagamento na segunda feira emprestar 100 USDT a um amigo para também participar no período de experiência mas parece que já não vou a tempo
+
+Nuno Ferreira TIMI, [2026.12.13 10:24]
+♥️
+
+Nuno Ferreira TIMI, [2026.12.13 10:24]
+❤️❤️
+
+Nuno Ferreira TIMI, [2026.12.13 10:24]
+❤️
+
+Marta, [2026.12.13 10:24]
+Olá família timi
+
+Ângelo, [2026.12.13 10:26]
+O evento terminou depois da meianoite na noite passada
+
+Martim, [2026.12.13 10:27]
+[ Foto ]
+
+Sérgio, [2026.12.13 10:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03246ed2c352a6cd743eb034bdacba263985c1ca056714831f779948010671b0.png)
+[Contexto 2](../../assets/originals/67ea1c6b30904371980f6737e9d7f4ff8375216120b18bf82487d4a88544af63.png)
+[Contexto 3](../../assets/originals/01e1aa707de3e2cd58057bfb1d8f19187f952e734c0a5b7af1e34685be5326bc.png)
+[Contexto 4](../../assets/originals/e8a49306f263d7533e075a331beec1117fd2ef1378efd5af2684773a8a57fbd1.png)
+[Contexto 5](../../assets/originals/dac9fb41ed3e668096426c539f846da6e657bdef1ab3ad9cae17f49d0a72a476.png)
+[Contexto 6](../../assets/originals/938a69b8c6aa70e975d539c7a0896150760d2c42cbdf2616bf914d196c7c5c4c.png)
+[Contexto 7](../../assets/originals/219a290bba8edd2eb9a9baccae3c96f8970c53aafc81c6683d447ef9d00da45f.png)
+[Contexto 8](../../assets/originals/f48e8aa148da9bedd18e9d1f9b5b0bc6e1973554a6bd381c483a7f4946a32373.png)
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/20d8bbd2fe3e5bcb41445a8915372d2308585bfc6d8adb571ef381b8dc2910f4.png)
+
+```text
+carla, [2026.12.13 10:16]
+[ Foto ]
+
+carla, [2026.12.13 10:16]
+[ Foto ]
+
+carla, [2026.12.13 10:16]
+[ Foto ]
+
+carla, [2026.12.13 10:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 10:16]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Emília, [2026.12.13 10:16]
+É mesmo uma pena eu ainda estava a pensar convidar um amigo para participar no período de experiência de três dias da TIMI hoje mas ontem estive bastante ocupado e não acompanhei muito o grupo
+
+carla, [2026.12.13 10:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f48e8aa148da9bedd18e9d1f9b5b0bc6e1973554a6bd381c483a7f4946a32373.png)
+[Contexto 2](../../assets/originals/9d7b1650ba8ed87515a587ff13a587fb3b37944d6fa5a929efa632f00c3d80b0.png)
+[Contexto 3](../../assets/originals/63a06d25d6b7ed45729b484cb4f9e3d79e34d1416328f83eb3369a4308712acd.png)
+[Contexto 4](../../assets/originals/2ab13aeab4c20b5a1bd0aaabe9fc869f2385f865da8b4bf9749cbfd2081b970e.png)
+[Contexto 5](../../assets/originals/385c636b0cff6ae32c36fa4f50a82d92756a42acd45805c5c27651c4948e4597.png)
+[Contexto 6](../../assets/originals/95fe8055e75459c18bf824969178117608d4f4e57accdc4dfa3c67d1251074d4.png)
+[Contexto 7](../../assets/originals/ca10459a3a4724b6f7f21578fd2eafcc5d7a38a536e4f27a8a895efa3527251c.png)
+[Contexto 8](../../assets/originals/20d8bbd2fe3e5bcb41445a8915372d2308585bfc6d8adb571ef381b8dc2910f4.png)
+
