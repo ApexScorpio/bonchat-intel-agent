@@ -7634,3 +7634,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f9a22b65ba0314633c5f68cf12847e4120323911c0e0410a6e2a4a60b396154f.png)
 [Contexto 8](../../assets/originals/7c0e3dea06fb8acad79c69bc2eb4981e05de02ae133362e452ddd47fcb9554f2.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/20eb4d054b8a8035b056508a370d67114df939e2f34ce281f493a9944cbdeab4.png)
+
+```text
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+965802074, [2026.12.13 15:49]
+Aguardando
+
+carla, [2026.12.13 15:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c0e3dea06fb8acad79c69bc2eb4981e05de02ae133362e452ddd47fcb9554f2.png)
+[Contexto 2](../../assets/originals/88a6096964dab243b01319d57c570e598118c38871444cdc9c169cbc311a058a.png)
+[Contexto 3](../../assets/originals/aed30567163e30360c2608f691d216a03249092af4e5fa31a4cfeaebf39643fd.png)
+[Contexto 4](../../assets/originals/b20767ebaf4ccc611ca2cd588ca6016f6fe5fed39dd49f7627b20dbd616b8d7c.png)
+[Contexto 5](../../assets/originals/25bddbfacc0debc3bb78cc713d5ada4353d1a1e99220878e031fa91a036c1417.png)
+[Contexto 6](../../assets/originals/826517fba196f9b12584a07e41215dd94fb5fa720950288eb36521b26aa7e511.png)
+[Contexto 7](../../assets/originals/1a9d429dbc8568c24c0f16e30d48638e2b48e03e600fc807d02dab099abcb123.png)
+[Contexto 8](../../assets/originals/20eb4d054b8a8035b056508a370d67114df939e2f34ce281f493a9944cbdeab4.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/43459cabb8656707f126c8664e01fc6570c4bb50e5afa8c9bbdfb93bf33804d9.png)
+
+```text
+Júlia Pires, [2026.12.13 15:46]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20eb4d054b8a8035b056508a370d67114df939e2f34ce281f493a9944cbdeab4.png)
+[Contexto 2](../../assets/originals/c7f2a0900019fabc04318b725ae4e7dd65a1ad47575a9a2426c8e348de2bfc27.png)
+[Contexto 3](../../assets/originals/6d28afeadad377642a157faa868c481f923ffcc8e98edc1b674722b9dddf32e4.png)
+[Contexto 4](../../assets/originals/db4647d58525885148ab2515a5b67345a03b928031ec1b60d7212d2a4c0e41b2.png)
+[Contexto 5](../../assets/originals/0036f420415bb325cf4e1ca56d9e8c3c82417ab012c919e79cb84b7de468176f.png)
+[Contexto 6](../../assets/originals/c530c0dbd4f3d9124fec107851ce4d5b977dfa505ac1848146cf7654d987525c.png)
+[Contexto 7](../../assets/originals/f1a487f3d5893f49c87af2d9101d408cfb26f0da44a7546a94a10d56e01345e1.png)
+[Contexto 8](../../assets/originals/43459cabb8656707f126c8664e01fc6570c4bb50e5afa8c9bbdfb93bf33804d9.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/789d1e35e807bbcf9b7b172da2608aad20dfe60d25e0f1fe7bb8480b5b75965f.png)
+
+```text
+Raquel Raimundo, [2026.12.13 15:45]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 15:45]
+[ Foto ]
+
+Carolina, [2026.12.13 15:45]
+[ Foto ]
+
+murilo Teixeira, [2026.12.13 15:45]
+Boa tarde
+
+Raquel Raimundo, [2026.12.13 15:45]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 15:46]
+👏🏻👏🏻
+
+Júlia Pires, [2026.12.13 15:46]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a3a729d77acb603e0bf5f32b0b814731c85ba1a51d025adb3677a7ec9b7065d.png)
+[Contexto 2](../../assets/originals/8dd9fd085c4302bd078e126929a33790d4bacc2ff6597e0dc2ece46da3b9a020.png)
+[Contexto 3](../../assets/originals/0db4d6958ef80c7717bca3919cf57d7073de7e2c58b4c32f84f444ab90e56edb.png)
+[Contexto 4](../../assets/originals/9723e21ebd1397da3e57f42379414ded88baf872ee4ebe9fd276b65a85ed4960.png)
+[Contexto 5](../../assets/originals/364bb7cb8bc80dcb4b1f102b282ae8334d9732b4158fce7a79fbda31c82133db.png)
+[Contexto 6](../../assets/originals/7c65cb97ff61772e1459bf04a3b4a38ec5df1ebec02a1085d59bee62cb48df79.png)
+[Contexto 7](../../assets/originals/b603f2ea514bc8948be9bca2e48f10ba7467e7a7357a18f23273631137ad6ab3.png)
+[Contexto 8](../../assets/originals/789d1e35e807bbcf9b7b172da2608aad20dfe60d25e0f1fe7bb8480b5b75965f.png)
+
