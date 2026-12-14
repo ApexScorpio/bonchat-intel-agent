@@ -6213,3 +6213,275 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/327bfa4197de5981fe34fd98f177f50da5e300ea28c2f36f1c6c02153e0c7771.png)
 [Contexto 8](../../assets/originals/f5d7dbfd96b0ff1908dc924be6963f33941fe0ac662df08188b5bfeb57f5de3e.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/4bd4d51f0f1643dd856090c78e0440b71a1ecc88c15d57c0cc956fd12271e450.png)
+
+```text
+TIMI, [2026.12.13 16:11]
+Não sei se ainda alguém se lembra: da última vez, nos produtos com benefícios da loja, investiam-se 250 USDT e, ao fim de 13 dias, podiam levantar 314 USDT. Na altura, eu disse-vos: hoje gastam 250 USDT a comprar um produto com benefícios e, ao fim de 13 dias, se tiverem qualquer perda, estou até disposto a compensar-vos.
+
+TIMI, [2026.12.13 16:12]
+Como vosso administrador, gostaria de vos fazer duas perguntas:
+
+Em primeiro lugar, já há muitos parceiros que receberam os 314 USDT?
+
+Em segundo lugar, houve algum parceiro que tenha sofrido alguma perda, nem que fosse de apenas 1 USDT?
+
+Neves, [2026.12.13 16:12]
+não
+
+lauri, [2026.12.13 16:12]
+não
+
+Dias, [2026.12.13 16:12]
+nao
+
+Sónia Leal assistente, [2026.12.13 16:12]
+Não
+
+cardoso, [2026.12.13 16:12]
+Não
+
+sofia, [2026.12.13 16:12]
+nao
+
+Felipe TIMI 🇧🇷, [2026.12.13 16:12]
+nunca
+
+Sol, [2026.12.13 16:12]
+não
+
+Leandro, [2026.12.13 16:12]
+não
+
+Rita Costa, [2026.12.13 16:12]
+Não
+
+Alda, [2026.12.13 16:12]
+Não
+
+Sâmara, [2026.12.13 16:12]
+nao
+
+Camila, [2026.12.13 16:12]
+Não
+
+Gustavo Gomes, [2026.12.13 16:12]
+sim
+
+jhenifer, [2026.12.13 16:12]
+Não
+
+fernando, [2026.12.13 16:12]
+Não
+
+Edmar, [2026.12.13 16:12]
+N
+
+Esteves, [2026.12.13 16:12]
+não
+
+Yolanda, [2026.12.13 16:12]
+não
+
+marie pierre, [2026.12.13 16:12]
+Non
+
+Jesus, [2026.12.13 16:12]
+não
+
+Bruno, [2026.12.13 16:12]
+Não
+
+nuñez, [2026.12.13 16:12]
+não
+
+Ruan, [2026.12.13 16:12]
+não
+
+Lucas, [2026.12.13 16:12]
+nao
+
+Infinity, [2026.12.13 16:12]
+Não claro que não
+
+Netinho, [2026.12.13 16:12]
+não
+
+Ferr.:, [2026.12.13 16:12]
+Não
+
+Jessica, [2026.12.13 16:12]
+não
+
+Cristiane, [2026.12.13 16:12]
+Não
+
+nikolly, [2026.12.13 16:12]
+não
+
+Ray, [2026.12.13 16:12]
+perda nenhuma
+
+Sandra de Sá Pereira, [2026.12.13 16:12]
+Não
+
+Iolanda Gomes, [2026.12.13 16:12]
+não
+
+Joana Figueira, [2026.12.13 16:12]
+já recebi e nunca perdi
+
+castanheira, [2026.12.13 16:12]
+não
+
+Rosangela, [2026.12.13 16:12]
+nunca
+
+MayaCesar, [2026.12.13 16:12]
+nao
+
+Victória Alves ✨, [2026.12.13 16:12]
+não
+
+Lopez, [2026.12.13 16:12]
+Não
+
+João silva, [2026.12.13 16:12]
+não
+
+Luciane, [2026.12.13 16:12]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb065502b99fb7cb6f43f665889d3b605537c8259956f9f53e6c1ea6aebdf421.png)
+[Contexto 2](../../assets/originals/a86f8dadbc75316934a5ba9078a38f88e5cd16d3fda4b2e12ba83712309131e4.png)
+[Contexto 3](../../assets/originals/784ad98903bca5c558b4034305bc055a93746712ff900dcf6decf20975f810dc.png)
+[Contexto 4](../../assets/originals/afaf61b2351482245e7995e55949a39a0f9024d95b5a2688d728bf0f70b77544.png)
+[Contexto 5](../../assets/originals/462ac92679d7a2764988870eaa95b32b513e13f3d9d7e810a4937938b567f474.png)
+[Contexto 6](../../assets/originals/c82113355bc3a421e35dc0fe78cef008927e2dcf4022471ee138f882acc82c04.png)
+[Contexto 7](../../assets/originals/13fb510f1341ce1459a56a80487f27b2a2b2f9cf2dbdf84f9e7f514c56221a69.png)
+[Contexto 8](../../assets/originals/4bd4d51f0f1643dd856090c78e0440b71a1ecc88c15d57c0cc956fd12271e450.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/70f03af953c2590b11736c3f0d66aff3775c4db8657c15c2030f59b1c05c3e46.png)
+
+```text
+Costa, [2026.12.13 16:08]
+sim
+
+Ana Cunha, [2026.12.13 16:08]
+verdade
+
+Patricia A, [2026.12.13 16:08]
+sem dúvida uma boa ajuda
+
+Angela Sousa, [2026.12.13 16:08]
+Com certeza
+
+Ana Paula, [2026.12.13 16:08]
+sim
+
+Maria, [2026.12.13 16:08]
+sim 👍
+
+Rosangela, [2026.12.13 16:08]
+sim
+
+OLIM, [2026.12.13 16:08]
+sim
+
+Juyce, [2026.12.13 16:08]
+sim
+
+costa, [2026.12.13 16:08]
+Tem q investir
+
+Sol, [2026.12.13 16:08]
+sim concerteza a visão mudaria
+
+Ana Ferreira, [2026.12.13 16:08]
+certeza
+
+Lucília, [2026.12.13 16:08]
+certo
+
+Luísa Freitas, [2026.12.13 16:08]
+[ Vídeo ]
+
+Fernanda, [2026.12.13 16:09]
+sim
+
+Laura, [2026.12.13 16:09]
+sim
+
+Rozelia, [2026.12.13 16:09]
+com certeza
+
+Mário, [2026.12.13 16:09]
+Sim
+
+TIMI, [2026.12.13 16:09]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:09]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:09]
+[ Vídeo ]
+
+TIMI, [2026.12.13 16:10]
+Todos podem ver que, nestes vídeos, há participantes mais velhos e outros com uma idade semelhante à vossa. Enquanto ainda estão a hesitar sobre se devem ou não depositar 600 USDT para participar no investimento, outras pessoas já começaram a obter rendimentos.
+
+E não se preocupem, não vos vou pedir que invistam 1.800 USDT.
+
+TIMI, [2026.12.13 16:11]
+Acredito que todos os parceiros que participaram na interação de hoje são pessoas inteligentes e sabem bem a importância de ter um rendimento extra.
+
+Por isso, quando terminarmos esta interação, espero que cada um tome a iniciativa de contactar o assistente da loja do seu gestor. Se tiverem alguma dúvida, também podem colocá-la diretamente no grupo da Loja TIMI.
+
+TIMI, [2026.12.13 16:11]
+Não sei se ainda alguém se lembra: da última vez, nos produtos com benefícios da loja, investiam-se 250 USDT e, ao fim de 13 dias, podiam levantar 314 USDT. Na altura, eu disse-vos: hoje gastam 250 USDT a comprar um produto com benefícios e, ao fim de 13 dias, se tiverem qualquer perda, estou até disposto a compensar-vos.
+
+TIMI, [2026.12.13 16:12]
+Como vosso administrador, gostaria de vos fazer duas perguntas:
+
+Em primeiro lugar, já há muitos parceiros que receberam os 314 USDT?
+
+Em segundo lugar, houve algum parceiro que tenha sofrido alguma perda, nem que fosse de apenas 1 USDT?
+
+Neves, [2026.12.13 16:12]
+não
+
+lauri, [2026.12.13 16:12]
+não
+
+Dias, [2026.12.13 16:12]
+nao
+
+Sónia Leal assistente, [2026.12.13 16:12]
+Não
+
+cardoso, [2026.12.13 16:12]
+Não
+
+sofia, [2026.12.13 16:12]
+nao
+
+Felipe TIMI 🇧🇷, [2026.12.13 16:12]
+nunca
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4bd4d51f0f1643dd856090c78e0440b71a1ecc88c15d57c0cc956fd12271e450.png)
+[Contexto 2](../../assets/originals/de4eb3730fd652f2e954010f13bdc4203c38802efa6422eda937c8eb68049589.png)
+[Contexto 3](../../assets/originals/c4366df894e3417b4577fdde10899ade2889f3b17e85a6ad0a11a0d88b936ff7.png)
+[Contexto 4](../../assets/originals/4d2dfca66ae5e85fd7a418da2d11c97d0431d202bba7f262a31ed8c780168bbb.png)
+[Contexto 5](../../assets/originals/519af3f59f9a4bfdb541a06457b4291f4c201415373c1e3a9b0e2c2914c24847.png)
+[Contexto 6](../../assets/originals/d8b3c722ea2a4c7a6acf412eb350f09d48d89bd4e7f8917e1ddb95726f5b9f80.png)
+[Contexto 7](../../assets/originals/909cc0a1f258e902e25388bbb8d1d95657b46da1e1bf635409359bd12eee6ce0.png)
+[Contexto 8](../../assets/originals/70f03af953c2590b11736c3f0d66aff3775c4db8657c15c2030f59b1c05c3e46.png)
+
