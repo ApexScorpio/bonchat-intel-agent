@@ -5990,3 +5990,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/55c333a3430db45732477de59195e7098d46f107651012f3789bd44c9235d0b6.png)
 [Contexto 8](../../assets/originals/286f8d49adb722eab11a1908c1d7d682adafacc3431f05d5558f3f7ec9a5e729.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/77dfc83552da3a843ac29217952e4eb754b41b807ce48b6683a0c3a4950bcd87.png)
+
+```text
+Miguel Libanio, [2026.12.13 11:31]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Miguel Libanio, [2026.12.13 11:31]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+📌📌📌O excelente parceiro Nuno partilha que investiu 1800 USDT e, ao fim de 15 dias, ganhou 624 USDT.
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Foto ]
+
+Miguel Libanio, [2026.12.13 11:31]
+📢 TIMI MALL | Aviso de compra por tempo limitado
+
+Atenção a todos os parceiros!
+
+Esta atividade de produtos do Mall abre apenas dois períodos de compra por dia (hora local de Portugal):
+11 a 15 de dezembro
+☀️ Meio-dia: 12h00—13h00
+🌙 Noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas — esgotadas as unidades, o produto é retirado antecipadamente!
+O período de compra da noite do dia 11 é das 20h00 às 21h00.
+Peço a todos os parceiros que preparem os carregamentos com antecedência, para não perderem o horário de compra!
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+📌📌📌Se quiseres juntar-te à TIMI, mas não tiveres fundos disponíveis neste momento, vai ao Centro de Experiência da TIMI. Procura o responsável do Centro de Experiência, João, e o João ajudar-te-á a resolver o problema.
+
+Região: Pinhal Novo
+
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/286f8d49adb722eab11a1908c1d7d682adafacc3431f05d5558f3f7ec9a5e729.png)
+[Contexto 2](../../assets/originals/279ccbc0268511a8c1f1525025af4766b51c272305fc2d3243c98163f96e2360.png)
+[Contexto 3](../../assets/originals/7f3344a4843ce9d25882588f3b13ae13c62c6446fe4e62548055d34c8c6b333e.png)
+[Contexto 4](../../assets/originals/ff5daedcd3caa3dd14e4ca848acd478beb0ce910ce3c56d05ea05dbc434488c5.png)
+[Contexto 5](../../assets/originals/c5eedbd1c6369ae90cc47a60f27ccd684edeb85c8a69a7505206259233e30eed.png)
+[Contexto 6](../../assets/originals/8ffebade4df24b13a7370f51160c0e4a747cce0042f4309ab2a524aefcb68f63.png)
+[Contexto 7](../../assets/originals/5c62102be2d9ad9c05ffa65d058991cfe5bf0be63fa70e918f059997e7b9f2ac.png)
+[Contexto 8](../../assets/originals/77dfc83552da3a843ac29217952e4eb754b41b807ce48b6683a0c3a4950bcd87.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/8f173507370a55e4976c47d31dc190ae6120212f83cc1fbbdb3665f0ceff89eb.png)
+
+```text
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+🎉🎉🎉O parceiro Nuno, da região de Odivelas, organizou um jantar com várias pessoas. Todos se reuniram e, num ambiente descontraído e agradável, trocaram experiências e fortaleceram amizades.
+
+🚀🚀🚀Esperamos que mais parceiros participem ativamente em atividades presenciais, reforcem a comunicação e a cooperação e, de mãos dadas, criem um melhor desenvolvimento!
+
+TIMI Mall — Administrador, [2026.12.13 11:30]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+📌📌📌Atenção, parceiros: os produtos com benefícios da loja TIMI já estão disponíveis.
+
+Horário de Portugal:
+Tarde:
+ 12:h até as 13h
+Noite: 
+ 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+ Horário Brasil 
+Manhã:
+ 9h até as 10h 
+Tarde:
+ 17h até as 18h
+
+Por favor, aproveitem o tempo para comprar.
+
+Miguel Libanio, [2026.12.13 11:31]
+📢 Aviso de reunião do grupo de elite da TIMI
+
+Hora da reunião: 11 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.13 11:31]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77dfc83552da3a843ac29217952e4eb754b41b807ce48b6683a0c3a4950bcd87.png)
+[Contexto 2](../../assets/originals/48df0e3a26ca30bd71dd3eee1654d76eff1afc9d8222ca031949d49696327c6a.png)
+[Contexto 3](../../assets/originals/ae87f4323c71fcf8111dc7f9870958977b918068ddfdad0d7a86c6d8bfb05ec4.png)
+[Contexto 4](../../assets/originals/c0f2e93545d6e58de99f7868ce69eafd0447aded80b3735c3533a073f1e6a6fc.png)
+[Contexto 5](../../assets/originals/fb037cca0c6453769c13412ca6a0418cfb9d5722b2fa10fce0d9f4a7e3bc08c6.png)
+[Contexto 6](../../assets/originals/06296d4b4e1d050d7ab2ba64bcfbf4dd7e68bbd58c62008df36bd246ae367742.png)
+[Contexto 7](../../assets/originals/95a88fe1976a8c7490e4f5fe5933a60c6d517b18086b08e944bc9fca56b369bf.png)
+[Contexto 8](../../assets/originals/8f173507370a55e4976c47d31dc190ae6120212f83cc1fbbdb3665f0ceff89eb.png)
+
