@@ -13,17 +13,28 @@
   "captured_at": "2026-12-14T00:26:46.485926",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "erro RuntimeError",
     "hashes": [],
     "native_dates": [
       "2026-12-14"
     ],
     "continuity_confirmed_pairs": 0,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "continuity_review_required": true,
+    "native_history_reset": true,
+    "unverified_continuity_edges": [
+      {
+        "previous_frame": "5a71d9587d836c92ac981f017f30aa0a260ffd5cb8d0a171713871ee333b7ea9",
+        "current_frame": "365166ee63b678e9719149c652c33607809e81927d0f39f0e948e4c751676f78",
+        "kind": "native_batch_scroll_gap"
+      }
+    ],
+    "failed_frame_hash": "365166ee63b678e9719149c652c33607809e81927d0f39f0e948e4c751676f78",
+    "resume_frame_hash": "5a71d9587d836c92ac981f017f30aa0a260ffd5cb8d0a171713871ee333b7ea9"
   },
   "source": "bonchat_native_copy",
-  "native_text_complete": true,
+  "native_text_complete": false,
   "complete": false,
   "native_message_copy_complete": false,
   "blocks": [
@@ -42,10 +53,19 @@
       "frame_hash": "5a71d9587d836c92ac981f017f30aa0a260ffd5cb8d0a171713871ee333b7ea9",
       "original_sha256": "c5a93a6a87d2a3ae8baeae11f551d964498263246145b89bad667c920f6a6b8d",
       "image": "knowledge_base/assets/originals/c5a93a6a87d2a3ae8baeae11f551d964498263246145b89bad667c920f6a6b8d.png"
+    },
+    {
+      "frame_hash": "365166ee63b678e9719149c652c33607809e81927d0f39f0e948e4c751676f78",
+      "original_sha256": "0a61337400f32b2925bccdbcd44c64dee4ac43ddfe94f76adf7f78e95df168bc",
+      "image": "knowledge_base/assets/originals/0a61337400f32b2925bccdbcd44c64dee4ac43ddfe94f76adf7f78e95df168bc.png"
     }
   ],
-  "missing_native_frames": [],
-  "incomplete_native_frames": [],
+  "missing_native_frames": [
+    "365166ee63b678e9719149c652c33607809e81927d0f39f0e948e4c751676f78"
+  ],
+  "incomplete_native_frames": [
+    "365166ee63b678e9719149c652c33607809e81927d0f39f0e948e4c751676f78"
+  ],
   "copy_confirmations": [],
   "native_errors": []
 }
