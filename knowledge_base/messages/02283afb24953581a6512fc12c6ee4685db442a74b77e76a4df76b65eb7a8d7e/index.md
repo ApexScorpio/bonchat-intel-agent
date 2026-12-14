@@ -7399,3 +7399,238 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/baff887a98478acede63c01983d3ae01a1a6ec71980fbf5d6a9d5edecd5d3466.png)
 [Contexto 8](../../assets/originals/59629f627bc1380eea0f333db03d91f61534c8cdc3c05a30a197aea14da63fc9.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/f3823c8e64de723e967002734750a913bd5df6b30ad055c0e9f874168a92fd32.png)
+
+```text
+Infinity, [2026.12.13 15:58]
+[ Foto ]
+
+Infinity, [2026.12.13 15:58]
+Boa tarde gente linda 
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Sol, [2026.12.13 15:59]
+https://www.youtube.com/live/RtEFb8wn1ak?is=Qem9PRiVD28OGaDM
+
+Gomes, [2026.12.13 15:59]
+[ Foto ]
+
+Aline, [2026.12.13 15:59]
+@Raquel Raimundo nem convite, nem nada 🙄
+
+Sol, [2026.12.13 15:59]
+Daqui a pouquinho teremos live,bora pessoal 💚
+
+Wilson, [2026.12.13 15:59]
+Boa tarde
+
+carla, [2026.12.13 15:59]
+[ Foto ]
+
+Anabela Pires, [2026.12.13 15:59]
+[ Foto ]
+
+Ruben Silva, [2026.12.13 15:59]
+Saúde
+
+Adelaide, [2026.12.13 16:00]
+Comprei o dispositivo T5 para o meu amigo, que se juntou ao TIMI e se tornou parceiro TIMI.
+
+TIMI, [2026.12.13 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.13 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+Ruben Silva, [2026.12.13 16:00]
+Boas admin
+
+Dangelo, [2026.12.13 16:00]
+Boa tardee
+
+Miguel, [2026.12.13 16:00]
+Finalmente temos uma transmissão em direto 😁😁
+
+Lavres, [2026.12.13 16:00]
+boa tarde
+
+Laura, [2026.12.13 16:00]
+boa tarde
+
+TIMI, [2026.12.13 16:00]
+Hoje quero falar convosco sobre a campanha que está a decorrer na loja TIMI.
+
+TIMI, [2026.12.13 16:01]
+De acordo com as regras dos produtos com benefícios desta campanha, ao investir 600 USDT, ao fim de 15 dias poderás levantar o capital de 600 USDT e 208 USDT de rendimento, num total de 808 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59629f627bc1380eea0f333db03d91f61534c8cdc3c05a30a197aea14da63fc9.png)
+[Contexto 2](../../assets/originals/4838f20aec5a4f5d7947d156aa3ba9003fe252696859d7d882578eeabe926587.png)
+[Contexto 3](../../assets/originals/0cda69fa57f0dfaa70b4ec61741f00fd7f5a125a0478ec511665ab254a12e889.png)
+[Contexto 4](../../assets/originals/44a4fc05c70327919dbc1e2e2f782917e5c1164b7b591e08bdb19ab09bc6de8d.png)
+[Contexto 5](../../assets/originals/d8ca7ae80d2196b11d861e77be94a5bc39cfe04c1f0ffbd8161278383956bc3f.png)
+[Contexto 6](../../assets/originals/5cb53d93544b92765df04fbbd5bf6b6bc4166d02c608cc2f25e56df2f849b105.png)
+[Contexto 7](../../assets/originals/acc2c524617c206a090eaa8390cab7bef2e07c28f0af4cbedeee56d7d6e7dc7c.png)
+[Contexto 8](../../assets/originals/f3823c8e64de723e967002734750a913bd5df6b30ad055c0e9f874168a92fd32.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/c3c38e6d9dee5e7294df7cc003b04651381d128fa6d9a82d66351fbc0b735cd9.png)
+
+```text
+TIMI, [2026.12.13 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:57]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Adelaide, [2026.12.13 15:58]
+[ Foto ]
+
+Adelaide, [2026.12.13 15:58]
+[ Foto ]
+
+Infinity, [2026.12.13 15:58]
+[ Foto ]
+
+Infinity, [2026.12.13 15:58]
+Boa tarde gente linda 
+Relativamente aos horários da Timi Mall.
+Tendo como referência a hora de Portugal Continental os horários das compras por tempo limitado são:
+
+🇵🇹 Horário de Portugal:
+Tarde:
+ 🇵🇹 12:h até as 13h
+Noite: 
+🇵🇹 20:h até as 21h
+Tendo como referência a hora do Brasil Belém (-3 GMT)  os horários das compras por tempo limitado são:
+🇧🇷 Horário Brasil 
+Manhã:
+🇧🇷 9h até as 10h 
+Tarde:
+🇧🇷 17h até as 18h
+
+Sol, [2026.12.13 15:59]
+https://www.youtube.com/live/RtEFb8wn1ak?is=Qem9PRiVD28OGaDM
+
+Gomes, [2026.12.13 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3823c8e64de723e967002734750a913bd5df6b30ad055c0e9f874168a92fd32.png)
+[Contexto 2](../../assets/originals/6a76ffd4564ed68b0a4e3300a3eae829d853a5c9542b41a6cd44f37a3306458b.png)
+[Contexto 3](../../assets/originals/5f495bd3fa5a26ec289c38341da5dc3ccd0787ddf470bdaa5abe2de0023c8b01.png)
+[Contexto 4](../../assets/originals/ba3f618a9ea76f63dc717bb1c92b9bdab084629cebeffb644f7e22b15d162faa.png)
+[Contexto 5](../../assets/originals/c0ea45acfff8c23f3aa9becb008282f36c3eaf13e3f0cb30ae39e830e3f538d9.png)
+[Contexto 6](../../assets/originals/1ab47d7c4de12430afc4ce19c57e521dd270d5c7d12894d57facbc4b2c888990.png)
+[Contexto 7](../../assets/originals/a4b6ddb0137b67c12efe9c2d8028009436dce8a8ba6ddf787996365d0c78877d.png)
+[Contexto 8](../../assets/originals/c3c38e6d9dee5e7294df7cc003b04651381d128fa6d9a82d66351fbc0b735cd9.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/7c0e3dea06fb8acad79c69bc2eb4981e05de02ae133362e452ddd47fcb9554f2.png)
+
+```text
+TIMI, [2026.12.13 15:48]
+[ Foto ]
+
+TIMI, [2026.12.13 15:48]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+965802074, [2026.12.13 15:49]
+Aguardando
+
+carla, [2026.12.13 15:50]
+[ Foto ]
+
+TIMI, [2026.12.13 15:53]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:53]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:53]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+carina almada, [2026.12.13 15:56]
+boa tarde
+
+Azorianguy, [2026.12.13 15:56]
+[ Foto ]
+
+Azorianguy, [2026.12.13 15:57]
+muinto obrigado
+
+carina almada, [2026.12.13 15:57]
+boa tarde
+
+TIMI, [2026.12.13 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:57]
+[ Vídeo ]
+
+TIMI, [2026.12.13 15:57]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Adelaide, [2026.12.13 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3c38e6d9dee5e7294df7cc003b04651381d128fa6d9a82d66351fbc0b735cd9.png)
+[Contexto 2](../../assets/originals/a3081d23fc9a3e36195b1b4d5c8b6c886be63387f94f3ed307816aadc01364c3.png)
+[Contexto 3](../../assets/originals/a9b05392d5caa97c568988a63c8900c6fa20bf376e047c4f886c0a85efd2bdd9.png)
+[Contexto 4](../../assets/originals/591f8f068cc1661bb3788d0d551ca9d7577f9c23ac662e2b327142585e0ca5c7.png)
+[Contexto 5](../../assets/originals/8c95ff83a1ecc396de84143f435fd44f9997be56f2ad993fb8dc79146e5f1ff5.png)
+[Contexto 6](../../assets/originals/1c0c087c7b08c51bd34677175a742cf67ee0daf3353d0fc14462e44da6fd6b31.png)
+[Contexto 7](../../assets/originals/f9a22b65ba0314633c5f68cf12847e4120323911c0e0410a6e2a4a60b396154f.png)
+[Contexto 8](../../assets/originals/7c0e3dea06fb8acad79c69bc2eb4981e05de02ae133362e452ddd47fcb9554f2.png)
+
