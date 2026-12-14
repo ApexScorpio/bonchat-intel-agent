@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T00:13:24.119798",
+  "at": "2026-12-14T00:14:17.364667",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -22,7 +22,13 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "a8153dc5d498a0a77cbde03aeee67a04ceb61bce7497fe03c7309824e57837d1",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -56,11 +62,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 1.706,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 80.156
+    "elapsed_seconds": 133.406,
+    "native_batch_elapsed_seconds": 6.598,
+    "native_batch_views": 1,
+    "native_batch_messages": 1
   },
   "purpose": null,
   "scope_id": null,
@@ -1212,6 +1221,12 @@
       "channel": "TIMI-68",
       "frames": 584,
       "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "a8153dc5d498a0a77cbde03aeee67a04ceb61bce7497fe03c7309824e57837d1",
+      "channel": "Parceiro sénior.",
+      "frames": 1,
+      "captured_at": "2026-12-14T00:14:08.004753"
     }
   ]
 }
