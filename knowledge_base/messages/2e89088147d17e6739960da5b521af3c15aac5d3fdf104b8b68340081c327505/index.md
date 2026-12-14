@@ -6485,3 +6485,309 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/909cc0a1f258e902e25388bbb8d1d95657b46da1e1bf635409359bd12eee6ce0.png)
 [Contexto 8](../../assets/originals/70f03af953c2590b11736c3f0d66aff3775c4db8657c15c2030f59b1c05c3e46.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/2694aca972c3e6ccbcb0355276fb9be41e7364e2c41fb0e89611151062f669bc.png)
+
+```text
+Gabriel, [2026.12.13 16:08]
+Com certeza!
+
+Tiago, [2026.12.13 16:08]
+exato
+
+Ferr.:, [2026.12.13 16:08]
+Sim
+
+Ediney007, [2026.12.13 16:08]
+claro
+
+Pedro Tiago, [2026.12.13 16:08]
+com certeza
+
+edmar, [2026.12.13 16:08]
+verdade
+
+Diane, [2026.12.13 16:08]
+Sim
+
+Márcia Oliveira, [2026.12.13 16:08]
+Claro
+
+Sónia Leal assistente, [2026.12.13 16:08]
+Sim
+
+OtaciliaSilva, [2026.12.13 16:08]
+Exatamente
+
+diego, [2026.12.13 16:08]
+sim
+
+MayaCesar, [2026.12.13 16:08]
+sim
+
+figueira, [2026.12.13 16:08]
+sim é um bom envistimento
+
+Iolanda V., [2026.12.13 16:08]
+claro
+
+Elisabete Fernanda, [2026.12.13 16:08]
+entendo
+
+paka, [2026.12.13 16:08]
+sim
+
+jak, [2026.12.13 16:08]
+sim
+
+joao, [2026.12.13 16:08]
+Sim
+
+Maria, [2026.12.13 16:08]
+entendi
+
+Almeida, [2026.12.13 16:08]
+investir ja
+
+wilma, [2026.12.13 16:08]
+Sim
+
+Braz, [2026.12.13 16:08]
+claro
+
+Luis, [2026.12.13 16:08]
+sin
+
+Gatessa, [2026.12.13 16:08]
+nao ponha SIM
+
+Gustavo Gomes, [2026.12.13 16:08]
+bom rendimento
+
+Carlos Sampaio, [2026.12.13 16:08]
+Sim
+
+Marcus, [2026.12.13 16:08]
+sim
+
+Hernani, [2026.12.13 16:08]
+sim
+
+Camila, [2026.12.13 16:08]
+Sim
+
+Lu, [2026.12.13 16:08]
+entendi
+
+mariocosta, [2026.12.13 16:08]
+Com esperança no futuro
+
+diego, [2026.12.13 16:08]
+sim
+
+Rosi Soares, [2026.12.13 16:08]
+s
+
+alessandra, [2026.12.13 16:08]
+Sim
+
+Vânia, [2026.12.13 16:08]
+todos gostaríamos
+
+Lucas, [2026.12.13 16:08]
+sim
+
+Costa, [2026.12.13 16:08]
+sim
+
+Ana Cunha, [2026.12.13 16:08]
+verdade
+
+Patricia A, [2026.12.13 16:08]
+sem dúvida uma boa ajuda
+
+Angela Sousa, [2026.12.13 16:08]
+Com certeza
+
+Ana Paula, [2026.12.13 16:08]
+sim
+
+Maria, [2026.12.13 16:08]
+sim 👍
+
+Rosangela, [2026.12.13 16:08]
+sim
+
+OLIM, [2026.12.13 16:08]
+sim
+
+Juyce, [2026.12.13 16:08]
+sim
+
+costa, [2026.12.13 16:08]
+Tem q investir
+
+Sol, [2026.12.13 16:08]
+sim concerteza a visão mudaria
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70f03af953c2590b11736c3f0d66aff3775c4db8657c15c2030f59b1c05c3e46.png)
+[Contexto 2](../../assets/originals/0c041c7cc7aa72ee7f93cc58d7478a2550bd5ef01622cc4519ab181686654634.png)
+[Contexto 3](../../assets/originals/e8a4f3fc8323c873d6a654bb9d73d46edcebe6b4c865bb3df70b03afb3492104.png)
+[Contexto 4](../../assets/originals/8f3c5e23d0b6f7fa4f7a4d81298c0fb6ff3c463cbd73a17f2eb8b8c4165cf6e7.png)
+[Contexto 5](../../assets/originals/7bd58b2e06370871409e6c349a3d8849a4553ff8104a0b29f9ff66b72cdc00b6.png)
+[Contexto 6](../../assets/originals/9be9bf74bf99c51c978922a8a66348c1fc107ab2f4150f651e58b964edaf71d3.png)
+[Contexto 7](../../assets/originals/29e70dca13799f0c329003aaf983ee93e2abdf472067fb87213542d2e09ffb11.png)
+[Contexto 8](../../assets/originals/2694aca972c3e6ccbcb0355276fb9be41e7364e2c41fb0e89611151062f669bc.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/9cb52243340ccaa8634de2753c61f32e8e8c633bbdc38fc8fcc72e5c5d38ccdb.png)
+
+```text
+YARA VARELA, [2026.12.13 16:06]
+sim
+
+Costinha, [2026.12.13 16:06]
+sum
+
+Martins, [2026.12.13 16:06]
+Sim
+
+Costa, [2026.12.13 16:06]
+sim
+
+Jessica, [2026.12.13 16:06]
+sim
+
+TIMI, [2026.12.13 16:06]
+Porque é que enfrentaste dificuldades na tua vida em 2025 e continuas na mesma situação em 2026? Em 2027 ou 2028, os teus problemas na vida poderão tornar-se ainda maiores.
+
+TIMI, [2026.12.13 16:07]
+Por isso, tens de compreender o quão importante pode ser ter um rendimento extra.
+
+Quando utilizas hoje 600 USDT do teu próprio capital para obteres 208 USDT de rendimento, não achas que poderias realizar um desejo da tua mulher ou dos teus filhos?
+
+Seja comprar a bola de futebol que o teu filho tanto deseja, ou oferecer à tua mulher aquela peça de roupa bonita de que ela tanto gosta.
+
+Snejana, [2026.12.13 16:08]
+Bom
+
+Mily, [2026.12.13 16:08]
+Claro
+
+Yolanda, [2026.12.13 16:08]
+difícil tirar 600 do orçamento
+
+Dias, [2026.12.13 16:08]
+entendido
+
+nuñez, [2026.12.13 16:08]
+sim
+
+Ana Clara, [2026.12.13 16:08]
+sim
+
+Beatriz, [2026.12.13 16:08]
+Sim
+
+Jamily Nascimento, [2026.12.13 16:08]
+por isso é bom investir
+
+fernando, [2026.12.13 16:08]
+Com certeza
+
+Araújo, [2026.12.13 16:08]
+claro
+
+Jadhy, [2026.12.13 16:08]
+ótimo
+
+nikolly, [2026.12.13 16:08]
+ok
+
+marie pierre, [2026.12.13 16:08]
+Oui
+
+Graciano, [2026.12.13 16:08]
+Sim
+
+Jessica, [2026.12.13 16:08]
+sim
+
+Cristiane, [2026.12.13 16:08]
+Sim
+
+Jesus, [2026.12.13 16:08]
+izatamente
+
+Sandra de Sá Pereira, [2026.12.13 16:08]
+Sim
+
+Wilson, [2026.12.13 16:08]
+Sim
+
+Marta, [2026.12.13 16:08]
+Sim
+
+mazoni, [2026.12.13 16:08]
+Sim
+
+Wellington, [2026.12.13 16:08]
+entendi
+
+marylene, [2026.12.13 16:08]
+sim
+
+vanessa, [2026.12.13 16:08]
+sim
+
+Gabriel, [2026.12.13 16:08]
+Com certeza!
+
+Tiago, [2026.12.13 16:08]
+exato
+
+Ferr.:, [2026.12.13 16:08]
+Sim
+
+Ediney007, [2026.12.13 16:08]
+claro
+
+Pedro Tiago, [2026.12.13 16:08]
+com certeza
+
+edmar, [2026.12.13 16:08]
+verdade
+
+Diane, [2026.12.13 16:08]
+Sim
+
+Márcia Oliveira, [2026.12.13 16:08]
+Claro
+
+Sónia Leal assistente, [2026.12.13 16:08]
+Sim
+
+OtaciliaSilva, [2026.12.13 16:08]
+Exatamente
+
+diego, [2026.12.13 16:08]
+sim
+
+MayaCesar, [2026.12.13 16:08]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2694aca972c3e6ccbcb0355276fb9be41e7364e2c41fb0e89611151062f669bc.png)
+[Contexto 2](../../assets/originals/9f1c3990e785ffcd26d7e3cc8dfc179c6a2bb84bcbfdd0ca072df0126ea8d7d7.png)
+[Contexto 3](../../assets/originals/cd665232a7c30c052ea7eac14bdc9d973462b8156ba7d69bf429f518533f1875.png)
+[Contexto 4](../../assets/originals/dc71418960540829d77377fd993c2eb15a542de0a291cea8ddde78419ccae5ef.png)
+[Contexto 5](../../assets/originals/4391e335cb10d4a7d634ab9a691aba04a93a67c0a2ce243b72d0b2f843a473a2.png)
+[Contexto 6](../../assets/originals/0a9dcf7d1bfba43b61c5197faf06dcf5d09cd07c64a332a1d16c4e78050d9146.png)
+[Contexto 7](../../assets/originals/60d19eea061c76b47717b6ad746c06cdf4578a7a77bf7435d1a5203c2b5d4be7.png)
+[Contexto 8](../../assets/originals/9cb52243340ccaa8634de2753c61f32e8e8c633bbdc38fc8fcc72e5c5d38ccdb.png)
+
