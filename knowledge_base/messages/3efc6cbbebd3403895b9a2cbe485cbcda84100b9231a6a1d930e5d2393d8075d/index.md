@@ -3376,3 +3376,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3c61fdb5fc0731a0c1bad9520181eb38dc706dad397e74aa4040f3f74b868f1d.png)
 [Contexto 8](../../assets/originals/6a6c6a110a73ce878824c42c6899557da334c8e8870416e04454176d6d347880.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/3260a297ad6736bb5268c1ee7f814b0cca096544116c97ec2faafef2e3f3a319.png)
+
+```text
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f98be3787c189de38e9a9e2a00cb0e7d82d85b307be6b09109dd935819950eb2.png)
+[Contexto 2](../../assets/originals/3deeb07292aaf753804b091cf93a84a6d15f0f1beee00a3800902c1984e54d7d.png)
+[Contexto 3](../../assets/originals/d243b542e36373d402291e5bbfc7b149f4b45b288077d41f3f562fce5f254832.png)
+[Contexto 4](../../assets/originals/019f4925a148d36412d82b6e75c0cf03d7453be59a377181883d84a6b59edcbc.png)
+[Contexto 5](../../assets/originals/f29b0dfc7618ed9a9109dda60c1fd6fb34144a4804adcd9520692a396f76a77a.png)
+[Contexto 6](../../assets/originals/1986336fbc499ab3b3bdefd7b6d813905da95297536c7486893c795ba614bec1.png)
+[Contexto 7](../../assets/originals/862b2b43bca14006455636b9bee7283aeddaad148c040eadd65d01420d3c0d68.png)
+[Contexto 8](../../assets/originals/3260a297ad6736bb5268c1ee7f814b0cca096544116c97ec2faafef2e3f3a319.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/b0c25fda0768574cbdc478993f662e2430c828dcd5f555b5bdb53db7b9775d86.png)
+
+```text
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3260a297ad6736bb5268c1ee7f814b0cca096544116c97ec2faafef2e3f3a319.png)
+[Contexto 2](../../assets/originals/7046d6ccc50f58be4a8ee3621f3e7e76f191bcfdcc6f5b3c4cf9633684522f35.png)
+[Contexto 3](../../assets/originals/375fa90f9b036d9a8f889664445b4c58ce65cf5ae9318d3345bce18a933e8185.png)
+[Contexto 4](../../assets/originals/36d921810b2c8047856fa7290468be6e15cd95e24a558227d7bb1441eca73148.png)
+[Contexto 5](../../assets/originals/2ae4d7b987c1b68568e66110aaada460c2d7e6cb7b86f5cd6fa969d2ac867c82.png)
+[Contexto 6](../../assets/originals/c17a21be125138f1ad27a97cb863c3f942296254cbffd0993a94400c0e42aaea.png)
+[Contexto 7](../../assets/originals/70c868141eb8b18fa2fcbb3cc89abcb1acfcfdb35f139f5848e347b5c4e9b4ec.png)
+[Contexto 8](../../assets/originals/b0c25fda0768574cbdc478993f662e2430c828dcd5f555b5bdb53db7b9775d86.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/aa48320329e389ef42276d513caa40a97d20951e4b22ee17889901bb903712f3.png)
+
+```text
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+
+Almas, [2026.12.13 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b0c25fda0768574cbdc478993f662e2430c828dcd5f555b5bdb53db7b9775d86.png)
+[Contexto 2](../../assets/originals/4a009fcb3c42bb297be5e5c90096a97dbd373e4d06eb054e67cff62fe0077ffc.png)
+[Contexto 3](../../assets/originals/279f13caa1227a7c9b0534608bd48da55175dea9693ba024852f58e017fd8a22.png)
+[Contexto 4](../../assets/originals/a2962994583d889266024353a13a6610cbc2283e4b5d99caf095b203bb52ae84.png)
+[Contexto 5](../../assets/originals/4fdaa7c4a41601fc4088d8c49cde6cc9dce21141d7dcd3c6be5bb2ee49635eac.png)
+[Contexto 6](../../assets/originals/e3ff96d2bcb93f5b180f531782839ba39b9d9074323ec8661398f02da227107f.png)
+[Contexto 7](../../assets/originals/dd4a10246cd048e95cf36a2f112778e4f96e2a40473d697e0e860e70f0d16e21.png)
+[Contexto 8](../../assets/originals/aa48320329e389ef42276d513caa40a97d20951e4b22ee17889901bb903712f3.png)
+
