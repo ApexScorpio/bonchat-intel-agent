@@ -4076,3 +4076,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/527323aaf12a37466a951bb25e70356612acf060801fc9ad942bbcc696afbd6d.png)
 [Contexto 8](../../assets/originals/80b07520cce144718a3878c4c97f726d7c897ae91de855c6e55512797cc5ca04.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/5da97a95469805c0210b2aa73f4f4703766e28129afc1c9dc76362b770e8f8f0.png)
+
+```text
+Gaspar, [2026.12.13 17:00]
+[ Foto ]
+
+Andréia Sousa, [2026.12.13 17:02]
+Olá Miguel, temos 8 pessoas se organizando para entrar 🙏
+
+Miguel, [2026.12.13 17:03]
+É absolutamente fantástico 👍🏻👍🏻
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/80b07520cce144718a3878c4c97f726d7c897ae91de855c6e55512797cc5ca04.png)
+[Contexto 2](../../assets/originals/d0b2d5447b462fc249434911fa09f656a0c25cb0aeda6a6dbcaf7865ef082f42.png)
+[Contexto 3](../../assets/originals/c6d98cc824db97684965e7a911c010c53e50e0ee2baf602042fd7d482486e25e.png)
+[Contexto 4](../../assets/originals/fd4d24d827d2ef1b9b2245532ae488b16dbaec6f496c9234d256afbce62c2927.png)
+[Contexto 5](../../assets/originals/dce26ff817e7026dd9515545e0bf7a794926fd235af62b27c687a46b10ab85ae.png)
+[Contexto 6](../../assets/originals/9a1e337df59482e9f24dbb7c3b9b2ffd136e04f6fe2caee43d4dc5deb23a4272.png)
+[Contexto 7](../../assets/originals/b0a01a03816ff0a3fa71a71bb3acf816a9dae53ee31b705de3cb9c10af65b3ee.png)
+[Contexto 8](../../assets/originals/5da97a95469805c0210b2aa73f4f4703766e28129afc1c9dc76362b770e8f8f0.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/b147e746f00bb58a691923d177d111b8bf1659adabd621149ef4a3813af0411c.png)
+
+```text
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+
+Martim, [2026.12.13 16:48]
+😍👏🏻👏🏻
+
+Vailavai, [2026.12.13 16:49]
+zparabens ganhas te 10 usdt
+
+Andréia Sousa, [2026.12.13 16:54]
+[ Vídeo ]
+
+Andréia Sousa, [2026.12.13 16:55]
+🤝 Crescer também é estar junto!
+
+A TIMI acredita que o crescimento de um projeto acontece através das pessoas, da partilha e da construção de relações.
+
+Estes encontros são muito mais do que momentos de convívio. São oportunidades para fortalecer ligações, trocar experiências, partilhar conhecimento, alinhar objetivos e criar uma visão de crescimento em conjunto.
+
+Desta vez, reunimos 28 pessoas, com a mesma vontade de aprender, evoluir e construir novas possibilidades.
+
+Porque uma empresa que investe nas pessoas está também a investir no seu futuro! 🚀
+
+TIMI: juntos crescemos mais fortes! ❤️
+
+Andréia Sousa, [2026.12.13 16:55]
+[ Vídeo ]
+
+Miguel, [2026.12.13 16:56]
+@Andréia Sousa Fizeste um excelente trabalho Quantas pessoas se juntaram à tua equipa desta vez?
+
+Gaspar, [2026.12.13 17:00]
+[ Foto ]
+
+Andréia Sousa, [2026.12.13 17:02]
+Olá Miguel, temos 8 pessoas se organizando para entrar 🙏
+
+Miguel, [2026.12.13 17:03]
+É absolutamente fantástico 👍🏻👍🏻
+
+Nuno Ferreira TIMI, [2026.12.13 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5da97a95469805c0210b2aa73f4f4703766e28129afc1c9dc76362b770e8f8f0.png)
+[Contexto 2](../../assets/originals/cb889f0cd633cddcc2ec445728e95c26a45d9d3b1f12ce40990e86bba78a0a84.png)
+[Contexto 3](../../assets/originals/d432278f701286f82b147ea155544e6068dccc58a2f1f144b435eb7bfbd87ebd.png)
+[Contexto 4](../../assets/originals/bb275b90ecb5a5f0f9f5dd5a652878a261c15c10467e15aa070938e498ad2634.png)
+[Contexto 5](../../assets/originals/2463afd1d263961489a14c61f99515c2f82b29168ca257586c3f764ec2f3dcb6.png)
+[Contexto 6](../../assets/originals/cced6da7cbcef3a2cd7f21d5ecc66013ba1cfe794b50a52fcf35b3ecd091746a.png)
+[Contexto 7](../../assets/originals/da10f6a7de5e578bef88eb3f801361f81cd5cf9f241728aa297ff2fe6939a17d.png)
+[Contexto 8](../../assets/originals/b147e746f00bb58a691923d177d111b8bf1659adabd621149ef4a3813af0411c.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/b430d9f0de7bb54d7de4ac8149e5601dbbfa864e236ecaa2b1a2b6742fab6c17.png)
+
+```text
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+[ Foto ]
+
+TIMI, [2026.12.13 16:46]
+🚀🚀🚀A parceira Beth, de Lisboa, está a organizar uma reunião presencial de equipa, com mais de 30 participantes previstos; vamos aguardar juntos as imagens fantásticas da reunião.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b147e746f00bb58a691923d177d111b8bf1659adabd621149ef4a3813af0411c.png)
+[Contexto 2](../../assets/originals/e312082c4a9a9b254339c8e791a64d909fae686432169dd1220002b82e0f11d9.png)
+[Contexto 3](../../assets/originals/597ed2da78ec09308f512dbf0c9594b75fdb457922b79ca9a8ef86c43bae62a7.png)
+[Contexto 4](../../assets/originals/2148264ba6de1a6354208c43e0c136e27a2212159ddb01c1f89dad5543ea0da9.png)
+[Contexto 5](../../assets/originals/c17ee23e74c99edbfe82a7aa2a8ff27aae72f7792dfeaa790ec9ffe588b0a0b2.png)
+[Contexto 6](../../assets/originals/3b9b8ebe3a1563e458d0a39caf08d7f1c1329bc163e3034d73cdc5125ee1cf00.png)
+[Contexto 7](../../assets/originals/890fd1c57d186adf395c4248b84aae31704901321feda255f28276de82a20cce.png)
+[Contexto 8](../../assets/originals/96d5ad53d801ac623024c82e137b83669ce15586cc7668b2fb4b876e95ea8e9a.png)
+[Contexto 9](../../assets/originals/b430d9f0de7bb54d7de4ac8149e5601dbbfa864e236ecaa2b1a2b6742fab6c17.png)
+
