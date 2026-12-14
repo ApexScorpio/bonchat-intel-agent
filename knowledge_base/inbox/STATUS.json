@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T08:16:19.033496",
+  "at": "2026-12-14T08:17:47.587257",
   "mode": "text_only",
   "shift": "RECUPERACAO DIA 13 - TITULOS E RETOMA",
   "target_date": "2026-12-13",
@@ -9,9 +9,9 @@
       "complete": false,
       "reason": "leitura nativa por lotes",
       "scan_key": "8cf4b32cbd62065a3afc72a9318be9aece467232004afd9e646d00427b1844f6",
-      "frames": 1,
+      "frames": 22,
       "read_complete": false,
-      "native_blocks": 1,
+      "native_blocks": 4,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -158,14 +158,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 2.302,
+    "native_copy_calls": 4,
+    "native_copy_seconds": 9.247,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 26.484,
-    "native_batch_elapsed_seconds": 7.096,
-    "native_batch_views": 1,
-    "native_batch_messages": 2
+    "elapsed_seconds": 115.031,
+    "native_batch_elapsed_seconds": 89.466,
+    "native_batch_views": 25,
+    "native_batch_messages": 44
   },
   "purpose": null,
   "scope_id": null,
@@ -1387,8 +1387,9 @@
     {
       "scan_key": "8cf4b32cbd62065a3afc72a9318be9aece467232004afd9e646d00427b1844f6",
       "channel": "TIMI-NeWs",
-      "frames": 1,
+      "frames": 22,
       "captured_at": "2026-12-14T08:16:09.670436"
     }
-  ]
+  ],
+  "latest_native_commit": "66d92e1ca8bb6491c1a00d475f15154e3f3ed14d"
 }
