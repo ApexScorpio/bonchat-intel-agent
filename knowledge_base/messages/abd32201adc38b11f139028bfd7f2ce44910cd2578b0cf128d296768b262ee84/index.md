@@ -314,3 +314,217 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/df5b8b7f3a661fb7eb013df8b2575a6b315f7dd5a7cd3b056423593cf16ae854.png)
 [Contexto 8](../../assets/originals/01df4d117f1e9a5ea88d28eb7c3b389270f6b8954253ca07580160d1058869cb.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/d85c192697735f5dfa1e58270fb8578524efa2da9fe1e731895ae0d6a254d7d5.png)
+
+```text
+Lillian, [2026.12.13 22:15]
+Consegui convidar com sucesso o amigo e o familiar para o TIMI, e eles compraram o dispositivo T5, tornando-se parceiros TIMI e gerando rendimentos no TIMI. 👏👏👏👏👏
+
+Telmó, [2026.12.13 22:15]
+O Agente de Nível 4 precisa de formar 2 Agentes de Nível 3? Vi que a recompensa correspondente é um computador portátil
+
+Lillian, [2026.12.13 22:16]
+[ Foto ]
+
+Lillian, [2026.12.13 22:17]
+Olá a todos, sou a Lillian. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Sandra, [2026.12.13 22:18]
+[ Vídeo ]
+
+Sandra, [2026.12.13 22:18]
+[ Vídeo ]
+
+Ângelo, [2026.12.13 22:20]
+Exatamente Os Agentes de Nível 4 precisam de formar 2 Agentes de Nível 3 O prémio de promoção é de 800 USDT e recebem também um computador portátil como recompensa
+
+Noleto, [2026.12.13 22:22]
+Olá a todos, eu sou ( Wandeson sobrinho noleto )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Luísa Hernandez ) a ser promovido a Elite ( agente Júnior )!
+
+💰 Recebi com sucesso (100) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+verogarcias, [2026.12.13 22:24]
+Muito bom 90 usdt
+
+Telmó, [2026.12.13 22:24]
+E quanto ao Agente de Nível 5? Pela imagem parece que já não é necessário formar agentes de níveis inferiores para alcançar este nível
+
+Selma Paz, [2026.12.13 22:25]
+Muito boa  suas perguntas👏
+
+TIMI, [2026.12.13 22:25]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:25]
+🎉 Parabéns ao Fernando, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Cada promoção é o testemunho do esforço e da dedicação, e também um passo importante rumo a uma nova etapa. Esperamos que o Fernando continue a manter uma atitude proativa e empreendedora, assuma um papel de liderança, ajude mais parceiros a aprender e a crescer, e fortaleça a equipa!
+
+Esperamos também que os outros parceiros sigam o exemplo do Fernando, ajam ativamente, se aperfeiçoem constantemente e procurem alcançar novas conquistas o mais breve possível! 👏
+
+Meury, [2026.12.13 22:26]
+😍
+
+Jesuine, [2026.12.13 22:27]
+Os Agentes de Nível 5 precisam de ter uma equipa com 700 membros O prémio de promoção é de 1600 USDT e a recompensa inclui um iPhone
+
+Meury, [2026.12.13 22:28]
+😳
+
+Telmó, [2026.12.13 22:30]
+Muito obrigado pela tua explicação Acho que agora já consegui compreender melhor 😊
+
+TIMI, [2026.12.13 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.13 22:41]
+🔥 Encontro marcado no Porto, juntos neste grande evento! Segue a câmara do Ricardo e entra no local da terceira apresentação de produtos da TIMI, sente o entusiasmo de um evento com milhares de pessoas, conhece de perto o charme da mobilidade verde e testemunha juntos este momento fantástico!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01df4d117f1e9a5ea88d28eb7c3b389270f6b8954253ca07580160d1058869cb.png)
+[Contexto 2](../../assets/originals/f8b992e0900857d9254955990093328588f2c19e9909ce04a398ae19354aa837.png)
+[Contexto 3](../../assets/originals/6c6b9081741fc592171b3a132b2d4ef7a633cb5718e3c52cd6b1527d7faa59fc.png)
+[Contexto 4](../../assets/originals/5cf464357eb7cb49dd9b5c315bba3bdaf3ac905348c5468d586b0045879a8b64.png)
+[Contexto 5](../../assets/originals/08a6bcc9ce439da986f81c8925dbcd8c1adb350e3f641309bfdf2d7f70df2bbb.png)
+[Contexto 6](../../assets/originals/e865212d445e7f5ac5c5f15408f539fb888cf4b641d420b1bef530ba03564aa4.png)
+[Contexto 7](../../assets/originals/b69a992ddc5f4de7a6f4a17f7ee66829873dfe94004fb6fa852297ab8c4fbfc0.png)
+[Contexto 8](../../assets/originals/d85c192697735f5dfa1e58270fb8578524efa2da9fe1e731895ae0d6a254d7d5.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/e881cba74cfeb08650e46da739214118334f8122c1923f85e12475922f44be99.png)
+
+```text
+Paula Nunes, [2026.12.13 22:12]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+Nosso Almoço foi patrocinado pelo nosso gestor THEODORO!
+
+Junior Almeida, [2026.12.13 22:13]
+Agradeço demais o que ele tem feito por nós!
+
+Lillian, [2026.12.13 22:13]
+[ Foto ]
+
+Lillian, [2026.12.13 22:15]
+Consegui convidar com sucesso o amigo e o familiar para o TIMI, e eles compraram o dispositivo T5, tornando-se parceiros TIMI e gerando rendimentos no TIMI. 👏👏👏👏👏
+
+Telmó, [2026.12.13 22:15]
+O Agente de Nível 4 precisa de formar 2 Agentes de Nível 3? Vi que a recompensa correspondente é um computador portátil
+
+Lillian, [2026.12.13 22:16]
+[ Foto ]
+
+Lillian, [2026.12.13 22:17]
+Olá a todos, sou a Lillian. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+
+Rendimento de hoje até agora: 405 USDT
+Agradeço ao meu gestor e agradeço à empresa TIMI.
+
+Sandra, [2026.12.13 22:18]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d85c192697735f5dfa1e58270fb8578524efa2da9fe1e731895ae0d6a254d7d5.png)
+[Contexto 2](../../assets/originals/90bdc4e7f4518978bdef7754e84c51df2f5d6d3792ce83ad52bf10390b1d56d6.png)
+[Contexto 3](../../assets/originals/fc3f99ba4c724788b5c99fd19a3b018ab46d2ecd45f414751c8c36d9c15d395e.png)
+[Contexto 4](../../assets/originals/5031a17f4f2becdf171061f3266cd3e064c532a222adaf757abbe59449063f48.png)
+[Contexto 5](../../assets/originals/54a1087cfce5610c613da3f535d48b6219e0770cfd7e6142692c8dd0f32ec645.png)
+[Contexto 6](../../assets/originals/c1507557e4add7b7ccd059abafb5ece99a3db40555d3fb08dc0121cf39dcd4dc.png)
+[Contexto 7](../../assets/originals/8987efed1c4cf1d5112ab4604525b596b75da7e5fe6e9f3b1c0e902b2bf9b9af.png)
+[Contexto 8](../../assets/originals/e881cba74cfeb08650e46da739214118334f8122c1923f85e12475922f44be99.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/13fbbfec13dbc2f639094ee87bbfc44137a9c93f5c4327be26f481ad4c1097c8.png)
+
+```text
+Jesuine, [2026.12.13 21:56]
+Os Agentes de Nível 2 precisam de formar 2 Agentes de Nível 1 O prémio de promoção é de 200 USDT e os prémios por etapas são de 60 120 e 180 USDT
+
+Telmó, [2026.12.13 22:00]
+Parece que depois de se tornar agente não basta desenvolver a própria equipa Também é necessário ajudar os membros de níveis inferiores a progredir na carreira
+
+Selma Paz, [2026.12.13 22:00]
+Obrigadíssima Miguel🤝
+
+Miguel, [2026.12.13 22:02]
+Ficamos muito felizes por poder ajudar todos os membros
+
+Ângelo, [2026.12.13 22:02]
+Sim Não devemos focar-nos apenas no número de membros da equipa É igualmente importante formar bons agentes de níveis inferiores e ajudálos a progredir
+
+Selma Paz, [2026.12.13 22:04]
+Muito interessante essa interação,afinal somos todos parceiros e família🙏👏🤝
+
+vania reis, [2026.12.13 22:05]
+[ Vídeo ]
+
+Miguel, [2026.12.13 22:05]
+É verdade Aqui todos devemos ajudar nos uns aos outros
+
+Joao, [2026.12.13 22:05]
+👌
+
+deadsix227, [2026.12.13 22:05]
+bom dia timo
+
+Telmó, [2026.12.13 22:08]
+Quais são os requisitos para se tornar Agente de Nível 3? Vi que também existe uma recompensa de um tablet na imagem
+
+Amélia, [2026.12.13 22:11]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.13 22:11]
+precisa desenvolver suas equipas e eles precisam desenvolver as equipas deles e assim sucessivamente
+
+Jesuine, [2026.12.13 22:11]
+Os Agentes de Nível 3 precisam de formar 2 Agentes de Nível 2 O prémio de promoção é de 400 USDT e recebem também um tablet como recompensa
+
+Paula Nunes, [2026.12.13 22:12]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.13 22:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e881cba74cfeb08650e46da739214118334f8122c1923f85e12475922f44be99.png)
+[Contexto 2](../../assets/originals/bd818aa8319635b0fc64b2fd9638a2dac4865be87a2dafb669178bd504655e52.png)
+[Contexto 3](../../assets/originals/18aefec878aa827df650f215339ff3394a7ca915d4eac9e397cd83e6cb68b04a.png)
+[Contexto 4](../../assets/originals/bc5173a7bde10e95b719a53688440fb0d482cb81a156b25453ec62a4c7ed2674.png)
+[Contexto 5](../../assets/originals/bd9acbd47f927ad633dc4d808900ada1e6c99a58bbe93145b03a9fa6b3dd3847.png)
+[Contexto 6](../../assets/originals/b8d9f2248c9a31685456dadf2d0c0a0e6c5b1d02a520a02528e1b9a9d7251ae6.png)
+[Contexto 7](../../assets/originals/1b43c520b3498bb3f257adb5461703fbb5232f99b32c9424d6f747b869cff159.png)
+[Contexto 8](../../assets/originals/13fbbfec13dbc2f639094ee87bbfc44137a9c93f5c4327be26f481ad4c1097c8.png)
+
