@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T01:04:59.994908",
+  "at": "2026-12-14T01:06:14.529791",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -131,8 +131,8 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "abd32201adc38b11f139028bfd7f2ce44910cd2578b0cf128d296768b262ee84",
-      "frames": 197,
-      "native_blocks": 29,
+      "frames": 221,
+      "native_blocks": 32,
       "native_error_count": 0,
       "native_text_complete": false
     }
@@ -151,14 +151,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 60,
-    "native_copy_seconds": 116.638,
+    "native_copy_calls": 63,
+    "native_copy_seconds": 126.429,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1907.781,
-    "native_batch_elapsed_seconds": 1344.978,
-    "native_batch_views": 447,
-    "native_batch_messages": 671
+    "elapsed_seconds": 1982.328,
+    "native_batch_elapsed_seconds": 1414.317,
+    "native_batch_views": 471,
+    "native_batch_messages": 691
   },
   "purpose": null,
   "scope_id": null,
@@ -1356,9 +1356,9 @@
     {
       "scan_key": "abd32201adc38b11f139028bfd7f2ce44910cd2578b0cf128d296768b262ee84",
       "channel": "TIMI--NO.08",
-      "frames": 197,
+      "frames": 221,
       "captured_at": "2026-12-14T00:26:46.485926"
     }
   ],
-  "latest_native_commit": "6b8a4fe35214fb649a49186cdfd7d739168704e4"
+  "latest_native_commit": "c895048da08ba64cb45fbcf6b6eaa121acbf3832"
 }
