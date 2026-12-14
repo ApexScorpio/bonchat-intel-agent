@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T09:42:05.852109",
+  "at": "2026-12-14T09:42:26.094669",
   "mode": "text_only",
   "shift": "RECUPERACAO DIA 13 - PREFIXO VERIFICADO",
   "target_date": "2026-12-13",
@@ -14,7 +14,11 @@
       "native_blocks": 71,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211/index.md",
+      "remote_commit": "2bce8f0b3cc48f0f41478a528ca298ba79de2d69"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -164,7 +168,8 @@
     "269e6ec104b7f7a0a339957f043f093f466edfd20fddece72f2799c2851f21f4",
     "218ea999cc98b4b86d39f8e136998a4ee01a6287afee18eaee5d345f10113a6b",
     "66b6268c288411fa224fc473c9a0145f8c354a26326a2fcdbcf8738740deb3ef",
-    "3efc6cbbebd3403895b9a2cbe485cbcda84100b9231a6a1d930e5d2393d8075d"
+    "3efc6cbbebd3403895b9a2cbe485cbcda84100b9231a6a1d930e5d2393d8075d",
+    "aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -173,7 +178,7 @@
     "native_copy_seconds": 258.332,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 3279.61,
+    "elapsed_seconds": 3299.86,
     "native_batch_elapsed_seconds": 2936.272,
     "native_batch_views": 869,
     "native_batch_messages": 1740
@@ -1406,13 +1411,7 @@
       "channel": "TIMI-68",
       "frames": 38,
       "captured_at": "2026-12-14T08:43:09.809301"
-    },
-    {
-      "scan_key": "aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211",
-      "channel": "TIMI--NO.08",
-      "frames": 502,
-      "captured_at": "2026-12-14T00:26:46.485926"
     }
   ],
-  "latest_native_commit": "f4f9aadceb1e3eb95a6ecdea82e5a7e7942d857c"
+  "latest_native_commit": "2bce8f0b3cc48f0f41478a528ca298ba79de2d69"
 }
