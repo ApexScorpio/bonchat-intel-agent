@@ -11434,3 +11434,231 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b6b34e7357f3e604cb00bb13239650d61823e047056a782a9d65814f8ccf1e7d.png)
 [Contexto 8](../../assets/originals/a3f3f9168b417338fe70abbb2d65712298efaaeb756fe96467e10815562759ba.png)
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/b4191c43626033c8fcb7169f38bf589b84b4997c31ec7058e4f4aa292c3d2506.png)
+
+```text
+TIMI--NO.08, [2026.12.13 11:17]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 11:17]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+
+TIMI, [2026.12.13 11:17]
+Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Emília, [2026.12.13 11:21]
+Tenho alguns amigos que também querem juntar-se à TIMI mas ainda não o fizeram por isso quero reservar algum tempo para os levar ao centro de experiência e pedir ajuda aos responsáveis
+
+Selma Paz, [2026.12.13 11:23]
+Gente códigos de resgate são de segunda a sexta?? Obrigada a quem puder me esclarecer
+
+Jesuine, [2026.12.13 11:23]
+Podes ir sem problema independentemente do centro de formação a que fores acredito que o responsável te dará todo o apoio necessário
+
+Sérgio, [2026.12.13 11:24]
+O prémio da sorte não está disponível apenas em alguns fins de semana mas sim todos os dias em horários fixos às 13h e às 16h
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+
+TIMI, [2026.12.13 11:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3f3f9168b417338fe70abbb2d65712298efaaeb756fe96467e10815562759ba.png)
+[Contexto 2](../../assets/originals/fc0d048b9a8212a8ab9f6937b19af3d02480c0dc5abd801a867041553f931685.png)
+[Contexto 3](../../assets/originals/d915ccb3c234c4062232b4101783e60ce96be08be1a68de8cb50d816f8a90b03.png)
+[Contexto 4](../../assets/originals/b9bfee7f45f5161126af3275a7e41d72718e13c9ff867789dc39b7e3f58f903d.png)
+[Contexto 5](../../assets/originals/71584cb0bfaf24a112873a9023e43d1fb02093868240766bfe2274397029735b.png)
+[Contexto 6](../../assets/originals/a5f8e6373482aad45336e63f95314b1739045a6806d4dc0b759fe029ca6efcb2.png)
+[Contexto 7](../../assets/originals/3c120d29e0e0e25737c435757467a06daac1960d655dcdb71e9ed845f7dda780.png)
+[Contexto 8](../../assets/originals/b4191c43626033c8fcb7169f38bf589b84b4997c31ec7058e4f4aa292c3d2506.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/435c1493526d489139b510603cac62db4fbe972f8d3c88983680297ee6b47aef.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 11:01]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Martim, [2026.12.13 11:02]
+Já estou preparado 😁
+
+Íris Fernandes, [2026.12.13 11:05]
+Bom dia, alguém me pode dizer se a TIMI ainda está a aparecer na TV Record?
+
+TIMI--NO.08, [2026.12.13 11:05]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 11:06]
+Em relação a esta questão deves falar com o teu gerente porque até ao momento não vi nenhum comunicado oficial da administração
+
+branco, [2026.12.13 11:08]
+ok
+
+Íris Fernandes, [2026.12.13 11:08]
+[ Vídeo ]
+
+Guilherme, [2026.12.13 11:11]
+bom dia
+
+Íris Fernandes, [2026.12.13 11:11]
+Obrigada pela resposta. Mas não é um assunto relevante para incomodar o James.
+
+Rafael, [2026.12.13 11:13]
+bom domingo a todos família
+
+Paula, [2026.12.13 11:13]
+olá
+
+Junior, [2026.12.13 11:14]
+Bom dia a família Timi e bom domingo
+
+Fernando, [2026.12.13 11:14]
+Bom dia caros Parceiros TIMI!
+feliz domingo a todos, um pouco de ontem na nossa loja carnaxide.
+Gratidão a todos que lá estiveram e fizeram nosso sábado tão especial e próspero.
+Loja TIMI carnaxide, sempre ao teu lado.
+
+Jesuine, [2026.12.13 11:14]
+Se tiveres alguma dúvida podes perguntar ao teu gerente e não vejo qualquer problema nisso
+
+Paula, [2026.12.13 11:14]
+como posso passar o dinheiro do okx para a monha conta?
+
+Sérgio, [2026.12.13 11:15]
+Podes partilhar uma captura de ecrã e nós vamos ajudarte
+
+TIMI--NO.08, [2026.12.13 11:17]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.13 11:17]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+
+TIMI, [2026.12.13 11:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e54556f14e4521ead61c4e5700eddce6d894e6b14d6c7bff14be9543a64924e9.png)
+[Contexto 2](../../assets/originals/b4a29f03f633170ca23a10f6f329bb84512c003d91cc5a6f4887fe1b8fd9a0b0.png)
+[Contexto 3](../../assets/originals/4faa3f62f440ff1f33f20cac42b0c55264d5416bef87daa18ac1dfb0e32ffc6e.png)
+[Contexto 4](../../assets/originals/31aa064127deb4caf4f50338ed1b3b126c5c683010d6ea311e2c6aa599d9afa9.png)
+[Contexto 5](../../assets/originals/97cf5211cb79178870e8410010f02d6506401aad811723b5afd9b9b6a7259948.png)
+[Contexto 6](../../assets/originals/5ab0b48f984a7d125534b0996e7cc71849d22943e6a1d5f26d055d6060976e35.png)
+[Contexto 7](../../assets/originals/7f601b5f4b15c1fb3f5e16a658f2e15bfd9b2580bbb02c6bee6ef44f40db1e61.png)
+[Contexto 8](../../assets/originals/435c1493526d489139b510603cac62db4fbe972f8d3c88983680297ee6b47aef.png)
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/2b89ccc17d7302401f763bd26cf69e0966096709def2e3a56cc0ec0bd3216128.png)
+
+```text
+TIMI--NO.08, [2026.12.13 10:54]
+[ Foto ]
+
+Toni, [2026.12.13 10:57]
+Ao fim de semana a código de resgate?
+
+Santos, [2026.12.13 10:57]
+sim
+
+Toni, [2026.12.13 10:58]
+Obrigado
+
+Gabriel, [2026.12.13 10:58]
+[ Foto ]
+
+Gabriel, [2026.12.13 10:58]
+Pronto para a compra de hoje
+
+Ângelo, [2026.12.13 10:59]
+Excelente parece ser uma sessão de formação da equipa organizada pelo nosso excelente Davidson 👏🏻👏🏻
+
+Jesuine, [2026.12.13 11:00]
+O prémio da sorte está disponível todos os dias e os horários são fixos às 13h e às 16h
+
+Jesuine, [2026.12.13 11:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 11:01]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Martim, [2026.12.13 11:02]
+Já estou preparado 😁
+
+Íris Fernandes, [2026.12.13 11:05]
+Bom dia, alguém me pode dizer se a TIMI ainda está a aparecer na TV Record?
+
+TIMI--NO.08, [2026.12.13 11:05]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 11:06]
+Em relação a esta questão deves falar com o teu gerente porque até ao momento não vi nenhum comunicado oficial da administração
+
+branco, [2026.12.13 11:08]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/435c1493526d489139b510603cac62db4fbe972f8d3c88983680297ee6b47aef.png)
+[Contexto 2](../../assets/originals/6011cab75c9d6c76b463837d5edc36651b15c4b2cdf1707bf99298114d940a54.png)
+[Contexto 3](../../assets/originals/1a33cf26f67eacd93e3fa8327677f7ab4818b51e56befceb03022446931acc1c.png)
+[Contexto 4](../../assets/originals/c837d631e63e997b06241cebfc9ad5e19ca362c0c139a0bc1bb101089b509bfb.png)
+[Contexto 5](../../assets/originals/919646df15b7c0da1c9c4535752643a837dc7b3dd9af36cc23b97a148f349d04.png)
+[Contexto 6](../../assets/originals/d2c8b0770c269504d47e702e00c6592ef61e3c5268b9f3c73f4cc450e15ea7a7.png)
+[Contexto 7](../../assets/originals/b00de1a97faf31fd2b64e4a1ec0dfcdc9ac546befb2acfe0fbb66aab4bdecd14.png)
+[Contexto 8](../../assets/originals/2b89ccc17d7302401f763bd26cf69e0966096709def2e3a56cc0ec0bd3216128.png)
+
