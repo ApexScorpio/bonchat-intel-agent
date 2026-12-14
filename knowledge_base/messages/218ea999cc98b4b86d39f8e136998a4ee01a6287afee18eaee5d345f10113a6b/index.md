@@ -1105,3 +1105,217 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ddea519714c39fa689eb9e00aff983b28f99f603f3d695731f74646bceed0c05.png)
 [Contexto 8](../../assets/originals/319d485851cdea02bdbbef062c0927971fece5cde1538ac7fbc6bca1203ed607.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/6145ad2926cc679e11ae62f7abb0f2c53e8d77e119bab5c7f55588fe7764170a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 11:52]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+MrPereira, [2026.12.13 11:53]
+bom dia
+
+Rita, [2026.12.13 11:53]
+[ Foto ]
+
+MrPereira, [2026.12.13 11:53]
+bom dia
+
+Rita, [2026.12.13 11:54]
+Estou muito ansioso pelo início do período de compras.
+
+MrPereira, [2026.12.13 11:54]
+bom dia
+
+Mary, [2026.12.13 11:54]
+Bom dia
+
+Damasceno, [2026.12.13 11:55]
+obg
+
+Daniel, [2026.12.13 11:55]
+[ Foto ]
+
+Daniel, [2026.12.13 11:56]
+Estou à espera; quero comprar 3 vezes.
+
+Nadisonc7, [2026.12.13 11:56]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.13 11:57]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 3 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.13 12:00]
+📌📌📌 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começou oficialmente! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+📌📌📌Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Salomao, [2026.12.13 12:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/319d485851cdea02bdbbef062c0927971fece5cde1538ac7fbc6bca1203ed607.png)
+[Contexto 2](../../assets/originals/d9bf772c2a22182b67ffb388fd81a60d42579f778cb4b77b65d14567528bbaf7.png)
+[Contexto 3](../../assets/originals/edf897dcd687730616554016c8874858fdcf772eb91e9ac542aa929147a5fea7.png)
+[Contexto 4](../../assets/originals/8deaa7b53746f8b37fdbf915a8dd3accd3e656f95bcb9199ed1a39bdc67ae384.png)
+[Contexto 5](../../assets/originals/f30ce74677c3b170c997d28439851bd3817bc7c7046e1a0cf20b000a7d2486ac.png)
+[Contexto 6](../../assets/originals/6df0ef688012eea45d400b6d166b8e43bad284155c0ca6963b0b642dda752b2e.png)
+[Contexto 7](../../assets/originals/d642a3230492b92625f5fd24d2789f4ef7801ced1bfa6f165225ca2ca4fbfa19.png)
+[Contexto 8](../../assets/originals/6145ad2926cc679e11ae62f7abb0f2c53e8d77e119bab5c7f55588fe7764170a.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/7bb4acdd75c17a7934e95ae8812814608ca9fb6cc2019c310d867030798f4ffd.png)
+
+```text
+Carla, [2026.12.13 11:34]
+[ Foto ]
+
+Carla, [2026.12.13 11:35]
+O meu recomendante acabou de me ajudar a depositar fundos suficientes; aguardo com expectativa que o horário de compra comece o quanto antes.
+
+Gabriel, [2026.12.13 11:36]
+[ Foto ]
+
+Sandra, [2026.12.13 11:37]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 11:42]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Diogo, [2026.12.13 11:42]
+[ Foto ]
+
+Damasceno, [2026.12.13 11:42]
+bom dia , o código da carteira pra receber os fundos , pode ser mesmo , q o da Timi ?
+
+TIMI Mall — Administrador, [2026.12.13 11:45]
+Sim, podes fazê-lo.
+
+TIMI Mall — Administrador, [2026.12.13 11:52]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+MrPereira, [2026.12.13 11:53]
+bom dia
+
+Rita, [2026.12.13 11:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6145ad2926cc679e11ae62f7abb0f2c53e8d77e119bab5c7f55588fe7764170a.png)
+[Contexto 2](../../assets/originals/78e37b87523362fdd5edcdccafdb741c31179abf945bf63de6e3f1f6fc3088c9.png)
+[Contexto 3](../../assets/originals/8fd108748e6ef14ae14a434a922fe5c9e1932c7f8d631712fc8b4b8d8a0edfc9.png)
+[Contexto 4](../../assets/originals/3c91334adc6a03e5440cd1eb6a37cef904a3dfbce26b37a4e36e257929bf4b3f.png)
+[Contexto 5](../../assets/originals/a74c34cf086978ed97748970cceb6745f958b0d08db5d98d7b5cbe69a4d7a05f.png)
+[Contexto 6](../../assets/originals/0405d9a379440764a0f598db415e02ad6c19230715b9fcd17e8739a1c84172ff.png)
+[Contexto 7](../../assets/originals/5b454974dcf89121568d1a826cf64a09ff50927dcfecc1fd12d933f0cddeb8ac.png)
+[Contexto 8](../../assets/originals/7bb4acdd75c17a7934e95ae8812814608ca9fb6cc2019c310d867030798f4ffd.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/952cea239f5fab9b94ef757b4fece5db4f3362efdd05761c795eb81a720f7d00.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 11:08]
+Estás a fazer muito bem. Por favor, aguarda com paciência até às 12h00; não posso abrir o período de compra antecipadamente para todos. Espero que compreendas.
+
+TIMI Mall — Administrador, [2026.12.13 11:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 11:08]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Ângelo, [2026.12.13 11:12]
+[ Foto ]
+
+Ângelo, [2026.12.13 11:13]
+Já ajudei um membro da equipa a efetuar um carregamento
+
+Ana, [2026.12.13 11:14]
+Agora estou a trabalhar e vou vendo o telemóvel ao mesmo tempo; só tenho receio de perder o horário de compra.
+
+TIMI Mall — Administrador, [2026.12.13 11:30]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Carla, [2026.12.13 11:34]
+[ Foto ]
+
+Carla, [2026.12.13 11:35]
+O meu recomendante acabou de me ajudar a depositar fundos suficientes; aguardo com expectativa que o horário de compra comece o quanto antes.
+
+Gabriel, [2026.12.13 11:36]
+[ Foto ]
+
+Sandra, [2026.12.13 11:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bb4acdd75c17a7934e95ae8812814608ca9fb6cc2019c310d867030798f4ffd.png)
+[Contexto 2](../../assets/originals/3b0ab552125dd2516e7e1e744daa889306907f7bdc1c907e7651b934661c142b.png)
+[Contexto 3](../../assets/originals/6adc7caea7ef350b72752d453fba06878b81557ad89f2cbae36ac67a72da3c38.png)
+[Contexto 4](../../assets/originals/39181a3225b911e1c896089026025df9db2cef0392d6e29291e23b7c36c1c7bf.png)
+[Contexto 5](../../assets/originals/d4438d324e04cab8392c90d033d94adafc3d6eae854f08ec29da17ecb3dda74c.png)
+[Contexto 6](../../assets/originals/854e4aacc39ce775629625c36a55d2827983b7a903c99507ef407a2a5cb40840.png)
+[Contexto 7](../../assets/originals/5f918efba1b7595164d2402d3e481eaca10157b69130d7b76aba77ceffd3566b.png)
+[Contexto 8](../../assets/originals/952cea239f5fab9b94ef757b4fece5db4f3362efdd05761c795eb81a720f7d00.png)
+
