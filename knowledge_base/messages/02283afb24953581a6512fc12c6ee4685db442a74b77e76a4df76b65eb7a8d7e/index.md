@@ -10205,3 +10205,222 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d60a8bd4f02280e8efb7978914e3ee1caa292894ceab3a337973a1fd03d8674.png)
 [Contexto 8](../../assets/originals/a915815d0ff14174a579f89df4324a8b3f2a410e1d0732b62f7e2eafb7940dd4.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/7de82addb92d6e6174dfaef525da3eae605afe781c769d0aceb368de2f97eb57.png)
+
+```text
+Markinho, [2026.12.13 13:00]
+Olá a todos, sou o Marcos.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Simone e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+figueira, [2026.12.13 13:00]
+[ Foto ]
+
+TIMI, [2026.12.13 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+juh, [2026.12.13 13:00]
+[ Foto ]
+
+TIMI, [2026.12.13 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+Gomes, [2026.12.13 13:00]
+boa tarde
+
+Pedro Tiago, [2026.12.13 13:00]
+ok
+
+David, [2026.12.13 13:00]
+Boa tarde
+
+fernando, [2026.12.13 13:00]
+👍
+
+Marcelino, [2026.12.13 13:00]
+boa tarde
+
+Pedro Tiago, [2026.12.13 13:00]
+[ Foto ]
+
+Laura, [2026.12.13 13:00]
+ok
+
+barata, [2026.12.13 13:01]
+Ol
+
+Micaela Meireles, [2026.12.13 13:01]
+[ Foto ]
+
+Wellington, [2026.12.13 13:01]
+ok
+
+Antonieta, [2026.12.13 13:01]
+😂😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81d0b9b82284f164b5a219ca5d3966dee2bf8bc0aee19219c9931ceafad49384.png)
+[Contexto 2](../../assets/originals/b7de6a30834cc615cddba2898c3c9f105fc47a16e9928a1a7a1f294c878fc65c.png)
+[Contexto 3](../../assets/originals/d54df4f5381a9e68ad2bc0da3a720046794433ea4a576e9c10b03f789eae74b3.png)
+[Contexto 4](../../assets/originals/f2c558e82d4d2636922b6b832bcb27a599e6b30295f54cd9cf1166a0b286a395.png)
+[Contexto 5](../../assets/originals/f4c5af869073da01bb45b63e7ff82c330fcfcedd95973a721146f9fcbdcdb740.png)
+[Contexto 6](../../assets/originals/218dbadb3ade5387ed2f4a4520d569c85eec3d64f07d59424623a8bdff85f9c1.png)
+[Contexto 7](../../assets/originals/45f63fac11afbb94536388f4570de4236bff32d341c3177e01c632f0b37f369d.png)
+[Contexto 8](../../assets/originals/7de82addb92d6e6174dfaef525da3eae605afe781c769d0aceb368de2f97eb57.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/6181392e66e07995f6e0ff97c2a2b55c4a785d6a2756c303b63a7ec37160c107.png)
+
+```text
+TIMI, [2026.12.13 12:51]
+[ Vídeo ]
+
+TIMI, [2026.12.13 12:51]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.13 12:51]
+[ Vídeo ]
+
+TIMI, [2026.12.13 12:51]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Fernando, [2026.12.13 12:52]
+Bom dia
+
+vanessa, [2026.12.13 12:53]
+🤗
+
+M.João, [2026.12.13 12:53]
+Olá
+
+Gomes, [2026.12.13 12:55]
+bora lá. .
+
+barata, [2026.12.13 12:55]
+Bonjour
+
+Gabriel, [2026.12.13 12:55]
+💪💪💪💪💪
+
+Ruben Silva, [2026.12.13 12:59]
+Bom fim de semana
+
+Pedro Tiago, [2026.12.13 12:59]
+[ Foto ]
+
+paka, [2026.12.13 12:59]
+Olá, a todos guerreiros TIMI
+
+paka, [2026.12.13 12:59]
+Continuação de um excelente domingo a todos 👌👌
+
+OtaciliaSilva, [2026.12.13 13:00]
+Ótimo domingo a todos parceiros Timi 🙏🏼🤝
+
+Jessica, [2026.12.13 13:00]
+obrigada igualmente
+
+Markinho, [2026.12.13 13:00]
+Olá a todos, sou o Marcos.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Simone e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+figueira, [2026.12.13 13:00]
+[ Foto ]
+
+TIMI, [2026.12.13 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7de82addb92d6e6174dfaef525da3eae605afe781c769d0aceb368de2f97eb57.png)
+[Contexto 2](../../assets/originals/4735a5bfdc9e60a9624c9a2899bf1bdd49bc17cefc515899a4f4415b68f24f82.png)
+[Contexto 3](../../assets/originals/45dbc86c1f20e2c2358d38bf349c65f3a34742313ed280968b7ed84a94d37225.png)
+[Contexto 4](../../assets/originals/6638aa257f446b014f60d21b30b790890969acf03debe652c926dafdf9132ed7.png)
+[Contexto 5](../../assets/originals/078ac8250157e02783d7ccfd1eebe4f3c1afc1d1385b0b74d216c047f89665b2.png)
+[Contexto 6](../../assets/originals/389531c4478b0eba341a569c85d64e3b5d9ac072417735dca4f69d07c1e6d4e1.png)
+[Contexto 7](../../assets/originals/e53ffd5baa4bd5a65b3982d02e47dfcd277435b5f0a8cdb40bca94ac13057cf0.png)
+[Contexto 8](../../assets/originals/6181392e66e07995f6e0ff97c2a2b55c4a785d6a2756c303b63a7ec37160c107.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/d6ed2edfe42e7d76fb41e2d3bb3c31783eb34e6974900e8388f433f3dd3e3c69.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:46]
+Tivemos a visita  de uma cara conhecida em Portugal Paula Lakishmi 🙃🙃
+
+maria quintinhas, [2026.12.13 12:46]
+.
+
+paka, [2026.12.13 12:46]
+merci mon frére 👌
+
+barata, [2026.12.13 12:48]
+Olá boa tarde 🥰🙏
+
+marylene, [2026.12.13 12:50]
+bonjour
+
+Nadi 88, [2026.12.13 12:51]
+Bom dia família linda.
+
+TIMI, [2026.12.13 12:51]
+[ Vídeo ]
+
+TIMI, [2026.12.13 12:51]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.13 12:51]
+[ Vídeo ]
+
+TIMI, [2026.12.13 12:51]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a438945dfba9d9ab55604008eec9f67d70185f2931e59499b633334eee1873d7.png)
+[Contexto 2](../../assets/originals/48683149e187d4200d1cba1dda6867152269f955b1da2724e7a83f6b9428006e.png)
+[Contexto 3](../../assets/originals/a8de4dafeee91f62c54e7a300049b55d955eb2baeb3de531776204606f3b2d6a.png)
+[Contexto 4](../../assets/originals/579515e087660cebc86cc7fc8d32993f44c126e5c7a2a8fe290aeec7d114004f.png)
+[Contexto 5](../../assets/originals/0141fd6765eda87be65c1d89eb204bbbfb6386e8d9002e891cbfe51919af0244.png)
+[Contexto 6](../../assets/originals/0c5f0199c0b0c0a19b28e12d8934e3a335c298463bd799c1e8d753ec682c2eca.png)
+[Contexto 7](../../assets/originals/6828288c3ac444e8015d70edee857a1d3911b04e7501918e3ab8b2214d3cbc57.png)
+[Contexto 8](../../assets/originals/d6ed2edfe42e7d76fb41e2d3bb3c31783eb34e6974900e8388f433f3dd3e3c69.png)
+
