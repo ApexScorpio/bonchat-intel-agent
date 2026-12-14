@@ -9799,3 +9799,219 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5ad89011e10bc7a3f037f6c3355f9792dc6ce5d49a1827eed40ad92615104893.png)
 [Contexto 8](../../assets/originals/9137d5051be6b49aa9e30d27e23822032d15b322a6e48fda57eaae1eeff942ca.png)
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/d1dcca3a50054fb84cdc740855598be05332f5dcf1ac7ef0ac6c6b3590466ab1.png)
+
+```text
+Olinda, [2026.12.13 13:11]
+ok
+
+Gomes, [2026.12.13 13:11]
+ok
+
+Infinity, [2026.12.13 13:12]
+[ Foto ]
+
+Fredys Barros, [2026.12.13 13:12]
+Ok
+
+rayane, [2026.12.13 13:12]
+ok
+
+Joao, [2026.12.13 13:12]
+Ok
+
+mazoni, [2026.12.13 13:12]
+Ok
+
+Pedro Tiago, [2026.12.13 13:12]
+certo
+
+Franky, [2026.12.13 13:12]
+ok
+
+Marta, [2026.12.13 13:12]
+Ok
+
+Neves, [2026.12.13 13:12]
+ok
+
+juh, [2026.12.13 13:12]
+ok
+
+Nuno Cruz, [2026.12.13 13:12]
+ok
+
+ARL &ALA&JP, [2026.12.13 13:12]
+ok
+
+MayaCesar, [2026.12.13 13:12]
+ok
+
+marylene, [2026.12.13 13:12]
+ok
+
+marie pierre, [2026.12.13 13:12]
+Ok
+
+Bruno Ribeiro, [2026.12.13 13:12]
+ok
+
+Marilia, [2026.12.13 13:12]
+Ok
+
+Elly, [2026.12.13 13:12]
+ok
+
+Almeida, [2026.12.13 13:12]
+ok
+
+Rosi Soares, [2026.12.13 13:12]
+certo
+
+Ana Cunha, [2026.12.13 13:12]
+ok
+
+Mily, [2026.12.13 13:12]
+Pronto
+
+Joelma, [2026.12.13 13:12]
+Ok
+
+buba, [2026.12.13 13:12]
+ok
+
+costa, [2026.12.13 13:12]
+boa tarde
+
+Daisy, [2026.12.13 13:12]
+Ok
+
+Sophie, [2026.12.13 13:12]
+Ok
+
+Anabela, [2026.12.13 13:12]
+ok
+
+Paulo, [2026.12.13 13:12]
+ok
+
+Alessandra, [2026.12.13 13:12]
+ok
+
+Eliana, [2026.12.13 13:12]
+ok
+
+eduardo, [2026.12.13 13:12]
+Ok
+
+Ricardo, [2026.12.13 13:12]
+Bora pra cimaa
+
+Ediney007, [2026.12.13 13:12]
+ok
+
+marinho, [2026.12.13 13:12]
+certo
+
+Nadi 88, [2026.12.13 13:12]
+ok
+
+fernando, [2026.12.13 13:12]
+Ok
+
+Paulinha, [2026.12.13 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9137d5051be6b49aa9e30d27e23822032d15b322a6e48fda57eaae1eeff942ca.png)
+[Contexto 2](../../assets/originals/b213a6fd4a74eb0eb0c203a4e95b19a1f7c6da6b46bdc8ac9ae1e359d86bab4b.png)
+[Contexto 3](../../assets/originals/66e1945b53282358fb4cb4eaf91be06ad8db73d4e783d15ef0f1f889a726b71c.png)
+[Contexto 4](../../assets/originals/66ffb036bda34938107880ff3fe17a476d51a45a02a0a5295bc9a222ed54843a.png)
+[Contexto 5](../../assets/originals/410ad6b5f03c72729e154867398ff0ed449829d05f725686a93f23b504346e99.png)
+[Contexto 6](../../assets/originals/f8634c05bfad8535361ddce0a2660c5b3a8f753d9b564bccee707dd76e6747e5.png)
+[Contexto 7](../../assets/originals/65444a59bf4335f9bbe45f0bd19d060260b96922ca60d49b753990e86bcba4dd.png)
+[Contexto 8](../../assets/originals/d1dcca3a50054fb84cdc740855598be05332f5dcf1ac7ef0ac6c6b3590466ab1.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/abcbe27b351c0de3154627cf22b43c267fe7c2019c863e2bb7f2e8b35f121f7e.png)
+
+```text
+TIMI, [2026.12.13 13:06]
+Se, depois de te juntares à TIMI, o teu convidante, por motivos pessoais, não tiver tempo para te ajudar nem para se desenvolver contigo, podes aceitar a ajuda oferecida por outros membros da equipa.
+
+TIMI, [2026.12.13 13:07]
+Ou, enquanto líder de equipa, deves acompanhar atempadamente os membros da tua equipa.
+
+TIMI, [2026.12.13 13:07]
+[ Foto ]
+
+TIMI, [2026.12.13 13:08]
+Por exemplo:
+A pode ajudar E ou F; tal como no conteúdo desta imagem, se A ajudar E a ser promovido a Elite SS, E pode receber a recompensa de promoção a SS de 1000 USDT, e A pode receber a recompensa de apoio de 500 USDT.
+
+TIMI, [2026.12.13 13:09]
+[ Foto ]
+
+TIMI, [2026.12.13 13:09]
+Se A ajudar o parceiro da imagem, convidando um membro com dispositivo T3 ou superior, ele pode ser promovido a Elite S. Assim, A pode receber a recompensa de apoio à formação da equipa de elite de 200 USDT, e este parceiro pode receber a recompensa de formação da equipa de Elite S de 300 USDT.
+
+TIMI, [2026.12.13 13:09]
+Por isso, hoje quero dizer a todos que, ao juntarem-se à TIMI, todos querem ganhar dinheiro para melhorar a sua vida. Se não tiveres tempo para ajudar os membros da tua equipa, não fiques à espera que outra pessoa venha ajudar os membros da tua equipa, afinal, a recompensa de apoio é de 200 USDT ou 500 USDT.
+
+TIMI, [2026.12.13 13:10]
+Depois de terminar a interação, podem verificar quantas pessoas faltam aos membros da vossa equipa para se promoverem a agente. Se fores tu a ajudá-lo, também podes receber recompensas, ajudando-te a ti próprio e aos teus amigos a ganhar recompensas em conjunto.
+
+TIMI, [2026.12.13 13:11]
+🚀🚀🚀 Atenção, parceiros: horário da próxima ronda de compras dos produtos com benefícios da loja TIMI! 🎁
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+ekira, [2026.12.13 13:11]
+Ok
+
+Tiago, [2026.12.13 13:11]
+ok
+
+Pedro Valente, [2026.12.13 13:11]
+😎
+
+Joyce, [2026.12.13 13:11]
+Ok
+
+Olinda, [2026.12.13 13:11]
+ok
+
+Gomes, [2026.12.13 13:11]
+ok
+
+Infinity, [2026.12.13 13:12]
+[ Foto ]
+
+Fredys Barros, [2026.12.13 13:12]
+Ok
+
+rayane, [2026.12.13 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1dcca3a50054fb84cdc740855598be05332f5dcf1ac7ef0ac6c6b3590466ab1.png)
+[Contexto 2](../../assets/originals/ba81971a69be41061c288af4d1711ce1c203cbb6c013eed936c92ef79ddbb1f0.png)
+[Contexto 3](../../assets/originals/375a1c01da73636d347be44e93fe1a5c618c6925dbeb913918ec9de31716c3b0.png)
+[Contexto 4](../../assets/originals/a53fb723458f8eae05775c8880222d1f9b4fa39cceca3bd7282f8af74443a437.png)
+[Contexto 5](../../assets/originals/7d7e36ab4183852d71fde4403df220150ec9ad80f33d0b5a707373a03bcf3bb5.png)
+[Contexto 6](../../assets/originals/34515d03ad26d443e56c1f9308930750d70b5f5e2746433d418d0c8f8675d0aa.png)
+[Contexto 7](../../assets/originals/292b28c24d45f1170e01812f49c54e4d9fec08126cf67edeaff04a92a0b89a4e.png)
+[Contexto 8](../../assets/originals/abcbe27b351c0de3154627cf22b43c267fe7c2019c863e2bb7f2e8b35f121f7e.png)
+
