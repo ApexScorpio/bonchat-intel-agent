@@ -5542,3 +5542,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6afb1f7c33d1061cb6f4500ff11e37b45daa6a2431a7a159f67a37ebafad6499.png)
 [Contexto 8](../../assets/originals/1a67473bf84c0cb8128d531ef33a409bdd1e233fd1b8ae8980923f72c1be3baf.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/04f019a71bee4c0a3004a33b97707b80f57b85820fc5fd9c3c9020cc5dcfdc93.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 89% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Sandra Filipa, [2026.12.13 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a67473bf84c0cb8128d531ef33a409bdd1e233fd1b8ae8980923f72c1be3baf.png)
+[Contexto 2](../../assets/originals/65168ced99cae8ca9f566aaed184703211ef70bbaf84a9a2d917b209816cc185.png)
+[Contexto 3](../../assets/originals/69807c0905d576c10ab2968bb305cd037b72fb745f5b7f1185918522070efc1c.png)
+[Contexto 4](../../assets/originals/3f1a84e98399eaff12bbcfc500a9e285868f23e4a482dea01644b81e2a0e5fc5.png)
+[Contexto 5](../../assets/originals/c9502954da82b7d425713714236f7d604f14fe0f47d8a1698d9bf13d557590da.png)
+[Contexto 6](../../assets/originals/313973c0aed72a797eb1c0ffda38fbfa90d579d1712402914335316407fe8ce7.png)
+[Contexto 7](../../assets/originals/a48542ea7f9cb486b68b34e50160c8bc225f8e49e06ea6cc686dc7b72f71abf1.png)
+[Contexto 8](../../assets/originals/04f019a71bee4c0a3004a33b97707b80f57b85820fc5fd9c3c9020cc5dcfdc93.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/63cd19c5cd973a39574606ed9b96d80dd3ec561b860a0280a4ace6e233aa6eb8.png)
+
+```text
+Diogo, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+A comecar evento de divulgação TiMI💪💪
+
+TIMI Mall — Administrador, [2026.12.13 12:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 59% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42c74e2d117b3af1234e50de23c2d830a1e64b0b7ec23e74e72bbb3bec17b0ef.png)
+[Contexto 2](../../assets/originals/fafe004416edc6b404921ffa3d3a9952955f7667adb202e1a04fc8adc569122c.png)
+[Contexto 3](../../assets/originals/1efa1d96cdfeae80ed1b55f6c6f09da8a3763f479a7e7f731af03c121b90e83e.png)
+[Contexto 4](../../assets/originals/5a1df0ef84db7e66272a3ff78c66d36b2a7f48ab3fdbc56ab429e97c902cffc2.png)
+[Contexto 5](../../assets/originals/f9cab700647f9f756273044063419fa782dbef2bb0c8bc385e9abc6efe1c8aec.png)
+[Contexto 6](../../assets/originals/a79ab939dc16d3741fb887c5acef5c536b29d6605ae699447d7ea28296bdd346.png)
+[Contexto 7](../../assets/originals/c5ad49186f9b55373f1404779d9883b07be8f6021473a6fdb344965827872747.png)
+[Contexto 8](../../assets/originals/63cd19c5cd973a39574606ed9b96d80dd3ec561b860a0280a4ace6e233aa6eb8.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/a939d0f465ea85683358e766d0ef4ddf50a38318ca7e393d633f343212ec211e.png)
+
+```text
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+[ Foto ]
+
+Diogo, [2026.12.13 12:07]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.13 12:07]
+A comecar evento de divulgação TiMI💪💪
+
+TIMI Mall — Administrador, [2026.12.13 12:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 59% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Nuno Ferreira TIMI, [2026.12.13 12:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b5aed77abdcb553d7aec09d8a3db875fd3aa7596e915ab477d13e6e65744af6.png)
+[Contexto 2](../../assets/originals/798afbd95ede5a42a9fd72665faec20a636c97a44e270b865166289f23f886a5.png)
+[Contexto 3](../../assets/originals/fb267ed6c377a33dd5400037ccc540e82aa35b817d82b342d6aac8f658fb802a.png)
+[Contexto 4](../../assets/originals/e2db4af3aa2a20cf5be7023316a84a7a0cc6b733be38f33b3109138b7ec3b59d.png)
+[Contexto 5](../../assets/originals/6428c931c9f8f99aae242ecc65e6ba65b1e6ec3a8a7bd64632616cfb2b02e2c6.png)
+[Contexto 6](../../assets/originals/b1e220ba6bdb28da08b7abae4f37035fdf2db6b142f205d0443967840ccb9c40.png)
+[Contexto 7](../../assets/originals/85efbd3956a502d3319ebc30feefa09bb02ca618f645f10bfe7591d83067b5e8.png)
+[Contexto 8](../../assets/originals/a939d0f465ea85683358e766d0ef4ddf50a38318ca7e393d633f343212ec211e.png)
+
