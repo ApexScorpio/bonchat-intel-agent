@@ -6791,3 +6791,299 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/60d19eea061c76b47717b6ad746c06cdf4578a7a77bf7435d1a5203c2b5d4be7.png)
 [Contexto 8](../../assets/originals/9cb52243340ccaa8634de2753c61f32e8e8c633bbdc38fc8fcc72e5c5d38ccdb.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/2d823355cf56dab5b93f377fb7174d7f6e750669bac36fbb5444ca2cde835222.png)
+
+```text
+Elisabete Fernanda, [2026.12.13 16:06]
+sim
+
+OtaciliaSilva, [2026.12.13 16:06]
+Sim
+
+Natali, [2026.12.13 16:06]
+sim
+
+lauri, [2026.12.13 16:06]
+sim
+
+ramonsampaio, [2026.12.13 16:06]
+sim
+
+Ruan, [2026.12.13 16:06]
+yes
+
+OLIM, [2026.12.13 16:06]
+muita
+
+Angela Sousa, [2026.12.13 16:06]
+Ganhando o básico pra sobreviver
+
+Gustavo Gomes, [2026.12.13 16:06]
+verdade
+
+Ana Cunha, [2026.12.13 16:06]
+sim
+
+Semedo, [2026.12.13 16:06]
+sim
+
+Alda, [2026.12.13 16:06]
+Sim
+
+Wilson, [2026.12.13 16:06]
+Sim
+
+Luis, [2026.12.13 16:06]
+sim
+
+Dias, [2026.12.13 16:06]
+sim
+
+Mary B., [2026.12.13 16:06]
+sim
+
+Gabriel, [2026.12.13 16:06]
+Até hoje
+
+Jamily Nascimento, [2026.12.13 16:06]
+sim, só q antes era mais
+
+Ray, [2026.12.13 16:06]
+sim
+
+nuñez, [2026.12.13 16:06]
+sim  e verdade
+
+Ingrid Barros, [2026.12.13 16:06]
+Sim
+
+Adriano, [2026.12.13 16:06]
+sim
+
+Braz, [2026.12.13 16:06]
+sim
+
+Iolanda V., [2026.12.13 16:06]
+sim
+
+figueira, [2026.12.13 16:06]
+Sim claro
+
+Azorianguy, [2026.12.13 16:06]
+sim
+
+Araújo, [2026.12.13 16:06]
+sim 👍
+
+Schulthza Gomes, [2026.12.13 16:06]
+sim
+
+Bertha Perez Machiz, [2026.12.13 16:06]
+sim
+
+Ferr.:, [2026.12.13 16:06]
+Sim
+
+Sol, [2026.12.13 16:06]
+sim
+
+Jadhy, [2026.12.13 16:06]
+sim
+
+Lana, [2026.12.13 16:06]
+Sim
+
+Toni, [2026.12.13 16:06]
+Sim
+
+Sónia Leal assistente, [2026.12.13 16:06]
+Sim
+
+YARA VARELA, [2026.12.13 16:06]
+sim
+
+Costinha, [2026.12.13 16:06]
+sum
+
+Martins, [2026.12.13 16:06]
+Sim
+
+Costa, [2026.12.13 16:06]
+sim
+
+Jessica, [2026.12.13 16:06]
+sim
+
+TIMI, [2026.12.13 16:06]
+Porque é que enfrentaste dificuldades na tua vida em 2025 e continuas na mesma situação em 2026? Em 2027 ou 2028, os teus problemas na vida poderão tornar-se ainda maiores.
+
+TIMI, [2026.12.13 16:07]
+Por isso, tens de compreender o quão importante pode ser ter um rendimento extra.
+
+Quando utilizas hoje 600 USDT do teu próprio capital para obteres 208 USDT de rendimento, não achas que poderias realizar um desejo da tua mulher ou dos teus filhos?
+
+Seja comprar a bola de futebol que o teu filho tanto deseja, ou oferecer à tua mulher aquela peça de roupa bonita de que ela tanto gosta.
+
+Snejana, [2026.12.13 16:08]
+Bom
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9cb52243340ccaa8634de2753c61f32e8e8c633bbdc38fc8fcc72e5c5d38ccdb.png)
+[Contexto 2](../../assets/originals/06f946744b9520b45bec12964c164c83684af7a7406e39d88e17c1c614f7041b.png)
+[Contexto 3](../../assets/originals/b1da28347bab4a2c2cfc16bf5806f6207ddb7edfe30f0cc8cb4defa367ddb8ca.png)
+[Contexto 4](../../assets/originals/9e86b841d2eca5ddb94a584c1c0c4e336f68e8638df7f1cde37f1aff61a11794.png)
+[Contexto 5](../../assets/originals/f622dc16e0dea1da12f784c66b09ec47f14d41d315489555bc03185fec2ccdd8.png)
+[Contexto 6](../../assets/originals/62b010dfc32bfe9217d318aa411a13bc294d103a08c334ea950ed176bc70ace5.png)
+[Contexto 7](../../assets/originals/bfe1f5f7a951b5a37c2520a7713dec364ec273a70121d18de4a9a0380e26048f.png)
+[Contexto 8](../../assets/originals/2d823355cf56dab5b93f377fb7174d7f6e750669bac36fbb5444ca2cde835222.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/f05f835c264342c67c58a20218613a9de7a1da20f6c30c74bf1c6b50afc7bfdc.png)
+
+```text
+TIMI, [2026.12.13 16:04]
+Quando passeias com a tua mulher e os teus filhos e passam por uma loja de brinquedos, se o teu filho quiser comprar uma bola de futebol, podes começar a preocupar-te e a pensar se o preço não será demasiado elevado.
+
+TIMI, [2026.12.13 16:04]
+Quando passas com a tua mulher e os teus filhos em frente a um restaurante de luxo, será que pensas que não tens dinheiro suficiente na carteira e, por isso, preferes não entrar?
+
+TIMI, [2026.12.13 16:05]
+Todas estas situações estão relacionadas com o facto de os teus rendimentos não serem suficientes para cobrir as despesas do dia a dia.
+
+Agora, pensa um pouco: em 2025, também enfrentaste dificuldades financeiras como estas que estás a viver atualmente?
+
+Yolanda, [2026.12.13 16:06]
+sim
+
+Lucas, [2026.12.13 16:06]
+sim
+
+Mily, [2026.12.13 16:06]
+Sim
+
+Pedro Tiago, [2026.12.13 16:06]
+sim
+
+Neves, [2026.12.13 16:06]
+sim
+
+jhenifer, [2026.12.13 16:06]
+Sim
+
+mazoni, [2026.12.13 16:06]
+Até hoje
+
+Vânia, [2026.12.13 16:06]
+sim
+
+nikolly, [2026.12.13 16:06]
+sim
+
+Niine, [2026.12.13 16:06]
+sim
+
+Wellington, [2026.12.13 16:06]
+sim
+
+Isabelly, [2026.12.13 16:06]
+Sim
+
+Ana Ferreira, [2026.12.13 16:06]
+sim
+
+fernando, [2026.12.13 16:06]
+As vezes
+
+Almeida, [2026.12.13 16:06]
+sim
+
+Rosi Soares, [2026.12.13 16:06]
+sim
+
+Ediney007, [2026.12.13 16:06]
+sim
+
+paka, [2026.12.13 16:06]
+sim
+
+lorena, [2026.12.13 16:06]
+sim
+
+vera, [2026.12.13 16:06]
+sim
+
+MayaCesar, [2026.12.13 16:06]
+sim
+
+CordeiroElizeu, [2026.12.13 16:06]
+sim
+
+Rosangela, [2026.12.13 16:06]
+sim
+
+Nadi 88, [2026.12.13 16:06]
+sim
+
+santos, [2026.12.13 16:06]
+sim
+
+Sirius, [2026.12.13 16:06]
+sim
+
+Victória Alves ✨, [2026.12.13 16:06]
+sim
+
+Eliana, [2026.12.13 16:06]
+sim
+
+Maria, [2026.12.13 16:06]
+sim
+
+Elisabete Fernanda, [2026.12.13 16:06]
+sim
+
+OtaciliaSilva, [2026.12.13 16:06]
+Sim
+
+Natali, [2026.12.13 16:06]
+sim
+
+lauri, [2026.12.13 16:06]
+sim
+
+ramonsampaio, [2026.12.13 16:06]
+sim
+
+Ruan, [2026.12.13 16:06]
+yes
+
+OLIM, [2026.12.13 16:06]
+muita
+
+Angela Sousa, [2026.12.13 16:06]
+Ganhando o básico pra sobreviver
+
+Gustavo Gomes, [2026.12.13 16:06]
+verdade
+
+Ana Cunha, [2026.12.13 16:06]
+sim
+
+Semedo, [2026.12.13 16:06]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d823355cf56dab5b93f377fb7174d7f6e750669bac36fbb5444ca2cde835222.png)
+[Contexto 2](../../assets/originals/8c4cc8874dc58ee26cca1b00709ad52f58d0628afd71b6e88738ac564df97b5d.png)
+[Contexto 3](../../assets/originals/4bd233736fee2ff71f7b2a95bd28dc81adf32df56863613859a5f1cbe4772526.png)
+[Contexto 4](../../assets/originals/d13f679f27d636fc901fef81ce6beb5dcb7970aed7fd6ce507d6e8e8ec392bbc.png)
+[Contexto 5](../../assets/originals/90f73187d8a2804b80a425ce190d1ff4419c80275adb9a835d680cca8f196ee0.png)
+[Contexto 6](../../assets/originals/a51be23096688abce1eff69e5c98e666138d091b4a6b507a7dec81ef26ab2fdb.png)
+[Contexto 7](../../assets/originals/eaf05d5e8ce680922062cce81ff66e921616be9b54296b3b14667239f3b9e044.png)
+[Contexto 8](../../assets/originals/f05f835c264342c67c58a20218613a9de7a1da20f6c30c74bf1c6b50afc7bfdc.png)
+
