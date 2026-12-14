@@ -1342,3 +1342,290 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c805ac6a083493045d833f026cf3e48f94e78cbe8b2cbe26b85845b1ca561d3b.png)
 [Contexto 8](../../assets/originals/7d026f52ea8515e6fecf8482a3edfb784c05ecb0cdef801a749122f503487446.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/d58db14d7b9b8805f404e7e2990c52b6eaf9cb57f19af990a68b662f7282eeb7.png)
+
+```text
+Solange, [2026.12.13 21:03]
+Sábados , domingos e feriados às bicicletas não rodam .
+
+silva, [2026.12.13 21:03]
+Boa noite
+
+Maia, [2026.12.13 21:03]
+Olá a todos, sou a Maia. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ediney007, [2026.12.13 21:03]
+boa noite
+
+PROSPERA, [2026.12.13 21:04]
+Boa noite
+
+PROSPERA, [2026.12.13 21:05]
+Feliz de estar aqui com vcs
+
+FerMatos, [2026.12.13 21:05]
+Boa noite James 🤗
+
+Econgo, [2026.12.13 21:06]
+não consigo abrir o aplicativo da timi
+
+Dezirre, [2026.12.13 21:07]
+Boa noite! Pessoal,
+
+Cida, [2026.12.13 21:07]
+Boa noite
+
+Surian, [2026.12.13 21:08]
+Boa noite
+
+Santana, [2026.12.13 21:08]
+boa noite família timi
+
+Ale, [2026.12.13 21:08]
+Boa noite
+
+Vady, [2026.12.13 21:08]
+Boa noite
+
+PROSPERA, [2026.12.13 21:09]
+Boa noite
+
+Gelson, [2026.12.13 21:09]
+Boa noite
+
+Lana, [2026.12.13 21:09]
+TIMi016
+
+Lopes, [2026.12.13 21:09]
+Boa noite
+
+Snejana, [2026.12.13 21:10]
+Timi052
+
+keli Benevides, [2026.12.13 21:10]
+[ Foto ]
+
+keli Benevides, [2026.12.13 21:10]
+Nossa equipe de milhões 😍🙏
+
+TIMI--NO.08, [2026.12.13 21:10]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 21:10]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Hugo Costa, [2026.12.13 21:11]
+Hoje foi um dia muito especial para mim! 🙏
+Com a ajuda e o apoio do grande líder Hugo Valério, conseguimos concretizar a compra do equipamento T3 para uma nova parceira da minha equipa. Uma conquista que me deixa muito feliz e orgulhoso!
+Este passo permitiu-me alcançar também um novo objetivo: tornei-me Agente Júnior! 
+Quero deixar um agradecimento muito especial ao Hugo Valério e ao meu gestor Theodore, pela disponibilidade, orientação, confiança e apoio que me têm dado ao longo deste percurso. Cada palavra de incentivo e cada ajuda foram importantes para chegar até aqui.
+Sei que este é apenas o início de um caminho com novos desafios e responsabilidades. Vou continuar a trabalhar, a aprender, a apoiar os meus parceiros e a fazer crescer a equipa.
+Acredito que, com dedicação, união, confiança e atitude, conseguimos alcançar os nossos objetivos!
+Hoje dei mais um passo em frente. Amanhã quero dar muitos mais!
+
+Ângelo, [2026.12.13 21:13]
+Parabéns à tua equipa pela entrada de um novo membro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bcab92cc64570a25fcbd030d37fefb1890e52ffb982a9b70f55924b8c9df373f.png)
+[Contexto 2](../../assets/originals/53645ad7d90c56b655cea80a307149450d6ee3b1ba6998a7dbfde58412b62a1a.png)
+[Contexto 3](../../assets/originals/7bfd2a7aee968848a3773b313d19e5322e772e09fc1a6b8338a63d6c82243eb0.png)
+[Contexto 4](../../assets/originals/5123f297f1085485d2ebae731235300f88d7e3d7b0cde457b9f324e9f398046a.png)
+[Contexto 5](../../assets/originals/bbf4b603cd51487e7765876ec132e12864baaf3b0fb16203409197a43cc91d61.png)
+[Contexto 6](../../assets/originals/807775e4c937335b272de73a6da3ff132db2ecbee1b46f04858930fa457268e4.png)
+[Contexto 7](../../assets/originals/4225286365077c5aa2054c3c428f0f3d1076841b7ba9ae1a10f315eae53a94c9.png)
+[Contexto 8](../../assets/originals/d58db14d7b9b8805f404e7e2990c52b6eaf9cb57f19af990a68b662f7282eeb7.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/7c4f25bd570ea1424b3c7b58647673746818f80aecc1aa464b5b787eebfc6b98.png)
+
+```text
+Sandra, [2026.12.13 20:58]
+[ Foto ]
+
+Mel07, [2026.12.13 20:58]
+boa noite
+
+Bonfim, [2026.12.13 20:59]
+hoje não hávera código da noite
+
+Maria Ferreira, [2026.12.13 20:59]
+Boa noite.
+
+Selma Paz, [2026.12.13 21:00]
+Esta perguntando ou afirmando?
+
+Sara, [2026.12.13 21:00]
+Boa noite
+
+Mylla, [2026.12.13 21:00]
+boas
+
+Maia, [2026.12.13 21:00]
+[ Foto ]
+
+Joel ferros, [2026.12.13 21:00]
+Boa noite
+
+Sonia, [2026.12.13 21:00]
+Boa noite.
+
+Fernando, [2026.12.13 21:00]
+Boa noite
+
+João Batista, [2026.12.13 21:01]
+Presente
+
+Nelson Ramos, [2026.12.13 21:01]
+boa noite
+
+monteiro dos reis, [2026.12.13 21:01]
+boa noite
+
+Bonfim, [2026.12.13 21:01]
+perguntando,mas faltava interrogação
+
+Samuel, [2026.12.13 21:01]
+boa noite
+
+Maia, [2026.12.13 21:01]
+Depois de o meu amigo concluir a experiência, ajudei-o a juntar-se ao TIMI e a tornar-se parceiro TIMI.
+
+Selma Paz, [2026.12.13 21:02]
+Ah sim, no grupo 13 vai haver.. pra bicicleta hj não.. segunda a sexta só
+
+Maia, [2026.12.13 21:02]
+[ Foto ]
+
+Sónia Santos, [2026.12.13 21:03]
+boa noite
+
+Solange, [2026.12.13 21:03]
+Sábados , domingos e feriados às bicicletas não rodam .
+
+silva, [2026.12.13 21:03]
+Boa noite
+
+Maia, [2026.12.13 21:03]
+Olá a todos, sou a Maia. Acabei de convidar dois amigos que concluíram o período de experiência para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ediney007, [2026.12.13 21:03]
+boa noite
+
+PROSPERA, [2026.12.13 21:04]
+Boa noite
+
+PROSPERA, [2026.12.13 21:05]
+Feliz de estar aqui com vcs
+
+FerMatos, [2026.12.13 21:05]
+Boa noite James 🤗
+
+Econgo, [2026.12.13 21:06]
+não consigo abrir o aplicativo da timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d58db14d7b9b8805f404e7e2990c52b6eaf9cb57f19af990a68b662f7282eeb7.png)
+[Contexto 2](../../assets/originals/9e3a932c56275655bec81141969c3f58dfadfa7065b81c2b88bf57ed0eb1b71d.png)
+[Contexto 3](../../assets/originals/c2155b62a84e20082930548c8aeb4181e12f96150c6add699ea0abfd8dcad88d.png)
+[Contexto 4](../../assets/originals/f38a93b2a83886c508e3f2a0c0be6acb57e7440e476088c32d0f58506aa38c87.png)
+[Contexto 5](../../assets/originals/78cc11369f98c634bf0223490ca8dd8c43887cca9f61553d164b05d178c58edd.png)
+[Contexto 6](../../assets/originals/44719116149d52cb84b917683cdef00eeb56ebd50e322b31bdef4589d87e6a85.png)
+[Contexto 7](../../assets/originals/a99dcfcc839b484e7ed11d427901cdb39219684c87c1a7cfc430c03d90a6c8d4.png)
+[Contexto 8](../../assets/originals/49cdbc88624ac4dd1fc1db4ecfa93ddb94c630347754a45db40ff397d64ddfa6.png)
+[Contexto 9](../../assets/originals/7c4f25bd570ea1424b3c7b58647673746818f80aecc1aa464b5b787eebfc6b98.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/3e64d693b36fc99ae7fdb9aea1da765397bff0e4aa84b6095ff423acabdcfe56.png)
+
+```text
+Jorgedias, [2026.12.13 20:54]
+boa noite
+
+Solange, [2026.12.13 20:54]
+já cá estou 👍
+
+Jesuine, [2026.12.13 20:55]
+[ Foto ]
+
+Jesuine, [2026.12.13 20:55]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Sara Santos, [2026.12.13 20:55]
+Boa noite a todos
+
+maria, [2026.12.13 20:56]
+boa noite
+
+Jeanette, [2026.12.13 20:56]
+Boas noites
+
+Leonardo, [2026.12.13 20:56]
+boa noite
+
+Victor De Avila, [2026.12.13 20:57]
+[ Foto ]
+
+Bonfim, [2026.12.13 20:57]
+olá Boa noite a todos
+
+Yuliia, [2026.12.13 20:57]
+[ Foto ]
+
+Francisca, [2026.12.13 20:57]
+boa tarde
+
+conceição Portugal, [2026.12.13 20:57]
+boa noite
+
+Dino Silva, [2026.12.13 20:58]
+Boa noite
+
+Sandra, [2026.12.13 20:58]
+[ Foto ]
+
+Mel07, [2026.12.13 20:58]
+boa noite
+
+Bonfim, [2026.12.13 20:59]
+hoje não hávera código da noite
+
+Maria Ferreira, [2026.12.13 20:59]
+Boa noite.
+
+Selma Paz, [2026.12.13 21:00]
+Esta perguntando ou afirmando?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f3aac4b89c71e122bbb1e188fa6855a01a73d68758669cbbecd79a9fa5f2744.png)
+[Contexto 2](../../assets/originals/dc23ffd3f7edb82034a6cb199522d8bb9382759750fd009f6cd8e37a6269a9cf.png)
+[Contexto 3](../../assets/originals/c4cf91322b9b352b858c7b2c372673df10429e5334b9b026913ae614633c8c57.png)
+[Contexto 4](../../assets/originals/311e3eb985ef1dedcfbdf4661de8f371a7baff44ad04faac68c54d2114fb4121.png)
+[Contexto 5](../../assets/originals/ca28db43aace7f2271e9c6f441c0f4b835f08bfa50f825f02a2e7c752a425b9b.png)
+[Contexto 6](../../assets/originals/ed489ec4df9beaaa9cd7433161f2719042c5ef4b67276b42eb817fc47d16134c.png)
+[Contexto 7](../../assets/originals/ab9d29d6ef5b4f7aa7f7a7dc6d86ed51ed4d8141ac056d6e248a0789503e056a.png)
+[Contexto 8](../../assets/originals/3e64d693b36fc99ae7fdb9aea1da765397bff0e4aa84b6095ff423acabdcfe56.png)
+
