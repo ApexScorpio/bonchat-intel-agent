@@ -6487,3 +6487,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/40c0c537fb0a92ca48a0f804fcb777bd3f25cf80fe90f03d028883496324f69f.png)
 [Contexto 8](../../assets/originals/a5830b52e03e19a58f8b8677c82255a121cda0d10937108b3834bf4811afe0a8.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/8d4194e640059096085e8be7641d49315901bebf73fbe058af79f544e0f695f1.png)
+
+```text
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.13 10:16]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7b00e147056e8ed1d75a9ce662bd5e338481599e159294f9dee52e1989fadde.png)
+[Contexto 2](../../assets/originals/66b691ea9232808440109d2871fe1e69f5af433768119e91c2a64ce7627785a6.png)
+[Contexto 3](../../assets/originals/824abb08137fdcac86d909e48f48f7b2120ddf2e5d71eaf9356aaa42e14a7ba2.png)
+[Contexto 4](../../assets/originals/f07fed3352b883ddc5e44f23701a45947806a2c051ef0d700dd912ced6fabdb2.png)
+[Contexto 5](../../assets/originals/aea6dd4e78b90c54f2107fa53474635eebe638fb1320dc47bc8861bc4334abc8.png)
+[Contexto 6](../../assets/originals/a1ddb3a45ef457a1f493d56206fa7a0238a4135e50c5ed7eb9124a25d8ecbf35.png)
+[Contexto 7](../../assets/originals/8c64796767aaaf219840788982b092ba47199267a3ec874c3b8b334c8faeb90b.png)
+[Contexto 8](../../assets/originals/8d4194e640059096085e8be7641d49315901bebf73fbe058af79f544e0f695f1.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/ae59fd23859906439f1c1c8b5246b652b76e9f3942d9a1cf046694766ef0a0f7.png)
+
+```text
+Theodore, [2026.12.13 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.13 00:04]
+[ Vídeo ]
+
+Theodore, [2026.12.13 00:04]
+🚴 TIMI Mobilidade Partilhada — o mercado continua a avançar!
+
+À medida que a TIMI continua a impulsionar o desenvolvimento do setor da mobilidade partilhada, os nossos produtos estão a receber cada vez mais atenção. As bicicletas partilhadas não só tornam as deslocações diárias, as compras e os trajetos curtos mais práticos, como também mostram ainda mais o enorme potencial de crescimento do mercado.
+
+O desenvolvimento do mercado depende do esforço conjunto de cada parceiro. Encorajamos todos a conhecerem melhor os nossos produtos, a acompanharem de perto a dinâmica do mercado, a aproveitarem cada oportunidade de crescimento e a avançarem de forma firme, lado a lado com a equipa!
+
+🤝 Vamos unir esforços e acompanhar juntos o percurso da TIMI no mercado português!
+
+Theodore, [2026.12.13 00:05]
+[ Foto ]
+
+Theodore, [2026.12.13 00:05]
+📢 TIMI MALL | Aviso de compras por tempo limitado
+Atenção, parceiros!
+
+Esta campanha de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 pedidos; após esgotar, o produto será retirado antecipadamente!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+
+Por favor, preparem com antecedência os fundos de carregamento, para não perderem o horário de compra!
+
+Theodore, [2026.12.13 00:06]
+Esta é a minha assistente Millie, se tiveres alguma dúvida sobre a TIMI MALL ou precisares de alguma ajuda, podes contactá-la. Este é o cartão pessoal dela no Bonchat
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+
+carla, [2026.12.13 10:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d4194e640059096085e8be7641d49315901bebf73fbe058af79f544e0f695f1.png)
+[Contexto 2](../../assets/originals/c90eeb1c40c3ca2ce0e2c993eae08da92265e0f44d716693a31879230acd6841.png)
+[Contexto 3](../../assets/originals/b54741489c8dae930f4fcd27fd0f1682897c858e685036313392e9a7e73838a8.png)
+[Contexto 4](../../assets/originals/ed12b2ebbdb01edb8ca2e2ed470be11eb09b05c6a37ed3ea127f045d4e554f2e.png)
+[Contexto 5](../../assets/originals/73e69643121984b1ae5a1cb039550246100757723d2264ff66b2dc3fcb640f79.png)
+[Contexto 6](../../assets/originals/aa9111f2af9b136e34905daad877fd362070d5c7303c7213d91bc2618a5ce42d.png)
+[Contexto 7](../../assets/originals/f4c9cf9cda96e007df0e6f6a3aafd22ec846ee333b7c3e3d052208897f7e5046.png)
+[Contexto 8](../../assets/originals/ae59fd23859906439f1c1c8b5246b652b76e9f3942d9a1cf046694766ef0a0f7.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/58f6ce9c2b7b7b1f9a383afa5b495cc300fcb4256fce2e0a500e59ae3656bad5.png)
+
+```text
+Martfil, [2026.12.12 22:55]
+[ Foto ]
+
+Martfil, [2026.12.12 22:56]
+por favor preciso que active minha conta
+
+Martfil, [2026.12.12 22:56]
+tenho só 4 minutos
+
+Tania Martins, [2026.12.12 22:56]
+procure o seu gestor Theodore
+
+Martfil, [2026.12.12 22:57]
+Ele não me responde 😭😭😭😭
+
+Martfil, [2026.12.12 22:58]
+só resta 2 minutos para mim 😭😭😭
+
+Martfil, [2026.12.12 23:00]
+Theodore por favor
+
+Denis Cabral, [2026.12.12 23:42]
+assim como eu e vc, tem sim, muita gente
+que gosta e tira proveito de conteúdo, gosta de interagir, curte opiniões novas e diferentes, enfim, crescem sem os códigos de resgate. 🤷‍♂️
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Denis Cabral, [2026.12.12 23:46]
+[ Foto ]
+
+Fernando Sá, [2026.12.12 23:47]
+bao noite
+
+Theodore, [2026.12.13 00:01]
+[ Foto ]
+
+Theodore, [2026.12.13 00:02]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.13 00:04]
+[ Vídeo ]
+
+Theodore, [2026.12.13 00:04]
+🚴 TIMI Mobilidade Partilhada — o mercado continua a avançar!
+
+À medida que a TIMI continua a impulsionar o desenvolvimento do setor da mobilidade partilhada, os nossos produtos estão a receber cada vez mais atenção. As bicicletas partilhadas não só tornam as deslocações diárias, as compras e os trajetos curtos mais práticos, como também mostram ainda mais o enorme potencial de crescimento do mercado.
+
+O desenvolvimento do mercado depende do esforço conjunto de cada parceiro. Encorajamos todos a conhecerem melhor os nossos produtos, a acompanharem de perto a dinâmica do mercado, a aproveitarem cada oportunidade de crescimento e a avançarem de forma firme, lado a lado com a equipa!
+
+🤝 Vamos unir esforços e acompanhar juntos o percurso da TIMI no mercado português!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae59fd23859906439f1c1c8b5246b652b76e9f3942d9a1cf046694766ef0a0f7.png)
+[Contexto 2](../../assets/originals/c7a7cc88b0ae462983e4056b4c8c0c0ba974c666a859cf98bde535dfb5388158.png)
+[Contexto 3](../../assets/originals/ca55d81101c1823ba052507437b34aa0d301bea2eda8ce9b9e8acec67d35a57a.png)
+[Contexto 4](../../assets/originals/0a9f6b131d2aceaf7e1e932542f762007dcf0f484122c629d2bb7c9f60723cdf.png)
+[Contexto 5](../../assets/originals/5cd4dbfb64cafc8cc08bd4f0c3a91ac0a86a114330b2e2e198aefc76121ab99d.png)
+[Contexto 6](../../assets/originals/0b57cb6cf4b97ec98b584e07c2e1b7974cb6cff363e0aeb78c61366c5365477c.png)
+[Contexto 7](../../assets/originals/ea76add514e1744ca7752253457f3d4d391d50e0e63dd72215dec42937fff9d8.png)
+[Contexto 8](../../assets/originals/58f6ce9c2b7b7b1f9a383afa5b495cc300fcb4256fce2e0a500e59ae3656bad5.png)
+
