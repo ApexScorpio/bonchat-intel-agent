@@ -2107,3 +2107,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6cb14d62714c5c8679d32df556e8ab13cb8c76679565e0ffcb5584118f6a5ac5.png)
 [Contexto 8](../../assets/originals/9e136d0512d11a0ec33830d3180e05e9539522228c6f95d2cc4084df7c785516.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/bda2854bf089b6d018e8ce189490cc1337deb07f50babaae44acf2f0393f650a.png)
+
+```text
+Emilia Verão, [2026.12.13 20:10]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Alexandre, [2026.12.13 20:10]
+[ Foto ]
+
+Dani, [2026.12.13 20:11]
+Boa noite
+
+Bacari, [2026.12.13 20:13]
+[ Foto ]
+
+Bacari, [2026.12.13 20:13]
+Boas noites para todos eu só venho cá para agradecer TIMi e principalmente James e tudos parceiro de TIMI eu recebi o meu primeiro transferência muito obrigado
+
+Filipa, [2026.12.13 20:13]
+[ Foto ]
+
+Lopo, [2026.12.13 20:14]
+[ Foto ]
+
+maria quintinhas, [2026.12.13 20:14]
+.
+
+Almas, [2026.12.13 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e136d0512d11a0ec33830d3180e05e9539522228c6f95d2cc4084df7c785516.png)
+[Contexto 2](../../assets/originals/cdf6d891d49cb5dd8f355bfb7c177102eb8817401a74b236e534ad69bbc0e499.png)
+[Contexto 3](../../assets/originals/1520faec8deac77257243d77d65f346b8f2f1e89172a56358e37c6add9eef419.png)
+[Contexto 4](../../assets/originals/aedd2a63bff7564fbed08b0f0af16ed66e67864dfc7cdbb1674b8301eb4159c5.png)
+[Contexto 5](../../assets/originals/16decf07d10e063c1c36074eedc9059dbe2f064afdae11d31d258f9202c0bf45.png)
+[Contexto 6](../../assets/originals/c561c2c6956d605b8ce08493c4c3d92d3669f10c79464d8c5b0f8c1a53e0b100.png)
+[Contexto 7](../../assets/originals/ed5df6b40e383c63fa54d77ffa84887ce18fe0225161efcdb31899b71fbada8b.png)
+[Contexto 8](../../assets/originals/bda2854bf089b6d018e8ce189490cc1337deb07f50babaae44acf2f0393f650a.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/9adb17418a879554f1dcb76c5bac9afb251c723aa3733eb438de7c27cb70c3d3.png)
+
+```text
+Simão, [2026.12.13 20:06]
+[ Foto ]
+
+Miguel, [2026.12.13 20:07]
+[ Foto ]
+
+Bacari, [2026.12.13 20:07]
+Boa noite para todos principalmente James muito obrigado James eu consegui receber meu primeiro transferência
+
+fofa, [2026.12.13 20:07]
+Boa
+Noite
+
+fofa, [2026.12.13 20:07]
+Código
+
+Carla Loth, [2026.12.13 20:08]
+Não código ao final de semana.
+
+fofa, [2026.12.13 20:09]
+Ham ok
+
+vania reis, [2026.12.13 20:09]
+[ Foto ]
+
+vania reis, [2026.12.13 20:09]
+Só a cara da felicidade
+
+Emilia Verão, [2026.12.13 20:10]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Alexandre, [2026.12.13 20:10]
+[ Foto ]
+
+Dani, [2026.12.13 20:11]
+Boa noite
+
+Bacari, [2026.12.13 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bda2854bf089b6d018e8ce189490cc1337deb07f50babaae44acf2f0393f650a.png)
+[Contexto 2](../../assets/originals/ff87a933f40febfb5454398323d45105a6ccedf4a6aa5d33b97f0616fd819f91.png)
+[Contexto 3](../../assets/originals/de8697c3789fb1e4fdac5a113e31a00ee45ac21f7818e11aabbd6235d7952081.png)
+[Contexto 4](../../assets/originals/5a72e399606a72fb5e92380e5989d768008025d1f2989914182e9591124f5377.png)
+[Contexto 5](../../assets/originals/b878e679cad125337f734ff8577a9770a6a919198706e7c0240b1f312c852341.png)
+[Contexto 6](../../assets/originals/f52ebc70902a96aacf0139d45b3f5bb289dfcb7b81645d9a55749db36d56d1dc.png)
+[Contexto 7](../../assets/originals/852648607f26e664d80c3ba3f181cf146ac8f25f301f2ff4f73625791fabee55.png)
+[Contexto 8](../../assets/originals/9adb17418a879554f1dcb76c5bac9afb251c723aa3733eb438de7c27cb70c3d3.png)
+
