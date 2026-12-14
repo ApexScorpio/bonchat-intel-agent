@@ -1,40 +1,47 @@
 {
-  "at": "2026-12-14T10:46:18.706783",
+  "at": "2026-12-14T10:47:33.057233",
   "mode": "text_only",
   "shift": "RECUPERACAO DIA 13 - JANELA RECUPERAVEL",
   "target_date": "2026-12-13",
   "collector_version": 6,
   "channels": {
     "TIMI--NO.08": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e",
-      "frames": 1269,
-      "native_blocks": 178,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "frames": 1284,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 2364.266,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e/index.md",
+      "remote_commit": "b70075b5df4f9ced219d7f91edfc14b03351d60c"
     }
   },
-  "complete": false,
+  "complete": true,
   "review_status": "automatic_text_image_archive",
-  "native_message_copy_complete": false,
-  "scans": [],
+  "native_message_copy_complete": true,
+  "scans": [
+    "02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e"
+  ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 80,
-    "native_copy_seconds": 188.227,
+    "native_copy_calls": 82,
+    "native_copy_seconds": 192.097,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2308.484,
-    "native_batch_elapsed_seconds": 2044.269,
-    "native_batch_views": 635,
-    "native_batch_messages": 1064
+    "elapsed_seconds": 2382.828,
+    "native_batch_elapsed_seconds": 2095.657,
+    "native_batch_views": 651,
+    "native_batch_messages": 1083
   },
   "purpose": null,
   "scope_id": null,
-  "full_calendar_day_complete": false,
+  "full_calendar_day_complete": true,
   "status_scope": "single_channel",
   "pending_original_scans": [
     {
@@ -1278,13 +1285,7 @@
       "channel": "TIMI--NO.08",
       "frames": 687,
       "captured_at": "2026-12-14T00:26:46.485926"
-    },
-    {
-      "scan_key": "02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e",
-      "channel": "TIMI--NO.08",
-      "frames": 1269,
-      "captured_at": "2026-12-14T00:26:46.485926"
     }
   ],
-  "latest_native_commit": "df827ca77c79f234527848ac9b1baaa22dd33560"
+  "latest_native_commit": "b70075b5df4f9ced219d7f91edfc14b03351d60c"
 }
