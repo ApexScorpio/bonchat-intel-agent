@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T01:08:34.180650",
+  "at": "2026-12-14T01:08:53.273403",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-13",
@@ -135,7 +135,11 @@
       "native_blocks": 37,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/abd32201adc38b11f139028bfd7f2ce44910cd2578b0cf128d296768b262ee84/index.md",
+      "remote_commit": "88f8caa0eff7f60e154fa27e96cb007a8accc344"
     }
   },
   "complete": false,
@@ -147,7 +151,8 @@
     "ff801daf53009e2746e089e180bb7f9c118051d91da9a261a39bb5b303227343",
     "bb288b76a364bccfef89985237595d424a9f398b463305ff4ff949ee47cd36fe",
     "0919fb6edd64d1b650a1d383be54bb4b440831177acc9993fe95d76bf3e7294a",
-    "218ea999cc98b4b86d39f8e136998a4ee01a6287afee18eaee5d345f10113a6b"
+    "218ea999cc98b4b86d39f8e136998a4ee01a6287afee18eaee5d345f10113a6b",
+    "abd32201adc38b11f139028bfd7f2ce44910cd2578b0cf128d296768b262ee84"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -156,7 +161,7 @@
     "native_copy_seconds": 143.11,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2121.969,
+    "elapsed_seconds": 2141.063,
     "native_batch_elapsed_seconds": 1533.865,
     "native_batch_views": 511,
     "native_batch_messages": 736
@@ -1353,13 +1358,7 @@
       "channel": "TIMI-68",
       "frames": 1,
       "captured_at": "2026-12-14T00:51:28.029005"
-    },
-    {
-      "scan_key": "abd32201adc38b11f139028bfd7f2ce44910cd2578b0cf128d296768b262ee84",
-      "channel": "TIMI--NO.08",
-      "frames": 260,
-      "captured_at": "2026-12-14T00:26:46.485926"
     }
   ],
-  "latest_native_commit": "deaec7995fd296d08b32ce3a3cedbff4c695cf0f"
+  "latest_native_commit": "88f8caa0eff7f60e154fa27e96cb007a8accc344"
 }
