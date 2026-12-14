@@ -706,3 +706,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/74c840429c8c97986282e1ce6b99870162538611b3043d4d0fc0e72602464ae6.png)
 [Contexto 8](../../assets/originals/215d0e0ebbd604653547a47b1115e56c4cdae2900cdb5573f243729db97e9c7d.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/c38c97b013e410900f04d38c48d08ca5c0a8013ed2520dacfe2a3954739ab82c.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/215d0e0ebbd604653547a47b1115e56c4cdae2900cdb5573f243729db97e9c7d.png)
+[Contexto 2](../../assets/originals/7b0c1179a42b534013507e2b1dfdf1ec772943e7ff6ccdc5dd9c12fccb8ec60b.png)
+[Contexto 3](../../assets/originals/7a54e508bf28998ec633f4e4575429be716d465783158093db4964f4bc02c058.png)
+[Contexto 4](../../assets/originals/f31e53bfc1850021191deec58c699fb01e899edca1e07ea7d3f4010ee0395c06.png)
+[Contexto 5](../../assets/originals/af88dd33c6f33640a614b987d8f4e5b1b772ce2946761bd604b2cfaa1648f72c.png)
+[Contexto 6](../../assets/originals/56d912ef4b1b50fa92a09232b4ecb0d561bfbc62f253c9ecf97fce9d73855c3a.png)
+[Contexto 7](../../assets/originals/b0f8db84364466b465d4ae2d85c741bd2e0c8e1954ee50d260ea0af8e3e6b65c.png)
+[Contexto 8](../../assets/originals/c38c97b013e410900f04d38c48d08ca5c0a8013ed2520dacfe2a3954739ab82c.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f029687f1c7d782c880d0565b8702164c232e3248968a87cb12e99bfb8e8766a.png)
+
+```text
+IA, [2026.12.13 17:40]
+Primeira loja em Londrina,Paraná Brasil 🚀💪🏻👏🏻
+
+Alex Novais, [2026.12.13 17:44]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c38c97b013e410900f04d38c48d08ca5c0a8013ed2520dacfe2a3954739ab82c.png)
+[Contexto 2](../../assets/originals/2c4ac58e954b1cda57e1889c16eab6f7e5f9a1a06b8312f2c7dec0256d3be175.png)
+[Contexto 3](../../assets/originals/5414d24201831e902c8a54cb678d2e827eb1bab6c055459b0f33fbfd5a4de8ca.png)
+[Contexto 4](../../assets/originals/0f81307bfd26e6b41f76fe3787f410537d0eaa8cf623066ccf76a13ee71709ab.png)
+[Contexto 5](../../assets/originals/0c7ad03afad26043cbb054426abc8c9b6da52f81c6af2f4d00ea1cf0632cf498.png)
+[Contexto 6](../../assets/originals/fe7cc1f64eaaaa38e79a2d7c3a7150aa61ad7ca20dc764bd342c4bd890177d22.png)
+[Contexto 7](../../assets/originals/3f0bbacfacddf46db45311108c51659846ec235ac3eded694e26826d91c6fddf.png)
+[Contexto 8](../../assets/originals/f029687f1c7d782c880d0565b8702164c232e3248968a87cb12e99bfb8e8766a.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/bbfe883176c1aff8017d171f2033f437b925ba0c17878e01b61e3088a9b51fb3.png)
+
+```text
+Raquel Raimundo, [2026.12.13 17:36]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:36]
+[ Vídeo ]
+
+Alex Novais, [2026.12.13 17:36]
+[ Foto ]
+
+IA, [2026.12.13 17:39]
+[ Vídeo ]
+
+Emanoelle, [2026.12.13 17:40]
+[ Foto ]
+
+Emanoelle, [2026.12.13 17:40]
+[ Foto ]
+
+IA, [2026.12.13 17:40]
+Primeira loja em Londrina,Paraná Brasil 🚀💪🏻👏🏻
+
+Alex Novais, [2026.12.13 17:44]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f029687f1c7d782c880d0565b8702164c232e3248968a87cb12e99bfb8e8766a.png)
+[Contexto 2](../../assets/originals/ab6eba3e790d48c6b4bc7a5ff8b467d07bf5d01c23f2f951fb92f7c2bf83b81b.png)
+[Contexto 3](../../assets/originals/8db5589ca9d6341d9e61f97f39ec84fbf365c94fba37eb2a7fe5bb0c188e95c2.png)
+[Contexto 4](../../assets/originals/cd06dd02432188c53038c2e50a3cf95ea3f9d1b3be62af539351778c9687bfb2.png)
+[Contexto 5](../../assets/originals/0bf41a625e7ed538694a28fe1c25bd55d6068df210ed59b769c6e3599ca486f1.png)
+[Contexto 6](../../assets/originals/66f9ce3d87d1fefbb3705382b456a00c9ffc0deec75dce223d581ed960b96f8f.png)
+[Contexto 7](../../assets/originals/4c5297eefe374840269aec41f365fef65da7eda9d4a14a567548258c6dc099e5.png)
+[Contexto 8](../../assets/originals/bbfe883176c1aff8017d171f2033f437b925ba0c17878e01b61e3088a9b51fb3.png)
+
