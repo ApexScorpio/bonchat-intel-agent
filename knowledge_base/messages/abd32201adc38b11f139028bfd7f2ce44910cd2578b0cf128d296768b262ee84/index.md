@@ -655,3 +655,271 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/2f24c268192b2b9c57e630e16b1171c81f58f136cc3d2f5bba50d113ddc2c274.png)
 [Contexto 9](../../assets/originals/b963141eaed549fabdda8ee6e7324a71a66942d604aba8eb6937de48fa964859.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/995f9fcb4779725a7616a32b84bd9635cf7e10d429b2b215e6f62e3c9db0f840.png)
+
+```text
+Jesuine, [2026.12.13 21:43]
+Exatamente Os Agentes de Nível 1 precisam de recrutar 5 membros L1 que cumpram os requisitos e recebem um prémio de promoção de 120 USDT
+
+Catarina, [2026.12.13 21:43]
+Finalmente ajudei o meu amigo a comprar o dispositivo T4, tornando-se parceiro TIMI e começando a gerar rendimentos no TIMI.
+
+Catarina, [2026.12.13 21:44]
+[ Foto ]
+
+Selma Paz, [2026.12.13 21:45]
+Agente superiores são os agentes a partir do nível 1 certo?
+
+Catarina, [2026.12.13 21:45]
+Olá a todos, sou a Catarina. Acabei de convidar uma amiga que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miguel, [2026.12.13 21:46]
+Sim
+
+Selma Paz, [2026.12.13 21:46]
+Obrigada👏
+
+Telmó, [2026.12.13 21:47]
+Então além do prémio de promoção existem outros rendimentos depois de se tornar agente?
+
+António, [2026.12.13 21:47]
+[ Foto ]
+
+Jessica, [2026.12.13 21:48]
+Boa noite a todos
+
+Jesuine, [2026.12.13 21:50]
+Sim A imagem também indica uma remuneração fixa de 39 USDT para os agentes nos dias 1 11 e 21 de cada mês
+
+ARL &ALA&JP, [2026.12.13 21:51]
+boa noite, TIMI
+
+Odália, [2026.12.13 21:51]
+Olá boa noite
+
+Leo Olive, [2026.12.13 21:51]
+show
+
+Telmó, [2026.12.13 21:52]
+Quais são os requisitos para continuar a progredir e tornar-se Agente de Nível 2?
+
+Selma Paz, [2026.12.13 21:53]
+Imagina que entrei agora e estou com a t3 .. se eu resgatar 5 passos já, passo para agente nivel1?
+
+Victor De Avila, [2026.12.13 21:53]
+[ Foto ]
+
+Pedrosuker, [2026.12.13 21:54]
+sim
+
+Fatima Carvalho, [2026.12.13 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b963141eaed549fabdda8ee6e7324a71a66942d604aba8eb6937de48fa964859.png)
+[Contexto 2](../../assets/originals/99ca6c9b088b2c4800810f88d803c7c3bcd746f3ba68db1f38eaec661e91f3f5.png)
+[Contexto 3](../../assets/originals/1fdb90a34f5e9e86d7990b82e55a409c3e57f33cc9f2461483e18924daf5e1ef.png)
+[Contexto 4](../../assets/originals/2d1d4e791672cb5a5c15d19ad65e33f53734e64cf1fcba8f40232be1367a6664.png)
+[Contexto 5](../../assets/originals/9a29f4eca15855c607133cda22c7c3f9899cd6967a24c83cf1ec351c04be97fe.png)
+[Contexto 6](../../assets/originals/d7be5e474a0b27f01de35c7ba9ea39dce1f1927b1e111304788803afac774cf4.png)
+[Contexto 7](../../assets/originals/f8c5a3b8144ee28cdeeb413d47306ec182fbe4ef59e5ee76bf409216d7bc5ae0.png)
+[Contexto 8](../../assets/originals/995f9fcb4779725a7616a32b84bd9635cf7e10d429b2b215e6f62e3c9db0f840.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f6376f41f0f0462fc58699e8d8e8d8f07710ac84b4e688eeb4a173585953e95a.png)
+
+```text
+Selma Paz, [2026.12.13 21:36]
+Quais as vantagens do agente nível 1?
+
+Jesuine, [2026.12.13 21:36]
+Primeiro é preciso formar a tua própria equipa Ao recrutares 3 membros L1 que cumpram os requisitos podes candidatar-te a Agente Inicial com um prémio de promoção de 80 USDT
+
+priscila, [2026.12.13 21:36]
+Alguém pode enviar a foto dos valores das bicicletas
+
+Sandra, [2026.12.13 21:37]
+[ Foto ]
+
+Miguel, [2026.12.13 21:39]
+Os Agentes de Nível 1 recebem uma remuneração fixa de 30 USDT nos dias 1 11 e 21 de cada mês
+
+Selma Paz, [2026.12.13 21:40]
+Muito obrigada Miguel
+
+Telmó, [2026.12.13 21:40]
+Qual é a diferença entre Agente Inicial e Agente de Nível 1? É necessário continuar a recrutar mais membros?
+
+Miguel, [2026.12.13 21:41]
+Não tens de quê Ficamos muito felizes por poder ajudar todos
+
+Esteves, [2026.12.13 21:41]
+sim agente junior não tem salário fixo, e agentes superiores sim
+
+Catarina, [2026.12.13 21:42]
+[ Vídeo ]
+
+Jesuine, [2026.12.13 21:43]
+[ Foto ]
+
+Jesuine, [2026.12.13 21:43]
+Exatamente Os Agentes de Nível 1 precisam de recrutar 5 membros L1 que cumpram os requisitos e recebem um prémio de promoção de 120 USDT
+
+Catarina, [2026.12.13 21:43]
+Finalmente ajudei o meu amigo a comprar o dispositivo T4, tornando-se parceiro TIMI e começando a gerar rendimentos no TIMI.
+
+Catarina, [2026.12.13 21:44]
+[ Foto ]
+
+Selma Paz, [2026.12.13 21:45]
+Agente superiores são os agentes a partir do nível 1 certo?
+
+Catarina, [2026.12.13 21:45]
+Olá a todos, sou a Catarina. Acabei de convidar uma amiga que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miguel, [2026.12.13 21:46]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/995f9fcb4779725a7616a32b84bd9635cf7e10d429b2b215e6f62e3c9db0f840.png)
+[Contexto 2](../../assets/originals/ab63def4b73954f1cd9f115f80b60ac1c304a6a29bc849ac5c1aeb238440cd1c.png)
+[Contexto 3](../../assets/originals/73f40a5a85cbe0df9358a6d2e4b79c38dad192190d6b4e377671e6fa854ebdfe.png)
+[Contexto 4](../../assets/originals/3de32d85ca061960105a0253305a6e9dca211856e9bdf81b550a50084e85b9f5.png)
+[Contexto 5](../../assets/originals/af92253386b6f433415c955682b72ea442f64f1ae02abbfb7cad96048720fcb9.png)
+[Contexto 6](../../assets/originals/6fcf4643c98b9580e56f328d17a0afac61d282d7512ea48f2265cde6f3a02775.png)
+[Contexto 7](../../assets/originals/9b67b2372977f597de597d36d55063e6c431d3887d788dc6775d64180e776ed3.png)
+[Contexto 8](../../assets/originals/f6376f41f0f0462fc58699e8d8e8d8f07710ac84b4e688eeb4a173585953e95a.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a13d635cb0a300af6564de7d9144664d8771e27399c2e536e781ca3aaff93673.png)
+
+```text
+Ângelo, [2026.12.13 21:28]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Telmó, [2026.12.13 21:29]
+👏🏻👏🏻
+
+Bonfim, [2026.12.13 21:29]
+um dia também iremos chegar nesse nivel,junto iremos com tudo,mesmo com as dificuldades não iremos baixar as cabeças.💪 Timi
+
+souza, [2026.12.13 21:30]
+Oii
+
+Sol, [2026.12.13 21:30]
+É isso vamos ao rumo do sucesso e da liberdade financeira avancemos com a TIMi 💚
+
+VivianaSilva, [2026.12.13 21:30]
+boa noite
+
+Cão, [2026.12.13 21:31]
+Boa noite
+
+Elly, [2026.12.13 21:31]
+olá
+
+Joaosousa, [2026.12.13 21:32]
+Boa noite
+
+TIMI--NO.08, [2026.12.13 21:34]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.13 21:34]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Telmó, [2026.12.13 21:35]
+Como é que um membro comum pode tornar-se agente?
+
+Thais, [2026.12.13 21:36]
+ao recrutar 5 pessoas se torna agente nível 1
+
+priscila, [2026.12.13 21:36]
+Boa noite
+
+Selma Paz, [2026.12.13 21:36]
+Quais as vantagens do agente nível 1?
+
+Jesuine, [2026.12.13 21:36]
+Primeiro é preciso formar a tua própria equipa Ao recrutares 3 membros L1 que cumpram os requisitos podes candidatar-te a Agente Inicial com um prémio de promoção de 80 USDT
+
+priscila, [2026.12.13 21:36]
+Alguém pode enviar a foto dos valores das bicicletas
+
+Sandra, [2026.12.13 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6376f41f0f0462fc58699e8d8e8d8f07710ac84b4e688eeb4a173585953e95a.png)
+[Contexto 2](../../assets/originals/1f2790a69e70a47f08ed1e1f7a7caf5c10660f7c6ae7f4e5c0f816e80f236851.png)
+[Contexto 3](../../assets/originals/3bab9db4a11a1084dc0264b64e251503fedccfba8fcfd44660744ba886582afc.png)
+[Contexto 4](../../assets/originals/41e6cf450efc385f8603075de4c00d120e731b76e91586849201c2b1a31df9e8.png)
+[Contexto 5](../../assets/originals/788083559b9a22a31afbfc654eb77562ac56f5cf9e8e517dfe461410df978b50.png)
+[Contexto 6](../../assets/originals/864a20a3aa189e95e73677e529705c6429e23be60a32cd29596990984e80bb25.png)
+[Contexto 7](../../assets/originals/f0b44206e895dce0b8921f29b3ab8849467b4d1d5e287bbbca7b0b6b1a30e054.png)
+[Contexto 8](../../assets/originals/a13d635cb0a300af6564de7d9144664d8771e27399c2e536e781ca3aaff93673.png)
+
