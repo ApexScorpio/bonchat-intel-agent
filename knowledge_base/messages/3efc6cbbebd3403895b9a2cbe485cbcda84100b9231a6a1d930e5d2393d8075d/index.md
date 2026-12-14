@@ -5061,3 +5061,224 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/667e307501a625b2245115c3f43da07ec08a0da4fef2ba7d2c9cb208e5de9ecd.png)
 [Contexto 8](../../assets/originals/d3ac3ed492da21bcec407bbf994ce4f71aaac57a8963d0f8817a1c0c7cc0c75d.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/cfbb870780274013893066e38f2c0b63642c1a0fc7816bd58d4b9f80ceba9ff2.png)
+
+```text
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:53]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:53]
+📌📌📌Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+
+Thiago Madeira, [2026.12.13 13:53]
+Bom dia
+
+Quaresma, [2026.12.13 13:56]
+Olá a todos, eu sou o Flávio 
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido á Elite SS
+
+Já recebi 500 USDT do prémio do plano de crescimento de Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite SS.
+
+💰 Total desta recompensa: 970 USDT!
+
+Agradeço ao meu convidante Adelino e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Sandra Filipa, [2026.12.13 14:01]
+[ Vídeo ]
+
+Sandra Filipa, [2026.12.13 14:03]
+O meu amigo já concluiu a experiência com o dispositivo T4 e, como hoje tem tempo, pediu-me para o ajudar a juntar-se ao TIMI e tornar-se parceiro TIMI.
+
+Xiomara, [2026.12.13 14:08]
+boa tarde
+
+Helenice, [2026.12.13 14:19]
+👏👏👏👏👏
+
+Helenice, [2026.12.13 14:19]
+Parabéns Bonifácio
+
+TIMI, [2026.12.13 14:28]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:28]
+🌟🌟🌟Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3ac3ed492da21bcec407bbf994ce4f71aaac57a8963d0f8817a1c0c7cc0c75d.png)
+[Contexto 2](../../assets/originals/f86fc187675a0c8b8d9e687e71f0e5e797b42beaa0823f5b257d3dc8045eba13.png)
+[Contexto 3](../../assets/originals/3629269f25fd7194a313d3a24a962bcf323a65baaa1b6245808652a7a6944d61.png)
+[Contexto 4](../../assets/originals/9f8ea7848ccf5e2b308cf008442f8c835ae688ac86e9927c98727c63e4f8acec.png)
+[Contexto 5](../../assets/originals/64bc7234dd2e8b90d6dddf46d97c6f79624ea3803d299af3a18d0369740bb6d0.png)
+[Contexto 6](../../assets/originals/ad3d0f3315e8d7555982201a875d7c0bc2e93eb87f9140a56878b8784983b525.png)
+[Contexto 7](../../assets/originals/6211937747d019b6cf8003b657b1c298d4855fc182ef7bd4f17bac888f6c812c.png)
+[Contexto 8](../../assets/originals/cfbb870780274013893066e38f2c0b63642c1a0fc7816bd58d4b9f80ceba9ff2.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/61d8e99168729361444330ab28e846e2c349a221de9f63f0883f1f6478f82561.png)
+
+```text
+Boni, [2026.12.13 13:39]
+[ Foto ]
+
+Boni, [2026.12.13 13:39]
+Vamos Timi!
+Ajudei meu L1 realizar seu primeiro recrutamento, estou muito feliz da minha equipe estar se desenvolvendo.
+Recebi bonus👆🏾
+
+Sandra Filipa, [2026.12.13 13:40]
+[ Foto ]
+
+Sandra Filipa, [2026.12.13 13:42]
+Convidei amigos para se juntarem ao TIMI e se tornarem parceiros TIMI, assim também posso receber a recompensa da comissão de convite.
+
+Sandra Filipa, [2026.12.13 13:43]
+[ Foto ]
+
+Sandra Filipa, [2026.12.13 13:44]
+Olá a todos, sou a Sandra Filipa. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+
+Rendimento de hoje até agora: 195 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Brenda, [2026.12.13 13:51]
+bom dia
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+
+TIMI, [2026.12.13 13:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfbb870780274013893066e38f2c0b63642c1a0fc7816bd58d4b9f80ceba9ff2.png)
+[Contexto 2](../../assets/originals/f1136be2969b40509f809f635776a01cc56b659629c5ba9f658c87c3677a990e.png)
+[Contexto 3](../../assets/originals/90dc9bcccfe7f1e09404312b8dc194a3d5f993eddf37c31abeef23d7678b8e42.png)
+[Contexto 4](../../assets/originals/4653f14d21dcdead834466e4585ecd386d3512d72c8f1b76306bed995eaf961e.png)
+[Contexto 5](../../assets/originals/4c877ad7ea24cbeec7451ef7ef8e83cf58abbc2cc313d465e17537bdd4871ce4.png)
+[Contexto 6](../../assets/originals/ac255e0bfe65b85f87f7ab0e84666812c357e437a1fd0050324845d4c03e59e9.png)
+[Contexto 7](../../assets/originals/25b47d3205ba9d69f7f741f4c4668bc6e0f4aa0fff5a43bd95274baecc2ec76c.png)
+[Contexto 8](../../assets/originals/61d8e99168729361444330ab28e846e2c349a221de9f63f0883f1f6478f82561.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/f175e8cb58a90efde4418ffbcb2a0d3cd9f007efe94db4bea70b61f48b8ad7c3.png)
+
+```text
+TIMI, [2026.12.13 12:51]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI, [2026.12.13 12:51]
+[ Vídeo ]
+
+TIMI, [2026.12.13 12:51]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.13 13:00]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:01]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.13 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:03]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Oscar, [2026.12.13 13:05]
+Olá família
+
+Oscar, [2026.12.13 13:05]
+Timi
+
+Theodore, [2026.12.13 13:06]
+[ Foto ]
+
+TIMI, [2026.12.13 13:07]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:07]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+Elly, [2026.12.13 13:08]
+olá
+
+MurilloCosta, [2026.12.13 13:15]
+Bom dia
+
+luana, [2026.12.13 13:21]
+Bom dia
+
+João pedroso, [2026.12.13 13:30]
+Boas
+
+Boni, [2026.12.13 13:39]
+[ Foto ]
+
+Boni, [2026.12.13 13:39]
+Vamos Timi!
+Ajudei meu L1 realizar seu primeiro recrutamento, estou muito feliz da minha equipe estar se desenvolvendo.
+Recebi bonus👆🏾
+
+Sandra Filipa, [2026.12.13 13:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ef13936606316fdf40bbfdd3ae7e55883bb10e5f1bd419a15587be6aac8b616.png)
+[Contexto 2](../../assets/originals/8b4f5c9be5e69994d0165f50c695f5c037cb36994437a82fb34ce0737007b487.png)
+[Contexto 3](../../assets/originals/0bf4a7f378ff45481db75acbae07f71620e4e2377a91c6ef12773e9c08eea30f.png)
+[Contexto 4](../../assets/originals/02807e8460bd49fd1ec506a9a8dc39e08f7a58239259818092bc5dcc9182ffef.png)
+[Contexto 5](../../assets/originals/f63f0dd3081e4309d070262361fde658a4c12751c7ed4f2680df1dd0bcbb0e54.png)
+[Contexto 6](../../assets/originals/e40b90e529ceba294c6bbc1ca4b7bf3b0c8726e4275e7c49d94be5ccddf37a94.png)
+[Contexto 7](../../assets/originals/ced3847231108556fa55fc1b3cad98ab0725635aefcfc0a008b0aec332fea839.png)
+[Contexto 8](../../assets/originals/f175e8cb58a90efde4418ffbcb2a0d3cd9f007efe94db4bea70b61f48b8ad7c3.png)
+
