@@ -466,3 +466,243 @@ Obrigado a todos pelas felicitações! 😎
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7d2fddad408efe7306420acd78986d7db0277f6193991d474f955797e232aef0.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/f88c38f55a976eae30e75a60152b56af54ffca7a68ace248272259d2ed281222.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 19:50]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Fernando, [2026.12.13 20:03]
+[ Foto ]
+
+Rosamila, [2026.12.13 20:08]
+parabéns 👏🏽👏🏽
+
+Ilto, [2026.12.13 20:08]
+Parabéns  fico feliz por ti
+
+monteiro dos reis, [2026.12.13 20:08]
+👏
+
+Nuno Ferreira TIMI, [2026.12.13 20:08]
+Muito sucesso parabéns
+
+joao Dakosta, [2026.12.13 20:09]
+👏👏👏👏👏
+
+Elsa, [2026.12.13 20:11]
+Parabéns senhor Fernando
+
+Fernando, [2026.12.13 20:14]
+Gratidão
+
+Fernando, [2026.12.13 20:15]
+Obrigado Sra. Elsa
+
+Fernando, [2026.12.13 20:15]
+😎👍👍
+
+Marco, [2026.12.13 20:18]
+parabéns Fernando
+
+Lilia, [2026.12.13 20:19]
+Parabéns 👍🙏🏼
+
+RBP, [2026.12.13 20:19]
+Parabéns 💫💫💫
+
+Carlos, [2026.12.13 20:23]
+parabéns meu amigo
+Deus Abençoe sua vida
+
+Elaine, [2026.12.13 20:27]
+Fernando, grande notícia!!! Parabéns! VC é o cara!!! bjnhos
+
+Joana Victória💎, [2026.12.13 20:32]
+Parabéns  Fernando. 
+🌟🌟🌟🌟🌟
+
+Carlos Samuel de Sousa, [2026.12.13 20:33]
+PARABÉNS Fernando
+
+FabioPires, [2026.12.13 20:40]
+Boa noite
+
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Raquel Raimundo, [2026.12.13 20:50]
+Uhullll foi um prazer brindar com você e sua esposa essa virada de nível meu amigo 🤝🚀💰
+Você merece muito 👏🏽👏🏽👏🏽👏🏽👏🏽
+
+Andrea, [2026.12.13 20:53]
+Olá a todos! Sou a Andrea.
+
+Hoje, consegui ajudar o meu colega de equipa Emília a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Fernando, [2026.12.13 21:06]
+Obrigado a todos pelas felicitações! 😎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d2fddad408efe7306420acd78986d7db0277f6193991d474f955797e232aef0.png)
+[Contexto 2](../../assets/originals/4830776906c332f7c452107212e17ed5dc792d467a59a0c9e6f58d3f1dcb14f2.png)
+[Contexto 3](../../assets/originals/6abd03abf18e6dcf301704c19944e77960890916e9c44dd4924aadabc5f5bed2.png)
+[Contexto 4](../../assets/originals/d75782c7d24f0558b7cd5cc5ea348c3af668e63619c0a39a0717e79bc96199c5.png)
+[Contexto 5](../../assets/originals/676829d2e2fb3137d1f4ebdfebce016d6bac5a8c730b6e95555c35c48de2f14b.png)
+[Contexto 6](../../assets/originals/0a80b602f0b5cebcad95ebf72c3e797e996c45986d0742f549a13bba99fe249b.png)
+[Contexto 7](../../assets/originals/ab1f31e8225c1b8a1b8b8235e9e812381a6b2470aee382f13de086bb8135d1a9.png)
+[Contexto 8](../../assets/originals/f88c38f55a976eae30e75a60152b56af54ffca7a68ace248272259d2ed281222.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/f7fe8d4d01e41725fe4c8afbd83b37ce685f1beec32389b5c743515c0d49d13b.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:56]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:56]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:57]
+Convidei o Fernando para falar um pouco do financiamento KLARNA 🤝
+
+Aline, [2026.12.13 18:10]
+Parabéns Fernando. Fico feliz por ti.
+
+TIMI Mall — Administrador, [2026.12.13 18:10]
+🚀🚀🚀 Atenção, parceiros: faltam 2 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Elaine, [2026.12.13 18:28]
+Fernando é incrível! Sempre pronto para ajudar a todos! Parabéns!! 👏👏👏
+
+Sebastião, [2026.12.13 18:50]
+Olá a todos, sou o Sebastião.
+
+Hoje consegui recrutar o 5.º membro e subi a elite S!
+
+Já recebi a recompensa de 300 USDT do plano de crescimento de elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa de elite S.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidante Thiago, obrigado ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Kaisser, [2026.12.13 19:30]
+carrega TIMI
+
+TIMI Mall — Administrador, [2026.12.13 19:50]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Fernando, [2026.12.13 20:03]
+[ Foto ]
+
+Rosamila, [2026.12.13 20:08]
+parabéns 👏🏽👏🏽
+
+Ilto, [2026.12.13 20:08]
+Parabéns  fico feliz por ti
+
+monteiro dos reis, [2026.12.13 20:08]
+👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f88c38f55a976eae30e75a60152b56af54ffca7a68ace248272259d2ed281222.png)
+[Contexto 2](../../assets/originals/6c8a4497962917733945cf86a3b09cece79d59657f56e7d2e5951d1e988a1d1f.png)
+[Contexto 3](../../assets/originals/416bf17dee42a5742b37e16665371d63e7c6eac9d05b1fb77b0a5f510d12efad.png)
+[Contexto 4](../../assets/originals/18e77ff0091c3b86042f6de6449fc98c903192b50f9a0c22953a712411c6a24b.png)
+[Contexto 5](../../assets/originals/d2e5424af95c2411645e0ce1096c7cf7a3f184c7524437bc2bce6c0a0aadcf5d.png)
+[Contexto 6](../../assets/originals/5f7a53443f0ad3bc5e394d534892477e35e84755346d5838e7a9c8d3fa75ac6a.png)
+[Contexto 7](../../assets/originals/a07b2f6202d6ff3ce7949dcfbf2419c0e7362e6d656b7717b2c0cb91887ecf63.png)
+[Contexto 8](../../assets/originals/f7fe8d4d01e41725fe4c8afbd83b37ce685f1beec32389b5c743515c0d49d13b.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/215d0e0ebbd604653547a47b1115e56c4cdae2900cdb5573f243729db97e9c7d.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.13 17:56]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.13 17:56]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7fe8d4d01e41725fe4c8afbd83b37ce685f1beec32389b5c743515c0d49d13b.png)
+[Contexto 2](../../assets/originals/6a07fc86d51f1b28bb8720c012eae70cda527ade277f8e0d99506a1b9197c0ae.png)
+[Contexto 3](../../assets/originals/2c144a1b6bddca11b5fe590ecc423198c5e133a706e3494acb115a31848dd626.png)
+[Contexto 4](../../assets/originals/99e320894bdb271a32dd83657f256d99e6ce9e1dbb51a5c014b55562f5b1e003.png)
+[Contexto 5](../../assets/originals/d9c669d85ef7d428a9aa0904e37593a895d1cb66c15671622f43ad4e7ed5e506.png)
+[Contexto 6](../../assets/originals/e8219921e4f8819d94544c629324baacb437040a7e211aef7746b3e1e6f2bae0.png)
+[Contexto 7](../../assets/originals/74c840429c8c97986282e1ce6b99870162538611b3043d4d0fc0e72602464ae6.png)
+[Contexto 8](../../assets/originals/215d0e0ebbd604653547a47b1115e56c4cdae2900cdb5573f243729db97e9c7d.png)
+
