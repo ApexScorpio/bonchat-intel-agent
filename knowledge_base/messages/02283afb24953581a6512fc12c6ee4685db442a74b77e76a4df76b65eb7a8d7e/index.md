@@ -8195,3 +8195,252 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/498c2e9ecf64f8470c383fd84492c2a502cc90493dd965fb63e68a78012c7265.png)
 [Contexto 8](../../assets/originals/7253208931c97cb7406116535f4e6b9656cd30787143093076481e68c4c921d7.png)
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/d7f918d1113eadc54d6500de5062c3716b0874e9ca8b33b6d2682fad39c79df0.png)
+
+```text
+Jesuine, [2026.12.13 14:34]
+Sim mas não devemos contactar os anunciantes por iniciativa própria nem avançar diretamente com a produção Devemos primeiro confirmar os direitos de utilização do espaço as licenças publicitárias necessárias e os custos envolvidos
+
+Joana Victória💎, [2026.12.13 14:39]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.13 14:39]
+Mais uma vez a apresentação  no Centro de Carnaxide , foi um sucesso com apoio do responsável  o Fernando   que agradecermos  todo o apoio . 
+🌟🌟🌟🌟🌟
+A Lúcia  fez um feedback positivo como Agente Nível  .
+
+Emília, [2026.12.13 14:41]
+Nunca imaginei que houvesse tantos aspetos a considerar Antes pensava que bastava encontrar um espaço livre para instalar um painel publicitário mas agora percebo que a avaliação prévia do local também é muito importante
+
+Pri, [2026.12.13 14:41]
+Olá a todos, sou a Priscila.
+
+Hoje consegui ajudar o membro da minha equipa, Leandro, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa Elite! 💰
+
+Anita, [2026.12.13 14:42]
+[ Foto ]
+
+Ferr.:, [2026.12.13 14:42]
+Isto é verdade 
+
+Tudo certinho 
+E coisa muito séria 
+
+Empresa seria
+
+Anita, [2026.12.13 14:45]
+Boa tarde, hoje consegui recrutar o meu segundo parceiro que comprou a T4, com isso recebi 195USDT, quero agradecer ao meu gestor alexey que tem me ajudado em tudo, à minha agente Elisabete por me apoiar mais de perto em tudo o que preciso e à timi por me dar esta oportunidade de ter uma renda extra.
+VAMOS TIMI
+
+Ângelo, [2026.12.13 14:46]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+Olá parceiros TIMI mais um dia no nosso mercadinho de Natal com a nosssa TIMI
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+
+Mónica Amaral, [2026.12.13 14:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7253208931c97cb7406116535f4e6b9656cd30787143093076481e68c4c921d7.png)
+[Contexto 2](../../assets/originals/7eae92981f16b5e3fd509edcee2ae4be1df31c7f4eff66daf4a60a8808273a33.png)
+[Contexto 3](../../assets/originals/7605310d09e177af5b94d15a56512662d66abe1e8608a43005d921cea2e914cf.png)
+[Contexto 4](../../assets/originals/3a7c8ca940ad8dbaaa377b25dd05ccfeead0584978ed133a258ebe508c2c607d.png)
+[Contexto 5](../../assets/originals/c3946e4ae255f80cff19151fe5af373b144bb093b43f97a40414a82c67c5d87d.png)
+[Contexto 6](../../assets/originals/a217b8a0c18d2470d1e76bf8d75ab44bb8f3dc26d80fcd08e4e1a1517ecc60c1.png)
+[Contexto 7](../../assets/originals/3b5ffb24db438f40b906b93c51875fb5f58237a152d6943bee3a3b4cda6f1ed7.png)
+[Contexto 8](../../assets/originals/d7f918d1113eadc54d6500de5062c3716b0874e9ca8b33b6d2682fad39c79df0.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/75e2a2048401cdd1c6d7fcfb5b2f3e1a4777634ff051a4b4fd10a41451a9c3c2.png)
+
+```text
+Joana Victória💎, [2026.12.13 14:21]
+💢 Investimento TIMI MALL
+. Só  para parceiros TIMI 
+. A TIMI usa o dinheiro investido pelos parceiros ,  para aumentar a produção  , baixar o valor  por unidade  e assim dar retorno elevado . 
+
+💢 Como funciona 
+. Investir em produtos selecionados.
+.Duração do investimento variável,  a partir de 5 dias 
+.A contagem do tempo de investimento é  contínua  , mesmo ao fins de semana e feriados . 
+.A taxa de levantamento é  de 5%
+. Os valores podem ser levantados ou reinvestidos em novos produtos. 
+.Os investimentos têm  o rendimento fixado no inicio( sabe sempre quando vai receber ) 
+Os parceiros recebem uma comissão  se os L1 fizerem investimentos . 
+
+💢 Cálculo  do rendimento
+Capital investido x taxa x dias x bónus  de compa = rendimento total .
+
+Jesuine, [2026.12.13 14:24]
+No entanto não devemos considerar apenas o fluxo de pessoas Também é importante avaliar se o painel publicitário está bem visível se existem obstáculos à sua volta e se o local reúne as condições legais necessárias para instalar publicidade
+
+Sol, [2026.12.13 14:25]
+Sim ele é o cara 💚💚
+
+Emília, [2026.12.13 14:26]
+Se encontrarmos um local adequado na nossa cidade também podemos tirar uma fotografia e partilhála com o gerente?
+
+TIMI, [2026.12.13 14:28]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:28]
+🌟🌟🌟Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+
+Sérgio, [2026.12.13 14:31]
+Claro se encontrarmos um espaço publicitário disponível e adequado podemos começar por tirar fotografias do local explicar a localização exata e o ambiente à sua volta e depois enviar tudo ao gerente para avaliação
+
+Maria Clara, [2026.12.13 14:31]
+Olá a todos! Sou o Maria.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+TIMI, [2026.12.13 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:33]
+🚀🚀🚀O parceiro Nuno, da região de Odivelas, liderou os membros da sua equipa na participação ativa numa feira local, mostrando a mais cidadãos as bicicletas partilhadas da TIMI e promovendo o conceito de mobilidade verde, ecológica e prática.
+
+Através da participação ativa em atividades presenciais, mais pessoas ficam a conhecer e a reconhecer a TIMI.
+
+Esperamos que mais parceiros ajam proativamente, se aproximem das comunidades e ampliem a influência, impulsionando em conjunto o desenvolvimento contínuo da TIMI!
+
+Jesuine, [2026.12.13 14:34]
+Sim mas não devemos contactar os anunciantes por iniciativa própria nem avançar diretamente com a produção Devemos primeiro confirmar os direitos de utilização do espaço as licenças publicitárias necessárias e os custos envolvidos
+
+Joana Victória💎, [2026.12.13 14:39]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.13 14:39]
+Mais uma vez a apresentação  no Centro de Carnaxide , foi um sucesso com apoio do responsável  o Fernando   que agradecermos  todo o apoio . 
+🌟🌟🌟🌟🌟
+A Lúcia  fez um feedback positivo como Agente Nível  .
+
+Emília, [2026.12.13 14:41]
+Nunca imaginei que houvesse tantos aspetos a considerar Antes pensava que bastava encontrar um espaço livre para instalar um painel publicitário mas agora percebo que a avaliação prévia do local também é muito importante
+
+Pri, [2026.12.13 14:41]
+Olá a todos, sou a Priscila.
+
+Hoje consegui ajudar o membro da minha equipa, Leandro, a alcançar o nível de S Elite Júnior!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa Elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7f918d1113eadc54d6500de5062c3716b0874e9ca8b33b6d2682fad39c79df0.png)
+[Contexto 2](../../assets/originals/14eb9fa69cdd7aff9e8d1451b9da764189af531d381e41767bfcd22ad1ea8cdd.png)
+[Contexto 3](../../assets/originals/ff9c2b3aabe3403c9196f25f1e0812c7b098de957d44bdaaec10cd1772823fa5.png)
+[Contexto 4](../../assets/originals/fa34e14bcc2c9e4fba0803ddd2c358e56c84892ca33cb67c307b92e10fdc0a9a.png)
+[Contexto 5](../../assets/originals/8f8f182e8206ec6c93307d45d99f07d94131d4160527c0eb9f4b49b235a13849.png)
+[Contexto 6](../../assets/originals/5bcc68bbb32f41a30c75bd8914a7c4d5c9ea0f79fae2d908bce1c3c454214c99.png)
+[Contexto 7](../../assets/originals/233f854fd3df2cc603b2c3af6fd8a03a0149315f37bc09372f0c0105e0b7038b.png)
+[Contexto 8](../../assets/originals/75e2a2048401cdd1c6d7fcfb5b2f3e1a4777634ff051a4b4fd10a41451a9c3c2.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/5aab7f4bd653599b176bafd097cd3f29040d6643d1fe9109b614eae807f4a599.png)
+
+```text
+Sérgio, [2026.12.13 14:16]
+[ Foto ]
+
+Sérgio, [2026.12.13 14:17]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 14:17]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.13 14:17]
+No dia 12 de Novembro, eu e os parceiros, fizemos uma reunião no Centro de 
+
+Formação, em Carnaxide.
+
+
+Fizemos um balanço do ano de 2026 e das perspetivas dos parceiros para 2027.
+
+
+O Fernando o responsável do Centro de Formação , fez 2 apresentações:
+
+
+. Plano de financiamento da compra de equipamentos TIMI.
+
+. Vantagens dos investimentos TIMI
+
+Sandra, [2026.12.13 14:17]
+@Joana Victória💎  👏🏻👏🏻
+
+Joana Victória💎, [2026.12.13 14:18]
+[ Vídeo ]
+
+Sérgio, [2026.12.13 14:19]
+Claro a escolha do local é muito importante Zonas comerciais áreas próximas de parques de estacionamento e estradas com grande circulação de pessoas são algumas das opções que podemos considerar
+
+Helenice, [2026.12.13 14:19]
+Parabéns Boni 👏👏👏👏👏
+
+Ângelo, [2026.12.13 14:20]
+Joana estás a sentarte muito bem 👏🏻👏🏻
+
+Joana Victória💎, [2026.12.13 14:21]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.13 14:21]
+💢 Investimento TIMI MALL
+. Só  para parceiros TIMI 
+. A TIMI usa o dinheiro investido pelos parceiros ,  para aumentar a produção  , baixar o valor  por unidade  e assim dar retorno elevado . 
+
+💢 Como funciona 
+. Investir em produtos selecionados.
+.Duração do investimento variável,  a partir de 5 dias 
+.A contagem do tempo de investimento é  contínua  , mesmo ao fins de semana e feriados . 
+.A taxa de levantamento é  de 5%
+. Os valores podem ser levantados ou reinvestidos em novos produtos. 
+.Os investimentos têm  o rendimento fixado no inicio( sabe sempre quando vai receber ) 
+Os parceiros recebem uma comissão  se os L1 fizerem investimentos . 
+
+💢 Cálculo  do rendimento
+Capital investido x taxa x dias x bónus  de compa = rendimento total .
+
+Jesuine, [2026.12.13 14:24]
+No entanto não devemos considerar apenas o fluxo de pessoas Também é importante avaliar se o painel publicitário está bem visível se existem obstáculos à sua volta e se o local reúne as condições legais necessárias para instalar publicidade
+
+Sol, [2026.12.13 14:25]
+Sim ele é o cara 💚💚
+
+Emília, [2026.12.13 14:26]
+Se encontrarmos um local adequado na nossa cidade também podemos tirar uma fotografia e partilhála com o gerente?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75e2a2048401cdd1c6d7fcfb5b2f3e1a4777634ff051a4b4fd10a41451a9c3c2.png)
+[Contexto 2](../../assets/originals/6eb3e86f0055be961709c247ac3a414f52e6c338a01787911be159e68fe55c78.png)
+[Contexto 3](../../assets/originals/05b20dadeb277f4bf99602018c1720aaac91ed173f79c2904759533798b1a8c8.png)
+[Contexto 4](../../assets/originals/f3d8860fb6834a19476577919030a1f29335d1c60c1f49a95e2b678f07af5eda.png)
+[Contexto 5](../../assets/originals/89d97107f7004ab58de71658f16d242dc0aa6cc88bd8fbff5acd43f6ecd99811.png)
+[Contexto 6](../../assets/originals/e68c970107260948705bed0d4cc41670b97049379891c46dee1ccd9f35a137e4.png)
+[Contexto 7](../../assets/originals/23906bcb13dc2195821821acdd31425a11e755c98752d189082ccc596c785aa6.png)
+[Contexto 8](../../assets/originals/5aab7f4bd653599b176bafd097cd3f29040d6643d1fe9109b614eae807f4a599.png)
+

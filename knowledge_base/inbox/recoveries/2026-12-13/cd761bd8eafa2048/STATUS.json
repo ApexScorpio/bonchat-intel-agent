@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T10:17:37.102336",
+  "at": "2026-12-14T10:19:02.065967",
   "mode": "text_only",
   "shift": "RECUPERACAO DIA 13 - JANELA RECUPERAVEL",
   "target_date": "2026-12-13",
@@ -10,8 +10,8 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e",
-      "frames": 810,
-      "native_blocks": 116,
+      "frames": 831,
+      "native_blocks": 119,
       "native_error_count": 0,
       "native_text_complete": false
     }
@@ -23,14 +23,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 18,
-    "native_copy_seconds": 40.1,
+    "native_copy_calls": 21,
+    "native_copy_seconds": 49.707,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 586.875,
-    "native_batch_elapsed_seconds": 460.164,
-    "native_batch_views": 138,
-    "native_batch_messages": 244
+    "elapsed_seconds": 671.844,
+    "native_batch_elapsed_seconds": 538.569,
+    "native_batch_views": 162,
+    "native_batch_messages": 285
   },
   "purpose": null,
   "scope_id": null,
@@ -1282,9 +1282,9 @@
     {
       "scan_key": "02283afb24953581a6512fc12c6ee4685db442a74b77e76a4df76b65eb7a8d7e",
       "channel": "TIMI--NO.08",
-      "frames": 810,
+      "frames": 831,
       "captured_at": "2026-12-14T00:26:46.485926"
     }
   ],
-  "latest_native_commit": "e3db144973b9a2236c7f4a0d06c8218dd980da60"
+  "latest_native_commit": "72cebef9e9a4083835555cca2246af27d40a7b5c"
 }
