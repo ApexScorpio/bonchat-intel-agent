@@ -1319,3 +1319,196 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5f918efba1b7595164d2402d3e481eaca10157b69130d7b76aba77ceffd3566b.png)
 [Contexto 8](../../assets/originals/952cea239f5fab9b94ef757b4fece5db4f3362efdd05761c795eb81a720f7d00.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/61fd30c9cb8931e8938f24d7a083ec701fb055c44dbfa9d1032af9097e1c457c.png)
+
+```text
+Gabriel, [2026.12.13 10:58]
+[ Foto ]
+
+Gabriel, [2026.12.13 10:58]
+Pronto para a compra de hoje
+
+Amílcar, [2026.12.13 10:59]
+[ Foto ]
+
+Amílcar, [2026.12.13 10:59]
+Já preparei os fundos. Hoje vou comprar uma vez primeiro; à noite talvez compre mais duas vezes.
+
+TIMI Mall — Administrador, [2026.12.13 11:00]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Daniel, [2026.12.13 11:03]
+[ Foto ]
+
+Daniel, [2026.12.13 11:04]
+Os meus fundos já estão prontos; agora só estou à espera do horário de compra dos produtos com benefícios. Se o administrador me puder ajudar a comprar antecipadamente, ficaria muito agradecido.
+
+Rita, [2026.12.13 11:06]
+Alguém pode partilhar os passos para comprar os produtos da loja?
+
+Humberto Apolinario, [2026.12.13 11:08]
+[ Foto ]
+
+Humberto Apolinario, [2026.12.13 11:08]
+investimento feito
+
+TIMI Mall — Administrador, [2026.12.13 11:08]
+Estás a fazer muito bem. Por favor, aguarda com paciência até às 12h00; não posso abrir o período de compra antecipadamente para todos. Espero que compreendas.
+
+TIMI Mall — Administrador, [2026.12.13 11:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 11:08]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/952cea239f5fab9b94ef757b4fece5db4f3362efdd05761c795eb81a720f7d00.png)
+[Contexto 2](../../assets/originals/8faeec29d61be8696fc35a7f81aec7d43f3072049ffb6b4889145554b0235449.png)
+[Contexto 3](../../assets/originals/fab92fd6b4892c03d20ad12134a0959c3e8403d46100adb5d2250858b6cd34aa.png)
+[Contexto 4](../../assets/originals/4d573512cdd216c9bb4b459fae4f913d6849c39bf201c067342c97118dfd799d.png)
+[Contexto 5](../../assets/originals/4f05afae6955998fe51481b56a4bd20803f2736077a0a99346875a83d9777866.png)
+[Contexto 6](../../assets/originals/ac3457729d327eadaa3bd8b2bf86eb728d70aaa02c9e04533dd7f18fea6f8948.png)
+[Contexto 7](../../assets/originals/4032bb0e81e66843dbcfdd70e02e0f7173694afa2688e5ee409b742d2ec41422.png)
+[Contexto 8](../../assets/originals/61fd30c9cb8931e8938f24d7a083ec701fb055c44dbfa9d1032af9097e1c457c.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7bd5a34aa1754888620b2cc7fea61a9f33baeb8de04312d8f3b1a1042dcfa82f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 10:27]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 10:27]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Sérgio, [2026.12.13 10:28]
+[ Foto ]
+
+Idalina, [2026.12.13 10:49]
+Ontem à noite recebi um telefonema e as vagas esgotaram logo. Hoje tenho mesmo de esperar com antecedência.
+
+TIMI Mall — Administrador, [2026.12.13 10:51]
+Lembro-me de ti, e ontem também houve muitos parceiros que não conseguiram comprar. Também estive sempre a lembrar todos os parceiros de que devem preparar os fundos com antecedência; assim, quando o período de compra começar, será muito mais prático.
+
+Amílcar, [2026.12.13 10:52]
+Quero perguntar ao administrador: quantas vagas haverá hoje?
+
+Daniel, [2026.12.13 10:54]
+Acho que hoje certamente ainda haverá muitos colegas que não vão conseguir comprar. Eu já comprei duas vezes e hoje quero comprar pela terceira vez.
+A primeira vez também foi porque não tinha preparado os fundos com antecedência e perdi o horário; a segunda foi porque me esqueci da palavra-passe de transação. No fim, ontem à noite comprei duas vezes e depois já não havia vagas.
+
+TIMI Mall — Administrador, [2026.12.13 10:55]
+Todos os dias há 400 vagas: 200 ao meio-dia e 200 à noite. Quando as vagas esgotam, a compra termina; os parceiros que não conseguiram comprar têm de esperar pela ronda seguinte.
+
+Amílcar, [2026.12.13 10:56]
+OK
+
+TIMI Mall — Administrador, [2026.12.13 10:56]
+O que dizes está muito correto, por isso também estive sempre a lembrar todos os parceiros de que devem preparar os fundos com antecedência.
+
+Gabriel, [2026.12.13 10:58]
+[ Foto ]
+
+Gabriel, [2026.12.13 10:58]
+Pronto para a compra de hoje
+
+Amílcar, [2026.12.13 10:59]
+[ Foto ]
+
+Amílcar, [2026.12.13 10:59]
+Já preparei os fundos. Hoje vou comprar uma vez primeiro; à noite talvez compre mais duas vezes.
+
+TIMI Mall — Administrador, [2026.12.13 11:00]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 hora! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (-3 GMT), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61fd30c9cb8931e8938f24d7a083ec701fb055c44dbfa9d1032af9097e1c457c.png)
+[Contexto 2](../../assets/originals/0c3aedb2c1fe968d32bd34bd2d6d55ce9282a297e9c744416542f3727031aa5d.png)
+[Contexto 3](../../assets/originals/108fe1c9e2a816fcdc30107dadeb83168f2d14baf9336c60abad8ba2f95806e6.png)
+[Contexto 4](../../assets/originals/0185100a35129b48615e49a066b46614a9edda44ec45ccf669ddc01efb4e72cf.png)
+[Contexto 5](../../assets/originals/d8bc37f4317aed71b79282dc9489e5da805a2b6cb68db0f3cb6d64f14f4db557.png)
+[Contexto 6](../../assets/originals/f8e3ec3c0f325149546f401b65a2455955d8524992ea3158c7dc7787bc4aa270.png)
+[Contexto 7](../../assets/originals/57bbbfcf8a36a1b823b6f05b01802ec027c83ae5e571a11c42ec351709efd2c4.png)
+[Contexto 8](../../assets/originals/7bd5a34aa1754888620b2cc7fea61a9f33baeb8de04312d8f3b1a1042dcfa82f.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/eac50a3a88f5d2df520dc9392706ad6b58a94e165705a91f01211d7080968e9a.png)
+
+```text
+Amílcar, [2026.12.13 10:23]
+Agradeço a tua ajuda; já resolvi a minha palavra-passe de transação. Podes enviar-me os passos para comprar os produtos com benefícios? Tenho receio de não conseguir fazer a compra às 12h00.
+
+Amílcar, [2026.12.13 10:25]
+[ Foto ]
+
+Amílcar, [2026.12.13 10:25]
+Já depositei 1800 USDT e estou à espera das 12h00 para participar na compra.
+
+Emília, [2026.12.13 10:27]
+[ Foto ]
+
+Martim, [2026.12.13 10:27]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 10:27]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 10:27]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Sérgio, [2026.12.13 10:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bd5a34aa1754888620b2cc7fea61a9f33baeb8de04312d8f3b1a1042dcfa82f.png)
+[Contexto 2](../../assets/originals/384b489d05571eb9067f6af5e3b5510ac5f05b5121b6b435346eef01c49999ea.png)
+[Contexto 3](../../assets/originals/ec288a65784b41ed240fc6f99c58a8b555b0ae9b6f5c4f3916ab9d4bc0d96186.png)
+[Contexto 4](../../assets/originals/55d973d010d47cde1e39882f7e056400a13d7483ce4abd514069d5733e6480a3.png)
+[Contexto 5](../../assets/originals/37107cd78d9647d56bf9cfeb6e9e3cc69a8efb25db23a9f23b7b560ff36476b6.png)
+[Contexto 6](../../assets/originals/064d2dc281f4d5f9c3de0814aa44535b4f3c2ae482b18fa994427751f5989343.png)
+[Contexto 7](../../assets/originals/e3f870c87bcefe836c2dcb7434ca6dc3834f0b234186837e965a62ce909122c8.png)
+[Contexto 8](../../assets/originals/eac50a3a88f5d2df520dc9392706ad6b58a94e165705a91f01211d7080968e9a.png)
+
