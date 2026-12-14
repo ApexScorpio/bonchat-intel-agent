@@ -1261,3 +1261,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1760d57f3c3e17d91fb01879008c32c219d4a0030d5ec83b265a769b54d5ce11.png)
 [Contexto 8](../../assets/originals/094e7cf7afc7e3eb1539eda94e98ea45b83991f3149f010e3fcf5fcbb8f57047.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/2a0556c83d142be6a193a8aa53b49ff3c51da3fd001077a7378f1daee31ea194.png)
+
+```text
+Pri, [2026.12.13 14:13]
+[ Foto ]
+
+Leandro P, [2026.12.13 14:27]
+[ Foto ]
+
+Leandro P, [2026.12.13 14:28]
+obrigado James
+
+TIMI, [2026.12.13 14:28]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:28]
+🌟🌟🌟Convidar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT;
+Convidar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Esperamos ver mais parceiros a partilhar imagens fantásticas do test ride.
+
+TIMI, [2026.12.13 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.13 14:33]
+🚀🚀🚀O parceiro Nuno, da região de Odivelas, liderou os membros da sua equipa na participação ativa numa feira local, mostrando a mais cidadãos as bicicletas partilhadas da TIMI e promovendo o conceito de mobilidade verde, ecológica e prática.
+
+Através da participação ativa em atividades presenciais, mais pessoas ficam a conhecer e a reconhecer a TIMI.
+
+Esperamos que mais parceiros ajam proativamente, se aproximem das comunidades e ampliem a influência, impulsionando em conjunto o desenvolvimento contínuo da TIMI!
+
+Claudia Luís, [2026.12.13 14:40]
+Olá a todos! Sou o Cláudia.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Simone, [2026.12.13 14:51]
+parabéns Marcos, pelo seu esforço e dedicação.
+Deus abençoe 🙏
+
+Leandro P, [2026.12.13 15:21]
+Olá a todos! Sou o Leandro.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Silva, [2026.12.13 15:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/094e7cf7afc7e3eb1539eda94e98ea45b83991f3149f010e3fcf5fcbb8f57047.png)
+[Contexto 2](../../assets/originals/36d0d246d72e09ed3cf15fbff65ac36d29079ecef260fc25b9fc15720b3e761c.png)
+[Contexto 3](../../assets/originals/b4bb3a0188895c8b6167ca7a03ca3a35c4d11f37b536e33aa51a515a571acaf2.png)
+[Contexto 4](../../assets/originals/4425edae083b164349db0daa7ec42d8285469c7ad5903025090d584c0b889723.png)
+[Contexto 5](../../assets/originals/eeea600668aaba9b6b4d3a879d95fa50159d8206a2d652a730dadce9f586164e.png)
+[Contexto 6](../../assets/originals/882e8458166bb456a848e8b233d5444dc149d2e6f4b883f3073b3dcef51b001a.png)
+[Contexto 7](../../assets/originals/3c7281a3f8fee84db9da1f8ab09292d18d53be598407d417b9bf1663b1de3e33.png)
+[Contexto 8](../../assets/originals/2a0556c83d142be6a193a8aa53b49ff3c51da3fd001077a7378f1daee31ea194.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/a9e89857b974184ce5ab49a77b67aa327abaa8394481ffabc9af1a1a317a11a8.png)
+
+```text
+Joana Victória💎, [2026.12.13 12:35]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 12:35]
+Bom dia  Parceiros TIMI 💎
+Já  fiz o investimento e o lucro será  excelente .
+
+Markinho, [2026.12.13 13:00]
+Olá a todos, sou o Marcos.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Simone e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+TIMI, [2026.12.13 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:03]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.13 13:07]
+[ Vídeo ]
+
+TIMI, [2026.12.13 13:07]
+👏👏👏Parabéns ao Rui, membro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5.
+
+Léu, [2026.12.13 13:55]
+[ Foto ]
+
+Léu, [2026.12.13 13:55]
+obrigado Jemes e Time 🙏
+
+Pri, [2026.12.13 14:07]
+[ Arquivo : IMG-20261213-WA0007.jpg ]
+
+Pri, [2026.12.13 14:13]
+[ Foto ]
+
+Leandro P, [2026.12.13 14:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a0556c83d142be6a193a8aa53b49ff3c51da3fd001077a7378f1daee31ea194.png)
+[Contexto 2](../../assets/originals/5c3962bf4372c1bee08779beb2e5c2d9b810d6d56dec6833955c6976dba017f0.png)
+[Contexto 3](../../assets/originals/5fff5d6000c6ee62a091de1c5e022411a0b90398f6ff2c3ee578b24c2117a4eb.png)
+[Contexto 4](../../assets/originals/413fff2a3af42617ccb659bf551d554abe7b6025d15b4105e221601c428d2e68.png)
+[Contexto 5](../../assets/originals/2fa8058ff863d29422bf19248d763b5938510dcec8bc7fbcf893db8ef47da68f.png)
+[Contexto 6](../../assets/originals/ad2e5ba133af30a5ae79452f28393e66ac69c2ec2fad20157ee83ee0a4bb7baa.png)
+[Contexto 7](../../assets/originals/c403cf92f417c1eee23609e5cde024438e53a7e9a5959691c3610940bd3b9e75.png)
+[Contexto 8](../../assets/originals/a9e89857b974184ce5ab49a77b67aa327abaa8394481ffabc9af1a1a317a11a8.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/eade581c99e930a232d33bbd8c8852177b079c9428dd10acfdb7435ed016fa7a.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.13 12:14]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.13 12:15]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 89% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Joana Victória💎, [2026.12.13 12:35]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 12:35]
+[ Foto ]
+
+Joana Victória💎, [2026.12.13 12:35]
+Bom dia  Parceiros TIMI 💎
+Já  fiz o investimento e o lucro será  excelente .
+
+Markinho, [2026.12.13 13:00]
+Olá a todos, sou o Marcos.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Simone e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+TIMI, [2026.12.13 13:03]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9e89857b974184ce5ab49a77b67aa327abaa8394481ffabc9af1a1a317a11a8.png)
+[Contexto 2](../../assets/originals/d108c210fda59391bf1b5412f3da40d743087575e592bec2cfb70499909dbbc4.png)
+[Contexto 3](../../assets/originals/4942253e5f394dc7fb18efcd445cede58814f8dfb50958cba845f7f54b76fbb5.png)
+[Contexto 4](../../assets/originals/4eae949f86b5723634e4b8eae16370f9671eac479b4c7a22c36acef7d87b70a2.png)
+[Contexto 5](../../assets/originals/a318e32f1215ba762a5a28eb70de7cf2205aa7d190714329f5e651116f6ef064.png)
+[Contexto 6](../../assets/originals/50410e36f9eb99dc4bffa1215f9c06b1372555217241526dfa7bf7702b2e9a28.png)
+[Contexto 7](../../assets/originals/8b6f95f431c1881cab1bb7ca7bf1e19c16d7eb59d92fc9929a257cac8e1d5d3d.png)
+[Contexto 8](../../assets/originals/eade581c99e930a232d33bbd8c8852177b079c9428dd10acfdb7435ed016fa7a.png)
+
