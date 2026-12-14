@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "scan_key": "0de858c190e4c054bb3ebe3b2751a9d13c962436e2f67d66a0ed19e64861ffca",
+  "channel": "TIMI-68",
+  "target_date": "2026-12-13",
+  "scan_since": "2026-12-13",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-14T08:31:54.972866",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-14"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": false,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "692bdbc1298b61689cf0debd7a0428276b40eb4a6f51e97bc7bceeb443f5b9b8",
+      "file": "blocks/692bdbc1298b61689cf0debd7a0428276b40eb4a6f51e97bc7bceeb443f5b9b8.json",
+      "raw_sha256": "66b1f83471443753bb2f2a004e38eb5abf3688ba2c1ca16c44cc4a26a78d6bef",
+      "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+      "context_frames": [
+        "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+      "original_sha256": "051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c",
+      "image": "knowledge_base/assets/originals/051c56a5c9d5df1078680f4634d06591203ca55606a435d611ee2c60ce8f816c.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [
+    "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63"
+  ],
+  "copy_confirmations": [],
+  "native_errors": [
+    {
+      "frame_hash": "05b396e03d3cd4acf5ff0b64a40f50f56bfe9e3816c77158d0c66fb813f75e63",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 4,
+      "copied_headers": 3,
+      "acquisition_continued": true
+    }
+  ]
+}
