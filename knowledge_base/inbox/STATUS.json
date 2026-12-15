@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T16:33:22.206165",
+  "at": "2026-12-15T16:34:46.023611",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - RETOMA DOS TRES GRUPOS",
   "target_date": "2026-12-14",
@@ -9,9 +9,9 @@
       "complete": false,
       "reason": "leitura nativa por lotes",
       "scan_key": "20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f",
-      "frames": 3,
+      "frames": 17,
       "read_complete": false,
-      "native_blocks": 3,
+      "native_blocks": 5,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -162,14 +162,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 3.361,
+    "native_copy_calls": 3,
+    "native_copy_seconds": 8.799,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 471.266,
-    "native_batch_elapsed_seconds": 5.613,
-    "native_batch_views": 1,
-    "native_batch_messages": 3
+    "elapsed_seconds": 555.094,
+    "native_batch_elapsed_seconds": 83.128,
+    "native_batch_views": 17,
+    "native_batch_messages": 34
   },
   "purpose": null,
   "scope_id": null,
@@ -1481,8 +1481,9 @@
     {
       "scan_key": "20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 3,
+      "frames": 17,
       "captured_at": "2026-12-15T00:31:35.927997"
     }
-  ]
+  ],
+  "latest_native_commit": "484dbb8cc047fb153a4a40dc7d78675466f909ed"
 }
