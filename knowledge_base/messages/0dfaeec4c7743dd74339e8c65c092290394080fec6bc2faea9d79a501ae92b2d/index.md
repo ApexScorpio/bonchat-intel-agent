@@ -4439,3 +4439,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4ce34a737b489ce4317d86b3a2457605f4cdc60caf2d8bb05ce1aba3ecdfbaae.png)
 [Contexto 8](../../assets/originals/e12a1384ed204d3e7d0dcdc65630e68f2f9c7eb4cebfb00b3fe5cbce35aeac7c.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/834142611d5c505ea7be022ce1c67c1f0bc27fc2212ac3ffb1eb758cad920c13.png)
+
+```text
+TIMI, [2026.12.14 19:24]
+[ Foto ]
+
+TIMI, [2026.12.14 19:24]
+Junte-se a nós todas as noites às 19h30 para explorar juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só poderá aprender técnicas para aumentar os seus rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão em direto: 14 de dezembro de 2026 (segunda-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/Ltzzh7tvkqE?is=GcU2j90bNWB7aOAO
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.14 19:25]
+[ Foto ]
+
+TIMI, [2026.12.14 19:25]
+[ Vídeo ]
+
+TIMI, [2026.12.14 19:25]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Barbosa, [2026.12.14 19:31]
+Boa noite
+
+Perseverança, [2026.12.14 19:31]
+[ Foto ]
+
+Djeka, [2026.12.14 19:32]
+Boa noite
+
+Veríssimo, [2026.12.14 19:32]
+[ Foto ]
+
+zaqueu, [2026.12.14 19:32]
+oi
+
+Basílio, [2026.12.14 19:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e12a1384ed204d3e7d0dcdc65630e68f2f9c7eb4cebfb00b3fe5cbce35aeac7c.png)
+[Contexto 2](../../assets/originals/d3bd821435f920660a72be0e8e87ff4ce76269cbb8f725e5d92926b60c5eb8f3.png)
+[Contexto 3](../../assets/originals/29cf8cabcad04d6cb1075b8c7d3b51f59dcc0279664b32942eefdd192bf5763d.png)
+[Contexto 4](../../assets/originals/b3b101a3dbc403582cd6bd494b08f5622a00498b4e9bba2d748eadff71b019cc.png)
+[Contexto 5](../../assets/originals/ebe0b12e2089a0fd7bc27d0d946a3a4df278540fdbd0c33acf294d9cfbabde23.png)
+[Contexto 6](../../assets/originals/15956ee2c8635ffd0bb5873e9e54673ddeebbb167d42cc628cfc11dfa8b8da21.png)
+[Contexto 7](../../assets/originals/5f65c5b28e58ecab24f43c384c3f9ee599dedbfe157f2e70c8d1fafbbc757f7b.png)
+[Contexto 8](../../assets/originals/834142611d5c505ea7be022ce1c67c1f0bc27fc2212ac3ffb1eb758cad920c13.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/1e48e97a43cf9fb446f9eec619182780977bc87a150571ce08d128a72d1b5161.png)
+
+```text
+TIMI--NO.08, [2026.12.14 19:09]
+Uma pessoa a desenvolver o mercado tem um crescimento limitado Uma equipa inteira a desenvolver o mercado tem um potencial de crescimento ilimitado
+
+TIMI--NO.08, [2026.12.14 19:10]
+Partilhas a informação com uma pessoa que depois a partilha com outras duas Essas duas pessoas partilham com mais quatro e as quatro com mais oito Quando esta duplicação continua a acontecer a tua equipa expande-se continuamente como uma cadeia de restaurantes
+
+TIMI--NO.08, [2026.12.14 19:10]
+Por isso a partir de hoje não te concentres apenas em quanto ganhaste hoje Faz a ti próprio três perguntas
+
+TIMI--NO.08, [2026.12.14 19:10]
+Quantas pessoas ajudei a crescer hoje?
+
+TIMI--NO.08, [2026.12.14 19:11]
+Quantos parceiros ajudei a formar para que possam desenvolver-se de forma independente hoje?
+
+TIMI--NO.08, [2026.12.14 19:11]
+Que bases construí hoje para o futuro desenvolvimento da minha equipa?
+
+TIMI--NO.08, [2026.12.14 19:11]
+Lembra-te de que o futuro da equipa será a fonte dos teus rendimentos futuros
+
+TIMI--NO.08, [2026.12.14 19:12]
+É importante saber aproveitar corretamente o apoio das campanhas da TIMI e os incentivos de mercado É também uma competência que devemos aprender a desenvolver
+
+TIMI--NO.08, [2026.12.14 19:20]
+[ Vídeo ]
+
+TIMI, [2026.12.14 19:21]
+Aqui gostaria de lembrar a todos que a campanha de compra por tempo limitado do MALL entrou na contagem decrescente final. Os parceiros de todas as equipas devem partilhar ativamente esta informação e ajudar os membros da equipa que ainda não fizeram a sua escolha a concluir a compra, para usufruírem verdadeiramente do apoio dos benefícios da TIMI.
+
+TIMI, [2026.12.14 19:23]
+[ Vídeo ]
+
+TIMI, [2026.12.14 19:23]
+Benefícios exclusivos de mercado de fim de ano da TIMI. Para impulsionar a meta de atingir 2% de quota de mercado até ao final de dezembro, a empresa lançou especialmente uma campanha de benefícios de mercado por tempo limitado para parceiros novos e antigos!
+
+TIMI, [2026.12.14 19:24]
+Em primeiro lugar, é necessário compreender claramente o apoio e as regras de benefícios de cada campanha, porque só assim saberá o que precisa de fazer e o que vai receber. Só então poderá definir objetivos com clareza e, através de ações concretas e esforço, alcançar o sucesso e obter resultados.
+
+TIMI, [2026.12.14 19:24]
+Persista em aprender, persistir em agir, persistir em partilhar e persistir em ajudar a equipa a crescer. Quando ajudar mais pessoas a alcançar o sucesso, o crescimento e o retorno que lhe pertencem chegarão certamente. Vamos criar juntos o nosso próprio esplendor na TIMI.
+
+TIMI, [2026.12.14 19:24]
+[ Foto ]
+
+TIMI, [2026.12.14 19:24]
+Junte-se a nós todas as noites às 19h30 para explorar juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só poderá aprender técnicas para aumentar os seus rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão em direto: 14 de dezembro de 2026 (segunda-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/Ltzzh7tvkqE?is=GcU2j90bNWB7aOAO
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.14 19:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/834142611d5c505ea7be022ce1c67c1f0bc27fc2212ac3ffb1eb758cad920c13.png)
+[Contexto 2](../../assets/originals/c270b0e9f95bb08ed8664e080ef9f715afc5cca021b79e45ec92253c8307d605.png)
+[Contexto 3](../../assets/originals/9b8087f8429841cfe32910255fe65237cda97aac47c19181ca7c0d8b3cac6817.png)
+[Contexto 4](../../assets/originals/a9efc82c1e46eaa50d910448b0fc976daf322035515b10e73ec4ed05fd446e24.png)
+[Contexto 5](../../assets/originals/7af3fadc0f78cf8b79a879231d8c0a2513260d0f5116d0e74bf071c708165c60.png)
+[Contexto 6](../../assets/originals/053bb80a543c0b5bd82d484f1aaaac24b62dbbf86d2e65dadca7c01dce126bf4.png)
+[Contexto 7](../../assets/originals/8cd52e86405a4e31ad388692acbd445e578e2019e8c1c179135b2cb41cb3e062.png)
+[Contexto 8](../../assets/originals/1e48e97a43cf9fb446f9eec619182780977bc87a150571ce08d128a72d1b5161.png)
+
