@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T16:35:46.854786",
+  "at": "2026-12-15T16:36:11.982915",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - RETOMA DOS TRES GRUPOS",
   "target_date": "2026-12-14",
@@ -7,13 +7,18 @@
   "channels": {
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f",
       "frames": 31,
-      "read_complete": false,
-      "native_blocks": 7,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": false,
+      "boundary_review_required": false,
+      "elapsed_seconds": 615.547,
+      "native_published": true,
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f/index.md",
+      "remote_commit": "81feb629c72e811cf19b2584ad1761ff382c12d8"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -157,7 +162,8 @@
     "887e6c2809fcb1f3780dead4db4304cceac7b25c59080fe3b0e5a651c97719a0",
     "d6df02826d0ee989ca9a971916cb4cefccd4bdd6889ececfd7968b712b7e8e40",
     "4d57d3503a929c607a041f9407310f7a4123e9ddc8b4930a64bc8db799c7298e",
-    "6871a1956af3590dbcfb0d309d607037dd2095f9897840dc40040c83f565fdcd"
+    "6871a1956af3590dbcfb0d309d607037dd2095f9897840dc40040c83f565fdcd",
+    "20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -166,7 +172,7 @@
     "native_copy_seconds": 12.966,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 615.922,
+    "elapsed_seconds": 641.047,
     "native_batch_elapsed_seconds": 138.888,
     "native_batch_views": 33,
     "native_batch_messages": 56
@@ -1477,13 +1483,7 @@
       "channel": "TIMI--NO.08",
       "frames": 157,
       "captured_at": "2026-12-15T00:48:25.064931"
-    },
-    {
-      "scan_key": "20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f",
-      "channel": "Theodore.Grupo de Agentes20",
-      "frames": 31,
-      "captured_at": "2026-12-15T00:31:35.927997"
     }
   ],
-  "latest_native_commit": "3d897c537b2157ca09a706f5f4d36534d3cf1fa7"
+  "latest_native_commit": "81feb629c72e811cf19b2584ad1761ff382c12d8"
 }
