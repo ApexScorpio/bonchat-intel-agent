@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T01:41:29.906820",
+  "at": "2026-12-15T01:42:14.536566",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-14",
@@ -134,7 +134,11 @@
       "native_blocks": 44,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_COPIAR"
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_COPIAR",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/3e35691826bdcd89bae180c07b420a94d67400d16e4f08a0d2e775e0d83c5e86/index.md",
+      "remote_commit": "100abd3fbe1dd6f36e62594cab004530ab3dfb65"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -159,7 +163,8 @@
     "d6df02826d0ee989ca9a971916cb4cefccd4bdd6889ececfd7968b712b7e8e40",
     "4d57d3503a929c607a041f9407310f7a4123e9ddc8b4930a64bc8db799c7298e",
     "6871a1956af3590dbcfb0d309d607037dd2095f9897840dc40040c83f565fdcd",
-    "64ad96ca0a1254b7c4a2ef323f12d8d8acffe92c3cce6ea4ab60567220d022a7"
+    "64ad96ca0a1254b7c4a2ef323f12d8d8acffe92c3cce6ea4ab60567220d022a7",
+    "3e35691826bdcd89bae180c07b420a94d67400d16e4f08a0d2e775e0d83c5e86"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -168,7 +173,7 @@
     "native_copy_seconds": 141.123,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2694.594,
+    "elapsed_seconds": 2739.219,
     "native_batch_elapsed_seconds": 1884.489,
     "native_batch_views": 484,
     "native_batch_messages": 1358
@@ -1463,17 +1468,11 @@
       "captured_at": "2026-12-15T00:48:25.064931"
     },
     {
-      "scan_key": "3e35691826bdcd89bae180c07b420a94d67400d16e4f08a0d2e775e0d83c5e86",
-      "channel": "TIMI-68",
-      "frames": 314,
-      "captured_at": "2026-12-15T00:45:25.854910"
-    },
-    {
       "scan_key": "bdd4fc5a7df987da81e5b434205059341c8a063081c61a5426869e716e819269",
       "channel": "TIMI--NO.08",
       "frames": 157,
       "captured_at": "2026-12-15T00:48:25.064931"
     }
   ],
-  "latest_native_commit": "0e1c017865fcebc90d9dbfd8d4c47bd1fe68a316"
+  "latest_native_commit": "100abd3fbe1dd6f36e62594cab004530ab3dfb65"
 }
