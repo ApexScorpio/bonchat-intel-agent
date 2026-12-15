@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T18:09:25.448339",
+  "at": "2026-12-15T18:15:42.010326",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - LACUNA NATIVA E CONTROLOS",
   "target_date": "2026-12-14",
@@ -94,17 +94,15 @@
     "Theodore.Grupo de Agentes20": {
       "complete": false,
       "read_complete": false,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "reason": "leitura nativa por lotes",
       "group_header_verified": true,
-      "scan_key": "20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f",
-      "frames": 31,
-      "draft_exported": false,
+      "scan_key": "5e57f6ea2736ce538419c582af0eaf4c671d03941711eb3fcdb9504d9813f37b",
+      "frames": 4,
       "boundary_review_required": false,
       "elapsed_seconds": 615.547,
-      "native_published": true,
       "native_text_complete": false,
-      "archive": "knowledge_base/messages/20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f/index.md",
-      "remote_commit": "81feb629c72e811cf19b2584ad1761ff382c12d8"
+      "native_blocks": 4,
+      "native_error_count": 0
     },
     "TIMI Mall": {
       "complete": true,
@@ -163,14 +161,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 105,
-    "native_copy_seconds": 291.532,
+    "native_copy_calls": 106,
+    "native_copy_seconds": 293.988,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4298.704,
-    "native_batch_elapsed_seconds": 3635.305,
-    "native_batch_views": 835,
-    "native_batch_messages": 2033
+    "elapsed_seconds": 4675.266,
+    "native_batch_elapsed_seconds": 3639.666,
+    "native_batch_views": 836,
+    "native_batch_messages": 2036
   },
   "purpose": null,
   "scope_id": null,
@@ -1496,6 +1494,12 @@
       "channel": "TIMI--NO.08",
       "frames": 750,
       "captured_at": "2026-12-15T00:48:25.064931"
+    },
+    {
+      "scan_key": "5e57f6ea2736ce538419c582af0eaf4c671d03941711eb3fcdb9504d9813f37b",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 4,
+      "captured_at": "2026-12-15T00:31:35.927997"
     }
   ],
   "latest_native_commit": "7dd49db3eab4eaaf71b583bf6509362ad3e33cff"
