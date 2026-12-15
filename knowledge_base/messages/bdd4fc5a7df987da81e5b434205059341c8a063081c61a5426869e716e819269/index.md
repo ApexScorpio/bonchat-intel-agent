@@ -519,3 +519,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e69605391ecbbb492aab3c63e4ae75ebe70bb9c65eceb386cd9d8a0a3c79a245.png)
 [Contexto 8](../../assets/originals/64aeda774d06bd11cb95e9a59253708a16d484aae374d1661c755b9e3f7ff710.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/529333fb447d76eab83577883d23c6b74eb238b9ba561667261c9a2b9eab9b6f.png)
+
+```text
+BarrosDaminana, [2026.12.14 13:17]
+Ganhei o especial
+
+Rosi Soares, [2026.12.14 13:18]
+0.29 obrigado 🙂
+
+Basílio, [2026.12.14 13:19]
+Podes partilhar a captura de ecrã com o teu gestor para solicitares a recompensa
+
+BarrosDaminana, [2026.12.14 13:19]
+Obrigada
+
+Alex Novais, [2026.12.14 13:19]
+Pegaram o código ? 
+Que ótimo. 
+Agora parem de falar coisas desnecessárias porque existem milhares de pessoas tentando pegar o código e vocês não deixam porque começam a falar e mandar um tanto de mensagem desnecessária. 
+Tenho pessoas mais velhas no meu grupo e tem certas dificuldades com o telefone.
+
+
+Se vocês pegaram o código ótimo, não precisa ficar conversando debaixo do código atrapalhando outros usuários.
+
+edu, [2026.12.14 13:21]
+[ Foto ]
+
+Antonieta, [2026.12.14 13:21]
+É exatamente isso. ficam falando o tempo todo.
+
+Placido, [2026.12.14 13:23]
+✅👌🏼
+
+Alex Novais, [2026.12.14 13:23]
+Conversas desnecessárias atrapalhando diversos usuários também a pegar o código.
+
+Alex Novais, [2026.12.14 13:23]
+Não é a primeira vez que isso acontece, são várias vezes.
+
+Mary B., [2026.12.14 13:23]
+0.85
+
+Pedro Esteves, [2026.12.14 13:24]
+Boas
+
+Basílio, [2026.12.14 13:25]
+O grupo 08 serve para trocarmos ideias e aprendermos uns com os outros mas podemos evitar conversas desnecessárias e assuntos sem importância
+
+Alex Novais, [2026.12.14 13:26]
+No momento do código não tem necessidade de ficar conversando, é hora de ganhar dinheiro !!!
+
+TIMI--NO.08, [2026.12.14 13:26]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 13:26]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Silva, [2026.12.14 13:27]
+[ Foto ]
+
+TIMI, [2026.12.14 13:27]
+[ Vídeo ]
+
+Graciano, [2026.12.14 13:28]
+Quando o grupo está aberto a tendência é de enviar mensagem, a minha sugestão seria que o ADM quando estiver a mandar o código fechasse passasse a abrir novamente o grupo de 2 ou 3 minutos após enviar o código, assim não haveria essa confusão
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64aeda774d06bd11cb95e9a59253708a16d484aae374d1661c755b9e3f7ff710.png)
+[Contexto 2](../../assets/originals/3a344b766468c7a918a0c0e257976b98745ee2e18d705148061f7f5a3e532eca.png)
+[Contexto 3](../../assets/originals/fcd544f581e6407b2a762c79ddff807a63bb7720970c30b9196ca0f1f02ccfb7.png)
+[Contexto 4](../../assets/originals/bb116a40963aaf73ed8b479185b86e0e49e082ca2e0e4d306651cd20c0d39f79.png)
+[Contexto 5](../../assets/originals/8376b8345bfc6d43e8e029bbb6a4709764a3ecd6078c649e185e976c3831d67d.png)
+[Contexto 6](../../assets/originals/3ecf0417c2ba0282c783671ffcf1a9761278aca75ce92c19811a14a94a03ec06.png)
+[Contexto 7](../../assets/originals/7d4946d5222cf4f28f224c4e94fd2399230e0acd48e55bda4a134ffec685f75b.png)
+[Contexto 8](../../assets/originals/529333fb447d76eab83577883d23c6b74eb238b9ba561667261c9a2b9eab9b6f.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/02205a1110425a33a7f729b563b796560df1059010b822ca030cdb0f30e6106b.png)
+
+```text
+FSousa, [2026.12.14 13:16]
+obrigada 😊
+
+Almeida, [2026.12.14 13:16]
+Obrigado
+
+Gray Mercer, [2026.12.14 13:16]
+[ Foto ]
+
+Denis Cabral, [2026.12.14 13:16]
+🥳 🎉 🤑 0,62 Obrigado‼️🙏🤑
+
+Vargas, [2026.12.14 13:16]
+681586
+
+BarrosDaminana, [2026.12.14 13:16]
+[ Foto ]
+
+TIMI, [2026.12.14 13:16]
+[ Vídeo ]
+
+Gray Mercer, [2026.12.14 13:16]
+Olá a todos, sou o Gray Mercer. Acabei de convidar um amigo que concluiu o período de experiência para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Pandora, [2026.12.14 13:17]
+[ Foto ]
+
+Alex Novais, [2026.12.14 13:17]
+Uma falta de respeito de vários integrantes do grupo. 
+Pegam o código e começam a enviar um tanto de mensagem desnecessária no grupo atrapalhando várias pessoas a copiar o código.
+
+Balde, [2026.12.14 13:17]
+1.24 obrigado
+
+BarrosDaminana, [2026.12.14 13:17]
+Ganhei o especial
+
+Rosi Soares, [2026.12.14 13:18]
+0.29 obrigado 🙂
+
+Basílio, [2026.12.14 13:19]
+Podes partilhar a captura de ecrã com o teu gestor para solicitares a recompensa
+
+BarrosDaminana, [2026.12.14 13:19]
+Obrigada
+
+Alex Novais, [2026.12.14 13:19]
+Pegaram o código ? 
+Que ótimo. 
+Agora parem de falar coisas desnecessárias porque existem milhares de pessoas tentando pegar o código e vocês não deixam porque começam a falar e mandar um tanto de mensagem desnecessária. 
+Tenho pessoas mais velhas no meu grupo e tem certas dificuldades com o telefone.
+
+
+Se vocês pegaram o código ótimo, não precisa ficar conversando debaixo do código atrapalhando outros usuários.
+
+edu, [2026.12.14 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/529333fb447d76eab83577883d23c6b74eb238b9ba561667261c9a2b9eab9b6f.png)
+[Contexto 2](../../assets/originals/353264e3aab384f3f4f5f222792f77eb771d4fc892f5ba89205fd73cf49ca655.png)
+[Contexto 3](../../assets/originals/587e6d61012b0c99d0dd194cfa4d12df03e11fbf97e5e93b4087a3b39e3f9d11.png)
+[Contexto 4](../../assets/originals/5b64bde460286433f5eca393620cdf799cf5bbc802f654f89940adf0bd97eaaa.png)
+[Contexto 5](../../assets/originals/fd02d4170dd221e64d8594d820f935c532b9314dc1cba8f7c2155a69e707c909.png)
+[Contexto 6](../../assets/originals/858f085fc183f91030f2fba0554be9b03c16e555b7e1bbd06ad48ee5e1491875.png)
+[Contexto 7](../../assets/originals/12850420f4f0ebbeabb207920640d67182b970542f09fec7be6092a14180b571.png)
+[Contexto 8](../../assets/originals/02205a1110425a33a7f729b563b796560df1059010b822ca030cdb0f30e6106b.png)
+
