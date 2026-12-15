@@ -291,3 +291,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d52050efcab6b4a837235bb3c219b4125367e959f467b3c0828b62c63735c20.png)
 [Contexto 8](../../assets/originals/70f7d5a471dc0e5ce6842314d5c0c263594ee3956b93b2d133c43f7722f154dc.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/49fcb43f1612403cf657936527a0a15bdde0b4fd4585631198cbc3687722bb2c.png)
+
+```text
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+formação de hoje
+
+Odália, [2026.12.14 22:09]
+Olá
+
+Andrea Bispo, [2026.12.14 22:09]
+Resumo da reunião dia 14/12/2026.
+Dois pontos principais :
+1° CAMPANHA DE BINEFICIOS. 
+2° PONTOS DE CRESCIMENTO DE ELITE.
+1° PONTO CAMPANHA DE BINEFICIOS. 
+Consiste em ajudar novos parceiros e parceiros antigos. 
+Recompensa de recomendação,  50% adicionais , partilhar a campanha, ajudar novos membros a conhecer a plataforma. 
+Tempo limitado; 14/12/2026 .
+Obetivo atingir a a quota de 2% em dezembro. 
+2% Plano de crescimento de elite:
+Pergunta sobre a possibilidade de ganhar em um dia + de 2 mil euros em um dia.?
+Apresentação de videos com relatos de parceiros. 
+Aviso sobre valores e limite da campanha mall,  último dia de campanha MALL; 15/12/2026 .
+Aviso sobre horário de reuniões de ieraração no grupo 68 .
+
+Pardal, [2026.12.14 22:11]
+[ Foto ]
+
+Andrea Bispo, [2026.12.14 22:11]
+[ Foto ]
+
+Pardal, [2026.12.14 22:12]
+[ Foto ]
+
+lopes, [2026.12.14 22:21]
+Na reunião de hoje o Theodore falou sobre a importância de ajudar os novos parceiros e acompanhar o crescimento das nossas equipas, dando o exemplo do Mikael e do Joaquim. Falou também das novas lojas que estão a ser preparadas para abrir depois do Natal e lembrou que amanhã é o último dia da campanha da TIMI Mall. É importante partilharmos experiências e ajudarmo-nos uns aos outros a crescer.
+
+Tania Martins, [2026.12.14 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70f7d5a471dc0e5ce6842314d5c0c263594ee3956b93b2d133c43f7722f154dc.png)
+[Contexto 2](../../assets/originals/5ec3f978b8c19b2ecad2c89a75da3c4e4831d85afb1b06b8355ebf95d7434998.png)
+[Contexto 3](../../assets/originals/4ff2252844f052ef3f96dd72b5006e28f068b7aa8e6756a50585639e842610cb.png)
+[Contexto 4](../../assets/originals/628672cf2ec9d660ece0f602aca9f43a73735a2ff3d45393c435bb0357613d40.png)
+[Contexto 5](../../assets/originals/f88314b0356e3cd2d892ecf89e3216629491568ff362eab2cf0d4a60a080f38b.png)
+[Contexto 6](../../assets/originals/cc19aab6dd2a7c35b876d0ceecfa19505ef5195e919948d7f520dc70abaaa722.png)
+[Contexto 7](../../assets/originals/f62e117f3f86158ee2e5528313d80dcea5b4050f912aa91cb182dcf88936af4c.png)
+[Contexto 8](../../assets/originals/49fcb43f1612403cf657936527a0a15bdde0b4fd4585631198cbc3687722bb2c.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/632cca71d59eb9865e96dca0e8c489b419da58b30777521cdedfd5680cbfc3d3.png)
+
+```text
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Pardal, [2026.12.14 22:08]
+obrigada Theodore pela reunião
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+formação de hoje
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5901621537c4ff549e82e60a948a0bf52a60dd7d75d9c321d48ae3cdfb898a64.png)
+[Contexto 2](../../assets/originals/4d1a7fb1280d00ff7e2847cb382a1df5cd9a4ca15abfb1b227cb10fb91236206.png)
+[Contexto 3](../../assets/originals/210f432bcf5c5c4aae8463459ce66c2557cd05a25673df4a114f055fe3882fd8.png)
+[Contexto 4](../../assets/originals/58fb2dc0997f48dc9e7e5c47e2cd33e0dc4d4af209b30d55aa0db659d56db2ac.png)
+[Contexto 5](../../assets/originals/1d5acb9e1c80b1092a37171a728f863234277d4d3b944767ceae1131de082ef8.png)
+[Contexto 6](../../assets/originals/810619501cfc7aef6aac5223b2d70b345fb581e0771b952f749648fe650d5881.png)
+[Contexto 7](../../assets/originals/6742b5a6526a7416379aac60ac2c978ec75f9a5c4e7a4e1e064f0c84abe25284.png)
+[Contexto 8](../../assets/originals/632cca71d59eb9865e96dca0e8c489b419da58b30777521cdedfd5680cbfc3d3.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/5680d779470777fd359a14fe638154bf5a37487a3ac3057ae3886d8c79adef45.png)
+
+```text
+Eva Horta, [2026.12.14 21:59]
+o resumo da reunião que eu faco e por palavras  minhas 
+o foco passa por explicar  soubre ajudar parceiros subir de nível e terem ganhos  pelos 2145 USDT.
+Nuca esquecer o nosso agente acima de nos que nos ajuda muito fala também  da Timi Mall para  nao esquecer de investirdas festas de natal em família e entre amigos e consolidar as relações com empresas. contou hostoria de Sr Joaquim de Portimão. entre outras coisas tudo muito  importantes
+
+Juninho, [2026.12.14 21:59]
+A reunião destacou a campanha promocional de 14 a 20 de dezembro, o Plano de Crescimento de Elite e os benefícios para os parceiros. O foco está em aumentar as recomendações, desenvolver novos líderes e fortalecer o trabalho em equipa.
+
+karen, [2026.12.14 22:00]
+Obrigado Theodoro timi veio pra mudar minha vida gratidão 🙏🏼
+
+Nuno Rebelo, [2026.12.14 22:01]
+obrigado Theodore ✨️👏🏽💫
+
+ina, [2026.12.14 22:04]
+A reunião destacou três pontos importantes: aproveitar a campanha de dezembro, ajudar os membros da equipa a crescer e participar no desenvolvimento das lojas de experiência. Também foram apresentados os valores necessários para as encomendas: 600 USDT para uma ordem e 1800 USDT para três. Segundo as regras indicadas, os benefícios correspondem a 208 USDT por ordem ou 624 USDT por três.
+
+Luisa, [2026.12.14 22:04]
+obrigada gestor Theodore🥰👍👍
+
+Agnalda, [2026.12.14 22:06]
+Na reunião de hoje, falamos sobre a nova campanha de benefícios por tempo limitado, com o período de 14 a 30 do corrente mês, atualmente lançada pela empresa, e o outro é o Plano de Crescimento de Elite, que ajuda os parceiros a crescer e a formar quadros da equipa. De forma a alcançar 2% de cota de mercado até final de dezembro a empresa promove recompensa adicional de 50% tanto para os novos membros bem como para os antigos. Além dessa, há possibilidade de os novos membros experimentarem o equipamento de nível superior, fazendo com que este conheça realmente o produto.
+Reforçamos sobre a importância de ajudar a equipa de forma a crescermos juntos, dando exemplo de Mikael e do Joaquim.
+Também falamos sobre a campanha do TIMI Mall que termina amanhã e que devemos todos aproveitar a oportunidade. Reforçamos também sobre o horário da reunião, para que os novos membros possam assistir a tempo e hora.
+
+Agnalda, [2026.12.14 22:07]
+Boa noite e obrigada, Theodore pela reunião
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Pardal, [2026.12.14 22:08]
+obrigada Theodore pela reunião
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b577af3125c27dca39b9a61ddc278843ff22dc2dcc184c8b74ede84dd65e056.png)
+[Contexto 2](../../assets/originals/3fa02f8ff0eaf9dee007d7549b47f1f76c28f31bf93b118febbcea423b6d58b6.png)
+[Contexto 3](../../assets/originals/3138e47fb5334d2ea2b0e9a9fff320b7bb6ee23acba9bb8d2aef4c801d673661.png)
+[Contexto 4](../../assets/originals/baaa7f588d7e3cc7c3d1bb6f236db526f2c06d7ffa9dc2ec4474d99e70e35630.png)
+[Contexto 5](../../assets/originals/16ce04bf872287045489d06d428e1bea07387b6bd9165fa243ed4c3da3441a64.png)
+[Contexto 6](../../assets/originals/1abd007229a2500d6e0553d8ed519978a33178a4f352274e3f689d7fd72d1047.png)
+[Contexto 7](../../assets/originals/479cf5315124403b2d100aaade277c56287bee858c3a3187dfba35c6e7d65b6d.png)
+[Contexto 8](../../assets/originals/5680d779470777fd359a14fe638154bf5a37487a3ac3057ae3886d8c79adef45.png)
+
