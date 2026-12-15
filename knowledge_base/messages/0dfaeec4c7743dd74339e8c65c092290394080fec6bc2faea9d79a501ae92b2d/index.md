@@ -3998,3 +3998,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7946302bb6c5eabefdb67524986bf7ec719ac829bee6fb05f8cfce1038006c38.png)
 [Contexto 8](../../assets/originals/5ccac6e6914f4e877c453e74a884da5d7b9d2fd8187fbae5afad780f29b04ebe.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/4f59fefd971316bedf44e98b812be96acb262cdf726aa8a9f95b421cd0a42968.png)
+
+```text
+Rosana Sousa, [2026.12.14 19:47]
+[ Foto ]
+
+Castro, [2026.12.14 19:48]
+boa noite
+
+costa, [2026.12.14 19:48]
+Olá booa noite
+
+TIMI Mall — Administrador, [2026.12.14 19:50]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Amélia, [2026.12.14 19:53]
+[ Foto ]
+
+Amélia, [2026.12.14 19:54]
+Se não souberem ler podem pedir a alguém que saiba para vos explicar estas informações
+
+TIMI Mall — Administrador, [2026.12.14 19:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Sergio Santos, [2026.12.14 19:55]
+[ Foto ]
+
+Evaldo, [2026.12.14 19:56]
+boa noite
+
+catia, [2026.12.14 19:57]
+Gostaria de agradecer meu agente nível 1 Junior e meu gestor Alexey  a mais uma conquista de poder trocar meu equipamento T3 para T4
+
+Jesus, [2026.12.14 19:57]
+[ Foto ]
+
+santos, [2026.12.14 19:57]
+boa noite
+
+Basílio, [2026.12.14 19:57]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ccac6e6914f4e877c453e74a884da5d7b9d2fd8187fbae5afad780f29b04ebe.png)
+[Contexto 2](../../assets/originals/c42660ddcf4d44ea5d241d85698aaa1a1798fbcb05f4f80dc5aba18bca2bbeb8.png)
+[Contexto 3](../../assets/originals/d02ec07c5300b9ff817a64948f59258656d12100e9b49bbea4c0d8831e9d32cc.png)
+[Contexto 4](../../assets/originals/0fabd6c791d4a8186602fcc991dedfc4d421e264b1b906dffa96daf7e24859b8.png)
+[Contexto 5](../../assets/originals/ecf50846527ec29ae1a99b99b73bc1478c225a1930df4adf6d977134cd219556.png)
+[Contexto 6](../../assets/originals/6e72a8d27573c397be738d149828f64d9742153141f2974b4040a7a11f75f32a.png)
+[Contexto 7](../../assets/originals/8aff47c50d766affed5bfc3bf863653493bc165b0b51780fbbcd8fac437e0200.png)
+[Contexto 8](../../assets/originals/4f59fefd971316bedf44e98b812be96acb262cdf726aa8a9f95b421cd0a42968.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/e5bac4c4e734a61efae0fa062568b6fb9448bbe1360e3564c1df41ea2a3b2e32.png)
+
+```text
+TIMI--NO.08, [2026.12.14 19:42]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+eliane, [2026.12.14 19:43]
+Boa tarde
+
+Jessica, [2026.12.14 19:43]
+boa tarde TIMI
+
+murilo Teixeira, [2026.12.14 19:44]
+Boa tarde
+
+marie pierre, [2026.12.14 19:44]
+Bonsoir
+
+Josi, [2026.12.14 19:44]
+presente
+
+Joaosousa, [2026.12.14 19:44]
+Boa noite
+
+Helton, [2026.12.14 19:45]
+Boa noite
+
+Vitalii, [2026.12.14 19:45]
+boa noite família TIMI
+
+Eugerio, [2026.12.14 19:45]
+Boa noite
+
+Victória Alves ✨, [2026.12.14 19:45]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.14 19:46]
+boa noite Timi 💓
+
+Conceição, [2026.12.14 19:46]
+[ Foto ]
+
+Rosana Sousa, [2026.12.14 19:47]
+[ Foto ]
+
+Castro, [2026.12.14 19:48]
+boa noite
+
+costa, [2026.12.14 19:48]
+Olá booa noite
+
+TIMI Mall — Administrador, [2026.12.14 19:50]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f59fefd971316bedf44e98b812be96acb262cdf726aa8a9f95b421cd0a42968.png)
+[Contexto 2](../../assets/originals/fc21023966160b992e39ce0deed7cca55d2f2c515624a3508fb4429429529595.png)
+[Contexto 3](../../assets/originals/95c0afee5f7d6942f7d224fc675dbc5784143f566811ee54e3e9e3413e270de0.png)
+[Contexto 4](../../assets/originals/b0a7fd95c01df8fbb43a231da60bbded43d40e9e6654da8740de146a41bec9c1.png)
+[Contexto 5](../../assets/originals/e1fd90ffb5e80bae34bd7584d9de47c4379c6fd8078ba4ea502f91675402139c.png)
+[Contexto 6](../../assets/originals/721d1113c79247d9da58b171b3df997847ed4d220832df294f16bcc97ddedfa6.png)
+[Contexto 7](../../assets/originals/936d91604b71f52c1deba411d74d9ab7ed03d603acdbba583940b16dfa88b835.png)
+[Contexto 8](../../assets/originals/e5bac4c4e734a61efae0fa062568b6fb9448bbe1360e3564c1df41ea2a3b2e32.png)
+
