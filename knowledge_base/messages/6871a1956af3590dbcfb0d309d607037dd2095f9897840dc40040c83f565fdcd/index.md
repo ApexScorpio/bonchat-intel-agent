@@ -613,3 +613,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fff98b230a4e3d842c5cd011f9b606d82faf974712bf3fcf4d4efc141ca4062d.png)
 [Contexto 8](../../assets/originals/50c34dc060d4e3a88d8ac10781160e4b9ab2191f90ce080b591d75eb4f8d1378.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/6d92c0d850318bc6947bf2e654972e827e34cbc10819c005bcac080b8b74dede.png)
+
+```text
+TIMI, [2026.12.13 23:10]
+[ Foto ]
+
+TIMI, [2026.12.13 23:13]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+António Gomes, [2026.12.13 23:29]
+[ Foto ]
+
+Elaine, [2026.12.13 23:59]
+Eu pensando na TIMI em plena Wonderland Lisboa🌹
+
+Elaine, [2026.12.13 23:59]
+[ Vídeo ]
+
+cynthia, [2026.12.14 01:24]
+Parabéns 🍾🎉🎈
+
+Rosa Breve, [2026.12.14 03:48]
+obrigada a Timi
+agradeço ao meu gestor James vick, e a minha líder Andreza por todo apoio, mesmo tão longe está sempre disponível para nus ajudar, todas as vezes que te procurei para apoio , até mesma na madrugada, voce me ajudou em tudo.
+estou muito agradecida, e feliz pelas recompensas alcançadas 
+e muito ansiosa para a sua chegada ao Brasil. 
+
+gratidão
+
+Rosa Breve, [2026.12.14 03:49]
+[ Foto ]
+
+Fernando, [2026.12.14 08:27]
+Bom dia, Obrigado Cynthia!
+
+Fernando, [2026.12.14 08:27]
+👏👏👏👏
+
+Liliana_Leal 🥰❤️, [2026.12.14 08:53]
+Parabéns Fernando pelo o passo dado para Agente nivel 4, força rumo ao sucesso
+
+Andre Oliveira, [2026.12.14 09:00]
+[ Vídeo ]
+
+TIMI, [2026.12.14 10:09]
+[ Vídeo ]
+
+TIMI, [2026.12.14 10:09]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50c34dc060d4e3a88d8ac10781160e4b9ab2191f90ce080b591d75eb4f8d1378.png)
+[Contexto 2](../../assets/originals/6ca440d290f18706f01f0ecfd6f09b93962569dd125a9d520cca5033651b2588.png)
+[Contexto 3](../../assets/originals/9e715ffeea3e1e3baeae2b95f808dc5df9bbc498bfd69f680a0657779b0d216e.png)
+[Contexto 4](../../assets/originals/5c88756e92f4c96f484e69c2307f0c4c0c0197cafedb2ee0917e4b8b3698e07e.png)
+[Contexto 5](../../assets/originals/0d49545be4592165c7b7f91d8f505a0faff88b5917544d53a58348e2851106fe.png)
+[Contexto 6](../../assets/originals/c6e3ee3ecab4f8edee026ab579d2f79ebf89bd994c6ab04e452927c743662696.png)
+[Contexto 7](../../assets/originals/77cac2e2897d2118dbe58b03f7ee5d0fcb88fb6b4bbaefc47ff99fc21082ab53.png)
+[Contexto 8](../../assets/originals/6d92c0d850318bc6947bf2e654972e827e34cbc10819c005bcac080b8b74dede.png)
+
