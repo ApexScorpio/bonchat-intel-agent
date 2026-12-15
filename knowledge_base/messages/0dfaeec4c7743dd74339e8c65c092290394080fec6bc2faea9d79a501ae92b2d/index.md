@@ -8178,3 +8178,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4bce96a94fb17847749410b8a111631ae9ddac51266ff364421925ff077b59f1.png)
 [Contexto 8](../../assets/originals/ff609e9cfda699e667940bf12fe0a05bb918e091dbe273efbe0462cb53c45486.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/bd2d5670744a77fef4b493e09c60d29fe95ac6bb2e0ebc380eff45a11a7340e6.png)
+
+```text
+Custódio, [2026.12.14 15:24]
+[ Foto ]
+
+Custódio, [2026.12.14 15:25]
+Esperar pelas 19h00 para introduzir o código e ativar o dispositivo T5 para gerar rendimentos parece-me uma boa ideia.
+
+Salvador, [2026.12.14 15:27]
+A imagem também menciona que a empresa pretende alcançar uma quota de mercado de 2% até ao final de dezembro Parece que esta campanha de fim de ano faz parte do plano de expansão da empresa
+
+Rogério, [2026.12.14 15:29]
+boa tarde
+
+Basílio, [2026.12.14 15:31]
+Sim mas o crescimento do mercado não deve depender apenas de campanhas temporárias O mais importante é garantir que os novos membros compreendam bem os produtos e as regras para que cada um possa tomar decisões conscientes de acordo com a sua situação pessoal
+
+Salvador, [2026.12.14 15:36]
+Depois da vossa explicação compreendi melhor esta campanha Vou partilhar a imagem e as regras com a minha equipa para que todos conheçam as recompensas por recrutamento e os benefícios para os novos membros Se surgirem dúvidas consultaremos o gestor em conjunto
+
+Delfina, [2026.12.14 15:39]
+[ Foto ]
+
+Silva, [2026.12.14 15:41]
+[ Foto ]
+
+rosi, [2026.12.14 15:41]
+@alexey tem como me responder no.privado por gentileza
+
+Raul, [2026.12.14 15:43]
+Esta campanha de fim de ano é uma boa oportunidade para conhecer novos benefícios mas devemos agir com responsabilidade sem procurar recompensas a todo o custo ou exagerar os rendimentos É importante esclarecer todas as condições para apoiar melhor a equipa e entrar em 2027 com confiança 🎉
+
+Silva, [2026.12.14 15:43]
+Mais um camarada na equipa timi . muito obrigado @James Vick  por todo o apoio que nos dás na arca dos sonhos  ! És incansável na ajuda a toda a gente ! sem ti não seria possível 🙏👍👍
+
+TIMI, [2026.12.14 15:44]
+[ Vídeo ]
+
+marquinho, [2026.12.14 15:46]
+boa tarde
+
+marquinho, [2026.12.14 15:47]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff609e9cfda699e667940bf12fe0a05bb918e091dbe273efbe0462cb53c45486.png)
+[Contexto 2](../../assets/originals/097d72530c58de9167215725298929ba32307161000804515ac3580a6423b972.png)
+[Contexto 3](../../assets/originals/c1bb3bc0e079b4fb6518bd3e33187b5f264fd18eec11028e6e22523168bc1cad.png)
+[Contexto 4](../../assets/originals/f99e84a11f7ae3d0ad1bddb347fd40282765dea3e7aa9ba77c44dab025114265.png)
+[Contexto 5](../../assets/originals/ddda24d42bf03b43005272154c6d54936e415ef82061c358ad8d9af374050ad9.png)
+[Contexto 6](../../assets/originals/d49af66426c3e830de1ab2bcf06d8195f3aa77aeec6a8deba8a583e9289ed23f.png)
+[Contexto 7](../../assets/originals/3504c5fe7c5a82b5745e62c6b94a43743d35d3feccaff9a8a231a87736509b9c.png)
+[Contexto 8](../../assets/originals/bd2d5670744a77fef4b493e09c60d29fe95ac6bb2e0ebc380eff45a11a7340e6.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/b7a0975e16fcb016fffca913d8efa24525ef5e1821497219e8a230b8337c07f6.png)
+
+```text
+Custódio, [2026.12.14 15:18]
+[ Foto ]
+
+Salvador, [2026.12.14 15:19]
+Assim esta campanha oferece não só oportunidades adicionais de experiência para os novos membros como também permite que os membros atuais obtenham maiores recompensas por recrutamento através do desenvolvimento da equipa
+
+Custódio, [2026.12.14 15:20]
+Finalmente, com a ajuda da pessoa que me convidou, consegui comprar o dispositivo T4 e tornar-me parceiro TIMI.
+
+Alzira, [2026.12.14 15:22]
+[ Foto ]
+
+TIMI, [2026.12.14 15:23]
+[ Vídeo ]
+
+TIMI, [2026.12.14 15:23]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Alzira, [2026.12.14 15:23]
+Olá a todos, sou a Alzira. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Raul, [2026.12.14 15:23]
+Acho que devemos aproveitar esta oportunidade para rever as nossas equipas e identificar quem precisa de apoio ou tem interesse na campanha Explicar bem as regras antes de avançar é essencial
+
+Custódio, [2026.12.14 15:24]
+[ Foto ]
+
+Custódio, [2026.12.14 15:25]
+Esperar pelas 19h00 para introduzir o código e ativar o dispositivo T5 para gerar rendimentos parece-me uma boa ideia.
+
+Salvador, [2026.12.14 15:27]
+A imagem também menciona que a empresa pretende alcançar uma quota de mercado de 2% até ao final de dezembro Parece que esta campanha de fim de ano faz parte do plano de expansão da empresa
+
+Rogério, [2026.12.14 15:29]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd2d5670744a77fef4b493e09c60d29fe95ac6bb2e0ebc380eff45a11a7340e6.png)
+[Contexto 2](../../assets/originals/111dcaa0cd65ac2480c3fe180528dd5422b25639549548ff200f474dd2542c50.png)
+[Contexto 3](../../assets/originals/aa4fb7dccb13ebb8a6de650033da424871b1dedadf0f97f3681e8575bf458020.png)
+[Contexto 4](../../assets/originals/c5b0ec4d428936ee3c326a5b3a6a0e1db0dc339d4ec36c8dd403dc1eaaf33a31.png)
+[Contexto 5](../../assets/originals/e5852593527d61e378ae93552b77aa37873adef1859ca53ca121f2a7212336ad.png)
+[Contexto 6](../../assets/originals/f0d625ebd42acfddb1579d5d9acc3234000c7f90f34d06f84275f6e0bbe5e2f6.png)
+[Contexto 7](../../assets/originals/475c3ae8200d4c4d866db201e99f232d26e9815db918de541ff134cf57c10ee4.png)
+[Contexto 8](../../assets/originals/528672ac79ff861bc71aa32857ff1a4ce7c0d81e2f4dc1235fe7d1e0bbfbc813.png)
+[Contexto 9](../../assets/originals/b7a0975e16fcb016fffca913d8efa24525ef5e1821497219e8a230b8337c07f6.png)
+
