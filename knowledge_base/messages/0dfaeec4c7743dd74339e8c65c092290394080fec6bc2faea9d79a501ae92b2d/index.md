@@ -5827,3 +5827,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aab18e88e8269ce43c1626f9481554211385582a1127648e91b22aaf076b901a.png)
 [Contexto 8](../../assets/originals/b79072c0929804ac87c1123adb57285c3b76b22a0432b05af6513a124741cc94.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/69a597e26ca927b1cdc16ebcfba92e115195fa2974845caf0deaa401fcd0bd49.png)
+
+```text
+Carina, [2026.12.14 16:29]
+[ Foto ]
+
+Carina, [2026.12.14 16:29]
+Saiu-me o numero da sorte especial.
+
+Basílio, [2026.12.14 16:29]
+Não tens de agradecer fico muito feliz por poder ajudar-te
+
+TIMI, [2026.12.14 16:29]
+[ Vídeo ]
+
+Amélia, [2026.12.14 16:30]
+Partilha a captura de ecrã com o teu gestor para solicitares uma recompensa adicional
+
+António Gomes, [2026.12.14 16:30]
+⭐️
+
+leandra, [2026.12.14 16:30]
+[ Foto ]
+
+Carina, [2026.12.14 16:30]
+Ok Obrigada
+
+TIMI--NO.08, [2026.12.14 16:31]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 16:31]
+Sejam todos bem-vindos todas as noites às 19h30 para descobrirmos juntos mais novidades sobre a TIMI!
+
+Na minha transmissão em direto poderão aprender novas formas de aumentar os vossos rendimentos e acompanhar todas as últimas novidades da TIMI
+
+📌 Horário da transmissão: 14 de dezembro de 2026 (segunda-feira) das 19h30 às 20h30
+
+📺 Link da transmissão:
+https://www.youtube.com/live/Ltzzh7tvkqE?is=GcU2j90bNWB7aOAO
+
+Canal oficial:
+https://www.youtube.com/@timisharinginstrucoes
+
+Psilva, [2026.12.14 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b79072c0929804ac87c1123adb57285c3b76b22a0432b05af6513a124741cc94.png)
+[Contexto 2](../../assets/originals/b1bb40afc8c5f1ea639394de3150943626c44f54471fc89d7c8dfbde2081c804.png)
+[Contexto 3](../../assets/originals/6866c15c22128c37007f9c8c295da6902ef3af702ffc9d36d51a880865657659.png)
+[Contexto 4](../../assets/originals/50878478c2d4374de30e813990902a711f2c5dd0863a1e02a79976afa12550b7.png)
+[Contexto 5](../../assets/originals/88d4e9264a6f9b2fa7b995a2db2634b24e8e8858cecf642e80f20a3e3117b6d3.png)
+[Contexto 6](../../assets/originals/d1c531efd2ca3122a9eb7162e9729123af4bd9590b9da18df028d0a5dbe25eeb.png)
+[Contexto 7](../../assets/originals/1872f8ea50917ebe1c3d041e1542cbde1b9d2d5a75552e4938de07333d2dcaaf.png)
+[Contexto 8](../../assets/originals/9581203c405bd25f5df7ad502d1a29897d2403222f7abf5f8bcd257d82d8031c.png)
+[Contexto 9](../../assets/originals/69a597e26ca927b1cdc16ebcfba92e115195fa2974845caf0deaa401fcd0bd49.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/43a1815cef65d417361830895fb2687d892a984d24f521c88e7381155e125840.png)
+
+```text
+Infinity, [2026.12.14 16:24]
+Boa tarde Gente linda.
+Hoje é o 0,86
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Psilva, [2026.12.14 16:25]
+[ Foto ]
+
+TIMI, [2026.12.14 16:26]
+[ Vídeo ]
+
+Basílio, [2026.12.14 16:27]
+[ Foto ]
+
+Psilva, [2026.12.14 16:27]
+boa tarde parceiros, já tenho o dinheiro na okx. 
+agora preciso por favor saber como envio para minha conta da timi.
+
+Basílio, [2026.12.14 16:28]
+@Psilva Vou orientar-te para clicares no local que assinalei
+
+Psilva, [2026.12.14 16:28]
+obrigado meu amigo.
+
+Carina, [2026.12.14 16:29]
+[ Foto ]
+
+Carina, [2026.12.14 16:29]
+Saiu-me o numero da sorte especial.
+
+Basílio, [2026.12.14 16:29]
+Não tens de agradecer fico muito feliz por poder ajudar-te
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9581203c405bd25f5df7ad502d1a29897d2403222f7abf5f8bcd257d82d8031c.png)
+[Contexto 2](../../assets/originals/bcf5471080ee7a001f9fd9c8efd4f2b2327a6517eb09f08628097d76f33ce957.png)
+[Contexto 3](../../assets/originals/e701c3458245feb3dea177ea8b0812e0d92c6616cdcfaf92d0f58f50123eb4aa.png)
+[Contexto 4](../../assets/originals/20d1b4f5ca49bf8e080ecea38e4cd3cad8749286607c66df75ab81ffedf9d7a4.png)
+[Contexto 5](../../assets/originals/c1ee252087ba54b0639a38d834bd84c7178b715bb63394d92944a6350f151285.png)
+[Contexto 6](../../assets/originals/91451a295e94bab007d7036f88f9ebbe69c072a3d7644682db716520033bb2ad.png)
+[Contexto 7](../../assets/originals/e69e6c990162c3dd79f50494cba5222d1e52a560744b046cdf3b0c76daa766e8.png)
+[Contexto 8](../../assets/originals/43a1815cef65d417361830895fb2687d892a984d24f521c88e7381155e125840.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/10b0c2cb1c454a0dcacf2ebfe9379586575ac9a157276b63927749808574f3bc.png)
+
+```text
+TIMI, [2026.12.14 16:23]
+[ Vídeo ]
+
+Araújo, [2026.12.14 16:23]
+[ Foto ]
+
+Infinity, [2026.12.14 16:23]
+[ Foto ]
+
+Infinity, [2026.12.14 16:23]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 1,22$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Salvador, [2026.12.14 16:23]
+[ Foto ]
+
+Infinity, [2026.12.14 16:24]
+Boa tarde Gente linda.
+Hoje é o 0,86
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Psilva, [2026.12.14 16:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43a1815cef65d417361830895fb2687d892a984d24f521c88e7381155e125840.png)
+[Contexto 2](../../assets/originals/149701a4790033ac6bb13656d3070217425e79c327704cd5bfc4268e2f2edb1a.png)
+[Contexto 3](../../assets/originals/6a0d81b3ed32e2355e72f12e2739d65d20a600a76250596dbb9e24edb6272e62.png)
+[Contexto 4](../../assets/originals/23c3d33216b1dfc90f4a8e77c963f16ca6fc6595d60b56376e385df992fc8923.png)
+[Contexto 5](../../assets/originals/102e12b86923dca56d155bfa4fe99126039ffa27edf1ff2c11138f77b0d2fcf4.png)
+[Contexto 6](../../assets/originals/0425561204c1a463650a16ed7aabdf1763937b3d67c601c8f619fd54d1dbd9a0.png)
+[Contexto 7](../../assets/originals/5101d5df1a921d90be45b74d8f0ee1dac0159c3f47ce8e5e453405e43f81b9cb.png)
+[Contexto 8](../../assets/originals/10b0c2cb1c454a0dcacf2ebfe9379586575ac9a157276b63927749808574f3bc.png)
+
