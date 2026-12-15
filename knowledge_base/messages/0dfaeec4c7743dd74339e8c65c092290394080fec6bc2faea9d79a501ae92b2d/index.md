@@ -3712,3 +3712,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9cdad6ad5f6c08ae87052f9489644097aabfeb3a81528cd7d3f8853706cc586a.png)
 [Contexto 8](../../assets/originals/a131b94a6ab30ae53eb75d5dfd54718628caa4ed90582fad888319bbce9eef62.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/690e6d30cba3afd3fbb34becdfe2c0dd085c6b088692abc615f3032f5d8e746e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.14 20:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 20:06]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 35% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Joaquim, [2026.12.14 20:07]
+856456
+
+Monteiro, [2026.12.14 20:07]
+[ Foto ]
+
+Soares, [2026.12.14 20:08]
+Boa noite Timi
+
+Juninho, [2026.12.14 20:08]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.14 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 58% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Ana María, [2026.12.14 20:09]
+Boa noite
+
+Dionicio, [2026.12.14 20:10]
+Boa noite
+
+Diogo Barbosa, [2026.12.14 20:11]
+[ Vídeo ]
+
+Hingridy, [2026.12.14 20:13]
+ola
+
+Sandoval.meo@gmail.com, [2026.12.14 20:14]
+Hu Olá
+
+nunes, [2026.12.14 20:16]
+Onde há reunião
+
+Joaodelrei, [2026.12.14 20:16]
+boa noite
+
+Jesus, [2026.12.14 20:16]
+live
+
+iza emidio, [2026.12.14 20:16]
+boa tarde
+
+nunes, [2026.12.14 20:17]
+Podem dizer por favor
+
+jociano lopes, [2026.12.14 20:17]
+boa tarde
+
+Jesus, [2026.12.14 20:17]
+lik está no grupo 8
+
+João lima, [2026.12.14 20:17]
+boa noite
+
+Junior, [2026.12.14 20:17]
+reunião?
+
+Dani, [2026.12.14 20:17]
+boa noite
+
+vanessa, [2026.12.14 20:18]
+🤗🤗
+
+Ana, [2026.12.14 20:19]
+Boa noite
+
+Luciana Monteiro, [2026.12.14 20:20]
+boa noite
+
+sara, [2026.12.14 20:20]
+boa noite
+
+Boy on Fleek, [2026.12.14 20:20]
+https://youtube.com/live/Ltzzh7tvkqE?is=evddlxkoZc9XKPsw
+
+marie pierre, [2026.12.14 20:20]
+Bonne nuit à tous et à demain
+
+Boy on Fleek, [2026.12.14 20:20]
+Live no Youtube..
+
+maria pinto, [2026.12.14 20:20]
+boa noite
+
+Raisley, [2026.12.14 20:20]
+boa noite
+
+leal, [2026.12.14 20:21]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a131b94a6ab30ae53eb75d5dfd54718628caa4ed90582fad888319bbce9eef62.png)
+[Contexto 2](../../assets/originals/521f4b205fec1e76fb05ea24ee61b3d41629c9a4fe0eb2335aa6755c8cc2570c.png)
+[Contexto 3](../../assets/originals/81a1e04622af734637935efc35a828349588b5ac601296ff82f0717149075163.png)
+[Contexto 4](../../assets/originals/a4e510f9f0d86caf4bf7f2b37a097d1380e6d025481fa26153d47ffb1c571f2c.png)
+[Contexto 5](../../assets/originals/6ed508dfbcbebd930400eb5ec657692d160c78260b698f14b598fb9426227fbf.png)
+[Contexto 6](../../assets/originals/bb6433483fdcd3e170ac9f3d8a887df0ed85bf80717fe4fc9df2449696ecf557.png)
+[Contexto 7](../../assets/originals/40fecca12601529090a613cbaf35c248824dd443222f651857d2a50979a4584a.png)
+[Contexto 8](../../assets/originals/690e6d30cba3afd3fbb34becdfe2c0dd085c6b088692abc615f3032f5d8e746e.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/e1c288de5f01021af758e09a36b5255589e8a255ac2daa4611398a69e16f0e02.png)
+
+```text
+Rosana Sousa, [2026.12.14 20:04]
+[ Foto ]
+
+Joaquim, [2026.12.14 20:04]
+[ Foto ]
+
+Filipe duarte, [2026.12.14 20:05]
+boa noite
+
+Larissa da Silva, [2026.12.14 20:05]
+boa noite. qual código da noite?
+
+Valentyn, [2026.12.14 20:06]
+[ Foto ]
+
+Valentyn, [2026.12.14 20:06]
+[ Foto ]
+
+Meury, [2026.12.14 20:06]
+ok posse deixar 🫡
+
+TIMI Mall — Administrador, [2026.12.14 20:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 20:06]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 35% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Joaquim, [2026.12.14 20:07]
+856456
+
+Monteiro, [2026.12.14 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/690e6d30cba3afd3fbb34becdfe2c0dd085c6b088692abc615f3032f5d8e746e.png)
+[Contexto 2](../../assets/originals/f48b5a6136981288133732ea6b12a71d81465088719272bf390460911c61421b.png)
+[Contexto 3](../../assets/originals/8e00eda578f5509f2c4a8cfe476d255435566e2a9f536ddfeb6d9eae4cf5a394.png)
+[Contexto 4](../../assets/originals/7337909acde97bcce1cda8e5bb6bce87c3d78c09c40d3e3fedd85800340830bd.png)
+[Contexto 5](../../assets/originals/c6c9da9292d0ddc476ebb3a32b3215389d64f4240ff225a215a32dfecb0b0ada.png)
+[Contexto 6](../../assets/originals/9c03371e2766c915ec660c7e479488a2cf53850af7b3bdfd76fc5fdf60e9a3f4.png)
+[Contexto 7](../../assets/originals/2931e06b2fac0f74f4d01fa589643860b4cdc570a3673778df07f074b731dfcd.png)
+[Contexto 8](../../assets/originals/e1c288de5f01021af758e09a36b5255589e8a255ac2daa4611398a69e16f0e02.png)
+
