@@ -14,17 +14,19 @@
   "captured_at": "2026-12-15T00:48:25.064931",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "erro RuntimeError",
     "hashes": [],
     "native_dates": [
       "2026-12-14"
     ],
-    "continuity_confirmed_pairs": 14,
+    "continuity_confirmed_pairs": 17,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "failed_frame_hash": "167984d753c4ed4e53ab42c13dc757725ba5912197b02b4050e468b5a9699458",
+    "resume_frame_hash": "90b2665a58a02fadedeafe8286abc6456743c84df04ae09ee4e09977afc97e3a"
   },
   "source": "bonchat_native_copy",
-  "native_text_complete": true,
+  "native_text_complete": false,
   "complete": false,
   "native_message_copy_complete": false,
   "blocks": [
@@ -145,10 +147,26 @@
       "frame_hash": "90b2665a58a02fadedeafe8286abc6456743c84df04ae09ee4e09977afc97e3a",
       "original_sha256": "ad34ff3e4f89eceb9972ad084394ac691936d8d0f5f9a9a448de885ec20c1253",
       "image": "knowledge_base/assets/originals/ad34ff3e4f89eceb9972ad084394ac691936d8d0f5f9a9a448de885ec20c1253.png"
+    },
+    {
+      "frame_hash": "47c22c7e93d56a44b3f9d92d78381c381991639a78b4cbd10e82c11d2eb3a4c9",
+      "original_sha256": "ab1fc34f6f7e10c50530de590b5c2c8aba240b3f0c435c37f3690ff024f42ba9",
+      "image": "knowledge_base/assets/originals/ab1fc34f6f7e10c50530de590b5c2c8aba240b3f0c435c37f3690ff024f42ba9.png"
+    },
+    {
+      "frame_hash": "167984d753c4ed4e53ab42c13dc757725ba5912197b02b4050e468b5a9699458",
+      "original_sha256": "7114c2e4a6cb7cc6d331ecdbe090782b570eb47c7056053155194fffc06b8cb5",
+      "image": "knowledge_base/assets/originals/7114c2e4a6cb7cc6d331ecdbe090782b570eb47c7056053155194fffc06b8cb5.png"
     }
   ],
-  "missing_native_frames": [],
-  "incomplete_native_frames": [],
+  "missing_native_frames": [
+    "167984d753c4ed4e53ab42c13dc757725ba5912197b02b4050e468b5a9699458",
+    "47c22c7e93d56a44b3f9d92d78381c381991639a78b4cbd10e82c11d2eb3a4c9"
+  ],
+  "incomplete_native_frames": [
+    "167984d753c4ed4e53ab42c13dc757725ba5912197b02b4050e468b5a9699458",
+    "47c22c7e93d56a44b3f9d92d78381c381991639a78b4cbd10e82c11d2eb3a4c9"
+  ],
   "copy_confirmations": [],
   "native_errors": []
 }
