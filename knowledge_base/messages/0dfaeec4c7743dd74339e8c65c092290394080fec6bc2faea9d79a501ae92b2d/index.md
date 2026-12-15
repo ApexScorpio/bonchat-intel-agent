@@ -3879,3 +3879,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2931e06b2fac0f74f4d01fa589643860b4cdc570a3673778df07f074b731dfcd.png)
 [Contexto 8](../../assets/originals/e1c288de5f01021af758e09a36b5255589e8a255ac2daa4611398a69e16f0e02.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/cb0e190813f2a66b05f01963da3d658e5b8747c62b8d7efcf8517ca49233a7a3.png)
+
+```text
+António Gomes, [2026.12.14 20:01]
+[ Foto ]
+
+Paula Silva, [2026.12.14 20:02]
+sim
+
+Sandoval.meo@gmail.com, [2026.12.14 20:02]
+hola
+
+Rosana Sousa, [2026.12.14 20:02]
+[ Foto ]
+
+Josi, [2026.12.14 20:02]
+obrigado 🫂
+
+ekira, [2026.12.14 20:03]
+A que horas?
+
+Rómina Mendes, [2026.12.14 20:03]
+boa tarde
+
+deadsix227, [2026.12.14 20:04]
+[ Foto ]
+
+deadsix227, [2026.12.14 20:04]
+boa tarde tim9
+
+Rosana Sousa, [2026.12.14 20:04]
+[ Foto ]
+
+Joaquim, [2026.12.14 20:04]
+[ Foto ]
+
+Filipe duarte, [2026.12.14 20:05]
+boa noite
+
+Larissa da Silva, [2026.12.14 20:05]
+boa noite. qual código da noite?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1c288de5f01021af758e09a36b5255589e8a255ac2daa4611398a69e16f0e02.png)
+[Contexto 2](../../assets/originals/4c73a2b4fa756fd2b4e19a35ccb888112495bd28865dd24813cc63f1c4778b05.png)
+[Contexto 3](../../assets/originals/5b128e5d78eeb34bc15bbaf723d80c4b1a9de52503c802453ea17416c0ffc291.png)
+[Contexto 4](../../assets/originals/a429c5758d3085da931e2b9057a4a3a038842eed8aa539c116b21b9f4633d451.png)
+[Contexto 5](../../assets/originals/8c5bf7a61d0a98da7a35b05ce591aebcd75bfb7cbb6004b1cec0d4224ebe05b8.png)
+[Contexto 6](../../assets/originals/b7a66f3ebe5da593c18215347b2d96a10d3edba59bc0d06e8c5ac374c280485b.png)
+[Contexto 7](../../assets/originals/8971b2bf83b0185a996c7661ae7039e41ef8c185c0149df5925585d9c3ae8d82.png)
+[Contexto 8](../../assets/originals/cb0e190813f2a66b05f01963da3d658e5b8747c62b8d7efcf8517ca49233a7a3.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/5ccac6e6914f4e877c453e74a884da5d7b9d2fd8187fbae5afad780f29b04ebe.png)
+
+```text
+catia, [2026.12.14 19:57]
+Gostaria de agradecer meu agente nível 1 Junior e meu gestor Alexey  a mais uma conquista de poder trocar meu equipamento T3 para T4
+
+Jesus, [2026.12.14 19:57]
+[ Foto ]
+
+santos, [2026.12.14 19:57]
+boa noite
+
+Basílio, [2026.12.14 19:57]
+[ Vídeo ]
+
+conceição Portugal, [2026.12.14 19:58]
+boa noite
+
+Dinis, [2026.12.14 19:59]
+boa noite
+
+Danila, [2026.12.14 19:59]
+Boa noite
+
+raquel, [2026.12.14 20:00]
+Boa noite qual é o código?
+
+Iolanda Gomes, [2026.12.14 20:00]
+😎
+
+Carlos, [2026.12.14 20:00]
+boa noite
+
+FerMatos, [2026.12.14 20:01]
+[ Foto ]
+
+Josi, [2026.12.14 20:01]
+pessoal , cheguei agora , alguém sabe me informar se teremos reunião?
+
+António Gomes, [2026.12.14 20:01]
+[ Foto ]
+
+Paula Silva, [2026.12.14 20:02]
+sim
+
+Sandoval.meo@gmail.com, [2026.12.14 20:02]
+hola
+
+Rosana Sousa, [2026.12.14 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb0e190813f2a66b05f01963da3d658e5b8747c62b8d7efcf8517ca49233a7a3.png)
+[Contexto 2](../../assets/originals/7bd23655003d2012178e59aa0ddf25a993972b21343471a1934fc50f7ae622da.png)
+[Contexto 3](../../assets/originals/3c2af339dec12408ca5045b958aa476fdc03a4ef657163c05ff735e33235fce5.png)
+[Contexto 4](../../assets/originals/ec7cdd03a859b803d788021332b87fef14be83c2ef2c9bc4a46e27db0c230df2.png)
+[Contexto 5](../../assets/originals/b5258fea0e9fb33054d0c7897d87ff947eaf834957df9d2b363591cd80c2da74.png)
+[Contexto 6](../../assets/originals/18012a4b6f8dd206fb99fdd172880df60900c8c55b45ae0bb42c3afb20aefc6c.png)
+[Contexto 7](../../assets/originals/7946302bb6c5eabefdb67524986bf7ec719ac829bee6fb05f8cfce1038006c38.png)
+[Contexto 8](../../assets/originals/5ccac6e6914f4e877c453e74a884da5d7b9d2fd8187fbae5afad780f29b04ebe.png)
+
