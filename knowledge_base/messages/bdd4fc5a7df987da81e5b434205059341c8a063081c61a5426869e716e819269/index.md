@@ -229,3 +229,293 @@ TIMI, [2026.12.14 14:12]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1fadf6307041019c85439013f6a450d07a9283df85d4a07e1227b812c993fec8.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/b58a130555dd89b8b035a006a8abb4f3cb032adecd169c499e74194d3a99ac3a.png)
+
+```text
+Salvador, [2026.12.14 14:01]
+[ Foto ]
+
+Raul, [2026.12.14 14:03]
+Exatamente e desta vez a atividade não é apenas para os novos membros Os parceiros que já fazem parte da equipa também podem participar Para nós que temos trabalhado continuamente no desenvolvimento da equipa vale realmente a pena conhecer esta oportunidade
+
+Marco, [2026.12.14 14:04]
+[ Foto ]
+
+Marco, [2026.12.14 14:04]
+[ Foto ]
+
+Marco, [2026.12.14 14:04]
+[ Foto ]
+
+Marco, [2026.12.14 14:04]
+Numa equipa de seis pessoas, foram 10 pacotes das sapatilhas comprados💪💪💪
+
+Amélia, [2026.12.14 14:05]
+👏🏻👏🏻
+
+RenanSilva, [2026.12.14 14:05]
+parabéns
+
+Basílio, [2026.12.14 14:10]
+Sim acho que o aspeto mais interessante desta atividade é o aumento de 50% nas recompensas por recrutamento Como está indicado na imagem este aumento é uma boa notícia para quem está a desenvolver a sua equipa
+
+TIMI--NO.08, [2026.12.14 14:10]
+[ Foto ]
+
+TIMI, [2026.12.14 14:12]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1fadf6307041019c85439013f6a450d07a9283df85d4a07e1227b812c993fec8.png)
+[Contexto 2](../../assets/originals/489eace806e79a266ef7c6f5afa863850498fcbeb374cf6e0666f225ccd02417.png)
+[Contexto 3](../../assets/originals/084c449dbea4ed2cd90d92a5daf1e337d92f2d49128ad50c91dfb6818bff2c07.png)
+[Contexto 4](../../assets/originals/57cf37349d971bcd508bb9d1a9e5b74c09b69d246c12fbbb035e509cc0bbbf60.png)
+[Contexto 5](../../assets/originals/365ba92b19bce11f9cf784d885f564139a9160afcea1866429fad6919d5f0d71.png)
+[Contexto 6](../../assets/originals/749da6461ebe59c50f92eaef33728fded670d9357d55900f36a93d71767a4191.png)
+[Contexto 7](../../assets/originals/309f9bbda5f403aab4929f8f67348ff815bef4e310a912535cbb96f8512da335.png)
+[Contexto 8](../../assets/originals/b58a130555dd89b8b035a006a8abb4f3cb032adecd169c499e74194d3a99ac3a.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/21d41b28b308db5e6e27e2b1ea6cacc88a4511e40f540f358fb49ced7cbc49c5.png)
+
+```text
+Maria, [2026.12.14 13:50]
+[ Foto ]
+
+Maria, [2026.12.14 13:52]
+Consegui ajudar o meu amigo a comprar o dispositivo T5 e estou a gostar muito deste benefício. Não só recebo uma recompensa extra de 50% sobre a comissão, como o meu amigo que convidei também pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Belmira, [2026.12.14 13:54]
+Também gosto muito. Obrigado pela tua ajuda, Maria. 👍👍👍👍👍👍👍👏
+
+Antonio Cordeiro, [2026.12.14 13:55]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.14 13:55]
+Agradeço á TIMI e ao James por mais um saque recebido, com a mesma rapidez e eficiência de sempre.
+
+MrFrias, [2026.12.14 13:55]
+bom demais!
+
+Daniel, [2026.12.14 13:55]
+É mesmo bom. 👏👏👏👏👏👏👏
+
+Belmira, [2026.12.14 13:56]
+[ Foto ]
+
+Basílio, [2026.12.14 13:57]
+@Antonio Cordeiro Parabéns pelo excelente levantamento 👏🏻👏🏻
+
+Belmira, [2026.12.14 13:58]
+Maria, pessoal, olhem: aqui já aparece o dispositivo T6. Gosto mesmo deste tipo de benefício, assim já posso ganhar bastante mais rendimentos. 👍
+
+Salvador, [2026.12.14 14:00]
+Esta atividade tem realmente muitos benefícios Eu pensava que já não haveria nenhuma atividade especial no final do ano mas não estava à espera que a TIMI lançasse um novo plano de recompensas
+
+Salvador, [2026.12.14 14:01]
+[ Foto ]
+
+Raul, [2026.12.14 14:03]
+Exatamente e desta vez a atividade não é apenas para os novos membros Os parceiros que já fazem parte da equipa também podem participar Para nós que temos trabalhado continuamente no desenvolvimento da equipa vale realmente a pena conhecer esta oportunidade
+
+Marco, [2026.12.14 14:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b58a130555dd89b8b035a006a8abb4f3cb032adecd169c499e74194d3a99ac3a.png)
+[Contexto 2](../../assets/originals/ba250e559d16173931781b708a97cc9088e2235029a4569c050eea196560ee8b.png)
+[Contexto 3](../../assets/originals/50a8ae6149ebaac2dfaa20bbc2ad5ee558cafa24cb0330452b9a8700ed996428.png)
+[Contexto 4](../../assets/originals/a0ddf365276a10ca58687472347dcb22c6b5e1fb5e50d26d9d6249424300dee3.png)
+[Contexto 5](../../assets/originals/46d46468a96a91ca780cd34646b2c5dd0f296c8219ea1a1f3b3e75d9e5be9376.png)
+[Contexto 6](../../assets/originals/7a2bf49223dd8bfa70da5871c8dd5295d0a541210e9d8c4bae0a6f6ba8a8546f.png)
+[Contexto 7](../../assets/originals/d31110bfd9f3a152c161ffd26fd1939818deef34a027c4fec5c5e6b0b73c4890.png)
+[Contexto 8](../../assets/originals/e8361278e0c54c1f0df9174d85bfcc77254070d1833211de8a9ea1c068d425a6.png)
+[Contexto 9](../../assets/originals/21d41b28b308db5e6e27e2b1ea6cacc88a4511e40f540f358fb49ced7cbc49c5.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/0e3990df2b78536be5a45d14ac170895f528c0679bc7a2583d179e05bb3bfb09.png)
+
+```text
+Basílio, [2026.12.14 13:39]
+Claro que sim o administrador também tem as suas próprias razões para agir assim
+
+Maria, [2026.12.14 13:40]
+[ Foto ]
+
+TIMI, [2026.12.14 13:41]
+[ Vídeo ]
+
+Maria, [2026.12.14 13:41]
+Parceiros, podem guardar esta imagem. Ela ajuda muito quando convidarem amigos ou familiares a juntarem-se ao TIMI.
+
+Raul, [2026.12.14 13:43]
+Exatamente acho que seria melhor guardar os vídeos porque estes colegas explicam tudo de forma muito clara e fácil de compreender
+
+Amélia, [2026.12.14 13:46]
+[ Foto ]
+
+Amélia, [2026.12.14 13:46]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas
+
+Belmira, [2026.12.14 13:47]
+[ Vídeo ]
+
+Belmira, [2026.12.14 13:48]
+Finalmente juntei-me ao TIMI como parceiro, e a pessoa que me convidou ajudou-me a comprar o dispositivo T5 para gerar rendimentos no TIMI.
+
+Aires, [2026.12.14 13:50]
+Parabéns pela entrada de um novo membro na tua equipa 👏🏻👏🏻
+
+Maria, [2026.12.14 13:50]
+[ Foto ]
+
+Maria, [2026.12.14 13:52]
+Consegui ajudar o meu amigo a comprar o dispositivo T5 e estou a gostar muito deste benefício. Não só recebo uma recompensa extra de 50% sobre a comissão, como o meu amigo que convidei também pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Belmira, [2026.12.14 13:54]
+Também gosto muito. Obrigado pela tua ajuda, Maria. 👍👍👍👍👍👍👍👏
+
+Antonio Cordeiro, [2026.12.14 13:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21d41b28b308db5e6e27e2b1ea6cacc88a4511e40f540f358fb49ced7cbc49c5.png)
+[Contexto 2](../../assets/originals/b78b1a3bc8d39deeb45ffeac3cac8b512500baac28ac8d8d628eeaf1bab4e660.png)
+[Contexto 3](../../assets/originals/8e89d4254e15fd52116c3356923afe04c0a1250c86a752c0dcee6fdf1fcaf38e.png)
+[Contexto 4](../../assets/originals/7792ed54e60f6c787cef5222b8bd586d0c7eaa41f257f1efec2b7e491a6bb336.png)
+[Contexto 5](../../assets/originals/6d0579d44bc3d004900d4b660f42dd676a3f54aacaf80c720329bd8fb9f9645a.png)
+[Contexto 6](../../assets/originals/392d087bba196501c80856553d2ec5ce836a86dd80243e8d3aca91a0e9712af2.png)
+[Contexto 7](../../assets/originals/3d7dca095a822678c906bdcc57f485436cdb282f615de47befe958c9290c2c29.png)
+[Contexto 8](../../assets/originals/0e3990df2b78536be5a45d14ac170895f528c0679bc7a2583d179e05bb3bfb09.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/23fbb816537f0a9861208da2592e6fd6c10ee9eb701064a01c4c21a507c5507d.png)
+
+```text
+Raul, [2026.12.14 13:29]
+Os colegas que ainda não compreenderam bem esta atividade podem guardar estes vídeos pois vão ajudar todos a perceber melhor o seu funcionamento
+
+Graciano, [2026.12.14 13:30]
+Antigamente o código era fixado no grupo, era só ver a mensagem fixada
+
+Costa, [2026.12.14 13:30]
+[ Foto ]
+
+nunes, [2026.12.14 13:30]
+.0.89
+
+JosFer, [2026.12.14 13:31]
+[ Foto ]
+
+JosFer, [2026.12.14 13:31]
+Acho que ganhei
+
+Aldegunda, [2026.12.14 13:31]
+Estou mesmo muito contente. Agradeço à pessoa que me convidou por me ter ajudado a comprar o dispositivo T5 e a juntar-me ao TIMI para gerar rendimentos. A pessoa que me convidou disse-me que posso usufruir de 7 dias de rendimentos do dispositivo T6. Que bom. 👏👏👏👏👏👏👏👏
+
+BarrosDaminana, [2026.12.14 13:33]
+Também não entendi porque de não fixar mais
+
+Costa, [2026.12.14 13:33]
+Primeiro levantamento!
+
+Gray Mercer, [2026.12.14 13:34]
+Já vi que a página já mostra o dispositivo T6. Então isso quer dizer que, às 19h00, depois de introduzir o código para ativar o dispositivo, o rendimento que vou ganhar será já os 121 USDT do dispositivo T6. 👍👍👍
+
+Carlos, [2026.12.14 13:37]
+Podes usufruir de 7 dias de rendimentos do dispositivo T6, no valor de 847 USDT, enquanto o dispositivo T5 rende 63 USDT por dia, ou seja, 441 USDT em 7 dias. Este benefício é bastante bom: são mais de 400 USDT de rendimento extra.
+
+beto, [2026.12.14 13:38]
+Obrigado pela recompensa 
+0,01
+
+ascaaa, [2026.12.14 13:39]
+Pois é, este benefício é mesmo muito bom... Acho que vou aproveitar esta oportunidade para convidar a minha família a juntar-se ao TIMI e tornar-se parceira oficial TIMI.
+
+Basílio, [2026.12.14 13:39]
+Claro que sim o administrador também tem as suas próprias razões para agir assim
+
+Maria, [2026.12.14 13:40]
+[ Foto ]
+
+TIMI, [2026.12.14 13:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e3990df2b78536be5a45d14ac170895f528c0679bc7a2583d179e05bb3bfb09.png)
+[Contexto 2](../../assets/originals/301d80a38d405179a41a877304df2803646e13ec934dc5d7682e0c56635c635f.png)
+[Contexto 3](../../assets/originals/39d3de9b2db65d5b0aacaa516cb851af0c92713f13a029f722aaddf8a3b10641.png)
+[Contexto 4](../../assets/originals/2b8542b5e65ebc89ed6afedad57999d51731383352dfbe8c00f5b7ff9554eab6.png)
+[Contexto 5](../../assets/originals/73f0e8fdf3dc23dc992e0abcc162974b85adaac1cccc87701ee7337aab6a62dc.png)
+[Contexto 6](../../assets/originals/9eeb9e816189191876f05507139976210be96937670bd6da2a621c9b88297011.png)
+[Contexto 7](../../assets/originals/12aa036fb7968b9b4fdb1a1c45a41cf8475fda99e6c107a693c17d1f589eb834.png)
+[Contexto 8](../../assets/originals/23fbb816537f0a9861208da2592e6fd6c10ee9eb701064a01c4c21a507c5507d.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/64aeda774d06bd11cb95e9a59253708a16d484aae374d1661c755b9e3f7ff710.png)
+
+```text
+Silva, [2026.12.14 13:27]
+[ Foto ]
+
+TIMI, [2026.12.14 13:27]
+[ Vídeo ]
+
+Graciano, [2026.12.14 13:28]
+Quando o grupo está aberto a tendência é de enviar mensagem, a minha sugestão seria que o ADM quando estiver a mandar o código fechasse passasse a abrir novamente o grupo de 2 ou 3 minutos após enviar o código, assim não haveria essa confusão
+
+Dricasena, [2026.12.14 13:28]
+Ótima idéia!
+
+TIMI, [2026.12.14 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.14 13:28]
+🎉 Muitos parabéns ao Rui, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos também que todos os parceiros tenham o Rui como objetivo, ajam ativamente e superem-se constantemente — o próximo a ser promovido serás tu! 💪
+
+Graciano, [2026.12.14 13:28]
+Sim
+
+Aldegunda, [2026.12.14 13:29]
+[ Foto ]
+
+Raul, [2026.12.14 13:29]
+[ Vídeo ]
+
+Raul, [2026.12.14 13:29]
+Os colegas que ainda não compreenderam bem esta atividade podem guardar estes vídeos pois vão ajudar todos a perceber melhor o seu funcionamento
+
+Graciano, [2026.12.14 13:30]
+Antigamente o código era fixado no grupo, era só ver a mensagem fixada
+
+Costa, [2026.12.14 13:30]
+[ Foto ]
+
+nunes, [2026.12.14 13:30]
+.0.89
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/719ea8d96fed8be8879ed0c165a9ed5bee2e3a8d2245d80d62afb8df132a47bf.png)
+[Contexto 2](../../assets/originals/fdb5f65306819542a0b7a72b3cd854ee23998ea78e4ab230aca37a8e5a1d5325.png)
+[Contexto 3](../../assets/originals/8fe584866e1ce17477b203da557394e6caa96dd18021217e2b3b2d51a491fb32.png)
+[Contexto 4](../../assets/originals/fe65745dca5f2c174ba7a5421d762d607a76511ec33824dcbd49cc67c8530449.png)
+[Contexto 5](../../assets/originals/6685c9213afb4c5f5dd46c5e2de656ade799aed45d9852b43fd2db4d04504907.png)
+[Contexto 6](../../assets/originals/428a786d45b1e1ae6f35862c16f289bb38f19c2667d0867e4e2d31839e788d1b.png)
+[Contexto 7](../../assets/originals/e69605391ecbbb492aab3c63e4ae75ebe70bb9c65eceb386cd9d8a0a3c79a245.png)
+[Contexto 8](../../assets/originals/64aeda774d06bd11cb95e9a59253708a16d484aae374d1661c755b9e3f7ff710.png)
+
