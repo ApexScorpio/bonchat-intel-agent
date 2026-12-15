@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T00:10:46.189316",
+  "at": "2026-12-15T00:11:17.810349",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-14",
@@ -21,14 +21,19 @@
       "remote_commit": "3373d4b98e237307dc3cf468897c8db878a7e095"
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "e35f52e2cddbafdfa55105f7077f16570635dcca3738e6ae530f0454f94d55dc",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 16.469,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/e35f52e2cddbafdfa55105f7077f16570635dcca3738e6ae530f0454f94d55dc/index.md",
+      "remote_commit": "754acda65c168447d92cccc31368ff25fa293b1b"
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -67,7 +72,8 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "cfb0416cd0d09871bfecf8e81b14d0717d3b1aefa5135a38c726e240973e9cf0"
+    "cfb0416cd0d09871bfecf8e81b14d0717d3b1aefa5135a38c726e240973e9cf0",
+    "e35f52e2cddbafdfa55105f7077f16570635dcca3738e6ae530f0454f94d55dc"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -76,7 +82,7 @@
     "native_copy_seconds": 3.872,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 51.563,
+    "elapsed_seconds": 83.188,
     "native_batch_elapsed_seconds": 10.562,
     "native_batch_views": 2,
     "native_batch_messages": 5
@@ -1327,13 +1333,7 @@
       "channel": "TIMI--NO.08",
       "frames": 687,
       "captured_at": "2026-12-14T00:26:46.485926"
-    },
-    {
-      "scan_key": "e35f52e2cddbafdfa55105f7077f16570635dcca3738e6ae530f0454f94d55dc",
-      "channel": "TIMI PORTUGAL DREAM TEAM",
-      "frames": 1,
-      "captured_at": "2026-12-15T00:10:38.203245"
     }
   ],
-  "latest_native_commit": "3373d4b98e237307dc3cf468897c8db878a7e095"
+  "latest_native_commit": "754acda65c168447d92cccc31368ff25fa293b1b"
 }
