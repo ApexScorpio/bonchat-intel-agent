@@ -3369,3 +3369,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5de9b54f479f9b600aae4c05d890e9ff1aaefafe7018924000f4bdcc517b6ccf.png)
 [Contexto 8](../../assets/originals/e72baa02d5daeb4a514b74378e98a3e80708808fb372b13bcb8208000bfb633f.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/1aa938a410ba1f92c0f13973306dab8686c180b26c4be954821f6feeef1579dd.png)
+
+```text
+Ana Rita, [2026.12.14 20:38]
+Boa noite
+
+TIMI--NO.08, [2026.12.14 20:39]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 20:39]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+Raquel Raimundo, [2026.12.14 20:39]
+🙋🏽‍♀️
+
+Alex, [2026.12.14 20:40]
+Parabéns muito bacana...
+
+Mariama, [2026.12.14 20:40]
+Boa noite
+
+Elizabete, [2026.12.14 20:40]
+boa noite
+
+Raul, [2026.12.14 20:40]
+[ Foto ]
+
+Raul, [2026.12.14 20:40]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Helena, [2026.12.14 20:42]
+boa noite família timi
+
+Aires, [2026.12.14 20:43]
+[ Vídeo ]
+
+Aires, [2026.12.14 20:43]
+[ Vídeo ]
+
+Guilherme, [2026.12.14 20:44]
+bo noite
+
+Carlos cardoso, [2026.12.14 20:44]
+boa  noite a todos
+
+Joana, [2026.12.14 20:44]
+boa noite
+
+Silva, [2026.12.14 20:46]
+Boa noite
+
+Marcio, [2026.12.14 20:47]
+Boa noite
+
+tiago fotógrafo, [2026.12.14 20:47]
+boa noite malta
+
+Mara caseiro, [2026.12.14 20:47]
+Boa noite
+
+Marta Domingos, [2026.12.14 20:48]
+presente
+
+verogarcias, [2026.12.14 20:49]
+Boa noite
+
+Sara Santos, [2026.12.14 20:49]
+Boa noite a todos
+
+Vady, [2026.12.14 20:49]
+Feliz noite família Timi
+
+gkajx, [2026.12.14 20:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e72baa02d5daeb4a514b74378e98a3e80708808fb372b13bcb8208000bfb633f.png)
+[Contexto 2](../../assets/originals/62b9d6ccd9f125e904f49395a1e02e5ae949c8ed860e0fd5ba437aa5a0cc0887.png)
+[Contexto 3](../../assets/originals/358785a1f801b40412d9d2c89308ed6da9bc59d735513992c69eac63d4d0eceb.png)
+[Contexto 4](../../assets/originals/59f05a620ee4aa0d59032f032f290fc44d4bc3520473e3b669ac78dc3aa01332.png)
+[Contexto 5](../../assets/originals/2e1061ac5e24f6f708e461f58991f8781cffb7fbc4bca6e5e42c8d45c98737af.png)
+[Contexto 6](../../assets/originals/4e77b3bca1cd8f64c894192081e5101a542b1215c51822624f71f74ccce7176e.png)
+[Contexto 7](../../assets/originals/5c439c2ba7b6de86c6606629235657b89023dfbc077f485fbe6f6f72b7ad0cf4.png)
+[Contexto 8](../../assets/originals/1aa938a410ba1f92c0f13973306dab8686c180b26c4be954821f6feeef1579dd.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/6b9613b4bec05644248ba32545a057ce737f2c8bf060bfe0c1b2fe8e75b5bad2.png)
+
+```text
+Beto, [2026.12.14 20:31]
+boa noite
+
+FerMatos, [2026.12.14 20:31]
+[ Foto ]
+
+aurora, [2026.12.14 20:32]
+boa tarde
+
+Ana Rita, [2026.12.14 20:32]
+[ Foto ]
+
+moncorvo, [2026.12.14 20:33]
+Boa tarde
+
+Nata, [2026.12.14 20:35]
+👍👍👍
+
+Pedro, [2026.12.14 20:35]
+boas
+
+Isabel Nobre, [2026.12.14 20:35]
+Boa noite
+
+Leopoldino Matranga, [2026.12.14 20:35]
+Boas
+
+Wilson, [2026.12.14 20:36]
+Boa noite
+
+Almeida, [2026.12.14 20:36]
+Presente
+
+Carvalho, [2026.12.14 20:37]
+Boa noite
+
+Dhon, [2026.12.14 20:37]
+Boa
+
+Delgado, [2026.12.14 20:38]
+Boa noite
+
+Emelly Mamede, [2026.12.14 20:38]
+boa noite
+
+edgar, [2026.12.14 20:38]
+Presente
+
+Wilson, [2026.12.14 20:38]
+Boa noite
+
+Valquria, [2026.12.14 20:38]
+Boa tarde!
+
+Antunes, [2026.12.14 20:38]
+boa noite
+
+Ana Rita, [2026.12.14 20:38]
+Boa noite
+
+TIMI--NO.08, [2026.12.14 20:39]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 20:39]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1aa938a410ba1f92c0f13973306dab8686c180b26c4be954821f6feeef1579dd.png)
+[Contexto 2](../../assets/originals/9bb363fdf531ea163dc28bf029a52e244d3736c888fe7636558b530f76b2b4d0.png)
+[Contexto 3](../../assets/originals/e0752c8bac1c373ef3c57fe2ef7fada4ae117395987064d1eaf25fb88a343e14.png)
+[Contexto 4](../../assets/originals/c8ea871f3084bf24da1970ef9d90df6f5c3a9d550cb829441fef0b871b74d5e4.png)
+[Contexto 5](../../assets/originals/16b85a949813aaabbdc8a7366b885610c56bfbf48af2f9937342a0f318a9a5dd.png)
+[Contexto 6](../../assets/originals/834fe56ceed9fb9355dadaddecd4456e76be294c4bea5f9e2e6cc33b5e130052.png)
+[Contexto 7](../../assets/originals/00511327eeebedd20edcf8bdbee3e1b25e5cd71f71e5d91ca6fd88370ebb21ff.png)
+[Contexto 8](../../assets/originals/6b9613b4bec05644248ba32545a057ce737f2c8bf060bfe0c1b2fe8e75b5bad2.png)
+
