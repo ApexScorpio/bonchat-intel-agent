@@ -836,3 +836,221 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ce3f0cd97eb8e9c73f0337f84bedc8e312b720e0a06ea1f45a15d180dd86a51c.png)
 [Contexto 8](../../assets/originals/3f1d3b13811efadbb3659e780d60472fe7c56338e03b1c51087e241ef86d6643.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/6befd3f4e632cae397fee473479414e7629d3f5a9b7f25b6bd45196b38193b18.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.14 21:46]
+📌📌📌Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 amanhã ao meio-dia, às 12h00, e 200 amanhã à noite, às 20h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+Filipe, [2026.12.14 21:46]
+pois é, claro que o conteúdo da reunião foi ótimo, de grande aprendizado. 
+mas percebestes que ele iria enviar o código na arca dos sonhos.
+
+catia maia, [2026.12.14 21:46]
+o codigo que deram ma reunião 68 nao era o mesmo que deram aqui
+
+catia maia, [2026.12.14 21:47]
+nao estou a entender nada
+
+Rosana, [2026.12.14 21:47]
+Não devia ter colocado aqui o código.
+
+Meire, [2026.12.14 21:47]
+ja passei por isso as vezes e por causa da Internet
+
+Nataliya, [2026.12.14 21:47]
+Boa noite!
+
+maria quintinhas, [2026.12.14 21:48]
+01
+
+Arliany, [2026.12.14 21:48]
+o da arca dos sonhos não saiu
+
+Aires, [2026.12.14 21:48]
+[ Foto ]
+
+Mel, [2026.12.14 21:48]
+Serio! Colocaram o código aqui em vez do grupo 0.10?
+
+Aires, [2026.12.14 21:48]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Arliany, [2026.12.14 21:48]
+eu acho
+
+verogarcias, [2026.12.14 21:48]
+FOI muito boa a runiao
+
+Silva, [2026.12.14 21:48]
+A TIMI está a criar novas oportunidades de crescimento através de campanhas, recompensas e formação de líderes. O sucesso depende da dedicação, do acompanhamento dos parceiros e da união da equipa.
+
+Juninho, [2026.12.14 21:49]
+ótimo reunião
+
+Karla, [2026.12.14 21:49]
+Fiquei na reunião até agora esperando o código, e foi colocado no outro grupo
+
+Elisa, [2026.12.14 21:49]
+boa a reunião.
+
+Adriana santos, [2026.12.14 21:49]
+Verdade !
+
+Jessica, [2026.12.14 21:49]
+juro
+
+Jessica, [2026.12.14 21:49]
+fogo
+
+Rosilene, [2026.12.14 21:49]
+A reunião foi no 068
+
+Catarino seita, [2026.12.14 21:49]
+vão registrar no grupo falta pouco tempo
+
+juh, [2026.12.14 21:49]
+não peguei tbm, pensei que fosse jogar no grupo que estava tendo a reunião
+
+Juninho, [2026.12.14 21:50]
+aprendo muito agradeço pela informação e checer mas timi
+
+Nuno Lemos, [2026.12.14 21:50]
+Eu também estive a aguardar no outro grupo da reunião 🤦‍♂️ Boa noite a todos
+
+Peixoto, [2026.12.14 21:50]
+boa noite e obrigada
+
+Basílio, [2026.12.14 21:50]
+No grupo 08 não houve nenhuma reunião
+
+Esteves, [2026.12.14 21:50]
+Então se não houve porque que houve um código aqui e não nos grupos das respetivas reuniões ?
+
+Rosilene, [2026.12.14 21:50]
+Nesse grupo normalmente acontece com o Jonathas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f1d3b13811efadbb3659e780d60472fe7c56338e03b1c51087e241ef86d6643.png)
+[Contexto 2](../../assets/originals/ac883e55d9fce764d1b91a9341d2ae15c3f18f7a45c9ec2c50bc1b3f2c77faee.png)
+[Contexto 3](../../assets/originals/4ed1a77075044611730d21d3384913f9862f4e8e92e2dabc9252d3c87e093cf8.png)
+[Contexto 4](../../assets/originals/a975ab200b958ca136794be3ba851b71ecaad6ff552d354252ec1baf3ef8210f.png)
+[Contexto 5](../../assets/originals/98448c2a19e82e6db2c184f90cf6cdc96747f2021cc3ad80e9275f0d7c22d064.png)
+[Contexto 6](../../assets/originals/f92377ec45f746ed9031bee29564188e046f237a40d01a76047a2e511d26cf69.png)
+[Contexto 7](../../assets/originals/a0756504a6e400e3d4ab70f9ab86cc8699212624743478ae34f0275d3b09e4d2.png)
+[Contexto 8](../../assets/originals/6befd3f4e632cae397fee473479414e7629d3f5a9b7f25b6bd45196b38193b18.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/6e565cc8a0d94c0dc7f61c1c6a7154bce6fd2ed072b003b2c9e45a9ff2189b25.png)
+
+```text
+Lurdes, [2026.12.14 21:44]
+Gente... O código enviado para os grupos das equipas não são para colocar aqui...
+
+Esteves, [2026.12.14 21:45]
+Exato 
+Não está certo
+
+Yolanda, [2026.12.14 21:45]
+chek in
+
+Basílio, [2026.12.14 21:45]
+O valor é aleatório
+
+Nataliya Voroshylova, [2026.12.14 21:45]
+Plano de Crescimento de Elite: visa não só a promoção dos membros, mas também o reconhecimento dos superiores que formam e apoiam a equipa.
+• Papel do bom líder: orientar pessoalmente, partilhar experiências e ajudar nas dificuldades, em vez de apenas dar ordens.
+• Apelo aos parceiros: valorizar o apoio recebido e, com a experiência adquirida, tornar-se também um líder para ajudar outras pessoas.
+• A seguir: apresentação de vídeos para visualização atenta.
+
+Juninho, [2026.12.14 21:45]
+boa noite
+
+Lurdes, [2026.12.14 21:45]
+Ao fazer isso estão a prejudicar a vossa equipa
+
+Analealuz, [2026.12.14 21:45]
+ola
+
+Moises Luz, [2026.12.14 21:45]
+Boa noite
+
+Esteves, [2026.12.14 21:45]
+Um uma pessoa está presente numa reunião e o código sai noutra ? 
+Não percebe e fico muito triste
+
+nelson, [2026.12.14 21:45]
+Boa noite
+
+nelson, [2026.12.14 21:45]
+Boa reunião
+
+Suellen, [2026.12.14 21:45]
+Boa noite
+
+marina, [2026.12.14 21:45]
+fBoa noite
+
+Andriy Atamanyuk, [2026.12.14 21:46]
+* Objetivo do Plano de Crescimento de Elite: não serve apenas para impulsionar a promoção dos membros, mas também para valorizar os líderes que se dedicam a formar talentos e apoiar a equipa.
+ * O que define um grande líder: vai além de dar ordens — acompanha de perto, partilha o que sabe e ajuda a superar obstáculos.
+ * Mensagem aos parceiros: reconheçam o apoio dos vossos mentores e, quando ganharem experiência, assumam esse mesmo papel para guiar outras pessoas.
+ * Próximo passo: vamos assistir a alguns vídeos importantes — peço a atenção de todos.
+
+Helder pina, [2026.12.14 21:46]
+boa noite
+
+Junior, [2026.12.14 21:46]
+boa noite a todos
+
+lucas, [2026.12.14 21:46]
+boa noite
+
+Ana Cunha, [2026.12.14 21:46]
+Não percebo Não recebi o código na Arca dos Sonhos
+
+TIMI Mall — Administrador, [2026.12.14 21:46]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 21:46]
+📌📌📌Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 amanhã ao meio-dia, às 12h00, e 200 amanhã à noite, às 20h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+Filipe, [2026.12.14 21:46]
+pois é, claro que o conteúdo da reunião foi ótimo, de grande aprendizado. 
+mas percebestes que ele iria enviar o código na arca dos sonhos.
+
+catia maia, [2026.12.14 21:46]
+o codigo que deram ma reunião 68 nao era o mesmo que deram aqui
+
+catia maia, [2026.12.14 21:47]
+nao estou a entender nada
+
+Rosana, [2026.12.14 21:47]
+Não devia ter colocado aqui o código.
+
+Meire, [2026.12.14 21:47]
+ja passei por isso as vezes e por causa da Internet
+
+Nataliya, [2026.12.14 21:47]
+Boa noite!
+
+maria quintinhas, [2026.12.14 21:48]
+01
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6befd3f4e632cae397fee473479414e7629d3f5a9b7f25b6bd45196b38193b18.png)
+[Contexto 2](../../assets/originals/79e0c03c2973d43195724ab2f61dbf70a44b770ddf3982bbbad4f88a37e2d929.png)
+[Contexto 3](../../assets/originals/c29adc97ca410d3f83d894269d2283389694ee7782f933407b9887b0db4e73cc.png)
+[Contexto 4](../../assets/originals/55d23c53bbea9093051bb57a5271243a7c3f0a6ed6afa0d0fb1bf3f7e97809ef.png)
+[Contexto 5](../../assets/originals/be83a8562980116450cb3f4981812fc062d76fcbb63d44fe7e29f23220d5fd22.png)
+[Contexto 6](../../assets/originals/1a4b3e00480411b3c391d07fcc4b8195a4b3238fe2ea00c1967d0a4fd00d1590.png)
+[Contexto 7](../../assets/originals/e09d091ca63ee03c6d14470ad28bb802239c35384cbe7a64fc20a826085cf031.png)
+[Contexto 8](../../assets/originals/6e565cc8a0d94c0dc7f61c1c6a7154bce6fd2ed072b003b2c9e45a9ff2189b25.png)
+
