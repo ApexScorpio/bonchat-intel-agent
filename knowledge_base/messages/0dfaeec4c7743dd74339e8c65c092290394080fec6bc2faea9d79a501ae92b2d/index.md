@@ -6922,3 +6922,280 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/01c3cea1c6948c857c772415c6b5067e35327dfff457ef99a071c6ec1ab184cd.png)
 [Contexto 8](../../assets/originals/720511ea3953e89d287e7d4096c0be8055a41ac762bed119310a3ead204a7813.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/679f2e7494fefd786ac25e1e7629dfbe2a1be130cdc529bf9b9db068898964a0.png)
+
+```text
+Tiago, [2026.12.14 16:15]
+ok
+
+MayaCesar, [2026.12.14 16:15]
+ok
+
+Jessica, [2026.12.14 16:15]
+Ok
+
+Cátia, [2026.12.14 16:15]
+ok
+
+Bica, [2026.12.14 16:15]
+ok
+
+Dayanne H Silva, [2026.12.14 16:15]
+Ok
+
+Sandra de Sá Pereira, [2026.12.14 16:15]
+Ok
+
+Simone Duarte, [2026.12.14 16:15]
+Ok
+
+Ticiane, [2026.12.14 16:15]
+certo
+
+Micaela Meireles, [2026.12.14 16:15]
+ok
+
+Fernandes, [2026.12.14 16:15]
+ok
+
+Nuno Cruz, [2026.12.14 16:15]
+ok
+
+Nadi 88, [2026.12.14 16:15]
+ок
+
+Tiago Oliveira, [2026.12.14 16:15]
+ok
+
+Solanje, [2026.12.14 16:15]
+Certo
+
+Monteiro, [2026.12.14 16:15]
+ok
+
+Almeida, [2026.12.14 16:15]
+ok
+
+Mily, [2026.12.14 16:15]
+Ok
+
+Leonardo, [2026.12.14 16:15]
+ok
+
+Adriano Alves, [2026.12.14 16:15]
+ok
+
+Flora, [2026.12.14 16:15]
+ok
+
+leandra, [2026.12.14 16:15]
+ok
+
+Wilson, [2026.12.14 16:15]
+Ok
+
+Cla, [2026.12.14 16:15]
+ok
+
+Vady, [2026.12.14 16:15]
+Ok
+
+Djeka, [2026.12.14 16:15]
+Ok
+
+Rita, [2026.12.14 16:15]
+ok
+
+Barbosa, [2026.12.14 16:15]
+Ok
+
+Andreia B., [2026.12.14 16:15]
+certo
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.14 16:15]
+obrigado!
+
+Gelson, [2026.12.14 16:15]
+Ok
+
+CordeiroElizeu, [2026.12.14 16:15]
+ok
+
+Santos, [2026.12.14 16:15]
+certo
+
+Tiago, [2026.12.14 16:15]
+ok
+
+Ferr.:, [2026.12.14 16:15]
+Ok
+
+Lucas, [2026.12.14 16:15]
+obrigado
+
+Scila, [2026.12.14 16:15]
+Certo
+
+Eunice, [2026.12.14 16:15]
+ok
+
+Iolanda V., [2026.12.14 16:15]
+obrigada
+
+wilma, [2026.12.14 16:15]
+Esta bem
+
+brunonettoo, [2026.12.14 16:15]
+Ok
+
+Olinda, [2026.12.14 16:15]
+ok
+
+carla, [2026.12.14 16:15]
+ok
+
+Semedo, [2026.12.14 16:15]
+OK
+
+Dayane, [2026.12.14 16:15]
+ok
+
+janaina silvino, [2026.12.14 16:15]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/720511ea3953e89d287e7d4096c0be8055a41ac762bed119310a3ead204a7813.png)
+[Contexto 2](../../assets/originals/c98addf1eb60c5d8fe93b61becaa25f9b1fdb2bd4238bb3f18676be2cef06016.png)
+[Contexto 3](../../assets/originals/260a342880f0d6d348b5bdd0174747b6ef61c12b8bafeb421e0b8b3554d034c6.png)
+[Contexto 4](../../assets/originals/7cde1b7c6f60613adb2f2f77f535715e62586d0c1425332876ccb144d3500de0.png)
+[Contexto 5](../../assets/originals/984fa1609c0f5745a88b3f9671d20dd8402ddecb98ac6ce260019b7984116e73.png)
+[Contexto 6](../../assets/originals/bfabc3001cfd15c072e779f5fa63c533ac94b238b69310c983b71955d2839891.png)
+[Contexto 7](../../assets/originals/68d1cebd903be74c4c3517b23d056da616c96cf70cdfe102690c4b9c1a935480.png)
+[Contexto 8](../../assets/originals/679f2e7494fefd786ac25e1e7629dfbe2a1be130cdc529bf9b9db068898964a0.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/b645e546705b0173e174d72f7fcb851f7249894a5b960f9b416ff409cddb0e96.png)
+
+```text
+TIMI, [2026.12.14 16:12]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.14 16:13]
+Pedimos a todos os parceiros que guardem esta informação importante. Se vocês ou os vossos amigos precisarem de ajuda, podem dirigir-se ao Centro de Experiência; o responsável do Centro de Experiência ajudar-vos-á a resolver os problemas.
+
+TIMI, [2026.12.14 16:14]
+[ Foto ]
+
+TIMI, [2026.12.14 16:14]
+Por fim, lembramos a todos os parceiros uma informação importante:
+Amanhã é o último dia dos produtos com benefícios da loja TIMI. Há apenas 400 vagas por dia, 200 em cada período, e a atividade termina assim que as vagas forem preenchidas. Isto significa que restam apenas 3 períodos antes do fim. Esperamos que todos preparem antecipadamente fundos suficientes, pois quando a compra começar será mais fácil conseguir comprar com sucesso.
+
+TIMI, [2026.12.14 16:15]
+A interação terminou. Pedimos a todos os parceiros que cliquem no link para entrar na sala de transmissão em direto. Assistir à transmissão em direto também permite obter números da sorte para trocar por recompensas em USDT.
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+keliane, [2026.12.14 16:15]
+Ok
+
+Marta, [2026.12.14 16:15]
+Ok
+
+Olga, [2026.12.14 16:15]
+ok
+
+nikolly, [2026.12.14 16:15]
+ok
+
+Juyce, [2026.12.14 16:15]
+ok
+
+Joyce, [2026.12.14 16:15]
+Ok
+
+mazoni, [2026.12.14 16:15]
+Ok
+
+João Batista, [2026.12.14 16:15]
+Ok
+
+Reis, [2026.12.14 16:15]
+ok
+
+Carlos Sampaio, [2026.12.14 16:15]
+Ok
+
+OLIM, [2026.12.14 16:15]
+ok
+
+Joelma, [2026.12.14 16:15]
+Ok
+
+Fabiano, [2026.12.14 16:15]
+ok
+
+Marcus, [2026.12.14 16:15]
+ok
+
+Santos, [2026.12.14 16:15]
+ok
+
+Tiago, [2026.12.14 16:15]
+ok
+
+MayaCesar, [2026.12.14 16:15]
+ok
+
+Jessica, [2026.12.14 16:15]
+Ok
+
+Cátia, [2026.12.14 16:15]
+ok
+
+Bica, [2026.12.14 16:15]
+ok
+
+Dayanne H Silva, [2026.12.14 16:15]
+Ok
+
+Sandra de Sá Pereira, [2026.12.14 16:15]
+Ok
+
+Simone Duarte, [2026.12.14 16:15]
+Ok
+
+Ticiane, [2026.12.14 16:15]
+certo
+
+Micaela Meireles, [2026.12.14 16:15]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/679f2e7494fefd786ac25e1e7629dfbe2a1be130cdc529bf9b9db068898964a0.png)
+[Contexto 2](../../assets/originals/9364ace361b6908b20c4c6a4bd7c354ed939e5e36a3d4e9a1c7d64f918c6b723.png)
+[Contexto 3](../../assets/originals/62618603f174443de84f05fa66f981fdf68b3dcff494e93cb67f0f3cfe813ecb.png)
+[Contexto 4](../../assets/originals/19f45b1b921d9e0b109d35e45d407ad3e0d78fa68c57da40ff8dc18cf6e43d4e.png)
+[Contexto 5](../../assets/originals/e6d7f1e206e6590a037063f1c2033078413bb1b0ff1cc7a4ba2ce0feec4e394c.png)
+[Contexto 6](../../assets/originals/27b08900a45b13dea17c6ffc34b65265db2c52f1e4ce2c5601d601fb315ba9a3.png)
+[Contexto 7](../../assets/originals/0f8b37d3b059e04e20a9c2678f2d4e2902b1c9b5884174e421a531861ba0b92a.png)
+[Contexto 8](../../assets/originals/b645e546705b0173e174d72f7fcb851f7249894a5b960f9b416ff409cddb0e96.png)
+
