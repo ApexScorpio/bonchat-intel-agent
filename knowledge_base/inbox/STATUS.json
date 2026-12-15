@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T18:15:42.010326",
+  "at": "2026-12-15T18:16:47.029809",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - LACUNA NATIVA E CONTROLOS",
   "target_date": "2026-12-14",
@@ -97,12 +97,12 @@
       "reason": "leitura nativa por lotes",
       "group_header_verified": true,
       "scan_key": "5e57f6ea2736ce538419c582af0eaf4c671d03941711eb3fcdb9504d9813f37b",
-      "frames": 4,
+      "frames": 16,
       "boundary_review_required": false,
       "elapsed_seconds": 615.547,
       "native_text_complete": false,
-      "native_blocks": 4,
-      "native_error_count": 0
+      "native_blocks": 9,
+      "native_error_count": 2
     },
     "TIMI Mall": {
       "complete": true,
@@ -161,14 +161,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 106,
-    "native_copy_seconds": 293.988,
+    "native_copy_calls": 111,
+    "native_copy_seconds": 305.58,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4675.266,
-    "native_batch_elapsed_seconds": 3639.666,
-    "native_batch_views": 836,
-    "native_batch_messages": 2036
+    "elapsed_seconds": 4740.282,
+    "native_batch_elapsed_seconds": 3696.268,
+    "native_batch_views": 852,
+    "native_batch_messages": 2066
   },
   "purpose": null,
   "scope_id": null,
@@ -1498,9 +1498,9 @@
     {
       "scan_key": "5e57f6ea2736ce538419c582af0eaf4c671d03941711eb3fcdb9504d9813f37b",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 4,
+      "frames": 16,
       "captured_at": "2026-12-15T00:31:35.927997"
     }
   ],
-  "latest_native_commit": "7dd49db3eab4eaaf71b583bf6509362ad3e33cff"
+  "latest_native_commit": "9d7cd3c4023876ee92d45b8564ef3a8a679d3e75"
 }
