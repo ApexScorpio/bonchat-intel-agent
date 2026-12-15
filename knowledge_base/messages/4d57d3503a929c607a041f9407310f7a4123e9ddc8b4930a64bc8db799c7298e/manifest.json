@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "scan_key": "4d57d3503a929c607a041f9407310f7a4123e9ddc8b4930a64bc8db799c7298e",
+  "channel": "TIMI Mall",
+  "target_date": "2026-12-14",
+  "scan_since": "2026-12-14",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-15T00:15:20.303243",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-14"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "c6f7008850e99054bd23aeefe8c81b760f7ff31ffb59fcf146b65e617163a8e5",
+      "file": "blocks/c6f7008850e99054bd23aeefe8c81b760f7ff31ffb59fcf146b65e617163a8e5.json",
+      "raw_sha256": "6293e862c936ab454d476475bcb766db7731061404cbe72bdb981e473c97fbad",
+      "frame_hash": "715782958ec7fbed504b274eb2a5f8240e5699a5daa78dc74849d356397c2ddd",
+      "context_frames": [
+        "715782958ec7fbed504b274eb2a5f8240e5699a5daa78dc74849d356397c2ddd"
+      ]
+    },
+    {
+      "block_id": "c515bfbfac7eb36622f511ed08bb6b7d732c2713c99f06f4959c42768d1c58b7",
+      "file": "blocks/c515bfbfac7eb36622f511ed08bb6b7d732c2713c99f06f4959c42768d1c58b7.json",
+      "raw_sha256": "6293e862c936ab454d476475bcb766db7731061404cbe72bdb981e473c97fbad",
+      "frame_hash": "465913ae90d8f104bc46e5898ca84fea1e2e1e8677f6a3f9fb40c20c20a6817b",
+      "context_frames": [
+        "465913ae90d8f104bc46e5898ca84fea1e2e1e8677f6a3f9fb40c20c20a6817b"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "715782958ec7fbed504b274eb2a5f8240e5699a5daa78dc74849d356397c2ddd",
+      "original_sha256": "f5492b35f8ddbf6d5cc5bddc293a9f7e72d2cd9f92ea688011ea57ed014b8593",
+      "image": "knowledge_base/assets/originals/f5492b35f8ddbf6d5cc5bddc293a9f7e72d2cd9f92ea688011ea57ed014b8593.png"
+    },
+    {
+      "frame_hash": "465913ae90d8f104bc46e5898ca84fea1e2e1e8677f6a3f9fb40c20c20a6817b",
+      "original_sha256": "8024a0c51fb20c7756e4712e7c66c70b24b3bbe83a057dd7f262514cd55478a2",
+      "image": "knowledge_base/assets/originals/8024a0c51fb20c7756e4712e7c66c70b24b3bbe83a057dd7f262514cd55478a2.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "inherited_verified_prefix": {
+    "scan_key": "7f73daf43cd4abee64a5fc00ab075e3b81e4ea72369c865fc2d17f41a1555898",
+    "frames": 1,
+    "resume_proof": {
+      "dy": 42,
+      "overlap_rows": 506,
+      "equal_fraction": 1.0,
+      "reference_from_y": 160,
+      "current_from_y": 292,
+      "native_text_verified": true,
+      "pixel_overlap_verified": true,
+      "frame_hash": "715782958ec7fbed504b274eb2a5f8240e5699a5daa78dc74849d356397c2ddd"
+    }
+  }
+}
