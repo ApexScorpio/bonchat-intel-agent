@@ -496,3 +496,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1c7261c41a64231f038e7064c08d0c2efecbcf6b3e73010da4d4a634093c3652.png)
 [Contexto 8](../../assets/originals/f04d1e0d3b7c5c40d76750718687dc018453d802602a1af708039306cbe8b04f.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/141e313a58c57bdfaecd658ba40fbea11eec4fdcec4f1271f79c1b0f945c1baa.png)
+
+```text
+Conceição, [2026.12.14 22:00]
+[ Foto ]
+
+murilo Teixeira, [2026.12.14 22:00]
+parecem que não lê os avisos
+
+Salomao, [2026.12.14 22:00]
+boa noite
+
+Meire, [2026.12.14 22:00]
+[ Foto ]
+
+Eliacy, [2026.12.14 22:01]
+Boa noite terminei a formação e hoje ganhei o bónus de 9 USDT + 3 pontos.
+obrigada Theodore
+
+Aires, [2026.12.14 22:01]
+@Eliacy Fantástico Parabéns! 👏🏻👏🏻
+
+Valvira, [2026.12.14 22:01]
+parabéns
+
+Jesus, [2026.12.14 22:01]
+tem que escrever esses avisos em mandarim pra eles entenderem melhor
+
+Jessica, [2026.12.14 22:03]
+kkkkkkkk isso já está a ser dimas
+
+Basílio, [2026.12.14 22:04]
+😢😢
+
+odete fugareu, [2026.12.14 22:04]
+Parceiros,  éste grupo timi 08 é o grupo donde todos os parceiros dos diferentes gestores convergem, más, cada gestor faz a sua reunião no seu grupo particular é e lá que são colocados os códigos de resgate durante a reunião, não podemos trazê-los para éste grupo para não gerar confusões.
+
+Meury, [2026.12.14 22:05]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f04d1e0d3b7c5c40d76750718687dc018453d802602a1af708039306cbe8b04f.png)
+[Contexto 2](../../assets/originals/6930727a2fa4242bd39eadce891ff44ec5b718314ce6952e58df5d81f5a59b51.png)
+[Contexto 3](../../assets/originals/33ff97509cbde17337a09dd1f52a96cc424a1f83c830e1546f7fcbb5cc97c0fc.png)
+[Contexto 4](../../assets/originals/baf99682c6fb527e8caf17f224637e4bdb6b5681fc628b2a078f662a0c13578a.png)
+[Contexto 5](../../assets/originals/680c00563c5b69570b96b14f2a2603b7b8ca6dee4f40b4360b3427e17c3b63b3.png)
+[Contexto 6](../../assets/originals/6d11bf6f0bcc24e8784ea59a47b6c77b1f2e318897bdab4b61b4d20258f44b6f.png)
+[Contexto 7](../../assets/originals/2412f2382004cb7e729ab7bfbace3deeed067619c4725e39b856e478de4b1fb3.png)
+[Contexto 8](../../assets/originals/141e313a58c57bdfaecd658ba40fbea11eec4fdcec4f1271f79c1b0f945c1baa.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/2e85704181ddc2f1230f3907f974e25606785e41418a1f1636e847d67620b687.png)
+
+```text
+Marcelo Santos, [2026.12.14 21:56]
+boa noite maltinha
+
+Juninho, [2026.12.14 21:56]
+Foi também falado sobre a preparação das lojas de experiência. Os parceiros que vivem perto podem participar, dando ideias para a decoração e organização dos espaços. A empresa pretende envolver todos neste projeto e valorizar as opiniões e sugestões da equipa.
+
+VivianaSilva, [2026.12.14 21:56]
+boa noite
+
+Vitória Rodrigues, [2026.12.14 21:56]
+Boa noite
+
+Jesus, [2026.12.14 21:57]
+[ Foto ]
+
+bruna, [2026.12.14 21:57]
+boa noite
+
+Nataliya, [2026.12.14 21:57]
+Boa!
+
+Juninho, [2026.12.14 21:58]
+A empresa pretende alcançar 2% de quota de mercado até ao final de dezembro e, para isso, lançou uma campanha promocional. Os parceiros antigos têm uma recompensa de recomendação aumentada em 50%, enquanto os novos podem experimentar equipamentos superiores. Esta é também uma oportunidade para divulgar melhor a plataforma.
+
+Mariane, [2026.12.14 21:58]
+🙋🏻‍♀️🙋🏻‍♀️
+
+Paulo, [2026.12.14 21:58]
+Boa noite, bom descanso
+
+964778375, [2026.12.14 21:59]
+Boa noite
+
+mimi, [2026.12.14 21:59]
+Buenas noches 🥷🏽
+
+Tatiane, [2026.12.14 21:59]
+[ Foto ]
+
+Borges, [2026.12.14 21:59]
+boa noite
+
+Conceição, [2026.12.14 22:00]
+[ Foto ]
+
+murilo Teixeira, [2026.12.14 22:00]
+parecem que não lê os avisos
+
+Salomao, [2026.12.14 22:00]
+boa noite
+
+Meire, [2026.12.14 22:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/141e313a58c57bdfaecd658ba40fbea11eec4fdcec4f1271f79c1b0f945c1baa.png)
+[Contexto 2](../../assets/originals/f94f0f2044a813011776a45a05997f51914abf166e1bea06beb18ff6e94f7197.png)
+[Contexto 3](../../assets/originals/d296065bcb8f766a23b4d2fe678c227f69d347d569b0bf01cd9bfff8c4007541.png)
+[Contexto 4](../../assets/originals/63e70ae31918970bd21f8b18961bd6d606f9345824b626cff83b593e30c39036.png)
+[Contexto 5](../../assets/originals/2513014c64e348c7a43138fb66a354cb13bd5ec6c0217807e9c374c5dccda37b.png)
+[Contexto 6](../../assets/originals/f41e7fcd0cd0a62cf9c96972a5ff0fbc4469882ebe522d95a4b2fbf143f398fd.png)
+[Contexto 7](../../assets/originals/8dd2a60ab3d96812e1272fe7c0c06ed49a0932dee9cdebcc8fa68b6e8ae0c0e6.png)
+[Contexto 8](../../assets/originals/2e85704181ddc2f1230f3907f974e25606785e41418a1f1636e847d67620b687.png)
+
