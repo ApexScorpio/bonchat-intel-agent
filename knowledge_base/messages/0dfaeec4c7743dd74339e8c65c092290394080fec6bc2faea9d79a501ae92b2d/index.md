@@ -5378,3 +5378,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/79fedfb56dd3cb9073a71b61303c14a5ebf493cd83388f3e3852466deb5b6adf.png)
 [Contexto 8](../../assets/originals/be68cc05bc7693fb1eadd1c725ad133a1a460131253bf8a82b45921ccc424b64.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/e9d27cff7b34f4e559e22d3f85f81daee87dc40d24087f829bf24753493b1359.png)
+
+```text
+rosi, [2026.12.14 17:09]
+[ Foto ]
+
+rosi, [2026.12.14 17:09]
+Olá a todos! 👋😊
+Sou a Rosivane 🎉 Hoje consegui recrutar novos membros para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USD
+💵 Bónus de recrutamento de 50%: 28 USDT
+Ganho total de hoje: 56+28=84
+
+O meu amigo recebeu 3 dias de acesso T4: 30+30+30, num total de 90 USDT.
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Basílio, [2026.12.14 17:10]
+[ Foto ]
+
+Amélia, [2026.12.14 17:10]
+Como não respondeste às mensagens do teu gestor durante muito tempo a equipa administrativa verificou a situação e suspendeu o teu equipamento para garantir a segurança dos teus fundos e da tua conta
+
+Bia, [2026.12.14 17:12]
+Olá a todos, sou a Bia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Psilva, [2026.12.14 17:12]
+[ Foto ]
+
+Psilva, [2026.12.14 17:12]
+[ Foto ]
+
+Basílio, [2026.12.14 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be68cc05bc7693fb1eadd1c725ad133a1a460131253bf8a82b45921ccc424b64.png)
+[Contexto 2](../../assets/originals/a7edd2ce5d168e13d0876838d92a25657006b55e087e6029410a45956b0d824e.png)
+[Contexto 3](../../assets/originals/e77dcf0dab64d5be708459d5008fdee23475b6772b4ba0a22e9ac7a0632a2f59.png)
+[Contexto 4](../../assets/originals/28f0d54e62615abd41025afb625711e89f11495a2662bc7cfba428cff0ee598c.png)
+[Contexto 5](../../assets/originals/d74a2ede7c66915bf08912dfe78295a2eb7e3977bdb618bec162217a1ec237d7.png)
+[Contexto 6](../../assets/originals/497231f6bfad32d327480a257da24aec1e2351ca2809a5d0774ab94c34fe8eb0.png)
+[Contexto 7](../../assets/originals/e8d4741371714f32f656b31b929d4b9569d118afd4a96cfbceefaa4e6dfe05b3.png)
+[Contexto 8](../../assets/originals/e9d27cff7b34f4e559e22d3f85f81daee87dc40d24087f829bf24753493b1359.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/3ac5e3b3b320320a63c8665610de5d20632e3f1ef790245dd88664cecb15887e.png)
+
+```text
+Psilva, [2026.12.14 17:04]
+[ Foto ]
+
+Psilva, [2026.12.14 17:04]
+[ Foto ]
+
+Basílio, [2026.12.14 17:05]
+[ Foto ]
+
+Aires, [2026.12.14 17:07]
+Analisa com atenção esta captura de ecrã que partilhei contigo e memoriza bem as informações
+
+Psilva, [2026.12.14 17:07]
+[ Foto ]
+
+rosi, [2026.12.14 17:09]
+[ Foto ]
+
+rosi, [2026.12.14 17:09]
+Olá a todos! 👋😊
+Sou a Rosivane 🎉 Hoje consegui recrutar novos membros para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USD
+💵 Bónus de recrutamento de 50%: 28 USDT
+Ganho total de hoje: 56+28=84
+
+O meu amigo recebeu 3 dias de acesso T4: 30+30+30, num total de 90 USDT.
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9d27cff7b34f4e559e22d3f85f81daee87dc40d24087f829bf24753493b1359.png)
+[Contexto 2](../../assets/originals/f6d7d4702576931171b40a860a19de0f63ef994ee48737b0614832bd0602ec20.png)
+[Contexto 3](../../assets/originals/7e2305d0ba74ba1612437d1e0da0f33a666e70b096eaafd65f272ef60d96d18c.png)
+[Contexto 4](../../assets/originals/a7ffd3d4f1d83f68dac9b1d787aaf1d2030a5e1c1d18be8e06afd8435da5c0da.png)
+[Contexto 5](../../assets/originals/f75722649862bfc1bd7612eae77fec53cb8f786a816373da02ada307969157dc.png)
+[Contexto 6](../../assets/originals/9ab20f4004708bea8ee3c58a65434deb299d4549f4c37dd4d9dafc523ac936f7.png)
+[Contexto 7](../../assets/originals/a59299f4f001855173e83eb7ba0944595a7b0531d6d1ef7dd8c3443ed80fa287.png)
+[Contexto 8](../../assets/originals/3ac5e3b3b320320a63c8665610de5d20632e3f1ef790245dd88664cecb15887e.png)
+
