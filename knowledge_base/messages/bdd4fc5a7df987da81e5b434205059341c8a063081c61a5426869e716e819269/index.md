@@ -680,3 +680,376 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/12850420f4f0ebbeabb207920640d67182b970542f09fec7be6092a14180b571.png)
 [Contexto 8](../../assets/originals/02205a1110425a33a7f729b563b796560df1059010b822ca030cdb0f30e6106b.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/84c696fc709475e9360d8cf6d43849ca338b4f0bcb54cd9dba2daab324dc3672.png)
+
+```text
+mazoni, [2026.12.14 13:15]
+Valeu 0.44
+
+nuñez, [2026.12.14 13:15]
+[ Foto ]
+
+Leidy, [2026.12.14 13:15]
+0.24  obrigada
+
+nuñez, [2026.12.14 13:15]
+Obrigada
+
+Luziene Araújo, [2026.12.14 13:15]
+[ Foto ]
+
+Madalena Rodrigues, [2026.12.14 13:15]
+Obrigada
+
+Paulo Jorge, [2026.12.14 13:15]
+obrigado
+
+Dália Da Silva, [2026.12.14 13:15]
+0,09 obrigada timi 😁
+
+Tavares Lourenço, [2026.12.14 13:15]
+Obrigada
+
+yuhri, [2026.12.14 13:15]
+1.22 obrigado
+
+Conceição, [2026.12.14 13:15]
+Todos os parceiros, novos e antigos, poderão beneficiar das respetivas vantagens!
+🎁 1. Os recrutadores recebem um bónus adicional de 50% nas recompensas de recrutamento!
+Recrutamento de T3: Recompensa original de 56 USDT, agora 84 USDT.
+Recrutamento de T4: Recompensa original de 195 USDT, agora 292,5 USDT.
+Recrutamento de T5: Recompensa original de 405 USDT, agora 607,5 USDT.
+🎁 2. Benefícios exclusivos para os novos parceiros:
+Novo parceiro que adquirir um equipamento T3: poderá usufruir de 3 dias de experiência com um equipamento T4.
+Novo parceiro que adquirir um equipamento T4: poderá usufruir de 5 dias de experiência com um equipamento T5.
+Novo parceiro que adquirir um equipamento T5: poderá usufruir de 7 dias de experiência com um equipamento T6.
+📅 Período da campanha: de 14 a 20 de dezembro.
+
+Luziene Araújo, [2026.12.14 13:15]
+0.05 obrigado
+
+Cátia, [2026.12.14 13:15]
+1.01
+
+figueira, [2026.12.14 13:15]
+deu logo esgotado
+
+Lisa, [2026.12.14 13:16]
+Esgotado
+
+Paulo Jorge, [2026.12.14 13:16]
+obrigado 0.19
+
+FSousa, [2026.12.14 13:16]
+obrigada 😊
+
+Almeida, [2026.12.14 13:16]
+Obrigado
+
+Gray Mercer, [2026.12.14 13:16]
+[ Foto ]
+
+Denis Cabral, [2026.12.14 13:16]
+🥳 🎉 🤑 0,62 Obrigado‼️🙏🤑
+
+Vargas, [2026.12.14 13:16]
+681586
+
+BarrosDaminana, [2026.12.14 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02205a1110425a33a7f729b563b796560df1059010b822ca030cdb0f30e6106b.png)
+[Contexto 2](../../assets/originals/756498930136d62f88c1f4e679009a1414ab66a18841526568ad5d6826df98a2.png)
+[Contexto 3](../../assets/originals/82ee58f24bd59b87d92a2939b1ddc1f86062ddea74e4ae713a7c4f8bd750db5e.png)
+[Contexto 4](../../assets/originals/afe18637dd68df90cec651bd729808ccd3e9494bcc1a979ad5e232cb622bc384.png)
+[Contexto 5](../../assets/originals/d20f6cc8a1add3ce385b42590a2aaec8a22ec57d8138e2cfa31462a4aa1044cb.png)
+[Contexto 6](../../assets/originals/b71a492650c22b92cb82734f4f9cf885f955dc5bc58192569f626dba91e0234f.png)
+[Contexto 7](../../assets/originals/efffb30f462538dbcbe23ff4d57a38cd3714e1c3eaf16597f8702d49989176e9.png)
+[Contexto 8](../../assets/originals/84c696fc709475e9360d8cf6d43849ca338b4f0bcb54cd9dba2daab324dc3672.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/dc2dcd0cec93fa72953f77597fef19dbb2e706207a71bc6a665f916ffe800631.png)
+
+```text
+Anabela, [2026.12.14 13:14]
+[ Foto ]
+
+Dias, [2026.12.14 13:14]
+o
+
+Juyce, [2026.12.14 13:14]
+obrigado
+
+Negrao, [2026.12.14 13:14]
+obrigado
+
+Rita Silvestre, [2026.12.14 13:14]
+1.15 obrigada
+
+Araújo, [2026.12.14 13:14]
+obrigado 1.61
+
+Geny, [2026.12.14 13:14]
+0,9
+
+Victória Alves ✨, [2026.12.14 13:14]
+[ Foto ]
+
+Infinity, [2026.12.14 13:14]
+[ Foto ]
+
+Infinity, [2026.12.14 13:14]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,80$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Geny, [2026.12.14 13:14]
+Obrigada
+
+Victória Alves ✨, [2026.12.14 13:14]
+0.90 obrigada 💗
+
+Marcos H fonseca silva, [2026.12.14 13:15]
+Obrigado!
+
+cristina, [2026.12.14 13:15]
+resgatado
+
+Placido, [2026.12.14 13:15]
+0.28 graça mil my TIMI! Sempre a somar:);)
+
+Paulo Jorge, [2026.12.14 13:15]
+olá 0.19
+
+mazoni, [2026.12.14 13:15]
+Valeu 0.44
+
+nuñez, [2026.12.14 13:15]
+[ Foto ]
+
+Leidy, [2026.12.14 13:15]
+0.24  obrigada
+
+nuñez, [2026.12.14 13:15]
+Obrigada
+
+Luziene Araújo, [2026.12.14 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84c696fc709475e9360d8cf6d43849ca338b4f0bcb54cd9dba2daab324dc3672.png)
+[Contexto 2](../../assets/originals/dea482e98cb3dc4cb750dfcde215281ac1fa5dbe400c790ab2b5e77880856811.png)
+[Contexto 3](../../assets/originals/8da7ce231b47a67398bf1c9470c8cde1cb8fa9f94fa15d4d075641bb918e8227.png)
+[Contexto 4](../../assets/originals/ac3831e14b6b2faf65f7849135c953ed7d60a83d5ea0885446ff97a67cc77a82.png)
+[Contexto 5](../../assets/originals/0ab67d5256dd668e1783f6783b3d7853c4d347a910590b76ecae235765ef0bd5.png)
+[Contexto 6](../../assets/originals/d5add6fcbd7f827ba1161ee117dcad65774db26b9b01dc2fcfe5247812f2d333.png)
+[Contexto 7](../../assets/originals/ef7c0049b788e892c42465e0d5fae7b6f69eb7ea08ed70663cf69ca6564af685.png)
+[Contexto 8](../../assets/originals/dc2dcd0cec93fa72953f77597fef19dbb2e706207a71bc6a665f916ffe800631.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a7b8bede4a6d989283244f485823d32bf789874bb6c5bbf7715a17ba99f06812.png)
+
+```text
+Ana Silva, [2026.12.14 13:13]
+0,2
+
+Nena, [2026.12.14 13:13]
+1.10
+
+Lucia, [2026.12.14 13:13]
+1,16
+Obrigada
+
+Patrícia Nogueira Timi, [2026.12.14 13:13]
+0.77 obrigada 🙏
+
+Ana, [2026.12.14 13:13]
+0.47 obrigado 🙏
+
+Jessé, [2026.12.14 13:13]
+63
+
+Agnalda, [2026.12.14 13:13]
+1.06 obrigada
+
+Alicia, [2026.12.14 13:13]
+Obrigada
+
+Conceição, [2026.12.14 13:13]
+0.94
+
+Nuno, [2026.12.14 13:13]
+0.31
+
+Jesselainy Quaresma, [2026.12.14 13:13]
+0.11
+
+𝓐𝓷𝓭𝓻𝓮𝓪, [2026.12.14 13:13]
+obg 0,84
+
+Dayanne H Silva, [2026.12.14 13:13]
+0.56
+Obrigado
+
+Vargas, [2026.12.14 13:13]
+obg 0.07
+
+klifton, [2026.12.14 13:13]
+0,43
+
+Castanheira, [2026.12.14 13:14]
+qual o código?
+
+Marcia Prietsch, [2026.12.14 13:14]
+68 obrigado
+
+Lais Carvalho, [2026.12.14 13:14]
+1.05
+
+ANELIZA RODRIGUES, [2026.12.14 13:14]
+1,25 🙏🏼
+
+Silva, [2026.12.14 13:14]
+0,30 obrigada
+
+Dina, [2026.12.14 13:14]
+parabéns
+
+vanessa, [2026.12.14 13:14]
+0.58obrigado
+
+Amaral, [2026.12.14 13:14]
+1.13
+
+Amaral, [2026.12.14 13:14]
+obrigado
+
+Jessé, [2026.12.14 13:14]
+obrigado
+
+Paula, [2026.12.14 13:14]
+número sorte 86
+
+MayaCesar, [2026.12.14 13:14]
+obrigado timi
+
+Maria, [2026.12.14 13:14]
+0.66 grato
+
+Stianeth, [2026.12.14 13:14]
+1.13
+
+Anabela, [2026.12.14 13:14]
+[ Foto ]
+
+Dias, [2026.12.14 13:14]
+o
+
+Juyce, [2026.12.14 13:14]
+obrigado
+
+Negrao, [2026.12.14 13:14]
+obrigado
+
+Rita Silvestre, [2026.12.14 13:14]
+1.15 obrigada
+
+Araújo, [2026.12.14 13:14]
+obrigado 1.61
+
+Geny, [2026.12.14 13:14]
+0,9
+
+Victória Alves ✨, [2026.12.14 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc2dcd0cec93fa72953f77597fef19dbb2e706207a71bc6a665f916ffe800631.png)
+[Contexto 2](../../assets/originals/deae93829644325da2a3bec7fd53e4631b3bc7debfb2a0711da3baa8617c5e98.png)
+[Contexto 3](../../assets/originals/e1d4efbbbbc21bb7f5c4c8479cbdc67a8cbf17b720cd8be9128f870ba43b5590.png)
+[Contexto 4](../../assets/originals/d885c72b916abe2467f14fab66227d8795ac89da94bf8f08a00077309a44021b.png)
+[Contexto 5](../../assets/originals/6c11a9b290bc15d140d47f5a15a9e383868e59a759ddd58d21b2ecab53d38457.png)
+[Contexto 6](../../assets/originals/aba7d40dd42c577866db9aea785011d66e600fa84d3f666a33f252288369f249.png)
+[Contexto 7](../../assets/originals/f18efba02825a439c9df8c7fbd741d52112022ac4b07b02f036cc0f18258bcb6.png)
+[Contexto 8](../../assets/originals/a7b8bede4a6d989283244f485823d32bf789874bb6c5bbf7715a17ba99f06812.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/213f8ae1d9c17d9a2f1aae876c1bf4ddfd6022358e1ad448517675cadc1b1a41.png)
+
+```text
+vanilson, [2026.12.14 13:13]
+[ Foto ]
+
+Reji🇧🇷🌹, [2026.12.14 13:13]
+[ Foto ]
+
+Aldegunda, [2026.12.14 13:13]
+Agradeço à pessoa que me convidou por me ter ajudado a comprar o dispositivo T5 e a juntar-me ao TIMI como parceiro TIMI.
+
+YARA VARELA, [2026.12.14 13:13]
+0.24
+
+Godinho, [2026.12.14 13:13]
+[ Foto ]
+
+Madalena Rodrigues, [2026.12.14 13:13]
+[ Foto ]
+
+Cleo, [2026.12.14 13:13]
+1.22
+
+vanilson, [2026.12.14 13:13]
+0.86
+
+Patrícia Nogueira Timi, [2026.12.14 13:13]
+[ Foto ]
+
+Ana Silva, [2026.12.14 13:13]
+0,2
+
+Nena, [2026.12.14 13:13]
+1.10
+
+Lucia, [2026.12.14 13:13]
+1,16
+Obrigada
+
+Patrícia Nogueira Timi, [2026.12.14 13:13]
+0.77 obrigada 🙏
+
+Ana, [2026.12.14 13:13]
+0.47 obrigado 🙏
+
+Jessé, [2026.12.14 13:13]
+63
+
+Agnalda, [2026.12.14 13:13]
+1.06 obrigada
+
+Alicia, [2026.12.14 13:13]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7df9d1bb74930074b5ff466b127f133d4b5f727d7d10ce83b3a2988d493035be.png)
+[Contexto 2](../../assets/originals/2422a63ae94b5772927d6d09191e407b8d26e8487c68c4a450c3eb75ad60386e.png)
+[Contexto 3](../../assets/originals/b05e371a29d51eebb0d31a3330a3267b709ef2f8ca7bbeca20a21b2d032d0c69.png)
+[Contexto 4](../../assets/originals/72cba0b2f60ef7bf1a3b8d4f40971330bb95480c241eb3b13d48fcc569d3ab97.png)
+[Contexto 5](../../assets/originals/02ee432b956817d238b3f59825bc1d1d4c659d50cb7b3b7848f170d7884fc80b.png)
+[Contexto 6](../../assets/originals/b6a28d493dbfe483b986c65c68528d701af2f99102513a3e15d81552b0e92336.png)
+[Contexto 7](../../assets/originals/6e93a7dfb056eb89a8ae00fe70b52153f71e1d18c950cec41e630c660701417b.png)
+[Contexto 8](../../assets/originals/213f8ae1d9c17d9a2f1aae876c1bf4ddfd6022358e1ad448517675cadc1b1a41.png)
+
