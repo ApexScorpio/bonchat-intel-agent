@@ -3126,3 +3126,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1b28a5ea9603b45086e9a0f13d76d79e77ebc26be3d728597be3e38e859d394d.png)
 [Contexto 8](../../assets/originals/8c8cb83250be26cc500c081f7a3de0ac624cbf9ba07997a9e73822008e78a698.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/30c42e0bf92369f2ef87ac9dde63822848a9ace34508d9ea841a758584f3795a.png)
+
+```text
+Theodore, [2026.12.14 21:15]
+[ Foto ]
+
+Theodore, [2026.12.14 21:15]
+Porquê?
+
+Theodore, [2026.12.14 21:16]
+Porque por trás deste resultado está o esforço do próprio Joaquim, mas também o tempo e a energia que o Mikael investiu.
+
+Theodore, [2026.12.14 21:16]
+Vejam todos umas palavras que o próprio Mikael disse.
+
+Theodore, [2026.12.14 21:16]
+Patrão, este fim de semana foi todo dedicado à TIMI. Ainda tenho mais pessoas para recrutar, mas por hoje fica por aqui, estou mesmo cansado.
+
+Este fim de semana, andei de porta em porta a apresentar a TIMI e o Bonchat às pessoas, a ajudá-las a instalar, a registar, a criar carteiras bancárias, a fazer recargas, transferências e compras, entre outras operações.
+
+Theodore, [2026.12.14 21:17]
+[ Vídeo ]
+
+Theodore, [2026.12.14 21:17]
+Caros parceiros, estas palavras deixaram-me muito tocado.
+
+Theodore, [2026.12.14 21:18]
+Ele não se limitou a distribuir tarefas; saiu ele próprio, visitou casa por casa, explicou repetidamente e ajudou os novos membros, passo a passo, a resolver os problemas de operação. Depois de um dia inteiro ocupado, mesmo cansado, continuava a pensar em como ajudar mais parceiros.
+
+Theodore, [2026.12.14 21:19]
+Este tipo de dedicação não é fácil, e é precisamente aí que reside o aspeto mais digno de respeito num superior responsável.
+
+Theodore, [2026.12.14 21:19]
+Pela dedicação do Mikael, a empresa concedeu-lhe um prémio de apoio de elite de 500 dólares. Eu próprio recompensei-o adicionalmente com 300 dólares, num total de 800 dólares. Além disso, as despesas de combustível e de alimentação geradas nesse dia também foram totalmente reembolsadas.
+
+Theodore, [2026.12.14 21:20]
+Quero que todos compreendam: quando os membros da equipa alcançam resultados, isso merece felicitações; mas os superiores que, nos bastidores, dedicam tempo, paciência e energia para ajudar os membros a crescer também merecem igualmente reconhecimento.
+
+Theodore, [2026.12.14 21:20]
+O significado do Plano de Crescimento de Elite não é apenas ajudar os membros a lutar pela promoção; mais importante ainda, é fazer com que os superiores que estão dispostos a formar talentos e a apoiar ativamente a equipa sejam reconhecidos.
+
+Theodore, [2026.12.14 21:21]
+Um superior excelente não se limita a dizer aos membros o que devem fazer; está disposto a orientar pessoalmente, a partilhar experiências e a dar apoio quando os membros enfrentam dificuldades.
+
+Theodore, [2026.12.14 21:21]
+Espero que cada parceiro saiba valorizar a ajuda do seu superior, e também espero que os parceiros que já têm experiência possam, no futuro, tornar-se superiores como este e transmitir a sua experiência a mais pessoas.
+
+Theodore, [2026.12.14 21:23]
+A seguir, vou mostrar alguns vídeos diferentes. Espero que todos vejam com atenção.
+
+Theodore, [2026.12.14 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.14 21:23]
+[ Vídeo ]
+
+Theodore, [2026.12.14 21:24]
+[ Vídeo ]
+
+Theodore, [2026.12.14 21:25]
+Além disso, as lojas de experiência em Portimão, Paços de Ferreira, Ilha da Madeira e Lisboa estão atualmente em preparação ativa e prevê-se que abram sucessivamente após o Natal.
+
+Theodore, [2026.12.14 21:25]
+[ Foto ]
+
+Theodore, [2026.12.14 21:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c8cb83250be26cc500c081f7a3de0ac624cbf9ba07997a9e73822008e78a698.png)
+[Contexto 2](../../assets/originals/39febef69f904d161d03b640a690411bb8c7988065ac6798e945d4ca43e30bfd.png)
+[Contexto 3](../../assets/originals/a3cffb8300c562d68671b3da86b818fcfa724b7fa03caa23f393942aac49c2c3.png)
+[Contexto 4](../../assets/originals/69a8bd428a25053c50bbca2b901e339857bcd9132cec103df2024a36c4abb880.png)
+[Contexto 5](../../assets/originals/4cee75c80854ac8bd7a43cc36cf8d2d8691cc5e8da7826d89048a03483854c4a.png)
+[Contexto 6](../../assets/originals/3e2516d08ca0045c736b8584b04eaa14a3a614e9064acba812557dca9c1f05d8.png)
+[Contexto 7](../../assets/originals/748a50806ab0515c3f628144b514097db5cc332b4a195457b3330fba1049d40e.png)
+[Contexto 8](../../assets/originals/30c42e0bf92369f2ef87ac9dde63822848a9ace34508d9ea841a758584f3795a.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/8425df2c095bca0658bba4b05a62c85b279900e3780353c5d2cee33c4f08a342.png)
+
+```text
+Lorenzo, [2026.12.14 21:13]
+sim
+
+Andre Azevedo, [2026.12.14 21:13]
+Nao
+
+Crespo, [2026.12.14 21:13]
+sim
+
+Fernanda, [2026.12.14 21:13]
+sim
+
+maria quintinhas, [2026.12.14 21:13]
+não  entendi
+
+Ferreira, [2026.12.14 21:13]
+sim
+
+Helenice, [2026.12.14 21:13]
+Eu creio que tudo é possível
+
+Alexandra, [2026.12.14 21:13]
+🙃😗😅
+
+Marisa, [2026.12.14 21:13]
+simmm
+
+Elly, [2026.12.14 21:13]
+😄😄😓
+
+melo, [2026.12.14 21:13]
+Sim
+
+Marlon Domingues, [2026.12.14 21:13]
+kkkkkkk
+
+Rui Santos, [2026.12.14 21:13]
+2450$ HOJE
+
+ricardo silva, [2026.12.14 21:13]
+sim
+
+Israel ribeiro, [2026.12.14 21:13]
+nao
+
+Denis Cabral, [2026.12.14 21:13]
+nas na TIMI é possível 🤷‍♂️😝
+
+Bruna, [2026.12.14 21:13]
+Sim
+
+alan, [2026.12.14 21:13]
+kakkakakak
+
+Kaka, [2026.12.14 21:13]
+sim
+
+Theodore, [2026.12.14 21:13]
+Vou contar-vos um caso real.
+
+Theodore, [2026.12.14 21:14]
+O Joaquim, de Portimão, com a ajuda do seu superior Mikael, desenvolveu com sucesso cinco pessoas num só dia, foi promovido a agente de primeiro nível e recebeu o prémio de apoio de elite SS.
+
+Theodore, [2026.12.14 21:15]
+[ Foto ]
+
+Theodore, [2026.12.14 21:15]
+Ao ver este resultado, claro que temos de dar os parabéns ao Joaquim, mas considero que o Mikael também merece igualmente o respeito de todos.
+
+Theodore, [2026.12.14 21:15]
+[ Foto ]
+
+Theodore, [2026.12.14 21:15]
+Porquê?
+
+Theodore, [2026.12.14 21:16]
+Porque por trás deste resultado está o esforço do próprio Joaquim, mas também o tempo e a energia que o Mikael investiu.
+
+Theodore, [2026.12.14 21:16]
+Vejam todos umas palavras que o próprio Mikael disse.
+
+Theodore, [2026.12.14 21:16]
+Patrão, este fim de semana foi todo dedicado à TIMI. Ainda tenho mais pessoas para recrutar, mas por hoje fica por aqui, estou mesmo cansado.
+
+Este fim de semana, andei de porta em porta a apresentar a TIMI e o Bonchat às pessoas, a ajudá-las a instalar, a registar, a criar carteiras bancárias, a fazer recargas, transferências e compras, entre outras operações.
+
+Theodore, [2026.12.14 21:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30c42e0bf92369f2ef87ac9dde63822848a9ace34508d9ea841a758584f3795a.png)
+[Contexto 2](../../assets/originals/c8b856395a11ee33da3ca8d975bce3ad5fa116d36385223a199ecc5d9d39d698.png)
+[Contexto 3](../../assets/originals/3a39629b7204072a186404ffbe0b89ef583c82f5437461dab32b0dc9ed785040.png)
+[Contexto 4](../../assets/originals/e61df61355ef176361a2cc3c28c7b98e728de7d0b8211516492d1db95d1e806e.png)
+[Contexto 5](../../assets/originals/7bc923f1426d2c0fc50a5a9c017571228d7550cfdb53e4b97f229e22fb05029d.png)
+[Contexto 6](../../assets/originals/c3781fdbfa7542d48e4e15d4698e0ab1c031a424496a3ca575fd0920d17ecc17.png)
+[Contexto 7](../../assets/originals/90be77fc97f89ea6038504e7fc036eef13400f25c6cbd96d8f3033e5a96d9499.png)
+[Contexto 8](../../assets/originals/8425df2c095bca0658bba4b05a62c85b279900e3780353c5d2cee33c4f08a342.png)
+
