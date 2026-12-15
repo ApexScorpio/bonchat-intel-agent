@@ -7348,3 +7348,227 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/42345a838f444c496df0b32dc5faf6c9c43af46f7761d23cce4f563bcf33f721.png)
 [Contexto 8](../../assets/originals/826673a691d625be384b3e282cfae381e87ed6fd434c13b2a88d7ba82d1a1bc8.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/21b9261c32518a0acc11b2a264894daeb42a691b4c191b6bcc182707e4084d54.png)
+
+```text
+helton moura, [2026.12.14 16:03]
+[ Foto ]
+
+Nadia, [2026.12.14 16:03]
+quero
+
+Infinity, [2026.12.14 16:03]
+sim
+
+Dânea, [2026.12.14 16:03]
+Sim
+
+Maria, [2026.12.14 16:03]
+ajudar
+
+Anibal, [2026.12.14 16:03]
+ajuda muito mesmo.
+
+Jesus, [2026.12.14 16:04]
+sim
+
+Araújo, [2026.12.14 16:04]
+excelente
+
+fernando, [2026.12.14 16:04]
+Sim
+
+larissa, [2026.12.14 16:04]
+sim
+
+Wilson, [2026.12.14 16:04]
+Ajudaria na prestação da moradia
+
+Anabela Pires, [2026.12.14 16:04]
+[ Foto ]
+
+Laura, [2026.12.14 16:04]
+sim
+
+buba, [2026.12.14 16:04]
+boas
+
+mazoni, [2026.12.14 16:04]
+Ajuda
+
+António Gomes, [2026.12.14 16:04]
+Sim
+
+Nuno Rebelo, [2026.12.14 16:04]
+sim
+
+Luciane, [2026.12.14 16:04]
+Sim
+
+sousa Pontes, [2026.12.14 16:04]
+Ajuda
+
+marylene, [2026.12.14 16:04]
+sim
+
+MayaCesar, [2026.12.14 16:04]
+bwm jom
+
+Lívia Jardim, [2026.12.14 16:04]
+sim
+
+Reis, [2026.12.14 16:04]
+ajuda muito
+
+Junior, [2026.12.14 16:04]
+ajuda sim
+
+Azorianguy, [2026.12.14 16:04]
+Timi ajuda sempre
+
+Tcherno, [2026.12.14 16:04]
+sim
+
+Nicoly, [2026.12.14 16:04]
+sim
+
+TIMI, [2026.12.14 16:05]
+[ Foto ]
+
+TIMI, [2026.12.14 16:05]
+A recrutou hoje 2 membros da equipa. Que benefícios pode a A obter?
+
+TIMI, [2026.12.14 16:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/826673a691d625be384b3e282cfae381e87ed6fd434c13b2a88d7ba82d1a1bc8.png)
+[Contexto 2](../../assets/originals/c2b6992c47007531849f3d76c4bb3be925ded21e40ce35ac64ef34711db28c6f.png)
+[Contexto 3](../../assets/originals/fa82fba9d3ed7d9969a45bd914f7352d32bd178f9e01103ee2470708ed153b15.png)
+[Contexto 4](../../assets/originals/0ff6d71d269e68a3bf0de5967c3eb6d5d497e329ecd9f81d9b7843a1e101102a.png)
+[Contexto 5](../../assets/originals/a5ec8098ca2f3efc37c18b17cc9d51fd33b49a900736749d7e70ed377f82fb27.png)
+[Contexto 6](../../assets/originals/d7cdb0433a944732042cfad16477d4747a7cbd5001bad1addd105de1637c4aed.png)
+[Contexto 7](../../assets/originals/71498dbf9716c419d272fcd006700a0c252c8b13715de89e4a9837f267ad4c83.png)
+[Contexto 8](../../assets/originals/21b9261c32518a0acc11b2a264894daeb42a691b4c191b6bcc182707e4084d54.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/4130f7205a6918462f00fd55c2e65f5aa33796b3ebd1600c9669ebca1d39f212.png)
+
+```text
+Wilson, [2026.12.14 16:03]
+Boa tarde
+
+jhenifer, [2026.12.14 16:03]
+Sim
+
+Marcus, [2026.12.14 16:03]
+sim
+
+OLIM, [2026.12.14 16:03]
+muita ajuda
+
+Dayanne H Silva, [2026.12.14 16:03]
+Sim ,
+
+conceição Portugal, [2026.12.14 16:03]
+mim ajudaria e muito esse valor
+
+Lavres, [2026.12.14 16:03]
+sim
+
+TIMI, [2026.12.14 16:03]
+Agora vou ensinar-vos como podem ajudar-se a vocês próprios a ganhar este rendimento.
+
+mazoni, [2026.12.14 16:03]
+Sim 👍🏻
+
+Adriano Alves, [2026.12.14 16:03]
+excelente
+
+Fernando Caetano, [2026.12.14 16:03]
+Sim
+
+erick, [2026.12.14 16:03]
+Ajudava bastante nos gasto e dava pra investir
+
+Hugo Costa, [2026.12.14 16:03]
+Excelente
+
+Anibal, [2026.12.14 16:03]
+formar timi de elite com despositivo t6
+
+ANELIZA RODRIGUES, [2026.12.14 16:03]
+Claro
+
+Mayeuris, [2026.12.14 16:03]
+Boa tarde
+
+Inês, [2026.12.14 16:03]
+Muita ajuda
+
+Flora, [2026.12.14 16:03]
+sim, ajudaria bastante para as contas mensais
+
+Wilson, [2026.12.14 16:03]
+Sim
+
+Anabela Pires, [2026.12.14 16:03]
+Sim
+
+Cão, [2026.12.14 16:03]
+eu quero
+
+Braz, [2026.12.14 16:03]
+sim
+
+TIMI, [2026.12.14 16:03]
+[ Foto ]
+
+Arliany, [2026.12.14 16:03]
+sim
+
+frances, [2026.12.14 16:03]
+querooo
+
+Agnalda, [2026.12.14 16:03]
+Ajudaria muito
+
+Marcos H fonseca silva, [2026.12.14 16:03]
+Muita ajuda
+
+Ana, [2026.12.14 16:03]
+Sim
+
+helton moura, [2026.12.14 16:03]
+[ Foto ]
+
+Nadia, [2026.12.14 16:03]
+quero
+
+Infinity, [2026.12.14 16:03]
+sim
+
+Dânea, [2026.12.14 16:03]
+Sim
+
+Maria, [2026.12.14 16:03]
+ajudar
+
+Anibal, [2026.12.14 16:03]
+ajuda muito mesmo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21b9261c32518a0acc11b2a264894daeb42a691b4c191b6bcc182707e4084d54.png)
+[Contexto 2](../../assets/originals/9e612fde80cea78679df199536c63e3e07260bedc3b6715a2ef455051fec8359.png)
+[Contexto 3](../../assets/originals/8ffc1183e662ea9a6219b97847aa456fadb993d1e60da7bde466f8bdf549c8de.png)
+[Contexto 4](../../assets/originals/eba88c9d96f21fa69af3b9a2ca25e2efc0203c2b957ab0b1cb9c3b788f77cb42.png)
+[Contexto 5](../../assets/originals/60b702e04665b443dac6fdae85e77dc549ad4012cb6f15e2d154166a5cf9e342.png)
+[Contexto 6](../../assets/originals/e98bcee9f28d1ffbbbcd35b98c2a8ff076f910acb6a64097f9d6efec8f06f873.png)
+[Contexto 7](../../assets/originals/fb2e9c0fc0e66d523d7d87a196f9644098a39cb8bd78a23fc95d7068cc78a4d8.png)
+[Contexto 8](../../assets/originals/4130f7205a6918462f00fd55c2e65f5aa33796b3ebd1600c9669ebca1d39f212.png)
+
