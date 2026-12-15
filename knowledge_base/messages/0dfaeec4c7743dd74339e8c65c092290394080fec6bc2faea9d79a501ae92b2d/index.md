@@ -2011,3 +2011,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/68d430e8798b3369cbac0ee35289a467e9beab5e06284d295ed39999471b18c8.png)
 [Contexto 8](../../assets/originals/289fdebfd924815e3445251abb62c62dd97ec6efd3fe8a757d80119c289cee79.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/aacb66238fac59d0306a4ef17820e6e8dabe543808bd92e3697bfb79a41bcf86.png)
+
+```text
+Saranna, [2026.12.14 21:16]
+[ Foto ]
+
+Coelho, [2026.12.14 21:16]
+presente
+
+Suzana Dos Anjos Rodrigues, [2026.12.14 21:17]
+presente
+
+FSousa, [2026.12.14 21:17]
+presente
+
+Nana, [2026.12.14 21:17]
+presente
+
+maria pinto, [2026.12.14 21:17]
+boa noite
+
+Amélia, [2026.12.14 21:17]
+[ Vídeo ]
+
+Tereza, [2026.12.14 21:18]
+presente
+
+E Neto, [2026.12.14 21:18]
+presente
+
+MORETTO, [2026.12.14 21:18]
+é no 68 Teresa
+
+Victor De Avila, [2026.12.14 21:18]
+[ Foto ]
+
+Juninho, [2026.12.14 21:18]
+presente
+
+MORETTO, [2026.12.14 21:18]
+é no 68 juninho
+
+Marcio, [2026.12.14 21:19]
+Presente
+
+Lucy Gomes, [2026.12.14 21:19]
+Presente
+
+Juninho, [2026.12.14 21:19]
+já não da
+
+Antunes, [2026.12.14 21:19]
+Presente
+
+_Rafiki_, [2026.12.14 21:19]
+presente
+
+Rui, [2026.12.14 21:20]
+[ Foto ]
+
+nelson, [2026.12.14 21:20]
+presente
+
+Manel, [2026.12.14 21:20]
+Presente
+
+Yolanda, [2026.12.14 21:20]
+a reunião com o Theodore e no grupo número 8
+
+Helder pina, [2026.12.14 21:20]
+presente
+
+herrera, [2026.12.14 21:20]
+presente
+
+Mendonça, [2026.12.14 21:20]
+Presente
+
+Rui, [2026.12.14 21:20]
+Acho que só vão perceber quando começarem a perder pontos
+
+ricardo, [2026.12.14 21:20]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/289fdebfd924815e3445251abb62c62dd97ec6efd3fe8a757d80119c289cee79.png)
+[Contexto 2](../../assets/originals/843bd72c2ec60f72c3ccd0d84cb4a7f72753f9f129c30ccbb9bbeea1ae94e013.png)
+[Contexto 3](../../assets/originals/8cd786d59e5a63c91ca5ea495856b18a7265145fc74097f1ec4a8a141d5e2996.png)
+[Contexto 4](../../assets/originals/3eee300696953b2ad6c5baac230b4bb0061f4d605042539d8db19dd5efeb1f14.png)
+[Contexto 5](../../assets/originals/20709250fcd64dbfadb6686c8d26ab7fad3df52600539cf4464281fec4803bcf.png)
+[Contexto 6](../../assets/originals/354796da4e6cbca47eda33c6b700498841aa926104d6fe7fe50036326f23bc7d.png)
+[Contexto 7](../../assets/originals/7c24f0ccbede53cdcbeee876ca1857148d84c72523e31f53b09543a257108f0c.png)
+[Contexto 8](../../assets/originals/aacb66238fac59d0306a4ef17820e6e8dabe543808bd92e3697bfb79a41bcf86.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/c0f32ffb839f90ed794563873b8a6743cbea36b1ab425986300975bcb7bc7f51.png)
+
+```text
+Juliana, [2026.12.14 21:13]
+[ Foto ]
+
+Juliana, [2026.12.14 21:13]
+4° dia da Timi
+
+iris, [2026.12.14 21:13]
+Sim
+
+iris, [2026.12.14 21:14]
+Presente
+
+Juninho, [2026.12.14 21:14]
+um dia da timi
+
+Juliana, [2026.12.14 21:14]
+urrullllll 🔥🔥
+
+Tatss, [2026.12.14 21:14]
+Sim
+
+Arliany, [2026.12.14 21:14]
+a reunião vai ser aqui ?
+
+Sacramento, [2026.12.14 21:14]
+Boa noite
+
+M. Fernanda Fernandes, [2026.12.14 21:14]
+Boa noite a todos🙏🏽
+
+Franco, [2026.12.14 21:15]
+Estamos aguardando
+
+Amélia, [2026.12.14 21:15]
+😍 👏🏻👏🏻
+
+Márcia Sacuienga, [2026.12.14 21:15]
+presente
+
+Jamily Silva, [2026.12.14 21:15]
+Boa noite
+
+Jamily Silva, [2026.12.14 21:15]
+Presente
+
+L.KNeves, [2026.12.14 21:15]
+presente
+
+Mónica, [2026.12.14 21:15]
+Boa noite a todos!
+
+cheila, [2026.12.14 21:15]
+Presente
+
+karina, [2026.12.14 21:16]
+boa noite
+
+Joelma, [2026.12.14 21:16]
+presente
+
+Martins, [2026.12.14 21:16]
+Presente
+
+joão miguel, [2026.12.14 21:16]
+presente
+
+Nquintas, [2026.12.14 21:16]
+Boa noite
+
+Lucas, [2026.12.14 21:16]
+presente
+
+Juninho, [2026.12.14 21:16]
+presente
+
+Sah Cypriano, [2026.12.14 21:16]
+presente
+
+Fonseca, [2026.12.14 21:16]
+presente
+
+Dayanne H Silva, [2026.12.14 21:16]
+Presente
+
+Saranna, [2026.12.14 21:16]
+[ Foto ]
+
+Coelho, [2026.12.14 21:16]
+presente
+
+Suzana Dos Anjos Rodrigues, [2026.12.14 21:17]
+presente
+
+FSousa, [2026.12.14 21:17]
+presente
+
+Nana, [2026.12.14 21:17]
+presente
+
+maria pinto, [2026.12.14 21:17]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d3ef830a502dd336b10d88a379b7ffe3d86fbf9cdc4d51155d692777b8d8bd6.png)
+[Contexto 2](../../assets/originals/b9c386d185b18e41de283ae90fc7c3db99e43dbaac3615349cf3d7cab65bd522.png)
+[Contexto 3](../../assets/originals/75b641a5ba1ee2f2017c9dd4d985e26f5133b045eac7c263c90ec254a0726e01.png)
+[Contexto 4](../../assets/originals/7efa26dd934b269b8574ae34ee20ad576552ff6b72cda41d23eeb27a59a9b206.png)
+[Contexto 5](../../assets/originals/9ceb473f08fb22ab70fe2449382b8876f8ca96eb6262e89349d8ad1653b5413d.png)
+[Contexto 6](../../assets/originals/c585024c98f7209d195b461057dcd19d6de60c2423ed3f49b80fd8d14998cc0e.png)
+[Contexto 7](../../assets/originals/df93ae98c5d732815a8b289f501f22fa226ac6347357d559b28f2adeff2de2db.png)
+[Contexto 8](../../assets/originals/c0f32ffb839f90ed794563873b8a6743cbea36b1ab425986300975bcb7bc7f51.png)
+
