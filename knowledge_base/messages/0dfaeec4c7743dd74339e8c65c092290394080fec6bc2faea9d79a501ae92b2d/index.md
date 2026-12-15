@@ -2449,3 +2449,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0994c95c703061d69bf210ac327330c09224d684d063b071995565e6c8611640.png)
 [Contexto 8](../../assets/originals/f3090cf66e321d4763cb42c438d0c8559ef9143cd934ea581e2b40c18fa8bfb5.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/15c640d2ac6d6a0857912e533b7a2fc292b585706aac3aecc10be3b5ccbb0b65.png)
+
+```text
+Bruno, [2026.12.14 21:07]
+boa noite
+
+maria quintinhas, [2026.12.14 21:07]
+e no 68
+
+Ana Rita, [2026.12.14 21:07]
+0.28
+
+Danfa, [2026.12.14 21:07]
+Boa noite
+
+Fernandes, [2026.12.14 21:07]
+Boa noite
+
+Filipe, [2026.12.14 21:07]
+presente
+
+maria quintinhas, [2026.12.14 21:07]
+068 reunião
+
+Souza, [2026.12.14 21:08]
+Presente
+
+Gelson, [2026.12.14 21:08]
+Presente
+
+Antonio Luis, [2026.12.14 21:08]
+Presente
+
+cecilia, [2026.12.14 21:08]
+presente
+
+kruz, [2026.12.14 21:08]
+0,11💪
+
+manuel, [2026.12.14 21:08]
+presente
+
+Analia Simoes, [2026.12.14 21:08]
+Presente
+
+Cátia, [2026.12.14 21:08]
+presente
+
+62986054407, [2026.12.14 21:08]
+Presente
+
+costa, [2026.12.14 21:08]
+Olá boa noite
+
+Denny, [2026.12.14 21:08]
+✅
+
+Yuri Dallas, [2026.12.14 21:08]
+Boa noite
+
+Ana Rita, [2026.12.14 21:08]
+0,28
+
+Ana Clara, [2026.12.14 21:09]
+reunião no 68
+
+Romero, [2026.12.14 21:09]
+boa noite
+
+Sergio Santos, [2026.12.14 21:09]
+esgotou
+
+Simone, [2026.12.14 21:09]
+boa noite
+
+Giullia Vida, [2026.12.14 21:09]
+Presente
+
+Sâmara, [2026.12.14 21:09]
+presente
+
+David Lopes, [2026.12.14 21:10]
+presente
+
+Filipe, [2026.12.14 21:10]
+presente
+
+Fraldas, [2026.12.14 21:10]
+Presente
+
+jhenifer, [2026.12.14 21:10]
+Presente
+
+Candumba, [2026.12.14 21:10]
+Boa noite
+
+Candumba, [2026.12.14 21:10]
+Presente
+
+Joao Martins, [2026.12.14 21:10]
+Presente
+
+Aline, [2026.12.14 21:10]
+Presente
+
+Rosimeire, [2026.12.14 21:10]
+boa noite
+
+ekira, [2026.12.14 21:10]
+Presente
+
+Mariana Ferreira, [2026.12.14 21:10]
+Boa noite
+
+edu, [2026.12.14 21:10]
+[ Foto ]
+
+Martins, [2026.12.14 21:10]
+presente
+
+yuhri, [2026.12.14 21:10]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3090cf66e321d4763cb42c438d0c8559ef9143cd934ea581e2b40c18fa8bfb5.png)
+[Contexto 2](../../assets/originals/f93a19e94a7dbed74b63e6900ce210d58269ad6d57fc711581d70cd1c9129a64.png)
+[Contexto 3](../../assets/originals/246ff7d955a383d8d2c2bf6e3430277da4560f6789e6dfdb1e2a075edd14595c.png)
+[Contexto 4](../../assets/originals/89bd8f7c34cc3d213a81c5873c00283f97d2c0231b265dcd50deac98c1048fa6.png)
+[Contexto 5](../../assets/originals/cfa4805b7e45fe6859c705df94f9d03995c7efd9b8f8e1bcefcc89afa8915c6c.png)
+[Contexto 6](../../assets/originals/d1bbb66e0bc71fd1fa961e4be8348246affe7b776741607e08eebde1703cb6ab.png)
+[Contexto 7](../../assets/originals/5f7d9a7d091e68f762d2f42ee0c9b19a8883919df57ff9308c44193ddde0d00e.png)
+[Contexto 8](../../assets/originals/15c640d2ac6d6a0857912e533b7a2fc292b585706aac3aecc10be3b5ccbb0b65.png)
+
