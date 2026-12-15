@@ -749,3 +749,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/989002e15e2792ff6700aca32dca68dc0d5e6dd6338512a3f6b367e2de88f31a.png)
 [Contexto 8](../../assets/originals/6369e24b0f05da5b8505f5a868a16b526d437cea5b1ff9be743b128e231533e5.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/9950b3dde6ca3cd68f50eac0b26636dbf1c254e34eb3ce81a4c4a44ba54334d7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.13 23:19]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+Atenção, parceiros!
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+TIMI Mall — Administrador, [2026.12.14 10:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 10:05]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 2 horas! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Nuno Rebelo, [2026.12.14 10:16]
+Olá TIMI'S MALL✨️🪬💫🍀
+
+Aluska Oliveira, [2026.12.14 10:27]
+[ Foto ]
+
+Aluska Oliveira, [2026.12.14 10:27]
+Fiz desde quarta feira e ainda está em análise
+
+Aluska Oliveira, [2026.12.14 10:29]
+Alguém sabe dizer pq ainda não está liberado o valor?
+
+Alex Novais, [2026.12.14 10:31]
+São 3 dias, deverá liberar hoje.
+
+Ricardo, [2026.12.14 10:33]
+Sao 3 dias úteis para cair,
+provavelmente hj até o final da noite ja fica disponível 😎
+
+TIMI Mall — Administrador, [2026.12.14 10:33]
+O prazo de levantamento de fundos na loja TIMI é igual ao da TIMI Bicicletas: todos têm de aguardar 72 horas, e os fins de semana não contam para as 72 horas. Não se preocupe, hoje à tarde ou à noite já poderá receber os fundos.
+
+joaquim bernardo, [2026.12.14 10:35]
+Olá a todos, eu sou Joaquim 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite1!
+
+Já recebi 2175 USDT do prémio do plano de crescimento de Elite1 .
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite1. 
+
+💰 Total desta recompensa: 2175 USDT!
+
+Agradeço ao meu convidante Micael e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Fátima, [2026.12.14 10:35]
+Ontem à noite não consegui comprar os produtos com benefícios porque o depósito dos fundos não chegou a tempo. Espero hoje conseguir comprar 3 vezes.
+
+Fátima, [2026.12.14 10:35]
+[ Foto ]
+
+joaquim bernardo, [2026.12.14 10:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6369e24b0f05da5b8505f5a868a16b526d437cea5b1ff9be743b128e231533e5.png)
+[Contexto 2](../../assets/originals/7c8cc85633f3ff8c51b46da18211065e877d405c2cf836be2b9071ae10ce8946.png)
+[Contexto 3](../../assets/originals/7afcd2070422511125c4fbb6b4c217be4fc18a336108ff61f903a9650201f6cb.png)
+[Contexto 4](../../assets/originals/368b89cefaab7213033b4e1e7c8b608ceda711874d21a8b19ea3e42d967ab475.png)
+[Contexto 5](../../assets/originals/ceac5106fe4c362c32cb33cd9fb342b5b29e5dd60a66ae8062bd5d63bb7e5c63.png)
+[Contexto 6](../../assets/originals/be98862418b7db51dd9d5c8a4e58b4140de00ed61217affb429112e90c94a3be.png)
+[Contexto 7](../../assets/originals/e6b7c21c90e6b067ece84e24248cd8aa3e51111b6ee38d8450053fd064108d41.png)
+[Contexto 8](../../assets/originals/9950b3dde6ca3cd68f50eac0b26636dbf1c254e34eb3ce81a4c4a44ba54334d7.png)
+
