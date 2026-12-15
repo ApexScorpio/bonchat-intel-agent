@@ -1053,3 +1053,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6e93a7dfb056eb89a8ae00fe70b52153f71e1d18c950cec41e630c660701417b.png)
 [Contexto 8](../../assets/originals/213f8ae1d9c17d9a2f1aae876c1bf4ddfd6022358e1ad448517675cadc1b1a41.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/2999de1ae7327bf8cd806c886423f7dd0dd4994721fbb1d6680fba15b124cc8a.png)
+
+```text
+Wilson, [2026.12.14 13:12]
+0,83
+
+Lopes, [2026.12.14 13:12]
+681586
+
+Nàdiia Pinto 🦋, [2026.12.14 13:12]
+Obrigado
+
+Dias, [2026.12.14 13:12]
+Ola Famila muito. obrigada
+
+Graciano, [2026.12.14 13:12]
+0.44
+
+Silvia, [2026.12.14 13:12]
+[ Foto ]
+
+Marques, [2026.12.14 13:12]
+1.34 obrigado
+
+MORETTO, [2026.12.14 13:12]
+Valeu TIMIIIII
+
+joão miguel, [2026.12.14 13:12]
+.56
+
+mirianmac, [2026.12.14 13:12]
+0,05
+
+vitinho, [2026.12.14 13:12]
+0.81
+
+Azorianguy, [2026.12.14 13:12]
+o.87 obg
+
+Rompão, [2026.12.14 13:12]
+0.48
+
+Cinthia, [2026.12.14 13:13]
+0,16
+
+vitinho, [2026.12.14 13:13]
+Obrigado
+
+Leticia, [2026.12.14 13:13]
+Olá boa tarde 1.13
+
+nikolly, [2026.12.14 13:13]
+obrigada
+
+Anabela Pires, [2026.12.14 13:13]
+0.64 obrigado 🙏
+
+djalo1, [2026.12.14 13:13]
+04
+
+Santos, [2026.12.14 13:13]
+0.35
+
+vanilson, [2026.12.14 13:13]
+[ Foto ]
+
+Reji🇧🇷🌹, [2026.12.14 13:13]
+[ Foto ]
+
+Aldegunda, [2026.12.14 13:13]
+Agradeço à pessoa que me convidou por me ter ajudado a comprar o dispositivo T5 e a juntar-me ao TIMI como parceiro TIMI.
+
+YARA VARELA, [2026.12.14 13:13]
+0.24
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/213f8ae1d9c17d9a2f1aae876c1bf4ddfd6022358e1ad448517675cadc1b1a41.png)
+[Contexto 2](../../assets/originals/b961578d45754da6af4c2e77f6ac2716f695eac45ceea82fc398df25320fa9c2.png)
+[Contexto 3](../../assets/originals/113ee1e9ba518e6abd8591716c8eddf8985943ec9f5168646b0b59f7f3d78ea2.png)
+[Contexto 4](../../assets/originals/f0832976b0fcc8afaf5a190c072eb1e4c6e13e0890a2a5ccb550990ecab4cfb4.png)
+[Contexto 5](../../assets/originals/391c5a9a2a84d171a49c2c7b2a92b7a7d6cfa4c1ec354e8a97b2a40612a14af1.png)
+[Contexto 6](../../assets/originals/f7ac08dc1d03d8e9f67b5e68aa567f62c8c5b86c29be3a9f0e7078a5e8aa21ff.png)
+[Contexto 7](../../assets/originals/d3fb5f0e9116ae6a454695d3c0df43800522c8b254cf91d76b07da84e1a46cb9.png)
+[Contexto 8](../../assets/originals/2999de1ae7327bf8cd806c886423f7dd0dd4994721fbb1d6680fba15b124cc8a.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/41b4ad6976f046527e216b8737ff91ef73fb34194357ad4a12395d35f59b8625.png)
+
+```text
+RenanSilva, [2026.12.14 13:12]
+obg
+
+Neves, [2026.12.14 13:12]
+1.0 obg
+
+Junior Almeida, [2026.12.14 13:12]
+[ Foto ]
+
+Vargas, [2026.12.14 13:12]
+0,07
+
+Pereira, [2026.12.14 13:12]
+[ Foto ]
+
+Nàdiia Pinto 🦋, [2026.12.14 13:12]
+[ Foto ]
+
+Lucília, [2026.12.14 13:12]
+[ Foto ]
+
+Wilson, [2026.12.14 13:12]
+0,83
+
+Lopes, [2026.12.14 13:12]
+681586
+
+Nàdiia Pinto 🦋, [2026.12.14 13:12]
+Obrigado
+
+Dias, [2026.12.14 13:12]
+Ola Famila muito. obrigada
+
+Graciano, [2026.12.14 13:12]
+0.44
+
+Silvia, [2026.12.14 13:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/455670df21a8692c30c77a2149f5f055e9bb473d2670b45c9d9be43e4187c509.png)
+[Contexto 2](../../assets/originals/1e0faa90c34d319e9ffd7604bbe5b47101de6971fe0257ef7cdbf2612c52e877.png)
+[Contexto 3](../../assets/originals/10674c7e9c8077d462471355abb2c8fb60b67f85ec5ae79785d116c74cb79dc8.png)
+[Contexto 4](../../assets/originals/b64eee2dba94d997aef377e96405b9338517a2208ad8738f6ace74ed0064de43.png)
+[Contexto 5](../../assets/originals/50d15934a52fd430ee717b40e17a54e8cdb8ba4e671bdee39a818c8a8c2ad39b.png)
+[Contexto 6](../../assets/originals/9cfb6896b83207edbb594d1239529732ebfc0def7d3510f66d9de47a0f63d2c1.png)
+[Contexto 7](../../assets/originals/93a1fe99b0e806326cd27567ba5cd7c1c0d0d091356606cf4662d3401edf24a7.png)
+[Contexto 8](../../assets/originals/41b4ad6976f046527e216b8737ff91ef73fb34194357ad4a12395d35f59b8625.png)
+
