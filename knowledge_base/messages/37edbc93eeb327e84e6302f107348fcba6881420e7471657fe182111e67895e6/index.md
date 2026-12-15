@@ -1194,3 +1194,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57220f8e81dc00e36b938ead8c5a455055c1d9751df39ee00dfdfd19a195fc49.png)
 [Contexto 8](../../assets/originals/1c156223a254deed6f10a8cb966f1073b9840b92fd7a9a42e93daa6804ff4c17.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/e6b3cc3ad15fa45c23a15adc28c78fb4d8981408be31347732f69213af8d671c.png)
+
+```text
+Daisy, [2026.12.14 21:47]
+Na reunião de hoje, falou-se da nova campanha em que com benefícios tanto para os novos parceiros, como os antigos. Quem convida pode receber 50% adicionais de recompensa por recrutamento. Se Recrutar  um parceiro com o equipamento T3 - em antes a recompensa era 56 USDT - Agora  recebe 84 USDT
+
+Assim como recrutar um T4 em que recompensa era  195 USDT - Agora 292.5 USDT
+
+Recrutar T5 -  cuja recompensa  era 405 USDT agora  recebe 607.5 USDT.
+
+Os  benefícios para novos 
+Na compra equipamento T3, pode desfrutar da experiência do equipamento T4: 3 dias
+Na compra equipamento T4: pode desfrutar da experiência do equipamento T5: 5 dias
+
+Na compra equipamento T5: pode desfrutar da experiência do equipamento T6: 7 dias
+ Esta campanha tem a duração 14 a 20 de dezembro
+
+Aproveito para dar os parabéns ao Mikael e ao Joaquim pela dedicação em formar a equipa e desfrutar das recompensas.
+
+Por fim, devemos todos aproveitar em comprar os produtos da TIMI Mall, uma vez que o prazo termina já amanhã.
+
+MORETTO, [2026.12.14 21:47]
+Brigado tb pela reunião Theodore
+
+cala gamito, [2026.12.14 21:47]
+eu tenho  no fim o 44! Obrigada  pela reunião  muito produtivo
+
+Sandra sousa, [2026.12.14 21:47]
+muito bom a reunião cada vez conhecendo mais a TIMI obrigado
+
+benedito, [2026.12.14 21:47]
+boa noite a todos  obrigado pela reuniáo
+
+serifo Keita, [2026.12.14 21:47]
+oiiiii Não consegui o código
+
+Gonçalo, [2026.12.14 21:47]
+Resumo de reuhao, temos que crescer evoluir muito Fazer o osso melhor para promover a timi e vamos ser reconhecidos e recompensados por isso
+
+Nuno, [2026.12.14 21:47]
+Obrigado Theodore. Excelente reunião. 🌟🌟🌟
+
+MORETTO, [2026.12.14 21:48]
+Ja vou cadastrar uma pessoa hoje só pela reunião de hoje Theodore rssss
+
+luana, [2026.12.14 21:48]
+Resumo da reunião – TIMI 68
+
+A reunião destacou a campanha especial de benefícios de Natal, com condições diferenciadas para novos e antigos parceiros, incluindo o aumento de 50% na comissão de indicação e a possibilidade de experimentar equipamentos de níveis superiores.
+
+Também foi apresentado o planejamento das atividades semanais, reforçando a importância da participação nas reuniões, da comunicação entre os membros e do desenvolvimento de novas equipes.
+
+O principal objetivo é fortalecer a colaboração, ampliar a rede de parceiros e aproveitar as oportunidades apresentadas durante o período da campanha.
+
+Patrício, [2026.12.14 21:48]
+[ Foto ]
+
+Suzi, [2026.12.14 21:48]
+A reunião de hoje teve como foco o desenvolvimento da equipa, a valorização dos resultados individuais e a importância de uma liderança participativa. Theodore partilhou exemplos de parceiros que alcançaram bons resultados através da dedicação, persistência e colaboração, destacando que o sucesso de cada membro também pode contribuir para o progresso de toda a equipa.
+Durante a sessão, foram apresentadas atualizações sobre os novos espaços físicos da TIMI em várias regiões de Portugal, com inaugurações previstas para depois do Natal. Foram igualmente relembradas as condições da campanha da MALL, os objetivos de crescimento para dezembro e a necessidade de manter uma participação ativa nas reuniões e atividades diárias.
+
+Andréia Sousa, [2026.12.14 21:48]
+A reunião destacou a campanha promocional de 14 a 20 de dezembro, o Plano de Crescimento de Elite e os benefícios para os parceiros. O foco está em aumentar as recomendações, desenvolver novos líderes e fortalecer o trabalho em equipa.
+
+Zezinho, [2026.12.14 21:48]
+Muito alusiva a reunião!
+
+Maria, [2026.12.14 21:48]
+O encontro teve como foco incentivar maior participação da equipa nas iniciativas da empresa e divulgar uma campanha válida de 14 a 20 de dezembro, com bónus de indicação reforçados em 50% para membros antigos e acesso a equipamentos superiores para os novos. Destacou-se ainda o exemplo de Joaquim e Mikael para reforçar que a verdadeira liderança exige acompanhamento e apoio próximo, anunciaram-se novas lojas de experiência para depois do Natal (em Portimão, Paços de Ferreira, Madeira e Lisboa) e deixou-se o apelo ao trabalho conjunto e a uma análise cuidada das condições antes de qualquer investimento.
+
+catarina, [2026.12.14 21:48]
+Resumo reuniap:
+- campanha especial de benefícios 
+- plano de Crescimento de Elite
+
+A recompensa por indicação aumentou 50% para os parceiros antigos, enquanto os novos poderão experimentar equipamentos de níveis superiores.
+
+Também tivemos o reconhecimento ao Mikael, que recebeu US$ 800 em recompensas pela sua dedicação, além do reembolso das despesas do dia.
+
+Falamos também sobre a importância de uma boa liderança, que não se resume a cobrar resultados, mas sim ensinar, acompanhar e ajudar a equipa a crescer.
+
+A aprendizagem fundamental é que o crescimento não deve ser individual
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c156223a254deed6f10a8cb966f1073b9840b92fd7a9a42e93daa6804ff4c17.png)
+[Contexto 2](../../assets/originals/921ad3c8dd253197bb10459181acca623b25b6bd879a48d166f4a6a588790448.png)
+[Contexto 3](../../assets/originals/728773600871a05b1eb63f97eca61ea3de71ccfca48077fb8497d35807f39441.png)
+[Contexto 4](../../assets/originals/0bdd4c62a3344ca56d640dd96d2ca5d6c71822b8da4e530a93239c1cbb3a33e6.png)
+[Contexto 5](../../assets/originals/14b87fdd6e5507d6252d58fbdcaa7b9a41bdd94ada2a3126028f8c95390090bd.png)
+[Contexto 6](../../assets/originals/f01237d2fc72271427fd8d2db514b1a73f5d230d4370b2b1ebfdcb47208e7fe0.png)
+[Contexto 7](../../assets/originals/c685490f8e646056788d6652a81c1388c1813462447b339ca100e15a2ae14a73.png)
+[Contexto 8](../../assets/originals/e6b3cc3ad15fa45c23a15adc28c78fb4d8981408be31347732f69213af8d671c.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/500f20e517bfc6bd10f789a4310d8ff2fbb6f5a4dac352c9976d11d43a17ce1e.png)
+
+```text
+Dulce, [2026.12.14 21:47]
+A reunião de hoje destacou a campanha especial de benefícios e o Plano de Crescimento de Elite, com o objetivo de atingir 2% do mercado até ao final de dezembro.
+
+Foram anunciados novos incentivos, com aumento de 50% nas recompensas por indicação para os parceiros antigos e oportunidades especiais para os novos. Houve ainda o reconhecimento do Mikael, pelo seu empenho, com 800 USD em recompensas e reembolso das despesas.
+
+Falámos também sobre liderança: não basta exigir resultados, é preciso ensinar, acompanhar e ajudar cada elemento a evoluir.
+
+A campanha prevê benefícios de 208 USDT por ordem, com investimentos de 600 USDT para uma ordem ou 1.800 USDT para três.
+
+A grande mensagem é que o sucesso constrói-se em equipa: crescer juntos, apoiar-nos e aproveitar as oportunidades para alcançar objetivos maiores!
+
+Tatyna, [2026.12.14 21:47]
+obrigada
+
+Vânia, [2026.12.14 21:47]
+Resumo: Para crescer basta querer, isso foi comprovado nessa reunião.  Sou nova aqui e vejo seriedade e comprometimento. 
+Cada esforço,  cada comunicação,  as experiências... 
+Enfim aprendi muito hoje. Boa noite a todos .
+
+Gomes, [2026.12.14 21:47]
+Obrigada pela reunião.
+
+Juninho, [2026.12.14 21:47]
+muito obrigado por faz parte da timi
+
+Aliona, [2026.12.14 21:47]
+0.79 Obrigada Theodore pêlo reunião
+
+OC, [2026.12.14 21:47]
+Resumo da reunião – TIMI
+
+A reunião abordou a campanha promocional de 14 a 20 de dezembro, com condições especiais para membros atuais e novos parceiros.
+
+Foi também destacada a importância do recrutamento, da formação e do acompanhamento das equipas, tendo sido anunciada a preparação de novas lojas de experiência em várias localidades, com abertura prevista após o Natal.
+
+Por fim, foram apresentados os valores das compras e respetivas recompensas da campanha.
+
+A principal mensagem: Continuar a crescer através da iniciativa, da união e da entreajuda, mas sempre com responsabilidade e atenção aos compromissos financeiros assumidos.
+
+PC Cosmetics - Paula Cristina, [2026.12.14 21:47]
+Obrigado Theodore pela excelente reunião
+
+Welington, [2026.12.14 21:47]
+muito obrigado pela reunião ! motivador a História do Mikael e do Joaquim, parabéns chefe !! vamo que vamo
+
+F.lopes, [2026.12.14 21:47]
+Durante a reunião de hoje, Theodore reforçou a importância de uma equipa organizada, onde a comunicação e o acompanhamento dos parceiros desempenham um papel fundamental. Foi destacado que os líderes devem estar presentes, partilhar conhecimentos e ajudar os membros a ultrapassar dificuldades, contribuindo assim para o crescimento coletivo.
+Também foram abordadas as novidades relacionadas com a expansão da TIMI em Portugal, incluindo os preparativos para a abertura de novas lojas físicas. Foram ainda explicadas as condições da campanha promocional de dezembro, os benefícios disponíveis para os diferentes participantes e a importância de divulgar as informações de forma transparente.
+
+SERGIOSILVA, [2026.12.14 21:47]
+[ Foto ]
+
+santos, [2026.12.14 21:47]
+não consegui  o código
+
+Edgar Afonso, [2026.12.14 21:47]
+Obrigado pela oportunidade. e de fazer a parte da sua equipa 🙏
+
+Suely Domingues, [2026.12.14 21:47]
+Theodore o final do meu número foi  44
+
+Mily, [2026.12.14 21:47]
+Parabéns 👏👏👏
+
+Daisy, [2026.12.14 21:47]
+Na reunião de hoje, falou-se da nova campanha em que com benefícios tanto para os novos parceiros, como os antigos. Quem convida pode receber 50% adicionais de recompensa por recrutamento. Se Recrutar  um parceiro com o equipamento T3 - em antes a recompensa era 56 USDT - Agora  recebe 84 USDT
+
+Assim como recrutar um T4 em que recompensa era  195 USDT - Agora 292.5 USDT
+
+Recrutar T5 -  cuja recompensa  era 405 USDT agora  recebe 607.5 USDT.
+
+Os  benefícios para novos 
+Na compra equipamento T3, pode desfrutar da experiência do equipamento T4: 3 dias
+Na compra equipamento T4: pode desfrutar da experiência do equipamento T5: 5 dias
+
+Na compra equipamento T5: pode desfrutar da experiência do equipamento T6: 7 dias
+ Esta campanha tem a duração 14 a 20 de dezembro
+
+Aproveito para dar os parabéns ao Mikael e ao Joaquim pela dedicação em formar a equipa e desfrutar das recompensas.
+
+Por fim, devemos todos aproveitar em comprar os produtos da TIMI Mall, uma vez que o prazo termina já amanhã.
+
+MORETTO, [2026.12.14 21:47]
+Brigado tb pela reunião Theodore
+
+cala gamito, [2026.12.14 21:47]
+eu tenho  no fim o 44! Obrigada  pela reunião  muito produtivo
+
+Sandra sousa, [2026.12.14 21:47]
+muito bom a reunião cada vez conhecendo mais a TIMI obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6b3cc3ad15fa45c23a15adc28c78fb4d8981408be31347732f69213af8d671c.png)
+[Contexto 2](../../assets/originals/815b17db5aacfd976645cf3d8ee44695f14dfd5db39ae5730a36943025628f97.png)
+[Contexto 3](../../assets/originals/6fd7ad72992a0464c21de9a6e50a8667ccfb6c9d16b6542918002bd2372738fa.png)
+[Contexto 4](../../assets/originals/4e8eac187a6a149ca74a5b52015d0321ef7f22933acb57e2f9d00d8142942942.png)
+[Contexto 5](../../assets/originals/bd3da9427cf72e6c5163a934be4024e077de3300ffbab7f2b174d0fb0233fad0.png)
+[Contexto 6](../../assets/originals/8156663fb45db80486a7d009c951132fc12b301e250678465c97f0cc3f6ccf24.png)
+[Contexto 7](../../assets/originals/16a3e96b8b1bed08147013898f6fe14a0c1a829b6a471c0fd746ae062cf375a9.png)
+[Contexto 8](../../assets/originals/500f20e517bfc6bd10f789a4310d8ff2fbb6f5a4dac352c9976d11d43a17ce1e.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/c3acd5b6fcba52e54d8a328e2db673a4e05208662baf286dc71c5a84d3efcd49.png)
+
+```text
+leiliane, [2026.12.14 21:46]
+Obrigada
+
+Mendes, [2026.12.14 21:46]
+Obrigada Theodore
+
+Elly, [2026.12.14 21:46]
+Obrigada Theodore a reunião foi ótima 👌
+
+Cunha, [2026.12.14 21:46]
+Obrigado pela informação
+
+Ana Paula, [2026.12.14 21:46]
+reunião motivadora,  eu falo do Brasil e realmente a timi veio para me dar esperança de um ano novo realmente melhor , obrigada Theodore
+
+Lucas, [2026.12.14 21:46]
+obrigado pela reunião, esclarecedora e incentivante
+
+Helenice, [2026.12.14 21:46]
+O Carlos ganhou
+
+laudylene, [2026.12.14 21:46]
+obrigada pela reunião.
+
+Marion, [2026.12.14 21:46]
+Obrigada pela reunião
+
+Jorgedias, [2026.12.14 21:47]
+Timi Mall: a campanha acaba amanhã, terça, 15 de dezembro. É a prioridade.
+
+Malta, eis o que aí vem:
+
+• Semana de 14 a 20: o objetivo é chegar aos 2% de quota de mercado. Vamos aparecer mais, puxar pelos parceiros e manter toda a gente informada.
+• Vantagens: quem já é parceiro há mais tempo recebe mais 50% por indicação. Quem entra, e compra o equipamento do seu nível, pode experimentar o superior.
+• Como falar disto: com o cartaz na mão, condições bem explicadas e zero pressão.
+• Crescer juntos: os líderes continuam ao lado da equipa e os mais experientes são desafiados a dar formação.
+• Depois do Natal: chegam, por fases, lojas novas em Lisboa, Portimão, Paços de Ferreira e na Madeira.
+
+Pedro Valente, [2026.12.14 21:47]
+A reunião de hoje foi dedicada à campanha especial de benefícios e ao Plano de Crescimento de Elite, com destaque para as novas oportunidades que estão a ser disponibilizadas aos parceiros.
+
+A empresa pretende atingir 2% de quota de mercado até ao final de dezembro, apostando na entrada de novos parceiros, mas sem esquecer e reconhecendo também o trabalho de quem já faz parte da equipa.
+
+Entre as novidades, foi anunciado um aumento de 50% nas recompensas por indicação para os parceiros mais antigos. Já os novos parceiros terão a oportunidade de experimentar equipamentos de níveis superiores.
+
+Houve ainda um momento especial de reconhecimento ao Mikael, que foi recompensado com 800 USDT pelo seu empenho e dedicação, incluindo também o reembolso das despesas do dia.
+
+Outro tema importante foi a liderança. Ficou a ideia de que liderar não é simplesmente exigir resultados, mas sobretudo partilhar conhecimento, acompanhar as pessoas, dar apoio e ajudar cada elemento a evoluir.
+
+Relativamente à campanha, foram apresentados benefícios de 208 USDT por ordem, sendo necessário um valor de 600 USDT para uma ordem ou 1.800 USDT para três ordens.
+
+No fundo, a grande mensagem que retiro desta reunião é simples: ninguém cresce verdadeiramente sozinho. As oportunidades devem ser aproveitadas, o conhecimento partilhado e o apoio entre todos deve ser uma prioridade.
+
+Uma equipa forte constrói-se com união, confiança e crescimento conjunto!
+
+Dulce, [2026.12.14 21:47]
+A reunião de hoje destacou a campanha especial de benefícios e o Plano de Crescimento de Elite, com o objetivo de atingir 2% do mercado até ao final de dezembro.
+
+Foram anunciados novos incentivos, com aumento de 50% nas recompensas por indicação para os parceiros antigos e oportunidades especiais para os novos. Houve ainda o reconhecimento do Mikael, pelo seu empenho, com 800 USD em recompensas e reembolso das despesas.
+
+Falámos também sobre liderança: não basta exigir resultados, é preciso ensinar, acompanhar e ajudar cada elemento a evoluir.
+
+A campanha prevê benefícios de 208 USDT por ordem, com investimentos de 600 USDT para uma ordem ou 1.800 USDT para três.
+
+A grande mensagem é que o sucesso constrói-se em equipa: crescer juntos, apoiar-nos e aproveitar as oportunidades para alcançar objetivos maiores!
+
+Tatyna, [2026.12.14 21:47]
+obrigada
+
+Vânia, [2026.12.14 21:47]
+Resumo: Para crescer basta querer, isso foi comprovado nessa reunião.  Sou nova aqui e vejo seriedade e comprometimento. 
+Cada esforço,  cada comunicação,  as experiências... 
+Enfim aprendi muito hoje. Boa noite a todos .
+
+Gomes, [2026.12.14 21:47]
+Obrigada pela reunião.
+
+Juninho, [2026.12.14 21:47]
+muito obrigado por faz parte da timi
+
+Aliona, [2026.12.14 21:47]
+0.79 Obrigada Theodore pêlo reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/500f20e517bfc6bd10f789a4310d8ff2fbb6f5a4dac352c9976d11d43a17ce1e.png)
+[Contexto 2](../../assets/originals/219a9db47bdb89197ee7ebf23c62e511cd3453bcbd11dc6c232e44f5e37e45a3.png)
+[Contexto 3](../../assets/originals/ddc6b0ab6e72c0ff9860ca3c722c5b6c865173154d32ed12228fc714fe794a7c.png)
+[Contexto 4](../../assets/originals/919d3b37d5b3fe3834f283f27aa374aff8b9c63168327332c1e76ee9f946f579.png)
+[Contexto 5](../../assets/originals/eb9a74c6ba3957d113535a8957e0092c233882789d270450538ac0032551e3dd.png)
+[Contexto 6](../../assets/originals/1c4b7471e37c4b7e00a9358b4af778beb37718dbbbd64460f7ea34f5c42212bc.png)
+[Contexto 7](../../assets/originals/169913b5e7c831d8e6d99d050a78374b80820aa74ca323970120088f045971dd.png)
+[Contexto 8](../../assets/originals/c3acd5b6fcba52e54d8a328e2db673a4e05208662baf286dc71c5a84d3efcd49.png)
+
