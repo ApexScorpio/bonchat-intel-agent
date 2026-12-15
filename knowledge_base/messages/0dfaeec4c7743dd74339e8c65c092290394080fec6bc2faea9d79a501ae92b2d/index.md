@@ -3185,3 +3185,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f70989a8b8fa9d74343c0155983a46d6c241d220f7dd0f5084907d36e1b03a3d.png)
 [Contexto 8](../../assets/originals/8d80a74f997737ab9f62f915ecd257cba9d0c57ba1a53950704607a206417e48.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/08f0d6ee865892d6fb17d9ae66ff1c49507338e5c590b7a2ee9727ee1f9bf5c2.png)
+
+```text
+Alexandra Joaquim, [2026.12.14 20:51]
+[ Foto ]
+
+verogarcias, [2026.12.14 20:51]
+Boa noite
+
+Manuel 👑, [2026.12.14 20:51]
+boa noite
+
+Helena, [2026.12.14 20:53]
+presente na reunião
+
+Ricardo, [2026.12.14 20:53]
+🤝
+
+Helenn, [2026.12.14 20:53]
+Já me juntei oficialmente ao TIMI e tornei-me parceiro oficial TIMI. Agradeço ao TIMI pelo direito de usufruir de 7 dias de rendimentos do dispositivo T6, que me permitem receber mais de 800 USDT de rendimentos do dispositivo durante estes 7 dias.
+
+benedito, [2026.12.14 20:53]
+boa noite
+
+vania reis, [2026.12.14 20:54]
+💪
+
+Saranna, [2026.12.14 20:54]
+boa noite
+
+Sónia Santos, [2026.12.14 20:55]
+boa noite
+
+susana, [2026.12.14 20:55]
+[ Foto ]
+
+Diego, [2026.12.14 20:55]
+boa noite
+
+luizlima, [2026.12.14 20:56]
+boa noite!
+
+silva, [2026.12.14 20:56]
+boa noite!
+
+Elisabete Dias, [2026.12.14 20:56]
+Boa noite
+
+Fonseca, [2026.12.14 20:56]
+boa noite
+
+Laurentino, [2026.12.14 20:56]
+boa noite
+
+Hugo, [2026.12.14 20:56]
+Boa noite
+
+Paula, [2026.12.14 20:56]
+boa noite
+
+maria Lourenço, [2026.12.14 20:57]
+Presente
+
+Andrezza Hastenreiter, [2026.12.14 20:57]
+Boa noite
+
+AntonioBarreto, [2026.12.14 20:57]
+Boa noite
+
+Sandra sousa, [2026.12.14 20:57]
+[ Foto ]
+
+marie pierre, [2026.12.14 20:57]
+Bonne nuit
+
+sobral, [2026.12.14 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dad05b1141c994024f8c28fd56cdcc63ca3c49067d0f13cb9778f66ad0430c3.png)
+[Contexto 2](../../assets/originals/fd74703eb036e100b263793910a9c3da4acaef600053bc7d13e615b45f285c5a.png)
+[Contexto 3](../../assets/originals/5c372a88f72f33289d4aaffae9154ede96dc7432ce016013c9a562d391065847.png)
+[Contexto 4](../../assets/originals/12220629f133e779adae14423edeed759a01e8072ecd10ab94dbd00292a6c473.png)
+[Contexto 5](../../assets/originals/d0b3dd3daaf9a705ab0a14873fc616df139d40824d3d8612a874efa86eeab480.png)
+[Contexto 6](../../assets/originals/7f5dd42286a91d379f5edec575fdc34d788f21a2c1a4e6d2a955fac36c42a59c.png)
+[Contexto 7](../../assets/originals/adfeb5d63e96fd285fe2e486dcae91d4e4d2a6f3ac8b2c183929cd6dc9d93bf2.png)
+[Contexto 8](../../assets/originals/08f0d6ee865892d6fb17d9ae66ff1c49507338e5c590b7a2ee9727ee1f9bf5c2.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/e72baa02d5daeb4a514b74378e98a3e80708808fb372b13bcb8208000bfb633f.png)
+
+```text
+Silva, [2026.12.14 20:46]
+Boa noite
+
+Marcio, [2026.12.14 20:47]
+Boa noite
+
+tiago fotógrafo, [2026.12.14 20:47]
+boa noite malta
+
+Mara caseiro, [2026.12.14 20:47]
+Boa noite
+
+Marta Domingos, [2026.12.14 20:48]
+presente
+
+verogarcias, [2026.12.14 20:49]
+Boa noite
+
+Sara Santos, [2026.12.14 20:49]
+Boa noite a todos
+
+Vady, [2026.12.14 20:49]
+Feliz noite família Timi
+
+gkajx, [2026.12.14 20:49]
+[ Foto ]
+
+gkajx, [2026.12.14 20:49]
+Olá a todos, sou a gkajx. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Helenn, [2026.12.14 20:50]
+[ Foto ]
+
+verogarcias, [2026.12.14 20:50]
+Seja bem vindo gkajx
+
+santos, [2026.12.14 20:51]
+boa noite
+
+sofia, [2026.12.14 20:51]
+boa noite
+
+Alexandra Joaquim, [2026.12.14 20:51]
+[ Foto ]
+
+verogarcias, [2026.12.14 20:51]
+Boa noite
+
+Manuel 👑, [2026.12.14 20:51]
+boa noite
+
+Helena, [2026.12.14 20:53]
+presente na reunião
+
+Ricardo, [2026.12.14 20:53]
+🤝
+
+Helenn, [2026.12.14 20:53]
+Já me juntei oficialmente ao TIMI e tornei-me parceiro oficial TIMI. Agradeço ao TIMI pelo direito de usufruir de 7 dias de rendimentos do dispositivo T6, que me permitem receber mais de 800 USDT de rendimentos do dispositivo durante estes 7 dias.
+
+benedito, [2026.12.14 20:53]
+boa noite
+
+vania reis, [2026.12.14 20:54]
+💪
+
+Saranna, [2026.12.14 20:54]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08f0d6ee865892d6fb17d9ae66ff1c49507338e5c590b7a2ee9727ee1f9bf5c2.png)
+[Contexto 2](../../assets/originals/e4b7e890f0fd02a59721a49dd216a712b61256adcd201c2295c15eeafc92b11c.png)
+[Contexto 3](../../assets/originals/40f7bf0cd21b2b56a45009e258e420d023295edb174a52589fd1253dfd312343.png)
+[Contexto 4](../../assets/originals/8827747a776b8fc013e33255a0222502599921ea228f88c1ef64f92fdf0f7345.png)
+[Contexto 5](../../assets/originals/454a858bc1a72364fbc9de4456f3cbeefe4c019e067816f2f6992c9c3dee45cc.png)
+[Contexto 6](../../assets/originals/47d5c0e3ab8e6ce4098330dff374f9f9260e69906fa84e479ddd3d6cb831562f.png)
+[Contexto 7](../../assets/originals/5de9b54f479f9b600aae4c05d890e9ff1aaefafe7018924000f4bdcc517b6ccf.png)
+[Contexto 8](../../assets/originals/e72baa02d5daeb4a514b74378e98a3e80708808fb372b13bcb8208000bfb633f.png)
+
