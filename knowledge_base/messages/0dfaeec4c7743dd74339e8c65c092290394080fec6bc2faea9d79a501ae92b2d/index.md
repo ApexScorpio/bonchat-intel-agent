@@ -3545,3 +3545,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/00511327eeebedd20edcf8bdbee3e1b25e5cd71f71e5d91ca6fd88370ebb21ff.png)
 [Contexto 8](../../assets/originals/6b9613b4bec05644248ba32545a057ce737f2c8bf060bfe0c1b2fe8e75b5bad2.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/7993c5a811c804e9e883be5070056a58a0a58fd7606dd9a80151d6b4a10150c6.png)
+
+```text
+iza emidio, [2026.12.14 20:24]
+[ Foto ]
+
+iza emidio, [2026.12.14 20:24]
+[ Foto ]
+
+Alessandra, [2026.12.14 20:24]
+boa noite
+
+Joabe, [2026.12.14 20:25]
+Boa noite
+
+Aliona, [2026.12.14 20:25]
+Boa noite
+
+Rodrigo rodrigues, [2026.12.14 20:26]
+alguém pode me enviar o código de hoje
+
+Cely, [2026.12.14 20:26]
+856456
+
+Rodrigo rodrigues, [2026.12.14 20:26]
+obgd
+
+Yolanda, [2026.12.14 20:27]
+[ Foto ]
+
+Jorgedias, [2026.12.14 20:27]
+boa noite
+
+Cilene, [2026.12.14 20:29]
+boa noite
+
+Ana Rita, [2026.12.14 20:29]
+Boa noite
+
+Carolina, [2026.12.14 20:29]
+Boa noite
+
+kauan, [2026.12.14 20:29]
+presente
+
+Tiago, [2026.12.14 20:30]
+boa noite
+
+Simoes1974, [2026.12.14 20:30]
+Boa noite
+
+John ferreira, [2026.12.14 20:30]
+Boa noite
+
+endley.castro@icloud.com, [2026.12.14 20:30]
+Boa noite
+
+Vera Cruz, [2026.12.14 20:31]
+Presente
+
+Vanda, [2026.12.14 20:31]
+Boa noite
+
+iza emidio, [2026.12.14 20:31]
+boa noite
+
+Pedro Valente, [2026.12.14 20:31]
+😎
+
+Beto, [2026.12.14 20:31]
+boa noite
+
+FerMatos, [2026.12.14 20:31]
+[ Foto ]
+
+aurora, [2026.12.14 20:32]
+boa tarde
+
+Ana Rita, [2026.12.14 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b9613b4bec05644248ba32545a057ce737f2c8bf060bfe0c1b2fe8e75b5bad2.png)
+[Contexto 2](../../assets/originals/9e3599b0d35c7483c8ef2e82fa3a07834a78c8dfef4175b88db8b9a8ddcc0e3c.png)
+[Contexto 3](../../assets/originals/efc9402638ac3201633811a6b9cf07eb134a8d2d588fca9175ea9200e18246a4.png)
+[Contexto 4](../../assets/originals/3ed8dce379e8aa1b4af89e35b3f6f0694b5f2527b5f84a5ed84a43b8c371232f.png)
+[Contexto 5](../../assets/originals/04e1059d6c297380118357e1fc9de2d6f5d91220b5234139f86d51439683614d.png)
+[Contexto 6](../../assets/originals/7a1cbf26f8236a1da8c948faae6d590f20fb6ecf31f615b48e6ea39a287f06f8.png)
+[Contexto 7](../../assets/originals/075d976a2b1499472d96534b72ec2283b7e6182ccb9fe811b08036c2ca445a03.png)
+[Contexto 8](../../assets/originals/7993c5a811c804e9e883be5070056a58a0a58fd7606dd9a80151d6b4a10150c6.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/a131b94a6ab30ae53eb75d5dfd54718628caa4ed90582fad888319bbce9eef62.png)
+
+```text
+vanessa, [2026.12.14 20:18]
+🤗🤗
+
+Ana, [2026.12.14 20:19]
+Boa noite
+
+Luciana Monteiro, [2026.12.14 20:20]
+boa noite
+
+sara, [2026.12.14 20:20]
+boa noite
+
+Boy on Fleek, [2026.12.14 20:20]
+https://youtube.com/live/Ltzzh7tvkqE?is=evddlxkoZc9XKPsw
+
+marie pierre, [2026.12.14 20:20]
+Bonne nuit à tous et à demain
+
+Boy on Fleek, [2026.12.14 20:20]
+Live no Youtube..
+
+maria pinto, [2026.12.14 20:20]
+boa noite
+
+Raisley, [2026.12.14 20:20]
+boa noite
+
+leal, [2026.12.14 20:21]
+boa tarde
+
+Niacol, [2026.12.14 20:21]
+Boa noite
+
+Vera Cruz, [2026.12.14 20:21]
+estou vendo
+
+Graciano, [2026.12.14 20:21]
+✅✅✅
+
+Fabio, [2026.12.14 20:22]
+Boa noite
+
+Aliona, [2026.12.14 20:23]
+[ Foto ]
+
+iza emidio, [2026.12.14 20:24]
+[ Foto ]
+
+iza emidio, [2026.12.14 20:24]
+[ Foto ]
+
+Alessandra, [2026.12.14 20:24]
+boa noite
+
+Joabe, [2026.12.14 20:25]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7993c5a811c804e9e883be5070056a58a0a58fd7606dd9a80151d6b4a10150c6.png)
+[Contexto 2](../../assets/originals/24805f3390c5eacffd18376df7f3812e0c8a00a4a3ced930510bb973c557e965.png)
+[Contexto 3](../../assets/originals/97a15f7bda0e7de8c5d2984ea5094f1b556b096de8030b64fa409f5db8189489.png)
+[Contexto 4](../../assets/originals/3170a1745c4a78ef6ca1380398546a4ba870ae72ebf2d633ff3e59a893d5a11a.png)
+[Contexto 5](../../assets/originals/ea490c2595ed4e3923ac8fdfd28c9e0f96bc135745e357ea2077156399d86b56.png)
+[Contexto 6](../../assets/originals/b46550e8de5cdefcf7b90f70426ea15d1cc688823fb482579cbf7cf28e8ac9d5.png)
+[Contexto 7](../../assets/originals/9cdad6ad5f6c08ae87052f9489644097aabfeb3a81528cd7d3f8853706cc586a.png)
+[Contexto 8](../../assets/originals/a131b94a6ab30ae53eb75d5dfd54718628caa4ed90582fad888319bbce9eef62.png)
+
