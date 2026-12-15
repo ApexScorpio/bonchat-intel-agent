@@ -439,3 +439,177 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aee1806d5791b2a9620e25872bf195d05641bfaa1f6e2798b6fe3eca912f9131.png)
 [Contexto 8](../../assets/originals/40be2fa0dd1e37ea0f86857546aedc183ef8fded9aa68eb062cf8838b3b0c9a0.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/c8e30a54d7509dcd4ae422cee95fe68a35d6e6051939b895b122723babf7a421.png)
+
+```text
+maria quintinhas, [2026.12.14 10:52]
+🎉 Boas notícias! Benefícios de Natal por tempo limitado já disponíveis!
+
+Novos e antigos parceiros podem usufruir dos benefícios correspondentes; consultem a imagem da campanha para mais detalhes!
+
+📅 Período da campanha: 14 a 20 de dezembro.
+
+Por favor, partilhem atempadamente e informem os membros da equipa e os amigos interessados ao vosso redor sobre os detalhes da campanha e as regras de participação.
+
+❤️ Os benefícios estão disponíveis por tempo limitado. Vamos partilhar esta oportunidade e receber juntos o ano de 2027!
+
+Antonio Cordeiro, [2026.12.14 11:02]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.14 11:02]
+Agradeço ao James e á TIMI o pagamento das despesas promocionais da actividade. O seu apoio está sempre presente em tudo o que fazemos pelo projeto.
+
+Alberto, [2026.12.14 11:38]
+Olá a todos, sou o Alberto.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 492 USDT!
+
+Obrigado ao meu convidador Thiago e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Alberto, [2026.12.14 11:38]
+Bom dia
+
+Junior Almeida, [2026.12.14 11:40]
+Parabéns irmão! Deus abençoe você! Agora é só replicar para seus membros abaixo que você se tornará Agente Nível 2 👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Junior Almeida, [2026.12.14 11:40]
+Gratidão pessoal por estar no meio dos melhores 🙏🙏
+
+Junior Almeida, [2026.12.14 11:42]
+Sou Júnior Almeida do Espírito Santo - Brasil
+Quero compartilhar com vocês meus ganhos recentes na TIMI.
+10$ recompensa de convite, 56$ indicação direta, 80$ bônus de Agente Júnior e Bônus Adicional de Elite S de 150$
+Total ganho: 296$ dólares
+
+Hugo Valério Assistente, [2026.12.14 12:03]
+[ Vídeo ]
+
+Hugo Valério Assistente, [2026.12.14 12:03]
+Olá, parceiros TIMI! Espero que estejam todos bem!
+Hoje trago-vos excelentes notícias! A TIMI lançou uma campanha especial, válida de 14 a 20 de dezembro, com vantagens tanto para os parceiros antigos como para os novos parceiros!
+Em primeiro lugar, os referenciadores vão beneficiar de um aumento de 50% nas recompensas de recrutamento!
+Por exemplo:
+- No equipamento T3, a recompensa passa de 56 para 84 USDT.
+- No T4, passa de 195 para 292,5 USDT.
+- No T5, passa de 405 para 607,5 USDT!
+Mas as novidades não ficam por aqui!
+Os novos parceiros também têm vantagens especiais:
+- Quem aderir ao T3 terá 3 dias de experiência com o T4.
+- Quem aderir ao T4 terá 5 dias de experiência com o T5.
+- Quem aderir ao T5 terá 7 dias de experiência com o T6.
+Isto significa que temos uma excelente oportunidade para partilhar esta campanha, esclarecer dúvidas e apresentar estas condições a quem possa ter interesse.
+Quero deixar uma mensagem muito importante a todos os parceiros: não basta receber uma oportunidade, é preciso saber aproveitá-la com responsabilidade, informação e entreajuda.
+Vamos trabalhar em equipa, crescer juntos e terminar 2026 com determinação, preparando um excelente caminho para 2027!
+Lembrem-se: uma equipa forte constrói-se com união, confiança, compromisso e ação!
+Um grande abraço a todos e muito sucesso!
+
+Rui Santos, [2026.12.14 12:53]
+[ Arquivo : VID-20261214-WA0047.mp4 ]
+
+Rui Santos, [2026.12.14 12:55]
+[ Arquivo : VID-20261214-WA0047.mp4 ]
+
+Bethy Rika, [2026.12.14 12:56]
+[ Vídeo ]
+
+Quintino, [2026.12.14 13:00]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40be2fa0dd1e37ea0f86857546aedc183ef8fded9aa68eb062cf8838b3b0c9a0.png)
+[Contexto 2](../../assets/originals/65058ccfea2efc8916d93b3d64dd9a4bc76e6afe6116c91d2ceacd3b8b1564dc.png)
+[Contexto 3](../../assets/originals/3f500fd8e014ed0ff86539128d2b442398963870a2a460d9091e87214c84050f.png)
+[Contexto 4](../../assets/originals/7e2a0188376e88e1f25253c22ad608e7557f86c1748e9d6260589d5da715b999.png)
+[Contexto 5](../../assets/originals/370783ee233e984d76698ff7f027d2635b9f22d160a7eb962417b01cbf8d2b11.png)
+[Contexto 6](../../assets/originals/f6b669faa1c057dcdfa5b84f7cc2e156e6c2d8717e59ab9a23f5c42a275b277a.png)
+[Contexto 7](../../assets/originals/cc9bb574334d4fbf2380e9764cb49b5cbde399a0cbcd6bbde9bac1fbf17c1409.png)
+[Contexto 8](../../assets/originals/c8e30a54d7509dcd4ae422cee95fe68a35d6e6051939b895b122723babf7a421.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/50c34dc060d4e3a88d8ac10781160e4b9ab2191f90ce080b591d75eb4f8d1378.png)
+
+```text
+Fernando, [2026.12.14 08:27]
+Bom dia, Obrigado Cynthia!
+
+Fernando, [2026.12.14 08:27]
+👏👏👏👏
+
+Liliana_Leal 🥰❤️, [2026.12.14 08:53]
+Parabéns Fernando pelo o passo dado para Agente nivel 4, força rumo ao sucesso
+
+Andre Oliveira, [2026.12.14 09:00]
+[ Vídeo ]
+
+TIMI, [2026.12.14 10:09]
+[ Vídeo ]
+
+TIMI, [2026.12.14 10:09]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+TIMI, [2026.12.14 10:14]
+[ Vídeo ]
+
+Nuno Rebelo, [2026.12.14 10:15]
+Olá TIMI'S ✨️🪬💫🍀
+
+joaquim bernardo, [2026.12.14 10:40]
+Olá a todos, eu sou Joaquim 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite1!
+
+Já recebi 2175 USDT do prémio do plano de crescimento de Elite1 .
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite1. 
+
+💰 Total desta recompensa: 2175 USDT!
+
+Agradeço ao meu convidante Micael e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+joaquim bernardo, [2026.12.14 10:40]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.14 10:44]
+👍👍👍👍
+
+TIMI-Jonathan, [2026.12.14 10:48]
+Excelente! Outros podem precisar de um mês, mas tu conseguiste em apenas um dia. É esta a capacidade de execução — continua assim e força! Faz com que os membros da tua equipa também sejam tão bons como tu!
+
+maria quintinhas, [2026.12.14 10:52]
+🎉 Boas notícias! Benefícios de Natal por tempo limitado já disponíveis!
+
+Novos e antigos parceiros podem usufruir dos benefícios correspondentes; consultem a imagem da campanha para mais detalhes!
+
+📅 Período da campanha: 14 a 20 de dezembro.
+
+Por favor, partilhem atempadamente e informem os membros da equipa e os amigos interessados ao vosso redor sobre os detalhes da campanha e as regras de participação.
+
+❤️ Os benefícios estão disponíveis por tempo limitado. Vamos partilhar esta oportunidade e receber juntos o ano de 2027!
+
+Antonio Cordeiro, [2026.12.14 11:02]
+[ Foto ]
+
+Antonio Cordeiro, [2026.12.14 11:02]
+Agradeço ao James e á TIMI o pagamento das despesas promocionais da actividade. O seu apoio está sempre presente em tudo o que fazemos pelo projeto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8e30a54d7509dcd4ae422cee95fe68a35d6e6051939b895b122723babf7a421.png)
+[Contexto 2](../../assets/originals/5b7d6d7575eaad0c65e6d4bf8b9742a6870ef440acfb2cc51e4c6664b5ff2af7.png)
+[Contexto 3](../../assets/originals/257b5ff4078144c3dcb71a98afcc311bbd2ef4f1943f36cba0c98852822783bf.png)
+[Contexto 4](../../assets/originals/59e4a104acee006bf238aba906805ba55ba416d28dbdc73d1479864e25eb9169.png)
+[Contexto 5](../../assets/originals/652029fe5502641d321107f7e6e0747bc4c8a8e89ffa9f339b35f0cba74062b1.png)
+[Contexto 6](../../assets/originals/97d0c2bab9a71044713be96b89cbcff42b9516440f427ce600447512ff4e3e8c.png)
+[Contexto 7](../../assets/originals/fff98b230a4e3d842c5cd011f9b606d82faf974712bf3fcf4d4efc141ca4062d.png)
+[Contexto 8](../../assets/originals/50c34dc060d4e3a88d8ac10781160e4b9ab2191f90ce080b591d75eb4f8d1378.png)
+
