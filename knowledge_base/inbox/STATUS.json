@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T16:39:28.079930",
+  "at": "2026-12-15T16:40:27.313016",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - RETOMA DOS TRES GRUPOS",
   "target_date": "2026-12-14",
@@ -127,13 +127,14 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "reason": "erro RuntimeError",
       "scan_key": "9392f4cca770621f29350d75d1f7293c506e2eabdfc39a04cf4f3588a7d29543",
-      "frames": 31,
+      "frames": 46,
       "read_complete": false,
-      "native_blocks": 7,
+      "native_blocks": 8,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_BOTTOM_MESSAGE_NOT_CONFIRMED"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -163,14 +164,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 10,
-    "native_copy_seconds": 31.241,
+    "native_copy_calls": 11,
+    "native_copy_seconds": 33.194,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 837.141,
-    "native_batch_elapsed_seconds": 271.62,
-    "native_batch_views": 66,
-    "native_batch_messages": 106
+    "elapsed_seconds": 896.375,
+    "native_batch_elapsed_seconds": 298.805,
+    "native_batch_views": 74,
+    "native_batch_messages": 116
   },
   "purpose": null,
   "scope_id": null,
@@ -1482,9 +1483,9 @@
     {
       "scan_key": "9392f4cca770621f29350d75d1f7293c506e2eabdfc39a04cf4f3588a7d29543",
       "channel": "TIMI-68",
-      "frames": 31,
+      "frames": 46,
       "captured_at": "2026-12-15T00:45:25.854910"
     }
   ],
-  "latest_native_commit": "f24f007416b3184c69effb8825596256fa56be02"
+  "latest_native_commit": "ee7e6a76d2dd3fed7724570b0bf0c1d99951fc20"
 }
