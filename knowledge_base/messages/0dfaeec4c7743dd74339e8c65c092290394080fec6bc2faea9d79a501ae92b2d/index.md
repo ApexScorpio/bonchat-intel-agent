@@ -7199,3 +7199,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0f8b37d3b059e04e20a9c2678f2d4e2902b1c9b5884174e421a531861ba0b92a.png)
 [Contexto 8](../../assets/originals/b645e546705b0173e174d72f7fcb851f7249894a5b960f9b416ff409cddb0e96.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/7a0f003426687c2c751a9ab2e1485f33446ac9399a2b22ac9094242770a91ece.png)
+
+```text
+TIMI, [2026.12.14 16:08]
+Mas se aproveitares o teu tempo livre para ganhar este rendimento extra de 1300 euros com a TIMI, somado ao teu salário mensal de 1500 euros, terás 2800 euros nas tuas mãos este mês. A tua vida continuaria tão difícil como agora?
+
+TIMI, [2026.12.14 16:08]
+O conteúdo da nossa interação de hoje não é muito. Todos só precisam de compreender que, ao aproveitarem bem a campanha atual para se ajudarem a ganhar recompensas, podem também levar os vossos amigos a ganhar dinheiro convosco.
+
+TIMI, [2026.12.14 16:08]
+[ Foto ]
+
+TIMI, [2026.12.14 16:08]
+Tal como no conteúdo desta imagem: se A recrutou hoje um amigo com dispositivo T5, será que A pode receber 405 USDT + 202,5 USDT de recompensa de recrutamento?
+
+TIMI, [2026.12.14 16:09]
+[ Vídeo ]
+
+TIMI, [2026.12.14 16:09]
+Depois de B comprar o dispositivo T5, podes contactar o teu gestor e B poderá obter um período de experiência de 7 dias com o dispositivo T6. O rendimento diário do dispositivo T6 é de 121 USDT, pelo que 121 × 7 = 847 USDT.
+
+TIMI, [2026.12.14 16:09]
+Talvez alguns amigos digam: administrador, o meu amigo não tem dinheiro para comprar o dispositivo T5. Por isso, hoje vou dar-vos uma boa notícia: juntar-se à TIMI não é gastar dinheiro, mas sim ajudar-se a si próprio a encontrar uma fonte de rendimento extra estável.
+
+TIMI, [2026.12.14 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.14 16:10]
+Podem ver no vídeo que o parceiro que se juntou à TIMI há 33 dias obteve 5028 USDT de rendimento.
+
+TIMI, [2026.12.14 16:11]
+[ Vídeo ]
+
+TIMI, [2026.12.14 16:11]
+Este parceiro juntou-se à TIMI e, numa semana, ganhou 11000 USDT com a TIMI.
+
+TIMI, [2026.12.14 16:11]
+Na verdade, se estiverem mais atentos às informações do grupo, vão perceber que há muitos parceiros como este na nossa empresa, e todos têm rendimentos superiores a 2500 euros por mês.
+
+TIMI, [2026.12.14 16:12]
+Por isso, gostaria de perguntar a todos: investir 1300 USDT ou 2700 USDT para se ajudar a obter uma fonte de rendimento estável não vale a pena?
+
+TIMI, [2026.12.14 16:12]
+[ Vídeo ]
+
+TIMI, [2026.12.14 16:12]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.14 16:13]
+Pedimos a todos os parceiros que guardem esta informação importante. Se vocês ou os vossos amigos precisarem de ajuda, podem dirigir-se ao Centro de Experiência; o responsável do Centro de Experiência ajudar-vos-á a resolver os problemas.
+
+TIMI, [2026.12.14 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b645e546705b0173e174d72f7fcb851f7249894a5b960f9b416ff409cddb0e96.png)
+[Contexto 2](../../assets/originals/1598c59fa46cb70908b69d40990bbdb4450e915b307a00f03d975d5b36238000.png)
+[Contexto 3](../../assets/originals/3ec62f7136c9575244ab4582534901a9312106cdab7e18cea102a6586be33856.png)
+[Contexto 4](../../assets/originals/3942ff74fce80bfb2149b6aff758a1e29119694b2b6164fc2b4b1e1672cdf8a4.png)
+[Contexto 5](../../assets/originals/d5227d2b922ea58278d4c18eb0e9e9cd025298792223b808a7e5c71428c65dfa.png)
+[Contexto 6](../../assets/originals/4a59e47d90ca9ee0b0198c87b5fffb89260c77feeb989097c39988a603adeb9d.png)
+[Contexto 7](../../assets/originals/2a859326035d252887d8e7d8a18902f0cfa22c387b53dcfe3138421ef763abf1.png)
+[Contexto 8](../../assets/originals/7a0f003426687c2c751a9ab2e1485f33446ac9399a2b22ac9094242770a91ece.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/826673a691d625be384b3e282cfae381e87ed6fd434c13b2a88d7ba82d1a1bc8.png)
+
+```text
+Nicoly, [2026.12.14 16:04]
+sim
+
+TIMI, [2026.12.14 16:05]
+[ Foto ]
+
+TIMI, [2026.12.14 16:05]
+A recrutou hoje 2 membros da equipa. Que benefícios pode a A obter?
+
+TIMI, [2026.12.14 16:05]
+[ Foto ]
+
+TIMI, [2026.12.14 16:05]
+A resposta correta é:
+A convidou um amigo que escolheu o dispositivo T4 e pode receber 195 USDT + 97,5 USDT de recompensa de recrutamento;
+A convidou um amigo que escolheu o dispositivo T5 e pode receber 405 USDT + 202,5 USDT de recompensa de recrutamento.
+
+TIMI, [2026.12.14 16:06]
+[ Foto ]
+
+TIMI, [2026.12.14 16:06]
+Quando a equipa de A atingir um total de 3 dispositivos T4 ou superior, poderá solicitar ao gestor o recebimento da recompensa SS Elite por formação de equipa de 50%, no valor de 500 USDT.
+
+TIMI, [2026.12.14 16:07]
+Além disso, A pode ainda receber hoje 80 USDT de recompensa de promoção;
+
+Portanto, A pode receber hoje um total acumulado de 1480 USDT de recompensa.
+
+TIMI, [2026.12.14 16:07]
+Podem pensar: se ganharem um rendimento extra de 1300 euros num dia, que tipo de ajuda é que este dinheiro representa para a nossa vida?
+
+TIMI, [2026.12.14 16:07]
+Na verdade, todos sabemos que 1300 euros podem ajudar muito na nossa vida. Hoje, provavelmente muitos parceiros aqui presentes têm um trabalho muito estável e recebem também 1000 a 1500 euros de salário por mês, certo?
+
+TIMI, [2026.12.14 16:07]
+Mas todos também sabemos que, para obter esse salário, temos de trabalhar 22 dias úteis, faça chuva ou faça sol. Mesmo que recebamos 1500 euros, não podemos gastá-los à vontade, porque ainda há as contas do dia a dia.
+
+TIMI, [2026.12.14 16:08]
+Mas se aproveitares o teu tempo livre para ganhar este rendimento extra de 1300 euros com a TIMI, somado ao teu salário mensal de 1500 euros, terás 2800 euros nas tuas mãos este mês. A tua vida continuaria tão difícil como agora?
+
+TIMI, [2026.12.14 16:08]
+O conteúdo da nossa interação de hoje não é muito. Todos só precisam de compreender que, ao aproveitarem bem a campanha atual para se ajudarem a ganhar recompensas, podem também levar os vossos amigos a ganhar dinheiro convosco.
+
+TIMI, [2026.12.14 16:08]
+[ Foto ]
+
+TIMI, [2026.12.14 16:08]
+Tal como no conteúdo desta imagem: se A recrutou hoje um amigo com dispositivo T5, será que A pode receber 405 USDT + 202,5 USDT de recompensa de recrutamento?
+
+TIMI, [2026.12.14 16:09]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a0f003426687c2c751a9ab2e1485f33446ac9399a2b22ac9094242770a91ece.png)
+[Contexto 2](../../assets/originals/e96d8ffdaf41ef667694c16a94ab30ccba91163f7025764f6d171b0724b8277c.png)
+[Contexto 3](../../assets/originals/5f5525e743f049e0b08a330dd18ba1354fac5d8e22cc4f525376f99a58f270ef.png)
+[Contexto 4](../../assets/originals/0c095f261ac4e00c95d33583422d443462c00bf769a3fa7cf6f94b271513eaf1.png)
+[Contexto 5](../../assets/originals/0d33fb23647b306810dc61fefbba0786b76f5b436ecda8407cc255e3250b6902.png)
+[Contexto 6](../../assets/originals/61b538fa2a992dc4e086dcc3a30e8ffac8b68a97bfd74a15b53b6330cee46846.png)
+[Contexto 7](../../assets/originals/42345a838f444c496df0b32dc5faf6c9c43af46f7761d23cce4f563bcf33f721.png)
+[Contexto 8](../../assets/originals/826673a691d625be384b3e282cfae381e87ed6fd434c13b2a88d7ba82d1a1bc8.png)
+
