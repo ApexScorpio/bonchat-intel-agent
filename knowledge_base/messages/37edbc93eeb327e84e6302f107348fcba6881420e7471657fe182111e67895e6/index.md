@@ -2145,3 +2145,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4fd53a3f9b6e211327c0fb9054f056a6899157c8fa37bd80482ea759ae6d5c2e.png)
 [Contexto 8](../../assets/originals/ca48ebd1f6971fbdf4ec076be057aab7e1f879a88e1e151e715bfc404989c70f.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/084b372678b7b46440f0d2e890f4732d6885e617c210dc6a784790ec998c3a24.png)
+
+```text
+Joel ferros, [2026.12.14 21:44]
+[ Foto ]
+
+Joel ferros, [2026.12.14 21:44]
+Boa reunniao
+
+Paulo Ramalho, [2026.12.14 21:44]
+[ Foto ]
+
+joao pedro, [2026.12.14 21:44]
+[ Foto ]
+
+alan, [2026.12.14 21:44]
+0.72
+
+Suely Domingues, [2026.12.14 21:44]
+obrigado Theodore
+
+Marcia, [2026.12.14 21:44]
+0.59
+
+Lucília, [2026.12.14 21:44]
+[ Foto ]
+
+Nelson Figueiras, [2026.12.14 21:44]
+obrigado
+
+Guilherme, [2026.12.14 21:44]
+obrigado
+
+Alciene Silva, [2026.12.14 21:44]
+Obrigado Theodore
+
+Olinda, [2026.12.14 21:44]
+Este resumo foca-se na campanha de dezembro, no papel dos mentores, nas próximas lojas e num prazo urgente da Timi Mall.
+
+​Impulso comercial (14 a 20 de dezembro): Ação especial para atingir 2% de quota de mercado, aumentando a visibilidade, o envolvimento de parceiros e a comunicação interna. 
+
+​Incentivos: Parceiros veteranos recebem +50% de prémio por indicação e novos membros podem testar um equipamento superior após adquirirem o do seu nível. 
+
+​Transparência na adesão: A equipa deve usar o cartaz da campanha e explicar os termos claramente, sem pressionar ninguém.
+
+​Mentoria e formação: O Plano de Crescimento de Elite valoriza o apoio contínuo dos líderes e incentiva os mais experientes a tornarem-se formadores.
+
+​Novas lojas: Estão em curso aberturas faseadas pós-Natal em Lisboa, Portimão, Paços de Ferreira e Ilha da Madeira. 
+
+​Prazo da Timi Mall: A atual campanha da Timi Mall termina amanhã.
+
+Andreia Lima, [2026.12.14 21:44]
+1.13
+
+Dennis Adones, [2026.12.14 21:44]
+👏🏾👏🏾👏🏾
+
+Edmilson, [2026.12.14 21:44]
+0.13
+
+angilo, [2026.12.14 21:44]
+03
+
+lorena, [2026.12.14 21:45]
+muito obrigada
+
+Antonio, [2026.12.14 21:45]
+Thx
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca48ebd1f6971fbdf4ec076be057aab7e1f879a88e1e151e715bfc404989c70f.png)
+[Contexto 2](../../assets/originals/beda694337d112bf3c9db9a33259e375ac1f0f234ab5644977afc50b2e613374.png)
+[Contexto 3](../../assets/originals/4bab39ec00e171cada3b73c2c19bc7641a069b2dbf7f21a225882b475ea3e982.png)
+[Contexto 4](../../assets/originals/575e3eb99703710563c248e80d1d9399c9091e6b6efc37c40fa704620978cd35.png)
+[Contexto 5](../../assets/originals/b60a52caf81be0f6fa14282c4e76d33a303979d5e9b2bff90cb550a387b8b537.png)
+[Contexto 6](../../assets/originals/b70da0abb1f82516dddac281c073ab0acc6a85cce43c619d73ccd4e476ed4557.png)
+[Contexto 7](../../assets/originals/345e00603ad369c570bad7a38f3bc8ea636561639061f7560f4d5a9b807b6efd.png)
+[Contexto 8](../../assets/originals/084b372678b7b46440f0d2e890f4732d6885e617c210dc6a784790ec998c3a24.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/0d0c8e9b7f01d0c97c8d9cc6116a1969da3f46c8740462404fcecd4ee0001613.png)
+
+```text
+Mario, [2026.12.14 21:44]
+Na reunião, o Teodoro falou sobre a campanha especial de Natal, os benefícios para novos e antigos parceiros e a importância de aproveitar esta oportunidade.
+Também destacou o esforço do Joaquim e do Mikael no crescimento da equipa, mostrando que o trabalho e a dedicação são reconhecidos.
+Por fim, reforçou a importância de ajudar os membros, trabalhar em equipa e aproveitar as oportunidades para crescer juntos.
+
+Gênero da Cruz, [2026.12.14 21:44]
+0.67
+
+Diogo maia, [2026.12.14 21:44]
+Boa noite obrigado
+
+Joana, [2026.12.14 21:44]
+[ Foto ]
+
+Antonio Cabello, [2026.12.14 21:44]
+0,86
+
+Odália, [2026.12.14 21:44]
+Boa noite a todos
+
+renato, [2026.12.14 21:44]
+Obrigado theodoro
+
+Dulce, [2026.12.14 21:44]
+1.16
+
+Suely Domingues, [2026.12.14 21:44]
+0,81
+
+Lucas, [2026.12.14 21:44]
+Hoje nossa reunião foi sobre a campanha especial de benefícios e o Plano de Crescimento de Elite.
+
+A empresa busca alcançar 2% de participação no mercado até o final de dezembro, incentivando novos parceiros e valorizando os antigos.
+
+A recompensa por indicação aumentou 50% para os parceiros antigos, enquanto os novos poderão experimentar equipamentos de níveis superiores.
+
+Também tivemos o reconhecimento ao Mikael, que recebeu US$ 800 em recompensas pela sua dedicação, além do reembolso das despesas do dia.
+
+Falamos também sobre a importância de uma boa liderança, que não se resume a cobrar resultados, mas sim ensinar, acompanhar e ajudar a equipa a crescer.
+
+A campanha oferece benefícios de 208 USDT por ordem, sendo necessário preparar 600 USDT para uma ordem ou 1.800 USDT para três.
+
+O principal aprendizado é que o crescimento não deve ser individual. Precisamos aproveitar as oportunidades, apoiar uns aos outros e construir uma equipa cada vez mais forte!
+
+Erico_Filho, [2026.12.14 21:44]
+0,76 , obrigado 👏🏻👏🏻👏🏻👏🏻🙏🏻🙌🏻
+
+Joana, [2026.12.14 21:44]
+obrigada pela reuniao
+
+Joel ferros, [2026.12.14 21:44]
+[ Foto ]
+
+Joel ferros, [2026.12.14 21:44]
+Boa reunniao
+
+Paulo Ramalho, [2026.12.14 21:44]
+[ Foto ]
+
+joao pedro, [2026.12.14 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/084b372678b7b46440f0d2e890f4732d6885e617c210dc6a784790ec998c3a24.png)
+[Contexto 2](../../assets/originals/5a4b448812527f997a9fb27bc0dd913af37bcc91e0150830c1903d304e6ba256.png)
+[Contexto 3](../../assets/originals/d0984be8db5a13f13d1dba70f44d1c343ba12da0e32dadc56507740184dcdee4.png)
+[Contexto 4](../../assets/originals/cb9609ff2b5bc2300521dc223813a794558a29e3c8c14438c563446c8f49ff94.png)
+[Contexto 5](../../assets/originals/028a64697e20c7ff00045e280d6315e7189618ca7cc6fdc4fec67df5b7d6e734.png)
+[Contexto 6](../../assets/originals/47ebadb6ff5b29f93089ee4913af0a0cf9abdda60566dd185421ad47c9a6a09e.png)
+[Contexto 7](../../assets/originals/416da49ee12f8d16ac19d457a688b08ec925db3cf6a089cccb01635552a77123.png)
+[Contexto 8](../../assets/originals/0d0c8e9b7f01d0c97c8d9cc6116a1969da3f46c8740462404fcecd4ee0001613.png)
+
