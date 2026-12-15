@@ -625,3 +625,214 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8dd2a60ab3d96812e1272fe7c0c06ed49a0932dee9cdebcc8fa68b6e8ae0c0e6.png)
 [Contexto 8](../../assets/originals/2e85704181ddc2f1230f3907f974e25606785e41418a1f1636e847d67620b687.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/7011afb818ac2033118fabbb22539748e6a532f4ebced9756798e9d4654561fe.png)
+
+```text
+Esteves, [2026.12.14 21:51]
+Muito estranho tudo isto 
+Mas pronto a reunião foi muito boa
+
+Jesus, [2026.12.14 21:51]
+as reuniões sempre acontecem no grupo 13
+
+Catarino seita, [2026.12.14 21:52]
+mas mas tem que subir até encontrar
+
+maria Lourenço, [2026.12.14 21:52]
+a reunião foi na Arca dos Sonhos
+
+Joabe, [2026.12.14 21:52]
+os código foi na arca de Noé
+
+Almeida, [2026.12.14 21:52]
+Reunião no grupo 13
+
+susana, [2026.12.14 21:52]
+pessoal a reunião foi na Arca de Noé
+
+Almeida, [2026.12.14 21:52]
+É preciso votar para marcar presença
+
+susana, [2026.12.14 21:53]
+foi la que saiu os códigos
+
+Catarino seita, [2026.12.14 21:53]
+esta faltar muita gente
+
+Selma Paz, [2026.12.14 21:53]
+Ah sim, entendi.. muitíssimo obrigada Rosi🤝
+
+miranda jr, [2026.12.14 21:53]
+Boa noite
+
+Lurdes, [2026.12.14 21:53]
+Desisto... Boa noite a todos
+
+Drigo, [2026.12.14 21:53]
+Boa-tarde
+
+Silva, [2026.12.14 21:54]
+bora não desiste nao
+
+souza, [2026.12.14 21:54]
+REUNIÃO COM GESTOR ALEXEY, GRUPO 13 !
+
+Dantas, [2026.12.14 21:54]
+Adorei assistir a minha primeira reunião com o gestor Theodore
+
+Silva, [2026.12.14 21:54]
+vai no grupo 13
+
+De Oliveira, [2026.12.14 21:54]
+[ Foto ]
+
+Silva, [2026.12.14 21:55]
+e lá sobe até encontrar uma barra para assinatura
+
+Silva, [2026.12.14 21:55]
+é fácil
+
+Selma Paz, [2026.12.14 21:55]
+Registrar a presença até às 22hs no grupo 13... 5 min
+
+Fonseca, [2026.12.14 21:56]
+A reunião foi boa
+
+Marcelo Santos, [2026.12.14 21:56]
+boa noite maltinha
+
+Juninho, [2026.12.14 21:56]
+Foi também falado sobre a preparação das lojas de experiência. Os parceiros que vivem perto podem participar, dando ideias para a decoração e organização dos espaços. A empresa pretende envolver todos neste projeto e valorizar as opiniões e sugestões da equipa.
+
+VivianaSilva, [2026.12.14 21:56]
+boa noite
+
+Vitória Rodrigues, [2026.12.14 21:56]
+Boa noite
+
+Jesus, [2026.12.14 21:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e85704181ddc2f1230f3907f974e25606785e41418a1f1636e847d67620b687.png)
+[Contexto 2](../../assets/originals/d9a0607658aa7e6188947f311523c9888a1603a74878c9cadf196f939bd7dbc4.png)
+[Contexto 3](../../assets/originals/34695d735b9db7bfbb2c382f97d9f2a6334784a81913c5ab422001e339aa8570.png)
+[Contexto 4](../../assets/originals/d529e72011b3d74600d8793d41d0c0d468cf759bcfc5a052225b6152a0e560d9.png)
+[Contexto 5](../../assets/originals/8f14cbf05c09f35f51c87c6cc1250320d671ce3a0b3113ebfd02bf356c518ccf.png)
+[Contexto 6](../../assets/originals/11dac53bcbcb5564242391d78ca48e32d0ab87b55aada443aa663afcc7b748f0.png)
+[Contexto 7](../../assets/originals/38e6aa80ef21fcb62713431747c8df6b0c786aa7e1814ab11bdc4d7776c90558.png)
+[Contexto 8](../../assets/originals/7011afb818ac2033118fabbb22539748e6a532f4ebced9756798e9d4654561fe.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/3f1d3b13811efadbb3659e780d60472fe7c56338e03b1c51087e241ef86d6643.png)
+
+```text
+Catarino seita, [2026.12.14 21:49]
+vão registrar no grupo falta pouco tempo
+
+juh, [2026.12.14 21:49]
+não peguei tbm, pensei que fosse jogar no grupo que estava tendo a reunião
+
+Juninho, [2026.12.14 21:50]
+aprendo muito agradeço pela informação e checer mas timi
+
+Nuno Lemos, [2026.12.14 21:50]
+Eu também estive a aguardar no outro grupo da reunião 🤦‍♂️ Boa noite a todos
+
+Peixoto, [2026.12.14 21:50]
+boa noite e obrigada
+
+Basílio, [2026.12.14 21:50]
+No grupo 08 não houve nenhuma reunião
+
+Esteves, [2026.12.14 21:50]
+Então se não houve porque que houve um código aqui e não nos grupos das respetivas reuniões ?
+
+Rosilene, [2026.12.14 21:50]
+Nesse grupo normalmente acontece com o Jonathas
+
+nobregasimoes, [2026.12.14 21:50]
+[ Foto ]
+
+Catarino seita, [2026.12.14 21:50]
+tem que ir ao grupo 13
+
+Karla, [2026.12.14 21:50]
+Mas estávamos na reunião do 010
+
+Rosi Bolinos, [2026.12.14 21:50]
+E a sorte ! Não são valores iguais pra todos
+
+Jessica, [2026.12.14 21:50]
+podia enviar outro para o grupo certo
+
+Cristiane, [2026.12.14 21:50]
+Reunião foi no 13
+
+Catarino seita, [2026.12.14 21:50]
+e procurar la
+
+Jessica, [2026.12.14 21:50]
+foi erro dele
+
+nobregasimoes, [2026.12.14 21:51]
+Olá sou um novo membro oficial da timi e estou a aproveitar a campanha e estou com a bicicleta t4
+
+Catarino seita, [2026.12.14 21:51]
+falta pouco tempo
+
+Jessica, [2026.12.14 21:51]
+estávamos todos à espera no outro grupo
+
+Lurdes, [2026.12.14 21:51]
+Porque alguém partilhou o código de uma das equipas aqui
+
+Torrao, [2026.12.14 21:51]
+Então porque foi lançado código de resgate aqui se não houve reunião? Eu estava na arca dos sonhos…
+
+Catarino seita, [2026.12.14 21:51]
+vão e subam até encontrar uma coisa azul para registar
+
+Arliany, [2026.12.14 21:51]
+ele fechou o grupo arca dos sonhos e não mandou código
+
+Esteves, [2026.12.14 21:51]
+Muito estranho tudo isto 
+Mas pronto a reunião foi muito boa
+
+Jesus, [2026.12.14 21:51]
+as reuniões sempre acontecem no grupo 13
+
+Catarino seita, [2026.12.14 21:52]
+mas mas tem que subir até encontrar
+
+maria Lourenço, [2026.12.14 21:52]
+a reunião foi na Arca dos Sonhos
+
+Joabe, [2026.12.14 21:52]
+os código foi na arca de Noé
+
+Almeida, [2026.12.14 21:52]
+Reunião no grupo 13
+
+susana, [2026.12.14 21:52]
+pessoal a reunião foi na Arca de Noé
+
+Almeida, [2026.12.14 21:52]
+É preciso votar para marcar presença
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7011afb818ac2033118fabbb22539748e6a532f4ebced9756798e9d4654561fe.png)
+[Contexto 2](../../assets/originals/010cc266c79134dccab945c2f728ba8508cf8e9b57773cbea63c232ba74f53a1.png)
+[Contexto 3](../../assets/originals/aa0257b65b1ec2dd7e1c2cebf389d66bd3089467299842efb2917e55f26aa3af.png)
+[Contexto 4](../../assets/originals/77163272ba3e67086bb81f0edb7be61cac964982ce0bd395f91edd96d60903d3.png)
+[Contexto 5](../../assets/originals/894215a4157f6e4f8c9d1119f21177d1415574d4f9dec38937ad1325acafb8a7.png)
+[Contexto 6](../../assets/originals/2a50af4cb785a0951128ffb7366401fd4d722f2861e7722254526c3cb72f3735.png)
+[Contexto 7](../../assets/originals/ce3f0cd97eb8e9c73f0337f84bedc8e312b720e0a06ea1f45a15d180dd86a51c.png)
+[Contexto 8](../../assets/originals/3f1d3b13811efadbb3659e780d60472fe7c56338e03b1c51087e241ef86d6643.png)
+
