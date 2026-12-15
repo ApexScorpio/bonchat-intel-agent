@@ -1804,3 +1804,210 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/145c1725950320ace1b1e224a15dcc5aa6fd2d1f6f963a81cec9dbc14dbdfdc6.png)
 [Contexto 8](../../assets/originals/3f906a9b453ed55343f2ce29bbf06f8b89d3ebdeb90c0957bb475c4c39919345.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/2155549145d80be7db3326252af93764d98e156cc0d4756e1e2f1706d96529fe.png)
+
+```text
+Benvinda, [2026.12.14 21:22]
+Olá a todos, sou a Benvinda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+verogarcias, [2026.12.14 21:22]
+Present
+
+Analia Simoes, [2026.12.14 21:22]
+Necessidade de se rever os dias de Reunioes
+
+Fonseca, [2026.12.14 21:22]
+presente
+
+Joana, [2026.12.14 21:22]
+[ Foto ]
+
+Guilherme, [2026.12.14 21:22]
+boa noite
+
+Fonseca, [2026.12.14 21:22]
+extou na reunião
+
+Cristian, [2026.12.14 21:22]
+boa noite!
+
+Antonio Pedro, [2026.12.14 21:22]
+boa noite
+
+Elisa, [2026.12.14 21:22]
+presente
+
+Ramos, [2026.12.14 21:22]
+presente
+
+Juninho, [2026.12.14 21:22]
+presente
+
+António Gomes, [2026.12.14 21:22]
+[ Foto ]
+
+Albertino Costa, [2026.12.14 21:23]
+boa noite
+
+Antonio Pedro, [2026.12.14 21:23]
+presente
+
+fofa, [2026.12.14 21:23]
+Presente
+
+Alciene Silva, [2026.12.14 21:23]
+Boa noite
+
+António Gomes, [2026.12.14 21:23]
+ARCA DOS SONHOS
+
+TIMI--NO.08, [2026.12.14 21:23]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:23]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+Cinthia, [2026.12.14 21:23]
+0,44
+
+constancia, [2026.12.14 21:23]
+boa noite
+
+Arleth Dambi, [2026.12.14 21:23]
+🙏🏼
+
+Bel Picoli, [2026.12.14 21:24]
+não consegui ☹️
+
+Joana, [2026.12.14 21:24]
+Já consegui juntar-me ao TIMI sem problemas e tornar-me parceiro, e ainda recebi o direito a 7 dias de rendimentos do dispositivo T6. O mais importante é que, durante estes 7 dias, consigo ganhar várias centenas de USDT. 😊👏👏
+
+Gelson, [2026.12.14 21:24]
+Não consegui
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f906a9b453ed55343f2ce29bbf06f8b89d3ebdeb90c0957bb475c4c39919345.png)
+[Contexto 2](../../assets/originals/9de4142bb4988a08b676b0e6d81cbbd2b0e877b5e086d7d635594b16c109d09e.png)
+[Contexto 3](../../assets/originals/2c32e23381e960376ee8d73bbf0203ccdca3766ff131b596b46ed7ef9582c380.png)
+[Contexto 4](../../assets/originals/386c0b832a672b3690298eb20d85ce3c9f8ce2cddfd72efa335a6e578ed4dee6.png)
+[Contexto 5](../../assets/originals/c7f60ed9bd45d7bfc868c0f9bc9b24b74f7c134c546d0c8d76f0ce187b0f841b.png)
+[Contexto 6](../../assets/originals/4e197f3a1d2aca173200f166ba054b3a04710cb77af689023f5fd9f84739c1a7.png)
+[Contexto 7](../../assets/originals/bd56b44726a9613628e110d1edc2e1751a79c3f80989d01665a59318e999ea1f.png)
+[Contexto 8](../../assets/originals/2155549145d80be7db3326252af93764d98e156cc0d4756e1e2f1706d96529fe.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/289fdebfd924815e3445251abb62c62dd97ec6efd3fe8a757d80119c289cee79.png)
+
+```text
+Rui, [2026.12.14 21:20]
+[ Foto ]
+
+nelson, [2026.12.14 21:20]
+presente
+
+Manel, [2026.12.14 21:20]
+Presente
+
+Yolanda, [2026.12.14 21:20]
+a reunião com o Theodore e no grupo número 8
+
+Helder pina, [2026.12.14 21:20]
+presente
+
+herrera, [2026.12.14 21:20]
+presente
+
+Mendonça, [2026.12.14 21:20]
+Presente
+
+Rui, [2026.12.14 21:20]
+Acho que só vão perceber quando começarem a perder pontos
+
+ricardo, [2026.12.14 21:20]
+presente
+
+Juninho, [2026.12.14 21:20]
+tou aqui presente
+
+juh, [2026.12.14 21:20]
+[ Foto ]
+
+David Lopes, [2026.12.14 21:21]
+presente
+
+edmar, [2026.12.14 21:21]
+ok
+
+Beatriz, [2026.12.14 21:21]
+Presente
+
+Michele, [2026.12.14 21:21]
+presente
+
+ionica, [2026.12.14 21:21]
+Presente
+
+Gustavo, [2026.12.14 21:21]
+presente
+
+Benvinda, [2026.12.14 21:21]
+[ Foto ]
+
+Analia Simoes, [2026.12.14 21:21]
+Nao é sobre isso Rui 
+acredito que podia-se avaliar os dias de Reunioes . 3 dias é muito
+
+Luzia, [2026.12.14 21:21]
+presente
+
+Souza, [2026.12.14 21:22]
+Presente
+
+Benvinda, [2026.12.14 21:22]
+Olá a todos, sou a Benvinda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+verogarcias, [2026.12.14 21:22]
+Present
+
+Analia Simoes, [2026.12.14 21:22]
+Necessidade de se rever os dias de Reunioes
+
+Fonseca, [2026.12.14 21:22]
+presente
+
+Joana, [2026.12.14 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2155549145d80be7db3326252af93764d98e156cc0d4756e1e2f1706d96529fe.png)
+[Contexto 2](../../assets/originals/1bfe176de955a35fa98f43da329d02144905bba980417f86c0d4f1ae8884c004.png)
+[Contexto 3](../../assets/originals/9b4adfe0caa152431ebf0c4b7925a2f25a103a994c6b236aa60b8209cfd2fb44.png)
+[Contexto 4](../../assets/originals/f7f96dd347d0392e3ebe15331f744d838611f48bb7febf80e5df0629ad3a3744.png)
+[Contexto 5](../../assets/originals/9edab3ee9ab7d8ca4a2e2523c44e448eba6a82dd49e052ed7b8ef184d9263731.png)
+[Contexto 6](../../assets/originals/8dfc84f7d440bc68ed19787dc50b64c9ac03ac5729dc549f3e3c50b299b0ada9.png)
+[Contexto 7](../../assets/originals/68d430e8798b3369cbac0ee35289a467e9beab5e06284d295ed39999471b18c8.png)
+[Contexto 8](../../assets/originals/289fdebfd924815e3445251abb62c62dd97ec6efd3fe8a757d80119c289cee79.png)
+
