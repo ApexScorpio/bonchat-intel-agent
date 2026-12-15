@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T18:42:19.371490",
+  "at": "2026-12-15T18:44:02.199010",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - LACUNA NATIVA E CONTROLOS",
   "target_date": "2026-12-14",
@@ -140,9 +140,9 @@
       "complete": false,
       "reason": "leitura nativa por lotes",
       "scan_key": "37edbc93eeb327e84e6302f107348fcba6881420e7471657fe182111e67895e6",
-      "frames": 287,
+      "frames": 302,
       "read_complete": false,
-      "native_blocks": 50,
+      "native_blocks": 52,
       "native_error_count": 3,
       "native_text_complete": false
     }
@@ -163,14 +163,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 160,
-    "native_copy_seconds": 416.849,
+    "native_copy_calls": 162,
+    "native_copy_seconds": 421.523,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 6272.625,
-    "native_batch_elapsed_seconds": 5029.964,
-    "native_batch_views": 1195,
-    "native_batch_messages": 2924
+    "elapsed_seconds": 6375.454,
+    "native_batch_elapsed_seconds": 5128.738,
+    "native_batch_views": 1211,
+    "native_batch_messages": 3019
   },
   "purpose": null,
   "scope_id": null,
@@ -1506,9 +1506,9 @@
     {
       "scan_key": "37edbc93eeb327e84e6302f107348fcba6881420e7471657fe182111e67895e6",
       "channel": "TIMI-68",
-      "frames": 287,
+      "frames": 302,
       "captured_at": "2026-12-15T00:45:25.854910"
     }
   ],
-  "latest_native_commit": "e64ec2c94f5b498dc524b31b80af97af0cb4c90b"
+  "latest_native_commit": "6be3f043dde96898d03754b8dd5cc5b0baf81d61"
 }
