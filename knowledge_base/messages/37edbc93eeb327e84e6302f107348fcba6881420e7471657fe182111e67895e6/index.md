@@ -3312,3 +3312,306 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/90be77fc97f89ea6038504e7fc036eef13400f25c6cbd96d8f3033e5a96d9499.png)
 [Contexto 8](../../assets/originals/8425df2c095bca0658bba4b05a62c85b279900e3780353c5d2cee33c4f08a342.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/9173c1c92789b2526d8430042602e68dbc6bb9e87699a40d16ecb436d7045106.png)
+
+```text
+Bruno, [2026.12.14 21:13]
+Não
+
+Sílvia Diogo, [2026.12.14 21:13]
+😂😂😂😂😂
+
+Edgar, [2026.12.14 21:13]
+kkkk
+
+teresa, [2026.12.14 21:13]
+Si
+
+Amaral, [2026.12.14 21:13]
+sim
+
+Luisa, [2026.12.14 21:13]
+sim
+
+Donay, [2026.12.14 21:13]
+sim
+
+Ana Viegas, [2026.12.14 21:13]
+Ahah
+
+Alexandre, [2026.12.14 21:13]
+nao
+
+Alexandre, [2026.12.14 21:13]
+boa noite
+
+Coelho, [2026.12.14 21:13]
+😂
+
+Omar, [2026.12.14 21:13]
+Lkkk
+
+iara isidro, [2026.12.14 21:13]
+sim
+
+Ontivero, [2026.12.14 21:13]
+ya
+
+Dani, [2026.12.14 21:13]
+sim
+
+Ana Moura, [2026.12.14 21:13]
+Sim
+
+Irailde, [2026.12.14 21:13]
+😂😂
+
+Andreia Marques, [2026.12.14 21:13]
+👌
+
+santos, [2026.12.14 21:13]
+sim
+
+Bruno, [2026.12.14 21:13]
+😂😂😂
+
+Gicu, [2026.12.14 21:13]
+sim
+
+Alexandre, [2026.12.14 21:13]
+Não
+
+Mendes, [2026.12.14 21:13]
+🤣🤣🤣🤣🤣
+
+benedito, [2026.12.14 21:13]
+sim
+
+OC, [2026.12.14 21:13]
+Então não
+
+Papi, [2026.12.14 21:13]
+sim
+
+Luisa, [2026.12.14 21:13]
+sim
+
+Ester Nunes, [2026.12.14 21:13]
+kkkk
+
+luiza, [2026.12.14 21:13]
+kkk
+
+Charles, [2026.12.14 21:13]
+😅😂😂
+
+Rick, [2026.12.14 21:13]
+ahahahahha
+
+Nuno, [2026.12.14 21:13]
+sim
+
+Alessandro, [2026.12.14 21:13]
+nao
+
+Fernanda, [2026.12.14 21:13]
+sim
+
+Lorenzo, [2026.12.14 21:13]
+sim
+
+Andre Azevedo, [2026.12.14 21:13]
+Nao
+
+Crespo, [2026.12.14 21:13]
+sim
+
+Fernanda, [2026.12.14 21:13]
+sim
+
+maria quintinhas, [2026.12.14 21:13]
+não  entendi
+
+Ferreira, [2026.12.14 21:13]
+sim
+
+Helenice, [2026.12.14 21:13]
+Eu creio que tudo é possível
+
+Alexandra, [2026.12.14 21:13]
+🙃😗😅
+
+Marisa, [2026.12.14 21:13]
+simmm
+
+Elly, [2026.12.14 21:13]
+😄😄😓
+
+melo, [2026.12.14 21:13]
+Sim
+
+Marlon Domingues, [2026.12.14 21:13]
+kkkkkkk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8425df2c095bca0658bba4b05a62c85b279900e3780353c5d2cee33c4f08a342.png)
+[Contexto 2](../../assets/originals/437f5a07c424763f0ab89163a81e7c3166150e001b649d7aa643b1adc2fc87dd.png)
+[Contexto 3](../../assets/originals/d13fe89e4edb8cb7631dca07a27b24fbf9790b46e9e1e18ed91d13a5f7c3a150.png)
+[Contexto 4](../../assets/originals/d78386812472d701e4e79484c4721d380050bf467087ace3e36e6c31b51b0848.png)
+[Contexto 5](../../assets/originals/104ee81deafb9f3a3167aa097c5b668edc819bd4342e2b5ee7cdec445b9f5c51.png)
+[Contexto 6](../../assets/originals/7eda166e2270f0b607878dac891b95d6f14ac9863466a9376f8e3d8c68e69940.png)
+[Contexto 7](../../assets/originals/92c8923666dabe410aa429cadcce519a460ad71b980d0304347fd1b0c97358ad.png)
+[Contexto 8](../../assets/originals/9173c1c92789b2526d8430042602e68dbc6bb9e87699a40d16ecb436d7045106.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/f53b2dcd32ada4a642b96e923422f2f25c4162a3ddacb2d7ce618e81e21f634f.png)
+
+```text
+Andrei Marjineanu, [2026.12.14 21:13]
+sim
+
+Vera, [2026.12.14 21:13]
+Sim
+
+Coelho, [2026.12.14 21:13]
+sim
+
+Alexandre, [2026.12.14 21:13]
+Sim
+
+Salomé, [2026.12.14 21:13]
+😂😂
+
+julio fonseca, [2026.12.14 21:13]
+sim
+
+Pardal, [2026.12.14 21:13]
+😂
+
+santos, [2026.12.14 21:13]
+sim
+
+mary, [2026.12.14 21:13]
+Sim
+
+Rosamila, [2026.12.14 21:13]
+😂
+
+cabeça, [2026.12.14 21:13]
+sim
+
+Gustavo Gomes, [2026.12.14 21:13]
+é só ter uma T6 e ser agente nível 1 e investir na mall
+
+Sérgio Manuel, [2026.12.14 21:13]
+sim
+
+Eduardo Viegas, [2026.12.14 21:13]
+kkk
+
+silva, [2026.12.14 21:13]
+Sim
+👏
+
+Iuliana Sacara, [2026.12.14 21:13]
+😅
+
+Micaela.Costa, [2026.12.14 21:13]
+sin
+
+Luisa, [2026.12.14 21:13]
+boa
+
+Olinda, [2026.12.14 21:13]
+não
+
+Sophie, [2026.12.14 21:13]
+Sim
+
+Elena Marjineanu, [2026.12.14 21:13]
+sim
+
+Alessandro, [2026.12.14 21:13]
+sim
+
+Bruno, [2026.12.14 21:13]
+Não
+
+Coelho, [2026.12.14 21:13]
+sim
+
+Ferr.:, [2026.12.14 21:13]
+Sim
+
+Andreia Lima, [2026.12.14 21:13]
+sim
+
+Guilherme silva, [2026.12.14 21:13]
+sim
+
+Carmen, [2026.12.14 21:13]
+Sim
+
+Gabriel, [2026.12.14 21:13]
+Complicado kkk
+
+catia, [2026.12.14 21:13]
+🤣
+
+Braz, [2026.12.14 21:13]
+kkkk
+
+Zezinho, [2026.12.14 21:13]
+sim
+
+serifo Keita, [2026.12.14 21:13]
+sim
+
+Esteves, [2026.12.14 21:13]
+sim
+
+Bruno, [2026.12.14 21:13]
+Não
+
+Sílvia Diogo, [2026.12.14 21:13]
+😂😂😂😂😂
+
+Edgar, [2026.12.14 21:13]
+kkkk
+
+teresa, [2026.12.14 21:13]
+Si
+
+Amaral, [2026.12.14 21:13]
+sim
+
+Luisa, [2026.12.14 21:13]
+sim
+
+Donay, [2026.12.14 21:13]
+sim
+
+Ana Viegas, [2026.12.14 21:13]
+Ahah
+
+Alexandre, [2026.12.14 21:13]
+nao
+
+Alexandre, [2026.12.14 21:13]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb23a74bb8cf11bad96165d219d0acfb59b0bf8b361e57b0ab28e088975562a9.png)
+[Contexto 2](../../assets/originals/85e7559b061e5d8f19ebc535f3ad9cc61d33a84cad12ecb6071a3b84c6e0cb5b.png)
+[Contexto 3](../../assets/originals/650a948692be6ac852192557939d3550a7ead0aed2b3dc22e66ccef7b0a42a84.png)
+[Contexto 4](../../assets/originals/c3c08c6824e321dcd4238374ee467c5dcf6e6823eb1bb8bc1e3766cbaafebf87.png)
+[Contexto 5](../../assets/originals/402098c6c16031aa0b4d38abd93f65504eb7ce9336fa889278ba8259e6445f6a.png)
+[Contexto 6](../../assets/originals/9933e1dc5c1bcaa5ca6d06b599ce2ea82c93df02a87e83fca1d4495562acdc7d.png)
+[Contexto 7](../../assets/originals/5c114a5d76aa6663f59bae92197e2324988be35731713c394e9bce24aadca438.png)
+[Contexto 8](../../assets/originals/f53b2dcd32ada4a642b96e923422f2f25c4162a3ddacb2d7ce618e81e21f634f.png)
+
