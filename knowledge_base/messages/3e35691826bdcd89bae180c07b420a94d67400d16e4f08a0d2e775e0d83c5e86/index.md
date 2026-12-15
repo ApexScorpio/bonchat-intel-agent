@@ -1305,3 +1305,496 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4b0bd10ba412e59dd00d6c9896b56db397635eeb9c8f693468a61fa1cf1d5ec0.png)
 [Contexto 8](../../assets/originals/6e19cd38f6760ab94e712906e3655319834a35a4383d2c9b01da5e65ebdda5ad.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/f4c58cdccbf7af5340571a51a430211ff3c689fb4ddfdf36da4ee01ad96ebfba.png)
+
+```text
+Marco, [2026.12.14 21:45]
+Este resumo destaca a ação de dezembro, o acompanhamento dos mentores, a expansão física e o fim iminente da campanha da Timi Mall.
+
+​Ação de dezembro (14 a 20): Iniciativa focada em alcançar 2% de participação de mercado, reforçando a presença da marca, a participação dos parceiros e a troca de informações interna.
+
+​Recompensas e testes: Os parceiros mais antigos ganham mais 50% de bónus por cada referência, enquanto os recém-chegados podem experimentar um dispositivo de categoria acima depois de comprarem o correspondente ao seu escalão.
+
+​Clareza na entrada: Os elementos da equipa devem apoiar-se no material promocional da ação e apresentar todas as condições de forma aberta, evitando qualquer tipo de coação.
+
+​Acompanhamento e capacitação: O Plano de Crescimento de Elite dá prioridade ao suporte constante das lideranças e motiva os profissionais mais experientes a assumirem funções de ensino.
+
+​Expansão de espaços: Avançam por etapas, logo após o Natal, as inaugurações de novas lojas em Lisboa, Portimão, Paços de Ferreira e na Ilha da Madeira.
+
+​Encerramento na Timi Mall: A promoção em vigor na Timi Mall chega ao fim já amanhã.
+
+Victor, [2026.12.14 21:45]
+[ Foto ]
+
+Jesselainy Quaresma, [2026.12.14 21:46]
+Obrigado.0 65
+
+Andreia Lima, [2026.12.14 21:46]
+Obrigada pela reunião
+
+fernanda, [2026.12.14 21:46]
+Obrigada. Boa noite.
+
+maria quintinhas, [2026.12.14 21:46]
+boa reunião  boanoite
+
+Paula Silva, [2026.12.14 21:46]
+gostei  reunião
+
+Elly, [2026.12.14 21:46]
+[ Foto ]
+
+Eva Horta, [2026.12.14 21:46]
+[ Foto ]
+
+Tatss, [2026.12.14 21:46]
+Obriga boa noite!
+
+Carlos, [2026.12.14 21:46]
+[ Foto ]
+
+Samuel jr, [2026.12.14 21:46]
+Ótima reunião.
+
+Andreia Lima, [2026.12.14 21:46]
+Boa noite
+
+Suely Domingues, [2026.12.14 21:46]
+reunião muito bem elaborada, tirou minha dúvida, recebi muitas informações.
+
+Marlon Domingues, [2026.12.14 21:46]
+Reunião muito boa essas experiências que nos motivam a crescer
+
+luisa, [2026.12.14 21:46]
+A reunião teve como objetivo incentivar todos os parceiros a participarem mais ativamente nas atividades da empresa e a aproveitarem as oportunidades atualmente disponíveis.
+Foi apresentada uma campanha especial, válida de 14 a 20 de dezembro, que oferece vantagens tanto aos membros antigos como aos novos. Os membros antigos podem beneficiar de um aumento de 50% nas recompensas por recomendação, enquanto os novos podem ter acesso à experiência de equipamentos de categoria superior.
+Foi também destacado o exemplo de Joaquim e Mikael, demonstrando a importância do empenho, da dedicação e do acompanhamento dos membros da equipa. A mensagem reforça que um bom líder não deve apenas dar orientações, mas também acompanhar, ensinar e ajudar os outros a alcançar os seus objetivos.
+Foram ainda partilhadas novidades sobre a preparação de novas lojas de experiência em Portimão, Paços de Ferreira, Madeira e Lisboa, cuja abertura está prevista para depois do Natal.
+Por fim, o gestor incentivou os parceiros a consultarem a lista de compras da campanha e a informarem-se sobre as condições e os benefícios apresentados, respeitando sempre a decisão individual de cada um.
+A mensagem procura motivar os membros a trabalhar em equipa, desenvolver capacidades de liderança e conhecer melhor as campanhas e oportunidades anunciadas, avaliando cuidadosamente as condições antes de qualquer investimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfbf867340f75af51f32f7de5369391165b5e527c3ecc1988f19125d23f9b908.png)
+[Contexto 2](../../assets/originals/597385c0f28ad6adaa1b48ed0aadae81e52a2e9aa450e484d454926e07e777d8.png)
+[Contexto 3](../../assets/originals/10f914040c1dfb7338ab862b44481970eddf41b03ba90db3ddb58ed807ff9a7a.png)
+[Contexto 4](../../assets/originals/7fbecab34e9f27f9a749eae41582759fee1a9a6b03c9b3c5a934b4330b286f06.png)
+[Contexto 5](../../assets/originals/425d41837a8c981bfbd12cebafc8cf83b0bf2a289bcd91815b31a6a9bc1b8769.png)
+[Contexto 6](../../assets/originals/d56f2a9dd6dcb0c2f77b418a7fad44f08da458d0ab546fee9e71c153723d7c17.png)
+[Contexto 7](../../assets/originals/2fce4d5298d7551177212a9030456c69864e57db387a6e60b419d5315239cc6b.png)
+[Contexto 8](../../assets/originals/f4c58cdccbf7af5340571a51a430211ff3c689fb4ddfdf36da4ee01ad96ebfba.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/58708aa9c8f84c158df669ba4cb78507cfe8d84cca9ef973749b0f5da351318a.png)
+
+```text
+Paulo Ramalho, [2026.12.14 21:45]
+Obrigado patrão
+
+Amaral, [2026.12.14 21:45]
+Agradecido
+
+maria, [2026.12.14 21:45]
+muitos parabéns ao mikael e ao Joaquim
+
+Áriana Stratan, [2026.12.14 21:45]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.14 21:45]
+🎄 Resumo Importante da Equipa 🎄
+Olá a todos! Ficam aqui os pontos principais da última comunicação:
+🎁 Campanha de Natal (14 a 20 de dezembro)
+• Parceiros antigos: +50% de bónus nas recompensas de recomendação.
+• Novos parceiros: Oportunidade de testar equipamentos de nível superior após a compra.
+• Valores: 1 ordem (preparar 600 USDT / corresponde a 208 USDT) | 3 ordens (preparar 1800 USDT / corresponde a 624 USDT).
+• Nota: Falem com a equipa, expliquem bem as regras e não deixem a participação para a última hora (a lista volta a ser verificada amanhã!).
+🏆 Plano de Crescimento de Elite
+• A empresa valoriza quem apoia a equipa no terreno. O Mikael recebeu 800$ em prémios (500 da empresa + 300 do líder) e reembolso de despesas pela sua dedicação a ajudar novos membros porta a porta.
+📅 Aviso Geral
+• Partilhem os horários das reuniões da empresa com os vossos membros para que ninguém fique de fora das novidades!
+Qualquer dúvida sobre as condições da campanha, falem com o vosso responsável. Bom trabalho a todos! 🚀
+
+Paulo Ramalho, [2026.12.14 21:45]
+[ Foto ]
+
+jorge ssntos, [2026.12.14 21:45]
+ola boa noite o meu acabou em 44
+
+catia maia, [2026.12.14 21:45]
+entao mas no outro grupo deram  codigo diferente
+
+Mariana, [2026.12.14 21:45]
+A reunião alinhou os próximos passos para atingir 2% de quota de mercado por meio de uma nova campanha, entre 14 e 20 de dezembro, focada em atrair novos membros e reativar antigos parceiros. Nessa ação, quem já faz parte da rede ganha 50% de bónus extra nas indicações, enquanto os recém-chegados podem testar um equipamento de categoria superior. Reforçou-se ainda a importância de divulgar tudo de forma transparente, usando os materiais oficiais para que cada um decida livremente, além de valorizar o apoio próximo dos líderes através do Plano de Crescimento de Elite. Por fim, foi anunciada a abertura gradual de lojas físicas em Lisboa, Portimão, Paços de Ferreira e na Madeira após o Natal, com o alerta urgente de que a promoção atual da Timi Mall termina já amanhã.
+
+pedro, [2026.12.14 21:45]
+.46 quase
+
+Marco, [2026.12.14 21:45]
+Este resumo destaca a ação de dezembro, o acompanhamento dos mentores, a expansão física e o fim iminente da campanha da Timi Mall.
+
+​Ação de dezembro (14 a 20): Iniciativa focada em alcançar 2% de participação de mercado, reforçando a presença da marca, a participação dos parceiros e a troca de informações interna.
+
+​Recompensas e testes: Os parceiros mais antigos ganham mais 50% de bónus por cada referência, enquanto os recém-chegados podem experimentar um dispositivo de categoria acima depois de comprarem o correspondente ao seu escalão.
+
+​Clareza na entrada: Os elementos da equipa devem apoiar-se no material promocional da ação e apresentar todas as condições de forma aberta, evitando qualquer tipo de coação.
+
+​Acompanhamento e capacitação: O Plano de Crescimento de Elite dá prioridade ao suporte constante das lideranças e motiva os profissionais mais experientes a assumirem funções de ensino.
+
+​Expansão de espaços: Avançam por etapas, logo após o Natal, as inaugurações de novas lojas em Lisboa, Portimão, Paços de Ferreira e na Ilha da Madeira.
+
+​Encerramento na Timi Mall: A promoção em vigor na Timi Mall chega ao fim já amanhã.
+
+Victor, [2026.12.14 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4c58cdccbf7af5340571a51a430211ff3c689fb4ddfdf36da4ee01ad96ebfba.png)
+[Contexto 2](../../assets/originals/c7d5f0c1ebf4a1e84a45194dff440e8743c15f5c463c835846978ae26eb59410.png)
+[Contexto 3](../../assets/originals/febc401ea8caa18f001148188a244f9cda182a9c2a73a7248c64bf79181020db.png)
+[Contexto 4](../../assets/originals/9bce7e9317adc03bda7b98cacc6b081a5927c79f10105f01ab2cfc804f44121e.png)
+[Contexto 5](../../assets/originals/baf68b24b7c5c05e5af2afc885f6161ae2f70aa45625b609b45749fb9fcbbec6.png)
+[Contexto 6](../../assets/originals/52af385a1a6270f2896898370955a347c5c584a33a60fad6eeefd17fc7b2e2b4.png)
+[Contexto 7](../../assets/originals/1a3f4be8707848e089ee021917cfdc7569b6a12b8d00f46fe5cdb3e203badacb.png)
+[Contexto 8](../../assets/originals/58708aa9c8f84c158df669ba4cb78507cfe8d84cca9ef973749b0f5da351318a.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/dc06cb8d367b71152b7fdb380f4d1b4b7cc76c644ceadf52d1c02f29cb9afcdc.png)
+
+```text
+Rui Santos, [2026.12.14 21:45]
+Grande Mikael, fizemos uma boa caminhada,  600 quilómetros mas teve os seus frutos, 5 T4, muito trabalho,  parabéns Mikael, recompensas merecidas,  😎😎👏👏💪💪💪
+
+Marta pereira, [2026.12.14 21:45]
+Obrigada  pela reunião
+
+Marina, [2026.12.14 21:45]
+obrigada Theodore 😌
+
+Mikael, [2026.12.14 21:45]
+Obrigado patrao
+
+marinho, [2026.12.14 21:45]
+[ Foto ]
+
+Amaral, [2026.12.14 21:45]
+1.02
+
+Rosa, [2026.12.14 21:45]
+obrigada pela reunião e pelo bônus Theodore
+
+Ana Paula, [2026.12.14 21:45]
+parabéns karen
+
+Alexandra Salvador, [2026.12.14 21:45]
+Parabéns reunião muito boa 👏👏👏
+
+Lorenzo, [2026.12.14 21:45]
+obrigado
+
+Sirlei Aparecida Silva, [2026.12.14 21:45]
+Anao porque não é o 49?
+
+Welington, [2026.12.14 21:45]
+0.61 obrigado!!
+
+Gonçalves, [2026.12.14 21:45]
+[ Foto ]
+
+santos, [2026.12.14 21:45]
+obrigado theodore
+
+Gouveia, [2026.12.14 21:45]
+obrigada pela reunião
+
+MORETTO, [2026.12.14 21:45]
+Valeu Theodore
+
+melo, [2026.12.14 21:45]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.14 21:45]
+Obrigado patrão
+
+Amaral, [2026.12.14 21:45]
+Agradecido
+
+maria, [2026.12.14 21:45]
+muitos parabéns ao mikael e ao Joaquim
+
+Áriana Stratan, [2026.12.14 21:45]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.14 21:45]
+🎄 Resumo Importante da Equipa 🎄
+Olá a todos! Ficam aqui os pontos principais da última comunicação:
+🎁 Campanha de Natal (14 a 20 de dezembro)
+• Parceiros antigos: +50% de bónus nas recompensas de recomendação.
+• Novos parceiros: Oportunidade de testar equipamentos de nível superior após a compra.
+• Valores: 1 ordem (preparar 600 USDT / corresponde a 208 USDT) | 3 ordens (preparar 1800 USDT / corresponde a 624 USDT).
+• Nota: Falem com a equipa, expliquem bem as regras e não deixem a participação para a última hora (a lista volta a ser verificada amanhã!).
+🏆 Plano de Crescimento de Elite
+• A empresa valoriza quem apoia a equipa no terreno. O Mikael recebeu 800$ em prémios (500 da empresa + 300 do líder) e reembolso de despesas pela sua dedicação a ajudar novos membros porta a porta.
+📅 Aviso Geral
+• Partilhem os horários das reuniões da empresa com os vossos membros para que ninguém fique de fora das novidades!
+Qualquer dúvida sobre as condições da campanha, falem com o vosso responsável. Bom trabalho a todos! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58708aa9c8f84c158df669ba4cb78507cfe8d84cca9ef973749b0f5da351318a.png)
+[Contexto 2](../../assets/originals/da20c3720db56282d26742c383d9c8bfde45e70d428a78c57bf7c5b6496c531b.png)
+[Contexto 3](../../assets/originals/44387aef193162dd6b99de26362b56cc1e58a2c0afd0e9c0332fd87df67b7358.png)
+[Contexto 4](../../assets/originals/90ae33b349e5016ed4ca3fe537e5cd74db4420bbe61a66c3ac17ab9ea7e3cc79.png)
+[Contexto 5](../../assets/originals/8c6c439ea202f27461ab3677ac3760948011f28043f9d204bf8a24bd68e3e9dd.png)
+[Contexto 6](../../assets/originals/467f2f6d22079fde318c0b1d9c60292ac25234a61c16d5a331138d8a0ee16a67.png)
+[Contexto 7](../../assets/originals/27f91ec46a9a4df8f844a4211e567723e98e46a483a772e4723f38efd1b52e77.png)
+[Contexto 8](../../assets/originals/dc06cb8d367b71152b7fdb380f4d1b4b7cc76c644ceadf52d1c02f29cb9afcdc.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/46303561500187cdc6ecf111c9147ab5a744e0f7762611c237efa6e4a85f5d26.png)
+
+```text
+JbAlberto, [2026.12.14 21:45]
+A reunião focou-se numa nova ação promocional até 20 de dezembro para atingir 2% de quota de mercado, no valor da mentoria de liderança e na abertura de novas lojas físicas após o Natal.
+Objetivo e campanha (14 a 20 de dezembro): A iniciativa visa impulsionar a presença no mercado, atrair novos aderentes, reativar antigos parceiros e dinamizar a equipa rumo à meta de dezembro.
+Vantagens por perfil: Quem já faz parte da rede recebe um acréscimo de 50% no bónus de indicação ao divulgar a oferta, enquanto os recém-chegados podem testar um equipamento de categoria superior após comprarem o do seu escalão.
+Transparência na divulgação: Todos devem consultar o material gráfico oficial e apresentar as regras com clareza para que cada pessoa decida participar de forma informada e livre.
+Reconhecimento da liderança: Além de celebrar as conquistas individuais, o Plano de Crescimento de Elite valoriza os líderes que acompanham de perto, ensinam na prática e apoiam nos momentos difíceis — incentivando a gratidão e a futura formação de novos mentores.
+Expansão física: Estão em andamento os preparativos para inaugurar espaços presenciais em Lisboa, Portimão, Paços de Ferreira e na Ilha da Madeira de forma faseada após a quadra natalícia.
+Aviso urgente: A atual promoção da Timi Mall encerra já amanhã, sendo o último dia para usufruir.
+
+YARA VARELA, [2026.12.14 21:45]
+Obrigada pela reunião
+
+Priscila, [2026.12.14 21:45]
+👏👏
+
+Rodrigo Carvalho, [2026.12.14 21:45]
+[ Foto ]
+
+joao pedro, [2026.12.14 21:45]
+Obrigado boa noite
+
+Rodrigo Carvalho, [2026.12.14 21:45]
+[ Foto ]
+
+Romero, [2026.12.14 21:45]
+diz que o código não existe
+
+maria quintinhas, [2026.12.14 21:45]
+01
+
+risi loja, [2026.12.14 21:45]
+Obrigado
+
+Eva Horta, [2026.12.14 21:45]
+[ Foto ]
+
+Laura, [2026.12.14 21:45]
+0,08
+
+Samuel jr, [2026.12.14 21:45]
+0.71
+
+Braz, [2026.12.14 21:45]
+0.33 
+obrigada
+
+Madalena Rodrigues, [2026.12.14 21:45]
+[ Foto ]
+
+Simon Gerard, [2026.12.14 21:45]
+0.86
+
+Romero, [2026.12.14 21:45]
+qual e o código
+
+Rui Santos, [2026.12.14 21:45]
+Grande Mikael, fizemos uma boa caminhada,  600 quilómetros mas teve os seus frutos, 5 T4, muito trabalho,  parabéns Mikael, recompensas merecidas,  😎😎👏👏💪💪💪
+
+Marta pereira, [2026.12.14 21:45]
+Obrigada  pela reunião
+
+Marina, [2026.12.14 21:45]
+obrigada Theodore 😌
+
+Mikael, [2026.12.14 21:45]
+Obrigado patrao
+
+marinho, [2026.12.14 21:45]
+[ Foto ]
+
+Amaral, [2026.12.14 21:45]
+1.02
+
+Rosa, [2026.12.14 21:45]
+obrigada pela reunião e pelo bônus Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc06cb8d367b71152b7fdb380f4d1b4b7cc76c644ceadf52d1c02f29cb9afcdc.png)
+[Contexto 2](../../assets/originals/dcd8ca537871d3676064040a78bc03cf3082ac9d13d96b231ec3a421e7f3aa40.png)
+[Contexto 3](../../assets/originals/e7258bb32ee86163b54b330725c8e81d01d2d692d98248cea4afb59044c82945.png)
+[Contexto 4](../../assets/originals/a1f9e4555de8e0deabc351a7047508620220da6ac3fc6ea6aed78149121adec3.png)
+[Contexto 5](../../assets/originals/c8fd05eb684de0d96f94c0d17294791a1fff9ac663ce070b30795839e78acf7f.png)
+[Contexto 6](../../assets/originals/f0c520aa380a9570e5dd393c09ece68e5fb1e87bdf0e747bf9a69275ccc1a398.png)
+[Contexto 7](../../assets/originals/4d678c3e9e23d032e5ba7b861e67bf197ef34ce2872d222ee071f31402a48c8f.png)
+[Contexto 8](../../assets/originals/46303561500187cdc6ecf111c9147ab5a744e0f7762611c237efa6e4a85f5d26.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/606e065ee0721f13eeb009960242291b57bce42155443d6ed3de61cfc566f28a.png)
+
+```text
+David, [2026.12.14 21:45]
+0.9
+
+Diogo maia, [2026.12.14 21:45]
+[ Foto ]
+
+Nuno Soares, [2026.12.14 21:45]
+obrigada
+
+Rosa, [2026.12.14 21:45]
+Na reunião de hoje, o Theodore falou de 3 ponto principais.
+- a importância de divulgar a Timi+ valorização da ajuda nos nossos superiores a atingirmos os nossos objetivos = + resultados = + rendimentos extras.
+- importância de acompanhar as nossas lojas de experiência 
+- relembrou o horário das atividades diárias.
+
+Mily, [2026.12.14 21:45]
+Falo da campanha atual, que decorre a partir de hoje e até 20 de dezembro, e dos benefícios que os novos e antigos parceiros podem receber. Partilhei vídeos de agentes que ganharam iPhones 18 e comentei que não vi muitos parceiros a investir no Timi Mall, que a campanha termina amanhã e que gostaria de ver mais pessoas a comprar. Referi também o cronograma de interações e reuniões.
+
+Cláudia, [2026.12.14 21:45]
+Obrigada
+
+Tatss, [2026.12.14 21:45]
+Obrigada
+
+karen, [2026.12.14 21:45]
+Eu saí 44 final
+
+Rosa, [2026.12.14 21:45]
+0.92
+
+nuñez, [2026.12.14 21:45]
+[ Foto ]
+
+nuñez, [2026.12.14 21:45]
+Obrigada
+
+JbAlberto, [2026.12.14 21:45]
+A reunião focou-se numa nova ação promocional até 20 de dezembro para atingir 2% de quota de mercado, no valor da mentoria de liderança e na abertura de novas lojas físicas após o Natal.
+Objetivo e campanha (14 a 20 de dezembro): A iniciativa visa impulsionar a presença no mercado, atrair novos aderentes, reativar antigos parceiros e dinamizar a equipa rumo à meta de dezembro.
+Vantagens por perfil: Quem já faz parte da rede recebe um acréscimo de 50% no bónus de indicação ao divulgar a oferta, enquanto os recém-chegados podem testar um equipamento de categoria superior após comprarem o do seu escalão.
+Transparência na divulgação: Todos devem consultar o material gráfico oficial e apresentar as regras com clareza para que cada pessoa decida participar de forma informada e livre.
+Reconhecimento da liderança: Além de celebrar as conquistas individuais, o Plano de Crescimento de Elite valoriza os líderes que acompanham de perto, ensinam na prática e apoiam nos momentos difíceis — incentivando a gratidão e a futura formação de novos mentores.
+Expansão física: Estão em andamento os preparativos para inaugurar espaços presenciais em Lisboa, Portimão, Paços de Ferreira e na Ilha da Madeira de forma faseada após a quadra natalícia.
+Aviso urgente: A atual promoção da Timi Mall encerra já amanhã, sendo o último dia para usufruir.
+
+YARA VARELA, [2026.12.14 21:45]
+Obrigada pela reunião
+
+Priscila, [2026.12.14 21:45]
+👏👏
+
+Rodrigo Carvalho, [2026.12.14 21:45]
+[ Foto ]
+
+joao pedro, [2026.12.14 21:45]
+Obrigado boa noite
+
+Rodrigo Carvalho, [2026.12.14 21:45]
+[ Foto ]
+
+Romero, [2026.12.14 21:45]
+diz que o código não existe
+
+maria quintinhas, [2026.12.14 21:45]
+01
+
+risi loja, [2026.12.14 21:45]
+Obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb5770062f945283a3257575d1353317f34266b84e0a07a5bc8865e74529dfa0.png)
+[Contexto 2](../../assets/originals/448a1ab2e99e85dff2bee94aab5779f746d33a23e41cb5a87a2a0334532d8df6.png)
+[Contexto 3](../../assets/originals/c0525a4b013a542c838bb544fd7233e29c1f896d8552a5353024faa676e7e813.png)
+[Contexto 4](../../assets/originals/8960416189120bf01a9e8ac1998be4fdb3a69e42301051298cf2f8fa32610340.png)
+[Contexto 5](../../assets/originals/e2df47fe85d3bb761cbb371a48458dfc0271fede7c4f7f133837de904c65b76c.png)
+[Contexto 6](../../assets/originals/2f7594f3084c19b33d4ffa037fb462d82f12eb0ec6330bbae16dbcb546ab2cdc.png)
+[Contexto 7](../../assets/originals/babaa3cdc714d2eb3d361a93c7216557f1ec42b93fae2469f3799ed98d7b58a0.png)
+[Contexto 8](../../assets/originals/606e065ee0721f13eeb009960242291b57bce42155443d6ed3de61cfc566f28a.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/9c3de8116e0607f2a5ce82c6ae4c54d3901b86e7ff1b6ca33f2fcc30c25680d8.png)
+
+```text
+tomas, [2026.12.14 21:45]
+[ Foto ]
+
+Tatss, [2026.12.14 21:45]
+0.10
+
+luana, [2026.12.14 21:45]
+Obrigado 0.42
+
+Claudio, [2026.12.14 21:45]
+top
+
+Abreu, [2026.12.14 21:45]
+[ Foto ]
+
+Papi, [2026.12.14 21:45]
+0,57
+
+Carlos, [2026.12.14 21:45]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.14 21:45]
+Obrigado  Theodore 1,45
+
+Cláudia, [2026.12.14 21:45]
+[ Foto ]
+
+Marcia, [2026.12.14 21:45]
+Obrigada pela reuniao parabens equipa de Portimão
+
+Helenice, [2026.12.14 21:45]
+0,62
+
+David, [2026.12.14 21:45]
+0.9
+
+Diogo maia, [2026.12.14 21:45]
+[ Foto ]
+
+Nuno Soares, [2026.12.14 21:45]
+obrigada
+
+Rosa, [2026.12.14 21:45]
+Na reunião de hoje, o Theodore falou de 3 ponto principais.
+- a importância de divulgar a Timi+ valorização da ajuda nos nossos superiores a atingirmos os nossos objetivos = + resultados = + rendimentos extras.
+- importância de acompanhar as nossas lojas de experiência 
+- relembrou o horário das atividades diárias.
+
+Mily, [2026.12.14 21:45]
+Falo da campanha atual, que decorre a partir de hoje e até 20 de dezembro, e dos benefícios que os novos e antigos parceiros podem receber. Partilhei vídeos de agentes que ganharam iPhones 18 e comentei que não vi muitos parceiros a investir no Timi Mall, que a campanha termina amanhã e que gostaria de ver mais pessoas a comprar. Referi também o cronograma de interações e reuniões.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/606e065ee0721f13eeb009960242291b57bce42155443d6ed3de61cfc566f28a.png)
+[Contexto 2](../../assets/originals/cef37180218df22f494acc010a971f835680f9b07d373ee17c4a08766ccba3d9.png)
+[Contexto 3](../../assets/originals/334b88fcfbc4f585881840b2d4167212c75771771faca9e92e07e0a2690bd918.png)
+[Contexto 4](../../assets/originals/276159be36f4cb19a96083d72477fdbe31c5d4d9bbe69e0a9d98616edd6432fa.png)
+[Contexto 5](../../assets/originals/2f70f0d1f6dbf6a11ba76a54a721982fd484d59edbd8436ea00b17ae34d20b5c.png)
+[Contexto 6](../../assets/originals/63afbd85e957e23e1bfb156e96eaf73ff0140628f558f2364409aa90a42ee29e.png)
+[Contexto 7](../../assets/originals/b042d0e446b0e96a6827c0434d0c1f10d347931c2e7e3944f5e4bb5a33164ba9.png)
+[Contexto 8](../../assets/originals/9c3de8116e0607f2a5ce82c6ae4c54d3901b86e7ff1b6ca33f2fcc30c25680d8.png)
+
