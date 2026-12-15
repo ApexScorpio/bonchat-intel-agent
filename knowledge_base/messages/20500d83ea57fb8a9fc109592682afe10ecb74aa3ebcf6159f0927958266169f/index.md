@@ -258,3 +258,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/302a32699d497805c2946558b4df6f012c1da50c36b3834976c9e05a75cf5cb0.png)
 [Contexto 8](../../assets/originals/d3478c421f2b3e75d06369c1278a239a0f11365f09b2887b68730375dcc57363.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/9b99391029089b011b6323c788ecd977784b6def0ff0380caf80fc3e835fe395.png)
+
+```text
+Theodore, [2026.12.14 00:13]
+Boas notícias! Boas notícias!
+
+Novos e antigos parceiros podem obter os benefícios correspondentes!
+
+🎁 1. O recomendador pode receber 50% adicionais de recompensa por recrutamento!
+
+Recrutar T3 - Recompensa original 56 USDT - Agora 84 USDT
+
+Recrutar T4 - Recompensa original 195 USDT - Agora 292.5 USDT
+
+Recrutar T5 - Recompensa original 405 USDT - Agora 607.5 USDT
+
+🎁 2. Benefícios para novos parceiros são os seguintes:
+
+Novo parceiro compra equipamento T3: pode desfrutar da experiência do equipamento T4: 3 dias
+
+Novo parceiro compra equipamento T4: pode desfrutar da experiência do equipamento T5: 5 dias
+
+Novo parceiro compra equipamento T5: pode desfrutar da experiência do equipamento T6: 7 dias
+
+📅 Período da atividade: 14 a 20 de dezembro
+
+Todos os parceiros devem partilhar prontamente estas boas notícias com os membros da equipa e amigos interessados ao seu redor, para se entreajudarem a receber os benefícios da empresa, novos e antigos parceiros juntos.
+
+Novos e antigos parceiros partilham benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+
+Theodore, [2026.12.14 00:16]
+Caros agentes excelentes, precisam de gravar um vídeo de explicação para mim. Após gravarem com sucesso, receberão uma recompensa de 5 pontos.
+
+Theodore, [2026.12.14 00:38]
+Por favor, avisem-se uns aos outros. Muitos membros não entram online durante o fim de semana e podem facilmente perder as últimas notícias da empresa. Todos os responsáveis devem contactar atempadamente os membros da equipa, lembrá-los de entrar online para acompanhar os anúncios e a organização das atividades, manter a informação a circular e não perder avisos importantes!
+
+Nuno Rebelo, [2026.12.14 10:16]
+Olá TIMI'S ✨️🪬💫🍀
+
+Solange, [2026.12.14 10:47]
+Estou enviando o aviso a cada um .
+
+maria quintinhas, [2026.12.14 10:49]
+[ Foto ]
+
+maria quintinhas, [2026.12.14 10:51]
+[ Foto ]
+
+Theodore, [2026.12.14 11:14]
+[ Vídeo ]
+
+Kabi Isabel, [2026.12.14 11:39]
+Avisei👏🏾👏🏾
+
+Nuno, [2026.12.14 11:48]
+Sim, já avisei os meus membros 👍🏻
+
+carlos bastos, [2026.12.14 12:21]
+🎉 Boas notícias! Benefícios de Natal por tempo limitado já disponíveis!
+
+Novos e antigos parceiros podem usufruir dos benefícios correspondentes; consultem a imagem da campanha para mais detalhes!
+
+📅 Período da campanha: 14 a 20 de dezembro.
+
+Por favor, partilhem atempadamente e informem os membros da equipa e os amigos interessados ao vosso redor sobre os detalhes da campanha e as regras de participação.
+
+❤️ Os benefícios estão disponíveis por tempo limitado. Vamos partilhar esta oportunidade e receber juntos o ano de 2027!
+
+Rui Santos, [2026.12.14 12:55]
+[ Arquivo : VID-20261214-WA0047.mp4 ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3478c421f2b3e75d06369c1278a239a0f11365f09b2887b68730375dcc57363.png)
+[Contexto 2](../../assets/originals/b0c10a93fcabb0fc1a60d682b91e474b05f65cef4d92c1f6a6007a8bc763c172.png)
+[Contexto 3](../../assets/originals/9f97d98b0315a81755318d02ddd0b6d914d9f6097b4fa975bcc544aac635a66c.png)
+[Contexto 4](../../assets/originals/68c2890e9c362441b9a44193db7313da029d8db25927765b6f5bdc7f55112734.png)
+[Contexto 5](../../assets/originals/3516f904bdefb52be0d2d2ca9ac0777a1a70f86cb25f3b25ee2914ada7166bc4.png)
+[Contexto 6](../../assets/originals/881a69cb4d8e2bdea02cd3063f816e3b8695705c0d88fbbedda17e055fd4f597.png)
+[Contexto 7](../../assets/originals/f6e50fefc0f7c95b7303a60632c5ec1e99e420b9fa9b949b4c0c8ce89a121893.png)
+[Contexto 8](../../assets/originals/9b99391029089b011b6323c788ecd977784b6def0ff0380caf80fc3e835fe395.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/7c8a3c4384fbf385cb25b42d95f94aeb3ea29c172b853e14a65d10bf73c707fa.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.13 17:50]
+[ Foto ]
+
+Zenilda, [2026.12.13 19:49]
+boa noite
+
+Daisy, [2026.12.13 20:06]
+👋🏻
+
+FabioPires, [2026.12.13 20:40]
+Boa noite
+
+Simão, [2026.12.13 20:42]
+Olá a todos, eu sou (Simão)
+
+Hoje recrutei com sucesso o 4.º membro e fui promovido a Elite ( S)!
+
+Já recebi ( 455) USDT do prémio do plano de crescimento de Elite (S ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento,  recompensa de equipa de Elite ( S).
+
+💰 Total desta recompensa: (455) USDT!
+
+Agradeço ao meu convidante ( Érico) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+sandra, [2026.12.13 21:36]
+Boa noite
+
+Noleto, [2026.12.13 22:07]
+Olá a todos, eu sou ( Wandeson sobrinho noleto )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Luísa Hernandez ) a ser promovido a Elite ( agente Júnior )!
+
+💰 Recebi com sucesso (100) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Theodore, [2026.12.14 00:13]
+[ Foto ]
+
+Theodore, [2026.12.14 00:13]
+Boas notícias! Boas notícias!
+
+Novos e antigos parceiros podem obter os benefícios correspondentes!
+
+🎁 1. O recomendador pode receber 50% adicionais de recompensa por recrutamento!
+
+Recrutar T3 - Recompensa original 56 USDT - Agora 84 USDT
+
+Recrutar T4 - Recompensa original 195 USDT - Agora 292.5 USDT
+
+Recrutar T5 - Recompensa original 405 USDT - Agora 607.5 USDT
+
+🎁 2. Benefícios para novos parceiros são os seguintes:
+
+Novo parceiro compra equipamento T3: pode desfrutar da experiência do equipamento T4: 3 dias
+
+Novo parceiro compra equipamento T4: pode desfrutar da experiência do equipamento T5: 5 dias
+
+Novo parceiro compra equipamento T5: pode desfrutar da experiência do equipamento T6: 7 dias
+
+📅 Período da atividade: 14 a 20 de dezembro
+
+Todos os parceiros devem partilhar prontamente estas boas notícias com os membros da equipa e amigos interessados ao seu redor, para se entreajudarem a receber os benefícios da empresa, novos e antigos parceiros juntos.
+
+Novos e antigos parceiros partilham benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+
+Theodore, [2026.12.14 00:16]
+Caros agentes excelentes, precisam de gravar um vídeo de explicação para mim. Após gravarem com sucesso, receberão uma recompensa de 5 pontos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b99391029089b011b6323c788ecd977784b6def0ff0380caf80fc3e835fe395.png)
+[Contexto 2](../../assets/originals/ef26ce90e489ca13fcaacb3a3a675591879c3b48d9c6e52b3d5114560110d0bb.png)
+[Contexto 3](../../assets/originals/9d6f21011a7ea7b2c553971afc1bb51376f8819a03e45b5f2fe1d99b082f71fb.png)
+[Contexto 4](../../assets/originals/34785d2014d857d9c01d85ab52e1eabe5439c2e5617a32a072323517ceeaa20e.png)
+[Contexto 5](../../assets/originals/f40614e15035ce2eb60ae5e1ad446765b2fb30f5319316ac70dfe180c730574a.png)
+[Contexto 6](../../assets/originals/1adc8bbd896b702468e2a306693f00ce5385796255daeaa97bc881bcb3367b3e.png)
+[Contexto 7](../../assets/originals/4062b37a0af9d11ed25d695c3d50d7672415bc8b1613366caeb6ea018780cc63.png)
+[Contexto 8](../../assets/originals/7c8a3c4384fbf385cb25b42d95f94aeb3ea29c172b853e14a65d10bf73c707fa.png)
+
