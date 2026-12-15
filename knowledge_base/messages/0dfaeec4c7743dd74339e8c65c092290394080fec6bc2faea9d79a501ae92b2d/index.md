@@ -1570,3 +1570,237 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/558e1d4a81609c1542dba77a247f04bed928241ba020d09a7bfcace69065da74.png)
 [Contexto 8](../../assets/originals/40c184a6a4cd04c8ee87b47c2c24bc9b4a1efbe852eaebb421dd0a756f534128.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/47abe38bd2715be198bd552034247374297629dd333488e3020b670d3693a201.png)
+
+```text
+TIMI--NO.08, [2026.12.14 21:30]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:30]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+pires, [2026.12.14 21:30]
+Presente
+
+Cristiane, [2026.12.14 21:30]
+Presente
+
+Ferr.:, [2026.12.14 21:30]
+Presente
+
+Luise, [2026.12.14 21:30]
+Presente
+
+cardoso, [2026.12.14 21:30]
+Presente
+
+Silva, [2026.12.14 21:31]
+boa noite povo
+
+Wagner, [2026.12.14 21:31]
+pq estão mandando presente ?
+
+Costa, [2026.12.14 21:31]
+presente
+
+Vithoria Minervino, [2026.12.14 21:31]
+também queria saber?
+
+Michael Conrado, [2026.12.14 21:31]
+presente
+
+Cristiano, [2026.12.14 21:31]
+boa noite
+
+Lorraine Carla dos Santos Conrado, [2026.12.14 21:31]
+presente
+
+Michael Conrado, [2026.12.14 21:32]
+boa noite a todos
+
+Lurdes, [2026.12.14 21:32]
+É o espírito do Natal. 🤣🤣
+
+Bob, [2026.12.14 21:32]
+estou presente,
+
+Cristiano, [2026.12.14 21:32]
+presente
+
+P4dilha01, [2026.12.14 21:32]
+presente
+
+marisa, [2026.12.14 21:33]
+[ Foto ]
+
+Tatss, [2026.12.14 21:33]
+Presente
+
+Andreia Lima, [2026.12.14 21:33]
+Presente
+
+Emy, [2026.12.14 21:33]
+Presente
+
+noelia, [2026.12.14 21:33]
+presente
+
+Nuemy, [2026.12.14 21:33]
+boa noite, presente
+
+Lurdes, [2026.12.14 21:33]
+🎁🎁🎁
+
+Dennis Adones, [2026.12.14 21:34]
+🚀
+
+Bruna Mendes, [2026.12.14 21:34]
+Presente
+
+Lurdes, [2026.12.14 21:34]
+Equipa... Hoje não há reunião neste grupo. ☺️
+
+Ines Rangel, [2026.12.14 21:34]
+presente 🎁
+
+Nadia, [2026.12.14 21:34]
+presente
+
+Basílio, [2026.12.14 21:34]
+[ Vídeo ]
+
+Yolanda, [2026.12.14 21:34]
+🤔🤔🤔
+
+Lurdes, [2026.12.14 21:34]
+Mas é sempre bom saber que estão presentes. 😂🎁🎁
+
+Basílio, [2026.12.14 21:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40c184a6a4cd04c8ee87b47c2c24bc9b4a1efbe852eaebb421dd0a756f534128.png)
+[Contexto 2](../../assets/originals/225473578063ff937f42646ad3d6950a4128fb48947efbe1d01f445e260d1784.png)
+[Contexto 3](../../assets/originals/aefe2da560e38c0aadf8e9ca42f79283b3623048e2c3a131115be17043a07467.png)
+[Contexto 4](../../assets/originals/b92390c9e5ac8f56a138d20f96c09f58bc33af8ae83271b3ffc4e5275ad72588.png)
+[Contexto 5](../../assets/originals/6829bee6725b7a789eb35070dbd5f9b9c99a4f266f564443ddc8a155dd1b11e2.png)
+[Contexto 6](../../assets/originals/8cecdb878507e2d8c5418815c6abd8d59f079f4b9db5ab8d5b0cd8d2b24edb10.png)
+[Contexto 7](../../assets/originals/a6aa6578064a88b5e278479c0fe721451ade3196099dd140c394242e7babddee.png)
+[Contexto 8](../../assets/originals/47abe38bd2715be198bd552034247374297629dd333488e3020b670d3693a201.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/3f906a9b453ed55343f2ce29bbf06f8b89d3ebdeb90c0957bb475c4c39919345.png)
+
+```text
+TIMI--NO.08, [2026.12.14 21:23]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:23]
+🎉🎉🎉O excelente parceiro da equipa do Theodore recebeu 1450 USDT de recompensa através do desenvolvimento e apoio da equipa de Elite SS.
+
+Esperamos que todos aprendam com ele, ajudem ativamente os membros da equipa e se desenvolvam em conjunto.
+
+Cinthia, [2026.12.14 21:23]
+0,44
+
+constancia, [2026.12.14 21:23]
+boa noite
+
+Arleth Dambi, [2026.12.14 21:23]
+🙏🏼
+
+Bel Picoli, [2026.12.14 21:24]
+não consegui ☹️
+
+Joana, [2026.12.14 21:24]
+Já consegui juntar-me ao TIMI sem problemas e tornar-me parceiro, e ainda recebi o direito a 7 dias de rendimentos do dispositivo T6. O mais importante é que, durante estes 7 dias, consigo ganhar várias centenas de USDT. 😊👏👏
+
+Gelson, [2026.12.14 21:24]
+Não consegui
+
+Genifer lopes, [2026.12.14 21:24]
+Boa noite
+
+Anubis, [2026.12.14 21:25]
+👏👏
+
+Simone Duarte, [2026.12.14 21:26]
+Boa noite
+
+constancia, [2026.12.14 21:26]
+boa noite
+
+TIMI--NO.08, [2026.12.14 21:26]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 21:26]
+A TIMI sempre insistiu em falar com factos e resultados, sem fazer promessas vazias, deixando que a experiência real seja a prova mais poderosa. Vamos ouvir juntos as vozes mais autênticas, compreender a partir da realidade e julgar com base nos resultados.
+
+Antes de se juntar a nós, se quiser saber como os membros ganham dinheiro, veja o que eles têm a dizer 👇
+
+Depoimentos de parceiros TIMI: https://timiuss.com
+
+beto, [2026.12.14 21:27]
+Presente
+
+Vanda, [2026.12.14 21:28]
+Boa noite
+
+Torrao, [2026.12.14 21:28]
+👌
+
+Marcio, [2026.12.14 21:28]
+Presente
+
+Samuel, [2026.12.14 21:29]
+boa noite, Pessoal!
+
+matheus, [2026.12.14 21:29]
+Presente
+
+Luise, [2026.12.14 21:29]
+Presente
+
+Dida, [2026.12.14 21:29]
+Presente
+
+TIMI--NO.08, [2026.12.14 21:30]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:30]
+🚀🚀🚀Parabéns ao Samuel por ter ajudado 2 parceiros a serem promovidos a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+pires, [2026.12.14 21:30]
+Presente
+
+Cristiane, [2026.12.14 21:30]
+Presente
+
+Ferr.:, [2026.12.14 21:30]
+Presente
+
+Luise, [2026.12.14 21:30]
+Presente
+
+cardoso, [2026.12.14 21:30]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47abe38bd2715be198bd552034247374297629dd333488e3020b670d3693a201.png)
+[Contexto 2](../../assets/originals/e0d96e31f314f395cc269f7a6a323fe343ec3b3136bd130b4a9e059683caadac.png)
+[Contexto 3](../../assets/originals/a5c01a984e19f3044dc05be73be31ff46552fa1f31f326df2b9668866b8774aa.png)
+[Contexto 4](../../assets/originals/3155c37fa4a724afcc053438b1503f295e0ec2d3f28abc849558c56c35f23474.png)
+[Contexto 5](../../assets/originals/58cf0ec5e8113f0a4eadb97f9be427cf4e197d9323bd8595649d80196c2e056e.png)
+[Contexto 6](../../assets/originals/3a836f643cef90c97afe4ff8c78cff037cceac26c391c5b64cb82379ee1dfa05.png)
+[Contexto 7](../../assets/originals/145c1725950320ace1b1e224a15dcc5aa6fd2d1f6f963a81cec9dbc14dbdfdc6.png)
+[Contexto 8](../../assets/originals/3f906a9b453ed55343f2ce29bbf06f8b89d3ebdeb90c0957bb475c4c39919345.png)
+
