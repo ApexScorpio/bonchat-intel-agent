@@ -3615,3 +3615,293 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5c114a5d76aa6663f59bae92197e2324988be35731713c394e9bce24aadca438.png)
 [Contexto 8](../../assets/originals/f53b2dcd32ada4a642b96e923422f2f25c4162a3ddacb2d7ce618e81e21f634f.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/bd8a4f7c7274c49006668e38611d56d2c4b97086753543b75afd34e6a7e8f30c.png)
+
+```text
+Andreia Baron, [2026.12.14 21:13]
+Sim
+
+Andrea, [2026.12.14 21:13]
+Sim
+
+Diego Lopes, [2026.12.14 21:13]
+sim
+
+Albertino Costa, [2026.12.14 21:13]
+sim
+
+Sara Santos, [2026.12.14 21:13]
+claro que sim
+
+Inês Duarte, [2026.12.14 21:13]
+Sim
+
+Mily, [2026.12.14 21:13]
+🤣🤣🤣
+
+Santos, [2026.12.14 21:13]
+Sim
+
+Quaresma, [2026.12.14 21:13]
+sim
+
+Noleto, [2026.12.14 21:13]
+Sim
+
+Mélanie, [2026.12.14 21:13]
+sim
+
+Renata Vasconcellos, [2026.12.14 21:13]
+sim
+
+Adib Junior, [2026.12.14 21:13]
+Sin
+
+Rui Santos, [2026.12.14 21:13]
+[ Foto ]
+
+Braz, [2026.12.14 21:13]
+sim
+
+Costa, [2026.12.14 21:13]
+sim
+
+Ana B. Coelho, [2026.12.14 21:13]
+Sim
+
+MORETTO, [2026.12.14 21:13]
+Putz kkk
+
+Rosilene, [2026.12.14 21:13]
+SIM
+
+Pedro Duarte, [2026.12.14 21:13]
+😂😂😂
+
+Alessandro, [2026.12.14 21:13]
+sim
+
+Daisy, [2026.12.14 21:13]
+😄😄
+
+mychel, [2026.12.14 21:13]
+Sim
+
+jhordan, [2026.12.14 21:13]
+Sim
+
+Marco, [2026.12.14 21:13]
+não
+
+Alexandre, [2026.12.14 21:13]
+sim
+
+karen, [2026.12.14 21:13]
+Sim
+
+Moura, [2026.12.14 21:13]
+😂😂😂
+
+Andrei Marjineanu, [2026.12.14 21:13]
+sim
+
+Vera, [2026.12.14 21:13]
+Sim
+
+Coelho, [2026.12.14 21:13]
+sim
+
+Alexandre, [2026.12.14 21:13]
+Sim
+
+Salomé, [2026.12.14 21:13]
+😂😂
+
+julio fonseca, [2026.12.14 21:13]
+sim
+
+Pardal, [2026.12.14 21:13]
+😂
+
+santos, [2026.12.14 21:13]
+sim
+
+mary, [2026.12.14 21:13]
+Sim
+
+Rosamila, [2026.12.14 21:13]
+😂
+
+cabeça, [2026.12.14 21:13]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f53b2dcd32ada4a642b96e923422f2f25c4162a3ddacb2d7ce618e81e21f634f.png)
+[Contexto 2](../../assets/originals/07959259a06b236a1a3090a0267e486ab67e115c14dcca29a609ae287c658de5.png)
+[Contexto 3](../../assets/originals/9f85a7bd355105fd1d2218e3548f454f3d79ccb1ac2a401e7b279c5bc39ad885.png)
+[Contexto 4](../../assets/originals/c2f6a7019f98f0b9b77007805ad9e7278d9890ca51c0592a98de4c771b8a9f13.png)
+[Contexto 5](../../assets/originals/b569cc1fddb8f3e28fb392d835b5168b872cec5330995c0ae2961d6d79183b0a.png)
+[Contexto 6](../../assets/originals/b2a7a96cc28a52860a4b9a68ec4c9853996ee830cce8ad227c0452c05af25b35.png)
+[Contexto 7](../../assets/originals/d81875d51c80897a71ea6b46591e5e5acf597feb49febbd9a22d31f1dae9180b.png)
+[Contexto 8](../../assets/originals/bd8a4f7c7274c49006668e38611d56d2c4b97086753543b75afd34e6a7e8f30c.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/f5ef10225f939d7ccf45d3a93d734f6b5af2ee8bf7e9f3b5a6549f883dfd75b1.png)
+
+```text
+MORETTO, [2026.12.14 21:12]
+kkkk
+
+Andreia Lima, [2026.12.14 21:12]
+sim
+
+Preciosa Correia, [2026.12.14 21:12]
+sim
+
+Iwurgue, [2026.12.14 21:12]
+sim
+
+Marlon Domingues, [2026.12.14 21:12]
+sim
+
+Freitas, [2026.12.14 21:12]
+sim
+
+Ana Paula, [2026.12.14 21:12]
+simm
+
+Mathew, [2026.12.14 21:12]
+Claro
+
+jorge ssntos, [2026.12.14 21:12]
+sim
+
+Marisa Ferreira, [2026.12.14 21:12]
+sim
+
+Adriano, [2026.12.14 21:12]
+sim
+
+Vicente, [2026.12.14 21:12]
+Sim
+
+Claudia, [2026.12.14 21:12]
+sim
+
+Alexandre, [2026.12.14 21:12]
+simm
+
+joao pedro, [2026.12.14 21:12]
+sim
+
+F.lopes, [2026.12.14 21:12]
+sim
+
+Olga, [2026.12.14 21:12]
+sim
+
+Ana Silva, [2026.12.14 21:12]
+sim
+
+renato, [2026.12.14 21:12]
+Sim
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.14 21:12]
+Sim
+
+juarez oliveira, [2026.12.14 21:12]
+Sim
+
+Helenice, [2026.12.14 21:12]
+😂
+
+Cristina, [2026.12.14 21:12]
+sim
+
+Laura, [2026.12.14 21:12]
+sim
+
+voroshylova lyubov, [2026.12.14 21:13]
+sim
+
+Marcia, [2026.12.14 21:13]
+acredito
+
+Teresa Miguel, [2026.12.14 21:13]
+Sim
+
+Kellyson 🚲🛵, [2026.12.14 21:13]
+creio q sim
+
+Soraia, [2026.12.14 21:13]
+sim
+
+Luísa Montenegro, [2026.12.14 21:13]
+sim
+
+Williams, [2026.12.14 21:13]
+é  meu sonho
+
+diogo.31, [2026.12.14 21:13]
+Sim
+
+Marta pereira, [2026.12.14 21:13]
+sim
+
+Silvia Marjineanu, [2026.12.14 21:13]
+sim
+
+Dennis Adones, [2026.12.14 21:13]
+Sim
+
+Andreia Baron, [2026.12.14 21:13]
+Sim
+
+Andrea, [2026.12.14 21:13]
+Sim
+
+Diego Lopes, [2026.12.14 21:13]
+sim
+
+Albertino Costa, [2026.12.14 21:13]
+sim
+
+Sara Santos, [2026.12.14 21:13]
+claro que sim
+
+Inês Duarte, [2026.12.14 21:13]
+Sim
+
+Mily, [2026.12.14 21:13]
+🤣🤣🤣
+
+Santos, [2026.12.14 21:13]
+Sim
+
+Quaresma, [2026.12.14 21:13]
+sim
+
+Noleto, [2026.12.14 21:13]
+Sim
+
+Mélanie, [2026.12.14 21:13]
+sim
+
+Renata Vasconcellos, [2026.12.14 21:13]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd8a4f7c7274c49006668e38611d56d2c4b97086753543b75afd34e6a7e8f30c.png)
+[Contexto 2](../../assets/originals/93ea994110380a2fb05d869b04d29c5515bb67b8a46af222e8a03eefb7808842.png)
+[Contexto 3](../../assets/originals/3c165182954d01982928c3812b7e731277e7ae09638b5a49d1519346ee872429.png)
+[Contexto 4](../../assets/originals/b4f7b62d5727c473e668f03fb66238ae4d25b48ad317a96e2fb235f0db9908eb.png)
+[Contexto 5](../../assets/originals/05da9dd5c4def74dfec88180ad9a5d11f3608049713528b4af1b1e5fec496826.png)
+[Contexto 6](../../assets/originals/f38c2a5901b6f4f47e24ca45826ab1110397b47339c4f3b14313cf03d9123fce.png)
+[Contexto 7](../../assets/originals/1cccccb30370ff6dade1400f56d0f924f269c6949569594d0098641529d689b7.png)
+[Contexto 8](../../assets/originals/f5ef10225f939d7ccf45d3a93d734f6b5af2ee8bf7e9f3b5a6549f883dfd75b1.png)
+
