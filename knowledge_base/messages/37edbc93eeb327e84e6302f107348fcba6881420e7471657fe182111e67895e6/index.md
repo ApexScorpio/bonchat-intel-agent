@@ -1496,3 +1496,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/169913b5e7c831d8e6d99d050a78374b80820aa74ca323970120088f045971dd.png)
 [Contexto 8](../../assets/originals/c3acd5b6fcba52e54d8a328e2db673a4e05208662baf286dc71c5a84d3efcd49.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/79a75926748d08f598f429d1a1aa51ff3337e1828a4b47ce3e847fe1c8518e19.png)
+
+```text
+luisa, [2026.12.14 21:46]
+A reunião teve como objetivo incentivar todos os parceiros a participarem mais ativamente nas atividades da empresa e a aproveitarem as oportunidades atualmente disponíveis.
+Foi apresentada uma campanha especial, válida de 14 a 20 de dezembro, que oferece vantagens tanto aos membros antigos como aos novos. Os membros antigos podem beneficiar de um aumento de 50% nas recompensas por recomendação, enquanto os novos podem ter acesso à experiência de equipamentos de categoria superior.
+Foi também destacado o exemplo de Joaquim e Mikael, demonstrando a importância do empenho, da dedicação e do acompanhamento dos membros da equipa. A mensagem reforça que um bom líder não deve apenas dar orientações, mas também acompanhar, ensinar e ajudar os outros a alcançar os seus objetivos.
+Foram ainda partilhadas novidades sobre a preparação de novas lojas de experiência em Portimão, Paços de Ferreira, Madeira e Lisboa, cuja abertura está prevista para depois do Natal.
+Por fim, o gestor incentivou os parceiros a consultarem a lista de compras da campanha e a informarem-se sobre as condições e os benefícios apresentados, respeitando sempre a decisão individual de cada um.
+A mensagem procura motivar os membros a trabalhar em equipa, desenvolver capacidades de liderança e conhecer melhor as campanhas e oportunidades anunciadas, avaliando cuidadosamente as condições antes de qualquer investimento.
+
+nunes, [2026.12.14 21:46]
+0.64 obrigado Teodoro
+
+Sónia Santos, [2026.12.14 21:46]
+obrigada pela reuniao.
+
+Renata Vasconcellos, [2026.12.14 21:46]
+bom entender mais sobre a campanha promocional de Natal e a campanha do Mall.Ótimos ensinamentos.
+
+serrano, [2026.12.14 21:46]
+Obrigado, pela reunião❤️
+
+Santos, [2026.12.14 21:46]
+Esgotado 😓😓
+
+Machado, [2026.12.14 21:46]
+obrigada theodre
+
+catia, [2026.12.14 21:46]
+foi uma boa reunião toda informação muito bem passada obrigado Theodore
+
+Cabrita, [2026.12.14 21:46]
+069
+
+Hélder, [2026.12.14 21:46]
+O foco principal passa por melhorar a captação de novos parceiros para atingir o Nível 1 e estruturar uma T6, garantindo ganhos acima de 2.145 USDT. Durante o encontro, foram partilhadas dicas e histórias de sucesso de membros que atingiram metas em apenas um dia e ganharam prémios de relevo. Deixou-se também um aviso importante sobre os investimentos na TIMI Mall e definiu-se a estratégia de usar as festas de fim de ano para realizar novas reuniões e consolidar a relação com a empresa.
+
+Olga, [2026.12.14 21:46]
+0.83
+
+silvia marcelino, [2026.12.14 21:46]
+Boa noite, 1.16 obrigada
+
+Alberto, [2026.12.14 21:46]
+Aborda o tema da campanha promocional e o foco em crescer cada um de nós e ajudar quem chega de novo
+
+Eva Horta, [2026.12.14 21:46]
+[ Foto ]
+
+Margarida, [2026.12.14 21:46]
+esgotado
+
+Natalya 🌺, [2026.12.14 21:46]
+Obrigada pela ruaniao
+
+Ricardo, [2026.12.14 21:46]
+Boa noite
+
+Tiago, [2026.12.14 21:46]
+parabéns quem pegou o número 44
+
+Ana Clara, [2026.12.14 21:46]
+0,93
+
+leiliane, [2026.12.14 21:46]
+Obrigada
+
+Mendes, [2026.12.14 21:46]
+Obrigada Theodore
+
+Elly, [2026.12.14 21:46]
+Obrigada Theodore a reunião foi ótima 👌
+
+Cunha, [2026.12.14 21:46]
+Obrigado pela informação
+
+Ana Paula, [2026.12.14 21:46]
+reunião motivadora,  eu falo do Brasil e realmente a timi veio para me dar esperança de um ano novo realmente melhor , obrigada Theodore
+
+Lucas, [2026.12.14 21:46]
+obrigado pela reunião, esclarecedora e incentivante
+
+Helenice, [2026.12.14 21:46]
+O Carlos ganhou
+
+laudylene, [2026.12.14 21:46]
+obrigada pela reunião.
+
+Marion, [2026.12.14 21:46]
+Obrigada pela reunião
+
+Jorgedias, [2026.12.14 21:47]
+Timi Mall: a campanha acaba amanhã, terça, 15 de dezembro. É a prioridade.
+
+Malta, eis o que aí vem:
+
+• Semana de 14 a 20: o objetivo é chegar aos 2% de quota de mercado. Vamos aparecer mais, puxar pelos parceiros e manter toda a gente informada.
+• Vantagens: quem já é parceiro há mais tempo recebe mais 50% por indicação. Quem entra, e compra o equipamento do seu nível, pode experimentar o superior.
+• Como falar disto: com o cartaz na mão, condições bem explicadas e zero pressão.
+• Crescer juntos: os líderes continuam ao lado da equipa e os mais experientes são desafiados a dar formação.
+• Depois do Natal: chegam, por fases, lojas novas em Lisboa, Portimão, Paços de Ferreira e na Madeira.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3acd5b6fcba52e54d8a328e2db673a4e05208662baf286dc71c5a84d3efcd49.png)
+[Contexto 2](../../assets/originals/99a62354c5a403c1e7d67259ea9ec9345c6983431e52feb8b375cf9b335c89b0.png)
+[Contexto 3](../../assets/originals/85a83f337d0fd00f8f5d9d5a04a16f285b74887f1e88b407aa843e04edb0b1f8.png)
+[Contexto 4](../../assets/originals/132edb93fee4b73a1e5c111d50c6a59db1bf6c80ea46af6b697a1e4ca5ceaf17.png)
+[Contexto 5](../../assets/originals/f604d6410cabee676956fd67793a11d5502c067008c3fb658d7ce0938cd2b778.png)
+[Contexto 6](../../assets/originals/dbae2c8d11b0c356a931f420d6cf5aee4d5ed9d18e57142f7eded96377b9c822.png)
+[Contexto 7](../../assets/originals/e46c4c44a5d1d75d892fc13e718b34fca8f98c0607119a6d718ed6e8d760ac15.png)
+[Contexto 8](../../assets/originals/79a75926748d08f598f429d1a1aa51ff3337e1828a4b47ce3e847fe1c8518e19.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/aaa0f8e9b58a23f998a6aa829aa48cbce1763be7caecaa4c68a2f8c8463ba2c6.png)
+
+```text
+Elly, [2026.12.14 21:46]
+[ Foto ]
+
+Eva Horta, [2026.12.14 21:46]
+[ Foto ]
+
+Tatss, [2026.12.14 21:46]
+Obriga boa noite!
+
+Carlos, [2026.12.14 21:46]
+[ Foto ]
+
+Samuel jr, [2026.12.14 21:46]
+Ótima reunião.
+
+Andreia Lima, [2026.12.14 21:46]
+Boa noite
+
+Suely Domingues, [2026.12.14 21:46]
+reunião muito bem elaborada, tirou minha dúvida, recebi muitas informações.
+
+Marlon Domingues, [2026.12.14 21:46]
+Reunião muito boa essas experiências que nos motivam a crescer
+
+luisa, [2026.12.14 21:46]
+A reunião teve como objetivo incentivar todos os parceiros a participarem mais ativamente nas atividades da empresa e a aproveitarem as oportunidades atualmente disponíveis.
+Foi apresentada uma campanha especial, válida de 14 a 20 de dezembro, que oferece vantagens tanto aos membros antigos como aos novos. Os membros antigos podem beneficiar de um aumento de 50% nas recompensas por recomendação, enquanto os novos podem ter acesso à experiência de equipamentos de categoria superior.
+Foi também destacado o exemplo de Joaquim e Mikael, demonstrando a importância do empenho, da dedicação e do acompanhamento dos membros da equipa. A mensagem reforça que um bom líder não deve apenas dar orientações, mas também acompanhar, ensinar e ajudar os outros a alcançar os seus objetivos.
+Foram ainda partilhadas novidades sobre a preparação de novas lojas de experiência em Portimão, Paços de Ferreira, Madeira e Lisboa, cuja abertura está prevista para depois do Natal.
+Por fim, o gestor incentivou os parceiros a consultarem a lista de compras da campanha e a informarem-se sobre as condições e os benefícios apresentados, respeitando sempre a decisão individual de cada um.
+A mensagem procura motivar os membros a trabalhar em equipa, desenvolver capacidades de liderança e conhecer melhor as campanhas e oportunidades anunciadas, avaliando cuidadosamente as condições antes de qualquer investimento.
+
+nunes, [2026.12.14 21:46]
+0.64 obrigado Teodoro
+
+Sónia Santos, [2026.12.14 21:46]
+obrigada pela reuniao.
+
+Renata Vasconcellos, [2026.12.14 21:46]
+bom entender mais sobre a campanha promocional de Natal e a campanha do Mall.Ótimos ensinamentos.
+
+serrano, [2026.12.14 21:46]
+Obrigado, pela reunião❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79a75926748d08f598f429d1a1aa51ff3337e1828a4b47ce3e847fe1c8518e19.png)
+[Contexto 2](../../assets/originals/64b85bc88acbec2ceb81893422a842b71240b69021f995f97488fb9e05aa381c.png)
+[Contexto 3](../../assets/originals/42b3fcebc588074e86e455c9456c9b478a4dc3ffd6b5e137780a66889e303575.png)
+[Contexto 4](../../assets/originals/c811dd34a460a45a017b4a134f430852242e6cbfa80655d50895d76f0b23b0e3.png)
+[Contexto 5](../../assets/originals/d40c5007837734e123dc6ad6eeb6cadc1618271105739c03aa7f5c53e62dc396.png)
+[Contexto 6](../../assets/originals/9854e88ca6e6dd370f1088e46fde119637d0b3d9d384f2827dccc4792f9897b0.png)
+[Contexto 7](../../assets/originals/7d2b852b0f9b446607a0a3520f85128bd97eee38d654cacab7861098a85bac18.png)
+[Contexto 8](../../assets/originals/aaa0f8e9b58a23f998a6aa829aa48cbce1763be7caecaa4c68a2f8c8463ba2c6.png)
+
