@@ -1798,3 +1798,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b042d0e446b0e96a6827c0434d0c1f10d347931c2e7e3944f5e4bb5a33164ba9.png)
 [Contexto 8](../../assets/originals/9c3de8116e0607f2a5ce82c6ae4c54d3901b86e7ff1b6ca33f2fcc30c25680d8.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/0cd6aceb6598860fc78652538e4270b1067542dd6085a61983807b2cecba2617.png)
+
+```text
+joao pedro, [2026.12.14 21:44]
+[ Foto ]
+
+alan, [2026.12.14 21:44]
+0.72
+
+Suely Domingues, [2026.12.14 21:44]
+obrigado Theodore
+
+Marcia, [2026.12.14 21:44]
+0.59
+
+Lucília, [2026.12.14 21:44]
+[ Foto ]
+
+Nelson Figueiras, [2026.12.14 21:44]
+obrigado
+
+Guilherme, [2026.12.14 21:44]
+obrigado
+
+Alciene Silva, [2026.12.14 21:44]
+Obrigado Theodore
+
+Olinda, [2026.12.14 21:44]
+Este resumo foca-se na campanha de dezembro, no papel dos mentores, nas próximas lojas e num prazo urgente da Timi Mall.
+
+​Impulso comercial (14 a 20 de dezembro): Ação especial para atingir 2% de quota de mercado, aumentando a visibilidade, o envolvimento de parceiros e a comunicação interna. 
+
+​Incentivos: Parceiros veteranos recebem +50% de prémio por indicação e novos membros podem testar um equipamento superior após adquirirem o do seu nível. 
+
+​Transparência na adesão: A equipa deve usar o cartaz da campanha e explicar os termos claramente, sem pressionar ninguém.
+
+​Mentoria e formação: O Plano de Crescimento de Elite valoriza o apoio contínuo dos líderes e incentiva os mais experientes a tornarem-se formadores.
+
+​Novas lojas: Estão em curso aberturas faseadas pós-Natal em Lisboa, Portimão, Paços de Ferreira e Ilha da Madeira. 
+
+​Prazo da Timi Mall: A atual campanha da Timi Mall termina amanhã.
+
+Andreia Lima, [2026.12.14 21:44]
+1.13
+
+Dennis Adones, [2026.12.14 21:44]
+👏🏾👏🏾👏🏾
+
+Edmilson, [2026.12.14 21:44]
+0.13
+
+angilo, [2026.12.14 21:44]
+03
+
+lorena, [2026.12.14 21:45]
+muito obrigada
+
+Antonio, [2026.12.14 21:45]
+Thx
+
+Sónia, [2026.12.14 21:45]
+1.02.
+Obrigada
+
+tomas, [2026.12.14 21:45]
+[ Foto ]
+
+Tatss, [2026.12.14 21:45]
+0.10
+
+luana, [2026.12.14 21:45]
+Obrigado 0.42
+
+Claudio, [2026.12.14 21:45]
+top
+
+Abreu, [2026.12.14 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb84aa5bc836b1f177095a9160953b638eeed3950568d459cfd545bfe0c6d074.png)
+[Contexto 2](../../assets/originals/fd6cef100e411d0407c75498c4a0d6b648a041428fc79c513a532ef12b090448.png)
+[Contexto 3](../../assets/originals/480be9e8de85e6341561b98a96f41f1d81db73b8c935e5dba6389024959105d3.png)
+[Contexto 4](../../assets/originals/16f831b19f7e8ae9f5645cb1329bd0ee3cbd94fbec4bae33831a5b25d7a956bb.png)
+[Contexto 5](../../assets/originals/f1e9ccd68f25dcd3287761239549cc8664b571e9b30c277d50576fb664f4a971.png)
+[Contexto 6](../../assets/originals/343512ede570ad632f529ed57d78bd50462d0f74747788be9f07104658a392c7.png)
+[Contexto 7](../../assets/originals/98fa8ac2521205fcceb36045ed466670c37085da9b9ee4ad669bf72ef998fc39.png)
+[Contexto 8](../../assets/originals/0cd6aceb6598860fc78652538e4270b1067542dd6085a61983807b2cecba2617.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/3e93038567ced20b18dcb5de0ee0e271667ddcaacb748f60759cd3a8c7539ee8.png)
+
+```text
+Joana, [2026.12.14 21:44]
+[ Foto ]
+
+Antonio Cabello, [2026.12.14 21:44]
+0,86
+
+Odália, [2026.12.14 21:44]
+Boa noite a todos
+
+renato, [2026.12.14 21:44]
+Obrigado theodoro
+
+Dulce, [2026.12.14 21:44]
+1.16
+
+Suely Domingues, [2026.12.14 21:44]
+0,81
+
+Lucas, [2026.12.14 21:44]
+Hoje nossa reunião foi sobre a campanha especial de benefícios e o Plano de Crescimento de Elite.
+
+A empresa busca alcançar 2% de participação no mercado até o final de dezembro, incentivando novos parceiros e valorizando os antigos.
+
+A recompensa por indicação aumentou 50% para os parceiros antigos, enquanto os novos poderão experimentar equipamentos de níveis superiores.
+
+Também tivemos o reconhecimento ao Mikael, que recebeu US$ 800 em recompensas pela sua dedicação, além do reembolso das despesas do dia.
+
+Falamos também sobre a importância de uma boa liderança, que não se resume a cobrar resultados, mas sim ensinar, acompanhar e ajudar a equipa a crescer.
+
+A campanha oferece benefícios de 208 USDT por ordem, sendo necessário preparar 600 USDT para uma ordem ou 1.800 USDT para três.
+
+O principal aprendizado é que o crescimento não deve ser individual. Precisamos aproveitar as oportunidades, apoiar uns aos outros e construir uma equipa cada vez mais forte!
+
+Erico_Filho, [2026.12.14 21:44]
+0,76 , obrigado 👏🏻👏🏻👏🏻👏🏻🙏🏻🙌🏻
+
+Joana, [2026.12.14 21:44]
+obrigada pela reuniao
+
+Joel ferros, [2026.12.14 21:44]
+[ Foto ]
+
+Joel ferros, [2026.12.14 21:44]
+Boa reunniao
+
+Paulo Ramalho, [2026.12.14 21:44]
+[ Foto ]
+
+joao pedro, [2026.12.14 21:44]
+[ Foto ]
+
+alan, [2026.12.14 21:44]
+0.72
+
+Suely Domingues, [2026.12.14 21:44]
+obrigado Theodore
+
+Marcia, [2026.12.14 21:44]
+0.59
+
+Lucília, [2026.12.14 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0cd6aceb6598860fc78652538e4270b1067542dd6085a61983807b2cecba2617.png)
+[Contexto 2](../../assets/originals/ebc4973f20bf5a32f07fd053045d6f65d07f61a3047d198a5338559932254184.png)
+[Contexto 3](../../assets/originals/6d103b00e482d20e055daa797e14a404465833b4834854227f6b051c1339b799.png)
+[Contexto 4](../../assets/originals/120fb79c35fd0ce6025f6f02dfa677c277884b1ec43a12e00d555c00e6a82d6a.png)
+[Contexto 5](../../assets/originals/44397d1cc4e21c50937e663fd7f18663b74a40039d3aae815781ed27b825c625.png)
+[Contexto 6](../../assets/originals/bbfcdd79db5d00ba4a2dd4733ded261fc1bf0ad703c03a91a4b9f82d3b72e580.png)
+[Contexto 7](../../assets/originals/c9c26f6f7bb6579054059a0ad6a9020899f003ccaef0d65d61586db66b60219f.png)
+[Contexto 8](../../assets/originals/3e93038567ced20b18dcb5de0ee0e271667ddcaacb748f60759cd3a8c7539ee8.png)
+
