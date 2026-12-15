@@ -2585,3 +2585,258 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5f7d9a7d091e68f762d2f42ee0c9b19a8883919df57ff9308c44193ddde0d00e.png)
 [Contexto 8](../../assets/originals/15c640d2ac6d6a0857912e533b7a2fc292b585706aac3aecc10be3b5ccbb0b65.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/fdc329bc5c3b793c2a83e48e5a9931fff03c224a603d7a7f897c238d69482531.png)
+
+```text
+Amélia, [2026.12.14 21:04]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Carlos Fernandes, [2026.12.14 21:05]
+presente
+
+Torrao, [2026.12.14 21:05]
+👌
+
+Elizângela 0linda, [2026.12.14 21:05]
+boa noite
+
+Paulo, [2026.12.14 21:05]
+boa noite 
+presente
+
+SUSANA, [2026.12.14 21:05]
+Boa noite, mais uma vez não consegui inscrever-me
+
+silva, [2026.12.14 21:05]
+Boa noite
+
+helton moura, [2026.12.14 21:05]
+boa noite 🌙
+
+Meire, [2026.12.14 21:05]
+[ Foto ]
+
+Sandra Soares / LavyBela, [2026.12.14 21:06]
+Bom noite
+
+Adriana santos, [2026.12.14 21:06]
+Boa noite
+
+Fernandes, [2026.12.14 21:06]
+Presente
+
+kadu, [2026.12.14 21:06]
+Presente
+
+Sergio Santos, [2026.12.14 21:06]
+Também estou
+
+Juninho, [2026.12.14 21:07]
+boa noite
+
+Analia Simoes, [2026.12.14 21:07]
+Presente
+
+Kellyson 🚲🛵, [2026.12.14 21:07]
+boa noite
+
+Bruno, [2026.12.14 21:07]
+boa noite
+
+maria quintinhas, [2026.12.14 21:07]
+e no 68
+
+Ana Rita, [2026.12.14 21:07]
+0.28
+
+Danfa, [2026.12.14 21:07]
+Boa noite
+
+Fernandes, [2026.12.14 21:07]
+Boa noite
+
+Filipe, [2026.12.14 21:07]
+presente
+
+maria quintinhas, [2026.12.14 21:07]
+068 reunião
+
+Souza, [2026.12.14 21:08]
+Presente
+
+Gelson, [2026.12.14 21:08]
+Presente
+
+Antonio Luis, [2026.12.14 21:08]
+Presente
+
+cecilia, [2026.12.14 21:08]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15c640d2ac6d6a0857912e533b7a2fc292b585706aac3aecc10be3b5ccbb0b65.png)
+[Contexto 2](../../assets/originals/c62eb3ab4c1abaa7e80603db8c8c5ae9c3a4badaa11b9ee3ac429839fe7f3a4d.png)
+[Contexto 3](../../assets/originals/845c1b0d53dba77380d16887127ebd163f8870a16b2afc2bccb4a5592ef504f3.png)
+[Contexto 4](../../assets/originals/dcd6b92d783cbb0b80d6fc981f297a425076d72f56155475d2b3a2c5a4e6d368.png)
+[Contexto 5](../../assets/originals/b087dfaa8197f87736d81848e662c20e30a208013607c5c213f226989073a0ad.png)
+[Contexto 6](../../assets/originals/689996a82a30acc98fd75e50f1df2de3af7abdde1db31fdc658624a21cef525b.png)
+[Contexto 7](../../assets/originals/751b3662772f47dd0d5c291dd25829f34a5dfab85c69e80ad953468e88c10d8a.png)
+[Contexto 8](../../assets/originals/fdc329bc5c3b793c2a83e48e5a9931fff03c224a603d7a7f897c238d69482531.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/b80ed4662996a2da9fcec8c94d3c3b19b5383e4cd9fca9afa8581d7800e28305.png)
+
+```text
+Meire, [2026.12.14 21:03]
+[ Foto ]
+
+Denise, [2026.12.14 21:03]
+boa noite
+
+joao diogo, [2026.12.14 21:03]
+Boa noite
+
+TN, [2026.12.14 21:03]
+boa noite
+
+Santos, [2026.12.14 21:03]
+boa noite
+
+Maria, [2026.12.14 21:03]
+Boa noite
+
+Cristiane, [2026.12.14 21:03]
+Olá
+
+Diogo Barata, [2026.12.14 21:04]
+Deve haver pessoas que não sabem ler sinceramente
+
+juarez oliveira, [2026.12.14 21:04]
+Boa noite
+
+fabio ornelas, [2026.12.14 21:04]
+A reunião do james é no 10
+
+Infinity, [2026.12.14 21:04]
+Boa noite, pessoal.
+Quem for da equipa do James Vick, vem para a reunião no grupo Arca dos sonhos.
+Obrigada
+
+Meire, [2026.12.14 21:04]
+com certeza
+
+Mungongo, [2026.12.14 21:04]
+Bem bom
+
+Amélia, [2026.12.14 21:04]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Carlos Fernandes, [2026.12.14 21:05]
+presente
+
+Torrao, [2026.12.14 21:05]
+👌
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdc329bc5c3b793c2a83e48e5a9931fff03c224a603d7a7f897c238d69482531.png)
+[Contexto 2](../../assets/originals/a54a7acad762d274307656529b89788ad86214a419c0836a67a4f82c196652c4.png)
+[Contexto 3](../../assets/originals/376d9dab991b846fe6c247d179648606de2051f6a2599f7bd169caa0871114c9.png)
+[Contexto 4](../../assets/originals/949fcf141e40e4870f2378d7e5ef0452818d3eb9f25c5eec6645946dcc8f5bf4.png)
+[Contexto 5](../../assets/originals/7d7ac59bf3bdbdac498b63b486f53f3edfda0fe83e581a590b7c81efca710c56.png)
+[Contexto 6](../../assets/originals/285c33b28ee4024a64a63c931a554a39fdc41abf952848989a9cca35dab2780b.png)
+[Contexto 7](../../assets/originals/96c590ce06305ffedc3b5cd7ffdfa2f3372ffffec6f991861c5fbd9856a913a7.png)
+[Contexto 8](../../assets/originals/b80ed4662996a2da9fcec8c94d3c3b19b5383e4cd9fca9afa8581d7800e28305.png)
+
