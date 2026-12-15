@@ -542,3 +542,210 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa01283e1393804b2bb8640e23887fc6766f09e590d1928322e9e2c84a252af0.png)
 [Contexto 8](../../assets/originals/7eb6d6e43cace671e08b314c846f0b7e465cf8bd3dc18631ff9a6877e2eb22f7.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/8887a5d9794bcf135bf10f34c40253fe656b0eae3080643f5c37079f1b6132df.png)
+
+```text
+Salvador, [2026.12.14 11:03]
+Ontem à noite perdi a oportunidade e agora estou à espera para aproveitar a compra dos produtos
+
+Marco, [2026.12.14 11:04]
+Com licença, administrador, já é possível comprar os produtos com benefícios?
+
+Marco, [2026.12.14 11:04]
+[ Foto ]
+
+Marco, [2026.12.14 11:04]
+Ontem não consegui comprar. Agora os meus fundos já estão preparados e vou participar na compra.
+
+tavares, [2026.12.14 11:05]
+Qual é o codigo das bicicletas de hoje
+
+TIMI Administrator, [2026.12.14 11:05]
+A compra começa às 12h00. Mas precisas de te preparar com antecedência — ontem as vagas esgotaram-se em pouco mais de dez minutos.
+
+Victor De Avila, [2026.12.14 11:05]
+Ainda não mandaram, é no outro grupo
+
+tavares, [2026.12.14 11:06]
+Okok obrigado
+
+Aguiar, [2026.12.14 11:10]
+Olá bom dia
+
+Amélia, [2026.12.14 11:10]
+[ Foto ]
+
+Amélia, [2026.12.14 11:10]
+Ontem à noite, as vagas esgotaram-se enquanto eu estava a depositar os fundos. Por isso, o conselho do administrador é realmente importante: eu sou um bom exemplo de que não se deve perder o horário de compra por causa de problemas com os fundos. Por isso, depositei 1900 USDT e hoje tenho mesmo de conseguir comprar com sucesso.
+
+António, [2026.12.14 11:27]
+[ Foto ]
+
+António, [2026.12.14 11:27]
+Já carreguei o valor correspondente a três compras
+
+TIMI Mall — Administrador, [2026.12.14 11:30]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7eb6d6e43cace671e08b314c846f0b7e465cf8bd3dc18631ff9a6877e2eb22f7.png)
+[Contexto 2](../../assets/originals/504786cd484309cf86f43635d380874cd6c96dbd5aa12925a1a612d8b636e38d.png)
+[Contexto 3](../../assets/originals/9908a12f6481449c853af687606c98e7f4a867b14352fa4282f20b39c549178e.png)
+[Contexto 4](../../assets/originals/d6c2fa8bfca09c5ddc7da10a53f88f68bd355620b7989b43f146245839eef2a5.png)
+[Contexto 5](../../assets/originals/68a28163533043ad95607bbf9208aa63900db4631e0f8bdee541c006a6714153.png)
+[Contexto 6](../../assets/originals/1b0556e6c042a2299d74e026becd63ed5b1eb60aa5efd4131dee437361dc67d2.png)
+[Contexto 7](../../assets/originals/3f69a5feceeaa32b25aa830e2c3096123ecab4278009033321781ac989f986c4.png)
+[Contexto 8](../../assets/originals/8887a5d9794bcf135bf10f34c40253fe656b0eae3080643f5c37079f1b6132df.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/c66a2992370e8cf01b0d4e86bcaa44e98945d7ca2bb054357493bd2cbb1bf55f.png)
+
+```text
+Sol, [2026.12.14 10:43]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+uma semana abençoada a todos 💚
+
+Lúcia, [2026.12.14 10:45]
+[ Foto ]
+
+Lúcia, [2026.12.14 10:45]
+Obrigado pela sugestão do administrador. O meu convidante já me ajudou a depositar os fundos na minha conta e agora estou só à espera de que o horário de compra comece.
+
+Daniel, [2026.12.14 10:47]
+[ Foto ]
+
+Saranna, [2026.12.14 10:48]
+olá bom dia
+
+Daniel, [2026.12.14 10:48]
+Assim que der 12h00, compro diretamente produtos do TIMI MALL duas vezes. 😊
+
+TIMI Mall — Administrador, [2026.12.14 10:59]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 1 horas! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Basílio, [2026.12.14 10:59]
+[ Foto ]
+
+Salvador, [2026.12.14 11:03]
+Ontem à noite perdi a oportunidade e agora estou à espera para aproveitar a compra dos produtos
+
+Marco, [2026.12.14 11:04]
+Com licença, administrador, já é possível comprar os produtos com benefícios?
+
+Marco, [2026.12.14 11:04]
+[ Foto ]
+
+Marco, [2026.12.14 11:04]
+Ontem não consegui comprar. Agora os meus fundos já estão preparados e vou participar na compra.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8887a5d9794bcf135bf10f34c40253fe656b0eae3080643f5c37079f1b6132df.png)
+[Contexto 2](../../assets/originals/e67111de2479e889dba563582f190fad37b66425c8a56086bff1e4a4b6f4c63e.png)
+[Contexto 3](../../assets/originals/1573f9e476cd54fa07e279be4e5612011fc681020ca265e103aeae99641c112b.png)
+[Contexto 4](../../assets/originals/ec02f9fbb3d03b75a81e47bd43371b5194aded8ea6cf4734479c751b132e9f08.png)
+[Contexto 5](../../assets/originals/c52dd56dc99a03f7d2f039b4681072e880d6db5d340daece58cd783b6d71db53.png)
+[Contexto 6](../../assets/originals/c3e5f23029c83daaaad581864758196cb752fadb9d9d788561712bbdcd0316cc.png)
+[Contexto 7](../../assets/originals/501ef961af9edf024a35422535035891e2e39109b9a4316d415dde9362a6bf3c.png)
+[Contexto 8](../../assets/originals/c66a2992370e8cf01b0d4e86bcaa44e98945d7ca2bb054357493bd2cbb1bf55f.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/6369e24b0f05da5b8505f5a868a16b526d437cea5b1ff9be743b128e231533e5.png)
+
+```text
+joaquim bernardo, [2026.12.14 10:35]
+Olá a todos, eu sou Joaquim 
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite1!
+
+Já recebi 2175 USDT do prémio do plano de crescimento de Elite1 .
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite1. 
+
+💰 Total desta recompensa: 2175 USDT!
+
+Agradeço ao meu convidante Micael e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Fátima, [2026.12.14 10:35]
+Ontem à noite não consegui comprar os produtos com benefícios porque o depósito dos fundos não chegou a tempo. Espero hoje conseguir comprar 3 vezes.
+
+Fátima, [2026.12.14 10:35]
+[ Foto ]
+
+joaquim bernardo, [2026.12.14 10:35]
+[ Foto ]
+
+Lúcia, [2026.12.14 10:38]
+Recrutaste 5 amigos de uma só vez que escolheram o dispositivo T4 — isso é mesmo de invejar! Será que vais receber uma recompensa de 2175 USDT?
+
+Raul, [2026.12.14 10:39]
+[ Foto ]
+
+Raul, [2026.12.14 10:40]
+Eu também já estou preparado e só estou à espera que os produtos fiquem disponíveis para poder fazer a compra
+
+Graciano, [2026.12.14 10:40]
+Que incrivel que aconteceu é de dar os parabéns não é fácil isso acontecer
+
+Sol, [2026.12.14 10:43]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+uma semana abençoada a todos 💚
+
+Lúcia, [2026.12.14 10:45]
+[ Foto ]
+
+Lúcia, [2026.12.14 10:45]
+Obrigado pela sugestão do administrador. O meu convidante já me ajudou a depositar os fundos na minha conta e agora estou só à espera de que o horário de compra comece.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c66a2992370e8cf01b0d4e86bcaa44e98945d7ca2bb054357493bd2cbb1bf55f.png)
+[Contexto 2](../../assets/originals/5a06cd2171a1f301fc0a2bde2a612090cd6b1f697b50a70c38ec9d1c86a4a435.png)
+[Contexto 3](../../assets/originals/a0bc85cb3e7baf820e64636720f8718fb7bcd8dd1513022a74351f8f725aff28.png)
+[Contexto 4](../../assets/originals/f5ecfba7d2b748a892de79ebc1ce5cf8f86c6f8792a9335511c5617dc77d3ece.png)
+[Contexto 5](../../assets/originals/84eea09c285a09a14a71c5d5a52566f8be9788959212dcc0a815d1fd20cfa938.png)
+[Contexto 6](../../assets/originals/0ccce88d7dc5b8e566394ea365e2a9c651c17d40de742ffce412491f29291bfa.png)
+[Contexto 7](../../assets/originals/989002e15e2792ff6700aca32dca68dc0d5e6dd6338512a3f6b367e2de88f31a.png)
+[Contexto 8](../../assets/originals/6369e24b0f05da5b8505f5a868a16b526d437cea5b1ff9be743b128e231533e5.png)
+
