@@ -4581,3 +4581,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8cd52e86405a4e31ad388692acbd445e578e2019e8c1c179135b2cb41cb3e062.png)
 [Contexto 8](../../assets/originals/1e48e97a43cf9fb446f9eec619182780977bc87a150571ce08d128a72d1b5161.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/ca2c064aa97601eddc2e0fea66fac20280d28645b291b400d1402f9ec5dc4c65.png)
+
+```text
+TIMI--NO.08, [2026.12.14 19:01]
+Quando abres um restaurante qual é a primeira coisa que precisas de fazer? Comprar equipamentos comprar mesas e cadeiras e renovar o espaço Sem estes investimentos iniciais nem sequer consegues abrir as portas do restaurante
+
+TIMI--NO.08, [2026.12.14 19:01]
+Com a TIMI acontece o mesmo A ativação do equipamento é o primeiro passo para entrares no mercado Qualquer negócio exige um investimento inicial Sem investimento não faz sentido falar em retornos
+
+TIMI--NO.08, [2026.12.14 19:02]
+Segundo passo O proprietário tem de trabalhar pessoalmente para manter o negócio em funcionamento
+
+TIMI--NO.08, [2026.12.14 19:03]
+O restaurante já abriu e todos os dias és tu que compras os produtos cozinhas recebes os clientes e tratas dos pagamentos Trabalhas desde manhã até à noite É cansativo? Sim Mas cada cêntimo que ganhas é teu
+
+TIMI--NO.08, [2026.12.14 19:03]
+Quando entraste na TIMI foi semelhante Aprendeste por ti próprio partilhaste experiências desenvolveste o mercado e acompanhaste os novos membros Nesta fase o trabalho é difícil mas vale a pena porque estás a ganhar experiência e a construir as bases do teu mercado
+
+TIMI--NO.08, [2026.12.14 19:04]
+Terceiro passo Quando uma pessoa já não consegue fazer tudo sozinha precisa de formar uma equipa
+
+TIMI--NO.08, [2026.12.14 19:04]
+O negócio está a crescer e há cada vez mais clientes Já não consegues tratar de tudo sozinho O que deves fazer? Contratar empregados de mesa cozinheiros e um gerente
+
+TIMI--NO.08, [2026.12.14 19:04]
+Na TIMI acontece o mesmo Quando começas a formar parceiros L1 e a ensiná-los a partilhar a promover e a desenvolver as suas próprias equipas eles tornam-se como os funcionários do teu restaurante ajudando-te a expandir o mercado em conjunto
+
+TIMI--NO.08, [2026.12.14 19:05]
+Nesta fase vais perceber que os teus rendimentos já não dependem apenas do teu próprio esforço mas também do valor criado por toda a equipa em conjunto
+
+TIMI--NO.08, [2026.12.14 19:05]
+Quarto passo Quando o primeiro restaurante estiver consolidado abre o segundo e depois o terceiro
+
+TIMI--NO.08, [2026.12.14 19:06]
+Os clientes habituais já são fiéis e continuam a chegar novos clientes A primeira loja já está a funcionar bem Por isso começas a abrir a segunda e depois a terceira
+
+TIMI--NO.08, [2026.12.14 19:06]
+Isto é o que chamamos de duplicação da equipa Os teus parceiros L1 começam a desenvolver as suas próprias equipas e surgem níveis L2 e L3 O mercado deixa de estar limitado a uma única zona e continua a expandir-se
+
+TIMI--NO.08, [2026.12.14 19:06]
+As tuas fontes de rendimento tornam-se cada vez mais diversificadas e deixam de depender de uma única pessoa ou das horas que trabalhas por dia
+
+TIMI--NO.08, [2026.12.14 19:07]
+Quinto passo Deixar de ser apenas um trabalhador para se tornar um gestor do negócio
+
+TIMI--NO.08, [2026.12.14 19:07]
+Tens vários restaurantes em funcionamento Quando acordas de manhã já não precisas de cozinhar pessoalmente nem de ficar na caixa a receber pagamentos Analisas os resultados defines planos formas os gerentes e melhoras os processos Cada restaurante tem um responsável que assegura o seu funcionamento
+
+TIMI--NO.08, [2026.12.14 19:07]
+Esta é a mentalidade de gestão empresarial A lógica de desenvolvimento da TIMI funciona exatamente da mesma forma
+
+TIMI--NO.08, [2026.12.14 19:08]
+A mentalidade de trabalhador e a mentalidade de equipa onde está a diferença?
+
+TIMI--NO.08, [2026.12.14 19:08]
+Mentalidade de trabalhador Hoje trabalhas e recebes Hoje não trabalhas e amanhã já não tens rendimentos
+
+TIMI--NO.08, [2026.12.14 19:08]
+Mentalidade de equipa Construir um sistema que funcione de forma contínua Quanto mais pessoas ajudares a aprender a gerar rendimentos e a desenvolver o mercado mais saudável será o crescimento da equipa Quanto maior for a equipa maior será o teu valor e quanto mais pessoas ajudares maiores poderão ser os teus retornos
+
+TIMI--NO.08, [2026.12.14 19:09]
+O que é a verdadeira riqueza?
+
+TIMI--NO.08, [2026.12.14 19:09]
+Não importa quanto trabalho realizas pessoalmente mas sim quantas pessoas consegues influenciar e ajudar a crescer
+
+TIMI--NO.08, [2026.12.14 19:09]
+Uma pessoa a desenvolver o mercado tem um crescimento limitado Uma equipa inteira a desenvolver o mercado tem um potencial de crescimento ilimitado
+
+TIMI--NO.08, [2026.12.14 19:10]
+Partilhas a informação com uma pessoa que depois a partilha com outras duas Essas duas pessoas partilham com mais quatro e as quatro com mais oito Quando esta duplicação continua a acontecer a tua equipa expande-se continuamente como uma cadeia de restaurantes
+
+TIMI--NO.08, [2026.12.14 19:10]
+Por isso a partir de hoje não te concentres apenas em quanto ganhaste hoje Faz a ti próprio três perguntas
+
+TIMI--NO.08, [2026.12.14 19:10]
+Quantas pessoas ajudei a crescer hoje?
+
+TIMI--NO.08, [2026.12.14 19:11]
+Quantos parceiros ajudei a formar para que possam desenvolver-se de forma independente hoje?
+
+TIMI--NO.08, [2026.12.14 19:11]
+Que bases construí hoje para o futuro desenvolvimento da minha equipa?
+
+TIMI--NO.08, [2026.12.14 19:11]
+Lembra-te de que o futuro da equipa será a fonte dos teus rendimentos futuros
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/974241bc19d45be040f5f58395ccbf018038122e52152cb4f48a649ae57bf8dd.png)
+[Contexto 2](../../assets/originals/20b331df07b6e4219dd8fbf16b0b4492926f33aeaa730bfbcc1ecb1068cf8204.png)
+[Contexto 3](../../assets/originals/3b234fa7ee627856c43e05fa286069d46318aae22937cac5e383a11418f6309d.png)
+[Contexto 4](../../assets/originals/0433e10c0fa0cbf5c9205a8b7b1c7a6fb32954c32f902b189199cd7f4929429c.png)
+[Contexto 5](../../assets/originals/17d57a543ab937f63d2a7891663447f732d7c321446d91a95591bded70006bf2.png)
+[Contexto 6](../../assets/originals/eb82a8910a9521e1b7028f491d349b9c330ea8ec6abc713c7600d6d70d772d5d.png)
+[Contexto 7](../../assets/originals/79d47fa9cf4cab4ef1d4a04c470dee49527e569288e7d19d86739e92e04caa55.png)
+[Contexto 8](../../assets/originals/ca2c064aa97601eddc2e0fea66fac20280d28645b291b400d1402f9ec5dc4c65.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/11622d6e4387b5feb51ff1b7bbaba88cc5ff487bd9009badb4e8bb9402e7dcd1.png)
+
+```text
+TIMI, [2026.12.14 18:55]
+[ Vídeo ]
+
+Aires, [2026.12.14 18:55]
+É muito bom assim Os pontos devem ser acumulados gradualmente Com dedicação à aprendizagem comunicação ativa e apoio aos membros da equipa todos podemos continuar a melhorar enquanto cumprimos as nossas responsabilidades
+
+Andre Oliveira, [2026.12.14 18:55]
+Obrigado James
+
+Severina, [2026.12.14 18:55]
+Depois de conseguir comprar o dispositivo T5, ainda posso usufruir de 7 dias de rendimentos do dispositivo T6, com um rendimento diário de 121 USDT. Agradeço à pessoa que me convidou.
+
+Andre Oliveira, [2026.12.14 18:56]
+[ Foto ]
+
+Andre Oliveira, [2026.12.14 18:56]
+Obrigado James
+
+mary, [2026.12.14 18:57]
+presente timi
+
+valerio Rosario Vaz, [2026.12.14 18:58]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.14 18:59]
+Silva, a Timi não é uma exchange, como a revolut ou  a Binance  !!!
+
+Jiordan, [2026.12.14 18:59]
+boa tarde
+
+Basílio, [2026.12.14 18:59]
+Está tudo concluído
+
+TIMI--NO.08, [2026.12.14 19:00]
+Boa noite a todos os parceiros
+
+TIMI--NO.08, [2026.12.14 19:00]
+Hoje quero convidar todos a refletirem comigo sobre a lógica do desenvolvimento de uma equipa através da história de um restaurante para compreendermos melhor como tudo funciona
+
+TIMI--NO.08, [2026.12.14 19:01]
+Primeiro passo Sem investimento não há abertura do restaurante
+
+TIMI--NO.08, [2026.12.14 19:01]
+Quando abres um restaurante qual é a primeira coisa que precisas de fazer? Comprar equipamentos comprar mesas e cadeiras e renovar o espaço Sem estes investimentos iniciais nem sequer consegues abrir as portas do restaurante
+
+TIMI--NO.08, [2026.12.14 19:01]
+Com a TIMI acontece o mesmo A ativação do equipamento é o primeiro passo para entrares no mercado Qualquer negócio exige um investimento inicial Sem investimento não faz sentido falar em retornos
+
+TIMI--NO.08, [2026.12.14 19:02]
+Segundo passo O proprietário tem de trabalhar pessoalmente para manter o negócio em funcionamento
+
+TIMI--NO.08, [2026.12.14 19:03]
+O restaurante já abriu e todos os dias és tu que compras os produtos cozinhas recebes os clientes e tratas dos pagamentos Trabalhas desde manhã até à noite É cansativo? Sim Mas cada cêntimo que ganhas é teu
+
+TIMI--NO.08, [2026.12.14 19:03]
+Quando entraste na TIMI foi semelhante Aprendeste por ti próprio partilhaste experiências desenvolveste o mercado e acompanhaste os novos membros Nesta fase o trabalho é difícil mas vale a pena porque estás a ganhar experiência e a construir as bases do teu mercado
+
+TIMI--NO.08, [2026.12.14 19:04]
+Terceiro passo Quando uma pessoa já não consegue fazer tudo sozinha precisa de formar uma equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca2c064aa97601eddc2e0fea66fac20280d28645b291b400d1402f9ec5dc4c65.png)
+[Contexto 2](../../assets/originals/d3b222f91a7cf864aeb554ed548821b11564e41aabbc36fc61b0b876ae0585c3.png)
+[Contexto 3](../../assets/originals/1729b564955363d1bf76ef67d10bf34add9bffa3336b4211189c615beb4656d0.png)
+[Contexto 4](../../assets/originals/4632f82990ff0cb6d9b3e3813382d6acc4c55fb43db24991116b590f3bbc9038.png)
+[Contexto 5](../../assets/originals/d720981ee77cd0261ef6eb00bba7f1e5aecb1eb5fef7c0fa9084d16633459a99.png)
+[Contexto 6](../../assets/originals/66c56435f66d9f11b2cf833025e192a8d7c95560c7b7cfd22bcfbddd92e0b9af.png)
+[Contexto 7](../../assets/originals/c4a7eb41f2961f5b8e72471464717bbfe8c8ab859624819fdde55113eea7d36e.png)
+[Contexto 8](../../assets/originals/11622d6e4387b5feb51ff1b7bbaba88cc5ff487bd9009badb4e8bb9402e7dcd1.png)
+
