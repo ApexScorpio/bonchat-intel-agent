@@ -3021,3 +3021,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a05e4d715c48a18c6731ef4219d13f1ab190d5a225d3b35ee6b7999e9352dd1.png)
 [Contexto 8](../../assets/originals/29390ed4b94122d3fd52dff5ecd09d10ec24ff856eb7aa656fe2e607acad06e8.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/eb331f12086c3dc8ffc430d9c3cee64b6e545edda349a44e9f29155cf3129b33.png)
+
+```text
+edu, [2026.12.14 21:00]
+[ Foto ]
+
+Ekira, [2026.12.14 21:00]
+👍
+
+TIMI--NO.08, [2026.12.14 21:00]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:00]
+👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Malik, [2026.12.14 21:00]
+Boa noite
+
+sofia, [2026.12.14 21:00]
+boa noite
+
+Iuliana Sacara, [2026.12.14 21:00]
+boa noite
+
+Joana, [2026.12.14 21:00]
+presente
+
+Adrielle, [2026.12.14 21:00]
+Boa noite
+
+JaimeP, [2026.12.14 21:00]
+boa noite
+
+Niacol, [2026.12.14 21:00]
+Olá a todos boa noite
+
+Fonseca, [2026.12.14 21:01]
+não consegui
+
+Yes, [2026.12.14 21:01]
+Boa noite
+
+Borges, [2026.12.14 21:01]
+Boa noite
+
+Meire, [2026.12.14 21:01]
+POVO TEIMOSO  ...RESPEITEM O Q FOI FALADO NO POSTE
+
+correia, [2026.12.14 21:01]
+[ Foto ]
+
+Edson oliveira, [2026.12.14 21:01]
+Boa noite
+
+Tatss, [2026.12.14 21:01]
+Boa noite
+
+Nadisonc7, [2026.12.14 21:01]
+boa noite
+
+Gaia, [2026.12.14 21:01]
+👍
+
+Meire, [2026.12.14 21:01]
+[ Foto ]
+
+Rutinha, [2026.12.14 21:01]
+Boa noite
+
+Adinilson Oliveira, [2026.12.14 21:01]
+boa noite
+
+Conceição, [2026.12.14 21:01]
+[ Foto ]
+
+Anibal, [2026.12.14 21:01]
+presemte
+
+OLIM, [2026.12.14 21:01]
+porquê  nao fazem caso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29390ed4b94122d3fd52dff5ecd09d10ec24ff856eb7aa656fe2e607acad06e8.png)
+[Contexto 2](../../assets/originals/bbcb1913a84368736294817eb2b2ea0a6a8ff6fcd1d5166e2d617edb1c870428.png)
+[Contexto 3](../../assets/originals/1fa81883f345897c4ef0adf190369dd2257e9d502da2df505350a3b46b44526c.png)
+[Contexto 4](../../assets/originals/1f0847142afdbe0559d3afa7843bba03c0a8f4486a13ff9eeb8796ad7d3cbbfc.png)
+[Contexto 5](../../assets/originals/0bf6d26549fbc45e1016026e76f8c05fb4e7e1ab64400e67ca78a0c70a7bc60c.png)
+[Contexto 6](../../assets/originals/1c751e97b126ca0a230155b28e7f1fbf7aa71f29a7922363c6bff8a6c12f1145.png)
+[Contexto 7](../../assets/originals/01e84e116d3b1ab3b2d86ee19e11e7d66da473c9eaaf74adb5ceea4f6062c284.png)
+[Contexto 8](../../assets/originals/eb331f12086c3dc8ffc430d9c3cee64b6e545edda349a44e9f29155cf3129b33.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/8d80a74f997737ab9f62f915ecd257cba9d0c57ba1a53950704607a206417e48.png)
+
+```text
+Sandra sousa, [2026.12.14 20:57]
+[ Foto ]
+
+marie pierre, [2026.12.14 20:57]
+Bonne nuit
+
+sobral, [2026.12.14 20:58]
+[ Foto ]
+
+Franco, [2026.12.14 20:58]
+boa noite
+
+Meire, [2026.12.14 20:58]
+[ Foto ]
+
+iris, [2026.12.14 20:58]
+Boa noite
+
+Pedro Panizzo, [2026.12.14 20:59]
+boa noite
+
+Sérgio Manuel, [2026.12.14 20:59]
+boa noite
+
+Raul, [2026.12.14 20:59]
+Boa noite
+
+Casal, [2026.12.14 20:59]
+👍
+
+ariclenyp, [2026.12.14 20:59]
+Boa noite
+
+Francisco M., [2026.12.14 20:59]
+bao noite
+
+edu, [2026.12.14 21:00]
+[ Foto ]
+
+Ekira, [2026.12.14 21:00]
+👍
+
+TIMI--NO.08, [2026.12.14 21:00]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:00]
+👏👏👏 O excelente parceiro Nuno partilha que investiu 1800 USDT nos produtos com benefícios da loja TIMI e, ao fim de 15 dias, poderá ganhar 624 USDT.
+
+Malik, [2026.12.14 21:00]
+Boa noite
+
+sofia, [2026.12.14 21:00]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb331f12086c3dc8ffc430d9c3cee64b6e545edda349a44e9f29155cf3129b33.png)
+[Contexto 2](../../assets/originals/9b225a37d9886b9aefa2952218c66e354bdcf4e178ced003885ed7eb7dc025bc.png)
+[Contexto 3](../../assets/originals/d19e000148f72ed4fc5935e99e4ed306994198461602365dcca391df114a8200.png)
+[Contexto 4](../../assets/originals/1f488ce860ca9e8e4686a1b74a26c0aa962ead3b112d06dc689fdadf2deb7bca.png)
+[Contexto 5](../../assets/originals/03c3e74e27e1421cf5f7fd27419d8bc01a7b9d3049ff58f03e68c836fc97f429.png)
+[Contexto 6](../../assets/originals/372778726967341677afddd4e2bf074cc760fbe30af2becf7e024c1eb1f5c463.png)
+[Contexto 7](../../assets/originals/f70989a8b8fa9d74343c0155983a46d6c241d220f7dd0f5084907d36e1b03a3d.png)
+[Contexto 8](../../assets/originals/8d80a74f997737ab9f62f915ecd257cba9d0c57ba1a53950704607a206417e48.png)
+
