@@ -2840,3 +2840,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/96c590ce06305ffedc3b5cd7ffdfa2f3372ffffec6f991861c5fbd9856a913a7.png)
 [Contexto 8](../../assets/originals/b80ed4662996a2da9fcec8c94d3c3b19b5383e4cd9fca9afa8581d7800e28305.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/46f5bf514382a5b4fb85b62b712cea537b1ca5b36fc61ec1fbaa492304e4afd4.png)
+
+```text
+Fonseca, [2026.12.14 21:02]
+boa noite
+
+Joabe, [2026.12.14 21:02]
+???
+
+Alice, [2026.12.14 21:02]
+Boa noite
+
+iza emidio, [2026.12.14 21:02]
+onde vai se areuniao
+
+Tatss, [2026.12.14 21:02]
+Presente
+
+Aires, [2026.12.14 21:02]
+[ Foto ]
+
+Ferreira, [2026.12.14 21:02]
+Arca dos sonhos
+
+Aires, [2026.12.14 21:02]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Castro, [2026.12.14 21:02]
+quais regras
+
+Juyce, [2026.12.14 21:02]
+⁸
+
+Joabe, [2026.12.14 21:02]
+obgd
+
+Luiz, [2026.12.14 21:03]
+Boa noite
+
+sofia, [2026.12.14 21:03]
+reuniao na arca
+
+Meire, [2026.12.14 21:03]
+[ Foto ]
+
+Denise, [2026.12.14 21:03]
+boa noite
+
+joao diogo, [2026.12.14 21:03]
+Boa noite
+
+TN, [2026.12.14 21:03]
+boa noite
+
+Santos, [2026.12.14 21:03]
+boa noite
+
+Maria, [2026.12.14 21:03]
+Boa noite
+
+Cristiane, [2026.12.14 21:03]
+Olá
+
+Diogo Barata, [2026.12.14 21:04]
+Deve haver pessoas que não sabem ler sinceramente
+
+juarez oliveira, [2026.12.14 21:04]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7024856e16d5cb7a3085a71b52291304d0e7332fa4e0bee78463b07292e205d1.png)
+[Contexto 2](../../assets/originals/fad2383268fd090d99194eae3b71986b75c71409dbc845f9cb38eff0d6b6c9d2.png)
+[Contexto 3](../../assets/originals/8df6fd2404d09ac899a49a8234b8d6ad5e34e9a6e7d654b35f9c6f2f30bf63ce.png)
+[Contexto 4](../../assets/originals/61b4b79338c0f25edcfd0e2fd9b73f75e3de137843dcc3f1c0baabde47d59caf.png)
+[Contexto 5](../../assets/originals/08c73a4ccfc300a6f4040caf51a8ea75a73c0524349dce900d2e2bf7d1b6e717.png)
+[Contexto 6](../../assets/originals/9f0c9a44a95c369cfb35ec26b0150c5afa1e7ae7fecd86c7ce0e38a1a5f3b12b.png)
+[Contexto 7](../../assets/originals/6e7207cfae7d4849248eb39f5df51c9e288c884701b725ab5db8a597a1da0595.png)
+[Contexto 8](../../assets/originals/46f5bf514382a5b4fb85b62b712cea537b1ca5b36fc61ec1fbaa492304e4afd4.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/29390ed4b94122d3fd52dff5ecd09d10ec24ff856eb7aa656fe2e607acad06e8.png)
+
+```text
+Rutinha, [2026.12.14 21:01]
+Boa noite
+
+Adinilson Oliveira, [2026.12.14 21:01]
+boa noite
+
+Conceição, [2026.12.14 21:01]
+[ Foto ]
+
+Anibal, [2026.12.14 21:01]
+presemte
+
+OLIM, [2026.12.14 21:01]
+porquê  nao fazem caso
+
+RPM, [2026.12.14 21:01]
+Boa noite. Presente.
+
+James Carlos, [2026.12.14 21:01]
+Presente
+
+Julia, [2026.12.14 21:01]
+Boa noite
+
+Joabe, [2026.12.14 21:01]
+onde vai ser a reunião??
+
+Misael Machado, [2026.12.14 21:02]
+Povo é difícil Ler viu
+
+Meire, [2026.12.14 21:02]
+[ Foto ]
+
+Denise, [2026.12.14 21:02]
+boa noite
+
+igor, [2026.12.14 21:02]
+boa noite presente
+
+Jean Camilo, [2026.12.14 21:02]
+presente
+
+Sue, [2026.12.14 21:02]
+boa noite
+
+verogarcias, [2026.12.14 21:02]
+Boa noite
+
+Radu, [2026.12.14 21:02]
+Boa noite
+
+Apolonio, [2026.12.14 21:02]
+boa noite
+
+Raul, [2026.12.14 21:02]
+Acho que só vão perceber quando começarem a perder pontos
+
+Meire, [2026.12.14 21:02]
+NAO SABEM RESPEITAR AS REGRAS
+
+Marisa Silva, [2026.12.14 21:02]
+Boa noite
+
+Fonseca, [2026.12.14 21:02]
+boa noite
+
+Joabe, [2026.12.14 21:02]
+???
+
+Alice, [2026.12.14 21:02]
+Boa noite
+
+iza emidio, [2026.12.14 21:02]
+onde vai se areuniao
+
+Tatss, [2026.12.14 21:02]
+Presente
+
+Aires, [2026.12.14 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46f5bf514382a5b4fb85b62b712cea537b1ca5b36fc61ec1fbaa492304e4afd4.png)
+[Contexto 2](../../assets/originals/b018aed78184eae17c754938b9d1ac493df18081abf90b67682353ac89e777ac.png)
+[Contexto 3](../../assets/originals/abf3619921fcf6a7cbf07f879e9793ba5b6748cbdcb269e48d215e1f453c3afb.png)
+[Contexto 4](../../assets/originals/6f436db57f02b39e33d541a22828f731bb0fa24ddbb2e1c00c76686c2a76d82e.png)
+[Contexto 5](../../assets/originals/4502168458c908fd29f35f3cbbc8973219454e35dbd88c987b7119746660ac6c.png)
+[Contexto 6](../../assets/originals/4258d2a7c0ea94187e18aef2816ef5d07b9a59a26c6b9d2253669fc6675fea9b.png)
+[Contexto 7](../../assets/originals/6a05e4d715c48a18c6731ef4219d13f1ab190d5a225d3b35ee6b7999e9352dd1.png)
+[Contexto 8](../../assets/originals/29390ed4b94122d3fd52dff5ecd09d10ec24ff856eb7aa656fe2e607acad06e8.png)
+
