@@ -6015,3 +6015,159 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5101d5df1a921d90be45b74d8f0ee1dac0159c3f47ce8e5e453405e43f81b9cb.png)
 [Contexto 8](../../assets/originals/10b0c2cb1c454a0dcacf2ebfe9379586575ac9a157276b63927749808574f3bc.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/9d1b04c04b86e5ae2693b8d1e53381bf2b268fd67a18c8996a12f47cb4e698a7.png)
+
+```text
+Paula Nunes, [2026.12.14 16:21]
+[ Foto ]
+
+Vanda, [2026.12.14 16:21]
+[ Foto ]
+
+Semedo, [2026.12.14 16:21]
+[ Foto ]
+
+Araújo, [2026.12.14 16:23]
+[ Foto ]
+
+TIMI, [2026.12.14 16:23]
+[ Vídeo ]
+
+Araújo, [2026.12.14 16:23]
+[ Foto ]
+
+Infinity, [2026.12.14 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10b0c2cb1c454a0dcacf2ebfe9379586575ac9a157276b63927749808574f3bc.png)
+[Contexto 2](../../assets/originals/96de1f26203d9a658e22d059cbb67a6dd4e87a7f06d6165aee9c4b5f16c21c93.png)
+[Contexto 3](../../assets/originals/032780f0d842ee552aab103217db2ae6f79a95ec85e66fbc7633f21a2a4ff797.png)
+[Contexto 4](../../assets/originals/43aea4753a64cb17c79df38d18e93787dcf19049eb68a2de1cd31b3854376496.png)
+[Contexto 5](../../assets/originals/d00ddda6a03b203a42dbc6602581d51216a533fcbf2595037533186b05fb0d83.png)
+[Contexto 6](../../assets/originals/7ad18d923c6a187542aeb3ef858aa26c241f69402ea27b0fa48eede51028de8f.png)
+[Contexto 7](../../assets/originals/cf1dfb0b74c65241a7993d9d0be24d5f38b9438976f6c547dbe337c02978acad.png)
+[Contexto 8](../../assets/originals/9d1b04c04b86e5ae2693b8d1e53381bf2b268fd67a18c8996a12f47cb4e698a7.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/8cdce04d3278cfc7faaeacafec9be427854a652396fa0fe8a3b111d7b79abba8.png)
+
+```text
+Pires, [2026.12.14 16:20]
+Pede o prémio
+Acertou a terminação da sorte
+
+Iris, [2026.12.14 16:20]
+0.51
+
+mazoni, [2026.12.14 16:20]
+[ Foto ]
+
+Ana, [2026.12.14 16:21]
+[ Foto ]
+
+Pires, [2026.12.14 16:21]
+Acertou a terminação
+
+Maria, [2026.12.14 16:21]
+[ Foto ]
+
+Paula Nunes, [2026.12.14 16:21]
+[ Foto ]
+
+Vanda, [2026.12.14 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6cf975e397a0e8a14768cd3851ce9d5653b26de81cdc56e696a3f1587f57b77.png)
+[Contexto 2](../../assets/originals/05cae66c2e2f525a00857052fee31727ffa2a096e864835426bb44309e1c8111.png)
+[Contexto 3](../../assets/originals/abb7a5dc9403b2c77727b928d0a6ec992c0e21745bb7f30335711b6ba9a692ce.png)
+[Contexto 4](../../assets/originals/cfe82a772a9d9e871f6220a62ba3e17866b2b7c5a69676b0beb089234687997a.png)
+[Contexto 5](../../assets/originals/ea1f686bf2ba828e45a98c2fa91924a788903928dc4552ccacc5c20103047b4b.png)
+[Contexto 6](../../assets/originals/c92db4554005352e9f937ac6d909a121f8e4b4e07d0033a1a36791a2dfeb3f7a.png)
+[Contexto 7](../../assets/originals/d0ae0c5661670f547561bfbe269fc3828962641aba1fa7b9b7bc20ced7c07bb2.png)
+[Contexto 8](../../assets/originals/8cdce04d3278cfc7faaeacafec9be427854a652396fa0fe8a3b111d7b79abba8.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/05ae55d0c6011c55d5f4f01b6cd2ee3dc799c498ea1ff0033d30255ac90d7078.png)
+
+```text
+Anabela Pires, [2026.12.14 16:18]
+[ Foto ]
+
+lucy, [2026.12.14 16:19]
+1.34
+obrigada
+
+luana, [2026.12.14 16:19]
+Obrigada ! 0.27
+
+João lima, [2026.12.14 16:19]
+Quero agradecer ao Theodoro por nós proporcionar um jantar ontem anoite após concluirmos uma venda de uma t3
+
+Wilson, [2026.12.14 16:19]
+Obrigado TIMI!
+
+João lima, [2026.12.14 16:19]
+[ Foto ]
+
+Hernani, [2026.12.14 16:19]
+obrigado
+
+Conceição, [2026.12.14 16:19]
+Obrigada 1.34
+
+Paloma, [2026.12.14 16:19]
+0.86
+
+João lima, [2026.12.14 16:19]
+obrigado ao meu gestor Theodore
+
+Azorianguy, [2026.12.14 16:19]
+1.33
+
+Dougfvieira, [2026.12.14 16:19]
+1.15
+
+Azorianguy, [2026.12.14 16:20]
+[ Foto ]
+
+Ana, [2026.12.14 16:20]
+0.76 obrigado 🙏
+
+Azorianguy, [2026.12.14 16:20]
+obrigado Theodore para Novo poster
+
+TIMI, [2026.12.14 16:20]
+[ Vídeo ]
+
+Pires, [2026.12.14 16:20]
+Pede o prémio
+Acertou a terminação da sorte
+
+Iris, [2026.12.14 16:20]
+0.51
+
+mazoni, [2026.12.14 16:20]
+[ Foto ]
+
+Ana, [2026.12.14 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8cdce04d3278cfc7faaeacafec9be427854a652396fa0fe8a3b111d7b79abba8.png)
+[Contexto 2](../../assets/originals/3c29cc3934024e4075c321fd2db311e2f3bcd74d416916f3c97b458fc0de3182.png)
+[Contexto 3](../../assets/originals/200bd1caf5a7bf55775df55bcdafcb4dba28fb6b9cd9f6e915548d932fd1eb53.png)
+[Contexto 4](../../assets/originals/237751e68c2be58416fcca17ea5081b0dc5f1940f9be89e509ae3fd89dce0a11.png)
+[Contexto 5](../../assets/originals/56970978bb729349e6951def7e32c53e6dc8410f2cc6739732cfae040ed9fab5.png)
+[Contexto 6](../../assets/originals/580d272b11dc6d5a8235065ea9bcf6378bd23b743bda5653a47f553ab342418d.png)
+[Contexto 7](../../assets/originals/14fa58737443f40694d9d4ad005e915bbbf923c31afc167b26d8cb42cd8587c3.png)
+[Contexto 8](../../assets/originals/05ae55d0c6011c55d5f4f01b6cd2ee3dc799c498ea1ff0033d30255ac90d7078.png)
+
