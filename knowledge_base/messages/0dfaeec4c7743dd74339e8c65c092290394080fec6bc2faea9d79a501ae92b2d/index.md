@@ -5569,3 +5569,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4f9cc981faf52b9d2af34a2dfce17d9f6d426cffca4512d84e37bac24d4f2e07.png)
 [Contexto 8](../../assets/originals/def6c10083c16eb677d5f02d2944aca6ae03f4c8f70d6bd7dae8c6e08ac7d9d4.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/ccd2376ca1dcd18421f115a5901e1604991c8ed9fd27fa1d14f1fc9d0e05426f.png)
+
+```text
+Psilva, [2026.12.14 16:51]
+[ Foto ]
+
+Basílio, [2026.12.14 16:52]
+[ Foto ]
+
+Basílio, [2026.12.14 16:52]
+Clica em copiar este endereço e depois abre a OKX e partilha uma captura de ecrã
+
+Jacinto, [2026.12.14 16:53]
+[ Foto ]
+
+Psilva, [2026.12.14 16:53]
+[ Foto ]
+
+Basílio, [2026.12.14 16:53]
+[ Foto ]
+
+Jacinto, [2026.12.14 16:54]
+O dispositivo T6 permite usufruir de 7 dias de rendimentos, num total acumulado de 847 USDT. 😊😊😊😊😊👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/def6c10083c16eb677d5f02d2944aca6ae03f4c8f70d6bd7dae8c6e08ac7d9d4.png)
+[Contexto 2](../../assets/originals/1d892b85c61abeec1020f92d96d50041d7f3bbc37cf367e57f6bd74e9407a546.png)
+[Contexto 3](../../assets/originals/705a1617c7e6fe67941307417cd5a597fece3e99b2a442951874d120e4c9fde5.png)
+[Contexto 4](../../assets/originals/47ae9b04c8a1ba48a59dfa6ab20655dc6d7ab239025c8fe425c8e965046089cc.png)
+[Contexto 5](../../assets/originals/bac0d8c557f4b99b9fdbff9bdf4a1f8664eaf149c39c187f1206f47146b9c641.png)
+[Contexto 6](../../assets/originals/2aef42fba96e1d20dfbbab5ff7ace891a6c46441c6695feeb696699bd816c13a.png)
+[Contexto 7](../../assets/originals/e7617607a662b5c12b5851e5ff8ad1f7302dacd097df7a47094891c746d615eb.png)
+[Contexto 8](../../assets/originals/ccd2376ca1dcd18421f115a5901e1604991c8ed9fd27fa1d14f1fc9d0e05426f.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/e96ada50228f36ccecf50f9c08a725b864e8b1e6c6c5156ca8275b6f1e9b138c.png)
+
+```text
+Psilva, [2026.12.14 16:46]
+[ Foto ]
+
+Basílio, [2026.12.14 16:46]
+[ Foto ]
+
+Psilva, [2026.12.14 16:47]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.14 16:48]
+invés de 10 escreve o valor pretendido e escolha  usdc polygon
+
+Basílio, [2026.12.14 16:49]
+[ Foto ]
+
+Basílio, [2026.12.14 16:50]
+O USDC na rede Polygon está sempre em manutenção
+
+Gia ❤️🎶💚🎶❤️, [2026.12.14 16:51]
+eu graças a Deus não tive problemas.
+
+Psilva, [2026.12.14 16:51]
+[ Foto ]
+
+Basílio, [2026.12.14 16:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3253896e166c6758534486cd3a58085df6d0ad5593f920695fa5dd1e430c5b67.png)
+[Contexto 2](../../assets/originals/c9173cffd9003a470427d9b43c5a0bbc6ab4a6d112e6407f9d6ac6ae583864b4.png)
+[Contexto 3](../../assets/originals/a2be6741eebb8fd67728a1e9986306a2784871dc286dce63bfee2d4518752cb9.png)
+[Contexto 4](../../assets/originals/3b7b1c21c2a850d38fea1c203efd909f579b28a07dac2c5b99b59e33d4cdcb3f.png)
+[Contexto 5](../../assets/originals/f2dbb882679c301680be3464da48ca8a9aba409ca19b5787909116dec0b55b16.png)
+[Contexto 6](../../assets/originals/b6feb33d29f59ca2e23643cea51d0dbea0118df1e817ae6ce4b5215d2fb15f9e.png)
+[Contexto 7](../../assets/originals/842c59b46b520f6d8a86fe4af6079cb493a320f924d151e9277f24444807be92.png)
+[Contexto 8](../../assets/originals/e96ada50228f36ccecf50f9c08a725b864e8b1e6c6c5156ca8275b6f1e9b138c.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/04f3c3c7df7053082a0d5015a0955955c59779e96cf95305bcadd9d626e55316.png)
+
+```text
+Basílio, [2026.12.14 16:43]
+[ Foto ]
+
+Monteiro, [2026.12.14 16:44]
+[ Foto ]
+
+Jacinto, [2026.12.14 16:44]
+Já consegui ter o dispositivo T5 e estou a ganhar dinheiro no TIMI. Agradeço especialmente à pessoa que me convidou, que também é um grande amigo meu, um grande amigo.
+
+Silva, [2026.12.14 16:44]
+Boa tarde
+
+Basílio, [2026.12.14 16:44]
+Pretendes carregar fundos na tua conta TIMI ou na tua conta TIMI Mall?
+
+Psilva, [2026.12.14 16:44]
+[ Foto ]
+
+Psilva, [2026.12.14 16:45]
+timi
+
+Silva, [2026.12.14 16:45]
+Boa tarde
+
+Basílio, [2026.12.14 16:45]
+Abre agora a tua conta TIMI e partilha uma captura de ecrã
+
+Psilva, [2026.12.14 16:46]
+[ Foto ]
+
+Basílio, [2026.12.14 16:46]
+[ Foto ]
+
+Psilva, [2026.12.14 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e96ada50228f36ccecf50f9c08a725b864e8b1e6c6c5156ca8275b6f1e9b138c.png)
+[Contexto 2](../../assets/originals/42a4ff934405cd3ddf45fab4165bf9e926049664ec93ebba02d1da5b757ce9e1.png)
+[Contexto 3](../../assets/originals/99b8fdfad1a8dda618af713a34c48ee8bc9befb9a3ac73b75d65a286bf7331b1.png)
+[Contexto 4](../../assets/originals/3773855eab099419dbdffce08854cea0f8991aaaa7175a6de8a4aadb4211e55b.png)
+[Contexto 5](../../assets/originals/e9903f1383c5f4dbc84d974ed84e9d715ac2720813115f8cbca1f2e384ce453a.png)
+[Contexto 6](../../assets/originals/c432bcb1449093efba5bd4706d636c47515ed11c088e0a1cec140fada83369b6.png)
+[Contexto 7](../../assets/originals/9e3d80d72d322803d51941d7db10042f531f1e324c08375b37f1413ec6dc3f0d.png)
+[Contexto 8](../../assets/originals/04f3c3c7df7053082a0d5015a0955955c59779e96cf95305bcadd9d626e55316.png)
+
