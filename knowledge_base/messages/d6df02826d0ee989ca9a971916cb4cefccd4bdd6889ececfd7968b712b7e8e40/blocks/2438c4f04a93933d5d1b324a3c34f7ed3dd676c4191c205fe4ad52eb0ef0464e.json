@@ -1,0 +1,73 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.14 21:46]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.14 21:47]\r\n📌📌📌Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 amanhã ao meio-dia, às 12h00, e 200 amanhã à noite, às 20h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.",
+  "raw_sha256": "7e30079e693e0325c7176a588dd5066bf726b49acb7481fb545e8ac7cb2f9321",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-14",
+      "time": "21:46",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-14",
+      "time": "21:47",
+      "offset": 59
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    709,
+    669
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-15T00:28:22.755922",
+  "clipboard_owner_pid": 44776,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 4.876472700154409,
+      "frame_hash": "9bbdc940b6c50febda3e0e04f2a7050a0421c9e542539187da48bfbdaa8c5b0c"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8110494001302868,
+  "elapsed_seconds": 7.231078099925071,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "bdedd44e0a7ad0c097d872778d9908444886cd9eccfdef352fec47503511a5aa",
+    "after_sha256": "bdedd44e0a7ad0c097d872778d9908444886cd9eccfdef352fec47503511a5aa"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "9bbdc940b6c50febda3e0e04f2a7050a0421c9e542539187da48bfbdaa8c5b0c",
+      "original_sha256": "a7a407bdeb04038a9e9c444359448ba836425c1d80320c18a2fb4859fbcc6a99"
+    }
+  ],
+  "frame_hash": "9bbdc940b6c50febda3e0e04f2a7050a0421c9e542539187da48bfbdaa8c5b0c",
+  "original_sha256": "a7a407bdeb04038a9e9c444359448ba836425c1d80320c18a2fb4859fbcc6a99",
+  "scan_key": "d6df02826d0ee989ca9a971916cb4cefccd4bdd6889ececfd7968b712b7e8e40",
+  "block_id": "2438c4f04a93933d5d1b324a3c34f7ed3dd676c4191c205fe4ad52eb0ef0464e",
+  "context_images": [
+    {
+      "frame_hash": "9bbdc940b6c50febda3e0e04f2a7050a0421c9e542539187da48bfbdaa8c5b0c",
+      "original_sha256": "a7a407bdeb04038a9e9c444359448ba836425c1d80320c18a2fb4859fbcc6a99",
+      "image": "knowledge_base/assets/originals/a7a407bdeb04038a9e9c444359448ba836425c1d80320c18a2fb4859fbcc6a99.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/a7a407bdeb04038a9e9c444359448ba836425c1d80320c18a2fb4859fbcc6a99.png",
+  "context_image_kind": "conversation_screenshot"
+}
