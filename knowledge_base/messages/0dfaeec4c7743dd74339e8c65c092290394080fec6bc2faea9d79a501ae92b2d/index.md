@@ -7856,3 +7856,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4c9af8c0783bcefa4f22c12ef0afd9ae8ba88185980e06cba75fdb7e10277800.png)
 [Contexto 8](../../assets/originals/169e4c9037f1b66b977ed7bc6935c100208e2d7b79e4faa376823410140349e2.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/c764c8e2c9f0fdb99b337e78e4ad82198bb5b25662e763b54af8550b67e489ea.png)
+
+```text
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+helton moura, [2026.12.14 15:58]
+boa tarde
+
+Nuno Rebelo, [2026.12.14 16:00]
+Boa Tarde TIMI'S 💫🍀🪬✨️
+
+Samuel, [2026.12.14 16:00]
+boa tarde
+
+Lucas, [2026.12.14 16:00]
+boa tarde
+
+conceição Portugal, [2026.12.14 16:00]
+boa tarde a todos
+
+leandra, [2026.12.14 16:00]
+Boa tarde
+
+sousa Pontes, [2026.12.14 16:00]
+Boa tarde
+
+Luciane, [2026.12.14 16:00]
+Boa tarde
+
+965802074, [2026.12.14 16:00]
+hello
+
+Jesus, [2026.12.14 16:00]
+[ Foto ]
+
+TIMI, [2026.12.14 16:00]
+[ Vídeo ]
+
+TIMI, [2026.12.14 16:00]
+A agente Branca partilha que, após se juntar à TIMI, o seu rendimento mensal ultrapassa os 3480 USDT.
+
+Podem verificar através do vídeo de partilha dela se isso vos pode ajudar.
+
+TIMI, [2026.12.14 16:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.14 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+Matos, [2026.12.14 16:01]
+Muito boa tarde a todos
+
+Anibal, [2026.12.14 16:01]
+boad
+
+jhenifer, [2026.12.14 16:01]
+Boa tarde
+
+Anibal, [2026.12.14 16:01]
+boas
+
+paka, [2026.12.14 16:01]
+boa tarde a todos guerreiros
+
+Marcelo C, [2026.12.14 16:01]
+boa tarde
+
+Inês, [2026.12.14 16:01]
+Boa tarde
+
+Calebe, [2026.12.14 16:01]
+boa tarde
+
+Ruben Silva, [2026.12.14 16:01]
+Grande branca
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/169e4c9037f1b66b977ed7bc6935c100208e2d7b79e4faa376823410140349e2.png)
+[Contexto 2](../../assets/originals/58d45754053481060f70351f6898a16cfcc7b216baf8a7527884db9272234b8a.png)
+[Contexto 3](../../assets/originals/9e20ce74eb3e6bc45f2dc754fdc9099d3aea5684117c83c7c5f599b71c0d2f91.png)
+[Contexto 4](../../assets/originals/a31cf11097e2497812e39bf0d75689948e9e44d1223143e9ce48932b4e7e8261.png)
+[Contexto 5](../../assets/originals/e5890b2cdbff933e5d78828c41ac55c225e73950ada26998c6837f8152383e1e.png)
+[Contexto 6](../../assets/originals/dbd4b851a91318b9aeef3c3e6fddfd543f429961c0c7057b49f85552ad7e7b88.png)
+[Contexto 7](../../assets/originals/845ae0f9d28eea6988ec8dd8002ac3447da158e3e813ed33c4f208130b32a6fa.png)
+[Contexto 8](../../assets/originals/c764c8e2c9f0fdb99b337e78e4ad82198bb5b25662e763b54af8550b67e489ea.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/5514be871b047f4bc8f40801d34536851c734d322bd6577361f1193cf1e8aa0d.png)
+
+```text
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+
+vera, [2026.12.14 15:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c764c8e2c9f0fdb99b337e78e4ad82198bb5b25662e763b54af8550b67e489ea.png)
+[Contexto 2](../../assets/originals/b6211ef6abcc98cb724cdca9f8dd9360acc04cd461b104f278954e724c336a15.png)
+[Contexto 3](../../assets/originals/63b29958ea94e3d384f655a108d4c77ec99b4ad9b8cde12c55b4e58d0be03ff8.png)
+[Contexto 4](../../assets/originals/d597dca21e9d17fb8eda8a98d9a991a7de26dde4da8d718ff0e14488551c8ca7.png)
+[Contexto 5](../../assets/originals/c53b2619c92e7a95c5ae7caef664b4cf9fff1bff97cafa8e42591a0a30b388f8.png)
+[Contexto 6](../../assets/originals/cfb520cdbb43f4e4dd354c1a7441f9e7bc1b6c57032fe38c09307f9c010d1cae.png)
+[Contexto 7](../../assets/originals/a8019c075548c2425b360aba09c3b048dcc9f99a2dab67d5e3e408ce54df3144.png)
+[Contexto 8](../../assets/originals/5514be871b047f4bc8f40801d34536851c734d322bd6577361f1193cf1e8aa0d.png)
+
