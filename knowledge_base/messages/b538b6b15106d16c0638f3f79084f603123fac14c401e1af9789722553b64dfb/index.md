@@ -261,3 +261,63 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/18138a88cfbbab74666209644d009020e23654e6bddbfae08d43e8e4c88dc70f.png)
 [Contexto 8](../../assets/originals/3fc970b3769f0bf9eb27c1079cbe72dccf3d0543497e730a2eb62d8634b504c0.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f04fa954576bb45c4d04dedfa15ea4a48af868c1300cd04ff90ad2364a7286ee.png)
+
+```text
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+formação de hoje
+
+Odália, [2026.12.14 22:09]
+Olá
+
+Andrea Bispo, [2026.12.14 22:09]
+Resumo da reunião dia 14/12/2026.
+Dois pontos principais :
+1° CAMPANHA DE BINEFICIOS. 
+2° PONTOS DE CRESCIMENTO DE ELITE.
+1° PONTO CAMPANHA DE BINEFICIOS. 
+Consiste em ajudar novos parceiros e parceiros antigos. 
+Recompensa de recomendação,  50% adicionais , partilhar a campanha, ajudar novos membros a conhecer a plataforma. 
+Tempo limitado; 14/12/2026 .
+Obetivo atingir a a quota de 2% em dezembro. 
+2% Plano de crescimento de elite:
+Pergunta sobre a possibilidade de ganhar em um dia + de 2 mil euros em um dia.?
+Apresentação de videos com relatos de parceiros. 
+Aviso sobre valores e limite da campanha mall,  último dia de campanha MALL; 15/12/2026 .
+Aviso sobre horário de reuniões de ieraração no grupo 68 .
+
+Pardal, [2026.12.14 22:11]
+[ Foto ]
+
+Andrea Bispo, [2026.12.14 22:11]
+[ Foto ]
+
+Pardal, [2026.12.14 22:12]
+[ Foto ]
+
+lopes, [2026.12.14 22:21]
+Na reunião de hoje o Theodore falou sobre a importância de ajudar os novos parceiros e acompanhar o crescimento das nossas equipas, dando o exemplo do Mikael e do Joaquim. Falou também das novas lojas que estão a ser preparadas para abrir depois do Natal e lembrou que amanhã é o último dia da campanha da TIMI Mall. É importante partilharmos experiências e ajudarmo-nos uns aos outros a crescer.
+
+Tania Martins, [2026.12.14 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fc970b3769f0bf9eb27c1079cbe72dccf3d0543497e730a2eb62d8634b504c0.png)
+[Contexto 2](../../assets/originals/8973a7f9dfc9167d5b9b6f6f01d98d10ed4ce7ac6df19479d394775e8a3754e5.png)
+[Contexto 3](../../assets/originals/df6179bca16c79945e228a36f272bace347cfb2a5fb523570ad2c7ef2461c7f8.png)
+[Contexto 4](../../assets/originals/f9f3ac4acb5ec88a644e57018aa6a2a9463bda65de1d32816eb8ba1385457dd6.png)
+[Contexto 5](../../assets/originals/8128616736da5e916104b8df693415706c5ef11273405d032cfeefc435b116fd.png)
+[Contexto 6](../../assets/originals/81ded8909fb6d08f045cdd5ddcc7feaf198adb213d924d7165626ef498410c76.png)
+[Contexto 7](../../assets/originals/e909c75c4163b370735b818c95c7fa89a4fb7e7d51559ebd556dd815ebd13dbb.png)
+[Contexto 8](../../assets/originals/ac15b9b1d26d68685d31ccfadd6be47faa4aaa68de5be427d6f1e2dc8bbe224a.png)
+[Contexto 9](../../assets/originals/f04fa954576bb45c4d04dedfa15ea4a48af868c1300cd04ff90ad2364a7286ee.png)
+
