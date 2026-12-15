@@ -797,3 +797,207 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d3fd8e0774a9e612632b06af064593ebbe400e29a77716304d37a9da6b46ccba.png)
 [Contexto 8](../../assets/originals/7623bcd43e1d12c946b99e78c3f3f7b415ba0bcf33957d9fbe9c3e72c5c1d035.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a86482c6b2d11c34191af80daef21897853a9cd3e5fc3b1212697b67e1cf3f6f.png)
+
+```text
+Alexandra, [2026.12.14 21:51]
+Continuar sempre a crescer com os principais agentes ajudarem a fazer o melhor diariamente em aprendizagem e em equipa tendo sempre em vista a TIMI e manter as participações diárias em motivação para ambas as partes 
+Obrigada Theodore
+
+Alexandra Salvador, [2026.12.14 21:51]
+agradeço  Theodore pela aprendizagem que nos dá
+
+Gicu, [2026.12.14 21:51]
+Entre os dias 14 e 20 de dezembro, está disponível uma campanha especial com benefícios para parceiros novos e antigos. Os responsáveis devem contactar os membros, explicar as vantagens e esclarecer as condições. Cada pessoa deve analisar a oportunidade e decidir livremente se pretende participar.
+
+Edna, [2026.12.14 21:51]
+4
+
+Adelino Sousa, [2026.12.14 21:51]
+Ganhei 0,74 $ 👍
+
+Amaral, [2026.12.14 21:51]
+O meu número terminou com 44
+
+Almas, [2026.12.14 21:52]
+A reunião destacou a campanha promocional de 14 a 20 de dezembro, o Plano de Crescimento de Elite e os benefícios para os parceiros. O foco está em aumentar as recomendações, desenvolver novos líderes e fortalecer o trabalho em equipa.
+
+Eduardo Viegas, [2026.12.14 21:52]
+Boa noite a todos 🙏
+Hoje na Reunião foram destacadas estratégias para fortalecer a presença da TIMI no mercado português e melhorar o desempenho da equipa. Theodore reforçou que um verdadeiro líder deve acompanhar os parceiros de perto, transmitir experiência e incentivar o desenvolvimento de novos membros, criando uma equipa mais autónoma e preparada para alcançar os objetivos estabelecidos.
+Outro assunto em destaque foi a campanha promocional em vigor até 20 de dezembro, que pretende aumentar a divulgação e atrair novos participantes. Foram também partilhadas informações sobre a futura abertura de lojas em Lisboa, Portimão, Paços de Ferreira e Madeira. Para terminar, foi reforçada a importância da transparência, da comunicação entre os membros e do acompanhamento das atividades semanais.
+Obrigado 🙏
+
+Cátia, [2026.12.14 21:52]
+Na reunião de hoje, o Theodore reforçou a ideia que ser um bom líder não significa apenas distribuir tarefas, mas também estar presente, partilhar experiências e ajudar os membros da equipa sempre que surgem dificuldades. O reconhecimento de Mikael e a promoção de Joaquim foram referidos como exemplos desse trabalho e dedicação.
+
+Foram também abordados os preparativos para a abertura de novas lojas da TIMI em Portugal, as condições da campanha atual da MALL e a importância de cada parceiro avaliar a sua participação tendo em conta a sua situação financeira.
+
+Para terminar, Theodore destacou a importância de manter uma boa comunicação, partilhar informações com o grupo e participar regularmente nas atividades do dia a dia.
+
+Margarida, [2026.12.14 21:52]
+boa noite a todos, obrigada Theodore por mais uma grande reunião e pelos ensinamentos 😊
+
+claudio, [2026.12.14 21:52]
+boa
+
+Elena Sirbu, [2026.12.14 21:53]
+Gostei da mensagem sobre a importância de ajudar os outros. Um superior não deve apenas dar ordens, mas também partilhar conhecimentos, acompanhar a equipa e ajudar a resolver dificuldades. É assim que se formam bons líderes e equipas mais fortes.
+
+cheila, [2026.12.14 21:53]
+Obrigada theodore pela reunião
+
+leiliane, [2026.12.14 21:53]
+Boa
+
+Regina Marcelo, [2026.12.14 21:54]
+A empresa pretende alcançar 2% de quota de mercado até ao final de dezembro e, para isso, lançou uma campanha promocional. Os parceiros antigos têm uma recompensa de recomendação aumentada em 50%, enquanto os novos podem experimentar equipamentos superiores. Esta é também uma oportunidade para divulgar melhor a plataforma.
+
+FabioPires, [2026.12.14 21:55]
+Boa noite a todos 🙏
+
+Na reunião de hoje foram abordadas várias estratégias para fortalecer a TIMI em Portugal e desenvolver uma equipa cada vez mais autónoma. Foi reforçada a importância de acompanharmos os nossos parceiros, partilharmos conhecimentos e ajudarmos os novos membros a crescer.
+
+Falámos também da campanha promocional, que decorre até 20 de dezembro, e das futuras aberturas de lojas em Lisboa, Portimão, Paços de Ferreira e Madeira.
+
+Por fim, foi destacada a importância da transparência, da comunicação e do acompanhamento regular das atividades da equipa.
+
+O sucesso depende do compromisso e da colaboração de todos! 🙏
+
+Preciosa Correia, [2026.12.14 21:55]
+Durante a reunião de hoje, Theodore destacou a importância da união, da dedicação e do acompanhamento dentro da equipa. Foi reforçado que uma boa liderança exige disponibilidade para orientar os parceiros, partilhar conhecimentos e incentivar cada membro a alcançar os seus objetivos, valorizando tanto os pequenos progressos como as grandes conquistas.
+Também foram abordadas as novidades sobre a expansão das lojas físicas da TIMI em Portugal, a campanha promocional de dezembro e os benefícios disponíveis para os participantes. Por fim, foi salientada a importância da transparência na divulgação das campanhas e da participação nas reuniões e atividades diárias da equipa.
+
+Elizângela 0linda, [2026.12.14 21:55]
+mostrar o nosso desempenho o nosso crescimento dentro da empresa mostra a nossa capacidade de crescimento de passar para as pessoas o que aprendemos o que tamos crescendo dentro da empresa não só por mérito nosso mas como todo o nosso A nossa equipe sou eternamente grata a Deus por fazer parte hoje de uma excelente empresa que pensa no crescimento desenvolvimento tô feliz e eu creio tudo vai dar certo
+
+Fatima Carvalho, [2026.12.14 21:55]
+A Empresa está a criar novas oportunidades de crescimento através de campanhas, recompensas e formação de líderes. O sucesso depende da dedicação, do acompanhamento dos parceiros e da união da equipa. Uniao e apoio de equipe o mais importante para o sucesso
+
+Juninho, [2026.12.14 21:55]
+agradeço muito thedore
+
+Ana Mar, [2026.12.14 21:55]
+Foi também falado sobre a preparação das lojas de experiência. Os parceiros que vivem perto podem participar, dando ideias para a decoração e organização dos espaços. A empresa pretende envolver todos neste projeto e valorizar as opiniões e sugestões da equipa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7623bcd43e1d12c946b99e78c3f3f7b415ba0bcf33957d9fbe9c3e72c5c1d035.png)
+[Contexto 2](../../assets/originals/3b32bb774764f27a07ed901eccfbdf99afd8d91bb4ea73106dddbd4e0e4fe7e7.png)
+[Contexto 3](../../assets/originals/8b2b7acdf15465a5ce164fdc91210472deef67c260606cc1e09d4f78ea741bb9.png)
+[Contexto 4](../../assets/originals/10e36cc6bbd063856c5327345d4d322488b9e2dccab9cf5ccb2f225e5e9e01a9.png)
+[Contexto 5](../../assets/originals/f91d2a6b53f2907b83d353244fccc75eda39d931efd5bff89564a4140fe3cd3f.png)
+[Contexto 6](../../assets/originals/5e1d78d61f07707869e73f248d55dae61f5a54aeaca2f9a83e74de55fd4f57df.png)
+[Contexto 7](../../assets/originals/bf04958d38bd644c7252ca1272714ca286d9bda3692e9dc1bef247e47ad3eb88.png)
+[Contexto 8](../../assets/originals/a86482c6b2d11c34191af80daef21897853a9cd3e5fc3b1212697b67e1cf3f6f.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f177adec72a7deb81cab6464fe2c67f35dabbd2492c277b5a8bdd79af29d8de5.png)
+
+```text
+FabioPires, [2026.12.14 21:49]
+🙏🙏🙏 Obrigado por tudo
+
+TIMI-405-Estetica, [2026.12.14 21:49]
+Campanha especial de 14 a 20 de dezembro, com recompensas adicionais.
+Incentivo ao recrutamento e à formação de novos líderes.
+Preparação de novas lojas de experiência.
+Benefícios associados às compras de equipamentos, sujeitos às condições da campanha.
+
+Alexandra Salvador, [2026.12.14 21:49]
+😍😍😍😔😔
+
+Andrei Marjineanu, [2026.12.14 21:49]
+Hoje foram apresentadas duas novidades importantes: uma campanha especial de benefícios, de 14 a 20 de dezembro, e o Plano de Crescimento de Elite. A campanha oferece mais 50% de recompensa nas recomendações aos parceiros antigos e oportunidades de experimentar equipamentos superiores aos novos parceiros. Também foi destacado o valor dos superiores que ajudam e acompanham as suas equipas.
+
+Daisy, [2026.12.14 21:49]
+0,38. Obrigada Theodore pela reunião
+
+Pardal, [2026.12.14 21:50]
+Theodore eu tive 0.44 !!!
+
+Cabrita, [2026.12.14 21:50]
+obrigada theodore por mais uma reunião de aprendizagem 😉
+
+Tatarovska, [2026.12.14 21:50]
+resumo: 
+está reunião serviu para dar um exemplo que podemos evoluir, crescer e ganhar muito dinheiro com a Timi. A Timi da muitos oportunidades para ganhar o dinheiro. podemos ser nós. contribuir para nosso desenvolvimento
+
+Juninho, [2026.12.14 21:50]
+agradeço muito
+
+NENA, [2026.12.14 21:50]
+A TIMI está a criar novas oportunidades de crescimento através de campanhas, recompensas e formação de líderes. O sucesso depende da dedicação, do acompanhamento dos parceiros e da união da equipa.
+
+Said Ali, [2026.12.14 21:50]
+A reunião de hoje focou-se na nova campanha promocional (14 a 20 de dezembro) para alcançar 2% de quota de mercado, oferecendo +50% no bónus de indicação aos membros atuais e o teste de equipamentos superiores aos novos aderentes, reforçando sempre a divulgação clara e baseada nos materiais oficiais. Destacou-se ainda o reconhecimento dos líderes mentores no Plano de Crescimento de Elite e a abertura faseada de lojas físicas após o Natal em Lisboa, Portimão, Paços de Ferreira e Madeira. Por fim, fica o alerta de que a atual promoção da Timi Mall termina já amanhã🚴🙋
+Obrigada pela excelente reunião, 0.49😊🙌
+
+Odália, [2026.12.14 21:50]
+😳
+
+Elena Marjineanu, [2026.12.14 21:50]
+A reunião de hoje mostrou que o crescimento da equipa depende da participação de todos. O Plano de Crescimento de Elite valoriza não só quem consegue subir de nível, mas também quem ajuda os outros a crescer. Um bom líder deve orientar, ensinar e apoiar os seus membros.
+
+Maria, [2026.12.14 21:50]
+Obrigada pela reunião
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.14 21:50]
+O Sr. Theodore falou sobre a participação ativa dos parceiros para apoio na expansão da marca, que levará a alcançar 2% do mercado.
+Campanha de dezembro para novos e antigos colaboradores, e a dedicação que cada parceiro deve ter na empresa TIMI, todo benefício será resultado de esforços.
+
+Alis, [2026.12.14 21:50]
+*Resumo da reunião 
+*1. Reconhecer quem ajuda nos bastidores*
+Quando os membros alcançam resultados, merecem parabéns. Mas os superiores que dedicam tempo, paciência e energia para ajudar a crescer também merecem igual reconhecimento.
+*2. O que é um superior excelente*
+Não se limita a dizer o que fazer. Orienta pessoalmente, partilha experiência e dá apoio quando surgem dificuldades.
+*3. Valorizar e transmitir*
+Valoriza a ajuda do teu superior. E quando já tiveres experiência, torna-te também um superior assim para mais pessoas.
+*4. Lojas de experiência em preparação*
+Portimão, Paços de Ferreira, Ilha da Madeira e Lisboa. Abertura prevista sucessivamente após o Natal.
+*5. Oportunidade MALL*
+Falaste da lista de compras, dos valores de preparação e das regras de recompensa, e do apelo para os parceiros que ainda não participaram verem as regras e prepararem-se a tempo, sem deixar para o último momento.
+
+Alexandra, [2026.12.14 21:51]
+Continuar sempre a crescer com os principais agentes ajudarem a fazer o melhor diariamente em aprendizagem e em equipa tendo sempre em vista a TIMI e manter as participações diárias em motivação para ambas as partes 
+Obrigada Theodore
+
+Alexandra Salvador, [2026.12.14 21:51]
+agradeço  Theodore pela aprendizagem que nos dá
+
+Gicu, [2026.12.14 21:51]
+Entre os dias 14 e 20 de dezembro, está disponível uma campanha especial com benefícios para parceiros novos e antigos. Os responsáveis devem contactar os membros, explicar as vantagens e esclarecer as condições. Cada pessoa deve analisar a oportunidade e decidir livremente se pretende participar.
+
+Edna, [2026.12.14 21:51]
+4
+
+Adelino Sousa, [2026.12.14 21:51]
+Ganhei 0,74 $ 👍
+
+Amaral, [2026.12.14 21:51]
+O meu número terminou com 44
+
+Almas, [2026.12.14 21:52]
+A reunião destacou a campanha promocional de 14 a 20 de dezembro, o Plano de Crescimento de Elite e os benefícios para os parceiros. O foco está em aumentar as recomendações, desenvolver novos líderes e fortalecer o trabalho em equipa.
+
+Eduardo Viegas, [2026.12.14 21:52]
+Boa noite a todos 🙏
+Hoje na Reunião foram destacadas estratégias para fortalecer a presença da TIMI no mercado português e melhorar o desempenho da equipa. Theodore reforçou que um verdadeiro líder deve acompanhar os parceiros de perto, transmitir experiência e incentivar o desenvolvimento de novos membros, criando uma equipa mais autónoma e preparada para alcançar os objetivos estabelecidos.
+Outro assunto em destaque foi a campanha promocional em vigor até 20 de dezembro, que pretende aumentar a divulgação e atrair novos participantes. Foram também partilhadas informações sobre a futura abertura de lojas em Lisboa, Portimão, Paços de Ferreira e Madeira. Para terminar, foi reforçada a importância da transparência, da comunicação entre os membros e do acompanhamento das atividades semanais.
+Obrigado 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a86482c6b2d11c34191af80daef21897853a9cd3e5fc3b1212697b67e1cf3f6f.png)
+[Contexto 2](../../assets/originals/8f94ab9a5fa128c78c3907853db73d4789107eab213f7e9585225ee367248b97.png)
+[Contexto 3](../../assets/originals/459e259fad6a01789b50efc43e2df55a97ea673b5db282a1109ff675e44f400a.png)
+[Contexto 4](../../assets/originals/c5d3233524e5f8f6c67cf6cf6bef41f380019422d0e9b2e10b72ce40005839ea.png)
+[Contexto 5](../../assets/originals/2f706ef56488a373a4c42e53bf675aa656df1e9d19840c45deb575c9813eaa1c.png)
+[Contexto 6](../../assets/originals/8bb8c24725dd3bd2c7a99c88e7df6dbbfef3c642abe337afe34169f0720a8122.png)
+[Contexto 7](../../assets/originals/183bfac7ea6b541adf574360dc92fcda0befd11ba0a1a33768ee3217f48f0d8c.png)
+[Contexto 8](../../assets/originals/f177adec72a7deb81cab6464fe2c67f35dabbd2492c277b5a8bdd79af29d8de5.png)
+
