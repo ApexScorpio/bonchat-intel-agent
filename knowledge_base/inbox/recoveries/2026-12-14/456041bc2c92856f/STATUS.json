@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T16:19:45.093049",
+  "at": "2026-12-15T16:21:41.317748",
   "mode": "text_only",
   "shift": "REPARACAO NATIVA DIA14 - AGENTES20",
   "target_date": "2026-12-14",
@@ -7,14 +7,14 @@
   "channels": {
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro ValueError",
+      "reason": "erro RuntimeError",
       "scan_key": "64ad96ca0a1254b7c4a2ef323f12d8d8acffe92c3cce6ea4ab60567220d022a7",
       "frames": 12,
       "read_complete": false,
       "native_blocks": 2,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED",
       "draft_exported": false,
       "native_published": true,
       "archive": "knowledge_base/messages/64ad96ca0a1254b7c4a2ef323f12d8d8acffe92c3cce6ea4ab60567220d022a7/index.md",
@@ -22,7 +22,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -32,7 +32,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 206.25
+    "elapsed_seconds": 22.109
   },
   "purpose": null,
   "scope_id": null,
