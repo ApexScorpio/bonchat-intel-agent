@@ -4274,3 +4274,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/debff3c32a67382866bc9ff55c7e659534918cc46f4c0f04b485d126d8bd3b87.png)
 [Contexto 8](../../assets/originals/8184a1e8b9496ae0650671b701d3cb3a9e468958e56a8752f9f00fac8d02ea02.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/c34e38fc05eacb850957ea23427ebbfaf1a4a281fd654627c16beb02eecf2c50.png)
+
+```text
+edmundosacuienga, [2026.12.14 19:38]
+[ Foto ]
+
+Conceição, [2026.12.14 19:38]
+[ Foto ]
+
+Man, [2026.12.14 19:38]
+Boa noite
+
+Alexandre, [2026.12.14 19:38]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 19:38]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰17h00 às 18h00
+
+📌Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+bicicleta, [2026.12.14 19:38]
+Saiu código
+
+Aires, [2026.12.14 19:39]
+[ Foto ]
+
+Rita, [2026.12.14 19:39]
+[ Foto ]
+
+Amélia, [2026.12.14 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8184a1e8b9496ae0650671b701d3cb3a9e468958e56a8752f9f00fac8d02ea02.png)
+[Contexto 2](../../assets/originals/5d16c139f0d046a5f01ade6c2e3cc7d1765ea6ac51c27384e29db5b09aec2b11.png)
+[Contexto 3](../../assets/originals/b646b206839579324b9ee3e83ea34774ac07e48ca3854f2232314b15a7412157.png)
+[Contexto 4](../../assets/originals/b633922814bab178f4b07c5141429a74c696e8fe000fe0ca225e06851c1b37b1.png)
+[Contexto 5](../../assets/originals/7b14a72d7f54f5d1aaeaa39c35335d389e709ca6fcbb6625ee6c4d13d20ce865.png)
+[Contexto 6](../../assets/originals/b98a748eaa72e818c3228841e3092b41ad0b5167101e62cdad19db12700f1b46.png)
+[Contexto 7](../../assets/originals/39ccca5d8cd981bc59c3523e6f42fe44b06f4e70681d3e1e0635524f625a969a.png)
+[Contexto 8](../../assets/originals/c34e38fc05eacb850957ea23427ebbfaf1a4a281fd654627c16beb02eecf2c50.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/769be966e4f0f20292f6c245353dc92fc73c47050d8280ebd0b6592d0112f4ee.png)
+
+```text
+Ian, [2026.12.14 19:35]
+[ Foto ]
+
+João silva, [2026.12.14 19:36]
+boa noite
+
+Luziene Araújo, [2026.12.14 19:36]
+[ Foto ]
+
+marie pierre, [2026.12.14 19:37]
+Bonsoir
+
+Aires, [2026.12.14 19:37]
+[ Foto ]
+
+Hugo, [2026.12.14 19:37]
+Boa noite!
+
+joaquim moita, [2026.12.14 19:37]
+Boa noite a todos
+
+Jan55, [2026.12.14 19:38]
+Hi
+
+edmundosacuienga, [2026.12.14 19:38]
+[ Foto ]
+
+Conceição, [2026.12.14 19:38]
+[ Foto ]
+
+Man, [2026.12.14 19:38]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6c80858ad14b96bfb98fbca703cf4852f1f150abd833f1b93563054d234014f.png)
+[Contexto 2](../../assets/originals/63bf429058fc686dea4185690ec684d33fcdb4f7aebb177c46f4519c5e7d82b0.png)
+[Contexto 3](../../assets/originals/f77ad50d457b7ac5ea34d7eacd31aeb0fa8c23ac13c985dc1ef2145f0ba80af9.png)
+[Contexto 4](../../assets/originals/eaaf7c0f9cfc164457aff374dd89856eae7157c90242913ceaa36f03e1944725.png)
+[Contexto 5](../../assets/originals/a26c00d86f4d2abb2e4cbbfcaaa69d52f23fe4dec75efbf8a5da452197da3542.png)
+[Contexto 6](../../assets/originals/b0c9577bcd8a5ec1e347828bac062bfdd28858f2b9f941f4fbe02b7362c5ad2f.png)
+[Contexto 7](../../assets/originals/302238194091edd0103cfa97e5c4cdb2c9d1981920fbd5a55fe290aa776f5b91.png)
+[Contexto 8](../../assets/originals/769be966e4f0f20292f6c245353dc92fc73c47050d8280ebd0b6592d0112f4ee.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/e12a1384ed204d3e7d0dcdc65630e68f2f9c7eb4cebfb00b3fe5cbce35aeac7c.png)
+
+```text
+Djeka, [2026.12.14 19:32]
+Boa noite
+
+Veríssimo, [2026.12.14 19:32]
+[ Foto ]
+
+zaqueu, [2026.12.14 19:32]
+oi
+
+Basílio, [2026.12.14 19:33]
+[ Foto ]
+
+Basílio, [2026.12.14 19:33]
+A transmissão em direto já começou Não percam!
+
+Geisa, [2026.12.14 19:33]
+boa noite
+
+Basílio, [2026.12.14 19:34]
+Junte-se a nós todas as noites às 19h30 para explorar juntos mais conteúdos fantásticos sobre a TIMI! Na minha transmissão em direto, não só poderá aprender técnicas para aumentar os seus rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão em direto: 14 de dezembro de 2026 (segunda-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/Ltzzh7tvkqE?is=GcU2j90bNWB7aOAO
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+ismari, [2026.12.14 19:34]
+boa noite
+
+Sonia, [2026.12.14 19:34]
+boa noite
+
+Amadeu, [2026.12.14 19:35]
+boa noite 😴
+
+paulinha, [2026.12.14 19:35]
+Boa noite
+
+Ian, [2026.12.14 19:35]
+[ Foto ]
+
+João silva, [2026.12.14 19:36]
+boa noite
+
+Luziene Araújo, [2026.12.14 19:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/769be966e4f0f20292f6c245353dc92fc73c47050d8280ebd0b6592d0112f4ee.png)
+[Contexto 2](../../assets/originals/17ebd6759297876222a5da28607d4adc8a3abcdd6323ffcbd13734b3c3990514.png)
+[Contexto 3](../../assets/originals/e6224c8e0ba696aa8c3376c6e10cfd29d301b9a897668cdbd36959f2b2849765.png)
+[Contexto 4](../../assets/originals/c303987cb56b8c69cdffaab75787509b5669c3dc95c77fffee966b078eb71ef1.png)
+[Contexto 5](../../assets/originals/a2eb79b20a779b4e4eee2cc255577e0a3613de179d3f0865fd35a258336f451a.png)
+[Contexto 6](../../assets/originals/65a60cc97d5476de81b3ce9db854510f4e17f8806a8e6d4df5330d8f7ed5e321.png)
+[Contexto 7](../../assets/originals/4ce34a737b489ce4317d86b3a2457605f4cdc60caf2d8bb05ce1aba3ecdfbaae.png)
+[Contexto 8](../../assets/originals/e12a1384ed204d3e7d0dcdc65630e68f2f9c7eb4cebfb00b3fe5cbce35aeac7c.png)
+
