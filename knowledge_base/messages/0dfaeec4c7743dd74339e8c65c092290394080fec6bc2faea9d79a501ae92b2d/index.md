@@ -8311,3 +8311,150 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/528672ac79ff861bc71aa32857ff1a4ce7c0d81e2f4dc1235fe7d1e0bbfbc813.png)
 [Contexto 9](../../assets/originals/b7a0975e16fcb016fffca913d8efa24525ef5e1821497219e8a230b8337c07f6.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/50aad4135383f59f3b7a7d69d67535af83246696d5a5de4a819ee254a11d19d6.png)
+
+```text
+TIMI, [2026.12.14 15:07]
+[ Vídeo ]
+
+TIMI, [2026.12.14 15:07]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.14 15:07]
+[ Vídeo ]
+
+TIMI, [2026.12.14 15:07]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Ediney007, [2026.12.14 15:09]
+boa tarde
+
+JosFer, [2026.12.14 15:10]
+[ Foto ]
+
+Raul, [2026.12.14 15:10]
+Sim este ponto deve ser levado muito a sério Cada pessoa deve utilizar a sua própria conta e nunca criar várias contas para obter mais recompensas Isso viola as regras da campanha e pode causar perdas desnecessárias
+
+Salvador, [2026.12.14 15:13]
+Então se conseguirmos convidar novos membros também precisamos de contactar o nosso gestor para registar e receber as respetivas recompensas por recrutamento?
+
+Basílio, [2026.12.14 15:16]
+Exatamente A imagem indica que devemos contactar o nosso gestor para receber as recompensas Após cumprir os requisitos devemos enviar os dados e confirmar o processo de aprovação e pagamento
+
+Custódio, [2026.12.14 15:18]
+[ Foto ]
+
+Salvador, [2026.12.14 15:19]
+Assim esta campanha oferece não só oportunidades adicionais de experiência para os novos membros como também permite que os membros atuais obtenham maiores recompensas por recrutamento através do desenvolvimento da equipa
+
+Custódio, [2026.12.14 15:20]
+Finalmente, com a ajuda da pessoa que me convidou, consegui comprar o dispositivo T4 e tornar-me parceiro TIMI.
+
+Alzira, [2026.12.14 15:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7a0975e16fcb016fffca913d8efa24525ef5e1821497219e8a230b8337c07f6.png)
+[Contexto 2](../../assets/originals/4e8b9f693d2b949055f973a5cfa959f5d79067d8ce7306543b5a5e84adb1830d.png)
+[Contexto 3](../../assets/originals/e8087cb713b9e32a3d4c88cc4db215b3662e67e3bfbbdfa6edc46fd6aadcb603.png)
+[Contexto 4](../../assets/originals/8865e1c1bd4544d8a8a41b2d8feac7e9fb9ae336907255560f027a0baef882f5.png)
+[Contexto 5](../../assets/originals/6048f4e7c66bcb88626ed8f46ab116533cfdfb4d87f787c151ed3f26d6a19b82.png)
+[Contexto 6](../../assets/originals/ff381f0e972632815af23a390bd431467879fa5366b92930ca8161650fb7e638.png)
+[Contexto 7](../../assets/originals/5c41b8e31ad454cbb1728d08909f3ce5f1d5dccd0a98ba5c4bddfe2f14ce549d.png)
+[Contexto 8](../../assets/originals/50aad4135383f59f3b7a7d69d67535af83246696d5a5de4a819ee254a11d19d6.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/de942d67152e7e4ec19b1d813d70d7d7cef9ebe41cba60312e4e872f05cb11a1.png)
+
+```text
+TIMI, [2026.12.14 14:39]
+[ Vídeo ]
+
+Inácio, [2026.12.14 14:40]
+O dispositivo T5, durante 5 dias... Acho que é bom, dá para ganhar bastante mais rendimentos.
+
+Salvador, [2026.12.14 14:42]
+Esta oferta é bastante atrativa mas gostaria de saber se após terminar o período de experiência os rendimentos voltam automaticamente ao nível original do equipamento?
+
+Basílio, [2026.12.14 14:47]
+É uma boa pergunta A imagem apenas indica o nível e a duração da experiência mas não explica como será feito o acerto no final do período Por isso é melhor confirmar com o gestor como serão calculados os rendimentos e quais serão as condições após o término da experiência
+
+Salvador, [2026.12.14 14:49]
+Então se um novo membro pretende adquirir inicialmente um equipamento T3 pode primeiro conhecer melhor este benefício e depois decidir se participa de acordo com a sua situação financeira e as suas necessidades?
+
+Raul, [2026.12.14 14:52]
+Claro que sim O mais importante é conhecer primeiro as condições de compra de cada nível os detalhes da atividade e os possíveis custos Não devemos deixar que os benefícios adicionais nos façam ignorar a nossa capacidade financeira
+
+Fernando, [2026.12.14 14:55]
+Boa Tarde
+
+Virgilio, [2026.12.14 14:56]
+boa tarde amigos e parceiro
+
+Artur Semedo, [2026.12.14 14:58]
+[ Foto ]
+
+Salvador, [2026.12.14 14:58]
+Também reparei que esta campanha decorre de 14 a 20 de dezembro Isso significa que só podemos participar de acordo com as regras apresentadas na imagem durante estes dias certo?
+
+Basílio, [2026.12.14 15:02]
+Sim a campanha decorre de 14 a 20 de dezembro Por isso podemos preparar-nos com antecedência e acompanhar os avisos do administrador para não perdermos nenhuma informação importante
+
+Salvador, [2026.12.14 15:06]
+Há ainda outro ponto importante a ter em atenção A imagem proíbe claramente a utilização de várias contas pela mesma pessoa Caso seja confirmado todas as contas em seu nome serão bloqueadas Esta regra é realmente bastante rigorosa
+
+TIMI, [2026.12.14 15:07]
+[ Vídeo ]
+
+TIMI, [2026.12.14 15:07]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.14 15:07]
+[ Vídeo ]
+
+TIMI, [2026.12.14 15:07]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50aad4135383f59f3b7a7d69d67535af83246696d5a5de4a819ee254a11d19d6.png)
+[Contexto 2](../../assets/originals/75a2b7f762ffd956118072ef5dd10f6c35bc4e7a22db82a567275315ecbd3966.png)
+[Contexto 3](../../assets/originals/937b46509c7cbd10572bc7d5c2fd10621472459c6bf4be4e645f919ec2412619.png)
+[Contexto 4](../../assets/originals/74d9815856522f810a43e57e72e03dfab89bb6fd61441f547041608fe0e634f3.png)
+[Contexto 5](../../assets/originals/764325795de0d17149a266d6a4ce97e9dc9971a8e4a5852dee4eb9d785f8b698.png)
+[Contexto 6](../../assets/originals/04c31917a54d04c75a6631abb3281696097ed42bc808a0ac44b0c6ea4476a7ca.png)
+[Contexto 7](../../assets/originals/76a62311e8eb58dcd955a7fef2f7b56cb129d99df1cc3de0652fdf6d6012e915.png)
+[Contexto 8](../../assets/originals/de942d67152e7e4ec19b1d813d70d7d7cef9ebe41cba60312e4e872f05cb11a1.png)
+
