@@ -1402,3 +1402,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cf93afee4bdce51239c20ce0287a89c1afaa538a249f4fec43641191c26ff42d.png)
 [Contexto 8](../../assets/originals/c94caaa2c01d7a574e9cd75e1dac2c6770a73be07eb692f803220624642f2fae.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/f0c4a00b4f9e1541dce05ac93fb9cbf22fd115d0ee09b221e1166899071abadd.png)
+
+```text
+marinho, [2026.12.14 21:36]
+[ Foto ]
+
+Arlindo jr, [2026.12.14 21:36]
+presente
+
+Jorge Freitas, [2026.12.14 21:37]
+💪
+
+TIMI--NO.08, [2026.12.14 21:37]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:37]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Michael Conrado, [2026.12.14 21:37]
+cheguei atrasado
+
+Jorge Freitas, [2026.12.14 21:37]
+👊
+
+Iolanda Gomes, [2026.12.14 21:37]
+presente
+
+Marcus, [2026.12.14 21:37]
+Boa noite
+
+Lurdes, [2026.12.14 21:37]
+Nunca é tarde., 👌
+
+Valquria, [2026.12.14 21:37]
+Boa noite
+
+Paula, [2026.12.14 21:38]
+foi exelente a reunià
+
+Paula, [2026.12.14 21:38]
+obrigada
+
+domingos, [2026.12.14 21:38]
+excelente reunião.Boa noite
+
+Jessica, [2026.12.14 21:38]
+[ Foto ]
+
+Paula, [2026.12.14 21:38]
+boa noite
+
+Raul, [2026.12.14 21:39]
+Espero que todos respeitem as regras estabelecidas pelo administrador e evitem continuar a enviar mensagens repetidas como boa noite no grupo
+
+Fonseca, [2026.12.14 21:39]
+[ Foto ]
+
+alice silva, [2026.12.14 21:39]
+Excelente reunião
+
+ingred, [2026.12.14 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0423f9421a4260a96ad122c682d21c718ca5c0eb3579ff679e01ad09ca9f5689.png)
+[Contexto 2](../../assets/originals/8f8ff3677f37dd5bc1354d0292e358655fd5a04eae562b57da98c58bdeca6332.png)
+[Contexto 3](../../assets/originals/e9868a6faf6e6834606bcafcb63d0d1576720f0588b2c2a2cd84e2eaa323e2b7.png)
+[Contexto 4](../../assets/originals/9a6d3df807170097992a0672b4f7463c29a95e03c7dd1ace0bd9e0e21d6c726a.png)
+[Contexto 5](../../assets/originals/4688a24ebcf241135372a46a22a8cae32fa0332a9df3217124de33667d0fd9ca.png)
+[Contexto 6](../../assets/originals/5f8aac36695546b33448549f64dd7da76517d4c2caa7c589bc71f9c49c13c529.png)
+[Contexto 7](../../assets/originals/617d7605235f30be4d4cfd8670373fea333be52d8cc845870fc9295f895fe5af.png)
+[Contexto 8](../../assets/originals/f0c4a00b4f9e1541dce05ac93fb9cbf22fd115d0ee09b221e1166899071abadd.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/40c184a6a4cd04c8ee87b47c2c24bc9b4a1efbe852eaebb421dd0a756f534128.png)
+
+```text
+Ines Rangel, [2026.12.14 21:34]
+presente 🎁
+
+Nadia, [2026.12.14 21:34]
+presente
+
+Basílio, [2026.12.14 21:34]
+[ Vídeo ]
+
+Yolanda, [2026.12.14 21:34]
+🤔🤔🤔
+
+Lurdes, [2026.12.14 21:34]
+Mas é sempre bom saber que estão presentes. 😂🎁🎁
+
+Basílio, [2026.12.14 21:34]
+[ Vídeo ]
+
+Arnaldo, [2026.12.14 21:34]
+presente
+
+Jorge Freitas, [2026.12.14 21:35]
+💪
+
+Hélder, [2026.12.14 21:35]
+Presente
+
+Andreia Baron, [2026.12.14 21:35]
+Presente
+
+Thiago Madeira, [2026.12.14 21:35]
+Boa noite
+
+Sara, [2026.12.14 21:35]
+Boa noite
+
+carlos henrique, [2026.12.14 21:35]
+Boa noite
+
+Lurdes, [2026.12.14 21:35]
+[ Foto ]
+
+Lurdes, [2026.12.14 21:36]
+Equipa James Vick. 🤞🤞🤞
+
+Lurdes, [2026.12.14 21:36]
+Presente. 🎁🍀
+
+Torrao, [2026.12.14 21:36]
+👍
+
+luis, [2026.12.14 21:36]
+presente
+
+Silva, [2026.12.14 21:36]
+presente
+
+marinho, [2026.12.14 21:36]
+[ Foto ]
+
+Arlindo jr, [2026.12.14 21:36]
+presente
+
+Jorge Freitas, [2026.12.14 21:37]
+💪
+
+TIMI--NO.08, [2026.12.14 21:37]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:37]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0c4a00b4f9e1541dce05ac93fb9cbf22fd115d0ee09b221e1166899071abadd.png)
+[Contexto 2](../../assets/originals/dadad24e737b593e69fd515ce51de9ff2a1428cfa8641761bcf386a9005338e1.png)
+[Contexto 3](../../assets/originals/4a300f9c99bd4e4b4707637831c3befb9dfa2143b75aa16fbd4db22b05516292.png)
+[Contexto 4](../../assets/originals/5650c610487e388f01e2a320923f49106d452ac296efdf9c84420f17a0dd142a.png)
+[Contexto 5](../../assets/originals/aaacf74122622cac4bce506e081d1bb4d9ba409256263ca1fdd55856e8e62070.png)
+[Contexto 6](../../assets/originals/180cc377c9af2c71e86bd7e0abdbbacc946697d55bb8aa7242815afb67f325a4.png)
+[Contexto 7](../../assets/originals/558e1d4a81609c1542dba77a247f04bed928241ba020d09a7bfcace69065da74.png)
+[Contexto 8](../../assets/originals/40c184a6a4cd04c8ee87b47c2c24bc9b4a1efbe852eaebb421dd0a756f534128.png)
+
