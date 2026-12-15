@@ -6294,3 +6294,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/711a663c52717dbf52e7248832dc639a04669e54dfca3386ee15aa4bd0d332ef.png)
 [Contexto 8](../../assets/originals/ca98e9da3df58835608574166ee145ca955580e82609bda6e47307414a054e23.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/75c1af24929e364699b85585042e607240719f62d00c47ba80d620c1e6e61061.png)
+
+```text
+Eduardo Pita, [2026.12.14 16:17]
+[ Foto ]
+
+Douglas, [2026.12.14 16:17]
+0.67
+
+Hermes, [2026.12.14 16:17]
+Obrigada
+
+Gia ❤️🎶💚🎶❤️, [2026.12.14 16:17]
+então vai tirar print e falar com seu gestor , ganhou 10 usdc
+
+paka, [2026.12.14 16:17]
+resgatei 0,63 obrigado. 
+
+E estamos aprender a cada dia 🥳
+
+965802074, [2026.12.14 16:17]
+Obrigada TiMI
+
+TIMI, [2026.12.14 16:17]
+[ Vídeo ]
+
+MORETTO, [2026.12.14 16:17]
+Valeu TIMIIII
+
+Maria Rego, [2026.12.14 16:17]
+0.53 obrigada
+
+Lucia, [2026.12.14 16:17]
+0,89
+Obrigada
+
+Andrea, [2026.12.14 16:17]
+Obrigada ☺️
+
+Nadia, [2026.12.14 16:17]
+[ Vídeo ]
+
+Tcherno, [2026.12.14 16:17]
+0.38
+
+Nuno, [2026.12.14 16:17]
+0.54👍
+
+Sónia Leal assistente, [2026.12.14 16:17]
+[ Foto ]
+
+Tatyna, [2026.12.14 16:17]
+obrigada pela ajuda
+
+Gia ❤️🎶💚🎶❤️, [2026.12.14 16:17]
+0.84 tão perto 😅
+
+Anabela Pires, [2026.12.14 16:17]
+0.66 obrigada 🙏
+
+Sónia Leal assistente, [2026.12.14 16:17]
+1.31 obrigado
+
+Samuel, [2026.12.14 16:17]
+0.87
+
+ingred, [2026.12.14 16:17]
+[ Foto ]
+
+Cleo, [2026.12.14 16:18]
+023
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6804bf6a7c7b8ae21186b00abc828b9799feb3edfaebf9d56f2520561ed62dc.png)
+[Contexto 2](../../assets/originals/a6075aa394eb395ac5ad212c2387e19eafae0e403496f7d5c41fcac9e0136309.png)
+[Contexto 3](../../assets/originals/a782f46a6d4bf86a3972ab194bb99d83d9ffe83cd7769c62b1a5e558c966e58e.png)
+[Contexto 4](../../assets/originals/aad254968cd4f62e6661bb8166cb2230471f1110fd0907f583f302cb5abefc06.png)
+[Contexto 5](../../assets/originals/899320c3dffce7e121639f2d7d8677f66d0e760982cde5c43a8eb99269e7b2c2.png)
+[Contexto 6](../../assets/originals/07be7bfdd5e92effb6f6739307da4eaac8a360cadaf1bd1ed341d2448993b4c2.png)
+[Contexto 7](../../assets/originals/cc11f43bacb74a8d6ab9b0b8de18aa2a0751452f9d989f280f36bbe8fa74a6ef.png)
+[Contexto 8](../../assets/originals/75c1af24929e364699b85585042e607240719f62d00c47ba80d620c1e6e61061.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/931fe2811c798fc1b04d847189f4c81b7ae64163536b5afb5e039b6fd552900a.png)
+
+```text
+Semedo, [2026.12.14 16:17]
+[ Foto ]
+
+manoel, [2026.12.14 16:17]
+Ok
+
+Santos, [2026.12.14 16:17]
+0.79
+
+L.KNeves, [2026.12.14 16:17]
+obrigado
+
+Djeka, [2026.12.14 16:17]
+0,21
+
+Maria, [2026.12.14 16:17]
+obrigada. 39
+
+Lopes, [2026.12.14 16:17]
+obrigada 0,46.
+
+Carvalho, [2026.12.14 16:17]
+Obrigado
+
+Alexandra Salvador, [2026.12.14 16:17]
+Obrigado 0,23
+
+Costa, [2026.12.14 16:17]
+[ Foto ]
+
+FSousa, [2026.12.14 16:17]
+obrigada
+
+Anibal, [2026.12.14 16:17]
+0
+94
+
+Costa, [2026.12.14 16:17]
+[ Foto ]
+
+Eduardo Pita, [2026.12.14 16:17]
+[ Foto ]
+
+Douglas, [2026.12.14 16:17]
+0.67
+
+Hermes, [2026.12.14 16:17]
+Obrigada
+
+Gia ❤️🎶💚🎶❤️, [2026.12.14 16:17]
+então vai tirar print e falar com seu gestor , ganhou 10 usdc
+
+paka, [2026.12.14 16:17]
+resgatei 0,63 obrigado. 
+
+E estamos aprender a cada dia 🥳
+
+965802074, [2026.12.14 16:17]
+Obrigada TiMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28bcd930809279faf21970b7dc1f583a10e69555aac9ad8055c8da3cdb42b085.png)
+[Contexto 2](../../assets/originals/a40bc14844e0acf8ea4eb388772cde1714774aa9adfdb28134bf98a7dc20d79e.png)
+[Contexto 3](../../assets/originals/a2b38ce91cd96ef1815558af2b271d4b035a0edc7f65d92e4ac4eee9f4eb1f34.png)
+[Contexto 4](../../assets/originals/d9600b5d25ac5755d492e8452181a42bb678b9919a24e6912e61bd2cc4cc143f.png)
+[Contexto 5](../../assets/originals/f11180e43c74507a111ef3df9d9f0c044d6f62e5b7a705b5f011962e9c3812e7.png)
+[Contexto 6](../../assets/originals/385e05fdaf2643b8fbbbcc1c9d3231849e6c993964155c9f67edca4e9b2b7e8b.png)
+[Contexto 7](../../assets/originals/39180bb4fdf2e2e08262a86ccacc1634092258e17473377f85996534cf9b2409.png)
+[Contexto 8](../../assets/originals/931fe2811c798fc1b04d847189f4c81b7ae64163536b5afb5e039b6fd552900a.png)
+
