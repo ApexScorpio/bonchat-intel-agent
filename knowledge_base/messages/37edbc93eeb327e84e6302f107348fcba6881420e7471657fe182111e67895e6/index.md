@@ -2899,3 +2899,230 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d62cd29f99d36efc73e31c341b46d742be1ec7914f2bf6b78bb563036a3766f6.png)
 [Contexto 8](../../assets/originals/da317a691ee53efb9c01a1507768f4c12a50084ff12b1b11b52b8ee40e99a5a1.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/455f5f23df2ef826d513479f330a4a29efecde517affb9459a48c5f769098a2d.png)
+
+```text
+marisa, [2026.12.14 21:44]
+Resumo da reunião
+
+O comunicado aborda principalmente três temas:
+
+1. Campanha promocional de 14 a 20 de dezembro
+
+* A empresa lançou uma campanha para aumentar a sua quota de mercado até ao final de dezembro.
+* Os membros antigos recebem um aumento de 50% nas recompensas por recomendação.
+* Os novos membros podem adquirir equipamentos e ter a oportunidade de experimentar equipamentos de nível superior.
+* Os responsáveis devem divulgar a campanha e explicar corretamente as condições.
+
+2. Plano de Crescimento de Elite
+
+* É apresentado o exemplo de Joaquim, de Portimão, que recrutou cinco pessoas num dia, foi promovido a agente de primeiro nível e recebeu um prémio.
+* Mikael, o seu superior, recebeu 500 dólares da empresa e mais 300 dólares de recompensa pessoal, totalizando 800 dólares.
+* A mensagem valoriza o esforço dos líderes na formação, acompanhamento e apoio aos novos membros.
+* As lojas de experiência de Portimão, Paços de Ferreira, Madeira e Lisboa estão em preparação, com abertura prevista após o Natal.
+
+3. Compras e benefícios para os parceiros
+
+* O gestor informa que alguns membros ainda não constam na lista de compras da campanha.
+* É indicado que uma ordem exige 600 USDT e três ordens exigem 1800 USDT.
+* Segundo o comunicado, os benefícios correspondentes são de 208 USDT por ordem e 624 USDT por três ordens.
+* O gestor promete voltar a verificar a lista no dia seguinte e incentivar os membros a aproveitarem as oportunidades.
+
+Mensagem principal:
+
+O objetivo do discurso é incentivar a participação na campanha, aumentar o recrutamento de novos membros, promover o trabalho em equipa e motivar os responsáveis a formar novos líderes.
+
+Nota importante: Os valores apresentados, as recompensas por recrutamento e os benefícios associados a pagamentos em USDT devem ser verificados cuidadosamente. Não há garantia de que os rendimentos anunciados sejam efetivamente obtidos.
+
+Cátia, [2026.12.14 21:44]
+[ Foto ]
+
+Rick, [2026.12.14 21:44]
+O principal assunto da reunião de hoje foi a importância de uma liderança ativa, que acompanha, orienta e auxilia os parceiros em seu desenvolvimento. Theodore utilizou a experiência de Mikael e Joaquim para demonstrar como a dedicação e o trabalho em conjunto podem contribuir para o crescimento da equipe.
+
+Além disso, foram compartilhadas informações sobre a expansão das lojas físicas da TIMI, os prêmios recebidos por alguns agentes e o encerramento da campanha de benefícios da MALL. Também foi apresentado o calendário semanal de reuniões, interações no grupo e sorteios aos domingos.
+
+Pedro Azevedo, [2026.12.14 21:44]
+0.19
+
+Nelson Figueiras, [2026.12.14 21:44]
+1.15
+
+Vicente, [2026.12.14 21:44]
+Muito obrigado pela a reunião 👏🏼👏🏼
+
+Tavares Lourenço, [2026.12.14 21:44]
+Falou  se da importância de  apoio  mutuo entre os membros da aquipa, uma vez que quando numa equipa todos se ajudam todos ganham,  e este é um dos princípio da timi Trabalho em equipa. Devemos aproveitar as oportunidades que a timi oferece para alcançar os objetivos traçado .
+
+cris, [2026.12.14 21:44]
+Na reunião de hoje, Theodore destacou a importância da liderança e do apoio aos membros da equipe, apresentando o exemplo de Joaquim e Mikael. Joaquim conseguiu desenvolver cinco novos parceiros em um único dia, tornando-se Agente Nível 1, enquanto Mikael recebeu uma recompensa de 800 USDT pelo seu empenho e dedicação.
+
+Também foram apresentadas novidades sobre a preparação das lojas em Portimão, Paços de Ferreira, Ilha da Madeira e Lisboa, com previsão de abertura após o Natal. Foram reforçadas as informações sobre a campanha de benefícios da MALL e a importância da participação nas reuniões diárias, realizadas às 21h.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da317a691ee53efb9c01a1507768f4c12a50084ff12b1b11b52b8ee40e99a5a1.png)
+[Contexto 2](../../assets/originals/f522b95fddcba90d9c5ba7ab329a5c013529cc64254726db46a3d89549e989e2.png)
+[Contexto 3](../../assets/originals/b9f3dcdfc417cdece65dd969d871a417d8028487d413e9f8943ab99242ef95b0.png)
+[Contexto 4](../../assets/originals/9e31cb8bd995835e2890d8918b50d78fae150bc0943e77d16aa59bb72cbb7935.png)
+[Contexto 5](../../assets/originals/aebc25f69bc2e5fb98559b272bb3e2e1161866cfd018fa5f19900e8717d7945d.png)
+[Contexto 6](../../assets/originals/13f75d7bd24e2b8864f9462097b2a0141194af78ae061a4080f12a1176fca912.png)
+[Contexto 7](../../assets/originals/81378a907113135d78896964f0cdecdab6d58f9cf8881280e0f8064cb4dd195d.png)
+[Contexto 8](../../assets/originals/455f5f23df2ef826d513479f330a4a29efecde517affb9459a48c5f769098a2d.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/a8795cbcb42705b8a0918232e1e418513efc93ee0f5314d162572789c4e1b068.png)
+
+```text
+Theodore, [2026.12.14 21:30]
+[ Foto ]
+
+Theodore, [2026.12.14 21:31]
+A reunião de grupo e a interação começam oficialmente todas as noites às 21:00.
+
+Theodore, [2026.12.14 21:31]
+Para os que não vêm à reunião, podem enviar-lhes um GIF qualificado.
+
+Theodore, [2026.12.14 21:31]
+[ Foto ]
+
+Theodore, [2026.12.14 21:33]
+A reunião desta noite termina aqui. Daqui a dez minutos vou abrir o chat do grupo da reunião e enviar o prémio da sorte. Podem fazer algum resumo da reunião.
+
+Theodore, [2026.12.14 21:43]
+Código de troca da sorte: 435544
+
+Theodore, [2026.12.14 21:43]
+Sorteio da sorte: quem sair com um número da sorte terminado em 44 recebe uma recompensa de prémio exclusivo no valor de 150 USDT.
+
+Williams, [2026.12.14 21:44]
+Fiquei mais animado pois vejo com  testimonhos que o TIMI relamente da opirtunidades reales de gahar e de ganhar em grande se faço a mi ha parte e creio na marca.. gostei de ver os rostros desas pessoas que reamente se nota como mudaram suas vidas.. 
+ Crecer e ajudar a outros  a crcerem é  o que a marca busca de cada parceiro  que entra ..o José,  a Claudinei,  o joaquin e o Maikel .. meus parabéns..
+
+renato, [2026.12.14 21:44]
+[ Foto ]
+
+Gustavo Gomes, [2026.12.14 21:44]
+Resumo da reunião.
+Melhorar as prospecçoes e intenções de novos parceiros , atingir agente nível 1 e ter uma t 6 afim de obter uma renda acima de 2145usdt.
+Partilhar a experiência de parceiros que conseguiram obter prêmios de valor e também atingir a meta em um único dia , partilhas de informação, alertar sobre os investimentos da TIMI mall, aproveitar as festas de fim de ano para organizar novas reuniões afim de aumentar e reforçar os laços com a empresa .
+
+marisa, [2026.12.14 21:44]
+Resumo da reunião
+
+O comunicado aborda principalmente três temas:
+
+1. Campanha promocional de 14 a 20 de dezembro
+
+* A empresa lançou uma campanha para aumentar a sua quota de mercado até ao final de dezembro.
+* Os membros antigos recebem um aumento de 50% nas recompensas por recomendação.
+* Os novos membros podem adquirir equipamentos e ter a oportunidade de experimentar equipamentos de nível superior.
+* Os responsáveis devem divulgar a campanha e explicar corretamente as condições.
+
+2. Plano de Crescimento de Elite
+
+* É apresentado o exemplo de Joaquim, de Portimão, que recrutou cinco pessoas num dia, foi promovido a agente de primeiro nível e recebeu um prémio.
+* Mikael, o seu superior, recebeu 500 dólares da empresa e mais 300 dólares de recompensa pessoal, totalizando 800 dólares.
+* A mensagem valoriza o esforço dos líderes na formação, acompanhamento e apoio aos novos membros.
+* As lojas de experiência de Portimão, Paços de Ferreira, Madeira e Lisboa estão em preparação, com abertura prevista após o Natal.
+
+3. Compras e benefícios para os parceiros
+
+* O gestor informa que alguns membros ainda não constam na lista de compras da campanha.
+* É indicado que uma ordem exige 600 USDT e três ordens exigem 1800 USDT.
+* Segundo o comunicado, os benefícios correspondentes são de 208 USDT por ordem e 624 USDT por três ordens.
+* O gestor promete voltar a verificar a lista no dia seguinte e incentivar os membros a aproveitarem as oportunidades.
+
+Mensagem principal:
+
+O objetivo do discurso é incentivar a participação na campanha, aumentar o recrutamento de novos membros, promover o trabalho em equipa e motivar os responsáveis a formar novos líderes.
+
+Nota importante: Os valores apresentados, as recompensas por recrutamento e os benefícios associados a pagamentos em USDT devem ser verificados cuidadosamente. Não há garantia de que os rendimentos anunciados sejam efetivamente obtidos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/455f5f23df2ef826d513479f330a4a29efecde517affb9459a48c5f769098a2d.png)
+[Contexto 2](../../assets/originals/f6c96f857efc4eb8f3d1342d13720fd19bc02c993f6403acfdc03bf7f3e04956.png)
+[Contexto 3](../../assets/originals/52fc045837891d55f3bbb89166a90f61f73f6e55d3bbfbfc4bdfcd44fbdc5510.png)
+[Contexto 4](../../assets/originals/008702b28bd5b4c7cc89b452a36333af1bab8a275b2e7c7d11ed75886d253f03.png)
+[Contexto 5](../../assets/originals/bc528897bacdc7c3d6a5f233ac1c20a5d089d5f37fd7708bc7c0fd822c4e5fca.png)
+[Contexto 6](../../assets/originals/82e551b0453dd0dec24ee79e79d4bcc609641850bd5480c09b7969afd9450b37.png)
+[Contexto 7](../../assets/originals/d3e44f07694596b96634ed36a322469119de3f07d3d0bba13ecaa0c3eca149f3.png)
+[Contexto 8](../../assets/originals/a8795cbcb42705b8a0918232e1e418513efc93ee0f5314d162572789c4e1b068.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/8c8cb83250be26cc500c081f7a3de0ac624cbf9ba07997a9e73822008e78a698.png)
+
+```text
+Theodore, [2026.12.14 21:24]
+[ Vídeo ]
+
+Theodore, [2026.12.14 21:25]
+Além disso, as lojas de experiência em Portimão, Paços de Ferreira, Ilha da Madeira e Lisboa estão atualmente em preparação ativa e prevê-se que abram sucessivamente após o Natal.
+
+Theodore, [2026.12.14 21:25]
+[ Foto ]
+
+Theodore, [2026.12.14 21:25]
+[ Vídeo ]
+
+Theodore, [2026.12.14 21:25]
+[ Vídeo ]
+
+Theodore, [2026.12.14 21:26]
+Também convidamos os parceiros das proximidades a participar ativamente nos trabalhos de preparação das lojas de experiência, a dar sugestões para o design e a decoração do espaço e a contribuir com as suas ideias.
+
+Theodore, [2026.12.14 21:26]
+Por fim, gostaria de vos dizer algumas palavras sinceras.
+
+Theodore, [2026.12.14 21:27]
+Como vosso gestor, sempre desejei que todos pudessem ganhar um rendimento extra. Por isso, sempre que há novas atividades e oportunidades de ganhar dinheiro, aviso-vos logo em primeira mão, na esperança de que todos as possam aproveitar atempadamente.
+
+Theodore, [2026.12.14 21:27]
+Hoje, a assistente da MALL enviou-me a lista de compras dos produtos de benefício desta vez. Verifiquei-a especificamente e não vi os nomes de alguns parceiros. Sinceramente, não gostaria que todos se lembrassem sempre de que não participaram quando a oportunidade já acabou.
+
+Theodore, [2026.12.14 21:27]
+Para comprar uma ordem é preciso preparar 600 USDT, e para três ordens é preciso preparar 1800 USDT. De acordo com as regras anunciadas na campanha, cada ordem corresponde a 208 USDT, e três ordens correspondem a 624 USDT.
+
+Theodore, [2026.12.14 21:28]
+Amanhã é o último dia da atividade!
+
+Theodore, [2026.12.14 21:28]
+Os parceiros que ainda não participaram devem hoje compreender bem as regras da atividade, determinar o seu plano de compra de acordo com a sua situação real, fazer os preparativos com antecedência e não deixar para o último momento.
+
+Theodore, [2026.12.14 21:29]
+Amanhã vou voltar a verificar a lista. O que posso fazer é informar-vos atempadamente das oportunidades e fornecer-vos, tanto quanto possível, as informações e o apoio de que precisam para compreender. Quanto à escolha final, respeito cada parceiro.
+
+Theodore, [2026.12.14 21:29]
+Desejo sinceramente que, da próxima vez que vir a lista, possa ver mais parceiros a obter os resultados que esperam, através de uma compreensão plena e de uma escolha autónoma.
+
+Theodore, [2026.12.14 21:30]
+Há ainda uma questão muito importante. Neste momento, muitos membros ainda não sabem o horário das reuniões da empresa. Todos precisam de se avisar uns aos outros, de transmitir a informação e de participar ativamente nas reuniões, para poderem acompanhar o ritmo da empresa.
+
+Theodore, [2026.12.14 21:30]
+[ Foto ]
+
+Theodore, [2026.12.14 21:31]
+A reunião de grupo e a interação começam oficialmente todas as noites às 21:00.
+
+Theodore, [2026.12.14 21:31]
+Para os que não vêm à reunião, podem enviar-lhes um GIF qualificado.
+
+Theodore, [2026.12.14 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51387757942affeaab311f1f591a036f54068fe1e3c204fbf2175d9fafa34cf7.png)
+[Contexto 2](../../assets/originals/fe03d80a23fe6eb8554bb2c5019b9640520158d50009e183facd378f7890b2b4.png)
+[Contexto 3](../../assets/originals/280f1b9690ae5118e6b88bc666d5a199a386db192b702e0ee6505b8ee3d47061.png)
+[Contexto 4](../../assets/originals/772d89b635d5985113d6d5a02234e5abbd91840590dcc421f9060460f5b543f0.png)
+[Contexto 5](../../assets/originals/3105746c946aa8e496303a458ecbad0160a17378019d20d6efe5183284e5eb21.png)
+[Contexto 6](../../assets/originals/f8eb392e635cee0b8531cba6569fa7db02ffe25798092694c19c50e35d49eb52.png)
+[Contexto 7](../../assets/originals/1b28a5ea9603b45086e9a0f13d76d79e77ebc26be3d728597be3e38e859d394d.png)
+[Contexto 8](../../assets/originals/8c8cb83250be26cc500c081f7a3de0ac624cbf9ba07997a9e73822008e78a698.png)
+
