@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T00:50:59.560674",
+  "at": "2026-12-15T00:51:17.625890",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-14",
@@ -145,7 +145,11 @@
       "native_blocks": 3,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/f6f956bab0722c073dd210e94b4e9f9c56bb0c591bee49f158bfca8758cb55a1/index.md",
+      "remote_commit": "3bd1922f8ad976de270bb1ef729f8d19bd6256a2"
     }
   },
   "complete": false,
@@ -159,7 +163,8 @@
     "6871a1956af3590dbcfb0d309d607037dd2095f9897840dc40040c83f565fdcd",
     "d6df02826d0ee989ca9a971916cb4cefccd4bdd6889ececfd7968b712b7e8e40",
     "4d57d3503a929c607a041f9407310f7a4123e9ddc8b4930a64bc8db799c7298e",
-    "b538b6b15106d16c0638f3f79084f603123fac14c401e1af9789722553b64dfb"
+    "b538b6b15106d16c0638f3f79084f603123fac14c401e1af9789722553b64dfb",
+    "f6f956bab0722c073dd210e94b4e9f9c56bb0c591bee49f158bfca8758cb55a1"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -168,7 +173,7 @@
     "native_copy_seconds": 64.093,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1383.359,
+    "elapsed_seconds": 1401.421,
     "native_batch_elapsed_seconds": 623.569,
     "native_batch_views": 190,
     "native_batch_messages": 303
@@ -1449,13 +1454,7 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 11,
       "captured_at": "2026-12-15T00:31:35.927997"
-    },
-    {
-      "scan_key": "f6f956bab0722c073dd210e94b4e9f9c56bb0c591bee49f158bfca8758cb55a1",
-      "channel": "TIMI--NO.08",
-      "frames": 17,
-      "captured_at": "2026-12-15T00:48:25.064931"
     }
   ],
-  "latest_native_commit": "6929b5109c259cdfd37326107d6858dde281e287"
+  "latest_native_commit": "3bd1922f8ad976de270bb1ef729f8d19bd6256a2"
 }
