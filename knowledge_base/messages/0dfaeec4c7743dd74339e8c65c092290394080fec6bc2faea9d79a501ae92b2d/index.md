@@ -4918,3 +4918,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/81de85aef6a586da8d690c7bd7c7122fac0fbb8210d38740a73fef3451b2629a.png)
 [Contexto 8](../../assets/originals/91c6113c5f0450b3a2cb8a4997c96e045c550aa4b43a5302d976c166be9240c8.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/3e227a7fb24cc8322b856a69e55acf9a8ea56a4a192574db8db97c64c85e7bba.png)
+
+```text
+Selma Paz, [2026.12.14 18:04]
+O gestor tbm trabalha e não tem tempo disponível quando precisamos, claro que de minha equipe não posso reclamar, de jeito nenhum.. mas isso de muiiiiitas informações bloqueia um bocadinho...
+
+Amélia, [2026.12.14 18:04]
+Também não devemos deixar de participar nas formações pois além de adquirirmos novos conhecimentos podemos ganhar pontos ao concluir as formações previstas no regulamento
+
+Basílio, [2026.12.14 18:06]
+Na TIMI não precisamos de dedicar muito tempo bastam 20 a 30 minutos por dia E como o Raul disse podes colocar as tuas dúvidas no grupo porque todos estaremos disponíveis para te ajudar
+
+Alexandre, [2026.12.14 18:09]
+Além das formações ajudar os novos membros da equipa a familiarizaremse com os procedimentos de trabalho também pode dar direito a pontos adicionais?
+
+maria quintinhas, [2026.12.14 18:10]
+boa tarde
+
+Selma Paz, [2026.12.14 18:10]
+Obrigada pela dica de vcs👏🤝
+
+Gênero da Cruz, [2026.12.14 18:11]
+boa noite pessoal Timi
+
+Basílio, [2026.12.14 18:11]
+😜🙌🏻
+
+Giovana, [2026.12.14 18:11]
+Boa noite!
+
+Ildefonso, [2026.12.14 18:12]
+boaa tardes
+
+Aires, [2026.12.14 18:12]
+Sim ajudar os membros a crescer e a alcançar promoções também permite ganhar pontos adicionais O desenvolvimento da equipa não depende apenas do esforço individual
+
+Meury, [2026.12.14 18:14]
+😍😍
+
+Juliana Fernandes, [2026.12.14 18:15]
+pra cima
+
+Amélia, [2026.12.14 18:16]
+Quando encontro novos membros com dúvidas procuro partilhar a minha experiência para os ajudar a evitar dificuldades desnecessárias e facilitar a sua aprendizagem
+
+Juliana Fernandes, [2026.12.14 18:18]
+assim e bom sou nova aqui na timi e pessoa assim como vc passa esperiencia  e muito bom pra todos
+
+Quitéria, [2026.12.14 18:21]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 18:21]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 18:21]
+🚀🚀🚀O parceiro Nuno, da região de Odivelas, liderou os membros da sua equipa na participação ativa numa feira local, mostrando a mais cidadãos as bicicletas partilhadas da TIMI e promovendo o conceito de mobilidade verde, ecológica e prática.
+
+Através da participação ativa em atividades presenciais, mais pessoas ficam a conhecer e a reconhecer a TIMI.
+
+Esperamos que mais parceiros ajam proativamente, se aproximem das comunidades e ampliem a influência, impulsionando em conjunto o desenvolvimento contínuo da TIMI!
+
+Raul, [2026.12.14 18:21]
+Bemvindo à família TIMI
+
+Alexandre, [2026.12.14 18:21]
+Mas reparei que alguns colegas só se preocupam em ganhar pontos e acabam por descurar a disciplina no dia a dia Isso também pode afetar a pontuação?
+
+Quitéria, [2026.12.14 18:24]
+Olá a todos, sou a Quitéria. Acabei de convidar um amigo que concluiu o período de experiência para se juntar ao TIMI.
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Aires, [2026.12.14 18:25]
+É verdade ficar muito tempo sem responder às mensagens do gestor faltar às reuniões sem justificação ou não participar nas formações pode levar à perda de pontos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91c6113c5f0450b3a2cb8a4997c96e045c550aa4b43a5302d976c166be9240c8.png)
+[Contexto 2](../../assets/originals/59cbc1f87133f4aef93d8cf778cf021eb3f642732fda638c22992c34cb31cdca.png)
+[Contexto 3](../../assets/originals/66f07c1909a0fe669a616cd02a2474e0d0b022b15d5b0f8bcd798df92e7d9196.png)
+[Contexto 4](../../assets/originals/d88f87e03f3677d61b640f1323b7e6171c747283fc2ca661942047a429d3118a.png)
+[Contexto 5](../../assets/originals/2b618817e78d02ddb5e066531bc9ed1ce439efe06f0601046a58d23eb0bb82cb.png)
+[Contexto 6](../../assets/originals/220dc6cd9f17046aa5f2b18ff1250663a23b36afd293fa61d175f3b39845079b.png)
+[Contexto 7](../../assets/originals/76937c0d55bff14bc468fc9199519b572a8a2db31dd87423352b5aee06c187f6.png)
+[Contexto 8](../../assets/originals/3e227a7fb24cc8322b856a69e55acf9a8ea56a4a192574db8db97c64c85e7bba.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/852ccb5f7cd10242aed23c122f861e9bd2b2ea54b71426feb52d83197d60144c.png)
+
+```text
+So, [2026.12.14 17:55]
+[ Foto ]
+
+Amélia, [2026.12.14 17:55]
+Antes também não prestava muita atenção mas depois percebi que algumas tarefas concluídas permitem ganhar pontos
+
+So, [2026.12.14 17:56]
+Olá a todos, sou a So. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+sirlene, [2026.12.14 17:56]
+parabéns 👏🏻 👏🏻
+
+Alexandre, [2026.12.14 17:57]
+Então se descobrirmos algum problema no registo dos nossos pontos como devemos proceder?
+
+Custódio, [2026.12.14 17:57]
+[ Foto ]
+
+Custódio, [2026.12.14 17:59]
+Primeiro vou ativar o dispositivo T5 durante 5 dias para gerar rendimentos. Obrigado à pessoa que me convidou, que também é meu amigo, o So. 😊
+
+Selma Paz, [2026.12.14 17:59]
+Quem sou eu  pra falar porque estou a menos de uma semana, mas acho muita informação sendo que tendo trabalho e vida corrida fica difícil e perdidos nas informações deixando passar muita coisa importante, por isso quem está há mais tempo ou quem tem estratégias positivas nesse sentido pode compartilhar que eu aceito de bom grado... Como acompanhar tanta informação tendo apenas 1 "segundo" de tempo??
+
+Raul, [2026.12.14 18:01]
+É verdade há muitas mensagens no grupo mas podes colocar as tuas dúvidas e todos nós estaremos disponíveis para te ajudar
+
+Aires, [2026.12.14 18:01]
+O melhor é contactar o gestor o mais rapidamente possível para verificar a situação e explicar claramente o que aconteceu
+
+Graciano, [2026.12.14 18:02]
+✅
+
+Selma Paz, [2026.12.14 18:04]
+O gestor tbm trabalha e não tem tempo disponível quando precisamos, claro que de minha equipe não posso reclamar, de jeito nenhum.. mas isso de muiiiiitas informações bloqueia um bocadinho...
+
+Amélia, [2026.12.14 18:04]
+Também não devemos deixar de participar nas formações pois além de adquirirmos novos conhecimentos podemos ganhar pontos ao concluir as formações previstas no regulamento
+
+Basílio, [2026.12.14 18:06]
+Na TIMI não precisamos de dedicar muito tempo bastam 20 a 30 minutos por dia E como o Raul disse podes colocar as tuas dúvidas no grupo porque todos estaremos disponíveis para te ajudar
+
+Alexandre, [2026.12.14 18:09]
+Além das formações ajudar os novos membros da equipa a familiarizaremse com os procedimentos de trabalho também pode dar direito a pontos adicionais?
+
+maria quintinhas, [2026.12.14 18:10]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e227a7fb24cc8322b856a69e55acf9a8ea56a4a192574db8db97c64c85e7bba.png)
+[Contexto 2](../../assets/originals/c50c9095b34da70c5d2900e953db5a262d8ab6f2f1616c229991919b1683ec2b.png)
+[Contexto 3](../../assets/originals/2af0258188abf4cb8db500dfb75c3270c1f084960ee49d553fc6842e91fa4906.png)
+[Contexto 4](../../assets/originals/8ad556458d7fdfd60ebb61a9720852bb0009e54e33af0b83d8cda576f90bd087.png)
+[Contexto 5](../../assets/originals/cca41b2b22bcf1f487dd0aa9e6238e9d643653df3747c8d17878fce253316c0e.png)
+[Contexto 6](../../assets/originals/b3dad869e6d7ab5abefd0612fda6cd8f29b7f4db0ce66be08e4352a6428e1de7.png)
+[Contexto 7](../../assets/originals/9a5bb8d9241283e3c6901288f07415fd6d36cd19e493a6f4fdaaf4a372a1c8f0.png)
+[Contexto 8](../../assets/originals/852ccb5f7cd10242aed23c122f861e9bd2b2ea54b71426feb52d83197d60144c.png)
+
