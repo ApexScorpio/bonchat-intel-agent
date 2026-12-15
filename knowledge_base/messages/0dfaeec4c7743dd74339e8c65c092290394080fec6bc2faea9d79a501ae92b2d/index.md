@@ -4151,3 +4151,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/936d91604b71f52c1deba411d74d9ab7ed03d603acdbba583940b16dfa88b835.png)
 [Contexto 8](../../assets/originals/e5bac4c4e734a61efae0fa062568b6fb9448bbe1360e3564c1df41ea2a3b2e32.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/df165334fddb086adaffc9045206d56a031cb214f93472c2f41d95a4d45b0b58.png)
+
+```text
+Márcia Sacuienga, [2026.12.14 19:41]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.14 19:41]
+[ Foto ]
+
+Marco, [2026.12.14 19:41]
+[ Vídeo ]
+
+Antonio Pedro, [2026.12.14 19:41]
+boa noite
+
+Sue, [2026.12.14 19:41]
+bom tarde
+
+LuisMagalhaes, [2026.12.14 19:42]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 19:42]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 19:42]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+eliane, [2026.12.14 19:43]
+Boa tarde
+
+Jessica, [2026.12.14 19:43]
+boa tarde TIMI
+
+murilo Teixeira, [2026.12.14 19:44]
+Boa tarde
+
+marie pierre, [2026.12.14 19:44]
+Bonsoir
+
+Josi, [2026.12.14 19:44]
+presente
+
+Joaosousa, [2026.12.14 19:44]
+Boa noite
+
+Helton, [2026.12.14 19:45]
+Boa noite
+
+Vitalii, [2026.12.14 19:45]
+boa noite família TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e5bac4c4e734a61efae0fa062568b6fb9448bbe1360e3564c1df41ea2a3b2e32.png)
+[Contexto 2](../../assets/originals/9ea3c9989607746473c190f082d3ee9b7a64d2a4e41b081a6b3f27427c3bfd94.png)
+[Contexto 3](../../assets/originals/94e86665f094be77cb090a0abc4de57c0f67ef25f88daf06ab15b4dd33278fc7.png)
+[Contexto 4](../../assets/originals/767e6c07299f6c1d9cf721d2fa32c789164d08842bce03f3332a572d96e80d14.png)
+[Contexto 5](../../assets/originals/b292b666c7d3f47193e20b0a7fabf83959c18216f69404bdd8851cfd5f8ba075.png)
+[Contexto 6](../../assets/originals/a79f8a77540a3398f9cf44125a286a0765387fc06b8cf28af72f5719c8d4dfbc.png)
+[Contexto 7](../../assets/originals/4a8333c089e285c9febd1d226a5046e45264b698ef8962c909d44d4b74fe0c81.png)
+[Contexto 8](../../assets/originals/df165334fddb086adaffc9045206d56a031cb214f93472c2f41d95a4d45b0b58.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/8184a1e8b9496ae0650671b701d3cb3a9e468958e56a8752f9f00fac8d02ea02.png)
+
+```text
+Aires, [2026.12.14 19:39]
+[ Foto ]
+
+Rita, [2026.12.14 19:39]
+[ Foto ]
+
+Amélia, [2026.12.14 19:39]
+[ Foto ]
+
+Rafael, [2026.12.14 19:39]
+Boa noite…
+
+Feligueira, [2026.12.14 19:40]
+Boa noite
+
+Basílio, [2026.12.14 19:40]
+Quem ainda não deu os bons dias no grupo à noite deveria perder pontos
+
+Veloso, [2026.12.14 19:40]
+boa noite a todos
+
+Sue, [2026.12.14 19:40]
+boa noite
+
+ARL &ALA&JP, [2026.12.14 19:40]
+boa tarde
+
+Daniel, [2026.12.14 19:41]
+boa noite
+
+Márcia Sacuienga, [2026.12.14 19:41]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.14 19:41]
+[ Foto ]
+
+Marco, [2026.12.14 19:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df165334fddb086adaffc9045206d56a031cb214f93472c2f41d95a4d45b0b58.png)
+[Contexto 2](../../assets/originals/b5c3af0f81532b88a7c03046e0190b37f3ade4adf96c07223b5fd29bf4120711.png)
+[Contexto 3](../../assets/originals/35972acd207343a83b3dff117089a8c0713f80a18f315081c93955c1b28513a0.png)
+[Contexto 4](../../assets/originals/920240c4f0b802f97e9f4a67c70bb6474b22eed1fd62cedd0fa773ba3b69b787.png)
+[Contexto 5](../../assets/originals/c8f549e0806ae2a2b2085c169141438082cf5e8a5544b766f24f4a95bfc7d8b7.png)
+[Contexto 6](../../assets/originals/a1625e8dee4b1c00ef4ee6a596a6312f43ecb3c95655828408f30cd548fdad98.png)
+[Contexto 7](../../assets/originals/debff3c32a67382866bc9ff55c7e659534918cc46f4c0f04b485d126d8bd3b87.png)
+[Contexto 8](../../assets/originals/8184a1e8b9496ae0650671b701d3cb3a9e468958e56a8752f9f00fac8d02ea02.png)
+
