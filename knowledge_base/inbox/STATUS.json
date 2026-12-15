@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T00:49:59.833583",
+  "at": "2026-12-15T00:50:35.434500",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-14",
@@ -82,7 +82,7 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "exportacao pendente: RuntimeError",
       "scan_key": "e83f14ff317df2ddc688afd79bafe553cd34738816679df522a196a4e2c4873a",
       "frames": 11,
       "read_complete": false,
@@ -163,7 +163,7 @@
     "native_copy_seconds": 64.093,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1323.625,
+    "elapsed_seconds": 1359.234,
     "native_batch_elapsed_seconds": 623.569,
     "native_batch_views": 190,
     "native_batch_messages": 303
