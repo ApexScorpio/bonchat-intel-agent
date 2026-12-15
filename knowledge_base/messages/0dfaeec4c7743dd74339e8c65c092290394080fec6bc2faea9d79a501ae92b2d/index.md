@@ -5483,3 +5483,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a59299f4f001855173e83eb7ba0944595a7b0531d6d1ef7dd8c3443ed80fa287.png)
 [Contexto 8](../../assets/originals/3ac5e3b3b320320a63c8665610de5d20632e3f1ef790245dd88664cecb15887e.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/b70912a0300d92e22c0387d59fec4bf8c6ea9fd616456035031f35b30ed1c670.png)
+
+```text
+Psilva, [2026.12.14 16:58]
+[ Foto ]
+
+Basílio, [2026.12.14 16:59]
+[ Foto ]
+
+Amélia, [2026.12.14 17:01]
+@Basílio Fizeste um excelente trabalho 👏🏻👏🏻
+
+silva, [2026.12.14 17:03]
+Detetámos que estás offline há muito tempo e não respondes às mensagens. A distribuição dos rendimentos do teu equipamento foi suspensa. Se tiveres alguma questão, contacta o teu gerente.
+
+silva, [2026.12.14 17:03]
+Pode me explicar isto ?
+
+Aires, [2026.12.14 17:04]
+[ Foto ]
+
+TIMI, [2026.12.14 17:04]
+[ Vídeo ]
+
+Psilva, [2026.12.14 17:04]
+[ Foto ]
+
+Psilva, [2026.12.14 17:04]
+[ Foto ]
+
+Basílio, [2026.12.14 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ac5e3b3b320320a63c8665610de5d20632e3f1ef790245dd88664cecb15887e.png)
+[Contexto 2](../../assets/originals/dfbbc996c9546296ccbfee282192cd2a33494fb908b65e12f4ee039db3563e07.png)
+[Contexto 3](../../assets/originals/3ebe9f4c0baa0486b4db06527ede8a179794d7db4282834891d218e5a08eb51c.png)
+[Contexto 4](../../assets/originals/01bea8c35f62e52fce244ea09655f058c5da0766331df04258c8be18c31e5cd2.png)
+[Contexto 5](../../assets/originals/7f3143dba21e62263aeb380b7bc511dd01e6b03d5aab356320da93c61c6dcc07.png)
+[Contexto 6](../../assets/originals/38dd36a0040a5a3a6dd8842be829f8a28142aa49eb23cb7e5ef49446d5d57a7d.png)
+[Contexto 7](../../assets/originals/72d7dc90d2479707d4950516a422f34dea03924bb338c88f9f50230095fc4bae.png)
+[Contexto 8](../../assets/originals/b70912a0300d92e22c0387d59fec4bf8c6ea9fd616456035031f35b30ed1c670.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/def6c10083c16eb677d5f02d2944aca6ae03f4c8f70d6bd7dae8c6e08ac7d9d4.png)
+
+```text
+Psilva, [2026.12.14 16:53]
+[ Foto ]
+
+Basílio, [2026.12.14 16:53]
+[ Foto ]
+
+Jacinto, [2026.12.14 16:54]
+O dispositivo T6 permite usufruir de 7 dias de rendimentos, num total acumulado de 847 USDT. 😊😊😊😊😊👏
+
+Psilva, [2026.12.14 16:54]
+[ Foto ]
+
+Basílio, [2026.12.14 16:55]
+[ Foto ]
+
+Aires, [2026.12.14 16:57]
+[ Vídeo ]
+
+Psilva, [2026.12.14 16:58]
+[ Foto ]
+
+Basílio, [2026.12.14 16:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b70912a0300d92e22c0387d59fec4bf8c6ea9fd616456035031f35b30ed1c670.png)
+[Contexto 2](../../assets/originals/b532e4248b9a971f311247dd6f3e6fb59c27ead68d7b761c866d908ae02adedb.png)
+[Contexto 3](../../assets/originals/026958f3093cb8300137ef1ee099452ef5cf70fdd690fbd528fc069aab66e9c0.png)
+[Contexto 4](../../assets/originals/c22dba4dffc3afb87abf9aedcd355d1340c230e07898d4ac192cde00d7abae89.png)
+[Contexto 5](../../assets/originals/cceff795c372c078325cc84bef7c223cde8d1fa8b75596545c6877648901489c.png)
+[Contexto 6](../../assets/originals/7415ab1d53cf53287ce96fc8e9f3bddfc3b546c475153507f1badf18ad35d96e.png)
+[Contexto 7](../../assets/originals/4f9cc981faf52b9d2af34a2dfce17d9f6d426cffca4512d84e37bac24d4f2e07.png)
+[Contexto 8](../../assets/originals/def6c10083c16eb677d5f02d2944aca6ae03f4c8f70d6bd7dae8c6e08ac7d9d4.png)
+
