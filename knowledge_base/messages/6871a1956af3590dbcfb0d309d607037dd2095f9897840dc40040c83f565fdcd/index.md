@@ -210,3 +210,232 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d48268995adfac14d3c5cd28682314daab56cd8dbe0109a0dfa6113f00fd5cd4.png)
 [Contexto 8](../../assets/originals/3fc43d07eba834a18d9e60ca5fc02654fbda8a70ed33407a9f67c5ebd896c9e4.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/7fb7d71ee1cee795f1c139f796abeb5cce420ab7983f4ef98ae801144a2f8d53.png)
+
+```text
+Quintino, [2026.12.14 14:55]
+[ Foto ]
+
+Quintino, [2026.12.14 14:55]
+Boa tarde, obrigada James pela recompensa do Gestor.
+
+Luciene, [2026.12.14 14:57]
+parabéns 
+sou agente Tocantins 🇧🇷 bora pra cima 🇧🇷
+
+JE Castanheira, [2026.12.14 15:01]
+Numa situação idêntica eu usei a rede Ethereum(ERC20) e não tive qualquer problema. Confirmar antes todos os dados
+
+Fernando, [2026.12.14 15:11]
+😎😎 tipo foguete é ótimo 😂😂😂
+
+Fernando, [2026.12.14 15:12]
+[ Foto ]
+
+Fernando, [2026.12.14 15:12]
+Obrigado meu Gestor Theodore e a TIMI! Recompensas recebidas
+
+Alberto, [2026.12.14 16:44]
+muito obrigado, vamos fazer para isso , boa sorte a todos
+
+Oliveira, [2026.12.14 17:20]
+Boa tarde a todos
+
+Andre Oliveira, [2026.12.14 18:56]
+[ Foto ]
+
+Andre Oliveira, [2026.12.14 18:56]
+Obrigado James
+
+António Gomes, [2026.12.14 20:02]
+[ Foto ]
+
+Alex, [2026.12.14 20:34]
+[ Vídeo ]
+
+Afonso, [2026.12.14 20:46]
+boa noite
+
+Manuel 👑, [2026.12.14 20:53]
+boa tarde
+
+Adinilson Oliveira, [2026.12.14 21:00]
+boa noite
+
+Silva, [2026.12.14 21:00]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f58dcc3e6ad26d3946054d16e67f1c26fee995e0120a4cdde0e70903e8bb2cf.png)
+[Contexto 2](../../assets/originals/ef6fbca2563bfb0a12fb2c4c99950195fd7ad083ac110a867392be8973838cc5.png)
+[Contexto 3](../../assets/originals/f682bf74cae7d8c390eaffc3aab18b9837496d09b74ac10ae8ac5e336910ba00.png)
+[Contexto 4](../../assets/originals/56c3f12879cb95fcb326f42de4951d767403696a6cc4573d0d6db7dec8fb2ec7.png)
+[Contexto 5](../../assets/originals/42ab41dc7a0d4fb530f6af9baf6d5aeb7770011d721995bc75ca2beb0e4f9afc.png)
+[Contexto 6](../../assets/originals/bb2dbae7b655819d5873f0d1a4e12ed881f1d04927f76bb9f32ad308272b69e5.png)
+[Contexto 7](../../assets/originals/c88d2c04165aa7c483fe3b13e60eeab62dc3c418892310d09067288c671073b7.png)
+[Contexto 8](../../assets/originals/7fb7d71ee1cee795f1c139f796abeb5cce420ab7983f4ef98ae801144a2f8d53.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/03e19e6fa14912efc8ee7b401b362b225c4b782a8b05a997d204373202d4a97d.png)
+
+```text
+Antonio Cordeiro, [2026.12.14 13:55]
+[ Foto ]
+
+Brito, [2026.12.14 13:58]
+Boas Pessoal
+
+Brito, [2026.12.14 13:58]
+A rede Polygon está suspensa
+
+Brito, [2026.12.14 13:58]
+Alguém sabe a melhor alternativa?
+
+Larissa, [2026.12.14 14:00]
+esta supensa tem que aguardar a voltar .
+
+Larissa, [2026.12.14 14:01]
+dinheiro cai na sua carteira e fica guardado ate liberar a rede. e tranquilo
+
+Aline, [2026.12.14 14:01]
+Rumo ao nível 5! Ou 6! É tipo foguete 🚀
+Parabéns 👏🏆
+
+Marco, [2026.12.14 14:06]
+[ Foto ]
+
+Marco, [2026.12.14 14:06]
+[ Foto ]
+
+Marco, [2026.12.14 14:06]
+[ Foto ]
+
+Marco, [2026.12.14 14:06]
+Numa equipa de seis pessoas, foram 10 pacotes das sapatilhas comprados💪💪💪
+
+Quintino, [2026.12.14 14:55]
+[ Foto ]
+
+Quintino, [2026.12.14 14:55]
+Boa tarde, obrigada James pela recompensa do Gestor.
+
+Luciene, [2026.12.14 14:57]
+parabéns 
+sou agente Tocantins 🇧🇷 bora pra cima 🇧🇷
+
+JE Castanheira, [2026.12.14 15:01]
+Numa situação idêntica eu usei a rede Ethereum(ERC20) e não tive qualquer problema. Confirmar antes todos os dados
+
+Fernando, [2026.12.14 15:11]
+😎😎 tipo foguete é ótimo 😂😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fb7d71ee1cee795f1c139f796abeb5cce420ab7983f4ef98ae801144a2f8d53.png)
+[Contexto 2](../../assets/originals/4a9af99d310146c51dfcd0435ec909f0b6e8214df4c746df51e16cd88c7d23b6.png)
+[Contexto 3](../../assets/originals/154e6541620c114e9f342af75e0343a682c9cd5fb869316c9ed4e09396e73959.png)
+[Contexto 4](../../assets/originals/83892a88d12edeb39266eebc792ac2751315a271db79f499afcb0ed7209c2368.png)
+[Contexto 5](../../assets/originals/f94b3d6be6cba183c0b4c52b4b95b2b9b2aebbbcb7f63f337b654952ad93a288.png)
+[Contexto 6](../../assets/originals/69d719cd41f57ad62433f78f45ccb5005f040cab2a746a5021e8d3e58f241fe0.png)
+[Contexto 7](../../assets/originals/3db39aa2df7563994b2c66926af05a7fa0dbfb845f793cce5c66cf7f0c23c406.png)
+[Contexto 8](../../assets/originals/03e19e6fa14912efc8ee7b401b362b225c4b782a8b05a997d204373202d4a97d.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/40be2fa0dd1e37ea0f86857546aedc183ef8fded9aa68eb062cf8838b3b0c9a0.png)
+
+```text
+Hugo Valério Assistente, [2026.12.14 12:03]
+Olá, parceiros TIMI! Espero que estejam todos bem!
+Hoje trago-vos excelentes notícias! A TIMI lançou uma campanha especial, válida de 14 a 20 de dezembro, com vantagens tanto para os parceiros antigos como para os novos parceiros!
+Em primeiro lugar, os referenciadores vão beneficiar de um aumento de 50% nas recompensas de recrutamento!
+Por exemplo:
+- No equipamento T3, a recompensa passa de 56 para 84 USDT.
+- No T4, passa de 195 para 292,5 USDT.
+- No T5, passa de 405 para 607,5 USDT!
+Mas as novidades não ficam por aqui!
+Os novos parceiros também têm vantagens especiais:
+- Quem aderir ao T3 terá 3 dias de experiência com o T4.
+- Quem aderir ao T4 terá 5 dias de experiência com o T5.
+- Quem aderir ao T5 terá 7 dias de experiência com o T6.
+Isto significa que temos uma excelente oportunidade para partilhar esta campanha, esclarecer dúvidas e apresentar estas condições a quem possa ter interesse.
+Quero deixar uma mensagem muito importante a todos os parceiros: não basta receber uma oportunidade, é preciso saber aproveitá-la com responsabilidade, informação e entreajuda.
+Vamos trabalhar em equipa, crescer juntos e terminar 2026 com determinação, preparando um excelente caminho para 2027!
+Lembrem-se: uma equipa forte constrói-se com união, confiança, compromisso e ação!
+Um grande abraço a todos e muito sucesso!
+
+Rui Santos, [2026.12.14 12:53]
+[ Arquivo : VID-20261214-WA0047.mp4 ]
+
+Rui Santos, [2026.12.14 12:55]
+[ Arquivo : VID-20261214-WA0047.mp4 ]
+
+Bethy Rika, [2026.12.14 12:56]
+[ Vídeo ]
+
+Quintino, [2026.12.14 13:00]
+[ Vídeo ]
+
+Patricia, [2026.12.14 13:06]
+😂😂 top
+
+TIMI, [2026.12.14 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.14 13:08]
+[ Vídeo ]
+
+Almeida, [2026.12.14 13:21]
+Kkkk
+
+TIMI, [2026.12.14 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.14 13:28]
+🎉 Muitos parabéns ao Rui, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos também que todos os parceiros tenham o Rui como objetivo, ajam ativamente e superem-se constantemente — o próximo a ser promovido serás tu! 💪
+
+Antonio Cordeiro, [2026.12.14 13:55]
+Agradeço á TIMI e ao James por mais um saque recebido, com a mesma rapidez e eficiência de sempre.
+
+Antonio Cordeiro, [2026.12.14 13:55]
+[ Foto ]
+
+Brito, [2026.12.14 13:58]
+Boas Pessoal
+
+Brito, [2026.12.14 13:58]
+A rede Polygon está suspensa
+
+Brito, [2026.12.14 13:58]
+Alguém sabe a melhor alternativa?
+
+Larissa, [2026.12.14 14:00]
+esta supensa tem que aguardar a voltar .
+
+Larissa, [2026.12.14 14:01]
+dinheiro cai na sua carteira e fica guardado ate liberar a rede. e tranquilo
+
+Aline, [2026.12.14 14:01]
+Rumo ao nível 5! Ou 6! É tipo foguete 🚀
+Parabéns 👏🏆
+
+Marco, [2026.12.14 14:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03e19e6fa14912efc8ee7b401b362b225c4b782a8b05a997d204373202d4a97d.png)
+[Contexto 2](../../assets/originals/685f89e5c164ac2ad4ad6e47b3c05f8eec06a5e826b6fb318811c7e6e69a50e7.png)
+[Contexto 3](../../assets/originals/8a9bf5ded3b96b15b930fe02a362b9cb34062f560502e1b01a6ba9ea1170e0f8.png)
+[Contexto 4](../../assets/originals/8a5407ddce6d92f3898b91c9d5fe0827b3cd7541bb77154b43fcff4ae77f2914.png)
+[Contexto 5](../../assets/originals/26c0910f82a9e2d6a62089654f3a4faa6a6d06e7b650745f5cbb7f664d9892a3.png)
+[Contexto 6](../../assets/originals/f1f0210145daeeb7758f5635c59a1f7fef09bc09b628006d122333ea7e1d422a.png)
+[Contexto 7](../../assets/originals/aee1806d5791b2a9620e25872bf195d05641bfaa1f6e2798b6fe3eca912f9131.png)
+[Contexto 8](../../assets/originals/40be2fa0dd1e37ea0f86857546aedc183ef8fded9aa68eb062cf8838b3b0c9a0.png)
+
