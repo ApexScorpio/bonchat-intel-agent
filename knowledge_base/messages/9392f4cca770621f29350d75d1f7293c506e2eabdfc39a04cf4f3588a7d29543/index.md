@@ -268,3 +268,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95cbce52e948ed50c5beb11ab384045df74c798c0c019e962ba948a12529a8ff.png)
 [Contexto 8](../../assets/originals/5938bc6ab244b7c998164b0d801d718920a7ce36e29c7a318afaf64d85dac96d.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/7373a94febee833e26ff20ca4ed005bb3e231e2c46cf9124562d66abf1338419.png)
+
+```text
+Pardal, [2026.12.14 22:12]
+[ Foto ]
+
+lopes, [2026.12.14 22:21]
+Na reunião de hoje o Theodore falou sobre a importância de ajudar os novos parceiros e acompanhar o crescimento das nossas equipas, dando o exemplo do Mikael e do Joaquim. Falou também das novas lojas que estão a ser preparadas para abrir depois do Natal e lembrou que amanhã é o último dia da campanha da TIMI Mall. É importante partilharmos experiências e ajudarmo-nos uns aos outros a crescer.
+
+Tania Martins, [2026.12.14 22:22]
+[ Foto ]
+
+Miguel, [2026.12.14 22:22]
+Hoje o Theodore falou da abertura de novas lojas depois do Natal e recordou que a campanha da TIMI Mall termina amanhã. Falou ainda do trabalho do Mikael e do Joaquim e de como é importante dar apoio aos novos membros das nossas equipas para conseguirmos crescer juntos.
+
+Cristina, [2026.12.14 22:22]
+boa noite, as reuniões são sempre muito boas, onde se adquire sempre bons conhecimentos, mas esta hoje com estes benefícios todos , foi espetacular , , muito informativa , muito incentivante, muito esclarecedora, abordou os benefícios da campanha em vigor de além das comissões de recrutamento ainda se ganha mais 50por cento extra , e os novos parceiros ao adquirem um nível de equipamento têm o ganho do equipamento superior T3 experiência da T4 por 3 dias , T4 experiência do equipamento T5 por 5 dias e T5 experiência do equipamento por 7 dias ,  isto é mesmo 5 estrelas 💫💫💫💫💫, hoje já falei desses benefícios a alguns amigos, que ficaram muito entusiasmados em conhecer a empresa e os seus produtos. Em frente com a timi rumo ao maior sucesso, viva a timi , obrigada  timi.
+
+Leonor, [2026.12.14 22:23]
+Resumo da reunião de hoje.
+Angariação de novos parceiros e acompanhamento dos mesmos, partilha de experiências entre membros e evolução das equipas. Foram dados os exemplos do Mikael e do Joaquim pelos resultados alcançados. Estão também em preparação as lojas de Portimão, Lisboa, Paços de Ferreira e Madeira para abertura depois do Natal. Amanhã termina a promoção da TIMI Mall.
+
+lucas, [2026.12.14 22:40]
+Obrigado pela reunião
+
+Sonia, [2026.12.14 22:40]
+[ Foto ]
+
+Sonia, [2026.12.14 22:42]
+0.44 eu ganhei os 150 $
+
+Sonia, [2026.12.14 22:43]
+Obrigada Theodore.
+
+Andreza Nascimento, [2026.12.14 22:50]
+Durante a reunião, foram abordadas várias iniciativas destinadas a reforçar a posição da TIMI em Portugal e a melhorar os resultados da equipa. Theodore destacou que um bom líder deve estar presente no percurso dos seus parceiros, partilhar os seus conhecimentos e apoiar a integração e evolução de novos elementos, promovendo assim uma equipa mais independente, organizada e focada nas metas propostas.
+
+Foi igualmente apresentada a campanha promocional, que decorrerá até 20 de dezembro, com o propósito de dar maior visibilidade ao projeto e conquistar novos participantes. Foram ainda mencionados os planos de expansão, que incluem a abertura de futuras lojas em Lisboa, Portimão, Paços de Ferreira e Madeira.
+
+Por fim, foi sublinhada a necessidade de manter uma comunicação clara, agir com transparência e garantir um acompanhamento regular das tarefas e iniciativas semanais, de forma a assegurar uma melhor colaboração e o crescimento de toda a equipa.
+
+D. Reis, [2026.12.14 22:51]
+A reunião serviu para alinhar os próximos passos para fazer crescer a Timi e atingir os 2% de quota de mercado. Entre 14 e 20 de dezembro haverá uma campanha para atrair novos membros e recuperar antigos parceiros, com mais 50% de bónus nas indicações para quem já está na rede e a possibilidade de os novos membros experimentarem equipamentos de categoria superior. Foi também reforçada a importância do apoio dos líderes e da divulgação transparente. Depois do Natal, está prevista a abertura de lojas físicas e recordar que a promoção que está a decorrer da Timi mall vai terminar amanhã 👍👍
+
+Paulo, [2026.12.14 22:56]
+Hoje o Theodore falou da abertura de novas lojas depois do Natal e recordou que a campanha da TIMI Mall termina amanhã. Falou ainda do trabalho do Mikael e do Joaquim e de como é importante dar apoio aos novos membros das nossas equipas para conseguirmos crescer juntos.
+
+rodrigo nascimento, [2026.12.14 22:57]
+Durante a reunião, Theodore salientou que liderar uma equipa vai muito além de atribuir responsabilidades, sendo fundamental acompanhar os parceiros, transmitir conhecimentos e oferecer apoio na resolução dos desafios que possam surgir. O reconhecimento de Mikael e a evolução de Joaquim para uma nova posição foram apresentados como demonstrações de empenho, dedicação e crescimento dentro da equipa.
+
+Também foram discutidos os planos para a expansão da TIMI em território português, nomeadamente a preparação da abertura de novos espaços comerciais. Além disso, foram esclarecidos alguns aspetos da campanha atualmente promovida pela MALL, reforçando-se a necessidade de cada parceiro analisar cuidadosamente a sua adesão de acordo com as suas possibilidades económicas.
+
+No final, Theodore voltou a destacar o valor de uma comunicação eficaz, da troca de informações entre todos os membros e do envolvimento contínuo nas tarefas e iniciativas diárias, contribuindo para uma equipa mais unida e produtiva.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5938bc6ab244b7c998164b0d801d718920a7ce36e29c7a318afaf64d85dac96d.png)
+[Contexto 2](../../assets/originals/974533efa47342ac620010e21327b26ab3362170a3f7176d1bf83ca2f463ed7c.png)
+[Contexto 3](../../assets/originals/1e12fa434e5f88b7e0669426a52a69c61e394d1a387390c3e1dee3c73cbdae1d.png)
+[Contexto 4](../../assets/originals/135f400e70f0e4e71633b731e3c2fb2d4a7dd51358d2d8c011229b93bd44575e.png)
+[Contexto 5](../../assets/originals/4fab87e8b015588301b047ca9709958b0f197ea91be09f44b9a17e3c27bc5425.png)
+[Contexto 6](../../assets/originals/3cea6f00ca420c00577cc985af698b328176038fadce76edde4cd4afcb8a20df.png)
+[Contexto 7](../../assets/originals/7a29a5f44d102063febbbdc1d87fb46ed52b86d3893f49ff92838bcb197996ba.png)
+[Contexto 8](../../assets/originals/7373a94febee833e26ff20ca4ed005bb3e231e2c46cf9124562d66abf1338419.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/d9460547730421b3005fabf10e3b9c4d4740250fd3c3fbb6a3fbff4a45cc64fa.png)
+
+```text
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+formação de hoje
+
+Odália, [2026.12.14 22:09]
+Olá
+
+Andrea Bispo, [2026.12.14 22:09]
+Resumo da reunião dia 14/12/2026.
+Dois pontos principais :
+1° CAMPANHA DE BINEFICIOS. 
+2° PONTOS DE CRESCIMENTO DE ELITE.
+1° PONTO CAMPANHA DE BINEFICIOS. 
+Consiste em ajudar novos parceiros e parceiros antigos. 
+Recompensa de recomendação,  50% adicionais , partilhar a campanha, ajudar novos membros a conhecer a plataforma. 
+Tempo limitado; 14/12/2026 .
+Obetivo atingir a a quota de 2% em dezembro. 
+2% Plano de crescimento de elite:
+Pergunta sobre a possibilidade de ganhar em um dia + de 2 mil euros em um dia.?
+Apresentação de videos com relatos de parceiros. 
+Aviso sobre valores e limite da campanha mall,  último dia de campanha MALL; 15/12/2026 .
+Aviso sobre horário de reuniões de ieraração no grupo 68 .
+
+Pardal, [2026.12.14 22:11]
+[ Foto ]
+
+Andrea Bispo, [2026.12.14 22:11]
+[ Foto ]
+
+Pardal, [2026.12.14 22:12]
+[ Foto ]
+
+lopes, [2026.12.14 22:21]
+Na reunião de hoje o Theodore falou sobre a importância de ajudar os novos parceiros e acompanhar o crescimento das nossas equipas, dando o exemplo do Mikael e do Joaquim. Falou também das novas lojas que estão a ser preparadas para abrir depois do Natal e lembrou que amanhã é o último dia da campanha da TIMI Mall. É importante partilharmos experiências e ajudarmo-nos uns aos outros a crescer.
+
+Tania Martins, [2026.12.14 22:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7373a94febee833e26ff20ca4ed005bb3e231e2c46cf9124562d66abf1338419.png)
+[Contexto 2](../../assets/originals/1abc491d795a34ea757aade42fb8e62bc5f613a054d224b270df85a51bffa480.png)
+[Contexto 3](../../assets/originals/d76cf992a4139eb7181673305c81090733adb9687c83a9ccf9b17f471f775052.png)
+[Contexto 4](../../assets/originals/c5863327abdc85da99587092c33e1b39fe2a139799b3ab58eeca9de043aa845b.png)
+[Contexto 5](../../assets/originals/34c2418dc93894ca1c7309281389dea60c2e078b974b3559b0c9fb91568f7323.png)
+[Contexto 6](../../assets/originals/e3fe9b519b15eec692d0dfead6210f1ffc55e944a828b573b35dabe03d4f5d15.png)
+[Contexto 7](../../assets/originals/c8f9f52c120762e402623c91612c30b3c384686834e7eeb26176e6f91a4ecaac.png)
+[Contexto 8](../../assets/originals/d9460547730421b3005fabf10e3b9c4d4740250fd3c3fbb6a3fbff4a45cc64fa.png)
+
