@@ -1273,3 +1273,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a292e4abe1ed60467d3dffc9219f3d9fbb164bb87b8a52196e946978c47e23b.png)
 [Contexto 8](../../assets/originals/1575114017ed122ee76a4f70465cc9b03e66cbf17a9fd65c12826fbb10dc1af2.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/992296782a1621fe85d7a09035565b509a760508698b53e1600c140074e2c76a.png)
+
+```text
+Sandra sousa, [2026.12.14 21:40]
+[ Foto ]
+
+sobral, [2026.12.14 21:40]
+[ Foto ]
+
+Ramos, [2026.12.14 21:40]
+muito bem explicado a reunião 
+um futuro promissor 👏👏
+
+Cristiano, [2026.12.14 21:40]
+eu também cheguei atrasado
+
+Iolanda Gomes, [2026.12.14 21:40]
+0.12
+
+Cristiano, [2026.12.14 21:40]
+peço desculpa
+
+catia maia, [2026.12.14 21:40]
+0.78
+
+vania reis, [2026.12.14 21:40]
+Presente
+
+Rayssa, [2026.12.14 21:41]
+0.74
+
+Andrezza Hastenreiter, [2026.12.14 21:41]
+[ Foto ]
+
+Julia Guerra, [2026.12.14 21:41]
+Presente
+
+Rosi Bolinos, [2026.12.14 21:41]
+1,23
+
+vitor yudi, [2026.12.14 21:41]
+Uma excelente reunião 👏
+
+Andreia Baron, [2026.12.14 21:41]
+1.0
+
+Andrezza Hastenreiter, [2026.12.14 21:41]
+consegui nos 2
+
+Ilisabel, [2026.12.14 21:41]
+1,13
+
+Fonseca, [2026.12.14 21:41]
+[ Foto ]
+
+Elisa, [2026.12.14 21:41]
+consegui 0.36
+
+Torrao, [2026.12.14 21:41]
+Fantástico
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1575114017ed122ee76a4f70465cc9b03e66cbf17a9fd65c12826fbb10dc1af2.png)
+[Contexto 2](../../assets/originals/75247cb1bff5b694bad35be055da4b84c95cbb2ff15fe2b9780bb707bdbd6524.png)
+[Contexto 3](../../assets/originals/9f321220d267c9b6d2efb891b889f72ec6294fcdba5310c549091129474da7dd.png)
+[Contexto 4](../../assets/originals/04977f446413eb19a214caf964869bc0b948db31cfcb5d973b7db3ad31285ec3.png)
+[Contexto 5](../../assets/originals/0ef3641eabfb54dd39882c64af94fe6135c1b27dc087cbb7211396960a9f790a.png)
+[Contexto 6](../../assets/originals/af649d2749a333c10357c7f3522f63b1890a6b879a5832e6a0b5f321c01fb98b.png)
+[Contexto 7](../../assets/originals/4d3076ab3f738d54b3485ab258503da60a51ae5bbe38e244f57a3bd1910be094.png)
+[Contexto 8](../../assets/originals/992296782a1621fe85d7a09035565b509a760508698b53e1600c140074e2c76a.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/c94caaa2c01d7a574e9cd75e1dac2c6770a73be07eb692f803220624642f2fae.png)
+
+```text
+Fonseca, [2026.12.14 21:39]
+[ Foto ]
+
+alice silva, [2026.12.14 21:39]
+Excelente reunião
+
+ingred, [2026.12.14 21:39]
+[ Foto ]
+
+Washington Penteado, [2026.12.14 21:39]
+[ Foto ]
+
+Elly, [2026.12.14 21:39]
+olá
+
+Andy, [2026.12.14 21:39]
+foi boa a reunião
+
+Correia2026, [2026.12.14 21:39]
+qual é o código
+
+Jesus, [2026.12.14 21:39]
+583755
+
+joao, [2026.12.14 21:39]
+Boa noite minha família!
+
+Jesus, [2026.12.14 21:40]
+gostei da reunião
+
+nicole, [2026.12.14 21:40]
+Obrigado ótima reunião
+
+Sandra sousa, [2026.12.14 21:40]
+[ Foto ]
+
+sobral, [2026.12.14 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbcb8a8cf54e59ca74cfddfa443dcbf7d38f376bceca1b1ef70553571898a306.png)
+[Contexto 2](../../assets/originals/898934d50a1cac5840968b34e1530bc6b5df2df7ecdac34786ad7693a337011c.png)
+[Contexto 3](../../assets/originals/a27376bc5bbf9b85ac09849ca133e53c7629e33c8ed1214029b479674afc5960.png)
+[Contexto 4](../../assets/originals/7dc62e1c91a872eddbb7bd6fa3699c233ca74388e07d072777e6f9681b5b33fc.png)
+[Contexto 5](../../assets/originals/7e486c28a1c2083b9df9f2eb9226697307e1f31ce8e016bf2e1527b98dedaaed.png)
+[Contexto 6](../../assets/originals/7294e76fa324e7be86c47f48768e473dad06643c66be7881a9083a9e6380e416.png)
+[Contexto 7](../../assets/originals/cf93afee4bdce51239c20ce0287a89c1afaa538a249f4fec43641191c26ff42d.png)
+[Contexto 8](../../assets/originals/c94caaa2c01d7a574e9cd75e1dac2c6770a73be07eb692f803220624642f2fae.png)
+
