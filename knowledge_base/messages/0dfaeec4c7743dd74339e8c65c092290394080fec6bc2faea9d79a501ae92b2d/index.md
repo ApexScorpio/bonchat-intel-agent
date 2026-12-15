@@ -6171,3 +6171,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/14fa58737443f40694d9d4ad005e915bbbf923c31afc167b26d8cb42cd8587c3.png)
 [Contexto 8](../../assets/originals/05ae55d0c6011c55d5f4f01b6cd2ee3dc799c498ea1ff0033d30255ac90d7078.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/5bb925a730c5c183d96b250a3e3024365cf13192fc1b9fe3ac92740287182777.png)
+
+```text
+Frank, [2026.12.14 16:18]
+[ Foto ]
+
+vanessa, [2026.12.14 16:18]
+0.64
+
+Godinho, [2026.12.14 16:18]
+[ Foto ]
+
+Alicia, [2026.12.14 16:18]
+Obrigada
+
+nunes, [2026.12.14 16:18]
+0.01 obrigado timi
+
+Ticiane, [2026.12.14 16:18]
+[ Foto ]
+
+Yama, [2026.12.14 16:18]
+Obrigada 0.3
+
+Juyce, [2026.12.14 16:18]
+obrigado timi
+
+MayaCesar, [2026.12.14 16:18]
+obrigado timi
+
+Boy on Fleek, [2026.12.14 16:18]
+Live no YouTube ☝🏾️🙄
+
+Anabela Pires, [2026.12.14 16:18]
+[ Foto ]
+
+lucy, [2026.12.14 16:19]
+1.34
+obrigada
+
+luana, [2026.12.14 16:19]
+Obrigada ! 0.27
+
+João lima, [2026.12.14 16:19]
+Quero agradecer ao Theodoro por nós proporcionar um jantar ontem anoite após concluirmos uma venda de uma t3
+
+Wilson, [2026.12.14 16:19]
+Obrigado TIMI!
+
+João lima, [2026.12.14 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05ae55d0c6011c55d5f4f01b6cd2ee3dc799c498ea1ff0033d30255ac90d7078.png)
+[Contexto 2](../../assets/originals/57330d09f97d84b90572e13ad1beb2e6701ffb809c047f79bf15606b44733574.png)
+[Contexto 3](../../assets/originals/16ba7d8e967da49b94016c3d411d96e38170a9b51ad103ca9f0f8e1e9c78b318.png)
+[Contexto 4](../../assets/originals/2898c2f01d7094f427a79907d557647097db2c97f2d7bba9841aa1b9e50f2227.png)
+[Contexto 5](../../assets/originals/c605267ceef23825c6c21c4b185bc62442af9e7dd710ddb40e353d21e5e53203.png)
+[Contexto 6](../../assets/originals/32616edcfd04ae759d9330230edc9da31e09a0422a3ee4a6a00932f436168dfa.png)
+[Contexto 7](../../assets/originals/d6102d5278d5690c494bd6355e2ea2e9d69be94b3af2cdacb438e961e112a6bc.png)
+[Contexto 8](../../assets/originals/5bb925a730c5c183d96b250a3e3024365cf13192fc1b9fe3ac92740287182777.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/ca98e9da3df58835608574166ee145ca955580e82609bda6e47307414a054e23.png)
+
+```text
+Sónia Leal assistente, [2026.12.14 16:17]
+1.31 obrigado
+
+Samuel, [2026.12.14 16:17]
+0.87
+
+ingred, [2026.12.14 16:17]
+[ Foto ]
+
+Cleo, [2026.12.14 16:18]
+023
+
+Monteiro, [2026.12.14 16:18]
+0.53
+
+Laura, [2026.12.14 16:18]
+1,1
+
+TIMI, [2026.12.14 16:18]
+[ Vídeo ]
+
+Almeida, [2026.12.14 16:18]
+[ Foto ]
+
+Cão, [2026.12.14 16:18]
+0,9
+
+Vailavai, [2026.12.14 16:18]
+Parabens ganhas 10 usdt
+
+Frank, [2026.12.14 16:18]
+[ Foto ]
+
+vanessa, [2026.12.14 16:18]
+0.64
+
+Godinho, [2026.12.14 16:18]
+[ Foto ]
+
+Alicia, [2026.12.14 16:18]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5bb925a730c5c183d96b250a3e3024365cf13192fc1b9fe3ac92740287182777.png)
+[Contexto 2](../../assets/originals/8dbb15650d1e620bbbd4200ac19e9ae0c8a0a892b60016182af1c38c1a2b1503.png)
+[Contexto 3](../../assets/originals/e663af6f2b49b81e34ccfb73ee7e0e36fd81d70b7b189b241d3d93e41ab27022.png)
+[Contexto 4](../../assets/originals/2b9d449be597aa72dbac06e6ac654f028164c4572bb0e9ca759b6293f92e2a9f.png)
+[Contexto 5](../../assets/originals/6f77e424033810206051df9288cd5b567c9de04e1381a4b0c177315e4bfcc90b.png)
+[Contexto 6](../../assets/originals/2ba595c3010d494e7ca9832737987fdbb95b4a8e876b91ccfc60caee499b4845.png)
+[Contexto 7](../../assets/originals/711a663c52717dbf52e7248832dc639a04669e54dfca3386ee15aa4bd0d332ef.png)
+[Contexto 8](../../assets/originals/ca98e9da3df58835608574166ee145ca955580e82609bda6e47307414a054e23.png)
+
