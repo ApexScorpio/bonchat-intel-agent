@@ -1054,3 +1054,222 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e09d091ca63ee03c6d14470ad28bb802239c35384cbe7a64fc20a826085cf031.png)
 [Contexto 8](../../assets/originals/6e565cc8a0d94c0dc7f61c1c6a7154bce6fd2ed072b003b2c9e45a9ff2189b25.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/7d7ba7ab395db0a018d179944ff6989b76024e697eae20ff25fdd530776f29f3.png)
+
+```text
+Brys177, [2026.12.14 21:42]
+Consegui 0.59
+
+Romero, [2026.12.14 21:42]
+já não dá
+
+Miranda, [2026.12.14 21:42]
+0.62
+
+Junior, [2026.12.14 21:43]
+esgotado
+
+iara isidro, [2026.12.14 21:43]
+esgorado
+
+Dantas, [2026.12.14 21:43]
+yupi  0.66
+
+Helena, [2026.12.14 21:43]
+consegui  1,37
+
+Hian, [2026.12.14 21:43]
+Esgotado
+
+catia maia, [2026.12.14 21:43]
+nao apanhei qual era ?
+
+Jesus, [2026.12.14 21:43]
+1,2
+
+Selma Paz, [2026.12.14 21:43]
+Qual o significado dos resultados nos códigos de resgate????
+
+Filipe, [2026.12.14 21:43]
+perdemos o codigo da sorte porque o @james disse que iria enviar no arca dos sonhos.
+
+vania reis, [2026.12.14 21:43]
+0,39
+
+Lucy Gomes, [2026.12.14 21:43]
+Não consegui o código
+
+edmar, [2026.12.14 21:44]
+😥😥
+
+Esteves, [2026.12.14 21:44]
+Sim ficamos à espera na arca dos sonhos
+
+Esteves, [2026.12.14 21:44]
+Não está certo
+
+Israel, [2026.12.14 21:44]
+Eu coloquei na hora o código e deu esgotado… pessoas que colocaram depois ganharam!!! Como pode? Kkkk
+
+Torrao, [2026.12.14 21:44]
+Eu também
+
+Esteves, [2026.12.14 21:44]
+Estávamos na reunião e o código sai noutra ?
+
+Filipe, [2026.12.14 21:44]
+complicado james.
+
+Luciana Monteiro, [2026.12.14 21:44]
+reunião foi muito esclarecedora .
+
+catia maia, [2026.12.14 21:44]
+eu consegui o codigo mas nao sei qual era o valor pretendido
+
+Adriana santos, [2026.12.14 21:44]
+Tudo à espera do código no outro lado e saiu aqui -.-
+
+nunes, [2026.12.14 21:44]
+[ Foto ]
+
+Lurdes, [2026.12.14 21:44]
+Gente... O código enviado para os grupos das equipas não são para colocar aqui...
+
+Esteves, [2026.12.14 21:45]
+Exato 
+Não está certo
+
+Yolanda, [2026.12.14 21:45]
+chek in
+
+Basílio, [2026.12.14 21:45]
+O valor é aleatório
+
+Nataliya Voroshylova, [2026.12.14 21:45]
+Plano de Crescimento de Elite: visa não só a promoção dos membros, mas também o reconhecimento dos superiores que formam e apoiam a equipa.
+• Papel do bom líder: orientar pessoalmente, partilhar experiências e ajudar nas dificuldades, em vez de apenas dar ordens.
+• Apelo aos parceiros: valorizar o apoio recebido e, com a experiência adquirida, tornar-se também um líder para ajudar outras pessoas.
+• A seguir: apresentação de vídeos para visualização atenta.
+
+Juninho, [2026.12.14 21:45]
+boa noite
+
+Lurdes, [2026.12.14 21:45]
+Ao fazer isso estão a prejudicar a vossa equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e565cc8a0d94c0dc7f61c1c6a7154bce6fd2ed072b003b2c9e45a9ff2189b25.png)
+[Contexto 2](../../assets/originals/4f869010a8bec3959881f34fd574abf8a765550f0dea60e30e7abf531d5f9df5.png)
+[Contexto 3](../../assets/originals/9870cf2bc6c4729a3a0630e8f58495bb1517ea6aef2ef015ab67570ea5dbc22d.png)
+[Contexto 4](../../assets/originals/f68f37e02e0d6c1a3273c11ed24753e6a006054b2242b2dc895ca10f42cec32e.png)
+[Contexto 5](../../assets/originals/c57179856419c607ba78c63b4b1fd8bb14e7996e5d125d998f27f3e0b5e3d100.png)
+[Contexto 6](../../assets/originals/dc9d46a591e43daf6d262f15c4868e0505569b850d7f4a13234c8d8b10b8b1d7.png)
+[Contexto 7](../../assets/originals/86e82caf196b4d21c317188474206fd5b024654f144bbac1f7a511ec0732c1e8.png)
+[Contexto 8](../../assets/originals/7d7ba7ab395db0a018d179944ff6989b76024e697eae20ff25fdd530776f29f3.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/1575114017ed122ee76a4f70465cc9b03e66cbf17a9fd65c12826fbb10dc1af2.png)
+
+```text
+Andrezza Hastenreiter, [2026.12.14 21:41]
+consegui nos 2
+
+Ilisabel, [2026.12.14 21:41]
+1,13
+
+Fonseca, [2026.12.14 21:41]
+[ Foto ]
+
+Elisa, [2026.12.14 21:41]
+consegui 0.36
+
+Torrao, [2026.12.14 21:41]
+Fantástico
+
+Yolanda, [2026.12.14 21:41]
+1,76
+
+Selma Paz, [2026.12.14 21:41]
+Alguém explica pk cada um tem um resultado diferente no código de resgate?
+
+Mónica, [2026.12.14 21:41]
+Consegui 0,36
+
+Dida, [2026.12.14 21:41]
+0.65
+
+Paula, [2026.12.14 21:41]
+nao estou a conseguir
+
+Marques, [2026.12.14 21:41]
+Consegui 1.04
+
+murilo Teixeira, [2026.12.14 21:41]
+obrigado 1,12
+
+Lurdes, [2026.12.14 21:42]
+Nos 2?
+
+Romero, [2026.12.14 21:42]
+qual e o código
+
+jociel soares, [2026.12.14 21:42]
+obrigado Theodore  pela reunião
+
+Fernandes, [2026.12.14 21:42]
+✅Código do prémio: 583755
+
+Ana Maria, [2026.12.14 21:42]
+conseguiu 93
+
+De Oliveira, [2026.12.14 21:42]
+Consegui 1.18🙏🏾
+
+Conceição, [2026.12.14 21:42]
+[ Foto ]
+
+Brys177, [2026.12.14 21:42]
+Consegui 0.59
+
+Romero, [2026.12.14 21:42]
+já não dá
+
+Miranda, [2026.12.14 21:42]
+0.62
+
+Junior, [2026.12.14 21:43]
+esgotado
+
+iara isidro, [2026.12.14 21:43]
+esgorado
+
+Dantas, [2026.12.14 21:43]
+yupi  0.66
+
+Helena, [2026.12.14 21:43]
+consegui  1,37
+
+Hian, [2026.12.14 21:43]
+Esgotado
+
+catia maia, [2026.12.14 21:43]
+nao apanhei qual era ?
+
+Jesus, [2026.12.14 21:43]
+1,2
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d7ba7ab395db0a018d179944ff6989b76024e697eae20ff25fdd530776f29f3.png)
+[Contexto 2](../../assets/originals/93f9c867b264f8a51022bb807300ad1068f856b038a2da9955d2c13c65bca78b.png)
+[Contexto 3](../../assets/originals/d7ccbab61c1eb79c06b0a1bc57266e52f1e7793a3f8bac7db3869983160206a5.png)
+[Contexto 4](../../assets/originals/e9a815dadb858511abb8dba41ecc38bc590fd55c9ac7a2707f189ebcfc4b0825.png)
+[Contexto 5](../../assets/originals/5ee3ca0c1c499018d9472d9d9b41d0a0c917b7d787e97619a6b957da07f57c67.png)
+[Contexto 6](../../assets/originals/ba67c3ea7671c70697fa8ebc2da308cbca9e49a48a96a09b0ec4f4228259bf1c.png)
+[Contexto 7](../../assets/originals/0a292e4abe1ed60467d3dffc9219f3d9fbb164bb87b8a52196e946978c47e23b.png)
+[Contexto 8](../../assets/originals/1575114017ed122ee76a4f70465cc9b03e66cbf17a9fd65c12826fbb10dc1af2.png)
+
