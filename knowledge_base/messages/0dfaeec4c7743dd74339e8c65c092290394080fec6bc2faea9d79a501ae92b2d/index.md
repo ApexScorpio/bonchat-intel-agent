@@ -5247,3 +5247,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/73e0e7a007e98b935970dcf030acab64a197a9bf5a02150d5a6b817232fe987a.png)
 [Contexto 8](../../assets/originals/cb75e36316657228e465c36fbf16b49bba148cb9dde744884d1229e9b1e0308c.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/55288bc8b41ca030719aa1f8633793864a89ff211de2a8a10e6ba5f3c255b0e0.png)
+
+```text
+Basílio, [2026.12.14 17:18]
+Podes contactar primeiro o teu gestor e informar-lhe que já concluíste o carregamento dos fundos
+
+Oliveira, [2026.12.14 17:20]
+Boa tarde a todos
+
+Psilva, [2026.12.14 17:20]
+Muito obrigado Basílio pela sua ajuda.
+Deu tudo certo.
+
+Basílio, [2026.12.14 17:22]
+Não tens de agradecer fico muito feliz por poder ajudarte
+
+Psilva, [2026.12.14 17:22]
+[ Foto ]
+
+Diana, [2026.12.14 17:23]
+[ Foto ]
+
+Basílio, [2026.12.14 17:23]
+O carregamento não foi concluído com sucesso?
+
+Psilva, [2026.12.14 17:24]
+Deu certo sim, foi sem querer😄
+
+Maria, [2026.12.14 17:25]
+[ Foto ]
+
+Basílio, [2026.12.14 17:26]
+Está bem não há problema 😄
+
+Maria, [2026.12.14 17:26]
+Olá a todos, sou a Maria. Acabei de convidar 2 amigos para se juntarem ao TIMI e tornarem-se membros da minha equipa.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.14 17:27]
+🎉 Queremos agradecer ao nosso parceiro Basílio pela sua participação ativa no grupo e pela disponibilidade em ajudar outros membros a esclarecer dúvidas e partilhar experiências
+Como forma de reconhecimento pelo seu empenho e espírito de entreajuda atribuímos-lhe uma recompensa especial de 50 USDT 🎁
+Esperamos que continues com esta dedicação e entusiasmo e que mais membros participem ativamente nas conversas ajudando-se mutuamente e crescendo em conjunto Cada contribuição merece ser reconhecida Vamos continuar a construir um ambiente de equipa cada vez melhor 💪
+
+Psilva, [2026.12.14 17:28]
+Muito merecido!
+
+Basílio, [2026.12.14 17:28]
+Muito obrigado administrador Fico muito feliz por poder ajudar todos os membros 🙏🏻
+
+Dina, [2026.12.14 17:28]
+parabéns
+
+António Gomes, [2026.12.14 17:28]
+Muito bem! Parabens TIMI e parabens Basilio 👏🏼🚀
+
+Basílio, [2026.12.14 17:29]
+🙌🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb75e36316657228e465c36fbf16b49bba148cb9dde744884d1229e9b1e0308c.png)
+[Contexto 2](../../assets/originals/df86624fcd9e60a9f3c826efe1ec46e4de505fc906fdcfe4a61bce9c6ad48cb8.png)
+[Contexto 3](../../assets/originals/2b26ab5f607166c2b3f98f4beed07d9348e893e29272659763dc9edb90cb6635.png)
+[Contexto 4](../../assets/originals/b537c590e62d7c67fe6d0284d55f670d11b0014551c81e31b64af4628e01d442.png)
+[Contexto 5](../../assets/originals/827e83da5e574eba56c9960b54ea8a9af354b4590ccbd3c508fdf952b09e2040.png)
+[Contexto 6](../../assets/originals/b0f447448e48c7133f8076ac42dc26bcd8fb596ce669a60c96cdc46d7915308a.png)
+[Contexto 7](../../assets/originals/911c36cce7e1c20cfeb556cb12129a290b6ed5abff4a38e3fd39126b4f0af166.png)
+[Contexto 8](../../assets/originals/55288bc8b41ca030719aa1f8633793864a89ff211de2a8a10e6ba5f3c255b0e0.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/be68cc05bc7693fb1eadd1c725ad133a1a460131253bf8a82b45921ccc424b64.png)
+
+```text
+Psilva, [2026.12.14 17:12]
+[ Foto ]
+
+Psilva, [2026.12.14 17:12]
+[ Foto ]
+
+Basílio, [2026.12.14 17:13]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 17:16]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 17:16]
+👏👏👏O excelente parceiro João partilha o registo de cada levantamento de fundos desde que se juntou à TIMI.
+
+Meury, [2026.12.14 17:16]
+😍😍
+
+Psilva, [2026.12.14 17:16]
+[ Foto ]
+
+Basílio, [2026.12.14 17:18]
+Podes contactar primeiro o teu gestor e informar-lhe que já concluíste o carregamento dos fundos
+
+Oliveira, [2026.12.14 17:20]
+Boa tarde a todos
+
+Psilva, [2026.12.14 17:20]
+Muito obrigado Basílio pela sua ajuda.
+Deu tudo certo.
+
+Basílio, [2026.12.14 17:22]
+Não tens de agradecer fico muito feliz por poder ajudarte
+
+Psilva, [2026.12.14 17:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55288bc8b41ca030719aa1f8633793864a89ff211de2a8a10e6ba5f3c255b0e0.png)
+[Contexto 2](../../assets/originals/bb197f7dc9d4a4b3b5db50746e8bf0e3b1b416673d76d41f759431894fb1a3a7.png)
+[Contexto 3](../../assets/originals/7c9c292493a4dc8698a0e32574184ffd52124c8e3557c0b6afa74e7f09257a48.png)
+[Contexto 4](../../assets/originals/259c5a152ab86a2fc0d2587b8cbfc17ffd46f854c83e960a57489768dcf8f2f2.png)
+[Contexto 5](../../assets/originals/62521e3fc5db952ccdbbed0055625c7cc019fe9113c4cb45a806a02521cf16bf.png)
+[Contexto 6](../../assets/originals/054b3bf8dcadd3c241c3cc34a4034e0fdc6aa9ef2abc8cdf60a5fc02745527fd.png)
+[Contexto 7](../../assets/originals/79fedfb56dd3cb9073a71b61303c14a5ebf493cd83388f3e3852466deb5b6adf.png)
+[Contexto 8](../../assets/originals/be68cc05bc7693fb1eadd1c725ad133a1a460131253bf8a82b45921ccc424b64.png)
+
