@@ -4757,3 +4757,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4a7eb41f2961f5b8e72471464717bbfe8c8ab859624819fdde55113eea7d36e.png)
 [Contexto 8](../../assets/originals/11622d6e4387b5feb51ff1b7bbaba88cc5ff487bd9009badb4e8bb9402e7dcd1.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/51f9d02c12815d4ed29634f693030f176d50956446a4a58fdf4706c524a45510.png)
+
+```text
+lucy, [2026.12.14 18:38]
+[ Vídeo ]
+
+lucy, [2026.12.14 18:38]
+Boa tarde parceiros 🫂
+Hoje fui visitar a loja parceira da TIMI que a YAMA fez um ótimo trabalho.
+Dando a visibilidade a Marca TIMI 
+permitindo que mais pessoas conheçam a TIMI.
+Loja ( costura 🧵 )essa que fica na Amadora.
+
+Amélia, [2026.12.14 18:39]
+Acho que antes de trocar os pontos por recompensas devemos pensar no que realmente precisamos Não precisamos de esperar sempre por um nível mais elevado
+
+Fernandes, [2026.12.14 18:40]
+Olá a todos! 👋😊
+Sou o Jorgimy 🎉 Hoje consegui recrutar novos membros para a equipa 🚀📈
+
+💰 Nível de adesão dos novos membros: 560USDT (T3)
+💵 Comissão de convite obtida desta vez: 56USD
+💵 50% de bónus de recrutamento: 28USDT
+Um agradecimento especial ao meu superior e ao meu gestor Theodore, bem como à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Amélia, [2026.12.14 18:41]
+[ Foto ]
+
+Alexandre, [2026.12.14 18:45]
+Então antes de fazer o resgate também devemos confirmar quantos pontos são necessários para cada produto?
+
+Aires, [2026.12.14 18:46]
+Claro Se houver alguma dúvida podemos consultar o gestor
+
+Amélia, [2026.12.14 18:50]
+Agora percebo que o sistema de pontos não serve apenas para trocar por recompensas mas também nos incentiva a cumprir as nossas tarefas diárias e a manter uma atitude positiva
+
+Alexandre, [2026.12.14 18:53]
+Depois de ouvir as vossas explicações também vou rever a minha pontuação e organizar as tarefas que ainda tenho por concluir
+
+Severina, [2026.12.14 18:54]
+[ Vídeo ]
+
+TIMI, [2026.12.14 18:54]
+[ Vídeo ]
+
+TIMI, [2026.12.14 18:55]
+[ Vídeo ]
+
+Aires, [2026.12.14 18:55]
+É muito bom assim Os pontos devem ser acumulados gradualmente Com dedicação à aprendizagem comunicação ativa e apoio aos membros da equipa todos podemos continuar a melhorar enquanto cumprimos as nossas responsabilidades
+
+Andre Oliveira, [2026.12.14 18:55]
+Obrigado James
+
+Severina, [2026.12.14 18:55]
+Depois de conseguir comprar o dispositivo T5, ainda posso usufruir de 7 dias de rendimentos do dispositivo T6, com um rendimento diário de 121 USDT. Agradeço à pessoa que me convidou.
+
+Andre Oliveira, [2026.12.14 18:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11622d6e4387b5feb51ff1b7bbaba88cc5ff487bd9009badb4e8bb9402e7dcd1.png)
+[Contexto 2](../../assets/originals/0fb37ab02f05f1a569fcafa9578e9af05d8b1a8de89659ef2323e2627dca2c9a.png)
+[Contexto 3](../../assets/originals/2895ee463d30bfd7eb624b2d818b4fcfee8af08998e3b77c936e7aa187a4d8c0.png)
+[Contexto 4](../../assets/originals/e9f659809d39d38c2c9863e6957a5c621b1d42b7031d5ffef04306aed39745c4.png)
+[Contexto 5](../../assets/originals/87237e1efea02a42ba1befcac004caa2b173dddf676867bcc45f638517f2b67d.png)
+[Contexto 6](../../assets/originals/dd30a34cb7f3ee5743d59aeb49456a6a8c458171ae7061dbde5aaef844c18790.png)
+[Contexto 7](../../assets/originals/af047113b31cd8d1dcb055cd835569ce7ded2c4da11257c60b1489ed075a44ca.png)
+[Contexto 8](../../assets/originals/51f9d02c12815d4ed29634f693030f176d50956446a4a58fdf4706c524a45510.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/91c6113c5f0450b3a2cb8a4997c96e045c550aa4b43a5302d976c166be9240c8.png)
+
+```text
+TIMI--NO.08, [2026.12.14 18:21]
+🚀🚀🚀O parceiro Nuno, da região de Odivelas, liderou os membros da sua equipa na participação ativa numa feira local, mostrando a mais cidadãos as bicicletas partilhadas da TIMI e promovendo o conceito de mobilidade verde, ecológica e prática.
+
+Através da participação ativa em atividades presenciais, mais pessoas ficam a conhecer e a reconhecer a TIMI.
+
+Esperamos que mais parceiros ajam proativamente, se aproximem das comunidades e ampliem a influência, impulsionando em conjunto o desenvolvimento contínuo da TIMI!
+
+Raul, [2026.12.14 18:21]
+Bemvindo à família TIMI
+
+Alexandre, [2026.12.14 18:21]
+Mas reparei que alguns colegas só se preocupam em ganhar pontos e acabam por descurar a disciplina no dia a dia Isso também pode afetar a pontuação?
+
+Quitéria, [2026.12.14 18:24]
+Olá a todos, sou a Quitéria. Acabei de convidar um amigo que concluiu o período de experiência para se juntar ao TIMI.
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Aires, [2026.12.14 18:25]
+É verdade ficar muito tempo sem responder às mensagens do gestor faltar às reuniões sem justificação ou não participar nas formações pode levar à perda de pontos
+
+Carolina, [2026.12.14 18:25]
+[ Foto ]
+
+Amélia, [2026.12.14 18:28]
+Por isso devemos manter uma comunicação regular e se surgir algum imprevisto que nos impeça de participar numa reunião é melhor avisar o gestor com antecedência
+
+Carolina, [2026.12.14 18:29]
+O meu amigo, que também é a pessoa que me convidou, ajudou-me a comprar o dispositivo T5, o que me permitiu juntar-me ao TIMI sem problemas e tornar-me parceiro TIMI. Agora vou primeiro aproveitar os 7 dias de rendimentos do dispositivo T6, que me permite ganhar 121 USDT por dia.
+
+Arlete, [2026.12.14 18:30]
+Parabéns 👏👏👏👏
+
+TIMI, [2026.12.14 18:32]
+[ Vídeo ]
+
+Alexandre, [2026.12.14 18:33]
+Então quando acumulamos pontos suficientes para atingir diferentes níveis podemos trocar esses pontos pelas respetivas recompensas certo?
+
+Aires, [2026.12.14 18:36]
+Exatamente Cada nível de pontos corresponde a diferentes recompensas desde artigos para o dia a dia até produtos eletrónicos Podes consultar o catálogo de resgate para conhecer todas as opções disponíveis
+
+João Victor, [2026.12.14 18:38]
+boa tarde a todos!!!
+
+lucy, [2026.12.14 18:38]
+[ Vídeo ]
+
+lucy, [2026.12.14 18:38]
+Boa tarde parceiros 🫂
+Hoje fui visitar a loja parceira da TIMI que a YAMA fez um ótimo trabalho.
+Dando a visibilidade a Marca TIMI 
+permitindo que mais pessoas conheçam a TIMI.
+Loja ( costura 🧵 )essa que fica na Amadora.
+
+Amélia, [2026.12.14 18:39]
+Acho que antes de trocar os pontos por recompensas devemos pensar no que realmente precisamos Não precisamos de esperar sempre por um nível mais elevado
+
+Fernandes, [2026.12.14 18:40]
+Olá a todos! 👋😊
+Sou o Jorgimy 🎉 Hoje consegui recrutar novos membros para a equipa 🚀📈
+
+💰 Nível de adesão dos novos membros: 560USDT (T3)
+💵 Comissão de convite obtida desta vez: 56USD
+💵 50% de bónus de recrutamento: 28USDT
+Um agradecimento especial ao meu superior e ao meu gestor Theodore, bem como à empresa TIMI pelo apoio e orientação 🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51f9d02c12815d4ed29634f693030f176d50956446a4a58fdf4706c524a45510.png)
+[Contexto 2](../../assets/originals/f97b7b07479068677bc571b49fae7ef754d931564cc2d92a99ba5d271f07ffca.png)
+[Contexto 3](../../assets/originals/202a007aa5699b8ba128ebdb40cb381d08c0018a8d27c1b503fe36860693052e.png)
+[Contexto 4](../../assets/originals/9a8335d8b44604276cbc67a7e9768ce74d02ff4618e46ed1ce56090fbdde0847.png)
+[Contexto 5](../../assets/originals/f6d4f5933ea9c9075b5b01380bc6fef4277b62bdf3022da598394468f14caa28.png)
+[Contexto 6](../../assets/originals/5b71a34bd88335e27a6e2302e522ce540d3d46cd8ebaede56b67be3f831aafc0.png)
+[Contexto 7](../../assets/originals/81de85aef6a586da8d690c7bd7c7122fac0fbb8210d38740a73fef3451b2629a.png)
+[Contexto 8](../../assets/originals/91c6113c5f0450b3a2cb8a4997c96e045c550aa4b43a5302d976c166be9240c8.png)
+
