@@ -251,3 +251,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9c851e9d8a127fd027b6529895c16cbc224ccbe7b42b1343fefa9ecf3d1af6a3.png)
 [Contexto 8](../../assets/originals/0c78eeb36899e96793229880093a0dd10f7892b9a3989f469f80bfcfc084d088.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/a7a4e62ac56f19a8aed9c8403f2fb180c390cde8a9d842d9b9b0da338bee9ab5.png)
+
+```text
+TIMI--NO.08, [2026.12.14 22:25]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:25]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:25]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:26]
+[ Foto ]
+
+Aires, [2026.12.14 22:28]
+O ambiente no local estava realmente muito animado 👏🏻👏🏻
+
+TIMI, [2026.12.14 23:05]
+[ Vídeo ]
+
+TIMI, [2026.12.14 23:05]
+🎉 O novo Centro de Experiência TIMI está em obras!
+
+Cada expectativa serve para um reencontro melhor. Estamos a cuidar de cada detalhe com dedicação, na esperança de vos receber o mais breve possível com uma imagem renovada e de oferecer aos parceiros um espaço de convívio e experiência mais confortável e conveniente.
+
+Aguarde com expectativa! Esperamos ansiosamente pela abertura para nos reunirmos com todos! 💚
+
+Localização: Paços de Ferreira
+Endereço: https://maps.app.goo.gl/fA9pdkjocEDEbi488
+
+TIMI, [2026.12.14 23:05]
+[ Vídeo ]
+
+TIMI, [2026.12.14 23:06]
+🎉 Muitos parabéns ao Fernando, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos também que os outros parceiros sigam o exemplo do Fernando, ajam ativamente, se aperfeiçoem constantemente e procurem alcançar novas conquistas o mais breve possível, obtendo resultados ainda mais excelentes! 👏
+
+TIMI, [2026.12.14 23:07]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c78eeb36899e96793229880093a0dd10f7892b9a3989f469f80bfcfc084d088.png)
+[Contexto 2](../../assets/originals/b371768811defd589598c9a2bbc1f63ec6d1131aecab547cd600d3e83cffc2db.png)
+[Contexto 3](../../assets/originals/bcca9d68a831b911eb92af2e80ca208c1f85f0d635b4f3b3a2d502b4e225e2b7.png)
+[Contexto 4](../../assets/originals/3698af4f13560bf69ced1e2cf1d1c251aaca8d9b3d59cbc79758d4b8e3f314d4.png)
+[Contexto 5](../../assets/originals/aef2a2b5b1230d279e6b169a2a16de359401f828439b4051f2ffb4b23ffbc843.png)
+[Contexto 6](../../assets/originals/36c2e01d4179dfdac64e5a87a4abab7be23e7030ecf041c6ea0beebaa80cb61d.png)
+[Contexto 7](../../assets/originals/d4406a26537c36852527863473a1a2ca4891a92a0cee504a9a7ad803b5c1ad05.png)
+[Contexto 8](../../assets/originals/a7a4e62ac56f19a8aed9c8403f2fb180c390cde8a9d842d9b9b0da338bee9ab5.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/91e5aee4eb24d23ac96e292ba9a5d8b040bad342951cbf632fd8be829919ab3b.png)
+
+```text
+TIMI--NO.08, [2026.12.14 22:24]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:24]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:25]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:25]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:25]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7a4e62ac56f19a8aed9c8403f2fb180c390cde8a9d842d9b9b0da338bee9ab5.png)
+[Contexto 2](../../assets/originals/f3044835145fbb815e3f0fc9d7e2aad27fe4ce0a9e3cbbe2101e9f036e1c38b6.png)
+[Contexto 3](../../assets/originals/9b92f45c60d8cc3b134ecb848e4095e655584f49736b79f772c78f3fc154aa7a.png)
+[Contexto 4](../../assets/originals/bd4ba82150149d97c18787bbe43bf3cbf79ab61b0bfec77f5691fdc5cdd728c0.png)
+[Contexto 5](../../assets/originals/201c12cb09e4ac350ddb2ddd076aa65c6f83df0ce64a9eddceb7b9fc08bee53b.png)
+[Contexto 6](../../assets/originals/1e27861bf3a3c7b577219bf3008fec1ffc8d147a04cbde4257c5598416d5ddc0.png)
+[Contexto 7](../../assets/originals/26b40d97b668eeb42ffde8704486b0685385345ca6606276f874c731ab35e502.png)
+[Contexto 8](../../assets/originals/91e5aee4eb24d23ac96e292ba9a5d8b040bad342951cbf632fd8be829919ab3b.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/54a17774dfc0a4630307dc672e38827a8f01bad16d080eb3d3519acb0270b26e.png)
+
+```text
+Maria Guimarães, [2026.12.14 22:13]
+Boa noite
+
+Aires, [2026.12.14 22:13]
+@Tania Martins És realmente incrível Tens muito mérito por organizares uma reunião tão grande 👏🏻👏🏻
+
+djalo1, [2026.12.14 22:14]
+boa noite
+
+Odete Mateus, [2026.12.14 22:16]
+boa noite
+
+João Dias, [2026.12.14 22:16]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:16]
+3 horas de formação
+
+Tania Martins, [2026.12.14 22:16]
+🥳🫂 obrigada 😊😊😊😊😊
+
+Cintia, [2026.12.14 22:17]
+Boa noite
+
+António, [2026.12.14 22:17]
+Que pena Eu também gostava de ter participado Pensei que a reunião fosse adiada por mais alguns dias
+
+joao, [2026.12.14 22:17]
+essa equipe está cada vez melhor
+
+Joana, [2026.12.14 22:18]
+presente
+
+ARL &ALA&JP, [2026.12.14 22:19]
+[ Foto ]
+
+Basílio, [2026.12.14 22:20]
+Se quiseres participar numa formação presencial deste género podes falar antecipadamente com o teu gestor Assim quando outro colega organizar uma formação para a equipa poderás participar
+
+Adriana Pires, [2026.12.14 22:20]
+queroooo
+
+TIMI--NO.08, [2026.12.14 22:24]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 22:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbb1c15ccf5cb0ef645f6d9d6cbdeb7607345310d082f3b666d3282fcdcf782b.png)
+[Contexto 2](../../assets/originals/76be56ad72ef8bef9fce6d56de86235472231ba383ccaf3d65be6d0f265ec2f4.png)
+[Contexto 3](../../assets/originals/dc6afd2c6eff838ddbbfdb1c972dd57d0c20dd22e02130ca1a3d6293865db05c.png)
+[Contexto 4](../../assets/originals/520bba390aa79aef50ed85cd736416054981e53aa5811aa99f9a2079d7548d04.png)
+[Contexto 5](../../assets/originals/e85bfefc815ae40138b0a95c1fac59eec6c5ef11c6e1a472b78d6daf83caeacb.png)
+[Contexto 6](../../assets/originals/7d5f8e84bd33c7eb8556a539356e91782def880d40cdc034fd501528cc54ac85.png)
+[Contexto 7](../../assets/originals/1f0f385b387459d6ddff959dd549fb0307111c0f67d05bed03f21d77a3b13f97.png)
+[Contexto 8](../../assets/originals/54a17774dfc0a4630307dc672e38827a8f01bad16d080eb3d3519acb0270b26e.png)
+
