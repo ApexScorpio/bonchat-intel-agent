@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T00:11:41.391511",
+  "at": "2026-12-15T00:11:56.259124",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-14",
@@ -36,14 +36,19 @@
       "remote_commit": "754acda65c168447d92cccc31368ff25fa293b1b"
     },
     "Grupo de reuniões": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "f004c80168bcadbbbf47c1bfd56c1068ff90324092f554a3e88f6b289b00c1be",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 16.032,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/f004c80168bcadbbbf47c1bfd56c1068ff90324092f554a3e88f6b289b00c1be/index.md",
+      "remote_commit": "f67225c1139c1eefc37a69503993bb0e1d8f1e6d"
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -79,7 +84,8 @@
   "native_message_copy_complete": false,
   "scans": [
     "cfb0416cd0d09871bfecf8e81b14d0717d3b1aefa5135a38c726e240973e9cf0",
-    "e35f52e2cddbafdfa55105f7077f16570635dcca3738e6ae530f0454f94d55dc"
+    "e35f52e2cddbafdfa55105f7077f16570635dcca3738e6ae530f0454f94d55dc",
+    "f004c80168bcadbbbf47c1bfd56c1068ff90324092f554a3e88f6b289b00c1be"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -88,7 +94,7 @@
     "native_copy_seconds": 5.843,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 106.766,
+    "elapsed_seconds": 121.641,
     "native_batch_elapsed_seconds": 15.449,
     "native_batch_views": 3,
     "native_batch_messages": 11
@@ -1339,13 +1345,7 @@
       "channel": "TIMI--NO.08",
       "frames": 687,
       "captured_at": "2026-12-14T00:26:46.485926"
-    },
-    {
-      "scan_key": "f004c80168bcadbbbf47c1bfd56c1068ff90324092f554a3e88f6b289b00c1be",
-      "channel": "Grupo de reuniões",
-      "frames": 1,
-      "captured_at": "2026-12-15T00:11:34.211912"
     }
   ],
-  "latest_native_commit": "754acda65c168447d92cccc31368ff25fa293b1b"
+  "latest_native_commit": "f67225c1139c1eefc37a69503993bb0e1d8f1e6d"
 }
