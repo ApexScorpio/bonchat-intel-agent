@@ -5701,3 +5701,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9e3d80d72d322803d51941d7db10042f531f1e324c08375b37f1413ec6dc3f0d.png)
 [Contexto 8](../../assets/originals/04f3c3c7df7053082a0d5015a0955955c59779e96cf95305bcadd9d626e55316.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/fab479ea85d89dee7e977d337078db002d9ed4c4c7a5bbf779bcbcce556936c9.png)
+
+```text
+Psilva, [2026.12.14 16:41]
+[ Foto ]
+
+Basílio, [2026.12.14 16:42]
+[ Foto ]
+
+Psilva, [2026.12.14 16:43]
+[ Foto ]
+
+Jacinto, [2026.12.14 16:43]
+[ Vídeo ]
+
+Basílio, [2026.12.14 16:43]
+[ Foto ]
+
+Monteiro, [2026.12.14 16:44]
+[ Foto ]
+
+Jacinto, [2026.12.14 16:44]
+Já consegui ter o dispositivo T5 e estou a ganhar dinheiro no TIMI. Agradeço especialmente à pessoa que me convidou, que também é um grande amigo meu, um grande amigo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/833b3926437d74ba21f7d49d629ec1f7220358509ac77bcd01bc8fce3fc78eee.png)
+[Contexto 2](../../assets/originals/d495916cc33aafb349efeec3839ef2edeca7c08b62ab6fe48fd83dc4d089299a.png)
+[Contexto 3](../../assets/originals/3a9a51e14ae04655b9ea35dd5f95267e686dc25ea590eee818df68d8e7d35258.png)
+[Contexto 4](../../assets/originals/c9e16ac9a132393e075ddbfd0c769017de2be486dd77a45ab6968aa931f28b26.png)
+[Contexto 5](../../assets/originals/fbb26a3e60b45866db6c0aa6be637cec28c6e89192ae5a96a4be5da9611ffb98.png)
+[Contexto 6](../../assets/originals/85b24f12d06421cc82341993162341b886a19fc73efcaee258c6b65554986982.png)
+[Contexto 7](../../assets/originals/ce1d54c06cd14f57e859f9b5cb6f3918bee9a8f2689742dd7efb39e4d7f39281.png)
+[Contexto 8](../../assets/originals/fab479ea85d89dee7e977d337078db002d9ed4c4c7a5bbf779bcbcce556936c9.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/e9596c00a1019a8877e9d0194760f0ec983304e4c05ae3153313d02d801ddb8e.png)
+
+```text
+Basílio, [2026.12.14 16:34]
+[ Foto ]
+
+Raul, [2026.12.14 16:37]
+[ Foto ]
+
+Raul, [2026.12.14 16:37]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.14 16:40]
+[ Vídeo ]
+
+Aires, [2026.12.14 16:40]
+[ Foto ]
+
+Psilva, [2026.12.14 16:41]
+[ Foto ]
+
+Basílio, [2026.12.14 16:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6fdbb9063988df4c079571bfc0a530353e30d7743139cf3cdc784d0c2b706d77.png)
+[Contexto 2](../../assets/originals/0d0eda4a9af71f3e2d1f796c9f280e08739d7fdeaa32b5b11e16e2939bc7ec68.png)
+[Contexto 3](../../assets/originals/401bd72ab039404cb05167cd80b90194d9db2a4a4dbd2569bac3858d4ddf6cb8.png)
+[Contexto 4](../../assets/originals/e73027a83f622cc91a64136a9480e8fb7943774b1a3808e6df880f2907113cc7.png)
+[Contexto 5](../../assets/originals/d89b7f585c43fc329b8f378727ff56ff6e0515379afa07ae92c0cd800e8dfc16.png)
+[Contexto 6](../../assets/originals/39b2c355b3c1a624aecbc3b2e3d92f39930269c1c8d8a70eaa1ddd6d7500d977.png)
+[Contexto 7](../../assets/originals/b0096392e88d518433d3fa7abd83b2aa4124aff6d0a7626e50c1bdb0bf4c87d1.png)
+[Contexto 8](../../assets/originals/e9596c00a1019a8877e9d0194760f0ec983304e4c05ae3153313d02d801ddb8e.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/b79072c0929804ac87c1123adb57285c3b76b22a0432b05af6513a124741cc94.png)
+
+```text
+TIMI--NO.08, [2026.12.14 16:31]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.14 16:31]
+Sejam todos bem-vindos todas as noites às 19h30 para descobrirmos juntos mais novidades sobre a TIMI!
+
+Na minha transmissão em direto poderão aprender novas formas de aumentar os vossos rendimentos e acompanhar todas as últimas novidades da TIMI
+
+📌 Horário da transmissão: 14 de dezembro de 2026 (segunda-feira) das 19h30 às 20h30
+
+📺 Link da transmissão:
+https://www.youtube.com/live/Ltzzh7tvkqE?is=GcU2j90bNWB7aOAO
+
+Canal oficial:
+https://www.youtube.com/@timisharinginstrucoes
+
+Psilva, [2026.12.14 16:31]
+[ Foto ]
+
+Andryu, [2026.12.14 16:32]
+[ Foto ]
+
+TIMI, [2026.12.14 16:32]
+[ Vídeo ]
+
+Psilva, [2026.12.14 16:33]
+👌
+
+Basílio, [2026.12.14 16:34]
+[ Foto ]
+
+Raul, [2026.12.14 16:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73e4abdfb644ee3ffeb67af36240072aefca92710f6620e4460eda6248f723e6.png)
+[Contexto 2](../../assets/originals/e1cd9e0faba745260ac47a20ae925eb364fd033cbb7e2822ed4781a9e2936485.png)
+[Contexto 3](../../assets/originals/90da15401b96a4274f9984163b957b286e81259c9de5bab0e76d2b82e6ea8264.png)
+[Contexto 4](../../assets/originals/afa5bcab27adafd2c80cd82ebce8b064c1ef4b4c712f04618f98d0f55c1d9c8d.png)
+[Contexto 5](../../assets/originals/53685efb8a065f874ba7bf9d03539fcafa541b3ef88e6cec3569f61ef115799b.png)
+[Contexto 6](../../assets/originals/fe1dba37f0f0f105a625f00e8a2de836b5fd23a83db8987bf8a7b61dcdd3ac9e.png)
+[Contexto 7](../../assets/originals/aab18e88e8269ce43c1626f9481554211385582a1127648e91b22aaf076b901a.png)
+[Contexto 8](../../assets/originals/b79072c0929804ac87c1123adb57285c3b76b22a0432b05af6513a124741cc94.png)
+
