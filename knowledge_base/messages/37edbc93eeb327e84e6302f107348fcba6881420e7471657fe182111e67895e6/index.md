@@ -1829,3 +1829,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/69f707120d3ae7e6c74b0a15e74d13fce0ca626f889843951eb8b3dffeb7c05e.png)
 [Contexto 8](../../assets/originals/1b2e6d5a932bcc09c478757ca801f502d23f4586a2c53631c29dcc96b63e730d.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/fe85302dcd918033c48cb31b467e69d5d6574b7b13b894a489714b2e905c6e30.png)
+
+```text
+Braz, [2026.12.14 21:45]
+0.33 
+obrigada
+
+Madalena Rodrigues, [2026.12.14 21:45]
+[ Foto ]
+
+Simon Gerard, [2026.12.14 21:45]
+0.86
+
+Romero, [2026.12.14 21:45]
+qual e o código
+
+Rui Santos, [2026.12.14 21:45]
+Grande Mikael, fizemos uma boa caminhada,  600 quilómetros mas teve os seus frutos, 5 T4, muito trabalho,  parabéns Mikael, recompensas merecidas,  😎😎👏👏💪💪💪
+
+Marta pereira, [2026.12.14 21:45]
+Obrigada  pela reunião
+
+Marina, [2026.12.14 21:45]
+obrigada Theodore 😌
+
+Mikael, [2026.12.14 21:45]
+Obrigado patrao
+
+marinho, [2026.12.14 21:45]
+[ Foto ]
+
+Amaral, [2026.12.14 21:45]
+1.02
+
+Rosa, [2026.12.14 21:45]
+obrigada pela reunião e pelo bônus Theodore
+
+Ana Paula, [2026.12.14 21:45]
+parabéns karen
+
+Alexandra Salvador, [2026.12.14 21:45]
+Parabéns reunião muito boa 👏👏👏
+
+Lorenzo, [2026.12.14 21:45]
+obrigado
+
+Sirlei Aparecida Silva, [2026.12.14 21:45]
+Anao porque não é o 49?
+
+Welington, [2026.12.14 21:45]
+0.61 obrigado!!
+
+Gonçalves, [2026.12.14 21:45]
+[ Foto ]
+
+santos, [2026.12.14 21:45]
+obrigado theodore
+
+Gouveia, [2026.12.14 21:45]
+obrigada pela reunião
+
+MORETTO, [2026.12.14 21:45]
+Valeu Theodore
+
+melo, [2026.12.14 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b2e6d5a932bcc09c478757ca801f502d23f4586a2c53631c29dcc96b63e730d.png)
+[Contexto 2](../../assets/originals/d38eb50863dc10d545b3952de0f1251355cc86c361dc4d25ac3ee548d160e999.png)
+[Contexto 3](../../assets/originals/34a114525f64feb6101600c37bf50f219bbf63c93ddecaa6c17212b377f9b8ab.png)
+[Contexto 4](../../assets/originals/c94f214604e593fdaed8d202e5114e189df9a94f5062012e5aac2e7d164d6767.png)
+[Contexto 5](../../assets/originals/94fdcb14b1aa446e8cacb2a7d8ddc79102c1c69c9229954cea2ecdc47deebae8.png)
+[Contexto 6](../../assets/originals/e57efd27ee291b7242e7eb6315b7b96e4ae26e11ce86b89e1310ea14296beda4.png)
+[Contexto 7](../../assets/originals/f1ebf599561184635834e6c6513b7d39cfc54d7a9583009e986737d738f4c02d.png)
+[Contexto 8](../../assets/originals/fe85302dcd918033c48cb31b467e69d5d6574b7b13b894a489714b2e905c6e30.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/7e2ca16fe00dda98c37291e8869c0d8fb5b1b021676a068677414b76a117fdff.png)
+
+```text
+nuñez, [2026.12.14 21:45]
+[ Foto ]
+
+nuñez, [2026.12.14 21:45]
+Obrigada
+
+JbAlberto, [2026.12.14 21:45]
+A reunião focou-se numa nova ação promocional até 20 de dezembro para atingir 2% de quota de mercado, no valor da mentoria de liderança e na abertura de novas lojas físicas após o Natal.
+Objetivo e campanha (14 a 20 de dezembro): A iniciativa visa impulsionar a presença no mercado, atrair novos aderentes, reativar antigos parceiros e dinamizar a equipa rumo à meta de dezembro.
+Vantagens por perfil: Quem já faz parte da rede recebe um acréscimo de 50% no bónus de indicação ao divulgar a oferta, enquanto os recém-chegados podem testar um equipamento de categoria superior após comprarem o do seu escalão.
+Transparência na divulgação: Todos devem consultar o material gráfico oficial e apresentar as regras com clareza para que cada pessoa decida participar de forma informada e livre.
+Reconhecimento da liderança: Além de celebrar as conquistas individuais, o Plano de Crescimento de Elite valoriza os líderes que acompanham de perto, ensinam na prática e apoiam nos momentos difíceis — incentivando a gratidão e a futura formação de novos mentores.
+Expansão física: Estão em andamento os preparativos para inaugurar espaços presenciais em Lisboa, Portimão, Paços de Ferreira e na Ilha da Madeira de forma faseada após a quadra natalícia.
+Aviso urgente: A atual promoção da Timi Mall encerra já amanhã, sendo o último dia para usufruir.
+
+YARA VARELA, [2026.12.14 21:45]
+Obrigada pela reunião
+
+Priscila, [2026.12.14 21:45]
+👏👏
+
+Rodrigo Carvalho, [2026.12.14 21:45]
+[ Foto ]
+
+joao pedro, [2026.12.14 21:45]
+Obrigado boa noite
+
+Rodrigo Carvalho, [2026.12.14 21:45]
+[ Foto ]
+
+Romero, [2026.12.14 21:45]
+diz que o código não existe
+
+maria quintinhas, [2026.12.14 21:45]
+01
+
+risi loja, [2026.12.14 21:45]
+Obrigado
+
+Eva Horta, [2026.12.14 21:45]
+[ Foto ]
+
+Laura, [2026.12.14 21:45]
+0,08
+
+Samuel jr, [2026.12.14 21:45]
+0.71
+
+Braz, [2026.12.14 21:45]
+0.33 
+obrigada
+
+Madalena Rodrigues, [2026.12.14 21:45]
+[ Foto ]
+
+Simon Gerard, [2026.12.14 21:45]
+0.86
+
+Romero, [2026.12.14 21:45]
+qual e o código
+
+Rui Santos, [2026.12.14 21:45]
+Grande Mikael, fizemos uma boa caminhada,  600 quilómetros mas teve os seus frutos, 5 T4, muito trabalho,  parabéns Mikael, recompensas merecidas,  😎😎👏👏💪💪💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe85302dcd918033c48cb31b467e69d5d6574b7b13b894a489714b2e905c6e30.png)
+[Contexto 2](../../assets/originals/4cc3a8cb49a767f362b7ca8c06ab5a316c2e3c6ec08df4304ccb3b73a69c5d06.png)
+[Contexto 3](../../assets/originals/98a4111452599455c739be6e9b5925ef842fde7996c27d3c2a50b510342952af.png)
+[Contexto 4](../../assets/originals/1ea98f6a87d68f6d6e2b6a564fa81daad675456d728218c4bae962c1fa577caa.png)
+[Contexto 5](../../assets/originals/c7f1b17fb563d43d3b59a1672be937e6de0c47333fd50603706d91730bffc9ce.png)
+[Contexto 6](../../assets/originals/61ac6882ccd6c6afb5b572757577e324591ab17e74c1ff9577eb13a370fab278.png)
+[Contexto 7](../../assets/originals/99f1afd72202f88274ab875a98245e522440a211bd1f3723c024996e8f019d49.png)
+[Contexto 8](../../assets/originals/7e2ca16fe00dda98c37291e8869c0d8fb5b1b021676a068677414b76a117fdff.png)
+
