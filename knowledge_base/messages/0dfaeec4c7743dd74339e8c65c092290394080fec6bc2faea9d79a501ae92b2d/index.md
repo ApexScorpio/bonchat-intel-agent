@@ -7572,3 +7572,287 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fb2e9c0fc0e66d523d7d87a196f9644098a39cb8bd78a23fc95d7068cc78a4d8.png)
 [Contexto 8](../../assets/originals/4130f7205a6918462f00fd55c2e65f5aa33796b3ebd1600c9669ebca1d39f212.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/9b253671d03f6dd168f1fef1d53f2eacefee9c4b032965e87fbccd27c8f66fed.png)
+
+```text
+TIMI, [2026.12.14 16:02]
+Hoje, para iniciar a interação, gostaria de perguntar a todos: querem saber como ganhar 1300 euros num dia?
+Ou, dito de outra forma, que tipo de ajuda é que 1300 euros representam para vocês?
+
+Salomao, [2026.12.14 16:02]
+claro
+
+brunonettoo, [2026.12.14 16:03]
+Claro
+
+Mily, [2026.12.14 16:03]
+Claro
+
+Lili, [2026.12.14 16:03]
+sim
+
+Cinthia, [2026.12.14 16:03]
+sim, com certeza
+
+Andressa, [2026.12.14 16:03]
+Claro
+
+Andrea, [2026.12.14 16:03]
+Sim claro
+
+Levi, [2026.12.14 16:03]
+sim
+
+lorena, [2026.12.14 16:03]
+sim
+
+Calebe, [2026.12.14 16:03]
+claro
+
+Yuli, [2026.12.14 16:03]
+quisiera
+
+Agnalda, [2026.12.14 16:03]
+com certeza
+
+helton moura, [2026.12.14 16:03]
+quero sim
+
+Fernanda, [2026.12.14 16:03]
+sim
+
+tom, [2026.12.14 16:03]
+sim
+
+Carlos, [2026.12.14 16:03]
+claro
+
+Elizabete, [2026.12.14 16:03]
+sim
+
+Dougfvieira, [2026.12.14 16:03]
+Sim
+
+paka, [2026.12.14 16:03]
+sim
+
+Cido, [2026.12.14 16:03]
+sim
+
+Azorianguy, [2026.12.14 16:03]
+claro
+
+Gustavo Gomes, [2026.12.14 16:03]
+claro
+
+Araújo, [2026.12.14 16:03]
+sim
+
+Jamily Nascimento, [2026.12.14 16:03]
+quero sim, ajudaria demais eu e minha família
+
+sousa Pontes, [2026.12.14 16:03]
+Sim
+
+Ticiane, [2026.12.14 16:03]
+sim
+
+Marcelo C, [2026.12.14 16:03]
+claro que quero
+
+Vailavai, [2026.12.14 16:03]
+Bom bom
+
+Marilda, [2026.12.14 16:03]
+Minha renda atual  do meu emprego
+
+Irailde, [2026.12.14 16:03]
+sim
+
+Carlos Sampaio, [2026.12.14 16:03]
+Sim
+
+Marta, [2026.12.14 16:03]
+Ótimo
+
+Isabel, [2026.12.14 16:03]
+sim
+
+Maria, [2026.12.14 16:03]
+sim
+
+Inês, [2026.12.14 16:03]
+Sim
+
+Wilson, [2026.12.14 16:03]
+Boa tarde
+
+jhenifer, [2026.12.14 16:03]
+Sim
+
+Marcus, [2026.12.14 16:03]
+sim
+
+OLIM, [2026.12.14 16:03]
+muita ajuda
+
+Dayanne H Silva, [2026.12.14 16:03]
+Sim ,
+
+conceição Portugal, [2026.12.14 16:03]
+mim ajudaria e muito esse valor
+
+Lavres, [2026.12.14 16:03]
+sim
+
+TIMI, [2026.12.14 16:03]
+Agora vou ensinar-vos como podem ajudar-se a vocês próprios a ganhar este rendimento.
+
+mazoni, [2026.12.14 16:03]
+Sim 👍🏻
+
+Adriano Alves, [2026.12.14 16:03]
+excelente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4130f7205a6918462f00fd55c2e65f5aa33796b3ebd1600c9669ebca1d39f212.png)
+[Contexto 2](../../assets/originals/a7af6e44c685753e98c14d3accae743b99133c3e8c4a8af991cd3f3df9a13989.png)
+[Contexto 3](../../assets/originals/9ec56d2eab7f667cf545900c1ec4e0e4ca8e9593c7de1ed3731019180b40911a.png)
+[Contexto 4](../../assets/originals/3f2f956bd89262a60b8bf150653ceed0a333991efe271622026eb5bb03d75d4b.png)
+[Contexto 5](../../assets/originals/acb28968c8649deff79481da1dbf11107a50d55fa81146297cc075f59f6afa07.png)
+[Contexto 6](../../assets/originals/fcc9d421dc11aa42f363afb3e6978bc1eca72ff299857033c9b9998aa53cd919.png)
+[Contexto 7](../../assets/originals/6d512961c072bca235799c087af85cbc68fd01a8f0b94b8d47b61cfeb05eb8ae.png)
+[Contexto 8](../../assets/originals/9b253671d03f6dd168f1fef1d53f2eacefee9c4b032965e87fbccd27c8f66fed.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/169e4c9037f1b66b977ed7bc6935c100208e2d7b79e4faa376823410140349e2.png)
+
+```text
+TIMI, [2026.12.14 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+Matos, [2026.12.14 16:01]
+Muito boa tarde a todos
+
+Anibal, [2026.12.14 16:01]
+boad
+
+jhenifer, [2026.12.14 16:01]
+Boa tarde
+
+Anibal, [2026.12.14 16:01]
+boas
+
+paka, [2026.12.14 16:01]
+boa tarde a todos guerreiros
+
+Marcelo C, [2026.12.14 16:01]
+boa tarde
+
+Inês, [2026.12.14 16:01]
+Boa tarde
+
+Calebe, [2026.12.14 16:01]
+boa tarde
+
+Ruben Silva, [2026.12.14 16:01]
+Grande branca
+
+Monteiro, [2026.12.14 16:01]
+presente
+
+Iuliana Sacara, [2026.12.14 16:01]
+boa tarde
+
+Lili, [2026.12.14 16:01]
+boa tarde
+
+Scila, [2026.12.14 16:01]
+Olá!
+
+Cão, [2026.12.14 16:01]
+Boa tarde
+
+Almeida, [2026.12.14 16:01]
+presente
+
+Andrea, [2026.12.14 16:01]
+💪💪
+
+Leticia, [2026.12.14 16:01]
+Boa tarde
+
+Gustavo Gomes, [2026.12.14 16:01]
+opa
+
+Elisabete Teixeira, [2026.12.14 16:01]
+😉
+
+Elizabete, [2026.12.14 16:01]
+certo
+
+eduardo, [2026.12.14 16:01]
+salve
+
+TIMI, [2026.12.14 16:01]
+Hoje, para iniciar a interação, gostaria de perguntar a todos: querem saber como ganhar 1300 euros num dia?
+Ou, dito de outra forma, que tipo de ajuda é que 1300 euros representam para vocês?
+
+Araújo, [2026.12.14 16:01]
+ola
+
+paka, [2026.12.14 16:01]
+presente sempre
+
+Conceição, [2026.12.14 16:02]
+[ Foto ]
+
+Almeida, [2026.12.14 16:02]
+quero
+
+TIMI, [2026.12.14 16:02]
+Hoje, para iniciar a interação, gostaria de perguntar a todos: querem saber como ganhar 1300 euros num dia?
+Ou, dito de outra forma, que tipo de ajuda é que 1300 euros representam para vocês?
+
+Salomao, [2026.12.14 16:02]
+claro
+
+brunonettoo, [2026.12.14 16:03]
+Claro
+
+Mily, [2026.12.14 16:03]
+Claro
+
+Lili, [2026.12.14 16:03]
+sim
+
+Cinthia, [2026.12.14 16:03]
+sim, com certeza
+
+Andressa, [2026.12.14 16:03]
+Claro
+
+Andrea, [2026.12.14 16:03]
+Sim claro
+
+Levi, [2026.12.14 16:03]
+sim
+
+lorena, [2026.12.14 16:03]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e06c0859f4692c8175f65851df14f97b6f91846c1693543e24c382246d62fb6b.png)
+[Contexto 2](../../assets/originals/84d26ccf9cf6e97c705a8b6225c2cd0149fd42546bf8cdf76973d1f9fcdfe78b.png)
+[Contexto 3](../../assets/originals/6e495d30db60de206199e2127101dcd6bcfe4a4dd9f73cb5a1b5007f9c9a2563.png)
+[Contexto 4](../../assets/originals/63e8fa86cb4270ccac8f4942594136dc096bfebdea0afc85624ce51d877ec176.png)
+[Contexto 5](../../assets/originals/5c1ffe9320d98618f09e02e499800c2ea6976421eb36b7f47177b5329ebfc3d6.png)
+[Contexto 6](../../assets/originals/3fb1a0d1a1e8b72204d3a1fbf26031dc2b3b7adb403f86e21d056da04f79d2d5.png)
+[Contexto 7](../../assets/originals/4c9af8c0783bcefa4f22c12ef0afd9ae8ba88185980e06cba75fdb7e10277800.png)
+[Contexto 8](../../assets/originals/169e4c9037f1b66b977ed7bc6935c100208e2d7b79e4faa376823410140349e2.png)
+
