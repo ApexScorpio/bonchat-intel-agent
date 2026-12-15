@@ -233,3 +233,312 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a2ceae33cdb20b1f4b2152d494743fb73f2a6483d1e8f143cc3b27276ea580ab.png)
 [Contexto 8](../../assets/originals/7ada520361ad2a44a397466dc2ea5ff416e4c3147c169558f6ffe5cbf4e4563b.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/d0845fc7c3597eece6b4d7c681a5605392d6b83d9c37e4da988b1275438d7694.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.14 12:05]
+[ Foto ]
+
+TTLL, [2026.12.14 22:21]
+[ Foto ]
+
+Basílio, [2026.12.14 22:21]
+Que problema encontraste?
+
+gkajx, [2026.12.14 22:22]
+Encontraste algum problema? Posso ajudar-te.
+
+cynthia, [2026.12.14 22:33]
+Vc fez pela Okx?
+
+Túlio Vaz, [2026.12.14 22:34]
+[ Foto ]
+
+Paula Nunes, [2026.12.14 22:34]
+Deve receber hoje até às 23h59
+
+Anabela, [2026.12.14 22:34]
+[ Foto ]
+
+Anabela, [2026.12.14 22:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce65776d331c343e059cc2bb576845eeb9dfd8f34c1985a7ecc9a6af61f74a8c.png)
+[Contexto 2](../../assets/originals/9359283c6e8b43c3177544e308f4bf8a7b002d83b89be927ce05788e99468007.png)
+[Contexto 3](../../assets/originals/7924ea114812097d0cb63a5296e0edd8edb794220ea0167af10718d41f52d5da.png)
+[Contexto 4](../../assets/originals/d290e15842310baf7ebf4131b3fce311b0de48c921a6ec37eaaa125426b79fbd.png)
+[Contexto 5](../../assets/originals/ea5cdae6c8dbf95692dea93998e89b9cb59ae99f11e9c3baaa1e6a6fbb3aad27.png)
+[Contexto 6](../../assets/originals/0c6f9256522496647ff5ffcff27ca5de7fd16d09a40f81d80987b9ff0df7ce29.png)
+[Contexto 7](../../assets/originals/0ed9e7436f42f0aef3997b21a1f3a659036b1dd19724271fe310152f04ff6dbd.png)
+[Contexto 8](../../assets/originals/d0845fc7c3597eece6b4d7c681a5605392d6b83d9c37e4da988b1275438d7694.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/1544cc6e28b958e1f26eb1babe38763e836c7ab0259f1baf837895a66eaef812.png)
+
+```text
+Fati, [2026.12.14 12:02]
+[ Foto ]
+
+Alzira, [2026.12.14 12:03]
+[ Foto ]
+
+Amélia, [2026.12.14 12:03]
+[ Foto ]
+
+Silva, [2026.12.14 12:03]
+[ Foto ]
+
+Carlos, [2026.12.14 12:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 12:05]
+[ Foto ]
+
+TTLL, [2026.12.14 22:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00d1994708ed3e4438a6203e37dc25a122bd3a57354176801f756939b197ba1f.png)
+[Contexto 2](../../assets/originals/c124b987987d288f909b1815b752c6ee8e3604c61093b2ac2dc52783a4bacec2.png)
+[Contexto 3](../../assets/originals/5e990263582171dfbcefd6b24a03c561ac5c98d2718de50f16242d9651243c93.png)
+[Contexto 4](../../assets/originals/ed50192c7ac9898a8f3145ac8620f59c8413c98ca431243f16bf63030c796b20.png)
+[Contexto 5](../../assets/originals/ee8a1e2ef9399df0022d70b55ac432bd3e73cd280b0169c9f5d3dbdbd6c3924c.png)
+[Contexto 6](../../assets/originals/cfe1eb557284a617b8fb2a534c9cd93dea4b83eb8d52c113869c8e3971c491ee.png)
+[Contexto 7](../../assets/originals/885c877c9076a4e75b9ff12073a80c53b44933028a62d89e7d0f41902c628860.png)
+[Contexto 8](../../assets/originals/1544cc6e28b958e1f26eb1babe38763e836c7ab0259f1baf837895a66eaef812.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/e62f43f3aab64c21c2e2817fcbe10f5fac328d845e9b022f5d8cbb48411b4abf.png)
+
+```text
+Fátima, [2026.12.14 12:01]
+[ Foto ]
+
+Fátima, [2026.12.14 12:01]
+[ Foto ]
+
+Dalton Sousa, [2026.12.14 12:01]
+Bom dia , fiquei com o dinheiro pendente por causa da exchange , mas hoje fizeram o pagamento e não me chegou na TIMI Mall
+
+Dalton Sousa, [2026.12.14 12:01]
+[ Foto ]
+
+Dalton Sousa, [2026.12.14 12:01]
+[ Foto ]
+
+Salvador, [2026.12.14 12:01]
+[ Foto ]
+
+Fati, [2026.12.14 12:02]
+[ Foto ]
+
+Alzira, [2026.12.14 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1544cc6e28b958e1f26eb1babe38763e836c7ab0259f1baf837895a66eaef812.png)
+[Contexto 2](../../assets/originals/a9daf863d7dcf4884957900cd836fcdfe3d56232570dc9c876ccba90fca9e0eb.png)
+[Contexto 3](../../assets/originals/1a5fbf62549893370ac3e57832d7f1d518506319d2fca9ce90f372139528f6cc.png)
+[Contexto 4](../../assets/originals/375dd8a7af1276816d1349f7ec0beb00e1131dba734065b24517d309ec601402.png)
+[Contexto 5](../../assets/originals/d6f4c53f47ce5f0dd5f068e7aa60c04672c86cec9cfb848dfa0d822fcc0bab55.png)
+[Contexto 6](../../assets/originals/3afbf91138b5e9260e0541f18181f69bb7fc584e4110a2917ce8beab67393e83.png)
+[Contexto 7](../../assets/originals/ad6dea6d27f97c0501ffc89929dce3b4486dd33a9210e2278fe359043a70da14.png)
+[Contexto 8](../../assets/originals/e62f43f3aab64c21c2e2817fcbe10f5fac328d845e9b022f5d8cbb48411b4abf.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/3d986410ae0aa329e4a57265ed46c949bd4b45c774f8e13201e717cfab82add6.png)
+
+```text
+Matilde, [2026.12.14 11:54]
+[ Foto ]
+
+Matilde, [2026.12.14 11:55]
+Assim que der 12h00, começamos a comprar.
+
+TIMI Mall — Administrador, [2026.12.14 11:55]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 5 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Daniel, [2026.12.14 11:58]
+[ Foto ]
+
+Daniel, [2026.12.14 11:59]
+Está tudo pronto. Vamos começar a comprar os produtos do TIMI MALL. 😊
+
+TIMI Mall — Administrador, [2026.12.14 11:59]
+🚀🚀🚀 Atenção, parceiros: boas notícias, a compra dos produtos com benefícios da loja TIMI começou oficialmente.
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+
+Fátima, [2026.12.14 12:01]
+[ Foto ]
+
+Fátima, [2026.12.14 12:01]
+[ Foto ]
+
+Dalton Sousa, [2026.12.14 12:01]
+Bom dia , fiquei com o dinheiro pendente por causa da exchange , mas hoje fizeram o pagamento e não me chegou na TIMI Mall
+
+Dalton Sousa, [2026.12.14 12:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e62f43f3aab64c21c2e2817fcbe10f5fac328d845e9b022f5d8cbb48411b4abf.png)
+[Contexto 2](../../assets/originals/c84489939691db37dd727b0e7449f98c8f6255951916f0da56d744875982f4b5.png)
+[Contexto 3](../../assets/originals/2d645797a93f8b24c0692a03c292eba14f979fdf763245ff9d561b5ce294c38a.png)
+[Contexto 4](../../assets/originals/bb3f8dcced1d91b47e7e7fa30466021d66cea2694c3a195e3f5e0d48e7779dcd.png)
+[Contexto 5](../../assets/originals/35e26ec8108af2af2dbe56d6f044514519efc89804bea95adf8e7ca8d4998488.png)
+[Contexto 6](../../assets/originals/3e67facbfb62ed4e838f8f7be7ae97bd4e104afebe65c23538a6291779cbbaa5.png)
+[Contexto 7](../../assets/originals/a754ac721f53cfa5853b03ef268ed75db6c185d290bd2358cab72ffca88cec71.png)
+[Contexto 8](../../assets/originals/3d986410ae0aa329e4a57265ed46c949bd4b45c774f8e13201e717cfab82add6.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/5d253f66ba363f34aab055bf64d7816eb3e55b00d4cfedcc7e9b778e03077c71.png)
+
+```text
+ascaaa, [2026.12.14 11:48]
+[ Foto ]
+
+Carolina, [2026.12.14 11:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 11:50]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 10 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Carolina, [2026.12.14 11:50]
+Já está tudo pronto para comprar os produtos do TIMI MALL. Faltam 10 minutos. 👏
+
+Maria, [2026.12.14 11:52]
+[ Foto ]
+
+Maria, [2026.12.14 11:52]
+Os novos membros da equipa já estão prontos para comprar os produtos do TIMI MALL.
+
+Matilde, [2026.12.14 11:54]
+[ Foto ]
+
+Matilde, [2026.12.14 11:55]
+Assim que der 12h00, começamos a comprar.
+
+TIMI Mall — Administrador, [2026.12.14 11:55]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 5 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d986410ae0aa329e4a57265ed46c949bd4b45c774f8e13201e717cfab82add6.png)
+[Contexto 2](../../assets/originals/dfeae90569431b6cd4277837738d74271a338633924c5c59840b3f395172d6c6.png)
+[Contexto 3](../../assets/originals/04970af625b55db728fc0c3274a8d560fc866603b63bb77f7a6ed151775bfa77.png)
+[Contexto 4](../../assets/originals/36d84f0465b0327901487e37f131146941cee136b50bb910b78e248ed2beee6c.png)
+[Contexto 5](../../assets/originals/0e5a8e07a7cd7c5d083434ee9ce2eaf08be98bbf7df81690607b41a8f3edf054.png)
+[Contexto 6](../../assets/originals/da43834bca5e3bf98996335badfb1fc78378d22a97045caadd064ff17192b822.png)
+[Contexto 7](../../assets/originals/3ee40695d03b658c4ff901ac97d26efdb06065eb026c1506d08003dbc65bbf68.png)
+[Contexto 8](../../assets/originals/5d253f66ba363f34aab055bf64d7816eb3e55b00d4cfedcc7e9b778e03077c71.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/7eb6d6e43cace671e08b314c846f0b7e465cf8bd3dc18631ff9a6877e2eb22f7.png)
+
+```text
+António, [2026.12.14 11:27]
+[ Foto ]
+
+António, [2026.12.14 11:27]
+Já carreguei o valor correspondente a três compras
+
+TIMI Mall — Administrador, [2026.12.14 11:30]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 30 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.14 11:39]
+🚀🚀🚀 Atenção, parceiros: a compra dos produtos com benefícios da loja TIMI começa oficialmente dentro de 20 minutos! 🎁
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Sofia, [2026.12.14 11:40]
+[ Foto ]
+
+Sofia, [2026.12.14 11:40]
+Faltam 20 minutos para começar a comprar os produtos do TIMI MALL. Está tudo pronto.
+
+Elisa, [2026.12.14 11:44]
+[ Foto ]
+
+Elisa, [2026.12.14 11:44]
+Os fundos já estão devidamente preparados, a aguardar o início do horário de compra.
+
+ascaaa, [2026.12.14 11:48]
+[ Foto ]
+
+Carolina, [2026.12.14 11:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce73c289fb8f64144f56426b399edcd045f7b0a6770c9049d40083645be1b5ee.png)
+[Contexto 2](../../assets/originals/5f7353f395c3426075911990fb192f650161095164eb6b30fa800f082db32b32.png)
+[Contexto 3](../../assets/originals/9732e278b7841e768836a399756924e3b724cd34db8d8d3b54f05f3e71b225e2.png)
+[Contexto 4](../../assets/originals/bc4260ff564a76a0ac9853f8279fa9a55563712b0440806b337efb4107727cf7.png)
+[Contexto 5](../../assets/originals/46b2ce203d32feb2ab7075ef15c5836c1c56290982151168d801675732e25cd0.png)
+[Contexto 6](../../assets/originals/60428b8b11bc65170ad80e10b61dcf81687e9f33c381f872120a288ef57343a5.png)
+[Contexto 7](../../assets/originals/fa01283e1393804b2bb8640e23887fc6766f09e590d1928322e9e2c84a252af0.png)
+[Contexto 8](../../assets/originals/7eb6d6e43cace671e08b314c846f0b7e465cf8bd3dc18631ff9a6877e2eb22f7.png)
+
