@@ -3852,3 +3852,628 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b33b9159c5532e4f748a284fe7ae22ef12afc5066f2ef611163ade34c3d8f7c2.png)
 [Contexto 8](../../assets/originals/b1d1118c239fe4fc77b3e60d8e8fa4a55d5158c7c53c57cf1647ce44db5fa040.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/5780b000b6a99d34523eb079a3a8eeb370e351240af939573fa8989e9cc0ef4f.png)
+
+```text
+joelma, [2026.12.14 21:11]
+sim
+
+jociel soares, [2026.12.14 21:11]
+sim
+
+Maria, [2026.12.14 21:11]
+sim
+
+Alexandre, [2026.12.14 21:11]
+Im
+
+Carlos, [2026.12.14 21:11]
+sim
+
+Andreia B., [2026.12.14 21:11]
+sim
+
+Zuleica, [2026.12.14 21:11]
+sim
+
+Paulo, [2026.12.14 21:11]
+sim, acredito
+
+Rosina, [2026.12.14 21:11]
+sim
+
+Santana, [2026.12.14 21:11]
+sim
+
+Salomé, [2026.12.14 21:11]
+sim
+
+Antonio Cabello, [2026.12.14 21:11]
+Sim
+
+Nabiça, [2026.12.14 21:11]
+sim
+
+Lena Reis, [2026.12.14 21:11]
+sim
+
+Jose Sequeira, [2026.12.14 21:11]
+sim
+
+Donay, [2026.12.14 21:11]
+Sim
+
+LihMartins, [2026.12.14 21:11]
+sim
+
+Max, [2026.12.14 21:11]
+sim
+
+Liliana, [2026.12.14 21:11]
+Sim
+
+Pinto, [2026.12.14 21:11]
+sim
+
+monteiro dos reis, [2026.12.14 21:11]
+sim
+
+Alis, [2026.12.14 21:11]
+sim
+
+Nadisonc7, [2026.12.14 21:11]
+sim
+
+Gustavo Gomes, [2026.12.14 21:11]
+sim temos vários exemplos
+
+Anizalda Pires, [2026.12.14 21:11]
+acredito
+
+Dayana, [2026.12.14 21:11]
+sim
+
+Armando, [2026.12.14 21:11]
+Sim
+
+Sandra sousa, [2026.12.14 21:11]
+sim
+
+Tatarovska, [2026.12.14 21:11]
+acredito
+
+Lourenço, [2026.12.14 21:11]
+A
+
+Pedro Azevedo, [2026.12.14 21:11]
+sim
+
+Zezinho, [2026.12.14 21:11]
+sim
+
+rufinocá, [2026.12.14 21:11]
+sim
+
+Taylor, [2026.12.14 21:11]
+Sim
+
+Guerreiro, [2026.12.14 21:11]
+sim
+
+Bruno, [2026.12.14 21:11]
+sim claro
+
+Ligia, [2026.12.14 21:11]
+sim
+
+Mily, [2026.12.14 21:11]
+Sim
+
+Patrício, [2026.12.14 21:11]
+Sim
+
+hcristina, [2026.12.14 21:11]
+sim
+
+Gouveia, [2026.12.14 21:11]
+sim
+
+Paulo Ramalho, [2026.12.14 21:11]
+sim
+
+João silva, [2026.12.14 21:11]
+sim
+
+silva, [2026.12.14 21:11]
+sim
+
+Alex Souza Colombo, [2026.12.14 21:11]
+sim
+
+Gabriel, [2026.12.14 21:11]
+Sim
+
+maria, [2026.12.14 21:11]
+talvez
+
+Rosamila, [2026.12.14 21:11]
+claro que sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1d1118c239fe4fc77b3e60d8e8fa4a55d5158c7c53c57cf1647ce44db5fa040.png)
+[Contexto 2](../../assets/originals/7f758edb4b7439c2d5e434b28d0a528120c211900e31f9b574f885d458ed5177.png)
+[Contexto 3](../../assets/originals/70cc54e111e56cb2894eb488f7cf5972dc4b30f56c9450d72599a7dcbd2309f5.png)
+[Contexto 4](../../assets/originals/61e51e8761d7c7bbddb7fd79a6f1012a960711f154a04bc89e393c27b6512d73.png)
+[Contexto 5](../../assets/originals/7d5a8433b1ec69cae06a70d7ca4c27f894d2b67f8336ba17d90b2b0cbd9fee95.png)
+[Contexto 6](../../assets/originals/76456f80bd0d454fcd42d0cc624d1493de37927fe2db151049a54bbb62519a3b.png)
+[Contexto 7](../../assets/originals/f2aaac81e08ee3b2de19a18345aa670f99cce904612f288fba85892729153f18.png)
+[Contexto 8](../../assets/originals/5780b000b6a99d34523eb079a3a8eeb370e351240af939573fa8989e9cc0ef4f.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/a0cd93f1e9378c43846fd85019d4dc18f0184ab74958a97a17a51fbfd56f5d2b.png)
+
+```text
+Albertino Costa, [2026.12.14 21:11]
+sim
+
+Dinis, [2026.12.14 21:11]
+sim
+
+Natalya 🌺, [2026.12.14 21:11]
+sim
+
+Lana, [2026.12.14 21:11]
+Sim
+
+Laura, [2026.12.14 21:11]
+sim
+
+Suzi, [2026.12.14 21:11]
+claro que sim
+
+PC Cosmetics - Paula Cristina, [2026.12.14 21:11]
+sim
+
+Alessandro, [2026.12.14 21:11]
+sim
+
+Calebe, [2026.12.14 21:11]
+sim
+
+António Matias, [2026.12.14 21:11]
+sim
+
+Crespo, [2026.12.14 21:11]
+sim
+
+Joao, [2026.12.14 21:11]
+Sim
+
+Joana, [2026.12.14 21:11]
+sim
+
+Luciana Monteiro, [2026.12.14 21:11]
+sim
+
+mary, [2026.12.14 21:11]
+Sim
+
+Regina Marcelo, [2026.12.14 21:11]
+sim
+
+Lucília, [2026.12.14 21:11]
+sim
+
+Welington, [2026.12.14 21:11]
+sim
+
+Adaisa, [2026.12.14 21:11]
+sim
+
+Carla, [2026.12.14 21:11]
+Sim
+
+luiza, [2026.12.14 21:11]
+sim
+
+Suely Domingues, [2026.12.14 21:11]
+sim
+
+Nelson Figueiras, [2026.12.14 21:11]
+sim
+
+Alessandra, [2026.12.14 21:11]
+é  possível
+
+Edgar Afonso, [2026.12.14 21:11]
+Sim
+
+Santos, [2026.12.14 21:11]
+Sim
+
+Rosa, [2026.12.14 21:11]
+sim
+
+Samuel jr, [2026.12.14 21:11]
+sim
+
+catarina, [2026.12.14 21:11]
+Sim
+
+maria quintinhas, [2026.12.14 21:11]
+sim
+
+Elly, [2026.12.14 21:11]
+sim
+
+Mélanie, [2026.12.14 21:11]
+sim
+
+Papi, [2026.12.14 21:11]
+sim
+
+silva, [2026.12.14 21:11]
+sim
+
+diogo.31, [2026.12.14 21:11]
+Sim
+
+Ana Clara, [2026.12.14 21:11]
+sim
+
+joelma, [2026.12.14 21:11]
+sim
+
+jociel soares, [2026.12.14 21:11]
+sim
+
+Maria, [2026.12.14 21:11]
+sim
+
+Alexandre, [2026.12.14 21:11]
+Im
+
+Carlos, [2026.12.14 21:11]
+sim
+
+Andreia B., [2026.12.14 21:11]
+sim
+
+Zuleica, [2026.12.14 21:11]
+sim
+
+Paulo, [2026.12.14 21:11]
+sim, acredito
+
+Rosina, [2026.12.14 21:11]
+sim
+
+Santana, [2026.12.14 21:11]
+sim
+
+Salomé, [2026.12.14 21:11]
+sim
+
+Antonio Cabello, [2026.12.14 21:11]
+Sim
+
+Nabiça, [2026.12.14 21:11]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5780b000b6a99d34523eb079a3a8eeb370e351240af939573fa8989e9cc0ef4f.png)
+[Contexto 2](../../assets/originals/ce7d18c500d0f78a1441039cc6ddef75877065d0765ccae9fa3ee19d9b92426d.png)
+[Contexto 3](../../assets/originals/a8ea38ca430fe42c777b951772ada04ade3101a2ad1bb6c36709666b840b07d9.png)
+[Contexto 4](../../assets/originals/fa750abed4927f8e59eb659139c049cd85698e9910a6c3453fa8b07e2dd62733.png)
+[Contexto 5](../../assets/originals/806b62f67ddd20ea21e933fd8ff29cdc7876ea2818498bb2e355c47468fc2278.png)
+[Contexto 6](../../assets/originals/ea6ceeaf5b1cea9d77d54d3704ab92c53f25baad63ed95ce7a98f85b5c23861e.png)
+[Contexto 7](../../assets/originals/68de38b0bd749178963fed3678b8cfab1d1fe95e746e04964243e1c2df730135.png)
+[Contexto 8](../../assets/originals/a0cd93f1e9378c43846fd85019d4dc18f0184ab74958a97a17a51fbfd56f5d2b.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/cb17e7b326a8e236fec3431a954fa3a4e1a335ade746c0c0a6ff5c55b6e43145.png)
+
+```text
+Rhayssa, [2026.12.14 21:11]
+Sim
+
+OC, [2026.12.14 21:11]
+Sim acredito
+
+Valter, [2026.12.14 21:11]
+sim
+
+lauri, [2026.12.14 21:11]
+sim
+
+Alexandra, [2026.12.14 21:11]
+sim
+
+kety, [2026.12.14 21:11]
+sim
+
+Rick, [2026.12.14 21:11]
+sim
+
+oliveira, [2026.12.14 21:11]
+sim
+
+Jhonatan, [2026.12.14 21:11]
+sim
+
+Márcia Pereira, [2026.12.14 21:11]
+Sim
+
+Vânia, [2026.12.14 21:11]
+sim
+
+tatiana, [2026.12.14 21:11]
+sim
+
+Sophie, [2026.12.14 21:11]
+Sim
+
+Olinda, [2026.12.14 21:11]
+sim
+
+Nunes, [2026.12.14 21:11]
+sim
+
+Mafalda Sofia, [2026.12.14 21:11]
+sim
+
+SiriusBar, [2026.12.14 21:11]
+sim
+
+Aliona, [2026.12.14 21:11]
+sim
+
+raphiki, [2026.12.14 21:11]
+Sim
+
+Pardal, [2026.12.14 21:11]
+sim
+
+Rutinha, [2026.12.14 21:11]
+sim
+
+solrac, [2026.12.14 21:11]
+Sim
+
+Braz, [2026.12.14 21:11]
+sim
+
+Nuno Soares, [2026.12.14 21:11]
+sim
+
+Paulo, [2026.12.14 21:11]
+sim
+
+Gouveia, [2026.12.14 21:11]
+Sim
+
+Raiane Schlickmann, [2026.12.14 21:11]
+sim
+
+Said Ali, [2026.12.14 21:11]
+Sim
+
+Janaina Cordeiro, [2026.12.14 21:11]
+sim
+
+cruz, [2026.12.14 21:11]
+sim
+
+David, [2026.12.14 21:11]
+Sim
+
+Israel ribeiro, [2026.12.14 21:11]
+sim
+
+Lucas Leal, [2026.12.14 21:11]
+sim
+
+Eva Horta, [2026.12.14 21:11]
+sim
+
+Santos, [2026.12.14 21:11]
+sim
+
+Albertino Costa, [2026.12.14 21:11]
+sim
+
+Dinis, [2026.12.14 21:11]
+sim
+
+Natalya 🌺, [2026.12.14 21:11]
+sim
+
+Lana, [2026.12.14 21:11]
+Sim
+
+Laura, [2026.12.14 21:11]
+sim
+
+Suzi, [2026.12.14 21:11]
+claro que sim
+
+PC Cosmetics - Paula Cristina, [2026.12.14 21:11]
+sim
+
+Alessandro, [2026.12.14 21:11]
+sim
+
+Calebe, [2026.12.14 21:11]
+sim
+
+António Matias, [2026.12.14 21:11]
+sim
+
+Crespo, [2026.12.14 21:11]
+sim
+
+Joao, [2026.12.14 21:11]
+Sim
+
+Joana, [2026.12.14 21:11]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0cd93f1e9378c43846fd85019d4dc18f0184ab74958a97a17a51fbfd56f5d2b.png)
+[Contexto 2](../../assets/originals/371d17dbf38679000c5166906107bbdae31367d29f014146feead9ed5eb7f0c8.png)
+[Contexto 3](../../assets/originals/2950b09980cdcebaa130640c8c77bf729407fab33a1b74b5aa8f581c487518c5.png)
+[Contexto 4](../../assets/originals/9b66ae1d96ae30fb312deb22c1fbdd952720509d1a739137caf1d38ac0242689.png)
+[Contexto 5](../../assets/originals/8049485ff2c6eeb74e658e6c709a6f2854b9cf2ea7ed18afaf544289929c4487.png)
+[Contexto 6](../../assets/originals/8f87b019b8502aed30865dd94fcde3cf7afd683147a77f93a26b12bc0ebadf23.png)
+[Contexto 7](../../assets/originals/cdbf5d7b5c97d6dc9eee0e077409d94afa30c153e8040093fbb0a870c8bc6098.png)
+[Contexto 8](../../assets/originals/cb17e7b326a8e236fec3431a954fa3a4e1a335ade746c0c0a6ff5c55b6e43145.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/7ab06cb16b1d8593273abf4bb8b47286ec0fc5bf6cce69fcff95ce894f083c73.png)
+
+```text
+Theodore, [2026.12.14 21:08]
+Para alcançar a meta faseada de 2% de quota de mercado até ao final de dezembro, a empresa lançou agora uma campanha promocional por tempo limitado, esperando aproveitar esta iniciativa para aumentar ainda mais a visibilidade do mercado, dar a conhecer a plataforma a mais parceiros novos e antigos, e também criar mais oportunidades de comunicação para o desenvolvimento da equipa.
+
+Theodore, [2026.12.14 21:09]
+A maior característica desta campanha é que tanto os parceiros novos como os antigos podem usufruir dos benefícios correspondentes.
+
+Theodore, [2026.12.14 21:09]
+Para os parceiros antigos, a recompensa de recomendação aumenta 50% adicionais, dando a todos a oportunidade de obter uma recompensa de recomendação mais elevada ao mesmo tempo que partilham a campanha e ajudam os novos membros a conhecer a plataforma.
+
+Theodore, [2026.12.14 21:09]
+Para os novos parceiros, após adquirirem o equipamento do nível correspondente, podem ainda ter a oportunidade de experimentar um equipamento de nível superior, dando aos novos membros mais oportunidades de conhecerem realmente o produto.
+
+Theodore, [2026.12.14 21:10]
+Portanto, espero que todos os responsáveis não se limitem a reencaminhar a imagem da campanha, mas que compreendam ativamente o conteúdo da campanha, contactem proativamente os membros da equipa e transmitam a informação com exatidão a todos.
+
+Theodore, [2026.12.14 21:11]
+O período desta campanha é de 14 a 20 de dezembro; consultem a imagem da campanha para conhecerem os benefícios específicos. Ao partilharem, devem também explicar claramente as condições relevantes, para que cada pessoa compreenda bem e decida de forma autónoma se quer participar.
+
+Theodore, [2026.12.14 21:11]
+Caros parceiros, gostaria primeiro de vos fazer uma pergunta: acreditam que uma pessoa pode ganhar 2175 dólares num só dia?
+
+Isabelly, [2026.12.14 21:11]
+Sim
+
+cintia cortes, [2026.12.14 21:11]
+Sim
+
+Nuno Rebelo, [2026.12.14 21:11]
+sim
+
+YARA VARELA, [2026.12.14 21:11]
+sim
+
+Simão, [2026.12.14 21:11]
+sim
+
+marinho, [2026.12.14 21:11]
+sim
+
+Helenice, [2026.12.14 21:11]
+Sim
+
+Marco, [2026.12.14 21:11]
+sim
+
+Pedro Panizzo, [2026.12.14 21:11]
+sim
+
+MORETTO, [2026.12.14 21:11]
+Creio que sim
+
+Carlos, [2026.12.14 21:11]
+sim
+
+JbAlberto, [2026.12.14 21:11]
+sim
+
+Alexandre, [2026.12.14 21:11]
+sim
+
+Sílvia Diogo, [2026.12.14 21:11]
+sim
+
+Eduardo Viegas, [2026.12.14 21:11]
+Sim
+
+nuñez, [2026.12.14 21:11]
+sim
+
+Andreia, [2026.12.14 21:11]
+Sim
+
+jhordan, [2026.12.14 21:11]
+Sim
+
+Daisy, [2026.12.14 21:11]
+N TIMI sim
+
+Madalena Rodrigues, [2026.12.14 21:11]
+Sim
+
+renato, [2026.12.14 21:11]
+Sim
+
+Jorgedias, [2026.12.14 21:11]
+sim
+
+Iuliana Sacara, [2026.12.14 21:11]
+sim
+
+Rhayssa, [2026.12.14 21:11]
+Sim
+
+OC, [2026.12.14 21:11]
+Sim acredito
+
+Valter, [2026.12.14 21:11]
+sim
+
+lauri, [2026.12.14 21:11]
+sim
+
+Alexandra, [2026.12.14 21:11]
+sim
+
+kety, [2026.12.14 21:11]
+sim
+
+Rick, [2026.12.14 21:11]
+sim
+
+oliveira, [2026.12.14 21:11]
+sim
+
+Jhonatan, [2026.12.14 21:11]
+sim
+
+Márcia Pereira, [2026.12.14 21:11]
+Sim
+
+Vânia, [2026.12.14 21:11]
+sim
+
+tatiana, [2026.12.14 21:11]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6daba705166b67cc6ea627353a29acf3a22abfa6de04423e4637d6d48553594a.png)
+[Contexto 2](../../assets/originals/74010e1144151b44989d7d0197e9d14435d555991e90ebac91ae41fad6ca8bfe.png)
+[Contexto 3](../../assets/originals/c0c6f01e2df556015394486ff2439446dafc5e916b10f122b46e3990653a9af5.png)
+[Contexto 4](../../assets/originals/62b2ddae4721e1ec04a97247b92ee72d5ef4ed93820f2f02f7605833317de83d.png)
+[Contexto 5](../../assets/originals/1dbe683cd6eafe7102eb796bbaad226f0439ac067d3a6086e4b010d220a6ba9e.png)
+[Contexto 6](../../assets/originals/c74c8d78f049ed40c8b1df8318da38e4e409e8d6a68592b0b04807b6e8dabf63.png)
+[Contexto 7](../../assets/originals/e9ba04dd9bbe5e4a659d4d8f85d8c82a5439679fe5b706d8b392d28eb1add8a7.png)
+[Contexto 8](../../assets/originals/7ab06cb16b1d8593273abf4bb8b47286ec0fc5bf6cce69fcff95ce894f083c73.png)
+
