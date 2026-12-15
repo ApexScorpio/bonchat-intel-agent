@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T18:16:47.029809",
+  "at": "2026-12-15T18:18:04.598095",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - LACUNA NATIVA E CONTROLOS",
   "target_date": "2026-12-14",
@@ -92,17 +92,19 @@
       "remote_commit": "381b17533517c61393f582474dae1d38ff6c3e01"
     },
     "Theodore.Grupo de Agentes20": {
-      "complete": false,
-      "read_complete": false,
-      "reason": "leitura nativa por lotes",
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
       "group_header_verified": true,
-      "scan_key": "5e57f6ea2736ce538419c582af0eaf4c671d03941711eb3fcdb9504d9813f37b",
-      "frames": 16,
+      "scan_key": "6b03baef7aa865ea50f2be037584b64e60ece65761b6b98f01c923fe7d823e14",
+      "frames": 23,
+      "draft_exported": true,
       "boundary_review_required": false,
-      "elapsed_seconds": 615.547,
-      "native_text_complete": false,
-      "native_blocks": 9,
-      "native_error_count": 2
+      "elapsed_seconds": 489.109,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/6b03baef7aa865ea50f2be037584b64e60ece65761b6b98f01c923fe7d823e14/index.md",
+      "remote_commit": "e18524b7b44896a64857e3df02ce29dd787e8296"
     },
     "TIMI Mall": {
       "complete": true,
@@ -156,19 +158,20 @@
     "887e6c2809fcb1f3780dead4db4304cceac7b25c59080fe3b0e5a651c97719a0",
     "d6df02826d0ee989ca9a971916cb4cefccd4bdd6889ececfd7968b712b7e8e40",
     "4d57d3503a929c607a041f9407310f7a4123e9ddc8b4930a64bc8db799c7298e",
-    "6871a1956af3590dbcfb0d309d607037dd2095f9897840dc40040c83f565fdcd"
+    "6871a1956af3590dbcfb0d309d607037dd2095f9897840dc40040c83f565fdcd",
+    "6b03baef7aa865ea50f2be037584b64e60ece65761b6b98f01c923fe7d823e14"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 111,
-    "native_copy_seconds": 305.58,
+    "native_copy_calls": 113,
+    "native_copy_seconds": 309.955,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4740.282,
-    "native_batch_elapsed_seconds": 3696.268,
-    "native_batch_views": 852,
-    "native_batch_messages": 2066
+    "elapsed_seconds": 4817.844,
+    "native_batch_elapsed_seconds": 3748.559,
+    "native_batch_views": 868,
+    "native_batch_messages": 2088
   },
   "purpose": null,
   "scope_id": null,
@@ -1498,9 +1501,9 @@
     {
       "scan_key": "5e57f6ea2736ce538419c582af0eaf4c671d03941711eb3fcdb9504d9813f37b",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 16,
+      "frames": 30,
       "captured_at": "2026-12-15T00:31:35.927997"
     }
   ],
-  "latest_native_commit": "9d7cd3c4023876ee92d45b8564ef3a8a679d3e75"
+  "latest_native_commit": "e18524b7b44896a64857e3df02ce29dd787e8296"
 }
