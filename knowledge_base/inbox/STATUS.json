@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T18:18:04.598095",
+  "at": "2026-12-15T18:19:36.683348",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - LACUNA NATIVA E CONTROLOS",
   "target_date": "2026-12-14",
@@ -138,14 +138,13 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "scan_key": "9392f4cca770621f29350d75d1f7293c506e2eabdfc39a04cf4f3588a7d29543",
-      "frames": 46,
+      "reason": "leitura nativa por lotes",
+      "scan_key": "37edbc93eeb327e84e6302f107348fcba6881420e7471657fe182111e67895e6",
+      "frames": 4,
       "read_complete": false,
-      "native_blocks": 8,
+      "native_blocks": 4,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_BOTTOM_MESSAGE_NOT_CONFIRMED"
+      "native_text_complete": false
     }
   },
   "complete": false,
@@ -164,14 +163,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 113,
-    "native_copy_seconds": 309.955,
+    "native_copy_calls": 114,
+    "native_copy_seconds": 312.349,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4817.844,
-    "native_batch_elapsed_seconds": 3748.559,
-    "native_batch_views": 868,
-    "native_batch_messages": 2088
+    "elapsed_seconds": 4909.938,
+    "native_batch_elapsed_seconds": 3753.052,
+    "native_batch_views": 869,
+    "native_batch_messages": 2091
   },
   "purpose": null,
   "scope_id": null,
@@ -1503,6 +1502,12 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 30,
       "captured_at": "2026-12-15T00:31:35.927997"
+    },
+    {
+      "scan_key": "37edbc93eeb327e84e6302f107348fcba6881420e7471657fe182111e67895e6",
+      "channel": "TIMI-68",
+      "frames": 4,
+      "captured_at": "2026-12-15T00:45:25.854910"
     }
   ],
   "latest_native_commit": "e18524b7b44896a64857e3df02ce29dd787e8296"
