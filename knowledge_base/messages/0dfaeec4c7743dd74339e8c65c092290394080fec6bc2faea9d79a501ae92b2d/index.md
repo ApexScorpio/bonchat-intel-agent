@@ -8004,3 +8004,177 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a8019c075548c2425b360aba09c3b048dcc9f99a2dab67d5e3e408ce54df3144.png)
 [Contexto 8](../../assets/originals/5514be871b047f4bc8f40801d34536851c734d322bd6577361f1193cf1e8aa0d.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/8aa85af74158064605ca3b60a609a3b2e0e84c6864f2e21c7536ca4c5f489e98.png)
+
+```text
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5514be871b047f4bc8f40801d34536851c734d322bd6577361f1193cf1e8aa0d.png)
+[Contexto 2](../../assets/originals/61700c6eff37d6bb3677d1dcf2cb55ccd8ad08dcc45ee0410118692e4a64f4c1.png)
+[Contexto 3](../../assets/originals/61961c238775ebf42e17bac918f3163c2bd5407860ee4dd8ba93cc333c36ea03.png)
+[Contexto 4](../../assets/originals/1b33cbdbc8f0fac4a4c81189d7e12a826ca8d33c9d49c944d833d7912b63baed.png)
+[Contexto 5](../../assets/originals/fd8db8e8a54f45e629bddc2ab37dad7b2d0cc70e8adeb079609d605269cb5905.png)
+[Contexto 6](../../assets/originals/bef01e2b4904ef22b6009e5eb27d73e46ff21ba73900790dd6092e674d0667f4.png)
+[Contexto 7](../../assets/originals/15d1c1ff37bd92f85145ea23299c12d4d710b91e154e9ae177ab702323d19a98.png)
+[Contexto 8](../../assets/originals/8aa85af74158064605ca3b60a609a3b2e0e84c6864f2e21c7536ca4c5f489e98.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/07b9aa77072ecbb41fb668da3d0c37a8fcbc8d559750b8e1e8c859e98ec973e4.png)
+
+```text
+sousa Pontes, [2026.12.14 15:54]
+Boa tarde
+
+Delfina, [2026.12.14 15:55]
+[ Foto ]
+
+soares, [2026.12.14 15:55]
+Boa tarde Timi
+
+Nadia, [2026.12.14 15:56]
+boa tarde
+
+António, [2026.12.14 15:56]
+boa tarde
+
+TIMI, [2026.12.14 15:56]
+[ Vídeo ]
+
+Delfina, [2026.12.14 15:56]
+O dispositivo T6, durante 7 dias, dá um rendimento total de 847 USDT.
+
+TIMI, [2026.12.14 15:56]
+[ Vídeo ]
+
+Laura, [2026.12.14 15:57]
+boa tarde
+
+Maurício, [2026.12.14 15:57]
+boa
+
+Vailavai, [2026.12.14 15:57]
+[ Foto ]
+
+Anibal, [2026.12.14 15:58]
+boas timi
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+
+vera, [2026.12.14 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8aa85af74158064605ca3b60a609a3b2e0e84c6864f2e21c7536ca4c5f489e98.png)
+[Contexto 2](../../assets/originals/b013b2f5ba2eab7b6390181eec56777cd3f0c1e1cd860bf7ec237591630a1371.png)
+[Contexto 3](../../assets/originals/d659cc5167baf1ebd7160dd7e1720385f8590ab11f4bca0d3b2fb6410ea4d5bd.png)
+[Contexto 4](../../assets/originals/3da03577add394df8cbfc1ed80d0f5e4282068189eba493ff7cf3b6c7189bcfe.png)
+[Contexto 5](../../assets/originals/d690dda035ff0c88c68d17c35476e887fc5773765c980b3922013e26b76beed1.png)
+[Contexto 6](../../assets/originals/c029bff59e61358af7e3ff32677ad0521045871f0806f6c4a95f93a41fa10f79.png)
+[Contexto 7](../../assets/originals/1e78529aae3963795cbed21c90721cdd79d03f442f16248e83e17341c569016d.png)
+[Contexto 8](../../assets/originals/07b9aa77072ecbb41fb668da3d0c37a8fcbc8d559750b8e1e8c859e98ec973e4.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/ff609e9cfda699e667940bf12fe0a05bb918e091dbe273efbe0462cb53c45486.png)
+
+```text
+Raul, [2026.12.14 15:43]
+Esta campanha de fim de ano é uma boa oportunidade para conhecer novos benefícios mas devemos agir com responsabilidade sem procurar recompensas a todo o custo ou exagerar os rendimentos É importante esclarecer todas as condições para apoiar melhor a equipa e entrar em 2027 com confiança 🎉
+
+Silva, [2026.12.14 15:43]
+Mais um camarada na equipa timi . muito obrigado @James Vick  por todo o apoio que nos dás na arca dos sonhos  ! És incansável na ajuda a toda a gente ! sem ti não seria possível 🙏👍👍
+
+TIMI, [2026.12.14 15:44]
+[ Vídeo ]
+
+marquinho, [2026.12.14 15:46]
+boa tarde
+
+marquinho, [2026.12.14 15:47]
+boa tarde
+
+Aires, [2026.12.14 15:48]
+[ Foto ]
+
+Aires, [2026.12.14 15:48]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Delfina, [2026.12.14 15:48]
+A pessoa que me convidou ajudou-me a comprar o dispositivo T5 e a juntar-me ao TIMI com sucesso como parceiro.
+
+nuñez, [2026.12.14 15:49]
+boa tarde
+
+TIMI, [2026.12.14 15:51]
+[ Vídeo ]
+
+TIMI, [2026.12.14 15:51]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+TIMI, [2026.12.14 15:52]
+[ Vídeo ]
+
+TIMI, [2026.12.14 15:52]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Adriano, [2026.12.14 15:53]
+boa tarde
+
+Salvador, [2026.12.14 15:54]
+Parabéns 👏🏻👏🏻
+
+Andressa, [2026.12.14 15:54]
+Boa tarde
+
+sousa Pontes, [2026.12.14 15:54]
+Boa tarde
+
+Delfina, [2026.12.14 15:55]
+[ Foto ]
+
+soares, [2026.12.14 15:55]
+Boa tarde Timi
+
+Nadia, [2026.12.14 15:56]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07b9aa77072ecbb41fb668da3d0c37a8fcbc8d559750b8e1e8c859e98ec973e4.png)
+[Contexto 2](../../assets/originals/383918005369bed3a5a260a5f07809ab80d8fd6f2ed4926dc4d56921e0a87891.png)
+[Contexto 3](../../assets/originals/2c8caea05b46e5cc68bb4e567a0a54a6570943bb87c0af81dd2483608048a7ba.png)
+[Contexto 4](../../assets/originals/05cece8002398740c1d0dbbbdb71992de93b4b776971b577723b4058fc6283d4.png)
+[Contexto 5](../../assets/originals/c6725eab4d92b799a68913e9f3edd9f8becf0153de2383d7329102efb74c2c3d.png)
+[Contexto 6](../../assets/originals/1a359a2c53704730ec1fee0bd9d6a71a982fbe2c70a6f34ab800f268ab15c55d.png)
+[Contexto 7](../../assets/originals/4bce96a94fb17847749410b8a111631ae9ddac51266ff364421925ff077b59f1.png)
+[Contexto 8](../../assets/originals/ff609e9cfda699e667940bf12fe0a05bb918e091dbe273efbe0462cb53c45486.png)
+
