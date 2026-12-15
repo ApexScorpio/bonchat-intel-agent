@@ -2226,3 +2226,226 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/df93ae98c5d732815a8b289f501f22fa226ac6347357d559b28f2adeff2de2db.png)
 [Contexto 8](../../assets/originals/c0f32ffb839f90ed794563873b8a6743cbea36b1ab425986300975bcb7bc7f51.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/64532540ad00c0f588b568b9ca6c0d2c1cd4e0b590d7a041394cefa4920b8849.png)
+
+```text
+ligia, [2026.12.14 21:11]
+presente
+
+Andrea, [2026.12.14 21:11]
+Presente
+
+maria, [2026.12.14 21:11]
+Presente
+
+Mel07, [2026.12.14 21:12]
+já começou a interação
+
+Krisnne, [2026.12.14 21:12]
+Presente
+
+Graça Guerreiro, [2026.12.14 21:12]
+pronto
+
+Filipe Mealha, [2026.12.14 21:12]
+856456
+
+Rui Santos, [2026.12.14 21:12]
+[ Foto ]
+
+santiago, [2026.12.14 21:12]
+Presente
+
+santos, [2026.12.14 21:12]
+presente
+
+ingred, [2026.12.14 21:12]
+Presente
+
+ingred, [2026.12.14 21:12]
+Boa noite
+
+Candumba, [2026.12.14 21:12]
+Presente
+
+Batista, [2026.12.14 21:13]
+✌
+
+Andrade, [2026.12.14 21:13]
+Presente
+
+Fabiano, [2026.12.14 21:13]
+presente
+
+Junior Almeida, [2026.12.14 21:13]
+Presente
+
+Maria Fernandes, [2026.12.14 21:13]
+eu estou present
+
+Cação, [2026.12.14 21:13]
+presente
+
+Rita Guanilho, [2026.12.14 21:13]
+Presente
+
+Leonardo, [2026.12.14 21:13]
+presente
+
+bea, [2026.12.14 21:13]
+presente !
+
+vivian, [2026.12.14 21:13]
+Presente
+
+endley.castro@icloud.com, [2026.12.14 21:13]
+Presente
+
+Juliana, [2026.12.14 21:13]
+[ Foto ]
+
+Juliana, [2026.12.14 21:13]
+4° dia da Timi
+
+iris, [2026.12.14 21:13]
+Sim
+
+iris, [2026.12.14 21:14]
+Presente
+
+Juninho, [2026.12.14 21:14]
+um dia da timi
+
+Juliana, [2026.12.14 21:14]
+urrullllll 🔥🔥
+
+Tatss, [2026.12.14 21:14]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0f32ffb839f90ed794563873b8a6743cbea36b1ab425986300975bcb7bc7f51.png)
+[Contexto 2](../../assets/originals/91dd8e3119b97a15be8252d808faf4ab0540e1230ffb1a80d6491917c3ea6da0.png)
+[Contexto 3](../../assets/originals/2f0260098a8560e0d39319ee778fbf5f96b39d064442e32b43fedde422abf34d.png)
+[Contexto 4](../../assets/originals/11f31e53b338dc3f9e351a9ee6493fb8d59363a263839d60a59d19ec91cd85af.png)
+[Contexto 5](../../assets/originals/70da08b07231641d75cf11982062da5c1d785f4c1ad53a0f252b5b794d79d521.png)
+[Contexto 6](../../assets/originals/cde660e46880689b547ac2b24d84a449ee1be31c37cb1764284278b6bc6287f8.png)
+[Contexto 7](../../assets/originals/88fd0f3ceb48e654fea7359ffe32d8a2d7a0769a663976dea866803a0049fe28.png)
+[Contexto 8](../../assets/originals/64532540ad00c0f588b568b9ca6c0d2c1cd4e0b590d7a041394cefa4920b8849.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/f3090cf66e321d4763cb42c438d0c8559ef9143cd934ea581e2b40c18fa8bfb5.png)
+
+```text
+Mariana Ferreira, [2026.12.14 21:10]
+Boa noite
+
+edu, [2026.12.14 21:10]
+[ Foto ]
+
+Martins, [2026.12.14 21:10]
+presente
+
+yuhri, [2026.12.14 21:10]
+Presente
+
+TIMI--NO.08, [2026.12.14 21:10]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.14 21:10]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Andremira, [2026.12.14 21:10]
+Presente
+
+Gleyce, [2026.12.14 21:10]
+Boa noite! É impossível acompanhar as vezes o código, devido a quantidade de mensagens.
+
+Hele, [2026.12.14 21:10]
+Presente 💝
+
+Sara, [2026.12.14 21:11]
+boa noite
+
+joao diogo, [2026.12.14 21:11]
+Boa noite
+
+carlos, [2026.12.14 21:11]
+presente
+
+adelina, [2026.12.14 21:11]
+Presente
+
+vitor yudi, [2026.12.14 21:11]
+Presente
+
+gisa, [2026.12.14 21:11]
+Presente
+
+Marcio, [2026.12.14 21:11]
+Presente
+
+Juninho, [2026.12.14 21:11]
+presente
+
+C Abreu, [2026.12.14 21:11]
+presente
+
+Ana Rita, [2026.12.14 21:11]
+Presente
+
+Teixeira, [2026.12.14 21:11]
+presente
+
+Carlos Sampaio, [2026.12.14 21:11]
+Presente
+
+pires, [2026.12.14 21:11]
+O
+
+Alessandra, [2026.12.14 21:11]
+ok
+
+Ruan ferreira, [2026.12.14 21:11]
+boa noite
+
+ligia, [2026.12.14 21:11]
+presente
+
+Andrea, [2026.12.14 21:11]
+Presente
+
+maria, [2026.12.14 21:11]
+Presente
+
+Mel07, [2026.12.14 21:12]
+já começou a interação
+
+Krisnne, [2026.12.14 21:12]
+Presente
+
+Graça Guerreiro, [2026.12.14 21:12]
+pronto
+
+Filipe Mealha, [2026.12.14 21:12]
+856456
+
+Rui Santos, [2026.12.14 21:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64532540ad00c0f588b568b9ca6c0d2c1cd4e0b590d7a041394cefa4920b8849.png)
+[Contexto 2](../../assets/originals/67542537a895359b0de174acb724b77f808acc28628548e7996f6ce47c27fcca.png)
+[Contexto 3](../../assets/originals/771a19417edf8072621e3ab68d96597f8cac3ce96088fd3e48decdbdeab4d828.png)
+[Contexto 4](../../assets/originals/00bc69ca0dfc4f0ca8945c7fc89a26670532683e85ffc0085c37b0403b6041ba.png)
+[Contexto 5](../../assets/originals/428ccbdc2d04b2a963b7a61b8b4677bd0d352a3937deb1ed5baecad8d57a8ab2.png)
+[Contexto 6](../../assets/originals/61422fa7ba0d13f2d62b80cd18995713a0def84e3c6e1a18345f033ba1fe0309.png)
+[Contexto 7](../../assets/originals/0994c95c703061d69bf210ac327330c09224d684d063b071995565e6c8611640.png)
+[Contexto 8](../../assets/originals/f3090cf66e321d4763cb42c438d0c8559ef9143cd934ea581e2b40c18fa8bfb5.png)
+
