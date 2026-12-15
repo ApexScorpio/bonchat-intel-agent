@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T18:09:09.814855",
+  "at": "2026-12-15T18:09:25.448339",
   "mode": "text_only",
   "shift": "REPARACAO DIA14 - LACUNA NATIVA E CONTROLOS",
   "target_date": "2026-12-14",
@@ -7,13 +7,14 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "reason": "erro RuntimeError",
       "scan_key": "0dfaeec4c7743dd74339e8c65c092290394080fec6bc2faea9d79a501ae92b2d",
-      "frames": 749,
+      "frames": 750,
       "read_complete": false,
       "native_blocks": 106,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -166,7 +167,7 @@
     "native_copy_seconds": 291.532,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4283.063,
+    "elapsed_seconds": 4298.704,
     "native_batch_elapsed_seconds": 3635.305,
     "native_batch_views": 835,
     "native_batch_messages": 2033
@@ -1493,9 +1494,9 @@
     {
       "scan_key": "0dfaeec4c7743dd74339e8c65c092290394080fec6bc2faea9d79a501ae92b2d",
       "channel": "TIMI--NO.08",
-      "frames": 749,
+      "frames": 750,
       "captured_at": "2026-12-15T00:48:25.064931"
     }
   ],
-  "latest_native_commit": "3e268161646ba4c977d931fe459572856e902bbc"
+  "latest_native_commit": "7dd49db3eab4eaaf71b583bf6509362ad3e33cff"
 }
