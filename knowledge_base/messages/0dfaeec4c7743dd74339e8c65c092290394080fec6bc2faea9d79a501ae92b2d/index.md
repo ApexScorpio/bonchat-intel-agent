@@ -404,3 +404,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f0f385b387459d6ddff959dd549fb0307111c0f67d05bed03f21d77a3b13f97.png)
 [Contexto 8](../../assets/originals/54a17774dfc0a4630307dc672e38827a8f01bad16d080eb3d3519acb0270b26e.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/1175e6d8dcf8f1f63831a495f2d1750895e3c97c8211498b67c889bb3ed96e2c.png)
+
+```text
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+
+mirella Pollyane, [2026.12.14 22:10]
+Boa noite
+
+António, [2026.12.14 22:11]
+Gostaria de saber onde foi realizada esta grande reunião?
+
+Aires, [2026.12.14 22:12]
+Fantástico Esta reunião parece ter sido muito interessante 👏🏻👏🏻
+
+Tania Martins, [2026.12.14 22:12]
+a nossa formação foi em Portimão 🙂
+
+Tania Martins, [2026.12.14 22:12]
+muitas entradas😃😃😃😃😃
+
+António, [2026.12.14 22:13]
+A reunião de formação dura apenas um dia?
+
+Maria Guimarães, [2026.12.14 22:13]
+Boa noite
+
+Aires, [2026.12.14 22:13]
+@Tania Martins És realmente incrível Tens muito mérito por organizares uma reunião tão grande 👏🏻👏🏻
+
+djalo1, [2026.12.14 22:14]
+boa noite
+
+Odete Mateus, [2026.12.14 22:16]
+boa noite
+
+João Dias, [2026.12.14 22:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54a17774dfc0a4630307dc672e38827a8f01bad16d080eb3d3519acb0270b26e.png)
+[Contexto 2](../../assets/originals/6e40f4221ecbbb32a5f9f43388b5344bc1eaed03fc2e0791949b8c5ee79bd23d.png)
+[Contexto 3](../../assets/originals/311874c8261a2e05fa4468e67f76983e5c5173630b2f82eee94a2f9f4e19de22.png)
+[Contexto 4](../../assets/originals/b6761910005d1b661dcf186e547c1b1bebbfc6e71ea813ce267d14b65bee4f00.png)
+[Contexto 5](../../assets/originals/5223cc9acb69718aa10f8e033faa7ff04a0ff1b9c3fe781e8dd52623a9024edc.png)
+[Contexto 6](../../assets/originals/3e528ad254616d38a6752f865f4b7b4f0a5fa9860e0011dd41351acbfcf2f3ac.png)
+[Contexto 7](../../assets/originals/8bd772c392c51a0d1961974b752651491db0092501b15cb8b08aaf2a14a174ba.png)
+[Contexto 8](../../assets/originals/1175e6d8dcf8f1f63831a495f2d1750895e3c97c8211498b67c889bb3ed96e2c.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/f04d1e0d3b7c5c40d76750718687dc018453d802602a1af708039306cbe8b04f.png)
+
+```text
+Meury, [2026.12.14 22:05]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:08]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1175e6d8dcf8f1f63831a495f2d1750895e3c97c8211498b67c889bb3ed96e2c.png)
+[Contexto 2](../../assets/originals/2b7f36f27e4922cb2381a86b5f7ec371d714db40a170519df32a1a2db710475a.png)
+[Contexto 3](../../assets/originals/432ebbb18ac82b7bcaed365bdf72e5ca9796224517ee7c5263346d3ea3db595f.png)
+[Contexto 4](../../assets/originals/d7bbe063e2ffd0ec015f0d8605d2ab6bf4feef8e5e9aa4151110da20d9fd602d.png)
+[Contexto 5](../../assets/originals/3a89ea6f25a27b794c327c640a6cffedebfdddbd64634fd4692ff973d016cbd5.png)
+[Contexto 6](../../assets/originals/ea733ce07e324744b83dd580fcce72fdb808eec93663c74beca094b7d0ce4f7e.png)
+[Contexto 7](../../assets/originals/1c7261c41a64231f038e7064c08d0c2efecbcf6b3e73010da4d4a634093c3652.png)
+[Contexto 8](../../assets/originals/f04d1e0d3b7c5c40d76750718687dc018453d802602a1af708039306cbe8b04f.png)
+
