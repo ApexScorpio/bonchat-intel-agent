@@ -9,21 +9,29 @@
   "purpose": null,
   "scope_id": null,
   "read_complete": false,
-  "traversal_complete": false,
+  "traversal_complete": true,
   "full_calendar_day_complete": false,
   "captured_at": "2026-12-15T00:31:35.927997",
   "coverage": {
-    "complete": false,
-    "reason": "leitura por lotes em curso",
+    "complete": true,
+    "reason": "dia completo; fronteira confirmada por copia nativa em lote",
     "hashes": [],
     "native_dates": [
       "2026-12-13",
       "2026-12-14",
       "2026-12-15"
     ],
-    "continuity_confirmed_pairs": 30,
+    "continuity_confirmed_pairs": 32,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "daily_boundary": {
+      "target_date": "2026-12-14",
+      "boundary_date": "2026-12-13",
+      "boundary_time": "17:50",
+      "boundary_author": "Nuno Ferreira TIMI",
+      "raw_sha256": "824c03df6c98aa0180fb684b0c04c06c103d0ea195beb4da13cac0b43daa902d",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": false,
@@ -303,5 +311,14 @@
       "pixel_overlap_verified": true,
       "frame_hash": "46e63208a9318d76ddc1c9f079339a971225c95e22c390fd18d2b9a598ca9107"
     }
-  }
+  },
+  "native_count_gap_blocks": [
+    {
+      "block_id": "5de60482d896389fc01c6b5d34fb8b27722eaaf07cc3fe8d958362a692d552cf",
+      "frame_hash": "1508e26d11d24f8e6e6d6b6900f39f28148d94dda3509d5ca10c7c80b5ad0e73",
+      "raw_sha256": "0cad5431ed3d6d9f1e94d9111ec44b593dd7e4ad99ae1340f1ad7f4578d52ba7",
+      "selected_messages": 13,
+      "copied_headers": 12
+    }
+  ]
 }
