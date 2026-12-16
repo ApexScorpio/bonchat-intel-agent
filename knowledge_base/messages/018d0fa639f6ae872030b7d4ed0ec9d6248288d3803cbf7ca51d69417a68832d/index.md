@@ -6729,3 +6729,271 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2ae58f5e1e771065b3701e7dd4ad1679688afcd910c523e7a945aef92ce041c5.png)
 [Contexto 8](../../assets/originals/345521df458dc4c18a53c461faae3968a96abcefc5fab11fb6c69fdfc192ecc6.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/5a75dfcb08fc7efefb86e07a522850adf4201f3399e2ed446dcf9828a8df48ab.png)
+
+```text
+Francisco, [2026.12.15 21:08]
+[ Foto ]
+
+Marreiro, [2026.12.15 21:08]
+Saude, família e amor
+
+silva, [2026.12.15 21:08]
+família saúde paz presentes
+
+alan, [2026.12.15 21:08]
+familia reunida
+
+Anna Sofia, [2026.12.15 21:08]
+bastante dinheiro
+
+Ana Silva, [2026.12.15 21:08]
+família e amigos
+
+Miguel, [2026.12.15 21:08]
+Prendas 😁😅
+
+Jesselainy Quaresma, [2026.12.15 21:08]
+famílias
+
+Jhonatan, [2026.12.15 21:08]
+comer comer e comer
+
+David, [2026.12.15 21:08]
+reunir com à família e amigos
+
+Micaela.Costa, [2026.12.15 21:08]
+saúde !!! e já agora uns dinheiritos extra xD
+
+mimi, [2026.12.15 21:08]
+Moneyyy🥷🏽💸💸
+
+Vide, [2026.12.15 21:08]
+boa noite
+
+Alessandro, [2026.12.15 21:08]
+Cristo
+
+Elena, [2026.12.15 21:08]
+Família
+
+ina, [2026.12.15 21:08]
+familia
+
+Marcia, [2026.12.15 21:08]
+saúde e prosperidade
+
+Dulce, [2026.12.15 21:08]
+Reunir família e amigos.
+
+Jorgedias, [2026.12.15 21:08]
+dinheiro
+
+Sirlei Aparecida Silva, [2026.12.15 21:08]
+dinheiroo
+
+mimi, [2026.12.15 21:08]
+saúde e prosperidade
+
+Ana Silva, [2026.12.15 21:08]
+e... claro.... umas prendinhas
+
+Odália, [2026.12.15 21:08]
+Olá boa noite
+
+Brice Cunha, [2026.12.15 21:08]
+Família
+
+Theodore, [2026.12.15 21:08]
+Vocês são mesmo diferentes. Calculo que a maioria goste é de boa comida.
+
+Theodore, [2026.12.15 21:09]
+Não estava à espera que vocês todos gostassem de dinheiro.
+
+Theodore, [2026.12.15 21:10]
+Ainda se lembram do que falámos no grupo sobre organizar a festa de Natal? Cada pessoa organiza uma.
+
+Rui Santos, [2026.12.15 21:10]
+sim
+
+Manuel Duarte, [2026.12.15 21:10]
+sim
+
+Nuno Rebelo, [2026.12.15 21:10]
+sum
+
+Olinda, [2026.12.15 21:10]
+sim
+
+Arlete, [2026.12.15 21:10]
+Boa noite
+
+Iuliana Sacara, [2026.12.15 21:10]
+sim
+
+lauri, [2026.12.15 21:10]
+sim
+
+Jorgedias, [2026.12.15 21:10]
+sim
+
+Agnalda, [2026.12.15 21:10]
+sim
+
+Claudia, [2026.12.15 21:10]
+sim
+
+nuñez, [2026.12.15 21:10]
+sim
+
+Williams, [2026.12.15 21:10]
+sim
+
+Aliona, [2026.12.15 21:10]
+sim
+
+Cristiana Calixto, [2026.12.15 21:10]
+sim
+
+Costa, [2026.12.15 21:10]
+sim
+
+Cátia, [2026.12.15 21:10]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4cdf1b597b0307f56b4162871e0fa25cf70ed21ab5a98262f1aee209a671049.png)
+[Contexto 2](../../assets/originals/0390074b76292cddbd3cade46eae90ac6a6019e595f6df282e9df2842bfffd05.png)
+[Contexto 3](../../assets/originals/a038a5d371f7ef6c80410b0e20dc1b31ae7960ff002c6cfd78d6c5fc1cf11b15.png)
+[Contexto 4](../../assets/originals/e4d3329e9a3afd1afd3922e4b6a843de1c52e386a3b5f8af96ed5b778792517f.png)
+[Contexto 5](../../assets/originals/b0098c107997a1cc019b9424555a61670e269dc05296ba134b3cce878a461a93.png)
+[Contexto 6](../../assets/originals/bc21f0b558f7f5a50655f1dffaa8189510f2a84b18ead0581b596be47f5bdd81.png)
+[Contexto 7](../../assets/originals/b6e14a42fae18fa3e833bf7e762c7aa4d43a8b3b3df92c5dae32dda792bac432.png)
+[Contexto 8](../../assets/originals/5a75dfcb08fc7efefb86e07a522850adf4201f3399e2ed446dcf9828a8df48ab.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/1189eeb932ff7b4e7476d47ca1675120611941fd8a7139263569a4ede7f7af8d.png)
+
+```text
+Cristiano Silva, [2026.12.15 21:07]
+jesus
+
+Marcia, [2026.12.15 21:07]
+reunir com familia
+
+Fabiana, [2026.12.15 21:07]
+descanso
+
+Marta pereira, [2026.12.15 21:07]
+ola boa noite
+
+keily, [2026.12.15 21:07]
+Tudo d bom 😍
+
+Paulo, [2026.12.15 21:07]
+reunir com a família e amigos
+
+Nuno Rebelo, [2026.12.15 21:07]
+saude e amor
+
+Coelho, [2026.12.15 21:07]
+paz
+
+Rutinha, [2026.12.15 21:07]
+Natal è Jesus
+
+Anabela Maria, [2026.12.15 21:07]
+Família
+
+RBP, [2026.12.15 21:07]
+[ Foto ]
+
+VivianaSilva, [2026.12.15 21:07]
+familia
+
+Francisco, [2026.12.15 21:07]
+Olá a todos, sou a Francisco. Acabei de convidar 2 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ana María, [2026.12.15 21:07]
+familia,saúde
+
+Alexandra Salvador, [2026.12.15 21:07]
+saúde,  paz e família
+
+Eduardo Pita, [2026.12.15 21:07]
+Saúde, Paz e Dinheiro 💰💰💰
+
+Joana, [2026.12.15 21:07]
+paz
+
+Adaisa, [2026.12.15 21:07]
+saúde paz é amor e força para continuar a batalha
+
+Nadia Silva, [2026.12.15 21:07]
+a paz de Deus
+
+Boy on Fleek, [2026.12.15 21:07]
+Familia, amigos e dinheiro.. 😁😁
+
+Francisco, [2026.12.15 21:07]
+[ Foto ]
+
+iara isidro, [2026.12.15 21:08]
+boa noite
+
+Mónica Pinheiro, [2026.12.15 21:08]
+jesus minha vida e saude e paz e família
+
+Anna Sofia, [2026.12.15 21:08]
+que a Timi continue por muito tempo
+
+Francisco, [2026.12.15 21:08]
+[ Foto ]
+
+Marreiro, [2026.12.15 21:08]
+Saude, família e amor
+
+silva, [2026.12.15 21:08]
+família saúde paz presentes
+
+alan, [2026.12.15 21:08]
+familia reunida
+
+Anna Sofia, [2026.12.15 21:08]
+bastante dinheiro
+
+Ana Silva, [2026.12.15 21:08]
+família e amigos
+
+Miguel, [2026.12.15 21:08]
+Prendas 😁😅
+
+Jesselainy Quaresma, [2026.12.15 21:08]
+famílias
+
+Jhonatan, [2026.12.15 21:08]
+comer comer e comer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a75dfcb08fc7efefb86e07a522850adf4201f3399e2ed446dcf9828a8df48ab.png)
+[Contexto 2](../../assets/originals/dfd67343bcefe67ac52e4281189fa7f6d40d328eb54c75ff4a146aaaf9585c0e.png)
+[Contexto 3](../../assets/originals/953880ee3f85c44fd791145ac62fe0f9d7b5ee4b29a7de54c40cd086ca62cf48.png)
+[Contexto 4](../../assets/originals/19d73c273decbf4bd6436392ae60227989111d1af37a64ffa75319b0afee9c84.png)
+[Contexto 5](../../assets/originals/e4a8bafcf06e7a2ebd7411a013e2846281f189db72339076d545480ff66a8e63.png)
+[Contexto 6](../../assets/originals/f0becd040fd9c43af2ee99e0797edadd1800dfbb20184e30f6c101d9ccf4ad91.png)
+[Contexto 7](../../assets/originals/007f67e61be4ae009845d9d4e0296734371e1cf0e4045a0f8d0a302221f88c4c.png)
+[Contexto 8](../../assets/originals/1189eeb932ff7b4e7476d47ca1675120611941fd8a7139263569a4ede7f7af8d.png)
+
