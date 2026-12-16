@@ -7308,3 +7308,314 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb8a29a54b36d588bec7b21e69291515dd1a0c9567afebd98a9d2124c8ace1ca.png)
 [Contexto 8](../../assets/originals/f6bc1673db81b1669da4b00c7be298e7ca80bc941c756a5224d63d8086672b58.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/7144de8cc614d5b4c33feeee50be623337f60d1aa10aed60f3248aede1c77e4b.png)
+
+```text
+MVale, [2026.12.15 21:06]
+família e saude
+
+Jorgedias, [2026.12.15 21:06]
+saúde
+
+Daisy, [2026.12.15 21:06]
+Lembrar o nascimento de Jesus e estar em família
+
+F.lopes, [2026.12.15 21:06]
+reunir com família e amigos, festas e comida
+
+Boy on Fleek, [2026.12.15 21:06]
+Reunir com Familia e amigos..
+
+Bruno, [2026.12.15 21:06]
+estar este tempo especial com a família, para pôr em dia o resto do ano, que não conseguimos estar juntos
+
+Denis Cabral, [2026.12.15 21:06]
+reunir a família, comer e trocar presentes
+
+Neuza Alexandra, [2026.12.15 21:06]
+família e amigos
+
+Paulo Ramalho, [2026.12.15 21:06]
+familia e amigos
+
+Juvenil, [2026.12.15 21:06]
+saúde paz e prosperidade
+
+Erick, [2026.12.15 21:06]
+A Comunhão entre a família
+
+cala gamito, [2026.12.15 21:06]
+saude e paz
+
+Gênero da Cruz, [2026.12.15 21:06]
+passa com família
+
+Claudilene, [2026.12.15 21:06]
+Que a Timi dure muito tempo
+
+Carlossilva, [2026.12.15 21:06]
+comer e beber e paz
+
+Ivanete, [2026.12.15 21:06]
+boa noite
+
+Manuel Duarte, [2026.12.15 21:06]
+família em harmonia
+
+João Victor, [2026.12.15 21:06]
+Juntar com a família
+
+Ligia, [2026.12.15 21:06]
+reunir  família
+
+Elis, [2026.12.15 21:06]
+Familia comida
+
+Elena Marjineanu, [2026.12.15 21:06]
+familia
+
+Sónia Santos, [2026.12.15 21:06]
+familia e amigos e paz
+
+Tatss, [2026.12.15 21:06]
+Familia
+
+Abril, [2026.12.15 21:06]
+Paz em família e saúde a cima de tudo
+
+Gouveia, [2026.12.15 21:06]
+reunir com a família
+
+Mendes, [2026.12.15 21:06]
+saúde , alegria e algum dinheirinho
+
+Cristiano Silva, [2026.12.15 21:06]
+família e paz
+
+Rodrigo Carvalho, [2026.12.15 21:06]
+A caixa surpresa com os presentes da TIMI
+
+Mendes, [2026.12.15 21:06]
+boa noite
+
+Elizângela 0linda, [2026.12.15 21:06]
+se reunir com a família e falar sobre a time
+
+Maksym, [2026.12.15 21:06]
+subir timi
+
+Marcelino, [2026.12.15 21:06]
+Reunir com família, amigos, saúde
+
+Preciosa Correia, [2026.12.15 21:06]
+reunir com família e amigos
+
+Fernandes, [2026.12.15 21:06]
+família e amigos
+
+Braz, [2026.12.15 21:06]
+saude e familia
+
+keily, [2026.12.15 21:06]
+Familia🫶🏻
+
+susana, [2026.12.15 21:06]
+saúde e prosperidade
+
+Ana Costa, [2026.12.15 21:06]
+Família , saude e paz
+
+Fernando, [2026.12.15 21:06]
+Reunião de família. Timi também é família.
+
+Agnalda, [2026.12.15 21:06]
+Sossego e paz e reunir com família e amigos
+
+Zânia, [2026.12.15 21:06]
+boa noite
+
+Sara, [2026.12.15 21:06]
+Tudo um pouco mas mais importante a família
+
+ANGELINA GOMEZ, [2026.12.15 21:06]
+Disfrutar con mi esposo y mi hijo
+
+Vady, [2026.12.15 21:06]
+Tudo
+
+Bruna, [2026.12.15 21:06]
+Saúde
+
+Andreia B., [2026.12.15 21:06]
+férias
+
+Leandra, [2026.12.15 21:06]
+estar em família em paz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19c65e0140c8ee57e379fd1e04ad6aa697332b6633ef085c755eea5646f89d87.png)
+[Contexto 2](../../assets/originals/6d5c5c6e88b4e8e57938619724c967344a353e2e5f5b6fbc0659c3fd397691de.png)
+[Contexto 3](../../assets/originals/c8255283d5a675e1cee1f13a19f2e811f84412bf95aa450b7ffc724bf0a158b8.png)
+[Contexto 4](../../assets/originals/5b92e5119f598d866aa4524eca9750b067b6e735e13590b46014855063283a16.png)
+[Contexto 5](../../assets/originals/537792dc692735e329b690605ec118d3c9c8b2700a7a5028ef3d11d0fdd0f59a.png)
+[Contexto 6](../../assets/originals/16fe7912e8e6843c707ec74bf537f51bc4f885da57dc04c6c8e7dfec6b58cfad.png)
+[Contexto 7](../../assets/originals/667fad6f8ee73396f5df8ee44e108b015f26d9e9efd0b28ee1bb4afadf77d843.png)
+[Contexto 8](../../assets/originals/7144de8cc614d5b4c33feeee50be623337f60d1aa10aed60f3248aede1c77e4b.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/b45fbcd6007b1d5bb04874499ba6592c443b60e6e08d3befa0a397d7ef0a9f04.png)
+
+```text
+Lucília, [2026.12.15 21:06]
+paz e família reunida
+
+Rick, [2026.12.15 21:06]
+família e amigos reunidos
+
+Carlossilva, [2026.12.15 21:06]
+boa noite
+
+Gabi, [2026.12.15 21:06]
+Família
+
+Arlinda, [2026.12.15 21:06]
+reunir com famílias e amigos
+
+mariana, [2026.12.15 21:06]
+reunião com a família e amigos.
+
+Rosamila, [2026.12.15 21:06]
+família
+
+Gouveia, [2026.12.15 21:06]
+Reuni com a fami
+
+isaias, [2026.12.15 21:06]
+famílias e amigos
+
+Zezinho, [2026.12.15 21:06]
+familia
+
+Amaral, [2026.12.15 21:06]
+Família e amigos
+
+Zuleica, [2026.12.15 21:06]
+A união da Família e os presentes
+
+André, [2026.12.15 21:06]
+família
+
+Max, [2026.12.15 21:06]
+saúde
+
+Raiane Schlickmann, [2026.12.15 21:06]
+ficar em casa com a família
+
+heliodoro, [2026.12.15 21:06]
+reunir com amigos e familia
+
+Bruno Ferreira, [2026.12.15 21:06]
+comida na mesa e ter a família e amigos juntos
+
+Dias, [2026.12.15 21:06]
+E reunir com a famillia
+
+Telma Queiroz, [2026.12.15 21:06]
+Reuni com a família
+
+Maria, [2026.12.15 21:06]
+boa noite
+
+silva, [2026.12.15 21:06]
+boa noite colegas Timi
+
+Laura, [2026.12.15 21:06]
+família
+
+Joao Ursu, [2026.12.15 21:06]
+Saud
+
+Xinha, [2026.12.15 21:06]
+família
+
+seven, [2026.12.15 21:06]
+saúde e paz
+
+Svitlana, [2026.12.15 21:06]
+subiram
+
+lucio, [2026.12.15 21:06]
+saúde, paz e amor...
+
+oliveira, [2026.12.15 21:06]
+família saúde
+
+oliveira, [2026.12.15 21:06]
+reunião em familia, com muita Paz e Saúde
+
+Gicu, [2026.12.15 21:06]
+familia
+
+Iuliana Sacara, [2026.12.15 21:06]
+iphone 18 pro max😄
+
+luff, [2026.12.15 21:06]
+reuniao amigos
+
+Neves, [2026.12.15 21:06]
+Família
+
+Lopes, [2026.12.15 21:06]
+Saude e paz
+
+MVale, [2026.12.15 21:06]
+família e saude
+
+Jorgedias, [2026.12.15 21:06]
+saúde
+
+Daisy, [2026.12.15 21:06]
+Lembrar o nascimento de Jesus e estar em família
+
+F.lopes, [2026.12.15 21:06]
+reunir com família e amigos, festas e comida
+
+Boy on Fleek, [2026.12.15 21:06]
+Reunir com Familia e amigos..
+
+Bruno, [2026.12.15 21:06]
+estar este tempo especial com a família, para pôr em dia o resto do ano, que não conseguimos estar juntos
+
+Denis Cabral, [2026.12.15 21:06]
+reunir a família, comer e trocar presentes
+
+Neuza Alexandra, [2026.12.15 21:06]
+família e amigos
+
+Paulo Ramalho, [2026.12.15 21:06]
+familia e amigos
+
+Juvenil, [2026.12.15 21:06]
+saúde paz e prosperidade
+
+Erick, [2026.12.15 21:06]
+A Comunhão entre a família
+
+cala gamito, [2026.12.15 21:06]
+saude e paz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7144de8cc614d5b4c33feeee50be623337f60d1aa10aed60f3248aede1c77e4b.png)
+[Contexto 2](../../assets/originals/309206aa797dbf1b9039cb01879491d5b650f188a701f437837987aa47210bfa.png)
+[Contexto 3](../../assets/originals/9ae9fa038db49eae8faaf89bd82e71807090b48958bd80fb4502c49184276e83.png)
+[Contexto 4](../../assets/originals/6eea5f17fe167b0bfee76049a8c9a6b4c38c44d737239821f7072df8a26ac067.png)
+[Contexto 5](../../assets/originals/bd93d98bb53da030e982d8f97ba6db369c995e7dcb5b481f2181c45a64980cd9.png)
+[Contexto 6](../../assets/originals/d9378cf6ec7ff0a9c03b38a8dfdebd5d20f5a3ae4f0efe0046fda4af6de77023.png)
+[Contexto 7](../../assets/originals/ae6c58410e027507cc9f32df18fa74a11a73b883660efcae2dd857ea7c555776.png)
+[Contexto 8](../../assets/originals/b45fbcd6007b1d5bb04874499ba6592c443b60e6e08d3befa0a397d7ef0a9f04.png)
+
