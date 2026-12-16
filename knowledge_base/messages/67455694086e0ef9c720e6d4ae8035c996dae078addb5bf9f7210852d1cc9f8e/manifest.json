@@ -8,9 +8,9 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": null,
   "scope_id": null,
-  "read_complete": false,
+  "read_complete": true,
   "traversal_complete": true,
-  "full_calendar_day_complete": false,
+  "full_calendar_day_complete": true,
   "captured_at": "2026-12-16T00:28:53.913492",
   "coverage": {
     "complete": true,
@@ -34,7 +34,7 @@
   },
   "source": "bonchat_native_copy",
   "native_text_complete": false,
-  "complete": false,
+  "complete": true,
   "native_message_copy_complete": false,
   "blocks": [
     {
@@ -345,6 +345,33 @@
   ],
   "copy_confirmations": [],
   "native_errors": [],
+  "normal_message_copy_complete": true,
+  "complete_with_asset_exceptions": true,
+  "asset_copy_exceptions": [
+    {
+      "kind": "contact_card",
+      "block_id": "2913b507541febbf4fe7bc441f36cb6e4967d21f6c7f0b0f42a706e9eaa0ca40",
+      "raw_sha256": "51fd5aa2a6562204b738c91779d1f0b627921acc966a5127cfaa2c5645a24a10",
+      "selected_messages": 11,
+      "copied_headers": 10,
+      "omitted_items": 1,
+      "approval_id": "user_contact_cards_as_images_20261216",
+      "classification": "exact_known_native_contact_ui",
+      "native_text_copied": false,
+      "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+      "rect": [
+        88,
+        172,
+        338,
+        275
+      ],
+      "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+      "frame_hash": "2046c843008eddf228c8bcaa8d5bd3bf1718deb4e650f455339a68382dde0376",
+      "original_sha256": "5dae7881cf58c02e24c1f3501c6759a2f63e9039695237232ab3950652977f28",
+      "image": "knowledge_base/assets/originals/5dae7881cf58c02e24c1f3501c6759a2f63e9039695237232ab3950652977f28.png",
+      "card_pixels_sha256": "c138ae770a0e773604286e278da89cb2384663eca2d1ea60842be358dbb64189"
+    }
+  ],
   "inherited_verified_prefix": {
     "scan_key": "0e56a89477353c7be6d4ea54d2d884ed2cb1727803c8618d1a1427426a3d2f5a",
     "frames": 22,
