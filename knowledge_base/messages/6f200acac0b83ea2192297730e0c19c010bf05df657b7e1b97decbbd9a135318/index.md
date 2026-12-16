@@ -464,3 +464,169 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5966c6ffd0ff11392d62504eeb71a0e0e0ff43950d3dfc5dad36638fbdfb0de8.png)
 [Contexto 8](../../assets/originals/a3c78cb89bb9f736d90618175fffe6a6b506ad6d3880886cfbf0c31048ea57f4.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/4eb6b2f2fc51c341552ced5691cfa7fba1c15e65ac73ca420eb0736205be1b9f.png)
+
+```text
+António, [2026.12.15 22:06]
+[ Foto ]
+
+António, [2026.12.15 22:06]
+O meu amigo já pode começar a usar o dispositivo T6 amanhã, e durante 7 dias consecutivos vai poder gerar os rendimentos do dispositivo T6.
+
+João Montes, [2026.12.15 22:06]
+E o código ????
+
+Theodore, [2026.12.15 22:08]
+[ Foto ]
+
+Sónia, [2026.12.15 22:11]
+👍
+
+João Montes, [2026.12.15 22:12]
+E o código Theodore
+
+João Montes, [2026.12.15 22:13]
+??
+
+Diogo, [2026.12.15 22:14]
+[ Foto ]
+
+Diogo, [2026.12.15 22:17]
+Acabei de ajudar o meu amigo a comprar o dispositivo T4, e ele recebeu 6 dias de rendimentos do dispositivo T5. O meu amigo ficou muito contente e eu também fiquei, porque não só recebo a recompensa da comissão de convite, como ainda recebo uma recompensa extra de 50% sobre a comissão.
+
+Diogo, [2026.12.15 22:19]
+[ Foto ]
+
+Arlete, [2026.12.15 22:20]
+@Theodore
+
+Diogo, [2026.12.15 22:20]
+Olá a todos, sou o Diogo. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.15 22:21]
+já foi enviado e já esgotou
+
+Sílvia Diogo, [2026.12.15 22:22]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:22]
+🎉 🎉 🎉 O parceiro Algarvio, da região de Sintra, organizou um jantar com várias pessoas. Através da comunicação presencial durante o jantar, todos optaram por se juntar à equipa TIMI!
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e esclareçam dúvidas, para que a equipa continue a crescer! 👏💪
+
+João Montes, [2026.12.15 22:24]
+N mandaram
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3c78cb89bb9f736d90618175fffe6a6b506ad6d3880886cfbf0c31048ea57f4.png)
+[Contexto 2](../../assets/originals/eca1759b18491a3abc849f35dd0b1740a011221d298c2d49cd5e6e14c6d52c86.png)
+[Contexto 3](../../assets/originals/f973e32308b2d028ead3e3fb2f11744f3916da1135b222df7cde5ee42cbe56aa.png)
+[Contexto 4](../../assets/originals/97848524db54a42500fd61986988c3aaa4214187ed30e24d801f2887fd5ba9cb.png)
+[Contexto 5](../../assets/originals/9057bf4d9d21776277373becc3e8a8d295ab68fed6a576742fe84358796b26cb.png)
+[Contexto 6](../../assets/originals/872e933db256965c0ffcf5ea52e8e53713322afae6d93d13e12a9940bb5c37b1.png)
+[Contexto 7](../../assets/originals/2845c20073c609536f882b0a34d6cae427a73febf5b5cf29af417099ff79d969.png)
+[Contexto 8](../../assets/originals/4eb6b2f2fc51c341552ced5691cfa7fba1c15e65ac73ca420eb0736205be1b9f.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/008253d38b3986561ab364d60c2c4779570f7483372c9798508c16cd33179c29.png)
+
+```text
+Morais.H, [2026.12.15 21:50]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.15 21:51]
+ok
+
+raquel, [2026.12.15 21:51]
+Qual é o código ????
+
+Mariana Ferreira, [2026.12.15 21:52]
+🙏🏻🙏🏻
+
+Odália, [2026.12.15 21:52]
+Queria saber qual é o código
+
+raquel, [2026.12.15 21:53]
+Eu também
+
+Olivia, [2026.12.15 21:54]
+Olá a todos, sou a Olivia. Acabei de convidar dois amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+raquel, [2026.12.15 21:54]
+885465
+
+nunes, [2026.12.15 21:56]
+Já saiu código secreto
+
+Aline, [2026.12.15 21:57]
+😂
+
+Said Ali, [2026.12.15 21:57]
+🤣🤣👌🍴🍽️
+
+Leticia, [2026.12.15 21:59]
+[ Foto ]
+
+silva, [2026.12.15 22:03]
+Boa noite
+
+António, [2026.12.15 22:04]
+Olá a todos, sou o António. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+António, [2026.12.15 22:06]
+[ Foto ]
+
+António, [2026.12.15 22:06]
+O meu amigo já pode começar a usar o dispositivo T6 amanhã, e durante 7 dias consecutivos vai poder gerar os rendimentos do dispositivo T6.
+
+João Montes, [2026.12.15 22:06]
+E o código ????
+
+Theodore, [2026.12.15 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4eb6b2f2fc51c341552ced5691cfa7fba1c15e65ac73ca420eb0736205be1b9f.png)
+[Contexto 2](../../assets/originals/7ecbfabff3e40597b7b0559054329f9f53cd171774f31d67dd611998dbded690.png)
+[Contexto 3](../../assets/originals/eb5d491c74d28a4796bb4cd495ffcb23537fbeaa132e25d1a27e39aaf6aea363.png)
+[Contexto 4](../../assets/originals/ee8929beff2b9803d0439b8764e31a8d266fdefee4b0903dbd866c59f3182050.png)
+[Contexto 5](../../assets/originals/31965a3dbb2842bd1696f3f9f9bf58c0267ad82ce3b16fcac1320c98e9c43d0a.png)
+[Contexto 6](../../assets/originals/7af8e54b5c70d974ca29edfc0d97cb99b52c0eb1a41aac9f39039854f55061f6.png)
+[Contexto 7](../../assets/originals/d3ec55765e07087b9e05278485d9932ad1e7dfc2589de5e1d0f14ca38daa0a6c.png)
+[Contexto 8](../../assets/originals/008253d38b3986561ab364d60c2c4779570f7483372c9798508c16cd33179c29.png)
+
