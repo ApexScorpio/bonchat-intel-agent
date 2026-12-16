@@ -2143,3 +2143,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/20acd0d34e0d02c5fb13f5ef4eee70e762573d43199e3a8771d66e004ad7eccf.png)
 [Contexto 8](../../assets/originals/aa133a3200dee94adcf3e4803b7a032c483730a61505f739dd5f6614a9c81040.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/b098fdd329727a4fadd3e131b546fe31b655b391aadb7fb7a27832d5dfa70e5e.png)
+
+```text
+melo, [2026.12.15 21:35]
+[ Foto ]
+
+Olivia, [2026.12.15 21:35]
+[ Foto ]
+
+Aliona, [2026.12.15 21:35]
+É verdade não vamos apanhar o código
+
+Xinha, [2026.12.15 21:35]
+🍺☕️🎂🎂
+
+silva, [2026.12.15 21:35]
+Boa noite
+
+Odália, [2026.12.15 21:35]
+Muito bom
+
+Viorica, [2026.12.15 21:35]
+😄
+
+Bruno, [2026.12.15 21:35]
+😅
+
+Theodore, [2026.12.15 21:35]
+😱😱
+
+Alexandra Salvador, [2026.12.15 21:35]
+excelente reunião,  obrigado Theodore 😘😘😘
+
+SiriusBar, [2026.12.15 21:35]
+Oi menina.. bjs
+
+Dayane, [2026.12.15 21:35]
+obrigada
+
+Joana, [2026.12.15 21:35]
+obfigada
+
+paulo h, [2026.12.15 21:35]
+Calando feito com tapioca
+
+Charles, [2026.12.15 21:35]
+😂😂
+
+Joana, [2026.12.15 21:35]
+obrigada
+
+Joana, [2026.12.15 21:35]
+obrigada
+
+Vargas, [2026.12.15 21:35]
+excelente reunião MT obg
+
+Ailine, [2026.12.15 21:35]
+obrigado
+
+maria quintinhas, [2026.12.15 21:35]
+ratos e melhor
+
+Said Ali, [2026.12.15 21:35]
+Boa gastronomia 👌😊😋
+
+paulo h, [2026.12.15 21:35]
+Calango com tapioca
+
+Marta pereira, [2026.12.15 21:35]
+Obrigada
+
+seven, [2026.12.15 21:35]
+tem que exprimentar theodore é bom
+
+Micaela.Costa, [2026.12.15 21:35]
+tenho tantas fotos que não consigo encontrar as dos jantares. mas fiz alguns 🙂
+
+Jorgedias, [2026.12.15 21:35]
+🤣
+
+Vargas, [2026.12.15 21:35]
+👍🏻
+
+Xinha, [2026.12.15 21:36]
+😂😂😂😂😜
+
+Denis Cabral, [2026.12.15 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa133a3200dee94adcf3e4803b7a032c483730a61505f739dd5f6614a9c81040.png)
+[Contexto 2](../../assets/originals/ab7ba4411fbdb4a92ccd9e20470e7c1bcc581ee65ba21c9de24df84cd2c9b825.png)
+[Contexto 3](../../assets/originals/c167454b71ce5b85ed699406c7630a9088c24391d9bde2d214504e2f67d83074.png)
+[Contexto 4](../../assets/originals/9d427f65c1bd1849e382ee070faea5e37b3cd2ebb2e21956522606c74ebb0058.png)
+[Contexto 5](../../assets/originals/e3a73dc8e83a3d06ba60e4b7533db9668b3606a102014195117265597a4a0803.png)
+[Contexto 6](../../assets/originals/b0297e72eb73b3ec1728dc6bcf3e2e9b8fcdf0461c109db76f3ce65dbb4304fc.png)
+[Contexto 7](../../assets/originals/11abffc9c0abae5eedbea2f5cd3f5768181ed79fc5bcb5e9349b19e4c137b4a9.png)
+[Contexto 8](../../assets/originals/8f94601ad991ec57b5f93f129bf32a2edd14d08145448493d41813453fa0ccb3.png)
+[Contexto 9](../../assets/originals/b098fdd329727a4fadd3e131b546fe31b655b391aadb7fb7a27832d5dfa70e5e.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/ae3c57b59e4a134ca26b62e102ab7154c5b7d0e04779f2a69aab46d928bc375e.png)
+
+```text
+Anna Sofia, [2026.12.15 21:34]
+sempre arrasando 😍
+
+Samuel, [2026.12.15 21:34]
+ok
+
+Welington, [2026.12.15 21:34]
+obrigado
+
+Afonso, [2026.12.15 21:34]
+boa noite
+
+Cristina, [2026.12.15 21:34]
+obrigado
+
+Odália, [2026.12.15 21:34]
+[ Foto ]
+
+Hugo, [2026.12.15 21:34]
+obrigado
+
+Tatss, [2026.12.15 21:34]
+Obrigada
+
+Mily, [2026.12.15 21:34]
+Reunião divertida
+
+Laura, [2026.12.15 21:34]
+obrigado
+
+Bruno, [2026.12.15 21:34]
+já chega se não, ninguém apanha o código
+
+Andreia B., [2026.12.15 21:34]
+obrigada
+
+jhordan, [2026.12.15 21:34]
+Obrigado
+
+Filipa pires, [2026.12.15 21:34]
+que reunião  boa 😅😂😅😂😅
+
+Denis Cabral, [2026.12.15 21:34]
+[ Foto ]
+
+Sonia, [2026.12.15 21:34]
+😍
+
+Omar, [2026.12.15 21:35]
+Kkkk
+
+Mily, [2026.12.15 21:35]
+🤣
+
+maria quintinhas, [2026.12.15 21:35]
+excelente reunião
+
+seven, [2026.12.15 21:35]
+comam cobras e lagartos fritos
+
+melo, [2026.12.15 21:35]
+[ Foto ]
+
+Olivia, [2026.12.15 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b098fdd329727a4fadd3e131b546fe31b655b391aadb7fb7a27832d5dfa70e5e.png)
+[Contexto 2](../../assets/originals/c740e4810d28fdf9e751ae76b57137937c26047fb2bc148b0aa73fe3a8fa2438.png)
+[Contexto 3](../../assets/originals/3833d8448d6da7b6f2ca4ee0af1a8ea765c1d5af49ebd7c076c4bb385407d1e0.png)
+[Contexto 4](../../assets/originals/70e62647d8080436d5c16c4ff778b96fae3e06b398bd63245a420b91aaa5a630.png)
+[Contexto 5](../../assets/originals/2ba89a45e15ce6afaf5bcbdef73ae58543581ec206bdb391894bb3752e93b9fc.png)
+[Contexto 6](../../assets/originals/1921eeef55d900266c95789434418c1e4c709d8ff44447433a106b8b06c1ad6b.png)
+[Contexto 7](../../assets/originals/6320b1626c8a8cb87be357773f05a901788012c4586bef8489959c65ce3d36ef.png)
+[Contexto 8](../../assets/originals/ae3c57b59e4a134ca26b62e102ab7154c5b7d0e04779f2a69aab46d928bc375e.png)
+
