@@ -2475,3 +2475,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71296983973708a3ea35bd8069c74f68360f31106b05cb1d5b3b45074c84e915.png)
 [Contexto 8](../../assets/originals/625e7a64bec7cd56e24d0bfb0e7aeceb860190fe97138594d415fac6ffa982b9.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/1ad4a9debc2e48a9c6194587745257245650cf16fcbf9545efa799d6117aa5ea.png)
+
+```text
+Etélio, [2026.12.15 12:01]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 12:01]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 12:02]
+[ Foto ]
+
+Sandra, [2026.12.15 12:03]
+[ Foto ]
+
+Maurícia, [2026.12.15 12:03]
+[ Foto ]
+
+Callifo, [2026.12.15 12:04]
+[ Foto ]
+
+Sandra, [2026.12.15 12:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/625e7a64bec7cd56e24d0bfb0e7aeceb860190fe97138594d415fac6ffa982b9.png)
+[Contexto 2](../../assets/originals/181ca70c66b9141be4c52bce8b32efa64481bc3a93c0d1094f8f6c7819a97261.png)
+[Contexto 3](../../assets/originals/719a31500b18af751c920930e6f32c345a6c4ab9a6769d520097d11bb6704a6a.png)
+[Contexto 4](../../assets/originals/ef5a878f4c304ed834be9f28e7214022a49ceb00a157ab590e65ce2d6a24acb1.png)
+[Contexto 5](../../assets/originals/aa321fd6781599574a802951141d0bca91018cb732efcaae626e84b6b557808d.png)
+[Contexto 6](../../assets/originals/bc2ad5ef3294b30c1af44088f7b6ef375c3d4cd4c3e0dbd39a1073f462537e3f.png)
+[Contexto 7](../../assets/originals/daf8ff4fa7fca047e25ac4c7e9708916a2321e4195ae39259ce2d4f5cbb5aaf4.png)
+[Contexto 8](../../assets/originals/1ad4a9debc2e48a9c6194587745257245650cf16fcbf9545efa799d6117aa5ea.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/c846cd31bedc429dc2f1fc241eed8db8f3b10a1009e43cea8e722fc0b85a0784.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 11:55]
+📌 📌 📌  Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Sidnei Magalhães, [2026.12.15 11:55]
+bom  dia
+
+Kabi Isabel, [2026.12.15 11:56]
+Ok. Estou a aguardar a resposta dele
+
+Rita, [2026.12.15 11:58]
+[ Foto ]
+
+Rita, [2026.12.15 11:58]
+Ajudei os novos membros que se juntaram à minha equipa a preparar as contas TIMI MALL para comprarem os produtos do TIMI MALL às 12h00.
+
+TIMI Mall — Administrador, [2026.12.15 12:00]
+🚀🚀🚀 Atenção, parceiros: boas notícias, a compra dos produtos com benefícios da loja TIMI começou oficialmente.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+
+lopes, [2026.12.15 12:01]
+[ Foto ]
+
+lopes, [2026.12.15 12:01]
+já está consegui os três uma por cada dia desejo sorte a todos
+
+Etélio, [2026.12.15 12:01]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 12:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ad4a9debc2e48a9c6194587745257245650cf16fcbf9545efa799d6117aa5ea.png)
+[Contexto 2](../../assets/originals/a2f79d34ae2547769974ce198b409aa113da5ee986db5fac88c2e2d95fe15b3a.png)
+[Contexto 3](../../assets/originals/8e0a5f6c6f44cdf004f9f0680b123666152d523684ef36aa3afabf08cd48711f.png)
+[Contexto 4](../../assets/originals/1952b19243ab096a248fcd8b07443956a833108621a42ffbb0b4854f6e4c6e68.png)
+[Contexto 5](../../assets/originals/494bec92a53758131d2c5128af619030f9d6808bda5c0038cb1cbbdbb3f0a459.png)
+[Contexto 6](../../assets/originals/8ecef2ba3acf87c2039553503c853b1c2012267d4c2eca7c4f9a5b13a7a514e1.png)
+[Contexto 7](../../assets/originals/8da1652131664936155d822988db8b5f275fd4d5f83541fa2af27c83554e4e76.png)
+[Contexto 8](../../assets/originals/c846cd31bedc429dc2f1fc241eed8db8f3b10a1009e43cea8e722fc0b85a0784.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/ad843e1d3cc329d3fc73d9905844f6940ff95143de02c2c2f47369867ce2215d.png)
+
+```text
+Carla, [2026.12.15 11:48]
+[ Foto ]
+
+Kabi Isabel, [2026.12.15 11:49]
+Bom dia um pergunta, dá para usar o mesmo endereço de carteira da TIMI para fazer dois carregamentos de momentos diferentes ( apesar de ser na prazo de validade da carteira)? Ou seja,  a pessoa carrega primeiro 10 e depois carrega 500 com mesmo endereço? Já alguém fez isso?!
+
+Lillian, [2026.12.15 11:49]
+Ajudei os membros da equipa a preparar tudo.
+
+Lillian, [2026.12.15 11:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:50]
+Pode fazê-lo, mas quando utilizar o mesmo endereço para depositar fundos pela segunda vez, tem obrigatoriamente de contactar o seu gestor.
+
+TIMI Mall — Administrador, [2026.12.15 11:51]
+📌 📌 📌  Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Pedro, [2026.12.15 11:52]
+[ Foto ]
+
+Pedro, [2026.12.15 11:52]
+Também já preparei tudo para a minha família. Assim que der 12h00, compramos os produtos do TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.15 11:55]
+📌 📌 📌  Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Sidnei Magalhães, [2026.12.15 11:55]
+bom  dia
+
+Kabi Isabel, [2026.12.15 11:56]
+Ok. Estou a aguardar a resposta dele
+
+Rita, [2026.12.15 11:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c846cd31bedc429dc2f1fc241eed8db8f3b10a1009e43cea8e722fc0b85a0784.png)
+[Contexto 2](../../assets/originals/9c9edda4ccc9b38491b1d2c7580de813f2f4f94880be9a92531adc4a55038d62.png)
+[Contexto 3](../../assets/originals/3833bd4dfe49db64dfac949cc2002d5953f07c662e6013a3bd9cd513b378bdba.png)
+[Contexto 4](../../assets/originals/42311bc14d9774c1d7a12f66af65fcdd3ddf1b8354e6492f1da5cd1c2a0d7376.png)
+[Contexto 5](../../assets/originals/970492d3c3f199bcabea2d6b2a8d105781404827f175f7d9fbdae6e3a72bcd5c.png)
+[Contexto 6](../../assets/originals/2cc8eb13d93313223821ab73747f5f04c449f33e5fdad18cde6f0d8fcf94876d.png)
+[Contexto 7](../../assets/originals/8ca0d6183673262a5ee61f319e6d8ae4f3adeea715749cab9908a05dd73e48a8.png)
+[Contexto 8](../../assets/originals/ad843e1d3cc329d3fc73d9905844f6940ff95143de02c2c2f47369867ce2215d.png)
+
