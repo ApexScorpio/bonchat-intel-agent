@@ -1061,3 +1061,201 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57c6d7fc1dd752bc1bfbcd90e5428303b328f0d365b08b1c6bb5bdac16a653a0.png)
 [Contexto 8](../../assets/originals/615fb818140a46bea4b853e9fe3c283f6bfd06bd1e9007afe53a14adee3f569d.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/7ed902269f6330d56d75732309ce95e74fa5ea14f0050cdccc51da4a318052a9.png)
+
+```text
+Luciane, [2026.12.15 21:06]
+Olá a todos! Sou o Luciane.
+
+Consegui recrutar o meu terceiro membro e fui promovido a Agente Júnior S Elite.
+
+Recebi uma recompensa de 150 USDT do Plano de Crescimento para Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Total de recompensas recebidas: 314USDT!**
+
+Obrigado ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para fazer crescer a equipa em conjunto! 👏
+
+luizlima, [2026.12.15 21:06]
+Boa noite a todos!!!
+
+Francisco, [2026.12.15 21:06]
+[ Foto ]
+
+Sara, [2026.12.15 21:07]
+boa noite
+
+Yolanda, [2026.12.15 21:07]
+não pode!!!
+
+luizlima, [2026.12.15 21:07]
+Boa noite a todos!!!
+
+penhor, [2026.12.15 21:07]
+Olá a todos, como estão?
+
+Catembua, [2026.12.15 21:07]
+Olá boa noite a todos
+
+Nando, [2026.12.15 21:07]
+boa noite
+
+Sérgio Manuel, [2026.12.15 21:08]
+boa noite
+
+Ketiene, [2026.12.15 21:09]
+boa noite
+
+Luerne, [2026.12.15 21:09]
+Boa noite.
+
+24998386699, [2026.12.15 21:09]
+boa noite
+
+Yolanda, [2026.12.15 21:09]
+[ Foto ]
+
+Francisco, [2026.12.15 21:09]
+O meu amigo já se juntou oficialmente ao TIMI, tornou-se parceiro e ainda recebeu 7 dias de rendimentos do dispositivo T6. E eu também recebi bastantes rendimentos.
+
+Landeiro, [2026.12.15 21:10]
+Boa noite pessoal
+
+AceliaAlves, [2026.12.15 21:11]
+boa tarde a todos da TIMI
+
+António, [2026.12.15 21:11]
+boa noite
+
+melo, [2026.12.15 21:11]
+Família
+
+melo, [2026.12.15 21:12]
+Boa noite
+
+Yolanda, [2026.12.15 21:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 21:12]
+[ Vídeo ]
+
+vaw, [2026.12.15 21:12]
+olá boa noite, alguém teria o código da tarde ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/615fb818140a46bea4b853e9fe3c283f6bfd06bd1e9007afe53a14adee3f569d.png)
+[Contexto 2](../../assets/originals/67ddc471c9414e5c70cb1217ad8e3b900bc0a613fa43d0880506ddedbf60e9f6.png)
+[Contexto 3](../../assets/originals/b4c6da7a1a8ce26c259311f20f4f4336a67c1c95e9db1a500a7cfebd1211b224.png)
+[Contexto 4](../../assets/originals/8a0595eab3c5145cf2442525c00efc88bfe33a2864a2f833252d9f01b9247dc1.png)
+[Contexto 5](../../assets/originals/d170333f7675ee175b39ed5d9de65adfc5d8f65d4f1150f616afb68d1881666c.png)
+[Contexto 6](../../assets/originals/0f291a30fa420ea2b56c91fd8ab9fe0e6262462704311a267571c45295958f90.png)
+[Contexto 7](../../assets/originals/3e8dfacfddeb6432db1ca8901af5e1d027da8cbe62421f3f5549b3f4f2450f79.png)
+[Contexto 8](../../assets/originals/7ed902269f6330d56d75732309ce95e74fa5ea14f0050cdccc51da4a318052a9.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/46311f4da09caee77bc1c0736f26086dc797d97507d02a5eb8803c82b5a6aeeb.png)
+
+```text
+Macedo, [2026.12.15 21:04]
+Olá a todos! Sou a Valtemir.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 434 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Dani, [2026.12.15 21:04]
+boa noite
+
+calisto, [2026.12.15 21:05]
+Presente
+
+miranda, [2026.12.15 21:05]
+estou aqui
+
+Dayanne H Silva, [2026.12.15 21:05]
+Não pode ! Nem Bom dia, Boa tarde e Boa noite !
+
+Francisco, [2026.12.15 21:05]
+Olá a todos, sou a Francisco. Acabei de convidar 2 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Rutinha, [2026.12.15 21:05]
+Boa noite
+
+Mariane, [2026.12.15 21:05]
+🙋🏻‍♀️🙋🏻‍♀️
+
+luiza.felix, [2026.12.15 21:05]
+Boa noite 🌙
+
+da costa, [2026.12.15 21:05]
+👍
+
+Francisco, [2026.12.15 21:06]
+[ Foto ]
+
+Nuno, [2026.12.15 21:06]
+boas
+
+Carolina calisto, [2026.12.15 21:06]
+Presente
+
+Yolanda, [2026.12.15 21:06]
+[ Foto ]
+
+Nando, [2026.12.15 21:06]
+boa noite
+
+Luciane, [2026.12.15 21:06]
+Olá a todos! Sou o Luciane.
+
+Consegui recrutar o meu terceiro membro e fui promovido a Agente Júnior S Elite.
+
+Recebi uma recompensa de 150 USDT do Plano de Crescimento para Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Total de recompensas recebidas: 314USDT!**
+
+Obrigado ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para fazer crescer a equipa em conjunto! 👏
+
+luizlima, [2026.12.15 21:06]
+Boa noite a todos!!!
+
+Francisco, [2026.12.15 21:06]
+[ Foto ]
+
+Sara, [2026.12.15 21:07]
+boa noite
+
+Yolanda, [2026.12.15 21:07]
+não pode!!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ed902269f6330d56d75732309ce95e74fa5ea14f0050cdccc51da4a318052a9.png)
+[Contexto 2](../../assets/originals/0be3ed8aba4246d1204b26b1964f8a0890a5b2d9f67910a43358f5bb0170c2a1.png)
+[Contexto 3](../../assets/originals/1d2a8c6357d854d2dc185aa7bc82a38aa6f8d4e1f1de96f3ad48c460f2390f2b.png)
+[Contexto 4](../../assets/originals/faccbe81641ce7812c82044f4d7a2c24e52315c4727d22f6ccc60e1bbdd873d0.png)
+[Contexto 5](../../assets/originals/8e95531a330816f033b5550fe14a9d25a37c5ef37d8081a852d9c271c1b2c2e4.png)
+[Contexto 6](../../assets/originals/d76fa8152bea123b71d21dde7e58671d5b5bd45a547ffb34a8236e02d081c488.png)
+[Contexto 7](../../assets/originals/46311f4da09caee77bc1c0736f26086dc797d97507d02a5eb8803c82b5a6aeeb.png)
+
