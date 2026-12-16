@@ -6048,3 +6048,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e95c51050dad47042bab696ae2ee8264ef13b6763886d2bc379ff25b27eeab9.png)
 [Contexto 8](../../assets/originals/099f37e3379953e2493704acdc995635c540b5704082c35fc87a2517a63e913a.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/2e20cc8ec9cb1cf431bda3c6b49ccce54fcde65c3193ea18f45cadedd8933834.png)
+
+```text
+Godinho, [2026.12.15 16:12]
+[ Foto ]
+
+nuñez, [2026.12.15 16:12]
+[ Foto ]
+
+Angela Sousa, [2026.12.15 16:12]
+1.43
+
+Paula Marques, [2026.12.15 16:12]
+.8
+
+21995471485, [2026.12.15 16:12]
+ok
+
+Lopes, [2026.12.15 16:12]
+0,70 obrigada
+
+jociano lopes, [2026.12.15 16:12]
+obrigado
+
+Graciano, [2026.12.15 16:12]
+0.72
+
+Gil Guimarães, [2026.12.15 16:12]
+.92
+
+Neves, [2026.12.15 16:12]
+185324
+
+Rosi Soares, [2026.12.15 16:12]
+[ Foto ]
+
+José, [2026.12.15 16:12]
+o.96
+
+Jessica, [2026.12.15 16:13]
+Ok
+
+Ana Paula, [2026.12.15 16:13]
+1.01
+
+Luziene Araújo, [2026.12.15 16:13]
+[ Foto ]
+
+Santos, [2026.12.15 16:13]
+185324
+
+Agata, [2026.12.15 16:13]
+Por favor, não envie mensagens como «ok», «ok», «sim», «sim», «sim». Isso dificulta a receção do código .
+
+Rafaela, [2026.12.15 16:13]
+[ Foto ]
+
+figueira, [2026.12.15 16:13]
+obrigado timi 0.09
+
+carlos, [2026.12.15 16:13]
+0,89
+
+maria Lourenço, [2026.12.15 16:13]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/099f37e3379953e2493704acdc995635c540b5704082c35fc87a2517a63e913a.png)
+[Contexto 2](../../assets/originals/596dae66a60e8ec7ad4bef42d09e9ca5ed6851f6464db9d249bbc4debfca26e2.png)
+[Contexto 3](../../assets/originals/1b23bef28d3e1bf26024d1ab021f7ac24c70bd5961bc0cb5850a4dd195c3050a.png)
+[Contexto 4](../../assets/originals/7b253f1a1c884ead7dd5e64c602db6240383daff1689da7f4e10df2f618d39df.png)
+[Contexto 5](../../assets/originals/48cfea9285d0dd259e4befd9872b1d65b3656503d087c792378c9edf5b52ac1e.png)
+[Contexto 6](../../assets/originals/51adc7e625850c8ba4bb751ee50b07f9518af1387a591fae07624c45a7bdef90.png)
+[Contexto 7](../../assets/originals/766f1e9c7914a27618312de45d405e381c33e6c01c0bf7eb5e58bb2062e569f2.png)
+[Contexto 8](../../assets/originals/2e20cc8ec9cb1cf431bda3c6b49ccce54fcde65c3193ea18f45cadedd8933834.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/616dc570fa0e800f24526f258dc5809c24ab0c54e30524957653628cbeba4fff.png)
+
+```text
+Galyna, [2026.12.15 16:12]
+0.58
+
+Telma, [2026.12.15 16:12]
+👍
+
+Fábio, [2026.12.15 16:12]
+0.19
+
+Fevia, [2026.12.15 16:12]
+Obrigado
+
+Cido, [2026.12.15 16:12]
+0.02
+
+Geovanna, [2026.12.15 16:12]
+0.16
+
+Fábio, [2026.12.15 16:12]
+🙏
+
+Jessica, [2026.12.15 16:12]
+[ Foto ]
+
+juh, [2026.12.15 16:12]
+obrigada
+
+Richar, [2026.12.15 16:12]
+[ Foto ]
+
+Jesselainy Quaresma, [2026.12.15 16:12]
+0.81
+
+vanessa, [2026.12.15 16:12]
+1 .0
+
+Telma Queiroz, [2026.12.15 16:12]
+Ok
+
+Paula Nunes, [2026.12.15 16:12]
+[ Foto ]
+
+Godinho, [2026.12.15 16:12]
+[ Foto ]
+
+nuñez, [2026.12.15 16:12]
+[ Foto ]
+
+Angela Sousa, [2026.12.15 16:12]
+1.43
+
+Paula Marques, [2026.12.15 16:12]
+.8
+
+21995471485, [2026.12.15 16:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e20cc8ec9cb1cf431bda3c6b49ccce54fcde65c3193ea18f45cadedd8933834.png)
+[Contexto 2](../../assets/originals/0af6d6bbc16a748dd9640a5f3add1fcce94cdfb3f70863ebd35723efa6dc9d28.png)
+[Contexto 3](../../assets/originals/d1f4fdf539add0a22deb493b8fa757d85be7a901e7ac5bd78e1c5e7833a8b719.png)
+[Contexto 4](../../assets/originals/dd3a5a89639054a232a6fd5d94dd7c4cf4b5c69e62f040261cd76cdc8ea2ef4c.png)
+[Contexto 5](../../assets/originals/be9244ffc929dfc384c6a76a9b5a671c5a199c6b2a8e963ac16e13ce2676716d.png)
+[Contexto 6](../../assets/originals/366f0266db6d4345744264951e03d9dd3fa698eeaaa1aae655dda7c34591bdc1.png)
+[Contexto 7](../../assets/originals/7f88cbcfc6d9310fcad980f409f54e984cbd0eaa22fd470b042ec2d03e935961.png)
+[Contexto 8](../../assets/originals/616dc570fa0e800f24526f258dc5809c24ab0c54e30524957653628cbeba4fff.png)
+
